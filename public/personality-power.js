@@ -2,6 +2,7 @@
 // Index 0 is zero; index 1 is the first printed power stage above zero.
 // Practice placeholders deliberately use the chart of their displayed artwork.
 const charts = {
+  "majin-buu-160-goku": [0, 2170000, 2240000, 2310000, 2380000, 2450000, 2520000, 2590000, 2660000, 2730000, 2800000],
   "majin-buu-117-kid-trunks": [0, 1810000, 1820000, 1830000, 1840000, 1850000, 1860000, 1870000, 1880000, 1890000, 1900000],
   "majin-buu-175-goten": [0, 880000, 910000, 940000, 970000, 1000000, 1030000, 1060000, 1090000, 1120000, 1150000],
   "majin-buu-p5-kid-trunks-the-fighter": [0, 930000, 960000, 990000, 1020000, 1050000, 1080000, 1110000, 1140000, 1170000, 1200000],

@@ -22149,8 +22149,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-165-vegeta.webp?v=d2e4af9d573f",
-    "downloadImage": "/assets/cards/downloads/world-games-165-vegeta.webp?v=e2b781d1b5c5"
+    "image": "/assets/cards/world-games-165-vegeta.webp?v=ba2dc6cf78f3",
+    "downloadImage": "/assets/cards/downloads/world-games-165-vegeta.webp?v=146bebf6e6d3"
   },
   {
     "id": "world-games-166-gohan-the-great-saiyaman",
@@ -22284,8 +22284,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-169-gohan.webp?v=f2fda32dc2bb",
-    "downloadImage": "/assets/cards/downloads/world-games-169-gohan.webp?v=babc0fd0573b"
+    "image": "/assets/cards/world-games-169-gohan.webp?v=ac38562113c9",
+    "downloadImage": "/assets/cards/downloads/world-games-169-gohan.webp?v=347db7fb3c87"
   },
   {
     "id": "world-games-170-goku-the-warrior",
@@ -22419,8 +22419,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-173-goku.webp?v=727ddb886779",
-    "downloadImage": "/assets/cards/downloads/world-games-173-goku.webp?v=bda9a1d0ed02"
+    "image": "/assets/cards/world-games-173-goku.webp?v=813beffb59fa",
+    "downloadImage": "/assets/cards/downloads/world-games-173-goku.webp?v=2480c4a3c7f5"
   },
   {
     "id": "world-games-174-goten-the-playful",
@@ -22551,8 +22551,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-177-goten.webp?v=939eceae52f9",
-    "downloadImage": "/assets/cards/downloads/world-games-177-goten.webp?v=6e9afbb1a3eb"
+    "image": "/assets/cards/world-games-177-goten.webp?v=b05e73922261",
+    "downloadImage": "/assets/cards/downloads/world-games-177-goten.webp?v=23c16a0936d0"
   },
   {
     "id": "world-games-178-kid-trunks-the-junior-champion",
@@ -22683,8 +22683,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-181-kid-trunks.webp?v=a1a496fb4088",
-    "downloadImage": "/assets/cards/downloads/world-games-181-kid-trunks.webp?v=56d98b883762"
+    "image": "/assets/cards/world-games-181-kid-trunks.webp?v=0f8b0336aca5",
+    "downloadImage": "/assets/cards/downloads/world-games-181-kid-trunks.webp?v=50f6cd5ba5e0"
   },
   {
     "id": "world-games-182-maraikoh-the-vicious",
@@ -22818,8 +22818,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/world-games-185-maraikoh.webp?v=d43c15390b2e",
-    "downloadImage": "/assets/cards/downloads/world-games-185-maraikoh.webp?v=087db3dda1be"
+    "image": "/assets/cards/world-games-185-maraikoh.webp?v=79504d3b33ab",
+    "downloadImage": "/assets/cards/downloads/world-games-185-maraikoh.webp?v=28bf30e9c61e"
   },
   {
     "id": "world-games-186-olibu-the-mythical-hero",
@@ -22953,8 +22953,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-189-olibu.webp?v=4f9274760f33",
-    "downloadImage": "/assets/cards/downloads/world-games-189-olibu.webp?v=c994b907419a"
+    "image": "/assets/cards/world-games-189-olibu.webp?v=3a03d89f43fb",
+    "downloadImage": "/assets/cards/downloads/world-games-189-olibu.webp?v=2a34307b82f2"
   },
   {
     "id": "world-games-190-pikkon-the-silent",
@@ -23088,8 +23088,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-193-pikkon.webp?v=afa019eaf6d7",
-    "downloadImage": "/assets/cards/downloads/world-games-193-pikkon.webp?v=deabd3f06962"
+    "image": "/assets/cards/world-games-193-pikkon.webp?v=1eb5c814e53e",
+    "downloadImage": "/assets/cards/downloads/world-games-193-pikkon.webp?v=0ff37c0af875"
   },
   {
     "id": "world-games-194-piccolo-majunior",
@@ -23223,8 +23223,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-197-piccolo.webp?v=5b4962c1fa77",
-    "downloadImage": "/assets/cards/downloads/world-games-197-piccolo.webp?v=af59b03190d2"
+    "image": "/assets/cards/world-games-197-piccolo.webp?v=fb63c97b6159",
+    "downloadImage": "/assets/cards/downloads/world-games-197-piccolo.webp?v=5ad8b0a96dba"
   },
   {
     "id": "world-games-198-videl-the-student",
@@ -24926,8 +24926,8 @@ export const catalog = [
     "templateVersion": 3,
     "subset": "Hi-Tech",
     "sourceNumber": "201",
-    "image": "/assets/cards/world-games-201-videl.webp?v=a0b058a3f00b",
-    "downloadImage": "/assets/cards/downloads/world-games-201-videl.webp?v=3d83f093ce07",
+    "image": "/assets/cards/world-games-201-videl.webp?v=4069d2da85c8",
+    "downloadImage": "/assets/cards/downloads/world-games-201-videl.webp?v=4b90716c33ff",
     "level": 1,
     "pur": 1,
     "alignment": "Hero",
@@ -32897,8 +32897,8 @@ export const catalog = [
       5200000,
       0
     ],
-    "image": "/assets/cards/majin-buu-154-gotenks.webp?v=8398a55c3fd3",
-    "downloadImage": "/assets/cards/downloads/majin-buu-154-gotenks.webp?v=843e08d14c39"
+    "image": "/assets/cards/majin-buu-154-gotenks.webp?v=ab197737d874",
+    "downloadImage": "/assets/cards/downloads/majin-buu-154-gotenks.webp?v=7c39281aae0c"
   },
   {
     "id": "majin-buu-155-gotenks-super-saiyan",
@@ -32931,8 +32931,8 @@ export const catalog = [
       7100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-155-gotenks-super-saiyan.webp?v=4bb1cc5de09b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan.webp?v=92ea36b09aca"
+    "image": "/assets/cards/majin-buu-155-gotenks-super-saiyan.webp?v=94cb9202eda9",
+    "downloadImage": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan.webp?v=a90f5e620010"
   },
   {
     "id": "majin-buu-156-goku",
@@ -33073,8 +33073,8 @@ export const catalog = [
       1125000,
       0
     ],
-    "image": "/assets/cards/majin-buu-159-goku.webp?v=a65aaa0e43f7",
-    "downloadImage": "/assets/cards/downloads/majin-buu-159-goku.webp?v=b131ffa659f7"
+    "image": "/assets/cards/majin-buu-159-goku.webp?v=25da6654eab4",
+    "downloadImage": "/assets/cards/downloads/majin-buu-159-goku.webp?v=698560b16268"
   },
   {
     "id": "majin-buu-161-gohan",
@@ -33214,8 +33214,8 @@ export const catalog = [
       825000,
       0
     ],
-    "image": "/assets/cards/majin-buu-164-gohan.webp?v=a1dc60401c96",
-    "downloadImage": "/assets/cards/downloads/majin-buu-164-gohan.webp?v=c796edd5f39b"
+    "image": "/assets/cards/majin-buu-164-gohan.webp?v=216651dfdc31",
+    "downloadImage": "/assets/cards/downloads/majin-buu-164-gohan.webp?v=173057a3eea0"
   },
   {
     "id": "majin-buu-165-gohan",
@@ -33252,8 +33252,8 @@ export const catalog = [
       1870000,
       0
     ],
-    "image": "/assets/cards/majin-buu-165-gohan.webp?v=2093733e2df1",
-    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan.webp?v=599f3184e39a"
+    "image": "/assets/cards/majin-buu-165-gohan.webp?v=c08e54099483",
+    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan.webp?v=3fb9150483c4"
   },
   {
     "id": "majin-buu-166-kid-trunks",
@@ -33393,8 +33393,8 @@ export const catalog = [
       640000,
       0
     ],
-    "image": "/assets/cards/majin-buu-169-kid-trunks.webp?v=c1f238aee9c8",
-    "downloadImage": "/assets/cards/downloads/majin-buu-169-kid-trunks.webp?v=6972c01e5bab"
+    "image": "/assets/cards/majin-buu-169-kid-trunks.webp?v=0ffa6170c1a2",
+    "downloadImage": "/assets/cards/downloads/majin-buu-169-kid-trunks.webp?v=378f6c90a76a"
   },
   {
     "id": "majin-buu-170-kid-trunks",
@@ -33431,8 +33431,8 @@ export const catalog = [
       930000,
       0
     ],
-    "image": "/assets/cards/majin-buu-170-kid-trunks.webp?v=2ca66ead6508",
-    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks.webp?v=6bbcfed4a7e2"
+    "image": "/assets/cards/majin-buu-170-kid-trunks.webp?v=2b9cc4aa2b55",
+    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks.webp?v=6ee1785ddf84"
   },
   {
     "id": "majin-buu-171-goten",
@@ -33571,8 +33571,8 @@ export const catalog = [
       590000,
       0
     ],
-    "image": "/assets/cards/majin-buu-174-goten.webp?v=be14a926b174",
-    "downloadImage": "/assets/cards/downloads/majin-buu-174-goten.webp?v=e223af0c8562"
+    "image": "/assets/cards/majin-buu-174-goten.webp?v=37d38d00324a",
+    "downloadImage": "/assets/cards/downloads/majin-buu-174-goten.webp?v=fd48a841f4da"
   },
   {
     "id": "majin-buu-176-piccolo",
@@ -33708,8 +33708,8 @@ export const catalog = [
       800000,
       0
     ],
-    "image": "/assets/cards/majin-buu-179-piccolo.webp?v=df7b8935fa75",
-    "downloadImage": "/assets/cards/downloads/majin-buu-179-piccolo.webp?v=fc6bf723e539"
+    "image": "/assets/cards/majin-buu-179-piccolo.webp?v=db8b132b7c2e",
+    "downloadImage": "/assets/cards/downloads/majin-buu-179-piccolo.webp?v=9deb48dcec85"
   },
   {
     "id": "majin-buu-180-majin-dabura",
@@ -33844,8 +33844,8 @@ export const catalog = [
       2010000,
       0
     ],
-    "image": "/assets/cards/majin-buu-183-majin-dabura.webp?v=58fe274056d9",
-    "downloadImage": "/assets/cards/downloads/majin-buu-183-majin-dabura.webp?v=01d694dd887b"
+    "image": "/assets/cards/majin-buu-183-majin-dabura.webp?v=b5e44ac90ed7",
+    "downloadImage": "/assets/cards/downloads/majin-buu-183-majin-dabura.webp?v=82cf13fed599"
   },
   {
     "id": "majin-buu-184-majin-babidi",
@@ -33984,8 +33984,8 @@ export const catalog = [
       220000,
       0
     ],
-    "image": "/assets/cards/majin-buu-187-majin-babidi.webp?v=167756463f4b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-187-majin-babidi.webp?v=037a02d5073b"
+    "image": "/assets/cards/majin-buu-187-majin-babidi.webp?v=7739f2bf690f",
+    "downloadImage": "/assets/cards/downloads/majin-buu-187-majin-babidi.webp?v=960eae73eec2"
   },
   {
     "id": "majin-buu-188-majin-babidi",
@@ -34022,8 +34022,8 @@ export const catalog = [
       365000,
       0
     ],
-    "image": "/assets/cards/majin-buu-188-majin-babidi.webp?v=eb1f09733f15",
-    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi.webp?v=7ff7b79023dc"
+    "image": "/assets/cards/majin-buu-188-majin-babidi.webp?v=d3e97377f316",
+    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi.webp?v=0e73c83e6abb"
   },
   {
     "id": "majin-buu-189-majin-vegeta",
@@ -34162,8 +34162,8 @@ export const catalog = [
       1325000,
       0
     ],
-    "image": "/assets/cards/majin-buu-192-majin-vegeta.webp?v=749023a2a8ad",
-    "downloadImage": "/assets/cards/downloads/majin-buu-192-majin-vegeta.webp?v=bf4faccaa34f"
+    "image": "/assets/cards/majin-buu-192-majin-vegeta.webp?v=4a8cca0cf895",
+    "downloadImage": "/assets/cards/downloads/majin-buu-192-majin-vegeta.webp?v=7eadd22dc24d"
   },
   {
     "id": "majin-buu-193-majin-vegeta",
@@ -34200,8 +34200,8 @@ export const catalog = [
       2100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-193-majin-vegeta.webp?v=8d26a5389afb",
-    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta.webp?v=4a62889f8179"
+    "image": "/assets/cards/majin-buu-193-majin-vegeta.webp?v=fcac9787b283",
+    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta.webp?v=f01f1040b064"
   },
   {
     "id": "majin-buu-194-majin-buu",
@@ -34340,8 +34340,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-197-majin-buu.webp?v=688707c70c8f",
-    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu.webp?v=1596ae35edff"
+    "image": "/assets/cards/majin-buu-197-majin-buu.webp?v=db22dc63180b",
+    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu.webp?v=5aa28eb79e9d"
   },
   {
     "id": "majin-buu-198-majin-buu",
@@ -34378,8 +34378,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-198-majin-buu.webp?v=b97e566ada92",
-    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu.webp?v=72fb7ccd5542"
+    "image": "/assets/cards/majin-buu-198-majin-buu.webp?v=d1120ff0dff1",
+    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu.webp?v=9e230d0d2d5a"
   },
   {
     "id": "majin-buu-199-majin-buu",
@@ -34416,8 +34416,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-199-majin-buu.webp?v=9695979fc556",
-    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu.webp?v=af3577bf2d71"
+    "image": "/assets/cards/majin-buu-199-majin-buu.webp?v=2bae7cccf419",
+    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu.webp?v=60a89dbf809c"
   },
   {
     "id": "majin-buu-200-majin-buu",
@@ -34454,8 +34454,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-200-majin-buu.webp?v=83744f386698",
-    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu.webp?v=94ab831cd709"
+    "image": "/assets/cards/majin-buu-200-majin-buu.webp?v=39cbc12653d1",
+    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu.webp?v=e365bf2ffa6a"
   },
   {
     "id": "majin-buu-117-kid-trunks",
@@ -34562,8 +34562,8 @@ export const catalog = [
       174,
       175
     ],
-    "image": "/assets/cards/majin-buu-175-goten.webp?v=7aa8f10720e9",
-    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten.webp?v=cb4562bc7161"
+    "image": "/assets/cards/majin-buu-175-goten.webp?v=82f5ecec0089",
+    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten.webp?v=4c4b81e94551"
   },
   {
     "id": "majin-buu-p1-outburst-drill",
@@ -34808,5 +34808,43 @@ export const catalog = [
     "height": 1484,
     "image": "/assets/cards/majin-buu-201-earth-dragon-ball-3.webp?v=3f76721484a7",
     "downloadImage": "/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp?v=e7ef3561396e"
+  },
+  {
+    "id": "majin-buu-160-goku",
+    "name": "Goku",
+    "number": "160",
+    "set": "Majin Buu Saga",
+    "type": "Main Personality",
+    "style": "Freestyle",
+    "source": "https://retrodbzccg.com/card-images/buu-saga-starter/",
+    "status": "Ready",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "rules": "Physical attack. DAMAGE: AT +3 stages. If you have performed at least 2 Saiyan Style attacks this Combat, this attack deals +3 additional stages of damage and raises your anger 1 level.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "originalGatefoldPair": [
+      159,
+      160
+    ],
+    "alignment": "Hero",
+    "level": 2,
+    "pur": 2,
+    "powerStages": [
+      2800000,
+      2730000,
+      2660000,
+      2590000,
+      2520000,
+      2450000,
+      2380000,
+      2310000,
+      2240000,
+      2170000,
+      0
+    ],
+    "image": "/assets/cards/majin-buu-160-goku.webp?v=0afe5b33c0f4",
+    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku.webp?v=8d454947483a"
   }
 ];
