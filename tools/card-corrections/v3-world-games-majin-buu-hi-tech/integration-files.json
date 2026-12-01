@@ -364,5 +364,11 @@
     "before_file": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/before/public/personality-power.js.gz",
     "before_sha256": "21e348887dbcf71e06e1a54322f5d7d1bffb7821b9f82bc5a6629d093bdb33ce",
     "after_sha256": "c2094b794a8b8836626c0fd4d024360436c5ef1d9af56bafa6819813ebcfdc7d"
+  },
+  {
+    "path": "tests/card-v3-world-games-promos.test.js",
+    "before_file": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/before/tests/card-v3-world-games-promos.test.js.gz",
+    "before_sha256": "38576e6d3e17ccfd8efcefda8692627c467cc5693f034af5dc9a675f35d3309c",
+    "after_sha256": "1b85e534d7739f59bbfe0a947a6e23c6f8521a887a67648549a3cdcfbbc6be15"
   }
 ]
