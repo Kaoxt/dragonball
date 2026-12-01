@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {beforeCombinedHiTechFile} from './helpers/pre-world-games-majin-buu-hi-tech.js';
 import {catalog, codeCardIds} from './helpers/pre-majin-buu-completion.js';
 import {browserSets, cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {finishForImage, isHiTech, isUltraRare} from '../public/card-surface.js';
@@ -46,7 +46,7 @@ test('each card retains its rules, artwork and printed rarity, including the sep
     for (const [field, folder] of [['image', 'display'], ['downloadImage', 'downloads']]) {
       const [path, revision] = card[field].split('?v=');
       const expected = files.get(folder + '/' + card.id + '.webp');
-      const bytes = readFileSync('public' + path);
+      const bytes = beforeCombinedHiTechFile('public' + path);
       assert.equal(bytes.length, expected.bytes);
       assert.equal(createHash('sha256').update(bytes).digest('hex'), expected.sha256);
       assert.equal(revision, expected.sha256.slice(0, 12));

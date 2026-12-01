@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
+import {beforeCombinedHiTechFile} from './pre-world-games-majin-buu-hi-tech.js';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gunzipSync} from 'node:zlib';
@@ -25,7 +26,7 @@ export function sourceFileAt(commit, file, fallback) {
 
 export function beforeMajinBuuCompletionFile(file) {
   const absolute = file instanceof URL ? fileURLToPath(file) : path.resolve(file);
-  const current = sourceFileAt('d7bc0f9c73c8d7c935f7da4610189671e4848620', absolute, readFileSync);
+  const current = sourceFileAt('d7bc0f9c73c8d7c935f7da4610189671e4848620', absolute, beforeCombinedHiTechFile);
   const revision = files.get(path.relative(root, absolute));
   if (!revision) return current;
   assert.equal(hash(current), revision.after_sha256, revision.path);

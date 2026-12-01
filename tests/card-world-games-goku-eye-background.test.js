@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {catalog as currentCatalog} from '../public/cards/catalog.js';
 import {createHash} from 'node:crypto';
 import {catalog,beforeCellGamesHash} from './helpers/pre-cell-games-101-125.js';
 import {cardPage} from '../src/card-pages.js';
@@ -62,5 +63,5 @@ test('both lossless native-size exports preserve every pixel outside the localiz
 test('the live Goku route uses the corrected image',async()=>{
  const html=fs.readFileSync('public/cards/index.html','utf8');
  const response=await cardPage(new Request('https://dragonballocg.com/cards/world-games-saga/173'),{fetch:async()=>new Response(html,{headers:{'Content-Type':'text/html'}})});
- assert.equal(response.status,200);assert.ok((await response.text()).includes(release.after_catalog.image));
+ assert.equal(response.status,200);assert.ok((await response.text()).includes(currentCatalog.find(card=>card.id===release.id).image));
 });

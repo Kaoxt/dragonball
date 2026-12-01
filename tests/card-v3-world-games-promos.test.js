@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {catalog as currentCatalog} from '../public/cards/catalog.js';
+import {beforeCombinedHiTechFile} from './helpers/pre-world-games-majin-buu-hi-tech.js';
 import {createHash} from 'node:crypto';
 import {catalog} from './helpers/pre-cell-promos.js';
 import {codeCardIds} from './helpers/pre-cell-promos.js';
@@ -33,13 +35,13 @@ test('adds Videl, ten promos and seven distinct previews while preserving all pr
 
 test('native sources, linked assets and all 36 lossless exports preserve the approved handoff bytes',()=>{
  const manifest=read('package/SHA256SUMS.json');
- for(const [p,sha] of Object.entries(manifest).filter(([p])=>p.startsWith('files/')))assert.equal(hash(fs.readFileSync(p.slice(6))),sha,p);
+ for(const [p,sha] of Object.entries(manifest).filter(([p])=>p.startsWith('files/')))assert.equal(hash(beforeCombinedHiTechFile(p.slice(6))),sha,p);
  assert.equal(audit.length,18);
  for(const row of audit){
   const c=cards.find(c=>c.id===row.id),svg=fs.readFileSync(row.native_source_path,'utf8');
   assert.equal(hash(svg),row.native_source_sha256);assert.doesNotMatch(svg,/<(?:\w+:)?text\b/);
   for(const e of row.exports){
-   const bytes=fs.readFileSync(e.path);assert.equal(hash(bytes),e.after_sha256);
+   const bytes=beforeCombinedHiTechFile(e.path);assert.equal(hash(bytes),e.after_sha256);
    assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');assert.equal(bytes.toString('ascii',12,16),'VP8L');
    assert.equal(c[e.field],e.path.replace(/^public/,'')+'?v='+e.after_sha256.slice(0,12));
    assert.deepEqual(e.size,[c.width*(e.field==='image'?1:2),c.height*(e.field==='image'?1:2)]);
@@ -72,7 +74,7 @@ test('all numbered, promo and preview routes are distinct and serve their approv
  const html=fs.readFileSync('public/cards/index.html','utf8');const assets={fetch:async()=>new Response(html,{headers:{'Content-Type':'text/html'}})};
  for(const c of cards){
   assert.equal(cardPath(c),'/cards/world-games-saga/'+c.number.toLowerCase());assert.equal(cardFromPath(cardPath(c),catalog),c);
-  const response=await cardPage(new Request('https://dragonballocg.com'+cardPath(c)),assets);assert.equal(response.status,200);assert.ok((await response.text()).includes(c.image));
+  const response=await cardPage(new Request('https://dragonballocg.com'+cardPath(c)),assets);assert.equal(response.status,200);assert.ok((await response.text()).includes(currentCatalog.find(card=>card.id===c.id).image));
  }
 });
 

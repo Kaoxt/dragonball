@@ -37,9 +37,12 @@ def native_roots():
     ], cwd=ROOT, text=True))
     templates = ROOT / 'tools/card-templates/v3'
     paths = [*templates.glob('*/*.svg'), *templates.glob('*/native/masters/*.svg')]
+    release = ROOT / 'tools/card-corrections/v3-world-games-majin-buu-hi-tech'
+    revised = {p.stem: p for p in release.glob('*/native/masters/*.svg')}
     roots = []
     for card in cards:
-        matches = [p for p in paths if p.stem == card['id']]
+        card_id = card['id']
+        matches = [revised[card_id]] if card_id in revised else [p for p in paths if p.stem == card_id]
         assert len(matches) == 1, (card['id'], matches)
         assert card['templateVersion'] == 3, card['id']
         roots.append(ET.parse(matches[0]).getroot())

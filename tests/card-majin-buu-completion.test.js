@@ -2,10 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog, codeCardIds, beforeCombinedHiTechFile} from './helpers/pre-world-games-majin-buu-hi-tech.js';
 import {cardPath, catalogRoute, browserSets, promoCategory} from '../public/cards/card-links.js';
 import {isHiTech} from '../public/card-surface.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
 import {createDeck, addCard, snapshot} from '../public/decks/store.js';
 import {assertDeckEligible, assertTokuiRestrictions} from '../public/decks/eligibility.js';
@@ -44,7 +43,7 @@ test('all ready routes use the supplied rules, exact exports and approved native
     for (const [field, source] of [['image', entry.display_path], ['downloadImage', entry.download_path]]) {
       const [path, revision] = card[field].split('?v=');
       const expected = files.get(source);
-      const bytes = readFileSync('public' + path);
+      const bytes = beforeCombinedHiTechFile('public' + path);
       assert.equal(bytes.length, expected.bytes);
       assert.equal(hash(bytes), expected.sha256);
       assert.equal(revision, expected.sha256.slice(0,12));
