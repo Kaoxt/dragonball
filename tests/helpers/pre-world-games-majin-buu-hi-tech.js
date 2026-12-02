@@ -5,6 +5,7 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gunzipSync} from 'node:zlib';
+import {beforeGoku160FramingFile} from './pre-majin-buu-160-framing.js';
 import revisions from '../../tools/card-corrections/v3-world-games-majin-buu-hi-tech/integration-files.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -14,7 +15,7 @@ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 export function beforeCombinedHiTechFile(file) {
   const absolute = file instanceof URL ? fileURLToPath(file) : path.resolve(file);
   const revision = files.get(path.relative(root, absolute));
-  const current = readFileSync(absolute);
+  const current = beforeGoku160FramingFile(absolute);
   if (!revision) return current;
   assert.equal(hash(current), revision.after_sha256, revision.path);
   const before = gunzipSync(readFileSync(path.join(root, revision.before_file)));
@@ -29,3 +30,4 @@ function readArray(file) {
 
 export const catalog = readArray('public/cards/catalog.js');
 export const codeCardIds = readArray('public/decks/code-card-ids.js');
+

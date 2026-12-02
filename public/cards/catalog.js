@@ -34844,7 +34844,7 @@ export const catalog = [
       2170000,
       0
     ],
-    "image": "/assets/cards/majin-buu-160-goku.webp?v=0afe5b33c0f4",
-    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku.webp?v=8d454947483a"
+    "image": "/assets/cards/majin-buu-160-goku.webp?v=01eda243e7fd",
+    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku.webp?v=dc1739021f74"
   }
 ];

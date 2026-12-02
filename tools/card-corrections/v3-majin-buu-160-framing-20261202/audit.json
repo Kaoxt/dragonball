@@ -1,0 +1,65 @@
+{
+  "card": "majin-buu-160-goku",
+  "requested_change": "Increase foreground Goku within the existing card template",
+  "uniform_scale": 1.18,
+  "foreground_before": {
+    "x": "0",
+    "y": "240.75",
+    "width": "815",
+    "height": "611.25"
+  },
+  "foreground_after": {
+    "x": "-148.7",
+    "y": "130.725",
+    "width": "961.7",
+    "height": "721.275"
+  },
+  "clip": [
+    0,
+    146,
+    814,
+    706
+  ],
+  "source_svg": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-160-goku.svg",
+  "source_svg_sha256": "7726ced1a28d505637829f57ab06d82981612460ebb299939b0ff7cedb2f7b99",
+  "revised_svg": "tools/card-corrections/v3-majin-buu-160-framing-20261202/majin-buu-160-goku.svg",
+  "revised_svg_sha256": "c273d745207ce44407cc358fd08feeb5a7d4ff3d1a32c72d7ba6bb1254cf82d6",
+  "source_foreground_sha256": "c58a690d242c83b8f402ae65b7549586dcceaf4ed8d28b780654431b2810ec7f",
+  "background_and_all_template_groups_retained": true,
+  "baseline_native_render_matches_published_download": true,
+  "exports": [
+    {
+      "format": "display",
+      "dimensions": [
+        1060,
+        1484
+      ],
+      "changed_pixel_bbox": [
+        0,
+        143,
+        801,
+        855
+      ],
+      "changed_pixels": 299770,
+      "changed_pixels_outside_foreground_and_resampling_footprint": 0,
+      "lossless_decode_matches_render": true
+    },
+    {
+      "format": "downloads",
+      "dimensions": [
+        2120,
+        2968
+      ],
+      "changed_pixel_bbox": [
+        0,
+        292,
+        1600,
+        1704
+      ],
+      "changed_pixels": 1182702,
+      "changed_pixels_outside_foreground_and_resampling_footprint": 0,
+      "lossless_decode_matches_render": true
+    }
+  ],
+  "visual_review": "Foreground face and all extended fingertips remain visible. Left shoulder and outer hair crop at the card edge. The existing background eye, title, rules, stats and footer are retained."
+}

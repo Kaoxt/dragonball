@@ -1,0 +1,22 @@
+[
+  {
+    "path": "public/assets/cards/majin-buu-160-goku.webp",
+    "before_file": "tools/card-corrections/v3-majin-buu-160-framing-20261202/before/public/assets/cards/majin-buu-160-goku.webp",
+    "before_sha256": "0afe5b33c0f4c69da07f67618d8bc23e8cac2c5b5a761c6cff17ca1fa6114df3",
+    "after_sha256": "01eda243e7fd8c680fb2a133ae3116b1391ad3bd559ae48a189017ec52eaded5",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-160-goku.webp",
+    "before_file": "tools/card-corrections/v3-majin-buu-160-framing-20261202/before/public/assets/cards/downloads/majin-buu-160-goku.webp",
+    "before_sha256": "8d454947483aafab6e1af87aa2630237f2e63fc7c6bd580b7254eccd79b63a90",
+    "after_sha256": "dc1739021f7446e0a78388915e41b9b8f2eb6a2f7da99407fe89ac3f15403974",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-160-framing-20261202/before/public/cards/catalog.js.gz",
+    "before_sha256": "b5056491e3e24a3d903e32860c5e1f88ff7a8f49ee667bd39587e38b8bf485d0",
+    "after_sha256": "de8b530bf2c0ba004cd2217e165a61a5d2139e66e0b01ce2486e01aeb92a7657"
+  }
+]
