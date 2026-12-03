@@ -34846,5 +34846,39 @@ export const catalog = [
     ],
     "image": "/assets/cards/majin-buu-160-goku.webp?v=01eda243e7fd",
     "downloadImage": "/assets/cards/downloads/majin-buu-160-goku.webp?v=dc1739021f74"
+  },
+  {
+    "id": "majin-buu-116-goku-super-saiyan-ascended",
+    "name": "Goku, Super Saiyan Ascended",
+    "number": "116",
+    "set": "Majin Buu Saga",
+    "type": "Main Personality",
+    "style": "Freestyle",
+    "source": "https://dbzexchange.com/products/116-goku-super-saiyan-ascended-lv4",
+    "status": "Ready",
+    "rarity": "Rare",
+    "rarityStars": 4,
+    "rules": "Your non-Drill Saiyan Style cards that do not Banish themselves after use go to the bottom of your Life Deck after use. Your Saiyan Style attacks deal +2 life cards of damage.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 4,
+    "pur": 4,
+    "powerStages": [
+      5100000,
+      5060000,
+      5020000,
+      4980000,
+      4940000,
+      4900000,
+      4860000,
+      4820000,
+      4780000,
+      4740000,
+      0
+    ],
+    "image": "/assets/cards/majin-buu-116-goku-super-saiyan-ascended.webp?v=446d2f483d79",
+    "downloadImage": "/assets/cards/downloads/majin-buu-116-goku-super-saiyan-ascended.webp?v=3e970b27f163"
   }
 ];
