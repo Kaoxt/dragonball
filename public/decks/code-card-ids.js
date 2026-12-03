@@ -917,5 +917,6 @@ export const codeCardIds = [
   "majin-buu-p10-majin-buus-smooch",
   "majin-buu-201-earth-dragon-ball-3",
   "majin-buu-160-goku",
-  "majin-buu-116-goku-super-saiyan-ascended"
+  "majin-buu-116-goku-super-saiyan-ascended",
+  "majin-buu-032-saiyan-energy-deflection"
 ];
