@@ -1,0 +1,38 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-032-20261203/before/public/cards/catalog.js.gz",
+    "before_sha256": "d42446a00208fcbadb96f0e67793a9034d223604511fde2c5510a65bc786392c",
+    "after_sha256": "85e8d5f0d9744c8ca174f33b8604b49814627214948455b9a58d8690cd626f24"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-032-20261203/before/public/decks/code-card-ids.js.gz",
+    "before_sha256": "51699720487a9d4bb632343c18ca46d4e65c2f9376d75a6123946c19eebc2c5f",
+    "after_sha256": "f7071dec00af726a1a4e346d8a1d1596d0539339add825bc0b08991081accdd3"
+  },
+  {
+    "path": "tests/helpers/pre-majin-buu-116.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-032-20261203/before/tests/helpers/pre-majin-buu-116.js.gz",
+    "before_sha256": "695dad7f85ca6009737d0674d437a3a46baad113a4a51d364cdddb16fafdb523",
+    "after_sha256": "000d5a1cd83cdec1e959543a693aa2b0952c195fdf342b90d8ca24f5b650c3b7"
+  },
+  {
+    "path": "tests/card-majin-buu-116.test.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-032-20261203/before/tests/card-majin-buu-116.test.js.gz",
+    "before_sha256": "d9f1fa2eb5985e99d671e7b6f2ac59abcb5a61ab010778d11b03270202159285",
+    "after_sha256": "c573ec5ef6bae78d990a836c0a42884354a8777049c76482e40ef6b6c9a884ff"
+  },
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-majin-buu-032-20261203/before/package.json.gz",
+    "before_sha256": "819d748efb28df867f9970c072814cd3a8e4216260144fe5b0c4df5565275463",
+    "after_sha256": "135067d234007d42e3bf1f056c63f829880f14c727e0cb27e9e8f6eb6bcaec04"
+  },
+  {
+    "path": "AGENTS.md",
+    "before_file": "tools/card-corrections/v3-majin-buu-032-20261203/before/AGENTS.md.gz",
+    "before_sha256": "884f4d05a6e29b5c5266dca2cacc5d5507f3b77918ddf915b52040bffedc56cc",
+    "after_sha256": "b526b571acebeeef098abc967c84df830397cfa780442d1fdcdd98077128b006"
+  }
+]

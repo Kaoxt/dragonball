@@ -34880,5 +34880,24 @@ export const catalog = [
     ],
     "image": "/assets/cards/majin-buu-116-goku-super-saiyan-ascended.webp?v=446d2f483d79",
     "downloadImage": "/assets/cards/downloads/majin-buu-116-goku-super-saiyan-ascended.webp?v=3e970b27f163"
+  },
+  {
+    "id": "majin-buu-032-saiyan-energy-deflection",
+    "name": "Saiyan Energy Deflection",
+    "number": "32",
+    "set": "Majin Buu Saga",
+    "type": "Energy Combat",
+    "style": "Saiyan",
+    "source": "https://dbzexchange.com/products/32-saiyan-energy-deflection",
+    "status": "Ready",
+    "rarity": "Common",
+    "rarityStars": 1,
+    "rules": "Stops an energy attack. Raise your anger 1 level.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "legality": "not_banned_in_checked_crd",
+    "image": "/assets/cards/majin-buu-032-saiyan-energy-deflection.webp?v=e523c00d5dbe",
+    "downloadImage": "/assets/cards/downloads/majin-buu-032-saiyan-energy-deflection.webp?v=c6147357582d"
   }
 ];

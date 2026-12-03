@@ -1,3 +1,15 @@
+## Saiyan Energy Deflection #32 completion — December 3, 2026
+
+Majin Buu #32 now uses the user-approved Super Saiyan 3 Goku illustration.
+Keep its native source in `tools/card-templates/v3/majin-buu-032/`, the single
+shield, original effect and one-star rarity. Both lossless exports are verified
+against native renders; all pixels outside the artwork window retain the
+existing #32 layout. Evidence is in
+`tools/card-corrections/v3-majin-buu-032-20261203/`. Its permanent deck ID is
+appended after #116. Earlier audits first use `pre-majin-buu-032.js` before
+`pre-majin-buu-116.js`. The original first-50 review-only source remains
+immutable history. Majin Buu now has numbered cards 1–201 and promos P1–P10.
+
 ## Majin Buu alternate Dende summoning artwork — November 26, 2026
 
 Alternate Dende Dragon Balls 1–5 (set #1, #2, #38, #39, #40) use the
