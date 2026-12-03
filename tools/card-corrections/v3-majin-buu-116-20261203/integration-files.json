@@ -1,0 +1,20 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-116-20261203/before/public/cards/catalog.js.gz",
+    "before_sha256": "de8b530bf2c0ba004cd2217e165a61a5d2139e66e0b01ce2486e01aeb92a7657",
+    "after_sha256": "d42446a00208fcbadb96f0e67793a9034d223604511fde2c5510a65bc786392c"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-116-20261203/before/public/decks/code-card-ids.js.gz",
+    "before_sha256": "cc73df18943aac56e970eacb235abb8f9244a86e2c7ea18325bae86298ab687e",
+    "after_sha256": "51699720487a9d4bb632343c18ca46d4e65c2f9376d75a6123946c19eebc2c5f"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_file": "tools/card-corrections/v3-majin-buu-116-20261203/before/public/personality-power.js.gz",
+    "before_sha256": "c2094b794a8b8836626c0fd4d024360436c5ef1d9af56bafa6819813ebcfdc7d",
+    "after_sha256": "483e167d2fcf2f1f442fd5f2e73088662aa7c33aa4d4e3bbada794063e81c321"
+  }
+]
