@@ -1,9 +1,10 @@
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
-import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261126-majin-buu';
+import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261203-fusion-banner';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
-for(const set of browserSets(catalog)) if(![...$('set').options].some(option=>option.value===set.name))$('set').add(new Option(set.name,set.name));
+const collections=browserSets(catalog);
+for(const set of collections) if(![...$('set').options].some(option=>option.value===set.name))$('set').add(new Option(set.name,set.name));
 for(const category of [...new Set(catalog.filter(c=>promoCategory(c)).sort(comparePromoCategories).map(promoCategory))])$('subset').add(new Option(category,category));
 for(const key of ['type','style']) for(const value of [...new Set(catalog.map(c=>c[key]))].sort()) if(![...$(key).options].some(option=>option.value===value))$(key).add(new Option(key==='type'?cardTypeLabel(value):value,value));
 // The URL selects the set; older browser-saved searches never override it.
@@ -53,6 +54,7 @@ function renderPagination(pageCount){
 }
 // Show each set's wordmark only when that set is selected.
 const collectionBranding = {
+ 'fusion saga': {image:'/assets/sets/fusion-saga-logo.png?v=20261203-energy-burst', name:'Fusion Saga', element:'collection-logo-fusion'},
  'majin buu saga': {image:'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af', name:'Majin Buu Saga', element:'collection-logo-majin-buu'},
  'saiyan saga': {image:'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners', name:'Saiyan Saga', element:'collection-logo'},
  'frieza saga': {image:'/assets/sets/frieza-saga-logo-brushed-green.webp?v=20261026-set-banners', name:'Frieza Saga', element:'collection-logo-frieza'},
@@ -81,6 +83,7 @@ function render(){
  $('subset-field').hidden=!promotional;$('subset').disabled=!promotional;
  $('filters').setAttribute('data-promotional',String(promotional));
  const query=normalize($('query').value.trim());
+ const comingSoon=collections.some(set=>set.name===activeSet&&set.comingSoon);
  const setCards=catalog.filter(c=>cardInSet(c,activeSet)&&(!promotional||!$('subset').value||promoCategory(c)===$('subset').value));
  const cards=setCards.filter(c=>normalize(`${c.name} ${c.number} ${c.id}${promotional?' '+promoCategory(c):''}`).includes(query)&&['type','style'].every(key=>!$(key).value||c[key]===$(key).value));
  cards.sort((a,b)=>(promotional?comparePromoCategories(a,b):0)||($('sort').value==='number'?a.number.localeCompare(b.number,undefined,{numeric:true}):a.name.localeCompare(b.name)));
@@ -88,9 +91,10 @@ function render(){
  currentPage=Math.min(currentPage,pageCount);
  const start=(currentPage-1)*PAGE_SIZE;
  const matching=cards.length<setCards.length?' matching':'';
- $('results-count').textContent=cards.length?`Showing ${start+1}–${Math.min(start+PAGE_SIZE,cards.length)} of ${cards.length}${matching} cards${activeSet?' in '+activeSet:''}`:'0 matching cards';
+ $('results-count').textContent=comingSoon?'Coming soon':cards.length?`Showing ${start+1}–${Math.min(start+PAGE_SIZE,cards.length)} of ${cards.length}${matching} cards${activeSet?' in '+activeSet:''}`:'0 matching cards';
  renderPagination(pageCount);
  $('no-results').hidden=!!cards.length;
+ $('no-results').textContent=comingSoon?`${activeSet} cards are coming soon.`:'No cards match your filters. Try another name or reset the filters.';
  let category='';
  $('card-grid').replaceChildren(...cards.slice(start,start+PAGE_SIZE).flatMap(c=>{
   const children=[];
