@@ -18,15 +18,16 @@
  /* Arena inherits the shared site background instead of its legacy near-black palette. */
  html[data-site-design=v2] body.arena-table-page {--bg:inherit;--page-overlay:inherit}
 
- /* Paint the playmat once on a viewport-sized layer, independent of article
-    expansion and route height. The artwork no longer scales with the document. */
- html[data-site-design=v2] body.arena-page:is(.home-page,.community-page,.arena-table-page) {
-  isolation:isolate;background-image:none;
+ /* Keep every page's playmat independent of document height and scrolling.
+    The large viewport height stays constant when mobile browser controls toggle,
+    so cover sizing cannot zoom or shift the artwork during a scroll. */
+ html[data-site-design=v2] body.arena-page {
+  isolation:isolate;background-image:none;background-attachment:scroll;
  }
- html[data-site-design=v2] body.arena-page:is(.home-page,.community-page,.arena-table-page)::before {
-  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ html[data-site-design=v2] body.arena-page::before {
+  content:"";position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:-1;pointer-events:none;
   background-color:var(--bg);background-image:var(--page-overlay),url('/assets/burnt-orange-playmat.webp');
-  background-size:cover;background-position:center top;background-blend-mode:normal,luminosity;
+  background-size:cover;background-position:center top;background-repeat:no-repeat;background-blend-mode:normal,luminosity;
   transform:translateZ(0);
  }
 
@@ -74,6 +75,8 @@
   border-image:url('/assets/power-panel-graphite-v2.svg?v=20261031-joined-dark-corners') 48 / 36px / 0 stretch;
   box-shadow:none;
  }
+ /* Keep the area around the card backer plain charcoal. */
+ html[data-site-design=v2] body.home-page .next-move {background-image:none}
  /* Keep the News sidebar corner contours with an even, untextured rail.
     The dedicated border asset removes distressed strokes and uses equal rail
     widths. Split fill halves preserve the existing decal contours. */
