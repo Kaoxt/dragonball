@@ -21895,8 +21895,8 @@ export const catalog = [
     "rarity": "Rare",
     "templateVersion": 3,
     "senseiDeckSize": 7,
-    "image": "/assets/cards/world-games-156-west-kai-sensei.webp?v=49dd942e3cd6",
-    "downloadImage": "/assets/cards/downloads/world-games-156-west-kai-sensei.webp?v=61923fa971c4"
+    "image": "/assets/cards/world-games-156-west-kai-sensei.webp?v=b5579b4d007a",
+    "downloadImage": "/assets/cards/downloads/world-games-156-west-kai-sensei.webp?v=39fedc26924c"
   },
   {
     "id": "world-games-157-world-tournament",

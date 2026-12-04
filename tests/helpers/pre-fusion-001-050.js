@@ -7,6 +7,8 @@ import {gunzipSync} from 'node:zlib';
 import firstRelease from '../../tools/card-corrections/v3-fusion-001-050/integration-files.json' with {type:'json'};
 import secondRelease from '../../tools/card-corrections/v3-fusion-051-100/integration-files.json' with {type:'json'};
 
+import {beforeWestKaiFramingFile} from './pre-west-kai-framing.js';
+
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
@@ -24,7 +26,7 @@ function revisionReader(revisions, readCurrent) {
   };
 }
 
-export const beforeSecondFusionRelease = revisionReader(secondRelease, readFileSync);
+export const beforeSecondFusionRelease = revisionReader(secondRelease, beforeWestKaiFramingFile);
 export const beforeFusionFile = revisionReader(firstRelease, beforeSecondFusionRelease);
 
 export function previousArray(file, readRevision) {

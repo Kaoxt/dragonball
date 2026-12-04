@@ -1,0 +1,65 @@
+[
+  {
+    "path": "AGENTS.md",
+    "before_sha256": "75c1da1b8b43a724d78985dc9b411040b1e19c661dbb7a7a25182213b244751a",
+    "after_sha256": "85c4247e45357f8b0322fe7bf7b751b4dddd043b4cc5187372f5674ee35e55f6",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/AGENTS.md.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "ac8e718d627b342283316c31e58578ed011757daeaec4b151ea882a0b10c8c0d",
+    "after_sha256": "06d7799ad009ab80e95078d272030363fecaf398ef2a3caadcc8a6f540dd816d",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/card-corrections/v3-world-games-151-200/cards.json",
+    "before_sha256": "c3de82af7d894a08273b7e8d77d69f0ac5eeeb8c24165505f6c446b242649479",
+    "after_sha256": "4db7cac5859f49659c238380fecd0cb81792fb780ca907d5a71993720620a607",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/tools/card-corrections/v3-world-games-151-200/cards.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/card-corrections/v3-world-games-151-200/audit.json",
+    "before_sha256": "7d6f4111897d1564b40a11eaaf817931e6181a20af7165cc8fbaf460a1934e60",
+    "after_sha256": "7fbdae0478a073037959b7c08b4f9fb03a16542ac2020e2a0490dee04e6e2442",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/tools/card-corrections/v3-world-games-151-200/audit.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/card-corrections/v3-world-games-151-200/per-card/156.json",
+    "before_sha256": "0aabfca3acb8ce3d6db41bdb4afec71608343d75cf8b950bfd293e98e24f42d3",
+    "after_sha256": "9be4d83063e9137ffdc5b4629977aa96b4abead5e53d934f93d9e57fc995320c",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/tools/card-corrections/v3-world-games-151-200/per-card/156.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-fusion-001-050.js",
+    "before_sha256": "c54d2c74167dd76d6232335542b2215fa255a260c2dd8e62d6934b5d481fb2c6",
+    "after_sha256": "84fc784862bb39af8c5cafd1d67613913e1539fea8c35a81f54276703c4d346f",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/tests/helpers/pre-fusion-001-050.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-fusion-051-100.test.js",
+    "before_sha256": "1e3d8bd6ad2f2716eb9dd512b91b393c8d82dd2bcaf8a0303026bccf58dcd728",
+    "after_sha256": "a9201d018f1dd3e19f08ca85d7703b43c894ca3e0489bb7bf26418557b8aed08",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/tests/card-fusion-051-100.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/assets/cards/world-games-156-west-kai-sensei.webp",
+    "before_sha256": "49dd942e3cd6e7c9a4a0739d7122258b8a797b116e3aca04ca1657f478f80c66",
+    "after_sha256": "b5579b4d007a1fb50e79329b99b6342ae0a9e031e9569c945272b9738bdcc6fd",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/public/assets/cards/world-games-156-west-kai-sensei.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+    "before_sha256": "61923fa971c4e280c035d66c3771b893ecba77ee1fbc729ab2ecd3b4edd1dd9a",
+    "after_sha256": "39fedc26924c8d4288dd6a4817564fbe5ba5ce661fc2c43e3bda375109a8c869",
+    "before_file": "tools/card-corrections/v3-world-games-156-framing-20261204/before/public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+    "before_encoding": "raw"
+  }
+]

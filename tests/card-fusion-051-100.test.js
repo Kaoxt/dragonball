@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {catalog} from '../public/cards/catalog.js';
+import {beforeWestKaiFramingFile} from './helpers/pre-west-kai-framing.js';
 import {cardFromPath, cardPath} from '../public/cards/card-links.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
@@ -11,6 +11,7 @@ import {powerChart} from '../public/personality-power.js';
 import release from '../tools/card-corrections/v3-fusion-051-100/release.json' with {type:'json'};
 import {beforeSecondFusionRelease, previousArray} from './helpers/pre-fusion-001-050.js';
 
+const catalog = previousArray('public/cards/catalog.js', beforeWestKaiFramingFile);
 const cards = catalog.filter(card => card.set === release.set && Number(card.number) >= 51 && Number(card.number) <= 100);
 const numbers = Array.from({length:50}, (_, i) => i + 51).filter(number => number !== 81);
 

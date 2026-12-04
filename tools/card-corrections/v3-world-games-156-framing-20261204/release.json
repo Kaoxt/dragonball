@@ -1,0 +1,51 @@
+{
+  "id": "world-games-156-west-kai-sensei",
+  "source_commit_before": "ed87731508d98cdcd10338b789aa95e5c8029e75",
+  "change": "Closer, higher West Kai portrait within the existing Sensei artwork window",
+  "validation": "export-validation.json",
+  "review": "December 4 framing refinement: the retained centered portrait is enlarged uniformly 25% and lifted within the original oval. Both ears, face, smile, monocle and chain remain clear; the hat tip crops naturally beneath the title. The original illustration and existing left continuation are unchanged source assets. Native text, frame and game data remain unchanged.",
+  "gameplay_and_deck_ids_unchanged": true,
+  "original_reference": "tools/card-corrections/v3-world-games-151-200/originals/156.jpg",
+  "crd": "Expanded CRD World Games #156: once per game during own Attacker Attacks, discard up to 2 opposing Drills",
+  "native_source_path": "tools/card-templates/v3/world-games-156-framing/world-games-156-west-kai-sensei.svg",
+  "exports": [
+    {
+      "field": "image",
+      "path": "public/assets/cards/world-games-156-west-kai-sensei.webp",
+      "before_sha256": "49dd942e3cd6e7c9a4a0739d7122258b8a797b116e3aca04ca1657f478f80c66",
+      "after_sha256": "b5579b4d007a1fb50e79329b99b6342ae0a9e031e9569c945272b9738bdcc6fd",
+      "size": [
+        1060,
+        1484
+      ],
+      "lossless_round_trip": true,
+      "changed_pixels_outside_artwork": 0,
+      "changed_pixels": 680066,
+      "changed_pixel_bounds": [
+        0,
+        140,
+        1060,
+        860
+      ]
+    },
+    {
+      "field": "downloadImage",
+      "path": "public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+      "before_sha256": "61923fa971c4e280c035d66c3771b893ecba77ee1fbc729ab2ecd3b4edd1dd9a",
+      "after_sha256": "39fedc26924c8d4288dd6a4817564fbe5ba5ce661fc2c43e3bda375109a8c869",
+      "size": [
+        2120,
+        2968
+      ],
+      "lossless_round_trip": true,
+      "changed_pixels_outside_artwork": 0,
+      "changed_pixels": 2708784,
+      "changed_pixel_bounds": [
+        0,
+        285,
+        2120,
+        1715
+      ]
+    }
+  ]
+}

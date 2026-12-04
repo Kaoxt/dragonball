@@ -1,0 +1,115 @@
+{
+  "id": "world-games-156-west-kai-sensei",
+  "native_source_path": "tools/card-templates/v3/world-games-156-framing/world-games-156-west-kai-sensei.svg",
+  "native_source_sha256": "3f20be245825972593a4be5ffccd519cad0cec5081cf567c1d29c523efba3458",
+  "previous_native_source_path": "tools/card-templates/v3/world-games-156-centering/world-games-156-west-kai-sensei.svg",
+  "previous_native_source_sha256": "c9c75a6d8f5e816c50859328be41a5f0131ca2b348900a3078c7505e772a38c4",
+  "placement_transform": [
+    1.25,
+    0,
+    0,
+    1.25,
+    -132.375,
+    -160
+  ],
+  "source_artwork_bytes_unchanged": true,
+  "assets": [
+    {
+      "path": "tools/card-templates/v3/assets/1093774cad85905ddc66a849c6306ceeee18c4454c3041a711b0e321d1b7fef8.png",
+      "sha256": "1093774cad85905ddc66a849c6306ceeee18c4454c3041a711b0e321d1b7fef8"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/1b8bcc8e5ef211ed21ec621879906035571013817f969d50a39b0d97355fd1ac.jpg",
+      "sha256": "1b8bcc8e5ef211ed21ec621879906035571013817f969d50a39b0d97355fd1ac"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/81f5e828b2cf5832ab1034204f711cd7b6de8bdfdcdbfef298f62b100876e8ac.png",
+      "sha256": "81f5e828b2cf5832ab1034204f711cd7b6de8bdfdcdbfef298f62b100876e8ac"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/9bff1e6cf852f4cf27471778bbf42abadaa765363c07e696f6368f84bdae9ab7.png",
+      "sha256": "9bff1e6cf852f4cf27471778bbf42abadaa765363c07e696f6368f84bdae9ab7"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/af60d3e5ec68bc157de58210ab3e9d335b4fa1d66987feae7545df18c85d692e.png",
+      "sha256": "af60d3e5ec68bc157de58210ab3e9d335b4fa1d66987feae7545df18c85d692e"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245"
+    }
+  ],
+  "protected_native_groups": [
+    "original-site-frame",
+    "clean-native-artwork-rails",
+    "shared-title-material",
+    "card-title",
+    "shared-rules-component",
+    "shared-category-material",
+    "card-category",
+    "sensei-capacity-backing",
+    "sensei-deck-capacity",
+    "sensei-family-emblem",
+    "shared-footer-material",
+    "footer-text-block",
+    "saga-emblem",
+    "footer-rarity",
+    "card-number",
+    "rules-line-1",
+    "rules-line-2",
+    "rules-line-3",
+    "rules-line-4"
+  ],
+  "exports": [
+    {
+      "field": "image",
+      "path": "public/assets/cards/world-games-156-west-kai-sensei.webp",
+      "before_sha256": "49dd942e3cd6e7c9a4a0739d7122258b8a797b116e3aca04ca1657f478f80c66",
+      "after_sha256": "b5579b4d007a1fb50e79329b99b6342ae0a9e031e9569c945272b9738bdcc6fd",
+      "size": [
+        1060,
+        1484
+      ],
+      "lossless_round_trip": true,
+      "changed_pixels_outside_artwork": 0,
+      "changed_pixels": 680066,
+      "changed_pixel_bounds": [
+        0,
+        140,
+        1060,
+        860
+      ]
+    },
+    {
+      "field": "downloadImage",
+      "path": "public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+      "before_sha256": "61923fa971c4e280c035d66c3771b893ecba77ee1fbc729ab2ecd3b4edd1dd9a",
+      "after_sha256": "39fedc26924c8d4288dd6a4817564fbe5ba5ce661fc2c43e3bda375109a8c869",
+      "size": [
+        2120,
+        2968
+      ],
+      "lossless_round_trip": true,
+      "changed_pixels_outside_artwork": 0,
+      "changed_pixels": 2708784,
+      "changed_pixel_bounds": [
+        0,
+        285,
+        2120,
+        1715
+      ]
+    }
+  ]
+}

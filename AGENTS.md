@@ -1,3 +1,17 @@
+## West Kai Sensei closer portrait framing — December 4, 2026
+
+World Games #156 now uses `tools/card-templates/v3/world-games-156-framing/`.
+The previously centered artwork has a uniform 1.25 scale around x529.5 and
+an upward placement adjustment. Preserve the original drawing and December 3
+left continuation as unchanged assets; this is a native layout change only.
+The face, ears and monocle remain clear, with the hat tip cropped beneath the
+title. Both lossless sizes retain every pixel outside the portrait footprint.
+Evidence and previous files are in
+`tools/card-corrections/v3-world-games-156-framing-20261204/`.
+Historical audits use `pre-west-kai-framing.js` before the Fusion chain.
+This supersedes the December 3 scale/height rule below for the current card;
+the December 3 source remains immutable history.
+
 ## West Kai Sensei centering — December 3, 2026
 
 World Games #156 uses the corrected native composition in
