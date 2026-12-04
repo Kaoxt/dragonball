@@ -19,7 +19,7 @@ function showAccess(message,login=false){
  }else gate.append(button('Try again','Reload deck builder',()=>location.reload()));
 }
 async function initialize(){
-let data, storageBroken=false, visible=48, previewCard, messageTimer;
+let data, storageBroken=false, visible=48, previewCard, messageTimer, destinationType='';
 try { data=readDecks(); } catch {data={decks:[],active:null};storageBroken=true;}
 const browserData=structuredClone(data);
 let shares={};
@@ -74,8 +74,19 @@ function renderCounts(){
   const copies=totalFor(card.id);
   button.disabled=Boolean(error);
   button.title=error;
-  button.textContent=card.banned?'Banned':error?'Starting stack only':copies?`+ Add · ${copies} in deck`:'+ Add';
+  button.textContent=card.banned?'Banned':error?'Unavailable':copies?`+ Add · ${copies} in deck`:'+ Add';
  });
+}
+function chooseDestination(destination, reveal=false){
+ $('destination').value=destination;
+ const label={personalities:'Personality',mastery:'Mastery',sensei:'Sensei'}[destination];
+ const type=label?[...$('type').options].find(option=>cardTypeLabel(option.value)===label)?.value:'';
+ if(type)$('type').value=type;
+ else if(destinationType&&$('type').value===destinationType)$('type').value='';
+ destinationType=type||'';
+ visible=48;browse();
+ if(previewCard)updatePreviewEligibility();
+ if(reveal){$('cards-tab').click();$('type').focus({preventScroll:true});$('browse-panel').scrollIntoView({block:'start'});}
 }
 function browse(){
  const q=normalize($('query').value.trim());
@@ -117,8 +128,8 @@ function renderDeck(){
  renderSharing();
  $('deck-name').value=deck.name;$('tokui').value=deck.tokui;
  $('life-count').textContent=$('life-label').textContent=count(deck.cards);$('sensei-count').textContent=$('sensei-label').textContent=count(deck.senseiDeck);$('starting-count').textContent=deck.personalities.filter(Boolean).length+!!deck.mastery+!!deck.sensei;$('tab-count').textContent=count(deck.cards);
- $('personalities').replaceChildren(...deck.personalities.map((c,i)=>{const slot=node('div',undefined,'mp-slot');slot.append(node('span',i+1,'level-number'));slot.append(c?row(c,'personalities',i):node('span','Choose a personality','empty-slot'));return slot;}));
- $('starting-extras').replaceChildren(...['mastery','sensei'].map(k=>{const el=node('div',undefined,'extra-row');el.append(node('span',k==='mastery'?'Mastery':'Sensei','extra-label'),deck[k]?row(deck[k],k):node('span','Not selected','empty-slot'));return el;}));
+ $('personalities').replaceChildren(...deck.personalities.map((c,i)=>{const slot=node('div',undefined,'mp-slot');slot.append(node('span',i+1,'level-number'));slot.append(c?row(c,'personalities',i):button('Choose a personality',`Choose a level ${i+1} personality`,()=>chooseDestination('personalities',true),'row-name empty-slot'));return slot;}));
+ $('starting-extras').replaceChildren(...['mastery','sensei'].map(k=>{const label=k==='mastery'?'Mastery':'Sensei',el=node('div',undefined,'extra-row');el.append(node('span',label,'extra-label'),deck[k]?row(deck[k],k):button(`Choose a ${k}`,`Choose a ${label}`,()=>chooseDestination(k,true),'row-name empty-slot'));return el;}));
  for(const [key,id,empty]of[['cards','life-list','Add cards from the collection to start your Life Deck.'],['senseiDeck','sensei-list','Choose “Sensei Deck” above the collection to add cards here.']]){
  const cards=[...deck[key]].sort((a,b)=>a.name.localeCompare(b.name));$(id).replaceChildren(...(cards.length?cards.map(c=>row(c,key)):[node('p',empty,'list-empty')]));
  }
@@ -135,10 +146,10 @@ if(deckSize(deck)<50||deckSize(deck)>deckLimit(deck))checks.push(`Deck size: ${d
  $('checks-summary').textContent=`Deck checks${checks.length?' · '+checks.length+' to review':''}`;
  $('checks').replaceChildren(...(checks.length?checks:['Basic tabletop checks passed. Review card-specific restrictions.']).map(t=>node('li',t)));
 }
-for(const key of ['set','style','type']){for(const value of [...new Set(catalog.map(c=>c[key]).filter(Boolean))].sort())$(key).add(new Option(key==='type'?cardTypeLabel(value):value,value));$(key).onchange=()=>{visible=48;browse();};}
+for(const key of ['set','style','type']){for(const value of [...new Set(catalog.map(c=>c[key]).filter(Boolean))].sort())$(key).add(new Option(key==='type'?cardTypeLabel(value):value,value));$(key).onchange=()=>{if(key==='type')destinationType='';visible=48;browse();};}
 $('gt-backer').onchange=()=>{try{selectBacker(deck,$('gt-backer').value?{id:$('gt-backer').value}:null);changed();}catch(e){message(e.message);renderBacker();}};
-$('destination').onchange=()=>{renderCounts();if(previewCard)updatePreviewEligibility();};
-$('filters').onsubmit=e=>e.preventDefault();$('query').oninput=()=>{visible=48;browse();};$('reset-filters').onclick=()=>{$('filters').reset();visible=48;browse();};$('more-cards').onclick=()=>{visible+=48;browse();};
+$('destination').onchange=()=>chooseDestination($('destination').value);
+$('filters').onsubmit=e=>e.preventDefault();$('query').oninput=()=>{visible=48;browse();};$('reset-filters').onclick=()=>{$('filters').reset();destinationType='';visible=48;browse();};$('more-cards').onclick=()=>{visible+=48;browse();};
 $('deck-name').oninput=()=>{deck.name=$('deck-name').value.slice(0,70);save();library();};$('deck-name').onblur=()=>{if(!deck.name.trim()){deck.name='Untitled deck';save();library();renderDeck();}};
 $('deck-visibility').onchange=()=>{deck.visibility=$('deck-visibility').value;changed();};
 $('share-deck').onclick=async()=>{if(!shares[deck.id])return;const url=location.origin+'/decks/shared.html?id='+encodeURIComponent(shares[deck.id]);try{await navigator.clipboard.writeText(url);message('Share link copied');}catch{window.prompt('Copy your public deck link',url);}};
@@ -171,3 +182,4 @@ setupDeckImages({catalog,getDeck:()=>deck,onImport:imported=>{if(syncBlocked)thr
 
 }
 await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));
+
