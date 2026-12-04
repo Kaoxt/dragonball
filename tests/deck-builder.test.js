@@ -7,6 +7,7 @@ import {cardTypeLabel} from '../public/cards/card-types.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import * as eligibility from '../public/decks/eligibility.js';
 import * as store from '../public/decks/store.js';
+import * as gallery from '../public/decks/gallery.js';
 
 const source=readFileSync(new URL('../public/decks/decks.js',import.meta.url),'utf8').replace(/^import .*\n/gm,'').replace("await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));",'await initialize();');
 const html=readFileSync(new URL('../public/decks/index.html',import.meta.url),'utf8');
@@ -19,6 +20,7 @@ async function builder(){
   replaceChildren(...children){this.children=children;}
   add(option){this.options.push(option);}
   setAttribute(name,value){this[name]=value;}
+  addEventListener(){}
   click(){return this.onclick?.();}
   focus(){this.focused=true;}
   scrollIntoView(){this.scrolled=true;}
@@ -31,11 +33,11 @@ async function builder(){
  elements.filters.reset=()=>{for(const key of ['query','set','style','type'])elements[key].value='';};
  const layout=new Element(),note=new Element();layout.dataset.view='deck';
  const all=()=>Object.values(elements).flatMap(function walk(el){return [el,...(el.children||[]).flatMap(walk)];});
- const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),
+ const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),addEventListener(){},
   querySelector:selector=>selector==='.builder-layout'?layout:note,
   querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
  const deck=store.createDeck(),data={active:deck.id,decks:[deck]};
- const context=vm.createContext({...store,...eligibility,catalog,cardTypeLabel,gtBackers,document,
+ const context=vm.createContext({...store,...eligibility,...gallery,catalog,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
   window:{addEventListener(){}},localStorage:{getItem(){return null;}},
   location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
   Option:class{constructor(text,value){this.text=text;this.value=value;}},
@@ -105,4 +107,24 @@ test('banned cards retain their ban reason in every destination',()=>{
   assert.equal(eligibility.deckAdditionError(card,destination,''),eligibility.banReason(card));
   assert.throws(()=>store.addCard(store.createDeck(),card,destination),/Black Weakness Drill.*Banned/i);
  }
+});
+
+test('covers use current starting artwork and fall back when a selected card is removed',()=>{
+ const byId=new Map(catalog.map(c=>[c.id,c]));
+ const mp=catalog.find(c=>c.type==='Main Personality'),mastery=catalog.find(c=>c.type==='Mastery');
+ const ally=catalog.find(c=>c.type==='Main Personality'&&c.id!==mp.id);
+ const deck=store.createDeck();deck.personalities[0]={...store.snapshot(mp),image:'https://untrusted.test/image'};
+ deck.mastery=store.snapshot(mastery);deck.cards=[{...store.snapshot(ally),qty:1}];
+ assert.deepEqual(gallery.coverChoices(deck,byId).map(c=>c.id),[mp.id,mastery.id]);
+ assert.equal(gallery.deckCover(deck,byId).image,mp.image);
+ deck.coverCardId=mastery.id;assert.equal(gallery.deckCover(deck,byId).id,mastery.id);
+ deck.mastery=null;assert.equal(gallery.deckCover(deck,byId).id,mp.id);
+ deck.personalities.fill(null);assert.equal(gallery.deckCover(deck,byId),null);
+});
+
+test('gallery supports older decks without dates and sorts without mutating account order',()=>{
+ const decks=[{id:'old',name:'Older deck'},{id:'b',name:'Beta',updatedAt:'2026-12-04T12:00:00Z'},{id:'a',name:'Alpha',updatedAt:'2026-12-03T12:00:00Z'}];
+ assert.deepEqual(gallery.sortedDecks(decks).map(d=>d.id),['b','a','old']);
+ assert.deepEqual(gallery.sortedDecks(decks,'name').map(d=>d.id),['a','b','old']);
+ assert.deepEqual(decks.map(d=>d.id),['old','b','a']);
 });

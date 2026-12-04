@@ -245,6 +245,10 @@ test('account decks are private, persistent, origin-checked and versioned',async
  assert.equal((await call(null)).status,401);
  const first=(await call('alice')).data;assert.equal(first.version,0);
  const deck={id:'test-deck',name:'My deck',tokui:'Black',personalities:[null,null,null,null,null],cards:[],senseiDeck:[],mastery:null,sensei:null};
+ const {catalog}=await import('../public/cards/catalog.js');
+ const mastery=catalog.find(c=>c.type==='Mastery'&&c.style==='Black');
+ deck.mastery={id:mastery.id,name:mastery.name,type:mastery.type};
+ deck.coverCardId=mastery.id;deck.createdAt='2026-12-04T12:00:00.000Z';deck.updatedAt=deck.createdAt;
  const payload={userId:first.userId,version:0,data:{decks:[deck],active:deck.id}};
  assert.equal((await call(null,payload)).status,401);
  f.cookies.expired='dragon_session='+'a'.repeat(64);
@@ -253,6 +257,8 @@ test('account decks are private, persistent, origin-checked and versioned',async
  assert.equal((await call('bob',payload)).status,409);
  assert.equal((await call('alice',payload)).status,200);
  assert.equal((await call('alice')).data.data.decks[0].name,'My deck');
+ const restored=(await call('alice')).data.data.decks[0];
+ assert.equal(restored.coverCardId,mastery.id);assert.equal(restored.createdAt,deck.createdAt);assert.equal(restored.updatedAt,deck.updatedAt);
  assert.equal((await call('bob')).data.data.decks.length,0);
  assert.equal((await call('alice',payload)).status,409);
  assert.equal((await call('alice',{...payload,version:1,data:{decks:[],active:null}})).status,200);
