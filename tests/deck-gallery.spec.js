@@ -104,3 +104,24 @@ test('empty accounts create, save, duplicate and delete decks without phantom de
  await expect(page.locator('#empty-library')).toBeVisible();await expect.poll(()=>state.data.decks.length).toBe(0);
  await page.reload();await expect(page.locator('#empty-library')).toBeVisible();
 });
+
+test('public links wait for current edits to save and failed saves keep the local draft',async({page})=>{
+ const data=sample();data.decks[0].visibility='public';
+ await account(page,data);
+ await page.goto('/decks/?view=builder&deck='+data.decks[0].id);
+ await page.locator('#share-menu summary').click();await expect(page.locator('#share-deck')).toBeEnabled();
+ let release;
+ const pending=new Promise(resolve=>release=resolve);
+ await page.route('**/api/decks',async route=>{
+  if(route.request().method()!=='POST')return route.fallback();
+  await pending;await route.fulfill({status:409,json:{error:'Decks changed on another device.'}});
+ });
+ await page.locator('#deck-name').fill('Unsaved changes');
+ await page.locator('#share-menu summary').click();
+ await expect(page.locator('#share-deck')).toBeDisabled();
+ await expect(page.locator('#save-status')).toHaveText('Saving to account…');
+ release();
+ await expect(page.locator('#save-status')).toContainText('Decks changed on another device.');
+ await expect(page.locator('#deck-name')).toHaveValue('Unsaved changes');
+ await expect(page.locator('#export-deck')).toBeEnabled();
+});

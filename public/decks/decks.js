@@ -40,9 +40,10 @@ function message(text){$('builder-message').textContent=text;clearTimeout(messag
 async function syncDecks(){
  if(!syncUser||syncBusy||syncBlocked||!syncDirty)return;
  syncBusy=true;syncDirty=false;$('save-status').textContent='Saving to account…';
+ renderSharing();
  let succeeded=false;
  try{const response=await (window.DragonNetwork?.fetch || fetch)('/api/decks',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({userId:syncUser,version:syncVersion,data})});const result=await response.json();if(response.status===401){lockBuilder();return;}if(!response.ok){if([400,401,409,413].includes(response.status))syncBlocked=true;throw Error(result.error||'Unable to sync decks.');}syncVersion=result.version;shares=result.shares||{};succeeded=true;renderSharing();$('save-status').textContent=syncDirty?'Saving to account…':'Saved to your account';}
- catch(e){syncDirty=true;$('save-status').textContent=e.message+' Your edits remain here; export a backup.';}
+ catch(e){syncDirty=true;$('save-status').textContent=e.message+' Your edits remain here; export a backup.';message(e.message+' Your edits remain here; open Builder to export a backup.');}
  finally{syncBusy=false;renderSharing();if(syncDirty&&!syncBlocked)syncTimer=setTimeout(syncDecks,succeeded?0:5000);}
 }
 function save(touch=true){
@@ -50,6 +51,7 @@ function save(touch=true){
  data.active=data.decks.some(d=>d.id===deck.id)?deck.id:null;syncDirty=true;
  if(touch&&data.active)deck.updatedAt=new Date().toISOString();
  $('save-status').textContent=syncBlocked?'Sync paused — export changes and reload':'Saving to account…';
+ renderSharing();
  clearTimeout(syncTimer);syncTimer=setTimeout(syncDecks,400);
 }
 function coverArt(container, d){
