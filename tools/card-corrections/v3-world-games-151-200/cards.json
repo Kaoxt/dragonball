@@ -216,7 +216,14 @@
     "publish_ready": true,
     "sensei_capacity": 7,
     "crd_correction": "Expanded CRD replacement: discard up to 2 opposing Drills during own Attacker Attacks, once per game.",
-    "artwork_review": "Generated illustration compared with retained printed reference; not a pixel-identical reconstruction."
+    "artwork_review": "User-requested horizontal centering, December 3, 2026. Original illustration translated right 201 native units at unchanged scale and height. Generated continuation is confined to the left edge; all face, hat, monocle and chain pixels retain the approved original illustration.",
+    "retained_native_source_path": "tools/card-templates/v3/world-games-156-centering/world-games-156-west-kai-sensei.svg",
+    "artwork_native_placement": [
+      201,
+      141.60069899521108,
+      1060,
+      715.4652686762779
+    ]
   },
   {
     "number": 157,

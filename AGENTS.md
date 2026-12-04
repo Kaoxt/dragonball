@@ -1,3 +1,15 @@
+## West Kai Sensei centering — December 3, 2026
+
+World Games #156 uses the corrected native composition in
+`tools/card-templates/v3/world-games-156-centering/`. Preserve the original
+illustration translated right 201 native units at the same scale and height.
+The generated continuation is confined to the left 225 units; the original
+face, hat, monocle, chain and all native UI remain intact. Both published
+sizes retain every pixel outside the portrait window. The original master
+remains immutable history; current batch data uses the retained rebuild path.
+Evidence is in `tools/card-corrections/v3-world-games-156-centering-20261203/`.
+Earlier audits first use `pre-west-kai-centering.js` before the #32 history.
+
 ## Saiyan Energy Deflection #32 completion — December 3, 2026
 
 Majin Buu #32 now uses the user-approved Super Saiyan 3 Goku illustration.

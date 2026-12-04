@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-west-kai-centering.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {cardPage} from '../src/card-pages.js';

@@ -1,0 +1,58 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "85e8d5f0d9744c8ca174f33b8604b49814627214948455b9a58d8690cd626f24",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/public/cards/catalog.js.gz",
+    "after_sha256": "706a09ff074d17c240b8bd2b37e43b247f1b028b504c34301e361044a30948a8"
+  },
+  {
+    "path": "public/assets/cards/world-games-156-west-kai-sensei.webp",
+    "before_sha256": "15e0f2ed8f21ad6187b13bca3fa37580692722a197768a1b33ad976720bd0c66",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/public/assets/cards/world-games-156-west-kai-sensei.webp",
+    "before_encoding": "raw",
+    "after_sha256": "49dd942e3cd6e7c9a4a0739d7122258b8a797b116e3aca04ca1657f478f80c66"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+    "before_sha256": "0d20d5c8068ed6adb650f59e0a6ab8a38ef99c95d2ff863dd50bd57f893813ae",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+    "before_encoding": "raw",
+    "after_sha256": "61923fa971c4e280c035d66c3771b893ecba77ee1fbc729ab2ecd3b4edd1dd9a"
+  },
+  {
+    "path": "tools/card-corrections/v3-world-games-151-200/cards.json",
+    "before_sha256": "e5c50fff99e3de260ab82b4c5633adc2bf368164455b2397fb249fe10e988692",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/tools/card-corrections/v3-world-games-151-200/cards.json.gz",
+    "after_sha256": "c3de82af7d894a08273b7e8d77d69f0ac5eeeb8c24165505f6c446b242649479"
+  },
+  {
+    "path": "tools/card-corrections/v3-world-games-151-200/audit.json",
+    "before_sha256": "ddfee41b60f317ab45075dbda37c971e0c0f72e51872969ddcac65980c0588c7",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/tools/card-corrections/v3-world-games-151-200/audit.json.gz",
+    "after_sha256": "7d6f4111897d1564b40a11eaaf817931e6181a20af7165cc8fbaf460a1934e60"
+  },
+  {
+    "path": "tools/card-corrections/v3-world-games-151-200/per-card/156.json",
+    "before_sha256": "4508c1c0b1de634a72cb1e063415258d3afcb401ceb0c85bd9f1bd77c9a8dbd3",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/tools/card-corrections/v3-world-games-151-200/per-card/156.json.gz",
+    "after_sha256": "0aabfca3acb8ce3d6db41bdb4afec71608343d75cf8b950bfd293e98e24f42d3"
+  },
+  {
+    "path": "tests/helpers/pre-majin-buu-032.js",
+    "before_sha256": "c54a0efa66af78f5447c3a61cb7d0d4cbceb43f4e0dccecbecee5e654efe6935",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/tests/helpers/pre-majin-buu-032.js.gz",
+    "after_sha256": "9dfc69b36ed4b1259b9078af96886b621cc6d63c23e9aa19171ae7496e646b15"
+  },
+  {
+    "path": "tests/card-majin-buu-032.test.js",
+    "before_sha256": "3afcc4c20e54aeffa2540b0e083a68cca167797003c46231be8ef136fa22b9db",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/tests/card-majin-buu-032.test.js.gz",
+    "after_sha256": "5ca14360c3914e234bb96a88b435b858694ab68ec00e6a16205a96f8cee8369d"
+  },
+  {
+    "path": "AGENTS.md",
+    "before_sha256": "b526b571acebeeef098abc967c84df830397cfa780442d1fdcdd98077128b006",
+    "before_file": "tools/card-corrections/v3-world-games-156-centering-20261203/before/AGENTS.md.gz",
+    "after_sha256": "75c1da1b8b43a724d78985dc9b411040b1e19c661dbb7a7a25182213b244751a"
+  }
+]

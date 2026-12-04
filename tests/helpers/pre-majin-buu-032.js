@@ -5,6 +5,7 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gunzipSync} from 'node:zlib';
+import {beforeWestKaiCenteringFile} from './pre-west-kai-centering.js';
 import revisions from '../../tools/card-corrections/v3-majin-buu-032-20261203/integration-files.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -14,7 +15,7 @@ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 export function beforeSaiyanDeflection32File(file) {
   const absolute = file instanceof URL ? fileURLToPath(file) : path.resolve(file);
   const revision = files.get(path.relative(root, absolute));
-  const current = readFileSync(absolute);
+  const current = beforeWestKaiCenteringFile(absolute);
   if (!revision) return current;
   assert.equal(hash(current), revision.after_sha256, revision.path);
   const before = gunzipSync(readFileSync(path.join(root, revision.before_file)));

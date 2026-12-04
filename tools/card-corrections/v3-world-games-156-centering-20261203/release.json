@@ -1,0 +1,36 @@
+{
+  "id": "world-games-156-west-kai-sensei",
+  "source_commit_before": "e69fcb92ff20127f472b0decb61cc6a6bbf4a0e0",
+  "change": "Center retained West Kai illustration within the Sensei portrait window",
+  "rules_and_deck_ids_unchanged": true,
+  "original_reference": "tools/card-corrections/v3-world-games-151-200/originals/156.jpg",
+  "crd_entry": "Expanded CRD: West Kai Sensei (World Games Saga #156); once per game during own Attacker Attacks, discard up to 2 opposing Drills",
+  "validation": "export-validation.json",
+  "files": [
+    {
+      "path": "tools/card-templates/v3/world-games-156-centering/world-games-156-west-kai-sensei.svg",
+      "bytes": 273796,
+      "sha256": "c9c75a6d8f5e816c50859328be41a5f0131ca2b348900a3078c7505e772a38c4"
+    },
+    {
+      "path": "tools/card-templates/v3/assets/9bff1e6cf852f4cf27471778bbf42abadaa765363c07e696f6368f84bdae9ab7.png",
+      "bytes": 1613491,
+      "sha256": "9bff1e6cf852f4cf27471778bbf42abadaa765363c07e696f6368f84bdae9ab7"
+    },
+    {
+      "path": "tools/card-templates/v3/world-games-156-centering/build.py",
+      "bytes": 6588,
+      "sha256": "58d8250d98c3277a411152ad26c63247a84ae00da59050ebe6e20682bad686e7"
+    },
+    {
+      "path": "public/assets/cards/world-games-156-west-kai-sensei.webp",
+      "bytes": 1296088,
+      "sha256": "49dd942e3cd6e7c9a4a0739d7122258b8a797b116e3aca04ca1657f478f80c66"
+    },
+    {
+      "path": "public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+      "bytes": 3678276,
+      "sha256": "61923fa971c4e280c035d66c3771b893ecba77ee1fbc729ab2ecd3b4edd1dd9a"
+    }
+  ]
+}
