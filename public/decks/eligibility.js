@@ -57,6 +57,9 @@ export function assertTokuiRestrictions(deck, tokui = deck.tokui) {
 }
 
 export function deckAdditionError(card, destination, tokui) {
+  if(destination==='personalities'&&!isPersonality(card))return 'Only Personality cards can go in the starting stack.';
+  if(destination==='mastery'&&card?.type!=='Mastery')return 'Only Mastery cards can go in the Mastery slot.';
+  if(destination==='sensei'&&card?.type!=='Sensei')return 'Only Sensei cards can go in the Sensei slot.';
   return banReason(card) || (blocksHiTechAlly(card, destination) ? HI_TECH_ALLY_ERROR : '') ||
     tokuiRestriction(card, destination === 'auto' ? 'cards' : destination, tokui);
 }
@@ -74,3 +77,4 @@ export function assertDeckEligible(deck) {
   assertNoHiTechAllies(deck);
   assertTokuiRestrictions(deck);
 }
+

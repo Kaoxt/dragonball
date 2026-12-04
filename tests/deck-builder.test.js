@@ -1,0 +1,99 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import {catalog} from '../public/cards/catalog.js';
+import {cardTypeLabel} from '../public/cards/card-types.js';
+import {gtBackers} from '../public/cards/gt-backers.js';
+import * as eligibility from '../public/decks/eligibility.js';
+import * as store from '../public/decks/store.js';
+
+const source=readFileSync(new URL('../public/decks/decks.js',import.meta.url),'utf8').replace(/^import .*\n/gm,'').replace("await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));",'await initialize();');
+const html=readFileSync(new URL('../public/decks/index.html',import.meta.url),'utf8');
+
+// Exercise the real builder event handlers with account data and a small DOM adapter.
+async function builder(){
+ class Element {
+  constructor(tag='div'){this.tagName=tag;this.children=[];this.options=[];this.dataset={};this.value='';}
+  append(...children){this.children.push(...children);}
+  replaceChildren(...children){this.children=children;}
+  add(option){this.options.push(option);}
+  setAttribute(name,value){this[name]=value;}
+  click(){return this.onclick?.();}
+  focus(){this.focused=true;}
+  scrollIntoView(){this.scrolled=true;}
+  showModal(){this.open=true;}
+  close(){this.open=false;}
+ }
+ const elements=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(([,id])=>[id,new Element()]));
+ for(const key of ['set','style','type'])elements[key].options=[{value:''}];
+ elements.destination.value='auto';
+ elements.filters.reset=()=>{for(const key of ['query','set','style','type'])elements[key].value='';};
+ const layout=new Element(),note=new Element();layout.dataset.view='deck';
+ const all=()=>Object.values(elements).flatMap(function walk(el){return [el,...(el.children||[]).flatMap(walk)];});
+ const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),
+  querySelector:selector=>selector==='.builder-layout'?layout:note,
+  querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
+ const deck=store.createDeck(),data={active:deck.id,decks:[deck]};
+ const context=vm.createContext({...store,...eligibility,catalog,cardTypeLabel,gtBackers,document,
+  window:{addEventListener(){}},localStorage:{getItem(){return null;}},
+  location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
+  Option:class{constructor(text,value){this.text=text;this.value=value;}},
+  fetch:async()=>({ok:true,status:200,json:async()=>({userId:'test-user',version:1,data})}),
+  setTimeout(){},clearTimeout(){},parseDeck:()=>({warnings:[]}),setupDeckImages(){}});
+ await vm.runInContext(`(async()=>{${source}})()`,context);
+ assert.equal(elements['deck-workspace'].hidden,false);
+ const select=(id,value)=>{elements[id].value=value;elements[id].onchange();};
+ const cards=()=>elements['card-grid'].children.map(article=>catalog.find(card=>card.id===article.children[3].children[1].dataset.id));
+ return {elements,layout,deck,select,cards};
+}
+
+test('starting destinations select their visible card type and add to the matching slot',async()=>{
+ for(const [destination,type] of [['personalities','Main Personality'],['mastery','Mastery'],['sensei','Sensei']]){
+  const b=await builder();b.select('destination',destination);
+  assert.equal(b.elements.type.value,type);
+  assert.ok(b.cards().length>0);
+  assert.ok(b.cards().every(card=>card.type===type));
+  const first=b.cards()[0];b.elements['card-grid'].children[0].children[3].children[1].click();
+  assert.equal(destination==='personalities'?b.deck.personalities[first.level-1].id:b.deck[destination].id,first.id);
+  assert.equal(b.deck.cards.length,0);
+ }
+ assert.match(html,/<option value="mastery">Mastery<\/option>/);
+ assert.match(html,/<option value="sensei">Sensei<\/option>/);
+});
+
+test('empty starting slots reveal the Cards view with keyboard focus on the matching filter',async()=>{
+ for(const [id,index,destination,type] of [['personalities',2,'personalities','Main Personality'],['starting-extras',0,'mastery','Mastery'],['starting-extras',1,'sensei','Sensei']]){
+  const b=await builder(),button=b.elements[id].children[index].children[1];
+  assert.equal(button.tagName,'button');button.click();
+  assert.equal(b.elements.destination.value,destination);
+  assert.equal(b.elements.type.value,type);
+  assert.equal(b.layout.dataset.view,'cards');
+  assert.equal(b.elements['cards-tab']['aria-pressed'],'true');
+  assert.equal(b.elements['deck-tab']['aria-pressed'],'false');
+  assert.equal(b.elements.type.focused,true);
+  assert.equal(b.elements['browse-panel'].scrolled,true);
+ }
+});
+
+test('destination changes preserve other filters and release only the automatically selected type',async()=>{
+ const b=await builder();
+ b.elements.query.value='Goku';b.select('set','Saiyan Saga');b.select('style','Freestyle');
+ b.select('destination','personalities');
+ assert.equal(b.elements.query.value,'Goku');assert.equal(b.elements.set.value,'Saiyan Saga');assert.equal(b.elements.style.value,'Freestyle');
+ b.select('destination','cards');assert.equal(b.elements.type.value,'');
+ b.select('destination','mastery');b.select('destination','sensei');assert.equal(b.elements.type.value,'Sensei');
+ b.select('destination','senseiDeck');assert.equal(b.elements.type.value,'');
+ b.select('destination','mastery');b.select('type','Physical Combat');b.select('destination','auto');
+ assert.equal(b.elements.type.value,'Physical Combat');
+});
+
+test('manual filters cannot put an incompatible card into a starting slot',async()=>{
+ const card=catalog.find(c=>c.type==='Physical Combat'&&!c.banned);
+ for(const destination of ['personalities','mastery','sensei']){
+  const b=await builder();b.select('destination',destination);b.select('type','Physical Combat');
+  assert.ok(b.elements['card-grid'].children.every(article=>article.children[3].children[1].disabled));
+  assert.throws(()=>store.addCard(b.deck,card,destination),/Only .+ cards can go/);
+  assert.equal(b.deck.mastery,null);assert.equal(b.deck.sensei,null);assert.ok(b.deck.personalities.every(c=>c===null));
+ }
+});
