@@ -1,0 +1,44 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "706a09ff074d17c240b8bd2b37e43b247f1b028b504c34301e361044a30948a8",
+    "after_sha256": "4433260091f338cfbab79a89cffd80f0fb4f1088428cc73f27f9d4140b2e0398",
+    "before_file": "tools/card-corrections/v3-fusion-001-050/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "f7071dec00af726a1a4e346d8a1d1596d0539339add825bc0b08991081accdd3",
+    "after_sha256": "bb4333343b2e225ae51c996a077860485d033e74f9581feb4e087cc614e0fb6a",
+    "before_file": "tools/card-corrections/v3-fusion-001-050/before/public/decks/code-card-ids.js.gz"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "483e167d2fcf2f1f442fd5f2e73088662aa7c33aa4d4e3bbada794063e81c321",
+    "after_sha256": "3b8079ccebf7482df4e20a911ec8766f1d8d81ac0825408aa36bd478922d902a",
+    "before_file": "tools/card-corrections/v3-fusion-001-050/before/public/personality-power.js.gz"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "135067d234007d42e3bf1f056c63f829880f14c727e0cb27e9e8f6eb6bcaec04",
+    "after_sha256": "93673dde360fbb3380d79e3cae858bce97303f57263755daa7c420ebc7593359",
+    "before_file": "tools/card-corrections/v3-fusion-001-050/before/package.json.gz"
+  },
+  {
+    "path": "tests/card-majin-buu-032.test.js",
+    "before_sha256": "5ca14360c3914e234bb96a88b435b858694ab68ec00e6a16205a96f8cee8369d",
+    "after_sha256": "c49c6cf8f6f67f12aeb6c29cf5e95c37adc5cea29c8a6a66360567942891931c",
+    "before_file": "tools/card-corrections/v3-fusion-001-050/before/tests/card-majin-buu-032.test.js.gz"
+  },
+  {
+    "path": "tests/card-browser.test.js",
+    "before_sha256": "89fc3649c18dc30c25359b33c3cb9df006162784e7d6ce37d19a267599621b42",
+    "after_sha256": "e4107eef80e025e2eb110a8baa421cc9717e4fe0ea4b0f7c7182350b6135741f",
+    "before_file": "tools/card-corrections/v3-fusion-001-050/before/tests/card-browser.test.js.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "f092b1f58a3be600ed0f0a9093fcd1cc6c07177be5b42befc76712b866f9d8f6",
+    "after_sha256": "163e0d00d7e464416cbfd907a02b444fbc4348f7a6fe50dca5a2d11e1a098734",
+    "before_file": "tools/card-corrections/v3-fusion-001-050/before/tests/card-pages.test.js.gz"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "card_id": "majin-buu-116-goku-super-saiyan-ascended",
+  "source_archive": "Majin-Buu-116-Updated-Card-Combined.zip",
+  "source_archive_sha256": "bca48fae68a750b1ceca99482f2867bf13cb7a2714e589d4281426b9858437d1",
+  "base_commit": "40398373ed2800509dbedb0bbc6e1cec34dab467",
+  "native_root": "tools/card-templates/v3/majin-buu-116",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2345,
+      "sha256": "798da3298c9bf289b4cc8b1ae73d984d49a6c5df595ee9eeb781aabda716baca"
+    },
+    {
+      "path": "display/majin-buu-116-goku-super-saiyan-ascended.webp",
+      "bytes": 1603204,
+      "sha256": "446d2f483d797ff5bc694ea21f2191b1da3125b2ee4e8a0c067ece84cfff83e4"
+    },
+    {
+      "path": "downloads/majin-buu-116-goku-super-saiyan-ascended.webp",
+      "bytes": 4933090,
+      "sha256": "3e970b27f163645828e0911793468526791e807346a3c0d1120e922006536cd2"
+    },
+    {
+      "path": "native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+      "bytes": 1227451,
+      "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9"
+    },
+    {
+      "path": "native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+      "bytes": 2986672,
+      "sha256": "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed"
+    },
+    {
+      "path": "native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "bytes": 98108,
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7"
+    },
+    {
+      "path": "native/assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png",
+      "bytes": 849363,
+      "sha256": "ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3"
+    },
+    {
+      "path": "native/assets/art-116.png",
+      "bytes": 3422358,
+      "sha256": "1417728e9ff18757b608ef946fb8350fc0d1699dd7eaa72fa3891ccb899f1a38"
+    },
+    {
+      "path": "native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "bytes": 2701711,
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb"
+    },
+    {
+      "path": "native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "bytes": 2199819,
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245"
+    },
+    {
+      "path": "native/masters/majin-buu-116-goku-super-saiyan-ascended.svg",
+      "bytes": 286893,
+      "sha256": "2640a481700995fff4655d9c973271f1818a9ffc32fcc1afb11a95f749792aa1"
+    },
+    {
+      "path": "native/scripts/render_v3.py",
+      "bytes": 2378,
+      "sha256": "82f2f813d7cdebbee13a8a95cb1e034649411723e58d86c1f1c25e90adefe329"
+    },
+    {
+      "path": "ready-cards.json",
+      "bytes": 3133,
+      "sha256": "77b43ea237dff1523d2e41a5a79dbed92e21ab57f8900f50eb5dfdf6b4ea0a00"
+    },
+    {
+      "path": "references/score-buu-116-original.jpg",
+      "bytes": 614990,
+      "sha256": "ccb329c30a3ac69e9f4bd3add031f6eeb2c6c19c5463ba9537ea5706b7803332"
+    },
+    {
+      "path": "references/user-approved-artwork.png",
+      "bytes": 199002,
+      "sha256": "40593d3c2ca2fd6a152537e8737fabc2f914e99b46f99b993b79bf990272f0e5"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 2235,
+      "sha256": "3557fcf6e7170c5634acf09e91022bec098559f32e9c2f152bb2ff8d0142e9ba"
+    }
+  ]
+}

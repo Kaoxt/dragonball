@@ -1,0 +1,104 @@
+{
+  "id": "majin-buu-032-saiyan-energy-deflection",
+  "number": 32,
+  "set": "Majin Buu Saga",
+  "baseline_commit": "8940a6b3b971364c3864354e838955e2ba113262",
+  "original_rules": "Stops an energy attack. Raise your anger 1 level.",
+  "crd_review": {
+    "source": "Expanded-CRD.txt",
+    "matching_card_specific_erratum": null,
+    "note": "Occurrences of Saiyan Energy Deflection refer to other Saiyan Saga personality powers; no Buu #32 correction applies."
+  },
+  "authoritative_effect": "Stops an energy attack. Raise your anger 1 level.",
+  "display_rules": "Stops an energy attack. Raise your anger 1 level.",
+  "rarity_stars": 1,
+  "power_icon": "shield",
+  "artwork_approval": "User approved the generated illustration and requested card creation and publication on December 3, 2026.",
+  "original_reference_url": "https://www.ebay.com/itm/315355592624",
+  "visual_review": {
+    "pose": "SS3 Goku on the left with raised arm; energy deflection burst on the right.",
+    "expression": "Closed mouth, narrowed teal eyes, no eyebrows; long golden SS3 hair.",
+    "costume": "Orange gi, navy undershirt, wristband and sash.",
+    "background": "Blue field with yellow-white deflection flare; approved complete illustration retained.",
+    "display_and_download_reviewed": true,
+    "native_ui_unchanged": true
+  },
+  "completed_numbered_range": [
+    1,
+    201
+  ],
+  "promo_numbers": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10"
+  ],
+  "files": [
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/build.py",
+      "bytes": 5669,
+      "sha256": "ba60251bbdbdef3f305faffac7e9f13aec1caef451f7e51ebef120ceb5f82cf9"
+    },
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/card.json",
+      "bytes": 681,
+      "sha256": "91007c94cb59bfa538943fe4c682c1f199183ff9f1a2c70da87233288ab6f0b4"
+    },
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "bytes": 3144450,
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099"
+    },
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "bytes": 98108,
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7"
+    },
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/native/assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png",
+      "bytes": 849363,
+      "sha256": "ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3"
+    },
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/native/assets/d1ad8418a6191b6a9ded5b1aa8bb924de0d2f59647c258aaa36a3cb17ea89b5f.png",
+      "bytes": 1994942,
+      "sha256": "d1ad8418a6191b6a9ded5b1aa8bb924de0d2f59647c258aaa36a3cb17ea89b5f"
+    },
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "bytes": 2701711,
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb"
+    },
+    {
+      "path": "tools/card-templates/v3/majin-buu-032/native/masters/majin-buu-032-saiyan-energy-deflection.svg",
+      "bytes": 106425,
+      "sha256": "b4aac46e7d524f9d46261b318b59d8fbc7b01b0f454081689fd48d49e0289789"
+    },
+    {
+      "path": "tools/card-corrections/v3-majin-buu-032-20261203/Expanded-CRD.txt",
+      "bytes": 194167,
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488"
+    },
+    {
+      "path": "tools/card-corrections/v3-majin-buu-032-20261203/original-score-032.webp",
+      "bytes": 294142,
+      "sha256": "eb564982b07521e833492e83c7a41762f05f3aa721f3cfd232ae0494b32182b8"
+    },
+    {
+      "path": "public/assets/cards/majin-buu-032-saiyan-energy-deflection.webp",
+      "bytes": 1462770,
+      "sha256": "e523c00d5dbed683f283177bb792d495aaa6d88bd5d11ad89cb72628126620d5"
+    },
+    {
+      "path": "public/assets/cards/downloads/majin-buu-032-saiyan-energy-deflection.webp",
+      "bytes": 4415692,
+      "sha256": "c6147357582d1da627b31fe54b8cdf7b09cf25082d73340b7f4d2681b714f394"
+    }
+  ]
+}

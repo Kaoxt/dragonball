@@ -1,3 +1,27 @@
+## West Kai Sensei centering — December 3, 2026
+
+World Games #156 uses the corrected native composition in
+`tools/card-templates/v3/world-games-156-centering/`. Preserve the original
+illustration translated right 201 native units at the same scale and height.
+The generated continuation is confined to the left 225 units; the original
+face, hat, monocle, chain and all native UI remain intact. Both published
+sizes retain every pixel outside the portrait window. The original master
+remains immutable history; current batch data uses the retained rebuild path.
+Evidence is in `tools/card-corrections/v3-world-games-156-centering-20261203/`.
+Earlier audits first use `pre-west-kai-centering.js` before the #32 history.
+
+## Saiyan Energy Deflection #32 completion — December 3, 2026
+
+Majin Buu #32 now uses the user-approved Super Saiyan 3 Goku illustration.
+Keep its native source in `tools/card-templates/v3/majin-buu-032/`, the single
+shield, original effect and one-star rarity. Both lossless exports are verified
+against native renders; all pixels outside the artwork window retain the
+existing #32 layout. Evidence is in
+`tools/card-corrections/v3-majin-buu-032-20261203/`. Its permanent deck ID is
+appended after #116. Earlier audits first use `pre-majin-buu-032.js` before
+`pre-majin-buu-116.js`. The original first-50 review-only source remains
+immutable history. Majin Buu now has numbered cards 1–201 and promos P1–P10.
+
 ## Majin Buu alternate Dende summoning artwork — November 26, 2026
 
 Alternate Dende Dragon Balls 1–5 (set #1, #2, #38, #39, #40) use the

@@ -12,6 +12,23 @@ const assets = {fetch: async request => {
   return new Response(html, {headers:{'Content-Type':'text/html', 'X-Content-Type-Options':'nosniff', etag:'old-index'}});
 }};
 
+test('Fusion Saga has a working set URL with the published count and banner metadata',async()=>{
+ const response=await cardPage(new Request('https://dragonballocg.com/cards/fusion-saga/'),assets);
+ const body=await response.text();
+ assert.equal(response.status,200);
+ assert.ok(body.includes('<option value="Fusion Saga" selected>'));
+ const count=catalog.filter(card=>card.set==='Fusion Saga').length;
+ assert.ok(count>0);
+ assert.ok(body.includes(`Browse ${count} Fusion Saga cards`));
+ assert.ok(body.includes('property="og:image" content="https://dragonballocg.com/assets/sets/fusion-saga-logo.png?v=20261203-matched-spacing"'));
+ assert.ok(body.includes('rel="canonical" href="https://dragonballocg.com/cards/fusion-saga/"'));
+ const released=browserSets(catalog).filter(set=>set.name==='Fusion Saga');
+ assert.equal(released.length,1);
+ assert.equal(released[0].count,count);
+ assert.ok(!released[0].comingSoon);
+ assert.match(released[0].image,/fusion-saga-logo\.png/);
+});
+
 test('Personality card sharing metadata uses the renamed type',async()=>{
  const card=catalog.find(c=>c.type==='Main Personality');
  const body=await(await cardPage(new Request('https://dragonballocg.com'+cardPath(card)),assets)).text();
@@ -131,3 +148,4 @@ test('Promotional Cards loads directly with the shared collection filter and can
  assert.equal(legacy.status,200);
  assert.ok((await legacy.text()).includes('<option value="Promotional Cards" selected>'));
 });
+

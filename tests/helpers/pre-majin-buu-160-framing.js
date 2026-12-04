@@ -5,6 +5,7 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gunzipSync} from 'node:zlib';
+import {beforeGoku116File} from './pre-majin-buu-116.js';
 import revisions from '../../tools/card-corrections/v3-majin-buu-160-framing-20261202/integration-files.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -14,7 +15,7 @@ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 export function beforeGoku160FramingFile(file) {
   const absolute = file instanceof URL ? fileURLToPath(file) : path.resolve(file);
   const revision = files.get(path.relative(root, absolute));
-  const current = readFileSync(absolute);
+  const current = beforeGoku116File(absolute);
   if (!revision) return current;
   assert.equal(hash(current), revision.after_sha256, revision.path);
   const stored = readFileSync(path.join(root, revision.before_file));

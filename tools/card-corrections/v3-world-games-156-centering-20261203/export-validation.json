@@ -1,0 +1,62 @@
+{
+  "id": "world-games-156-west-kai-sensei",
+  "native_source_path": "tools/card-templates/v3/world-games-156-centering/world-games-156-west-kai-sensei.svg",
+  "native_source_sha256": "c9c75a6d8f5e816c50859328be41a5f0131ca2b348900a3078c7505e772a38c4",
+  "previous_native_source_path": "tools/card-templates/v3/world-games-151-200/world-games-156-west-kai-sensei.svg",
+  "previous_native_source_sha256": "08545ff4312a0b3549b21baa3a319a69378ed86ee0e965d30c6d11298b0dfe84",
+  "original_artwork": "tools/card-templates/v3/assets/af60d3e5ec68bc157de58210ab3e9d335b4fa1d66987feae7545df18c85d692e.png",
+  "original_artwork_sha256": "af60d3e5ec68bc157de58210ab3e9d335b4fa1d66987feae7545df18c85d692e",
+  "extension": "tools/card-templates/v3/assets/9bff1e6cf852f4cf27471778bbf42abadaa765363c07e696f6368f84bdae9ab7.png",
+  "extension_sha256": "9bff1e6cf852f4cf27471778bbf42abadaa765363c07e696f6368f84bdae9ab7",
+  "horizontal_translation": 201,
+  "scale_unchanged": true,
+  "vertical_position_unchanged": true,
+  "retained_pixels_start_x": 225,
+  "protected_native_groups": [
+    "original-site-frame",
+    "clean-native-artwork-rails",
+    "shared-title-material",
+    "card-title",
+    "shared-rules-component",
+    "shared-category-material",
+    "card-category",
+    "sensei-capacity-backing",
+    "sensei-deck-capacity",
+    "sensei-family-emblem",
+    "shared-footer-material",
+    "footer-text-block",
+    "saga-emblem",
+    "footer-rarity",
+    "card-number",
+    "rules-line-1",
+    "rules-line-2",
+    "rules-line-3",
+    "rules-line-4"
+  ],
+  "exports": [
+    {
+      "field": "image",
+      "path": "public/assets/cards/world-games-156-west-kai-sensei.webp",
+      "after_sha256": "49dd942e3cd6e7c9a4a0739d7122258b8a797b116e3aca04ca1657f478f80c66",
+      "size": [
+        1060,
+        1484
+      ],
+      "lossless_round_trip": true,
+      "changed_pixels_outside_artwork": 0,
+      "changed_pixels": 685282
+    },
+    {
+      "field": "downloadImage",
+      "path": "public/assets/cards/downloads/world-games-156-west-kai-sensei.webp",
+      "after_sha256": "61923fa971c4e280c035d66c3771b893ecba77ee1fbc729ab2ecd3b4edd1dd9a",
+      "size": [
+        2120,
+        2968
+      ],
+      "lossless_round_trip": true,
+      "changed_pixels_outside_artwork": 0,
+      "changed_pixels": 2730738
+    }
+  ]
+}

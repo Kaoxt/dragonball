@@ -1,0 +1,53 @@
+{
+  "card_id": "majin-buu-116-goku-super-saiyan-ascended",
+  "scope": "Only Majin Buu Saga #116",
+  "source_art_size": [
+    1536,
+    1024
+  ],
+  "upscaled_art_size": [
+    2118,
+    1412
+  ],
+  "upscale_method": "Pillow Lanczos, uniform factor 1.37890625; no sharpening or generative redraw",
+  "upscaled_aspect_ratio_preserved": true,
+  "full_artwork_uncropped": true,
+  "card_placement": {
+    "x": -146,
+    "y": 146,
+    "width": 1059,
+    "height": 706,
+    "horizontal_shift_native": -160,
+    "horizontal_shift_download_pixels": -320,
+    "main_clip": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "stage_column_backdrop": "Original art retained at its preceding position behind the unchanged stage column. No exposed backing, generated extension or duplicated visible subject.",
+    "note": "Position adjusted toward the original card; image scale, vertical position, expression and colors unchanged."
+  },
+  "display_size": [
+    1060,
+    1484
+  ],
+  "download_size": [
+    2120,
+    2968
+  ],
+  "lossless_webp_matches_png": true,
+  "unrelated_pixels_changed": 0,
+  "translated_visible_portrait_pixels_changed": 0,
+  "translated_pixel_comparison": "Full-size revised pixels [x32:1300,y340:1700] equal preceding pixels [x352:1620,y340:1700] exactly. This excludes the fixed LEVEL brush overlap at the top.",
+  "non_art_svg_identical": true,
+  "text_validator": "passed: native outlines, fixed category component, visible ink anchors, 4 rules rows",
+  "footer_spacing": "two passes: unchanged; side centers 211.75 and 847.25",
+  "power_icon_alignment": "two passes: zero shift; cap-center error 0.0014 native units",
+  "crd_review": "Searched supplied Expanded CRD for Super Saiyan Ascended / Goku Level 4 / Buu #116; no matching card-specific correction. Existing rules and stats retained.",
+  "publication": "Prepared only; no website publication performed",
+  "input_sha256": "40593d3c2ca2fd6a152537e8737fabc2f914e99b46f99b993b79bf990272f0e5",
+  "artwork_sha256": "1417728e9ff18757b608ef946fb8350fc0d1699dd7eaa72fa3891ccb899f1a38",
+  "download_sha256": "3e970b27f163645828e0911793468526791e807346a3c0d1120e922006536cd2",
+  "display_sha256": "446d2f483d797ff5bc694ea21f2191b1da3125b2ee4e8a0c067ece84cfff83e4"
+}

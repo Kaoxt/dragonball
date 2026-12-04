@@ -4,6 +4,7 @@ export const numberSlug = value => /^\d+$/.test(String(value)) ? String(Number(v
 export const cardPath = card => `/cards/${setSlug(card.set)}/${encodeURIComponent(numberSlug(card.number))}`;
 export const setPath = name => `/cards/${setSlug(name)}/`;
 const logos = {
+  'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261203-matched-spacing',
   'babidi-saga':'/assets/sets/babidi-saga-logo-brushed-gold.png?v=20261125-shadow-border',
   'majin-buu-saga':'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af',
   'saiyan-saga':'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners',
@@ -46,6 +47,10 @@ export function promoCategory(card) {
 export const cardInSet = (card, set) => !set || (set === PROMOTIONAL_SET ? !!promoCategory(card) : card.set === set);
 export function browserSets(catalog) {
   const sets = catalogSets(catalog).filter(set => set.group !== 'promos-subsets');
+  // Keep the approved next-set banner available before its first card release.
+  if (!sets.some(set => set.name === 'Fusion Saga')) {
+    sets.push({name:'Fusion Saga', slug:'fusion-saga', path:setPath('Fusion Saga'), image:logos['fusion-saga'], group:'saga', count:0, comingSoon:true});
+  }
   const count = catalog.filter(card => promoCategory(card)).length;
   if (count) sets.push({name:PROMOTIONAL_SET, slug:setSlug(PROMOTIONAL_SET), path:setPath(PROMOTIONAL_SET), image:'', group:'promotional', count});
   return sets;
@@ -81,5 +86,6 @@ export function catalogRoute(pathname, catalog) {
   if (/^\/cards\/[^/]+\/[^/]+\/?$/.test(pathname)) return {kind:'missing'};
   return null;
 }
+
 
 

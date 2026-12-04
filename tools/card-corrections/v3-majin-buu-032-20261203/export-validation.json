@@ -1,0 +1,125 @@
+{
+  "id": "majin-buu-032-saiyan-energy-deflection",
+  "number": 32,
+  "native_source": "tools/card-templates/v3/majin-buu-032/native/masters/majin-buu-032-saiyan-energy-deflection.svg",
+  "native_sha256": "b4aac46e7d524f9d46261b318b59d8fbc7b01b0f454081689fd48d49e0289789",
+  "template_source": "tools/card-templates/v3/majin-buu-001-050/native/masters/majin-buu-032-saiyan-energy-deflection.svg",
+  "template_sha256": "a0be1472088fe6ef83793aa635a6ce632187a97839055a320daf3d826399ba5d",
+  "approved_artwork": "tools/card-templates/v3/majin-buu-032/native/assets/d1ad8418a6191b6a9ded5b1aa8bb924de0d2f59647c258aaa36a3cb17ea89b5f.png",
+  "artwork_sha256": "d1ad8418a6191b6a9ded5b1aa8bb924de0d2f59647c258aaa36a3cb17ea89b5f",
+  "artwork_size": [
+    1517,
+    1037
+  ],
+  "artwork_fit": "proportional, complete image",
+  "native_text_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "shield_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      294.483,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      345.175,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      294.483,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "bounds": {
+    "card-title": [
+      153.786,
+      44.5,
+      751.429,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.426,
+      1383.41,
+      70.6481,
+      52.1759
+    ],
+    "footer-rarity": [
+      796.336,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.135,
+      1392.65,
+      42.029,
+      33.708
+    ],
+    "rules-line-1": [
+      345.175,
+      1014.61,
+      419.342,
+      44.835
+    ],
+    "power-icon": [
+      294.483,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "rules-line-2": [
+      317.06,
+      1072.53,
+      424.879,
+      45.913
+    ]
+  },
+  "exports": [
+    {
+      "path": "public/assets/cards/majin-buu-032-saiyan-energy-deflection.webp",
+      "sha256": "e523c00d5dbed683f283177bb792d495aaa6d88bd5d11ad89cb72628126620d5",
+      "bytes": 1462770,
+      "size": [
+        1060,
+        1484
+      ],
+      "lossless_decoded_pixels_match": true,
+      "changed_pixels_outside_artwork": 0
+    },
+    {
+      "path": "public/assets/cards/downloads/majin-buu-032-saiyan-energy-deflection.webp",
+      "sha256": "c6147357582d1da627b31fe54b8cdf7b09cf25082d73340b7f4d2681b714f394",
+      "bytes": 4415692,
+      "size": [
+        2120,
+        2968
+      ],
+      "lossless_decoded_pixels_match": true,
+      "changed_pixels_outside_artwork": 0
+    }
+  ]
+}
