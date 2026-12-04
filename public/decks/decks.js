@@ -103,8 +103,11 @@ function browse(){
 }
 function remove(zone,c,index){if(zone==='personalities')deck.personalities[index]=null;else if(['mastery','sensei'].includes(zone))deck[zone]=null;else{c.qty--;if(c.qty<=0)deck[zone]=deck[zone].filter(x=>x.id!==c.id);}changed();}
 function row(c,zone,index){
- const el=node('div',undefined,'deck-row');const title=button(c.name,`Preview ${c.name}`,()=>openPreview(catalog.find(x=>x.id===c.id)||c),'row-name');
- if(c.number)title.append(node('span',`#${c.number}${c.set?' · '+c.set:''}`,'row-meta'));el.append(title);
+ const card=catalogById.get(c.id)||c;
+ const el=node('div',undefined,'deck-row');const title=button('',`Preview ${c.name}`,()=>openPreview(card),'row-name');
+ if(card.image){const img=node('img',undefined,'row-thumbnail');img.src=card.image;img.alt='';img.loading='lazy';img.decoding='async';img.width=32;img.height=44;title.append(img);}
+ const copy=node('span',undefined,'row-copy');copy.append(node('span',c.name,'row-title'));
+ if(c.number)copy.append(node('span',`#${c.number}${c.set?' · '+c.set:''}`,'row-meta'));title.append(copy);el.append(title);
  const controls=node('div',undefined,'quantity');
  if(zone==='cards'||zone==='senseiDeck'){
  controls.append(button('−',`Remove one ${c.name}`,()=>remove(zone,c,index),'small-control'),node('span',c.qty),button('+',`Add one ${c.name}`,()=>{try{addCard(deck,c,zone);changed();}catch(e){message(e.message);}},'small-control'));
@@ -149,7 +152,7 @@ if(deckSize(deck)<50||deckSize(deck)>deckLimit(deck))checks.push(`Deck size: ${d
 for(const key of ['set','style','type']){for(const value of [...new Set(catalog.map(c=>c[key]).filter(Boolean))].sort())$(key).add(new Option(key==='type'?cardTypeLabel(value):value,value));$(key).onchange=()=>{if(key==='type')destinationType='';visible=48;browse();};}
 $('gt-backer').onchange=()=>{try{selectBacker(deck,$('gt-backer').value?{id:$('gt-backer').value}:null);changed();}catch(e){message(e.message);renderBacker();}};
 $('destination').onchange=()=>chooseDestination($('destination').value);
-$('filters').onsubmit=e=>e.preventDefault();$('query').oninput=()=>{visible=48;browse();};$('reset-filters').onclick=()=>{$('filters').reset();destinationType='';visible=48;browse();};$('more-cards').onclick=()=>{visible+=48;browse();};
+$('filters').onsubmit=e=>e.preventDefault();$('query').oninput=()=>{visible=48;browse();};$('reset-filters').onclick=()=>{const destination=$('destination').value;$('filters').reset();$('destination').value=destination;destinationType='';visible=48;browse();};$('more-cards').onclick=()=>{visible+=48;browse();};
 $('deck-name').oninput=()=>{deck.name=$('deck-name').value.slice(0,70);save();library();};$('deck-name').onblur=()=>{if(!deck.name.trim()){deck.name='Untitled deck';save();library();renderDeck();}};
 $('deck-visibility').onchange=()=>{deck.visibility=$('deck-visibility').value;changed();};
 $('share-deck').onclick=async()=>{if(!shares[deck.id])return;const url=location.origin+'/decks/shared.html?id='+encodeURIComponent(shares[deck.id]);try{await navigator.clipboard.writeText(url);message('Share link copied');}catch{window.prompt('Copy your public deck link',url);}};
@@ -182,4 +185,5 @@ setupDeckImages({catalog,getDeck:()=>deck,onImport:imported=>{if(syncBlocked)thr
 
 }
 await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));
+
 
