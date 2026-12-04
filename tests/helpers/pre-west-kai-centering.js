@@ -5,6 +5,7 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gunzipSync} from 'node:zlib';
+import {beforeFusionFile} from './pre-fusion-001-050.js';
 import revisions from '../../tools/card-corrections/v3-world-games-156-centering-20261203/integration-files.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -14,7 +15,7 @@ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 export function beforeWestKaiCenteringFile(file) {
   const absolute = file instanceof URL ? fileURLToPath(file) : path.resolve(file);
   const revision = files.get(path.relative(root, absolute));
-  const current = readFileSync(absolute);
+  const current = beforeFusionFile(absolute);
   if (!revision) return current;
   assert.equal(hash(current), revision.after_sha256, revision.path);
   const stored = readFileSync(path.join(root, revision.before_file));

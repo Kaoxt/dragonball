@@ -1,0 +1,306 @@
+{
+  "set": "Fusion Saga",
+  "range": [
+    1,
+    50
+  ],
+  "pendingNumbers": [
+    21
+  ],
+  "cards": [
+    {
+      "id": "fusion-001-black-high-kick",
+      "number": 1,
+      "image": "465003f5e780dfe0c5f9961dfdf9a841b02ec76186b5ef270f24170d299ff127",
+      "downloadImage": "5b24b6bc4eaec86386862c4c03200e72bc5e0f62093c4126c1e99463553bd14b"
+    },
+    {
+      "id": "fusion-002-black-jaw-hammer",
+      "number": 2,
+      "image": "b243f9f23163a1b2016b66ce23c368e635c5862d8abb88238323ff883d3b3ad7",
+      "downloadImage": "c33f4b21d3862861228420df91c4c4803b0a8fd00e5fdf79ecca852972c2e4fc"
+    },
+    {
+      "id": "fusion-003-black-shift-kick",
+      "number": 3,
+      "image": "ac25b5544ad7684e01753075ae0ca34a1c6d2aa90552a262ad1487986494ddea",
+      "downloadImage": "f6fbb48ca5f9bc0b03b0b15234ae489abab126f5a0be76b26b66a7dac23fda91"
+    },
+    {
+      "id": "fusion-004-blue-knockdown",
+      "number": 4,
+      "image": "c33030cf64847f63020f30e5ed5071ac1d444367be42aee690ea651ef43ac98e",
+      "downloadImage": "20e725f759494026feae5797447ff123871ae3f5e39c81434ccb6305fd6d7c9a"
+    },
+    {
+      "id": "fusion-005-determination-drill",
+      "number": 5,
+      "image": "31cbec68eadb71a4ef80dbd1dbb2c7ec200cb4628573c8fc043f2bc37b2dfa78",
+      "downloadImage": "9e7288770c5e0e75507034eca203bca8187dfd20c83ea237047beabbcd3fe14e"
+    },
+    {
+      "id": "fusion-006-dimension-scream",
+      "number": 6,
+      "image": "81b44e68863fee01081410088eefda12055fdedd571f6ae616810530e6d7ff99",
+      "downloadImage": "6229630e57fe03bbdb37dff2d66eaa24740f072805d644326b27986756e490c3"
+    },
+    {
+      "id": "fusion-007-hercule-s-assault-drill",
+      "number": 7,
+      "image": "7ec02edc386848ccd3a34f3a88774099eba5b62a6763e9821161f31e5cef1792",
+      "downloadImage": "9e018afe53e4107922895382bae45e01f43506f41d6f5668f37e09288a2de06f"
+    },
+    {
+      "id": "fusion-008-hercule-s-immunity",
+      "number": 8,
+      "image": "daef0ad9ca1bb00c622965ea34ae603d2bfbbba53cb6b0930de7c0b020bded51",
+      "downloadImage": "c036725193532c8e7e7d5138a41a6946a7ec1a11d3630475f3b7216a8701ae25"
+    },
+    {
+      "id": "fusion-009-heroic-effort",
+      "number": 9,
+      "image": "1b41bda2c90e28c84f10a17fb2bd89d3b54067f2b6ba9f63300a492e58904fcd",
+      "downloadImage": "5e6032f1fb295847afeab845755ce6292bad6b301ea43ec74d85e4f2a09d5611"
+    },
+    {
+      "id": "fusion-010-majin-buu-evil-buu",
+      "number": 10,
+      "image": "2f3023914fd02dff671bb48dee3b9e8642b61a156b00c6826d65519048421fb4",
+      "downloadImage": "e14c3b0aa8bb650275d6217b21d8b9e7d920cc8468411835b1c3cf7f2df6e527"
+    },
+    {
+      "id": "fusion-011-majin-buu-s-heel-kick",
+      "number": 11,
+      "image": "c7b340b7471fedcf06af29c81b1d647f1319a6a66e233d9b766e0b9068aa66ec",
+      "downloadImage": "5ac6cd93cab7aab167a16afab27acaeeb54cb684de3ab2e5f85ac25da4a5c60e"
+    },
+    {
+      "id": "fusion-012-majin-buu-s-taunt",
+      "number": 12,
+      "image": "0eb2c265ec635aca4df4e7d70d04a764c8da22be63b161e515561b94abd902ac",
+      "downloadImage": "77186eac64082985467011fd6beacb5552b46b56bcc2857b24139ce0c993ef6c"
+    },
+    {
+      "id": "fusion-013-nooooooooooooooo",
+      "number": 13,
+      "image": "1413f842762b6abe73218c517838000104d8a24a54b5a64e99dffa5950cdefcc",
+      "downloadImage": "34090accab792f6b77d2de4d5cea7597694357aa858fc12654bf258fa97dbcd9"
+    },
+    {
+      "id": "fusion-014-orange-splitting-headache",
+      "number": 14,
+      "image": "8894470f4578e338dc53627793b242f07c2d6a95816c902736f43745b346db1a",
+      "downloadImage": "ea666f1647eb180ef9509227fc8c839fe499d0cc0899e07513c10f88a70bcd2a"
+    },
+    {
+      "id": "fusion-015-orange-strength",
+      "number": 15,
+      "image": "480858e00067fe3646ea7a6d8f60fdda7741fafcbca6b90322c80b8d3a627d56",
+      "downloadImage": "84678fe6ab52c1de6e5efbe3138cb5c8517a3cbb91451ac1f78362975aa0ebf3"
+    },
+    {
+      "id": "fusion-016-paused-pose",
+      "number": 16,
+      "image": "5be607531771bc6929729f091a725b76142c5e75ab9771bc43f9583381fa3841",
+      "downloadImage": "e9acacbd106a501c01d2c4a57cf1a5b7a31ec5044229a7109f9c45480419b758"
+    },
+    {
+      "id": "fusion-017-red-holding-drill",
+      "number": 17,
+      "image": "b4000ee01be6f8d3d7290d42ad7d3cc38b9ccc382e32fb77c73078b031aed46d",
+      "downloadImage": "0b2df8061f4f34a0f4616d7fbf1cf21f8239d7fe4dcf4bc7e7169e1e933d1252"
+    },
+    {
+      "id": "fusion-018-red-striking-drill",
+      "number": 18,
+      "image": "2d807124b7e987769bad7ed314d681cf99ab1b1e854287135c6a251529d9a32d",
+      "downloadImage": "3fd0c358cb79c70862e839c82061446f90df89d7290065f21cc8886a1d695ce8"
+    },
+    {
+      "id": "fusion-019-release",
+      "number": 19,
+      "image": "88b0fb1372929de22bc3c52eda76c4c49764feb04fc90d739b6ed742b6205b78",
+      "downloadImage": "a714e7725cb5c8d97f2a77240ce027bb526a701a8fa718d9fac5a020a00e6e52"
+    },
+    {
+      "id": "fusion-020-saiyan-neutralization",
+      "number": 20,
+      "image": "188bd16bc88da1d2c4817a3493fd9afadd219633cb6755fa529e28b31a1e5036",
+      "downloadImage": "9f615d2f69d4457f0279110fd266ea3404e9c23966d8bdd1d91e19520b6cdd41"
+    },
+    {
+      "id": "fusion-022-saiyan-spindletop-punch",
+      "number": 22,
+      "image": "d49b0a572ae457a7ce335753652f024881316717364650c9637cd029c78b5105",
+      "downloadImage": "f6f27e28bd1dfd1730c2e4fda736b9a53af4563d0b9e47ce4d5a8139f74291e1"
+    },
+    {
+      "id": "fusion-023-taking-cover",
+      "number": 23,
+      "image": "4db8a8a62a5f4439b0474fa81cd5b1733fae2862f145f3d0202db1b486e2f966",
+      "downloadImage": "0bf543eca8c955ac14814cd3fae0b3abd801e3d496452d0ec34b4d6a0277fcb5"
+    },
+    {
+      "id": "fusion-024-tien-s-surprise-technique",
+      "number": 24,
+      "image": "8e166ebc510425682f2c7e1e22136ee5331db1871873de8614bc2ae7e16ad5e3",
+      "downloadImage": "e9da20d0bab86c0f605f89d5793e2d67752e9f9b5d3c8c25b2fd4ff0e6de964e"
+    },
+    {
+      "id": "fusion-025-underdog-drill",
+      "number": 25,
+      "image": "e6f040211b21fb81ba60f787a17ee9d7cc52bbc6cd54541033fb172a725e5d90",
+      "downloadImage": "8419ddafe67d62d598146dcef70f3cd77b7e606e213c4827a440ce2683569953"
+    },
+    {
+      "id": "fusion-026-underdog-drop-kick",
+      "number": 26,
+      "image": "77e6dde09ba1fb7a5111186994a63099a3203a4b9b5c7c8788e2c45a4dfe6b17",
+      "downloadImage": "6e3e88ebb97566ca06c0a2e22aca32da630cf71caa9e8e6e66885b545e5fe182"
+    },
+    {
+      "id": "fusion-027-up-close-and-personal",
+      "number": 27,
+      "image": "30b1630a9484a967f5eba5ed85f18b50527581b1179079cc59315c5871b87d6f",
+      "downloadImage": "6febc987184978cf955a3899120ff198bc752a7de78e2cf171eb816b5fb3a911"
+    },
+    {
+      "id": "fusion-028-vegito-s-charged-blast",
+      "number": 28,
+      "image": "38ec8d7b1925c327e585835e53c6381e3b299051fad3aef8b25fe47fa9fdcefa",
+      "downloadImage": "afbaa72116c528dd35fa5605f6d58208fdf88c5cd09b0272ff7e2d38a2e1b269"
+    },
+    {
+      "id": "fusion-029-vegito-s-drop-kick",
+      "number": 29,
+      "image": "0c909d241466cc8bfc375476c02abf3d92329e0538e1491ca5d450b66d9648da",
+      "downloadImage": "2fc4ec07efe72d8ac0f53fd5a9db634ba7b62dc33fee71036d14f5d8999a1cac"
+    },
+    {
+      "id": "fusion-030-vegito-s-leg-catch",
+      "number": 30,
+      "image": "11b963cc83ad4bcc99f920ba0ee722b5585dd594c59a7a69902653008396900e",
+      "downloadImage": "002e47587e7e977474a595bf133f1a3077dcd37259f5f02171ad780a77d99163"
+    },
+    {
+      "id": "fusion-031-vegito-s-uppercut",
+      "number": 31,
+      "image": "cd9c6f95f9916a063299dc9641b666adea9dc57632b006b5a396ecd8d0bd705d",
+      "downloadImage": "a64dfd802adfb9d4f6e6ebd98df00bc7d1dde614864d9c24ca8e4b50b39b1f94"
+    },
+    {
+      "id": "fusion-032-advanced-basics",
+      "number": 32,
+      "image": "e297e8943732b9101ec651db6f9d8b0e2636ba1f43cf8c8798e392fcc30de11a",
+      "downloadImage": "90bd4bec7c9a81e5a81d53f32014223e4f2ec61beaf8391a77caa1985624df8e"
+    },
+    {
+      "id": "fusion-033-apocalyptic-battle",
+      "number": 33,
+      "image": "df0b57c80d5f0bf16f5bdb8253c7b947a7c4dac273f8e04619b0e5af11d02212",
+      "downloadImage": "07c078f1b38796e0225b617e1dae594ee1392067937b39755de2fc5a4058472b"
+    },
+    {
+      "id": "fusion-034-black-big-bang",
+      "number": 34,
+      "image": "a9ae954663a4639baddf6c2c70f3db1b5b938ee154213f95e7ebef8ab7705e50",
+      "downloadImage": "314c5763a6b9e1cfb439f7fd62f31b5e12d0238a51129d87c3f0e754e637a369"
+    },
+    {
+      "id": "fusion-035-black-dark-energy",
+      "number": 35,
+      "image": "73c3f4329fe1aeffee3376babb6d7be76d85e2805c4cac621261e722207cda42",
+      "downloadImage": "d3b64635ee0acd14c245d75b5d080999e6cd6239c7cfbc30f4da342846a52678"
+    },
+    {
+      "id": "fusion-036-black-jawbreaker",
+      "number": 36,
+      "image": "521174c2988adaebe1e15674497818f4ec7bcae5d0a92ee7db9a8580db02f2a4",
+      "downloadImage": "366c4d93aa0c57f572b95d4aa519cc99a5aca62e1728a05663486e5e233c5ed2"
+    },
+    {
+      "id": "fusion-037-black-karmic-strike",
+      "number": 37,
+      "image": "fe1a4c8070d2c91fdbd4e25993745316861c75df29429e2bc019af841cb67cca",
+      "downloadImage": "12ef0b61e53cfa521b8c1a842a801e637e04ee0943dd4d5f1ac7d6f4cc02f7a2"
+    },
+    {
+      "id": "fusion-038-black-protection-orb",
+      "number": 38,
+      "image": "fa2fb193491b5137d93fede41a1a12042916fa529b0c88935a0c5dddb7f8ffaa",
+      "downloadImage": "933cee2aabfa90576b9453a9ba8018fd9e1628c39840d3d734520bb31cc1553d"
+    },
+    {
+      "id": "fusion-039-black-restraint",
+      "number": 39,
+      "image": "3492d139cf80f21eb8a4c6c664ee769b310253bbddcec45ec24e03efddf32215",
+      "downloadImage": "05a941f79480023a49b39b2440132305c086271488fb6d8fe5789aec85b98abb"
+    },
+    {
+      "id": "fusion-040-black-spin-kick",
+      "number": 40,
+      "image": "34e2441f9a4165f0a0239f67ed2c98eceb60a17203c5a92efaa06390ffef0ef1",
+      "downloadImage": "eb4fc2ecc8a411cf7b7702f8c6945d75c717f2ffca7db5d7e9332ce60ea8c7ae"
+    },
+    {
+      "id": "fusion-041-blue-beatdown",
+      "number": 41,
+      "image": "288db419bce70f25f0f82a4250ae3f87753a88bc3f9bb58ac60a6dc46268bb89",
+      "downloadImage": "ab6befa17f329c24362ab1dec0de93ee381b707877902c375dc0e7c5287ce7d9"
+    },
+    {
+      "id": "fusion-042-blue-energy-guard",
+      "number": 42,
+      "image": "491de422a11db53a3d528a8f55d9f89de5ee72ba871a97ada32e2b81be802bcb",
+      "downloadImage": "9da6cee15369ae199730e2ab70c42b964c4318be736c4ad87277831a70887102"
+    },
+    {
+      "id": "fusion-043-blue-forceful-explosion",
+      "number": 43,
+      "image": "9119cf8a108f46726020e48439dfa6e6bfb71d64dfd25a3e9f4df2c7e915e85d",
+      "downloadImage": "8ab698d942aff546144c99a8398ef9d0dee13b12416bc6d929f09850978d2126"
+    },
+    {
+      "id": "fusion-044-blue-gut-implosion",
+      "number": 44,
+      "image": "8c8bf0c2e1e35d1914e0663fe32b7658be4065c394256d83f5ee475c92d341bf",
+      "downloadImage": "36a5bd3fe8f618f62823e7432c77add703fdb365c50310ffd577817aac70bd89"
+    },
+    {
+      "id": "fusion-045-blue-longshot",
+      "number": 45,
+      "image": "79d5027e1025bbd6eda54f498e88a7be35490cf34f2911e9c573eaa9ac822075",
+      "downloadImage": "60a2620a727896be0e1e75a1c2c1b68c64df324b94afdba7fdc8072683ad4eba"
+    },
+    {
+      "id": "fusion-046-blue-multi-jab",
+      "number": 46,
+      "image": "5fd7a0f09350e8cf7d94f21f1051e7b775088b4247f0cfc6372d92dbecd9ceb8",
+      "downloadImage": "4c95cacef84d299edac9bcc50eea230f775c79476c010aaa27be3e3e6e645d8e"
+    },
+    {
+      "id": "fusion-047-blue-stopping-technique",
+      "number": 47,
+      "image": "b9a2a6eb74bacc042dea01706867d84eb35ee9a0b80143d65053dae78b322040",
+      "downloadImage": "b1a0616c9f1ca57a00569028542a3f90918188790c630c63c2c96e71d0cd6fe4"
+    },
+    {
+      "id": "fusion-048-blue-weaving",
+      "number": 48,
+      "image": "3babc86ee6e09cbae8613e7836aba50ac979cf37a3028b1dac098b5e33c9cc10",
+      "downloadImage": "fb8661be7ef79bc97a2b5cd0f9eca0bd5c0c4486843d96e0c6c59b9957816909"
+    },
+    {
+      "id": "fusion-049-boomstick",
+      "number": 49,
+      "image": "f14af20e3f4fe35ddbc324f38ec017294093982e3485d52c12cf7b439db4ea30",
+      "downloadImage": "5042bec39328cf2cf0ec3a9309cd7f2d941ddcd37edb6b51f1158ffdb2805a8f"
+    },
+    {
+      "id": "fusion-050-devious-moves",
+      "number": 50,
+      "image": "8d3450bdcdac7f9c547930059a8d285beba44e7e43d1349b39075a8635b4da75",
+      "downloadImage": "b05a5fe9b2fa05a139ce9a63ee417a02dbe28727537126cd842142ff7829e4df"
+    }
+  ]
+}

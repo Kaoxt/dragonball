@@ -46,15 +46,17 @@ function browser(path='/cards/',navigatorOverrides={}) {
 const grid=b=>b.elements['card-grid'].children;
 const pageLink=(b,n)=>b.elements['pagination-top'].children.find(el=>el['aria-label']===`Page ${n}`);
 
-test('Fusion Saga opens with its approved banner and coming-soon state before cards are released',()=>{
+test('Fusion Saga shows the ready cards in printed number order under its approved banner',()=>{
  const b=browser('/cards/fusion-saga/'),el=b.elements;
  assert.equal(el.set.value,'Fusion Saga');
  assert.equal(el['card-link-error'].hidden,true);
  assert.equal(el['collection-logo-fusion'].hidden,false);
  assert.match(el['collection-logo-fusion'].src,/fusion-saga-logo\.png/);
  assert.equal(el['collection-name'].hidden,true);
- assert.equal(el['no-results'].textContent,'Fusion Saga cards are coming soon.');
- assert.equal(grid(b).length,0);
+ const numbers=Array.from({length:50},(_,i)=>i+1).filter(number=>number!==21);
+ assert.equal(el['no-results'].hidden,true);
+ assert.equal(el['results-count'].textContent,'Showing 1–49 of 49 cards in Fusion Saga');
+ assert.deepEqual(grid(b).map(card=>card.href),numbers.map(number=>'/cards/fusion-saga/'+String(number).padStart(3,'0')));
  assert.equal(el['pagination-top'].hidden,true);
  b.events.pageshow();b.click(el.clear);
  assert.equal(b.location.pathname,'/cards/fusion-saga/');
