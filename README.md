@@ -1,6 +1,6 @@
 # Dragon Ball production package
 
-Generated from [ed87731508d98cdcd10338b789aa95e5c8029e75](https://github.com/Kaoxt/dragonball/commit/ed87731508d98cdcd10338b789aa95e5c8029e75).
+Generated from [f01eecf7f13e21fe7621a436f7b1a8145e952360](https://github.com/Kaoxt/dragonball/commit/f01eecf7f13e21fe7621a436f7b1a8145e952360).
 
 Do not edit this branch directly. Full-resolution images, native SVGs and production evidence remain in the source repository. See `docs/small-deployments.md` on the source branch. The private R2 bucket serves original image bytes at unchanged URLs.
 
