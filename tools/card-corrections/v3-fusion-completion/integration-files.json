@@ -1,0 +1,56 @@
+[
+  {
+    "path": "package.json",
+    "before_sha256": "ad7633280d63ec66c08f89c2b1a347b7c82ff2360776b4800e5d61d070b31151",
+    "after_sha256": "39fd622086e24093db5ee28a45000206778cd321f75171b4fe122dce5d51cfd0",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/package.json.gz"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "06d7799ad009ab80e95078d272030363fecaf398ef2a3caadcc8a6f540dd816d",
+    "after_sha256": "740ad42f80ee445309d821335b23fc3456b45cc34ee3430d84cfed4ca4871156",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "e18c4450fc271753bd6901a946f3c3fa84e3290ff828c501968df7e1c84ce922",
+    "after_sha256": "0cd54eaf37e7ba600e504cb02aa91059603d72535fbede0f0fff19193f6d6726",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/public/decks/code-card-ids.js.gz"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "85a903954a8814911643428a0cf6e73d3d506db31fff1fe5f2772f4c5d1e71a1",
+    "after_sha256": "d35df0aaa88125ac19fb5089ba29ef1dafeaa945610fa549ff5fd04f1f080469",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/public/personality-power.js.gz"
+  },
+  {
+    "path": "tests/card-browser.test.js",
+    "before_sha256": "f4804c4c2fe7f1159116b84808ddbbbdfcedf1928db5dbe747d490bb35a8ed0b",
+    "after_sha256": "c5968a526252db531d0b06a8d0c3b2dc683967869be26b60ee66e23c85963e44",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/tests/card-browser.test.js.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "2db0977059ec565bc5bd4b402aa9d0dcf1e3119651eb780c7f3360b135ad8c95",
+    "after_sha256": "d672001c9ec0ea8fbac65565a8eb5269e7857eaff279ebe0ec7f519429c8e2ae",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/tests/card-pages.test.js.gz"
+  },
+  {
+    "path": "tests/card-surface.test.js",
+    "before_sha256": "196e7d7ea2dc37315f5874da284b580fcab46707ba0901033957982dab98ed1b",
+    "after_sha256": "417a33c043505057a32f395bd7628c34aaa57822a788a45435b0e3d90fff3ac4",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/tests/card-surface.test.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-fusion-001-050.js",
+    "before_sha256": "84fc784862bb39af8c5cafd1d67613913e1539fea8c35a81f54276703c4d346f",
+    "after_sha256": "5eb79b1c50540d9288f2a5ce8a991215b523ce81aea1f44197265ed5dd6918e8",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/tests/helpers/pre-fusion-001-050.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-west-kai-framing.js",
+    "before_sha256": "79173949c3fe87d789ea85e7758fe79a350a47de0d41a3ae5f82bfcc2edd4b0e",
+    "after_sha256": "f50eb82a1aef95c95449138d2ad7907e5d632b8ad6e1a6e4f0101e7164fc7a46",
+    "before_file": "tools/card-corrections/v3-fusion-completion/before/tests/helpers/pre-west-kai-framing.js.gz"
+  }
+]

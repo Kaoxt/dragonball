@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {catalog} from '../public/cards/catalog.js';
-import {cardPath, cardFromPath, catalogSets, catalogRoute, browserSets} from '../public/cards/card-links.js';
+import {cardPath, cardFromPath, catalogSets, catalogRoute, browserSets, promoCategory} from '../public/cards/card-links.js';
 import {cardPage} from '../src/card-pages.js';
 
 const html = readFileSync(new URL('../public/cards/index.html', import.meta.url), 'utf8');
@@ -139,7 +139,7 @@ test('Promotional Cards loads directly with the shared collection filter and can
  assert.ok(body.includes('<option value="Promotional Cards" selected>'));
  assert.ok(!body.includes('<option value="Movie 7: Super Android 13"'));
  assert.ok(!body.includes('id="promo-subsets-section"'));
- assert.ok(body.includes('Browse 151 promotional cards by category'));
+ assert.ok(body.includes(`Browse ${catalog.filter(promoCategory).length} promotional cards by category`));
  assert.ok(body.includes('rel="canonical" href="https://dragonballocg.com/cards/promotional-cards/"'));
  const alias=await cardPage(new Request('https://dragonballocg.com/cards/Promotional-Cards?query=Movie+7'),assets);
  assert.equal(alias.status,308);
