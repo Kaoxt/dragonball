@@ -97,3 +97,12 @@ test('manual filters cannot put an incompatible card into a starting slot',async
   assert.equal(b.deck.mastery,null);assert.equal(b.deck.sensei,null);assert.ok(b.deck.personalities.every(c=>c===null));
  }
 });
+
+test('banned cards retain their ban reason in every destination',()=>{
+ const card=catalog.find(c=>c.name==='Black Weakness Drill');
+ assert.ok(card?.banned);
+ for(const destination of ['auto','cards','senseiDeck','personalities','mastery','sensei']){
+  assert.equal(eligibility.deckAdditionError(card,destination,''),eligibility.banReason(card));
+  assert.throws(()=>store.addCard(store.createDeck(),card,destination),/Black Weakness Drill.*Banned/i);
+ }
+});
