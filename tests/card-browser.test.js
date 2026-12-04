@@ -53,11 +53,15 @@ test('Fusion Saga shows the ready cards in printed number order under its approv
  assert.equal(el['collection-logo-fusion'].hidden,false);
  assert.match(el['collection-logo-fusion'].src,/fusion-saga-logo\.png/);
  assert.equal(el['collection-name'].hidden,true);
- const numbers=Array.from({length:50},(_,i)=>i+1).filter(number=>number!==21);
+ const ready=catalog.filter(card=>card.set==='Fusion Saga').sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true}));
+ const links=ready.map(cardPath);
  assert.equal(el['no-results'].hidden,true);
- assert.equal(el['results-count'].textContent,'Showing 1–49 of 49 cards in Fusion Saga');
- assert.deepEqual(grid(b).map(card=>card.href),numbers.map(number=>'/cards/fusion-saga/'+String(number).padStart(3,'0')));
- assert.equal(el['pagination-top'].hidden,true);
+ assert.equal(el['results-count'].textContent,`Showing 1–${Math.min(52,links.length)} of ${links.length} cards in Fusion Saga`);
+ assert.equal(el['pagination-top'].hidden,links.length<=52);
+ for(let page=1;page<=Math.ceil(links.length/52);page++){
+  const view=page===1?b:browser('/cards/fusion-saga/?page='+page);
+  assert.deepEqual(grid(view).map(card=>card.href),links.slice((page-1)*52,page*52));
+ }
  b.events.pageshow();b.click(el.clear);
  assert.equal(b.location.pathname,'/cards/fusion-saga/');
  assert.equal(el['collection-logo-fusion'].hidden,false);

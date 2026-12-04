@@ -2,28 +2,23 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {catalog} from '../public/cards/catalog.js';
 import {cardFromPath, cardPath} from '../public/cards/card-links.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
 import {powerChart} from '../public/personality-power.js';
 import release from '../tools/card-corrections/v3-fusion-001-050/release.json' with {type:'json'};
-import {beforeFusionFile} from './helpers/pre-fusion-001-050.js';
+import {beforeFusionFile, beforeSecondFusionRelease, previousArray} from './helpers/pre-fusion-001-050.js';
 
+const catalog = previousArray('public/cards/catalog.js', beforeSecondFusionRelease);
+const codeCardIds = previousArray('public/decks/code-card-ids.js', beforeSecondFusionRelease);
 const fusion = catalog.filter(card => card.set === release.set);
 const readyNumbers = Array.from({length:50}, (_, index) => index + 1).filter(number => number !== 21);
-
-function previousArray(file) {
-  const text = beforeFusionFile(file).toString();
-  return JSON.parse(text.slice(text.indexOf('['), text.lastIndexOf(']') + 1));
-}
 
 test('the Fusion release appends playable cards and permanent deck IDs in printed order', async () => {
   assert.deepEqual(fusion.map(card => Number(card.number)), readyNumbers);
   assert.deepEqual(release.pendingNumbers, [21]);
-  assert.deepEqual(catalog, [...previousArray('public/cards/catalog.js'), ...fusion]);
-  assert.deepEqual(codeCardIds, [...previousArray('public/decks/code-card-ids.js'), ...fusion.map(card => card.id)]);
+  assert.deepEqual(catalog, [...previousArray('public/cards/catalog.js', beforeFusionFile), ...fusion]);
+  assert.deepEqual(codeCardIds, [...previousArray('public/decks/code-card-ids.js', beforeFusionFile), ...fusion.map(card => card.id)]);
   assert.equal(new Set(codeCardIds).size, codeCardIds.length);
   assert.equal(cardFromPath('/cards/fusion-saga/021', catalog), null);
   for (const card of fusion) assert.equal(cardFromPath(cardPath(card), catalog), card);
