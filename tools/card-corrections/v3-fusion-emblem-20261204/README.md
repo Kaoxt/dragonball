@@ -49,6 +49,7 @@ records are identical. Historical release hashes remain unchanged and are read
 through `tests/helpers/pre-fusion-emblem.js`; metadata snapshots in `before/`
 retain the exact earlier state. New tests verify the complete set and both
 current lossless sizes. The working-branch assembly job also verifies protected
-pixels and runs the complete source suite before committing the reviewed images.
-Publication to main then follows Security checks and the existing Cloudflare
+pixels and checks the Fusion catalog and historical releases before committing
+the reviewed images. Publication to main then runs the complete source suite,
+dependency audit, CodeQL, and the existing Cloudflare
 package workflow; the assembly branch itself is not a production deployment.
