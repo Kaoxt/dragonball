@@ -34915,8 +34915,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-001-black-high-kick.webp?v=465003f5e780",
-    "downloadImage": "/assets/cards/downloads/fusion-001-black-high-kick.webp?v=5b24b6bc4eae"
+    "image": "/assets/cards/fusion-001-black-high-kick.webp?v=67b96e4dc1b9",
+    "downloadImage": "/assets/cards/downloads/fusion-001-black-high-kick.webp?v=9ef00d9cf659"
   },
   {
     "id": "fusion-002-black-jaw-hammer",
@@ -34933,8 +34933,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-002-black-jaw-hammer.webp?v=b243f9f23163",
-    "downloadImage": "/assets/cards/downloads/fusion-002-black-jaw-hammer.webp?v=c33f4b21d386"
+    "image": "/assets/cards/fusion-002-black-jaw-hammer.webp?v=ef6b5ab1e9cf",
+    "downloadImage": "/assets/cards/downloads/fusion-002-black-jaw-hammer.webp?v=0b4a15dbacb1"
   },
   {
     "id": "fusion-003-black-shift-kick",
@@ -34951,8 +34951,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-003-black-shift-kick.webp?v=ac25b5544ad7",
-    "downloadImage": "/assets/cards/downloads/fusion-003-black-shift-kick.webp?v=f6fbb48ca5f9"
+    "image": "/assets/cards/fusion-003-black-shift-kick.webp?v=e42607db6a3f",
+    "downloadImage": "/assets/cards/downloads/fusion-003-black-shift-kick.webp?v=6ceb9380a855"
   },
   {
     "id": "fusion-004-blue-knockdown",
@@ -34969,8 +34969,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-004-blue-knockdown.webp?v=c33030cf6484",
-    "downloadImage": "/assets/cards/downloads/fusion-004-blue-knockdown.webp?v=20e725f75949"
+    "image": "/assets/cards/fusion-004-blue-knockdown.webp?v=53bc829b4472",
+    "downloadImage": "/assets/cards/downloads/fusion-004-blue-knockdown.webp?v=786b68e69198"
   },
   {
     "id": "fusion-005-determination-drill",
@@ -34987,8 +34987,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-005-determination-drill.webp?v=31cbec68eadb",
-    "downloadImage": "/assets/cards/downloads/fusion-005-determination-drill.webp?v=9e7288770c5e"
+    "image": "/assets/cards/fusion-005-determination-drill.webp?v=2076faa04c40",
+    "downloadImage": "/assets/cards/downloads/fusion-005-determination-drill.webp?v=cef4d6cdf625"
   },
   {
     "id": "fusion-006-dimension-scream",
@@ -35005,8 +35005,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-006-dimension-scream.webp?v=81b44e68863f",
-    "downloadImage": "/assets/cards/downloads/fusion-006-dimension-scream.webp?v=6229630e57fe"
+    "image": "/assets/cards/fusion-006-dimension-scream.webp?v=cf84007105fb",
+    "downloadImage": "/assets/cards/downloads/fusion-006-dimension-scream.webp?v=4c12132607fd"
   },
   {
     "id": "fusion-007-hercule-s-assault-drill",
@@ -35023,8 +35023,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-007-hercule-s-assault-drill.webp?v=7ec02edc3868",
-    "downloadImage": "/assets/cards/downloads/fusion-007-hercule-s-assault-drill.webp?v=9e018afe53e4"
+    "image": "/assets/cards/fusion-007-hercule-s-assault-drill.webp?v=9757fc56f91d",
+    "downloadImage": "/assets/cards/downloads/fusion-007-hercule-s-assault-drill.webp?v=d10aaac93b87"
   },
   {
     "id": "fusion-008-hercule-s-immunity",
@@ -35041,8 +35041,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-008-hercule-s-immunity.webp?v=daef0ad9ca1b",
-    "downloadImage": "/assets/cards/downloads/fusion-008-hercule-s-immunity.webp?v=c03672519353"
+    "image": "/assets/cards/fusion-008-hercule-s-immunity.webp?v=da6af3b2ccb7",
+    "downloadImage": "/assets/cards/downloads/fusion-008-hercule-s-immunity.webp?v=bab33fe36348"
   },
   {
     "id": "fusion-009-heroic-effort",
@@ -35059,8 +35059,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-009-heroic-effort.webp?v=1b41bda2c90e",
-    "downloadImage": "/assets/cards/downloads/fusion-009-heroic-effort.webp?v=5e6032f1fb29"
+    "image": "/assets/cards/fusion-009-heroic-effort.webp?v=e038e987a3e9",
+    "downloadImage": "/assets/cards/downloads/fusion-009-heroic-effort.webp?v=354f68f2cb69"
   },
   {
     "id": "fusion-010-majin-buu-evil-buu",
@@ -35093,8 +35093,8 @@ export const catalog = [
       3600000,
       0
     ],
-    "image": "/assets/cards/fusion-010-majin-buu-evil-buu.webp?v=2f3023914fd0",
-    "downloadImage": "/assets/cards/downloads/fusion-010-majin-buu-evil-buu.webp?v=e14c3b0aa8bb"
+    "image": "/assets/cards/fusion-010-majin-buu-evil-buu.webp?v=5651ff06458a",
+    "downloadImage": "/assets/cards/downloads/fusion-010-majin-buu-evil-buu.webp?v=ff54a5efb272"
   },
   {
     "id": "fusion-011-majin-buu-s-heel-kick",
@@ -35111,8 +35111,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-011-majin-buu-s-heel-kick.webp?v=c7b340b7471f",
-    "downloadImage": "/assets/cards/downloads/fusion-011-majin-buu-s-heel-kick.webp?v=5ac6cd93cab7"
+    "image": "/assets/cards/fusion-011-majin-buu-s-heel-kick.webp?v=eb667f7f7dbd",
+    "downloadImage": "/assets/cards/downloads/fusion-011-majin-buu-s-heel-kick.webp?v=b4142193dc92"
   },
   {
     "id": "fusion-012-majin-buu-s-taunt",
@@ -35129,8 +35129,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-012-majin-buu-s-taunt.webp?v=0eb2c265ec63",
-    "downloadImage": "/assets/cards/downloads/fusion-012-majin-buu-s-taunt.webp?v=77186eac6408"
+    "image": "/assets/cards/fusion-012-majin-buu-s-taunt.webp?v=c8f4de07a844",
+    "downloadImage": "/assets/cards/downloads/fusion-012-majin-buu-s-taunt.webp?v=7ab7b8335cf3"
   },
   {
     "id": "fusion-013-nooooooooooooooo",
@@ -35147,8 +35147,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-013-nooooooooooooooo.webp?v=1413f842762b",
-    "downloadImage": "/assets/cards/downloads/fusion-013-nooooooooooooooo.webp?v=34090accab79"
+    "image": "/assets/cards/fusion-013-nooooooooooooooo.webp?v=f0d0bcaada5a",
+    "downloadImage": "/assets/cards/downloads/fusion-013-nooooooooooooooo.webp?v=638fe228565e"
   },
   {
     "id": "fusion-014-orange-splitting-headache",
@@ -35165,8 +35165,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-014-orange-splitting-headache.webp?v=8894470f4578",
-    "downloadImage": "/assets/cards/downloads/fusion-014-orange-splitting-headache.webp?v=ea666f1647eb"
+    "image": "/assets/cards/fusion-014-orange-splitting-headache.webp?v=77ac56ae982b",
+    "downloadImage": "/assets/cards/downloads/fusion-014-orange-splitting-headache.webp?v=52de9e16c4d9"
   },
   {
     "id": "fusion-015-orange-strength",
@@ -35183,8 +35183,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-015-orange-strength.webp?v=480858e00067",
-    "downloadImage": "/assets/cards/downloads/fusion-015-orange-strength.webp?v=84678fe6ab52"
+    "image": "/assets/cards/fusion-015-orange-strength.webp?v=9f0af3ad421c",
+    "downloadImage": "/assets/cards/downloads/fusion-015-orange-strength.webp?v=0f7707a6636e"
   },
   {
     "id": "fusion-016-paused-pose",
@@ -35202,8 +35202,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Fusion at the start of the next turn still requires the necessary component Personalities to be in play.",
-    "image": "/assets/cards/fusion-016-paused-pose.webp?v=5be607531771",
-    "downloadImage": "/assets/cards/downloads/fusion-016-paused-pose.webp?v=e9acacbd106a"
+    "image": "/assets/cards/fusion-016-paused-pose.webp?v=b9eded942970",
+    "downloadImage": "/assets/cards/downloads/fusion-016-paused-pose.webp?v=b9b05a8a67b0"
   },
   {
     "id": "fusion-017-red-holding-drill",
@@ -35220,8 +35220,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-017-red-holding-drill.webp?v=b4000ee01be6",
-    "downloadImage": "/assets/cards/downloads/fusion-017-red-holding-drill.webp?v=0b2df8061f4f"
+    "image": "/assets/cards/fusion-017-red-holding-drill.webp?v=dcb35d645433",
+    "downloadImage": "/assets/cards/downloads/fusion-017-red-holding-drill.webp?v=f43c82c10a3d"
   },
   {
     "id": "fusion-018-red-striking-drill",
@@ -35238,8 +35238,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-018-red-striking-drill.webp?v=2d807124b7e9",
-    "downloadImage": "/assets/cards/downloads/fusion-018-red-striking-drill.webp?v=3fd0c358cb79"
+    "image": "/assets/cards/fusion-018-red-striking-drill.webp?v=a34ea89a9a82",
+    "downloadImage": "/assets/cards/downloads/fusion-018-red-striking-drill.webp?v=4d456667f48c"
   },
   {
     "id": "fusion-019-release",
@@ -35256,8 +35256,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-019-release.webp?v=88b0fb137292",
-    "downloadImage": "/assets/cards/downloads/fusion-019-release.webp?v=a714e7725cb5"
+    "image": "/assets/cards/fusion-019-release.webp?v=8ce4e843bd57",
+    "downloadImage": "/assets/cards/downloads/fusion-019-release.webp?v=2c4f6eb4b7ba"
   },
   {
     "id": "fusion-020-saiyan-neutralization",
@@ -35274,8 +35274,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-020-saiyan-neutralization.webp?v=188bd16bc88d",
-    "downloadImage": "/assets/cards/downloads/fusion-020-saiyan-neutralization.webp?v=9f615d2f69d4"
+    "image": "/assets/cards/fusion-020-saiyan-neutralization.webp?v=7c74fbd3caec",
+    "downloadImage": "/assets/cards/downloads/fusion-020-saiyan-neutralization.webp?v=cf03e278ae71"
   },
   {
     "id": "fusion-022-saiyan-spindletop-punch",
@@ -35292,8 +35292,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-022-saiyan-spindletop-punch.webp?v=d49b0a572ae4",
-    "downloadImage": "/assets/cards/downloads/fusion-022-saiyan-spindletop-punch.webp?v=f6f27e28bd1d"
+    "image": "/assets/cards/fusion-022-saiyan-spindletop-punch.webp?v=9471f392efe2",
+    "downloadImage": "/assets/cards/downloads/fusion-022-saiyan-spindletop-punch.webp?v=bc778c4869ba"
   },
   {
     "id": "fusion-023-taking-cover",
@@ -35310,8 +35310,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-023-taking-cover.webp?v=4db8a8a62a5f",
-    "downloadImage": "/assets/cards/downloads/fusion-023-taking-cover.webp?v=0bf543eca8c9"
+    "image": "/assets/cards/fusion-023-taking-cover.webp?v=d70d407b9f8b",
+    "downloadImage": "/assets/cards/downloads/fusion-023-taking-cover.webp?v=1babb45d0d57"
   },
   {
     "id": "fusion-024-tien-s-surprise-technique",
@@ -35328,8 +35328,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-024-tien-s-surprise-technique.webp?v=8e166ebc5104",
-    "downloadImage": "/assets/cards/downloads/fusion-024-tien-s-surprise-technique.webp?v=e9da20d0bab8"
+    "image": "/assets/cards/fusion-024-tien-s-surprise-technique.webp?v=6101a263d4b0",
+    "downloadImage": "/assets/cards/downloads/fusion-024-tien-s-surprise-technique.webp?v=ca253a561fd5"
   },
   {
     "id": "fusion-025-underdog-drill",
@@ -35346,8 +35346,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-025-underdog-drill.webp?v=e6f040211b21",
-    "downloadImage": "/assets/cards/downloads/fusion-025-underdog-drill.webp?v=8419ddafe67d"
+    "image": "/assets/cards/fusion-025-underdog-drill.webp?v=b391ad5cbbc3",
+    "downloadImage": "/assets/cards/downloads/fusion-025-underdog-drill.webp?v=2d445c15b669"
   },
   {
     "id": "fusion-026-underdog-drop-kick",
@@ -35364,8 +35364,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-026-underdog-drop-kick.webp?v=77e6dde09ba1",
-    "downloadImage": "/assets/cards/downloads/fusion-026-underdog-drop-kick.webp?v=6e3e88ebb975"
+    "image": "/assets/cards/fusion-026-underdog-drop-kick.webp?v=d313c2df8881",
+    "downloadImage": "/assets/cards/downloads/fusion-026-underdog-drop-kick.webp?v=b5b954f3ac67"
   },
   {
     "id": "fusion-027-up-close-and-personal",
@@ -35382,8 +35382,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-027-up-close-and-personal.webp?v=30b1630a9484",
-    "downloadImage": "/assets/cards/downloads/fusion-027-up-close-and-personal.webp?v=6febc9871849"
+    "image": "/assets/cards/fusion-027-up-close-and-personal.webp?v=58abc98fc00c",
+    "downloadImage": "/assets/cards/downloads/fusion-027-up-close-and-personal.webp?v=9c5f4ef02d1d"
   },
   {
     "id": "fusion-028-vegito-s-charged-blast",
@@ -35400,8 +35400,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-028-vegito-s-charged-blast.webp?v=38ec8d7b1925",
-    "downloadImage": "/assets/cards/downloads/fusion-028-vegito-s-charged-blast.webp?v=afbaa72116c5"
+    "image": "/assets/cards/fusion-028-vegito-s-charged-blast.webp?v=0bc1b1bb6083",
+    "downloadImage": "/assets/cards/downloads/fusion-028-vegito-s-charged-blast.webp?v=fff9331b939b"
   },
   {
     "id": "fusion-029-vegito-s-drop-kick",
@@ -35418,8 +35418,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-029-vegito-s-drop-kick.webp?v=0c909d241466",
-    "downloadImage": "/assets/cards/downloads/fusion-029-vegito-s-drop-kick.webp?v=2fc4ec07efe7"
+    "image": "/assets/cards/fusion-029-vegito-s-drop-kick.webp?v=5da548784890",
+    "downloadImage": "/assets/cards/downloads/fusion-029-vegito-s-drop-kick.webp?v=93d77a31e382"
   },
   {
     "id": "fusion-030-vegito-s-leg-catch",
@@ -35436,8 +35436,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-030-vegito-s-leg-catch.webp?v=11b963cc83ad",
-    "downloadImage": "/assets/cards/downloads/fusion-030-vegito-s-leg-catch.webp?v=002e47587e7e"
+    "image": "/assets/cards/fusion-030-vegito-s-leg-catch.webp?v=44b97636fae9",
+    "downloadImage": "/assets/cards/downloads/fusion-030-vegito-s-leg-catch.webp?v=c87c46f0d4cb"
   },
   {
     "id": "fusion-031-vegito-s-uppercut",
@@ -35454,8 +35454,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-031-vegito-s-uppercut.webp?v=cd9c6f95f991",
-    "downloadImage": "/assets/cards/downloads/fusion-031-vegito-s-uppercut.webp?v=a64dfd802adf"
+    "image": "/assets/cards/fusion-031-vegito-s-uppercut.webp?v=9617278a9501",
+    "downloadImage": "/assets/cards/downloads/fusion-031-vegito-s-uppercut.webp?v=214f9e9da571"
   },
   {
     "id": "fusion-032-advanced-basics",
@@ -35472,8 +35472,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-032-advanced-basics.webp?v=e297e8943732",
-    "downloadImage": "/assets/cards/downloads/fusion-032-advanced-basics.webp?v=90bd4bec7c9a"
+    "image": "/assets/cards/fusion-032-advanced-basics.webp?v=1d8272444dbd",
+    "downloadImage": "/assets/cards/downloads/fusion-032-advanced-basics.webp?v=1c08328560ac"
   },
   {
     "id": "fusion-033-apocalyptic-battle",
@@ -35490,8 +35490,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-033-apocalyptic-battle.webp?v=df0b57c80d5f",
-    "downloadImage": "/assets/cards/downloads/fusion-033-apocalyptic-battle.webp?v=07c078f1b387"
+    "image": "/assets/cards/fusion-033-apocalyptic-battle.webp?v=0aed1806879a",
+    "downloadImage": "/assets/cards/downloads/fusion-033-apocalyptic-battle.webp?v=c578940fa58e"
   },
   {
     "id": "fusion-034-black-big-bang",
@@ -35508,8 +35508,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-034-black-big-bang.webp?v=a9ae954663a4",
-    "downloadImage": "/assets/cards/downloads/fusion-034-black-big-bang.webp?v=314c5763a6b9"
+    "image": "/assets/cards/fusion-034-black-big-bang.webp?v=73de2a44ec5f",
+    "downloadImage": "/assets/cards/downloads/fusion-034-black-big-bang.webp?v=5d5e90f6ff3f"
   },
   {
     "id": "fusion-035-black-dark-energy",
@@ -35526,8 +35526,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-035-black-dark-energy.webp?v=73c3f4329fe1",
-    "downloadImage": "/assets/cards/downloads/fusion-035-black-dark-energy.webp?v=d3b64635ee0a"
+    "image": "/assets/cards/fusion-035-black-dark-energy.webp?v=fa492d13c34c",
+    "downloadImage": "/assets/cards/downloads/fusion-035-black-dark-energy.webp?v=e933c2519849"
   },
   {
     "id": "fusion-036-black-jawbreaker",
@@ -35544,8 +35544,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-036-black-jawbreaker.webp?v=521174c2988a",
-    "downloadImage": "/assets/cards/downloads/fusion-036-black-jawbreaker.webp?v=366c4d93aa0c"
+    "image": "/assets/cards/fusion-036-black-jawbreaker.webp?v=45fe1b053baa",
+    "downloadImage": "/assets/cards/downloads/fusion-036-black-jawbreaker.webp?v=cc7f5841ce93"
   },
   {
     "id": "fusion-037-black-karmic-strike",
@@ -35562,8 +35562,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-037-black-karmic-strike.webp?v=fe1a4c8070d2",
-    "downloadImage": "/assets/cards/downloads/fusion-037-black-karmic-strike.webp?v=12ef0b61e53c"
+    "image": "/assets/cards/fusion-037-black-karmic-strike.webp?v=ac572e89af25",
+    "downloadImage": "/assets/cards/downloads/fusion-037-black-karmic-strike.webp?v=0c2a2c7bba7a"
   },
   {
     "id": "fusion-038-black-protection-orb",
@@ -35580,8 +35580,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-038-black-protection-orb.webp?v=fa2fb193491b",
-    "downloadImage": "/assets/cards/downloads/fusion-038-black-protection-orb.webp?v=933cee2aabfa"
+    "image": "/assets/cards/fusion-038-black-protection-orb.webp?v=8b45790c582a",
+    "downloadImage": "/assets/cards/downloads/fusion-038-black-protection-orb.webp?v=d40a49c70c53"
   },
   {
     "id": "fusion-039-black-restraint",
@@ -35598,8 +35598,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-039-black-restraint.webp?v=3492d139cf80",
-    "downloadImage": "/assets/cards/downloads/fusion-039-black-restraint.webp?v=05a941f79480"
+    "image": "/assets/cards/fusion-039-black-restraint.webp?v=286edb0082f7",
+    "downloadImage": "/assets/cards/downloads/fusion-039-black-restraint.webp?v=5dd3bbb293ac"
   },
   {
     "id": "fusion-040-black-spin-kick",
@@ -35616,8 +35616,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-040-black-spin-kick.webp?v=34e2441f9a41",
-    "downloadImage": "/assets/cards/downloads/fusion-040-black-spin-kick.webp?v=eb4fc2ecc8a4"
+    "image": "/assets/cards/fusion-040-black-spin-kick.webp?v=de9e1c4b9e69",
+    "downloadImage": "/assets/cards/downloads/fusion-040-black-spin-kick.webp?v=6023152bb23b"
   },
   {
     "id": "fusion-041-blue-beatdown",
@@ -35634,8 +35634,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-041-blue-beatdown.webp?v=288db419bce7",
-    "downloadImage": "/assets/cards/downloads/fusion-041-blue-beatdown.webp?v=ab6befa17f32"
+    "image": "/assets/cards/fusion-041-blue-beatdown.webp?v=339ad89163ac",
+    "downloadImage": "/assets/cards/downloads/fusion-041-blue-beatdown.webp?v=0f06e1ebb926"
   },
   {
     "id": "fusion-042-blue-energy-guard",
@@ -35652,8 +35652,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-042-blue-energy-guard.webp?v=491de422a11d",
-    "downloadImage": "/assets/cards/downloads/fusion-042-blue-energy-guard.webp?v=9da6cee15369"
+    "image": "/assets/cards/fusion-042-blue-energy-guard.webp?v=cce6bddad642",
+    "downloadImage": "/assets/cards/downloads/fusion-042-blue-energy-guard.webp?v=98efd7ccf920"
   },
   {
     "id": "fusion-043-blue-forceful-explosion",
@@ -35670,8 +35670,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-043-blue-forceful-explosion.webp?v=9119cf8a108f",
-    "downloadImage": "/assets/cards/downloads/fusion-043-blue-forceful-explosion.webp?v=8ab698d942af"
+    "image": "/assets/cards/fusion-043-blue-forceful-explosion.webp?v=8c3925b3e6e6",
+    "downloadImage": "/assets/cards/downloads/fusion-043-blue-forceful-explosion.webp?v=d89d9739cee9"
   },
   {
     "id": "fusion-044-blue-gut-implosion",
@@ -35688,8 +35688,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-044-blue-gut-implosion.webp?v=8c8bf0c2e1e3",
-    "downloadImage": "/assets/cards/downloads/fusion-044-blue-gut-implosion.webp?v=36a5bd3fe8f6"
+    "image": "/assets/cards/fusion-044-blue-gut-implosion.webp?v=fa77dbec9c0e",
+    "downloadImage": "/assets/cards/downloads/fusion-044-blue-gut-implosion.webp?v=842c0a32975a"
   },
   {
     "id": "fusion-045-blue-longshot",
@@ -35706,8 +35706,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-045-blue-longshot.webp?v=79d5027e1025",
-    "downloadImage": "/assets/cards/downloads/fusion-045-blue-longshot.webp?v=60a2620a7278"
+    "image": "/assets/cards/fusion-045-blue-longshot.webp?v=e8db55a6a2cf",
+    "downloadImage": "/assets/cards/downloads/fusion-045-blue-longshot.webp?v=8b2447951380"
   },
   {
     "id": "fusion-046-blue-multi-jab",
@@ -35724,8 +35724,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-046-blue-multi-jab.webp?v=5fd7a0f09350",
-    "downloadImage": "/assets/cards/downloads/fusion-046-blue-multi-jab.webp?v=4c95cacef84d"
+    "image": "/assets/cards/fusion-046-blue-multi-jab.webp?v=570e2960c1a0",
+    "downloadImage": "/assets/cards/downloads/fusion-046-blue-multi-jab.webp?v=4e1e0ea32c3e"
   },
   {
     "id": "fusion-047-blue-stopping-technique",
@@ -35742,8 +35742,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-047-blue-stopping-technique.webp?v=b9a2a6eb74ba",
-    "downloadImage": "/assets/cards/downloads/fusion-047-blue-stopping-technique.webp?v=b1a0616c9f1c"
+    "image": "/assets/cards/fusion-047-blue-stopping-technique.webp?v=68723cdc4865",
+    "downloadImage": "/assets/cards/downloads/fusion-047-blue-stopping-technique.webp?v=5744b77b49b9"
   },
   {
     "id": "fusion-048-blue-weaving",
@@ -35760,8 +35760,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-048-blue-weaving.webp?v=3babc86ee6e0",
-    "downloadImage": "/assets/cards/downloads/fusion-048-blue-weaving.webp?v=fb8661be7ef7"
+    "image": "/assets/cards/fusion-048-blue-weaving.webp?v=285cebd4dbc4",
+    "downloadImage": "/assets/cards/downloads/fusion-048-blue-weaving.webp?v=1ba72cb1f805"
   },
   {
     "id": "fusion-049-boomstick",
@@ -35778,8 +35778,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-049-boomstick.webp?v=f14af20e3f4f",
-    "downloadImage": "/assets/cards/downloads/fusion-049-boomstick.webp?v=5042bec39328"
+    "image": "/assets/cards/fusion-049-boomstick.webp?v=e7a5f6f8329e",
+    "downloadImage": "/assets/cards/downloads/fusion-049-boomstick.webp?v=0c3551ed4fc1"
   },
   {
     "id": "fusion-050-devious-moves",
@@ -35796,8 +35796,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-050-devious-moves.webp?v=8d3450bdcdac",
-    "downloadImage": "/assets/cards/downloads/fusion-050-devious-moves.webp?v=b05a5fe9b2fa"
+    "image": "/assets/cards/fusion-050-devious-moves.webp?v=9c9e27965b3b",
+    "downloadImage": "/assets/cards/downloads/fusion-050-devious-moves.webp?v=c6ae06841c24"
   },
   {
     "id": "fusion-051-elder-kais-sacrifice",
@@ -35814,8 +35814,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-051-elder-kais-sacrifice.webp?v=d1bcda60ebea",
-    "downloadImage": "/assets/cards/downloads/fusion-051-elder-kais-sacrifice.webp?v=a64fa37643da"
+    "image": "/assets/cards/fusion-051-elder-kais-sacrifice.webp?v=8260e9366dbf",
+    "downloadImage": "/assets/cards/downloads/fusion-051-elder-kais-sacrifice.webp?v=81671ffb7d8a"
   },
   {
     "id": "fusion-052-gohans-forearm-block",
@@ -35832,8 +35832,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-052-gohans-forearm-block.webp?v=99a1c1a59d6f",
-    "downloadImage": "/assets/cards/downloads/fusion-052-gohans-forearm-block.webp?v=e6131fccb3e4"
+    "image": "/assets/cards/fusion-052-gohans-forearm-block.webp?v=b6a35fecf055",
+    "downloadImage": "/assets/cards/downloads/fusion-052-gohans-forearm-block.webp?v=d9b53520e0d6"
   },
   {
     "id": "fusion-053-gohans-left-energy-release",
@@ -35850,8 +35850,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-053-gohans-left-energy-release.webp?v=304f9ec1c7c7",
-    "downloadImage": "/assets/cards/downloads/fusion-053-gohans-left-energy-release.webp?v=588328cc3355"
+    "image": "/assets/cards/fusion-053-gohans-left-energy-release.webp?v=0d1298ec68b0",
+    "downloadImage": "/assets/cards/downloads/fusion-053-gohans-left-energy-release.webp?v=6749a1397af1"
   },
   {
     "id": "fusion-054-heroic-charge",
@@ -35868,8 +35868,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-054-heroic-charge.webp?v=6b63bbcf1ef4",
-    "downloadImage": "/assets/cards/downloads/fusion-054-heroic-charge.webp?v=f34037f34f62"
+    "image": "/assets/cards/fusion-054-heroic-charge.webp?v=045f815306c3",
+    "downloadImage": "/assets/cards/downloads/fusion-054-heroic-charge.webp?v=251e5a9f281f"
   },
   {
     "id": "fusion-055-intensity-drill",
@@ -35886,8 +35886,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-055-intensity-drill.webp?v=22ad5812fdc8",
-    "downloadImage": "/assets/cards/downloads/fusion-055-intensity-drill.webp?v=c27820bd6220"
+    "image": "/assets/cards/fusion-055-intensity-drill.webp?v=4fb3e2f95003",
+    "downloadImage": "/assets/cards/downloads/fusion-055-intensity-drill.webp?v=6916a567d084"
   },
   {
     "id": "fusion-056-krillins-sacrifice",
@@ -35904,8 +35904,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-056-krillins-sacrifice.webp?v=867be362d862",
-    "downloadImage": "/assets/cards/downloads/fusion-056-krillins-sacrifice.webp?v=1383a5c4b0f0"
+    "image": "/assets/cards/fusion-056-krillins-sacrifice.webp?v=280429cb48f9",
+    "downloadImage": "/assets/cards/downloads/fusion-056-krillins-sacrifice.webp?v=77f0ffb9051a"
   },
   {
     "id": "fusion-057-majin-buu-piccolo-absorbed",
@@ -35938,8 +35938,8 @@ export const catalog = [
       8100000,
       0
     ],
-    "image": "/assets/cards/fusion-057-majin-buu-piccolo-absorbed.webp?v=92a33e59b2e7",
-    "downloadImage": "/assets/cards/downloads/fusion-057-majin-buu-piccolo-absorbed.webp?v=4cec956b732b"
+    "image": "/assets/cards/fusion-057-majin-buu-piccolo-absorbed.webp?v=4091298757c3",
+    "downloadImage": "/assets/cards/downloads/fusion-057-majin-buu-piccolo-absorbed.webp?v=f2cb235472b7"
   },
   {
     "id": "fusion-058-majin-buu-super-buu",
@@ -35972,8 +35972,8 @@ export const catalog = [
       7200000,
       0
     ],
-    "image": "/assets/cards/fusion-058-majin-buu-super-buu.webp?v=16cefecda750",
-    "downloadImage": "/assets/cards/downloads/fusion-058-majin-buu-super-buu.webp?v=322cf481f0e0"
+    "image": "/assets/cards/fusion-058-majin-buu-super-buu.webp?v=88706d581f90",
+    "downloadImage": "/assets/cards/downloads/fusion-058-majin-buu-super-buu.webp?v=925d8317d746"
   },
   {
     "id": "fusion-059-majin-buus-bicycle-kick",
@@ -35990,8 +35990,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-059-majin-buus-bicycle-kick.webp?v=3cf429da46aa",
-    "downloadImage": "/assets/cards/downloads/fusion-059-majin-buus-bicycle-kick.webp?v=9384b2fc70f9"
+    "image": "/assets/cards/fusion-059-majin-buus-bicycle-kick.webp?v=c29a7ec2e2f6",
+    "downloadImage": "/assets/cards/downloads/fusion-059-majin-buus-bicycle-kick.webp?v=f90cd9f44a6f"
   },
   {
     "id": "fusion-060-majin-buus-goo",
@@ -36008,8 +36008,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-060-majin-buus-goo.webp?v=939fcf060e0d",
-    "downloadImage": "/assets/cards/downloads/fusion-060-majin-buus-goo.webp?v=c15886181dfb"
+    "image": "/assets/cards/fusion-060-majin-buus-goo.webp?v=c99830767d10",
+    "downloadImage": "/assets/cards/downloads/fusion-060-majin-buus-goo.webp?v=b0ffaa875f48"
   },
   {
     "id": "fusion-061-majin-buus-stomach",
@@ -36026,8 +36026,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1484,
     "height": 1060,
-    "image": "/assets/cards/fusion-061-majin-buus-stomach.webp?v=a6cee0b1249c",
-    "downloadImage": "/assets/cards/downloads/fusion-061-majin-buus-stomach.webp?v=3d632cdadef6"
+    "image": "/assets/cards/fusion-061-majin-buus-stomach.webp?v=58c84bc63338",
+    "downloadImage": "/assets/cards/downloads/fusion-061-majin-buus-stomach.webp?v=f4828701628a"
   },
   {
     "id": "fusion-062-majin-static-orb",
@@ -36044,8 +36044,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-062-majin-static-orb.webp?v=db46d8ed6361",
-    "downloadImage": "/assets/cards/downloads/fusion-062-majin-static-orb.webp?v=4e83684449af"
+    "image": "/assets/cards/fusion-062-majin-static-orb.webp?v=925eb3ee8c2d",
+    "downloadImage": "/assets/cards/downloads/fusion-062-majin-static-orb.webp?v=01906a26248f"
   },
   {
     "id": "fusion-063-namekian-finger-blast",
@@ -36062,8 +36062,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-063-namekian-finger-blast.webp?v=d319176fdc58",
-    "downloadImage": "/assets/cards/downloads/fusion-063-namekian-finger-blast.webp?v=d77c920bea57"
+    "image": "/assets/cards/fusion-063-namekian-finger-blast.webp?v=ef31eca0351e",
+    "downloadImage": "/assets/cards/downloads/fusion-063-namekian-finger-blast.webp?v=f8f50809df12"
   },
   {
     "id": "fusion-064-narrow-escape",
@@ -36080,8 +36080,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-064-narrow-escape.webp?v=d3dc5021c827",
-    "downloadImage": "/assets/cards/downloads/fusion-064-narrow-escape.webp?v=0beb02582d61"
+    "image": "/assets/cards/fusion-064-narrow-escape.webp?v=e2c6bdcba04a",
+    "downloadImage": "/assets/cards/downloads/fusion-064-narrow-escape.webp?v=efca8d227a04"
   },
   {
     "id": "fusion-065-orange-energy-break",
@@ -36098,8 +36098,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-065-orange-energy-break.webp?v=13501b3621f7",
-    "downloadImage": "/assets/cards/downloads/fusion-065-orange-energy-break.webp?v=3c4197195ccb"
+    "image": "/assets/cards/fusion-065-orange-energy-break.webp?v=ac3d8c139a01",
+    "downloadImage": "/assets/cards/downloads/fusion-065-orange-energy-break.webp?v=ba577ecb168b"
   },
   {
     "id": "fusion-066-orange-headshot",
@@ -36116,8 +36116,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-066-orange-headshot.webp?v=637df43370e4",
-    "downloadImage": "/assets/cards/downloads/fusion-066-orange-headshot.webp?v=5a2274ea7bf3"
+    "image": "/assets/cards/fusion-066-orange-headshot.webp?v=bab461cb9020",
+    "downloadImage": "/assets/cards/downloads/fusion-066-orange-headshot.webp?v=fff52d658764"
   },
   {
     "id": "fusion-067-orange-laser-drill",
@@ -36134,8 +36134,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-067-orange-laser-drill.webp?v=5768e3a5f339",
-    "downloadImage": "/assets/cards/downloads/fusion-067-orange-laser-drill.webp?v=0acb95549a61"
+    "image": "/assets/cards/fusion-067-orange-laser-drill.webp?v=1c2e27c9e0a3",
+    "downloadImage": "/assets/cards/downloads/fusion-067-orange-laser-drill.webp?v=c1659de6e2f1"
   },
   {
     "id": "fusion-068-orange-protection-drill",
@@ -36152,8 +36152,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-068-orange-protection-drill.webp?v=9cf8d0fda446",
-    "downloadImage": "/assets/cards/downloads/fusion-068-orange-protection-drill.webp?v=4ecf0185251e"
+    "image": "/assets/cards/fusion-068-orange-protection-drill.webp?v=d55b20b44d0e",
+    "downloadImage": "/assets/cards/downloads/fusion-068-orange-protection-drill.webp?v=8025b9cc69ee"
   },
   {
     "id": "fusion-069-orange-rush",
@@ -36170,8 +36170,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-069-orange-rush.webp?v=f09513749c29",
-    "downloadImage": "/assets/cards/downloads/fusion-069-orange-rush.webp?v=0642afae2be1"
+    "image": "/assets/cards/fusion-069-orange-rush.webp?v=8f8848344e76",
+    "downloadImage": "/assets/cards/downloads/fusion-069-orange-rush.webp?v=aecf8048836b"
   },
   {
     "id": "fusion-070-overcharge",
@@ -36188,8 +36188,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-070-overcharge.webp?v=87ece2153a31",
-    "downloadImage": "/assets/cards/downloads/fusion-070-overcharge.webp?v=c5e5d9761efd"
+    "image": "/assets/cards/fusion-070-overcharge.webp?v=865fc972c01a",
+    "downloadImage": "/assets/cards/downloads/fusion-070-overcharge.webp?v=5128248a98ad"
   },
   {
     "id": "fusion-071-ready-for-action",
@@ -36206,8 +36206,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-071-ready-for-action.webp?v=272c538602e5",
-    "downloadImage": "/assets/cards/downloads/fusion-071-ready-for-action.webp?v=a1e19c7d495f"
+    "image": "/assets/cards/fusion-071-ready-for-action.webp?v=70aeb8b769eb",
+    "downloadImage": "/assets/cards/downloads/fusion-071-ready-for-action.webp?v=739d430ef620"
   },
   {
     "id": "fusion-072-red-cross-slash",
@@ -36224,8 +36224,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-072-red-cross-slash.webp?v=74f878fe1894",
-    "downloadImage": "/assets/cards/downloads/fusion-072-red-cross-slash.webp?v=22b7ad744d90"
+    "image": "/assets/cards/fusion-072-red-cross-slash.webp?v=76b04e413300",
+    "downloadImage": "/assets/cards/downloads/fusion-072-red-cross-slash.webp?v=e06e69bd920a"
   },
   {
     "id": "fusion-073-red-energy-slap",
@@ -36242,8 +36242,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-073-red-energy-slap.webp?v=14c411af3648",
-    "downloadImage": "/assets/cards/downloads/fusion-073-red-energy-slap.webp?v=3034b2f0a6f1"
+    "image": "/assets/cards/fusion-073-red-energy-slap.webp?v=4a48a0554963",
+    "downloadImage": "/assets/cards/downloads/fusion-073-red-energy-slap.webp?v=3c02e4307310"
   },
   {
     "id": "fusion-074-red-physical-fortification",
@@ -36260,8 +36260,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-074-red-physical-fortification.webp?v=258561fb24c5",
-    "downloadImage": "/assets/cards/downloads/fusion-074-red-physical-fortification.webp?v=458e14c2747d"
+    "image": "/assets/cards/fusion-074-red-physical-fortification.webp?v=15d8018fe73b",
+    "downloadImage": "/assets/cards/downloads/fusion-074-red-physical-fortification.webp?v=968ac7c7e4c8"
   },
   {
     "id": "fusion-075-red-rapid-deflection",
@@ -36278,8 +36278,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-075-red-rapid-deflection.webp?v=179988e556d0",
-    "downloadImage": "/assets/cards/downloads/fusion-075-red-rapid-deflection.webp?v=16788e8d7e8d"
+    "image": "/assets/cards/fusion-075-red-rapid-deflection.webp?v=8796dc3baa85",
+    "downloadImage": "/assets/cards/downloads/fusion-075-red-rapid-deflection.webp?v=c9fad2dcf191"
   },
   {
     "id": "fusion-076-red-rapid-energy",
@@ -36296,8 +36296,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-076-red-rapid-energy.webp?v=12ae42f52ab2",
-    "downloadImage": "/assets/cards/downloads/fusion-076-red-rapid-energy.webp?v=c54ba828ef43"
+    "image": "/assets/cards/fusion-076-red-rapid-energy.webp?v=ade06d60d023",
+    "downloadImage": "/assets/cards/downloads/fusion-076-red-rapid-energy.webp?v=47d2fce04c2f"
   },
   {
     "id": "fusion-077-red-repeating-flares",
@@ -36314,8 +36314,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-077-red-repeating-flares.webp?v=437ae334ccd9",
-    "downloadImage": "/assets/cards/downloads/fusion-077-red-repeating-flares.webp?v=084da83fc84b"
+    "image": "/assets/cards/fusion-077-red-repeating-flares.webp?v=cd3c844d7add",
+    "downloadImage": "/assets/cards/downloads/fusion-077-red-repeating-flares.webp?v=3500ffeee322"
   },
   {
     "id": "fusion-078-red-static-shot",
@@ -36332,8 +36332,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-078-red-static-shot.webp?v=f6f5aa9005f7",
-    "downloadImage": "/assets/cards/downloads/fusion-078-red-static-shot.webp?v=c07c129bde7d"
+    "image": "/assets/cards/fusion-078-red-static-shot.webp?v=3b16f4906401",
+    "downloadImage": "/assets/cards/downloads/fusion-078-red-static-shot.webp?v=07cbfbe98224"
   },
   {
     "id": "fusion-079-redeemed",
@@ -36350,8 +36350,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-079-redeemed.webp?v=3fff7c0e465c",
-    "downloadImage": "/assets/cards/downloads/fusion-079-redeemed.webp?v=a55ffca3fdcb"
+    "image": "/assets/cards/fusion-079-redeemed.webp?v=edacafe905e3",
+    "downloadImage": "/assets/cards/downloads/fusion-079-redeemed.webp?v=975765f51de0"
   },
   {
     "id": "fusion-080-saiyan-blitz",
@@ -36368,8 +36368,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-080-saiyan-blitz.webp?v=1d1d4e17a410",
-    "downloadImage": "/assets/cards/downloads/fusion-080-saiyan-blitz.webp?v=d270135337cc"
+    "image": "/assets/cards/fusion-080-saiyan-blitz.webp?v=0940af14a166",
+    "downloadImage": "/assets/cards/downloads/fusion-080-saiyan-blitz.webp?v=2964d4462e6f"
   },
   {
     "id": "fusion-082-saiyan-explosion",
@@ -36386,8 +36386,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-082-saiyan-explosion.webp?v=495b22062f76",
-    "downloadImage": "/assets/cards/downloads/fusion-082-saiyan-explosion.webp?v=884c887962bd"
+    "image": "/assets/cards/fusion-082-saiyan-explosion.webp?v=314828d5ad5e",
+    "downloadImage": "/assets/cards/downloads/fusion-082-saiyan-explosion.webp?v=8a3eb3c64168"
   },
   {
     "id": "fusion-083-saiyan-gut-kick",
@@ -36405,8 +36405,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "You cannot play another Saiyan Gut Kick this turn.",
-    "image": "/assets/cards/fusion-083-saiyan-gut-kick.webp?v=bcd68cb23026",
-    "downloadImage": "/assets/cards/downloads/fusion-083-saiyan-gut-kick.webp?v=f425fa251f72"
+    "image": "/assets/cards/fusion-083-saiyan-gut-kick.webp?v=761179b426b6",
+    "downloadImage": "/assets/cards/downloads/fusion-083-saiyan-gut-kick.webp?v=0278ec140083"
   },
   {
     "id": "fusion-084-saiyan-neckbreaker",
@@ -36423,8 +36423,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-084-saiyan-neckbreaker.webp?v=42b4fd96f43e",
-    "downloadImage": "/assets/cards/downloads/fusion-084-saiyan-neckbreaker.webp?v=2bc8cc05ddc7"
+    "image": "/assets/cards/fusion-084-saiyan-neckbreaker.webp?v=4c1bf18db4c7",
+    "downloadImage": "/assets/cards/downloads/fusion-084-saiyan-neckbreaker.webp?v=34be96e95530"
   },
   {
     "id": "fusion-085-saiyan-perfect-defense",
@@ -36441,8 +36441,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-085-saiyan-perfect-defense.webp?v=3b58d625bebd",
-    "downloadImage": "/assets/cards/downloads/fusion-085-saiyan-perfect-defense.webp?v=28b2ff69bc4f"
+    "image": "/assets/cards/fusion-085-saiyan-perfect-defense.webp?v=58f08cf03285",
+    "downloadImage": "/assets/cards/downloads/fusion-085-saiyan-perfect-defense.webp?v=5c3a60140195"
   },
   {
     "id": "fusion-086-saiyan-push",
@@ -36459,8 +36459,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-086-saiyan-push.webp?v=086a0e273f19",
-    "downloadImage": "/assets/cards/downloads/fusion-086-saiyan-push.webp?v=9c3970d7e72d"
+    "image": "/assets/cards/fusion-086-saiyan-push.webp?v=9aa6d191257e",
+    "downloadImage": "/assets/cards/downloads/fusion-086-saiyan-push.webp?v=3fe9ea71160d"
   },
   {
     "id": "fusion-087-saiyan-two-gun-woo",
@@ -36477,8 +36477,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-087-saiyan-two-gun-woo.webp?v=ba5c5db6e6cf",
-    "downloadImage": "/assets/cards/downloads/fusion-087-saiyan-two-gun-woo.webp?v=58fee1fd9e95"
+    "image": "/assets/cards/fusion-087-saiyan-two-gun-woo.webp?v=f41455b6aa62",
+    "downloadImage": "/assets/cards/downloads/fusion-087-saiyan-two-gun-woo.webp?v=59196414800d"
   },
   {
     "id": "fusion-088-sneaky-tricks",
@@ -36495,8 +36495,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-088-sneaky-tricks.webp?v=e1f4ea8c0ff3",
-    "downloadImage": "/assets/cards/downloads/fusion-088-sneaky-tricks.webp?v=a0d73e9c0b5f"
+    "image": "/assets/cards/fusion-088-sneaky-tricks.webp?v=70a913540ce0",
+    "downloadImage": "/assets/cards/downloads/fusion-088-sneaky-tricks.webp?v=e65bbebd8cde"
   },
   {
     "id": "fusion-089-unlocked-potential",
@@ -36514,8 +36514,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Only a higher Constant Power not already accessible may be chosen; no repeat of the same selected level this Combat; the effect does not stack upon reaching the chosen level.",
-    "image": "/assets/cards/fusion-089-unlocked-potential.webp?v=bda523e1c051",
-    "downloadImage": "/assets/cards/downloads/fusion-089-unlocked-potential.webp?v=b3042c4975f9"
+    "image": "/assets/cards/fusion-089-unlocked-potential.webp?v=776b78d01da9",
+    "downloadImage": "/assets/cards/downloads/fusion-089-unlocked-potential.webp?v=037cc7228f12"
   },
   {
     "id": "fusion-090-orange-charge-kick",
@@ -36532,8 +36532,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-090-orange-charge-kick.webp?v=5f2c4c60e0ce",
-    "downloadImage": "/assets/cards/downloads/fusion-090-orange-charge-kick.webp?v=6f4bd33e4bd1"
+    "image": "/assets/cards/fusion-090-orange-charge-kick.webp?v=4a6d05ab774c",
+    "downloadImage": "/assets/cards/downloads/fusion-090-orange-charge-kick.webp?v=785faa5e72ac"
   },
   {
     "id": "fusion-091-vegetas-blurred-kick",
@@ -36550,8 +36550,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-091-vegetas-blurred-kick.webp?v=c0a45db86086",
-    "downloadImage": "/assets/cards/downloads/fusion-091-vegetas-blurred-kick.webp?v=cc49c212acf5"
+    "image": "/assets/cards/fusion-091-vegetas-blurred-kick.webp?v=8aa6dd10c027",
+    "downloadImage": "/assets/cards/downloads/fusion-091-vegetas-blurred-kick.webp?v=0db5417a0147"
   },
   {
     "id": "fusion-092-yamcha-the-amazing",
@@ -36584,8 +36584,8 @@ export const catalog = [
       600000,
       0
     ],
-    "image": "/assets/cards/fusion-092-yamcha-the-amazing.webp?v=4025c569e4cf",
-    "downloadImage": "/assets/cards/downloads/fusion-092-yamcha-the-amazing.webp?v=f22c0c7126ac"
+    "image": "/assets/cards/fusion-092-yamcha-the-amazing.webp?v=143854758daf",
+    "downloadImage": "/assets/cards/downloads/fusion-092-yamcha-the-amazing.webp?v=b722e216acc1"
   },
   {
     "id": "fusion-093-black-energy-swirl",
@@ -36602,8 +36602,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-093-black-energy-swirl.webp?v=0b65740bd855",
-    "downloadImage": "/assets/cards/downloads/fusion-093-black-energy-swirl.webp?v=dde98946387c"
+    "image": "/assets/cards/fusion-093-black-energy-swirl.webp?v=31b96b93745b",
+    "downloadImage": "/assets/cards/downloads/fusion-093-black-energy-swirl.webp?v=2e05e89108ce"
   },
   {
     "id": "fusion-094-black-uppercut",
@@ -36620,8 +36620,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-094-black-uppercut.webp?v=d03725a0f2b2",
-    "downloadImage": "/assets/cards/downloads/fusion-094-black-uppercut.webp?v=f11f552725bf"
+    "image": "/assets/cards/fusion-094-black-uppercut.webp?v=3eac832e338c",
+    "downloadImage": "/assets/cards/downloads/fusion-094-black-uppercut.webp?v=cf1ebc794d72"
   },
   {
     "id": "fusion-095-blue-backhand",
@@ -36638,8 +36638,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-095-blue-backhand.webp?v=582028d8aa02",
-    "downloadImage": "/assets/cards/downloads/fusion-095-blue-backhand.webp?v=898b1e60a5a5"
+    "image": "/assets/cards/fusion-095-blue-backhand.webp?v=38038a9ac2c1",
+    "downloadImage": "/assets/cards/downloads/fusion-095-blue-backhand.webp?v=72902d2b2ea7"
   },
   {
     "id": "fusion-096-blue-leapfrog-drill",
@@ -36656,8 +36656,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-096-blue-leapfrog-drill.webp?v=0d883719f81c",
-    "downloadImage": "/assets/cards/downloads/fusion-096-blue-leapfrog-drill.webp?v=780df47561bb"
+    "image": "/assets/cards/fusion-096-blue-leapfrog-drill.webp?v=824b6c5f8550",
+    "downloadImage": "/assets/cards/downloads/fusion-096-blue-leapfrog-drill.webp?v=27a45c6d0699"
   },
   {
     "id": "fusion-097-blue-lunge",
@@ -36675,8 +36675,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Banish after use is mandatory.",
-    "image": "/assets/cards/fusion-097-blue-lunge.webp?v=87e35be04eda",
-    "downloadImage": "/assets/cards/downloads/fusion-097-blue-lunge.webp?v=0c8e22c8aa3e"
+    "image": "/assets/cards/fusion-097-blue-lunge.webp?v=214667b23244",
+    "downloadImage": "/assets/cards/downloads/fusion-097-blue-lunge.webp?v=17bc5985bf12"
   },
   {
     "id": "fusion-098-dazed",
@@ -36693,8 +36693,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-098-dazed.webp?v=dfd9699e0d60",
-    "downloadImage": "/assets/cards/downloads/fusion-098-dazed.webp?v=6412a862de41"
+    "image": "/assets/cards/fusion-098-dazed.webp?v=80bb4c256dfd",
+    "downloadImage": "/assets/cards/downloads/fusion-098-dazed.webp?v=e12ee4b24c02"
   },
   {
     "id": "fusion-099-den-goku",
@@ -36727,8 +36727,8 @@ export const catalog = [
       2400000,
       0
     ],
-    "image": "/assets/cards/fusion-099-den-goku.webp?v=1d12b62ffd1d",
-    "downloadImage": "/assets/cards/downloads/fusion-099-den-goku.webp?v=96f593557e6a"
+    "image": "/assets/cards/fusion-099-den-goku.webp?v=03b7e84ab036",
+    "downloadImage": "/assets/cards/downloads/fusion-099-den-goku.webp?v=1c4c61cab33f"
   },
   {
     "id": "fusion-100-gohan-earths-protector",
@@ -36761,8 +36761,8 @@ export const catalog = [
       9325000,
       0
     ],
-    "image": "/assets/cards/fusion-100-gohan-earths-protector.webp?v=4c0f0d75a28e",
-    "downloadImage": "/assets/cards/downloads/fusion-100-gohan-earths-protector.webp?v=04bef49d142b"
+    "image": "/assets/cards/fusion-100-gohan-earths-protector.webp?v=834fc0c021d4",
+    "downloadImage": "/assets/cards/downloads/fusion-100-gohan-earths-protector.webp?v=01d7cb2ffe1f"
   },
   {
     "id": "fusion-021-saiyan-power",
@@ -36779,8 +36779,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-021-saiyan-power.webp?v=7e4bed273613",
-    "downloadImage": "/assets/cards/downloads/fusion-021-saiyan-power.webp?v=2ff2733710e7"
+    "image": "/assets/cards/fusion-021-saiyan-power.webp?v=f35c914034a9",
+    "downloadImage": "/assets/cards/downloads/fusion-021-saiyan-power.webp?v=2c4f9ed969f0"
   },
   {
     "id": "fusion-081-saiyan-elusion",
@@ -36797,8 +36797,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-081-saiyan-elusion.webp?v=106d06bd433a",
-    "downloadImage": "/assets/cards/downloads/fusion-081-saiyan-elusion.webp?v=4ec849e12859"
+    "image": "/assets/cards/fusion-081-saiyan-elusion.webp?v=d271cd1bd350",
+    "downloadImage": "/assets/cards/downloads/fusion-081-saiyan-elusion.webp?v=54f7c3a768b1"
   },
   {
     "id": "fusion-101-gohan-mystic-empowered",
@@ -36831,8 +36831,8 @@ export const catalog = [
       8730000,
       0
     ],
-    "image": "/assets/cards/fusion-101-gohan-mystic-empowered.webp?v=f7816c83685d",
-    "downloadImage": "/assets/cards/downloads/fusion-101-gohan-mystic-empowered.webp?v=0777f6fed3da"
+    "image": "/assets/cards/fusion-101-gohan-mystic-empowered.webp?v=875f638b866d",
+    "downloadImage": "/assets/cards/downloads/fusion-101-gohan-mystic-empowered.webp?v=34ff1b881226"
   },
   {
     "id": "fusion-102-gotenks-kamikaze-ghost",
@@ -36849,8 +36849,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-102-gotenks-kamikaze-ghost.webp?v=f65de0aed35b",
-    "downloadImage": "/assets/cards/downloads/fusion-102-gotenks-kamikaze-ghost.webp?v=148625ccfea2"
+    "image": "/assets/cards/fusion-102-gotenks-kamikaze-ghost.webp?v=2e94c1a63da5",
+    "downloadImage": "/assets/cards/downloads/fusion-102-gotenks-kamikaze-ghost.webp?v=8242d71b5729"
   },
   {
     "id": "fusion-103-hercule-goku",
@@ -36883,8 +36883,8 @@ export const catalog = [
       2400000,
       0
     ],
-    "image": "/assets/cards/fusion-103-hercule-goku.webp?v=417985b09964",
-    "downloadImage": "/assets/cards/downloads/fusion-103-hercule-goku.webp?v=ff30082a1d6d"
+    "image": "/assets/cards/fusion-103-hercule-goku.webp?v=5fcbd3515100",
+    "downloadImage": "/assets/cards/downloads/fusion-103-hercule-goku.webp?v=0cf040d225e0"
   },
   {
     "id": "fusion-104-last-ditch-effort",
@@ -36901,8 +36901,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-104-last-ditch-effort.webp?v=9cd02e37818d",
-    "downloadImage": "/assets/cards/downloads/fusion-104-last-ditch-effort.webp?v=0565a5a63504"
+    "image": "/assets/cards/fusion-104-last-ditch-effort.webp?v=eaff19b06538",
+    "downloadImage": "/assets/cards/downloads/fusion-104-last-ditch-effort.webp?v=3f5355202cd1"
   },
   {
     "id": "fusion-105-majin-buu-gohan-absorbed",
@@ -36935,8 +36935,8 @@ export const catalog = [
       10350000,
       0
     ],
-    "image": "/assets/cards/fusion-105-majin-buu-gohan-absorbed.webp?v=7e25f2352f93",
-    "downloadImage": "/assets/cards/downloads/fusion-105-majin-buu-gohan-absorbed.webp?v=45eaed1e1226"
+    "image": "/assets/cards/fusion-105-majin-buu-gohan-absorbed.webp?v=529cc17c7039",
+    "downloadImage": "/assets/cards/downloads/fusion-105-majin-buu-gohan-absorbed.webp?v=cc20e8e03f92"
   },
   {
     "id": "fusion-106-majin-buu-gotenks-absorbed",
@@ -36969,8 +36969,8 @@ export const catalog = [
       9650000,
       0
     ],
-    "image": "/assets/cards/fusion-106-majin-buu-gotenks-absorbed.webp?v=5cb8876dbbf0",
-    "downloadImage": "/assets/cards/downloads/fusion-106-majin-buu-gotenks-absorbed.webp?v=603e5fad2d75"
+    "image": "/assets/cards/fusion-106-majin-buu-gotenks-absorbed.webp?v=59106b3016ae",
+    "downloadImage": "/assets/cards/downloads/fusion-106-majin-buu-gotenks-absorbed.webp?v=efecf783a0dc"
   },
   {
     "id": "fusion-107-majin-buus-energy-spray",
@@ -36987,8 +36987,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-107-majin-buus-energy-spray.webp?v=eb9fef89f8d4",
-    "downloadImage": "/assets/cards/downloads/fusion-107-majin-buus-energy-spray.webp?v=b8dd4e5d0a22"
+    "image": "/assets/cards/fusion-107-majin-buus-energy-spray.webp?v=2d6bfdee3ed5",
+    "downloadImage": "/assets/cards/downloads/fusion-107-majin-buus-energy-spray.webp?v=1d8ce7202b78"
   },
   {
     "id": "fusion-108-majin-buus-kamikaze-ghost",
@@ -37021,8 +37021,8 @@ export const catalog = [
       600000,
       0
     ],
-    "image": "/assets/cards/fusion-108-majin-buus-kamikaze-ghost.webp?v=d7760c23e639",
-    "downloadImage": "/assets/cards/downloads/fusion-108-majin-buus-kamikaze-ghost.webp?v=5dfc33c6b590"
+    "image": "/assets/cards/fusion-108-majin-buus-kamikaze-ghost.webp?v=eb9548598b8a",
+    "downloadImage": "/assets/cards/downloads/fusion-108-majin-buus-kamikaze-ghost.webp?v=1a0543fadf5b"
   },
   {
     "id": "fusion-109-majin-buus-new-house",
@@ -37039,8 +37039,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1484,
     "height": 1060,
-    "image": "/assets/cards/fusion-109-majin-buus-new-house.webp?v=3e01de3e13a1",
-    "downloadImage": "/assets/cards/downloads/fusion-109-majin-buus-new-house.webp?v=1a6b9df49d76"
+    "image": "/assets/cards/fusion-109-majin-buus-new-house.webp?v=b8ceb8941355",
+    "downloadImage": "/assets/cards/downloads/fusion-109-majin-buus-new-house.webp?v=44d894f275db"
   },
   {
     "id": "fusion-110-majin-planet-destruction-blast",
@@ -37057,8 +37057,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-110-majin-planet-destruction-blast.webp?v=4d6871a6ea28",
-    "downloadImage": "/assets/cards/downloads/fusion-110-majin-planet-destruction-blast.webp?v=08be32f70a6b"
+    "image": "/assets/cards/fusion-110-majin-planet-destruction-blast.webp?v=b5f3625dddeb",
+    "downloadImage": "/assets/cards/downloads/fusion-110-majin-planet-destruction-blast.webp?v=159bf2a0bb3b"
   },
   {
     "id": "fusion-111-majin-thrust",
@@ -37075,8 +37075,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-111-majin-thrust.webp?v=b62059c971ea",
-    "downloadImage": "/assets/cards/downloads/fusion-111-majin-thrust.webp?v=11cb9e46d402"
+    "image": "/assets/cards/fusion-111-majin-thrust.webp?v=c797297eed36",
+    "downloadImage": "/assets/cards/downloads/fusion-111-majin-thrust.webp?v=d32db04a0966"
   },
   {
     "id": "fusion-112-namekian-door-explosion",
@@ -37093,8 +37093,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-112-namekian-door-explosion.webp?v=20fe99589872",
-    "downloadImage": "/assets/cards/downloads/fusion-112-namekian-door-explosion.webp?v=1dcfe7c6e135"
+    "image": "/assets/cards/fusion-112-namekian-door-explosion.webp?v=080782841d24",
+    "downloadImage": "/assets/cards/downloads/fusion-112-namekian-door-explosion.webp?v=5d8cae31b591"
   },
   {
     "id": "fusion-113-orange-reflex",
@@ -37111,8 +37111,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-113-orange-reflex.webp?v=d1432b3db7be",
-    "downloadImage": "/assets/cards/downloads/fusion-113-orange-reflex.webp?v=e308b90bec4a"
+    "image": "/assets/cards/fusion-113-orange-reflex.webp?v=904d5e977fa9",
+    "downloadImage": "/assets/cards/downloads/fusion-113-orange-reflex.webp?v=a8c005c2a27d"
   },
   {
     "id": "fusion-114-potara-earrings",
@@ -37129,8 +37129,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-114-potara-earrings.webp?v=ba14b777a3aa",
-    "downloadImage": "/assets/cards/downloads/fusion-114-potara-earrings.webp?v=62d5be798143"
+    "image": "/assets/cards/fusion-114-potara-earrings.webp?v=254cda855b4c",
+    "downloadImage": "/assets/cards/downloads/fusion-114-potara-earrings.webp?v=188dd9a5c0b3"
   },
   {
     "id": "fusion-115-red-drop",
@@ -37147,8 +37147,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-115-red-drop.webp?v=7b7aecf9247b",
-    "downloadImage": "/assets/cards/downloads/fusion-115-red-drop.webp?v=4fe768aab2fc"
+    "image": "/assets/cards/fusion-115-red-drop.webp?v=22db8962663d",
+    "downloadImage": "/assets/cards/downloads/fusion-115-red-drop.webp?v=72f2e5f27f29"
   },
   {
     "id": "fusion-116-red-leverage-blast",
@@ -37165,8 +37165,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-116-red-leverage-blast.webp?v=dc4916c4e647",
-    "downloadImage": "/assets/cards/downloads/fusion-116-red-leverage-blast.webp?v=a8fcb6075a06"
+    "image": "/assets/cards/fusion-116-red-leverage-blast.webp?v=78dd3d57fe47",
+    "downloadImage": "/assets/cards/downloads/fusion-116-red-leverage-blast.webp?v=3ade4fd48309"
   },
   {
     "id": "fusion-117-red-mouth-cannon",
@@ -37183,8 +37183,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-117-red-mouth-cannon.webp?v=007a3bc7850b",
-    "downloadImage": "/assets/cards/downloads/fusion-117-red-mouth-cannon.webp?v=e57625bc060f"
+    "image": "/assets/cards/fusion-117-red-mouth-cannon.webp?v=6412d73438f3",
+    "downloadImage": "/assets/cards/downloads/fusion-117-red-mouth-cannon.webp?v=c34be2b5373e"
   },
   {
     "id": "fusion-118-red-whiplash",
@@ -37201,8 +37201,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-118-red-whiplash.webp?v=c620c00ac465",
-    "downloadImage": "/assets/cards/downloads/fusion-118-red-whiplash.webp?v=b5e794efedf9"
+    "image": "/assets/cards/fusion-118-red-whiplash.webp?v=24e9ed4fdc63",
+    "downloadImage": "/assets/cards/downloads/fusion-118-red-whiplash.webp?v=76735f1ea8a3"
   },
   {
     "id": "fusion-119-saiyan-overcharged-blast",
@@ -37219,8 +37219,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-119-saiyan-overcharged-blast.webp?v=82f7437ec8ab",
-    "downloadImage": "/assets/cards/downloads/fusion-119-saiyan-overcharged-blast.webp?v=aaeec95ab955"
+    "image": "/assets/cards/fusion-119-saiyan-overcharged-blast.webp?v=1a4a1a3b66f5",
+    "downloadImage": "/assets/cards/downloads/fusion-119-saiyan-overcharged-blast.webp?v=33c6abe2ba80"
   },
   {
     "id": "fusion-120-straining-power-move",
@@ -37237,8 +37237,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-120-straining-power-move.webp?v=22320b553fe8",
-    "downloadImage": "/assets/cards/downloads/fusion-120-straining-power-move.webp?v=59cdaed2ec4c"
+    "image": "/assets/cards/fusion-120-straining-power-move.webp?v=3c127872a46a",
+    "downloadImage": "/assets/cards/downloads/fusion-120-straining-power-move.webp?v=25b5bf5d275c"
   },
   {
     "id": "fusion-121-transformation",
@@ -37255,8 +37255,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-121-transformation.webp?v=f2efb838e439",
-    "downloadImage": "/assets/cards/downloads/fusion-121-transformation.webp?v=f706c9bba998"
+    "image": "/assets/cards/fusion-121-transformation.webp?v=edc03e9074da",
+    "downloadImage": "/assets/cards/downloads/fusion-121-transformation.webp?v=b7f8ddb4912b"
   },
   {
     "id": "fusion-122-vegetas-fury",
@@ -37273,8 +37273,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-122-vegetas-fury.webp?v=b37a352a9e9c",
-    "downloadImage": "/assets/cards/downloads/fusion-122-vegetas-fury.webp?v=ec28ae41661b"
+    "image": "/assets/cards/fusion-122-vegetas-fury.webp?v=c3727d9d09b2",
+    "downloadImage": "/assets/cards/downloads/fusion-122-vegetas-fury.webp?v=b72a799e17d5"
   },
   {
     "id": "fusion-123-vegito",
@@ -37307,8 +37307,8 @@ export const catalog = [
       11100000,
       0
     ],
-    "image": "/assets/cards/fusion-123-vegito.webp?v=43042f955e0d",
-    "downloadImage": "/assets/cards/downloads/fusion-123-vegito.webp?v=b1a238f7e6ba"
+    "image": "/assets/cards/fusion-123-vegito.webp?v=3d3d248df33b",
+    "downloadImage": "/assets/cards/downloads/fusion-123-vegito.webp?v=a7fad9c7a824"
   },
   {
     "id": "fusion-124-gotenks-super-saiyan-3",
@@ -37341,8 +37341,8 @@ export const catalog = [
       6450000,
       0
     ],
-    "image": "/assets/cards/fusion-124-gotenks-super-saiyan-3.webp?v=c379e6d37894",
-    "downloadImage": "/assets/cards/downloads/fusion-124-gotenks-super-saiyan-3.webp?v=14c06050426a"
+    "image": "/assets/cards/fusion-124-gotenks-super-saiyan-3.webp?v=a3fc7afa9f70",
+    "downloadImage": "/assets/cards/downloads/fusion-124-gotenks-super-saiyan-3.webp?v=58ad12494ed9"
   },
   {
     "id": "fusion-125-vegito-super-saiyan",
@@ -37375,8 +37375,8 @@ export const catalog = [
       14999991,
       0
     ],
-    "image": "/assets/cards/fusion-125-vegito-super-saiyan.webp?v=e3d596c09be5",
-    "downloadImage": "/assets/cards/downloads/fusion-125-vegito-super-saiyan.webp?v=4568776eccce"
+    "image": "/assets/cards/fusion-125-vegito-super-saiyan.webp?v=e653e02953f6",
+    "downloadImage": "/assets/cards/downloads/fusion-125-vegito-super-saiyan.webp?v=a537e0d12e3f"
   },
   {
     "id": "fusion-p1-gotenks-fast-action",
@@ -37394,8 +37394,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p1-gotenks-fast-action.webp?v=4640b50297a6",
-    "downloadImage": "/assets/cards/downloads/fusion-p1-gotenks-fast-action.webp?v=4dc27defaa31"
+    "image": "/assets/cards/fusion-p1-gotenks-fast-action.webp?v=7f4feeef9ade",
+    "downloadImage": "/assets/cards/downloads/fusion-p1-gotenks-fast-action.webp?v=87ea5143b86a"
   },
   {
     "id": "fusion-p2-hercule-draws-steel",
@@ -37413,8 +37413,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p2-hercule-draws-steel.webp?v=d1bdc764f848",
-    "downloadImage": "/assets/cards/downloads/fusion-p2-hercule-draws-steel.webp?v=4472f560929e"
+    "image": "/assets/cards/fusion-p2-hercule-draws-steel.webp?v=b4e9ba2c2eff",
+    "downloadImage": "/assets/cards/downloads/fusion-p2-hercule-draws-steel.webp?v=663dd894852e"
   },
   {
     "id": "fusion-p3-heroic-head-throw",
@@ -37432,8 +37432,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p3-heroic-head-throw.webp?v=80ca5ced3266",
-    "downloadImage": "/assets/cards/downloads/fusion-p3-heroic-head-throw.webp?v=68be66ea85a3"
+    "image": "/assets/cards/fusion-p3-heroic-head-throw.webp?v=0ddf1b1f9eed",
+    "downloadImage": "/assets/cards/downloads/fusion-p3-heroic-head-throw.webp?v=d963e2af5f0e"
   },
   {
     "id": "fusion-p4-human-extinction-attack",
@@ -37451,8 +37451,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p4-human-extinction-attack.webp?v=f8da3e7e62e0",
-    "downloadImage": "/assets/cards/downloads/fusion-p4-human-extinction-attack.webp?v=74f744200561"
+    "image": "/assets/cards/fusion-p4-human-extinction-attack.webp?v=19073161e12b",
+    "downloadImage": "/assets/cards/downloads/fusion-p4-human-extinction-attack.webp?v=5f0fff453dd1"
   },
   {
     "id": "fusion-p5-locked-on",
@@ -37470,8 +37470,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p5-locked-on.webp?v=f39f6ff30226",
-    "downloadImage": "/assets/cards/downloads/fusion-p5-locked-on.webp?v=b402da01c9e9"
+    "image": "/assets/cards/fusion-p5-locked-on.webp?v=e1fcf642b588",
+    "downloadImage": "/assets/cards/downloads/fusion-p5-locked-on.webp?v=34f1ae0e09e8"
   },
   {
     "id": "fusion-p6-orange-blitzkrieg",
@@ -37489,8 +37489,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p6-orange-blitzkrieg.webp?v=8402e9056cd5",
-    "downloadImage": "/assets/cards/downloads/fusion-p6-orange-blitzkrieg.webp?v=21fe9d72e1cf"
+    "image": "/assets/cards/fusion-p6-orange-blitzkrieg.webp?v=125ca40ed13d",
+    "downloadImage": "/assets/cards/downloads/fusion-p6-orange-blitzkrieg.webp?v=7326d3086978"
   },
   {
     "id": "fusion-p7-vegeta-the-celestial",
@@ -37524,8 +37524,8 @@ export const catalog = [
       1250000,
       0
     ],
-    "image": "/assets/cards/fusion-p7-vegeta-the-celestial.webp?v=571f49845461",
-    "downloadImage": "/assets/cards/downloads/fusion-p7-vegeta-the-celestial.webp?v=e9301eba284f"
+    "image": "/assets/cards/fusion-p7-vegeta-the-celestial.webp?v=b84316c99bce",
+    "downloadImage": "/assets/cards/downloads/fusion-p7-vegeta-the-celestial.webp?v=cab225c5538d"
   },
   {
     "id": "fusion-p8-orange-palm-technique",
@@ -37543,8 +37543,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p8-orange-palm-technique.webp?v=e5767349218b",
-    "downloadImage": "/assets/cards/downloads/fusion-p8-orange-palm-technique.webp?v=98a105b77c99"
+    "image": "/assets/cards/fusion-p8-orange-palm-technique.webp?v=caddcce75361",
+    "downloadImage": "/assets/cards/downloads/fusion-p8-orange-palm-technique.webp?v=8e4c32743d45"
   },
   {
     "id": "fusion-p9-orange-power-point",
@@ -37562,8 +37562,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p9-orange-power-point.webp?v=a7592412b8b6",
-    "downloadImage": "/assets/cards/downloads/fusion-p9-orange-power-point.webp?v=e25659550814"
+    "image": "/assets/cards/fusion-p9-orange-power-point.webp?v=32a2c2d3be39",
+    "downloadImage": "/assets/cards/downloads/fusion-p9-orange-power-point.webp?v=08577a6f89bd"
   },
   {
     "id": "fusion-p10-taking-a-break",
@@ -37581,7 +37581,7 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p10-taking-a-break.webp?v=2ac3b9e5fcd6",
-    "downloadImage": "/assets/cards/downloads/fusion-p10-taking-a-break.webp?v=201b8b0de368"
+    "image": "/assets/cards/fusion-p10-taking-a-break.webp?v=048f96b843e7",
+    "downloadImage": "/assets/cards/downloads/fusion-p10-taking-a-break.webp?v=0632b2ec643d"
   }
 ];
