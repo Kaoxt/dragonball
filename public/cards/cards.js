@@ -1,6 +1,6 @@
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
-import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261203-fusion-banner';
+import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261203-fusion-spacing';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
 const collections=browserSets(catalog);
@@ -54,7 +54,7 @@ function renderPagination(pageCount){
 }
 // Show each set's wordmark only when that set is selected.
 const collectionBranding = {
- 'fusion saga': {image:'/assets/sets/fusion-saga-logo.png?v=20261203-energy-burst', name:'Fusion Saga', element:'collection-logo-fusion'},
+ 'fusion saga': {image:'/assets/sets/fusion-saga-logo.png?v=20261203-matched-spacing', name:'Fusion Saga', element:'collection-logo-fusion'},
  'majin buu saga': {image:'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af', name:'Majin Buu Saga', element:'collection-logo-majin-buu'},
  'saiyan saga': {image:'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners', name:'Saiyan Saga', element:'collection-logo'},
  'frieza saga': {image:'/assets/sets/frieza-saga-logo-brushed-green.webp?v=20261026-set-banners', name:'Frieza Saga', element:'collection-logo-frieza'},
@@ -185,6 +185,7 @@ $('card-detail').addEventListener('click',e=>{if(e.target===$('card-detail')){co
 window.addEventListener('popstate',()=>syncRoute());
 window.addEventListener('pageshow',()=>syncRoute());
 syncRoute();
+
 
 
 

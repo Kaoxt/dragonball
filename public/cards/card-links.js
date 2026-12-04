@@ -4,7 +4,7 @@ export const numberSlug = value => /^\d+$/.test(String(value)) ? String(Number(v
 export const cardPath = card => `/cards/${setSlug(card.set)}/${encodeURIComponent(numberSlug(card.number))}`;
 export const setPath = name => `/cards/${setSlug(name)}/`;
 const logos = {
-  'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261203-energy-burst',
+  'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261203-matched-spacing',
   'babidi-saga':'/assets/sets/babidi-saga-logo-brushed-gold.png?v=20261125-shadow-border',
   'majin-buu-saga':'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af',
   'saiyan-saga':'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners',
@@ -86,5 +86,6 @@ export function catalogRoute(pathname, catalog) {
   if (/^\/cards\/[^/]+\/[^/]+\/?$/.test(pathname)) return {kind:'missing'};
   return null;
 }
+
 
 
