@@ -1,0 +1,127 @@
+import {test, expect} from '@playwright/test';
+import {catalog} from '../public/cards/catalog.js';
+import {createDeck, snapshot} from '../public/decks/store.js';
+import {readFile} from 'node:fs/promises';
+
+const byId=new Map(catalog.map(c=>[c.id,c]));
+const goku=byId.get('saiyan-158-goku');
+const mastery=byId.get('trunks-144-red-style-mastery');
+function sample(){
+ const first=createDeck();first.name='Goku • Red Mastery';first.personalities[0]=snapshot(goku);first.mastery=snapshot(mastery);first.coverCardId=mastery.id;
+ const second=createDeck();second.name='A very long deck name that must stay readable on a small phone screen';second.personalities[0]=snapshot(goku);
+ const legacy=createDeck();legacy.name='Older deck';delete legacy.createdAt;delete legacy.updatedAt;delete legacy.coverCardId;
+ return {active:first.id,decks:[first,second,legacy]};
+}
+async function account(page,data=sample()){
+ const state={data:structuredClone(data),version:1,posts:0};
+ await page.route('**/api/decks',async route=>{
+  if(route.request().method()==='POST'){
+   const body=route.request().postDataJSON();
+   if(body.version!==state.version)return route.fulfill({status:409,json:{error:'Decks changed on another device.'}});
+   state.data=structuredClone(body.data);state.version++;state.posts++;
+  }
+  await route.fulfill({json:{userId:'test-user',version:state.version,data:state.data,shares:Object.fromEntries(state.data.decks.filter(d=>d.visibility==='public').map(d=>[d.id,'share-'+d.id]))}});
+ });
+ await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
+ return state;
+}
+for(const width of [360,390,768,1280])test(`deck gallery and builder persist covers and share at ${width}px`,async({page})=>{
+ await page.setViewportSize({width,height:850});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const state=await account(page);
+ await page.goto('/decks/');
+ await expect(page.locator('.deck-tile')).toHaveCount(3);
+ await expect(page.locator('#builder-view')).toBeHidden();
+ expect(state.posts).toBe(0);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await expect.poll(()=>page.locator('.deck-tile img').evaluateAll(images=>images.every(img=>img.complete&&img.naturalWidth>0))).toBe(true);
+ await page.screenshot({path:`test-results/decks-gallery-${width}.png`,fullPage:true});
+ await page.getByRole('button',{name:'List view',exact:true}).click();
+ await expect(page.locator('#deck-tiles')).toHaveAttribute('data-layout','list');
+ await page.getByRole('button',{name:'Grid view',exact:true}).click();
+ await page.locator('#deck-sort').selectOption('name');
+ await page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true}).click();
+ await expect(page.locator('#builder-view')).toBeVisible();
+ await expect(page.locator('#builder-cover img')).toHaveAttribute('src',mastery.image);
+ await page.locator('#choose-cover').click();
+ await page.locator('#cover-options button').first().click();
+ await expect(page.locator('#save-status')).toHaveText('Saved to your account');
+ expect(state.data.decks[0].coverCardId).toBe(goku.id);
+ await page.reload();
+ await expect(page.locator('#builder-cover img')).toHaveAttribute('src',goku.image);
+ await expect.poll(()=>page.locator('#builder-cover img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
+ await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
+ if(width<=1000){
+  await page.locator('#cards-tab').click();
+  await expect(page.locator('#browse-panel')).toBeVisible();
+  await expect(page.locator('#deck-panel')).toBeHidden();
+ }
+ await page.locator('#destination').selectOption('mastery');
+ await expect(page.locator('#type')).toHaveValue('Mastery');
+ await page.locator('#query').fill('Red Style Mastery');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ if(width<=1000)await page.locator('#deck-tab').click();
+ await page.locator('#share-menu summary').click();
+ await expect(page.locator('#share-deck')).toBeDisabled();
+ await page.locator('#deck-visibility').selectOption('public');
+ await expect(page.locator('#share-deck')).toBeEnabled();
+ await page.screenshot({path:`test-results/decks-share-${width}.png`,fullPage:true});
+ await page.keyboard.press('Escape');
+ await expect(page.locator('#share-menu')).not.toHaveAttribute('open','');
+ await page.locator('#share-menu summary').click();
+ await page.locator('#export-deck-image').click();
+ await expect(page.locator('#deck-image-preview canvas')).toBeVisible();
+ await expect(page.locator('#download-deck-image')).toBeVisible();
+ const download=page.waitForEvent('download');await page.locator('#download-deck-image').click();const image=await download;
+ await page.locator('#close-deck-image').click();
+ await page.locator('#library-tab').click();
+ await page.locator('#gallery-import').click();
+ await page.locator('#deck-image-file').setInputFiles({name:image.suggestedFilename(),mimeType:'image/png',buffer:await readFile(await image.path())});
+ await expect(page.locator('#confirm-image-import')).toBeVisible();
+ await page.locator('#confirm-image-import').click();
+ await expect(page.locator('#builder-view')).toBeVisible();
+ await expect(page.locator('#save-status')).toHaveText('Saved to your account');
+ expect(state.data.decks).toHaveLength(4);expect(state.data.decks[3].visibility).toBe('private');
+ await page.locator('#library-tab').click();
+ await expect(page.locator('.deck-tile')).toHaveCount(4);
+ expect(errors).toEqual([]);
+});
+test('empty accounts create, save, duplicate and delete decks without phantom decks',async({page})=>{
+ await page.setViewportSize({width:390,height:850});
+ const state=await account(page,{active:null,decks:[]});
+ await page.goto('/decks/');await expect(page.locator('#empty-library')).toBeVisible();expect(state.posts).toBe(0);
+ await page.locator('#empty-new-deck').click();await page.locator('#deck-name').fill('My first deck');
+ await page.locator('#choose-cover').click();await expect(page.locator('#cover-empty')).toBeVisible();await page.locator('#close-cover').click();
+ await page.locator('#save-deck').click();await expect(page.locator('#save-status')).toHaveText('Saved to your account');
+ expect(state.data.decks).toHaveLength(1);expect(state.data.decks[0].name).toBe('My first deck');
+ await page.locator('#tools-menu summary').click();await page.locator('#duplicate-deck').click();await expect(page.locator('#deck-name')).toHaveValue('My first deck copy');
+ await page.locator('#save-status').filter({hasText:'Saved to your account'}).waitFor();
+ await page.locator('#library-tab').click();await page.getByRole('button',{name:'Options for My first deck copy',exact:true}).click();await page.locator('#tile-delete').click();await page.locator('#cancel-delete').click();
+ await expect(page.locator('.deck-tile')).toHaveCount(2);
+ for(const name of ['My first deck copy','My first deck']){
+  await page.getByRole('button',{name:'Options for '+name,exact:true}).click();await page.locator('#tile-delete').click();await page.locator('#confirm-delete').click();
+ }
+ await expect(page.locator('#empty-library')).toBeVisible();await expect.poll(()=>state.data.decks.length).toBe(0);
+ await page.reload();await expect(page.locator('#empty-library')).toBeVisible();
+});
+
+test('public links wait for current edits to save and failed saves keep the local draft',async({page})=>{
+ const data=sample();data.decks[0].visibility='public';
+ await account(page,data);
+ await page.goto('/decks/?view=builder&deck='+data.decks[0].id);
+ await page.locator('#share-menu summary').click();await expect(page.locator('#share-deck')).toBeEnabled();
+ let release;
+ const pending=new Promise(resolve=>release=resolve);
+ await page.route('**/api/decks',async route=>{
+  if(route.request().method()!=='POST')return route.fallback();
+  await pending;await route.fulfill({status:409,json:{error:'Decks changed on another device.'}});
+ });
+ await page.locator('#deck-name').fill('Unsaved changes');
+ await page.locator('#share-menu summary').click();
+ await expect(page.locator('#share-deck')).toBeDisabled();
+ await expect(page.locator('#save-status')).toHaveText('Saving to account…');
+ release();
+ await expect(page.locator('#save-status')).toContainText('Decks changed on another device.');
+ await expect(page.locator('#deck-name')).toHaveValue('Unsaved changes');
+ await expect(page.locator('#export-deck')).toBeEnabled();
+});
