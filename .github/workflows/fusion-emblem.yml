@@ -1,0 +1,62 @@
+name: Assemble approved Fusion emblems
+on:
+  push:
+    branches: [fusion-emblem-approved-20261204]
+    paths:
+      - .github/workflows/fusion-emblem.yml
+      - tools/card-corrections/v3-fusion-emblem-20261204/**
+      - tests/**
+permissions:
+  contents: read
+concurrency:
+  group: fusion-emblem-approved-20261204
+  cancel-in-progress: true
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            .github
+            tools/deployment
+      - uses: actions/cache/restore@v4
+        id: source-cache
+        with:
+          path: .git/objects
+          key: fusion-emblem-source-${{ github.sha }}
+          restore-keys: source-git-v1-Linux-
+      - name: Fetch complete snapshot if no cache exists
+        if: steps.source-cache.outputs.cache-matched-key == ''
+        run: git -c protocol.version=2 fetch --refetch --no-filter --no-tags --no-recurse-submodules --no-auto-maintenance --depth=1 origin "$(git rev-parse HEAD)"
+      - name: Materialize full source
+        run: git -c checkout.workers=4 sparse-checkout disable
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install exact lossless encoder
+        run: python -m pip install Pillow==13.0.0
+      - name: Assemble exact reviewed images and verify every protected pixel
+        run: |
+          python tools/card-corrections/v3-fusion-emblem-20261204/verify.py --apply
+          python tools/card-corrections/v3-fusion-emblem-20261204/verify.py
+      - name: Run full source checks
+        run: |
+          npm ci
+          npm audit --audit-level=high
+          npm test
+          npm run check
+      - name: Commit verified exports to the working branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/cards/fusion-*.webp public/assets/cards/downloads/fusion-*.webp public/cards/catalog.js tools/card-corrections/v3-fusion-emblem-20261204/release.json
+          git commit -m "Apply approved Fusion logo to all 135 cards without changing artwork"
+          git -c pack.window=0 push origin HEAD:refs/heads/fusion-emblem-approved-20261204

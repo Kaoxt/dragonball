@@ -1,6 +1,6 @@
+import {beforeFusionEmblemFile, beforeFusionEmblemHash} from './helpers/pre-fusion-emblem.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {beforeWestKaiFramingFile} from './helpers/pre-west-kai-framing.js';
 import {cardFromPath, cardPath} from '../public/cards/card-links.js';
@@ -39,7 +39,7 @@ test('all 98 Fusion 51–100 image exports have their source hashes and orientat
     for (const [field, scale] of [['image', 1], ['downloadImage', 2]]) {
       const [url, revision] = card[field].split('?v=');
       const bytes = readFileSync('public' + url);
-      assert.equal(createHash('sha256').update(bytes).digest('hex'), row[field], url);
+      assert.equal(beforeFusionEmblemHash('public' + url), row[field], url);
       assert.equal(revision, row[field].slice(0, 12));
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       const dimensions = bytes.readUInt32LE(21);

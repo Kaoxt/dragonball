@@ -1,0 +1,44 @@
+[
+  {
+    "path": "AGENTS.md",
+    "before_sha256": "85c4247e45357f8b0322fe7bf7b751b4dddd043b4cc5187372f5674ee35e55f6",
+    "after_sha256": "29ee2f61ac8a06e8b4e86be7f4d856c5dc5de483731c1e7ce05ab407d171cb8c",
+    "before_file": "tools/card-corrections/v3-fusion-emblem-20261204/before/AGENTS.md.gz"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "39fd622086e24093db5ee28a45000206778cd321f75171b4fe122dce5d51cfd0",
+    "after_sha256": "0391fe4d255745ab08f0bd10dd8d5f779333967277900cbcd247f52afdebfabb",
+    "before_file": "tools/card-corrections/v3-fusion-emblem-20261204/before/package.json.gz"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "740ad42f80ee445309d821335b23fc3456b45cc34ee3430d84cfed4ca4871156",
+    "after_sha256": "cb8551abb9dd2671aca9f9740f3a326153364cd6ecc2e352bc8d621e234ff843",
+    "before_file": "tools/card-corrections/v3-fusion-emblem-20261204/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "tests/card-fusion-001-050.test.js",
+    "before_sha256": "747b32e00218d8ee40c38812695c01e51ff054adb1820e02c368456ec5422816",
+    "after_sha256": "aec71696494d39772a958cf2e9618c85f53add02dc554edf962ebd226c95b76c",
+    "before_file": "tools/card-corrections/v3-fusion-emblem-20261204/before/tests/card-fusion-001-050.test.js.gz"
+  },
+  {
+    "path": "tests/card-fusion-051-100.test.js",
+    "before_sha256": "a9201d018f1dd3e19f08ca85d7703b43c894ca3e0489bb7bf26418557b8aed08",
+    "after_sha256": "e3ca5479f82aa9c9865ad3a44cd50cf8465217e061c5bbeaf549390afab2aaa4",
+    "before_file": "tools/card-corrections/v3-fusion-emblem-20261204/before/tests/card-fusion-051-100.test.js.gz"
+  },
+  {
+    "path": "tests/card-fusion-completion.test.js",
+    "before_sha256": "ca3b17acc8b9d2f7ef1e8a094e6660a2fd1df73ed7c8a53984188258863933a6",
+    "after_sha256": "247fcc0bf0a1dfb5e7bf7139a45b32b177bf1c293f92e02447d5605992860fd0",
+    "before_file": "tools/card-corrections/v3-fusion-emblem-20261204/before/tests/card-fusion-completion.test.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-west-kai-framing.js",
+    "before_sha256": "f50eb82a1aef95c95449138d2ad7907e5d632b8ad6e1a6e4f0101e7164fc7a46",
+    "after_sha256": "69f9bb211184c6573f5abd2981af7408f6e1a76fe05eb4c64a3bec333f1bc4b6",
+    "before_file": "tools/card-corrections/v3-fusion-emblem-20261204/before/tests/helpers/pre-west-kai-framing.js.gz"
+  }
+]

@@ -1,8 +1,8 @@
+import {beforeFusionEmblemFile, beforeFusionEmblemHash} from './helpers/pre-fusion-emblem.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {catalog} from '../public/cards/catalog.js';
+const catalog = previousArray('public/cards/catalog.js', beforeFusionEmblemFile);
 import {cardFromPath, cardPath, promoCategory} from '../public/cards/card-links.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
@@ -43,7 +43,7 @@ test('both lossless exports for every addition match the handoff bytes and print
     for (const [field, scale] of [['image',1], ['downloadImage',2]]) {
       const [url, revision] = card[field].split('?v=');
       const bytes = readFileSync('public' + url);
-      assert.equal(createHash('sha256').update(bytes).digest('hex'), expected[field], url);
+      assert.equal(beforeFusionEmblemHash('public' + url), expected[field], url);
       assert.equal(revision, expected[field].slice(0, 12));
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       const dimensions = bytes.readUInt32LE(21);

@@ -1,3 +1,22 @@
+## Fusion Saga approved emblem — December 4, 2026
+
+All 135 Fusion cards (1–125 and P1–P10) use the approved thicker, shorter
+blade-ended rays with dark gray borders and a larger irregular energy core.
+Use `tools/card-corrections/v3-fusion-emblem-20261204/approved-footer.svg`.
+Keep visible width 70, portrait center (211.75,1409.5), and the existing
+landscape translation (84.8,-424). Both published lossless resolutions retain
+every original pixel outside the exact old/new native logo delta. Do not
+regenerate artwork, lettering, frames, or other sets. The recorded native crop
+rounding is at most 3 channel values and is preserved from each existing image.
+`verify.py` independently checks all protected pixels and lossless image hashes;
+`update_native.py` reproducibly replaces only the emblem group in the original
+three Fusion source archives. Retain those archives and linked assets unchanged.
+The reversible audit and current image revisions are in the same directory;
+historical releases first use `tests/helpers/pre-fusion-emblem.js` before the
+Fusion-completion and West Kai chains. The working-branch assembly workflow
+only reconstructs the exact reviewed bytes; main still requires Security checks
+and the normal Cloudflare production-package publication.
+
 ## West Kai Sensei closer portrait framing — December 4, 2026
 
 World Games #156 now uses `tools/card-templates/v3/world-games-156-framing/`.

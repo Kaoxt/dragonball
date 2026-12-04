@@ -1,6 +1,6 @@
+import {beforeFusionEmblemFile, beforeFusionEmblemHash} from './helpers/pre-fusion-emblem.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {cardFromPath, cardPath} from '../public/cards/card-links.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
@@ -43,7 +43,7 @@ test('each display and download matches the supplied lossless WebP', () => {
     for (const field of ['image', 'downloadImage']) {
       const [url, revision] = card[field].split('?v=');
       const data = readFileSync('public' + url);
-      assert.equal(createHash('sha256').update(data).digest('hex'), expected[field], url);
+      assert.equal(beforeFusionEmblemHash('public' + url), expected[field], url);
       assert.equal(revision, expected[field].slice(0, 12));
     }
   }
