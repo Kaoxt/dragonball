@@ -1,0 +1,26 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "2d63a21f751fc06743e21c7168b0e9d0222758d6d860dc295addddb4eabead7a",
+    "after_sha256": "82f808c5ea5e5ec75a39cd11bcc6bc403ece46fc806ef6aa51f90c5b3f5bec72",
+    "before_file": "tools/site-revisions/set-covers-seven-20261205/before/public/cards/card-links.js.gz"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "fe9fe3ce33816b340ca229ead7b3d060d78608ac2eb1e38583862a957e94ba31",
+    "after_sha256": "c37e1144395c1389f35d33f947dc3d03de685356fd4de07dee51e965464651de",
+    "before_file": "tools/site-revisions/set-covers-seven-20261205/before/public/cards/cards.js.gz"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "304bc9953040b1ad22449d8dad31351b5ebdd82f955f02350151a73c1a11fdb0",
+    "after_sha256": "02a8f8f1d8af76f4da266d7decad0cfc5ec24591d03aca4e1f73407d2464b113",
+    "before_file": "tools/site-revisions/set-covers-seven-20261205/before/public/cards/index.html.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "25f20a9dc94d06b41675fa402b68ffa96282bc3556a46f2904bffc1c55932fbc",
+    "after_sha256": "898d37f6d2859036dd777de291f903027d0861883d91fff06ec4772b57bbe735",
+    "before_file": "tools/site-revisions/set-covers-seven-20261205/before/tests/card-pages.test.js.gz"
+  }
+]

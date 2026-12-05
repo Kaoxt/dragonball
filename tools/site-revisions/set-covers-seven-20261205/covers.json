@@ -1,0 +1,215 @@
+{
+  "description": "Seven user-approved set covers with consistent single-line set titles. Web derivatives retain the full approved composition.",
+  "assets": [
+    {
+      "set": "saiyan-saga",
+      "source_name": "Saiyan Saga cover typography update.png",
+      "source_library_id": "libfile_fde3_f-90b604ad3f5081918c78a8be5166cb00_0826945166ac8191946bec838abbcd52",
+      "source_sha256": "5673072a96decbc51d5e0131ad693b92fc213fd87c670c80f6aa9c4f77c1a746",
+      "source_dimensions": [
+        1042,
+        1510
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/saiyan-saga-cover.webp",
+          "sha256": "7754d4cf1582d417d69f7795a9d1c4e001e041571f30c3ebdf5c76e0fe788962",
+          "dimensions": [
+            424,
+            594
+          ],
+          "bytes": 72320
+        },
+        {
+          "path": "public/assets/sets/saiyan-saga-cover-large.webp",
+          "sha256": "97a3a826cff6daa50e049f52841d4eaab1ce90b5e4d2f0753597c80709073fd8",
+          "dimensions": [
+            848,
+            1187
+          ],
+          "bytes": 179544
+        }
+      ]
+    },
+    {
+      "set": "frieza-saga",
+      "source_name": "Frieza Saga cover title cleanup.png",
+      "source_library_id": "libfile_fde3_f-ce8b12e0f870819184e4f9619f50c50e_0826945166ac8191946bec838abbcd52",
+      "source_sha256": "aa196f1b69c1e4d704e92917184ee910f736b577ef361b948c1f533b8c5ab869",
+      "source_dimensions": [
+        1042,
+        1510
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/frieza-saga-cover.webp",
+          "sha256": "5892248cc294f4b1a7cdf9e3ec5c4490a155c386ed60c9f505010fbf34af2b0c",
+          "dimensions": [
+            424,
+            594
+          ],
+          "bytes": 81510
+        },
+        {
+          "path": "public/assets/sets/frieza-saga-cover-large.webp",
+          "sha256": "ce29e9f23c02b5fc86a5ed8f992b8c412eeed679d6d10fae5f0ff3e8f78fb73f",
+          "dimensions": [
+            848,
+            1187
+          ],
+          "bytes": 212096
+        }
+      ]
+    },
+    {
+      "set": "trunks-saga",
+      "source_name": "Trunks Saga Cover Typography Update.png",
+      "source_library_id": "libfile_fde3_f-b2fbcbc77b3c81919ba1977ea6df4e7b_0826945166ac8191946bec838abbcd52",
+      "source_sha256": "7e5383b3cef6d695349ae373c00dce7aa2e06732d2e09599eb3f13cc8c21912f",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/trunks-saga-cover.webp",
+          "sha256": "8ac68cf9fd55be4acce9ad544997ce5c3fc39f02ce8b97705739c7c172f180a6",
+          "dimensions": [
+            424,
+            594
+          ],
+          "bytes": 84528
+        },
+        {
+          "path": "public/assets/sets/trunks-saga-cover-large.webp",
+          "sha256": "2066d7ab8f1d693ae498ebe93e2b1ba04874d4161a08cc7aec64a1f3456441a1",
+          "dimensions": [
+            848,
+            1187
+          ],
+          "bytes": 225722
+        }
+      ]
+    },
+    {
+      "set": "android-saga",
+      "source_name": "Android Saga cover.png",
+      "source_library_id": "libfile_fde3_f-02394bb539e081919c4c3efd1cf42cc1_0826945166ac8191946bec838abbcd52",
+      "source_sha256": "45a4d1f2200009718b0d30e228bd084a72b159e0be64eb4806ad426d6695b5be",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/android-saga-cover.webp",
+          "sha256": "1e22d570f728a47153ff922f697b7ef3276f2f588d0bc0fed51206ef6d638fa6",
+          "dimensions": [
+            424,
+            594
+          ],
+          "bytes": 90528
+        },
+        {
+          "path": "public/assets/sets/android-saga-cover-large.webp",
+          "sha256": "c222d524ce86a9577942f3c9ef8eb6b29191ac88f27c46db994e67366e3d481c",
+          "dimensions": [
+            848,
+            1187
+          ],
+          "bytes": 253516
+        }
+      ]
+    },
+    {
+      "set": "cell-saga",
+      "source_name": "Cell Saga cover typography correction.png",
+      "source_library_id": "libfile_fde3_f-d392d483c9ec8191b51ec787733c3a1a_0826945166ac8191946bec838abbcd52",
+      "source_sha256": "aad10e8466839836884de07263fdc0602eb53a497f8bc8ed102181f40c7daccf",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/cell-saga-cover.webp",
+          "sha256": "26892bae04d7899791b6f226f6bc79318441a12eb2e32abfb3cca619082746c6",
+          "dimensions": [
+            424,
+            594
+          ],
+          "bytes": 105734
+        },
+        {
+          "path": "public/assets/sets/cell-saga-cover-large.webp",
+          "sha256": "7be70c2c8de65f6bb78d2f291a7651d45a749c016429487c89193d375f2f75db",
+          "dimensions": [
+            848,
+            1187
+          ],
+          "bytes": 273308
+        }
+      ]
+    },
+    {
+      "set": "cell-games-saga",
+      "source_name": "Cell Games Saga Cover Update.png",
+      "source_library_id": "libfile_fde3_f-f31f21572d448191824b52af6f705605_0826945166ac8191946bec838abbcd52",
+      "source_sha256": "21ceffa5ade46d2b6c444babf7a5327ff23a39f04549f54d0e5e8e1680de45ee",
+      "source_dimensions": [
+        1042,
+        1510
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/cell-games-saga-cover.webp",
+          "sha256": "0ec7a24813a135fdd5e07073548995e9ac764e20404e546a611e0bea78eb390d",
+          "dimensions": [
+            424,
+            594
+          ],
+          "bytes": 102048
+        },
+        {
+          "path": "public/assets/sets/cell-games-saga-cover-large.webp",
+          "sha256": "f0ee8bbbafd24064c9f31a3418a7c49d8a0b25fa111ce50ccaceb09e8cd2123f",
+          "dimensions": [
+            848,
+            1187
+          ],
+          "bytes": 271592
+        }
+      ]
+    },
+    {
+      "set": "world-games-saga",
+      "source_name": "World Games Saga title bar edit.png",
+      "source_library_id": "libfile_fde3_f-5efe875fa0f4819194bca8ef7fbd35fc_0826945166ac8191946bec838abbcd52",
+      "source_sha256": "d31065b738de41b19b6e31c173de8546b936327e8647f0ecb032f518122e25ea",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/world-games-saga-cover.webp",
+          "sha256": "7b102a15abc4255559414fbbaadf435e0edf06b23e0ab17e472bda11b84d66e5",
+          "dimensions": [
+            424,
+            594
+          ],
+          "bytes": 92536
+        },
+        {
+          "path": "public/assets/sets/world-games-saga-cover-large.webp",
+          "sha256": "498276747a20b7728e422355d48565b399665500d86f71f1393542f125ddd570",
+          "dimensions": [
+            848,
+            1187
+          ],
+          "bytes": 236790
+        }
+      ]
+    }
+  ]
+}
