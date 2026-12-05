@@ -1,0 +1,11 @@
+{
+  "id": "world-championships-sz9-ultimate-champion",
+  "original": "If you declared a Tokui-Waza, choose one of the following card types: Non-Combat, Ally, Battleground, Location, or Sensei.",
+  "crd": "This card can only be used by Dustin Morabito.",
+  "reference": "docs/card-type-terminology.md defines the broad Non-Combat family as Setups and Drills.",
+  "interpretation": "Non-Combat is a single choice covering both Setups and Drills. The supplied parenthetical explicitly retains this grouping; splitting the two into independent choices would change the effect.",
+  "finalRules": "Limit 2 per deck. Sensei Deck. Dustin Morabito only. POWER: Your opponent cannot use Trunks Energy Sphere for the rest of the game. If you declared a Tokui-Waza, choose Non-Combat (Setups and Drills), Ally, Battleground, Location, or Sensei. Your opponent cannot use the chosen type for the rest of the game. Banish after use.",
+  "status": "reviewed explicit current-category family; exact supplied rules and images retained",
+  "sourceScan": "tools/card-templates/v3/physical-promos-02/sources/original-printings/SZ9.jpg",
+  "sourceScanSha256": "10f8b587a70b52f6fe526f60c6e784454a177d5a2c7bbf8b874da8cd40fab7b2"
+}

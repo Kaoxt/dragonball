@@ -40,6 +40,16 @@ class CardTypeReferences(unittest.TestCase):
             'crd_entry': 'Name a Combat card.',
             'history': {'rules': 'Name a Non-Combat card.'}}))
 
+    def test_explicit_non_combat_family_keeps_one_grouped_choice(self):
+        self.assertFalse(review('Choose Non-Combat (Setups and Drills), Ally, Battleground, Location, or Sensei.'))
+        for text in ['Choose Non-Combat, Ally, or Sensei.',
+                     'Choose Non-Combat (Setups), Ally, or Sensei.',
+                     'Choose Non-Combat (Setups or Drills), Ally, or Sensei.',
+                     'Non-Combat (Setups and Drills). Search for a Non-Combat card.']:
+            with self.subTest(text=text):
+                self.assertTrue(review(text))
+        self.assertTrue(inspect_json({'type': 'Non-Combat', 'rules': 'Non-Combat (Setups and Drills).'}))
+
     def test_power_fields_and_coverage(self):
         for record in [{'power': 'Name a Combat card.'}, {'powers': [{'text': 'Name a Combat card.'}]}]:
             counts = {'rule_fields': 0, 'category_fields': 0}

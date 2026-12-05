@@ -14,7 +14,10 @@ SOURCE = {'original_rules', 'original_text', 'source_text', 'crd', 'crd_notes', 
 def review(text):
     text = re.sub(r'\s+', ' ', text)
     out = []
-    if re.search(r'\bnon[ -]?combat\b(?!\s+(?:step|phase)\b)', text, re.I):
+    # An explicit parenthetical names both current categories as one family.
+    # Keep that grouping when a power chooses among several families/types;
+    # treating Setup and Drill as separate choices would narrow its effect.
+    if re.search(r'\bnon[ -]?combat\b(?!\s+(?:step|phase)\b|\s*\(Setups and Drills\))', text, re.I):
         out.append('Resolve Non-Combat category scope: Setup only, Drill, or Setup/Drill family.')
     for match in re.finditer(r'\bcombat\b(?=\s+(?:cards?\b|card-type\b)|\s*,?\s*(?:or\s+|and\s+)?(?:physical|energy|event)\b)', text, re.I):
         prefix = text[:match.start()].rstrip()

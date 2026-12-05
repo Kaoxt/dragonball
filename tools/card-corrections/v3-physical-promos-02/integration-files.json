@@ -54,5 +54,19 @@
     "after_sha256": "7b6379ad3b5f3a8f145ae998fca1efa0ed2118e786fdb5c1203f7004c70089c0",
     "before_file": "tools/card-corrections/v3-physical-promos-02/before/tests/card-kid-buu-logo.test.js.gz",
     "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/check_card_type_references.py",
+    "before_sha256": "490f037c4ce59bc993e7584e9a611f1c388cfe840d27c2a981ca7e49aa8d75d7",
+    "after_sha256": "e5eb46f99ca4b858ba824e6a1db5701a585d75043c6c3156ff59fb18fa1fa734",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/tools/check_card_type_references.py.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "1c1352d51b57e5468e071b25a333222e2810f93ffd6c0f36a0deaa46b8be688b",
+    "after_sha256": "0b5443f17efbf0e1a377ca2e7ad4bdb58d581256b6db97b7ad2cfbefe869d1c4",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip"
   }
 ]
