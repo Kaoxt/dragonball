@@ -1,3 +1,4 @@
+import {beforeKidBuuLogoFile} from './helpers/pre-kid-buu-logo.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -52,7 +53,7 @@ test('both resolutions of every corrected card match the source and have a verif
     assert.deepEqual(card.images.map(item => item.field), ['image','downloadImage']);
     for (const item of card.images) {
       assert.equal(item.after_url, item.destination.slice('public'.length) + '?v=' + item.sha256.slice(0,12));
-      const bytes = readFileSync(item.destination);
+      const bytes = beforeKidBuuLogoFile(item.destination);
       assert.equal(digest(bytes), item.sha256, item.destination);
       const oldPath = 'public' + item.before_url.split('?')[0];
       assert.equal(digest(beforeCellEyesAndStarsFile(oldPath)), item.before_sha256, oldPath);
