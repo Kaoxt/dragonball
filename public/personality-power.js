@@ -2,6 +2,8 @@
 // Index 0 is zero; index 1 is the first printed power stage above zero.
 // Practice placeholders deliberately use the chart of their displayed artwork.
 const charts = {
+  "fusion-saga-previews-06-gohan-mystic": [0, 4075000, 4200000, 4325000, 4450000, 4575000, 4700000, 4825000, 4950000, 5075000, 5200000],
+  "kid-buu-saga-previews-03-majin-bibidi-the-mastermind": [0, 220000, 240000, 260000, 280000, 300000, 320000, 340000, 360000, 380000, 400000],
   "kid-buu-101-gohan-the-bookworm": [0, 825000, 900000, 975000, 1050000, 1125000, 1200000, 1275000, 1350000, 1425000, 1500000],
   "kid-buu-104-king-kai-earth-s-mentor": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
   "kid-buu-105-kid-buu-majin-buu": [0, 10999999, 11000000, 11025000, 11050000, 11075000, 11100000, 11125000, 11150000, 11175000, 11200000],

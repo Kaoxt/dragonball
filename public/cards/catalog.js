@@ -37599,8 +37599,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-001-alternate-namek-dragon-ball-1.webp?v=ff3a848151a2",
-    "downloadImage": "/assets/cards/downloads/kid-buu-001-alternate-namek-dragon-ball-1.webp?v=5b015eb048e1"
+    "image": "/assets/cards/kid-buu-001-alternate-namek-dragon-ball-1.webp?v=dfe31e5dad01",
+    "downloadImage": "/assets/cards/downloads/kid-buu-001-alternate-namek-dragon-ball-1.webp?v=60d162677863"
   },
   {
     "id": "kid-buu-002-alternate-namek-dragon-ball-2",
@@ -37617,8 +37617,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-002-alternate-namek-dragon-ball-2.webp?v=687a5d7fae6a",
-    "downloadImage": "/assets/cards/downloads/kid-buu-002-alternate-namek-dragon-ball-2.webp?v=ac07d9ef3356"
+    "image": "/assets/cards/kid-buu-002-alternate-namek-dragon-ball-2.webp?v=3fab876c159e",
+    "downloadImage": "/assets/cards/downloads/kid-buu-002-alternate-namek-dragon-ball-2.webp?v=c4bef0d5bd3a"
   },
   {
     "id": "kid-buu-003-alternate-namek-dragon-ball-3",
@@ -37635,8 +37635,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=9fa5ca7bac50",
-    "downloadImage": "/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=67c455a3e828"
+    "image": "/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=e21cf07e70b7",
+    "downloadImage": "/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=1869b4d29e9c"
   },
   {
     "id": "kid-buu-004-black-exertion",
@@ -37653,8 +37653,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-004-black-exertion.webp?v=6112067bd6ab",
-    "downloadImage": "/assets/cards/downloads/kid-buu-004-black-exertion.webp?v=e3184378878b"
+    "image": "/assets/cards/kid-buu-004-black-exertion.webp?v=d1f6d52c9570",
+    "downloadImage": "/assets/cards/downloads/kid-buu-004-black-exertion.webp?v=a30629d8f835"
   },
   {
     "id": "kid-buu-005-black-groveling-drill",
@@ -37671,8 +37671,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-005-black-groveling-drill.webp?v=caf71c21426e",
-    "downloadImage": "/assets/cards/downloads/kid-buu-005-black-groveling-drill.webp?v=bd80794badea"
+    "image": "/assets/cards/kid-buu-005-black-groveling-drill.webp?v=c42a1fd1283f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-005-black-groveling-drill.webp?v=fa0658916802"
   },
   {
     "id": "kid-buu-006-black-magic",
@@ -37689,8 +37689,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-006-black-magic.webp?v=be1adf60176d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-006-black-magic.webp?v=149112830118"
+    "image": "/assets/cards/kid-buu-006-black-magic.webp?v=328d804c0e4b",
+    "downloadImage": "/assets/cards/downloads/kid-buu-006-black-magic.webp?v=ddc14e918f87"
   },
   {
     "id": "kid-buu-007-black-parry",
@@ -37707,8 +37707,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-007-black-parry.webp?v=89d2aefa0f41",
-    "downloadImage": "/assets/cards/downloads/kid-buu-007-black-parry.webp?v=ea03c114cb80"
+    "image": "/assets/cards/kid-buu-007-black-parry.webp?v=375cd35c0cf0",
+    "downloadImage": "/assets/cards/downloads/kid-buu-007-black-parry.webp?v=e1285ff42c32"
   },
   {
     "id": "kid-buu-008-blue-biting-drill",
@@ -37725,8 +37725,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-008-blue-biting-drill.webp?v=870b1420497d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-008-blue-biting-drill.webp?v=d189313d54ca"
+    "image": "/assets/cards/kid-buu-008-blue-biting-drill.webp?v=6d4311ca5e56",
+    "downloadImage": "/assets/cards/downloads/kid-buu-008-blue-biting-drill.webp?v=bc784a781226"
   },
   {
     "id": "kid-buu-009-blue-double-blast",
@@ -37743,8 +37743,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-009-blue-double-blast.webp?v=533ba4b8c691",
-    "downloadImage": "/assets/cards/downloads/kid-buu-009-blue-double-blast.webp?v=daaa1cedf382"
+    "image": "/assets/cards/kid-buu-009-blue-double-blast.webp?v=7f9c5ffeecec",
+    "downloadImage": "/assets/cards/downloads/kid-buu-009-blue-double-blast.webp?v=ea783cc850a1"
   },
   {
     "id": "kid-buu-010-blue-ki-build-up",
@@ -37761,8 +37761,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-010-blue-ki-build-up.webp?v=6724c4a8fd34",
-    "downloadImage": "/assets/cards/downloads/kid-buu-010-blue-ki-build-up.webp?v=73ffac4f5443"
+    "image": "/assets/cards/kid-buu-010-blue-ki-build-up.webp?v=42f73a5e5f6d",
+    "downloadImage": "/assets/cards/downloads/kid-buu-010-blue-ki-build-up.webp?v=0648264c6926"
   },
   {
     "id": "kid-buu-011-blue-sledgehammer",
@@ -37779,8 +37779,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-011-blue-sledgehammer.webp?v=c867446fad65",
-    "downloadImage": "/assets/cards/downloads/kid-buu-011-blue-sledgehammer.webp?v=545a2f8455a2"
+    "image": "/assets/cards/kid-buu-011-blue-sledgehammer.webp?v=d43d5a428f07",
+    "downloadImage": "/assets/cards/downloads/kid-buu-011-blue-sledgehammer.webp?v=b57d9165ea30"
   },
   {
     "id": "kid-buu-012-blue-stretch-kick",
@@ -37797,8 +37797,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-012-blue-stretch-kick.webp?v=2f6cad0f07bf",
-    "downloadImage": "/assets/cards/downloads/kid-buu-012-blue-stretch-kick.webp?v=f68431027828"
+    "image": "/assets/cards/kid-buu-012-blue-stretch-kick.webp?v=34ab7ff13a18",
+    "downloadImage": "/assets/cards/downloads/kid-buu-012-blue-stretch-kick.webp?v=aee0b0e230d8"
   },
   {
     "id": "kid-buu-013-fierce-left-kick",
@@ -37815,8 +37815,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-013-fierce-left-kick.webp?v=13071555b8ca",
-    "downloadImage": "/assets/cards/downloads/kid-buu-013-fierce-left-kick.webp?v=ddf59b74ba14"
+    "image": "/assets/cards/kid-buu-013-fierce-left-kick.webp?v=9a749f7a8a40",
+    "downloadImage": "/assets/cards/downloads/kid-buu-013-fierce-left-kick.webp?v=adf1d987a519"
   },
   {
     "id": "kid-buu-014-hercule-s-realization",
@@ -37833,8 +37833,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-014-hercule-s-realization.webp?v=98049d9929e9",
-    "downloadImage": "/assets/cards/downloads/kid-buu-014-hercule-s-realization.webp?v=95a5577d1cf1"
+    "image": "/assets/cards/kid-buu-014-hercule-s-realization.webp?v=14ef619883ac",
+    "downloadImage": "/assets/cards/downloads/kid-buu-014-hercule-s-realization.webp?v=39320c3af12b"
   },
   {
     "id": "kid-buu-015-heroic-power-detonation",
@@ -37851,8 +37851,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-015-heroic-power-detonation.webp?v=2ef6e6130ae5",
-    "downloadImage": "/assets/cards/downloads/kid-buu-015-heroic-power-detonation.webp?v=3e3ade18b62f"
+    "image": "/assets/cards/kid-buu-015-heroic-power-detonation.webp?v=5be3e298d452",
+    "downloadImage": "/assets/cards/downloads/kid-buu-015-heroic-power-detonation.webp?v=0bd66bbf789e"
   },
   {
     "id": "kid-buu-016-ki-catalyst",
@@ -37869,8 +37869,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-016-ki-catalyst.webp?v=98e042863c64",
-    "downloadImage": "/assets/cards/downloads/kid-buu-016-ki-catalyst.webp?v=ee4e3aa2f911"
+    "image": "/assets/cards/kid-buu-016-ki-catalyst.webp?v=898a06052566",
+    "downloadImage": "/assets/cards/downloads/kid-buu-016-ki-catalyst.webp?v=17f0bdeb4e97"
   },
   {
     "id": "kid-buu-017-majin-hair-pull",
@@ -37887,8 +37887,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-017-majin-hair-pull.webp?v=904c7393920b",
-    "downloadImage": "/assets/cards/downloads/kid-buu-017-majin-hair-pull.webp?v=0b5d6d4aeca6"
+    "image": "/assets/cards/kid-buu-017-majin-hair-pull.webp?v=297a51ab3e49",
+    "downloadImage": "/assets/cards/downloads/kid-buu-017-majin-hair-pull.webp?v=e8b117e2f2c1"
   },
   {
     "id": "kid-buu-018-namekian-remedy-drill",
@@ -37905,8 +37905,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-018-namekian-remedy-drill.webp?v=3829436536b3",
-    "downloadImage": "/assets/cards/downloads/kid-buu-018-namekian-remedy-drill.webp?v=249d5dc33daa"
+    "image": "/assets/cards/kid-buu-018-namekian-remedy-drill.webp?v=32964a1cd366",
+    "downloadImage": "/assets/cards/downloads/kid-buu-018-namekian-remedy-drill.webp?v=2c9f65983f1d"
   },
   {
     "id": "kid-buu-019-orange-arm-break",
@@ -37923,8 +37923,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-019-orange-arm-break.webp?v=a1ca8cf0bca1",
-    "downloadImage": "/assets/cards/downloads/kid-buu-019-orange-arm-break.webp?v=918dd6d24b34"
+    "image": "/assets/cards/kid-buu-019-orange-arm-break.webp?v=efbf7a271b99",
+    "downloadImage": "/assets/cards/downloads/kid-buu-019-orange-arm-break.webp?v=37024ba7355e"
   },
   {
     "id": "kid-buu-020-orange-discharge-drill",
@@ -37941,8 +37941,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-020-orange-discharge-drill.webp?v=2be99487dfc9",
-    "downloadImage": "/assets/cards/downloads/kid-buu-020-orange-discharge-drill.webp?v=0e3d11730f2c"
+    "image": "/assets/cards/kid-buu-020-orange-discharge-drill.webp?v=a78bc34d001c",
+    "downloadImage": "/assets/cards/downloads/kid-buu-020-orange-discharge-drill.webp?v=f6560e7c3dc3"
   },
   {
     "id": "kid-buu-021-orange-hand-clasp-drill",
@@ -37959,8 +37959,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-021-orange-hand-clasp-drill.webp?v=0a0525822ae9",
-    "downloadImage": "/assets/cards/downloads/kid-buu-021-orange-hand-clasp-drill.webp?v=f6d7b3f4ceb8"
+    "image": "/assets/cards/kid-buu-021-orange-hand-clasp-drill.webp?v=867037bce791",
+    "downloadImage": "/assets/cards/downloads/kid-buu-021-orange-hand-clasp-drill.webp?v=5058287a14d2"
   },
   {
     "id": "kid-buu-022-overwhelmed",
@@ -37977,8 +37977,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-022-overwhelmed.webp?v=1de30c7ef713",
-    "downloadImage": "/assets/cards/downloads/kid-buu-022-overwhelmed.webp?v=796127a5da5c"
+    "image": "/assets/cards/kid-buu-022-overwhelmed.webp?v=2e9e1c71a235",
+    "downloadImage": "/assets/cards/downloads/kid-buu-022-overwhelmed.webp?v=e2eb97a5bd97"
   },
   {
     "id": "kid-buu-023-pan-s-high-slap",
@@ -37995,8 +37995,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-023-pan-s-high-slap.webp?v=64688eca6964",
-    "downloadImage": "/assets/cards/downloads/kid-buu-023-pan-s-high-slap.webp?v=96fe046b9083"
+    "image": "/assets/cards/kid-buu-023-pan-s-high-slap.webp?v=6cd82d7dc07a",
+    "downloadImage": "/assets/cards/downloads/kid-buu-023-pan-s-high-slap.webp?v=95cfb64cb263"
   },
   {
     "id": "kid-buu-024-red-bullrush-drill",
@@ -38013,8 +38013,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-024-red-bullrush-drill.webp?v=1ccc6a851ba0",
-    "downloadImage": "/assets/cards/downloads/kid-buu-024-red-bullrush-drill.webp?v=a2b0265cd7b9"
+    "image": "/assets/cards/kid-buu-024-red-bullrush-drill.webp?v=5fa0f0449591",
+    "downloadImage": "/assets/cards/downloads/kid-buu-024-red-bullrush-drill.webp?v=1b5bccc9b3c0"
   },
   {
     "id": "kid-buu-025-red-kaio-ken-drill",
@@ -38031,8 +38031,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-025-red-kaio-ken-drill.webp?v=650bcf4d9c50",
-    "downloadImage": "/assets/cards/downloads/kid-buu-025-red-kaio-ken-drill.webp?v=f168258680a7"
+    "image": "/assets/cards/kid-buu-025-red-kaio-ken-drill.webp?v=7bacc5f2e1c2",
+    "downloadImage": "/assets/cards/downloads/kid-buu-025-red-kaio-ken-drill.webp?v=d38a54bb7e38"
   },
   {
     "id": "kid-buu-026-red-puppy-slap",
@@ -38049,8 +38049,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-026-red-puppy-slap.webp?v=4e42e3c9c533",
-    "downloadImage": "/assets/cards/downloads/kid-buu-026-red-puppy-slap.webp?v=c5bfbe847333"
+    "image": "/assets/cards/kid-buu-026-red-puppy-slap.webp?v=c9b734bb8b23",
+    "downloadImage": "/assets/cards/downloads/kid-buu-026-red-puppy-slap.webp?v=61d70e2ff783"
   },
   {
     "id": "kid-buu-027-saiyan-aggression-drill",
@@ -38067,8 +38067,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-027-saiyan-aggression-drill.webp?v=02ef047c55e6",
-    "downloadImage": "/assets/cards/downloads/kid-buu-027-saiyan-aggression-drill.webp?v=ebd3ad39ab2f"
+    "image": "/assets/cards/kid-buu-027-saiyan-aggression-drill.webp?v=397f59e12b42",
+    "downloadImage": "/assets/cards/downloads/kid-buu-027-saiyan-aggression-drill.webp?v=ab0f6e63bfac"
   },
   {
     "id": "kid-buu-028-saiyan-dashing-kick",
@@ -38085,8 +38085,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-028-saiyan-dashing-kick.webp?v=d0056428e3c1",
-    "downloadImage": "/assets/cards/downloads/kid-buu-028-saiyan-dashing-kick.webp?v=46dd1f874e04"
+    "image": "/assets/cards/kid-buu-028-saiyan-dashing-kick.webp?v=e49c70bf838e",
+    "downloadImage": "/assets/cards/downloads/kid-buu-028-saiyan-dashing-kick.webp?v=6b9f40e69f2a"
   },
   {
     "id": "kid-buu-029-saiyan-stop",
@@ -38103,8 +38103,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-029-saiyan-stop.webp?v=9a2bbedcb7dd",
-    "downloadImage": "/assets/cards/downloads/kid-buu-029-saiyan-stop.webp?v=9012df51a2cc"
+    "image": "/assets/cards/kid-buu-029-saiyan-stop.webp?v=bada12a23366",
+    "downloadImage": "/assets/cards/downloads/kid-buu-029-saiyan-stop.webp?v=e25d44330fc8"
   },
   {
     "id": "kid-buu-030-stupendous-strike",
@@ -38121,8 +38121,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-030-stupendous-strike.webp?v=0875c9a2fd26",
-    "downloadImage": "/assets/cards/downloads/kid-buu-030-stupendous-strike.webp?v=8e25942e326c"
+    "image": "/assets/cards/kid-buu-030-stupendous-strike.webp?v=0118a19241e4",
+    "downloadImage": "/assets/cards/downloads/kid-buu-030-stupendous-strike.webp?v=668e86db7178"
   },
   {
     "id": "kid-buu-031-the-help-of-earth",
@@ -38139,8 +38139,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-031-the-help-of-earth.webp?v=7c5251a92d93",
-    "downloadImage": "/assets/cards/downloads/kid-buu-031-the-help-of-earth.webp?v=201595101582"
+    "image": "/assets/cards/kid-buu-031-the-help-of-earth.webp?v=08f398d9b42c",
+    "downloadImage": "/assets/cards/downloads/kid-buu-031-the-help-of-earth.webp?v=1c2ff55cacd2"
   },
   {
     "id": "kid-buu-032-alternate-namek-dragon-ball-4",
@@ -38157,8 +38157,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-032-alternate-namek-dragon-ball-4.webp?v=e201d4e14444",
-    "downloadImage": "/assets/cards/downloads/kid-buu-032-alternate-namek-dragon-ball-4.webp?v=a77846e994c8"
+    "image": "/assets/cards/kid-buu-032-alternate-namek-dragon-ball-4.webp?v=7a92df44aa8f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-032-alternate-namek-dragon-ball-4.webp?v=fc3efdace0d6"
   },
   {
     "id": "kid-buu-033-alternate-namek-dragon-ball-5",
@@ -38175,8 +38175,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=0d2770a4e740",
-    "downloadImage": "/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=0f19854cc92c"
+    "image": "/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=005c963ca036",
+    "downloadImage": "/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=6289231dce37"
   },
   {
     "id": "kid-buu-034-android-18-the-mom",
@@ -38209,8 +38209,8 @@ export const catalog = [
       1110000,
       0
     ],
-    "image": "/assets/cards/kid-buu-034-android-18-the-mom.webp?v=54a2a492b804",
-    "downloadImage": "/assets/cards/downloads/kid-buu-034-android-18-the-mom.webp?v=9538cc38e2be"
+    "image": "/assets/cards/kid-buu-034-android-18-the-mom.webp?v=997aaf728a76",
+    "downloadImage": "/assets/cards/downloads/kid-buu-034-android-18-the-mom.webp?v=2b469172aa69"
   },
   {
     "id": "kid-buu-035-black-bicycle-kick",
@@ -38227,8 +38227,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-035-black-bicycle-kick.webp?v=2c422c3ff3c0",
-    "downloadImage": "/assets/cards/downloads/kid-buu-035-black-bicycle-kick.webp?v=e0d63d36083e"
+    "image": "/assets/cards/kid-buu-035-black-bicycle-kick.webp?v=a86ca1ead68f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-035-black-bicycle-kick.webp?v=27147a089e0a"
   },
   {
     "id": "kid-buu-036-black-buffer-block",
@@ -38245,8 +38245,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-036-black-buffer-block.webp?v=1383b6350bec",
-    "downloadImage": "/assets/cards/downloads/kid-buu-036-black-buffer-block.webp?v=af62310d928a"
+    "image": "/assets/cards/kid-buu-036-black-buffer-block.webp?v=d833a0c1a37f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-036-black-buffer-block.webp?v=44036762c5d7"
   },
   {
     "id": "kid-buu-037-black-impressive-slap",
@@ -38263,8 +38263,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-037-black-impressive-slap.webp?v=18334e602cb3",
-    "downloadImage": "/assets/cards/downloads/kid-buu-037-black-impressive-slap.webp?v=06e19a954877"
+    "image": "/assets/cards/kid-buu-037-black-impressive-slap.webp?v=426aa67fbc8c",
+    "downloadImage": "/assets/cards/downloads/kid-buu-037-black-impressive-slap.webp?v=d3cfe1c526d7"
   },
   {
     "id": "kid-buu-038-black-swivel-attack",
@@ -38281,8 +38281,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-038-black-swivel-attack.webp?v=1607f8537701",
-    "downloadImage": "/assets/cards/downloads/kid-buu-038-black-swivel-attack.webp?v=88e955db5d84"
+    "image": "/assets/cards/kid-buu-038-black-swivel-attack.webp?v=48e5619ce7e8",
+    "downloadImage": "/assets/cards/downloads/kid-buu-038-black-swivel-attack.webp?v=8667891262e0"
   },
   {
     "id": "kid-buu-039-blue-alliance",
@@ -38299,8 +38299,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-039-blue-alliance.webp?v=1aa7ca091c26",
-    "downloadImage": "/assets/cards/downloads/kid-buu-039-blue-alliance.webp?v=ce97d99cbc82"
+    "image": "/assets/cards/kid-buu-039-blue-alliance.webp?v=8eef41c4c669",
+    "downloadImage": "/assets/cards/downloads/kid-buu-039-blue-alliance.webp?v=c0e29e7fe7a2"
   },
   {
     "id": "kid-buu-040-blue-deviation-drill",
@@ -38317,8 +38317,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-040-blue-deviation-drill.webp?v=e3f543c33466",
-    "downloadImage": "/assets/cards/downloads/kid-buu-040-blue-deviation-drill.webp?v=1c8f6e3f87c4"
+    "image": "/assets/cards/kid-buu-040-blue-deviation-drill.webp?v=be53d585274c",
+    "downloadImage": "/assets/cards/downloads/kid-buu-040-blue-deviation-drill.webp?v=5a422d3aae57"
   },
   {
     "id": "kid-buu-041-blue-dikaio-blast",
@@ -38335,8 +38335,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-041-blue-dikaio-blast.webp?v=2fbd03c4bd2c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-041-blue-dikaio-blast.webp?v=3ddd8a36f20a"
+    "image": "/assets/cards/kid-buu-041-blue-dikaio-blast.webp?v=7b2db2fa5958",
+    "downloadImage": "/assets/cards/downloads/kid-buu-041-blue-dikaio-blast.webp?v=a0064c34a727"
   },
   {
     "id": "kid-buu-042-blue-face-crunch",
@@ -38353,8 +38353,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-042-blue-face-crunch.webp?v=fe448929892c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-042-blue-face-crunch.webp?v=11a1cdcc3a59"
+    "image": "/assets/cards/kid-buu-042-blue-face-crunch.webp?v=9720958d6617",
+    "downloadImage": "/assets/cards/downloads/kid-buu-042-blue-face-crunch.webp?v=486c128200c8"
   },
   {
     "id": "kid-buu-043-blue-impulse",
@@ -38371,8 +38371,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-043-blue-impulse.webp?v=a797a98129bb",
-    "downloadImage": "/assets/cards/downloads/kid-buu-043-blue-impulse.webp?v=eab1cd31355d"
+    "image": "/assets/cards/kid-buu-043-blue-impulse.webp?v=97d2aaac52d5",
+    "downloadImage": "/assets/cards/downloads/kid-buu-043-blue-impulse.webp?v=059c45a84df7"
   },
   {
     "id": "kid-buu-044-blue-villains-drill",
@@ -38389,8 +38389,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-044-blue-villains-drill.webp?v=721e9347c527",
-    "downloadImage": "/assets/cards/downloads/kid-buu-044-blue-villains-drill.webp?v=ebd04863a948"
+    "image": "/assets/cards/kid-buu-044-blue-villains-drill.webp?v=ea00b1bf20cc",
+    "downloadImage": "/assets/cards/downloads/kid-buu-044-blue-villains-drill.webp?v=0b4f1d55918d"
   },
   {
     "id": "kid-buu-045-bulma-the-wife",
@@ -38423,8 +38423,8 @@ export const catalog = [
       100000,
       0
     ],
-    "image": "/assets/cards/kid-buu-045-bulma-the-wife.webp?v=07adfab8a7d5",
-    "downloadImage": "/assets/cards/downloads/kid-buu-045-bulma-the-wife.webp?v=8fdc639b41ac"
+    "image": "/assets/cards/kid-buu-045-bulma-the-wife.webp?v=4a58186e9bc8",
+    "downloadImage": "/assets/cards/downloads/kid-buu-045-bulma-the-wife.webp?v=05bae462a61e"
   },
   {
     "id": "kid-buu-046-charge",
@@ -38442,8 +38442,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Each Empower removes all following text when used, including later Empower effects and Banish after use. Preserve printed sequence.",
-    "image": "/assets/cards/kid-buu-046-charge.webp?v=2acb1fbd4241",
-    "downloadImage": "/assets/cards/downloads/kid-buu-046-charge.webp?v=b25566b6c0b6"
+    "image": "/assets/cards/kid-buu-046-charge.webp?v=4973ef281b17",
+    "downloadImage": "/assets/cards/downloads/kid-buu-046-charge.webp?v=d92b4f06302a"
   },
   {
     "id": "kid-buu-047-chi-chi-the-grandmother",
@@ -38476,8 +38476,8 @@ export const catalog = [
       100000,
       0
     ],
-    "image": "/assets/cards/kid-buu-047-chi-chi-the-grandmother.webp?v=1a50eeb418db",
-    "downloadImage": "/assets/cards/downloads/kid-buu-047-chi-chi-the-grandmother.webp?v=8f8e0c50cb7f"
+    "image": "/assets/cards/kid-buu-047-chi-chi-the-grandmother.webp?v=d5c234229982",
+    "downloadImage": "/assets/cards/downloads/kid-buu-047-chi-chi-the-grandmother.webp?v=5629fd73ac69"
   },
   {
     "id": "kid-buu-048-earth-s-demise",
@@ -38494,8 +38494,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-048-earth-s-demise.webp?v=9f4e2886173a",
-    "downloadImage": "/assets/cards/downloads/kid-buu-048-earth-s-demise.webp?v=b85e76f5c634"
+    "image": "/assets/cards/kid-buu-048-earth-s-demise.webp?v=ed804179a969",
+    "downloadImage": "/assets/cards/downloads/kid-buu-048-earth-s-demise.webp?v=cdc510d72769"
   },
   {
     "id": "kid-buu-049-energy-lob",
@@ -38513,8 +38513,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Expanded restricted list: Limit 1 per deck.",
-    "image": "/assets/cards/kid-buu-049-energy-lob.webp?v=f83c4e246b69",
-    "downloadImage": "/assets/cards/downloads/kid-buu-049-energy-lob.webp?v=57a67b2bd892"
+    "image": "/assets/cards/kid-buu-049-energy-lob.webp?v=a84e5e7e8306",
+    "downloadImage": "/assets/cards/downloads/kid-buu-049-energy-lob.webp?v=c0f256735603"
   },
   {
     "id": "kid-buu-050-goku-s-setup-strike",
@@ -38531,8 +38531,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-050-goku-s-setup-strike.webp?v=580c44eb88ff",
-    "downloadImage": "/assets/cards/downloads/kid-buu-050-goku-s-setup-strike.webp?v=4040a22aeff6"
+    "image": "/assets/cards/kid-buu-050-goku-s-setup-strike.webp?v=20ae0024aa47",
+    "downloadImage": "/assets/cards/downloads/kid-buu-050-goku-s-setup-strike.webp?v=4d2af378c903"
   },
   {
     "id": "kid-buu-051-goku-s-supreme-kamehameha",
@@ -38549,8 +38549,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-051-goku-s-supreme-kamehameha.webp?v=e942d28a9952",
-    "downloadImage": "/assets/cards/downloads/kid-buu-051-goku-s-supreme-kamehameha.webp?v=1cf0499e4553"
+    "image": "/assets/cards/kid-buu-051-goku-s-supreme-kamehameha.webp?v=b3403ca4b5ac",
+    "downloadImage": "/assets/cards/downloads/kid-buu-051-goku-s-supreme-kamehameha.webp?v=22e8c922f5d6"
   },
   {
     "id": "kid-buu-052-hercule-the-everlasting-world-champ",
@@ -38584,8 +38584,8 @@ export const catalog = [
       0
     ],
     "crd": "When you name a Personality with Hercule's power, the named Personality's Named cards are considered Hercule Named as well as the original Personality's.",
-    "image": "/assets/cards/kid-buu-052-hercule-the-everlasting-world-champ.webp?v=d978d9baa2ab",
-    "downloadImage": "/assets/cards/downloads/kid-buu-052-hercule-the-everlasting-world-champ.webp?v=41f27171099a"
+    "image": "/assets/cards/kid-buu-052-hercule-the-everlasting-world-champ.webp?v=e4d720240303",
+    "downloadImage": "/assets/cards/downloads/kid-buu-052-hercule-the-everlasting-world-champ.webp?v=e60285ee55d0"
   },
   {
     "id": "kid-buu-053-kid-trunks-teenager",
@@ -38619,8 +38619,8 @@ export const catalog = [
       0
     ],
     "crd": "If Kid Trunks is the Level 1 for your Main Personality, your Main Personality is Kid Trunks even if you are using Trunks for higher levels.",
-    "image": "/assets/cards/kid-buu-053-kid-trunks-teenager.webp?v=a42f558e9c9c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-053-kid-trunks-teenager.webp?v=b5bef0185071"
+    "image": "/assets/cards/kid-buu-053-kid-trunks-teenager.webp?v=da64d8d767e8",
+    "downloadImage": "/assets/cards/downloads/kid-buu-053-kid-trunks-teenager.webp?v=40e84a912067"
   },
   {
     "id": "kid-buu-054-krillin-s-destructo-disk",
@@ -38637,8 +38637,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-054-krillin-s-destructo-disk.webp?v=64f649c5b141",
-    "downloadImage": "/assets/cards/downloads/kid-buu-054-krillin-s-destructo-disk.webp?v=89ac3500debf"
+    "image": "/assets/cards/kid-buu-054-krillin-s-destructo-disk.webp?v=74559f1893ca",
+    "downloadImage": "/assets/cards/downloads/kid-buu-054-krillin-s-destructo-disk.webp?v=01e8289fee2c"
   },
   {
     "id": "kid-buu-055-kid-buu-majin-buu",
@@ -38671,8 +38671,8 @@ export const catalog = [
       7400000,
       0
     ],
-    "image": "/assets/cards/kid-buu-055-kid-buu-majin-buu.webp?v=a6f922d4899f",
-    "downloadImage": "/assets/cards/downloads/kid-buu-055-kid-buu-majin-buu.webp?v=89fee8d7e32c"
+    "image": "/assets/cards/kid-buu-055-kid-buu-majin-buu.webp?v=048a71bdf882",
+    "downloadImage": "/assets/cards/downloads/kid-buu-055-kid-buu-majin-buu.webp?v=4d3c89431cd0"
   },
   {
     "id": "kid-buu-056-kid-buu-majin-buu",
@@ -38705,8 +38705,8 @@ export const catalog = [
       9150000,
       0
     ],
-    "image": "/assets/cards/kid-buu-056-kid-buu-majin-buu.webp?v=96eeb56cb159",
-    "downloadImage": "/assets/cards/downloads/kid-buu-056-kid-buu-majin-buu.webp?v=5c56cd81bd33"
+    "image": "/assets/cards/kid-buu-056-kid-buu-majin-buu.webp?v=9ee9e373fadb",
+    "downloadImage": "/assets/cards/downloads/kid-buu-056-kid-buu-majin-buu.webp?v=43053571b95e"
   },
   {
     "id": "kid-buu-057-majin-buu-s-backstabbing-kick",
@@ -38723,8 +38723,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=0300bea96c35",
-    "downloadImage": "/assets/cards/downloads/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=c8645051898c"
+    "image": "/assets/cards/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=f091e7f67a1e",
+    "downloadImage": "/assets/cards/downloads/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=aae5fc917e71"
   },
   {
     "id": "kid-buu-058-majin-dabura-the-redeemed",
@@ -38757,8 +38757,8 @@ export const catalog = [
       1000000,
       0
     ],
-    "image": "/assets/cards/kid-buu-058-majin-dabura-the-redeemed.webp?v=8b0b7dfb7dd3",
-    "downloadImage": "/assets/cards/downloads/kid-buu-058-majin-dabura-the-redeemed.webp?v=e08bce8cf646"
+    "image": "/assets/cards/kid-buu-058-majin-dabura-the-redeemed.webp?v=449fd6375fe9",
+    "downloadImage": "/assets/cards/downloads/kid-buu-058-majin-dabura-the-redeemed.webp?v=0fc8b5aa42c9"
   },
   {
     "id": "kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus",
@@ -38775,8 +38775,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=f28d7fcaf3de",
-    "downloadImage": "/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=add3de7f3b66"
+    "image": "/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=ab2a7fb9a738",
+    "downloadImage": "/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=f9c9cadfd5c7"
   },
   {
     "id": "kid-buu-060-masterful-moves",
@@ -38793,8 +38793,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-060-masterful-moves.webp?v=eed80eadd164",
-    "downloadImage": "/assets/cards/downloads/kid-buu-060-masterful-moves.webp?v=a86c1660f78c"
+    "image": "/assets/cards/kid-buu-060-masterful-moves.webp?v=25c894a7c3b5",
+    "downloadImage": "/assets/cards/downloads/kid-buu-060-masterful-moves.webp?v=ec4546dc74a5"
   },
   {
     "id": "kid-buu-061-orange-carnage",
@@ -38811,8 +38811,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-061-orange-carnage.webp?v=019ece27ba33",
-    "downloadImage": "/assets/cards/downloads/kid-buu-061-orange-carnage.webp?v=ec40955da500"
+    "image": "/assets/cards/kid-buu-061-orange-carnage.webp?v=6fac333ac553",
+    "downloadImage": "/assets/cards/downloads/kid-buu-061-orange-carnage.webp?v=ca326d26057e"
   },
   {
     "id": "kid-buu-062-orange-gutter-swipe",
@@ -38829,8 +38829,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-062-orange-gutter-swipe.webp?v=aece616b8a8c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-062-orange-gutter-swipe.webp?v=9d4e325f6c7f"
+    "image": "/assets/cards/kid-buu-062-orange-gutter-swipe.webp?v=27867e066d44",
+    "downloadImage": "/assets/cards/downloads/kid-buu-062-orange-gutter-swipe.webp?v=6cce92586de8"
   },
   {
     "id": "kid-buu-063-orange-might",
@@ -38847,8 +38847,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-063-orange-might.webp?v=db4a0547da95",
-    "downloadImage": "/assets/cards/downloads/kid-buu-063-orange-might.webp?v=a0664f3fdede"
+    "image": "/assets/cards/kid-buu-063-orange-might.webp?v=f706d52b0588",
+    "downloadImage": "/assets/cards/downloads/kid-buu-063-orange-might.webp?v=9cdc48be5ca1"
   },
   {
     "id": "kid-buu-064-orange-obliteration",
@@ -38865,8 +38865,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-064-orange-obliteration.webp?v=09eee3704522",
-    "downloadImage": "/assets/cards/downloads/kid-buu-064-orange-obliteration.webp?v=9339b0d81ef0"
+    "image": "/assets/cards/kid-buu-064-orange-obliteration.webp?v=dc9642102e88",
+    "downloadImage": "/assets/cards/downloads/kid-buu-064-orange-obliteration.webp?v=83e72212ac7d"
   },
   {
     "id": "kid-buu-065-orange-vegeta-s-assault",
@@ -38883,8 +38883,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-065-orange-vegeta-s-assault.webp?v=b687c176aea4",
-    "downloadImage": "/assets/cards/downloads/kid-buu-065-orange-vegeta-s-assault.webp?v=fb0b3eef7907"
+    "image": "/assets/cards/kid-buu-065-orange-vegeta-s-assault.webp?v=00e241c9a18d",
+    "downloadImage": "/assets/cards/downloads/kid-buu-065-orange-vegeta-s-assault.webp?v=83467ff434b9"
   },
   {
     "id": "kid-buu-066-pan-granddaughter-of-goku",
@@ -38917,8 +38917,8 @@ export const catalog = [
       91000,
       0
     ],
-    "image": "/assets/cards/kid-buu-066-pan-granddaughter-of-goku.webp?v=4c8d4c188440",
-    "downloadImage": "/assets/cards/downloads/kid-buu-066-pan-granddaughter-of-goku.webp?v=fdfe07f0beac"
+    "image": "/assets/cards/kid-buu-066-pan-granddaughter-of-goku.webp?v=33d8d3cb7256",
+    "downloadImage": "/assets/cards/downloads/kid-buu-066-pan-granddaughter-of-goku.webp?v=f0ba29c34550"
   },
   {
     "id": "kid-buu-067-poof",
@@ -38935,8 +38935,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-067-poof.webp?v=86a27c0888df",
-    "downloadImage": "/assets/cards/downloads/kid-buu-067-poof.webp?v=d4c5af6f044a"
+    "image": "/assets/cards/kid-buu-067-poof.webp?v=99bc38ebc240",
+    "downloadImage": "/assets/cards/downloads/kid-buu-067-poof.webp?v=71f83e829f01"
   },
   {
     "id": "kid-buu-068-power-headbutt",
@@ -38953,8 +38953,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-068-power-headbutt.webp?v=ad0e05e5079b",
-    "downloadImage": "/assets/cards/downloads/kid-buu-068-power-headbutt.webp?v=94e03731590e"
+    "image": "/assets/cards/kid-buu-068-power-headbutt.webp?v=ed626ca7b1d3",
+    "downloadImage": "/assets/cards/downloads/kid-buu-068-power-headbutt.webp?v=2a253a947882"
   },
   {
     "id": "kid-buu-069-provoke-drill",
@@ -38972,8 +38972,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "If both players have Provoke Drill in play and one player has Piccolo, the Trained Level 1 (Android Saga #119) as Main Personality, his personality power can still be used but has no effect.",
-    "image": "/assets/cards/kid-buu-069-provoke-drill.webp?v=82c756329fac",
-    "downloadImage": "/assets/cards/downloads/kid-buu-069-provoke-drill.webp?v=5d02c9070259"
+    "image": "/assets/cards/kid-buu-069-provoke-drill.webp?v=7b66d6f3b8d3",
+    "downloadImage": "/assets/cards/downloads/kid-buu-069-provoke-drill.webp?v=a26a062ee9b6"
   },
   {
     "id": "kid-buu-070-quick-teleportation-drill",
@@ -38990,8 +38990,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-070-quick-teleportation-drill.webp?v=d6f2c7336fe5",
-    "downloadImage": "/assets/cards/downloads/kid-buu-070-quick-teleportation-drill.webp?v=767dcb4a4b52"
+    "image": "/assets/cards/kid-buu-070-quick-teleportation-drill.webp?v=97a6a95bdd8f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-070-quick-teleportation-drill.webp?v=44ead27cbaa0"
   },
   {
     "id": "kid-buu-071-recoome-s-vogue-drill",
@@ -39008,8 +39008,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-071-recoome-s-vogue-drill.webp?v=4a1e50223a9d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-071-recoome-s-vogue-drill.webp?v=d2d624d9c019"
+    "image": "/assets/cards/kid-buu-071-recoome-s-vogue-drill.webp?v=0c2d45088685",
+    "downloadImage": "/assets/cards/downloads/kid-buu-071-recoome-s-vogue-drill.webp?v=7a492899601a"
   },
   {
     "id": "kid-buu-072-red-aerial-force",
@@ -39026,8 +39026,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-072-red-aerial-force.webp?v=93468bbbda3d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-072-red-aerial-force.webp?v=bfda6e830bd4"
+    "image": "/assets/cards/kid-buu-072-red-aerial-force.webp?v=f72fa7a01c09",
+    "downloadImage": "/assets/cards/downloads/kid-buu-072-red-aerial-force.webp?v=ee09903f64ed"
   },
   {
     "id": "kid-buu-073-red-annihilation",
@@ -39044,8 +39044,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-073-red-annihilation.webp?v=c443a1df447a",
-    "downloadImage": "/assets/cards/downloads/kid-buu-073-red-annihilation.webp?v=22d38c0a6000"
+    "image": "/assets/cards/kid-buu-073-red-annihilation.webp?v=03ce948cfe7c",
+    "downloadImage": "/assets/cards/downloads/kid-buu-073-red-annihilation.webp?v=732b33debd27"
   },
   {
     "id": "kid-buu-074-red-clap",
@@ -39062,8 +39062,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-074-red-clap.webp?v=6f8c9e3186f7",
-    "downloadImage": "/assets/cards/downloads/kid-buu-074-red-clap.webp?v=2f0b030d2d92"
+    "image": "/assets/cards/kid-buu-074-red-clap.webp?v=07a546ee7b6a",
+    "downloadImage": "/assets/cards/downloads/kid-buu-074-red-clap.webp?v=362816b8e92c"
   },
   {
     "id": "kid-buu-075-red-elbow-drop",
@@ -39080,8 +39080,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-075-red-elbow-drop.webp?v=a6c07b61f3c2",
-    "downloadImage": "/assets/cards/downloads/kid-buu-075-red-elbow-drop.webp?v=315e9cde9574"
+    "image": "/assets/cards/kid-buu-075-red-elbow-drop.webp?v=6a7098a2f323",
+    "downloadImage": "/assets/cards/downloads/kid-buu-075-red-elbow-drop.webp?v=9070b38a7680"
   },
   {
     "id": "kid-buu-076-red-power-slam",
@@ -39099,8 +39099,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "You cannot choose Personality cards out of your opponent's Sensei Deck. You cannot choose a card whose requirements you cannot fulfill.",
-    "image": "/assets/cards/kid-buu-076-red-power-slam.webp?v=83b0028c447c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-076-red-power-slam.webp?v=bb45bba86f03"
+    "image": "/assets/cards/kid-buu-076-red-power-slam.webp?v=4b557639b783",
+    "downloadImage": "/assets/cards/downloads/kid-buu-076-red-power-slam.webp?v=82caf58eddac"
   },
   {
     "id": "kid-buu-077-red-sword-cleave",
@@ -39118,8 +39118,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Your Red Style attacks gain Sword at the end of their titles while being played and used.",
-    "image": "/assets/cards/kid-buu-077-red-sword-cleave.webp?v=3523b25ba348",
-    "downloadImage": "/assets/cards/downloads/kid-buu-077-red-sword-cleave.webp?v=6bee3343a8de"
+    "image": "/assets/cards/kid-buu-077-red-sword-cleave.webp?v=48efeb95154e",
+    "downloadImage": "/assets/cards/downloads/kid-buu-077-red-sword-cleave.webp?v=f8289c28724d"
   },
   {
     "id": "kid-buu-078-red-thunder-clap",
@@ -39136,8 +39136,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-078-red-thunder-clap.webp?v=c58e25c8645b",
-    "downloadImage": "/assets/cards/downloads/kid-buu-078-red-thunder-clap.webp?v=298d1a312985"
+    "image": "/assets/cards/kid-buu-078-red-thunder-clap.webp?v=a5ca9be7bf4f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-078-red-thunder-clap.webp?v=8b0665684b36"
   },
   {
     "id": "kid-buu-079-saiyan-brace",
@@ -39154,8 +39154,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-079-saiyan-brace.webp?v=40993316d0f3",
-    "downloadImage": "/assets/cards/downloads/kid-buu-079-saiyan-brace.webp?v=98f28e985771"
+    "image": "/assets/cards/kid-buu-079-saiyan-brace.webp?v=2687852a1a46",
+    "downloadImage": "/assets/cards/downloads/kid-buu-079-saiyan-brace.webp?v=3af7984c24fd"
   },
   {
     "id": "kid-buu-080-saiyan-desperation",
@@ -39172,8 +39172,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-080-saiyan-desperation.webp?v=20c1574a31fb",
-    "downloadImage": "/assets/cards/downloads/kid-buu-080-saiyan-desperation.webp?v=7b7783e601e9"
+    "image": "/assets/cards/kid-buu-080-saiyan-desperation.webp?v=d99c9687cd91",
+    "downloadImage": "/assets/cards/downloads/kid-buu-080-saiyan-desperation.webp?v=2969d38488af"
   },
   {
     "id": "kid-buu-081-saiyan-energy-bullet",
@@ -39190,8 +39190,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-081-saiyan-energy-bullet.webp?v=47fd404ec22d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-081-saiyan-energy-bullet.webp?v=6a0361434158"
+    "image": "/assets/cards/kid-buu-081-saiyan-energy-bullet.webp?v=26f60efedbfb",
+    "downloadImage": "/assets/cards/downloads/kid-buu-081-saiyan-energy-bullet.webp?v=0289f1bd6b56"
   },
   {
     "id": "kid-buu-082-saiyan-jeering-drill",
@@ -39208,8 +39208,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-082-saiyan-jeering-drill.webp?v=8ca31cf93ae2",
-    "downloadImage": "/assets/cards/downloads/kid-buu-082-saiyan-jeering-drill.webp?v=4b222ffa0726"
+    "image": "/assets/cards/kid-buu-082-saiyan-jeering-drill.webp?v=298a6888c1ed",
+    "downloadImage": "/assets/cards/downloads/kid-buu-082-saiyan-jeering-drill.webp?v=bcef0d08fa2e"
   },
   {
     "id": "kid-buu-083-saiyan-youth-bruise",
@@ -39226,8 +39226,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-083-saiyan-youth-bruise.webp?v=fc43331df710",
-    "downloadImage": "/assets/cards/downloads/kid-buu-083-saiyan-youth-bruise.webp?v=ccb8f28da001"
+    "image": "/assets/cards/kid-buu-083-saiyan-youth-bruise.webp?v=4254902bc9cc",
+    "downloadImage": "/assets/cards/downloads/kid-buu-083-saiyan-youth-bruise.webp?v=2c1ce745b5d2"
   },
   {
     "id": "kid-buu-084-ultimate-defense",
@@ -39244,8 +39244,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-084-ultimate-defense.webp?v=229cd8196ca1",
-    "downloadImage": "/assets/cards/downloads/kid-buu-084-ultimate-defense.webp?v=16c7e9aa47a3"
+    "image": "/assets/cards/kid-buu-084-ultimate-defense.webp?v=125006a6ffa2",
+    "downloadImage": "/assets/cards/downloads/kid-buu-084-ultimate-defense.webp?v=c0b6f6e77348"
   },
   {
     "id": "kid-buu-085-ultra-uppercut",
@@ -39262,8 +39262,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-085-ultra-uppercut.webp?v=e959accce588",
-    "downloadImage": "/assets/cards/downloads/kid-buu-085-ultra-uppercut.webp?v=34a1bd7d4fa6"
+    "image": "/assets/cards/kid-buu-085-ultra-uppercut.webp?v=db6143a4cd29",
+    "downloadImage": "/assets/cards/downloads/kid-buu-085-ultra-uppercut.webp?v=e89ec4da670a"
   },
   {
     "id": "kid-buu-086-uub",
@@ -39296,8 +39296,8 @@ export const catalog = [
       400000,
       0
     ],
-    "image": "/assets/cards/kid-buu-086-uub.webp?v=cca76b09ced4",
-    "downloadImage": "/assets/cards/downloads/kid-buu-086-uub.webp?v=65f242602faf"
+    "image": "/assets/cards/kid-buu-086-uub.webp?v=b48294569771",
+    "downloadImage": "/assets/cards/downloads/kid-buu-086-uub.webp?v=b40c67cdc647"
   },
   {
     "id": "kid-buu-087-uub-the-quick-learner",
@@ -39330,8 +39330,8 @@ export const catalog = [
       1200000,
       0
     ],
-    "image": "/assets/cards/kid-buu-087-uub-the-quick-learner.webp?v=7e0a9249c083",
-    "downloadImage": "/assets/cards/downloads/kid-buu-087-uub-the-quick-learner.webp?v=4535cfd91f13"
+    "image": "/assets/cards/kid-buu-087-uub-the-quick-learner.webp?v=d8a7212e6bfc",
+    "downloadImage": "/assets/cards/downloads/kid-buu-087-uub-the-quick-learner.webp?v=ada6e0b7d3bc"
   },
   {
     "id": "kid-buu-088-vegeta-s-temper",
@@ -39348,8 +39348,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-088-vegeta-s-temper.webp?v=4183955154cb",
-    "downloadImage": "/assets/cards/downloads/kid-buu-088-vegeta-s-temper.webp?v=2a7920f8695d"
+    "image": "/assets/cards/kid-buu-088-vegeta-s-temper.webp?v=af1e71aa4bf2",
+    "downloadImage": "/assets/cards/downloads/kid-buu-088-vegeta-s-temper.webp?v=632c99c5cdb1"
   },
   {
     "id": "kid-buu-089-videl-the-heroic",
@@ -39382,8 +39382,8 @@ export const catalog = [
       23000,
       0
     ],
-    "image": "/assets/cards/kid-buu-089-videl-the-heroic.webp?v=c913f12d2f5a",
-    "downloadImage": "/assets/cards/downloads/kid-buu-089-videl-the-heroic.webp?v=4ba9a556ac17"
+    "image": "/assets/cards/kid-buu-089-videl-the-heroic.webp?v=9d380a721da0",
+    "downloadImage": "/assets/cards/downloads/kid-buu-089-videl-the-heroic.webp?v=5f7ec8127829"
   },
   {
     "id": "kid-buu-090-welcome-home-drill",
@@ -39400,8 +39400,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-090-welcome-home-drill.webp?v=fa2e39d49669",
-    "downloadImage": "/assets/cards/downloads/kid-buu-090-welcome-home-drill.webp?v=0b73aef3cbdf"
+    "image": "/assets/cards/kid-buu-090-welcome-home-drill.webp?v=af8d779871ca",
+    "downloadImage": "/assets/cards/downloads/kid-buu-090-welcome-home-drill.webp?v=d1c9f68a13dc"
   },
   {
     "id": "kid-buu-091-yajirobe-retired",
@@ -39434,8 +39434,8 @@ export const catalog = [
       100,
       0
     ],
-    "image": "/assets/cards/kid-buu-091-yajirobe-retired.webp?v=a37e8d634b3c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-091-yajirobe-retired.webp?v=f61a9369999a"
+    "image": "/assets/cards/kid-buu-091-yajirobe-retired.webp?v=1c90ecbdf11b",
+    "downloadImage": "/assets/cards/downloads/kid-buu-091-yajirobe-retired.webp?v=e4c812e8e72f"
   },
   {
     "id": "kid-buu-092-yamcha-the-single",
@@ -39468,8 +39468,8 @@ export const catalog = [
       600000,
       0
     ],
-    "image": "/assets/cards/kid-buu-092-yamcha-the-single.webp?v=2c895ea54929",
-    "downloadImage": "/assets/cards/downloads/kid-buu-092-yamcha-the-single.webp?v=ddd19ce084f2"
+    "image": "/assets/cards/kid-buu-092-yamcha-the-single.webp?v=27d95cc8ef73",
+    "downloadImage": "/assets/cards/downloads/kid-buu-092-yamcha-the-single.webp?v=46f9f089df18"
   },
   {
     "id": "kid-buu-093-alternate-namek-dragon-ball-6",
@@ -39486,8 +39486,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=b3289e612c01",
-    "downloadImage": "/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=61e2c963d5e6"
+    "image": "/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=07c20c4d4db1",
+    "downloadImage": "/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=16469103b12c"
   },
   {
     "id": "kid-buu-094-alternate-namek-dragon-ball-7",
@@ -39504,8 +39504,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-094-alternate-namek-dragon-ball-7.webp?v=d3c6f91bce73",
-    "downloadImage": "/assets/cards/downloads/kid-buu-094-alternate-namek-dragon-ball-7.webp?v=168376d9514d"
+    "image": "/assets/cards/kid-buu-094-alternate-namek-dragon-ball-7.webp?v=e71bd2c7466f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-094-alternate-namek-dragon-ball-7.webp?v=bfe154bc71a8"
   },
   {
     "id": "kid-buu-095-black-chaos-detonation",
@@ -39522,8 +39522,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-095-black-chaos-detonation.webp?v=393f23f9258f",
-    "downloadImage": "/assets/cards/downloads/kid-buu-095-black-chaos-detonation.webp?v=98a969edcb9f"
+    "image": "/assets/cards/kid-buu-095-black-chaos-detonation.webp?v=a6637fccbff1",
+    "downloadImage": "/assets/cards/downloads/kid-buu-095-black-chaos-detonation.webp?v=8587ef01a4e6"
   },
   {
     "id": "kid-buu-096-black-disarray-drill",
@@ -39541,8 +39541,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Sensei Deck only. When your opponent would discard any number of card(s) from his hand because of your card effects, the cards are discarded at random instead.",
-    "image": "/assets/cards/kid-buu-096-black-disarray-drill.webp?v=e19c77760c7b",
-    "downloadImage": "/assets/cards/downloads/kid-buu-096-black-disarray-drill.webp?v=f63b347e67fd"
+    "image": "/assets/cards/kid-buu-096-black-disarray-drill.webp?v=e5bbd7b42e67",
+    "downloadImage": "/assets/cards/downloads/kid-buu-096-black-disarray-drill.webp?v=326cc13e77f2"
   },
   {
     "id": "kid-buu-097-black-drop-kick",
@@ -39559,8 +39559,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-097-black-drop-kick.webp?v=1baf8b4005ad",
-    "downloadImage": "/assets/cards/downloads/kid-buu-097-black-drop-kick.webp?v=64bf7dfeb3ab"
+    "image": "/assets/cards/kid-buu-097-black-drop-kick.webp?v=3a998a9b990d",
+    "downloadImage": "/assets/cards/downloads/kid-buu-097-black-drop-kick.webp?v=35d2a1157454"
   },
   {
     "id": "kid-buu-098-black-swerve",
@@ -39577,8 +39577,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-098-black-swerve.webp?v=5b7a336cf819",
-    "downloadImage": "/assets/cards/downloads/kid-buu-098-black-swerve.webp?v=eb20435b7a37"
+    "image": "/assets/cards/kid-buu-098-black-swerve.webp?v=c9eba0d5a973",
+    "downloadImage": "/assets/cards/downloads/kid-buu-098-black-swerve.webp?v=05b5e9e615bf"
   },
   {
     "id": "kid-buu-099-blue-reverse",
@@ -39595,8 +39595,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-099-blue-reverse.webp?v=47ae68d445a4",
-    "downloadImage": "/assets/cards/downloads/kid-buu-099-blue-reverse.webp?v=2f81cfb00982"
+    "image": "/assets/cards/kid-buu-099-blue-reverse.webp?v=12cd8fbc6347",
+    "downloadImage": "/assets/cards/downloads/kid-buu-099-blue-reverse.webp?v=77dc05155ff5"
   },
   {
     "id": "kid-buu-100-fond-memories",
@@ -39614,8 +39614,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "You cannot get a Fusion personality card or any personality cards used for Fusions with Fond Memories.",
-    "image": "/assets/cards/kid-buu-100-fond-memories.webp?v=213ec7020fe7",
-    "downloadImage": "/assets/cards/downloads/kid-buu-100-fond-memories.webp?v=0d7454e55cda"
+    "image": "/assets/cards/kid-buu-100-fond-memories.webp?v=619bb3cd1ba3",
+    "downloadImage": "/assets/cards/downloads/kid-buu-100-fond-memories.webp?v=b370f69742eb"
   },
   {
     "id": "kid-buu-101-gohan-the-bookworm",
@@ -39648,8 +39648,8 @@ export const catalog = [
       825000,
       0
     ],
-    "image": "/assets/cards/kid-buu-101-gohan-the-bookworm.webp?v=f901ddf6b78a",
-    "downloadImage": "/assets/cards/downloads/kid-buu-101-gohan-the-bookworm.webp?v=fb51da8895c8"
+    "image": "/assets/cards/kid-buu-101-gohan-the-bookworm.webp?v=2c08fdb9d21d",
+    "downloadImage": "/assets/cards/downloads/kid-buu-101-gohan-the-bookworm.webp?v=ab46523a6a54"
   },
   {
     "id": "kid-buu-102-goku-sensei",
@@ -39667,8 +39667,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "senseiDeckSize": 10,
-    "image": "/assets/cards/kid-buu-102-goku-sensei.webp?v=511772d8cbe1",
-    "downloadImage": "/assets/cards/downloads/kid-buu-102-goku-sensei.webp?v=3a873d12df9b"
+    "image": "/assets/cards/kid-buu-102-goku-sensei.webp?v=3dc674a3a420",
+    "downloadImage": "/assets/cards/downloads/kid-buu-102-goku-sensei.webp?v=3d4a58741b7f"
   },
   {
     "id": "kid-buu-103-hercule-s-dream-sequence",
@@ -39685,8 +39685,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-103-hercule-s-dream-sequence.webp?v=297bdcfb8a8d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-103-hercule-s-dream-sequence.webp?v=d90443e39aa8"
+    "image": "/assets/cards/kid-buu-103-hercule-s-dream-sequence.webp?v=95fee6e30224",
+    "downloadImage": "/assets/cards/downloads/kid-buu-103-hercule-s-dream-sequence.webp?v=631b316cc26e"
   },
   {
     "id": "kid-buu-104-king-kai-earth-s-mentor",
@@ -39734,8 +39734,8 @@ export const catalog = [
       "Z"
     ],
     "maxStages": 10,
-    "image": "/assets/cards/kid-buu-104-king-kai-earth-s-mentor.webp?v=8bc7eb91504b",
-    "downloadImage": "/assets/cards/downloads/kid-buu-104-king-kai-earth-s-mentor.webp?v=754a9d952742"
+    "image": "/assets/cards/kid-buu-104-king-kai-earth-s-mentor.webp?v=5af92fdf3a2d",
+    "downloadImage": "/assets/cards/downloads/kid-buu-104-king-kai-earth-s-mentor.webp?v=1839dd18e89d"
   },
   {
     "id": "kid-buu-105-kid-buu-majin-buu",
@@ -39768,8 +39768,8 @@ export const catalog = [
       10999999,
       0
     ],
-    "image": "/assets/cards/kid-buu-105-kid-buu-majin-buu.webp?v=1b6a47564b79",
-    "downloadImage": "/assets/cards/downloads/kid-buu-105-kid-buu-majin-buu.webp?v=d7ebb188de43"
+    "image": "/assets/cards/kid-buu-105-kid-buu-majin-buu.webp?v=c8a1254f7f78",
+    "downloadImage": "/assets/cards/downloads/kid-buu-105-kid-buu-majin-buu.webp?v=c664fdee7e35"
   },
   {
     "id": "kid-buu-106-kid-buu-majin-buu",
@@ -39802,8 +39802,8 @@ export const catalog = [
       8250000,
       0
     ],
-    "image": "/assets/cards/kid-buu-106-kid-buu-majin-buu.webp?v=0e27a8a077f8",
-    "downloadImage": "/assets/cards/downloads/kid-buu-106-kid-buu-majin-buu.webp?v=6c548c3cea83"
+    "image": "/assets/cards/kid-buu-106-kid-buu-majin-buu.webp?v=b6e79d21621e",
+    "downloadImage": "/assets/cards/downloads/kid-buu-106-kid-buu-majin-buu.webp?v=a55ff4ce0bff"
   },
   {
     "id": "kid-buu-107-kid-buu-s-prepped-crash",
@@ -39820,8 +39820,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-107-kid-buu-s-prepped-crash.webp?v=8f6a2c99e94c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-107-kid-buu-s-prepped-crash.webp?v=6e56dd9ed64f"
+    "image": "/assets/cards/kid-buu-107-kid-buu-s-prepped-crash.webp?v=66c89c443580",
+    "downloadImage": "/assets/cards/downloads/kid-buu-107-kid-buu-s-prepped-crash.webp?v=8a89b7e4e3b1"
   },
   {
     "id": "kid-buu-108-orange-head-mash",
@@ -39838,8 +39838,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-108-orange-head-mash.webp?v=e76bbd11196c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-108-orange-head-mash.webp?v=a8b2ad8adcc7"
+    "image": "/assets/cards/kid-buu-108-orange-head-mash.webp?v=90dffd8ee806",
+    "downloadImage": "/assets/cards/downloads/kid-buu-108-orange-head-mash.webp?v=0869fa06681c"
   },
   {
     "id": "kid-buu-109-orange-intense-power",
@@ -39857,8 +39857,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Expanded CRD Restricted list adds Limit 1 per deck. Orange Intense Power erratum adds Remove from game after use, modernized as Banish after use.",
-    "image": "/assets/cards/kid-buu-109-orange-intense-power.webp?v=dd9b28bbbc5c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-109-orange-intense-power.webp?v=c737de3a2ab0"
+    "image": "/assets/cards/kid-buu-109-orange-intense-power.webp?v=cfa3b18cbb76",
+    "downloadImage": "/assets/cards/downloads/kid-buu-109-orange-intense-power.webp?v=8e937b293423"
   },
   {
     "id": "kid-buu-110-orange-ki-assailment",
@@ -39875,8 +39875,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-110-orange-ki-assailment.webp?v=ad0aef96cbde",
-    "downloadImage": "/assets/cards/downloads/kid-buu-110-orange-ki-assailment.webp?v=b2487f811e8c"
+    "image": "/assets/cards/kid-buu-110-orange-ki-assailment.webp?v=193326f3d44b",
+    "downloadImage": "/assets/cards/downloads/kid-buu-110-orange-ki-assailment.webp?v=0bdde7fc4354"
   },
   {
     "id": "kid-buu-111-orange-massacre",
@@ -39893,8 +39893,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-111-orange-massacre.webp?v=4a979b0e09ee",
-    "downloadImage": "/assets/cards/downloads/kid-buu-111-orange-massacre.webp?v=783150b1c423"
+    "image": "/assets/cards/kid-buu-111-orange-massacre.webp?v=fd52566947a3",
+    "downloadImage": "/assets/cards/downloads/kid-buu-111-orange-massacre.webp?v=783f0304830b"
   },
   {
     "id": "kid-buu-112-red-axe-heel-kick",
@@ -39911,8 +39911,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-112-red-axe-heel-kick.webp?v=e2fb319dae55",
-    "downloadImage": "/assets/cards/downloads/kid-buu-112-red-axe-heel-kick.webp?v=8c2d159133a1"
+    "image": "/assets/cards/kid-buu-112-red-axe-heel-kick.webp?v=25834d6254d8",
+    "downloadImage": "/assets/cards/downloads/kid-buu-112-red-axe-heel-kick.webp?v=64ee22c8e494"
   },
   {
     "id": "kid-buu-113-red-hunger-drill",
@@ -39929,8 +39929,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-113-red-hunger-drill.webp?v=4b7dae1d0c2e",
-    "downloadImage": "/assets/cards/downloads/kid-buu-113-red-hunger-drill.webp?v=3a2e23695087"
+    "image": "/assets/cards/kid-buu-113-red-hunger-drill.webp?v=a239fd93d331",
+    "downloadImage": "/assets/cards/downloads/kid-buu-113-red-hunger-drill.webp?v=941634b6ad7a"
   },
   {
     "id": "kid-buu-114-red-left-bolt",
@@ -39947,8 +39947,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-114-red-left-bolt.webp?v=b21ffe09d89d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-114-red-left-bolt.webp?v=13e186c37eb4"
+    "image": "/assets/cards/kid-buu-114-red-left-bolt.webp?v=263ec25cda8a",
+    "downloadImage": "/assets/cards/downloads/kid-buu-114-red-left-bolt.webp?v=441459ea2c47"
   },
   {
     "id": "kid-buu-115-red-voltage-missile",
@@ -39965,8 +39965,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-115-red-voltage-missile.webp?v=7abdbb2d7eba",
-    "downloadImage": "/assets/cards/downloads/kid-buu-115-red-voltage-missile.webp?v=3f52028e147d"
+    "image": "/assets/cards/kid-buu-115-red-voltage-missile.webp?v=cb45de1910be",
+    "downloadImage": "/assets/cards/downloads/kid-buu-115-red-voltage-missile.webp?v=d6315d3a4679"
   },
   {
     "id": "kid-buu-116-saiyan-acute-rapid-slam",
@@ -39983,8 +39983,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-116-saiyan-acute-rapid-slam.webp?v=42b1c5b2236c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-116-saiyan-acute-rapid-slam.webp?v=eaf76927f8e2"
+    "image": "/assets/cards/kid-buu-116-saiyan-acute-rapid-slam.webp?v=8748799b3deb",
+    "downloadImage": "/assets/cards/downloads/kid-buu-116-saiyan-acute-rapid-slam.webp?v=bddf819e3423"
   },
   {
     "id": "kid-buu-117-saiyan-beef",
@@ -40001,8 +40001,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-117-saiyan-beef.webp?v=134f85ded841",
-    "downloadImage": "/assets/cards/downloads/kid-buu-117-saiyan-beef.webp?v=0fe17b4fd6d1"
+    "image": "/assets/cards/kid-buu-117-saiyan-beef.webp?v=bd6e833b1c86",
+    "downloadImage": "/assets/cards/downloads/kid-buu-117-saiyan-beef.webp?v=e9bb4022439f"
   },
   {
     "id": "kid-buu-118-saiyan-handstand",
@@ -40019,8 +40019,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-118-saiyan-handstand.webp?v=411579fc099f",
-    "downloadImage": "/assets/cards/downloads/kid-buu-118-saiyan-handstand.webp?v=291929fbbc62"
+    "image": "/assets/cards/kid-buu-118-saiyan-handstand.webp?v=a368813e7ce0",
+    "downloadImage": "/assets/cards/downloads/kid-buu-118-saiyan-handstand.webp?v=39ddbe25fc70"
   },
   {
     "id": "kid-buu-119-saiyan-lurch",
@@ -40037,8 +40037,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-119-saiyan-lurch.webp?v=dc5f9748df43",
-    "downloadImage": "/assets/cards/downloads/kid-buu-119-saiyan-lurch.webp?v=8cdca82a95e0"
+    "image": "/assets/cards/kid-buu-119-saiyan-lurch.webp?v=603c40afcc14",
+    "downloadImage": "/assets/cards/downloads/kid-buu-119-saiyan-lurch.webp?v=c61a0bcebda3"
   },
   {
     "id": "kid-buu-120-intense-observation-drill",
@@ -40055,8 +40055,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-120-intense-observation-drill.webp?v=044ee792a1ac",
-    "downloadImage": "/assets/cards/downloads/kid-buu-120-intense-observation-drill.webp?v=1eb77aefa038"
+    "image": "/assets/cards/kid-buu-120-intense-observation-drill.webp?v=0be4e6294050",
+    "downloadImage": "/assets/cards/downloads/kid-buu-120-intense-observation-drill.webp?v=3412a66e3495"
   },
   {
     "id": "kid-buu-121-uub-enraged",
@@ -40089,8 +40089,8 @@ export const catalog = [
       1750000,
       0
     ],
-    "image": "/assets/cards/kid-buu-121-uub-enraged.webp?v=604878c51e67",
-    "downloadImage": "/assets/cards/downloads/kid-buu-121-uub-enraged.webp?v=ead1da8a3a7e"
+    "image": "/assets/cards/kid-buu-121-uub-enraged.webp?v=87c96df7636b",
+    "downloadImage": "/assets/cards/downloads/kid-buu-121-uub-enraged.webp?v=1460b92e5263"
   },
   {
     "id": "kid-buu-122-vegeta-settled-down",
@@ -40124,8 +40124,8 @@ export const catalog = [
       0
     ],
     "crd": "Replaced old Event lock with opponent discarding top 4 Life Deck cards when playing an Event; retained +2 life damage.",
-    "image": "/assets/cards/kid-buu-122-vegeta-settled-down.webp?v=a7295eab3850",
-    "downloadImage": "/assets/cards/downloads/kid-buu-122-vegeta-settled-down.webp?v=d34a7df8b749"
+    "image": "/assets/cards/kid-buu-122-vegeta-settled-down.webp?v=24f21a728a7c",
+    "downloadImage": "/assets/cards/downloads/kid-buu-122-vegeta-settled-down.webp?v=eae19673eefe"
   },
   {
     "id": "kid-buu-123-vile-energy",
@@ -40143,8 +40143,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Drill search requires opponent to control more Drills; stop at equal count or no playable Drills. Original card category is Combat (modern Event).",
-    "image": "/assets/cards/kid-buu-123-vile-energy.webp?v=7a7791698b15",
-    "downloadImage": "/assets/cards/downloads/kid-buu-123-vile-energy.webp?v=5bc3db35ff0f"
+    "image": "/assets/cards/kid-buu-123-vile-energy.webp?v=c974e968b4c2",
+    "downloadImage": "/assets/cards/downloads/kid-buu-123-vile-energy.webp?v=3bcdfa12d944"
   },
   {
     "id": "kid-buu-124-earth-s-spirit-bomb",
@@ -40161,8 +40161,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-124-earth-s-spirit-bomb.webp?v=8f697de85357",
-    "downloadImage": "/assets/cards/downloads/kid-buu-124-earth-s-spirit-bomb.webp?v=baa12b8c02e1"
+    "image": "/assets/cards/kid-buu-124-earth-s-spirit-bomb.webp?v=525dad3163ce",
+    "downloadImage": "/assets/cards/downloads/kid-buu-124-earth-s-spirit-bomb.webp?v=8f0a0fc41b12"
   },
   {
     "id": "kid-buu-125-piccolo-sensei",
@@ -40180,8 +40180,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "senseiDeckSize": 6,
-    "image": "/assets/cards/kid-buu-125-piccolo-sensei.webp?v=4a5f5203d884",
-    "downloadImage": "/assets/cards/downloads/kid-buu-125-piccolo-sensei.webp?v=19679878b51e"
+    "image": "/assets/cards/kid-buu-125-piccolo-sensei.webp?v=da2762ed9e65",
+    "downloadImage": "/assets/cards/downloads/kid-buu-125-piccolo-sensei.webp?v=f770ebd7182b"
   },
   {
     "id": "kid-buu-p1-majin-buu-s-wail",
@@ -40199,8 +40199,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p1-majin-buu-s-wail.webp?v=a9c196f3709d",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p1-majin-buu-s-wail.webp?v=d62dd6c59dc1"
+    "image": "/assets/cards/kid-buu-p1-majin-buu-s-wail.webp?v=b5454dcf054a",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p1-majin-buu-s-wail.webp?v=d046ae1f516e"
   },
   {
     "id": "kid-buu-p2-vegeta-s-outrage",
@@ -40218,8 +40218,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p2-vegeta-s-outrage.webp?v=a676cbf52552",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p2-vegeta-s-outrage.webp?v=bad5189f9144"
+    "image": "/assets/cards/kid-buu-p2-vegeta-s-outrage.webp?v=b2dc6e29489f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p2-vegeta-s-outrage.webp?v=6fff56b32476"
   },
   {
     "id": "kid-buu-p3-punishing-uppercut",
@@ -40237,8 +40237,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p3-punishing-uppercut.webp?v=45da64c02847",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p3-punishing-uppercut.webp?v=e5058bbb32f8"
+    "image": "/assets/cards/kid-buu-p3-punishing-uppercut.webp?v=595509a1d631",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p3-punishing-uppercut.webp?v=6188a602ee10"
   },
   {
     "id": "kid-buu-p4-goku-s-hurdle-blast",
@@ -40256,8 +40256,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p4-goku-s-hurdle-blast.webp?v=299c405814bf",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p4-goku-s-hurdle-blast.webp?v=0c2e29c3984e"
+    "image": "/assets/cards/kid-buu-p4-goku-s-hurdle-blast.webp?v=ae4a5107fabe",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p4-goku-s-hurdle-blast.webp?v=0db707232f65"
   },
   {
     "id": "kid-buu-p5-sudden-impact",
@@ -40275,8 +40275,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p5-sudden-impact.webp?v=c1858de6cb2c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p5-sudden-impact.webp?v=b558fcc1dfec"
+    "image": "/assets/cards/kid-buu-p5-sudden-impact.webp?v=fde5c642effd",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p5-sudden-impact.webp?v=ad06794d4ac2"
   },
   {
     "id": "kid-buu-p6-hercule-s-amazing-techniques",
@@ -40295,8 +40295,8 @@ export const catalog = [
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
     "crd": "Expanded CRD Restricted list adds Limit 1 per deck.",
-    "image": "/assets/cards/kid-buu-p6-hercule-s-amazing-techniques.webp?v=7dddb5e6a2d2",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p6-hercule-s-amazing-techniques.webp?v=a8c78b51f742"
+    "image": "/assets/cards/kid-buu-p6-hercule-s-amazing-techniques.webp?v=1a91a88c95ba",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p6-hercule-s-amazing-techniques.webp?v=75185360c78f"
   },
   {
     "id": "kid-buu-p7-porunga-s-approval",
@@ -40314,8 +40314,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p7-porunga-s-approval.webp?v=a0c8ce0649a2",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p7-porunga-s-approval.webp?v=838ad2243067"
+    "image": "/assets/cards/kid-buu-p7-porunga-s-approval.webp?v=2e59cdd672eb",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p7-porunga-s-approval.webp?v=bda0f32c6d53"
   },
   {
     "id": "kid-buu-p8-uub-s-crushing-dive",
@@ -40333,8 +40333,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p8-uub-s-crushing-dive.webp?v=eb9e2df30056",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p8-uub-s-crushing-dive.webp?v=7640f1312337"
+    "image": "/assets/cards/kid-buu-p8-uub-s-crushing-dive.webp?v=6eb1275fc6bc",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p8-uub-s-crushing-dive.webp?v=3b30782ef79f"
   },
   {
     "id": "kid-buu-p9-master-roshi-s-scouting-drill",
@@ -40352,8 +40352,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p9-master-roshi-s-scouting-drill.webp?v=ecfa19e05c05",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p9-master-roshi-s-scouting-drill.webp?v=82005bdb237b"
+    "image": "/assets/cards/kid-buu-p9-master-roshi-s-scouting-drill.webp?v=d76ae9abd450",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p9-master-roshi-s-scouting-drill.webp?v=306d618b3446"
   },
   {
     "id": "kid-buu-p10-majin-buu-s-energy-detonation",
@@ -40371,8 +40371,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p10-majin-buu-s-energy-detonation.webp?v=5ea94d63aaab",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p10-majin-buu-s-energy-detonation.webp?v=11ba3d6a2a96"
+    "image": "/assets/cards/kid-buu-p10-majin-buu-s-energy-detonation.webp?v=2a5d4bb9e9dc",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p10-majin-buu-s-energy-detonation.webp?v=991df32c4236"
   },
   {
     "id": "kid-buu-pre1-trunks-aerial-kick",
@@ -40509,5 +40509,1143 @@ export const catalog = [
     "promoCategory": "GT Previews",
     "image": "/assets/cards/kid-buu-pre6-the-might-of-shenron.webp?v=a23d8bca3689",
     "downloadImage": "/assets/cards/downloads/kid-buu-pre6-the-might-of-shenron.webp?v=d52006b7a097"
+  },
+  {
+    "id": "burger-king-01-gokus-attack",
+    "name": "Goku's Attack",
+    "number": "BK1",
+    "set": "Burger King",
+    "subset": "Burger King",
+    "promoCategory": "Burger King",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: 5 life cards. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/burger-king/BK1.jpg",
+    "sourceNumber": "BK1",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/burger-king-01-gokus-attack.webp?v=b0f44f4abdb7",
+    "downloadImage": "/assets/cards/downloads/burger-king-01-gokus-attack.webp?v=5979bc1e3f05",
+    "rarityStars": 2
+  },
+  {
+    "id": "burger-king-02-gohans-anger",
+    "name": "Gohan's Anger",
+    "number": "BK2",
+    "set": "Burger King",
+    "subset": "Burger King",
+    "promoCategory": "Burger King",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "POWER: Raise your anger 2 levels. Lower each Villain's anger 1 level. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/burger-king/BK2.jpg",
+    "sourceNumber": "BK2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/burger-king-02-gohans-anger.webp?v=0c534d10ebe7",
+    "downloadImage": "/assets/cards/downloads/burger-king-02-gohans-anger.webp?v=a68840a85cb4",
+    "rarityStars": 2
+  },
+  {
+    "id": "burger-king-03-krillins-trick",
+    "name": "Krillin's Trick",
+    "number": "BK3",
+    "set": "Burger King",
+    "subset": "Burger King",
+    "promoCategory": "Burger King",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "POWER: Capture a Dragon Ball of your choice. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/burger-king/BK3.jpg",
+    "sourceNumber": "BK3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/burger-king-03-krillins-trick.webp?v=3d40d98a3d62",
+    "downloadImage": "/assets/cards/downloads/burger-king-03-krillins-trick.webp?v=0c27c3ffb581",
+    "rarityStars": 2
+  },
+  {
+    "id": "burger-king-04-piccolos-revenge",
+    "name": "Piccolo's Revenge",
+    "number": "BK4",
+    "set": "Burger King",
+    "subset": "Burger King",
+    "promoCategory": "Burger King",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/burger-king/BK4.jpg",
+    "sourceNumber": "BK4",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/burger-king-04-piccolos-revenge.webp?v=76e60953f00d",
+    "downloadImage": "/assets/cards/downloads/burger-king-04-piccolos-revenge.webp?v=1a6bbf4d9c23",
+    "rarityStars": 2
+  },
+  {
+    "id": "burger-king-05-friezas-spirit",
+    "name": "Frieza's Spirit",
+    "number": "BK5",
+    "set": "Burger King",
+    "subset": "Burger King",
+    "promoCategory": "Burger King",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "POWER: Lower each Hero's anger to 0. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/burger-king/BK5.jpg",
+    "sourceNumber": "BK5",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/burger-king-05-friezas-spirit.webp?v=09bd75fe7e8c",
+    "downloadImage": "/assets/cards/downloads/burger-king-05-friezas-spirit.webp?v=f034296c458e",
+    "rarityStars": 2
+  },
+  {
+    "id": "burger-king-06-super-saiyan-gokus-power",
+    "name": "Super Saiyan Goku's Power",
+    "number": "BK6",
+    "set": "Burger King",
+    "subset": "Burger King",
+    "promoCategory": "Burger King",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. POWER: Banish an opposing Ally of your choice. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/burger-king/BK6.jpg",
+    "sourceNumber": "BK6",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/burger-king-06-super-saiyan-gokus-power.webp?v=4dd3bad330e4",
+    "downloadImage": "/assets/cards/downloads/burger-king-06-super-saiyan-gokus-power.webp?v=2deb7e9f069b",
+    "rarityStars": 2
+  },
+  {
+    "id": "burger-king-07-vegetas-smirk",
+    "name": "Vegeta's Smirk",
+    "number": "BK7",
+    "set": "Burger King",
+    "subset": "Burger King",
+    "promoCategory": "Burger King",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. POWER: Search your Life Deck for a Dragon Ball and put it into play. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/burger-king/BK7.jpg",
+    "sourceNumber": "BK7",
+    "crd": "Expanded CRD, Restricted List and BK7 ruling. Limit 1 per deck and Banish after use.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/burger-king-07-vegetas-smirk.webp?v=c55ec4f22977",
+    "downloadImage": "/assets/cards/downloads/burger-king-07-vegetas-smirk.webp?v=107228991869",
+    "expandedLegality": "Restricted to one per deck",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-games-redemptions-01-cells-charge",
+    "name": "Cell's Charge",
+    "number": "CGR1",
+    "set": "Cell Games Redemptions",
+    "subset": "Cell Games Redemptions",
+    "promoCategory": "Cell Games Redemptions",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT +3 stages. Gain 3 stages. HIT: You may discard up to 2 cards from your hand, then immediately draw the same number of cards.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-games-redemption/CGR1.jpg",
+    "sourceNumber": "CGR1",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-games-redemptions-01-cells-charge.webp?v=a2138deadfb8",
+    "downloadImage": "/assets/cards/downloads/cell-games-redemptions-01-cells-charge.webp?v=ded01f0bd58e",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-games-redemptions-02-flashy-move",
+    "name": "Flashy Move",
+    "number": "CGR2",
+    "set": "Cell Games Redemptions",
+    "subset": "Cell Games Redemptions",
+    "promoCategory": "Cell Games Redemptions",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Tuff Enuff only. POWER: Pay 6 stages immediately after your physical attack wins the game. For that attack, 5 life cards of damage below 0 score an Overkill instead of 7.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-games-redemption/CGR2.jpg",
+    "sourceNumber": "CGR2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-games-redemptions-02-flashy-move.webp?v=3bbab823cfed",
+    "downloadImage": "/assets/cards/downloads/cell-games-redemptions-02-flashy-move.webp?v=c5b4791abffc",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-games-redemptions-03-big-man-on-campus",
+    "name": "Big Man on Campus",
+    "number": "CGR3",
+    "set": "Cell Games Redemptions",
+    "subset": "Cell Games Redemptions",
+    "promoCategory": "Cell Games Redemptions",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. POWER: If your MP's power rating exceeds your opponent's MP's, you may discard up to 2 of their Allies and up to 2 of their Setups or Drills in play.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-games-redemption/CGR3.jpg",
+    "sourceNumber": "CGR3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-games-redemptions-03-big-man-on-campus.webp?v=c8a40b79705b",
+    "downloadImage": "/assets/cards/downloads/cell-games-redemptions-03-big-man-on-campus.webp?v=9870a7cbc99f",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-games-redemptions-04-gohans-heroic-uppercut",
+    "name": "Gohan's Heroic Uppercut",
+    "number": "CGR4",
+    "set": "Cell Games Redemptions",
+    "subset": "Cell Games Redemptions",
+    "promoCategory": "Cell Games Redemptions",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT +3 stages. Against a Villain, keep this card in play to use it once more this Combat. Raise your anger 1 level. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-games-redemption/CGR4.jpg",
+    "sourceNumber": "CGR4",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-games-redemptions-04-gohans-heroic-uppercut.webp?v=af0cc10832a5",
+    "downloadImage": "/assets/cards/downloads/cell-games-redemptions-04-gohans-heroic-uppercut.webp?v=971229a492fb",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-saga-wrapper-redemptions-01-interesting-information",
+    "name": "Interesting Information",
+    "number": "CR1",
+    "set": "Cell Saga Wrapper Redemptions",
+    "subset": "Cell Saga Wrapper Redemptions",
+    "promoCategory": "Cell Saga Wrapper Redemptions",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "POWER: For the rest of the game, at the beginning of each Step, turn the top card of each Life Deck face up if it is face down. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-redemption/CR1.jpg",
+    "sourceNumber": "CR1",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-wrapper-redemptions-01-interesting-information.webp?v=a3300a119e8d",
+    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-01-interesting-information.webp?v=23ae1d5565cc",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-saga-wrapper-redemptions-02-remote-control",
+    "name": "Remote Control",
+    "number": "CR2",
+    "set": "Cell Saga Wrapper Redemptions",
+    "subset": "Cell Saga Wrapper Redemptions",
+    "promoCategory": "Cell Saga Wrapper Redemptions",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "POWER: If your opponent's MP has \"Android\" in its title, Banish the top 2 cards of their Life Deck, then discard the next 3 cards. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-redemption/CR2.jpg",
+    "sourceNumber": "CR2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-wrapper-redemptions-02-remote-control.webp?v=d24df4523bdc",
+    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-02-remote-control.webp?v=19dc45aa022d",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-saga-wrapper-redemptions-03-cells-choke-hold",
+    "name": "Cell's Choke Hold",
+    "number": "CR3",
+    "set": "Cell Saga Wrapper Redemptions",
+    "subset": "Cell Saga Wrapper Redemptions",
+    "promoCategory": "Cell Saga Wrapper Redemptions",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT stages +1 life card. HIT: Your opponent discards 2 cards from the top of their Life Deck for each card in their hand.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-redemption/CR3.jpg",
+    "sourceNumber": "CR3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp?v=ee61d27d23e5",
+    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp?v=766c1299e63a",
+    "rarityStars": 2
+  },
+  {
+    "id": "cell-saga-wrapper-redemptions-04-peekaboo",
+    "name": "Peekaboo!",
+    "number": "CR4",
+    "set": "Cell Saga Wrapper Redemptions",
+    "subset": "Cell Saga Wrapper Redemptions",
+    "promoCategory": "Cell Saga Wrapper Redemptions",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Endurance X. X is the number of Dragon Balls you control. POWER: Reveal any number of cards from your hand. Your opponent reveals the same number from their hand.",
+    "source": "https://static.zbindr.io/cards/dbz-score/cell-redemption/CR4.jpg",
+    "sourceNumber": "CR4",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-wrapper-redemptions-04-peekaboo.webp?v=463d3d7a12ff",
+    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-04-peekaboo.webp?v=420a42d829c0",
+    "rarityStars": 2
+  },
+  {
+    "id": "x-promos-01-friezas-anger-blast",
+    "name": "Frieza's Anger Blast",
+    "number": "X1",
+    "set": "X Promos",
+    "subset": "X Promos",
+    "promoCategory": "X Promos",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. If Frieza performs this and you have at least 2 anger, it is focused. This counts as a copy of \"Frieza's Irritation Grows\" while in your discard pile.",
+    "source": "https://static.zbindr.io/cards/dbz-score/x-promo/X1.jpg",
+    "sourceNumber": "X1",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/x-promos-01-friezas-anger-blast.webp?v=13daa3680cb7",
+    "downloadImage": "/assets/cards/downloads/x-promos-01-friezas-anger-blast.webp?v=10bb8b3dbfc2",
+    "rarityStars": 2
+  },
+  {
+    "id": "x-promos-02-vegetas-energy-focus",
+    "name": "Vegeta's Energy Focus",
+    "number": "X2",
+    "set": "X Promos",
+    "subset": "X Promos",
+    "promoCategory": "X Promos",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Focused energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: This personality pays no costs for energy attacks for the rest of Combat.",
+    "source": "https://static.zbindr.io/cards/dbz-score/x-promo/X2.jpg",
+    "sourceNumber": "X2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/x-promos-02-vegetas-energy-focus.webp?v=f34c4595daff",
+    "downloadImage": "/assets/cards/downloads/x-promos-02-vegetas-energy-focus.webp?v=de46e64e6d6b",
+    "rarityStars": 2
+  },
+  {
+    "id": "x-promos-03-motherly-rage",
+    "name": "Motherly Rage",
+    "number": "X3",
+    "set": "X Promos",
+    "subset": "X Promos",
+    "promoCategory": "X Promos",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Chi-Chi only. POWER: Discard all of your opponent's Setups and Drills in play. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/x-promo/X3.jpg",
+    "sourceNumber": "X3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/x-promos-03-motherly-rage.webp?v=ec600f01cecb",
+    "downloadImage": "/assets/cards/downloads/x-promos-03-motherly-rage.webp?v=047d9a8fca5a",
+    "rarityStars": 2
+  },
+  {
+    "id": "x-promos-04-body-slam",
+    "name": "Body Slam",
+    "number": "X4",
+    "set": "X Promos",
+    "subset": "X Promos",
+    "promoCategory": "X Promos",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT +5 stages. Your MP gains 4 stages. HIT: For the rest of Combat, your opponent must discard a card from their hand before each physical attack they perform.",
+    "source": "https://static.zbindr.io/cards/dbz-score/x-promo/X4.jpg",
+    "sourceNumber": "X4",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/x-promos-04-body-slam.webp?v=730a7e3e5d50",
+    "downloadImage": "/assets/cards/downloads/x-promos-04-body-slam.webp?v=7ca5602b9202",
+    "rarityStars": 2
+  },
+  {
+    "id": "x-promos-05-piccolos-power-ball",
+    "name": "Piccolo's Power Ball",
+    "number": "X5",
+    "set": "X Promos",
+    "subset": "X Promos",
+    "promoCategory": "X Promos",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Promo",
+    "status": "Ready",
+    "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. If your MP performs this and has a lower power rating than your opponent's MP, keep it to use once more this Combat. Put the bottom card of your discard pile on the bottom of your Life Deck.",
+    "source": "https://static.zbindr.io/cards/dbz-score/x-promo/X5.jpg",
+    "sourceNumber": "X5",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/x-promos-05-piccolos-power-ball.webp?v=c04d39be0d0c",
+    "downloadImage": "/assets/cards/downloads/x-promos-05-piccolos-power-ball.webp?v=eb7ca037ce5a",
+    "rarityStars": 2
+  },
+  {
+    "id": "trunks-saga-previews-01-the-talking-ends-here",
+    "name": "The Talking Ends Here!",
+    "number": "Pre1",
+    "set": "Frieza Saga",
+    "subset": "Trunks Saga Previews",
+    "promoCategory": "Trunks Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "POWER: Your opponent cannot win the game until the end of your next turn. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/frieza/PRE1.jpg",
+    "sourceNumber": "PRE1",
+    "crd": "Expanded CRD Banned List. Physical printing included. Banned in Expanded tournaments.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/trunks-saga-previews-01-the-talking-ends-here.webp?v=3812e4e8df20",
+    "downloadImage": "/assets/cards/downloads/trunks-saga-previews-01-the-talking-ends-here.webp?v=9c067844ee17",
+    "expandedLegality": "Banned",
+    "rarityStars": 1,
+    "banned": true,
+    "legality": "banned",
+    "banReason": "The Talking Ends Here! is banned in Expanded tournaments."
+  },
+  {
+    "id": "trunks-saga-previews-02-just-kidding",
+    "name": "Just Kidding",
+    "number": "Pre2",
+    "set": "Frieza Saga",
+    "subset": "Trunks Saga Previews",
+    "promoCategory": "Trunks Saga Previews",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "Energy attack costing 2 stages. DAMAGE: 4 life cards. HIT: Banish an opposing Drill of your choice. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/frieza/PRE2.jpg",
+    "sourceNumber": "PRE2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/trunks-saga-previews-02-just-kidding.webp?v=f1c7ffa2dd2b",
+    "downloadImage": "/assets/cards/downloads/trunks-saga-previews-02-just-kidding.webp?v=6f7c4d1810f2",
+    "rarityStars": 1
+  },
+  {
+    "id": "trunks-saga-previews-03-no-really-drill",
+    "name": "No, Really Drill?",
+    "number": "Pre3",
+    "set": "Frieza Saga",
+    "subset": "Trunks Saga Previews",
+    "promoCategory": "Trunks Saga Previews",
+    "style": "Freestyle",
+    "type": "Drill",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "Dragon Balls in play or entering play while this Drill is in play have blank text boxes until they leave play or the game ends. This effect continues if this Drill leaves play.",
+    "source": "https://static.zbindr.io/cards/dbz-score/frieza/PRE3.jpg",
+    "sourceNumber": "PRE3",
+    "crd": "Expanded CRD Preview 3. Each affected Dragon Ball stays blank until leaving play or game end, including after the Drill leaves play.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/trunks-saga-previews-03-no-really-drill.webp?v=fdc0fb773044",
+    "downloadImage": "/assets/cards/downloads/trunks-saga-previews-03-no-really-drill.webp?v=d01906b64528",
+    "rarityStars": 3
+  },
+  {
+    "id": "trunks-saga-previews-04-good-advice",
+    "name": "Good Advice",
+    "number": "Pre4",
+    "set": "Frieza Saga",
+    "subset": "Trunks Saga Previews",
+    "promoCategory": "Trunks Saga Previews",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. Energy attack costing 2 stages. DAMAGE: 8 life cards. Lower your opponent's anger 3 levels. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/frieza/PRE4.jpg",
+    "sourceNumber": "PRE4",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/trunks-saga-previews-04-good-advice.webp?v=e8977baffa96",
+    "downloadImage": "/assets/cards/downloads/trunks-saga-previews-04-good-advice.webp?v=7308e148e47f",
+    "rarityStars": 3
+  },
+  {
+    "id": "trunks-saga-previews-05-the-luck-of-trunks",
+    "name": "The Luck of Trunks",
+    "number": "Pre5",
+    "set": "Frieza Saga",
+    "subset": "Trunks Saga Previews",
+    "promoCategory": "Trunks Saga Previews",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. Energy attack costing 2 stages. DAMAGE: 6 life cards. Lower your opponent's anger 2 levels. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/frieza/PRE5.jpg",
+    "sourceNumber": "PRE5",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/trunks-saga-previews-05-the-luck-of-trunks.webp?v=e94f67780258",
+    "downloadImage": "/assets/cards/downloads/trunks-saga-previews-05-the-luck-of-trunks.webp?v=5e08badce5f8",
+    "rarityStars": 5
+  },
+  {
+    "id": "trunks-saga-previews-06-trunks-makes-himself-clear",
+    "name": "Trunks Makes Himself Clear",
+    "number": "Pre6",
+    "set": "Frieza Saga",
+    "subset": "Trunks Saga Previews",
+    "promoCategory": "Trunks Saga Previews",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. Energy attack costing 2 stages. DAMAGE: 4 life cards. Raise your anger 2 levels. Lower your opponent's anger 2 levels. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/frieza/PRE6.jpg",
+    "sourceNumber": "PRE6",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/trunks-saga-previews-06-trunks-makes-himself-clear.webp?v=8d471bdbffe3",
+    "downloadImage": "/assets/cards/downloads/trunks-saga-previews-06-trunks-makes-himself-clear.webp?v=bcaeb7634291",
+    "rarityStars": 5
+  },
+  {
+    "id": "androids-saga-previews-01-android-20-absorbing-drill",
+    "name": "Android 20 Absorbing Drill",
+    "number": "Pre1",
+    "set": "Trunks Saga",
+    "subset": "Androids Saga Previews",
+    "promoCategory": "Androids Saga Previews",
+    "style": "Freestyle",
+    "type": "Drill",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "Discard 2 life cards to stop an energy attack.",
+    "source": "https://static.zbindr.io/cards/dbz-score/trunks/PRE1.jpg",
+    "sourceNumber": "PRE1",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/androids-saga-previews-01-android-20-absorbing-drill.webp?v=3f4cc0305ff7",
+    "downloadImage": "/assets/cards/downloads/androids-saga-previews-01-android-20-absorbing-drill.webp?v=f172f15806ae",
+    "rarityStars": 1
+  },
+  {
+    "id": "androids-saga-previews-02-android-20-powers-up",
+    "name": "Android 20 Powers Up",
+    "number": "Pre2",
+    "set": "Trunks Saga",
+    "subset": "Androids Saga Previews",
+    "promoCategory": "Androids Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "POWER: After an energy attack hits you, raise one of your personalities to its highest power stage.",
+    "source": "https://static.zbindr.io/cards/dbz-score/trunks/PRE2.jpg",
+    "sourceNumber": "PRE2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/androids-saga-previews-02-android-20-powers-up.webp?v=b135531e11ef",
+    "downloadImage": "/assets/cards/downloads/androids-saga-previews-02-android-20-powers-up.webp?v=bae754a7b1a9",
+    "rarityStars": 1
+  },
+  {
+    "id": "androids-saga-previews-03-android-effect",
+    "name": "Android Effect",
+    "number": "Pre3",
+    "set": "Trunks Saga",
+    "subset": "Androids Saga Previews",
+    "promoCategory": "Androids Saga Previews",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT stages. HIT: Gain 4 stages.",
+    "source": "https://static.zbindr.io/cards/dbz-score/trunks/PRE3.jpg",
+    "sourceNumber": "PRE3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/androids-saga-previews-03-android-effect.webp?v=ced30d2d3b9f",
+    "downloadImage": "/assets/cards/downloads/androids-saga-previews-03-android-effect.webp?v=30330703b575",
+    "rarityStars": 3
+  },
+  {
+    "id": "androids-saga-previews-04-super-saiyan-effect",
+    "name": "Super Saiyan Effect",
+    "number": "Pre4",
+    "set": "Trunks Saga",
+    "subset": "Androids Saga Previews",
+    "promoCategory": "Androids Saga Previews",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. POWER: Your opponent cannot perform physical attack cards for the rest of Combat.",
+    "source": "https://static.zbindr.io/cards/dbz-score/trunks/PRE4.jpg",
+    "sourceNumber": "PRE4",
+    "crd": "Expanded CRD Restricted List. Limit 1 per deck.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/androids-saga-previews-04-super-saiyan-effect.webp?v=33d96e567cf5",
+    "downloadImage": "/assets/cards/downloads/androids-saga-previews-04-super-saiyan-effect.webp?v=9409d829502f",
+    "expandedLegality": "Restricted to one per deck",
+    "rarityStars": 3
+  },
+  {
+    "id": "androids-saga-previews-05-too-late",
+    "name": "Too Late",
+    "number": "Pre5",
+    "set": "Trunks Saga",
+    "subset": "Androids Saga Previews",
+    "promoCategory": "Androids Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "POWER: Allies cannot be used for the rest of Combat.",
+    "source": "https://static.zbindr.io/cards/dbz-score/trunks/PRE5.jpg",
+    "sourceNumber": "PRE5",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/androids-saga-previews-05-too-late.webp?v=fc47ab1437ea",
+    "downloadImage": "/assets/cards/downloads/androids-saga-previews-05-too-late.webp?v=69561eafbc93",
+    "rarityStars": 5
+  },
+  {
+    "id": "androids-saga-previews-06-trunks-finds-the-answer",
+    "name": "Trunks Finds the Answer",
+    "number": "Pre6",
+    "set": "Trunks Saga",
+    "subset": "Androids Saga Previews",
+    "promoCategory": "Androids Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "POWER: Search your Life Deck for up to 2 Trunks Named cards and put them in your hand. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/trunks/PRE6.jpg",
+    "sourceNumber": "PRE6",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/androids-saga-previews-06-trunks-finds-the-answer.webp?v=ef681249f225",
+    "downloadImage": "/assets/cards/downloads/androids-saga-previews-06-trunks-finds-the-answer.webp?v=b338a096a363",
+    "rarityStars": 5
+  },
+  {
+    "id": "cell-saga-previews-01-cell-smiles",
+    "name": "Cell Smiles",
+    "number": "C1",
+    "set": "Android Saga",
+    "subset": "Cell Saga Previews",
+    "promoCategory": "Cell Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "POWER: Choose a random card from your opponent's hand. They shuffle it into their Life Deck.",
+    "source": "https://static.zbindr.io/cards/dbz-score/androids/C1.jpg",
+    "sourceNumber": "C1",
+    "crd": "Expanded CRD C1. The card from the opposing hand is chosen at random.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-previews-01-cell-smiles.webp?v=7fa069239e1b",
+    "downloadImage": "/assets/cards/downloads/cell-saga-previews-01-cell-smiles.webp?v=a2d87288ad14",
+    "rarityStars": 1
+  },
+  {
+    "id": "cell-saga-previews-02-cells-dark-attack",
+    "name": "Cell's Dark Attack",
+    "number": "C2",
+    "set": "Android Saga",
+    "subset": "Cell Saga Previews",
+    "promoCategory": "Cell Saga Previews",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "Villains only. Energy attack costing 2 stages. DAMAGE: 6 life cards.",
+    "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/C2.png?v=1606071925",
+    "sourceNumber": "C2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-previews-02-cells-dark-attack.webp?v=e8b1a59dfbaa",
+    "downloadImage": "/assets/cards/downloads/cell-saga-previews-02-cells-dark-attack.webp?v=f17ccc83b9a9",
+    "rarityStars": 1
+  },
+  {
+    "id": "cell-saga-previews-03-cells-energy-blast",
+    "name": "Cell's Energy Blast",
+    "number": "C3",
+    "set": "Android Saga",
+    "subset": "Cell Saga Previews",
+    "promoCategory": "Cell Saga Previews",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "Villains only. Energy attack costing 2 stages. DAMAGE: 7 life cards. You cannot perform energy attacks for the rest of Combat. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/androids/C3.jpg",
+    "sourceNumber": "C3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-previews-03-cells-energy-blast.webp?v=fbbc2b7b84b6",
+    "downloadImage": "/assets/cards/downloads/cell-saga-previews-03-cells-energy-blast.webp?v=8f6478a2c7bd",
+    "rarityStars": 3
+  },
+  {
+    "id": "cell-saga-previews-04-cells-defense",
+    "name": "Cell's Defense",
+    "number": "C4",
+    "set": "Android Saga",
+    "subset": "Cell Saga Previews",
+    "promoCategory": "Cell Saga Previews",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. Villains only. Choose physical or energy attacks. Stop all attacks of that type for the rest of Combat. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/androids/C4.jpg",
+    "sourceNumber": "C4",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-previews-04-cells-defense.webp?v=c81d72b2cf71",
+    "downloadImage": "/assets/cards/downloads/cell-saga-previews-04-cells-defense.webp?v=7184321df0e9",
+    "rarityStars": 3
+  },
+  {
+    "id": "cell-saga-previews-05-awful-abrasions",
+    "name": "Awful Abrasions",
+    "number": "C5",
+    "set": "Android Saga",
+    "subset": "Cell Saga Previews",
+    "promoCategory": "Cell Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "POWER: Attach to your opponent's MP and lower their anger to 0. They cannot raise their anger until they put a Dragon Ball into play. When they do, discard this card.",
+    "source": "https://static.zbindr.io/cards/dbz-score/androids/C5.jpg",
+    "sourceNumber": "C5",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-previews-05-awful-abrasions.webp?v=47bb874a5744",
+    "downloadImage": "/assets/cards/downloads/cell-saga-previews-05-awful-abrasions.webp?v=4a4b024ef970",
+    "rarityStars": 5
+  },
+  {
+    "id": "cell-saga-previews-06-cells-threatening-position",
+    "name": "Cell's Threatening Position",
+    "number": "C6",
+    "set": "Android Saga",
+    "subset": "Cell Saga Previews",
+    "promoCategory": "Cell Saga Previews",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "Limit 1 per deck. Villains only. POWER: Lower your opponent's MP to Level 1. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/androids/C6.jpg",
+    "sourceNumber": "C6",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/cell-saga-previews-06-cells-threatening-position.webp?v=13dde331b7ff",
+    "downloadImage": "/assets/cards/downloads/cell-saga-previews-06-cells-threatening-position.webp?v=a1310d8c3626",
+    "rarityStars": 5
+  },
+  {
+    "id": "fusion-saga-previews-01-red-pulverize",
+    "name": "Red Pulverize",
+    "number": "Pre1",
+    "set": "Majin Buu Saga",
+    "subset": "Fusion Saga Previews",
+    "promoCategory": "Fusion Saga Previews",
+    "style": "Red",
+    "type": "Physical Combat",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT stages. Empower 4. Search your Life Deck for up to 5 Red Style Drills and put them into play. Raise your anger 1 level. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/buu/PRE1.jpg",
+    "sourceNumber": "PRE1",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/fusion-saga-previews-01-red-pulverize.webp?v=d959b2e04319",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-01-red-pulverize.webp?v=da16388b0513",
+    "rarityStars": 1
+  },
+  {
+    "id": "fusion-saga-previews-02-surrounded",
+    "name": "Surrounded!",
+    "number": "Pre2",
+    "set": "Majin Buu Saga",
+    "subset": "Fusion Saga Previews",
+    "promoCategory": "Fusion Saga Previews",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "POWER: For the rest of Combat, each attack one of your Allies performs with a personality power deals +2 life cards of damage. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/buu/PRE2.jpg",
+    "sourceNumber": "PRE2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/fusion-saga-previews-02-surrounded.webp?v=7873cb76c2a5",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-02-surrounded.webp?v=b0025b99a40f",
+    "rarityStars": 1
+  },
+  {
+    "id": "fusion-saga-previews-03-orange-5-finger-focus",
+    "name": "Orange 5-Finger Focus",
+    "number": "Pre3",
+    "set": "Majin Buu Saga",
+    "subset": "Fusion Saga Previews",
+    "promoCategory": "Fusion Saga Previews",
+    "style": "Orange",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "Focused energy attack costing 1 stage. DAMAGE: 2 life cards. Banish after use. Empower 4. This attack loses focused. Keep this card in play to use it twice more this Combat without using its Empower.",
+    "source": "https://static.zbindr.io/cards/dbz-score/buu/PRE3.jpg",
+    "sourceNumber": "PRE3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/fusion-saga-previews-03-orange-5-finger-focus.webp?v=915e1ac0c02e",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-03-orange-5-finger-focus.webp?v=d61aa5f8031a",
+    "rarityStars": 3
+  },
+  {
+    "id": "fusion-saga-previews-04-watching-from-afar",
+    "name": "Watching From Afar",
+    "number": "Pre4",
+    "set": "Majin Buu Saga",
+    "subset": "Fusion Saga Previews",
+    "promoCategory": "Fusion Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "POWER: Use only at the beginning of your Rejuvenation Step if you skipped Combat this turn. Shuffle 4 cards from your discard pile into your Life Deck. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/buu/PRE4.jpg",
+    "sourceNumber": "PRE4",
+    "crd": "Expanded CRD Preview 4. The effect uses the beginning of the Rejuvenation Step and includes Banish after use.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/fusion-saga-previews-04-watching-from-afar.webp?v=0f0afb3ae3c6",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-04-watching-from-afar.webp?v=2a1f55af14c4",
+    "rarityStars": 3
+  },
+  {
+    "id": "fusion-saga-previews-05-vegetas-pride-drill",
+    "name": "Vegeta's Pride Drill",
+    "number": "Pre5",
+    "set": "Majin Buu Saga",
+    "subset": "Fusion Saga Previews",
+    "promoCategory": "Fusion Saga Previews",
+    "style": "Freestyle",
+    "type": "Drill",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "Attacks you perform with Named cards matching your MP deal +2 stages of damage. If your MP is Vegeta, his PUR gains +1.",
+    "source": "https://static.zbindr.io/cards/dbz-score/buu/PRE5.jpg",
+    "sourceNumber": "PRE5",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/fusion-saga-previews-05-vegetas-pride-drill.webp?v=7b110004e623",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-05-vegetas-pride-drill.webp?v=d69206cdc8d1",
+    "rarityStars": 5
+  },
+  {
+    "id": "fusion-saga-previews-06-gohan-mystic",
+    "name": "Gohan, Mystic",
+    "number": "Pre6",
+    "set": "Majin Buu Saga",
+    "subset": "Fusion Saga Previews",
+    "promoCategory": "Fusion Saga Previews",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "Gohan gains +1 PUR for each Gohan Named card in your discard pile. Gohan's attacks deal +3 stages of damage.",
+    "source": "https://static.zbindr.io/cards/dbz-score/buu/PRE6.jpg",
+    "sourceNumber": "PRE6",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/fusion-saga-previews-06-gohan-mystic.webp?v=6e72aa6e53d4",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-06-gohan-mystic.webp?v=f79001a6ad68",
+    "level": 4,
+    "pur": 5,
+    "alignment": "Hero",
+    "powerStages": [
+      5200000,
+      5075000,
+      4950000,
+      4825000,
+      4700000,
+      4575000,
+      4450000,
+      4325000,
+      4200000,
+      4075000,
+      0
+    ],
+    "rarityStars": 5
+  },
+  {
+    "id": "kid-buu-saga-previews-01-gokus-flight",
+    "name": "Goku's Flight",
+    "number": "Pre1",
+    "set": "Fusion Saga",
+    "subset": "Kid Buu Saga Previews",
+    "promoCategory": "Kid Buu Saga Previews",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "Stops a physical or energy attack. Raise your or your opponent's anger 1 level. If you declared Freestyle Tokui-Waza, stop the next physical or energy attack against you this Combat. If Goku uses this, put it on the bottom of your Life Deck after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/fusion/PRE1.jpg",
+    "sourceNumber": "PRE1",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/kid-buu-saga-previews-01-gokus-flight.webp?v=2ced78bc0483",
+    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-01-gokus-flight.webp?v=3fd1effbd3d7",
+    "rarityStars": 1
+  },
+  {
+    "id": "kid-buu-saga-previews-02-majin-buus-choke-hold",
+    "name": "Majin Buu's Choke Hold",
+    "number": "Pre2",
+    "set": "Fusion Saga",
+    "subset": "Kid Buu Saga Previews",
+    "promoCategory": "Kid Buu Saga Previews",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Common",
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT +4 stages. Empower 2. For the rest of Combat, your opponent's MP loses 1 stage at the start of each of their Attacker Attacks phases. HIT: Search your Life Deck for a card with \"Throw\" in its title and put it in your hand.",
+    "source": "https://static.zbindr.io/cards/dbz-score/fusion/PRE2.jpg",
+    "sourceNumber": "PRE2",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/kid-buu-saga-previews-02-majin-buus-choke-hold.webp?v=8ff97178cf88",
+    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-02-majin-buus-choke-hold.webp?v=7becc3dddced",
+    "rarityStars": 1
+  },
+  {
+    "id": "kid-buu-saga-previews-03-majin-bibidi-the-mastermind",
+    "name": "Majin Bibidi, the Mastermind",
+    "number": "Pre3",
+    "set": "Fusion Saga",
+    "subset": "Kid Buu Saga Previews",
+    "promoCategory": "Kid Buu Saga Previews",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "POWER: For the rest of Combat, attacks your personalities perform with their personality powers deal +3 stages of damage while Majin Bibidi is in play.",
+    "source": "https://static.zbindr.io/cards/dbz-score/fusion/PRE3.jpg",
+    "sourceNumber": "PRE3",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/kid-buu-saga-previews-03-majin-bibidi-the-mastermind.webp?v=497f5b80ebc5",
+    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-03-majin-bibidi-the-mastermind.webp?v=7f61cd1356c4",
+    "level": 1,
+    "pur": 1,
+    "alignment": "Villain",
+    "powerStages": [
+      400000,
+      380000,
+      360000,
+      340000,
+      320000,
+      300000,
+      280000,
+      260000,
+      240000,
+      220000,
+      0
+    ],
+    "rarityStars": 3
+  },
+  {
+    "id": "kid-buu-saga-previews-04-peaceful-times",
+    "name": "Peaceful Times",
+    "number": "Pre4",
+    "set": "Fusion Saga",
+    "subset": "Kid Buu Saga Previews",
+    "promoCategory": "Kid Buu Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "status": "Ready",
+    "rules": "POWER: Use during your Non-Combat Step if this was already in play before this turn. If neither player declared Combat on their previous turn, raise your MP to its highest stage and put 6 cards from your discard pile on the bottom of your Life Deck.",
+    "source": "https://static.zbindr.io/cards/dbz-score/fusion/PRE4.jpg",
+    "sourceNumber": "PRE4",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/kid-buu-saga-previews-04-peaceful-times.webp?v=575ef536ed9e",
+    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-04-peaceful-times.webp?v=e915eb92b3eb",
+    "rarityStars": 3
+  },
+  {
+    "id": "kid-buu-saga-previews-05-the-power-of-porunga",
+    "name": "The Power of Porunga",
+    "number": "Pre5",
+    "set": "Fusion Saga",
+    "subset": "Kid Buu Saga Previews",
+    "promoCategory": "Kid Buu Saga Previews",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "Limit 2 per deck. POWER: You may search your Life Deck for a Namek Dragon Ball and put it into play, or win if you have 7 Namek Dragon Balls in play and your opponent uses a card to delay your Dragon Ball Victory. Banish after use.",
+    "source": "https://static.zbindr.io/cards/dbz-score/fusion/PRE5.jpg",
+    "sourceNumber": "PRE5",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/kid-buu-saga-previews-05-the-power-of-porunga.webp?v=d5e5c7a28184",
+    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-05-the-power-of-porunga.webp?v=b6b08ab9d290",
+    "rarityStars": 5
+  },
+  {
+    "id": "kid-buu-saga-previews-06-devastation-drill",
+    "name": "Devastation Drill",
+    "number": "Pre6",
+    "set": "Fusion Saga",
+    "subset": "Kid Buu Saga Previews",
+    "promoCategory": "Kid Buu Saga Previews",
+    "style": "Freestyle",
+    "type": "Drill",
+    "rarity": "Rare",
+    "status": "Ready",
+    "rules": "Your physical attacks deal +5 stages of damage. Discard this Drill if you have any other Setup or Drill in play.",
+    "source": "https://static.zbindr.io/cards/dbz-score/fusion/PRE6.jpg",
+    "sourceNumber": "PRE6",
+    "crd": "Original physical printing checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/kid-buu-saga-previews-06-devastation-drill.webp?v=b66eceafd42f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-06-devastation-drill.webp?v=031d75a9bed5",
+    "rarityStars": 5
   }
 ];

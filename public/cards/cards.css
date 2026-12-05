@@ -15,7 +15,8 @@
 /* Transparent set banners retain their dark emblem and lettering shadows. */
 .collection-brand #collection-logo-babidi,
 .collection-brand #collection-logo-majin-buu,
-.collection-brand #collection-logo-fusion{mix-blend-mode:normal}
+.collection-brand #collection-logo-fusion,
+.collection-brand #collection-logo-kid-buu{mix-blend-mode:normal}
 /* Match Cell's taller artwork to the other saga logos without shifting the header. */
 .collection-brand #collection-logo-cell{aspect-ratio:2277/724;box-sizing:border-box;padding-left:10%}
 .collection-brand h2{margin:0;color:#fff;font-size:clamp(14px,2vw,22px)}
@@ -70,6 +71,41 @@ html[data-site-design=v2] #card-detail :is(#download,#share-card):hover{--downlo
 }
 
 /* Native disclosure keeps the card grid available while search controls are tucked away. */
+.set-search{margin:0 0 30px;padding:20px;border:1px solid var(--surface-border,#465058);border-radius:10px;background:var(--surface-panel,#1d252a)}
+.set-search label{display:block;margin:0 0 10px;font:600 16px/1.4 var(--font-ui);color:#f5f6fa}
+.set-search-controls{display:flex;gap:12px;align-items:stretch}
+.set-search-controls input{min-width:0;flex:1;margin:0;font-size:16px}
+#set-directory .set-search-controls button{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex-shrink:0;min-height:48px;margin:0;padding:12px 20px;border:1px solid var(--action-red,#b50d1b);border-radius:6px;background:var(--action-red,#b50d1b);color:#fff;font:600 14px/1.5 var(--font-ui)}
+.set-search-controls button svg{flex:0 0 18px}
+#set-directory .set-search-controls button:hover{background:#cf1021;border-color:#cf1021;color:#fff}
+#set-directory .set-search-controls button:focus-visible{outline:2px solid #c2c8cd;outline-offset:3px}
+.set-directory-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.set-directory-heading h2{margin:0;font-size:24px;letter-spacing:normal}
+.browse-all-cards{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#f5f6fa;text-decoration:none;font-size:14px}
+.browse-all-cards:hover{text-decoration:underline}
+.set-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:start;gap:28px 18px}
+.set-tile{display:block;min-width:0;color:#f5f6fa;text-decoration:none}
+.set-tile-art{display:flex;align-items:center;justify-content:center;aspect-ratio:5/7;overflow:hidden;border-radius:9px;background:linear-gradient(145deg,#303a43,#141a20);box-shadow:0 5px 14px #0005}
+.set-tile-art img{display:block;width:100%;height:100%;object-fit:contain}
+.set-tile-logo{padding:12px;border:1px solid var(--surface-border,#465058)}
+.set-tile-logo img{height:auto}
+.set-tile-label{font:700 clamp(18px,2vw,28px)/1.4 var(--font-ui);text-align:center;padding:12px}
+.set-tile h3{margin:12px 0 4px;font:600 15px/1.4 var(--font-ui);letter-spacing:normal}
+.set-tile p{margin:0;color:#b8c0c6;font-size:13px}
+.set-tile:hover .set-tile-art{outline:2px solid var(--action-red,#b50d1b);outline-offset:2px}
+.set-tile:focus-visible,.browse-all-cards:focus-visible{outline:2px solid #c2c8cd;outline-offset:5px;border-radius:4px}
+@media(max-width:1050px){.set-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){
+ .set-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+ .set-search{padding:14px;margin-bottom:22px}
+ .set-search-controls{flex-wrap:wrap;gap:10px}
+ .set-search-controls input,#set-directory .set-search-controls button{width:100%;flex-basis:100%}
+ .set-directory-heading{gap:8px;margin-bottom:16px}
+ .set-directory-heading h2{font-size:20px}
+ .browse-all-cards{font-size:13px}
+ .set-tile h3{font-size:14px}
+ .set-tile p{font-size:12px}
+}
 .database-page #search-options{padding:0;margin:0;border:0;background:transparent;box-shadow:none}
 .database-page #search-options>summary{display:flex;align-items:center;justify-content:center;gap:10px;width:fit-content;max-width:100%;min-height:44px;margin:0 auto;padding:10px 18px;list-style:none;cursor:pointer;border:1px solid var(--action-red,#b50d1b);border-radius:6px;background:var(--action-red,#b50d1b);color:#fff;font:600 14px/1.5 var(--font-ui);text-align:center}
 .database-page #search-options>summary::after{content:none;display:none}

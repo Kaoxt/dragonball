@@ -75,17 +75,26 @@ test('card aliases redirect; missing cards return a useful 404; assets remain un
   assert.equal((await cardPage(new Request('https://dragonballocg.com/cards/frieza-saga/011',{method:'POST'}), assets)).status,405);
 });
 
-test('Cards serves the browser directly with set filters and pagination containers', async () => {
-  const response=await cardPage(new Request('https://dragonballocg.com/cards/?page=2'),assets);
+test('Cards defaults to server-rendered set banners and an all-set search form', async () => {
+  const response=await cardPage(new Request('https://dragonballocg.com/cards/'),assets);
   const body=await response.text();
   assert.equal(response.status,200);
-  assert.ok(body.includes('id="card-browser"'));
-  assert.ok(!body.includes('id="card-browser" hidden'));
-  assert.ok(!body.includes('id="set-directory"'));
-  assert.ok(body.includes('id="pagination-top"'));
-  assert.ok(body.includes('id="pagination-bottom"'));
-  for(const set of browserSets(catalog)) assert.ok(body.includes(`<option value="${set.name}"`));
-  assert.equal(catalogRoute('/cards/',catalog).kind,'all');
+  assert.ok(body.includes('id="set-directory" aria-labelledby'));
+  assert.ok(body.includes('id="card-browser" hidden'));
+  assert.ok(body.includes('action="/cards/all/" method="get"'));
+  assert.ok(body.includes('id="set-search-query" name="query"'));
+  for(const set of browserSets(catalog))assert.ok(body.includes(`class="set-tile" href="${set.path}"`));
+  for(const slug of ['saiyan-saga','frieza-saga','trunks-saga'])assert.ok(body.includes(`${slug}-cover.webp`));
+  assert.equal(catalogRoute('/cards/',catalog).kind,'directory');
+  const legacy=await cardPage(new Request('https://dragonballocg.com/cards/?query=goku&page=2'),assets);
+  assert.equal(legacy.status,308);
+  assert.equal(legacy.headers.get('location'),'https://dragonballocg.com/cards/all/?query=goku&page=2');
+  const search=await cardPage(new Request('https://dragonballocg.com/cards/all/?query=goku'),assets);
+  const searchBody=await search.text();
+  assert.equal(search.status,200);
+  assert.ok(searchBody.includes('id="set-directory" hidden'));
+  assert.ok(!searchBody.includes('id="card-browser" hidden'));
+  assert.ok(searchBody.includes('id="search-options" open'));
 });
 
 test('fresh requests and refreshes retain the URL-selected set and show set breadcrumbs', async () => {
@@ -97,7 +106,7 @@ test('fresh requests and refreshes retain the URL-selected set and show set brea
       assert.equal(response.status,200);
       assert.ok(body.includes(`<option value="${name}" selected>`));
       assert.ok(body.includes(`id="breadcrumb-current" aria-current="page">${name}`));
-      assert.ok(!body.includes('id="set-directory"'));
+      assert.ok(body.includes('id="set-directory" hidden'));
       assert.ok(!body.includes('id="card-browser" hidden'));
       assert.ok(body.includes(`rel="canonical" href="https://dragonballocg.com${path}"`));
     }
@@ -107,7 +116,7 @@ test('fresh requests and refreshes retain the URL-selected set and show set brea
   assert.equal(alias.headers.get('location'),'https://dragonballocg.com/cards/frieza-saga/');
   assert.equal((await cardPage(new Request('https://dragonballocg.com/cards/missing-set/'),assets)).status,404);
   const all=await cardPage(new Request('https://dragonballocg.com/cards/all/?page=2'),assets);
-  assert.equal(all.status,308);assert.equal(all.headers.get('location'),'https://dragonballocg.com/cards/?page=2');
+  assert.equal(all.status,200);assert.ok((await all.text()).includes('id="card-browser"'));
 });
 
 test('actual Worker dispatch routes card links and still delegates database assets', async () => {

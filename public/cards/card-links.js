@@ -3,7 +3,9 @@ export const setSlug = value => String(value).normalize('NFKD').replace(/[\u0300
 export const numberSlug = value => /^\d+$/.test(String(value)) ? String(Number(value)).padStart(3, '0') : String(value).toLowerCase();
 export const cardPath = card => `/cards/${setSlug(card.set)}/${encodeURIComponent(numberSlug(card.number))}`;
 export const setPath = name => `/cards/${setSlug(name)}/`;
+const covers = Object.fromEntries(['saiyan-saga','frieza-saga','trunks-saga'].map(slug => [slug, `/assets/sets/${slug}-cover.webp?v=20261205`]));
 const logos = {
+  'kid-buu-saga':'/assets/sets/kid-buu-saga-logo.png?v=20261205-approved-banner',
   'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem',
   'babidi-saga':'/assets/sets/babidi-saga-logo-brushed-gold.png?v=20261125-shadow-border',
   'majin-buu-saga':'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af',
@@ -15,17 +17,22 @@ const logos = {
   'cell-games-saga':'/assets/sets/cell-games-saga-logo-brushed-green.webp?v=20261104-cell-games-banner',
   'world-games-saga':'/assets/sets/world-games-saga-logo-brushed-blue-spaced.svg?v=20261107-world-games-spaced'
 };
-// Subsets have their own numbering and URLs, while retaining their parent saga.
+// Standalone promotional releases keep their own numbers and card URLs.
 export const subsetCollections = {
   'Movie 7: Super Android 13': {
     group: 'promos-subsets', category: 'Movie 7', parentSet: 'Babidi Saga', totalCards: 34,
     image: '/assets/sets/movie-7-emblem.svg?v=20261124'
-  }
+  },
+  'Burger King': {group: 'promos-subsets', category: 'Burger King'},
+  'Cell Games Redemptions': {group: 'promos-subsets', category: 'Cell Games Redemptions'},
+  'Cell Saga Wrapper Redemptions': {group: 'promos-subsets', category: 'Cell Saga Wrapper Redemptions'},
+  'X Promos': {group: 'promos-subsets', category: 'X Promos'}
 };
+const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 export function catalogSets(catalog) {
   const sets = new Map();
   for (const card of catalog) {
-    if (!sets.has(card.set)) sets.set(card.set, {name:card.set, slug:setSlug(card.set), path:setPath(card.set), image:logos[setSlug(card.set)] || '', group:'saga', ...subsetCollections[card.set], count:0});
+    if (!sets.has(card.set)) sets.set(card.set, {name:card.set, slug:setSlug(card.set), path:setPath(card.set), image:logos[setSlug(card.set)] || '', cover:covers[setSlug(card.set)] || '', group:'saga', ...subsetCollections[card.set], count:0});
     sets.get(card.set).count++;
   }
   return [...sets.values()];
@@ -56,10 +63,10 @@ export function browserSets(catalog) {
   return sets;
 }
 export function comparePromoCategories(a, b) {
-  // Named releases such as Movie 7 come first, followed by saga promos/previews.
-  const aSubset = subsetCollections[a.set]?.group === 'promos-subsets';
-  const bSubset = subsetCollections[b.set]?.group === 'promos-subsets';
-  return Number(bSubset) - Number(aSubset) || promoCategory(a).localeCompare(promoCategory(b));
+  // Show standalone releases in registry order, then saga categories alphabetically.
+  const aOrder = promoReleaseOrder.get(a.set) ?? promoReleaseOrder.size;
+  const bOrder = promoReleaseOrder.get(b.set) ?? promoReleaseOrder.size;
+  return aOrder - bOrder || promoCategory(a).localeCompare(promoCategory(b));
 }
 export function cardFromPath(pathname, catalog) {
   const match = /^\/cards\/([^/]+)\/([^/]+)\/?$/.exec(pathname);
@@ -71,8 +78,14 @@ export function cardFromPath(pathname, catalog) {
   } catch { return null; }
 }
 
-export function catalogRoute(pathname, catalog) {
-  if (/^\/cards\/?$/.test(pathname) || pathname === '/cards/index.html' || /^\/cards\/all\/?$/i.test(pathname)) return {kind:'all', path:'/cards/', set:''};
+export function catalogRoute(pathname, catalog, search = '') {
+  if (/^\/cards\/?$/.test(pathname) || pathname === '/cards/index.html') {
+    // Retain bookmarked searches from before the set directory was introduced.
+    const params = new URLSearchParams(search);
+    if (['query','type','style','sort','page'].some(key => params.has(key))) return {kind:'all', path:'/cards/all/', set:''};
+    return {kind:'directory', path:'/cards/', set:''};
+  }
+  if (/^\/cards\/all\/?$/i.test(pathname)) return {kind:'all', path:'/cards/all/', set:''};
   const card = cardFromPath(pathname, catalog);
   if (card) return {kind:'card', path:cardPath(card), card, set:card.set};
   const match = /^\/cards\/([^/.]+)\/?$/.exec(pathname);
