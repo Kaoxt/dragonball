@@ -1,4 +1,4 @@
-import { cardPlayPlan } from './card-play.js';
+import { attackPower, cardPlayPlan, combatCardName, combatCardsIn, defensePower } from './card-play.js?v=20261205-combat-response';
 import {gtBackers} from './cards/gt-backers.js';
 import { assertDeckEligible, assertPersonalityCharacters } from './decks/eligibility.js';
 import { powerChart, personalityPower } from './personality-power.js';
@@ -24,7 +24,7 @@ export function cardImage(v, backers = gtBackers) {
   // Refresh matching catalog artwork without rewriting custom images or saved decks.
   return current && (!v?.image || ownImage) ? current.image : image;
 }
-function card(v) { check(v && typeof v === 'object', 'Invalid card.'); const id = clean(v.id, 160); check(id, 'Every card needs an ID.'); const pur=personalityMetadata({...v,id}).pur; return { uid: crypto.randomUUID(), id, name: clean(v.name || id), image: cardImage(v), rested: false, faceDown: false, stages: 0, pur: pur === 'X' ? 'X' : integer(pur, integer(v.pur, 1)), maxStages: powerChart(v)?.length-1 || integer(v.maxStages, 10), ...(powerChart(v)?{powerLevels:[...powerChart(v)]}:{}) }; }
+function card(v) { check(v && typeof v === 'object', 'Invalid card.'); const id = clean(v.id, 160); check(id, 'Every card needs an ID.'); const pur=personalityMetadata({...v,id}).pur; return { uid: crypto.randomUUID(), id, name: clean(v.name && v.name !== id ? v.name : catalogById.get(id)?.name || id), image: cardImage(v), rested: false, faceDown: false, stages: 0, pur: pur === 'X' ? 'X' : integer(pur, integer(v.pur, 1)), maxStages: powerChart(v)?.length-1 || integer(v.maxStages, 10), ...(powerChart(v)?{powerLevels:[...powerChart(v)]}:{}) }; }
 function expand(items, max = 90) { check(Array.isArray(items) && items.length <= max, 'Invalid card list.'); const result = []; for (const item of items) { const qty = Number(item.qty ?? 1); check(Number.isInteger(qty) && qty > 0 && qty <= max && result.length + qty <= max, 'Invalid quantity or too many cards.'); for (let i = 0; i < qty; i++) result.push(card(item)); } return result; }
 export function parseDeck(input, {backers = gtBackers} = {}) {
   check(input && Array.isArray(input.personalities), 'Supply 3–5 Main Personality cards in level order.');
@@ -103,6 +103,52 @@ function useMastery(g, seat, action, say) {
   say(`used ${mastery.name}.${detail ? ' ' + detail : ''}`);
 }
 
+// A declaration and a reply are each one authoritative game action. Hidden
+// choices are never added to room state or the attacker's view.
+function useCombatCard(g, seat, card, from, cue) {
+  const plan = cardPlayPlan(card);
+  // Also restore the printed name for older ID-only deck imports.
+  card.name = combatCardName(card);
+  const to = from === 'hand' ? plan.to : from === 'noncombat' && plan?.resolve ? plan.afterUse : from;
+  if (from !== to) moveCard(g.players[seat], {from, to, uid:card.uid});
+  else card.lastCombatUse = g.version + 1;
+  g.lastPlay = {version:g.version+1, owner:seat, uid:card.uid, from, to, cue};
+  return to;
+}
+
+function declareAttack(g, seat, action, from, card, power, say) {
+  if (from !== 'hand') check((action.previousUse ?? 0) === (card.lastCombatUse || 0), 'This use of the card was already processed.');
+  const zone = useCombatCard(g, seat, card, from, {kind:'attack', label:power.label, detail:power.damage});
+  g.pendingAttack = {version:g.version+1, owner:seat, uid:card.uid, zone, from, name:card.name, ...power};
+  say(`used ${card.name} for a ${power.label.toLowerCase()}. ${g.players[1-seat].name} may respond.`);
+}
+
+function answerAttack(g, seat, action, say) {
+  const attack = g.pendingAttack;
+  check(attack && seat === 1-attack.owner, 'Only the defending player can answer the current attack.');
+  check(action.attackVersion === attack.version, 'This attack is no longer awaiting that response.');
+  if (action.choice === 'take') {
+    say(`took the hit from ${attack.name}. Resolve its damage and HIT effects.`);
+  } else if (action.choice === 'manual') {
+    say(`chose to resolve the defense against ${attack.name} manually.`);
+  } else {
+    check(action.choice === 'card', 'Choose a defense or take the hit.');
+    const card = combatCardsIn(g.players[seat], action.from).find(c => c.uid === action.uid);
+    const defense = defensePower(card, action.from, attack);
+    check(defense, 'That card cannot respond to this attack.');
+    const stopped = defense.outcome === 'blocked';
+    const detail = stopped ? `Stopped ${attack.name}` : `Against ${attack.name}`;
+    useCombatCard(g, seat, card, action.from, {kind:stopped ? 'block' : 'defense', label:defense.label, detail});
+    if (stopped) say(`blocked ${attack.name} with ${card.name}.`);
+    else if (defense.outcome === 'effect') say(`used ${card.name} for its secondary effects. ${attack.name} still hits.`);
+    else say(`defended against ${attack.name} with ${card.name}. Resolve the printed conditions and damage.`);
+  }
+  if (action.choice !== 'card') {
+    g.lastTableEffect = {type:'attackResponse', version:g.version+1, owner:seat, choice:action.choice, name:attack.name};
+  }
+  delete g.pendingAttack;
+}
+
 function applyAction(g, seat, a) {
   check(a && typeof a === 'object' && !Array.isArray(a), 'Invalid action.'); const p = g.players[seat]; check(p, 'Not a player.'); const say = text => log(g, `${p.name} ${text}`);
   if (a.type === 'chat') { const text = clean(a.text, 300); check(text, 'Enter a message.'); say(`: ${text}`); }
@@ -113,6 +159,11 @@ function applyAction(g, seat, a) {
   else {
     check(g.status === 'playing' || g.status === 'setup', 'Start setup first.');
     const setupActions = ['counter', 'power', 'senseiSwap', 'position']; check(g.status === 'playing' || setupActions.includes(a.type), 'This action is available after setup.');
+    if (g.pendingAttack) {
+      check(!['play','resolve','attack','phase','damage','useMastery'].includes(a.type), 'Waiting for the defender to answer the attack.');
+      if (seat === g.pendingAttack.owner && a.uid === g.pendingAttack.uid)
+        check(!['move','flip'].includes(a.type), 'Keep the attacking card visible until the defender answers.');
+    }
     switch (a.type) {
       case 'power': check(Number.isSafeInteger(a.value) && a.value >= 0 && a.value <= 999999999, 'Enter a whole power rating from 0 to 999,999,999.'); p.power = a.value; say(`set power to ${a.value.toLocaleString()} (manual).`); break;
       case 'position': { const fixed = ['mp','mastery','sensei'].includes(a.from); check(fixed || PUBLIC.includes(a.from), 'Choose a card on the table.'); const c = a.from === 'mp' ? p.personalities[p.level-1] : fixed ? p[a.from] : p.zones[a.from].find(c=>c.uid===a.uid); check(c && c.uid === a.uid, 'Card not found.'); check(a.position === null && fixed || validPosition(a.position), 'Invalid table position.'); c.position = a.position === null ? null : {x:a.position.x,y:a.position.y}; break; }
@@ -147,11 +198,21 @@ function applyAction(g, seat, a) {
         say(`powered up: ${mpStatus(p)}. Allies increased by one stage. ${note}`);
         break;
       }
+      case 'respond': answerAttack(g, seat, a, say); break;
+      case 'attack': {
+        const card = combatCardsIn(p, a.from).find(c => c.uid === a.uid);
+        const power = attackPower(card, a.from);
+        check(power, 'Choose an attack printed on your card.');
+        declareAttack(g, seat, a, a.from, card, power, say);
+        break;
+      }
       case 'play': case 'resolve': {
         const from = a.type === 'play' ? 'hand' : a.from;
         check(a.type === 'play' || ['combat','noncombat'].includes(from), 'Choose a played card or Setup.');
         const c = p.zones[from]?.find(card => card.uid === a.uid), plan = cardPlayPlan(c);
         check(c && plan && (a.type === 'play' || plan.resolve), 'Use manual movement for this card.');
+        const power = g.phase === 'Combat' && (from === 'hand' || from === 'noncombat') && attackPower(c, from);
+        if (power) { declareAttack(g, seat, a, from, c, power, say); break; }
         const to = a.type === 'play' ? plan.to : plan.afterUse;
         moveCard(p, {from, to, uid:c.uid}, say, a.type === 'play' ? 'played' : 'used');
         g.lastPlay = {version:g.version+1, owner:seat, uid:c.uid, from, to};
@@ -161,21 +222,24 @@ function applyAction(g, seat, a) {
       case 'giveDragonBall': { const index = p.zones.dragonballs.findIndex(c => c.uid === a.uid); check(index >= 0, 'Choose a Dragon Ball you control.'); const [c] = p.zones.dragonballs.splice(index, 1); c.faceDown = false; g.players[1-seat].zones.dragonballs.push(c); say(`transferred ${c.name} to ${g.players[1-seat].name}; resolve capture conditions manually.`); break; }
       case 'rest': case 'flip': case 'stages': { check(PUBLIC.includes(a.from), 'Select a card in play.'); const c = p.zones[a.from].find(c => c.uid === a.uid); check(c, 'Card not found.'); if (a.type === 'rest') c.rested = !c.rested; if (a.type === 'flip') c.faceDown = !c.faceDown; if (a.type === 'stages') { check([-1,1].includes(a.delta), 'Invalid stage change.'); c.stages = Math.max(0, Math.min(c.maxStages, c.stages + a.delta)); } say(`adjusted ${a.type} in ${a.from === 'removed' ? 'banished pile' : a.from}.`); break; }
       case 'phase': { check(g.turn === seat, 'Only the active player advances steps.'); if (g.phase === 'Declare') { check(typeof a.combat === 'boolean', 'Choose declare or skip Combat.'); g.combatDeclared = a.combat; g.phase = a.combat ? 'Combat' : 'Discard'; } else if (g.phase === 'Rejuvenation') { g.turn = 1-g.turn; g.turnNumber++; g.phase = 'Draw'; g.combatDeclared = false; g.rejuvenated = false; } else g.phase = PHASES[PHASES.indexOf(g.phase === 'Non-Combat' ? 'Planning' : g.phase)+1]; log(g, `Turn ${g.turnNumber} · ${g.players[g.turn].name} · ${g.phase} Step.`); break; }
-      case 'concede': g.status = 'finished'; g.winner = 1-seat; say('conceded the game.'); break;
+      case 'concede': delete g.pendingAttack; g.status = 'finished'; g.winner = 1-seat; say('conceded the game.'); break;
       default: throw new Error('Unknown action.');
     }
   }
   g.version++; g.updated = Date.now();
 }
 // One action of history, kept server-side and never included in a player view.
-const undoable = new Set(['useMastery','play','resolve','counter','power','powerUp','move','position','rest','flip','stages','damage','draw','rejuvenate','shuffle','senseiSwap','phase','giveDragonBall']);
+const undoable = new Set(['attack','respond','useMastery','play','resolve','counter','power','powerUp','move','position','rest','flip','stages','damage','draw','rejuvenate','shuffle','senseiSwap','phase','giveDragonBall']);
 export function act(g, seat, a) {
  check(g.players[seat], 'Not a player.');
  if (a?.type === 'undo') {
   check(g.undo?.seat === seat && ['setup','playing'].includes(g.status), 'There is no action you can undo. Another game action may have been made.');
   const name=g.players[seat].name, history=g.log, version=g.version, previous=g.undo.state, action=g.undo.action;
+  const undonePlayVersion = g.lastPlay?.version;
   Object.keys(g).forEach(key=>delete g[key]);
   Object.assign(g,previous,{log:history,version:version+1,updated:Date.now()});
+  if (undonePlayVersion) g.undonePlayVersion = undonePlayVersion;
+  if (action === 'respond' && g.pendingAttack) g.pendingAttack.version = g.version;
   delete g.undo; delete g.lastPlay; delete g.lastShuffle; delete g.lastTableEffect;
   log(g, `${name} undid their last action (${action}). ${mpStatus(g.players[seat])}.`);
   return;
@@ -184,11 +248,11 @@ export function act(g, seat, a) {
  const previous=undoable.has(a?.type)?structuredClone(state):null;
  applyAction(g,seat,a);
  if(a.type!=='chat') {
-  if(!['play','resolve'].includes(a.type)) delete g.lastPlay;
+  if(g.lastPlay?.version !== g.version) delete g.lastPlay;
   if(!['start','shuffle','senseiSwap'].includes(a.type)) delete g.lastShuffle;
   delete g.undo;
   if(previous) g.undo={seat,state:previous,action:a.type};
  }
 }
-export function view(g, seat) { return { lastTableEffect:g.lastTableEffect || null, lastPlay:g.lastPlay || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && ['setup','playing'].includes(g.status), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:personalityPower(p), mastery:p.mastery, masteryPower:i===seat?masteryPower(g,i):null, sensei:p.sensei, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||(['hand','senseiDeck'].includes(z)&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
+export function view(g, seat) { return { pendingAttack:g.pendingAttack || null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay:g.lastPlay || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && ['setup','playing'].includes(g.status), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:personalityPower(p), mastery:p.mastery, masteryPower:i===seat?masteryPower(g,i):null, sensei:p.sensei, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||(['hand','senseiDeck'].includes(z)&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
 

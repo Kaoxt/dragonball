@@ -339,3 +339,101 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 #arena-effect-player, #arena-effect-detail {font-size:12px; line-height:1.4; color:#d6d5d8}
 #arena-effect-title {font-size:15px; line-height:1.3}
 #arena-effect-detail:not(:empty) {margin-top:3px}
+
+/* A public combat cut-in uses the card's own art and the Arena's brush lettering. */
+@font-face {font-family: 'Arena Brush'; src: url('/assets/fonts/edo-sz.woff2') format('woff2'); font-display: swap}
+.arena-play-reveal[data-combat] {
+  --ki: #ffbd63; --ink: #8a253b; --flare: #f27d3d;
+  background: radial-gradient(ellipse at center, #19151a30, #0c0c13aa);
+  overflow: hidden;
+}
+.arena-play-reveal:is([data-combat="block"], [data-combat="defense"]) {--ki: #a8eeff; --ink: #184563; --flare: #66cce4}
+.arena-play-reveal[data-combat] .arena-play-reveal-panel {
+  width: min(480px, 91vw); height: min(530px, 60dvh); isolation: isolate;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-art {
+  width: 100%; height: 80%; flex: none; transform: rotate(-4deg);
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-art img {
+  filter: drop-shadow(0 6px 11px #050608ba); animation: none;
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-player,
+.arena-play-reveal[data-combat] .arena-play-reveal-caption {
+  z-index: 1; width: max-content; max-width: 100%; height: auto; overflow: visible;
+  clip-path: none; white-space: normal; text-align: center; color: white; text-shadow: 0 2px 4px #000b;
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-player {
+  top: 4%; padding: .28rem 1.1rem; background: #17191ded; border-bottom: 2px solid var(--ki);
+  font: 700 clamp(.8rem, 2.3vw, 1rem)/1.3 var(--font-ui);
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-caption {
+  position: absolute; bottom: 0; min-width: 60%; min-height: 3.6rem; padding: .9rem 1.4rem;
+  display: grid; align-content: center; gap: .15rem; transform: rotate(-3deg); isolation: isolate;
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-caption::before {
+  content: ''; position: absolute; inset: 0 -2% -3%; z-index: -1;
+  background: linear-gradient(100deg, var(--ink), #1a1c24 83%, var(--ink));
+  -webkit-mask: url('/assets/navigation-title-v2-mask.svg') center / 100% 100% no-repeat;
+  mask: url('/assets/navigation-title-v2-mask.svg') center / 100% 100% no-repeat;
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-caption strong {
+  display: block; font: 400 clamp(1.35rem, 5vw, 2.35rem)/1.04 'Arena Brush', var(--font-ui);
+  overflow-wrap: anywhere;
+}
+.arena-play-reveal[data-combat] .arena-play-reveal-caption span {color: var(--ki); font-size: clamp(.8rem, 2.1vw, .95rem); font-weight: 700}
+.arena-play-reveal[data-combat]::before, .arena-play-reveal[data-combat]::after {
+  content: ''; position: absolute; width: min(130vw, 900px); height: 2px; top: 36%;
+  transform: rotate(-17deg); background: linear-gradient(90deg, transparent 5%, var(--flare) 42%, #fff8dc 52%, transparent 85%);
+  box-shadow: 0 -7px 0 -0.6px var(--ki); opacity: .6;
+}
+.arena-play-reveal[data-combat]::after {top: 67%; width: min(110vw, 780px); z-index: -1}
+@media (prefers-reduced-motion: no-preference) {
+  .arena-play-reveal[data-combat].is-revealing .arena-play-reveal-art {animation: combat-card-in 340ms cubic-bezier(.18,.75,.21,1) both}
+  .arena-play-reveal[data-combat].is-revealing .arena-play-reveal-caption {animation: combat-name-in 310ms 70ms cubic-bezier(.16,.8,.24,1) both}
+  .arena-play-reveal[data-combat].is-revealing::before, .arena-play-reveal[data-combat].is-revealing::after {animation: combat-ki-pass 440ms ease-out both}
+}
+@keyframes combat-card-in {from {opacity: 0; transform: translate(-14%,8%) rotate(-10deg) scale(.85)} to {opacity: 1; transform: rotate(-4deg)}}
+@keyframes combat-name-in {from {opacity: 0; transform: translateX(18%) rotate(-3deg)} to {opacity: 1; transform: rotate(-3deg)}}
+@keyframes combat-ki-pass {from {opacity: 0; transform: translateX(-30%) rotate(-17deg)} to {opacity: .6; transform: rotate(-17deg)}}
+.arena-play-reveal[data-combat].is-flying {background: transparent}
+.arena-play-reveal[data-combat].is-flying::before, .arena-play-reveal[data-combat].is-flying::after {display: none}
+
+#combat-response {
+  position: fixed; z-index: 82; inset: max(10px, env(safe-area-inset-top)) 0 auto;
+  width: max-content; max-width: calc(100% - 20px); margin-inline: auto; padding: 10px 14px;
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px;
+  background: #191b20f7; color: #faf9fa; border: 1px solid #5b4146; border-left: 3px solid #de8453;
+  border-radius: 6px; box-shadow: 0 5px 22px #09080aac;
+}
+#combat-response[hidden], #combat-response [hidden], #defense-picker [hidden] {display: none}
+#combat-response [role="status"] {min-width: 0; flex: 1 1 11rem; line-height: 1.2}
+#combat-response-status, #combat-response-name, #combat-response-detail {display: block; overflow-wrap: anywhere}
+#combat-response-status {color: #f4bc8c; font-size: .78rem; font-weight: 600}
+#combat-response-name {font-size: 1.03rem; margin: 2px 0}
+#combat-response-detail {color: #e0dce0; font-size: .81rem}
+#combat-defender-actions {display: flex; gap: 6px; flex-wrap: wrap}
+#combat-response button, #defense-picker button {min-height: 42px; font: 600 .9rem/1.2 var(--font-ui); border-radius: 5px}
+#combat-response button {padding: 8px 12px; background: #31343b; border: 1px solid #5b5d62; color: white}
+#combat-response #choose-defense {background: #87253f; border-color: #ac3654}
+#combat-response button:focus-visible, #defense-picker button:focus-visible {outline: 2px solid #ffd09a; outline-offset: 2px}
+body.arena-table-page #defense-picker {width: min(500px, 94vw); max-height: 84dvh; padding: clamp(16px, 4vw, 24px); background: #1c1e22; border: 1px solid #4d464c}
+#defense-picker .dialog-heading {align-items: center}
+#defense-picker h2 {margin: 0}
+#defense-against {margin: 4px 0 16px; color: #e3b996}
+#defense-options {display: grid; gap: 8px}
+#defense-picker .defense-option {display: grid; grid-template-columns: 42px 1fr; align-items: center; gap: 12px; padding: 10px; color: #fff; background: #292c31; text-align: left}
+#defense-picker .defense-option:hover {background: #343239; border-color: #c77e87}
+.defense-option > span {grid-column: 2; min-width: 0; overflow-wrap: anywhere}
+.defense-option img {width: 42px; max-height: 60px; object-fit: contain; border-radius: 3px}
+.defense-option strong, .defense-option small, .defense-option-area {display: block}
+.defense-option-area {color: #eabd91; font-size: .76rem}
+.defense-option strong {margin: 3px 0; font-size: .99rem}
+.defense-option small {color: #dbdde0; font: 400 .83rem/1.35 var(--font-ui)}
+#defense-manual {margin-top: 15px}
+@media (max-height: 480px) {
+  #combat-response {inset-block-start: 4px; padding: 5px 10px}
+  .arena-play-reveal[data-combat] .arena-play-reveal-panel {height: 66dvh; margin-top: 9dvh}
+  .arena-play-reveal[data-combat] .arena-play-reveal-caption strong {font-size: 1.3rem}
+  .arena-play-reveal[data-combat] .arena-play-reveal-caption {min-height: 0; padding-block: .4rem}
+}
