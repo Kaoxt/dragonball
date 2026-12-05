@@ -1,0 +1,34 @@
+[
+  {
+    "path": "public/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_sha256": "cf9084e8bd9cb87f0884dfa15791cdd0e283690e69cd90cef3fe140319bc06ce",
+    "after_sha256": "add3de7f3b6693c689881a3268b83cbea07c2452e1f1b374a03f56ee15b6fa35",
+    "before_file": "tools/card-corrections/v3-kid-buu-059-title/before/public/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_sha256": "e6825802b59b09bdfcb2e243892c785adb1cf20f9a450518307bfc17f3e51407",
+    "after_sha256": "f28d7fcaf3de6fccb55751799802c74fcd718f2942dcd568f8d2380180c486b7",
+    "before_file": "tools/card-corrections/v3-kid-buu-059-title/before/public/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "ac04868df85443244a8d630c500a7ad0b3a678379f86befe7ab72b1ea0113d00",
+    "after_sha256": "ba24a8ed6b695ed1ddf524aa2e91aa8bb973193bdab25a27edcf342e3366460e",
+    "before_file": "tools/card-corrections/v3-kid-buu-059-title/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "tests/card-kid-buu-completion.test.js",
+    "before_sha256": "d6364d92a0cdbd1bbfae66f5ed8ecdab7554fcbade9fed098e4d207fb609f471",
+    "after_sha256": "9b9fcc5517ba9f8a06d04b57a2b9ab56bb1e49977b3c0e3b0a27df558b8a419f",
+    "before_file": "tools/card-corrections/v3-kid-buu-059-title/before/tests/card-kid-buu-completion.test.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-kid-buu-completion.js",
+    "before_sha256": "1488b03594df53702b9fd249c3c0fbab8027f337362bc1edc22a3eb2e66760a6",
+    "after_sha256": "5617d2518d8bd4ac14988bd5d1d18821794c645588c9469b14c13272930dc940",
+    "before_file": "tools/card-corrections/v3-kid-buu-059-title/before/tests/helpers/pre-kid-buu-completion.js.gz"
+  }
+]

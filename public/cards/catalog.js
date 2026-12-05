@@ -38775,8 +38775,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=e6825802b59b",
-    "downloadImage": "/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=cf9084e8bd9c"
+    "image": "/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=f28d7fcaf3de",
+    "downloadImage": "/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=add3de7f3b66"
   },
   {
     "id": "kid-buu-060-masterful-moves",

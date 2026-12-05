@@ -1,0 +1,82 @@
+{
+  "card_id": "kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus",
+  "number": 59,
+  "set": "Kid Buu Saga",
+  "title_lines": [
+    "Massacre of the Billions and Millions of Bountiful",
+    "Mini Bitty Maliciously Baneful Majin Buus"
+  ],
+  "font": "Teko SemiBold",
+  "old_font_size": 23.879846666247722,
+  "font_size": 44.36919843540195,
+  "line_gap": 9.0,
+  "bounds_xywh": {
+    "card-title": [
+      149.5,
+      41.8665,
+      760.0,
+      74.2671
+    ],
+    "card-title-line-1": [
+      149.5,
+      41.8665,
+      760.0,
+      29.683
+    ],
+    "card-title-line-2": [
+      209.332,
+      80.5494,
+      640.336,
+      35.5841
+    ]
+  },
+  "source_archive": "Kid-Buu-Saga-051-100.zip",
+  "original_native_sha256": "d5b4b93d0431bb8bf581f4f325d6d08183a4401718d17e797d6a6cb93fbb0798",
+  "native": "tools/card-corrections/v3-kid-buu-059-title/native/masters/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.svg",
+  "native_sha256": "59a6b531e7c3b5f9d604fd4dda567a431fb0db9b44682d7d66ca5677adc51865",
+  "assets": {
+    "372e0c5b556aa8eccf42c188a72516356087e53df336a7a625f338c61c830e6a.png": "372e0c5b556aa8eccf42c188a72516356087e53df336a7a625f338c61c830e6a",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099",
+    "Kid-Buu-Saga-Card-Emblem.png": "fc357a74ca007049257055f0189e3afdba0bb6cf23f4de27c783637cf500f614",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb"
+  },
+  "exports": [
+    {
+      "field": "image",
+      "path": "public/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "before_sha256": "e6825802b59b09bdfcb2e243892c785adb1cf20f9a450518307bfc17f3e51407",
+      "sha256": "f28d7fcaf3de6fccb55751799802c74fcd718f2942dcd568f8d2380180c486b7",
+      "changed_pixels": 32367,
+      "changed_bounds_xyxy": [
+        149,
+        41,
+        910,
+        117
+      ],
+      "pixels_changed_outside_title_ink": 0
+    },
+    {
+      "field": "downloadImage",
+      "path": "public/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "before_sha256": "cf9084e8bd9cb87f0884dfa15791cdd0e283690e69cd90cef3fe140319bc06ce",
+      "sha256": "add3de7f3b6693c689881a3268b83cbea07c2452e1f1b374a03f56ee15b6fa35",
+      "changed_pixels": 115841,
+      "changed_bounds_xyxy": [
+        299,
+        83,
+        1819,
+        233
+      ],
+      "pixels_changed_outside_title_ink": 0
+    }
+  ]
+}

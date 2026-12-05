@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog as liveCatalog} from '../public/cards/catalog.js';
 import {browserSets, cardInSet, cardFromPath, cardPath, promoCategory, PROMOTIONAL_SET} from '../public/cards/card-links.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
@@ -12,6 +12,10 @@ import release from '../tools/card-corrections/v3-kid-buu-completion/release.jso
 import {previousArray} from './helpers/pre-fusion-001-050.js';
 import {beforeKidBuuCompletionFile} from './helpers/pre-kid-buu-completion.js';
 
+import {beforeKidBuuTitleFile} from './helpers/pre-kid-buu-059-title.js';
+import titleRevision from '../tools/card-corrections/v3-kid-buu-059-title/release.json' with {type:'json'};
+
+const catalog = previousArray('public/cards/catalog.js', beforeKidBuuTitleFile);
 const setCards = catalog.filter(card => card.set === release.set);
 const byNumber = new Map(setCards.map(card => [card.number, card]));
 const additions = release.cards.map(row => byNumber.get(String(row.number)));
@@ -49,6 +53,44 @@ test('Kid Buu completes the numbered set, promos and GT previews with distinct r
     for (const key of ['cards','personalities','sensei']) assert.deepEqual(decoded[key], deck[key]);
   }
   assert.equal(paths.size, 41);
+});
+
+test('Kid Buu 59 has a centered two-line title in both published image sizes', () => {
+  const route = '/cards/kid-buu-saga/059';
+  const card = cardFromPath(route, liveCatalog);
+  const prior = cardFromPath(route, catalog);
+  assert.equal(card.id, titleRevision.card_id);
+  assert.equal(titleRevision.title_lines.join(' '), card.name);
+
+  const source = readFileSync(titleRevision.native);
+  assert.equal(createHash('sha256').update(source).digest('hex'), titleRevision.native_sha256);
+  const bounds = titleRevision.bounds_xywh;
+  for (const [index, text] of titleRevision.title_lines.entries()) {
+    const id = 'card-title-line-' + (index + 1);
+    const group = source.toString().match(new RegExp('<[^<>]* id="' + id + '"[^<>]*>'))?.[0];
+    assert.ok(group?.includes('aria-label="' + text + '"'));
+    const [x, y, width, height] = bounds[id];
+    assert.ok(Math.abs(x + width / 2 - 529.5) < 0.01);
+    assert.ok(y >= 12 && y + height <= 146);
+  }
+  assert.equal(titleRevision.title_lines.length, 2);
+  const [first, second] = [bounds['card-title-line-1'], bounds['card-title-line-2']];
+  assert.ok(second[1] > first[1] + first[3]);
+
+  const expected = {...prior};
+  assert.deepEqual(titleRevision.exports.map(row => row.field), ['image', 'downloadImage']);
+  for (const row of titleRevision.exports) {
+    const bytes = readFileSync(row.path);
+    const hash = createHash('sha256').update(bytes).digest('hex');
+    assert.equal(hash, row.sha256);
+    assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
+    const dimensions = bytes.readUInt32LE(21);
+    assert.deepEqual([1 + (dimensions & 0x3fff), 1 + ((dimensions >>> 14) & 0x3fff)], row.size);
+    assert.deepEqual(row.size, row.field === 'image' ? [1060, 1484] : [2120, 2968]);
+    assert.equal(row.pixels_changed_outside_title_ink, 0);
+    expected[row.field] = row.path.slice('public'.length) + '?v=' + hash.slice(0, 12);
+  }
+  assert.deepEqual(card, expected);
 });
 
 test('all 82 finished card images retain the original lossless bytes, size and cache revision', () => {
