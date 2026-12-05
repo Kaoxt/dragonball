@@ -9,7 +9,7 @@ import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
-import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-mastery-draw';
+import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-draw-artwork';
 const $ = id => document.getElementById(id);
 const battleLog = setupBattleLog();
 const arenaAudio = setupArenaAudio($('arena-sound'));

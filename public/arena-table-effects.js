@@ -3,9 +3,10 @@
 const back = '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1';
 const byId = id => document.getElementById(id);
 const ownHandCard = (owner, uid) => document.querySelector(`#hand [data-card="${CSS.escape(owner + ':hand:' + uid)}"]`);
-const duration = 1080, stagger = 800;
+const arrivalDuration = 255, flipDuration = 240, landingDuration = 280;
+const normalHold = 800, artworkWait = 4000;
 const draws = new Set();
-let lastVersion = -1, viewingSeat = -1, nextDrawAt = 0, noticeTimer;
+let lastVersion = -1, viewingSeat = -1, centerJob, noticeTimer;
 
 function hideNotice() {
   clearTimeout(noticeTimer);
@@ -28,18 +29,20 @@ function showNotice(player, title, detail, image) {
   }
   noticeTimer = setTimeout(hideNotice, detail ? 3100 : 2100);
 }
+function removeDrawCard(state, job) {
+  job.done = true;
+  clearTimeout(job.revealTimer); clearTimeout(job.landTimer); clearTimeout(job.finishTimer);
+  job.ghost?.remove(); job.sound?.cancel();
+  if (job.uid) ownHandCard(state.owner, job.uid)?.classList.remove('arena-draw-pending');
+  if (centerJob === job) centerJob = null;
+}
 function clearDraw(state) {
-  for (const job of state.jobs) {
-    clearTimeout(job.startTimer); clearTimeout(job.landTimer); clearTimeout(job.finishTimer);
-    job.ghost?.remove();
-    job.sound?.cancel();
-    if (job.uid) ownHandCard(state.owner, job.uid)?.classList.remove('arena-draw-pending');
-  }
+  for (const job of state.jobs) if (!job.done) removeDrawCard(state, job);
   draws.delete(state);
   if (!draws.size) {
     const layer = byId('arena-draw-layer');
     layer.hidePopover?.();
-    layer.hidden = true; nextDrawAt = 0;
+    layer.hidden = true;
   }
 }
 function clearEffects() {
@@ -62,11 +65,41 @@ function syncHand() {
 }
 function finishCard(state, job) {
   if (!draws.has(state) || job.done) return;
-  job.done = true;
-  clearTimeout(job.startTimer); clearTimeout(job.landTimer); clearTimeout(job.finishTimer);
-  job.ghost?.remove();
-  if (job.uid) ownHandCard(state.owner, job.uid)?.classList.remove('arena-draw-pending');
+  removeDrawCard(state, job);
   if (state.jobs.every(card => card.done)) clearDraw(state);
+  startNextDraw();
+}
+
+// Only one card reveals at the center. A slow first face keeps a three-card draw in order.
+function startNextDraw() {
+  if (centerJob || document.hidden) return;
+  for (const state of draws) {
+    const job = state.jobs.find(card => !card.started && !card.done);
+    if (!job) continue;
+    job.started = true; centerJob = job;
+    flyCard(state, job);
+    return;
+  }
+}
+function leaveCenter(job) {
+  if (centerJob !== job) return;
+  centerJob = null;
+  startNextDraw();
+}
+function drawArtwork(card) {
+  const src = card?.querySelector('img')?.getAttribute('src');
+  if (!src) return null;
+  const image = new Image();
+  image.alt = ''; image.referrerPolicy = 'no-referrer';
+  if (card.dataset.orientation === 'sideways') image.className = 'sideways';
+  return new Promise(resolve => {
+    image.onload = async () => {
+      try { await image.decode?.(); resolve(image); }
+      catch { resolve(null); }
+    };
+    image.onerror = () => resolve(null);
+    image.src = src;
+  });
 }
 
 // Project offscreen deck/hand positions onto the nearest visible edge. The
@@ -87,6 +120,7 @@ function flyCard(state, job) {
   if (!draws.has(state) || job.done || document.hidden) return;
   job.sound = state.sound?.('draw');
   if (state.reduced) {
+    job.landTimer = setTimeout(() => leaveCenter(job), 125);
     job.finishTimer = setTimeout(() => finishCard(state, job), 300);
     return;
   }
@@ -94,57 +128,60 @@ function flyCard(state, job) {
   const deckRect = deck?.getBoundingClientRect();
   const handCard = job.uid && ownHandCard(state.owner, job.uid);
   if (state.mine && !handCard) { finishCard(state, job); return; }
-  const sideways = handCard?.dataset?.orientation === 'sideways';
+  const angle = handCard?.dataset.orientation === 'sideways' ? -90 : 0;
   const width = Math.min(state.mine ? 300 : 176, innerWidth * .60, innerHeight * .46);
   const center = {x:innerWidth / 2, y:innerHeight * (state.mine ? .48 : .40), width};
   const start = endpoint(deckRect, deckRect?.width || 56, false, state.mine);
   const ghost = document.createElement('div'), turn = document.createElement('div');
   ghost.className = 'arena-draw-card'; turn.className = 'arena-draw-turn';
-  ghost.style.width = width + 'px';
   const reverse = document.createElement('img');
   reverse.className = 'arena-draw-back'; reverse.alt = ''; reverse.src = back;
-  turn.append(reverse);
-  if (state.mine) {
-    const face = document.createElement('span');
-    face.className = 'arena-draw-face';
-    face.textContent = handCard.getAttribute('aria-label');
-    const src = handCard.querySelector('img')?.getAttribute('src');
-    if (src) {
-      const image = document.createElement('img');
-      image.alt = ''; image.src = src; image.referrerPolicy = 'no-referrer';
-      if (sideways) image.className = 'sideways';
-      face.append(image);
-    }
-    turn.append(face);
-  }
-  ghost.append(turn); job.ghost = ghost;
+  turn.append(reverse); ghost.append(turn);
+  ghost.style.width = width + 'px'; job.ghost = ghost;
   byId('arena-draw-layer').append(ghost);
-  const angle = sideways ? -90 : 0;
-  ghost.style.transform = transform(center, width, angle);
+  const started = performance.now(), centered = transform(center, width, angle);
+  ghost.style.transform = centered;
   ghost.animate([
     {transform:transform(start, width, -5)},
     {transform:transform({...center, width:width * 1.025}, width, angle + 2), offset:.82},
-    {transform:transform(center, width, angle)}
-  ], {duration:255, easing:'cubic-bezier(.18,.7,.28,1)'});
-  if (state.mine) {
-    turn.style.transform = 'rotateY(180deg)';
-    turn.animate([{transform:'rotateY(0deg)'}, {transform:'rotateY(180deg)'}],
-      {duration:240, easing:'ease-out'});
-  }
-  // Re-measure the actual destination after the reading pause in case of a scroll or render.
-  job.landTimer = setTimeout(() => {
-    if (!draws.has(state) || job.done) return;
+    {transform:centered}
+  ], {duration:arrivalDuration, easing:'cubic-bezier(.18,.7,.28,1)'});
+  // Re-measure the destination when the card leaves the center in case the table scrolled.
+  function land() {
+    if (centerJob !== job) return;
     const target = state.mine ? ownHandCard(state.owner, job.uid) : byId('arena-hand-count-' + state.owner);
     const rect = target?.getBoundingClientRect();
     const end = endpoint(rect, state.mine ? rect?.width || 56 : 21, true, state.mine);
     const landing = transform(end, width, state.mine ? 0 : -4);
     ghost.style.transform = landing;
     ghost.animate([
-      {transform:transform(center, width, angle), opacity:1},
+      {transform:centered, opacity:1},
       {transform:landing, opacity:state.mine ? 1 : .25}
-    ], {duration:280, easing:'cubic-bezier(.4,0,.35,1)', fill:'forwards'});
-    job.finishTimer = setTimeout(() => finishCard(state, job), 280);
-  }, duration - 280);
+    ], {duration:landingDuration, easing:'cubic-bezier(.4,0,.35,1)', fill:'forwards'});
+    job.finishTimer = setTimeout(() => finishCard(state, job), landingDuration);
+    leaveCenter(job);
+  }
+  // A missing face can never hold up the hand. All faces in one draw load concurrently.
+  job.landTimer = setTimeout(land, job.art ? Math.max(normalHold, state.artDeadline - started) : normalHold);
+  if (!job.art) return;
+  job.revealTimer = setTimeout(async () => {
+    const image = await job.art;
+    if (centerJob !== job || !turn.isConnected) return;
+    let displayTime = 0;
+    if (image) {
+      const face = document.createElement('span');
+      face.className = 'arena-draw-face'; face.append(image); turn.append(face);
+      turn.style.transform = 'rotateY(180deg)';
+      turn.animate([
+        {transform:'rotateY(0deg) scale(1)'},
+        {transform:'rotateY(155deg) scale(1.065)', offset:.72},
+        {transform:'rotateY(180deg) scale(1)'}
+      ], {duration:flipDuration, easing:'ease-out'});
+      displayTime = flipDuration + 350;
+    }
+    clearTimeout(job.landTimer);
+    job.landTimer = setTimeout(land, Math.max(displayTime, normalHold - (performance.now() - started)));
+  }, arrivalDuration);
 }
 
 export function animateTableEffect(game, seat, sound) {
@@ -172,22 +209,17 @@ export function animateTableEffect(game, seat, sound) {
   }
   if (event.type !== 'draw' || ![1, 3].includes(event.count)) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.animate;
-  const jobs = mine ? player.zones.hand.slice(-event.count).map(card => ({uid:card.uid}))
+  const jobs = mine ? player.zones.hand.slice(-event.count).map(card => ({
+    uid:card.uid, art:reduced ? null : drawArtwork(ownHandCard(owner, card.uid))
+  }))
     : Array.from({length:event.count}, () => ({}));
-  const state = {owner, mine, jobs, reduced, sound};
+  const state = {owner, mine, jobs, reduced, sound, artDeadline:performance.now() + artworkWait};
   draws.add(state);
   if (!mine || reduced) showNotice('', `${actor} drew ${event.count === 1 ? 'a card' : event.count + ' cards'}.`, '', '');
   if (!reduced) {
     const layer = byId('arena-draw-layer');
     layer.hidden = false; layer.showPopover?.(); syncHand();
   }
-  const spacing = reduced ? 125 : stagger;
-  const start = Math.max(performance.now(), nextDrawAt);
-  nextDrawAt = start + jobs.length * spacing;
-  jobs.forEach((job, i) => {
-    const delay = start + i * spacing - performance.now();
-    if (delay <= 0) flyCard(state, job);
-    else job.startTimer = setTimeout(() => flyCard(state, job), delay);
-  });
+  startNextDraw();
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) clearEffects(); });
