@@ -210,6 +210,23 @@ test('full artwork checkouts reuse exact blobs and fetch changed files from a pi
   const offline = sparse('offline');
   command(offline, 'git', ['remote', 'set-url', 'origin', join(f.directory, 'missing-origin')]);
   assert.throws(() => command(offline, 'python3', [artworkCheckout, 'checkout', pack]));
+
+  const retry = sparse('fallback');
+  const bin = join(f.directory, 'fixture-bin');
+  await mkdir(bin);
+  // Model a remote that refuses individual objects but serves a pinned full fetch.
+  await writeFile(join(bin, 'git'), [
+    '#!/bin/sh', 'for arg do', '  if [ "$arg" = "--stdin" ]; then exit 1; fi', 'done',
+    'PATH="$ARTWORK_TEST_GIT_PATH" exec git "$@"', '',
+  ].join('\n'), { mode: 0o755 });
+  const fallback = execFileSync('python3', [artworkCheckout, 'checkout', pack], {
+    cwd: retry, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
+    env: { ...process.env, ARTWORK_TEST_GIT_PATH: process.env.PATH, PATH: bin + ':' + process.env.PATH },
+  });
+  assert.match(fallback, /Retrying with the complete pinned source/);
+  assert.equal(command(retry, 'git', ['rev-parse', 'HEAD']).trim(), head);
+  assert.equal(command(retry, 'git', ['status', '--porcelain']), '');
+  assert.equal(await readFile(join(retry, 'public/assets/cards/a.webp'), 'utf8'), 'changed display bytes');
 });
 
 test('the source cache is size bounded and only stores unique published WebP blobs', async t => {

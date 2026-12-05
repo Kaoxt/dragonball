@@ -109,7 +109,7 @@ def checkout(path):
             print(f"Reused {len(missing) - len(remaining)} current objects from cached images.", flush=True)
             missing = remaining
         except (OSError, subprocess.CalledProcessError) as error:
-            print(f"Image source cache unavailable ({error}); fetching from Git.", flush=True)
+            print(f"Image source cache unavailable ({error}). Fetching from Git.", flush=True)
     try:
         fetch_missing(missing)
         if missing_objects():

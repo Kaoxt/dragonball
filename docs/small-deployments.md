@@ -28,7 +28,7 @@ Newer pushes cancel superseded checks on the same branch. Once a full audit succ
 
 For a card correction, GitHub still checks the complete source tree and runs the full artwork suite. It first restores a reusable pack of published WebP files. Git verifies the pack and uses only the objects referenced by the current commit. Up to four independent Git transfers fetch missing objects. A partial transfer falls back to the pinned full snapshot. The checkout must contain every object before tests can run.
 
-The first successful full push to `main` after a source-cache miss seeds one shared pack with up to 6 GiB of unique image bytes. Display images take priority, followed by high-resolution downloads. The cache key stays stable across card revisions so unchanged files remain reusable. Git fetches added and revised files by their new object IDs. A missing or damaged pack is optional. The separate verified audit manifest controls eligibility for site-only checks.
+The first successful full push to `main` after a source-cache miss seeds one shared pack with up to 6 GiB of unique image bytes. Display images take priority, followed by high-resolution downloads. The cache key stays stable across card revisions so unchanged files remain reusable. Git fetches added and revised files by their new object IDs. When a pack is missing or damaged, Git retrieves the source directly. The separate verified audit manifest controls eligibility for site-only checks.
 
 ## Image storage
 
