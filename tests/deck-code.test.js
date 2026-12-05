@@ -49,7 +49,7 @@ test('deck-image imports reject Hi-Tech Allies in either deck, including rarity-
 
 test('arena imports reject stripped Hi-Tech Ally snapshots and preserve regular Allies and Hi-Tech MPs',()=>{
  const input={personalities:[1,2,3].map(n=>({id:`test-mp-${n}`})),cards:[{id:liveCatalog[0].id}],sensei:{id:'test-sensei'}};
- const hiTech=liveCatalog.find(c=>c.rarity==='Hi-Tech');
+ const hiTech=liveCatalog.find(c=>c.rarity==='Hi-Tech'&&c.level===1);
  for(const zone of ['cards','senseiDeck'])assert.throws(()=>parseDeck({...input,[zone]:[{id:hiTech.id,type:'Setup'}]}),/Hi-Tech.*cannot be used as Allies/);
  const regular=liveCatalog.find(c=>c.type==='Main Personality'&&!isHiTechPersonality(c));
  const parsed=parseDeck({...input,personalities:[{id:hiTech.id},...input.personalities.slice(1)],cards:[{id:regular.id}]});

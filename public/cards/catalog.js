@@ -1227,7 +1227,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-082-tien.webp?v=502de2d7d0db",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-083-tien",
@@ -1242,7 +1244,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-083-tien.webp?v=78b762fcce2f",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-084-yamcha",
@@ -1257,7 +1261,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-084-yamcha.webp?v=97028411bbc5",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-085-yamcha",
@@ -1272,7 +1278,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-085-yamcha.webp?v=c75f39288c98",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-086-chi-chi",
@@ -1287,7 +1295,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-086-chi-chi.webp?v=30181ac3fedf",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-087-bulma",
@@ -1302,7 +1312,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-087-bulma.webp?v=99c67b251bf7",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-088-king-kai-uniform",
@@ -1557,7 +1569,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-104-chiaotzu.webp?v=079f6f579460",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-105-chiaotzu",
@@ -1572,7 +1586,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-105-chiaotzu.webp?v=64d92fd2aa7e",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-106-yajirobe",
@@ -1587,7 +1603,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-106-yajirobe.webp?v=5750591bb366",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-107-yajirobe",
@@ -1602,7 +1620,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-107-yajirobe.webp?v=19582d0ac3bc",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-108-gokus-energy-defense",
@@ -2367,7 +2387,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-158-goku.webp?v=bb56c370a658",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-159-goku",
@@ -2382,7 +2404,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-159-goku.webp?v=14072add1ab9",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-160-goku",
@@ -2397,7 +2421,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-160-goku.webp?v=ff4ca05d0e61",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 3
   },
   {
     "id": "saiyan-161-piccolo",
@@ -2412,7 +2438,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-161-piccolo.webp?v=89edbac31073",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-162-piccolo",
@@ -2427,7 +2455,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-162-piccolo.webp?v=ae9c5e0b50df",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-163-piccolo",
@@ -2442,7 +2472,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-163-piccolo.webp?v=08ec15ceff2a",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 3
   },
   {
     "id": "saiyan-164-gohan",
@@ -2457,7 +2489,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-164-gohan.webp?v=559f69d120b1",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-165-gohan",
@@ -2472,7 +2506,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-165-gohan.webp?v=6c802dc35661",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-166-gohan",
@@ -2487,7 +2523,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-166-gohan.webp?v=91b30181ae44",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 3
   },
   {
     "id": "saiyan-167-krillin",
@@ -2502,7 +2540,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-167-krillin.webp?v=d0881fb4a172",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-168-krillin",
@@ -2517,7 +2557,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-168-krillin.webp?v=e878ab49ec1f",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-169-krillin",
@@ -2532,7 +2574,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-169-krillin.webp?v=0ca3f2bdf9a8",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 3
   },
   {
     "id": "saiyan-170-raditz",
@@ -2547,7 +2591,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-170-raditz.webp?v=19141955dc08",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-171-raditz",
@@ -2562,7 +2608,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-171-raditz.webp?v=ac0fbe64d3df",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-172-raditz",
@@ -2577,7 +2625,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-172-raditz.webp?v=3ef47d2d1551",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 3
   },
   {
     "id": "saiyan-173-vegeta",
@@ -2592,7 +2642,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-173-vegeta.webp?v=dd697c96f455",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 2
   },
   {
     "id": "saiyan-174-vegeta",
@@ -2607,7 +2659,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-174-vegeta.webp?v=33499b1ccd8c",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 4
   },
   {
     "id": "saiyan-175-vegeta",
@@ -2622,7 +2676,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-175-vegeta.webp?v=47cd9d04b758",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 4
   },
   {
     "id": "saiyan-176-nappa",
@@ -2637,7 +2693,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-176-nappa.webp?v=00fc7f0f2ba9",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 2
   },
   {
     "id": "saiyan-177-nappa",
@@ -2652,7 +2710,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-177-nappa.webp?v=d01bf7405f9f",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 3
   },
   {
     "id": "saiyan-178-nappa",
@@ -2667,7 +2727,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-178-nappa.webp?v=8e366241f388",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 4
   },
   {
     "id": "saiyan-179-goku-lvl-1-ht",
@@ -2681,7 +2743,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-179-goku-lvl-1-ht.webp?v=ffd98113c3bb",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-180-piccolo-lvl-1-ht",
@@ -2696,7 +2760,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht.webp?v=736376318716",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-181-gohan-lvl-1-ht",
@@ -2711,7 +2777,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht.webp?v=aabfc6833ac0",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-182-krillin-lvl-1-ht",
@@ -2726,7 +2794,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht.webp?v=4b3172524858",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-183-raditz-lvl-1-ht",
@@ -2741,7 +2811,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-183-raditz-lvl-1-ht.webp?v=fb32d10d6932",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-184-vegeta-lvl-1-ht",
@@ -2756,7 +2828,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-184-vegeta-lvl-1-ht.webp?v=ba75f2af3670",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-185-nappa-lvl-1-ht",
@@ -2771,7 +2845,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht.webp?v=a64fa8cf0c4d",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 2
   },
   {
     "id": "saiyan-186-earth-dragon-ball-6",
@@ -3641,7 +3717,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-243-saibaimen.webp?v=a33a50df33fb",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 1,
+    "pur": 1
   },
   {
     "id": "saiyan-244-saibaimen",
@@ -3656,7 +3734,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-244-saibaimen.webp?v=9323eeaf07e5",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 2,
+    "pur": 2
   },
   {
     "id": "saiyan-245-saibaimen",
@@ -3671,7 +3751,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-245-saibaimen.webp?v=c6a2b291752d",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 3,
+    "pur": 3
   },
   {
     "id": "saiyan-246-saibaimen",
@@ -3686,7 +3768,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-246-saibaimen.webp?v=33ed2204b3b7",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "saiyan-247-gokus-truce",
@@ -3765,7 +3849,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-0P1-goku-silver-variant.webp?v=f90441e31c34",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "saiyan-0P2-piccolo-silver-variant",
@@ -3780,7 +3866,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-0P2-piccolo-silver-variant.webp?v=6e0979607487",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "saiyan-0P3-vegeta-silver-variant",
@@ -3795,7 +3883,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-0P3-vegeta-silver-variant.webp?v=0c5bcc29300a",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "saiyan-0P4-raditz-silver-variant",
@@ -3810,7 +3900,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-0P4-raditz-silver-variant.webp?v=48075ce24d81",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "saiyan-0P5-gohan-silver-variant",
@@ -3825,7 +3917,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-0P5-gohan-silver-variant.webp?v=43c0f713565c",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "saiyan-0P6-krillin-silver-variant",
@@ -3840,7 +3934,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-0P6-krillin-silver-variant.webp?v=64f371521b26",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "saiyan-0P7-nappa-silver-variant",
@@ -3855,7 +3951,9 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "downloadImage": "/assets/cards/downloads/saiyan-0P7-nappa-silver-variant.webp?v=4c658faf7c62",
-    "templateVersion": 3
+    "templateVersion": 3,
+    "level": 4,
+    "pur": 4
   },
   {
     "id": "frieza-001-orange-planet-destruction",
