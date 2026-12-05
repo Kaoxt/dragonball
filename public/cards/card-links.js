@@ -5,6 +5,7 @@ export const cardPath = card => `/cards/${setSlug(card.set)}/${encodeURIComponen
 export const setPath = name => `/cards/${setSlug(name)}/`;
 const covers = Object.fromEntries(['saiyan-saga','frieza-saga','trunks-saga'].map(slug => [slug, `/assets/sets/${slug}-cover.webp?v=20261205`]));
 const logos = {
+  'kid-buu-saga':'/assets/sets/kid-buu-saga-logo.png?v=20261205-approved-banner',
   'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem',
   'babidi-saga':'/assets/sets/babidi-saga-logo-brushed-gold.png?v=20261125-shadow-border',
   'majin-buu-saga':'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af',
