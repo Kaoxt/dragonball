@@ -1,15 +1,15 @@
-export function setupArenaHand(hand, navigation) {
-  const previous = navigation.querySelector('#hand-previous');
-  const next = navigation.querySelector('#hand-next');
-  let slots = [], stride = 0, width = 0, frame = 0, hovered = -1, lastMarkup;
+export function setupArenaHand(hand) {
+  let slots = [], stride = 0, width = 0, centerIndex = 0, frame = 0, hovered = -1, lastMarkup;
 
   function position() {
+    if (hand.clientWidth !== width) return centerIndex;
     return stride ? Math.max(0, Math.min(slots.length - 1, hand.scrollLeft / stride)) : 0;
   }
 
   function paint() {
     frame = 0;
     const center = position();
+    centerIndex = Math.round(center);
     const peak = hovered < 0 ? center : hovered;
     for (let i = 0; i < slots.length; i++) {
       const distance = Math.max(-2.6, Math.min(2.6, i - center));
@@ -20,8 +20,6 @@ export function setupArenaHand(hand, navigation) {
       slot.style.setProperty('--fan-scale', (1 + .16 * lift).toFixed(3));
       slot.style.zIndex = String(100 + Math.round(lift * 100) - Math.min(99, Math.round(Math.abs(i - center) * 8)));
     }
-    previous.disabled = center < .01;
-    next.disabled = !slots.length || center >= slots.length - 1.01;
   }
 
   function schedulePaint() {
@@ -29,6 +27,7 @@ export function setupArenaHand(hand, navigation) {
   }
 
   function centerOn(index) {
+    centerIndex = index;
     hovered = -1;
     hand.scrollLeft = index * stride;
     schedulePaint();
@@ -41,7 +40,7 @@ export function setupArenaHand(hand, navigation) {
   }
 
   new ResizeObserver(() => {
-    if (hand.clientWidth && width !== hand.clientWidth) measure(Math.round(position()));
+    if (hand.clientWidth && width !== hand.clientWidth) measure(centerIndex);
   }).observe(hand);
 
   hand.addEventListener('scroll', () => { hovered = -1; schedulePaint(); }, {passive: true});
@@ -60,8 +59,6 @@ export function setupArenaHand(hand, navigation) {
     centerOn(target);
   }, {passive: false});
 
-  previous.addEventListener('click', () => centerOn(Math.max(0, Math.round(position()) - 1)));
-  next.addEventListener('click', () => centerOn(Math.min(slots.length - 1, Math.round(position()) + 1)));
   hand.addEventListener('keydown', event => {
     const index = slots.indexOf(event.target.closest('.hand-slot'));
     if (index < 0) return;
@@ -90,7 +87,6 @@ export function setupArenaHand(hand, navigation) {
     lastMarkup = markup;
     hand.innerHTML = markup;
     slots = Array.from(hand.querySelectorAll('.hand-slot'));
-    navigation.hidden = slots.length < 2;
     const found = anchor ? slots.findIndex(slot => slot.firstElementChild.dataset.card === anchor) : -1;
     const fallback = anchor ? Math.min(index, slots.length - 1) : Math.floor(slots.length / 2);
     measure(found < 0 ? Math.max(0, fallback) : found);

@@ -42,24 +42,50 @@ export const subsetCollections = {
   "Cosmic Anthology": {"group": "promos-subsets", "category": "Cosmic Anthology"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
-const gtSetSlugs = new Set(['baby-saga', 'super-17-saga', 'shadow-dragon-saga', 'lost-episodes', 'lost-episodes-saga']);
+// Main numbered checklists, including starter/Hi-Tech cards. Promos and
+// alternate printings do not replace missing numbers or delay a set's cover.
+const gtReleases = {
+  'baby-saga': {cover:'baby-saga', cards:301},
+  'super-17-saga': {cover:'super-17-saga', cards:154},
+  'shadow-dragon-saga': {cover:'shadow-dragon-saga', cards:292},
+  'lost-episodes-saga': {cover:'lost-episodes-saga', cards:154}
+};
+function gtRelease(slug) {
+  const name = slug.replace(/^(?:dragon-ball-)?gt-/, '')
+    .replace(/^super-android-17-saga$/, 'super-17-saga')
+    .replace(/^lost-episodes$/, 'lost-episodes-saga');
+  return gtReleases[name];
+}
 
 function setDetails(name) {
   const slug = setSlug(name);
   // The release determines the series. A GT preview can belong to a Dragon Ball Z set.
-  const gt = gtSetSlugs.has(slug) || /^(?:dragon-ball-)?gt-/.test(slug);
+  const release = gtRelease(slug);
+  const gt = !!release || /^(?:dragon-ball-)?gt-/.test(slug);
+  const cover = covers[slug] || (release ? `/assets/sets/${release.cover}-cover.webp?v=20261205-gt-covers` : '');
   return {
     name, slug, path:setPath(name), series:gt ? 'Dragon Ball GT' : 'Dragon Ball Z',
-    image:logos[slug] || '',
-    cover:covers[slug] || (gt ? `/assets/sets/${slug}-cover.webp` : '')
+    image:logos[slug] || (release ? cover : ''),
+    cover
   };
 }
 
 export function catalogSets(catalog) {
   const sets = new Map();
+  const readyNumbers = new Map();
   for (const card of catalog) {
     if (!sets.has(card.set)) sets.set(card.set, {...setDetails(card.set), group:'saga', ...subsetCollections[card.set], count:0});
-    sets.get(card.set).count++;
+    const set = sets.get(card.set);
+    set.count++;
+    const release = gtRelease(set.slug);
+    if (!release) continue;
+    if (!readyNumbers.has(card.set)) readyNumbers.set(card.set, new Set());
+    const number = Number(card.number);
+    if (/^\d+$/.test(String(card.number)) && number >= 1 && number <= release.cards &&
+        card.status === 'Ready' && card.image && card.downloadImage) {
+      readyNumbers.get(card.set).add(number);
+    }
+    set.directoryReady = readyNumbers.get(card.set).size === release.cards;
   }
   return [...sets.values()];
 }

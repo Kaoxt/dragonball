@@ -2,6 +2,13 @@
 // Index 0 is zero; index 1 is the first printed power stage above zero.
 // Practice placeholders deliberately use the chart of their displayed artwork.
 const charts = {
+  "cosmic-anthology-ca4-dr-willow": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "cosmic-anthology-ca5-dr-willow": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110],
+  "cosmic-anthology-ca6-dr-willow": [0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000, 12000],
+  "cosmic-anthology-ca10-turles-the-mysterious": [0, 20000, 21000, 22000, 23000, 24000, 25000, 26000, 27000, 28000, 29000],
+  "cosmic-anthology-ca11-turles-the-proud": [0, 66000, 67000, 68000, 69000, 70000, 71000, 72000, 73000, 74000, 75000],
+  "cosmic-anthology-ca12-turles-the-saiyan-warrior": [0, 105000, 110000, 115000, 120000, 125000, 130000, 135000, 140000, 145000, 150000],
+  "cosmic-anthology-ca19-icarus": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
   "movie-8-broly-the-legendary-super-saiyan-001-broly": [0, 160000, 180000, 200000, 220000, 240000, 260000, 280000, 300000, 320000, 340000],
   "movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan": [0, 2620000, 2640000, 2660000, 2680000, 2700000, 2720000, 2740000, 2760000, 2780000, 2800000],
   "movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan": [0, 3920000, 3940000, 3960000, 3980000, 4000000, 4020000, 4040000, 4060000, 4080000, 4100000],

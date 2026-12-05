@@ -14,7 +14,7 @@ function setTileHTML(set, eager) {
 export function setDirectoryHTML(sets) {
   const sections = [];
   for (const [id, title] of [['z', 'Dragon Ball Z'], ['gt', 'Dragon Ball GT']]) {
-    const members = sets.filter(set => (set.series || 'Dragon Ball Z') === title);
+    const members = sets.filter(set => set.directoryReady !== false && (set.series || 'Dragon Ball Z') === title);
     if (!members.length) continue;
     const first = sections.length === 0;
     const browse = first ? '<a class="browse-all-cards" href="/cards/all/">Browse all cards <span aria-hidden="true">→</span></a>' : '';
