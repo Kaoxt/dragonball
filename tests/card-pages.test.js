@@ -84,7 +84,16 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   assert.ok(body.includes('action="/cards/all/" method="get"'));
   assert.ok(body.includes('id="set-search-query" name="query"'));
   for(const set of browserSets(catalog))assert.ok(body.includes(`class="set-tile" href="${set.path}"`));
-  for(const slug of ['saiyan-saga','frieza-saga','trunks-saga','android-saga','cell-saga','cell-games-saga','world-games-saga'])assert.ok(body.includes(`${slug}-cover.webp`));
+  const illustratedSets = [
+    'saiyan-saga', 'frieza-saga', 'trunks-saga', 'android-saga',
+    'cell-saga', 'cell-games-saga', 'world-games-saga', 'babidi-saga',
+    'majin-buu-saga', 'fusion-saga', 'kid-buu-saga', 'promotional-cards'
+  ];
+  for (const slug of illustratedSets) {
+    const tile = body.match(new RegExp(`<a class="set-tile" href="/cards/${slug}/"[^>]*>.*?</a>`))?.[0];
+    assert.ok(tile?.includes(`/assets/sets/${slug}-cover.webp`), slug);
+    assert.ok(tile.includes(`/assets/sets/${slug}-cover-large.webp`), slug);
+  }
   assert.equal(catalogRoute('/cards/',catalog).kind,'directory');
   const legacy=await cardPage(new Request('https://dragonballocg.com/cards/?query=goku&page=2'),assets);
   assert.equal(legacy.status,308);

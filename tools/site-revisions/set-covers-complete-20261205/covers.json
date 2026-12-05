@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-05",
+  "covers": [
+    {
+      "slug": "babidi-saga",
+      "source_filename": "Babidi Saga Cover with Goku.png",
+      "source_sha256": "4ce870b623cb1ec88be70105805ae87362ab02876ee363e31d20a9c91a83a21d",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/babidi-saga-cover.webp",
+          "sha256": "8099c63fbdbd577d79e0fad29dc9766aeea281b6f5aa0629da87470b8275d4df",
+          "width": 424,
+          "height": 594,
+          "bytes": 89452
+        },
+        {
+          "path": "public/assets/sets/babidi-saga-cover-large.webp",
+          "sha256": "3daebf648316def1dab8a468f56d453bf3cd180c600f396a7f9f3e00d3bf94e4",
+          "width": 848,
+          "height": 1187,
+          "bytes": 243834
+        }
+      ]
+    },
+    {
+      "slug": "majin-buu-saga",
+      "source_filename": "Buu Saga cover wordmark.png",
+      "source_sha256": "f594194c0962d81d1aeee8f8ba32ce1b82c726222404b0fece32edb9218d80be",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/majin-buu-saga-cover.webp",
+          "sha256": "cc089807b0830ec51ed6c0baaca4ac086aaa28a0628c8e1a899a5cacc22049fa",
+          "width": 424,
+          "height": 594,
+          "bytes": 83974
+        },
+        {
+          "path": "public/assets/sets/majin-buu-saga-cover-large.webp",
+          "sha256": "03b461dbbcadad18564da2f775b5d216bba587223900f29000cad537d52f4f71",
+          "width": 848,
+          "height": 1187,
+          "bytes": 220442
+        }
+      ]
+    },
+    {
+      "slug": "fusion-saga",
+      "source_filename": "Fusion Saga Energy Clash.png",
+      "source_sha256": "6b45ce3cee4675bcfc3526730612cd3c0ae5405674a2f011f47f04cc993adc1e",
+      "source_dimensions": [
+        1042,
+        1509
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/fusion-saga-cover.webp",
+          "sha256": "f9abd449cf0980e401cafbc92c64bba4ca7321ed4d3c2f4cc05bec23b23a86f9",
+          "width": 424,
+          "height": 614,
+          "bytes": 100840
+        },
+        {
+          "path": "public/assets/sets/fusion-saga-cover-large.webp",
+          "sha256": "e82a14c2fb24515a3bcd384c8fb1a69773daa76b90ce4079a38d6f73fcadcc51",
+          "width": 848,
+          "height": 1228,
+          "bytes": 274728
+        }
+      ]
+    },
+    {
+      "slug": "kid-buu-saga",
+      "source_filename": "Dragon Ball Z Kid Buu Cover.png",
+      "source_sha256": "fec0629d593c83987731445d21c93143485bc1202473decabee0bc602681205c",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/kid-buu-saga-cover.webp",
+          "sha256": "ecd879ea0a748c0e91236bcfb3e9320c58ff24a6f3e0dabd236f8df09c5f4a1e",
+          "width": 424,
+          "height": 594,
+          "bytes": 80924
+        },
+        {
+          "path": "public/assets/sets/kid-buu-saga-cover-large.webp",
+          "sha256": "bc360366258f515d05cfda77eb04b19e615d7237e818804792b629c7dc4a35ea",
+          "width": 848,
+          "height": 1187,
+          "bytes": 201908
+        }
+      ]
+    },
+    {
+      "slug": "promotional-cards",
+      "source_filename": "Goku and Shenron Promotional Cards.png",
+      "source_sha256": "db45a2cd54f183e50a81e547af529d81d0e7dffdb7a3c0fcf05738529da35080",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/promotional-cards-cover.webp",
+          "sha256": "bbe896ed0fcd89e12c37a6cb48f7ea9f95d4adb3744d9eba47ac39fa48540d41",
+          "width": 424,
+          "height": 594,
+          "bytes": 94780
+        },
+        {
+          "path": "public/assets/sets/promotional-cards-cover-large.webp",
+          "sha256": "ce94e60ab513d77ec243f47da9addef4a210169fb3c2c351844560f2e5c427cc",
+          "width": 848,
+          "height": 1187,
+          "bytes": 258918
+        }
+      ]
+    }
+  ]
+}
