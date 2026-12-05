@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {newGame, addPlayer, act, view, cardImage} from '../public/game.js';
-import {cardPlayPlan} from '../public/card-play.js';
+import {attackPower, cardPlayPlan, defensePower} from '../public/card-play.js';
 import {practiceDeck} from '../public/practice-deck.js';
 
 const source = readFileSync(new URL('../public/app.js', import.meta.url), 'utf8');
@@ -30,7 +30,7 @@ function arena() {
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
   const document = {addEventListener:(type, handler) => {events[type] = handler;},querySelectorAll:() => [],body:{append(){}},elementFromPoint:() => null};
-  const context = vm.createContext({selected:null, openPile:null, seat:0, game:view(game,0), labels, cardImage, cardPlayPlan,
+  const context = vm.createContext({selected:null, openPile:null, seat:0, game:view(game,0), labels, cardImage, cardPlayPlan, attackPower, defensePower,
     $:id => elements[id], esc:value => String(value ?? '').replaceAll('<','&lt;'), document,
     innerWidth:900, innerHeight:900, setTimeout:fn => timers.push(fn), requestAnimationFrame(){}, window:{scrollBy(){},addEventListener:(type,handler)=>{events['window:'+type]=handler;}},
     send(action) {act(game, context.seat, action);context.game = view(game,context.seat);vm.runInContext('renderInspector()',context);}

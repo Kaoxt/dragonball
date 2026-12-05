@@ -1,6 +1,6 @@
 import { isHiTechPersonality } from './decks/eligibility.js';
 import { catalog } from './cards/catalog.js';
-import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
+import { saiyanPlayRules } from './cards/saiyan-play-rules.js?v=20261205-combat-response';
 
 const byId = new Map(catalog.map(card => [card.id, card]));
 const persistent = {Setup:'noncombat', 'Non-Combat':'noncombat', Drill:'drills', 'Non-Combat Drill':'drills',
@@ -21,4 +21,67 @@ export function cardPlayPlan(card) {
   if (!['Physical Combat','Energy Combat','Event','Combat'].includes(current.type)) return null;
   return {resolve:!conditional && !returns, to:stays || conditional || returns ? 'combat' : afterUse, afterUse, label:'Play card',
     ...(stays || conditional || returns ? {note:'This card has a repeat use, attachment, or destination condition. Keep it in play until resolved; use Move to for exceptions.'} : {})};
+}
+
+// Read the printed action, since a Physical Combat or Energy Combat card can
+// attack, defend, or do neither. Putting a permanent into play is a separate action.
+export function combatCardName(card) {
+  return (!card.name || card.name === card.id) ? byId.get(card.id)?.name || card.id : card.name;
+}
+export const combatZones = ['hand','mp','mastery','allies','noncombat','drills','combat'];
+export function combatCardsIn(player, zone) {
+  if (zone === 'mp') return player.personalities.slice(player.level-1, player.level);
+  if (zone === 'mastery') return player.mastery ? [player.mastery] : [];
+  return combatZones.includes(zone) && Array.isArray(player.zones[zone]) ? player.zones[zone] : [];
+}
+function combatText(card, zone) {
+  const current = byId.get(card?.id);
+  if (!current || card.faceDown || current.banned || current.status === 'Banned' || !combatZones.includes(zone)) return '';
+  if (zone === 'hand' && !['Physical Combat','Energy Combat','Combat','Event'].includes(current.type)) return '';
+  return card.gtPower?.rules || current.rules || saiyanPlayRules[current.id] || '';
+}
+export function attackPower(card, zone) {
+  const rules = combatText(card, zone);
+  // A reference to a later attack, HIT effect or damage modifier isn't an attack declaration.
+  const match = rules.match(/(?:^|[.!?:)]\s*)(?:(focused|unstoppable) )?(physical|energy) attack\b/i)
+    || rules.match(/\b(?:you may |may also |to )perform an? (?:(focused|unstoppable) )?(physical|energy) attack\b(?=[^.]*\.\s*DAMAGE:)/i);
+  if (!match) return null;
+  const type = match[2].toLowerCase(), focused = /^focused$/i.test(match[1] || '');
+  const unstoppable = /^unstoppable$/i.test(match[1] || '') || /(?:^|[.!?]\s*)This attack (?:is unstoppable|cannot be stopped(?: or prevented)?)(?=[.!?]|$)/i.test(rules);
+  const label = [focused ? 'Focused' : unstoppable ? 'Unstoppable' : '', type, 'attack'].filter(Boolean).join(' ');
+  return {type, focused, unstoppable, label:label[0].toUpperCase()+label.slice(1),
+    damage:rules.match(/\bDAMAGE:\s*([^.!?]+)/i)?.[1]?.trim() || '',
+    // Card-specific exceptions have to be checked at the table.
+    restricted:!unstoppable && /\b(?:cannot|can't|may not) (?:stop|be stopped|use [^.!?]*to stop)|\bif\b[^.!?]*\b(?:focused|unstoppable)\b/i.test(rules)};
+}
+
+export function defensePower(card, zone, attack) {
+  const rules = combatText(card, zone);
+  if (!rules || !attack) return null;
+  // Read the immediate defense clause. "HIT: stop the next attack" is a later effect.
+  const stop = rules.match(/(?:^|[.!?)]\s*|\bPOWER:\s*|\bas (?:a )?defen[cs]e[:,]\s*|\bto )(?:(?:or|also) )?stops? (?:a |an |any |one |all )((?:(?:non-focused|focused|physical|energy|or|and|attack or an?) )*)attacks?\b/i);
+  if (card.id === 'cell-games-051-caught-in-the-act' && attack.from === 'allies') {
+    const outcome = attack.focused || attack.unstoppable ? 'effect' : attack.restricted ? 'manual' : 'blocked';
+    return {outcome, label:'Ally defense', rules};
+  }
+  const prevent = rules.match(/(?:^|[.!?)]\s*|\bPOWER:\s*)(?:prevent|reduce) ([^.!?]*?\b(?:from|of) (?:a |an |any )?(?:(?:physical|energy|or|and) )*attack\b[^.!?]*)/i);
+  if (!stop && !prevent) return null;
+  const clause = stop ? stop[1].toLowerCase() : prevent[1].toLowerCase();
+  const physical = clause.includes('physical'), energy = clause.includes('energy');
+  if ((physical || energy) && !(attack.type === 'physical' ? physical : energy)) return null;
+  const focusedOnly = /\bfocused\b/.test(clause) && !clause.includes('non-focused');
+  if ((focusedOnly && !attack.focused) || (clause.includes('non-focused') && attack.focused)) return null;
+  const generic = physical === energy;
+  const ignoresFocused = focusedOnly || /(?:can|may) (?:also )?stop (?:a )?focused attack|even if (?:it is )?focused/i.test(rules);
+  const ignoresUnstoppable = /even if (?:it|the attack) cannot be stopped|(?:can|may) stop unstoppable/i.test(rules);
+  // Requirements before the stop (costs, heritage or a previous hit) need a
+  // player ruling. A later optional effect does not make an ordinary block conditional.
+  const prerequisite = stop ? rules.slice(0, stop.index + stop[0].length).replace(/(?:Sensei Deck only|Limit [^.]+)\./gi,'') : '';
+  const conditional = /\b(?:only|to use|to stop|instead)\b/i.test(prerequisite) ||
+    (attack.unstoppable && /if [^.!?]*can stop unstoppable/i.test(rules));
+  let outcome = 'blocked';
+  if ((attack.focused && generic && !ignoresFocused) || (attack.unstoppable && !ignoresUnstoppable)) outcome = 'effect';
+  else if (!stop || attack.restricted || conditional) outcome = 'manual';
+  const label = outcome === 'blocked' ? (attack.type === 'physical' ? 'Physical block' : 'Energy block') : 'Defensive power';
+  return {outcome, label, rules};
 }

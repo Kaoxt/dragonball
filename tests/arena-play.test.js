@@ -152,3 +152,81 @@ test('draw events expose only the owner and count, and cannot replay after Undo 
  act(g,0,{type:'move',from:'discard',to:'hand',uid});
  assert.equal(view(g,0).lastTableEffect,null);
 });
+
+function give(g, seat, id, zone='hand') {
+ const card = {...lookup(id), uid:crypto.randomUUID(), faceDown:false};
+ g.players[seat].zones[zone].push(card);
+ return card;
+}
+function reply(g, choice, extra={}) {
+ return {type:'respond', attackVersion:g.pendingAttack.version, choice, ...extra};
+}
+test('the defending seat chooses whether to block; no cards, stages or damage are spent while it waits', () => {
+ const g=table('saiyan-006-red-lunge-punch'), [alice,bob]=g.players;
+ g.phase='Combat';
+ const attack=alice.zones.hand[0], block=give(g,1,'frieza-p9-red-blocking-hand'), energy=give(g,1,'cell-001-blue-sliding-dodge');
+ const before=structuredClone(bob);
+ act(g,0,{type:'play',uid:attack.uid});
+ const pending=view(g,0).pendingAttack;
+ assert.deepEqual(view(g,1).pendingAttack,pending);
+ assert.equal(pending.name,'Red Lunge Punch');assert.equal(pending.damage,'AT stages');
+ assert.equal(view(g,1).lastPlay.cue.label,'Physical attack');
+ assert.ok(!JSON.stringify(view(g,0)).includes(block.uid));
+ assert.ok(!JSON.stringify(view(g,0)).includes(energy.name));
+ const single=reply(g,'card',{from:'hand',uid:block.uid});
+ for (const [seat,action] of [[0,single],[1,{...single,uid:energy.uid}],[1,{...single,attackVersion:-1}],[0,{type:'phase'}],[1,{type:'damage'}],[1,{type:'play',uid:block.uid}]]) {
+  assert.throws(()=>act(g,seat,action));
+  assert.deepEqual(g.pendingAttack,pending);assert.deepEqual(bob,before);
+ }
+ act(g,1,{type:'chat',text:'Thinking'});assert.deepEqual(bob,before);
+ act(g,1,single);
+ assert.equal(view(g,0).pendingAttack,null);
+ assert.deepEqual(bob.zones.hand,[energy]);assert.equal(bob.zones.discard.at(-1).uid,block.uid);
+ assert.equal(view(g,0).lastPlay.cue.label,'Physical block');assert.deepEqual(view(g,0).lastPlay,view(g,1).lastPlay);
+ assert.match(g.log.at(-1).text,/Bob blocked Red Lunge Punch with Red Blocking Hand/);
+ assert.throws(()=>act(g,1,single));assert.equal(bob.zones.discard.length,1);
+ act(g,1,{type:'undo'});assert.deepEqual(g.players[1],before);
+ assert.ok(g.pendingAttack.version>pending.version);assert.throws(()=>act(g,1,single));
+ act(g,1,reply(g,'take'));assert.deepEqual(g.players[1],before);
+ assert.equal(view(g,0).pendingAttack,null);assert.equal(view(g,0).lastTableEffect.choice,'take');
+ assert.equal(g.players[1].zones.deck.length,before.zones.deck.length);
+ act(g,1,{type:'damage'});assert.equal(g.players[1].zones.deck.length,before.zones.deck.length-1);
+});
+
+test('a defender with no blocks gets the same prompt and can save, resume or undo a response', () => {
+ const g=table('frieza-005-red-energy-disk'), c=g.players[0].zones.hand[0];
+ act(g,0,{type:'attack',from:'hand',uid:c.uid});
+ const empty=view(g,0).pendingAttack;
+ assert.equal(empty.type,'energy');assert.equal(empty.damage,'6 life cards');
+ const clone=JSON.parse(JSON.stringify(g)), hidden=give(clone,1,'cell-001-blue-sliding-dodge');
+ assert.deepEqual(view(clone,0).pendingAttack,empty);
+ const actions=reply(clone,'take');
+ act(clone,1,actions);assert.equal(clone.players[1].zones.hand[0].uid,hidden.uid);
+ const next=give(clone,1,'saiyan-001-orange-standing-fist-punch');
+ act(clone,1,{type:'attack',from:'hand',uid:next.uid});assert.equal(clone.pendingAttack.owner,1);
+ assert.throws(()=>act(clone,0,actions));
+ act(clone,0,reply(clone,'manual'));assert.equal(view(clone,1).lastTableEffect.choice,'manual');
+ act(g,0,{type:'undo'});assert.equal(view(g,1).pendingAttack,null);assert.equal(g.players[0].zones.hand[0].uid,c.uid);
+});
+
+test('table powers use the active card, keep repeat-use attacks, and apply focused and unstoppable defense rules', () => {
+ const g=table('cell-091-tien-s-tri-beam');
+ const c=g.players[0].zones.hand[0];act(g,0,{type:'attack',from:'hand',uid:c.uid});
+ act(g,1,reply(g,'take'));act(g,0,{type:'attack',from:'combat',uid:c.uid,previousUse:0});
+ act(g,1,reply(g,'take'));
+ assert.throws(()=>act(g,0,{type:'attack',from:'combat',uid:c.uid,previousUse:0}));
+ assert.equal(g.players[0].zones.combat[0].uid,c.uid);
+ const attack=give(g,0,'cell-games-003-black-preparation');
+ const broad=give(g,1,'cell-078-smokescreen');act(g,0,{type:'attack',from:'hand',uid:attack.uid});
+ assert.equal(g.pendingAttack.focused,true);
+ act(g,1,reply(g,'card',{from:'hand',uid:broad.uid}));assert.equal(g.lastPlay.cue.kind,'defense');
+ assert.match(g.log.at(-1).text,/still hits/);
+ const beam=give(g,0,'trunks-130-krillins-heat-seeking-blast'), pouch=give(g,1,'cosmic-anthology-ca29-energy-pouch');
+ act(g,0,{type:'attack',from:'hand',uid:beam.uid});assert.equal(g.pendingAttack.unstoppable,true);
+ act(g,1,reply(g,'card',{from:'hand',uid:pouch.uid}));assert.equal(g.lastPlay.cue.kind,'block');
+ const mp=g.players[0].personalities[1];
+ assert.throws(()=>act(g,0,{type:'attack',from:'mp',uid:mp.uid,previousUse:0}));
+ g.players[0].level=2;act(g,0,{type:'attack',from:'mp',uid:mp.uid,previousUse:0});
+ assert.equal(g.pendingAttack.damage,'4 stages');assert.equal(g.lastPlay.to,'mp');
+ act(g,1,{type:'concede'});assert.equal(view(g,0).pendingAttack,null);
+});
