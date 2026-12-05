@@ -3,6 +3,7 @@ import {cardTypeLabel} from '../cards/card-types.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
 import {setupDeckImages} from './deck-image.js';
 import {catalog} from '../cards/catalog.js';
+import {coverChoices, deckCover, sortedDecks} from './gallery.js';
 import {parseDeck} from '../game.js';
 import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removalTarget, deckSize, deckLimit} from './store.js';
 const catalogById = new Map(catalog.map(card => [card.id, card]));
@@ -33,27 +34,80 @@ const result=await response.json();
 if(!response.ok)throw Error(result.error||'Unable to load account decks.');
 if(!result.userId)throw Error('Unable to verify your account.');
 shares=result.shares||{};syncUser=result.userId;syncVersion=result.version;data=result.data;storageBroken=false;
-if(!data.decks.length){const fresh=createDeck();data.decks.push(fresh);data.active=fresh.id;}
 const requestedDeck=new URLSearchParams(location.search).get('deck');
-let deck=data.decks.find(d=>d.id===(requestedDeck||data.active))||data.decks[0];
+let deck=data.decks.find(d=>d.id===(requestedDeck||data.active))||data.decks[0]||createDeck();
 function message(text){$('builder-message').textContent=text;clearTimeout(messageTimer);messageTimer=setTimeout(()=>$('builder-message').textContent='',4500);}
 async function syncDecks(){
  if(!syncUser||syncBusy||syncBlocked||!syncDirty)return;
  syncBusy=true;syncDirty=false;$('save-status').textContent='Saving to account…';
- try{const response=await (window.DragonNetwork?.fetch || fetch)('/api/decks',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({userId:syncUser,version:syncVersion,data})});const result=await response.json();if(response.status===401){lockBuilder();return;}if(!response.ok){if([400,401,409,413].includes(response.status))syncBlocked=true;throw Error(result.error||'Unable to sync decks.');}syncVersion=result.version;shares=result.shares||{};renderSharing();$('save-status').textContent='Saved to your account';}
- catch(e){syncDirty=true;$('save-status').textContent=e.message+' Your edits remain here; export a backup.';}
- finally{syncBusy=false;renderSharing();if(syncDirty&&!syncBlocked)syncTimer=setTimeout(syncDecks,5000);}
+ renderSharing();
+ let succeeded=false;
+ try{const response=await (window.DragonNetwork?.fetch || fetch)('/api/decks',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({userId:syncUser,version:syncVersion,data})});const result=await response.json();if(response.status===401){lockBuilder();return;}if(!response.ok){if([400,401,409,413].includes(response.status))syncBlocked=true;throw Error(result.error||'Unable to sync decks.');}syncVersion=result.version;shares=result.shares||{};succeeded=true;renderSharing();$('save-status').textContent=syncDirty?'Saving to account…':'Saved to your account';}
+ catch(e){syncDirty=true;$('save-status').textContent=e.message+' Your edits remain here; export a backup.';message(e.message+' Your edits remain here; open Builder to export a backup.');}
+ finally{syncBusy=false;renderSharing();if(syncDirty&&!syncBlocked)syncTimer=setTimeout(syncDecks,succeeded?0:5000);}
 }
-function save(){
+function save(touch=true){
  if(!syncUser||workspace.inert)return;
- data.active=deck.id;syncDirty=true;
+ data.active=data.decks.some(d=>d.id===deck.id)?deck.id:null;syncDirty=true;
+ if(touch&&data.active){const now=new Date().toISOString();deck.createdAt||=now;deck.updatedAt=now;}
  $('save-status').textContent=syncBlocked?'Sync paused — export changes and reload':'Saving to account…';
+ renderSharing();
  clearTimeout(syncTimer);syncTimer=setTimeout(syncDecks,400);
 }
-function library(){ $('saved-decks').replaceChildren(...data.decks.map(d=>new Option(d.name||'Untitled deck',d.id)));$('saved-decks').value=deck.id; }
+function coverArt(container, d){
+ const card=deckCover(d,catalogById);
+ container.dataset.kind=card?.type==='Mastery'?'mastery':'personality';
+ container.replaceChildren();
+ if(card){const img=node('img');img.src=card.image;img.alt='';img.loading='lazy';img.decoding='async';container.append(img);}
+ else container.append(node('span','Choose an image','cover-placeholder'));
+}
+function library(){
+ $('gallery-count').textContent=`${data.decks.length} deck${data.decks.length===1?'':'s'}`;
+ $('empty-library').hidden=data.decks.length>0;
+ $('deck-tiles').replaceChildren(...sortedDecks(data.decks,$('deck-sort').value).map(d=>{
+  const tile=node('article',undefined,'deck-tile'),open=node('a',undefined,'deck-tile-open');
+  open.href='/decks/?view=builder&deck='+encodeURIComponent(d.id);
+  open.setAttribute('aria-label',`Open ${d.name||'Untitled deck'}`);
+  open.onclick=event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();selectDeck(d);showView('builder');};
+  const art=node('span',undefined,'deck-cover');coverArt(art,d);
+  const copy=node('span',undefined,'deck-tile-copy');copy.append(node('strong',d.name||'Untitled deck'));
+  const stamp=Date.parse(d.updatedAt||d.createdAt||'');
+  if(Number.isFinite(stamp))copy.append(node('span',new Date(stamp).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}),'deck-date'));
+  copy.append(node('span',`${deckSize(d)} card${deckSize(d)===1?'':'s'} · ${d.visibility==='public'?'Public':'Private'}`,'deck-tile-meta'));
+  open.append(art,copy);
+  const options=button('⋮',`Options for ${d.name||'Untitled deck'}`,()=>{selectDeck(d);$('tile-actions-title').textContent=d.name||'Untitled deck';$('tile-actions-dialog').showModal();},'deck-tile-options');
+  tile.append(open,options);return tile;
+ }));
+}
+function closeMenus(){for(const id of ['share-menu','tools-menu'])$(id).open=false;}
+function showView(view,updateURL=true){
+ if(view==='builder'&&!data.decks.some(d=>d.id===deck.id)){
+  if(data.decks.length>=100){message('You have reached 100 decks. Remove a deck before creating another.');return;}
+  data.decks.push(deck);save();
+ }
+ closeMenus();
+ $('deck-gallery').hidden=view!=='library';$('builder-view').hidden=view!=='builder';
+ for(const name of ['library','builder'])$(name+'-tab').setAttribute('aria-current',name===view?'page':'false');
+ document.title=(view==='library'?'My Decks':deck.name||'Untitled deck')+' | Dragon Ball OCG';
+ if(updateURL){const url=view==='library'?'/decks/':'/decks/?view=builder&deck='+encodeURIComponent(deck.id);history.pushState(null,'',url);window.scrollTo(0,0);}
+ if(view==='library')library();
+}
+function selectDeck(next){deck=next;renderDeck();renderCounts();}
+function openCover(){
+ closeMenus();const choices=coverChoices(deck,catalogById),selected=deckCover(deck,catalogById);
+ $('cover-empty').hidden=choices.length>0;
+ $('cover-options').replaceChildren(...choices.map(card=>{
+  const choice=button('',`Use ${card.name}${card.level?' level '+card.level:''}, ${card.set} #${card.number} as deck image`,()=>{deck.coverCardId=card.id;changed();library();$('cover-dialog').close();},'cover-choice');
+  choice.setAttribute('aria-pressed',String(card.id===selected?.id));
+  const art=node('span',undefined,'deck-cover');coverArt(art,{personalities:[],mastery:card,coverCardId:card.id});
+  choice.append(art,node('strong',card.name),node('span',`${card.level?'Level '+card.level+' · ':''}${card.set} #${card.number}`));return choice;
+ }));
+ $('cover-dialog').showModal();
+}
 function changed(){
  if(deck.backer){try{gtBackers.validateDeck(deck);}catch{deck.backer=null;message('The Backer was cleared because it no longer matches this Main Personality or style.');}}
  if(!gtBackers.needsBacker(deck)&&deck.personalities.length===6&&!deck.personalities[5])deck.personalities.length=5;
+ if(deck.coverCardId&&!coverChoices(deck,catalogById).some(c=>c.id===deck.coverCardId))deck.coverCardId=null;
  save();renderDeck();renderCounts();
 }
 function add(c){try{addCard(deck,c,$('destination').value);changed();message(`Added ${c.name}`);$('preview-status').textContent=`Added ${c.name}`;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
@@ -116,7 +170,11 @@ function row(c,zone,index){
 }
 function renderSharing(){
  $('deck-visibility').value=deck.visibility||'private';$('deck-visibility').disabled=!syncUser;
- $('share-deck').hidden=!syncUser||deck.visibility!=='public';$('share-deck').disabled=syncDirty||syncBusy||!shares[deck.id];
+ const ready=!!syncUser&&deck.visibility==='public'&&!syncDirty&&!syncBusy&&!!shares[deck.id];
+ $('share-deck').disabled=!ready;$('native-share').disabled=!ready;
+ $('native-share').hidden=typeof navigator.share!=='function';
+ $('share-note').textContent=deck.visibility==='public'?(ready?'Anyone with the link can view this deck.':'Save this deck to enable its share link.'):'Choose Public to share a link. QR exports also work for private decks.';
+ $('save-deck').disabled=syncBusy||syncBlocked;
 }
 function renderBacker(){
  const panel=$('gt-backer-panel');panel.hidden=!gtBackers.needsBacker(deck);
@@ -127,6 +185,7 @@ function renderBacker(){
  $('gt-backer-note').textContent=deck.backer?'Applies to every GT Hi-Tech level. Excluded from deck size.':options.length?'Choose one Backer for all GT Hi-Tech levels before playing.':'No Backers match this Main Personality and Tokui-Waza.';
 }
 function renderDeck(){
+ coverArt($('builder-cover'),deck);
  renderBacker();
  renderSharing();
  $('deck-name').value=deck.name;$('tokui').value=deck.tokui;
@@ -155,20 +214,47 @@ $('destination').onchange=()=>chooseDestination($('destination').value);
 $('filters').onsubmit=e=>e.preventDefault();$('query').oninput=()=>{visible=48;browse();};$('reset-filters').onclick=()=>{const destination=$('destination').value;$('filters').reset();$('destination').value=destination;destinationType='';visible=48;browse();};$('more-cards').onclick=()=>{visible+=48;browse();};
 $('deck-name').oninput=()=>{deck.name=$('deck-name').value.slice(0,70);save();library();};$('deck-name').onblur=()=>{if(!deck.name.trim()){deck.name='Untitled deck';save();library();renderDeck();}};
 $('deck-visibility').onchange=()=>{deck.visibility=$('deck-visibility').value;changed();};
-$('share-deck').onclick=async()=>{if(!shares[deck.id])return;const url=location.origin+'/decks/shared.html?id='+encodeURIComponent(shares[deck.id]);try{await navigator.clipboard.writeText(url);message('Share link copied');}catch{window.prompt('Copy your public deck link',url);}};
+const shareURL=()=>location.origin+'/decks/shared.html?id='+encodeURIComponent(shares[deck.id]);
+$('share-deck').onclick=async()=>{if($('share-deck').disabled)return;try{await navigator.clipboard.writeText(shareURL());message('Share link copied');}catch{window.prompt('Copy your public deck link',shareURL());}closeMenus();};
+$('native-share').onclick=async()=>{if($('native-share').disabled)return;try{await navigator.share({title:deck.name,url:shareURL()});}catch(e){if(e.name!=='AbortError')message('Unable to share. Use Copy share link instead.');}closeMenus();};
+$('export-deck').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(exportDeck(deck),null,2)],{type:'application/json'}));const link=node('a');link.href=url;link.download=(deck.name.replace(/[^a-z0-9_-]+/gi,'-')||'deck')+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);closeMenus();};
 $('tokui').onchange=()=>{
  const next=$('tokui').value;
  try { assertTokuiRestrictions(deck,next); }
  catch(error) { $('tokui').value=deck.tokui;message(error.message);return; }
  deck.tokui=next;changed();
 };
-$('saved-decks').onchange=()=>{deck=data.decks.find(d=>d.id===$('saved-decks').value);changed();};
-$('new-deck').onclick=()=>{deck=createDeck();data.decks.push(deck);changed();library();message('New deck created');};
-$('duplicate-deck').onclick=()=>{try{assertDeckEligible(deck);}catch(e){message(e.message);return;}deck=structuredClone(deck);deck.id=crypto.randomUUID();deck.visibility='private';deck.name=(deck.name+' copy').slice(0,70);data.decks.push(deck);changed();library();message('Deck duplicated');};
+$('new-deck').onclick=()=>{if(data.decks.length>=100){message('You have reached 100 decks. Remove a deck before creating another.');return;}deck=createDeck();data.decks.push(deck);changed();library();showView('builder');$('deck-tab').click();$('deck-name').focus();message('New deck created');};
+$('duplicate-deck').onclick=()=>{if(data.decks.length>=100){message('You have reached 100 decks. Remove a deck before duplicating another.');return;}try{assertDeckEligible(deck);}catch(e){message(e.message);return;}deck=structuredClone(deck);deck.id=crypto.randomUUID();deck.visibility='private';deck.createdAt=new Date().toISOString();deck.name=(deck.name+' copy').slice(0,70);data.decks.push(deck);changed();library();showView('builder');message('Deck duplicated');};
 $('delete-deck').onclick=()=>{$('delete-name').textContent=`“${deck.name||'Untitled deck'}” will be removed from ${syncUser?'your account':'this browser'}.`;$('delete-dialog').showModal();};$('cancel-delete').onclick=()=>$('delete-dialog').close();
-$('confirm-delete').onclick=()=>{data.decks=data.decks.filter(d=>d.id!==deck.id);deck=data.decks[0]||createDeck();if(!data.decks.length)data.decks.push(deck);changed();library();$('delete-dialog').close();message('Deck deleted');};
+$('confirm-delete').onclick=()=>{data.decks=data.decks.filter(d=>d.id!==deck.id);deck=data.decks[0]||createDeck();save(false);renderDeck();renderCounts();library();$('delete-dialog').close();showView('library');message('Deck deleted');};
 $('close-preview').onclick=()=>$('card-preview').close();$('preview-add').onclick=()=>add(previewCard);
 for(const view of ['cards','deck'])$(view+'-tab').onclick=()=>{document.querySelector('.builder-layout').dataset.view=view;for(const v of ['cards','deck'])$(v+'-tab').setAttribute('aria-pressed',String(v===view));};
+$('library-tab').onclick=e=>{e.preventDefault();showView('library');};
+$('builder-tab').onclick=e=>{e.preventDefault();showView('builder');};
+$('empty-new-deck').onclick=$('builder-new-deck').onclick=()=>$('new-deck').click();
+$('gallery-import').onclick=()=>$('import-deck-image').click();
+$('save-deck').onclick=()=>{save(false);clearTimeout(syncTimer);syncDecks();};
+$('choose-cover').onclick=$('tools-cover').onclick=openCover;
+$('close-cover').onclick=()=>$('cover-dialog').close();
+$('close-tile-actions').onclick=()=>$('tile-actions-dialog').close();
+for(const action of ['edit','cover','share','duplicate','delete'])$('tile-'+action).onclick=()=>{
+ $('tile-actions-dialog').close();
+ if(action==='edit')showView('builder');
+ else if(action==='cover')openCover();
+ else if(action==='share'){showView('builder');$('share-menu').open=true;$('share-menu').querySelector('summary').focus();}
+ else $(action+'-deck').click();
+};
+$('deck-sort').onchange=library;
+for(const layout of ['grid','list'])$('gallery-'+layout).onclick=()=>{$('deck-tiles').dataset.layout=layout;for(const name of ['grid','list'])$('gallery-'+name).setAttribute('aria-pressed',String(name===layout));};
+for(const id of ['share-menu','tools-menu']){
+ const menu=$(id);
+ menu.ontoggle=()=>{if(menu.open)for(const other of ['share-menu','tools-menu'])if(other!==id)$(other).open=false;};
+ menu.addEventListener('click',event=>{if(event.target.closest('button'))menu.open=false;});
+}
+document.addEventListener('click',event=>{for(const id of ['share-menu','tools-menu'])if(!$(id).contains(event.target))$(id).open=false;});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')for(const id of ['share-menu','tools-menu'])if($(id).open){$(id).open=false;$(id).querySelector('summary').focus();}});
+window.addEventListener('popstate',()=>{const params=new URLSearchParams(location.search),next=data.decks.find(d=>d.id===params.get('deck'));if(next)selectDeck(next);showView(params.get('view')==='builder'||next?'builder':'library',false);});
 window.addEventListener('storage',e=>{if(!syncUser&&e.key===STORAGE_KEY){storageBroken=true;$('save-status').textContent='Decks changed in another tab — reload before editing';message('Reload to use the latest saved decks.');}});
 const syncNote=document.querySelector('.storage-note');
 syncNote.textContent='Autosaved to your account across devices. Export a deck image to download a backup.';
@@ -178,10 +264,10 @@ if(syncUser&&browserData.decks.some(d=>d.cards.length||d.personalities.some(Bool
 }
 window.addEventListener('beforeunload',event=>{if(syncUser&&(syncDirty||syncBusy)){event.preventDefault();event.returnValue='';}});
 workspace.hidden=false;workspace.inert=false;gate.hidden=true;
-library();browse();renderDeck();save();
+library();browse();renderDeck();showView(requestedDeck||new URLSearchParams(location.search).get('view')==='builder'?'builder':'library',false);
 
 
-setupDeckImages({catalog,getDeck:()=>deck,onImport:imported=>{if(syncBlocked)throw Error('Account sync is paused. Export your changes and reload before importing.');if(data.decks.length>=100)throw Error('You have reached 100 decks. Remove a deck before importing another.');assertDeckEligible(imported);data.decks.push(imported);deck=imported;changed();library();$('deck-tab').click();message('Imported as a new private deck');}});
+setupDeckImages({catalog,getDeck:()=>deck,onImport:imported=>{if(syncBlocked)throw Error('Account sync is paused. Export your changes and reload before importing.');if(data.decks.length>=100)throw Error('You have reached 100 decks. Remove a deck before importing another.');assertDeckEligible(imported);data.decks.push(imported);deck=imported;changed();library();showView('builder');$('deck-tab').click();message('Imported as a new private deck');}});
 
 }
 await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));
