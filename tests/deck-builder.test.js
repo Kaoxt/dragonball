@@ -122,6 +122,22 @@ test('covers use current starting artwork and fall back when a selected card is 
  deck.personalities.fill(null);assert.equal(gallery.deckCover(deck,byId),null);
 });
 
+test('all catalog Masteries resolve to a shared cover for their style',()=>{
+ const styles=new Set();
+ for(const card of catalog.filter(c=>c.type==='Mastery')){
+  const image=gallery.masteryCoverImage(card);
+  assert.equal(image,`/assets/deck-covers/${card.style.toLowerCase()}.webp`);
+  if(styles.has(card.style))continue;
+  const file=readFileSync(new URL('../public'+image,import.meta.url));
+  assert.equal(file.toString('ascii',8,12),'WEBP');
+  styles.add(card.style);
+ }
+ assert.equal(styles.size,7);
+ assert.equal(gallery.masteryCoverImage({type:'Personality',style:'Red'}),null);
+ assert.equal(gallery.masteryCoverImage({type:'Mastery',style:'Unlisted'}),null);
+ assert.equal(gallery.masteryCoverImage(null),null);
+});
+
 test('gallery supports older decks without dates and sorts without mutating account order',()=>{
  const decks=[{id:'old',name:'Older deck'},{id:'b',name:'Beta',updatedAt:'2026-12-04T12:00:00Z'},{id:'a',name:'Alpha',updatedAt:'2026-12-03T12:00:00Z'}];
  assert.deepEqual(gallery.sortedDecks(decks).map(d=>d.id),['b','a','old']);

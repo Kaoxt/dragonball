@@ -31,6 +31,7 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  const state=await account(page);
  await page.goto('/decks/');
  await expect(page.locator('.deck-tile')).toHaveCount(3);
+ await expect(page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true}).locator('img')).toHaveAttribute('src','/assets/deck-covers/red.webp');
  await expect(page.locator('#builder-view')).toBeHidden();
  expect(state.posts).toBe(0);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
@@ -44,8 +45,9 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true}).click();
  await expect(page.locator('#builder-view')).toBeVisible();
  await expect.poll(()=>page.evaluate(()=>scrollY)).toBe(0);
- await expect(page.locator('#builder-cover img')).toHaveAttribute('src',mastery.image);
+ await expect(page.locator('#builder-cover img')).toHaveAttribute('src','/assets/deck-covers/red.webp');
  await page.locator('#choose-cover').click();
+ await expect(page.locator('#cover-options button').last().locator('img')).toHaveAttribute('src','/assets/deck-covers/red.webp');
  await page.locator('#cover-options button').first().click();
  await expect(page.locator('#save-status')).toHaveText('Saved to your account');
  expect(state.data.decks[0].coverCardId).toBe(goku.id);

@@ -1,5 +1,12 @@
 // Covers always come from a deck's starting cards and the current catalog.
 // Never use a saved URL or an Ally as a gallery image.
+const masteryStyles = new Set(['Black', 'Blue', 'Freestyle', 'Namekian', 'Orange', 'Red', 'Saiyan']);
+
+export function masteryCoverImage(card) {
+  if (card?.type !== 'Mastery' || !masteryStyles.has(card.style)) return null;
+  return `/assets/deck-covers/${card.style.toLowerCase()}.webp`;
+}
+
 export function coverChoices(deck, catalogById) {
   const choices = [...deck.personalities.filter(Boolean), deck.mastery].filter(Boolean);
   const seen = new Set();
