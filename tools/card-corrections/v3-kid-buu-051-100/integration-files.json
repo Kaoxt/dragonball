@@ -1,0 +1,38 @@
+[
+  {
+    "path": "package.json",
+    "before_sha256": "d96f91fff31ee0ff7f535ceddca309c095e3db84f474cf7677b4be6468cbbaf3",
+    "after_sha256": "e8db0934426cb1d291366f83694c9a124cd08412c3e4bae994cd57c8e887bbc0",
+    "before_file": "tools/card-corrections/v3-kid-buu-051-100/before/package.json.gz"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "dbb5c0626cc9778f502839d466103981b96ee8c6a191079dde1013fc73f27311",
+    "after_sha256": "88b0ff869f2849215f4cedfb90723841075b5a67410a9572b41862dd4525fc3c",
+    "before_file": "tools/card-corrections/v3-kid-buu-051-100/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "daa1cda4b59230de4919a43abfe8c898eeece9769d041055fa5adca78b592ff4",
+    "after_sha256": "5c0ddb6ce46009a24ede1f78043727890e7adfed3f4a2d01874accc27cc14a5f",
+    "before_file": "tools/card-corrections/v3-kid-buu-051-100/before/public/decks/code-card-ids.js.gz"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "d5fab97b8347fef173ec10229fce058b674966f2227cfdbeb62c385c8fafbed8",
+    "after_sha256": "9d4b67e76e4610e590107fcabd0c56145396cacac1cd2e100d701038ce1cb162",
+    "before_file": "tools/card-corrections/v3-kid-buu-051-100/before/public/personality-power.js.gz"
+  },
+  {
+    "path": "tests/card-kid-buu-001-050.test.js",
+    "before_sha256": "bbf60b59ae831dee9119bb8615fd4c00422911263b07151fe1e7b2a00e423daa",
+    "after_sha256": "5db6f97d1fdea5acb342d0a7fa32ffbaca0aeb6e011ba699f1d2cef4cb57c32f",
+    "before_file": "tools/card-corrections/v3-kid-buu-051-100/before/tests/card-kid-buu-001-050.test.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-kid-buu-001-050.js",
+    "before_sha256": "5a4cc176689029550d6df140a1f6fd6667a3171e9d52c35c8f8dd0f8accb0728",
+    "after_sha256": "0a176f5a101f256df41b679194e945ef9a6b8e3454b8b058701a8a125bd65839",
+    "before_file": "tools/card-corrections/v3-kid-buu-051-100/before/tests/helpers/pre-kid-buu-001-050.js.gz"
+  }
+]

@@ -2,16 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {catalog} from '../public/cards/catalog.js';
 import {browserSets, cardPath, cardFromPath} from '../public/cards/card-links.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
 import {powerChart} from '../public/personality-power.js';
-import {beforeKidBuuFile} from './helpers/pre-kid-buu-001-050.js';
+import {beforeKidBuuFile, beforeSecondKidBuuFile} from './helpers/pre-kid-buu-001-050.js';
 import {previousArray} from './helpers/pre-fusion-001-050.js';
 import release from '../tools/card-corrections/v3-kid-buu-001-050/release.json' with {type:'json'};
 
+const catalog = previousArray('public/cards/catalog.js', beforeSecondKidBuuFile);
+const codeCardIds = previousArray('public/decks/code-card-ids.js', beforeSecondKidBuuFile);
 const cards = catalog.filter(card => card.set === release.set);
 const numbers = Array.from({length:50}, (_, index) => String(index + 1));
 
