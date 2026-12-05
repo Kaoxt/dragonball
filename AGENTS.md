@@ -1,3 +1,13 @@
+## Set-selection cover lettering — December 5, 2026
+
+Read `docs/set-cover-art-direction.md` before creating or changing Cards-page
+set covers. The user superseded the equal-size, single-line title treatment:
+match each actual booster wordmark's wording, glyphs, outlines, stacking and
+relative size. Cell Games uses the newly supplied Perfect Cell reaching pose
+and its large stacked black/white title. Preserve the compact early-set titles
+and the larger distinct later-set wordmarks. This guidance applies only to set
+covers; all individual card-production typography rules below remain in force.
+
 ## Kid Buu smaller centered footer emblem — December 5, 2026
 
 All 125 numbered Kid Buu Saga cards, promos P1–P10, and six Kid Buu Saga

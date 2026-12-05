@@ -1,0 +1,34 @@
+# Set cover art direction
+
+Updated December 5, 2026 from the user's booster-reference corrections.
+
+These rules apply to the illustrated set-selection covers on the Cards page. They do not change the typography or artwork of individual playable cards.
+
+## Lettering follows each actual booster
+
+Use each original Score booster or box as the reference for its set-name wordmark: wording, case, glyph shapes, slant, tracking, outlines, colors, line breaks, relative word sizes and prominence. The earlier equal-size, single-line title treatment is superseded. Do not force every set into the same font, cap height, width or rounded title pill.
+
+Early-set titles can remain compact on slim black bars. Later sets retain their larger illustrated wordmarks and stacked layouts. In particular, Cell Games must be noticeably larger and more elaborate than Saiyan Saga. Preserve smaller "saga" lettering where that is part of the original logo. The consistency comes from the cover proportions and presentation; it must not erase a set's identity.
+
+| Cover | Booster lettering to preserve |
+| --- | --- |
+| Saiyan Saga | Compact title-case "Saiyan Saga Series", squared oblique lettering on a slim black bar. |
+| Frieza Saga | Compact title-case "Frieza Saga Series", spaced squared oblique lettering on a slim black bar. |
+| Trunks Saga | Compact title-case "Trunks Saga" with the original bold oblique lettering. |
+| Android Saga | The booster reads "Androids Saga". Retain that wording and its compact technical oblique title on the cover; the site category remains Android Saga. |
+| Cell Saga | Single-line "Cell Saga" with the original sharp angular terminals and pointed g, on a slim black bar. |
+| Cell Games Saga | Large stacked "Cell" / "Games" / smaller "saga". Black angular forward-slanted letters, white/silver outlines, pointed descenders, silver sweep and small green wreath-C emblem. |
+| World Games Saga | Large stacked "World" / "Games", smaller "saga" at the lower right, black angular lettering with silver outlines and the original ringed Dragon Ball/star treatment. |
+| Babidi Saga | Large "Babidi" above smaller "saga", black slanted angular lettering with silver outline over a gold sweep. |
+| Majin Buu Saga | The booster wordmark is "Buu" with smaller "saga" underneath. Retain that wordmark and its black/silver/purple treatment; the site category remains Majin Buu Saga. |
+| Fusion Saga | The original angular "Fusion" wordmark above smaller "saga", including the energy motif within the lettering and black/gold backing. |
+| Kid Buu Saga | Smaller "kid" above dominant "Buu", with smaller "saga" beneath. Preserve its three-part hierarchy, black fill, silver-white outlines and cyan energy. |
+| Promotional Cards | An original collection cover, since this category combines multiple promo releases. Do not invent an official booster wordmark for the collection. |
+
+## Artwork and cover format
+
+Use the existing full-color clean anime artwork unless the user selects another source. Cell Games now uses the user's Perfect Cell booster image (1000034231.webp): Cell reaches toward the viewer with a raised index finger and a smirk. This replaces the earlier Goku/Gohan/Vegeta composition. Keep the large set wordmark in the lower part without covering Cell's face. Kid Buu uses the pointing Kid Buu pose from the user's 1000034235.webp booster reference in place of Goku. Keep the already-reviewed Kid Buu cover lettering, masthead, layout and styling; the user specifically requested only the character change.
+
+Keep the Dragon Ball Z logo and the subtitle "Online Card Game". These are flat portrait website covers, with no photographed package, wrapper folds, crimped edges, store background, retail badges, foil guarantees, price or card-count advertising. Preserve clean artwork and readable titles at mobile size. Do not stretch logos or artwork to fit a shared title metric.
+
+Preserve source references and the individual cover revisions. Earlier release manifests remain historical evidence and must not be rewritten to imply that the former uniform titles are current guidance.

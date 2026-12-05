@@ -1,0 +1,195 @@
+{
+  "description": "Set-specific booster lettering supersedes the uniform title treatment. Cell Games uses the user-selected Perfect Cell composition.",
+  "date": "2026-12-05",
+  "covers": [
+    {
+      "slug": "saiyan-saga",
+      "source_filename": "exec-384e20f9-6a3b-4f70-be28-47f0501425b7.png",
+      "source_sha256": "0a1865648742e9c09ca72d2a07c94f36980223d260cdcfbd7fab4ed939197b4a",
+      "exports": [
+        {
+          "path": "public/assets/sets/saiyan-saga-cover.webp",
+          "before_sha256": "7754d4cf1582d417d69f7795a9d1c4e001e041571f30c3ebdf5c76e0fe788962",
+          "after_sha256": "205c3ca536fe17752535b3390d7d61e375d0d144dcc711afc662a90382c7e651",
+          "width": 424,
+          "height": 614,
+          "bytes": 73872
+        },
+        {
+          "path": "public/assets/sets/saiyan-saga-cover-large.webp",
+          "before_sha256": "97a3a826cff6daa50e049f52841d4eaab1ce90b5e4d2f0753597c80709073fd8",
+          "after_sha256": "418fa78c2d5fc670e65597e27d96c6e0a99dee8c9280a734e0d5e1b3f58c6c09",
+          "width": 848,
+          "height": 1229,
+          "bytes": 186402
+        }
+      ],
+      "source_dimensions": [
+        1042,
+        1510
+      ]
+    },
+    {
+      "slug": "frieza-saga",
+      "source_filename": "exec-6f10dc19-c2d5-4975-9d13-0bf22ed3e001.png",
+      "source_sha256": "032ac0730ee58d76e39c5e2023dd049d97b74dd92a7a914693874e7dc970fde6",
+      "exports": [
+        {
+          "path": "public/assets/sets/frieza-saga-cover.webp",
+          "before_sha256": "5892248cc294f4b1a7cdf9e3ec5c4490a155c386ed60c9f505010fbf34af2b0c",
+          "after_sha256": "ea7e21936393a65f836360e73ce6f1a9edc2f459e008c2a6e39d59f79a24b27b",
+          "width": 424,
+          "height": 614,
+          "bytes": 83320
+        },
+        {
+          "path": "public/assets/sets/frieza-saga-cover-large.webp",
+          "before_sha256": "ce29e9f23c02b5fc86a5ed8f992b8c412eeed679d6d10fae5f0ff3e8f78fb73f",
+          "after_sha256": "8ae39ec8d92189d3ad8501ed780f4ae787f7b414f3c797f349fa477dae080fbc",
+          "width": 848,
+          "height": 1228,
+          "bytes": 217548
+        }
+      ],
+      "source_dimensions": [
+        1042,
+        1509
+      ]
+    },
+    {
+      "slug": "trunks-saga",
+      "source_filename": "exec-b46e9471-c2ed-46dc-86ac-8d85a91719f4.png",
+      "source_sha256": "b0f600313cd227aec5530c34e4f376818f7931cd9d636efb090fceb3e6143f24",
+      "exports": [
+        {
+          "path": "public/assets/sets/trunks-saga-cover.webp",
+          "before_sha256": "8ac68cf9fd55be4acce9ad544997ce5c3fc39f02ce8b97705739c7c172f180a6",
+          "after_sha256": "52fde7a1baefaf91c8637d3ff3f7e6a4aae947a920d20c4769f951824039ae34",
+          "width": 424,
+          "height": 594,
+          "bytes": 84404
+        },
+        {
+          "path": "public/assets/sets/trunks-saga-cover-large.webp",
+          "before_sha256": "2066d7ab8f1d693ae498ebe93e2b1ba04874d4161a08cc7aec64a1f3456441a1",
+          "after_sha256": "7dddadceeb2a4b74c769ff01eafbea17d59f50338cc04795d4fb9ad290c8d4a5",
+          "width": 848,
+          "height": 1187,
+          "bytes": 227830
+        }
+      ],
+      "source_dimensions": [
+        1060,
+        1484
+      ]
+    },
+    {
+      "slug": "android-saga",
+      "source_filename": "exec-ee1d44e1-219e-4ab0-9dba-fb19439ac3cd.png",
+      "source_sha256": "eb522e8ff1ecfede467a78d21551545a62bfdc4cfd5a012b40fb8e55fe9cee68",
+      "exports": [
+        {
+          "path": "public/assets/sets/android-saga-cover.webp",
+          "before_sha256": "1e22d570f728a47153ff922f697b7ef3276f2f588d0bc0fed51206ef6d638fa6",
+          "after_sha256": "f09f6b3bf43363e9c453a29cee84f5a28187c0ca87c2c70325b277e3579561f2",
+          "width": 424,
+          "height": 594,
+          "bytes": 89726
+        },
+        {
+          "path": "public/assets/sets/android-saga-cover-large.webp",
+          "before_sha256": "c222d524ce86a9577942f3c9ef8eb6b29191ac88f27c46db994e67366e3d481c",
+          "after_sha256": "06d1540646edadce4b2406eb40692d81b725fdaaced0b59edbc3a7bfc58f7836",
+          "width": 848,
+          "height": 1187,
+          "bytes": 252004
+        }
+      ],
+      "source_dimensions": [
+        1060,
+        1484
+      ]
+    },
+    {
+      "slug": "cell-saga",
+      "source_filename": "exec-499f9902-27ae-4be1-8af7-e0f4846b69fe.png",
+      "source_sha256": "e007d0e144a22e06a5a45af916620b7181141150b2eb76da5c6ee3ed08392e1c",
+      "exports": [
+        {
+          "path": "public/assets/sets/cell-saga-cover.webp",
+          "before_sha256": "26892bae04d7899791b6f226f6bc79318441a12eb2e32abfb3cca619082746c6",
+          "after_sha256": "10108b4b608d77c59e1266ea170aec854ac4fafd16340598922bc2d6ebac7298",
+          "width": 424,
+          "height": 594,
+          "bytes": 106012
+        },
+        {
+          "path": "public/assets/sets/cell-saga-cover-large.webp",
+          "before_sha256": "7be70c2c8de65f6bb78d2f291a7651d45a749c016429487c89193d375f2f75db",
+          "after_sha256": "f9d4cbf8a3c5d12711b07e2f57835bc71b9b0880e2fb3096561b1d201aaf56cd",
+          "width": 848,
+          "height": 1187,
+          "bytes": 275420
+        }
+      ],
+      "source_dimensions": [
+        1060,
+        1484
+      ]
+    },
+    {
+      "slug": "cell-games-saga",
+      "source_filename": "exec-fc5c2bd2-d2bd-4bbd-9a2f-4ddf5978e037.png",
+      "source_sha256": "332fdc5a7aeec090c0853c236402b46f6441c512cbb947c00f4217189434a87e",
+      "exports": [
+        {
+          "path": "public/assets/sets/cell-games-saga-cover.webp",
+          "before_sha256": "0ec7a24813a135fdd5e07073548995e9ac764e20404e546a611e0bea78eb390d",
+          "after_sha256": "1b137efa1e655acfa791a8038d3846950fa1ee02b224b07321fc98e9a88330de",
+          "width": 424,
+          "height": 594,
+          "bytes": 83676
+        },
+        {
+          "path": "public/assets/sets/cell-games-saga-cover-large.webp",
+          "before_sha256": "f0ee8bbbafd24064c9f31a3418a7c49d8a0b25fa111ce50ccaceb09e8cd2123f",
+          "after_sha256": "029605bd499545ef1beafb85c37f162e6e70a4ff71cd00db08dc308c66df655e",
+          "width": 848,
+          "height": 1187,
+          "bytes": 208434
+        }
+      ],
+      "source_dimensions": [
+        1060,
+        1484
+      ]
+    },
+    {
+      "slug": "world-games-saga",
+      "source_filename": "exec-9322aaef-06d6-416e-aff9-f068bb3fa03d.png",
+      "source_sha256": "01f4f3170e7f3ccc905aac5b0af5a7f4e70177c405a92403dd6cf0186a57aac3",
+      "exports": [
+        {
+          "path": "public/assets/sets/world-games-saga-cover.webp",
+          "before_sha256": "7b102a15abc4255559414fbbaadf435e0edf06b23e0ab17e472bda11b84d66e5",
+          "after_sha256": "a2c16d2683fec9d4cc01fd47e49314b28bde440b700e1495717100d900e81239",
+          "width": 424,
+          "height": 594,
+          "bytes": 90896
+        },
+        {
+          "path": "public/assets/sets/world-games-saga-cover-large.webp",
+          "before_sha256": "498276747a20b7728e422355d48565b399665500d86f71f1393542f125ddd570",
+          "after_sha256": "4697aa0169e0bd40904109c14255eaae0e6a6eddfcc393558fe73d6ace315958",
+          "width": 848,
+          "height": 1187,
+          "bytes": 240178
+        }
+      ],
+      "source_dimensions": [
+        1060,
+        1484
+      ]
+    }
+  ]
+}
