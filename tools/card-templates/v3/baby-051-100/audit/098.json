@@ -1,0 +1,112 @@
+{
+  "id": "baby-098-uub-s-finger-blast",
+  "number": 98,
+  "source_scan_sha256": "f1919bd37bd045c0bc2d8f01ad177fee74ec7899e84077dbf8b9e5b0515a730a",
+  "svg_sha256": "60c310765c683bef3a2dc74bfc905856a70e8eb27ddf30e17d2c8b1f5e4cb233",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Uub only. Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 708.8871555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 7 life cards.",
+      "baseline": 1108.3,
+      "width": 686.2940000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you performed a physical attack during your",
+      "baseline": 1167.3,
+      "width": 826.532,
+      "icon_inline": false
+    },
+    {
+      "text": "previous Attack Phase, this card gains Remain 1.",
+      "baseline": 1226.3,
+      "width": 860.3419999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 19,
+    "previous_visible_bounds": [
+      582.756,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      637.351,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      582.756,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Uub",
+    "style_restriction": null,
+    "pur": 2,
+    "stages": [
+      8900000,
+      8700000,
+      8500000,
+      8300000,
+      8100000,
+      7900000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Uub only. Energy attack costing 2 stages. DAMAGE: 7 life cards. If you performed a physical attack during your previous Attack Phase, this card gains Remain 1.",
+    "cost_stages": 2,
+    "attack": {
+      "type": "energy",
+      "cost_stages": 2,
+      "damage": "7 life cards"
+    },
+    "endurance": 1,
+    "source_card_id": "baby-098-uub-s-finger-blast",
+    "source_scan": "originals/098.jpg"
+  },
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "11340641cf7227e658f9d93ca652a1abd3646a361f3f55148f40d0291891e6ef",
+      "sha256": "011a7261929928e8132664b04bd55be3c704d48a1e977fb73e4e071a21e9ba9a",
+      "bytes": 1418384,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d15cc04048bd61dd1656faf0195e48d431a42966eadc2045ac9c3c4b38e3bfc7",
+      "sha256": "728250f08cf440d5d29c63fe6c68ca5aa5259e4dcfadf03b60b80cd441558edd",
+      "bytes": 4679454,
+      "native_png_pixel_match": true
+    }
+  }
+}

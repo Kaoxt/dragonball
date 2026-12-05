@@ -1,0 +1,88 @@
+{
+  "id": "baby-079-saiyan-anchored-clamp",
+  "number": 79,
+  "source_scan_sha256": "502b14a13b6022ce9de6fc4eb799a80d78184cf2fd2ab744f003b178b1345e9c",
+  "svg_sha256": "3cd4b1f55ef119b5092371cd82764bafc5c16ac43738725fa676359ba9635d3b",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 711.696947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, whenever you stop",
+      "baseline": 1108.3,
+      "width": 755.482,
+      "icon_inline": false
+    },
+    {
+      "text": "1 of your opponent's physical attacks,",
+      "baseline": 1167.3,
+      "width": 669.389,
+      "icon_inline": false
+    },
+    {
+      "text": "they discard 1 card from their Life Deck.",
+      "baseline": 1226.3,
+      "width": 710.892,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      460.028,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7c66fc4c6e23610cf23eb88ec37ce0a3cee9e19afde67b263503ce0efc5070e0",
+      "sha256": "ae305c716b2c60c3584e90f299ce60dbd71419835f47ccfb49cf0e29346b3f18",
+      "bytes": 1563152,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3d67965a2a03769f894b2f31cadf7e8325c3742a90e920e8f8c26bd515d6be03",
+      "sha256": "9d9c0d85fe7cc18a12cd2da8cf641eea3744e3646887e7b547655e8b482bd49f",
+      "bytes": 4951230,
+      "native_png_pixel_match": true
+    }
+  }
+}

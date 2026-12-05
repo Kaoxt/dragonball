@@ -1,0 +1,82 @@
+{
+  "id": "baby-080-saiyan-arrogant-snare",
+  "number": 80,
+  "source_scan_sha256": "d4d11e147166c8a7c20e2b09d11fcb23d4128ab3f43c2f9e72248b351cc06f22",
+  "svg_sha256": "96d4b578869d76eac8a5e6812ef8cb6c927447372f9ca18b074a1cdca8a14082",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 719.242947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Your attacks deal +X stages for the rest",
+      "baseline": 1108.3,
+      "width": 707.756,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat. X = your MP's current level.",
+      "baseline": 1167.3,
+      "width": 682.1780000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      413.11,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      463.801,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      413.11,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "77eb8a86fe36eb0f21291cff81705d671a3a8c8dd0bdc0eb49362b14aaed5490",
+      "sha256": "4f5a10ec99d41902a81446233cd7ff8571ab8bd605ce610f04cae3baaac1fa5a",
+      "bytes": 1388280,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0f4027a0bff8ce01826cb1a0cc5f189df355de24e4f01db9084ff05fc8ba02fc",
+      "sha256": "680033bac280d6620a5c75ac1b21fb0edc99da3fb218f9994b3ec8efd594df6b",
+      "bytes": 4402700,
+      "native_png_pixel_match": true
+    }
+  }
+}

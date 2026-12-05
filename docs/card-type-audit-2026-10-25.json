@@ -3592,6 +3592,13 @@
       "id": "cell-106-android-16-detects",
       "rules": "Physical attack. DAMAGE: AT stages. Or banish all Combat cards in your opponent's discard pile.",
       "reason": "Preserve the original Combat cards wording: supplied scan and Expanded CRD do not unambiguously establish standalone Event versus broad Combat family. No card-specific ruling found. Do not narrow or broaden the effect."
+    },
+    {
+      "id": "baby-100-wink-wink-nudge-nudge",
+      "rules": "Endurance 2. POWER: Look at your opponent's hand and choose a Combat card. They must use that card during their next Attack Phase, if possible. Banish after use.",
+      "reason": "The supplied Baby Saga #100 scan says “choose a Combat card”; the supplied Expanded CRD contains no card-specific erratum resolving the choice. Preserve the exact supplied native wording and effect pending a card-specific ruling or explicit design decision; do not silently replace it with Event or widen the choice.",
+      "source_scan": "tools/card-templates/v3/baby-051-100/originals/100.jpg",
+      "source_crd": "tools/card-templates/v3/baby-051-100/Expanded-CRD.txt"
     }
   ],
   "notes": [

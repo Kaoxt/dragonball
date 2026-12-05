@@ -1,0 +1,54 @@
+{
+  "id": "baby-094-super-saiyans-unite",
+  "number": 94,
+  "source_scan_sha256": "6b8fc37b05ee44761e760bd5533588c76afe72914c8bad6eaa24e989e4ae1f17",
+  "svg_sha256": "c5269e98999a1d898c50e50a1cc4a4f06294d3cf05ed63b9610b337c1bc9eda5",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. POWER: At the end",
+      "baseline": 1049.3,
+      "width": 568.9390000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of your turn, raise each of your",
+      "baseline": 1108.3,
+      "width": 552.3280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "personalities to its highest stage.",
+      "baseline": 1167.3,
+      "width": 594.7620000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "24720dfab04697b05a83c7df9c2765503ffc13439a256565e8995bedf75d4270",
+      "sha256": "d1476e4ab0c43546b380004d15f5f06ac754b7b752af5ec36e71f990d885d990",
+      "bytes": 1588594,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4b56f28ad064f5275918a64e17d63ae01658207bdd6cf46699fab92b502cbff6",
+      "sha256": "2c8d54490c3fb3f9723ac6bd7ba17a19341c65b80905cb854e6d53fd00c38101",
+      "bytes": 5175846,
+      "native_png_pixel_match": true
+    }
+  }
+}

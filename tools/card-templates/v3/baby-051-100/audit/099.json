@@ -1,0 +1,100 @@
+{
+  "id": "baby-099-uub-s-majin-focus",
+  "number": 99,
+  "source_scan_sha256": "0ab101181c8ebfa78c145ceba7640839f5a4e416112b08bf92700bd5e9d6ccec",
+  "svg_sha256": "3beee0ef391a0ee278e8c6e0ad37f0eeae21c2dd76ba34d59e472faa9f50d18f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 3. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1001555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 6 life cards.",
+      "baseline": 1108.3,
+      "width": 687.9110000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.884,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Uub",
+    "style_restriction": null,
+    "pur": 6,
+    "stages": [
+      4900000,
+      4800000,
+      4700000,
+      4600000,
+      4500000,
+      4400000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Energy attack costing 2 stages. DAMAGE: 6 life cards.",
+    "cost_stages": 2,
+    "attack": {
+      "type": "energy",
+      "cost_stages": 2,
+      "damage": "6 life cards"
+    },
+    "endurance": 3,
+    "source_card_id": "baby-099-uub-s-majin-focus",
+    "source_scan": "originals/099.jpg"
+  },
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4c373623e1a09dde1762fbc76ad3806d097f89dc435d970629d6e129aab0ce9a",
+      "sha256": "c82dd2b0e23b082c1d6df7dade8025de56e08105bd0c56fe29b52407bb91d28b",
+      "bytes": 1418388,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1ebe43741a3d0f4403b09b2eb8d3b6050772fbd58998911e092bd61fef5bba93",
+      "sha256": "a99603c63cd6298e51b3bd376d75ea8efca552dfdc1972271f6beb3bb0c6deee",
+      "bytes": 4674266,
+      "native_png_pixel_match": true
+    }
+  }
+}

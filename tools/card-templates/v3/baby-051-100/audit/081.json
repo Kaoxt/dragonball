@@ -1,0 +1,76 @@
+{
+  "id": "baby-081-saiyan-braced-resistance",
+  "number": 81,
+  "source_scan_sha256": "f0ce372637afbbfdcc584d0eaad75d73efdbd570d0b2145c26e238619d043508",
+  "svg_sha256": "d664198f64a20be394effda61b090573dfa1bc7b12b0c3d9868d32122e81ef0a",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Stops an",
+      "baseline": 1049.3,
+      "width": 446.2639473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. Gain 5 stages.",
+      "baseline": 1108.3,
+      "width": 517.7340000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      549.648,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      600.34,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      549.648,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "40dcf03ab66e65e9a23322ccdf86286c024af39367717cb2430ea530faa31dcd",
+      "sha256": "1ba1f44a40c1d8c2db6b98558762cc6d0785351e3db669c69f34d2f5fe46935e",
+      "bytes": 1301124,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d2ef1c108305e873e0a6da930b4dc0dfbb07a84a4fb032eee10df5b21f2f73a8",
+      "sha256": "ba95f0a17ce2e758c3eba6761bb7f9877393d403d1cfc7bef746b043a968c5f5",
+      "bytes": 4097918,
+      "native_png_pixel_match": true
+    }
+  }
+}

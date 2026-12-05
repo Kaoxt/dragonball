@@ -1,0 +1,82 @@
+{
+  "id": "baby-052-orange-distortion",
+  "number": 52,
+  "source_scan_sha256": "ce653a8a6bb10ac86d60734e367996b4d8629a3fab2b0c231a1915a27c9546b7",
+  "svg_sha256": "0c3d3877e2af1ac0c416e3c31428f59d899466058705c0f74d920abff76fd962",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Your Allies' attacks",
+      "baseline": 1108.3,
+      "width": 742.056,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +4 life cards for the rest of Combat.",
+      "baseline": 1167.3,
+      "width": 720.692,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "50b78c4efb91b4f1d8dec64ff8f9fb27e795a2bbc773424ee086e9af4f26fa74",
+      "sha256": "4036f80750dba6a1db8adfd122923d97d2d3a37d2f9ed0e0ccbfe1dd9d4dc736",
+      "bytes": 1355088,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "91988722487a7b4ffaf7e3441568c36215062119cb4369d175a44d22e493a8e8",
+      "sha256": "cd10df38bc39f5a2c3a0b46bb2addeb9d793469f98f2fc390c00786706a251e6",
+      "bytes": 4546592,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "baby-065-pan-s-spirit-attack",
+  "number": 65,
+  "source_scan_sha256": "adab15c7b2a8e520ec9321e61e65041000ef0a37a10b6ad4b4613dc871b9cf91",
+  "svg_sha256": "05e6db1a6aae8294c4796ac15279f3a25df62d5fbf0a271bfaa37f22ad6ea541",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 6 life cards.",
+      "baseline": 1108.3,
+      "width": 687.8130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Your other energy attacks",
+      "baseline": 1167.3,
+      "width": 546.6440000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +3 life cards for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 718.34,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Pan",
+    "style_restriction": null,
+    "pur": 5,
+    "stages": [
+      1100000,
+      1050000,
+      1000000,
+      950000,
+      900000,
+      850000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Energy attack costing 3 stages. DAMAGE: 6 life cards. HIT: Your other energy attacks deal +3 life cards for the rest of Combat.",
+    "cost_stages": 3,
+    "attack": {
+      "type": "energy",
+      "cost_stages": 3,
+      "damage": "6 life cards"
+    },
+    "endurance": 2,
+    "source_card_id": "baby-065-pan-s-spirit-attack",
+    "source_scan": "originals/065.jpg"
+  },
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2ceead7c9ede616a600de68fbefb3af9833d39091665a3803343632c2ecf0e35",
+      "sha256": "724de2e483805e5f4b77a2509873fb9c2b742dfc79eadeae1c722ab6d6b9a463",
+      "bytes": 1396274,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ad28d59f552a5e1a46b38dd10f5c01dbf833d53c0ce6f19f9da34b2cf7934483",
+      "sha256": "e2c89e6fdc3a430491f9b2c1920f6ff07933e1613617902f5c866ec087bf6761",
+      "bytes": 4539506,
+      "native_png_pixel_match": true
+    }
+  }
+}

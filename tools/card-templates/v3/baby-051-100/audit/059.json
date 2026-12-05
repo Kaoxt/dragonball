@@ -1,0 +1,54 @@
+{
+  "id": "baby-059-orange-scolding",
+  "number": 59,
+  "source_scan_sha256": "20c6f9fb9fed8e5c05a262caa94c9fe19c0bf57468dba5dabc1a7ed8dd96d5ec",
+  "svg_sha256": "ae7e208528a7c754f2712cf4a64bcedba8d9324c7c2747d3b7eed1716a4be9f8",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 789.88,
+      "icon_inline": false
+    },
+    {
+      "text": "your Orange Style energy attacks deal +1",
+      "baseline": 1108.3,
+      "width": 722.26,
+      "icon_inline": false
+    },
+    {
+      "text": "stage for each Drill you have in play.",
+      "baseline": 1167.3,
+      "width": 645.9180000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6e15fc82612bcd6e62745da98ffcf39044c6e459d127ed6715c71d27afdb6d31",
+      "sha256": "92a9099210acf562ab448dae3d8b7ddf5cf996e5a90469957acc918bf043dd36",
+      "bytes": 1354552,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6b4ae1954b0cca36b4081c1c1b5037f227d6ad22d1a87372e2ce456c2fb3c147",
+      "sha256": "7c53d1a62c7c55f5a6919499ee6d848f07ae2626353f68e07c4f1eb8dd8444c1",
+      "bytes": 4382712,
+      "native_png_pixel_match": true
+    }
+  }
+}

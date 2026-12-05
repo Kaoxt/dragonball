@@ -1,0 +1,40 @@
+{
+  "count": 50,
+  "range": [
+    51,
+    100
+  ],
+  "categories": {
+    "ENERGY COMBAT": 18,
+    "EVENT": 3,
+    "PHYSICAL COMBAT": 24,
+    "SETUP": 3,
+    "DRILL": 2
+  },
+  "styles": {
+    "Orange": 13,
+    "Freestyle": 10,
+    "Red": 13,
+    "Saiyan": 14
+  },
+  "common_one_star": 50,
+  "original_scans": 50,
+  "distinct_illustrations": 50,
+  "artwork_delivered_px": [
+    2066,
+    1412
+  ],
+  "source_guided_art_review": "Original and final illustrations compared side by side across all 50 cards. Fine details hidden on the printed card are artist reconstructions, particularly under Backer stage panels.",
+  "backers": 7,
+  "verified_positional_stage_rows": 42,
+  "display_webp_verified": 50,
+  "download_webp_verified": 50,
+  "pixel_equality": "Both WebP sizes decoded to exactly the pixels of the corresponding independent native PNG render.",
+  "mechanics_notes": {
+    "53": "Cost of 2 stages applies to either use. The second-use energy attack deals 7 life cards.",
+    "77": "Attack panel contains both 7 stages and 2 life cards.",
+    "85": "The supplied Expanded CRD corrects the optional action to Ascend during your Attack Phase as if it was your Power Up Step.",
+    "90": "The printed AT symbol is in the life-card box of an energy attack.",
+    "97": "Banishment is conditional on play from hand."
+  }
+}

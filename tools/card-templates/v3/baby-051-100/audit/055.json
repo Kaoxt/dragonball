@@ -1,0 +1,76 @@
+{
+  "id": "baby-055-orange-ducking-resistance",
+  "number": 55,
+  "source_scan_sha256": "5038e2519ff931035ae4218f325ab4ee34227be1b68517ec1f787da5c7e409ed",
+  "svg_sha256": "b113f3bf0d857679b6daf74368c41e54900d3f8a97be74c364adb7491c8f804e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops",
+      "baseline": 1049.3,
+      "width": 393.44194736842104,
+      "icon_inline": true
+    },
+    {
+      "text": "any attack. Gain 5 stages.",
+      "baseline": 1108.3,
+      "width": 459.37500000000006,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      576.378,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      627.069,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      576.378,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0e22298d21f2ec77191d8b21ebc4824c1f6274e28850c2ebd7bb40c871e54ae1",
+      "sha256": "fdd44c7a2e9121904f89b82ded714b35aec683cac0456061e2e388cef16322bd",
+      "bytes": 1367336,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3ac52939788bf3ff0d32a5adf9953be688a006c38b4ec42afb33529f484e0470",
+      "sha256": "19826e51564752535ae7e19ccde9bcd3d02c5b3ff5142559786136f9860beea7",
+      "bytes": 4367774,
+      "native_png_pixel_match": true
+    }
+  }
+}

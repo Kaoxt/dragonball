@@ -1,0 +1,82 @@
+{
+  "id": "baby-069-red-crippler",
+  "number": 69,
+  "source_scan_sha256": "79e4a13cb857ad98b94e37a520b07df011a218bcb5a89b97d42b9060c2653b9e",
+  "svg_sha256": "eb7ac8d0a984353b90d7111a90bc0e36942824b4e7cdfacafb4324fb9f02c1ad",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 stages. Shuffle 1 card from your",
+      "baseline": 1108.3,
+      "width": 761.999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck. Banish after use.",
+      "baseline": 1167.3,
+      "width": 873.327,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5b4eda1ef0cb7861820d90435a7f688b3b4eaeb7044b4edd2ef93501c3a86955",
+      "sha256": "f9a0572c57d7244ef982b1887e10f596600ba9d3c6645515bdabce88d2ccd940",
+      "bytes": 1585426,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4036eca365c9e325f8053177bdbc54514e2c596f3b32910cc808b75ef8b4e26d",
+      "sha256": "dc795cc78c42df45ecda9d7b58cf390d9fa6bddbd29af1652581cc1d1f06c716",
+      "bytes": 5105034,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "baby-060-orange-soaring-evasion",
+  "number": 60,
+  "source_scan_sha256": "fa3246781086780258a793e8407d7e2275579d9f164331e2105da78fa57840e0",
+  "svg_sha256": "70dec8f4f74b567dd41426d02e95165814a3c3aff690c9144f40116bbd78230f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 707.580947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "At the end of the turn, search your Life Deck",
+      "baseline": 1108.3,
+      "width": 784.8820000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for an Orange Drill and play it. Banish after use.",
+      "baseline": 1167.3,
+      "width": 838.488,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      462.086,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "17500b531135565e3a1b0b9d148e8bc12d3a22bce8861b8e4143a6da6aa9a6c3",
+      "sha256": "0937070f8f98846d3d18256e39ab522cb93257fd31333347d620b94bd4123c33",
+      "bytes": 1228622,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "96dc3c2705a53eca7e310ad1c832418a069ee1368df152cfc9adab31698f694b",
+      "sha256": "b374bd422b765a563d7b1fe61f7b58a4829b0a60ea37aeb3f2b08bcdb55817b3",
+      "bytes": 3918058,
+      "native_png_pixel_match": true
+    }
+  }
+}

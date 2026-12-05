@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog, codeCardIds} from './helpers/pre-baby-051-100.js';
+import {catalog as babyReleaseCatalog} from './helpers/pre-dbz-personality-metadata.js';
 import {browserSets, cardInSet, cardPath, catalogRoute, PROMOTIONAL_SET, setPath} from '../public/cards/card-links.js';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
 import {addCard, createDeck, deckSize, selectBacker, snapshot, exportDeck} from '../public/decks/store.js';
 import {createBackerSystem} from '../public/cards/gt-backers.js';
@@ -28,29 +28,31 @@ const previousArray = path => {
 };
 const entries = new Map(manifest.files.map(row => [row.path,row]));
 
-test('50 Baby Saga cards append without changing existing records, IDs, Personality charts or GT cover rules', () => {
+test('50 Baby Saga cards preserve existing records, IDs, Personality charts and the original cover-rule revision', () => {
   const previous = previousArray('public/cards/catalog.js');
   const previousIDs = previousArray('public/decks/code-card-ids.js');
   assert.equal(previous.length, 2203);
   assert.equal(hash(JSON.stringify(previous)), release.existingCatalogSha256);
   assert.equal(previousIDs.length, 1421);
-  assert.deepEqual(catalog, [...previous, ...imported]);
+  assert.deepEqual(babyReleaseCatalog, [...previous, ...imported]);
   assert.deepEqual(codeCardIds, [...previousIDs, ...suppliedIDs]);
   assert.deepEqual(suppliedIDs, supplied.map(card => card.id));
   assert.equal(new Set(catalog.map(card => card.id)).size, 2253);
   assert.equal(new Set(codeCardIds).size, 1471);
   assert.equal(new Set(catalog.map(cardPath)).size, catalog.length);
   assert.equal(hash(readFileSync('public/personality-power.js')), release.personalityPowerSha256);
-  assert.equal(hash(readFileSync('public/cards/card-links.js')), release.cardLinksSha256);
+  assert.equal(hash(beforeBaby001050File('public/cards/card-links.js')), release.cardLinksSha256);
 });
 
-test('Baby Saga 1–50 have GT routes and filters while the 301-card cover checklist remains incomplete', () => {
+test('Baby Saga 1–50 have GT routes, filters and the approved visible cover', () => {
   const sets = browserSets(catalog), baby = sets.find(set => set.name === 'Baby Saga');
   assert.equal(baby.count, 50);
   assert.equal(baby.series, 'Dragon Ball GT');
-  assert.equal(baby.directoryReady, false);
+  assert.equal(baby.directoryReady, true);
   assert.equal(baby.path, '/cards/baby-saga/');
-  assert.ok(!setDirectoryHTML(sets).includes('href="/cards/baby-saga/"'));
+  assert.ok(setDirectoryHTML(sets).includes('href="/cards/baby-saga/"'));
+  assert.equal(baby.cover, '/assets/sets/baby-saga-cover.webp?v=20261205-gt-covers');
+  assert.equal(sets[sets.findIndex(set=>set.name===PROMOTIONAL_SET)+1], baby);
   assert.equal(catalogRoute(setPath('Baby Saga'), catalog).set, 'Baby Saga');
   assert.deepEqual(imported.map(card => card.number), Array.from({length:50},(_,i)=>String(i+1)));
   for (const card of imported) {

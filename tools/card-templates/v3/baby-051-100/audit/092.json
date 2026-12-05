@@ -1,0 +1,94 @@
+{
+  "id": "baby-092-saiyan-weighted-lunge",
+  "number": 92,
+  "source_scan_sha256": "747e0e623207efe63f455bb5eea6b1199c0a09569f27d8e3ff5e98324548044b",
+  "svg_sha256": "77e21ea5bfcc1af09bba4c0b73de6ce27a2b139bd2e6657372dd90a4405e7462",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages. If your",
+      "baseline": 1108.3,
+      "width": 880.539155543859,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent hasn't used a card in their Attack Phase",
+      "baseline": 1167.3,
+      "width": 883.519,
+      "icon_inline": false
+    },
+    {
+      "text": "this Combat, you may discard up to 4 life cards",
+      "baseline": 1226.3,
+      "width": 835.891,
+      "icon_inline": false
+    },
+    {
+      "text": "for +X stages. X = their total Endurance, max 15.",
+      "baseline": 1285.3,
+      "width": 849.0720000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      89.4166,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      143.963,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      89.4166,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7b7d89cc542e8ce73bf353eb6adb91b2f60c20d0cee2350dfa000b828ef7fe69",
+      "sha256": "705e7c04155b178b9aaa9bcac6bb5bb91a20221a8ca604f806c62e25fc002f57",
+      "bytes": 1424936,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "268f4256d135be18dbd49bf9a8d78a0017e04bcada9388020773242a6f7aa45b",
+      "sha256": "a1b22e6ddfdd0bb7b93859ebd4a3d2dfb2ac17479be4ef5c4e2c8a124db3e2be",
+      "bytes": 4577358,
+      "native_png_pixel_match": true
+    }
+  }
+}

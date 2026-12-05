@@ -1,0 +1,82 @@
+{
+  "id": "baby-054-orange-drift",
+  "number": 54,
+  "source_scan_sha256": "baae09b7fe652351ab26a9e51e8da1caa1daaa39aaf3da82eb61251c07d4b51a",
+  "svg_sha256": "b42350c4cff107f54fd0f9a20c169f6d682bef5ab7a79c888debb36aeb1dd7b8",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 707.580947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Search your Life Deck for an Ally",
+      "baseline": 1108.3,
+      "width": 579.229,
+      "icon_inline": false
+    },
+    {
+      "text": "and play it at 5 stages above 0.",
+      "baseline": 1167.3,
+      "width": 552.1810000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      462.086,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a09a6d97d756ef42b09e243c946887202c83971ba9344c15cfa64aac03b6de7a",
+      "sha256": "1ab79056b853ad29f92cbf2ec55b08d3e35eb8574cd806b49fc1640bd0b00599",
+      "bytes": 1372546,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "71585c9de06e3c67f19955f0de9c8a46f83d46c3efcca76fe03afe4fc8b2b460",
+      "sha256": "d7b5b1e072e212beea591d2a9c3628e57cce5704e69e867d39b8812885496d09",
+      "bytes": 4480802,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "baby-084-saiyan-elbow-slam",
+  "number": 84,
+  "source_scan_sha256": "572d79f766acba2f14c3d374d8a7cf2007d9c09d8bc8bc0d07201fd917304859",
+  "svg_sha256": "fb63faa75725cf071fc80f31628d897fdd886451fbd91ca66165ea828dfaa262",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1108.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If your opponent has not used a card in their",
+      "baseline": 1167.3,
+      "width": 787.332,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phase this Combat, they return 1 of",
+      "baseline": 1226.3,
+      "width": 746.368,
+      "icon_inline": false
+    },
+    {
+      "text": "their Setups or Drills in play to their hand.",
+      "baseline": 1285.3,
+      "width": 737.94,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "03abc33ac275b70468932a4b618adeafcc5fab0a3ba7ac3a4a8610c4f3ea1c96",
+      "sha256": "d66b3bbba320591e80dbde8eb8916ed8f4c5a87ac4b1966bdb6d6636433af8f4",
+      "bytes": 1417004,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "89b65ae0a5a3ec01a065fd745f55341e7a3687537901c9e643a745e5921cb50d",
+      "sha256": "20c7b9c6166b67e87e0470ac3ae63ed540451f5eac216b20a26d8363274df991",
+      "bytes": 4483110,
+      "native_png_pixel_match": true
+    }
+  }
+}

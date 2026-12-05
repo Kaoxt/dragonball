@@ -1,11 +1,12 @@
 import {gtBackers} from '../cards/gt-backers.js';
 import {cardTypeLabel} from '../cards/card-types.js';
+import {personalityStackError} from '../cards/personality-identity.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
 import {setupDeckImages} from './deck-image.js';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
 import {parseDeck} from '../game.js';
-import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removalTarget, deckSize, deckLimit} from './store.js';
+import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removalTarget, deckSize, deckLimit, refreshPersonalityMetadata} from './store.js';
 const catalogById = new Map(catalog.map(card => [card.id, card]));
 const $ = id => document.getElementById(id);
 const node = (tag, text, className) => { const el=document.createElement(tag); if(text!==undefined)el.textContent=text;if(className)el.className=className;return el; };
@@ -34,6 +35,7 @@ const result=await response.json();
 if(!response.ok)throw Error(result.error||'Unable to load account decks.');
 if(!result.userId)throw Error('Unable to verify your account.');
 shares=result.shares||{};syncUser=result.userId;syncVersion=result.version;data=result.data;storageBroken=false;
+data.decks.forEach(refreshPersonalityMetadata);
 const requestedDeck=new URLSearchParams(location.search).get('deck');
 let deck=data.decks.find(d=>d.id===(requestedDeck||data.active))||data.decks[0]||createDeck();
 function message(text){$('builder-message').textContent=text;clearTimeout(messageTimer);messageTimer=setTimeout(()=>$('builder-message').textContent='',4500);}
@@ -204,7 +206,7 @@ function renderDeck(){
  try{gtBackers.validateDeck(deck,{required:true});}catch(e){checks.push(e.message);}
  const stack=deck.personalities.filter(Boolean);
  if(new Set(stack.map(c=>c.id)).size!==stack.length)checks.push('Remove duplicate Main Personality cards: use each card only once.');
- if(new Set(stack.map(c=>c.name.trim().toLowerCase())).size>1)checks.push('All Main Personality levels must belong to the same character.');
+ const stackError=personalityStackError(stack);if(stackError)checks.push(stackError);
 if(deckSize(deck)<50||deckSize(deck)>deckLimit(deck))checks.push(`Deck size: ${deckSize(deck)} of 50–${deckLimit(deck)} cards, including starting cards.`);const last=deck.personalities.findLastIndex(Boolean);
  if(last<2||deck.personalities.slice(0,last+1).some(c=>!c))checks.push('Choose consecutive Main Personality levels starting at level 1 (at least three).');
  if(deck.personalities.some((c,i)=>c?.level&&c.level!==i+1))checks.push('One or more personalities are in the wrong level slot.');

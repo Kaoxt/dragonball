@@ -1,0 +1,82 @@
+{
+  "id": "baby-072-red-headbutt",
+  "number": 72,
+  "source_scan_sha256": "a357cf0a65500e0b26d28f1b98ce9782057ac92ebb62fb098d88f2cfd407b993",
+  "svg_sha256": "03e1421aa5900b8431bd850c21043a86bdd5aa6584beb9b52c712ced92f3bacc",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 stages. You may use this",
+      "baseline": 1108.3,
+      "width": 638.96,
+      "icon_inline": false
+    },
+    {
+      "text": "card to stop a physical attack instead.",
+      "baseline": 1167.3,
+      "width": 682.815,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d54dfb51aa1f9749696b5c07a2f3d16f2cd05404c65637dbb13860934d7102d7",
+      "sha256": "da28a9e4df169269b0fbc02b21a1e3085b05011c02bdd422309ec1045289ae9b",
+      "bytes": 1560076,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4a994b1ebc87ac69494d4a7da35724d6c71b871645a01269551d4b61584dd5f8",
+      "sha256": "28b0935e02c6061754708d376c319e9de1040899393bb3df15126a0110dc0ab5",
+      "bytes": 4911478,
+      "native_png_pixel_match": true
+    }
+  }
+}

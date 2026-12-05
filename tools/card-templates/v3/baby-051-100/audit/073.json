@@ -1,0 +1,94 @@
+{
+  "id": "baby-073-red-hypersonic-knockout",
+  "number": 73,
+  "source_scan_sha256": "4611f70e70eb5a75621dca909c553d02f8156f07e113d8c846d5c753cdf49b86",
+  "svg_sha256": "00c49b7fb3d1a082d1b452b39dae6c43845fb7e64b018f03290bce45a39775c9",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 stages. If the top 2 cards of",
+      "baseline": 1108.3,
+      "width": 700.112,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile are Red Style cards,",
+      "baseline": 1167.3,
+      "width": 661.794,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle the bottom 2 cards of your discard",
+      "baseline": 1226.3,
+      "width": 750.043,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 730.002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e69bb78b8bb8cb20aa63d5d012403fb032d79e084f6434aba644c2a2c8323010",
+      "sha256": "b2a3282c2fa231f412069b6eaf4d74fa4dd709ca60a1aaaa2f4cbfc254a0c9dd",
+      "bytes": 1470550,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b240b914b408ca74e0a4103410bdc6e229d884bc0cd11898892775788c4a23f7",
+      "sha256": "23d85c96345c45ab5f52fad04aa0afcdc17e862782e171916b7bcc3e8bc8b8f3",
+      "bytes": 4551292,
+      "native_png_pixel_match": true
+    }
+  }
+}

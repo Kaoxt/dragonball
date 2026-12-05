@@ -1,0 +1,82 @@
+{
+  "id": "baby-087-saiyan-headbutt",
+  "number": 87,
+  "source_scan_sha256": "e81a14121870c9d84c742bb4ed2d6a91f38de5815f2d21d82b63cc312d5d0c42",
+  "svg_sha256": "b4ee8fdc694e64e7c8c59a0b16cef7d67f561085a54a34591788d6b05e9ce1e0",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. You may use this",
+      "baseline": 1108.3,
+      "width": 718.9280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card to stop a physical attack instead.",
+      "baseline": 1167.3,
+      "width": 682.815,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b7e72204a1e6fe23a7e0ca891f3f039ed23734d0107f86d1b154137d299b12a9",
+      "sha256": "2add509df72d2b6f009010f181f37a12686630dabf4c659d5b811715882e552b",
+      "bytes": 1563428,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5b0f764d2a02a6a62517c529a9a3f4c7dd53f9584e09eec7d1f938bbc513ab1b",
+      "sha256": "0e211cf047ba9afe55fedd6d97766e05b911a6c6967d0da1e0dccae5834ec0dc",
+      "bytes": 5045576,
+      "native_png_pixel_match": true
+    }
+  }
+}

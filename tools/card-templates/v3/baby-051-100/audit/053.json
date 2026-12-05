@@ -1,0 +1,88 @@
+{
+  "id": "baby-053-orange-dogfight",
+  "number": 53,
+  "source_scan_sha256": "c51c8a25a2d9753f3171f1d7c8cd0f964cf4addadd449e65dea4aff5a38a31a3",
+  "svg_sha256": "76732ced0af5b52f823fb7d6c25d5dec24360d9306e7d2ce8c5a3de8aac89cdc",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Cost: 2 stages. If you",
+      "baseline": 1049.3,
+      "width": 607.306,
+      "icon_inline": false
+    },
+    {
+      "text": "already used this card once this Combat:",
+      "baseline": 1108.3,
+      "width": 727.797,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack. DAMAGE: 7 life cards.",
+      "baseline": 1167.3,
+      "width": 694.8291555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "Otherwise, stops an energy attack. Remain 1.",
+      "baseline": 1226.3,
+      "width": 796.1519999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      182.869,
+      1133.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      237.465,
+      1133.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      182.869,
+      1133.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d5f2f54e06fa5d2040602eb9cdff034ecc77fcabadcc6d0958df030facd52675",
+      "sha256": "cdbd2d52985f49a2be560e34479998b165f59682c329e03773507b5b15a7c02a",
+      "bytes": 1440610,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f447e1f5faa4ce911a5d2cd348726d6a7fb05a99abeee8dea4697745d0b2d04f",
+      "sha256": "ded623b6dadcfe6a0bd6dff38dc773970ea96d719bb3aff51bb0d6388c6b8a49",
+      "bytes": 4469586,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,1156 @@
+{
+  "method": "Built-in image generation, isolated illustrations guided by each original scan",
+  "common_prompt": "Create one clean, standalone Dragon Ball GT cel-animation illustration for the Baby Saga OCG. The supplied image is a visual reference for the original scene. Redraw the artwork at the same camera distance and angle, matching the exact pose, direction, limbs, faces and expressions, outfit, character count and background. Retain original scene and colors with crisp stable anime contour lines, clean cel shadows, richer color depth and controlled light. Wide landscape composition, aspect ratio 2066:1412 (about 1.46:1). Extend only exposed backdrop at edges to fit, without stretching or zooming. The entire canvas is continuous illustration: omit all printed card material, lettering, numbers, borders, boxes and logos. Scene-specific direction: ",
+  "cards": [
+    {
+      "number": 51,
+      "source_scan": "originals/051.jpg",
+      "reference_crop_sha256": "d14454cfd81b72f14c57d2cc0d90fd17776ed6921b17cec285134e57afa80b51",
+      "generated_raster_sha256": "10150bddce95c3480d27b666b332861bc6f2ad80bf576d744ac8a1dc3618fd5e",
+      "generated_size": [
+        1516,
+        1038
+      ],
+      "final_artwork": "native/assets/art-051.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "artwork_sha256": "0a4bd67697a6cb7eb732a2b35b7a5ca4f638e821141a129feea5ef44288bb11e",
+      "scene_direction": "A blond spiky-haired young man in a white open-collar shirt thrusts his leftward-foreshortened open palm and round pink energy ball toward camera. Red-and-white speed bands."
+    },
+    {
+      "number": 52,
+      "source_scan": "originals/052.jpg",
+      "reference_crop_sha256": "c04bf1d828e5504c918501540ae7e168aa7da2934fdddc35f26d790d1161c96e",
+      "generated_raster_sha256": "61a7fd5df091ca63cf705580d584636e6252c26ef27ddd88b7b10e97e35be23d",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-052.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "3b9a2011fdae8f4170697a775f25f5415e065e603266ae2b4c921a6d99d717fa",
+      "scene_direction": "A very small dark-blue-clad airborne figure on the far lower left fires a fan of pink and white energy discs up-right across a vast orange-red glow. Preserve the negative space."
+    },
+    {
+      "number": 53,
+      "source_scan": "originals/053.jpg",
+      "reference_crop_sha256": "907aef7f25658861293d51106e4b9b471924259259f1b004149fecda1bd7f612",
+      "generated_raster_sha256": "7b2bdfcb0705cbabd882d62d63c1aaeeb5d54bc141e3f909e0b13d5ba2434714",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-053.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "98939f555bf65d05dd1aff0bf0f0ad514d757623a24b6173da44bfa501465b87",
+      "scene_direction": "Super Saiyan 4 Goku, long black spiky hair, red fur and tail, baggy yellow trousers, curled airborne heading right amid fuchsia motion lines and white-gold ki orbs."
+    },
+    {
+      "number": 54,
+      "source_scan": "originals/054.jpg",
+      "reference_crop_sha256": "feb16b1bab5cb3b4021b325e9e574818c7901cb863cb224773b8bc3a62f66690",
+      "generated_raster_sha256": "5a4db50e5b0374363c6a7e9af10b665a23bd9773465c6134fcbccca061dc1c86",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-054.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "565a1243453fe18802045ffab15332ad4d6543d75c31fea339fa2517938f04a2",
+      "scene_direction": "Baby Vegeta with white swept spiky hair, black suit, white-and-yellow armor and gold gloves, viewed down across his shoulder lunging diagonally through orange-red and cream streaks."
+    },
+    {
+      "number": 55,
+      "source_scan": "originals/055.jpg",
+      "reference_crop_sha256": "d718496ed3aa7bfeb6f7297c8d8e5e936da384d2ee7d2c0505d2e83423306fcd",
+      "generated_raster_sha256": "238365d9ba84aa5fd245b8b0db604e24d9ab92e0db638c5786f87b7fd1ceed6d",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-055.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "19e5564aabbd31995d897001cd624ecc4b6631c7cbe915f4be3f3e3cae5aba50",
+      "scene_direction": "Pan crouches behind both bent forearms with purple fingerless gloves, black hair and red top, one visible eye, a thin dark line crosses the foreground at her nose level."
+    },
+    {
+      "number": 56,
+      "source_scan": "originals/056.jpg",
+      "reference_crop_sha256": "6553b1b8c8527335121227680ca522eccd765a539a1c9d7173410980a7d567a1",
+      "generated_raster_sha256": "1ad212f498201f3c70875cfb096c77e6b9c3f49aef045e5f69bd649528ffd1c3",
+      "generated_size": [
+        1516,
+        1037
+      ],
+      "final_artwork": "native/assets/art-056.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "artwork_sha256": "d14202c67b5baf9f40c88f000bf187e2611a2fe316d3e833426b2bb487e417ec",
+      "scene_direction": "Kid Goku in blue and the adult muscular white-haired young man are side by side against cyan sky. The man in black sleeveless clothing and purple wristbands extends his fist downward in the foreground. Frame both as shown."
+    },
+    {
+      "number": 57,
+      "source_scan": "originals/057.jpg",
+      "reference_crop_sha256": "19db3e868b8539ce00276ed04373d0c70d6bb4668843f46d6982f4ab41b28eb8",
+      "generated_raster_sha256": "d58409c290e2f6cd7c5a6471b7dfad35e6a61a09680bf32469fd389e4e8b7481",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-057.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "4afbff5e0f874f06d25555a7fe447386587d921ceda631dc51e99920398cd83a",
+      "scene_direction": "A tight close-up of the red, green, gold armored robotic fighter behind a gleaming white-green circular energy flash. Keep its position, scale, armor and colored flare."
+    },
+    {
+      "number": 58,
+      "source_scan": "originals/058.jpg",
+      "reference_crop_sha256": "f053714f20fe38fe01aabfa77e3391be7dd376a57b601b567951ac9e60cd1dbc",
+      "generated_raster_sha256": "62687552b0e862958f63a71cfde97a5f595ce5a4da35ccb3de0f91ffa7a7375c",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-058.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "24b22d24ad68900051ebb2e73349f579ae83efc714ae8cc0f81f5b004508b2ad",
+      "scene_direction": "Low-angle figure in yellow and blue raises a dark star-like spherical energy orb overhead. Preserve the circular blue space-like background and the orb's mottled surface."
+    },
+    {
+      "number": 59,
+      "source_scan": "originals/059.jpg",
+      "reference_crop_sha256": "c1109065bc0c88e6ca4a0fcd12c286a5e82f4d4d476785dea4854d015e0399c3",
+      "generated_raster_sha256": "7a984e94f8d51114df09185cad16c1c95cd556b98d9afbb695fcb951ace71c79",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-059.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "8f979ab077f0ba217f3bdc3660a163d02ce22cedf37b154bc938c78e3d1333a0",
+      "scene_direction": "Expressive extreme side profile of the shouting purple-skinned Elder Kai dominates upper right, with a smaller pale Kai figure down left. Omit bits of the outer decorative card frame."
+    },
+    {
+      "number": 60,
+      "source_scan": "originals/060.jpg",
+      "reference_crop_sha256": "600c0189741bc012ff04206ca410ec9ad678c0635cae656dba3a4acd35ceca3e",
+      "generated_raster_sha256": "076db158f95c152ce6a4e6a172a8a0c839bed38e2d15fe17357fffe3273a589f",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-060.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "d1836d4bf239301f941a48f6148116e0c40b137f39f89bc0abd344e1c1f04960",
+      "scene_direction": "Blond fighter drifts diagonally beside a huge diagonal white-and-blue beam, one arm arched overhead. Dark blue negative space to the left."
+    },
+    {
+      "number": 61,
+      "source_scan": "originals/061.jpg",
+      "reference_crop_sha256": "96f6d0cc654ea262c9fec27320dd8f2020c7b8805e1b6cbd1f8a04c071acb61a",
+      "generated_raster_sha256": "bb7b9c21e84c2b860949fad3e7c25cf10dce96efaf67abcddaa77ecf4473d1fa",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-061.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "552e61505de9f4466af9c19dbcd8cc3857886fb1582ff569fadb7b441db6512a",
+      "scene_direction": "Kid Goku is caught against a tall blue metal armored robot's midsection, with blue radial speed lines. Match the limbs, relative scale and direction."
+    },
+    {
+      "number": 62,
+      "source_scan": "originals/062.jpg",
+      "reference_crop_sha256": "81d75b3b85daa48dc40a366dd0333ee1b1fa4ad31985542b77717f2eb5e298be",
+      "generated_raster_sha256": "95b8fb4a9f14a37930c38f644468cf7d0ef9b9d4c1e4180c1015de0504ef3bcb",
+      "generated_size": [
+        1516,
+        1037
+      ],
+      "final_artwork": "native/assets/art-062.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "artwork_sha256": "e0d62e875edd5ce904874e841467cfcfba0561c9e96c73a9149ecaf104528de9",
+      "scene_direction": "A white-turbaned figure seen from behind at left is facing a seated Kid Goku in blue and yellow, on a pale blue tiled floor against cyan sky. The irregular brown-gold rim is the old card frame: omit it and continue the scene naturally."
+    },
+    {
+      "number": 63,
+      "source_scan": "originals/063.jpg",
+      "reference_crop_sha256": "50012cd24534d0df52fca9b876bbad0563193e8e9333b1e8d2b8acc721a37c66",
+      "generated_raster_sha256": "379f6fcbe3f362fa753aa4ff233746dd380b979f968e0f8468689611ede13bae",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-063.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "8f45047f6bdc4887904463cd9c592aa2c96d644519e4caba72b1c1a5093f81dd",
+      "scene_direction": "Super Saiyan 4 Goku, in red fur and long black hair, blocks an incoming yellow-gauntleted fist with one hand while his opposite fist is drawn close. Magenta background."
+    },
+    {
+      "number": 64,
+      "source_scan": "originals/064.jpg",
+      "reference_crop_sha256": "c004573f63fd56fb7a6a5c8dd23c13a9e0b0b2e7e51132ba649b450029910338",
+      "generated_raster_sha256": "5bb71f84a7225457933b5b52cc58c7089a5471fbf83726638750cba9230cd04f",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-064.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "c9a689eae54be6cf2d61dcd43fc9f923ab42927f9a20a38428c9dc2ba70b447b",
+      "scene_direction": "Pan in orange bandana and red top, determined clenched teeth and fist at her cheek, angled forward through yellow light. Purple rectangle of printed stage numbers in upper right is outside the illustration: remove it and continue the scene."
+    },
+    {
+      "number": 65,
+      "source_scan": "originals/065.jpg",
+      "reference_crop_sha256": "21d80a5009a4c17b9b3e549bb38fd5185b4a2172ef1889e1bae564b8c8ea3e8a",
+      "generated_raster_sha256": "6a0775ea5adedfa8b033a20ff30dcb6c4fa0f3eab3250696ca357640a3eca173",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-065.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "4ec4a3d27e36bb35c0c62a6e77b83faaa9b88a9068dbbad707467be66ab02c0f",
+      "scene_direction": "Front view Pan in her orange bandana directing a bright blue-white orb between her hands near her mouth. Reconstruct background behind the purple stage panel at upper right. Keep the facial expression and partially visible foreground."
+    },
+    {
+      "number": 66,
+      "source_scan": "originals/066.jpg",
+      "reference_crop_sha256": "0050f544505735bd6cb5a7e1829ad4a043f842a45bb92b08c78c0f88702e93a0",
+      "generated_raster_sha256": "ea1cf8e09a977d91404f0520ee617d91b733053819a9082a5bf037dacb8b29a7",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-066.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "d98c6fb5eeedd95cf69ebbcbd41e42b8de3bb0ca37b1191996f3eadd564c27cb",
+      "scene_direction": "Kid Goku, seen from behind and to the side, dark-blue tunic and baggy yellow pants, suspended diagonally against an expanding pale yellow glow with radiating lines."
+    },
+    {
+      "number": 67,
+      "source_scan": "originals/067.jpg",
+      "reference_crop_sha256": "a265fe482b56870ff71e2590da7005a5a03e4b97e341d97e3c9a0965d6657725",
+      "generated_raster_sha256": "87f764e8ee047ddc742dea5c7bff8f1ba325ea18cdba4ec5e0a93d1261deda00",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-067.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "69f73f4e74e8e9bcbc5a4ea5630b0b075c7d2c36325025c7d9529c0d59274b51",
+      "scene_direction": "Kid Goku swoops behind a blond fighter in teal against bright blue with intersecting white energy trails. Preserve both entire figures and their different sizes."
+    },
+    {
+      "number": 68,
+      "source_scan": "originals/068.jpg",
+      "reference_crop_sha256": "42573987ec177e05b960f3b4aee3e2be05df18b340b9f63766cfd4092e2b044b",
+      "generated_raster_sha256": "2028656eee1972e287061408453ff554b6ce62aa630b40dcd4953804cc31355d",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-068.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "a703dcfd8c2e9df3d2e0011efefe54fe0faec86fdb944ccbe2d135eadad184bd",
+      "scene_direction": "Baby Vegeta with white hair, black, white and gold armor attacks against the crouching red-furred black-haired Super Saiyan 4 Goku seen from behind. Pink background."
+    },
+    {
+      "number": 69,
+      "source_scan": "originals/069.jpg",
+      "reference_crop_sha256": "0938339b3be69948920054b7ace1d3e83bd8b763a9fd20eeb0593aff7b12793b",
+      "generated_raster_sha256": "237923ac9335e70204ecf711e807ac033d0dea8f28cd64eae45e9d6d72d1f5fc",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-069.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "0a243396586d4e56d594ba3fbf92e9044f9b66a934c989508b502e65b17b7f2f",
+      "scene_direction": "Two Kai figures in colorful robes have fallen on the grass; a blue orb lies to their left and the lavender sky shows small moons. Preserve their expressions and tangled poses."
+    },
+    {
+      "number": 70,
+      "source_scan": "originals/070.jpg",
+      "reference_crop_sha256": "de092cce239d57a68e3249585d136971d35d0ddbf8f77c32097fcf16772ea64f",
+      "generated_raster_sha256": "8746ae225be304dc0462e48f8a3879fe17901f851724bb14aa7be0dd3e3fc9ad",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-070.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "cc149cd979dde28ba41c5f00debf9f911ad76bc72b44a3e936ac30f510543ee8",
+      "scene_direction": "Pan in orange bandana, red top and blue trousers kicks toward broken mauve rock chunks, angled upward against radial warm light; match her pose precisely."
+    },
+    {
+      "number": 71,
+      "source_scan": "originals/071.jpg",
+      "reference_crop_sha256": "bc087f952ad5d1c4c8c1c3aa866e3369300baba2e58cb53b0b444dbc5682735d",
+      "generated_raster_sha256": "86590c1d558522d9be25ea73cd76ed863f002f4aae0167bbe0583c0f0a2c23d8",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-071.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "15e87f07672ffc5b4f1f85cf51418cdd18f3a2aa56a0d122905610db59843013",
+      "scene_direction": "Tiny white-haired black-and-gold Baby Vegeta hurtles between oversized pale cyan-white oval energy streaks across pink and blue motion lines. Preserve the small silhouette."
+    },
+    {
+      "number": 72,
+      "source_scan": "originals/072.jpg",
+      "reference_crop_sha256": "02f05209cde9d4f7c8ed4bd94954d5753ffbb956dc7ff425bcb7e83f99ff9191",
+      "generated_raster_sha256": "70a9948cbe6ac259282b4337afaeab602607e73920cc54b2a9d4f95848ae3aa9",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-072.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "fffb3a4490e74297f66938811c442815f783acaf7f07b06375edac1b51433800",
+      "scene_direction": "White-haired Baby Vegeta hunched and braced between dark armored arms and yellow-gold energy. Tight dramatic foreshortened view."
+    },
+    {
+      "number": 73,
+      "source_scan": "originals/073.jpg",
+      "reference_crop_sha256": "b28d339acdf09e1b5d7679e1f5f5fffc1d2d8aadf9ae486bfffc1f0c7ce5e0ee",
+      "generated_raster_sha256": "b1ea65523cff45b46a0de7fe41af6f530bd2a46b203f39cf06c9fb6742bb4f21",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-073.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "a03d25ff7065bc949e827ad1733fea9865a843cd09336002d4dd8c153070395a",
+      "scene_direction": "Hercule, with curly black hair and moustache, rushes right with his fist outstretched in a dark top and white gi trousers against horizontal pastel motion streaks."
+    },
+    {
+      "number": 74,
+      "source_scan": "originals/074.jpg",
+      "reference_crop_sha256": "b7fa8bf0c0121be36ef1c933f0992ac97da75af3636b05e2282cc205a9c792ee",
+      "generated_raster_sha256": "e2c0ab1c8d9d9b4250ccbeda4b4bd6e7c87d8422740abe56f22dd1350746d541",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-074.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "7ef86168cd4d82b513a0f236cae480feb5406ddff07d671ad2c9b773acbc76ce",
+      "scene_direction": "Several familiar GT characters including Kid Goku, Pan and lavender-haired Trunks crowd the floor and tangle under machinery. Keep the funny sideways expressions, overlapped silhouettes and orientation. Omit the old card surround."
+    },
+    {
+      "number": 75,
+      "source_scan": "originals/075.jpg",
+      "reference_crop_sha256": "c6883f726daf60d7d8c2902beecc102449dd954f10fc60bc3a4c8382c416a800",
+      "generated_raster_sha256": "8ac2a1491296bc530bc9b716b1a8dbd4886da5540225d92699bbb9abf9134a42",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-075.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "fa40f3f22a3624ad403d9c0b08a49b457475e67f957e6318e511366e05066d43",
+      "scene_direction": "Dragon Ball GT character portrait. In the reference Kid Goku stands upright wearing his blue sleeveless gi, red sash, yellow trousers, pink wristbands and dark boots. He is in the middle of a radiant background of colorful pink, white and blue rays. Keep the character's outfit, expression, hand position and framing from the original."
+    },
+    {
+      "number": 76,
+      "source_scan": "originals/076.jpg",
+      "reference_crop_sha256": "36b8b2a779be512bb1dba24546b932158b46fd50cf7211d6000da586860a44be",
+      "generated_raster_sha256": "06fd0d2a9d46e7eaa6682ddf2da19856e8ee121b9f01632f785d1008d208c9ad",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-076.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "a00dd9beb9be63c7619c83436c73847950541c642e69764acef3f60a86d5cbf9",
+      "scene_direction": "Close front view of Pan in orange bandana/red shirt, eyes closed, one hand at her forehead, the other arm bent across her chest. Pink-white radiating light and sharp contours."
+    },
+    {
+      "number": 77,
+      "source_scan": "originals/077.jpg",
+      "reference_crop_sha256": "c69a7904bbc27263bc06718e5709cba07c335ccc188805020ec3e8239382223c",
+      "generated_raster_sha256": "024dfe8d04746a31f7ee408ca1eb1431db6cb5c5018fad5f57f6325373734cd1",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-077.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "2b12e14222525ba6f67c8b88a0775b5da188b4bfb07b8cd0d44c93d3a05009b3",
+      "scene_direction": "A large foreshortened gold-green armored fist over the right half and a dark-faced armored fighter with bright eye highlights at left, hot yellow red and white energy."
+    },
+    {
+      "number": 78,
+      "source_scan": "originals/078.jpg",
+      "reference_crop_sha256": "37c70fb017a9f13a4ed0d8113e94378c4d3c27b46558fe45da40b3eaa2c734ab",
+      "generated_raster_sha256": "037b84dd329b06e2503cac9a4ceab217335111c345f6e6a56c2e8396871f8afe",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-078.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "54cdf0f7521ef8e3015bcdb2e63463e6d03d68507dd0a0710fae0e917b1b977f",
+      "scene_direction": "Lavender-haired Trunks, blue jacket, pale undergarment and tan gloves, extends an arm toward a wide yellow-white ball of energy at lower right; blue-violet background and crystalline pillar."
+    },
+    {
+      "number": 79,
+      "source_scan": "originals/079.jpg",
+      "reference_crop_sha256": "fd2c447858f286f940cc3e1b6afd14177261ea9f703a6e661365f6041d420a83",
+      "generated_raster_sha256": "0264a0f88b6fa821f9981e9c71714e23a855df4f586a655772b5ec6e4263f8a1",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-079.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "5739dffa6153e146ba6c5c227e25d69a09c9104fac44481dd752918f7d156857",
+      "scene_direction": "A tightly foreshortened pair of open hands and blond Super Saiyan figures amid brilliant golden light. Keep the palm placement and profiles as printed."
+    },
+    {
+      "number": 80,
+      "source_scan": "originals/080.jpg",
+      "reference_crop_sha256": "975218e24668cdc2d5577c24b605da20af06617cae24036f0352fc9a13352fcd",
+      "generated_raster_sha256": "faeed26ccec5c29567965b2f5fd281e979d1e2dcfb5c3485c35e21086a694751",
+      "generated_size": [
+        1516,
+        1037
+      ],
+      "final_artwork": "native/assets/art-080.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "artwork_sha256": "6fe451cc976a43dadd789042338ab4c632ea309baa5e6dd413b9e6e988caad7d",
+      "scene_direction": "Close-up of the white-haired fighter with a relaxed sharp-eyed smirk and an open hand raised at left, red cuff, turquoise sky and clouds. Keep the precise face and expression shown."
+    },
+    {
+      "number": 81,
+      "source_scan": "originals/081.jpg",
+      "reference_crop_sha256": "403e1736ee8fc7831e1a225ac68eef411053f3d9342ef3a47f242d3c8fdb65aa",
+      "generated_raster_sha256": "9b1b369202d4edc39c0f42e15eaae25f67c1efb24ccaf97f3c4eb9b422b35089",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-081.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "b5eed4e861c77fdd926dd4fd33434ff1da3c6ce79d90b93a116196e267ca5632",
+      "scene_direction": "Dark airborne silhouette engulfed in blinding white, yellow and green ki, debris and black fragments around it. Subject stays in original scale."
+    },
+    {
+      "number": 82,
+      "source_scan": "originals/082.jpg",
+      "reference_crop_sha256": "9069d3b640508e042ebe76c60956ea2b5129edccc0485049fb6fdb01f177d1e3",
+      "generated_raster_sha256": "77046dbe66e745c7d787e808532d51c9b339a718626596897c9fc090aa5e8bd1",
+      "generated_size": [
+        1516,
+        1037
+      ],
+      "final_artwork": "native/assets/art-082.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "artwork_sha256": "cf57f1d1a14d044679c5e151d865a2c706cf3976d3864f15959602730a4d405a",
+      "scene_direction": "An upright black-haired man in a teal business suit holds a smaller figure in blue up by the collar against a dark wooden backdrop, his arm stretching left. Match the original grip and calm expression."
+    },
+    {
+      "number": 83,
+      "source_scan": "originals/083.jpg",
+      "reference_crop_sha256": "470ec2ac67f0e185736c9e39207eb96aedd0ec36f5d90edeca208d40160c4bc4",
+      "generated_raster_sha256": "19ed1523fa70a116fe57c7033b49232607384013783cd8d27c639c7539f7a441",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-083.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "bb6d91dcbe203fed11a2c0fa9f441be64b401fc6a61ae3e90ad5d7e683a137cd",
+      "scene_direction": "Long white-haired Baby Vegeta in black/gold armor punches red-furred SS4 Goku across the body against bright pink. Preserve the sideways stance of both figures."
+    },
+    {
+      "number": 84,
+      "source_scan": "originals/084.jpg",
+      "reference_crop_sha256": "f3836ace7b7e35b0b2513fb569dfdeabfe60ca06b55d5a036f99e54a221c7c98",
+      "generated_raster_sha256": "256ea500510172ee8e2fb58121cc69f67cd2a2ed53317603fdffe6b4c9138f95",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-084.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "0576041b65421c8268af8149fc75e4f4e4509ac8adc3b05f208a109c4cab1aef",
+      "scene_direction": "A black-haired young man in white drives his bent elbow into a broad tan-faced green-haired opponent at right. Expressive tight close-up, colored speed accents."
+    },
+    {
+      "number": 85,
+      "source_scan": "originals/085.jpg",
+      "reference_crop_sha256": "841d60e2e5be026a5bb904d3d3cf1dce6945c259ecfe63e37c437501d061c410",
+      "generated_raster_sha256": "ecbec0b1f6c5610ea184507d24e91ab278eff202b66b37f0f50e77c5e557bff1",
+      "generated_size": [
+        1516,
+        1037
+      ],
+      "final_artwork": "native/assets/art-085.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "artwork_sha256": "af2bec6162ddc3a0b2e031bee990f1ef82abe892d1e17f19508046cc1b852972",
+      "scene_direction": "Kid Goku, Trunks and Pan are clustered together with vivid turquoise bindings winding across them against pale purple tiles. Preserve their scale, body placement and humor."
+    },
+    {
+      "number": 86,
+      "source_scan": "originals/086.jpg",
+      "reference_crop_sha256": "5cbc533efa7427cc6ca43774429ca3e46d83a6da9910d0b5e6394f4383c57b04",
+      "generated_raster_sha256": "48ca8b62eaa6b436ece9f72669d30f5cf64dbfd99feae9eebf5b34a4e7a676b5",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-086.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "bcea24ebdb09caba45f2f336d2b37f271f1d8ab36bce0173c1c326ec04b5ce62",
+      "scene_direction": "Very small red-furred SS4 Goku recoils against a massive yellow-and-red foreground limb beneath warm speed lines. Keep the giant-to-small relationship."
+    },
+    {
+      "number": 87,
+      "source_scan": "originals/087.jpg",
+      "reference_crop_sha256": "fe6b3c1032f1799de9bfbf8374d4680e2d01d22d5b2a16af72cfb4bbb70a63b4",
+      "generated_raster_sha256": "57e378e28e837e2210e0c149ed9090f67a88a076d07d09723c248577b4317434",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-087.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "45adf24ee5fab6d7e7aa5acf817e9a5b95fe88f6ee45c5e82129326ea7dfd4f4",
+      "scene_direction": "Close-up confrontation of two faces, blue-white and golden-pink in opposing diagonals, with white, pink, pale blue and yellow light streaks. Distinguish inked features from scan glare. Match expressions and contact point."
+    },
+    {
+      "number": 88,
+      "source_scan": "originals/088.jpg",
+      "reference_crop_sha256": "7b026e58dc4194987dd625388c3823f6c07d783db7e9dc1865b2cc0f02b00e29",
+      "generated_raster_sha256": "52758a7b68d654596e47d360d60c155d52a478a6994d3c166ba69ca722fb18fa",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-088.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "9626de38eced8d82a99097d90cf901d65345c20f3467e75efc3eafadc233aa2c",
+      "scene_direction": "A compact comical red/pink and white robot with blue visor stands arms open; Pan in her bandana partly appears in front. Dim blue interior with tiled floor. Preserve faces and pose, omit card rim."
+    },
+    {
+      "number": 89,
+      "source_scan": "originals/089.jpg",
+      "reference_crop_sha256": "fd2fa967fe216b05eda18e76b902771bc06e6b6a84e858cc56f48992aed375aa",
+      "generated_raster_sha256": "5bcdc3900a811cc3f0a6b2ffd1d8a14a3058b71b4de5d2425fcb48c878f0fab3",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-089.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "0c69c3b86af1154a27eb4af1c5531fbc4c3cac4ab29e93a1da00afa7090a7f20",
+      "scene_direction": "Kid Goku in blue gi and yellow trousers braces his raised foot against the tip of a large orange projectile, bright yellow impact rays and blue background."
+    },
+    {
+      "number": 90,
+      "source_scan": "originals/090.jpg",
+      "reference_crop_sha256": "917fa8b5179ae1da3ceeac821289c6e8313ab44b84affa52e736fff9e6a6e91e",
+      "generated_raster_sha256": "0500758eb1139a72413522e523df3632d2ddf501bd7bd0249a739b1614e09f80",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-090.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "2792f0aa88febde7ff6e9f8e2a6823ee8e65605d8b43633cf98aaffad2a10e0c",
+      "scene_direction": "A small cluster of space-suited helmeted crew members fly diagonally together at upper right beside a luminous blue-white exhaust streak extending toward lower left into dark starry space."
+    },
+    {
+      "number": 91,
+      "source_scan": "originals/091.jpg",
+      "reference_crop_sha256": "015b028bc1325d2aaa84c52e37abb35391d08bf63e36e45bf9ff2e23dcec5469",
+      "generated_raster_sha256": "4411dd39b0695a47612f302d95a1c11d1c242819d5db838c4fbee2b3986438ce",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-091.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "c54fcccea9d0cb3f2c5eb96633d3cc552b91d2d96b5c6a7e2585cf2fe1aa8b75",
+      "scene_direction": "Blond fighter in black yells while dwarfed by a huge pale green/white armored limb at left; brown-orange rocky ground. Keep the perspective and clothing."
+    },
+    {
+      "number": 92,
+      "source_scan": "originals/092.jpg",
+      "reference_crop_sha256": "649c9f44cc985e28ce9dde21dbef5a7b087cf4549724b4b8d3bc9234d6bf3e31",
+      "generated_raster_sha256": "45e5fd64590f7c02ab29dc21c2f18f689e26be029484092af8fb76ad9a326af7",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-092.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "25a4a4591fe5b234855c0cce0b92092cec048c9ae099bd14dcb12987181ca0cf",
+      "scene_direction": "White-haired Baby Vegeta in black and gold lunges in midair with arms raised, with SS4 Goku low on the right in red and yellow. Pink/lavender background."
+    },
+    {
+      "number": 93,
+      "source_scan": "originals/093.jpg",
+      "reference_crop_sha256": "923698973510caf97e287d84bb15ee0ea7220c0db04166814133d6901ce3f23a",
+      "generated_raster_sha256": "d129859b07555ee1d794ce767c6d9ec77ce366512132211a9ffc38f82a1028e6",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-093.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "9d1adea0fc0760e996dbdc84d7d6eeeaff21d9da940414f71b8c7ce1e283f2a2",
+      "scene_direction": "A dark, gold-haired transforming fighter stands in a rocky blue scene, surrounded by intense yellow spokes of light. The outer angular purple/gold design is a printed frame; extend the illustration behind it."
+    },
+    {
+      "number": 94,
+      "source_scan": "originals/094.jpg",
+      "reference_crop_sha256": "5b10421077df221cf2914335bee5d465727b63ef85c69ad09cb7ac1499890c34",
+      "generated_raster_sha256": "e22de444192aae6856f7f466a3b36ab305b2b747d5b3b166b8a59d681c1d71af",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-094.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "621f0eca8c8b89f71eefebbae68ba8b075ffff5dbd23914927241a3a0048ba9a",
+      "scene_direction": "An ensemble of Saiyans standing amid yellow swirling energy, red-furred SS4 Goku central and foremost, satellite figures distributed around him as shown. Retain the scale and placement of all figures, outside card border excluded."
+    },
+    {
+      "number": 95,
+      "source_scan": "originals/095.jpg",
+      "reference_crop_sha256": "a1d391cf6e236be04f6de436c514ff163037bfd6f83738aeefe0cfa773f785fe",
+      "generated_raster_sha256": "8562009ec7247e9cf9e7c583040e1f7d3e322c87aadc991f1f211604ed89baff",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-095.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "47d6bdcd190cdd168ca34c4867caccfb9dffe62677224db635f12af3ab1148e6",
+      "scene_direction": "Trunks, in a vest and pale pants, rises vertically through bold dark and yellow energy bands against magenta, body seen from below. Purple score box at upper right is a separate card element; clear it."
+    },
+    {
+      "number": 96,
+      "source_scan": "originals/096.jpg",
+      "reference_crop_sha256": "291d3ab481dc4ad701de3b72d5c385012107d045cdfe7f7ade1579018f21ac1c",
+      "generated_raster_sha256": "ad750869d9364291536369e924bad43a15dc3f4bc8d32e15257d19b27291d807",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-096.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "c8d5d4fde2f4b0bdcfc4eae7e070ac50e0cae6b1ddc0e35f16acc38269ca9457",
+      "scene_direction": "Lavender-haired Trunks tumbles sideways near a curved blue-green metallic wall with a small blue-white energy flash at his chest. Preserve his orientation, expression and pale clothes. Remove printed number panel at upper right."
+    },
+    {
+      "number": 97,
+      "source_scan": "originals/097.jpg",
+      "reference_crop_sha256": "99075d09ae90bd4eda3e7bc6b85b1245b6e8cc7c9b8e07ca0ce124a48bd53a3b",
+      "generated_raster_sha256": "d4216f275275e5874044a32bcb77e8c6da41b81613ce5e8b45b3f47e9d8a1663",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-097.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "d9bb32b5d39b60cc4f2c6b386252d57662cb5173a201e9b450dae7ea8aaaa938",
+      "scene_direction": "Intense close-up of dark-skinned Uub, black upward hair, open shouting mouth, one raised arm and teal clothing, forward motion. The purple stage box upper right is separate; continue the picture behind it."
+    },
+    {
+      "number": 98,
+      "source_scan": "originals/098.jpg",
+      "reference_crop_sha256": "5482db2fd937ee66d5b63e96936351b552ac1108d8a4a963b37ed30a17857dff",
+      "generated_raster_sha256": "908bb351a3e0e6271bb394632393b3af742df64f50125d4b199fc3e08621afcc",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-098.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "6d637e1f708424a1b198a6e095c3396dab0fceb6a853f2597740bb1cd4a51748",
+      "scene_direction": "Uub's determined face with dark skin, short black mohawk, and gold highlights between brilliant yellow ki against red; a purple printed stage panel at upper right needs to be removed."
+    },
+    {
+      "number": 99,
+      "source_scan": "originals/099.jpg",
+      "reference_crop_sha256": "e9ea7843bff360f49bc254dae5e2e1d8f293d1f9b556dd65bdf700f7d113bebc",
+      "generated_raster_sha256": "f46143cac9bf8bbcc2142918b630278f08d9483743670aa14064259fc95fa74c",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-099.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "04ea01c68485876039ea9262064bb79d0e05f78b59a79acd2fb05b09bd7fcff4",
+      "scene_direction": "Uub, black mohawk, dark skin, dark/black and yellow waist, baggy white pants, kneeling in a sideways energy stance, both hands outstretched left amid red-pink horizontal motion lines. Remove the purple printed stage panel."
+    },
+    {
+      "number": 100,
+      "source_scan": "originals/100.jpg",
+      "reference_crop_sha256": "d3c26e064fc079884e42c436bc4d4498bd9966830dc0be0875af5d44ca3068fa",
+      "generated_raster_sha256": "f89853e5c1ce0e38c34c6084dd877fbf73734a5718a0fda36c00322ba6d87c41",
+      "generated_size": [
+        1517,
+        1037
+      ],
+      "final_artwork": "native/assets/art-100.png",
+      "final_artwork_size": [
+        2066,
+        1412
+      ],
+      "edge_extension_px": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "artwork_sha256": "359c9c167a77b1619657b08039126bd86042f536669eb493c939b65c1afc98a7",
+      "scene_direction": "Extreme close-up of Hercule's face, one eye shut in a wink, the other open wide, black moustache and broad open-mouthed grin, rosy gleam on cheek over pale blue. Preserve the comical expression."
+    }
+  ]
+}

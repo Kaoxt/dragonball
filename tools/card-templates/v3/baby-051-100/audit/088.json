@@ -1,0 +1,54 @@
+{
+  "id": "baby-088-saiyan-love",
+  "number": 88,
+  "source_scan_sha256": "31c8f337c10a2af186d90b421c06e1cd4147e0f3bdeccc5d4164f8900c930fb3",
+  "svg_sha256": "5bdb0120df7d8ed01f1790babf08349cb24bd498be456b8e0c4dc1423d9cbef9",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: Your opponent",
+      "baseline": 1049.3,
+      "width": 648.711,
+      "icon_inline": false
+    },
+    {
+      "text": "returns X of their Setups or Drills",
+      "baseline": 1108.3,
+      "width": 583.3940000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "to their hand. X = your MP's level.",
+      "baseline": 1167.3,
+      "width": 585.5990000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9e9be93221b9f5beec4d3310d4cc32b668a6a848143f4024ecf8fa46bf17a987",
+      "sha256": "5b73a97b91bab3b6b2bb22565ce100cf24000bd73281ffaf93f9eeaa49dbef6a",
+      "bytes": 1401800,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2f9b98dcaf2bce3681002c4553ca3da502e685c4fb977972d8cd403f36178301",
+      "sha256": "f29a093bda980f9e12a776f22bef51e01a5ecf29842e1894a58c7ee99c3a924c",
+      "bytes": 4616904,
+      "native_png_pixel_match": true
+    }
+  }
+}

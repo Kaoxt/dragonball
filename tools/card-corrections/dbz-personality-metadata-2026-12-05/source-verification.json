@@ -1,0 +1,786 @@
+[
+  {
+    "id": "saiyan-082-tien",
+    "number": "82",
+    "name": "Tien",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-083-tien",
+    "number": "83",
+    "name": "Tien",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-084-yamcha",
+    "number": "84",
+    "name": "Yamcha",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-085-yamcha",
+    "number": "85",
+    "name": "Yamcha",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-086-chi-chi",
+    "number": "86",
+    "name": "Chi-Chi",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-087-bulma",
+    "number": "87",
+    "name": "Bulma",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-104-chiaotzu",
+    "number": "104",
+    "name": "Chiaotzu",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-105-chiaotzu",
+    "number": "105",
+    "name": "Chiaotzu",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-106-yajirobe",
+    "number": "106",
+    "name": "Yajirobe",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-107-yajirobe",
+    "number": "107",
+    "name": "Yajirobe",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-158-goku",
+    "number": "158",
+    "name": "Goku",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-159-goku",
+    "number": "159",
+    "name": "Goku",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-160-goku",
+    "number": "160",
+    "name": "Goku",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        3
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-161-piccolo",
+    "number": "161",
+    "name": "Piccolo",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-162-piccolo",
+    "number": "162",
+    "name": "Piccolo",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-163-piccolo",
+    "number": "163",
+    "name": "Piccolo",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        3
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-164-gohan",
+    "number": "164",
+    "name": "Gohan",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-165-gohan",
+    "number": "165",
+    "name": "Gohan",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-166-gohan",
+    "number": "166",
+    "name": "Gohan",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        3
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-167-krillin",
+    "number": "167",
+    "name": "Krillin",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-168-krillin",
+    "number": "168",
+    "name": "Krillin",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-169-krillin",
+    "number": "169",
+    "name": "Krillin",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        3
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-170-raditz",
+    "number": "170",
+    "name": "Raditz",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-171-raditz",
+    "number": "171",
+    "name": "Raditz",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-172-raditz",
+    "number": "172",
+    "name": "Raditz",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        3
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-173-vegeta",
+    "number": "173",
+    "name": "Vegeta",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-174-vegeta",
+    "number": "174",
+    "name": "Vegeta",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-175-vegeta",
+    "number": "175",
+    "name": "Vegeta",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-176-nappa",
+    "number": "176",
+    "name": "Nappa",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-177-nappa",
+    "number": "177",
+    "name": "Nappa",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        3
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-178-nappa",
+    "number": "178",
+    "name": "Nappa",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-179-goku-lvl-1-ht",
+    "number": "179",
+    "name": "Goku",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-180-piccolo-lvl-1-ht",
+    "number": "180",
+    "name": "Piccolo",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-181-gohan-lvl-1-ht",
+    "number": "181",
+    "name": "Gohan",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-182-krillin-lvl-1-ht",
+    "number": "182",
+    "name": "Krillin",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-183-raditz-lvl-1-ht",
+    "number": "183",
+    "name": "Raditz",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-184-vegeta-lvl-1-ht",
+    "number": "184",
+    "name": "Vegeta",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-185-nappa-lvl-1-ht",
+    "number": "185",
+    "name": "Nappa",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-243-saibaimen",
+    "number": "243",
+    "name": "Saibaimen",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        1,
+        1
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-244-saibaimen",
+    "number": "244",
+    "name": "Saibaimen",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        2,
+        2
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-245-saibaimen",
+    "number": "245",
+    "name": "Saibaimen",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        3,
+        3
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-246-saibaimen",
+    "number": "246",
+    "name": "Saibaimen",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-0P1-goku-silver-variant",
+    "number": "P1",
+    "name": "Goku",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-0P2-piccolo-silver-variant",
+    "number": "P2",
+    "name": "Piccolo",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-0P3-vegeta-silver-variant",
+    "number": "P3",
+    "name": "Vegeta",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-0P4-raditz-silver-variant",
+    "number": "P4",
+    "name": "Raditz",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-0P5-gohan-silver-variant",
+    "number": "P5",
+    "name": "Gohan",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-0P6-krillin-silver-variant",
+    "number": "P6",
+    "name": "Krillin",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  },
+  {
+    "id": "saiyan-0P7-nappa-silver-variant",
+    "number": "P7",
+    "name": "Nappa",
+    "catalogLevel": null,
+    "catalogPur": null,
+    "sourceValues": [
+      [
+        4,
+        4
+      ]
+    ],
+    "sources": [
+      "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    ]
+  }
+]

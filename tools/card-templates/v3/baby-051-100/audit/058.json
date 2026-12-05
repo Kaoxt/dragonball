@@ -1,0 +1,88 @@
+{
+  "id": "baby-058-orange-revenge-death-ball",
+  "number": 58,
+  "source_scan_sha256": "bb94e9cc057b5704d80ab2855a83af66966814d5922e0f3849c4f388c514bfd0",
+  "svg_sha256": "20cfeb3416807aba43142694ec666766e9b5e62668736670d77b49eba17a5c2f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 15 life cards.",
+      "baseline": 1108.3,
+      "width": 701.827,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Shuffle 1 of your opponent's",
+      "baseline": 1167.3,
+      "width": 572.075,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Balls into its owner's Life Deck.",
+      "baseline": 1226.3,
+      "width": 690.116,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7e49a7b713c134ac0d4954a5d002febf50a70f38dc5b68b62d849156ff6b1614",
+      "sha256": "0fd4faab36037fc8a70a8388e3c5bc59c7487e910bff8f64630822dfa7f95e9f",
+      "bytes": 1455784,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a4e02930191556ef870b9377436ba06c9f61176ff65bba7ffd9adf4598581f42",
+      "sha256": "b3e8de1bfcabadb5e4723fd65b1b84caa5e74661a930e93a94248e5c37ff187e",
+      "bytes": 4724944,
+      "native_png_pixel_match": true
+    }
+  }
+}

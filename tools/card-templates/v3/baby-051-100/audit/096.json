@@ -1,0 +1,112 @@
+{
+  "id": "baby-096-trunks-horizontal-encounter",
+  "number": 96,
+  "source_scan_sha256": "b4e634593c88fa48aa16d0cdc26206423b52e9aff4849d5c16cf76839cd74dd8",
+  "svg_sha256": "d4f5293fb09b67cb30e264e547e9cc106b7656317a29da991ab238168f3f8d90",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. Empower 5. HIT: If",
+      "baseline": 1108.3,
+      "width": 709.1279999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "used by Trunks, Dragon Balls you control",
+      "baseline": 1167.3,
+      "width": 724.6610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot be captured for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 758.814,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Trunks",
+    "style_restriction": null,
+    "pur": 4,
+    "stages": [
+      1800000,
+      1700000,
+      1600000,
+      1500000,
+      1400000,
+      1300000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Energy attack costing 3 stages. DAMAGE: 5 life cards. Empower 5. HIT: If used by Trunks, Dragon Balls you control cannot be captured for the rest of Combat.",
+    "cost_stages": 3,
+    "attack": {
+      "type": "energy",
+      "cost_stages": 3,
+      "damage": "5 life cards"
+    },
+    "endurance": 1,
+    "source_card_id": "baby-096-trunks-horizontal-encounter",
+    "source_scan": "originals/096.jpg"
+  },
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "940da16637d462b7b883a1949f90d98a4ee6d2b48a62cec7f343f9cfd7280a04",
+      "sha256": "e57a89d130c179daa8b0a3a65d41d5eb93cea59198cb32b0a3d9ae7bb2039e13",
+      "bytes": 1483084,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8907d2b8154671abbc468d0e51bb4c9e3fbff1a2735895397c83af93d9e0c23d",
+      "sha256": "d3ae7b1ccfc621bb37fff38e3de29ea7b1b9e9df5ba90586d1d54171991b87d3",
+      "bytes": 5011794,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import {catalog} from '../cards/catalog.js';
 import {isPersonality} from '../cards/card-types.js';
+import {samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
 
 const byId = new Map(catalog.map(card => [card.id, card]));
 const allyZones = ['cards', 'senseiDeck'];
@@ -78,5 +79,10 @@ export function assertDeckEligible(deck) {
   assertNoBannedCards(deck);
   assertNoHiTechAllies(deck);
   assertTokuiRestrictions(deck);
+}
+
+export function assertPersonalityCharacters(deck) {
+  const error=personalityStackError(deck.personalities);if(error)throw new Error(error);
+  if(allyZones.some(zone=>(deck[zone]||[]).some(card=>(deck.personalities||[]).some(mp=>samePersonalityCharacter(mp,card)))))throw new Error('Your Main Personality cannot also be an Ally in the Life or Sensei Deck.');
 }
 
