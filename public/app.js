@@ -4,11 +4,12 @@ import { practiceDeck } from './practice-deck.js?v=20261127-catalog';
 import { cardPlayPlan } from './card-play.js';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-play-areas';
-import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261205-deck-shuffle';
+import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261205-mastery-draw';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
-import { setupArenaAudio } from './arena-audio.js?v=20261205-pocket-effects';
+import { setupArenaAudio } from './arena-audio.js?v=20261205-soft-finish';
+import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-mastery-draw';
 const $ = id => document.getElementById(id);
 const battleLog = setupBattleLog();
 const arenaAudio = setupArenaAudio($('arena-sound'));
@@ -26,7 +27,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
-  resetPlayMotion(); resetDeckShuffle(); arenaAudio.stopAll();
+  resetPlayMotion(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
   connected = false;
@@ -309,7 +310,7 @@ function mpReadout(p,owner) {
 }
 function fieldHTML(p, owner) {
   if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
-  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}"><div class="player-meta"><strong>${esc(p.name)} ${owner === seat ? '· You' : '· Opponent'} <span class="hand-size">· Hand: ${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</span></strong>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}${owner===seat&&game.status==='setup'&&!p.ready&&!p.senseiSwapped&&p.zones.senseiDeck.length?`<details class="sensei-choices"><summary>Sensei setup swaps</summary>${p.zones.senseiDeck.map(c=>`<label><input type="checkbox" class="sensei-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}<button id="swap-sensei">Reveal & swap selected Sensei cards</button></details>`:''}</section>`;
+  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}"><div class="player-meta"><strong>${esc(p.name)} ${owner === seat ? '· You' : '· Opponent'} <span class="hand-size" id="arena-hand-count-${owner}">· Hand: ${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</span></strong>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}${owner===seat&&game.status==='setup'&&!p.ready&&!p.senseiSwapped&&p.zones.senseiDeck.length?`<details class="sensei-choices"><summary>Sensei setup swaps</summary>${p.zones.senseiDeck.map(c=>`<label><input type="checkbox" class="sensei-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}<button id="swap-sensei">Reveal & swap selected Sensei cards</button></details>`:''}</section>`;
 }
 
 function render() {
@@ -339,6 +340,7 @@ function render() {
   $('log').innerHTML=game.log.map(x=>`<li><time>${new Date(x.at).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</time>${esc(x.text)}</li>`).join('');$('log').scrollTop=$('log').scrollHeight;renderInspector();renderPile();
   animatePlayMotion(motion, arenaAudio.play);
   animateDeckShuffle(game, arenaAudio.play);
+  animateTableEffect(game, seat, arenaAudio.play);
 }
 function getSelected() {
   if (!selected) return null;
@@ -378,8 +380,10 @@ function renderInspector() {
   $('card-zoom-placeholder').hidden = !!source;
   if (source && image.getAttribute('src') !== source) { image.hidden = false; image.src = source; }
   image.alt = hidden ? 'Face-down card' : c.name;
+  const mastery = mine && zone === 'mastery' ? game.players[owner].masteryPower : null;
   const level = zone === 'mp' ? game.players[owner].personalities.findIndex(card => card.uid === c.uid) + 1 : 0;
   $('inspect').innerHTML = `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>
+    ${mastery ? `<div class="inspect-actions"><button type="button" class="primary wide" data-card-action="useMastery" data-previous-use="${c.lastPowerVersion || 0}"${mastery.costUid ? ` data-cost-uid="${esc(mastery.costUid)}"` : ''}${mastery.reason ? ' disabled' : ''} aria-describedby="mastery-power-note">Use Mastery power</button><p id="mastery-power-note" class="fine">${esc(mastery.reason || mastery.note)}</p></div>` : ''}
     ${zone === 'mp' ? '<button type="button" id="view-mp-levels">View all levels</button>' : ''}
     ${mine && zone === 'senseiDeck' && game.status === 'setup' ? '<p class="fine">Close this view to choose your Sensei swap cards below the table.</p>' : ''}
     ${mine && game.status === 'playing' && !fixed ? `<div class="inspect-actions">${quick ? `<button type="button" class="primary wide arena-play-card" data-card-action="${zone === 'hand' ? 'play' : 'resolve'}">${zone === 'hand' ? plan.label : zone === 'noncombat' ? 'Use Setup' : 'Finish card'} <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><p class="arena-play-destination">Moves to ${esc(labels[target])}</p>${plan.note ? `<p class="fine">${esc(plan.note)}</p>` : ''}` : ''}<label for="destination">Move to</label><select id="destination">${Object.entries(labels).filter(([z]) => z !== zone && !['mp','mastery','sensei'].includes(z)).map(([z,l]) => `<option value="${z}">${l}${z === 'deck' ? ' (top)' : ''}</option>`).join('')}${zone !== 'deck' ? '<option value="deck-bottom">Life Deck (bottom)</option>' : ''}</select><button type="button" class="primary wide" id="move-selected">Move card <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
@@ -413,7 +417,15 @@ document.addEventListener('click', e => {
   const counter = e.target.closest('[data-counter]'); if (counter) send({ type: 'counter', counter: counter.dataset.counter, delta: Number(counter.dataset.delta) });
   if (e.target.closest('#swap-sensei')) send({ type: 'senseiSwap', uids: [...document.querySelectorAll('.sensei-choice:checked')].map(x=>x.value) });
   const ca = e.target.closest('[data-card-action]');
-  if (ca) { const s = getSelected(); if (s) send({ type: ca.dataset.cardAction, from: s.zone, uid: s.c.uid, delta: Number(ca.dataset.delta) }); }
+  if (ca) {
+    const s = getSelected();
+    if (!s) return;
+    if (ca.dataset.cardAction === 'useMastery') {
+      if (ca.disabled || s.owner !== seat || s.zone !== 'mastery') return;
+      $('card-zoom').close();
+      send({type:'useMastery', uid:s.c.uid, previousUse:Number(ca.dataset.previousUse), costUid:ca.dataset.costUid});
+    } else send({type:ca.dataset.cardAction, from:s.zone, uid:s.c.uid, delta:Number(ca.dataset.delta)});
+  }
   if (e.target.closest('#move-selected')) { const s = getSelected(), dest = $('destination').value; if (s) send({ type: 'move', from: s.zone, uid: s.c.uid, to: dest === 'deck-bottom' ? 'deck' : dest, bottom: dest === 'deck-bottom' }); }
 });
 let dragging=null, suppressClick=false;

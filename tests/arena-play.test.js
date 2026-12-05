@@ -85,3 +85,70 @@ test('all practice slots and artwork come from the current public catalog with 5
  }
  assert.ok(sampleCards.every(c=>lookup(c.id).image===c.image));
 });
+
+test('Trunks Red pays the top discard, grants the printed anger, and undoes as one action', () => {
+ for (const [id, gain] of [['saiyan-006-red-lunge-punch', 2], ['android-007-blasted-land', 1]]) {
+  const g = table(id), p = g.players[0], cost = p.zones.hand[0];
+  const use = {type:'useMastery', uid:p.mastery.uid, costUid:cost.uid, previousUse:0};
+  assert.match(view(g,0).players[0].masteryPower.reason, /during Combat/);
+  g.phase = 'Combat';
+  assert.throws(() => act(g,0,use), /empty/);
+  act(g,0,{type:'move', from:'hand', to:'discard', uid:cost.uid});
+  assert.equal(view(g,0).players[0].masteryPower.gain, gain);
+  assert.equal(view(g,1).players[0].masteryPower, null);
+  const before = structuredClone(p);
+  assert.throws(() => act(g,1,use), /own Mastery/);
+  assert.throws(() => act(g,0,{...use, costUid:'old-top'}), /top discard changed/);
+  assert.deepEqual(p,before);
+  act(g,0,use);
+  assert.equal(p.anger,gain);
+  assert.equal(p.zones.discard.length,0);
+  assert.equal(p.zones.removed.at(-1).uid,cost.uid);
+  const effect = view(g,1).lastTableEffect;
+  assert.deepEqual(effect,view(g,0).lastTableEffect);
+  assert.equal(effect.type,'mastery');
+  assert.match(g.log.at(-1).text,/Alice used Red Style Mastery/);
+  act(g,1,{type:'chat',text:'OK'});
+  assert.deepEqual(view(g,1).lastTableEffect,effect);
+  assert.throws(()=>act(g,0,use),/already been processed/);
+  assert.throws(()=>act(g,0,{...use,previousUse:p.mastery.lastPowerVersion}),/Already used this Combat/);
+  act(g,0,{type:'undo'});
+  assert.equal(view(g,0).lastTableEffect,null);
+  assert.deepEqual(g.players[0],before);
+  act(g,0,use);
+  act(g,0,{type:'move',from:'removed',to:'discard',uid:cost.uid});
+  g.turnNumber++;
+  act(g,0,{...use,previousUse:g.players[0].mastery.lastPowerVersion});
+  assert.equal(g.players[0].anger,2*gain);
+ }
+});
+
+test('other Masteries announce their owner and never pay the Trunks Red cost', () => {
+ const g=table('frieza-013-empowerment'), p=g.players[0];
+ Object.assign(p.mastery, {id:'world-games-147-red-style-mastery',name:'Red Style Mastery'});
+ act(g,0,{type:'useMastery',uid:p.mastery.uid,previousUse:0});
+ assert.equal(p.anger,0);
+ assert.equal(view(g,1).lastTableEffect.owner,0);
+ assert.equal(g.log.at(-1).text,'Alice used Red Style Mastery.');
+ assert.equal(p.zones.hand.length,1);
+});
+
+test('draw events expose only the owner and count, and cannot replay after Undo or a failed draw', () => {
+ const g=table('frieza-013-empowerment'), p=g.players[1];
+ act(g,1,{type:'draw',count:3});
+ const event={type:'draw',version:g.version,owner:1,count:3};
+ assert.deepEqual(view(g,1).lastTableEffect,event);
+ assert.deepEqual(view(g,0).lastTableEffect,event);
+ const observer=view(g,0);
+ assert.deepEqual(observer.players[1].zones.hand,{count:3});
+ for(const card of p.zones.hand) assert.ok(!JSON.stringify(observer).includes(card.uid));
+ act(g,1,{type:'undo'});
+ assert.equal(view(g,0).lastTableEffect,null);
+ assert.equal(view(g,0).players[1].zones.hand.count,0);
+ assert.throws(()=>act(g,0,{type:'draw'}),/Not enough/);
+ assert.equal(view(g,0).lastTableEffect,null);
+ const uid=g.players[0].zones.hand[0].uid;
+ act(g,0,{type:'move',from:'hand',to:'discard',uid});
+ act(g,0,{type:'move',from:'discard',to:'hand',uid});
+ assert.equal(view(g,0).lastTableEffect,null);
+});

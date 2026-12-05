@@ -58,8 +58,47 @@ function mpStatus(p) {
 function validPosition(q) { return q && Number.isFinite(q.x) && Number.isFinite(q.y) && q.x >= 0 && q.x <= 1 && q.y >= 0 && q.y <= 1; }
 function draw(p, n) { check(p.zones.deck.length >= n, 'Not enough Life Deck cards. Resolve survival victory or card effects manually.'); p.zones.hand.push(...p.zones.deck.splice(0, n)); }
 function moveCard(p, a, say, verb = null) {
-  if(a.position !== undefined) check(PUBLIC.includes(a.to) && validPosition(a.position), 'Invalid table position.'); check(ZONES.includes(a.from) && ZONES.includes(a.to) && a.from !== a.to, 'Choose a different area.'); const source = p.zones[a.from], index = a.from === 'deck' ? (p.searching && a.uid ? source.findIndex(c => c.uid === a.uid) : 0) : source.findIndex(c => c.uid === a.uid); check(index >= 0 && index < source.length, 'Card no longer in that area.'); const [c] = source.splice(index, 1); const named = PUBLIC.includes(a.to) || (PUBLIC.includes(a.from) && !c.faceDown); c.rested = false; c.faceDown = false; delete c.position; if(a.position) c.position={x:a.position.x,y:a.position.y}; if (['deck','hand','senseiDeck'].includes(a.to)) c.uid = crypto.randomUUID(); if (a.to === 'deck' && !a.bottom) p.zones.deck.unshift(c); else p.zones[a.to].push(c); const areas = {deck:'Life Deck',hand:'hand',combat:'combat',noncombat:'Setups',drills:'Drills',allies:'Allies',dragonballs:'Dragon Balls',location:'Battleground / Location',discard:'discard pile',removed:'banished pile',senseiDeck:'Sensei Deck'}; const played = verb || a.from === 'hand' && PUBLIC.includes(a.to) && !['discard','removed'].includes(a.to); say(played ? `${verb || 'played'} ${c.name} from ${areas[a.from]} to ${areas[a.to]}.` : `moved ${named ? c.name : 'a card'} from ${areas[a.from]} to ${areas[a.to]}${a.to === 'deck' ? a.bottom ? ' (bottom)' : ' (top)' : ''}.`);
+  if(a.position !== undefined) check(PUBLIC.includes(a.to) && validPosition(a.position), 'Invalid table position.'); check(ZONES.includes(a.from) && ZONES.includes(a.to) && a.from !== a.to, 'Choose a different area.'); const source = p.zones[a.from], index = a.from === 'deck' ? (p.searching && a.uid ? source.findIndex(c => c.uid === a.uid) : 0) : source.findIndex(c => c.uid === a.uid); check(index >= 0 && index < source.length, 'Card no longer in that area.'); const [c] = source.splice(index, 1); const named = PUBLIC.includes(a.to) || (PUBLIC.includes(a.from) && !c.faceDown); c.rested = false; c.faceDown = false; delete c.position; if(a.position) c.position={x:a.position.x,y:a.position.y}; if (['deck','hand','senseiDeck'].includes(a.to)) c.uid = crypto.randomUUID(); if (a.to === 'deck' && !a.bottom) p.zones.deck.unshift(c); else p.zones[a.to].push(c); const areas = {deck:'Life Deck',hand:'hand',combat:'combat',noncombat:'Setups',drills:'Drills',allies:'Allies',dragonballs:'Dragon Balls',location:'Battleground / Location',discard:'discard pile',removed:'banished pile',senseiDeck:'Sensei Deck'}; const played = verb || a.from === 'hand' && PUBLIC.includes(a.to) && !['discard','removed'].includes(a.to); say?.(played ? `${verb || 'played'} ${c.name} from ${areas[a.from]} to ${areas[a.to]}.` : `moved ${named ? c.name : 'a card'} from ${areas[a.from]} to ${areas[a.to]}${a.to === 'deck' ? a.bottom ? ' (bottom)' : ' (top)' : ''}.`);
 }
+function masteryPower(g, seat) {
+  const p = g.players[seat], mastery = p.mastery;
+  if (!mastery || g.status !== 'playing') return null;
+  if (mastery.id !== 'trunks-144-red-style-mastery') {
+    return {note:'Announce the power to both players and resolve its printed effect on the table.'};
+  }
+  if (g.phase !== 'Combat') return {reason:'Use this power during Combat in place of an attack.'};
+  if (mastery.usedCombatTurn === g.turnNumber) return {reason:'Already used this Combat.'};
+  const top = p.zones.discard.at(-1);
+  if (!top) return {reason:'Your discard pile is empty.'};
+  const style = catalogById.get(top.id)?.style;
+  const gain = (style ? style === 'Red' : /^Red\b/i.test(top.name)) ? 2 : 1;
+  return {costUid:top.uid, gain, note:`Banish ${top.name} to gain ${gain} anger. Once per Combat, in place of an attack.`};
+}
+
+function useMastery(g, seat, action, say) {
+  const p = g.players[seat], mastery = p.mastery;
+  check(mastery && mastery.uid === action.uid, 'Choose your own Mastery in play.');
+  check(action.previousUse === (mastery.lastPowerVersion || 0), 'This Mastery activation has already been processed.');
+  const plan = masteryPower(g, seat);
+  check(plan && !plan.reason, plan?.reason || 'Mastery powers are available during play.');
+  let detail = '';
+  if (plan.costUid) {
+    check(action.costUid === plan.costUid, 'The top discard changed. Check the Mastery again.');
+    const cost = p.zones.discard.at(-1), before = p.anger;
+    moveCard(p, {from:'discard', to:'removed', uid:cost.uid});
+    // The Arena tracks MP advancement manually. Excess anger from one effect does
+    // not carry over. Trunks Blue raises the opposing advancement threshold to six.
+    const threshold = g.players[1 - seat]?.mastery?.id === 'trunks-149-blue-style-mastery' ? 6 : 5;
+    p.anger = Math.min(threshold, before + plan.gain);
+    mastery.usedCombatTurn = g.turnNumber;
+    detail = `Banished ${cost.name} for ${plan.gain} anger (${before} → ${p.anger}).`;
+    if (p.anger === threshold) detail += ' Resolve MP advancement.';
+  }
+  mastery.lastPowerVersion = g.version + 1;
+  g.lastTableEffect = {type:'mastery', version:g.version + 1, owner:seat, detail};
+  say(`used ${mastery.name}.${detail ? ' ' + detail : ''}`);
+}
+
 function applyAction(g, seat, a) {
   check(a && typeof a === 'object' && !Array.isArray(a), 'Invalid action.'); const p = g.players[seat]; check(p, 'Not a player.'); const say = text => log(g, `${p.name} ${text}`);
   if (a.type === 'chat') { const text = clean(a.text, 300); check(text, 'Enter a message.'); say(`: ${text}`); }
@@ -73,7 +112,15 @@ function applyAction(g, seat, a) {
     switch (a.type) {
       case 'power': check(Number.isSafeInteger(a.value) && a.value >= 0 && a.value <= 999999999, 'Enter a whole power rating from 0 to 999,999,999.'); p.power = a.value; say(`set power to ${a.value.toLocaleString()} (manual).`); break;
       case 'position': { const fixed = ['mp','mastery','sensei'].includes(a.from); check(fixed || PUBLIC.includes(a.from), 'Choose a card on the table.'); const c = a.from === 'mp' ? p.personalities[p.level-1] : fixed ? p[a.from] : p.zones[a.from].find(c=>c.uid===a.uid); check(c && c.uid === a.uid, 'Card not found.'); check(a.position === null && fixed || validPosition(a.position), 'Invalid table position.'); c.position = a.position === null ? null : {x:a.position.x,y:a.position.y}; break; }
-      case 'draw': { const n = a.count === 3 ? 3 : 1; draw(p, n); say(`drew ${n} card${n === 1 ? '' : 's'}.`); break; }
+      case 'useMastery': useMastery(g, seat, a, say); break;
+      case 'draw': {
+        const count = a.count === 3 ? 3 : 1;
+        draw(p, count);
+        // Both seats receive exactly this public event. Only the owner's view has hand cards.
+        g.lastTableEffect = {type:'draw', version:g.version + 1, owner:seat, count};
+        say(`drew ${count} card${count === 1 ? '' : 's'}.`);
+        break;
+      }
       case 'damage': check(p.zones.deck.length, 'Life Deck empty: resolve survival victory.'); p.zones.discard.push(p.zones.deck.shift()); say('flipped one Life Deck card into discard. Resolve Endurance / Dragon Ball exceptions before continuing.'); break;
       case 'rejuvenate': check(g.turn === seat && g.phase === 'Rejuvenation' && !g.combatDeclared, 'Normal rejuvenation requires your Rejuvenation Step without declared Combat. Use manual card movement for effects.'); check(p.zones.discard.length, 'Discard pile is empty.'); check(!g.rejuvenated, 'Already rejuvenated this turn.'); { const c = p.zones.discard.pop(); c.uid = crypto.randomUUID(); c.faceDown = false; c.rested = false; p.zones.deck.push(c); g.rejuvenated = true; } say('rejuvenated the top discard to the bottom of the Life Deck.'); break;
       case 'shuffle': shuffle(p.zones.deck); g.lastShuffle = {version:g.version+1, owners:[seat]}; p.searching = false; say('shuffled their Life Deck.'); break;
@@ -117,7 +164,7 @@ function applyAction(g, seat, a) {
   g.version++; g.updated = Date.now();
 }
 // One action of history, kept server-side and never included in a player view.
-const undoable = new Set(['play','resolve','counter','power','powerUp','move','position','rest','flip','stages','damage','draw','rejuvenate','shuffle','senseiSwap','phase','giveDragonBall']);
+const undoable = new Set(['useMastery','play','resolve','counter','power','powerUp','move','position','rest','flip','stages','damage','draw','rejuvenate','shuffle','senseiSwap','phase','giveDragonBall']);
 export function act(g, seat, a) {
  check(g.players[seat], 'Not a player.');
  if (a?.type === 'undo') {
@@ -125,7 +172,7 @@ export function act(g, seat, a) {
   const name=g.players[seat].name, history=g.log, version=g.version, previous=g.undo.state, action=g.undo.action;
   Object.keys(g).forEach(key=>delete g[key]);
   Object.assign(g,previous,{log:history,version:version+1,updated:Date.now()});
-  delete g.undo; delete g.lastPlay; delete g.lastShuffle;
+  delete g.undo; delete g.lastPlay; delete g.lastShuffle; delete g.lastTableEffect;
   log(g, `${name} undid their last action (${action}). ${mpStatus(g.players[seat])}.`);
   return;
  }
@@ -139,5 +186,5 @@ export function act(g, seat, a) {
   if(previous) g.undo={seat,state:previous,action:a.type};
  }
 }
-export function view(g, seat) { return { lastPlay:g.lastPlay || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && ['setup','playing'].includes(g.status), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:personalityPower(p), mastery:p.mastery, sensei:p.sensei, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||(['hand','senseiDeck'].includes(z)&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
+export function view(g, seat) { return { lastTableEffect:g.lastTableEffect || null, lastPlay:g.lastPlay || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && ['setup','playing'].includes(g.status), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:personalityPower(p), mastery:p.mastery, masteryPower:i===seat?masteryPower(g,i):null, sensei:p.sensei, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||(['hand','senseiDeck'].includes(z)&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
 
