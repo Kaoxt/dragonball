@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {catalog} from '../public/cards/catalog.js';
+import {catalog as babyReleaseCatalog} from './helpers/pre-dbz-personality-metadata.js';
 import {browserSets, cardInSet, cardPath, catalogRoute, PROMOTIONAL_SET, setPath} from '../public/cards/card-links.js';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
@@ -34,7 +35,7 @@ test('50 Baby Saga cards preserve existing records, IDs, Personality charts and 
   assert.equal(previous.length, 2203);
   assert.equal(hash(JSON.stringify(previous)), release.existingCatalogSha256);
   assert.equal(previousIDs.length, 1421);
-  assert.deepEqual(catalog, [...previous, ...imported]);
+  assert.deepEqual(babyReleaseCatalog, [...previous, ...imported]);
   assert.deepEqual(codeCardIds, [...previousIDs, ...suppliedIDs]);
   assert.deepEqual(suppliedIDs, supplied.map(card => card.id));
   assert.equal(new Set(catalog.map(card => card.id)).size, 2253);

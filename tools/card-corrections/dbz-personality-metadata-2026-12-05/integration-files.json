@@ -1,0 +1,72 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "824101390c3485a5e08faa2a9468ae3818a3b2ad82bbecd08a88649f7dc9b88f",
+    "after_sha256": "5d1e179d4fc0e36a563eabf333e33e935145294f624b43cbbb26a968cb81998b",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "ab92fd04a18daf36a20a9a48b8790a774deb1789b4f9e3af5083bae63b358b09",
+    "after_sha256": "2644f5de00feb23357dbef54fe1e8e9bdc9f363b5300a3fa321a787fff72132b",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/store.js",
+    "before_sha256": "978a2924f875f49acd320237e06db2b3d884972c6f6072d553a89f7d52d3a04c",
+    "after_sha256": "a2b6fffeb75ea6d4914cfe54845b2278a19dc823beebd8a61c7604f2ee5ee2b4",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/public/decks/store.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/decks.js",
+    "before_sha256": "1b57b3ffde0f9372e8276e2654b666549bbd18f581351f3ac26e383620c93f4f",
+    "after_sha256": "02d4d85c6f6e90877ca04d9f721f6368b88fae645d8d2e4128ce3859790c22db",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/public/decks/decks.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/eligibility.js",
+    "before_sha256": "1b6fb76bd97c859d5f648c0a9e7d0651953ba1dbe5c580df81fdab48041a9bf7",
+    "after_sha256": "8e4e000ceba63051f4c5581788a931e89e64924e417c64f8f17d4eb1cc30606f",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/public/decks/eligibility.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/game.js",
+    "before_sha256": "59208a944c95957256d965684546d22384d49a276e271fde33e77f0ba64d661d",
+    "after_sha256": "2bcf529f1cae44745dddd930fae7d1c4e6545136bc3b80dd2eb2bdbd1a479eb0",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/public/game.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/deck-builder.test.js",
+    "before_sha256": "a130a7d63cbbeeb59d799277326c88d233e29d006ce27a6eaf84816c19ebb48c",
+    "after_sha256": "d44cab02ba7666d16373eaf3cbcf207f0ed4dd7e9ea625825f265663cc0cac2a",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/tests/deck-builder.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/deck-code.test.js",
+    "before_sha256": "4a26f12bd3dacd8c9c8a3f328de28b3cc29ffaf27370a83be1315639ceaa6227",
+    "after_sha256": "49ac8d13241860d6b974afa62710f5113c79a574c28d0196dfebcb5b1a19b41b",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/tests/deck-code.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-v3-babidi-051-100.test.js",
+    "before_sha256": "bf391f4962ed676b4a52a4290a4b6290bddc35e32b0afedb73e213565d95ac66",
+    "after_sha256": "5031ccbf9058f4b6e9bc3ac532fda1efd5948efd79babbd3a9d30b0efbb9f3b6",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/tests/card-v3-babidi-051-100.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-baby-001-050.test.js",
+    "before_sha256": "25fc7c5b784bfebdf58d2408b75a4de03496db77d6f7d038ee35126c1b8519da",
+    "after_sha256": "e7ba1476e0b3e84e1f6fd2490c4f1cdf703e9341cf78ca1905ef533dc0ab21f1",
+    "before_file": "tools/card-corrections/dbz-personality-metadata-2026-12-05/before/tests/card-baby-001-050.test.js.gz",
+    "before_encoding": "gzip"
+  }
+]

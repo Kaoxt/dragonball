@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
+import {catalog as currentCatalog} from '../public/cards/catalog.js';
 import {catalog as liveCatalog, codeCardIds as liveIds} from './helpers/pre-movie7.js';
 import {cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
@@ -85,17 +86,21 @@ test('all 14 Babidi personalities retain printed stages, level and PUR in deck c
 });
 
 test('both Yakon levels copy the opposing active printed PUR at power-up', () => {
-  const byNumber = n => snapshot(added.find(c => Number(c.number) === n));
-  const game = newGame();
-  for (const seat of [0, 1]) {
-    addPlayer(game, String(seat), 'Player ' + seat);
-    const levels = seat === 0 ? [70, 71, 99] : [56, 57, 70];
-    act(game, seat, {type:'load', deck:{personalities:levels.map(byNumber), cards:[byNumber(51)], tokui:seat === 0 ? 'Black' : ''}});
-  }
-  act(game, 0, {type:'start'});
-  for (const seat of [0, 1]) act(game, seat, {type:'ready'});
+  const byNumber = n => snapshot(currentCatalog.find(c => c.set === 'Babidi Saga' && Number(c.number) === n));
+  const start = opponentLevels => {
+    const game = newGame();
+    for (const seat of [0, 1]) {
+      addPlayer(game, String(seat), 'Player ' + seat);
+      const levels = seat === 0 ? [70, 71, 105] : opponentLevels;
+      act(game, seat, {type:'load', deck:{personalities:levels.map(byNumber), cards:[byNumber(51)], tokui:seat === 0 ? 'Black' : ''}});
+    }
+    act(game, 0, {type:'start'});
+    for (const seat of [0, 1]) act(game, seat, {type:'ready'});
+    return game;
+  };
+  const game = start([47, 57, 113]);
   const yakon = game.players[0];
-  for (const [level, otherLevel, gain] of [[1,1,2], [2,2,4], [1,3,1]]) {
+  for (const [level, otherLevel, gain] of [[1,1,3], [2,2,4], [1,3,5]]) {
     yakon.level = level;
     game.players[1].level = otherLevel;
     yakon.stages = 0;
@@ -103,5 +108,9 @@ test('both Yakon levels copy the opposing active printed PUR at power-up', () =>
     assert.equal(yakon.stages, gain);
     assert.equal(yakon.personalities[level - 1].pur, 'X');
   }
-  assert.match(game.log.at(-1).text, /Both MPs have printed PUR X/);
+  const mirror = start([70, 71, 105]);
+  mirror.players[0].stages = 0;
+  act(mirror, 0, {type:'powerUp'});
+  assert.equal(mirror.players[0].stages, 1);
+  assert.match(mirror.log.at(-1).text, /Both MPs have printed PUR X/);
 });
