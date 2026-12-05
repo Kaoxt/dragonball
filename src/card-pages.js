@@ -20,7 +20,7 @@ export async function cardPage(request, assets) {
   const card = route.card;
   const sets = browserSets(catalog);
   if (route.kind === 'directory') {
-    html = html.replace('<div id="set-grid" class="set-grid"></div>', `<div id="set-grid" class="set-grid">${setDirectoryHTML(sets)}</div>`);
+    html = html.replace('<div id="set-grid"></div>', `<div id="set-grid">${setDirectoryHTML(sets)}</div>`);
   } else {
     html = html.replace('id="set-directory"', 'id="set-directory" hidden');
     html = html.replace('id="card-browser" hidden', 'id="card-browser"');

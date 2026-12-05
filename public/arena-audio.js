@@ -1,9 +1,11 @@
-// Original, short card-table effects. No recordings, downloads or background music.
+// Card shuffle and slide recordings adapted from Kenney's CC0 Casino Audio (https://kenney.nl/assets/casino-audio).
 // Unlock only during a real gesture; never replay an effect after audio resumes.
 export function setupArenaAudio(button) {
   const storageKey = 'dbocg.arena.sound.v1';
   const Audio = globalThis.AudioContext || globalThis.webkitAudioContext;
   let enabled = true, context, master, noise;
+  const recordings = {shuffle: [], draw: []};
+  let nextDraw = 0;
   const active = new Set();
   try { enabled = localStorage.getItem(storageKey) !== 'off'; } catch { /* Private browsing. */ }
 
@@ -17,6 +19,12 @@ export function setupArenaAudio(button) {
   function stopAll() {
     for (const sound of [...active]) sound.cancel();
   }
+  async function loadRecording(cue, name) {
+    try {
+      const response = await fetch(`/assets/audio/arena-card-${name}.wav`);
+      if (response.ok) recordings[cue].push(await context.decodeAudioData(await response.arrayBuffer()));
+    } catch { /* Use the synthesized cue while a recording is unavailable. */ }
+  }
   function unlock(event) {
     if (!Audio || !enabled || document.hidden || !event.isTrusted) return;
     try {
@@ -26,6 +34,9 @@ export function setupArenaAudio(button) {
         noise = context.createBuffer(1, context.sampleRate, context.sampleRate);
         const samples = noise.getChannelData(0);
         for (let i = 0; i < samples.length; i++) samples[i] = Math.random()*2-1;
+        loadRecording('shuffle', 'shuffle');
+        loadRecording('draw', 'draw-1');
+        loadRecording('draw', 'draw-2');
       }
       if (context.state !== 'running' && context.state !== 'closed') context.resume().catch(() => {});
     } catch { /* Audio is optional; gameplay and animations always continue. */ }
@@ -67,7 +78,21 @@ export function setupArenaAudio(button) {
       if (!remaining || document.hidden || context.state !== 'running') cleanup();
     }};
     active.add(sound);
+    function startSource(source, at, stopAt) {
+      sources.push(source); nodes.push(source); remaining++;
+      source.onended = () => { if (--remaining === 0) cleanup(); };
+      source.start(at);
+      if (stopAt !== undefined) source.stop(stopAt);
+    }
     try {
+      const buffers = recordings[cue];
+      if (buffers?.length) {
+        const source = context.createBufferSource();
+        source.buffer = buffers[cue === 'draw' ? nextDraw++ % buffers.length : 0];
+        source.connect(output);
+        startSource(source, sound.started + .006);
+        return sound;
+      }
       for (const [offset, length, from, to, volume, tone] of sounds[cue]) {
         const at = sound.started + .006 + offset;
         const gain = context.createGain(); nodes.push(gain); gain.connect(output);
@@ -88,9 +113,7 @@ export function setupArenaAudio(button) {
           filter.frequency.exponentialRampToValueAtTime(to,at+length);
           nodes.push(filter); source.connect(filter); filter.connect(gain);
         }
-        sources.push(source); nodes.push(source); remaining++;
-        source.onended = () => { if (--remaining === 0) cleanup(); };
-        source.start(at); source.stop(at+length+.015);
+        startSource(source, at, at+length+.015);
       }
     } catch { sound.cancel(); cleanup(); return null; }
     return sound;

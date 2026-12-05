@@ -1,7 +1,7 @@
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
-import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261205-complete-set-covers';
-import {setDirectoryHTML} from './set-directory.js?v=20261205';
+import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261205-set-series';
+import {setDirectoryHTML} from './set-directory.js?v=20261205-set-series';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
 const collections=browserSets(catalog);

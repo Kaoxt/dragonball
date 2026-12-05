@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {catalog} from '../public/cards/catalog.js';
 import {cardPath, cardFromPath, catalogSets, catalogRoute, browserSets, promoCategory} from '../public/cards/card-links.js';
+import {setDirectoryHTML} from '../public/cards/set-directory.js';
 import {cardPage} from '../src/card-pages.js';
 
 const html = readFileSync(new URL('../public/cards/index.html', import.meta.url), 'utf8');
@@ -80,6 +81,7 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   const body=await response.text();
   assert.equal(response.status,200);
   assert.ok(body.includes('id="set-directory" aria-labelledby'));
+  assert.ok(body.includes('<h2 id="set-series-z">Dragon Ball Z</h2>'));
   assert.ok(body.includes('id="card-browser" hidden'));
   assert.ok(body.includes('action="/cards/all/" method="get"'));
   assert.ok(body.includes('id="set-search-query" name="query"'));
@@ -104,6 +106,27 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   assert.ok(searchBody.includes('id="set-directory" hidden'));
   assert.ok(!searchBody.includes('id="card-browser" hidden'));
   assert.ok(searchBody.includes('id="search-options" open'));
+});
+
+test('GT sets get their own gallery while Kid Buu GT previews stay with their original set', () => {
+  const preview = {set:'Kid Buu Saga', subset:'GT Preview', number:'PR1'};
+  const baby = {set:'Baby Saga', number:'001'};
+  const releases = [baby, preview, {set:'Super 17 Saga', number:'001'}, {...baby, number:'002'}];
+  const zOnly = setDirectoryHTML(browserSets([preview]));
+  assert.match(zOnly, /<h2 id="set-series-z">Dragon Ball Z<\/h2>/);
+  assert.doesNotMatch(zOnly, /id="set-series-gt"/);
+  const directory = setDirectoryHTML(browserSets(releases));
+  const [z, gt] = directory.split('<section class="set-series" aria-labelledby="set-series-gt">');
+  assert.match(z, /href="\/cards\/kid-buu-saga\/"/);
+  assert.match(z, /href="\/cards\/promotional-cards\/"/);
+  assert.doesNotMatch(z, /href="\/cards\/baby-saga\/"/);
+  assert.match(gt, /<h2 id="set-series-gt">Dragon Ball GT<\/h2>/);
+  assert.match(gt, /href="\/cards\/baby-saga\/" aria-label="Baby Saga, 2 cards"/);
+  assert.match(gt, /baby-saga-cover.webp 424w, \/assets\/sets\/baby-saga-cover-large.webp 848w/);
+  assert.match(gt, /href="\/cards\/super-17-saga\/"/);
+  assert.doesNotMatch(gt, /href="\/cards\/kid-buu-saga\/"/);
+  assert.equal(directory.match(/class="browse-all-cards"/g)?.length, 1);
+  assert.equal(catalogRoute('/cards/baby-saga/', releases).set, 'Baby Saga');
 });
 
 test('fresh requests and refreshes retain the URL-selected set and show set breadcrumbs', async () => {
