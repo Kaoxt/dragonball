@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "set": "baby-saga",
+  "backers": [
+    {
+      "id": "baby-064-pan-s-anger-strike",
+      "number": 64,
+      "name": "Pan's Anger Strike",
+      "character": "Pan",
+      "style_restriction": null,
+      "pur": 4,
+      "stages": [
+        3000000,
+        2960000,
+        2920000,
+        2880000,
+        2840000,
+        2800000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT stages. This attack deals +3 life cards for each level your MP is above 1.",
+      "cost_stages": 0,
+      "attack": {
+        "type": "physical",
+        "cost_stages": 0,
+        "damage": "AT stages"
+      },
+      "endurance": 2,
+      "source_card_id": "baby-064-pan-s-anger-strike",
+      "source_scan": "originals/064.jpg",
+      "native_path": "native/backers/baby-064-pan-s-anger-strike.json",
+      "native_sha256": "7298de5f30494d4e29c1311e654ffb8336f8f9732ee9bb42b9da670368e608c5"
+    },
+    {
+      "id": "baby-065-pan-s-spirit-attack",
+      "number": 65,
+      "name": "Pan's Spirit Attack",
+      "character": "Pan",
+      "style_restriction": null,
+      "pur": 5,
+      "stages": [
+        1100000,
+        1050000,
+        1000000,
+        950000,
+        900000,
+        850000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 3 stages. DAMAGE: 6 life cards. HIT: Your other energy attacks deal +3 life cards for the rest of Combat.",
+      "cost_stages": 3,
+      "attack": {
+        "type": "energy",
+        "cost_stages": 3,
+        "damage": "6 life cards"
+      },
+      "endurance": 2,
+      "source_card_id": "baby-065-pan-s-spirit-attack",
+      "source_scan": "originals/065.jpg",
+      "native_path": "native/backers/baby-065-pan-s-spirit-attack.json",
+      "native_sha256": "ac1c72baeaebcf5e5f52d9e781d4df085f78a043e7d800ccdb3ce5614a47b760"
+    },
+    {
+      "id": "baby-095-trunks-flying-uppercut",
+      "number": 95,
+      "name": "Trunks' Flying Uppercut",
+      "character": "Trunks",
+      "style_restriction": null,
+      "pur": 5,
+      "stages": [
+        3000000,
+        2970000,
+        2940000,
+        2910000,
+        2880000,
+        2850000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +5 stages.",
+      "cost_stages": 0,
+      "attack": {
+        "type": "physical",
+        "cost_stages": 0,
+        "damage": "AT +5 stages"
+      },
+      "endurance": 3,
+      "source_card_id": "baby-095-trunks-flying-uppercut",
+      "source_scan": "originals/095.jpg",
+      "native_path": "native/backers/baby-095-trunks-flying-uppercut.json",
+      "native_sha256": "987d2255ca969aa79c4f0f6aeac44a9c3e3288279175f67a73969b3859d092e8"
+    },
+    {
+      "id": "baby-096-trunks-horizontal-encounter",
+      "number": 96,
+      "name": "Trunks' Horizontal Encounter",
+      "character": "Trunks",
+      "style_restriction": null,
+      "pur": 4,
+      "stages": [
+        1800000,
+        1700000,
+        1600000,
+        1500000,
+        1400000,
+        1300000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 3 stages. DAMAGE: 5 life cards. Empower 5. HIT: If used by Trunks, Dragon Balls you control cannot be captured for the rest of Combat.",
+      "cost_stages": 3,
+      "attack": {
+        "type": "energy",
+        "cost_stages": 3,
+        "damage": "5 life cards"
+      },
+      "endurance": 1,
+      "source_card_id": "baby-096-trunks-horizontal-encounter",
+      "source_scan": "originals/096.jpg",
+      "native_path": "native/backers/baby-096-trunks-horizontal-encounter.json",
+      "native_sha256": "37ec17b7cc886cb13e019bc6d5b5290d464ad092599f5dabc2d00451589fb5b6"
+    },
+    {
+      "id": "baby-097-uub-s-blitz",
+      "number": 97,
+      "name": "Uub's Blitz",
+      "character": "Uub",
+      "style_restriction": null,
+      "pur": 1,
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +4 stages. Your other physical attacks deal +3 stages for the rest of Combat. If you play this card from your hand, banish it.",
+      "cost_stages": 0,
+      "attack": {
+        "type": "physical",
+        "cost_stages": 0,
+        "damage": "AT +4 stages"
+      },
+      "endurance": 1,
+      "source_card_id": "baby-097-uub-s-blitz",
+      "source_scan": "originals/097.jpg",
+      "native_path": "native/backers/baby-097-uub-s-blitz.json",
+      "native_sha256": "b13c20c332af8e07130eaad97ff604771b16c321d7635c94d06e7ebf8ea851a3"
+    },
+    {
+      "id": "baby-098-uub-s-finger-blast",
+      "number": 98,
+      "name": "Uub's Finger Blast",
+      "character": "Uub",
+      "style_restriction": null,
+      "pur": 2,
+      "stages": [
+        8900000,
+        8700000,
+        8500000,
+        8300000,
+        8100000,
+        7900000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Uub only. Energy attack costing 2 stages. DAMAGE: 7 life cards. If you performed a physical attack during your previous Attack Phase, this card gains Remain 1.",
+      "cost_stages": 2,
+      "attack": {
+        "type": "energy",
+        "cost_stages": 2,
+        "damage": "7 life cards"
+      },
+      "endurance": 1,
+      "source_card_id": "baby-098-uub-s-finger-blast",
+      "source_scan": "originals/098.jpg",
+      "native_path": "native/backers/baby-098-uub-s-finger-blast.json",
+      "native_sha256": "62e3e46e677991ef600eb96318559813534f3046fb196ea473577a4649cfec29"
+    },
+    {
+      "id": "baby-099-uub-s-majin-focus",
+      "number": 99,
+      "name": "Uub's Majin Focus",
+      "character": "Uub",
+      "style_restriction": null,
+      "pur": 6,
+      "stages": [
+        4900000,
+        4800000,
+        4700000,
+        4600000,
+        4500000,
+        4400000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 2 stages. DAMAGE: 6 life cards.",
+      "cost_stages": 2,
+      "attack": {
+        "type": "energy",
+        "cost_stages": 2,
+        "damage": "6 life cards"
+      },
+      "endurance": 3,
+      "source_card_id": "baby-099-uub-s-majin-focus",
+      "source_scan": "originals/099.jpg",
+      "native_path": "native/backers/baby-099-uub-s-majin-focus.json",
+      "native_sha256": "ce735796d21e7bb191067cc4ba7bc0b28e7144a031d5c6d1f013146ff9ad1bf1"
+    }
+  ]
+}

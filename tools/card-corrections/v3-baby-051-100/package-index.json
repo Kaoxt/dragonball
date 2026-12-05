@@ -1,0 +1,1835 @@
+{
+  "originalZIPsha256": "3a469783a5463eac9ae14f7a25a77805392a754e39f7068a9161480b4f6ffb34",
+  "members": [
+    {
+      "name": "Baby-Saga-051-100/Baby-Saga-051-100-Preview.jpg",
+      "bytes": 3287726,
+      "sha256": "bf90a35f7508313b5000c48c7256bb80967f9217f893e33bcb3b89e2ea606195"
+    },
+    {
+      "name": "Baby-Saga-051-100/Expanded-CRD.txt",
+      "bytes": 194167,
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488"
+    },
+    {
+      "name": "Baby-Saga-051-100/Preview.html",
+      "bytes": 32462,
+      "sha256": "ec27e19102af1208e273fb746bd8e65a6c6b3a509f55f6138ef36f0cecf9e724"
+    },
+    {
+      "name": "Baby-Saga-051-100/README.md",
+      "bytes": 2815,
+      "sha256": "15be0848e83b8143c34f95973ee624e8eb2949447a0427249f3647f3c95c3fe5"
+    },
+    {
+      "name": "Baby-Saga-051-100/artwork-generation.json",
+      "bytes": 42894,
+      "sha256": "47bc1dddc7837bffb2ba8e07dc4d8ff03745071c21c79f56c5b81889144ed85b"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/051.json",
+      "bytes": 2591,
+      "sha256": "3add88caa5b6b86cd8d82d978dda0c5fc5e18b8e1963c066f6f452f6e69fc255"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/052.json",
+      "bytes": 2241,
+      "sha256": "635bf09179924f5a53f7262b2f1987a94b8dbdc54016235197cf62060a022afd"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/053.json",
+      "bytes": 2382,
+      "sha256": "3855865348bce29eb8fe7e4062ede07411193d9bd8f52f75bb5378f03840cd3c"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/054.json",
+      "bytes": 2239,
+      "sha256": "b729b10f663bea1286fdc34f390751487d59a047beb2ae3220979716ea147758"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/055.json",
+      "bytes": 2090,
+      "sha256": "7a1a069c99af72b3b4116f0fe79d5874936257eb09355efc479048d4bcb3ee72"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/056.json",
+      "bytes": 2242,
+      "sha256": "4925d9d25b065de18a0dd53b6272b369e0b54c82239e1ab3397a53fb8f47351a"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/057.json",
+      "bytes": 2084,
+      "sha256": "b269d89a72779b1001fb31f02cde4bc0335692231062d690c2cbf1515934c116"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/058.json",
+      "bytes": 2367,
+      "sha256": "8d21cc1f08ec8750434d72ff1f97f16e03353d1849088819268d7bc9944600b5"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/059.json",
+      "bytes": 1657,
+      "sha256": "1415b3eed714dc61a41458f72924a5ef30453794002009a4091aec26c3875e3a"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/060.json",
+      "bytes": 2279,
+      "sha256": "084da9b6445f7bc0bc152c25010689758ec7c62fcb85f01fd53896fff1ce3a6b"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/061.json",
+      "bytes": 2104,
+      "sha256": "d42a08f2a7159c19a5c4f6b6f9dd8010730dd3f24b865af4900c382e42475331"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/062.json",
+      "bytes": 2110,
+      "sha256": "a567e73b51929a2a3dad0a7e64b82109e6299c60e3db220a1648cabc8f367c7b"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/063.json",
+      "bytes": 2401,
+      "sha256": "9301f0bdfd5fc06be3061375bddedc534e48673aaaef5bc81e546a63d6552a04"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/064.json",
+      "bytes": 2995,
+      "sha256": "36fde1b254c58cc020c4276276acaa4260d95da6399fec8026dc35a479098a79"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/065.json",
+      "bytes": 3003,
+      "sha256": "63c24e09b59c4aa6158a7cbb6279a14f9dce8274cfb60c30be85bdda74ef1795"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/066.json",
+      "bytes": 2119,
+      "sha256": "863352fadf4594b7492becfabb6ee280885da8d9df8b775c12618a8f133adbe6"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/067.json",
+      "bytes": 2102,
+      "sha256": "8386a721442cf3c8fe5de94bc76a5c0de2f4cc2019f849b7a54f5c7aebb8dc30"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/068.json",
+      "bytes": 2423,
+      "sha256": "83142eb290be8c31e75852324a6b62eb166798a4564d1f1b3f5fd05af2fdb75e"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/069.json",
+      "bytes": 2270,
+      "sha256": "603103aa668be564891e4decf5882d4d34552f047b5ea7a3cf9638f9c45d4443"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/070.json",
+      "bytes": 2102,
+      "sha256": "2b402584848ba0f0765f51659e3f2e9e12123acc7224be362760d268e498d7c0"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/071.json",
+      "bytes": 2270,
+      "sha256": "10808664a5580e726e951483b93747dd0b80f9bdbac1706e283bac562a54a0c5"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/072.json",
+      "bytes": 2249,
+      "sha256": "730c24deac1283fccb8f716fb60cc4091d92e0620307a7b4e9ce753bd4502375"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/073.json",
+      "bytes": 2567,
+      "sha256": "a5307fa0ca218bb99774ed3a8ae818e31b484cb4de84bb739e65781c2f77352b"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/074.json",
+      "bytes": 1646,
+      "sha256": "5326431a16dcf95ad41bf461b7d0ddda4a7ac724697a28ea45acab890b6eb743"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/075.json",
+      "bytes": 2406,
+      "sha256": "a3e465576f754bd0feebfdbf547def5803a71bc912e2fa8f6c0fe8fe222a4a4c"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/076.json",
+      "bytes": 2398,
+      "sha256": "03a286ff63889f7b5f614a33c117a8b98dac0ee134263bcdc7c8f79cc086a5ac"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/077.json",
+      "bytes": 2111,
+      "sha256": "668b61d9daa225bf0f24328c12f466f3920b08cd1d037bd44dfb509e19bdc781"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/078.json",
+      "bytes": 2081,
+      "sha256": "2c5f7e17467d5c69efff4d20d6c895c6b408ed15010ff4ff7411e29adf0a3381"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/079.json",
+      "bytes": 2402,
+      "sha256": "fa8c94ce977594bffb63e09272de3cdfa246925b20ba797eb059a68c0d9c5fb5"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/080.json",
+      "bytes": 2261,
+      "sha256": "6a40c41ec2ba167ea95780ef89c2b63bb71bbb22103d1e38ded4ad3d35b23906"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/081.json",
+      "bytes": 2092,
+      "sha256": "dce90412eff5d9727c28962a3d7fe2456229c1675abb0ec7bf350cd75a518e97"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/082.json",
+      "bytes": 2279,
+      "sha256": "22ca88462c2478df15ba3c72803b917a2dd121a0ec7a43c638159cedf79e00bd"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/083.json",
+      "bytes": 2275,
+      "sha256": "01523b14bce834c8dabe5bb3a526700eff292fe12ffd4640a08ab88704a84b6a"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/084.json",
+      "bytes": 2571,
+      "sha256": "284d282f976d87161997559ddc1eed48e87d79086de04e90aa340c65d5c3ca37"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/085.json",
+      "bytes": 2275,
+      "sha256": "3ceac8945bbb980166a5521e50a9d59cc504738a7b2d80d0108e73d2e2dc3190"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/086.json",
+      "bytes": 2438,
+      "sha256": "3c627fc690f76cddc4cea22cab33ff9734e9ec5926ffce5c98acacba04c20043"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/087.json",
+      "bytes": 2267,
+      "sha256": "67804641a4f8bd58b998b4367a3e0f14f2916d5c1fa36d00bab9846141507bd8"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/088.json",
+      "bytes": 1647,
+      "sha256": "bbbd37fcde75d63ae0387b9f9cc00ab46545bb3c60ef70c9b83fc92f72abc70b"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/089.json",
+      "bytes": 2094,
+      "sha256": "cba081a5bae658c092b50443ebf6dab3ba10e0fe878f441ce6a34b379b716748"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/090.json",
+      "bytes": 2069,
+      "sha256": "0eaf1bc62b4326a58914af27a919bbb36c63aa532a36c078f065be4749e5f2b8"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/091.json",
+      "bytes": 2111,
+      "sha256": "a3a60864e1323ffd35ac88f111f3943d9c4d5ab1c70615222689d28af0a3794a"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/092.json",
+      "bytes": 2606,
+      "sha256": "e5a2aa0c07ee7e4bf784389b2e7c8843ef68d3525cdd8097e787d696241624d8"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/093.json",
+      "bytes": 2117,
+      "sha256": "02a66bd48bf3523f82dd30450a678224bf8a319b326fa3f582540533baf324e2"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/094.json",
+      "bytes": 1659,
+      "sha256": "c094f48647d419cd0b642eeb4e844aea04e44a3009faae9bda6a625f27480556"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/095.json",
+      "bytes": 2658,
+      "sha256": "0194d5d942ca5a1e529396e71fabaf6acaa93dcfd9ff0f2d335d5ff782e5243c"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/096.json",
+      "bytes": 3084,
+      "sha256": "0e9d9d82ce6a3423f86f182f492e56bf6b0768c042fdda86a4a13f689780826f"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/097.json",
+      "bytes": 3195,
+      "sha256": "0e7e686515bef27ff188c4f9e5a53cfa3deb043e8703bfa06c04eabc125e95d4"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/098.json",
+      "bytes": 3069,
+      "sha256": "c3c9f74ed59eff863855cbd3d07cb03838610578813ca7f634c17831aacba984"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/099.json",
+      "bytes": 2631,
+      "sha256": "77d07d4a689a31da0b3f9161e4eb0aaea98e79b06e9c0a8f66627ab5f10b6b0e"
+    },
+    {
+      "name": "Baby-Saga-051-100/audit/100.json",
+      "bytes": 1809,
+      "sha256": "2c33d4d6785a04290a7fb862465017fa2cbff0dbb2e75bbf6a6e9ae2b7f09a6e"
+    },
+    {
+      "name": "Baby-Saga-051-100/catalog.json",
+      "bytes": 43899,
+      "sha256": "724733b0d4c8cf2d45ca9ac7a4318f3d6c0c0932239ffc6171d16e82afca2be1"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-051-orange-blurred-movement.webp",
+      "bytes": 1459202,
+      "sha256": "d1d19244dd39df6e299bea2cd1e22f12ade12e9a05730b35544dfb199bf4cdda"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-052-orange-distortion.webp",
+      "bytes": 1355088,
+      "sha256": "4036f80750dba6a1db8adfd122923d97d2d3a37d2f9ed0e0ccbfe1dd9d4dc736"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-053-orange-dogfight.webp",
+      "bytes": 1440610,
+      "sha256": "cdbd2d52985f49a2be560e34479998b165f59682c329e03773507b5b15a7c02a"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-054-orange-drift.webp",
+      "bytes": 1372546,
+      "sha256": "1ab79056b853ad29f92cbf2ec55b08d3e35eb8574cd806b49fc1640bd0b00599"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-055-orange-ducking-resistance.webp",
+      "bytes": 1367336,
+      "sha256": "fdd44c7a2e9121904f89b82ded714b35aec683cac0456061e2e388cef16322bd"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-056-orange-hand-lock.webp",
+      "bytes": 1423146,
+      "sha256": "ec87975fe036f3f8ac06fee7dacea3d9e34ccb82f9c03a4f77198a8973fe137a"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-057-orange-revealing-attack.webp",
+      "bytes": 1385230,
+      "sha256": "83811e041c8372155350947eadb1b75da282f8503fd59abd5e5d1783282109dc"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-058-orange-revenge-death-ball.webp",
+      "bytes": 1455784,
+      "sha256": "0fd4faab36037fc8a70a8388e3c5bc59c7487e910bff8f64630822dfa7f95e9f"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-059-orange-scolding.webp",
+      "bytes": 1354552,
+      "sha256": "92a9099210acf562ab448dae3d8b7ddf5cf996e5a90469957acc918bf043dd36"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-060-orange-soaring-evasion.webp",
+      "bytes": 1228622,
+      "sha256": "0937070f8f98846d3d18256e39ab522cb93257fd31333347d620b94bd4123c33"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-061-orange-stomach-slam.webp",
+      "bytes": 1442360,
+      "sha256": "51816646ec6a080c7d60c94aa2e1a3b6d27d04937b017077389f65c9aabb5b97"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-062-orange-warm-up-drill.webp",
+      "bytes": 1405722,
+      "sha256": "69149002d0865334d7aee8acb6650bff4ec9c3db07b732c9c10dffb287ceff29"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-063-orange-wrist-interception.webp",
+      "bytes": 1407770,
+      "sha256": "ce523675710085791a2dac4d6af576ebd5b709fb2bae6559bad0267fdfdcdd4d"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-064-pan-s-anger-strike.webp",
+      "bytes": 1307014,
+      "sha256": "ed8ec5b3d5018cb855bd94833776ebe1011b7069fe8c3a7eb4f7efb718d3c3f5"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-065-pan-s-spirit-attack.webp",
+      "bytes": 1396274,
+      "sha256": "724de2e483805e5f4b77a2509873fb9c2b742dfc79eadeae1c722ab6d6b9a463"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-066-red-aerial-glide.webp",
+      "bytes": 1528886,
+      "sha256": "9b400e00ff15a44efe4e2aed508dabc63a2dc6c632ff3ea9436e6fa480ad095c"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-067-red-blindside.webp",
+      "bytes": 1420090,
+      "sha256": "e74ee742a7ba4402517fc95ef93c307687dbbe8b22c04ec5d09e9a2f758bc09e"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-068-red-crash.webp",
+      "bytes": 1553308,
+      "sha256": "c14fc421196d2f5197077c0ab29f6f43c1f8d8b63bd883bd5133a6bf5f8fa19f"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-069-red-crippler.webp",
+      "bytes": 1585426,
+      "sha256": "f9a0572c57d7244ef982b1887e10f596600ba9d3c6645515bdabce88d2ccd940"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-070-red-earth-shatter.webp",
+      "bytes": 1516104,
+      "sha256": "3f17cb206cbbd55021912fb7779f1a160feee5f5a9fcf60a2ca06369d92d2ff0"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-071-red-erratic-flutter.webp",
+      "bytes": 1479208,
+      "sha256": "6ab699847d051f4dbf632c8627a5b1ca13c663b2318a28e0ab70bb2930a4c008"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-072-red-headbutt.webp",
+      "bytes": 1560076,
+      "sha256": "da28a9e4df169269b0fbc02b21a1e3085b05011c02bdd422309ec1045289ae9b"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-073-red-hypersonic-knockout.webp",
+      "bytes": 1470550,
+      "sha256": "b2a3282c2fa231f412069b6eaf4d74fa4dd709ca60a1aaaa2f4cbfc254a0c9dd"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-074-red-mix-up.webp",
+      "bytes": 1513698,
+      "sha256": "57bedc5074ab0d1bd56518ed2784b1ae73e9d17edc7d0c0c25a2d86ca31a18b7"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-075-red-perfection.webp",
+      "bytes": 1579578,
+      "sha256": "75e086aedb088bd50839862448cfc4f84661df1cd23f92d6b20ffc405732b9d0"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-076-red-stout-restraint.webp",
+      "bytes": 1420432,
+      "sha256": "ea8f5940c95e3130d0ded7f3e9ce0d3b806929240e731d395690ca9cd9344e8b"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-077-red-strength-squeeze.webp",
+      "bytes": 1503038,
+      "sha256": "13459a2ab17bde67f39e7c28466775377f172f834cf93d5488cdab4eaafb86ca"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-078-red-surprise-launch.webp",
+      "bytes": 1445060,
+      "sha256": "7d1442ab3e358752039477b74d02decd4734c8d47efe008fc4ada21f24ad33a4"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-079-saiyan-anchored-clamp.webp",
+      "bytes": 1563152,
+      "sha256": "ae305c716b2c60c3584e90f299ce60dbd71419835f47ccfb49cf0e29346b3f18"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-080-saiyan-arrogant-snare.webp",
+      "bytes": 1388280,
+      "sha256": "4f5a10ec99d41902a81446233cd7ff8571ab8bd605ce610f04cae3baaac1fa5a"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-081-saiyan-braced-resistance.webp",
+      "bytes": 1301124,
+      "sha256": "1ba1f44a40c1d8c2db6b98558762cc6d0785351e3db669c69f34d2f5fe46935e"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-082-saiyan-choke-hold.webp",
+      "bytes": 1408894,
+      "sha256": "4b8663f954fd86df8b23ab485581284d88d5e77fb2a22b1ae9e32f01f7fe348c"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-083-saiyan-cross-punch.webp",
+      "bytes": 1420362,
+      "sha256": "8c2bdff7a2e1acdeba03ff8b2d83ca4b8211ced1ff0ff2fda22e5b044586315e"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-084-saiyan-elbow-slam.webp",
+      "bytes": 1417004,
+      "sha256": "d66b3bbba320591e80dbde8eb8916ed8f4c5a87ac4b1966bdb6d6636433af8f4"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-085-saiyan-flawless-snatch.webp",
+      "bytes": 1576748,
+      "sha256": "5f5b935e4add05852d48d9dfc5b046a93428730506e31d306fec5d99540365d1"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-086-saiyan-fly-swat.webp",
+      "bytes": 1430390,
+      "sha256": "8793caf685c02c68ec2ae1f9cf7fdbdb4dcf54ae7a0f3e367d0e2c196398cce1"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-087-saiyan-headbutt.webp",
+      "bytes": 1563428,
+      "sha256": "2add509df72d2b6f009010f181f37a12686630dabf4c659d5b811715882e552b"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-088-saiyan-love.webp",
+      "bytes": 1401800,
+      "sha256": "5b73a97b91bab3b6b2bb22565ce100cf24000bd73281ffaf93f9eeaa49dbef6a"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-089-saiyan-sole-stop.webp",
+      "bytes": 1425826,
+      "sha256": "94bd3fdcef58f68904e3d31262e517d661335ce264a3510966494afb02eef7b3"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-090-saiyan-space-nova.webp",
+      "bytes": 1440434,
+      "sha256": "73af07f3a0340e0bff353340827460c423976b522b7f19b427f75782dbdf7a69"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-091-saiyan-stomp.webp",
+      "bytes": 1541848,
+      "sha256": "7c9f27a48d80812b922f7dc586576aca03bfafd886f4191fae4afa2ed87b1669"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-092-saiyan-weighted-lunge.webp",
+      "bytes": 1424936,
+      "sha256": "705e7c04155b178b9aaa9bcac6bb5bb91a20221a8ca604f806c62e25fc002f57"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-093-strengthened-ki-drill.webp",
+      "bytes": 1624806,
+      "sha256": "2c7d40e9d95a1b9bc0e149869c04d6f1ed0beb0cf55d2ccdfef42e27c42331d4"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-094-super-saiyans-unite.webp",
+      "bytes": 1588594,
+      "sha256": "d1476e4ab0c43546b380004d15f5f06ac754b7b752af5ec36e71f990d885d990"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-095-trunks-flying-uppercut.webp",
+      "bytes": 1370300,
+      "sha256": "e5d7a9a96a83a9b22815e45603d0f0c73e33acf8eebcad7e10ce40a7d12f28eb"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-096-trunks-horizontal-encounter.webp",
+      "bytes": 1483084,
+      "sha256": "e57a89d130c179daa8b0a3a65d41d5eb93cea59198cb32b0a3d9ae7bb2039e13"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-097-uub-s-blitz.webp",
+      "bytes": 1337844,
+      "sha256": "78fa80e55074b4de724e341183cfd5d35231eeabec272af50e322520783da293"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-098-uub-s-finger-blast.webp",
+      "bytes": 1418384,
+      "sha256": "011a7261929928e8132664b04bd55be3c704d48a1e977fb73e4e071a21e9ba9a"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-099-uub-s-majin-focus.webp",
+      "bytes": 1418388,
+      "sha256": "c82dd2b0e23b082c1d6df7dade8025de56e08105bd0c56fe29b52407bb91d28b"
+    },
+    {
+      "name": "Baby-Saga-051-100/display/baby-100-wink-wink-nudge-nudge.webp",
+      "bytes": 1242016,
+      "sha256": "757f03b4d5af236fefb02413f0c780ab358cdd7f0241b80685f6a573df3f0687"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-051-orange-blurred-movement.webp",
+      "bytes": 4661916,
+      "sha256": "cf5e4772fa1d7a945a01ea6f5b9c29db714a92df0d587ff21aa967830d55801f"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-052-orange-distortion.webp",
+      "bytes": 4546592,
+      "sha256": "cd10df38bc39f5a2c3a0b46bb2addeb9d793469f98f2fc390c00786706a251e6"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-053-orange-dogfight.webp",
+      "bytes": 4469586,
+      "sha256": "ded623b6dadcfe6a0bd6dff38dc773970ea96d719bb3aff51bb0d6388c6b8a49"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-054-orange-drift.webp",
+      "bytes": 4480802,
+      "sha256": "d7b5b1e072e212beea591d2a9c3628e57cce5704e69e867d39b8812885496d09"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-055-orange-ducking-resistance.webp",
+      "bytes": 4367774,
+      "sha256": "19826e51564752535ae7e19ccde9bcd3d02c5b3ff5142559786136f9860beea7"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-056-orange-hand-lock.webp",
+      "bytes": 4528946,
+      "sha256": "1e99b84a857c61b0adad888b81f49d0097e670104671f1b1ec5f94284d1de09b"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-057-orange-revealing-attack.webp",
+      "bytes": 4312496,
+      "sha256": "92f62a4232a4b3c8e585ac46f44ae188819fd4091837fa630a80c4b6684ba458"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-058-orange-revenge-death-ball.webp",
+      "bytes": 4724944,
+      "sha256": "b3e8de1bfcabadb5e4723fd65b1b84caa5e74661a930e93a94248e5c37ff187e"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-059-orange-scolding.webp",
+      "bytes": 4382712,
+      "sha256": "7c53d1a62c7c55f5a6919499ee6d848f07ae2626353f68e07c4f1eb8dd8444c1"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-060-orange-soaring-evasion.webp",
+      "bytes": 3918058,
+      "sha256": "b374bd422b765a563d7b1fe61f7b58a4829b0a60ea37aeb3f2b08bcdb55817b3"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-061-orange-stomach-slam.webp",
+      "bytes": 4597976,
+      "sha256": "5c1ed18971a7e92ea3a8d56105b5f22474f809b3bf40dbb5c8bc146dadebad09"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-062-orange-warm-up-drill.webp",
+      "bytes": 4687202,
+      "sha256": "1bfae396d2d6d605d5b69800270455bcfe4e6f50238b2f1beb9410a7a71a2cbe"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-063-orange-wrist-interception.webp",
+      "bytes": 4481524,
+      "sha256": "b1dba4ec0b01034a9b5bd4bb057db39e8ac2cca2f6dc525d487889e91dbd4d89"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-064-pan-s-anger-strike.webp",
+      "bytes": 4207894,
+      "sha256": "4fb0fa2f95fa14c17b35e0adaa53ec2a5e4b0ce8fd37d763a81f99c87bff40c4"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-065-pan-s-spirit-attack.webp",
+      "bytes": 4539506,
+      "sha256": "e2c89e6fdc3a430491f9b2c1920f6ff07933e1613617902f5c866ec087bf6761"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-066-red-aerial-glide.webp",
+      "bytes": 4910874,
+      "sha256": "02626d1d45f58d1a00c0be7e3c51ce74f88d5131447d2e0cb12da12516aaef26"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-067-red-blindside.webp",
+      "bytes": 4528174,
+      "sha256": "6e7c12be175cdca380d04179a4bb7bb3f091eb87f4c47e3cec79e4d626b6fe2c"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-068-red-crash.webp",
+      "bytes": 4865808,
+      "sha256": "d7460636e71254b39eb719d392ba3dd60db5584877feea934a6aeba8fbc4f8b6"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-069-red-crippler.webp",
+      "bytes": 5105034,
+      "sha256": "dc795cc78c42df45ecda9d7b58cf390d9fa6bddbd29af1652581cc1d1f06c716"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-070-red-earth-shatter.webp",
+      "bytes": 4829840,
+      "sha256": "91d5a3698a7716e94488d9690122e4b44d31b5357416aa64d25219b277e63ef8"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-071-red-erratic-flutter.webp",
+      "bytes": 4618486,
+      "sha256": "3d3030b8a5c5dce3953c54225148d79a11e106a7fb5ce5ab344934a8e8f1fa90"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-072-red-headbutt.webp",
+      "bytes": 4911478,
+      "sha256": "28b0935e02c6061754708d376c319e9de1040899393bb3df15126a0110dc0ab5"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-073-red-hypersonic-knockout.webp",
+      "bytes": 4551292,
+      "sha256": "23d85c96345c45ab5f52fad04aa0afcdc17e862782e171916b7bcc3e8bc8b8f3"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-074-red-mix-up.webp",
+      "bytes": 4780558,
+      "sha256": "c9e099cd8571bbbb28ce34215fb582b38d7a7418ad46b7311edae81e02b9277d"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-075-red-perfection.webp",
+      "bytes": 4756580,
+      "sha256": "59a66d7f70645b20f6f17701ef8f6f580b5f50f5b0d9698c6529942d3c18e2a2"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-076-red-stout-restraint.webp",
+      "bytes": 4473932,
+      "sha256": "695ed1899b7eb33fed924ec17b7bf246c22ee3d7968ed7688da99188b8a2cf5a"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-077-red-strength-squeeze.webp",
+      "bytes": 4670510,
+      "sha256": "2bd09069abd0adbbca772a6cea98a72a257be6e7ecc6cabf2bea11b6e30ca610"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-078-red-surprise-launch.webp",
+      "bytes": 4605792,
+      "sha256": "0e4f7ea1f08d44c356f0459c3e377be1b9c620a55252e1f3f7b73548380da1b8"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-079-saiyan-anchored-clamp.webp",
+      "bytes": 4951230,
+      "sha256": "9d9c0d85fe7cc18a12cd2da8cf641eea3744e3646887e7b547655e8b482bd49f"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-080-saiyan-arrogant-snare.webp",
+      "bytes": 4402700,
+      "sha256": "680033bac280d6620a5c75ac1b21fb0edc99da3fb218f9994b3ec8efd594df6b"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-081-saiyan-braced-resistance.webp",
+      "bytes": 4097918,
+      "sha256": "ba95f0a17ce2e758c3eba6761bb7f9877393d403d1cfc7bef746b043a968c5f5"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-082-saiyan-choke-hold.webp",
+      "bytes": 4599830,
+      "sha256": "43123d4ead33c8f2ddcdb0fc4f8b8634478dc9bb12447ec0756ce98d66040cbe"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-083-saiyan-cross-punch.webp",
+      "bytes": 4613398,
+      "sha256": "99fb20a61a4a6876ec12beb2c342fd4f440bfaab977213bc69d1f69d0a91ccd1"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-084-saiyan-elbow-slam.webp",
+      "bytes": 4483110,
+      "sha256": "20c7b9c6166b67e87e0470ac3ae63ed540451f5eac216b20a26d8363274df991"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-085-saiyan-flawless-snatch.webp",
+      "bytes": 5234314,
+      "sha256": "23e78d24b5158019a66d51ad022ffa6194101fd32376b75838cc9a8937187348"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-086-saiyan-fly-swat.webp",
+      "bytes": 4575352,
+      "sha256": "eb40b384d123ac1698f813a348a0f8926059b420af85731529bfea958c30ae82"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-087-saiyan-headbutt.webp",
+      "bytes": 5045576,
+      "sha256": "0e211cf047ba9afe55fedd6d97766e05b911a6c6967d0da1e0dccae5834ec0dc"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-088-saiyan-love.webp",
+      "bytes": 4616904,
+      "sha256": "f29a093bda980f9e12a776f22bef51e01a5ecf29842e1894a58c7ee99c3a924c"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-089-saiyan-sole-stop.webp",
+      "bytes": 4648236,
+      "sha256": "6734873ada5138874dd62bb9b34b2a8cb5186593f8ea492d94c2cf4cb4489534"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-090-saiyan-space-nova.webp",
+      "bytes": 4765500,
+      "sha256": "703704194a8b97f80a11c8f86c4c47fd302441a08b4161809f2ad020107457ec"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-091-saiyan-stomp.webp",
+      "bytes": 5082490,
+      "sha256": "5c47808e27ccb16c389cab64fc96b4a5e6e75492a828e0acea1d47e681193b2d"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-092-saiyan-weighted-lunge.webp",
+      "bytes": 4577358,
+      "sha256": "a1b22e6ddfdd0bb7b93859ebd4a3d2dfb2ac17479be4ef5c4e2c8a124db3e2be"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-093-strengthened-ki-drill.webp",
+      "bytes": 5391510,
+      "sha256": "95e64dc86a21b0715d77c1559cdb67078764e0bc9ebe32d6ef8b3fe027251fec"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-094-super-saiyans-unite.webp",
+      "bytes": 5175846,
+      "sha256": "2c8d54490c3fb3f9723ac6bd7ba17a19341c65b80905cb854e6d53fd00c38101"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-095-trunks-flying-uppercut.webp",
+      "bytes": 4520058,
+      "sha256": "26355f7b5203662f2b571e123cb9c781a8b8d8d6f20e73d91aaca3641561e243"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-096-trunks-horizontal-encounter.webp",
+      "bytes": 5011794,
+      "sha256": "d3ae7b1ccfc621bb37fff38e3de29ea7b1b9e9df5ba90586d1d54171991b87d3"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-097-uub-s-blitz.webp",
+      "bytes": 4248750,
+      "sha256": "49eb4cf40f166aec535667b48c34c633210db631e27a9284f2cfc7ca2b61d36f"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-098-uub-s-finger-blast.webp",
+      "bytes": 4679454,
+      "sha256": "728250f08cf440d5d29c63fe6c68ca5aa5259e4dcfadf03b60b80cd441558edd"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-099-uub-s-majin-focus.webp",
+      "bytes": 4674266,
+      "sha256": "a99603c63cd6298e51b3bd376d75ea8efca552dfdc1972271f6beb3bb0c6deee"
+    },
+    {
+      "name": "Baby-Saga-051-100/downloads/baby-100-wink-wink-nudge-nudge.webp",
+      "bytes": 3930662,
+      "sha256": "3263608955b672c9c4a90926b3bbc109989afe2d22bfc33b4d243a572c07efef"
+    },
+    {
+      "name": "Baby-Saga-051-100/gt-backers.json",
+      "bytes": 6628,
+      "sha256": "2ab900d5f1676a1b17c9cc8860bb6d6c644ea7ebca9f577fb576cf84055d4408"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+      "bytes": 1227451,
+      "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "bytes": 3144450,
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/Baby-Saga-Set-Emblem.png",
+      "bytes": 1117981,
+      "sha256": "ed28af5bcdf4edb4ce44d4d18b6850ba9ab728684b6bfacdd488e8a222c2b342"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "bytes": 98108,
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-051.png",
+      "bytes": 3192890,
+      "sha256": "0a4bd67697a6cb7eb732a2b35b7a5ca4f638e821141a129feea5ef44288bb11e"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-052.png",
+      "bytes": 2802955,
+      "sha256": "3b9a2011fdae8f4170697a775f25f5415e065e603266ae2b4c921a6d99d717fa"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-053.png",
+      "bytes": 2840390,
+      "sha256": "98939f555bf65d05dd1aff0bf0f0ad514d757623a24b6173da44bfa501465b87"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-054.png",
+      "bytes": 2806803,
+      "sha256": "565a1243453fe18802045ffab15332ad4d6543d75c31fea339fa2517938f04a2"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-055.png",
+      "bytes": 2645920,
+      "sha256": "19e5564aabbd31995d897001cd624ecc4b6631c7cbe915f4be3f3e3cae5aba50"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-056.png",
+      "bytes": 2876376,
+      "sha256": "d14202c67b5baf9f40c88f000bf187e2611a2fe316d3e833426b2bb487e417ec"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-057.png",
+      "bytes": 2513624,
+      "sha256": "4afbff5e0f874f06d25555a7fe447386587d921ceda631dc51e99920398cd83a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-058.png",
+      "bytes": 3008657,
+      "sha256": "24b22d24ad68900051ebb2e73349f579ae83efc714ae8cc0f81f5b004508b2ad"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-059.png",
+      "bytes": 2825571,
+      "sha256": "8f979ab077f0ba217f3bdc3660a163d02ce22cedf37b154bc938c78e3d1333a0"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-060.png",
+      "bytes": 2236988,
+      "sha256": "d1836d4bf239301f941a48f6148116e0c40b137f39f89bc0abd344e1c1f04960"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-061.png",
+      "bytes": 2853967,
+      "sha256": "552e61505de9f4466af9c19dbcd8cc3857886fb1582ff569fadb7b441db6512a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-062.png",
+      "bytes": 2868930,
+      "sha256": "e0d62e875edd5ce904874e841467cfcfba0561c9e96c73a9149ecaf104528de9"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-063.png",
+      "bytes": 2798591,
+      "sha256": "8f45047f6bdc4887904463cd9c592aa2c96d644519e4caba72b1c1a5093f81dd"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-064.png",
+      "bytes": 2407810,
+      "sha256": "c9a689eae54be6cf2d61dcd43fc9f923ab42927f9a20a38428c9dc2ba70b447b"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-065.png",
+      "bytes": 2845565,
+      "sha256": "4ec4a3d27e36bb35c0c62a6e77b83faaa9b88a9068dbbad707467be66ab02c0f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-066.png",
+      "bytes": 3546788,
+      "sha256": "d98c6fb5eeedd95cf69ebbcbd41e42b8de3bb0ca37b1191996f3eadd564c27cb"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-067.png",
+      "bytes": 2675726,
+      "sha256": "69f73f4e74e8e9bcbc5a4ea5630b0b075c7d2c36325025c7d9529c0d59274b51"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-068.png",
+      "bytes": 3122278,
+      "sha256": "a703dcfd8c2e9df3d2e0011efefe54fe0faec86fdb944ccbe2d135eadad184bd"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-069.png",
+      "bytes": 3316379,
+      "sha256": "0a243396586d4e56d594ba3fbf92e9044f9b66a934c989508b502e65b17b7f2f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-070.png",
+      "bytes": 2966087,
+      "sha256": "cc149cd979dde28ba41c5f00debf9f911ad76bc72b44a3e936ac30f510543ee8"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-071.png",
+      "bytes": 2821087,
+      "sha256": "15e87f07672ffc5b4f1f85cf51418cdd18f3a2aa56a0d122905610db59843013"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-072.png",
+      "bytes": 3270334,
+      "sha256": "fffb3a4490e74297f66938811c442815f783acaf7f07b06375edac1b51433800"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-073.png",
+      "bytes": 2824870,
+      "sha256": "a03d25ff7065bc949e827ad1733fea9865a843cd09336002d4dd8c153070395a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-074.png",
+      "bytes": 3089490,
+      "sha256": "7ef86168cd4d82b513a0f236cae480feb5406ddff07d671ad2c9b773acbc76ce"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-075.png",
+      "bytes": 3247281,
+      "sha256": "fa40f3f22a3624ad403d9c0b08a49b457475e67f957e6318e511366e05066d43"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-076.png",
+      "bytes": 2632513,
+      "sha256": "a00dd9beb9be63c7619c83436c73847950541c642e69764acef3f60a86d5cbf9"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-077.png",
+      "bytes": 2846016,
+      "sha256": "2b12e14222525ba6f67c8b88a0775b5da188b4bfb07b8cd0d44c93d3a05009b3"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-078.png",
+      "bytes": 2800213,
+      "sha256": "54cdf0f7521ef8e3015bcdb2e63463e6d03d68507dd0a0710fae0e917b1b977f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-079.png",
+      "bytes": 3369691,
+      "sha256": "5739dffa6153e146ba6c5c227e25d69a09c9104fac44481dd752918f7d156857"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-080.png",
+      "bytes": 2685118,
+      "sha256": "6fe451cc976a43dadd789042338ab4c632ea309baa5e6dd413b9e6e988caad7d"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-081.png",
+      "bytes": 2350809,
+      "sha256": "b5eed4e861c77fdd926dd4fd33434ff1da3c6ce79d90b93a116196e267ca5632"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-082.png",
+      "bytes": 2918198,
+      "sha256": "cf57f1d1a14d044679c5e151d865a2c706cf3976d3864f15959602730a4d405a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-083.png",
+      "bytes": 2920973,
+      "sha256": "bb6d91dcbe203fed11a2c0fa9f441be64b401fc6a61ae3e90ad5d7e683a137cd"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-084.png",
+      "bytes": 2774525,
+      "sha256": "0576041b65421c8268af8149fc75e4f4e4509ac8adc3b05f208a109c4cab1aef"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-085.png",
+      "bytes": 3759099,
+      "sha256": "af2bec6162ddc3a0b2e031bee990f1ef82abe892d1e17f19508046cc1b852972"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-086.png",
+      "bytes": 2817142,
+      "sha256": "bcea24ebdb09caba45f2f336d2b37f271f1d8ab36bce0173c1c326ec04b5ce62"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-087.png",
+      "bytes": 3334503,
+      "sha256": "45adf24ee5fab6d7e7aa5acf817e9a5b95fe88f6ee45c5e82129326ea7dfd4f4"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-088.png",
+      "bytes": 2928443,
+      "sha256": "9626de38eced8d82a99097d90cf901d65345c20f3467e75efc3eafadc233aa2c"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-089.png",
+      "bytes": 2841975,
+      "sha256": "0c69c3b86af1154a27eb4af1c5531fbc4c3cac4ab29e93a1da00afa7090a7f20"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-090.png",
+      "bytes": 3123629,
+      "sha256": "2792f0aa88febde7ff6e9f8e2a6823ee8e65605d8b43633cf98aaffad2a10e0c"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-091.png",
+      "bytes": 3496268,
+      "sha256": "c54fcccea9d0cb3f2c5eb96633d3cc552b91d2d96b5c6a7e2585cf2fe1aa8b75"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-092.png",
+      "bytes": 2956943,
+      "sha256": "25a4a4591fe5b234855c0cce0b92092cec048c9ae099bd14dcb12987181ca0cf"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-093.png",
+      "bytes": 3854647,
+      "sha256": "9d1adea0fc0760e996dbdc84d7d6eeeaff21d9da940414f71b8c7ce1e283f2a2"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-094.png",
+      "bytes": 3576176,
+      "sha256": "621f0eca8c8b89f71eefebbae68ba8b075ffff5dbd23914927241a3a0048ba9a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-095.png",
+      "bytes": 2650438,
+      "sha256": "47d6bdcd190cdd168ca34c4867caccfb9dffe62677224db635f12af3ab1148e6"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-096.png",
+      "bytes": 3561546,
+      "sha256": "c8d5d4fde2f4b0bdcfc4eae7e070ac50e0cae6b1ddc0e35f16acc38269ca9457"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-097.png",
+      "bytes": 2592173,
+      "sha256": "d9bb32b5d39b60cc4f2c6b386252d57662cb5173a201e9b450dae7ea8aaaa938"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-098.png",
+      "bytes": 3109276,
+      "sha256": "6d637e1f708424a1b198a6e095c3396dab0fceb6a853f2597740bb1cd4a51748"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-099.png",
+      "bytes": 2908185,
+      "sha256": "04ea01c68485876039ea9262064bb79d0e05f78b59a79acd2fb05b09bd7fcff4"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/art-100.png",
+      "bytes": 2165450,
+      "sha256": "359c9c167a77b1619657b08039126bd86042f536669eb493c939b65c1afc98a7"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "bytes": 2701711,
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/emblem-approval.json",
+      "bytes": 1185,
+      "sha256": "508137196d60f2500f67cc46b5cde8a9383f09c54549c51ab9cffbe57fde5225"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "bytes": 2199819,
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/power-icons/constant-power.svg",
+      "bytes": 1385,
+      "sha256": "58db2f79c4f6b67e23fb5239f798acd4c85a5bdce192e0b81e71162b01feddc8"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/ally.svg",
+      "bytes": 974,
+      "sha256": "7197547e22eb1e8e880ac7d7167f125a81293d5b640c9d0c428857ccf8e80218"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/battleground.svg",
+      "bytes": 4985,
+      "sha256": "ca73ca32bf6cb932c68e30883202618b2b3ea03f2866e6d44367b22e74ccdc6c"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/dragon-ball.svg",
+      "bytes": 4451,
+      "sha256": "1e7073d8734f4bdd20b15f9e090efedcce00bb6d44cb4113269da3559ec9b7bb"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/drill.svg",
+      "bytes": 1768,
+      "sha256": "d708db14da1b352383e64c21d98c3241ec9efe3c94608fadc3a466063990545c"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/energy-combat.svg",
+      "bytes": 5075,
+      "sha256": "53be7ccbaafa23fe3921c1725457ef2fe05ab6cfc82347dfdd3cd4786a182f32"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/event.svg",
+      "bytes": 1097,
+      "sha256": "df97b103156ca515c05752ad5c90bc46ce234b015640015dc6136ee988027953"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/hero-personality.svg",
+      "bytes": 5856,
+      "sha256": "5e09669c4898c705b550d1b12f782d6fa853cb2ab78dc8f4ac2d9c7f85fe44b6"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/hero.svg",
+      "bytes": 2154,
+      "sha256": "0af7e5abc86dfdb36a7ccc27a9b755fa10e84b7b3eee665d863926d9f721b9f3"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/location.svg",
+      "bytes": 3685,
+      "sha256": "e15711bf1bd57d15134a7feabd659810a3af8bbd7525c547c2e8b94bc90de78f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/manifest.json",
+      "bytes": 5520,
+      "sha256": "6cdd9e17946ff46bcd44c72be75e291f2e1ce3b4e6667f7e5fee39ab5b1dd76a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/mastery.svg",
+      "bytes": 2741,
+      "sha256": "75bf32fc0299e5b0a8a7d8af2b8e673898c993b440a2732a6dce86185738c6d3"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/physical-combat.svg",
+      "bytes": 6174,
+      "sha256": "7e8d83ee2ceb7baf14aea9621db2a035b7526c4cb031eccd964e815bbf2c4f35"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/sensei.svg",
+      "bytes": 3171,
+      "sha256": "ca36d6f404a8d6f5940bc848de85baffa029473b90dcb9bbccd6d7c8de88d66f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/setup.svg",
+      "bytes": 2779,
+      "sha256": "23a6e9ab060f491588a14a61b1e5de1487959e6db95c874f96ecec9db5a8b1ea"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/villain-personality.svg",
+      "bytes": 4902,
+      "sha256": "4dfb71c535a0149a4c25a6220edb66f1d1a73a84c5c1d34ac9dd957066b7f14f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/categories/villain.svg",
+      "bytes": 1199,
+      "sha256": "a4e1b160f23a0a795606aadefbd23bab928d3c94eb1ce7351eba1ce1e45a18b9"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/assets/text/personality-levels.json",
+      "bytes": 3679,
+      "sha256": "e995bc5403470fc59101364719ac0410c0d16ec7a20c1482e4f2ebadf47fb990"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/backers/baby-064-pan-s-anger-strike.json",
+      "bytes": 117401,
+      "sha256": "7298de5f30494d4e29c1311e654ffb8336f8f9732ee9bb42b9da670368e608c5"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/backers/baby-065-pan-s-spirit-attack.json",
+      "bytes": 133604,
+      "sha256": "ac1c72baeaebcf5e5f52d9e781d4df085f78a043e7d800ccdb3ce5614a47b760"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/backers/baby-095-trunks-flying-uppercut.json",
+      "bytes": 70731,
+      "sha256": "987d2255ca969aa79c4f0f6aeac44a9c3e3288279175f67a73969b3859d092e8"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/backers/baby-096-trunks-horizontal-encounter.json",
+      "bytes": 154227,
+      "sha256": "37ec17b7cc886cb13e019bc6d5b5290d464ad092599f5dabc2d00451589fb5b6"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/backers/baby-097-uub-s-blitz.json",
+      "bytes": 155861,
+      "sha256": "b13c20c332af8e07130eaad97ff604771b16c321d7635c94d06e7ebf8ea851a3"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/backers/baby-098-uub-s-finger-blast.json",
+      "bytes": 167924,
+      "sha256": "62e3e46e677991ef600eb96318559813534f3046fb196ea473577a4649cfec29"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/backers/baby-099-uub-s-majin-focus.json",
+      "bytes": 78938,
+      "sha256": "ce735796d21e7bb191067cc4ba7bc0b28e7144a031d5c6d1f013146ff9ad1bf1"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/build_backers.py",
+      "bytes": 2900,
+      "sha256": "6f5134162567663162d2edf572696a071e81fef2b88f92b8ae91d0d02f80e5f6"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/build_cards.py",
+      "bytes": 6982,
+      "sha256": "b57c186fc0f5b061b29b931dd36e4bb2c66ac86f37419b370abb21cf6419a3b6"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/donors/Freestyle-Backer.svg",
+      "bytes": 96914,
+      "sha256": "e7464222679f7d4583c24bb4fbe7b8f469419214821695956ff717548f585b18"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/donors/Freestyle.svg",
+      "bytes": 56069,
+      "sha256": "208a82b7ef2ddfef756a69d9a3d3c54a97bf012275254035a2e895a080c4deff"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/donors/Orange.svg",
+      "bytes": 60618,
+      "sha256": "4448ae3e7b62628f63e3c66a0aaf21fe979696422e0179ae852e9040acbda27d"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/donors/Red.svg",
+      "bytes": 129878,
+      "sha256": "c16bffef3dd8a0b7688dd7b69c9197491f5b0d36bb258844f6a002fbe29c0e09"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/donors/Saiyan.svg",
+      "bytes": 57718,
+      "sha256": "db1e7462d6f473050b3d9cd0ad8790868211568686b06ba4915682a3543f2fad"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/fonts/BarlowCondensed-Bold.ttf",
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/fonts/BarlowCondensed-OFL.txt",
+      "bytes": 4378,
+      "sha256": "f15bcb147f45ca7edb47109f4a887a3eecd09d29fc251f3fbb2d748b32abdaa2"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/fonts/Michroma-OFL.txt",
+      "bytes": 4396,
+      "sha256": "794cd6af4f25094b76d08f6324ced0f2e860742771c261dfe6612f5f95d73dbd"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/fonts/Michroma-Regular.ttf",
+      "bytes": 64344,
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/fonts/Teko-OFL.txt",
+      "bytes": 4384,
+      "sha256": "87373a80b1915a60ddb8386983b57c403c210c3bfa29742eeccf88f9cd27b5ea"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/fonts/Teko-SemiBold.ttf",
+      "bytes": 173812,
+      "sha256": "c6e312589232623060ab3d55b86d2b2978c5f5af958e96781acaf0f7043bc9b3"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-051-orange-blurred-movement.svg",
+      "bytes": 288221,
+      "sha256": "aab5eac925fd55ced6bfa44e7f929c51628aa5de51765c0526e5a8b14d736144"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-052-orange-distortion.svg",
+      "bytes": 185671,
+      "sha256": "0c3d3877e2af1ac0c416e3c31428f59d899466058705c0f74d920abff76fd962"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-053-orange-dogfight.svg",
+      "bytes": 215079,
+      "sha256": "76732ced0af5b52f823fb7d6c25d5dec24360d9306e7d2ce8c5a3de8aac89cdc"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-054-orange-drift.svg",
+      "bytes": 151211,
+      "sha256": "b42350c4cff107f54fd0f9a20c169f6d682bef5ab7a79c888debb36aeb1dd7b8"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-055-orange-ducking-resistance.svg",
+      "bytes": 103951,
+      "sha256": "b113f3bf0d857679b6daf74368c41e54900d3f8a97be74c364adb7491c8f804e"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-056-orange-hand-lock.svg",
+      "bytes": 161185,
+      "sha256": "c214c4ab6bf26b4e03b1a7c19ab473fe98f1663d534314072019cf84c5fb5bb7"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-057-orange-revealing-attack.svg",
+      "bytes": 128121,
+      "sha256": "8a276543bf0ce9fd349601c435bc1bdb91f12431b1c1f8a8acf5c95c433e7e33"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-058-orange-revenge-death-ball.svg",
+      "bytes": 197967,
+      "sha256": "20cfeb3416807aba43142694ec666766e9b5e62668736670d77b49eba17a5c2f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-059-orange-scolding.svg",
+      "bytes": 169814,
+      "sha256": "ae7e208528a7c754f2712cf4a64bcedba8d9324c7c2747d3b7eed1716a4be9f8"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-060-orange-soaring-evasion.svg",
+      "bytes": 184227,
+      "sha256": "70dec8f4f74b567dd41426d02e95165814a3c3aff690c9144f40116bbd78230f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-061-orange-stomach-slam.svg",
+      "bytes": 110086,
+      "sha256": "afc0a85379bbd6d58e06afd53ade0e71a97cdae70b44be9d8e211d9083c924dc"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-062-orange-warm-up-drill.svg",
+      "bytes": 101288,
+      "sha256": "39286fa5ca2e1962123d713d69806a71314299eb02b29dc987d07819ad7b49b0"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-063-orange-wrist-interception.svg",
+      "bytes": 194748,
+      "sha256": "f3511f860741f998c05c637e387ecadddba4ed953aca856e8447b762299cad30"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-064-pan-s-anger-strike.svg",
+      "bytes": 206964,
+      "sha256": "ab3af8256a412bad92fef9d2847ad0f1794a83fd6cd7c5825df47a2d28eaf252"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-065-pan-s-spirit-attack.svg",
+      "bytes": 233410,
+      "sha256": "05e6db1a6aae8294c4796ac15279f3a25df62d5fbf0a271bfaa37f22ad6ea541"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-066-red-aerial-glide.svg",
+      "bytes": 213652,
+      "sha256": "4215770a9bf379ceeaf626ca22aff077d1f4b0cef11d720e8adff9de7e86b901"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-067-red-blindside.svg",
+      "bytes": 179172,
+      "sha256": "07963473c68d7999aae2673e2f581cd1d6829681b4b8285e9c6bca18a6ee59c8"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-068-red-crash.svg",
+      "bytes": 281895,
+      "sha256": "2d5c30506ce59af195da956cf82cbf7ede3b264841b75c79f46630ca267debab"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-069-red-crippler.svg",
+      "bytes": 249175,
+      "sha256": "eb7ac8d0a984353b90d7111a90bc0e36942824b4e7cdfacafb4324fb9f02c1ad"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-070-red-earth-shatter.svg",
+      "bytes": 177260,
+      "sha256": "7ed70f6108ec0aee0c229802568622fdb881878d3521a1e582a52b78093494ff"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-071-red-erratic-flutter.svg",
+      "bytes": 264291,
+      "sha256": "c446418a6de80644ea246cfcae81c10534345b918041eb6420fac478ccacb475"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-072-red-headbutt.svg",
+      "bytes": 232921,
+      "sha256": "03e1421aa5900b8431bd850c21043a86bdd5aa6584beb9b52c712ced92f3bacc"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-073-red-hypersonic-knockout.svg",
+      "bytes": 319994,
+      "sha256": "00c49b7fb3d1a082d1b452b39dae6c43845fb7e64b018f03290bce45a39775c9"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-074-red-mix-up.svg",
+      "bytes": 215533,
+      "sha256": "55121fdd9e93c69716540d5dce65845e52acd45d8c7f3c5e4b2ceb11bdb85434"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-075-red-perfection.svg",
+      "bytes": 266794,
+      "sha256": "e91077e7eff6e5cff7d65d25101e9f9f0386ecde79889377af7509a649d1cb31"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-076-red-stout-restraint.svg",
+      "bytes": 270761,
+      "sha256": "77a2a406e3acbe8b437ece12487bf964b38c3384bee8656cdcfe0be6a8c7ec18"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-077-red-strength-squeeze.svg",
+      "bytes": 194428,
+      "sha256": "894d0daae05ba5ebb380a702c59360716627de488bd81f734b925f5f887d3233"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-078-red-surprise-launch.svg",
+      "bytes": 197986,
+      "sha256": "51b00c9b6e50894d7a1aaf142ccb8000ce9cd51d6fd6522c979186e01d92fb6a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-079-saiyan-anchored-clamp.svg",
+      "bytes": 213885,
+      "sha256": "3cd4b1f55ef119b5092371cd82764bafc5c16ac43738725fa676359ba9635d3b"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-080-saiyan-arrogant-snare.svg",
+      "bytes": 172649,
+      "sha256": "96d4b578869d76eac8a5e6812ef8cb6c927447372f9ca18b074a1cdca8a14082"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-081-saiyan-braced-resistance.svg",
+      "bytes": 114345,
+      "sha256": "d664198f64a20be394effda61b090573dfa1bc7b12b0c3d9868d32122e81ef0a"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-082-saiyan-choke-hold.svg",
+      "bytes": 160212,
+      "sha256": "786e6124ae70d59bdef039ba93f4f66a6f3fc05220ab2ad8c4441e374ec89185"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-083-saiyan-cross-punch.svg",
+      "bytes": 184239,
+      "sha256": "68a79f47d02e3e791b06ecfad3ea0bae695892867316665bf1e9d72382f012f8"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-084-saiyan-elbow-slam.svg",
+      "bytes": 256708,
+      "sha256": "fb63faa75725cf071fc80f31628d897fdd886451fbd91ca66165ea828dfaa262"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-085-saiyan-flawless-snatch.svg",
+      "bytes": 184259,
+      "sha256": "5f1115c5236bdee2399b15ac2630988311e340095be1d73fb4c849ec519288b7"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-086-saiyan-fly-swat.svg",
+      "bytes": 210420,
+      "sha256": "f291f6ae8ce83852a33ad4916114fdf90c9c5c9130759a093c5c7ca6d9731139"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-087-saiyan-headbutt.svg",
+      "bytes": 166467,
+      "sha256": "b4ee8fdc694e64e7c8c59a0b16cef7d67f561085a54a34591788d6b05e9ce1e0"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-088-saiyan-love.svg",
+      "bytes": 147909,
+      "sha256": "5bdb0120df7d8ed01f1790babf08349cb24bd498be456b8e0c4dc1423d9cbef9"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-089-saiyan-sole-stop.svg",
+      "bytes": 128866,
+      "sha256": "65f3e3a558e1c874233d0478dc9d594c42e7e3079ff92f226e101cd0e8cb6c48"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-090-saiyan-space-nova.svg",
+      "bytes": 127198,
+      "sha256": "068874b6b0e5fa2ab30926a94a0026e0859e7f67718ab8a623187af16b62fe5c"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-091-saiyan-stomp.svg",
+      "bytes": 129172,
+      "sha256": "2c8d21230584efea289c707e4895a636271cc195ca9684b4f66e39bc19175785"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-092-saiyan-weighted-lunge.svg",
+      "bytes": 279535,
+      "sha256": "77e21ea5bfcc1af09bba4c0b73de6ce27a2b139bd2e6657372dd90a4405e7462"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-093-strengthened-ki-drill.svg",
+      "bytes": 122155,
+      "sha256": "e5d7457dcb7b1a3798db78687af64c05487c271eee24512ee56891ded5d50d50"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-094-super-saiyans-unite.svg",
+      "bytes": 150853,
+      "sha256": "c5269e98999a1d898c50e50a1cc4a4f06294d3cf05ed63b9610b337c1bc9eda5"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-095-trunks-flying-uppercut.svg",
+      "bytes": 151585,
+      "sha256": "b3cc0bd6e12b99c9e6ff83463c21d177b694ea457b46ed80c03f1bc1318a5a13"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-096-trunks-horizontal-encounter.svg",
+      "bytes": 262788,
+      "sha256": "d4f5293fb09b67cb30e264e547e9cc106b7656317a29da991ab238168f3f8d90"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-097-uub-s-blitz.svg",
+      "bytes": 255303,
+      "sha256": "84a8ba6c49cec1e5114c9f8a7380ac108e01d99a0f23eb6d0c68c6401b98bd54"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-098-uub-s-finger-blast.svg",
+      "bytes": 268036,
+      "sha256": "60c310765c683bef3a2dc74bfc905856a70e8eb27ddf30e17d2c8b1f5e4cb233"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-099-uub-s-majin-focus.svg",
+      "bytes": 164611,
+      "sha256": "3beee0ef391a0ee278e8c6e0ad37f0eeae21c2dd76ba34d59e472faa9f50d18f"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/masters/baby-100-wink-wink-nudge-nudge.svg",
+      "bytes": 211388,
+      "sha256": "737944089265cbf03a6e11a1ff4844bc26ce1c41f66fab61b782e71c07fb0aa3"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/native_helpers.py",
+      "bytes": 5820,
+      "sha256": "dc6fc46ce342f10f62620e8be62cfb10e7030b4445c78c9269822e478df19173"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/align_power_icon.py",
+      "bytes": 7385,
+      "sha256": "f81dae1265a6ac2baf0a0819b092aae5d7aa039801da4f6c646a1c51553a0744"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/extract-components.py",
+      "bytes": 4301,
+      "sha256": "ac5b3e7e10de9d9f51f8f16ffa593354fdf219c9c0acbea8ca4813f8c1af3ea9"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/footer_spacing.py",
+      "bytes": 3444,
+      "sha256": "ce94cf7af8fe4be60f87cb4b1d9f1ec43825dbcfb1dbf3f8a8d90ba745a03d36"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/middle_label_v3.py",
+      "bytes": 2832,
+      "sha256": "4b379235bd1bd6b16ed565dba76c1cf03aba13593916630fa61827da4d18fcae"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/personality_levels.py",
+      "bytes": 1188,
+      "sha256": "5f91e8e4ca862e03187b12247430013ea752b0112bffe76772c2d1b68235be16"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/power_icons.py",
+      "bytes": 3039,
+      "sha256": "030feb6b0e3ee9a225a9cc60ebeb8bfc12eebc37f217f5b3eac262e982b24df6"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/text_layout_v3.py",
+      "bytes": 2878,
+      "sha256": "3c151edee1c34084628e3daf1af1aae560351b117770ef0408c245848029cb16"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/text_v3.py",
+      "bytes": 1837,
+      "sha256": "ecbb0354be817e46a578807dc5c3fd3838815848669d213bf32994a42c4a03a0"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/title_fit_v3.py",
+      "bytes": 2870,
+      "sha256": "fd1c1629562ad87a7d35a97390a4a3842a8a81433b6a810315188b3f968b7d34"
+    },
+    {
+      "name": "Baby-Saga-051-100/native/scripts/title_width_v3.py",
+      "bytes": 3785,
+      "sha256": "c063d91931bce7d9ce214dfda1aa0d9dc915289805ec6f59b1841a34a59dff3f"
+    },
+    {
+      "name": "Baby-Saga-051-100/new-cards.json",
+      "bytes": 90390,
+      "sha256": "5b72c443b2964b3c1f07fc07ed4debe20d481b27d48a2b866aa9ff00a76459fe"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/051.jpg",
+      "bytes": 34340,
+      "sha256": "732f3e8a163befe67f285058a8374e149f61d6546d9045941fe1a074fda855d4"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/052.jpg",
+      "bytes": 25722,
+      "sha256": "ce653a8a6bb10ac86d60734e367996b4d8629a3fab2b0c231a1915a27c9546b7"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/053.jpg",
+      "bytes": 33041,
+      "sha256": "c51c8a25a2d9753f3171f1d7c8cd0f964cf4addadd449e65dea4aff5a38a31a3"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/054.jpg",
+      "bytes": 27941,
+      "sha256": "baae09b7fe652351ab26a9e51e8da1caa1daaa39aaf3da82eb61251c07d4b51a"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/055.jpg",
+      "bytes": 29921,
+      "sha256": "5038e2519ff931035ae4218f325ab4ee34227be1b68517ec1f787da5c7e409ed"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/056.jpg",
+      "bytes": 31967,
+      "sha256": "797f5d001f2807ad2829c39dc76f6e8d826e1c25fac32864c83375ac1ad0e4a4"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/057.jpg",
+      "bytes": 27895,
+      "sha256": "67bef8cea2b63d9449431266005793259617a8d964dc9df5c73389dcc285f00e"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/058.jpg",
+      "bytes": 31039,
+      "sha256": "bb94e9cc057b5704d80ab2855a83af66966814d5922e0f3849c4f388c514bfd0"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/059.jpg",
+      "bytes": 31341,
+      "sha256": "20c6f9fb9fed8e5c05a262caa94c9fe19c0bf57468dba5dabc1a7ed8dd96d5ec"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/060.jpg",
+      "bytes": 28855,
+      "sha256": "fa3246781086780258a793e8407d7e2275579d9f164331e2105da78fa57840e0"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/061.jpg",
+      "bytes": 30019,
+      "sha256": "1c5290bb764c5089ab83473a9d3c735bbee3eb60f80cae7d4b2da40262745425"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/062.jpg",
+      "bytes": 28917,
+      "sha256": "96380a7582c8e4d0354a327654e19f9fcf5aab6d972d4d21c760dd867f60c1a1"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/063.jpg",
+      "bytes": 32644,
+      "sha256": "81afd32cbd6e78ab229cf18eda5695b82a28b0af6180a6f26a058c2d5233d72a"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/064.jpg",
+      "bytes": 33262,
+      "sha256": "ed1a8fb9357a025e3cbd95186b6aa63f556a85fc96a69561122149b68f93e7da"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/065.jpg",
+      "bytes": 33926,
+      "sha256": "adab15c7b2a8e520ec9321e61e65041000ef0a37a10b6ad4b4613dc871b9cf91"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/066.jpg",
+      "bytes": 29164,
+      "sha256": "aff866b8a0f6cf937ec9266c083c27484e913758457c1b752b55f1521b9db17e"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/067.jpg",
+      "bytes": 26440,
+      "sha256": "e31e5fae60dbfebc49fdfd17ab85283e980237dfb08584e3c4cb6e572069e1e4"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/068.jpg",
+      "bytes": 32422,
+      "sha256": "110d36793124fb3d365e68d4e299252b0b9cb2ef2033c0254840a232170e9228"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/069.jpg",
+      "bytes": 30207,
+      "sha256": "79e4a13cb857ad98b94e37a520b07df011a218bcb5a89b97d42b9060c2653b9e"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/070.jpg",
+      "bytes": 28161,
+      "sha256": "28103d11601be8ae0d13f9a0e0a660a284806c09e6af64b89511b07a77f52fb6"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/071.jpg",
+      "bytes": 28983,
+      "sha256": "1f12121ead72f1d66dbf0560b7859cb34735830aba93de7372ed156be2e0c49a"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/072.jpg",
+      "bytes": 29499,
+      "sha256": "a357cf0a65500e0b26d28f1b98ce9782057ac92ebb62fb098d88f2cfd407b993"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/073.jpg",
+      "bytes": 34272,
+      "sha256": "4611f70e70eb5a75621dca909c553d02f8156f07e113d8c846d5c753cdf49b86"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/074.jpg",
+      "bytes": 30612,
+      "sha256": "f592cf05a83dbb0a58486d1aa1eb8fc0676ea3530f6bafa9e5c893f95fd4b8c2"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/075.jpg",
+      "bytes": 32996,
+      "sha256": "dbb970c3faa0d5e18feda7d189dc3466df3ea20a9d665edc7d3136ce6479b120"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/076.jpg",
+      "bytes": 30748,
+      "sha256": "32ac8897cd81ee6ea0138e7fe710542eb8b0e1d12a23202b1f19ff3c6d995222"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/077.jpg",
+      "bytes": 27553,
+      "sha256": "3de46c5a2635c554143cf737b6b3f296b3d2700d399e003eb78e4cb4c2f66c57"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/078.jpg",
+      "bytes": 26505,
+      "sha256": "5870dd38c12fb9a309991c74368c8236b0ce271f0861a6c30883d098c1c1e491"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/079.jpg",
+      "bytes": 33591,
+      "sha256": "502b14a13b6022ce9de6fc4eb799a80d78184cf2fd2ab744f003b178b1345e9c"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/080.jpg",
+      "bytes": 32005,
+      "sha256": "d4d11e147166c8a7c20e2b09d11fcb23d4128ab3f43c2f9e72248b351cc06f22"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/081.jpg",
+      "bytes": 28368,
+      "sha256": "f0ce372637afbbfdcc584d0eaad75d73efdbd570d0b2145c26e238619d043508"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/082.jpg",
+      "bytes": 30167,
+      "sha256": "caf356e5e73c72746211c0a6413bd6bc61f0a7dd3f7312d37603550e90185240"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/083.jpg",
+      "bytes": 30570,
+      "sha256": "615cc9d7831cec1cfc9ec7f5f9fbb1933fd2e6b1228037d927f1764bd1db7789"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/084.jpg",
+      "bytes": 33325,
+      "sha256": "572d79f766acba2f14c3d374d8a7cf2007d9c09d8bc8bc0d07201fd917304859"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/085.jpg",
+      "bytes": 32840,
+      "sha256": "6ffd4a50d8e03ee8f1c7f3c5dcc8769e643bde7848d02a30dd08a01fa9e6d040"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/086.jpg",
+      "bytes": 33283,
+      "sha256": "74a32c01fd386d1fa250fe5f1d670fd15d4b0b59fd5a41ca08c87cffb35bc924"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/087.jpg",
+      "bytes": 27037,
+      "sha256": "e81a14121870c9d84c742bb4ed2d6a91f38de5815f2d21d82b63cc312d5d0c42"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/088.jpg",
+      "bytes": 28219,
+      "sha256": "31c8f337c10a2af186d90b421c06e1cd4147e0f3bdeccc5d4164f8900c930fb3"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/089.jpg",
+      "bytes": 30846,
+      "sha256": "7b0ed71e830d10b95377f9436c736dfe47064daf74f9fb6808d6714b1d0dbc79"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/090.jpg",
+      "bytes": 26444,
+      "sha256": "684a7736bc28a335b4ce0b46e3f4ca04c5bab8f0581e235ff719bacfe99bc2a1"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/091.jpg",
+      "bytes": 29380,
+      "sha256": "b732c8f68b82d39ebc0fdf2b3c50969720fd77e38040b82feafa12af8e788979"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/092.jpg",
+      "bytes": 35359,
+      "sha256": "747e0e623207efe63f455bb5eea6b1199c0a09569f27d8e3ff5e98324548044b"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/093.jpg",
+      "bytes": 33227,
+      "sha256": "241e037df852edc0075a4af1ae75fb0343c2d771d7a14ca962fc3d8d8351546a"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/094.jpg",
+      "bytes": 30924,
+      "sha256": "6b8fc37b05ee44761e760bd5533588c76afe72914c8bad6eaa24e989e4ae1f17"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/095.jpg",
+      "bytes": 33119,
+      "sha256": "f6a812a2dd5d7bb654b9661852948e2ca5b80779a8e17f6efcc394ede6b9f3b0"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/096.jpg",
+      "bytes": 34903,
+      "sha256": "b4e634593c88fa48aa16d0cdc26206423b52e9aff4849d5c16cf76839cd74dd8"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/097.jpg",
+      "bytes": 35529,
+      "sha256": "1e712fb016f4e974f1214527f8131d81eeecbdadf19c8d741baf68b26226c59c"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/098.jpg",
+      "bytes": 33474,
+      "sha256": "f1919bd37bd045c0bc2d8f01ad177fee74ec7899e84077dbf8b9e5b0515a730a"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/099.jpg",
+      "bytes": 33774,
+      "sha256": "0ab101181c8ebfa78c145ceba7640839f5a4e416112b08bf92700bd5e9d6ccec"
+    },
+    {
+      "name": "Baby-Saga-051-100/originals/100.jpg",
+      "bytes": 32405,
+      "sha256": "5c53503855f4a59b42a37b0e509028cee3ebebba23567b830ce5ee60d1e9cb91"
+    },
+    {
+      "name": "Baby-Saga-051-100/package-manifest.json",
+      "bytes": 61678,
+      "sha256": "862a950acec5d3e813d84fc4173c3285b37cd2147500fea28078d915ca1b8232"
+    },
+    {
+      "name": "Baby-Saga-051-100/validation.json",
+      "bytes": 1324,
+      "sha256": "af03d6fef42ed0f120ec5afc3cc6632a893d1aa50d43fb6b57ae173d92d59e23"
+    }
+  ]
+}

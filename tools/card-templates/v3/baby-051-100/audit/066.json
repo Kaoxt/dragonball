@@ -1,0 +1,76 @@
+{
+  "id": "baby-066-red-aerial-glide",
+  "number": 66,
+  "source_scan_sha256": "aff866b8a0f6cf937ec9266c083c27484e913758457c1b752b55f1521b9db17e",
+  "svg_sha256": "4215770a9bf379ceeaf626ca22aff077d1f4b0cef11d720e8adff9de7e86b901",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 715.126947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Your next attack this Combat deals +5 life cards.",
+      "baseline": 1108.3,
+      "width": 865.3399999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      415.168,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      465.859,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      415.168,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ec9589523201a9bab452b08410ee63540d0a954cdc54a11870bde66de95a80ea",
+      "sha256": "9b400e00ff15a44efe4e2aed508dabc63a2dc6c632ff3ea9436e6fa480ad095c",
+      "bytes": 1528886,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "92276d6b0dfc6dbf74af210f26ee86d6e107fa4181e3041d3a2405a352c63db9",
+      "sha256": "02626d1d45f58d1a00c0be7e3c51ce74f88d5131447d2e0cb12da12516aaef26",
+      "bytes": 4910874,
+      "native_png_pixel_match": true
+    }
+  }
+}

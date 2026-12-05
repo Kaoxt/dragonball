@@ -1,0 +1,88 @@
+{
+  "id": "baby-076-red-stout-restraint",
+  "number": 76,
+  "source_scan_sha256": "32ac8897cd81ee6ea0138e7fe710542eb8b0e1d12a23202b1f19ff3c6d995222",
+  "svg_sha256": "77a2a406e3acbe8b437ece12487bf964b38c3384bee8656cdcfe0be6a8c7ec18",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 707.580947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "The first time you use this card, you",
+      "baseline": 1108.3,
+      "width": 640.1360000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "may banish 4 cards from your discard",
+      "baseline": 1167.3,
+      "width": 676.445,
+      "icon_inline": false
+    },
+    {
+      "text": "pile for this card to gain Remain 1.",
+      "baseline": 1226.3,
+      "width": 601.769,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      462.086,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "030fa55260bcb84aa266b9df800e7cd8c4a8ad41fe09fea9d9b7540ccb726045",
+      "sha256": "ea8f5940c95e3130d0ded7f3e9ce0d3b806929240e731d395690ca9cd9344e8b",
+      "bytes": 1420432,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "85a9075772e93f0b771bc70d2567eb4c36a35250882cbe16fa5f819aa4e5383c",
+      "sha256": "695ed1899b7eb33fed924ec17b7bf246c22ee3d7968ed7688da99188b8a2cf5a",
+      "bytes": 4473932,
+      "native_png_pixel_match": true
+    }
+  }
+}

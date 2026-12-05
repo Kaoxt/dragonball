@@ -1,0 +1,76 @@
+{
+  "id": "baby-077-red-strength-squeeze",
+  "number": 77,
+  "source_scan_sha256": "3de46c5a2635c554143cf737b6b3f296b3d2700d399e003eb78e4cb4c2f66c57",
+  "svg_sha256": "894d0daae05ba5ebb380a702c59360716627de488bd81f734b925f5f887d3233",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 7 stages and 2 life cards.",
+      "baseline": 1108.3,
+      "width": 609.315,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "061b024adbbb18f85194cd36df9118a29fb43ec06c1aef77a9ed0cde1b7e921f",
+      "sha256": "13459a2ab17bde67f39e7c28466775377f172f834cf93d5488cdab4eaafb86ca",
+      "bytes": 1503038,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "13be912c21f83dad954acc124465578729b4b96a4cf54ff3964d94f84deceb88",
+      "sha256": "2bd09069abd0adbbca772a6cea98a72a257be6e7ecc6cabf2bea11b6e30ca610",
+      "bytes": 4670510,
+      "native_png_pixel_match": true
+    }
+  }
+}

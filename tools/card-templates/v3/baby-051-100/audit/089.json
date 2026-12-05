@@ -1,0 +1,76 @@
+{
+  "id": "baby-089-saiyan-sole-stop",
+  "number": 89,
+  "source_scan_sha256": "7b0ed71e830d10b95377f9436c736dfe47064daf74f9fb6808d6714b1d0dbc79",
+  "svg_sha256": "65f3e3a558e1c874233d0478dc9d594c42e7e3079ff92f226e101cd0e8cb6c48",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 719.9779473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "You may discard a Setup in play.",
+      "baseline": 1108.3,
+      "width": 576.191,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      413.477,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      464.169,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      413.477,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d499fc1aaf4550f990e2caed9f01aea306f7ae191a862d7d466e72b880846f4b",
+      "sha256": "94bd3fdcef58f68904e3d31262e517d661335ce264a3510966494afb02eef7b3",
+      "bytes": 1425826,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f76f33edc85cccb29a3c57a9d4c53cb52bf6b1d57addeb6492745112e9dc699f",
+      "sha256": "6734873ada5138874dd62bb9b34b2a8cb5186593f8ea492d94c2cf4cb4489534",
+      "bytes": 4648236,
+      "native_png_pixel_match": true
+    }
+  }
+}

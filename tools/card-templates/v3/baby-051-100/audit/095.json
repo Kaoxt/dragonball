@@ -1,0 +1,100 @@
+{
+  "id": "baby-095-trunks-flying-uppercut",
+  "number": 95,
+  "source_scan_sha256": "f6a812a2dd5d7bb654b9661852948e2ca5b80779a8e17f6efcc394ede6b9f3b0",
+  "svg_sha256": "b3cc0bd6e12b99c9e6ff83463c21d177b694ea457b46ed80c03f1bc1318a5a13",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 3. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.7811555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages.",
+      "baseline": 1108.3,
+      "width": 404.54400000000004,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.742,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.289,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.742,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Trunks",
+    "style_restriction": null,
+    "pur": 5,
+    "stages": [
+      3000000,
+      2970000,
+      2940000,
+      2910000,
+      2880000,
+      2850000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Physical attack. DAMAGE: AT +5 stages.",
+    "cost_stages": 0,
+    "attack": {
+      "type": "physical",
+      "cost_stages": 0,
+      "damage": "AT +5 stages"
+    },
+    "endurance": 3,
+    "source_card_id": "baby-095-trunks-flying-uppercut",
+    "source_scan": "originals/095.jpg"
+  },
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7afd3a43f168c2cf491908c86aef30da6762657d93fb3acb0c4829ebb67ac564",
+      "sha256": "e5d7a9a96a83a9b22815e45603d0f0c73e33acf8eebcad7e10ce40a7d12f28eb",
+      "bytes": 1370300,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "711752a3ef7b0ed48eabe2760ab35a856e4ea5dde9a4a0c98f4480905302364d",
+      "sha256": "26355f7b5203662f2b571e123cb9c781a8b8d8d6f20e73d91aaca3641561e243",
+      "bytes": 4520058,
+      "native_png_pixel_match": true
+    }
+  }
+}

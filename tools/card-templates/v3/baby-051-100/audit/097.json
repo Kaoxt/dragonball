@@ -1,0 +1,118 @@
+{
+  "id": "baby-097-uub-s-blitz",
+  "number": 97,
+  "source_scan_sha256": "1e712fb016f4e974f1214527f8131d81eeecbdadf19c8d741baf68b26226c59c",
+  "svg_sha256": "84a8ba6c49cec1e5114c9f8a7380ac108e01d99a0f23eb6d0c68c6401b98bd54",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Your other",
+      "baseline": 1108.3,
+      "width": 604.0720000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "physical attacks deal +3 stages",
+      "baseline": 1167.3,
+      "width": 561.2950000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. If you play",
+      "baseline": 1226.3,
+      "width": 597.457,
+      "icon_inline": false
+    },
+    {
+      "text": "this card from your hand, banish it.",
+      "baseline": 1285.3,
+      "width": 624.162,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Uub",
+    "style_restriction": null,
+    "pur": 1,
+    "stages": [
+      8000000,
+      7000000,
+      6000000,
+      5000000,
+      4000000,
+      3000000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Physical attack. DAMAGE: AT +4 stages. Your other physical attacks deal +3 stages for the rest of Combat. If you play this card from your hand, banish it.",
+    "cost_stages": 0,
+    "attack": {
+      "type": "physical",
+      "cost_stages": 0,
+      "damage": "AT +4 stages"
+    },
+    "endurance": 1,
+    "source_card_id": "baby-097-uub-s-blitz",
+    "source_scan": "originals/097.jpg"
+  },
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a24980af4a30253f62c12a5ae3381b244514ff5a9f8b09e3375088e3a1381dfd",
+      "sha256": "78fa80e55074b4de724e341183cfd5d35231eeabec272af50e322520783da293",
+      "bytes": 1337844,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6a82a8d8ae625c90ce2f786675e39b638f790475c169f1481264130d3bce3b06",
+      "sha256": "49eb4cf40f166aec535667b48c34c633210db631e27a9284f2cfc7ca2b61d36f",
+      "bytes": 4248750,
+      "native_png_pixel_match": true
+    }
+  }
+}

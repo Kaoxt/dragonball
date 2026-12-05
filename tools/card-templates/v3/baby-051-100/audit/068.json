@@ -1,0 +1,88 @@
+{
+  "id": "baby-068-red-crash",
+  "number": 68,
+  "source_scan_sha256": "110d36793124fb3d365e68d4e299252b0b9cb2ef2033c0254840a232170e9228",
+  "svg_sha256": "2d5c30506ce59af195da956cf82cbf7ede3b264841b75c79f46630ca267debab",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 stages. Banish the bottom card",
+      "baseline": 1108.3,
+      "width": 750.631,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck. If it is a Red Style card,",
+      "baseline": 1167.3,
+      "width": 730.247,
+      "icon_inline": false
+    },
+    {
+      "text": "put it in your hand instead. Banish after use.",
+      "baseline": 1226.3,
+      "width": 786.7439999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c7316894a912d668e48e28100c2576eb5c1d75ee958399e359c176ab8f8f353c",
+      "sha256": "c14fc421196d2f5197077c0ab29f6f43c1f8d8b63bd883bd5133a6bf5f8fa19f",
+      "bytes": 1553308,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1e1770445862123e4e1ae9e7a7c907e559f90784beeda1d98d732443fed50697",
+      "sha256": "d7460636e71254b39eb719d392ba3dd60db5584877feea934a6aeba8fbc4f8b6",
+      "bytes": 4865808,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "baby-100-wink-wink-nudge-nudge",
+  "number": 100,
+  "source_scan_sha256": "5c53503855f4a59b42a37b0e509028cee3ebebba23567b830ce5ee60d1e9cb91",
+  "svg_sha256": "737944089265cbf03a6e11a1ff4844bc26ce1c41f66fab61b782e71c07fb0aa3",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. POWER: Look at your",
+      "baseline": 1049.3,
+      "width": 610.932,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's hand and choose a Combat card.",
+      "baseline": 1108.3,
+      "width": 784.0,
+      "icon_inline": false
+    },
+    {
+      "text": "They must use that card during their next",
+      "baseline": 1167.3,
+      "width": 738.479,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phase, if possible. Banish after use.",
+      "baseline": 1226.3,
+      "width": 760.8230000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0f3383fc96adf6d5d519cc93caa5bf6b3dfcef28e948f001267b38c14aeb3658",
+      "sha256": "757f03b4d5af236fefb02413f0c780ab358cdd7f0241b80685f6a573df3f0687",
+      "bytes": 1242016,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e5e2801ef3b57e2c3e6b175d75caf57d6fed20704c266ec09eeb29c0725b42fa",
+      "sha256": "3263608955b672c9c4a90926b3bbc109989afe2d22bfc33b4d243a572c07efef",
+      "bytes": 3930662,
+      "native_png_pixel_match": true
+    }
+  }
+}

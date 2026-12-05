@@ -1,0 +1,76 @@
+{
+  "id": "baby-061-orange-stomach-slam",
+  "number": 61,
+  "source_scan_sha256": "1c5290bb764c5089ab83473a9d3c735bbee3eb60f80cae7d4b2da40262745425",
+  "svg_sha256": "afc0a85379bbd6d58e06afd53ade0e71a97cdae70b44be9d8e211d9083c924dc",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 stages.",
+      "baseline": 1108.3,
+      "width": 326.78100000000006,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d5b2780a6b801cf9e289f44692e24cc89ea5a22bb54d0c06ae6baf609426d743",
+      "sha256": "51816646ec6a080c7d60c94aa2e1a3b6d27d04937b017077389f65c9aabb5b97",
+      "bytes": 1442360,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b4f20ae04e5da9b0a3a3145c085f8901aa19f9e6ba0620d09f9a141aa86461dd",
+      "sha256": "5c1ed18971a7e92ea3a8d56105b5f22474f809b3bf40dbb5c8bc146dadebad09",
+      "bytes": 4597976,
+      "native_png_pixel_match": true
+    }
+  }
+}

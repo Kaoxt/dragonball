@@ -1,0 +1,76 @@
+{
+  "id": "baby-062-orange-warm-up-drill",
+  "number": 62,
+  "source_scan_sha256": "96380a7582c8e4d0354a327654e19f9fcf5aab6d972d4d21c760dd867f60c1a1",
+  "svg_sha256": "39286fa5ca2e1962123d713d69806a71314299eb02b29dc987d07819ad7b49b0",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Your",
+      "baseline": 1049.3,
+      "width": 391.78175000000005,
+      "icon_inline": true
+    },
+    {
+      "text": "attacks deal +2 life cards.",
+      "baseline": 1108.3,
+      "width": 461.923,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      576.242,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      643.012,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      576.242,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "305fee0e1b66bec8c63de5bb9d710108f8903c146203609adb056f489a938468",
+      "sha256": "69149002d0865334d7aee8acb6650bff4ec9c3db07b732c9c10dffb287ceff29",
+      "bytes": 1405722,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9e967b9cfc3171d61c592a316810376747440aa1524ed9f86782107a97c4eede",
+      "sha256": "1bfae396d2d6d605d5b69800270455bcfe4e6f50238b2f1beb9410a7a71a2cbe",
+      "bytes": 4687202,
+      "native_png_pixel_match": true
+    }
+  }
+}

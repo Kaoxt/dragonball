@@ -1,0 +1,94 @@
+{
+  "id": "baby-051-orange-blurred-movement",
+  "number": 51,
+  "source_scan_sha256": "732f3e8a163befe67f285058a8374e149f61d6546d9045941fe1a074fda855d4",
+  "svg_sha256": "aab5eac925fd55ced6bfa44e7f929c51628aa5de51765c0526e5a8b14d736144",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. HIT: For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 888.9579999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "prevent 1 stage and 1 life card of damage from",
+      "baseline": 1167.3,
+      "width": 819.721,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's attacks for each Orange Style",
+      "baseline": 1226.3,
+      "width": 822.465,
+      "icon_inline": false
+    },
+    {
+      "text": "Drill you currently have in play. Banish after use.",
+      "baseline": 1285.3,
+      "width": 863.2819999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "de7648e3ceb663b7665d9de6a3c53e041182a93109f3514dae89b6d524e252fa",
+      "sha256": "d1d19244dd39df6e299bea2cd1e22f12ade12e9a05730b35544dfb199bf4cdda",
+      "bytes": 1459202,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "948a6746123b6933d83d8a4d9b4a239e6a7a0a11c2faf9408206f72745792ed8",
+      "sha256": "cf5e4772fa1d7a945a01ea6f5b9c29db714a92df0d587ff21aa967830d55801f",
+      "bytes": 4661916,
+      "native_png_pixel_match": true
+    }
+  }
+}

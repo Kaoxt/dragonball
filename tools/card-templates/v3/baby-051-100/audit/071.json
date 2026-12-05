@@ -1,0 +1,82 @@
+{
+  "id": "baby-071-red-erratic-flutter",
+  "number": 71,
+  "source_scan_sha256": "1f12121ead72f1d66dbf0560b7859cb34735830aba93de7372ed156be2e0c49a",
+  "svg_sha256": "c446418a6de80644ea246cfcae81c10534345b918041eb6420fac478ccacb475",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Stops an energy attack. For the",
+      "baseline": 1049.3,
+      "width": 850.415947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "rest of Combat, your Red Style physical attacks",
+      "baseline": 1108.3,
+      "width": 841.575,
+      "icon_inline": false
+    },
+    {
+      "text": "deal life cards instead of stages of damage.",
+      "baseline": 1167.3,
+      "width": 778.365,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      347.401,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.092,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      347.401,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "250141faad78336ed53554e0b232b7afe3478df9aa1e97c84787cd422eecd3a7",
+      "sha256": "6ab699847d051f4dbf632c8627a5b1ca13c663b2318a28e0ab70bb2930a4c008",
+      "bytes": 1479208,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "11f94e7c57d255be9abc4cb35fab509c7b2c2d30f82693b7efc76f635777dfbc",
+      "sha256": "3d3030b8a5c5dce3953c54225148d79a11e106a7fb5ce5ab344934a8e8f1fa90",
+      "bytes": 4618486,
+      "native_png_pixel_match": true
+    }
+  }
+}

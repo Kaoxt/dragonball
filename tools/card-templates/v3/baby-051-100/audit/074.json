@@ -1,0 +1,54 @@
+{
+  "id": "baby-074-red-mix-up",
+  "number": 74,
+  "source_scan_sha256": "f592cf05a83dbb0a58486d1aa1eb8fc0676ea3530f6bafa9e5c893f95fd4b8c2",
+  "svg_sha256": "55121fdd9e93c69716540d5dce65845e52acd45d8c7f3c5e4b2ceb11bdb85434",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. POWER: You may",
+      "baseline": 1049.3,
+      "width": 541.1070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for up to 4",
+      "baseline": 1108.3,
+      "width": 582.3650000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Red Style cards and discard them.",
+      "baseline": 1167.3,
+      "width": 605.1990000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "903f07f0fe7b128674b38be387a7155474eeed2b3fc82f716b19b8911117b389",
+      "sha256": "57bedc5074ab0d1bd56518ed2784b1ae73e9d17edc7d0c0c25a2d86ca31a18b7",
+      "bytes": 1513698,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "00f759cf5fe5bf2e5a7d6a1ca3e2c674977d20183755dada515fe72a73dcd8d9",
+      "sha256": "c9e099cd8571bbbb28ce34215fb582b38d7a7418ad46b7311edae81e02b9277d",
+      "bytes": 4780558,
+      "native_png_pixel_match": true
+    }
+  }
+}

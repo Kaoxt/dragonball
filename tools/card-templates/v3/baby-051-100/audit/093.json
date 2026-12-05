@@ -1,0 +1,76 @@
+{
+  "id": "baby-093-strengthened-ki-drill",
+  "number": 93,
+  "source_scan_sha256": "241e037df852edc0075a4af1ae75fb0343c2d771d7a14ca962fc3d8d8351546a",
+  "svg_sha256": "e5d7457dcb7b1a3798db78687af64c05487c271eee24512ee56891ded5d50d50",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Reduce the stage cost",
+      "baseline": 1049.3,
+      "width": 695.92475,
+      "icon_inline": true
+    },
+    {
+      "text": "of your cards by 1, to a minimum of 1.",
+      "baseline": 1108.3,
+      "width": 655.7669999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "R",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      416.904,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      484.654,
+      1015.0,
+      19.943,
+      34.3
+    ],
+    "new_visible_bounds": [
+      416.904,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6254e6ec7047ac2494230073614a7e8b3925fa60f9407c261e494af8432bcf37",
+      "sha256": "2c7d40e9d95a1b9bc0e149869c04d6f1ed0beb0cf55d2ccdfef42e27c42331d4",
+      "bytes": 1624806,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c8482c0117227e4aa899f00dfa0ee5c63369007c4add5503a054c0db05efa4f2",
+      "sha256": "95e64dc86a21b0715d77c1559cdb67078764e0bc9ebe32d6ef8b3fe027251fec",
+      "bytes": 5391510,
+      "native_png_pixel_match": true
+    }
+  }
+}

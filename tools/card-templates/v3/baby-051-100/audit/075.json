@@ -1,0 +1,88 @@
+{
+  "id": "baby-075-red-perfection",
+  "number": 75,
+  "source_scan_sha256": "dbb970c3faa0d5e18feda7d189dc3466df3ea20a9d665edc7d3136ce6479b120",
+  "svg_sha256": "e91077e7eff6e5cff7d65d25101e9f9f0386ecde79889377af7509a649d1cb31",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 707.580947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Search your opponent's Life Deck",
+      "baseline": 1108.3,
+      "width": 594.0760000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for all copies of the energy attack",
+      "baseline": 1167.3,
+      "width": 602.5530000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "this card stopped and discard them.",
+      "baseline": 1226.3,
+      "width": 640.6750000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      462.086,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      411.395,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "76429d4a06bb9eec947a08c6d8d8d81d1ea6fd03a42b79db8afb06029c9ed636",
+      "sha256": "75e086aedb088bd50839862448cfc4f84661df1cd23f92d6b20ffc405732b9d0",
+      "bytes": 1579578,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2ddc19b3066a99a80c77d873a659d08a2486b9204ac54703f92e7bea4725ce2f",
+      "sha256": "59a66d7f70645b20f6f17701ef8f6f580b5f50f5b0d9698c6529942d3c18e2a2",
+      "bytes": 4756580,
+      "native_png_pixel_match": true
+    }
+  }
+}

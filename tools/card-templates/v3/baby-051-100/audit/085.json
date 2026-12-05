@@ -1,0 +1,82 @@
+{
+  "id": "baby-085-saiyan-flawless-snatch",
+  "number": 85,
+  "source_scan_sha256": "6ffd4a50d8e03ee8f1c7f3c5dcc8769e643bde7848d02a30dd08a01fa9e6d040",
+  "svg_sha256": "5f1115c5236bdee2399b15ac2630988311e340095be1d73fb4c849ec519288b7",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 711.696947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Once this Combat, during your Attack Phase,",
+      "baseline": 1108.3,
+      "width": 788.998,
+      "icon_inline": false
+    },
+    {
+      "text": "you may Ascend as if it was your Power Up Step.",
+      "baseline": 1167.3,
+      "width": 860.0970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      460.028,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0ba0fa4c862c76b2214ecf411f490bbd99e2231ccd1e2c58f75522a2aee5423f",
+      "sha256": "5f5b935e4add05852d48d9dfc5b046a93428730506e31d306fec5d99540365d1",
+      "bytes": 1576748,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "562a6727fba4da39f57ab97735fda5d515b41d4bc80fcb255d2dd2f8fcaf6695",
+      "sha256": "23e78d24b5158019a66d51ad022ffa6194101fd32376b75838cc9a8937187348",
+      "bytes": 5234314,
+      "native_png_pixel_match": true
+    }
+  }
+}

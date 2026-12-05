@@ -1,0 +1,112 @@
+{
+  "id": "baby-064-pan-s-anger-strike",
+  "number": 64,
+  "source_scan_sha256": "ed1a8fb9357a025e3cbd95186b6aa63f556a85fc96a69561122149b68f93e7da",
+  "svg_sha256": "ab3af8256a412bad92fef9d2847ad0f1794a83fd6cd7c5825df47a2d28eaf252",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT stages.",
+      "baseline": 1108.3,
+      "width": 351.7710000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack deals +3 life cards",
+      "baseline": 1167.3,
+      "width": 536.4520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each level your MP is above 1.",
+      "baseline": 1226.3,
+      "width": 585.305,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Pan",
+    "style_restriction": null,
+    "pur": 4,
+    "stages": [
+      3000000,
+      2960000,
+      2920000,
+      2880000,
+      2840000,
+      2800000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Physical attack. DAMAGE: AT stages. This attack deals +3 life cards for each level your MP is above 1.",
+    "cost_stages": 0,
+    "attack": {
+      "type": "physical",
+      "cost_stages": 0,
+      "damage": "AT stages"
+    },
+    "endurance": 2,
+    "source_card_id": "baby-064-pan-s-anger-strike",
+    "source_scan": "originals/064.jpg"
+  },
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fc76630412225ad986ef913fc0b27643c4680dea3b484ba3f684beb2cbeb4282",
+      "sha256": "ed8ec5b3d5018cb855bd94833776ebe1011b7069fe8c3a7eb4f7efb718d3c3f5",
+      "bytes": 1307014,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0ff374a99980836e00e751a7d97b463772d1675cc2416f9fc30f2679192d6e08",
+      "sha256": "4fb0fa2f95fa14c17b35e0adaa53ec2a5e4b0ce8fd37d763a81f99c87bff40c4",
+      "bytes": 4207894,
+      "native_png_pixel_match": true
+    }
+  }
+}
