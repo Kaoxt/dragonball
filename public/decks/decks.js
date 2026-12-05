@@ -49,7 +49,7 @@ async function syncDecks(){
 function save(touch=true){
  if(!syncUser||workspace.inert)return;
  data.active=data.decks.some(d=>d.id===deck.id)?deck.id:null;syncDirty=true;
- if(touch&&data.active)deck.updatedAt=new Date().toISOString();
+ if(touch&&data.active){const now=new Date().toISOString();deck.createdAt||=now;deck.updatedAt=now;}
  $('save-status').textContent=syncBlocked?'Sync paused — export changes and reload':'Saving to account…';
  renderSharing();
  clearTimeout(syncTimer);syncTimer=setTimeout(syncDecks,400);
