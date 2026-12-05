@@ -1,0 +1,105 @@
+{
+  "id": "baby-101-baby-gohan",
+  "number": 101,
+  "source_scan_sha256": "cbfa11c225dc82767c5498a7626fd1d81989d046d90414f129d44d6bc3cc303e",
+  "svg_sha256": "47a3e4475fe3f7636603379cb9d3ed67291652ebaa37d16ffb25b1e25d9ddd0e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages.",
+      "baseline": 1049.3,
+      "width": 699.9251555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "This attack deals +3 stages",
+      "baseline": 1108.3,
+      "width": 488.18700000000007,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Drill you have in play.",
+      "baseline": 1167.3,
+      "width": 536.8440000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      180.321,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      234.868,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      180.321,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 4,
+  "stages": [
+    4025000,
+    3825000,
+    3625000,
+    3425000,
+    3225000,
+    3025000,
+    2825000,
+    2625000,
+    2425000,
+    2225000,
+    2025000,
+    1825000,
+    1625000,
+    1425000,
+    1225000,
+    1025000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f90d59a5f8f31130a709f142de92d283efa828faa33ef5f23fce3f31ff42c678",
+      "sha256": "f57591850f1a1f090f5f8c24e1616a3059fce077787b99596fedfabf34d25d07",
+      "bytes": 1402532,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "98fd159650b4ec091f4d038924c2eeb92fb516f6faeb27b53d46640bed6723ca",
+      "sha256": "aa35e8c23730edbc6d653a0f7a5ab74f9a7b0547ed7040a83d41f66e430e0117",
+      "bytes": 4415884,
+      "native_png_pixel_match": true
+    }
+  }
+}

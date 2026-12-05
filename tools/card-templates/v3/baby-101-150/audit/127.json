@@ -1,0 +1,73 @@
+{
+  "id": "baby-127-dr-myuu-s-horror",
+  "number": 127,
+  "source_scan_sha256": "2812728e825a62b9479bf5f567532b5fedf802e2e0cccd989bc75902a111fa11",
+  "svg_sha256": "a7c468e8b108a2a8b5776103a6acb279c3536626e1451d5a3b63ce5176b0164d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Dr. Myuu only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 480.3470000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Discard a Setup in play.",
+      "baseline": 1108.3,
+      "width": 563.2060000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Dr. Myuu",
+    "style_restriction": null,
+    "pur": 3,
+    "stages": [
+      1450000,
+      1400000,
+      1350000,
+      1300000,
+      1250000,
+      1200000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Dr. Myuu only. POWER: Discard a Setup in play.",
+    "cost_stages": null,
+    "attack": null,
+    "endurance": 1,
+    "source_card_id": "baby-127-dr-myuu-s-horror",
+    "source_scan": "originals/127.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "48a2a2c7bf96090567c01654e55f6fcbe23ce73973ab806cf26a5ed3581ec190",
+      "sha256": "22183df2db859877216437646741aa9f62642dcfa55976c84e391b4d88729c6b",
+      "bytes": 1262382,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8890579deaaa2b701528e922bd593c1922b64603d127a95e1d8d45f17cee2d50",
+      "sha256": "6feed222f8b06571c68d3f7f8559b378797e7ef6361aaebebc63e20e2a237050",
+      "bytes": 4258588,
+      "native_png_pixel_match": true
+    }
+  }
+}

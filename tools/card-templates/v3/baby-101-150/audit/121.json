@@ -1,0 +1,65 @@
+{
+  "id": "baby-121-blue-power-boost",
+  "number": 121,
+  "source_scan_sha256": "3aab89216d6330ac55ce3429065e761426a27571e93cf7e64505a18ad2c33cc6",
+  "svg_sha256": "1cf964adcbf31534037b0735310b3a30bc0d9aee2d2de54c5dfa0ebba87eeead",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 798.161,
+      "icon_inline": false
+    },
+    {
+      "text": "prevent 8 stages and 8 life cards of damage",
+      "baseline": 1108.3,
+      "width": 780.374,
+      "icon_inline": false
+    },
+    {
+      "text": "from each of your opponent's attacks. Raise",
+      "baseline": 1167.3,
+      "width": 785.813,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP to its highest stage. Banish after use.",
+      "baseline": 1226.3,
+      "width": 813.3999999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6cd42c3c94f720e7433f0dae50d1d1b8f98006707662840d439fb0d800413451",
+      "sha256": "5886482b65838e09d210231ac043edecfc8e7d9a52ae2159541e85970a95552c",
+      "bytes": 1533180,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4b63a93f6794d268571d93082a5bd2f2188582a58fa5c51e966c34cdef7ef937",
+      "sha256": "ad7ddb1c88889906c0fa0e2ad0203956ba22a895cec8bf471cbcf2973c504109",
+      "bytes": 4674408,
+      "native_png_pixel_match": true
+    }
+  }
+}

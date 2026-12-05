@@ -1,0 +1,123 @@
+{
+  "id": "baby-130-general-rilldo-s-metalization",
+  "number": 130,
+  "source_scan_sha256": "9fc628ee95dcbf210a006782a204fb18eeccddfcc7351448750e559c8faf05e2",
+  "svg_sha256": "1d8ec06feaec2125224de23c876a98af7a6c4e82ce458ac21f0b416fe007fc35",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. HIT: During your",
+      "baseline": 1108.3,
+      "width": 671.153,
+      "icon_inline": false
+    },
+    {
+      "text": "next Attack Phase, you may use the",
+      "baseline": 1167.3,
+      "width": 634.452,
+      "icon_inline": false
+    },
+    {
+      "text": "power of 1 of your opponent's Allies.",
+      "baseline": 1226.3,
+      "width": 638.7639999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "If you do, discard that Ally afterward.",
+      "baseline": 1285.3,
+      "width": 661.8430000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "General Rilldo",
+    "style_restriction": null,
+    "pur": 6,
+    "stages": [
+      3600000,
+      3450000,
+      3300000,
+      3150000,
+      3000000,
+      2850000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Energy attack costing 4 stages. DAMAGE: 6 life cards. HIT: During your next Attack Phase, you may use the power of 1 of your opponent's Allies. If you do, discard that Ally afterward.",
+    "cost_stages": 4,
+    "attack": {
+      "type": "energy",
+      "cost_stages": 4,
+      "damage": "6 life cards"
+    },
+    "endurance": 1,
+    "source_card_id": "baby-130-general-rilldo-s-metalization",
+    "source_scan": "originals/130.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8140e847a3492cbc71965544f5e7db3b084062fff2510a489dba435312d4c5f0",
+      "sha256": "354b60b3732048cf64875f8c6e99d977a2257d3310483a95377198839d2e8416",
+      "bytes": 1317142,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "944d78ee822061e06dd2fed550c54cc65a7106198382c5fb127da5d443077d47",
+      "sha256": "85e98d1122d24255e0584673663d79340d3174ea8cc09b5224d92354898a2438",
+      "bytes": 4308556,
+      "native_png_pixel_match": true
+    }
+  }
+}

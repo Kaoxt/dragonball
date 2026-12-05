@@ -1,0 +1,87 @@
+{
+  "id": "baby-149-orange-slide",
+  "number": 149,
+  "source_scan_sha256": "fa1c2902f99c3cc6e80091d24162243625a57aaee0045604e849c7c550ec7c6d",
+  "svg_sha256": "2b6e829c97935a2afab400c817e74db581a32c3ee64f513fd4e665627d58164d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops any attack. Your next",
+      "baseline": 1049.3,
+      "width": 785.2459473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack deals +1 life card for each Orange",
+      "baseline": 1108.3,
+      "width": 849.611,
+      "icon_inline": false
+    },
+    {
+      "text": "Style Drill you have in play. Banish after use.",
+      "baseline": 1167.3,
+      "width": 788.2139999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      380.525,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      431.216,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      380.525,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "49cd0fe6a330e4a9e5443dc6d8920fe768c8043f2bb276b048429418863069da",
+      "sha256": "6855c3bfc110ded48e847b721b5e8260840c3de727188c8693bb362baced3b53",
+      "bytes": 1367794,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3b09c27d0669a756ea38158c565fd78ee7076ab3d860a953f35e4a13e40faeb5",
+      "sha256": "9c0c8e6b5fdf3e4bb7176ed21b09b2a630211b41a6a66e8303dbd2686cf136a8",
+      "bytes": 4340310,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "baby-150-power-up-the-most",
+  "number": 150,
+  "source_scan_sha256": "eb47874277443cda01982719c66494c6b11587b0cdedea912dd40d029d01b9e8",
+  "svg_sha256": "53bf29f6c41fd4ce9fcc2e5e49ebdff85b3a75d943522321a3f2e8cd92f63989",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. POWER: Raise your MP to its",
+      "baseline": 1049.3,
+      "width": 736.1759999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. Shuffle 2 cards from your discard",
+      "baseline": 1108.3,
+      "width": 858.4799999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck. Banish after use.",
+      "baseline": 1167.3,
+      "width": 730.002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4996ab1515f76a3661e9084dec0dcfc32ca5581e73a62c291992bd67670ae42e",
+      "sha256": "943d0db27a48a1f3125f43f1dfd3628ad87ac10e8f6051fd36544ee596a9f565",
+      "bytes": 1589386,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "acfc20a4720920c8e9de9e0e9c1f45dd41c91b78b6724bfe45c818d608d05f24",
+      "sha256": "2ba9e1a1f259f37ec313c93363c221008937e6f73ce453840d91b9df7b95c529",
+      "bytes": 5138044,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "baby-146-orange-proximity-blasts",
+  "number": 146,
+  "source_scan_sha256": "a7c705331552e7487be47a8dab641559796f8044fa856f080cbfcd3a74c4c3fc",
+  "svg_sha256": "3c5bdb6655c27478a1ca365118f60bffb62fca3a28743f9e592961d786857b19",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. This attack",
+      "baseline": 1108.3,
+      "width": 588.0490000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +2 life cards for each Ally you have in play.",
+      "baseline": 1167.3,
+      "width": 866.761,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "453a74c652cee4809b8188df0287dd4be25506a78d30696bc93197389fb6d840",
+      "sha256": "7156ff087894a97468a28d1102559ea55626701639012ec86b52270358f993e5",
+      "bytes": 1424328,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f51a219ebf67cd55d7440d05f8edb506eccdf611eaa999b2a1618436515d201f",
+      "sha256": "71a851121a85a553758f5a2da7a03947bb704a9f99495e39641d58b0c28d067e",
+      "bytes": 4464736,
+      "native_png_pixel_match": true
+    }
+  }
+}

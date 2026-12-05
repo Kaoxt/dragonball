@@ -1,0 +1,47 @@
+{
+  "id": "baby-106-black-butterfingers",
+  "number": 106,
+  "source_scan_sha256": "452573c31369c3670469fbb3fd9b5f909954ce3e2fef5a8516652cc985663e39",
+  "svg_sha256": "03a8f0f3bb457ab404684c2dff24624a21f84c60b958c6baf06b1ea283fe084d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Discard a Setup in play.",
+      "baseline": 1049.3,
+      "width": 796.985,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ba9e9832d80b3d79bfa23d934468f66d2b19812d420dc593976d63a40c489dbb",
+      "sha256": "a7a46f150a0b44b38293e167800198e779199749448fd79fc6f1c87757a40c71",
+      "bytes": 1477954,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0057e03f48f88be69e430c7c54865a0632e5131ce704fb320ce0b1a6f48e5122",
+      "sha256": "1979aa3513da7049b1715f159644236436f737c0e05fe9aa23456d4dd8f0997d",
+      "bytes": 4897828,
+      "native_png_pixel_match": true
+    }
+  }
+}

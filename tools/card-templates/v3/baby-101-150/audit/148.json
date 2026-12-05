@@ -1,0 +1,81 @@
+{
+  "id": "baby-148-orange-safety-drill",
+  "number": 148,
+  "source_scan_sha256": "cdb5e28517c0c01ad3ffb1b51927eb695032125425d7a3cdab5022508f725ade",
+  "svg_sha256": "7f5b015720bdf6fbce289405a6876fce5971635cae82cd47bcb0fd5091aa097f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 3. Your Allies",
+      "baseline": 1049.3,
+      "width": 497.86675,
+      "icon_inline": true
+    },
+    {
+      "text": "in play cannot be discarded.",
+      "baseline": 1108.3,
+      "width": 500.241,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      523.332,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      590.102,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      523.332,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dda5e4a2f4e26345a8772dbb0a7d9e3f8f93bb693bd0cec5a98359b4fd6079d4",
+      "sha256": "2fd40e4139c4d7a3597849e3cfb46a46a3c693ea96d1bd439923a593a932f413",
+      "bytes": 1562786,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1a3b6e66a65793f05ef75f16a67ac45600018f553ce61e9e38920ba30b7676d2",
+      "sha256": "9490cbd290813f1a8aefc744cb2d6b7082ebf2cd11c03d5f14dd66afa2eb57ac",
+      "bytes": 5145782,
+      "native_png_pixel_match": true
+    }
+  }
+}

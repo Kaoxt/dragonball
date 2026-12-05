@@ -1,0 +1,89 @@
+{
+  "id": "baby-131-giru",
+  "number": 131,
+  "source_scan_sha256": "6bf847009109e95866574a923d3447fee14cea9043ac9b976a2af0fe39b20b34",
+  "svg_sha256": "d30c6e144ce97aedff36a6d2d7b8ed70d498161e52ae7001211a114003d0f8d2",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Use during your first Attack Phase of",
+      "baseline": 1049.3,
+      "width": 802.62,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat. Once per Combat, you may discard 1 card",
+      "baseline": 1108.3,
+      "width": 885.5279999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from your hand to let Giru take control of Combat.",
+      "baseline": 1167.3,
+      "width": 883.1269999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Search your Life Deck for a Dragon Ball, set it aside,",
+      "baseline": 1226.3,
+      "width": 920.71,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle your Life Deck, then put it on top face down.",
+      "baseline": 1285.3,
+      "width": 918.211,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    800,
+    750,
+    700,
+    650,
+    600,
+    550,
+    500,
+    450,
+    400,
+    350,
+    300,
+    250,
+    200,
+    150,
+    100,
+    50,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "57bf7768b96f0d54c63ae04c38bcf9a066523fdfe84ea02e398877435d73b869",
+      "sha256": "32420d25030ac3a5674cae15a692cc665e3e6567fb1b23cf844fbaf59a0f44cc",
+      "bytes": 1423528,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "89ad277ddfe0137d942cc9aceda44e3acdab0c779128c9545d0e2d6408fa8bce",
+      "sha256": "d0559c6d5b4ac37dfa9fa88267be4e1ed7fb3e84997cf074e35cf52b4b821e49",
+      "bytes": 4521618,
+      "native_png_pixel_match": true
+    }
+  }
+}

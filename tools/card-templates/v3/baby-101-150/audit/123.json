@@ -1,0 +1,53 @@
+{
+  "id": "baby-123-blue-seizure",
+  "number": 123,
+  "source_scan_sha256": "f2c58412a5356ea2e08e012a8284a4543a651642773a5388e87231e19e3ba189",
+  "svg_sha256": "1b4e996a8d870bdc7b230067dfe17922837da1b37f7e645645434ed445022c39",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Discard",
+      "baseline": 1049.3,
+      "width": 516.3620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "up to 2 Allies in play.",
+      "baseline": 1108.3,
+      "width": 364.952,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e17624a432342f9943c602b89d1cfd4fcbdc689c946a74e4e5a632600fe22839",
+      "sha256": "c7f603a7dabb0691d3b769a6129a8e67b3c5cea0bf310307ef421105dfa6f98d",
+      "bytes": 1588870,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e211c18613128c54cfafdaf74ca6333eadcc12597d2411f61f1cb9b95967d5f4",
+      "sha256": "0b47732d9c6c4f521afd5ece296ac3b4ccb8c2b08e82cee643304af50950acaf",
+      "bytes": 5177250,
+      "native_png_pixel_match": true
+    }
+  }
+}

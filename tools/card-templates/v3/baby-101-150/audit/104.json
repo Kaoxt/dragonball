@@ -1,0 +1,111 @@
+{
+  "id": "baby-104-baby-s-breakout",
+  "number": 104,
+  "source_scan_sha256": "29647f4c78e9ae0b2f81fb863be1a86707b46b3b6b45d963598c0b0b0917e8a8",
+  "svg_sha256": "ac7efb6027f1c24cb9a85428a65e76b7fc9438ddb10dbe1ecc191df0dad4edb6",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards. HIT: If Baby used this",
+      "baseline": 1108.3,
+      "width": 760.872,
+      "icon_inline": false
+    },
+    {
+      "text": "attack, discard up to 2 Setups or Drills in play.",
+      "baseline": 1167.3,
+      "width": 816.683,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Baby",
+    "style_restriction": null,
+    "pur": 1,
+    "stages": [
+      1800000,
+      1675000,
+      1550000,
+      1425000,
+      1300000,
+      1175000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Energy attack costing 4 stages. DAMAGE: 8 life cards. HIT: If Baby used this attack, discard up to 2 Setups or Drills in play.",
+    "cost_stages": 4,
+    "attack": {
+      "type": "energy",
+      "cost_stages": 4,
+      "damage": "8 life cards"
+    },
+    "endurance": 1,
+    "source_card_id": "baby-104-baby-s-breakout",
+    "source_scan": "originals/104.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b2a204b0ba7cadd1e8b7fb1aa81907e6e3fb889657a0f0fa1f422b6f208e3551",
+      "sha256": "d3b0667d03c27dab77a479d1e93157e34b700d9e1612995aba2e559ef5194b03",
+      "bytes": 1592572,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "97a35f70671bf215bc1da4586c9b827a169c85418188e57212eca07aefcc93a4",
+      "sha256": "4ff9a08e9291ad1c35195f0b72a6bd7c493a13e529358074f616d3290780c4ae",
+      "bytes": 5167870,
+      "native_png_pixel_match": true
+    }
+  }
+}

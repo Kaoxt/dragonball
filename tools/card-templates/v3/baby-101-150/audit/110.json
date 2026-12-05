@@ -1,0 +1,87 @@
+{
+  "id": "baby-110-black-power-strike",
+  "number": 110,
+  "source_scan_sha256": "4e4d5da68462d19e6d84fed611e15b828e0a27bc84b718ef5a4d005cc2aa6666",
+  "svg_sha256": "49fe0ab530c4e04c13ad4654da68f792fc16f64900646998cc0d08f95fa14006",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. HIT: Your opponent",
+      "baseline": 1108.3,
+      "width": 754.5020000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "returns 2 of their Drills in play to their hand.",
+      "baseline": 1167.3,
+      "width": 777.875,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d80e93d8b699808e7145390895c6c8dcb51f1565d9c4755ff208ca715ef5d634",
+      "sha256": "977a87f91955024ced2d5df34c574911bece9fa75b288d48c300dfeea8f5b845",
+      "bytes": 1395882,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "18729ded0181cd52f9136f0d55a1e7e16cfe9654a303d03e6510b219da1a75ad",
+      "sha256": "1a96d9022361f319cae65a2c4c3e3327c14e9e9beec370b24736a5fc1a94b5e0",
+      "bytes": 4634304,
+      "native_png_pixel_match": true
+    }
+  }
+}

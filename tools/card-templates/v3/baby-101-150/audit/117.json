@@ -1,0 +1,53 @@
+{
+  "id": "baby-117-blue-data-download",
+  "number": 117,
+  "source_scan_sha256": "8377e7929890b281f160edf86b73c0e1b6819c0a6f66f1a2fc9302a6f9c089c4",
+  "svg_sha256": "8556f3e528d5fc399a28d9904d8148e3f9bf649f09cb5bef4c79f89d592bed1f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Look at your opponent's",
+      "baseline": 1049.3,
+      "width": 808.353,
+      "icon_inline": false
+    },
+    {
+      "text": "hand. You may discard up to 2 Drills in play.",
+      "baseline": 1108.3,
+      "width": 772.7299999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "db6932dc97fb56feb2ae243b30ccf34cd4e4cc8e1f8a802a2569df6b54781afe",
+      "sha256": "5b93b1f9841db1768e7148c23702cd614797f2c808a6f9b8e169a604879796b9",
+      "bytes": 1453864,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "53c937f2c8b7d16d58f91c6d98ed8867a5a1180bef477b6de40993ddfc335c98",
+      "sha256": "8ff3c7763e407a6bf60313eaab015e7bcec53c084e3569ba5aa1fea12e803740",
+      "bytes": 4707264,
+      "native_png_pixel_match": true
+    }
+  }
+}

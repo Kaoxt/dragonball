@@ -1,0 +1,87 @@
+{
+  "id": "baby-122-blue-prepped-attack",
+  "number": 122,
+  "source_scan_sha256": "cb10d148f27ff4f7d4c4771b85b0fbfc130115319b507092b8c128524ca3f5de",
+  "svg_sha256": "545191b0605160f0d3f901dcc97535dbcd72ffcec32fbd31575de7ad932996ed",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.8471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. You may banish up to",
+      "baseline": 1108.3,
+      "width": 779.198,
+      "icon_inline": false
+    },
+    {
+      "text": "5 cards from your opponent's discard pile.",
+      "baseline": 1167.3,
+      "width": 750.5820000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.138,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4181072685219c40fe52783c24524a15491b0ea51919ba9a2af9ca81a212b3c9",
+      "sha256": "568300362c81a4de653f420379ce71a2bff7743c90fabcc6a7c4f736626fc149",
+      "bytes": 1302228,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a1dca7e26e6667b64744f51360597bf9cf55e4eb4cc44bb20c63c5030a11faff",
+      "sha256": "926b26202f1ffc9ace3458623981bc58a894888eb29777e58591a6695ff1c23c",
+      "bytes": 4194432,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "baby-118-blue-draining-kamehameha",
+  "number": 118,
+  "source_scan_sha256": "34e4b5c63547f83ded62c39d633790bdb6e510ab3f58f3bf21d94e3f7f310303",
+  "svg_sha256": "a6256c93bdeea891a8cdbdd6cdd7971e398eaf19fe8a8c864817b5a0dbf525ef",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 15 life cards.",
+      "baseline": 1108.3,
+      "width": 701.827,
+      "icon_inline": false
+    },
+    {
+      "text": "Cards that can stop both physical and",
+      "baseline": 1167.3,
+      "width": 670.6630000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attacks cannot stop this attack.",
+      "baseline": 1226.3,
+      "width": 701.9250000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f31dce798a94e86694dec7212b39a193a45c5a41eced0368c5cda30647f9782d",
+      "sha256": "4aa111793022c954ff62139efb48a45dc99017e6f26605dc79279f7ebce27ef9",
+      "bytes": 1394170,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ac5ff9d6017f6d486e1bdd909d805ccdf83a3264a0426e4263bf5e338e8adfbc",
+      "sha256": "2ba66b3c27148df9474edad4358ab1c6d0a5a61133c79d4d6819be4bd9ed6cc8",
+      "bytes": 4545640,
+      "native_png_pixel_match": true
+    }
+  }
+}

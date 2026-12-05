@@ -1,0 +1,71 @@
+{
+  "id": "baby-120-blue-plea",
+  "number": 120,
+  "source_scan_sha256": "bb04957a5a1f482dd7bcd6293946cd7ce6a404ecf4e1c29a59e8d67628e84e75",
+  "svg_sha256": "b2af7ef702af3ad2a3b6aba6c85a93e524999d922e807b544a5fdff9fd9b33b7",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 798.161,
+      "icon_inline": false
+    },
+    {
+      "text": "prevent 8 stages and 8 life cards of damage",
+      "baseline": 1108.3,
+      "width": 780.374,
+      "icon_inline": false
+    },
+    {
+      "text": "from each of your opponent's attacks.",
+      "baseline": 1167.3,
+      "width": 678.797,
+      "icon_inline": false
+    },
+    {
+      "text": "Neither player discards from their hand during",
+      "baseline": 1226.3,
+      "width": 825.846,
+      "icon_inline": false
+    },
+    {
+      "text": "this turn's Rejuvenation Step. Banish after use.",
+      "baseline": 1285.3,
+      "width": 832.559,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ecbb89bdca34b29b7298901789082b6c6caaac2b14c065b7486d3ebafabf62b8",
+      "sha256": "de01252683a74b1ecd1d94104a6bdcc448c5638044e4f6eb2f0a0000afab72e1",
+      "bytes": 1284604,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "66841f8fe1e52c8b57ccfb794ece769eacb36082d82bddfc82a1fc3cc779c191",
+      "sha256": "f26bde66529c5198739f4dfa96ce0ae2d4ce0099dca514b7076ddd57b6a3cbf7",
+      "bytes": 4018694,
+      "native_png_pixel_match": true
+    }
+  }
+}

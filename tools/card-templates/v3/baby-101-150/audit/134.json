@@ -1,0 +1,105 @@
+{
+  "id": "baby-134-goten",
+  "number": 134,
+  "source_scan_sha256": "037d7fa379b6659b313d8b894c814fbf6cf6a5f481cdda1a95b64257c07f099b",
+  "svg_sha256": "2e7b704b8538d73653af079f49bcb867ea357592a56918a6b157ec902d4b66e8",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages.",
+      "baseline": 1049.3,
+      "width": 699.9251555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "This attack deals +2 stages for each",
+      "baseline": 1108.3,
+      "width": 646.408,
+      "icon_inline": false
+    },
+    {
+      "text": "Setup and each Drill you have in play.",
+      "baseline": 1167.3,
+      "width": 661.3040000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      180.321,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      234.868,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      180.321,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 3,
+  "stages": [
+    2050000,
+    1950000,
+    1850000,
+    1750000,
+    1650000,
+    1550000,
+    1450000,
+    1350000,
+    1250000,
+    1150000,
+    1050000,
+    950000,
+    850000,
+    750000,
+    650000,
+    550000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "32563c6c2bc9fb142974568194facaaa1472a7b1d87c3028176160a45f5ce688",
+      "sha256": "f9a1a558e959d40378468744eb26a9e575c8496ab008f793cf7cc591f6673611",
+      "bytes": 1460720,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7efd04bbf7e3ffa9fdba56359e70f6d96f86f7d0cf1c12467408caba57de8fe3",
+      "sha256": "d1099e0bd7ec172b60f539dd2be6f9834a4b82c92d7bc0651c4fc0260e25815e",
+      "bytes": 4642578,
+      "native_png_pixel_match": true
+    }
+  }
+}

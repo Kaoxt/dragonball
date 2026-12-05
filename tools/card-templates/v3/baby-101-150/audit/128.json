@@ -1,0 +1,77 @@
+{
+  "id": "baby-128-elder-kai",
+  "number": 128,
+  "source_scan_sha256": "17395260ba90fcd78b49e24cd9b74eaa60b9e5ad5b808bcde916cc9ca71c960e",
+  "svg_sha256": "d2ed00be53d375b79ca961299fb9b5089fe9bad7d011a3cb9a3f4aee6286ead8",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Raise a Personality to its",
+      "baseline": 1049.3,
+      "width": 588.49,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. Discard the top 2",
+      "baseline": 1108.3,
+      "width": 563.059,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your opponent's Life Deck.",
+      "baseline": 1167.3,
+      "width": 628.0330000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 2,
+  "stages": [
+    960000,
+    900000,
+    840000,
+    780000,
+    720000,
+    660000,
+    600000,
+    540000,
+    480000,
+    420000,
+    360000,
+    300000,
+    240000,
+    180000,
+    120000,
+    60000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4450afb91c420cc016e2381b25d800fd220c435d0995c3f34283eeb45f129761",
+      "sha256": "c46247db691ef1bd88deff78720915455a706c4488b09b9e3d2e43109aa9b717",
+      "bytes": 1515372,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bce6d250dcc3bcdbc8c3ebba2518cd63edd94c5f4eb4ef068afb080e39a340b9",
+      "sha256": "0169cbae823737fe6bbc3031edc20e30b1a650f208c9ea58b4ada74e0baa3950",
+      "bytes": 4917066,
+      "native_png_pixel_match": true
+    }
+  }
+}

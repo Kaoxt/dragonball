@@ -1,0 +1,77 @@
+{
+  "id": "baby-124-bulla",
+  "number": 124,
+  "source_scan_sha256": "f88402290e47397f50568b2af5a3f3ae93592a3dff7f688bbc4995b25d902e8b",
+  "svg_sha256": "197dc575b7d00e5c4794545dcc3aa51ba2132a8fa15c5dd9b2096995648b0950",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: If you have Vegeta or Bulma in",
+      "baseline": 1049.3,
+      "width": 687.617,
+      "icon_inline": false
+    },
+    {
+      "text": "play, draw 1 card and discard the top",
+      "baseline": 1108.3,
+      "width": 652.484,
+      "icon_inline": false
+    },
+    {
+      "text": "2 cards of your opponent's Life Deck.",
+      "baseline": 1167.3,
+      "width": 659.2950000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    16,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "34524dfb9b5633673de44eaa0005125b482a35b2814f2bae0ccd96e30d6a58c7",
+      "sha256": "1af51741468a2caa98fe92c528b3792ddf148eacb98d32531f48aab95c7c6cdf",
+      "bytes": 1545320,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "85d41e754f300680892f4be69ba23e2177a5559a089c26333bc6e0a7f9984a0c",
+      "sha256": "f20ebea56727e5233e14821543997d9b37737ecc95c50785d0c863521fd3dc9f",
+      "bytes": 4982416,
+      "native_png_pixel_match": true
+    }
+  }
+}

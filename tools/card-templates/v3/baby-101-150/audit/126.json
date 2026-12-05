@@ -1,0 +1,79 @@
+{
+  "id": "baby-126-dr-myuu-s-destiny",
+  "number": 126,
+  "source_scan_sha256": "6c3a9b0a3986f6e4160de68a99e0a61dfa25d506d4c6ac05872fec5ae0e13a8e",
+  "svg_sha256": "a409c4f5e31b183a7d31a2f87b2f2c4bd51235e0bc2eda6431dd59c3ac42460b",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: Look at the top",
+      "baseline": 1049.3,
+      "width": 656.698,
+      "icon_inline": false
+    },
+    {
+      "text": "10 cards of either player's Life Deck",
+      "baseline": 1108.3,
+      "width": 633.7170000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and rearrange them in any order.",
+      "baseline": 1167.3,
+      "width": 587.3630000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Dr. Myuu",
+    "style_restriction": null,
+    "pur": 5,
+    "stages": [
+      1150000,
+      1140000,
+      1130000,
+      1120000,
+      1110000,
+      1000000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "POWER: Look at the top 10 cards of either player's Life Deck and rearrange them in any order.",
+    "cost_stages": null,
+    "attack": null,
+    "endurance": 0,
+    "source_card_id": "baby-126-dr-myuu-s-destiny",
+    "source_scan": "originals/126.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ae1fbaf6751b77fc9ac493386df3026f0aaa09f59bf7db2f3c39549993d5dc34",
+      "sha256": "13dfeec2cd4af3acb3eb740a0f011d599a9fefebe85062ba7284af682565b24d",
+      "bytes": 1172498,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "47e2699403efe523828178df2415872f1ac1f6f5d1a62ca1a269c9ae9752a374",
+      "sha256": "af00f3d781ee44b0724aa1a640efde9fd39e38a5ac101d95d9fc94fed6cf3301",
+      "bytes": 3908988,
+      "native_png_pixel_match": true
+    }
+  }
+}

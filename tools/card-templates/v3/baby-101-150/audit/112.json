@@ -1,0 +1,53 @@
+{
+  "id": "baby-112-black-star-dragon-ball-3",
+  "number": 112,
+  "source_scan_sha256": "bf79bc49dadbcbe039176c3c1d45f2c3577752f85c902f8fca9899d83c354e19",
+  "svg_sha256": "f51ecd149c092d5bb2c0457154cce33cdc3cdf7a2cf880f69ccbeb3de46dcf4f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Draw 3 cards. Shuffle 3 cards",
+      "baseline": 1049.3,
+      "width": 669.6340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile into your Life Deck.",
+      "baseline": 1108.3,
+      "width": 746.9559999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": 3,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cf8e642ee122220e62a8015899d0c96800d2dfe6b8964c1e3da6802769822723",
+      "sha256": "b4dd6efb0b34e6022cecde69d7dcf1f284e0992f2a9aa29bc4c3bbd8670ae176",
+      "bytes": 1912554,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e4cb8543716992d0b0e8da97453d3b31fe028a5172730c1bead68a98858e4971",
+      "sha256": "be246f519a1ea5e2bb6ef3b0e4e3589ecb3239230d9965dd9d2e1c312707a10e",
+      "bytes": 5509572,
+      "native_png_pixel_match": true
+    }
+  }
+}

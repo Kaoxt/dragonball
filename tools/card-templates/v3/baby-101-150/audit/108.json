@@ -1,0 +1,81 @@
+{
+  "id": "baby-108-black-elbow-block",
+  "number": 108,
+  "source_scan_sha256": "b0f1cc77f730b51d5bca710eb2a84346ab402eacc64943063311bc61d9ca0540",
+  "svg_sha256": "8a76d2c6310710d98351e5f76e7288d492494e2beeb241e0ec29e041a8dadc67",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops any attack. You may",
+      "baseline": 1049.3,
+      "width": 765.9889473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "discard an Ally in play. Banish after use.",
+      "baseline": 1108.3,
+      "width": 710.99,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      390.018,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      440.71,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      390.018,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "19afe0b303c1468465ca8f47eb45879f52cb7e90e92ca0cea635e2cbe2ac4cfa",
+      "sha256": "674d7912366ed4f0a6886848ddc5ab0cd12fa9798dc7d7ed18a310c5cf5ae3ba",
+      "bytes": 1461766,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "30eaab5a3f5731acdeacc0aae25877774cb272bab48265fea5cc4007e9776bf3",
+      "sha256": "c46998ea9b202177eb6200fca274e84e163b9e3540775a534be9e6e9cd36a20c",
+      "bytes": 4757146,
+      "native_png_pixel_match": true
+    }
+  }
+}

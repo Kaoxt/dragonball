@@ -1,0 +1,77 @@
+{
+  "id": "baby-129-emperor-pilaf",
+  "number": 129,
+  "source_scan_sha256": "094ffb068a363b8f94b7a3778439cdb1b8ebaf1bc49cfdddcab64918e0402f8c",
+  "svg_sha256": "44acecca60eefb0f732ea7522b473dd7db36148bc2f94bae4ab2b722db99776e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: For the rest of Combat, your Allies'",
+      "baseline": 1049.3,
+      "width": 760.578,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks deal +2 life cards and +1 stage.",
+      "baseline": 1108.3,
+      "width": 691.537,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish 3 cards from your opponent's discard pile.",
+      "baseline": 1167.3,
+      "width": 879.844,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    80,
+    75,
+    70,
+    65,
+    60,
+    55,
+    50,
+    45,
+    40,
+    35,
+    30,
+    25,
+    20,
+    15,
+    10,
+    5,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "83e71386f077b2df3e467b1334aaf02ee4c3de90e6b8681de447cb06fe96b550",
+      "sha256": "0ef6e7aa10c27f034ac84c4456ab59dfe5b9ed1b79e88480da3c52ccc1638a65",
+      "bytes": 1518092,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "20f6404dd3120bb528c402c6c8b10e8d20981c032be4f0ad31d92a4ccf6cfbd4",
+      "sha256": "dcc602fc66a3f12d5cb9154025e4c939f86152c9d8b6a8233527e7c42e0b9fd2",
+      "bytes": 5016610,
+      "native_png_pixel_match": true
+    }
+  }
+}

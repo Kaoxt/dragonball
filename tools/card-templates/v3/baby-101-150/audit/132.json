@@ -1,0 +1,77 @@
+{
+  "id": "baby-132-giru-the-helper",
+  "number": 132,
+  "source_scan_sha256": "ecd46d2952e006d35098ca2edc6f0ae3d4cc18bbc7470d04644df0df8fea4362",
+  "svg_sha256": "31dfe7b5ba4831cc6c8b1cbcb8e4a525a2ac862aa6de9a63d7bf4a92279f679e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Discard 2 cards from your",
+      "baseline": 1049.3,
+      "width": 609.609,
+      "icon_inline": false
+    },
+    {
+      "text": "hand to draw 2 cards. You cannot use",
+      "baseline": 1108.3,
+      "width": 668.017,
+      "icon_inline": false
+    },
+    {
+      "text": "this power during the next Combat.",
+      "baseline": 1167.3,
+      "width": 623.6720000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 2,
+  "pur": 3,
+  "stages": [
+    800,
+    750,
+    700,
+    650,
+    600,
+    550,
+    500,
+    450,
+    400,
+    350,
+    300,
+    250,
+    200,
+    150,
+    100,
+    50,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2ebb63278d17c9142ea93e388a1a50051d87d60424eccb23071665cc0eaa8206",
+      "sha256": "4319f01c0605902416488644c27fbd01dd6aa097a775116c5ef4a4ce87e469a3",
+      "bytes": 1385852,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bae2e61bad7f7e835a90f5f5b70429f0b8d41f202e598063430e9cf2a039e658",
+      "sha256": "6a7209d3c6df9faab1a300f43cc9db629949adbd30230aec7573e88fe12c6621",
+      "bytes": 4523850,
+      "native_png_pixel_match": true
+    }
+  }
+}

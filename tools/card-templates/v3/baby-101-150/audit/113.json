@@ -1,0 +1,65 @@
+{
+  "id": "baby-113-black-star-dragon-ball-4",
+  "number": 113,
+  "source_scan_sha256": "977d3c3894653aba4cecfcb029bd84cd189f73fe3a3293b9d66994254ea9d898",
+  "svg_sha256": "3ce41bd32407a322bd2cfc773088fafb06e1409a0e7081720deb0452334a53c6",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Discard 1 of your opponent's",
+      "baseline": 1049.3,
+      "width": 647.2900000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups, 1 of their Drills, and 1 of their",
+      "baseline": 1108.3,
+      "width": 645.2810000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies in play. Your opponent discards",
+      "baseline": 1167.3,
+      "width": 666.7430000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 3 cards of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 593.1940000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": 4,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c1e8ee636817beeb5c7ce36fe2e623967c29193448927d5fd616a1612d9a1524",
+      "sha256": "3436cdad48e0c42def3c118c3c5124b6209bf62035d533354ecdf820a0f3b872",
+      "bytes": 1912944,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "188bff3ba125d436942f15af6639fe9667d4f546f6fbab56b60096b2e70aeca2",
+      "sha256": "ffcf334b063fff7ecc65da9fecb50d81216f3bfa04a582d4468bf08413dc2ac3",
+      "bytes": 5481470,
+      "native_png_pixel_match": true
+    }
+  }
+}

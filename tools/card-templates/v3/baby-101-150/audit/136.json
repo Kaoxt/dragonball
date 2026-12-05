@@ -1,0 +1,83 @@
+{
+  "id": "baby-136-hercule-the-great",
+  "number": 136,
+  "source_scan_sha256": "c485a2c869641041da27760736471d25c4ef714b31ad273d39c824af1b558135",
+  "svg_sha256": "af828979b2038f9a5ef14db83d18f4b37fc485feebecec5b3ac6bf2311f9dee8",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Put an Ally from your discard",
+      "baseline": 1049.3,
+      "width": 662.97,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into play at 5 stages above 0.",
+      "baseline": 1108.3,
+      "width": 594.4680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may discard 2 cards from your hand to",
+      "baseline": 1167.3,
+      "width": 765.576,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for an Ally instead.",
+      "baseline": 1226.3,
+      "width": 730.492,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 2,
+  "pur": 1,
+  "stages": [
+    1637,
+    1537,
+    1437,
+    1337,
+    1237,
+    1137,
+    1037,
+    937,
+    837,
+    737,
+    637,
+    537,
+    437,
+    337,
+    237,
+    137,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4815818d0212923223aa2fd960bc369ce6a8b65f5bf6b159a7c502f080302fbf",
+      "sha256": "ade592ffd4f02b059b99fa7828317c93d1ace8e26aa187991813411da5115fac",
+      "bytes": 1511958,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "512a72bb1d906dd5d2130d540c4712e7263996a89e04a88a97431ad7920a5e68",
+      "sha256": "b72ca38cc4cb099af3ff7c8e3821d54db3166a668dd4be741495904e0cf39eae",
+      "bytes": 4784620,
+      "native_png_pixel_match": true
+    }
+  }
+}

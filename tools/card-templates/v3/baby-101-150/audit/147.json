@@ -1,0 +1,87 @@
+{
+  "id": "baby-147-orange-reverse-elbow",
+  "number": 147,
+  "source_scan_sha256": "0e79eb0fd63f3c1ea56df0b6676dee77b052e8b28159a9854041df76d6ecbadc",
+  "svg_sha256": "046a82f7e0cefabefef93b9dfc18c46813d4d6fd01546c2a828914ea1ff74070",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Discard 1",
+      "baseline": 1108.3,
+      "width": 573.104,
+      "icon_inline": false
+    },
+    {
+      "text": "of your opponent's Drills in play.",
+      "baseline": 1167.3,
+      "width": 569.527,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6e1a54f88c0557ce81ac05391f5375d5f7eb8fd9a8761950b0679d9250d87979",
+      "sha256": "41bf7618e12845723627f834f2f9d36f1c6e5f4c7abad032dbb9d2c0add8dd8a",
+      "bytes": 1415794,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "17d701bd9c962e9159fcf63165d427131838f37e028288b5447de1d845638769",
+      "sha256": "6714884ca4b39d25c5f0066f802013ec16af27e00d448aa66a954e44ff7a8982",
+      "bytes": 4499956,
+      "native_png_pixel_match": true
+    }
+  }
+}

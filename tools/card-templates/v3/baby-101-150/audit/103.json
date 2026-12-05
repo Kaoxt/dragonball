@@ -1,0 +1,124 @@
+{
+  "id": "baby-103-baby-vegeta-s-flaming-death-ball",
+  "number": 103,
+  "source_scan_sha256": "85cba0a869be1f7093b8c4fc79289033c2daa16db2b252d8a06c1048ebfdc4e9",
+  "svg_sha256": "ba6b0126908ba0799d70e81b07956b92bb6f452c1a3c349e96b514019682308e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Baby Vegeta only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 550.6129999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1108.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. Pay X additional stages.",
+      "baseline": 1167.3,
+      "width": 810.068,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack deals +X life cards. Your Allies cannot",
+      "baseline": 1226.3,
+      "width": 880.579,
+      "icon_inline": false
+    },
+    {
+      "text": "take control of Combat for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 820.309,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1074.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Baby Vegeta",
+    "style_restriction": null,
+    "pur": 3,
+    "stages": [
+      6550000,
+      6475000,
+      6400000,
+      6325000,
+      6250000,
+      6175000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Baby Vegeta only. Energy attack costing 2 stages. DAMAGE: 5 life cards. Pay X additional stages. This attack deals +X life cards. Your Allies cannot take control of Combat for the rest of Combat.",
+    "cost_stages": 2,
+    "attack": {
+      "type": "energy",
+      "cost_stages": 2,
+      "damage": "5 life cards",
+      "additional_variable_stage_cost": "X"
+    },
+    "endurance": 1,
+    "source_card_id": "baby-103-baby-vegeta-s-flaming-death-ball",
+    "source_scan": "originals/103.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "74c9e403574446bcaef00be7319e7e9a2e5210160a3f00c6566c66bedebd529d",
+      "sha256": "b698e0f33080298e18847c52e9ec4ec4510581d1fd557fa48839fa1e2727786e",
+      "bytes": 1317538,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "18e224431bee134e1c03e89d47abb1517d7fe7201603d204c33cd5baf3393ebb",
+      "sha256": "c8d600f0465d6cb33ca8b2fcc245b194c89af4be39fb21137bf08500afc5e62f",
+      "bytes": 4196394,
+      "native_png_pixel_match": true
+    }
+  }
+}

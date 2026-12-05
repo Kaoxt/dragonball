@@ -1,0 +1,1885 @@
+{
+  "set": "Baby Saga",
+  "range": [
+    101,
+    150
+  ],
+  "card_count": 50,
+  "files": [
+    {
+      "path": "Baby-Saga-101-150-Preview.jpg",
+      "bytes": 5002938,
+      "sha256": "96c4da87f0a74200ae09adb5100ea3e1ec91847926eaaced2a170a2611092fdb"
+    },
+    {
+      "path": "Expanded-CRD.txt",
+      "bytes": 194167,
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488"
+    },
+    {
+      "path": "Preview.html",
+      "bytes": 33998,
+      "sha256": "ff6e5df75d270d43fc6a920b968f48c80e675c34a16d971315b89cad36cc6d6a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3064,
+      "sha256": "beb74ef51d28936dea30b8b4bcca1cda4503b4c27beba674dc5a23fd8e9af47a"
+    },
+    {
+      "path": "artwork-generation.json",
+      "bytes": 64343,
+      "sha256": "b0f522a1374cb124855a147f0820ff49d4e8872612dce67e93391c368d5bceda"
+    },
+    {
+      "path": "audit/101.json",
+      "bytes": 2571,
+      "sha256": "06b1b5c968002e0fa11932b26f829fcdd49e32cc921fa314299bd0d36697959d"
+    },
+    {
+      "path": "audit/102.json",
+      "bytes": 2366,
+      "sha256": "aea76f470bd90825cdbb87d6e892b7ed381461bdcdbb61a0ac3e354a31964688"
+    },
+    {
+      "path": "audit/103.json",
+      "bytes": 3419,
+      "sha256": "7f666bb0c3316afb2580ffb267a38a8338a622394f0610138be38767a36dd1eb"
+    },
+    {
+      "path": "audit/104.json",
+      "bytes": 2973,
+      "sha256": "efaf96db7f695bb12ebe721f60e1f8ffcd65eb9e506922f36dc1b3b8891f73c4"
+    },
+    {
+      "path": "audit/105.json",
+      "bytes": 2308,
+      "sha256": "9f40d768aaf2b200b01f2297cd4bc411d9bfe4970e628b6964b71066ef56356b"
+    },
+    {
+      "path": "audit/106.json",
+      "bytes": 1462,
+      "sha256": "af1a7b0ce762410bac6592b25a9ce19c1cafbef35ef7ff825da2df9f7b4e724b"
+    },
+    {
+      "path": "audit/107.json",
+      "bytes": 2256,
+      "sha256": "c3c15364d7355f90370991b9aaf40da74ece33ac6541f306d442ca739e041272"
+    },
+    {
+      "path": "audit/108.json",
+      "bytes": 2206,
+      "sha256": "9a13df857d595c4be863ef4792e6ff737d9334efadcdf9ccd8a1c6f584733035"
+    },
+    {
+      "path": "audit/109.json",
+      "bytes": 2527,
+      "sha256": "bc69e4142d6868bbb6b1ea3a66b168effd6f9929f4cf42077b4d15e92745b52d"
+    },
+    {
+      "path": "audit/110.json",
+      "bytes": 2383,
+      "sha256": "01fcdcd8e360acd487bdcca93e5a6d0c8cb94864f071f0742b808e77c3be5319"
+    },
+    {
+      "path": "audit/111.json",
+      "bytes": 2380,
+      "sha256": "f627c04b588764b58d108d7feac0897a2935d1d502b49696bca63b009c87e3d9"
+    },
+    {
+      "path": "audit/112.json",
+      "bytes": 1627,
+      "sha256": "31a9c652aab9eca522a9110c9ebb1ba94deca2d60eb37f8ddb5cd64f6d206060"
+    },
+    {
+      "path": "audit/113.json",
+      "bytes": 1933,
+      "sha256": "7b6ed06a1e5d631caf8cb4aa50c7b0ec3b7b5a0ba4003d243a9953a90e572114"
+    },
+    {
+      "path": "audit/114.json",
+      "bytes": 2171,
+      "sha256": "f5b5a0c1346106ed7094372a98092e0c6b32cdd5e93d138f7def5c0c51438c1b"
+    },
+    {
+      "path": "audit/115.json",
+      "bytes": 2690,
+      "sha256": "e92dfe411be5961da7353a381063f299785d58c1a46692325d716c0046c9b1df"
+    },
+    {
+      "path": "audit/116.json",
+      "bytes": 1769,
+      "sha256": "08a7004d029553b1663f8a83fb74f89156d5f0bfe488b52b59ce19ecf467d947"
+    },
+    {
+      "path": "audit/117.json",
+      "bytes": 1623,
+      "sha256": "31bcfa0eb9e33d95b2d62f00f2846b4ffa256de49a7205f06f64ea8089e7fca7"
+    },
+    {
+      "path": "audit/118.json",
+      "bytes": 2490,
+      "sha256": "0cc447cf6063470ec0ed3d50de740cfe2e8c154fc665c657251bf8574937e5c1"
+    },
+    {
+      "path": "audit/119.json",
+      "bytes": 2343,
+      "sha256": "a3cdf97b09e2119e3ae57a524f70b6239e670312a3648659d19e54435191b360"
+    },
+    {
+      "path": "audit/120.json",
+      "bytes": 2057,
+      "sha256": "a0a3c9a73579ce2f2be673d80e093870664b76b06e5e1f263b3d6657a363ee9a"
+    },
+    {
+      "path": "audit/121.json",
+      "bytes": 1925,
+      "sha256": "820210f6ce9c9abb92dde31adfabc8bca975fe5bc5e62ba1d8363a004c50667b"
+    },
+    {
+      "path": "audit/122.json",
+      "bytes": 2355,
+      "sha256": "3d6be2f40dddfdb705cbce1cc12028ad73d3b0c1cb36794934ecaa362d4533f2"
+    },
+    {
+      "path": "audit/123.json",
+      "bytes": 1579,
+      "sha256": "1ea90ec417a2efa2f7c09fb6cf7c2275c60d4f9ab79626f7ed7b748baeebc5c1"
+    },
+    {
+      "path": "audit/124.json",
+      "bytes": 1861,
+      "sha256": "f692c8c21cd2e715823ac6dccf1f14e6ef313a3cd7ed015fcd061c70ce19429d"
+    },
+    {
+      "path": "audit/125.json",
+      "bytes": 2510,
+      "sha256": "d290f82aac90f9499ce8038178ea4a0fffd6beabf90626f80b241fef27f6c59e"
+    },
+    {
+      "path": "audit/126.json",
+      "bytes": 2274,
+      "sha256": "5e1cc252af61f6b04b0d0400b7e66b97eaf0112ed67c866bc79e6b05869ed7ee"
+    },
+    {
+      "path": "audit/127.json",
+      "bytes": 2071,
+      "sha256": "da30d67d4a1c4b480899e4d62bca61358f4608f0ffd3144636b5ed85764db670"
+    },
+    {
+      "path": "audit/128.json",
+      "bytes": 1925,
+      "sha256": "6dff6978ddc011e438ea4e5dcd62716df57dfcb64cb5f14859bef6fa71b1fc99"
+    },
+    {
+      "path": "audit/129.json",
+      "bytes": 1888,
+      "sha256": "a17bd9beea14c1cf57f19ed0bee55454bccd49af26da7798a783989e6a182ec5"
+    },
+    {
+      "path": "audit/130.json",
+      "bytes": 3359,
+      "sha256": "dd23fbb62706a0daadaa4eb22aad453fdc0996320dc4b5caa5971214e944ac4d"
+    },
+    {
+      "path": "audit/131.json",
+      "bytes": 2245,
+      "sha256": "19c1282e2a52123ae46638ac47e5c7e5ba09c3530e8468a3176efe12f58eb8dd"
+    },
+    {
+      "path": "audit/132.json",
+      "bytes": 1886,
+      "sha256": "66b9418c4b7b067d6758e94dec9dd1288f00bd643d52c33750c0adfdf23f0bb9"
+    },
+    {
+      "path": "audit/133.json",
+      "bytes": 2366,
+      "sha256": "aeb1bd1fbae56e3a3a4cc57c103a073c47df709410df27a72e82e88b19def8c0"
+    },
+    {
+      "path": "audit/134.json",
+      "bytes": 2565,
+      "sha256": "42aab8cff9efb04fa3b3bdd04c64b6e4c44223140d04fe74f4e2b7b94746bb26"
+    },
+    {
+      "path": "audit/135.json",
+      "bytes": 2844,
+      "sha256": "f3f6b401d4c948fdbd15b5b7ee6c170f483e72d4af5131a177ad72aa756b2433"
+    },
+    {
+      "path": "audit/136.json",
+      "bytes": 2055,
+      "sha256": "efa671c260b37c9f6a87dd12e78ad0dd7b31ffd11715b13d6fe16e8f78daf983"
+    },
+    {
+      "path": "audit/137.json",
+      "bytes": 2224,
+      "sha256": "599f8d746e6d52667552e15ec3ed38cf708067c2e5d5554a99ab9124eb7c6e46"
+    },
+    {
+      "path": "audit/138.json",
+      "bytes": 2158,
+      "sha256": "23f73af448984e265deb8779b4415a681e2d69b10a450de89c5e5c3edd81b5b3"
+    },
+    {
+      "path": "audit/139.json",
+      "bytes": 2570,
+      "sha256": "0424946b402bf96e6fda4c34cd6d9dcba801b205c889c3ce266e4a89624b7dfe"
+    },
+    {
+      "path": "audit/140.json",
+      "bytes": 2768,
+      "sha256": "244c96fea5693ed0b0b4131c9dbfb9c33619f17fdf46c614d3a5f5826812322e"
+    },
+    {
+      "path": "audit/141.json",
+      "bytes": 2366,
+      "sha256": "cdcbc88d73ec686e7c6c0962a9e352c8e69549579fe60fd417f800ec880cd80b"
+    },
+    {
+      "path": "audit/142.json",
+      "bytes": 2193,
+      "sha256": "387c70de6b1bf7f9c53f29f19b86462e767a16adfd0243b3555760e2f131866f"
+    },
+    {
+      "path": "audit/143.json",
+      "bytes": 2376,
+      "sha256": "fafbe598a812d11599ab79d4fc3622b583cc86b22db043fb63dadf76b8bcc43f"
+    },
+    {
+      "path": "audit/144.json",
+      "bytes": 2370,
+      "sha256": "8f44d362351e36f6072579eda63441d3495a4dbf97a21bcb43b746a47f916519"
+    },
+    {
+      "path": "audit/145.json",
+      "bytes": 2337,
+      "sha256": "555deea1e0e06e96d20419d0ea8e0a8a1894757d94c622286f7dc9bb3f0d7f8a"
+    },
+    {
+      "path": "audit/146.json",
+      "bytes": 2358,
+      "sha256": "2a9773ea5cafa46f7d5a3da9d8d8db66bb6983e016faaa9dbb2b2e2f624ff2ee"
+    },
+    {
+      "path": "audit/147.json",
+      "bytes": 2352,
+      "sha256": "7f7679e02aa587ea70f515dbaf70771b54eca3ff109a3574cbf77b2d3d7f003a"
+    },
+    {
+      "path": "audit/148.json",
+      "bytes": 2210,
+      "sha256": "ffdc02364f6015b6004a13bcf9e3205395ca2e1644487c0bdf789d08fc52277a"
+    },
+    {
+      "path": "audit/149.json",
+      "bytes": 2376,
+      "sha256": "a5f494e76e6774d323cfc52ac8239f64d3c6594aaed44f3ec2a354c363a12597"
+    },
+    {
+      "path": "audit/150.json",
+      "bytes": 1783,
+      "sha256": "cdd5da10ff09072d211242bf696f063acedc0b9c6eb70faa118aeea99d81d1b3"
+    },
+    {
+      "path": "catalog.json",
+      "bytes": 69809,
+      "sha256": "469be5b951555b616db9dfa855e32b2e101b3704b7adde473414ae32d76d9efc"
+    },
+    {
+      "path": "display/baby-101-baby-gohan.webp",
+      "bytes": 1402532,
+      "sha256": "f57591850f1a1f090f5f8c24e1616a3059fce077787b99596fedfabf34d25d07"
+    },
+    {
+      "path": "display/baby-102-baby-goten.webp",
+      "bytes": 1448380,
+      "sha256": "c644b280ca0ec49d930ee6eacb35c84b1236545049a4a290bebb977da6e67bb4"
+    },
+    {
+      "path": "display/baby-103-baby-vegeta-s-flaming-death-ball.webp",
+      "bytes": 1317538,
+      "sha256": "b698e0f33080298e18847c52e9ec4ec4510581d1fd557fa48839fa1e2727786e"
+    },
+    {
+      "path": "display/baby-104-baby-s-breakout.webp",
+      "bytes": 1592572,
+      "sha256": "d3b0667d03c27dab77a479d1e93157e34b700d9e1612995aba2e559ef5194b03"
+    },
+    {
+      "path": "display/baby-105-baby-s-liquidity.webp",
+      "bytes": 1281128,
+      "sha256": "ec9bd6af0998d76b132b906d6ee55148af30f30de4777ed006420e7b6d151dc9"
+    },
+    {
+      "path": "display/baby-106-black-butterfingers.webp",
+      "bytes": 1477954,
+      "sha256": "a7a46f150a0b44b38293e167800198e779199749448fd79fc6f1c87757a40c71"
+    },
+    {
+      "path": "display/baby-107-black-covert-operations-drill.webp",
+      "bytes": 1319582,
+      "sha256": "2fb9277ded847dcbc5831a4b89a8ceca863e59c959c1d29dfffbe2e46f8ee5c8"
+    },
+    {
+      "path": "display/baby-108-black-elbow-block.webp",
+      "bytes": 1461766,
+      "sha256": "674d7912366ed4f0a6886848ddc5ab0cd12fa9798dc7d7ed18a310c5cf5ae3ba"
+    },
+    {
+      "path": "display/baby-109-black-opposition.webp",
+      "bytes": 1232972,
+      "sha256": "a33233fa3f7ca3be29b06283b7793c0d6471f916caa80fec76fdd877fbc30404"
+    },
+    {
+      "path": "display/baby-110-black-power-strike.webp",
+      "bytes": 1395882,
+      "sha256": "977a87f91955024ced2d5df34c574911bece9fa75b288d48c300dfeea8f5b845"
+    },
+    {
+      "path": "display/baby-111-black-rising-knee.webp",
+      "bytes": 1402956,
+      "sha256": "0930674e0662ee57a4f71ee14c115d3dc53c9af449c030f57a9c558109a67696"
+    },
+    {
+      "path": "display/baby-112-black-star-dragon-ball-3.webp",
+      "bytes": 1912554,
+      "sha256": "b4dd6efb0b34e6022cecde69d7dcf1f284e0992f2a9aa29bc4c3bbd8670ae176"
+    },
+    {
+      "path": "display/baby-113-black-star-dragon-ball-4.webp",
+      "bytes": 1912944,
+      "sha256": "3436cdad48e0c42def3c118c3c5124b6209bf62035d533354ecdf820a0f3b872"
+    },
+    {
+      "path": "display/baby-114-black-uber-blast.webp",
+      "bytes": 1491612,
+      "sha256": "ef58818a448e82bc611a0eb427ac66050d84f96ec193eeadbe60a47223131912"
+    },
+    {
+      "path": "display/baby-115-blue-announcer-drill.webp",
+      "bytes": 1383248,
+      "sha256": "df10689252c04b5ff7decbc71f115345aae4657fb5ea9bb0be1bb6485aa63392"
+    },
+    {
+      "path": "display/baby-116-blue-body-manipulation.webp",
+      "bytes": 1200892,
+      "sha256": "ee90526203dd86a3a541b9abb3e87f64f4ef3c453693866a1859667e9afde1e5"
+    },
+    {
+      "path": "display/baby-117-blue-data-download.webp",
+      "bytes": 1453864,
+      "sha256": "5b93b1f9841db1768e7148c23702cd614797f2c808a6f9b8e169a604879796b9"
+    },
+    {
+      "path": "display/baby-118-blue-draining-kamehameha.webp",
+      "bytes": 1394170,
+      "sha256": "4aa111793022c954ff62139efb48a45dc99017e6f26605dc79279f7ebce27ef9"
+    },
+    {
+      "path": "display/baby-119-blue-imminent-destruction.webp",
+      "bytes": 1305522,
+      "sha256": "75d56b31403bf41691399ce646e9fe33e615e1dc3ecddf1300900432fa8fbdd3"
+    },
+    {
+      "path": "display/baby-120-blue-plea.webp",
+      "bytes": 1284604,
+      "sha256": "de01252683a74b1ecd1d94104a6bdcc448c5638044e4f6eb2f0a0000afab72e1"
+    },
+    {
+      "path": "display/baby-121-blue-power-boost.webp",
+      "bytes": 1533180,
+      "sha256": "5886482b65838e09d210231ac043edecfc8e7d9a52ae2159541e85970a95552c"
+    },
+    {
+      "path": "display/baby-122-blue-prepped-attack.webp",
+      "bytes": 1302228,
+      "sha256": "568300362c81a4de653f420379ce71a2bff7743c90fabcc6a7c4f736626fc149"
+    },
+    {
+      "path": "display/baby-123-blue-seizure.webp",
+      "bytes": 1588870,
+      "sha256": "c7f603a7dabb0691d3b769a6129a8e67b3c5cea0bf310307ef421105dfa6f98d"
+    },
+    {
+      "path": "display/baby-124-bulla.webp",
+      "bytes": 1545320,
+      "sha256": "1af51741468a2caa98fe92c528b3792ddf148eacb98d32531f48aab95c7c6cdf"
+    },
+    {
+      "path": "display/baby-125-bulma-the-mom.webp",
+      "bytes": 1432442,
+      "sha256": "9c3a008caea7ee699d2c11318b654fdfa3462c7201d14b308b12eddded874d68"
+    },
+    {
+      "path": "display/baby-126-dr-myuu-s-destiny.webp",
+      "bytes": 1172498,
+      "sha256": "13dfeec2cd4af3acb3eb740a0f011d599a9fefebe85062ba7284af682565b24d"
+    },
+    {
+      "path": "display/baby-127-dr-myuu-s-horror.webp",
+      "bytes": 1262382,
+      "sha256": "22183df2db859877216437646741aa9f62642dcfa55976c84e391b4d88729c6b"
+    },
+    {
+      "path": "display/baby-128-elder-kai.webp",
+      "bytes": 1515372,
+      "sha256": "c46247db691ef1bd88deff78720915455a706c4488b09b9e3d2e43109aa9b717"
+    },
+    {
+      "path": "display/baby-129-emperor-pilaf.webp",
+      "bytes": 1518092,
+      "sha256": "0ef6e7aa10c27f034ac84c4456ab59dfe5b9ed1b79e88480da3c52ccc1638a65"
+    },
+    {
+      "path": "display/baby-130-general-rilldo-s-metalization.webp",
+      "bytes": 1317142,
+      "sha256": "354b60b3732048cf64875f8c6e99d977a2257d3310483a95377198839d2e8416"
+    },
+    {
+      "path": "display/baby-131-giru.webp",
+      "bytes": 1423528,
+      "sha256": "32420d25030ac3a5674cae15a692cc665e3e6567fb1b23cf844fbaf59a0f44cc"
+    },
+    {
+      "path": "display/baby-132-giru-the-helper.webp",
+      "bytes": 1385852,
+      "sha256": "4319f01c0605902416488644c27fbd01dd6aa097a775116c5ef4a4ce87e469a3"
+    },
+    {
+      "path": "display/baby-133-gohan.webp",
+      "bytes": 1479284,
+      "sha256": "355273ca18f433deac11f7c5e26a6ef296d2635253287148d1d1057e8de1cc61"
+    },
+    {
+      "path": "display/baby-134-goten.webp",
+      "bytes": 1460720,
+      "sha256": "f9a1a558e959d40378468744eb26a9e575c8496ab008f793cf7cc591f6673611"
+    },
+    {
+      "path": "display/baby-135-hercule.webp",
+      "bytes": 1436134,
+      "sha256": "2ff7248d02a794c37a19acf89846be05e1d184c7716b1401ebda3ca3cf1f2b05"
+    },
+    {
+      "path": "display/baby-136-hercule-the-great.webp",
+      "bytes": 1511958,
+      "sha256": "ade592ffd4f02b059b99fa7828317c93d1ace8e26aa187991813411da5115fac"
+    },
+    {
+      "path": "display/baby-137-kabito-kai.webp",
+      "bytes": 1455856,
+      "sha256": "6bae83c329f3cd6aa708f3cbc22e629d7978662eeedccd57c364551b1e31fb58"
+    },
+    {
+      "path": "display/baby-138-mai.webp",
+      "bytes": 1401964,
+      "sha256": "1a42affe8f50ba5440c13cda6e046e1a4f0ac95de6f57036af53d6f22a0cc849"
+    },
+    {
+      "path": "display/baby-139-majin-buu.webp",
+      "bytes": 1476168,
+      "sha256": "cb7959b00e7b690c8c734f98445ab37157c587917109db61ef371c2b48207a5c"
+    },
+    {
+      "path": "display/baby-140-majin-buu-the-cherub.webp",
+      "bytes": 1431616,
+      "sha256": "68366b986dc965d29acfd10b3234802de84552a5c071ce3c958ca93eb9c74902"
+    },
+    {
+      "path": "display/baby-141-mutant-robot.webp",
+      "bytes": 1393478,
+      "sha256": "b8af08494fe46ac35aaa9a59ac23e4ae71605670ecf804c57c2c4340a64b1b42"
+    },
+    {
+      "path": "display/baby-142-orange-effective-illusion.webp",
+      "bytes": 1335156,
+      "sha256": "c620f1598082d29f224021c13670e84ae214ba647f62064b1505b01993c8619a"
+    },
+    {
+      "path": "display/baby-143-orange-fierce-discharge.webp",
+      "bytes": 1288356,
+      "sha256": "3fa602994cb4c91fba5c58c08b6d2ee8a0d4b197409329d9a2ec0ebbe4a4fabc"
+    },
+    {
+      "path": "display/baby-144-orange-ki-assault.webp",
+      "bytes": 1259774,
+      "sha256": "2de65b4c4b837a87a39229e1b133d58facb1c15da2c98b5c257370e55bb2ec7f"
+    },
+    {
+      "path": "display/baby-145-orange-menacing-attack.webp",
+      "bytes": 1365970,
+      "sha256": "f446f77dcbd0491e35d57f9c76f1635b67ac6d8212ab47845df8fb620c387789"
+    },
+    {
+      "path": "display/baby-146-orange-proximity-blasts.webp",
+      "bytes": 1424328,
+      "sha256": "7156ff087894a97468a28d1102559ea55626701639012ec86b52270358f993e5"
+    },
+    {
+      "path": "display/baby-147-orange-reverse-elbow.webp",
+      "bytes": 1415794,
+      "sha256": "41bf7618e12845723627f834f2f9d36f1c6e5f4c7abad032dbb9d2c0add8dd8a"
+    },
+    {
+      "path": "display/baby-148-orange-safety-drill.webp",
+      "bytes": 1562786,
+      "sha256": "2fd40e4139c4d7a3597849e3cfb46a46a3c693ea96d1bd439923a593a932f413"
+    },
+    {
+      "path": "display/baby-149-orange-slide.webp",
+      "bytes": 1367794,
+      "sha256": "6855c3bfc110ded48e847b721b5e8260840c3de727188c8693bb362baced3b53"
+    },
+    {
+      "path": "display/baby-150-power-up-the-most.webp",
+      "bytes": 1589386,
+      "sha256": "943d0db27a48a1f3125f43f1dfd3628ad87ac10e8f6051fd36544ee596a9f565"
+    },
+    {
+      "path": "downloads/baby-101-baby-gohan.webp",
+      "bytes": 4415884,
+      "sha256": "aa35e8c23730edbc6d653a0f7a5ab74f9a7b0547ed7040a83d41f66e430e0117"
+    },
+    {
+      "path": "downloads/baby-102-baby-goten.webp",
+      "bytes": 4839208,
+      "sha256": "f2e6a282d8a910e435af7cb9437ecbfad9c149296d7cd664b8d839c0414d6384"
+    },
+    {
+      "path": "downloads/baby-103-baby-vegeta-s-flaming-death-ball.webp",
+      "bytes": 4196394,
+      "sha256": "c8d600f0465d6cb33ca8b2fcc245b194c89af4be39fb21137bf08500afc5e62f"
+    },
+    {
+      "path": "downloads/baby-104-baby-s-breakout.webp",
+      "bytes": 5167870,
+      "sha256": "4ff9a08e9291ad1c35195f0b72a6bd7c493a13e529358074f616d3290780c4ae"
+    },
+    {
+      "path": "downloads/baby-105-baby-s-liquidity.webp",
+      "bytes": 4312760,
+      "sha256": "b2264b09382b4aa807d0c860f1be9a7603dd80c9bff2175dd045fe840437171b"
+    },
+    {
+      "path": "downloads/baby-106-black-butterfingers.webp",
+      "bytes": 4897828,
+      "sha256": "1979aa3513da7049b1715f159644236436f737c0e05fe9aa23456d4dd8f0997d"
+    },
+    {
+      "path": "downloads/baby-107-black-covert-operations-drill.webp",
+      "bytes": 4524810,
+      "sha256": "d537263f01d0d8d02f4301b177e2503b4340d369b5155d35c38eb3ea210f6c26"
+    },
+    {
+      "path": "downloads/baby-108-black-elbow-block.webp",
+      "bytes": 4757146,
+      "sha256": "c46998ea9b202177eb6200fca274e84e163b9e3540775a534be9e6e9cd36a20c"
+    },
+    {
+      "path": "downloads/baby-109-black-opposition.webp",
+      "bytes": 4145218,
+      "sha256": "295b0b7be26c8e7b3ec52e75aa056daf743b834ee3d1dac6c1a4bd129fbd44ba"
+    },
+    {
+      "path": "downloads/baby-110-black-power-strike.webp",
+      "bytes": 4634304,
+      "sha256": "1a96d9022361f319cae65a2c4c3e3327c14e9e9beec370b24736a5fc1a94b5e0"
+    },
+    {
+      "path": "downloads/baby-111-black-rising-knee.webp",
+      "bytes": 4453990,
+      "sha256": "415ae2864a75f57822b805cf4244ea7b8e79111757c1f4b0a05947ce0fba20f4"
+    },
+    {
+      "path": "downloads/baby-112-black-star-dragon-ball-3.webp",
+      "bytes": 5509572,
+      "sha256": "be246f519a1ea5e2bb6ef3b0e4e3589ecb3239230d9965dd9d2e1c312707a10e"
+    },
+    {
+      "path": "downloads/baby-113-black-star-dragon-ball-4.webp",
+      "bytes": 5481470,
+      "sha256": "ffcf334b063fff7ecc65da9fecb50d81216f3bfa04a582d4468bf08413dc2ac3"
+    },
+    {
+      "path": "downloads/baby-114-black-uber-blast.webp",
+      "bytes": 4875400,
+      "sha256": "01e361d06e544d483e2b75915b95f71cb02fd0af9d91850a0fb2bc708d333fba"
+    },
+    {
+      "path": "downloads/baby-115-blue-announcer-drill.webp",
+      "bytes": 4375666,
+      "sha256": "46b1c5cabbf3825437898aabec3791bca8bb4a04a7a86ee56fd554d5de1df8e3"
+    },
+    {
+      "path": "downloads/baby-116-blue-body-manipulation.webp",
+      "bytes": 3925522,
+      "sha256": "2376ad5726dcbbc5cec3b2fdd2ba643f8e01ede47b768019400e854b794c3ab4"
+    },
+    {
+      "path": "downloads/baby-117-blue-data-download.webp",
+      "bytes": 4707264,
+      "sha256": "8ff3c7763e407a6bf60313eaab015e7bcec53c084e3569ba5aa1fea12e803740"
+    },
+    {
+      "path": "downloads/baby-118-blue-draining-kamehameha.webp",
+      "bytes": 4545640,
+      "sha256": "2ba66b3c27148df9474edad4358ab1c6d0a5a61133c79d4d6819be4bd9ed6cc8"
+    },
+    {
+      "path": "downloads/baby-119-blue-imminent-destruction.webp",
+      "bytes": 4204048,
+      "sha256": "cc5268a24b4b05093d2ac509775ff8abfe3041054399b9beea5c1fb1dbefc589"
+    },
+    {
+      "path": "downloads/baby-120-blue-plea.webp",
+      "bytes": 4018694,
+      "sha256": "f26bde66529c5198739f4dfa96ce0ae2d4ce0099dca514b7076ddd57b6a3cbf7"
+    },
+    {
+      "path": "downloads/baby-121-blue-power-boost.webp",
+      "bytes": 4674408,
+      "sha256": "ad7ddb1c88889906c0fa0e2ad0203956ba22a895cec8bf471cbcf2973c504109"
+    },
+    {
+      "path": "downloads/baby-122-blue-prepped-attack.webp",
+      "bytes": 4194432,
+      "sha256": "926b26202f1ffc9ace3458623981bc58a894888eb29777e58591a6695ff1c23c"
+    },
+    {
+      "path": "downloads/baby-123-blue-seizure.webp",
+      "bytes": 5177250,
+      "sha256": "0b47732d9c6c4f521afd5ece296ac3b4ccb8c2b08e82cee643304af50950acaf"
+    },
+    {
+      "path": "downloads/baby-124-bulla.webp",
+      "bytes": 4982416,
+      "sha256": "f20ebea56727e5233e14821543997d9b37737ecc95c50785d0c863521fd3dc9f"
+    },
+    {
+      "path": "downloads/baby-125-bulma-the-mom.webp",
+      "bytes": 4579780,
+      "sha256": "80d74df8496fc55954113d06bd1cd44869ea98587ae616a77e2365f9389af1cc"
+    },
+    {
+      "path": "downloads/baby-126-dr-myuu-s-destiny.webp",
+      "bytes": 3908988,
+      "sha256": "af00f3d781ee44b0724aa1a640efde9fd39e38a5ac101d95d9fc94fed6cf3301"
+    },
+    {
+      "path": "downloads/baby-127-dr-myuu-s-horror.webp",
+      "bytes": 4258588,
+      "sha256": "6feed222f8b06571c68d3f7f8559b378797e7ef6361aaebebc63e20e2a237050"
+    },
+    {
+      "path": "downloads/baby-128-elder-kai.webp",
+      "bytes": 4917066,
+      "sha256": "0169cbae823737fe6bbc3031edc20e30b1a650f208c9ea58b4ada74e0baa3950"
+    },
+    {
+      "path": "downloads/baby-129-emperor-pilaf.webp",
+      "bytes": 5016610,
+      "sha256": "dcc602fc66a3f12d5cb9154025e4c939f86152c9d8b6a8233527e7c42e0b9fd2"
+    },
+    {
+      "path": "downloads/baby-130-general-rilldo-s-metalization.webp",
+      "bytes": 4308556,
+      "sha256": "85e98d1122d24255e0584673663d79340d3174ea8cc09b5224d92354898a2438"
+    },
+    {
+      "path": "downloads/baby-131-giru.webp",
+      "bytes": 4521618,
+      "sha256": "d0559c6d5b4ac37dfa9fa88267be4e1ed7fb3e84997cf074e35cf52b4b821e49"
+    },
+    {
+      "path": "downloads/baby-132-giru-the-helper.webp",
+      "bytes": 4523850,
+      "sha256": "6a7209d3c6df9faab1a300f43cc9db629949adbd30230aec7573e88fe12c6621"
+    },
+    {
+      "path": "downloads/baby-133-gohan.webp",
+      "bytes": 4775302,
+      "sha256": "d69c37cf6a8b50dd86323b4e0ee1aea7dfa9bdafe30e969a6c90d2c70e3c2054"
+    },
+    {
+      "path": "downloads/baby-134-goten.webp",
+      "bytes": 4642578,
+      "sha256": "d1099e0bd7ec172b60f539dd2be6f9834a4b82c92d7bc0651c4fc0260e25815e"
+    },
+    {
+      "path": "downloads/baby-135-hercule.webp",
+      "bytes": 4559148,
+      "sha256": "440b367a23b3795b1ee2e5b2dd4d0786f229f0b152bbef9e8ac20f58ed595a2d"
+    },
+    {
+      "path": "downloads/baby-136-hercule-the-great.webp",
+      "bytes": 4784620,
+      "sha256": "b72ca38cc4cb099af3ff7c8e3821d54db3166a668dd4be741495904e0cf39eae"
+    },
+    {
+      "path": "downloads/baby-137-kabito-kai.webp",
+      "bytes": 4663234,
+      "sha256": "6cba6d856e0615658e56056cf7f538c319dd2c588d1d90cd345c3431076fd2a5"
+    },
+    {
+      "path": "downloads/baby-138-mai.webp",
+      "bytes": 4579874,
+      "sha256": "af4c69f4233139363a6a3169e5070c9dd6b377a646619a93801fcb60fd761522"
+    },
+    {
+      "path": "downloads/baby-139-majin-buu.webp",
+      "bytes": 4835918,
+      "sha256": "75dff65a55f0f2867bd1de31417dd6834046c67d25c65519425959090128cd51"
+    },
+    {
+      "path": "downloads/baby-140-majin-buu-the-cherub.webp",
+      "bytes": 4455962,
+      "sha256": "90e8e19b494e5d2652eaf823639bda9d075d032e4c0351c2348cb083e03dfa3c"
+    },
+    {
+      "path": "downloads/baby-141-mutant-robot.webp",
+      "bytes": 4537546,
+      "sha256": "f4c58a0b84a1f2c43f74cda051c23836853254def6a9c8d1b89f5929e8785112"
+    },
+    {
+      "path": "downloads/baby-142-orange-effective-illusion.webp",
+      "bytes": 4309224,
+      "sha256": "edd6e4830b46cf40c426d61d7a2dca141feef0d8d35c114fa0cdfcc7e507e570"
+    },
+    {
+      "path": "downloads/baby-143-orange-fierce-discharge.webp",
+      "bytes": 4002594,
+      "sha256": "2e0028409244af9f6a47c774ba956f2526fbd663fbdaf9113fb8a6347064fbb8"
+    },
+    {
+      "path": "downloads/baby-144-orange-ki-assault.webp",
+      "bytes": 4007708,
+      "sha256": "ffe6fdccb44b1394f95cdb646787fd5ced1b28cd540b45e54fabd1245fc3b169"
+    },
+    {
+      "path": "downloads/baby-145-orange-menacing-attack.webp",
+      "bytes": 4382382,
+      "sha256": "38e3c1c792d2fd80ea875b770e7b0f766105bac4ae29fea8fdb49b3fc156a433"
+    },
+    {
+      "path": "downloads/baby-146-orange-proximity-blasts.webp",
+      "bytes": 4464736,
+      "sha256": "71a851121a85a553758f5a2da7a03947bb704a9f99495e39641d58b0c28d067e"
+    },
+    {
+      "path": "downloads/baby-147-orange-reverse-elbow.webp",
+      "bytes": 4499956,
+      "sha256": "6714884ca4b39d25c5f0066f802013ec16af27e00d448aa66a954e44ff7a8982"
+    },
+    {
+      "path": "downloads/baby-148-orange-safety-drill.webp",
+      "bytes": 5145782,
+      "sha256": "9490cbd290813f1a8aefc744cb2d6b7082ebf2cd11c03d5f14dd66afa2eb57ac"
+    },
+    {
+      "path": "downloads/baby-149-orange-slide.webp",
+      "bytes": 4340310,
+      "sha256": "9c0c8e6b5fdf3e4bb7176ed21b09b2a630211b41a6a66e8303dbd2686cf136a8"
+    },
+    {
+      "path": "downloads/baby-150-power-up-the-most.webp",
+      "bytes": 5138044,
+      "sha256": "2ba9e1a1f259f37ec313c93363c221008937e6f73ce453840d91b9df7b95c529"
+    },
+    {
+      "path": "gt-backers.json",
+      "bytes": 5641,
+      "sha256": "f9268cac6e022ae8388f4711a1d92e1bebd33ccfabccaf83121b430e45fbd0f0"
+    },
+    {
+      "path": "native/assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+      "bytes": 1546052,
+      "sha256": "049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea"
+    },
+    {
+      "path": "native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+      "bytes": 1227451,
+      "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9"
+    },
+    {
+      "path": "native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+      "bytes": 2986672,
+      "sha256": "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed"
+    },
+    {
+      "path": "native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "bytes": 3144450,
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099"
+    },
+    {
+      "path": "native/assets/Baby-Saga-Set-Emblem.png",
+      "bytes": 1117981,
+      "sha256": "ed28af5bcdf4edb4ce44d4d18b6850ba9ab728684b6bfacdd488e8a222c2b342"
+    },
+    {
+      "path": "native/assets/Ultimate-Shenron-Full-Art.png",
+      "bytes": 2949443,
+      "sha256": "33d472dd547be905a75b0cda60120ea0fc0510ac3d7a77e536712e8ed28eca05"
+    },
+    {
+      "path": "native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "bytes": 98108,
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7"
+    },
+    {
+      "path": "native/assets/art-101.png",
+      "bytes": 2281166,
+      "sha256": "f889e71b69b0a73aabd60156060e4ec6ff7e6cb1e2b9a41da411c3aef7d41bd6"
+    },
+    {
+      "path": "native/assets/art-102.png",
+      "bytes": 2950397,
+      "sha256": "7322b5ffa03fb5d70f7d526f3d8dec0af3e2e382d44eec629de47b57d9ac3d27"
+    },
+    {
+      "path": "native/assets/art-103.png",
+      "bytes": 2521399,
+      "sha256": "8ca66bdf642ce427fc224c6447434fd2a2cef9f4c4e977f41d62118a84e97716"
+    },
+    {
+      "path": "native/assets/art-104.png",
+      "bytes": 3899492,
+      "sha256": "a4cc9e27aa95ebf8b78ff7b310ddac97497e68f58bcc440aaa1a88ac7b25ce3e"
+    },
+    {
+      "path": "native/assets/art-105.png",
+      "bytes": 2710521,
+      "sha256": "5c9c636833edd33f8deb39ce9edd0315445be9ae1a0d6410938c1e044ba651c5"
+    },
+    {
+      "path": "native/assets/art-106.png",
+      "bytes": 3311376,
+      "sha256": "48d055270ef32a958bd30045de53e9e89643d6667c6940fd1f2c99958ef5e320"
+    },
+    {
+      "path": "native/assets/art-107.png",
+      "bytes": 2907741,
+      "sha256": "cf28a616ba69ae2d6dacd9fe3c21f099ed2b8ea0f1fbbb281ae2252699f439e8"
+    },
+    {
+      "path": "native/assets/art-108.png",
+      "bytes": 3243279,
+      "sha256": "ecf6d11e10703e52a0b14420e214afcd37b2deb2d962ffc7ffd144742c2598b7"
+    },
+    {
+      "path": "native/assets/art-109.png",
+      "bytes": 2577721,
+      "sha256": "63fccf510b95effa70444f19dbe42ebc05577328ff17d036144cf2b0ff34cf52"
+    },
+    {
+      "path": "native/assets/art-110.png",
+      "bytes": 2994774,
+      "sha256": "c2703b78f4f420826297236e087a72e50464849fd669d93d99a813d6a1e4af6d"
+    },
+    {
+      "path": "native/assets/art-111.png",
+      "bytes": 2873005,
+      "sha256": "80802def12834a07633b98276707d2283608d802f752d01343814ca23e6d97e0"
+    },
+    {
+      "path": "native/assets/art-114.png",
+      "bytes": 3278263,
+      "sha256": "b16ef2513d58105c565247b4338c260d607e591570a029b5431ef7ece2551aa3"
+    },
+    {
+      "path": "native/assets/art-115.png",
+      "bytes": 2743803,
+      "sha256": "7b639901af7932bc2e03ee51b1aa5d6fbc1a9b005e1f5bc2d74653ec9fe62880"
+    },
+    {
+      "path": "native/assets/art-116.png",
+      "bytes": 2162043,
+      "sha256": "f4a8a30bf5ad66ef9bc2adae9b076f4d3217eadecc638a81a4ad278c60e3e738"
+    },
+    {
+      "path": "native/assets/art-117.png",
+      "bytes": 3106218,
+      "sha256": "76f3168e3882cc00df41ec60d2f258639044b56ad1266007c66a4579eb86e74c"
+    },
+    {
+      "path": "native/assets/art-118.png",
+      "bytes": 2868835,
+      "sha256": "b48fa3945a0be534b2b710a5b509985623adecfe28e175dddf6ab7a873f278b3"
+    },
+    {
+      "path": "native/assets/art-119.png",
+      "bytes": 2496082,
+      "sha256": "1ea8d2990c5022787ab4463ee05d2d2056b426f0aa497027a268ba11bb8603b1"
+    },
+    {
+      "path": "native/assets/art-120.png",
+      "bytes": 2294279,
+      "sha256": "e0f00517f5ebbcb42a65a9be826859c6bfe024497b96d65e0e15ad38ac053921"
+    },
+    {
+      "path": "native/assets/art-121.png",
+      "bytes": 4058040,
+      "sha256": "741778b94cf4f5e42863ff6a0a47f189a42bfdd622aa77512bb807dc7421d2f9"
+    },
+    {
+      "path": "native/assets/art-122.png",
+      "bytes": 2486224,
+      "sha256": "f2d7a043dd9a10cf49420a809cd8dfdb640f10ad4486dc90950a2ae1d36af92e"
+    },
+    {
+      "path": "native/assets/art-123.png",
+      "bytes": 3587784,
+      "sha256": "6f41ce1576cca615897ec827ed54594e0ef76275f444ad6983f90d8eefa482ff"
+    },
+    {
+      "path": "native/assets/art-124.png",
+      "bytes": 3161146,
+      "sha256": "d48671eba0ee5b33e2cd61fcccefcc2da7651d367b42c05aa216b68a30ed4251"
+    },
+    {
+      "path": "native/assets/art-125.png",
+      "bytes": 2760458,
+      "sha256": "7e0083159cac9428ec9557cbf1b2f8482c2d8a0fe2c75dc8a3f26134436b4b8b"
+    },
+    {
+      "path": "native/assets/art-126.png",
+      "bytes": 1890065,
+      "sha256": "edffccdee876f6f6c47f0ffa2b8c887b641fe17e43b43ee280cc2dc5633824d3"
+    },
+    {
+      "path": "native/assets/art-127.png",
+      "bytes": 2518443,
+      "sha256": "1283fe3611ba612004d67d7163ae1914f3f6d936c1ddc7ddc1179d185527bd97"
+    },
+    {
+      "path": "native/assets/art-128.png",
+      "bytes": 3305611,
+      "sha256": "1dedd374d09f4e30124594c723563a17b4d30be12c7065b41f861290fe26d5ef"
+    },
+    {
+      "path": "native/assets/art-129.png",
+      "bytes": 3140292,
+      "sha256": "0d10b77b4f09fdd5684e6f8453aeed365180b11763a837afef1484fe4e882b6a"
+    },
+    {
+      "path": "native/assets/art-130.png",
+      "bytes": 2768826,
+      "sha256": "26591078dd65fc1663eb5c613e4e66a10451cb7645cb8bfe8e278343dce10e24"
+    },
+    {
+      "path": "native/assets/art-131.png",
+      "bytes": 2814477,
+      "sha256": "00d0b634f49351b92580571c566bf1f3e29e426cf17ae9e202298ed4771c7e3a"
+    },
+    {
+      "path": "native/assets/art-132.png",
+      "bytes": 2632366,
+      "sha256": "b2c2393d97c9c0ea5077f7a9b447d0bda0701f46bc67f92f63fdbdd8e07c162f"
+    },
+    {
+      "path": "native/assets/art-133.png",
+      "bytes": 2832855,
+      "sha256": "b0d138e471a5f2ff870acfb1c589bc89f24a2a5ef93fab2b9badf7ae7ef88a98"
+    },
+    {
+      "path": "native/assets/art-134.png",
+      "bytes": 2890807,
+      "sha256": "5bf5814af303e3a9a2c979e9dd50f448d272069ad244e60276fc30df5701a5a4"
+    },
+    {
+      "path": "native/assets/art-135.png",
+      "bytes": 2784615,
+      "sha256": "09914b7f8abfc37f32cb3cb019a21a90d61752f94521a95be4ac802f75289f9b"
+    },
+    {
+      "path": "native/assets/art-136.png",
+      "bytes": 3108408,
+      "sha256": "02aedaceb90fe92bb0643a0e691f4340363cfbb9cca8bbbeab778940609e7592"
+    },
+    {
+      "path": "native/assets/art-137.png",
+      "bytes": 2943701,
+      "sha256": "cee49f72a06c50e5900614b8ae3151f89160ebef4f978b77bdb79800c910e404"
+    },
+    {
+      "path": "native/assets/art-138.png",
+      "bytes": 2457107,
+      "sha256": "f506570bdf3bf026633ab8ed6b234a76a97e390f0e9d1ddb6966a8f97820a22c"
+    },
+    {
+      "path": "native/assets/art-139.png",
+      "bytes": 2949667,
+      "sha256": "2a232d0c337529f58d3c887069a3fe897cf5e309e3823d8bc325180210518071"
+    },
+    {
+      "path": "native/assets/art-140.png",
+      "bytes": 2431374,
+      "sha256": "d24940d7c3f7d45334e30ed6fe610fb6ab85f617d579280079876fa0d3add21e"
+    },
+    {
+      "path": "native/assets/art-141.png",
+      "bytes": 2520242,
+      "sha256": "e9e26b0860b174826153c74ee9471195f1e17d2a164ede9e3ffda8e191461d39"
+    },
+    {
+      "path": "native/assets/art-142.png",
+      "bytes": 2591388,
+      "sha256": "23ca6a2543f7041d316496023abf7588722c3856424b8f5fa5e9cb62e4ef574f"
+    },
+    {
+      "path": "native/assets/art-143.png",
+      "bytes": 2291676,
+      "sha256": "537cbdac61c6b840c4e88e81ca0bd58252c0fca64fb9242bd6f68d9ea092b7c6"
+    },
+    {
+      "path": "native/assets/art-144.png",
+      "bytes": 2284332,
+      "sha256": "eb3d7cda001dbdbfc2a8b90133382621b9c639055b771d189777dcb45f36eb58"
+    },
+    {
+      "path": "native/assets/art-145.png",
+      "bytes": 2825021,
+      "sha256": "1869862378a00638f95d31ac64045659fe2fe2a28e7f833569cb07c6ed692336"
+    },
+    {
+      "path": "native/assets/art-146.png",
+      "bytes": 2902162,
+      "sha256": "9cbdd89b1c7145002e9276bbfd6f431774357641a9d67843156d5a8230998ebd"
+    },
+    {
+      "path": "native/assets/art-147.png",
+      "bytes": 2896119,
+      "sha256": "702a44695d7b4d2b6ed3f0d479d3a850f824821af34608d7e3199c5de4c95c43"
+    },
+    {
+      "path": "native/assets/art-148.png",
+      "bytes": 3508110,
+      "sha256": "9a4be532dafaea9c850be8c34e39f452a7e54d8d5118bf045b01fe5a69af8d96"
+    },
+    {
+      "path": "native/assets/art-149.png",
+      "bytes": 2717416,
+      "sha256": "072c0b88badba44c0b4849a8467d269dd3d8ca943a9e81b7b3a4798c16fb2c96"
+    },
+    {
+      "path": "native/assets/art-150.png",
+      "bytes": 3565100,
+      "sha256": "c079ac7f28b9dde21ad5b7531508746ea437ef29b4a5ccc3f0b1509c420d3202"
+    },
+    {
+      "path": "native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "bytes": 2701711,
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb"
+    },
+    {
+      "path": "native/assets/emblem-approval.json",
+      "bytes": 1185,
+      "sha256": "508137196d60f2500f67cc46b5cde8a9383f09c54549c51ab9cffbe57fde5225"
+    },
+    {
+      "path": "native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "bytes": 2199819,
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245"
+    },
+    {
+      "path": "native/assets/power-icons/constant-power.svg",
+      "bytes": 1385,
+      "sha256": "58db2f79c4f6b67e23fb5239f798acd4c85a5bdce192e0b81e71162b01feddc8"
+    },
+    {
+      "path": "native/assets/text/categories/ally.svg",
+      "bytes": 974,
+      "sha256": "7197547e22eb1e8e880ac7d7167f125a81293d5b640c9d0c428857ccf8e80218"
+    },
+    {
+      "path": "native/assets/text/categories/battleground.svg",
+      "bytes": 4985,
+      "sha256": "ca73ca32bf6cb932c68e30883202618b2b3ea03f2866e6d44367b22e74ccdc6c"
+    },
+    {
+      "path": "native/assets/text/categories/dragon-ball.svg",
+      "bytes": 4451,
+      "sha256": "1e7073d8734f4bdd20b15f9e090efedcce00bb6d44cb4113269da3559ec9b7bb"
+    },
+    {
+      "path": "native/assets/text/categories/drill.svg",
+      "bytes": 1768,
+      "sha256": "d708db14da1b352383e64c21d98c3241ec9efe3c94608fadc3a466063990545c"
+    },
+    {
+      "path": "native/assets/text/categories/energy-combat.svg",
+      "bytes": 5075,
+      "sha256": "53be7ccbaafa23fe3921c1725457ef2fe05ab6cfc82347dfdd3cd4786a182f32"
+    },
+    {
+      "path": "native/assets/text/categories/event.svg",
+      "bytes": 1097,
+      "sha256": "df97b103156ca515c05752ad5c90bc46ce234b015640015dc6136ee988027953"
+    },
+    {
+      "path": "native/assets/text/categories/hero-personality.svg",
+      "bytes": 5856,
+      "sha256": "5e09669c4898c705b550d1b12f782d6fa853cb2ab78dc8f4ac2d9c7f85fe44b6"
+    },
+    {
+      "path": "native/assets/text/categories/hero.svg",
+      "bytes": 2154,
+      "sha256": "0af7e5abc86dfdb36a7ccc27a9b755fa10e84b7b3eee665d863926d9f721b9f3"
+    },
+    {
+      "path": "native/assets/text/categories/location.svg",
+      "bytes": 3685,
+      "sha256": "e15711bf1bd57d15134a7feabd659810a3af8bbd7525c547c2e8b94bc90de78f"
+    },
+    {
+      "path": "native/assets/text/categories/manifest.json",
+      "bytes": 5520,
+      "sha256": "6cdd9e17946ff46bcd44c72be75e291f2e1ce3b4e6667f7e5fee39ab5b1dd76a"
+    },
+    {
+      "path": "native/assets/text/categories/mastery.svg",
+      "bytes": 2741,
+      "sha256": "75bf32fc0299e5b0a8a7d8af2b8e673898c993b440a2732a6dce86185738c6d3"
+    },
+    {
+      "path": "native/assets/text/categories/physical-combat.svg",
+      "bytes": 6174,
+      "sha256": "7e8d83ee2ceb7baf14aea9621db2a035b7526c4cb031eccd964e815bbf2c4f35"
+    },
+    {
+      "path": "native/assets/text/categories/sensei.svg",
+      "bytes": 3171,
+      "sha256": "ca36d6f404a8d6f5940bc848de85baffa029473b90dcb9bbccd6d7c8de88d66f"
+    },
+    {
+      "path": "native/assets/text/categories/setup.svg",
+      "bytes": 2779,
+      "sha256": "23a6e9ab060f491588a14a61b1e5de1487959e6db95c874f96ecec9db5a8b1ea"
+    },
+    {
+      "path": "native/assets/text/categories/villain-personality.svg",
+      "bytes": 4902,
+      "sha256": "4dfb71c535a0149a4c25a6220edb66f1d1a73a84c5c1d34ac9dd957066b7f14f"
+    },
+    {
+      "path": "native/assets/text/categories/villain.svg",
+      "bytes": 1199,
+      "sha256": "a4e1b160f23a0a795606aadefbd23bab928d3c94eb1ce7351eba1ce1e45a18b9"
+    },
+    {
+      "path": "native/assets/text/personality-levels.json",
+      "bytes": 3679,
+      "sha256": "e995bc5403470fc59101364719ac0410c0d16ec7a20c1482e4f2ebadf47fb990"
+    },
+    {
+      "path": "native/backers/baby-103-baby-vegeta-s-flaming-death-ball.json",
+      "bytes": 185601,
+      "sha256": "ebf2f6f5cabbb11c8941c1ed0323c2a13a334a255fd61b7c6b79be5c0ee11fcf"
+    },
+    {
+      "path": "native/backers/baby-104-baby-s-breakout.json",
+      "bytes": 128416,
+      "sha256": "60dedab600d0dd83ad33bfac5b2b47bdd5e08fe06a173a65a38f99689c2bb08c"
+    },
+    {
+      "path": "native/backers/baby-105-baby-s-liquidity.json",
+      "bytes": 118350,
+      "sha256": "9baababce1ec19ea980deb8b7a452155e6e00feb5c9faa77d636b2f9e87f6249"
+    },
+    {
+      "path": "native/backers/baby-126-dr-myuu-s-destiny.json",
+      "bytes": 95611,
+      "sha256": "e3145062ae0f95bb901a6ba214de3d1f95cec63486dd9eb155f65282565f2089"
+    },
+    {
+      "path": "native/backers/baby-127-dr-myuu-s-horror.json",
+      "bytes": 61234,
+      "sha256": "54d5db6739992e8a4fa4e7d4044b122a01a0e18ffaf13c3402b240f72b8e5a92"
+    },
+    {
+      "path": "native/backers/baby-130-general-rilldo-s-metalization.json",
+      "bytes": 175971,
+      "sha256": "c60ad9a8a28e4e0e5c2efc408b667d913994caf7cdb45e746f05f65c53088563"
+    },
+    {
+      "path": "native/build_backers.py",
+      "bytes": 2898,
+      "sha256": "f05e943ca77550006b12d74ae2812641967642a83e2dc46eb3569cd38b6280da"
+    },
+    {
+      "path": "native/build_cards.py",
+      "bytes": 12271,
+      "sha256": "4b435fb8cd92bd12bbd0c34f2a83a5a54160d997acacdfa5b02e231ae5996f1e"
+    },
+    {
+      "path": "native/donors/Black.svg",
+      "bytes": 59059,
+      "sha256": "464d72183120bc816197e456cd9c690bfb6c95519493ae97fccfe3fa6aede1c2"
+    },
+    {
+      "path": "native/donors/Blue.svg",
+      "bytes": 55984,
+      "sha256": "c51b2b79d0ed06ae38e32a238eb9b004be40ef70a6a491ff7be3e0a0fd72e71a"
+    },
+    {
+      "path": "native/donors/Dragon-Ball.svg",
+      "bytes": 54848,
+      "sha256": "8232821dc23e150fdab83bf632ba6c0bcea143934f3d781d624781688d2c1560"
+    },
+    {
+      "path": "native/donors/Freestyle-Backer.svg",
+      "bytes": 96907,
+      "sha256": "7e79d30e4b4327277c9fdbd8773325b708fe638ce43a2528257947ab023616d4"
+    },
+    {
+      "path": "native/donors/Freestyle.svg",
+      "bytes": 56102,
+      "sha256": "f8f8492a25fb5b61bd2bebc0d9c6a13197575beabc02bdffbe553c99413352f1"
+    },
+    {
+      "path": "native/donors/Hero.svg",
+      "bytes": 89380,
+      "sha256": "072b2864bc297aa5e594c90613a31053a5b97bbab874020ef18875c14589dd4c"
+    },
+    {
+      "path": "native/donors/Orange.svg",
+      "bytes": 60651,
+      "sha256": "a01bb550ba2c12fcf327edaadecdef0760907741064f62ebb9d1c3668ae12cc6"
+    },
+    {
+      "path": "native/donors/Villain.svg",
+      "bytes": 90864,
+      "sha256": "8189eb8b5367c74bda89a5d4d5e8f2e6c36a344c2169627891ce476bb3a7a221"
+    },
+    {
+      "path": "native/fonts/BarlowCondensed-Bold.ttf",
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+    },
+    {
+      "path": "native/fonts/BarlowCondensed-OFL.txt",
+      "bytes": 4378,
+      "sha256": "f15bcb147f45ca7edb47109f4a887a3eecd09d29fc251f3fbb2d748b32abdaa2"
+    },
+    {
+      "path": "native/fonts/Michroma-OFL.txt",
+      "bytes": 4396,
+      "sha256": "794cd6af4f25094b76d08f6324ced0f2e860742771c261dfe6612f5f95d73dbd"
+    },
+    {
+      "path": "native/fonts/Michroma-Regular.ttf",
+      "bytes": 64344,
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87"
+    },
+    {
+      "path": "native/fonts/Teko-OFL.txt",
+      "bytes": 4384,
+      "sha256": "87373a80b1915a60ddb8386983b57c403c210c3bfa29742eeccf88f9cd27b5ea"
+    },
+    {
+      "path": "native/fonts/Teko-SemiBold.ttf",
+      "bytes": 173812,
+      "sha256": "c6e312589232623060ab3d55b86d2b2978c5f5af958e96781acaf0f7043bc9b3"
+    },
+    {
+      "path": "native/masters/baby-101-baby-gohan.svg",
+      "bytes": 216693,
+      "sha256": "47a3e4475fe3f7636603379cb9d3ed67291652ebaa37d16ffb25b1e25d9ddd0e"
+    },
+    {
+      "path": "native/masters/baby-102-baby-goten.svg",
+      "bytes": 178043,
+      "sha256": "168d3072e53588a57707f932f7d6a74a67ea8916a221a72b459f96eade064750"
+    },
+    {
+      "path": "native/masters/baby-103-baby-vegeta-s-flaming-death-ball.svg",
+      "bytes": 305844,
+      "sha256": "ba6b0126908ba0799d70e81b07956b92bb6f452c1a3c349e96b514019682308e"
+    },
+    {
+      "path": "native/masters/baby-104-baby-s-breakout.svg",
+      "bytes": 229553,
+      "sha256": "ac7efb6027f1c24cb9a85428a65e76b7fc9438ddb10dbe1ecc191df0dad4edb6"
+    },
+    {
+      "path": "native/masters/baby-105-baby-s-liquidity.svg",
+      "bytes": 212230,
+      "sha256": "b3fd5ba11291aedbb4240e1d892b6c13be713ee2558ebe049020940aaa72c2bb"
+    },
+    {
+      "path": "native/masters/baby-106-black-butterfingers.svg",
+      "bytes": 98557,
+      "sha256": "03a8f0f3bb457ab404684c2dff24624a21f84c60b958c6baf06b1ea283fe084d"
+    },
+    {
+      "path": "native/masters/baby-107-black-covert-operations-drill.svg",
+      "bytes": 145009,
+      "sha256": "d89b30320732bd4bda32e5be4f0e35acdde6cbf6658bef7ba701052c8e4d9fa3"
+    },
+    {
+      "path": "native/masters/baby-108-black-elbow-block.svg",
+      "bytes": 129637,
+      "sha256": "8a76d2c6310710d98351e5f76e7288d492494e2beeb241e0ec29e041a8dadc67"
+    },
+    {
+      "path": "native/masters/baby-109-black-opposition.svg",
+      "bytes": 216407,
+      "sha256": "e0278d1dd14282ca8ca51837d094ff74208a48dcacf80b843ba9f4e9db600f22"
+    },
+    {
+      "path": "native/masters/baby-110-black-power-strike.svg",
+      "bytes": 168439,
+      "sha256": "49fe0ab530c4e04c13ad4654da68f792fc16f64900646998cc0d08f95fa14006"
+    },
+    {
+      "path": "native/masters/baby-111-black-rising-knee.svg",
+      "bytes": 169541,
+      "sha256": "3e2904858aebe87eec14d968f91409809537625174fdb5cac3e2e12a533aaacf"
+    },
+    {
+      "path": "native/masters/baby-112-black-star-dragon-ball-3.svg",
+      "bytes": 135206,
+      "sha256": "f51ecd149c092d5bb2c0457154cce33cdc3cdf7a2cf880f69ccbeb3de46dcf4f"
+    },
+    {
+      "path": "native/masters/baby-113-black-star-dragon-ball-4.svg",
+      "bytes": 194307,
+      "sha256": "3ce41bd32407a322bd2cfc773088fafb06e1409a0e7081720deb0452334a53c6"
+    },
+    {
+      "path": "native/masters/baby-114-black-uber-blast.svg",
+      "bytes": 125276,
+      "sha256": "4b3563188344a3badcceee6b9120edc3728037a6f5a79d6a9756017e6023d40f"
+    },
+    {
+      "path": "native/masters/baby-115-blue-announcer-drill.svg",
+      "bytes": 260860,
+      "sha256": "cc1becc5a455f769d184eefae0878e5564d8ce1cdc300936a08593a2c8bfcf6c"
+    },
+    {
+      "path": "native/masters/baby-116-blue-body-manipulation.svg",
+      "bytes": 156155,
+      "sha256": "fdc9b333988c539ec005159bbefd854e50b65acc17a9eb7ba9cba741a04167f8"
+    },
+    {
+      "path": "native/masters/baby-117-blue-data-download.svg",
+      "bytes": 134214,
+      "sha256": "8556f3e528d5fc399a28d9904d8148e3f9bf649f09cb5bef4c79f89d592bed1f"
+    },
+    {
+      "path": "native/masters/baby-118-blue-draining-kamehameha.svg",
+      "bytes": 210125,
+      "sha256": "a6256c93bdeea891a8cdbdd6cdd7971e398eaf19fe8a8c864817b5a0dbf525ef"
+    },
+    {
+      "path": "native/masters/baby-119-blue-imminent-destruction.svg",
+      "bytes": 156973,
+      "sha256": "08d4660f2765a7c8b4f833f5e2b4a8b0b989e1c0c104f4adc91c9cea6c58cddf"
+    },
+    {
+      "path": "native/masters/baby-120-blue-plea.svg",
+      "bytes": 275008,
+      "sha256": "b2af7ef702af3ad2a3b6aba6c85a93e524999d922e807b544a5fdff9fd9b33b7"
+    },
+    {
+      "path": "native/masters/baby-121-blue-power-boost.svg",
+      "bytes": 232576,
+      "sha256": "1cf964adcbf31534037b0735310b3a30bc0d9aee2d2de54c5dfa0ebba87eeead"
+    },
+    {
+      "path": "native/masters/baby-122-blue-prepped-attack.svg",
+      "bytes": 183051,
+      "sha256": "545191b0605160f0d3f901dcc97535dbcd72ffcec32fbd31575de7ad932996ed"
+    },
+    {
+      "path": "native/masters/baby-123-blue-seizure.svg",
+      "bytes": 99272,
+      "sha256": "1b4e996a8d870bdc7b230067dfe17922837da1b37f7e645645434ed445022c39"
+    },
+    {
+      "path": "native/masters/baby-124-bulla.svg",
+      "bytes": 192404,
+      "sha256": "197dc575b7d00e5c4794545dcc3aa51ba2132a8fa15c5dd9b2096995648b0950"
+    },
+    {
+      "path": "native/masters/baby-125-bulma-the-mom.svg",
+      "bytes": 221200,
+      "sha256": "4dbacff4a3fedd43e58a1cd9f878e1c4d29f907eccfd89bc9d71d7b388acd79a"
+    },
+    {
+      "path": "native/masters/baby-126-dr-myuu-s-destiny.svg",
+      "bytes": 192058,
+      "sha256": "a409c4f5e31b183a7d31a2f87b2f2c4bd51235e0bc2eda6431dd59c3ac42460b"
+    },
+    {
+      "path": "native/masters/baby-127-dr-myuu-s-horror.svg",
+      "bytes": 145439,
+      "sha256": "a7c468e8b108a2a8b5776103a6acb279c3536626e1451d5a3b63ce5176b0164d"
+    },
+    {
+      "path": "native/masters/baby-128-elder-kai.svg",
+      "bytes": 220008,
+      "sha256": "d2ed00be53d375b79ca961299fb9b5089fe9bad7d011a3cb9a3f4aee6286ead8"
+    },
+    {
+      "path": "native/masters/baby-129-emperor-pilaf.svg",
+      "bytes": 223032,
+      "sha256": "44acecca60eefb0f732ea7522b473dd7db36148bc2f94bae4ab2b722db99776e"
+    },
+    {
+      "path": "native/masters/baby-130-general-rilldo-s-metalization.svg",
+      "bytes": 285197,
+      "sha256": "1d8ec06feaec2125224de23c876a98af7a6c4e82ce458ac21f0b416fe007fc35"
+    },
+    {
+      "path": "native/masters/baby-131-giru.svg",
+      "bytes": 332465,
+      "sha256": "d30c6e144ce97aedff36a6d2d7b8ed70d498161e52ae7001211a114003d0f8d2"
+    },
+    {
+      "path": "native/masters/baby-132-giru-the-helper.svg",
+      "bytes": 204958,
+      "sha256": "31dfe7b5ba4831cc6c8b1cbcb8e4a525a2ac862aa6de9a63d7bf4a92279f679e"
+    },
+    {
+      "path": "native/masters/baby-133-gohan.svg",
+      "bytes": 181169,
+      "sha256": "611f195abc169567082d00daee766b2befe42bf4dd73fa50cb32c4ef6114b3e8"
+    },
+    {
+      "path": "native/masters/baby-134-goten.svg",
+      "bytes": 227550,
+      "sha256": "2e7b704b8538d73653af079f49bcb867ea357592a56918a6b157ec902d4b66e8"
+    },
+    {
+      "path": "native/masters/baby-135-hercule.svg",
+      "bytes": 309758,
+      "sha256": "65c4f5b9a711761086ff706165f686bce99ca57a848647bb6d0c1f2a2a1ae4e0"
+    },
+    {
+      "path": "native/masters/baby-136-hercule-the-great.svg",
+      "bytes": 246309,
+      "sha256": "af828979b2038f9a5ef14db83d18f4b37fc485feebecec5b3ac6bf2311f9dee8"
+    },
+    {
+      "path": "native/masters/baby-137-kabito-kai.svg",
+      "bytes": 136999,
+      "sha256": "d464d64edfbc12bb053dc96898866e9eefa07c052ced3362fcabf95cc886ff3f"
+    },
+    {
+      "path": "native/masters/baby-138-mai.svg",
+      "bytes": 112633,
+      "sha256": "70f4a84a2a6d72d0453206825ba5e99c38a4fbdec24e3714bf735add2b370b61"
+    },
+    {
+      "path": "native/masters/baby-139-majin-buu.svg",
+      "bytes": 231224,
+      "sha256": "212fe180a9fe9c448b3b7577ce8ece0faf44b73ca8c52d9846fd7092d2ab0aaa"
+    },
+    {
+      "path": "native/masters/baby-140-majin-buu-the-cherub.svg",
+      "bytes": 298001,
+      "sha256": "f2fddf7b55e0645c21d8a87fd596de7b73e4f210f6181d05a814fcd6788f304a"
+    },
+    {
+      "path": "native/masters/baby-141-mutant-robot.svg",
+      "bytes": 162144,
+      "sha256": "707c2cf85f58f0ef8beedf7638e3baa747ca5eaf01ae47d5317f5aa9920b09e8"
+    },
+    {
+      "path": "native/masters/baby-142-orange-effective-illusion.svg",
+      "bytes": 105830,
+      "sha256": "88143acf1ddb7af99699a46d8a883810919db632cfdbf09aa1efafb7e3d7217f"
+    },
+    {
+      "path": "native/masters/baby-143-orange-fierce-discharge.svg",
+      "bytes": 198404,
+      "sha256": "03464011e691881dd09c9574a0d69a081c9071a0c90cd18e6385c10ab684ca92"
+    },
+    {
+      "path": "native/masters/baby-144-orange-ki-assault.svg",
+      "bytes": 187670,
+      "sha256": "d57549e5e5f392add52d2e52cb12b5b84f20deb8f985c3dab7eed00a969a73d5"
+    },
+    {
+      "path": "native/masters/baby-145-orange-menacing-attack.svg",
+      "bytes": 154427,
+      "sha256": "e341bdc2caa2f60f5b2dfffe2a93c2ecede4524d0642b012665389cb5074e5b6"
+    },
+    {
+      "path": "native/masters/baby-146-orange-proximity-blasts.svg",
+      "bytes": 184174,
+      "sha256": "3c5bdb6655c27478a1ca365118f60bffb62fca3a28743f9e592961d786857b19"
+    },
+    {
+      "path": "native/masters/baby-147-orange-reverse-elbow.svg",
+      "bytes": 149176,
+      "sha256": "046a82f7e0cefabefef93b9dfc18c46813d4d6fd01546c2a828914ea1ff74070"
+    },
+    {
+      "path": "native/masters/baby-148-orange-safety-drill.svg",
+      "bytes": 108889,
+      "sha256": "7f5b015720bdf6fbce289405a6876fce5971635cae82cd47bcb0fd5091aa097f"
+    },
+    {
+      "path": "native/masters/baby-149-orange-slide.svg",
+      "bytes": 180578,
+      "sha256": "2b6e829c97935a2afab400c817e74db581a32c3ee64f513fd4e665627d58164d"
+    },
+    {
+      "path": "native/masters/baby-150-power-up-the-most.svg",
+      "bytes": 183372,
+      "sha256": "53bf29f6c41fd4ce9fcc2e5e49ebdff85b3a75d943522321a3f2e8cd92f63989"
+    },
+    {
+      "path": "native/native_helpers.py",
+      "bytes": 5820,
+      "sha256": "dc6fc46ce342f10f62620e8be62cfb10e7030b4445c78c9269822e478df19173"
+    },
+    {
+      "path": "native/scripts/align_power_icon.py",
+      "bytes": 7385,
+      "sha256": "f81dae1265a6ac2baf0a0819b092aae5d7aa039801da4f6c646a1c51553a0744"
+    },
+    {
+      "path": "native/scripts/dragon_ball_v3.py",
+      "bytes": 3036,
+      "sha256": "cc70c7428c4d900272adceeb9db36188ec749a7d2697b13912415956f3492816"
+    },
+    {
+      "path": "native/scripts/extract-components.py",
+      "bytes": 4301,
+      "sha256": "ac5b3e7e10de9d9f51f8f16ffa593354fdf219c9c0acbea8ca4813f8c1af3ea9"
+    },
+    {
+      "path": "native/scripts/footer_spacing.py",
+      "bytes": 3444,
+      "sha256": "ce94cf7af8fe4be60f87cb4b1d9f1ec43825dbcfb1dbf3f8a8d90ba745a03d36"
+    },
+    {
+      "path": "native/scripts/middle_label_v3.py",
+      "bytes": 2832,
+      "sha256": "4b379235bd1bd6b16ed565dba76c1cf03aba13593916630fa61827da4d18fcae"
+    },
+    {
+      "path": "native/scripts/personality_corners_v3.py",
+      "bytes": 1734,
+      "sha256": "117dcebe388e1f5bbc591b3adef6d32e1c63dce4df04855527a3806cac4b80dc"
+    },
+    {
+      "path": "native/scripts/personality_levels.py",
+      "bytes": 1188,
+      "sha256": "5f91e8e4ca862e03187b12247430013ea752b0112bffe76772c2d1b68235be16"
+    },
+    {
+      "path": "native/scripts/personality_middle_v3.py",
+      "bytes": 3460,
+      "sha256": "472cc4dcb3fb722f2f254fb95c8bdf6dd37d2b17ad6921041f495c560828b471"
+    },
+    {
+      "path": "native/scripts/power_icons.py",
+      "bytes": 3039,
+      "sha256": "030feb6b0e3ee9a225a9cc60ebeb8bfc12eebc37f217f5b3eac262e982b24df6"
+    },
+    {
+      "path": "native/scripts/star_layout.py",
+      "bytes": 2505,
+      "sha256": "34eb69a7ecea30c5dae8f38b61659bfc79e9fa2a6834e12af62104edb388d14c"
+    },
+    {
+      "path": "native/scripts/text_layout_v3.py",
+      "bytes": 2878,
+      "sha256": "3c151edee1c34084628e3daf1af1aae560351b117770ef0408c245848029cb16"
+    },
+    {
+      "path": "native/scripts/text_v3.py",
+      "bytes": 1837,
+      "sha256": "ecbb0354be817e46a578807dc5c3fd3838815848669d213bf32994a42c4a03a0"
+    },
+    {
+      "path": "native/scripts/title_fit_v3.py",
+      "bytes": 2870,
+      "sha256": "fd1c1629562ad87a7d35a97390a4a3842a8a81433b6a810315188b3f968b7d34"
+    },
+    {
+      "path": "native/scripts/title_width_v3.py",
+      "bytes": 3785,
+      "sha256": "c063d91931bce7d9ce214dfda1aa0d9dc915289805ec6f59b1841a34a59dff3f"
+    },
+    {
+      "path": "native/source-art/blue-power-boost-print.jpg",
+      "bytes": 638246,
+      "sha256": "acdbc448b7d515cb324f74f7067e135fca0a95d53c9fe57c8900fa8d9445ba8d"
+    },
+    {
+      "path": "native/source-art/blue-power-boost.svg",
+      "bytes": 352,
+      "sha256": "886200ebe786fee5af256fb80666af44d692a2382acd98c8e4352264bf2cb856"
+    },
+    {
+      "path": "native/verify_release.py",
+      "bytes": 8610,
+      "sha256": "e95395d09e0f8b3d6650870ce8f58529f0e1fef5c1d0c2e4fbae40f4a42258ea"
+    },
+    {
+      "path": "new-cards.json",
+      "bytes": 92290,
+      "sha256": "eedc28646e0665196bc757aeb5c6d8f3d93716d74d7c09347deb0768452f12e5"
+    },
+    {
+      "path": "originals/101.jpg",
+      "bytes": 35712,
+      "sha256": "cbfa11c225dc82767c5498a7626fd1d81989d046d90414f129d44d6bc3cc303e"
+    },
+    {
+      "path": "originals/102.jpg",
+      "bytes": 34108,
+      "sha256": "32964726e69cb378792757d5bb02f861e24ebc2d3519df896fafb78e44f87a07"
+    },
+    {
+      "path": "originals/103.jpg",
+      "bytes": 35809,
+      "sha256": "85cba0a869be1f7093b8c4fc79289033c2daa16db2b252d8a06c1048ebfdc4e9"
+    },
+    {
+      "path": "originals/104.jpg",
+      "bytes": 36096,
+      "sha256": "29647f4c78e9ae0b2f81fb863be1a86707b46b3b6b45d963598c0b0b0917e8a8"
+    },
+    {
+      "path": "originals/105.jpg",
+      "bytes": 32679,
+      "sha256": "97ba9599f7d25113209bbe6f2d787555b3aa42113660243a38b2f3e422ad29d1"
+    },
+    {
+      "path": "originals/106.jpg",
+      "bytes": 30735,
+      "sha256": "452573c31369c3670469fbb3fd9b5f909954ce3e2fef5a8516652cc985663e39"
+    },
+    {
+      "path": "originals/107.jpg",
+      "bytes": 32183,
+      "sha256": "d5f318702c95befbebb114d6d7d2663c3db5d677134158b081fd26a57af64062"
+    },
+    {
+      "path": "originals/108.jpg",
+      "bytes": 29944,
+      "sha256": "b0f1cc77f730b51d5bca710eb2a84346ab402eacc64943063311bc61d9ca0540"
+    },
+    {
+      "path": "originals/109.jpg",
+      "bytes": 30210,
+      "sha256": "efc76837bc0cc2b1c21000b663eb8d9a267f5433669ba773da30921029ae2f2d"
+    },
+    {
+      "path": "originals/110.jpg",
+      "bytes": 31304,
+      "sha256": "4e4d5da68462d19e6d84fed611e15b828e0a27bc84b718ef5a4d005cc2aa6666"
+    },
+    {
+      "path": "originals/111.jpg",
+      "bytes": 30871,
+      "sha256": "997f4297fef757319f56e6cbba2b5ce0f99363b5855cb9a3ac4a58e29c642ad8"
+    },
+    {
+      "path": "originals/112.jpg",
+      "bytes": 25878,
+      "sha256": "bf79bc49dadbcbe039176c3c1d45f2c3577752f85c902f8fca9899d83c354e19"
+    },
+    {
+      "path": "originals/113.jpg",
+      "bytes": 28495,
+      "sha256": "977d3c3894653aba4cecfcb029bd84cd189f73fe3a3293b9d66994254ea9d898"
+    },
+    {
+      "path": "originals/114.jpg",
+      "bytes": 28533,
+      "sha256": "8619a87633935c125628f6ab1f1cfec81c6d4f60c55559206a0288a62fc7a749"
+    },
+    {
+      "path": "originals/115.jpg",
+      "bytes": 36104,
+      "sha256": "7a4c0dea69541c9505d579c0036faa4a2f877e52c8efda9f502fe4979268cb2a"
+    },
+    {
+      "path": "originals/116.jpg",
+      "bytes": 27657,
+      "sha256": "87fd4f5f5185c11f85ed1a244fd05fa6de2540fdeb4e5df4a58314167ed142c8"
+    },
+    {
+      "path": "originals/117.jpg",
+      "bytes": 32710,
+      "sha256": "8377e7929890b281f160edf86b73c0e1b6819c0a6f66f1a2fc9302a6f9c089c4"
+    },
+    {
+      "path": "originals/118.jpg",
+      "bytes": 29509,
+      "sha256": "34e4b5c63547f83ded62c39d633790bdb6e510ab3f58f3bf21d94e3f7f310303"
+    },
+    {
+      "path": "originals/119.jpg",
+      "bytes": 29206,
+      "sha256": "2b51108f1ab7de99b63b857da48e3133b9f1fdbe94c330b34b79fef110d53d53"
+    },
+    {
+      "path": "originals/120.jpg",
+      "bytes": 35125,
+      "sha256": "bb04957a5a1f482dd7bcd6293946cd7ce6a404ecf4e1c29a59e8d67628e84e75"
+    },
+    {
+      "path": "originals/121.jpg",
+      "bytes": 36935,
+      "sha256": "3aab89216d6330ac55ce3429065e761426a27571e93cf7e64505a18ad2c33cc6"
+    },
+    {
+      "path": "originals/122.jpg",
+      "bytes": 30761,
+      "sha256": "cb10d148f27ff4f7d4c4771b85b0fbfc130115319b507092b8c128524ca3f5de"
+    },
+    {
+      "path": "originals/123.jpg",
+      "bytes": 31620,
+      "sha256": "f2c58412a5356ea2e08e012a8284a4543a651642773a5388e87231e19e3ba189"
+    },
+    {
+      "path": "originals/124.jpg",
+      "bytes": 33976,
+      "sha256": "f88402290e47397f50568b2af5a3f3ae93592a3dff7f688bbc4995b25d902e8b"
+    },
+    {
+      "path": "originals/125.jpg",
+      "bytes": 33310,
+      "sha256": "67112efc58ae095c48eda167155b2f4cf9306ffbdd91008086a92eeaf97a5443"
+    },
+    {
+      "path": "originals/126.jpg",
+      "bytes": 34699,
+      "sha256": "6c3a9b0a3986f6e4160de68a99e0a61dfa25d506d4c6ac05872fec5ae0e13a8e"
+    },
+    {
+      "path": "originals/127.jpg",
+      "bytes": 33059,
+      "sha256": "2812728e825a62b9479bf5f567532b5fedf802e2e0cccd989bc75902a111fa11"
+    },
+    {
+      "path": "originals/128.jpg",
+      "bytes": 36120,
+      "sha256": "17395260ba90fcd78b49e24cd9b74eaa60b9e5ad5b808bcde916cc9ca71c960e"
+    },
+    {
+      "path": "originals/129.jpg",
+      "bytes": 36080,
+      "sha256": "094ffb068a363b8f94b7a3778439cdb1b8ebaf1bc49cfdddcab64918e0402f8c"
+    },
+    {
+      "path": "originals/130.jpg",
+      "bytes": 34746,
+      "sha256": "9fc628ee95dcbf210a006782a204fb18eeccddfcc7351448750e559c8faf05e2"
+    },
+    {
+      "path": "originals/131.jpg",
+      "bytes": 34877,
+      "sha256": "6bf847009109e95866574a923d3447fee14cea9043ac9b976a2af0fe39b20b34"
+    },
+    {
+      "path": "originals/132.jpg",
+      "bytes": 33668,
+      "sha256": "ecd46d2952e006d35098ca2edc6f0ae3d4cc18bbc7470d04644df0df8fea4362"
+    },
+    {
+      "path": "originals/133.jpg",
+      "bytes": 35814,
+      "sha256": "350f48a5d602ebf336321559cf25764a5248c966284ae8ea4e92d00692025181"
+    },
+    {
+      "path": "originals/134.jpg",
+      "bytes": 36148,
+      "sha256": "037d7fa379b6659b313d8b894c814fbf6cf6a5f481cdda1a95b64257c07f099b"
+    },
+    {
+      "path": "originals/135.jpg",
+      "bytes": 35751,
+      "sha256": "273eddae28d27041f7fe489a55778c258b2beb119dea5553f45e4137cc367b1b"
+    },
+    {
+      "path": "originals/136.jpg",
+      "bytes": 35304,
+      "sha256": "c485a2c869641041da27760736471d25c4ef714b31ad273d39c824af1b558135"
+    },
+    {
+      "path": "originals/137.jpg",
+      "bytes": 33142,
+      "sha256": "a65aed94f7376f1240aa69ab799f8bff513284b73ee5c50af7948f0ef294fd6c"
+    },
+    {
+      "path": "originals/138.jpg",
+      "bytes": 29738,
+      "sha256": "815efe26cd29034cc48f0c458650e7a553299aa3991741432f82f46984c440d7"
+    },
+    {
+      "path": "originals/139.jpg",
+      "bytes": 34779,
+      "sha256": "203db6aae313e2f14038ba84602357671e501d32e4f5f1a940a437bf2c0b1275"
+    },
+    {
+      "path": "originals/140.jpg",
+      "bytes": 37347,
+      "sha256": "15b911d8265ca6b1c1556cd1f357d129f5a983d9fc83bf4929f4b4808971763d"
+    },
+    {
+      "path": "originals/141.jpg",
+      "bytes": 30200,
+      "sha256": "72973b37a808728ca96a559511eab7da93d24c4071c989b54a7145cab0ede366"
+    },
+    {
+      "path": "originals/142.jpg",
+      "bytes": 27419,
+      "sha256": "6ccb87526908fc61cd39f009d0ee61186919c6b37c5b35816363a632019f307b"
+    },
+    {
+      "path": "originals/143.jpg",
+      "bytes": 28072,
+      "sha256": "1809b68c40e5824dffce601af11030a2b2d89f304664eaceb7bd7276d4c940ef"
+    },
+    {
+      "path": "originals/144.jpg",
+      "bytes": 28543,
+      "sha256": "a32c6cbd75785c471294fd7a951226afc428ef2d6164af37b86edbc787724f89"
+    },
+    {
+      "path": "originals/145.jpg",
+      "bytes": 28358,
+      "sha256": "5a402235a456e5e0019acb3caf4fcb9747256e376a96dc223dc32d1977ec50a5"
+    },
+    {
+      "path": "originals/146.jpg",
+      "bytes": 31588,
+      "sha256": "a7c705331552e7487be47a8dab641559796f8044fa856f080cbfcd3a74c4c3fc"
+    },
+    {
+      "path": "originals/147.jpg",
+      "bytes": 31986,
+      "sha256": "0e79eb0fd63f3c1ea56df0b6676dee77b052e8b28159a9854041df76d6ecbadc"
+    },
+    {
+      "path": "originals/148.jpg",
+      "bytes": 32298,
+      "sha256": "cdb5e28517c0c01ad3ffb1b51927eb695032125425d7a3cdab5022508f725ade"
+    },
+    {
+      "path": "originals/149.jpg",
+      "bytes": 31216,
+      "sha256": "fa1c2902f99c3cc6e80091d24162243625a57aaee0045604e849c7c550ec7c6d"
+    },
+    {
+      "path": "originals/150.jpg",
+      "bytes": 37227,
+      "sha256": "eb47874277443cda01982719c66494c6b11587b0cdedea912dd40d029d01b9e8"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1146,
+      "sha256": "f3220c4bd3d58c3aa2b9cc3e4cd45a2de993e8fbf2743eff18660caa97185c01"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "baby-125-bulma-the-mom",
+  "number": 125,
+  "source_scan_sha256": "67112efc58ae095c48eda167155b2f4cf9306ffbdd91008086a92eeaf97a5443",
+  "svg_sha256": "4dbacff4a3fedd43e58a1cd9f878e1c4d29f907eccfd89bc9d71d7b388acd79a",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Stops an energy attack. If your MP is",
+      "baseline": 1049.3,
+      "width": 697.393947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Trunks, Bulla, or Vegeta, Bulma may use this",
+      "baseline": 1108.3,
+      "width": 789.8800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "power without taking control of Combat.",
+      "baseline": 1167.3,
+      "width": 716.429,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      181.22,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      231.911,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      181.22,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    1600,
+    1500,
+    1400,
+    1300,
+    1200,
+    1100,
+    1000,
+    900,
+    800,
+    700,
+    600,
+    500,
+    400,
+    300,
+    200,
+    100,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5b06fe07266213fb882ba32bf687c7e37b7c090b8b79404835fc5f99d54f053f",
+      "sha256": "9c3a008caea7ee699d2c11318b654fdfa3462c7201d14b308b12eddded874d68",
+      "bytes": 1432442,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d1d30857511160391478a01cfb526c07baf1e5de972c3bc0119b9b6d48260a0b",
+      "sha256": "80d74df8496fc55954113d06bd1cd44869ea98587ae616a77e2365f9389af1cc",
+      "bytes": 4579780,
+      "native_png_pixel_match": true
+    }
+  }
+}

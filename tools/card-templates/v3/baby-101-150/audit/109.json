@@ -1,0 +1,93 @@
+{
+  "id": "baby-109-black-opposition",
+  "number": 109,
+  "source_scan_sha256": "efc76837bc0cc2b1c21000b663eb8d9a267f5433669ba773da30921029ae2f2d",
+  "svg_sha256": "e0278d1dd14282ca8ca51837d094ff74208a48dcacf80b843ba9f4e9db600f22",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops any attack. For the",
+      "baseline": 1049.3,
+      "width": 739.234947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "rest of Combat, whenever your opponent",
+      "baseline": 1108.3,
+      "width": 724.6610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "stops one of your attacks, they discard the",
+      "baseline": 1167.3,
+      "width": 763.518,
+      "icon_inline": false
+    },
+    {
+      "text": "top card of their Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 785.8620000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      403.726,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      454.418,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      403.726,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "504b7d05bde05932f16598d24f2b0f98f51ad88149a8cc2cf4e642cfac5b119e",
+      "sha256": "a33233fa3f7ca3be29b06283b7793c0d6471f916caa80fec76fdd877fbc30404",
+      "bytes": 1232972,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "359ff2013d75dd8f70fe330e9e3abcc97d4f30738dc4e17d538b7fdc35306583",
+      "sha256": "295b0b7be26c8e7b3ec52e75aa056daf743b834ee3d1dac6c1a4bd129fbd44ba",
+      "bytes": 4145218,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "baby-116-blue-body-manipulation",
+  "number": 116,
+  "source_scan_sha256": "87fd4f5f5185c11f85ed1a244fd05fa6de2540fdeb4e5df4a58314167ed142c8",
+  "svg_sha256": "fdc9b333988c539ec005159bbefd854e50b65acc17a9eb7ba9cba741a04167f8",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Prevent 9 life cards",
+      "baseline": 1049.3,
+      "width": 581.3360000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from an energy attack.",
+      "baseline": 1108.3,
+      "width": 605.0520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Discard an opponent's Ally from play.",
+      "baseline": 1167.3,
+      "width": 658.7070000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e8b3499dce58cfdc8bb94c1cbd947257cba3dccccb33e46fc81e9066077d8669",
+      "sha256": "ee90526203dd86a3a541b9abb3e87f64f4ef3c453693866a1859667e9afde1e5",
+      "bytes": 1200892,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "954488c4cefb7276fb57f30bc010439c5d4c254c546d99397ca909a15bc1db7f",
+      "sha256": "2376ad5726dcbbc5cec3b2fdd2ba643f8e01ede47b768019400e854b794c3ab4",
+      "bytes": 3925522,
+      "native_png_pixel_match": true
+    }
+  }
+}

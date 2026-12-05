@@ -1,0 +1,93 @@
+{
+  "id": "baby-138-mai",
+  "number": 138,
+  "source_scan_sha256": "815efe26cd29034cc48f0c458650e7a553299aa3991741432f82f46984c440d7",
+  "svg_sha256": "70f4a84a2a6d72d0453206825ba5e99c38a4fbdec24e3714bf735add2b370b61",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rules_lines": [
+    {
+      "text": "Stops any attack.",
+      "baseline": 1049.3,
+      "width": 359.6859473684211,
+      "icon_inline": true
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      350.441,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      401.133,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      350.441,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 2,
+  "stages": [
+    160,
+    150,
+    140,
+    130,
+    120,
+    110,
+    100,
+    90,
+    80,
+    70,
+    60,
+    50,
+    40,
+    30,
+    20,
+    10,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "97468be6e5000807c5056801bdbd0f61b137c365ac87edc49d9ca316daf2478b",
+      "sha256": "1a42affe8f50ba5440c13cda6e046e1a4f0ac95de6f57036af53d6f22a0cc849",
+      "bytes": 1401964,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "98ae40a53e166aeaba3202d6afe658a1c2a3244c624dd8bb040f4221f9006b89",
+      "sha256": "af4c69f4233139363a6a3169e5070c9dd6b377a646619a93801fcb60fd761522",
+      "bytes": 4579874,
+      "native_png_pixel_match": true
+    }
+  }
+}

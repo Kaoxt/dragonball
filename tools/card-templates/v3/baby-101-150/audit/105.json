@@ -1,0 +1,79 @@
+{
+  "id": "baby-105-baby-s-liquidity",
+  "number": 105,
+  "source_scan_sha256": "97ba9599f7d25113209bbe6f2d787555b3aa42113660243a38b2f3e422ad29d1",
+  "svg_sha256": "b3fd5ba11291aedbb4240e1d892b6c13be713ee2558ebe049020940aaa72c2bb",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Baby only. Endurance 2. POWER: Your opponent",
+      "baseline": 1049.3,
+      "width": 840.448,
+      "icon_inline": false
+    },
+    {
+      "text": "chooses to discard 1 card from their hand",
+      "baseline": 1108.3,
+      "width": 737.793,
+      "icon_inline": false
+    },
+    {
+      "text": "or discard an Ally, Setup, or Drill in play.",
+      "baseline": 1167.3,
+      "width": 706.2370000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Baby",
+    "style_restriction": null,
+    "pur": 3,
+    "stages": [
+      3200000,
+      3100000,
+      3000000,
+      2900000,
+      2800000,
+      2700000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Baby only. POWER: Your opponent chooses to discard 1 card from their hand or discard an Ally, Setup, or Drill in play.",
+    "cost_stages": null,
+    "attack": null,
+    "endurance": 2,
+    "source_card_id": "baby-105-baby-s-liquidity",
+    "source_scan": "originals/105.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2fcc61d70d08dbfc24283ec852f2541193a039bf2c08f3c074519ffe77097da4",
+      "sha256": "ec9bd6af0998d76b132b906d6ee55148af30f30de4777ed006420e7b6d151dc9",
+      "bytes": 1281128,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bd9aadee1242bc3250ec86d02f6c021642538fb1975d964b7752a9024ebdac02",
+      "sha256": "b2264b09382b4aa807d0c860f1be9a7603dd80c9bff2175dd045fe840437171b",
+      "bytes": 4312760,
+      "native_png_pixel_match": true
+    }
+  }
+}

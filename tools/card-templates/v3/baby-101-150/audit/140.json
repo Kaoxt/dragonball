@@ -1,0 +1,111 @@
+{
+  "id": "baby-140-majin-buu-the-cherub",
+  "number": 140,
+  "source_scan_sha256": "15b911d8265ca6b1c1556cd1f357d129f5a983d9fc83bf4929f4b4808971763d",
+  "svg_sha256": "f2fddf7b55e0645c21d8a87fd596de7b73e4f210f6181d05a814fcd6788f304a",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages and",
+      "baseline": 1049.3,
+      "width": 819.3381555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "1 life card. Shuffle 3 cards from your discard",
+      "baseline": 1108.3,
+      "width": 788.606,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck. Your opponent's",
+      "baseline": 1167.3,
+      "width": 716.0860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks deal -2 stages for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 810.4109999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      120.762,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      175.308,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      120.762,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 2,
+  "pur": 4,
+  "stages": [
+    6840000,
+    6655000,
+    6470000,
+    6285000,
+    6100000,
+    5915000,
+    5730000,
+    5545000,
+    5360000,
+    5175000,
+    4990000,
+    4805000,
+    4620000,
+    4435000,
+    4250000,
+    4065000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2e132519babd66ddb5e7c5f5fa16ab63864204f41ea14e2de0231adec7af92d3",
+      "sha256": "68366b986dc965d29acfd10b3234802de84552a5c071ce3c958ca93eb9c74902",
+      "bytes": 1431616,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2b47d4cbc07bfa7f4cf206721e31074578af15ace4195a7cf39a326724c6a9a3",
+      "sha256": "90e8e19b494e5d2652eaf823639bda9d075d032e4c0351c2348cb083e03dfa3c",
+      "bytes": 4455962,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "baby-115-blue-announcer-drill",
+  "number": 115,
+  "source_scan_sha256": "7a4c0dea69541c9505d579c0036faa4a2f877e52c8efda9f502fe4979268cb2a",
+  "svg_sha256": "cc1becc5a455f769d184eefae0878e5564d8ce1cdc300936a08593a2c8bfcf6c",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. When entering Combat,",
+      "baseline": 1049.3,
+      "width": 714.83875,
+      "icon_inline": true
+    },
+    {
+      "text": "you may shuffle either player's Life Deck.",
+      "baseline": 1108.3,
+      "width": 736.029,
+      "icon_inline": false
+    },
+    {
+      "text": "At the end of your turn, if you have at least 4",
+      "baseline": 1167.3,
+      "width": 792.8199999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Blue Setups in play, put the bottom 2 cards of",
+      "baseline": 1226.3,
+      "width": 804.972,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile on the bottom of your Life Deck.",
+      "baseline": 1285.3,
+      "width": 876.855,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      407.802,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      474.375,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      407.802,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c3d4491f948c4241f59e62bcb6996fecc1bdff5724bfe7ec4b7bc5e5780acc67",
+      "sha256": "df10689252c04b5ff7decbc71f115345aae4657fb5ea9bb0be1bb6485aa63392",
+      "bytes": 1383248,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b106677fed0340c09df4c46d2c86a0ebdd1c1e2aa7821ba443e4c83e5255a1ee",
+      "sha256": "46b1c5cabbf3825437898aabec3791bca8bb4a04a7a86ee56fd554d5de1df8e3",
+      "bytes": 4375666,
+      "native_png_pixel_match": true
+    }
+  }
+}

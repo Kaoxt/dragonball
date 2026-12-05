@@ -1,0 +1,81 @@
+{
+  "id": "baby-142-orange-effective-illusion",
+  "number": 142,
+  "source_scan_sha256": "6ccb87526908fc61cd39f009d0ee61186919c6b37c5b35816363a632019f307b",
+  "svg_sha256": "88143acf1ddb7af99699a46d8a883810919db632cfdbf09aa1efafb7e3d7217f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops an",
+      "baseline": 1049.3,
+      "width": 446.99894736842106,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. Remain 1.",
+      "baseline": 1108.3,
+      "width": 435.51200000000006,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      550.016,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      600.707,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      550.016,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "59b833864a0fb623cbc0b0817a5a11c4c2d73abcf11f6359675cacd5539ed2e6",
+      "sha256": "c620f1598082d29f224021c13670e84ae214ba647f62064b1505b01993c8619a",
+      "bytes": 1335156,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4fac814396a9ee92dca804e57d22018a2292eb0a1422a3b48503402e4bf71998",
+      "sha256": "edd6e4830b46cf40c426d61d7a2dca141feef0d8d35c114fa0cdfcc7e507e570",
+      "bytes": 4309224,
+      "native_png_pixel_match": true
+    }
+  }
+}

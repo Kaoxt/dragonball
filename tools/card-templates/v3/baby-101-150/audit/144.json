@@ -1,0 +1,87 @@
+{
+  "id": "baby-144-orange-ki-assault",
+  "number": 144,
+  "source_scan_sha256": "a32c6cbd75785c471294fd7a951226afc428ef2d6164af37b86edbc787724f89",
+  "svg_sha256": "d57549e5e5f392add52d2e52cb12b5b84f20deb8f985c3dab7eed00a969a73d5",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. If you have at least 4",
+      "baseline": 1108.3,
+      "width": 772.7789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Drills in play, discard up to 2 Setups in play.",
+      "baseline": 1167.3,
+      "width": 771.0640000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b8b82a3a83632e414382bfac8daf60c6fe4671b9ec7cbedd4eb2e36ad13a572e",
+      "sha256": "2de65b4c4b837a87a39229e1b133d58facb1c15da2c98b5c257370e55bb2ec7f",
+      "bytes": 1259774,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1e7306c78ad336b238e383708293957cc8516c7af0bf0cef08ca7babc82aa67c",
+      "sha256": "ffe6fdccb44b1394f95cdb646787fd5ced1b28cd540b45e54fabd1245fc3b169",
+      "bytes": 4007708,
+      "native_png_pixel_match": true
+    }
+  }
+}

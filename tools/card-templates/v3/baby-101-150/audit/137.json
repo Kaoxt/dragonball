@@ -1,0 +1,93 @@
+{
+  "id": "baby-137-kabito-kai",
+  "number": 137,
+  "source_scan_sha256": "a65aed94f7376f1240aa69ab799f8bff513284b73ee5c50af7948f0ef294fd6c",
+  "svg_sha256": "d464d64edfbc12bb053dc96898866e9eefa07c052ced3362fcabf95cc886ff3f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rules_lines": [
+    {
+      "text": "Stops any attack.",
+      "baseline": 1049.3,
+      "width": 359.6859473684211,
+      "icon_inline": true
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      350.441,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      401.133,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      350.441,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 3,
+  "stages": [
+    1200000,
+    1125000,
+    1050000,
+    975000,
+    900000,
+    825000,
+    750000,
+    675000,
+    600000,
+    525000,
+    450000,
+    375000,
+    300000,
+    225000,
+    150000,
+    75000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b9fc90fda21dbfa7f442f5c1eab2bf50c0661ab79b98907f7af5afe878123dae",
+      "sha256": "6bae83c329f3cd6aa708f3cbc22e629d7978662eeedccd57c364551b1e31fb58",
+      "bytes": 1455856,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "35cb11cbfb3a0976a05750198830a9733b9963aeba4a68c3083ccc8ffdca2eee",
+      "sha256": "6cba6d856e0615658e56056cf7f538c319dd2c588d1d90cd345c3431076fd2a5",
+      "bytes": 4663234,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog, codeCardIds} from './helpers/pre-baby-051-100.js';
+import {catalog, codeCardIds, beforeBaby051100File} from './helpers/pre-baby-051-100.js';
 import {catalog as babyReleaseCatalog} from './helpers/pre-dbz-personality-metadata.js';
 import {browserSets, cardInSet, cardPath, catalogRoute, PROMOTIONAL_SET, setPath} from '../public/cards/card-links.js';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';
@@ -40,7 +40,7 @@ test('50 Baby Saga cards preserve existing records, IDs, Personality charts and 
   assert.equal(new Set(catalog.map(card => card.id)).size, 2253);
   assert.equal(new Set(codeCardIds).size, 1471);
   assert.equal(new Set(catalog.map(cardPath)).size, catalog.length);
-  assert.equal(hash(readFileSync('public/personality-power.js')), release.personalityPowerSha256);
+  assert.equal(hash(beforeBaby051100File('public/personality-power.js')), release.personalityPowerSha256);
   assert.equal(hash(beforeBaby001050File('public/cards/card-links.js')), release.cardLinksSha256);
 });
 

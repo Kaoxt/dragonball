@@ -1,0 +1,117 @@
+{
+  "id": "baby-135-hercule",
+  "number": 135,
+  "source_scan_sha256": "273eddae28d27041f7fe489a55778c258b2beb119dea5553f45e4137cc367b1b",
+  "svg_sha256": "65c4f5b9a711761086ff706165f686bce99ca57a848647bb6d0c1f2a2a1ae4e0",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Twice per Combat, an Ally may take control of",
+      "baseline": 1049.3,
+      "width": 882.08075,
+      "icon_inline": true
+    },
+    {
+      "text": "Combat for Hercule until your next Attack Phase,",
+      "baseline": 1108.3,
+      "width": 865.585,
+      "icon_inline": false
+    },
+    {
+      "text": "even if Hercule is 2 or more stages above 0.",
+      "baseline": 1167.3,
+      "width": 777.5809999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "You cannot use this during the defending",
+      "baseline": 1226.3,
+      "width": 727.4050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "portion of your opponent's Attack Phase.",
+      "baseline": 1285.3,
+      "width": 724.9060000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "T",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      88.9741,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      155.744,
+      1015.0,
+      20.58,
+      34.3
+    ],
+    "new_visible_bounds": [
+      88.9741,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    1637,
+    1537,
+    1437,
+    1337,
+    1237,
+    1137,
+    1037,
+    937,
+    837,
+    737,
+    637,
+    537,
+    437,
+    337,
+    237,
+    137,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d5b2cb1b2eb8028cc46befbd6b72c112c02712a185e7ea5409cbef665c5b29f3",
+      "sha256": "2ff7248d02a794c37a19acf89846be05e1d184c7716b1401ebda3ca3cf1f2b05",
+      "bytes": 1436134,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "120b5f3a5a4eb5d76caa12daa744f26283ad83bfc49a20f192c90bf362b58df9",
+      "sha256": "440b367a23b3795b1ee2e5b2dd4d0786f229f0b152bbef9e8ac20f58ed595a2d",
+      "bytes": 4559148,
+      "native_png_pixel_match": true
+    }
+  }
+}

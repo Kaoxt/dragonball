@@ -1,0 +1,99 @@
+{
+  "id": "baby-141-mutant-robot",
+  "number": 141,
+  "source_scan_sha256": "72973b37a808728ca96a559511eab7da93d24c4071c989b54a7145cab0ede366",
+  "svg_sha256": "707c2cf85f58f0ef8beedf7638e3baa747ca5eaf01ae47d5317f5aa9920b09e8",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT +6",
+      "baseline": 1049.3,
+      "width": 612.5581555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "stages and 2 life cards.",
+      "baseline": 1108.3,
+      "width": 414.5400000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.784,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.331,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      223.784,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 2,
+  "stages": [
+    3000,
+    2900,
+    2800,
+    2700,
+    2600,
+    2500,
+    2400,
+    2300,
+    2200,
+    2100,
+    2000,
+    1900,
+    1800,
+    1700,
+    1600,
+    1500,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2431bbc5ca02315abd21e5b1cb11138239d846c30088e457803bee8f92a89e68",
+      "sha256": "b8af08494fe46ac35aaa9a59ac23e4ae71605670ecf804c57c2c4340a64b1b42",
+      "bytes": 1393478,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7e46cff6b74e679cd7a4de6b7592ac72db0b8942e8335ff70aae5afc823b9719",
+      "sha256": "f4c58a0b84a1f2c43f74cda051c23836853254def6a9c8d1b89f5929e8785112",
+      "bytes": 4537546,
+      "native_png_pixel_match": true
+    }
+  }
+}

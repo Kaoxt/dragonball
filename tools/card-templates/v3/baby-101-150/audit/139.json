@@ -1,0 +1,105 @@
+{
+  "id": "baby-139-majin-buu",
+  "number": 139,
+  "source_scan_sha256": "203db6aae313e2f14038ba84602357671e501d32e4f5f1a940a437bf2c0b1275",
+  "svg_sha256": "212fe180a9fe9c448b3b7577ce8ece0faf44b73ca8c52d9846fd7092d2ab0aaa",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Shuffle the bottom 2 cards of your",
+      "baseline": 1108.3,
+      "width": 608.2860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 561.981,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 3,
+  "stages": [
+    4220000,
+    4115000,
+    4010000,
+    3905000,
+    3800000,
+    3695000,
+    3590000,
+    3485000,
+    3380000,
+    3275000,
+    3170000,
+    3065000,
+    2960000,
+    2855000,
+    2750000,
+    2645000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "87bd09767abb1e024f3092bbad7fdf648fdbb83ec7c2901fe5465161376cd6fe",
+      "sha256": "cb7959b00e7b690c8c734f98445ab37157c587917109db61ef371c2b48207a5c",
+      "bytes": 1476168,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c5c1d123cf4259f336f4ddc1baa78d016e735d6300c9a510b9e680586c738615",
+      "sha256": "75dff65a55f0f2867bd1de31417dd6834046c67d25c65519425959090128cd51",
+      "bytes": 4835918,
+      "native_png_pixel_match": true
+    }
+  }
+}
