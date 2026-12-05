@@ -74,34 +74,29 @@ body.arena-table-page .player-field {padding: 14px; margin: 0 0 16px; border-rad
 /* Fit the actions to the play column, which shares desktop space with the Battle Log. */
 .arena-table-page #controls {
   container: arena-actions / inline-size;
-  display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 12px;
-  margin: 0 0 16px; padding: 12px;
-  background: var(--surface-panel, #1e2428); border: 1px solid var(--arena-border); border-radius: 10px;
+  display: block; margin: 0 0 8px; padding: 0;
 }
-.arena-table-page #controls fieldset {grid-column: 1 / -1; min-width: 0; margin: 0; padding: 0; border: 0}
-.arena-table-page #controls legend {
-  display: flex; align-items: center; gap: 8px; width: 100%; margin: 0 0 6px; padding: 0;
-  color: #c2c8cd; font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .1em; text-transform: uppercase;
-}
-.arena-table-page #controls legend::after {content: ''; flex: 1; height: 1px; background: var(--arena-border)}
-.arena-action-buttons {display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px}
+.arena-action-layout {display: grid; grid-template-areas: 'deck' 'player' 'game'; gap: 4px 8px}
+.arena-action-layout > [role="group"] {display: grid; min-width: 0; gap: 4px}
+.arena-deck-actions {grid-area: deck; grid-template-columns: repeat(2, minmax(min-content, 3fr)) repeat(2, minmax(0, 7fr))}
+.arena-player-actions {grid-area: player; grid-template-columns: minmax(0, 1.15fr) minmax(min-content, .85fr) minmax(min-content, 1fr)}
+.arena-game-actions {grid-area: game; grid-template-columns: minmax(min-content, 4fr) minmax(min-content, 6fr)}
+.arena-deck-actions :is([data-action="draw3"], [data-action="draw"], span), .arena-player-actions [data-action="powerUp"] {white-space: nowrap}
 .arena-table-page #controls button {
-  min-width: 0; min-height: 38px; padding: 6px 5px; font-size: 13px; line-height: 1.25; text-align: center;
+  min-width: 0; min-height: 32px; padding: 2px 3px; font-size: 12px; line-height: 1.15; text-align: center;
 }
 .arena-table-page #controls [data-action="concede"] {background: transparent; border-color: #675056; color: #e6c5c9}
 .arena-table-page #controls [data-action="concede"]:is(:hover:not(:disabled), :focus-visible) {
   background: #38292d; border-color: #96616a; color: #fff;
 }
-@container arena-actions (min-width: 30rem) {
-  .arena-table-page #controls .arena-player-actions {grid-column: span 6}
-  .arena-table-page #controls .arena-game-actions {grid-column: span 4}
+@container arena-actions (min-width: 20rem) {
+  .arena-action-layout {grid-template-areas: 'deck deck' 'player game'; grid-template-columns: minmax(0, 2.05fr) minmax(6.5rem, 1fr)}
 }
-@container arena-actions (min-width: 46rem) {
-  .arena-table-page #controls .arena-deck-actions, .arena-table-page #controls .arena-player-actions {grid-column: span 4}
-  .arena-table-page #controls .arena-game-actions {grid-column: span 2}
+@container arena-actions (min-width: 36rem) {
+  .arena-action-layout {grid-template-areas: 'deck player game'; grid-template-columns: minmax(0, 4.7fr) minmax(0, 3.4fr) minmax(6.5rem, 1.6fr)}
 }
 @media (any-pointer: coarse) {
-  .arena-table-page #controls button {min-height: 44px}
+  .arena-table-page #controls button {min-height: 36px}
 }
 body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 .arena-table-page .hand-panel .section-label {margin-bottom: 16px; color: #c8c8d0}
