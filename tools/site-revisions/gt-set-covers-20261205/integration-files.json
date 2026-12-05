@@ -1,0 +1,32 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "da7ad47281b7ba389432dbc1753a59b3ff66c315d12b982a739097930daaec36",
+    "after_sha256": "d6270ae314ac65a3c0e784240e1bf00e52092ae96377664587fc452997e64a37",
+    "before_file": "tools/site-revisions/gt-set-covers-20261205/before/public/cards/card-links.js.gz"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "7c1e55e2362dbb1989431022fa8f4c1b5241e580db3f5cf93d1a52b2f5616bd0",
+    "after_sha256": "7c24d015e85d08e0898d2a6b5dfc356702a23a7cd89cc06fad0291254a3a355f",
+    "before_file": "tools/site-revisions/gt-set-covers-20261205/before/public/cards/cards.js.gz"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "161a5bdb0ff82acc8b121489ddb43d58eb69486c48f08de4dcc1cf0fa64fdbbf",
+    "after_sha256": "efcc39becf5cf700a77dc21a9c963cd9dccb8e490fced36d61468d411a3c9f52",
+    "before_file": "tools/site-revisions/gt-set-covers-20261205/before/public/cards/index.html.gz"
+  },
+  {
+    "path": "public/cards/set-directory.js",
+    "before_sha256": "47a5c56d0c34f54f84e53620314fad67d8c8ba1b5c5322e9eb506fc194af4429",
+    "after_sha256": "dc518badee2947cdadfa8576110814e3ea91af6e46b745014bb135ba1af4e5d0",
+    "before_file": "tools/site-revisions/gt-set-covers-20261205/before/public/cards/set-directory.js.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "7a2e7cb5b1ab54df57ee4d9e6b43c418f90ae8e402993ee7ad69ce88dbf892a3",
+    "after_sha256": "3ec9c1b42790308a5d1ca35c5b95bbca4bb6fdc25204d0c4e4cd3d9906bdd02e",
+    "before_file": "tools/site-revisions/gt-set-covers-20261205/before/tests/card-pages.test.js.gz"
+  }
+]

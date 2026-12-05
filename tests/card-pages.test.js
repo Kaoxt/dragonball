@@ -85,7 +85,7 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   assert.ok(body.includes('id="card-browser" hidden'));
   assert.ok(body.includes('action="/cards/all/" method="get"'));
   assert.ok(body.includes('id="set-search-query" name="query"'));
-  for(const set of browserSets(catalog))assert.ok(body.includes(`class="set-tile" href="${set.path}"`));
+  for(const set of browserSets(catalog).filter(set=>set.directoryReady!==false))assert.ok(body.includes(`class="set-tile" href="${set.path}"`));
   const illustratedSets = [
     'saiyan-saga', 'frieza-saga', 'trunks-saga', 'android-saga',
     'cell-saga', 'cell-games-saga', 'world-games-saga', 'babidi-saga',
@@ -108,10 +108,15 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   assert.ok(searchBody.includes('id="search-options" open'));
 });
 
-test('GT sets get their own gallery while Kid Buu GT previews stay with their original set', () => {
+const gtChecklist = (set, count) => Array.from({length:count}, (_, i) => ({
+  set, number:String(i + 1).padStart(3, '0'), status:'Ready',
+  image:`/assets/cards/gt-test-${i + 1}.webp`,
+  downloadImage:`/assets/cards/downloads/gt-test-${i + 1}.webp`
+}));
+
+test('completed GT sets get their own gallery while Kid Buu GT previews stay with their original set', () => {
   const preview = {set:'Kid Buu Saga', subset:'GT Preview', number:'PR1'};
-  const baby = {set:'Baby Saga', number:'001'};
-  const releases = [baby, preview, {set:'Super 17 Saga', number:'001'}, {...baby, number:'002'}];
+  const releases = [...gtChecklist('Baby Saga',301), preview, ...gtChecklist('Super 17 Saga',154)];
   const zOnly = setDirectoryHTML(browserSets([preview]));
   assert.match(zOnly, /<h2 id="set-series-z">Dragon Ball Z<\/h2>/);
   assert.doesNotMatch(zOnly, /id="set-series-gt"/);
@@ -121,12 +126,70 @@ test('GT sets get their own gallery while Kid Buu GT previews stay with their or
   assert.match(z, /href="\/cards\/promotional-cards\/"/);
   assert.doesNotMatch(z, /href="\/cards\/baby-saga\/"/);
   assert.match(gt, /<h2 id="set-series-gt">Dragon Ball GT<\/h2>/);
-  assert.match(gt, /href="\/cards\/baby-saga\/" aria-label="Baby Saga, 2 cards"/);
-  assert.match(gt, /baby-saga-cover.webp 424w, \/assets\/sets\/baby-saga-cover-large.webp 848w/);
+  assert.match(gt, /href="\/cards\/baby-saga\/" aria-label="Baby Saga, 301 cards"/);
+  assert.match(gt, /baby-saga-cover.webp\?v=20261205-gt-covers 424w, \/assets\/sets\/baby-saga-cover-large.webp\?v=20261205-gt-covers 848w/);
   assert.match(gt, /href="\/cards\/super-17-saga\/"/);
   assert.doesNotMatch(gt, /href="\/cards\/kid-buu-saga\/"/);
   assert.equal(directory.match(/class="browse-all-cards"/g)?.length, 1);
   assert.equal(catalogRoute('/cards/baby-saga/', releases).set, 'Baby Saga');
+});
+
+test('each GT cover appears when its last numbered card is ready, independently of other sets', () => {
+  const releases = [
+    ['Baby Saga',301,'baby-saga'], ['Super 17 Saga',154,'super-17-saga'],
+    ['Shadow Dragon Saga',292,'shadow-dragon-saga'], ['Lost Episodes',154,'lost-episodes-saga']
+  ];
+  assert.doesNotMatch(setDirectoryHTML(browserSets([])), /id="set-series-gt"/);
+  for (const [name, count, slug] of releases) {
+    const complete = gtChecklist(name,count);
+    const partial = complete.slice(0,-1);
+    const path = catalogSets(partial)[0].path;
+    assert.doesNotMatch(setDirectoryHTML(browserSets(partial)), /id="set-series-gt"/, name);
+    assert.equal(catalogRoute(path,partial).set, name);
+    assert.equal(cardFromPath(cardPath(partial[0]),partial), partial[0]);
+    const directory = setDirectoryHTML(browserSets(complete));
+    assert.ok(directory.includes(`href="${path}"`), name);
+    assert.ok(directory.includes(`/assets/sets/${slug}-cover.webp?v=20261205-gt-covers`), name);
+    for (const suffix of ['','-large']) {
+      const bytes = readFileSync(new URL(`../public/assets/sets/${slug}-cover${suffix}.webp`,import.meta.url));
+      assert.equal(bytes.toString('ascii',8,12),'WEBP');
+    }
+  }
+  const mixed = [...gtChecklist('Baby Saga',301), ...gtChecklist('Shadow Dragon Saga',291)];
+  const directory = setDirectoryHTML(browserSets(mixed));
+  assert.ok(directory.includes('href="/cards/baby-saga/"'));
+  assert.ok(!directory.includes('href="/cards/shadow-dragon-saga/"'));
+});
+
+test('GT completion requires every ready numbered export; duplicates, promos and placeholders cannot fill a gap', () => {
+  const complete = gtChecklist('Baby Saga',301);
+  const missing = complete.filter(card=>card.number!=='050');
+  const extra = {...complete[0],number:'302'};
+  const promo = {...complete[0],number:'PR1'};
+  const duplicate = {...complete[0],number:'1'};
+  for (const replacement of [duplicate,promo,extra,
+    {...complete[49],status:'Pending'}, {...complete[49],image:''}, {...complete[49],downloadImage:''}]) {
+    const sets = browserSets([...missing,replacement]);
+    assert.equal(sets.find(set=>set.name==='Baby Saga').directoryReady,false);
+    assert.doesNotMatch(setDirectoryHTML(sets),/id="set-series-gt"/);
+  }
+  assert.equal(browserSets([...complete,promo,duplicate]).find(set=>set.name==='Baby Saga').directoryReady,true);
+});
+
+test('GT release aliases use the same approved cover and completion checklist', () => {
+  for (const [name,count,slug] of [
+    ['Dragon Ball GT Baby Saga',301,'baby-saga'],
+    ['Super Android 17 Saga',154,'super-17-saga'],
+    ['GT Shadow Dragon Saga',292,'shadow-dragon-saga'],
+    ['Lost Episodes Saga',154,'lost-episodes-saga']
+  ]) {
+    const partial = catalogSets(gtChecklist(name,count-1))[0];
+    assert.equal(partial.directoryReady,false);
+    const set = catalogSets(gtChecklist(name,count))[0];
+    assert.equal(set.series,'Dragon Ball GT');
+    assert.equal(set.directoryReady,true);
+    assert.equal(set.cover,`/assets/sets/${slug}-cover.webp?v=20261205-gt-covers`);
+  }
 });
 
 test('fresh requests and refreshes retain the URL-selected set and show set breadcrumbs', async () => {

@@ -1,0 +1,106 @@
+{
+  "description": "Approved GT covers with silver GT mastheads and packaging-inspired set wordmarks; resized without redrawing or cropping.",
+  "date": "2026-12-05",
+  "covers": [
+    {
+      "slug": "baby-saga",
+      "source_filename": "exec-e17486a2-748e-49a5-8f70-e1981e731bbb.png",
+      "source_sha256": "68fb1f948999c175f88f3e5e290d7fd4d292bb4d6875958cda9d32943ce636cd",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/baby-saga-cover.webp",
+          "sha256": "c28979c5b0c8f9fac98ae1e303c771a35e2020a30264cb1a3e6235c0ae6eba6f",
+          "width": 424,
+          "height": 594,
+          "bytes": 73582
+        },
+        {
+          "path": "public/assets/sets/baby-saga-cover-large.webp",
+          "sha256": "5266a4652bb344a505f1c435c01073defa2b613d8dab6ad749f5b7be55760a08",
+          "width": 848,
+          "height": 1187,
+          "bytes": 186950
+        }
+      ]
+    },
+    {
+      "slug": "super-17-saga",
+      "source_filename": "exec-3de859fd-94f8-4bdf-b23d-eab4e5d26285.png",
+      "source_sha256": "b281510aefe695d7cee89ef54b674f7e5a27cbb260d8812f30c28b4ec67842db",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/super-17-saga-cover.webp",
+          "sha256": "3716a9f1a61f27f2b1ba173f36f4cef5d52499223a1b423e02bc7b32e2280a8c",
+          "width": 424,
+          "height": 594,
+          "bytes": 73042
+        },
+        {
+          "path": "public/assets/sets/super-17-saga-cover-large.webp",
+          "sha256": "3bd06fa72a2047c10e80ca1ad93433293d06480ad82547d299f268a82d3f5e2f",
+          "width": 848,
+          "height": 1187,
+          "bytes": 189646
+        }
+      ]
+    },
+    {
+      "slug": "shadow-dragon-saga",
+      "source_filename": "exec-b5627959-c6cc-419d-884c-85455622a1a9.png",
+      "source_sha256": "411c555ddfb43e4462e429b8ed5b9d07d47142e78521eb320036ed058b2bbc0a",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/shadow-dragon-saga-cover.webp",
+          "sha256": "97cf6c3938c561664bbea5f0c3d68945398e75b794f09cf5c75eba2d7505c75a",
+          "width": 424,
+          "height": 594,
+          "bytes": 71018
+        },
+        {
+          "path": "public/assets/sets/shadow-dragon-saga-cover-large.webp",
+          "sha256": "b724f512cd438b6744a459a5534a85a2a58a9295eb830667ab5eb0f40316edfd",
+          "width": 848,
+          "height": 1187,
+          "bytes": 181876
+        }
+      ]
+    },
+    {
+      "slug": "lost-episodes-saga",
+      "source_filename": "exec-ff6647c6-04b6-45b6-9860-702cdf5c57f0.png",
+      "source_sha256": "eb110bf187bc18df5a7d2019933e868c428fd53a5c2fa987b39272be2c253c05",
+      "source_dimensions": [
+        1060,
+        1484
+      ],
+      "exports": [
+        {
+          "path": "public/assets/sets/lost-episodes-saga-cover.webp",
+          "sha256": "ff221b9de3136fc9ea33a5b90e90b8ffe9b7162206dc48d4ddb5731b557832ba",
+          "width": 424,
+          "height": 594,
+          "bytes": 80390
+        },
+        {
+          "path": "public/assets/sets/lost-episodes-saga-cover-large.webp",
+          "sha256": "60c4bec672a38303502717d799bc40efdfa1bbb0389d3fc9a35ea4817e8a5b39",
+          "width": 848,
+          "height": 1187,
+          "bytes": 202108
+        }
+      ]
+    }
+  ]
+}
