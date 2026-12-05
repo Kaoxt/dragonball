@@ -76,6 +76,23 @@ body.arena-table-page .player-field {padding: 14px; margin: 0 0 16px; border-rad
 body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 .arena-table-page .hand-panel .section-label {margin-bottom: 16px; color: #c8c8d0}
 .arena-table-page #hand {gap: 12px}
+/* Match the clockwise Cards gallery thumbnail inside a normal hand slot. */
+.arena-table-page .card[data-orientation="sideways"] img {
+  position: absolute; left: 50%; top: 50%;
+  width: 140%; max-width: none; height: calc(100% / 1.4);
+  object-fit: contain; transform: translate(-50%, -50%) rotate(90deg);
+}
+.arena-table-page .drag-ghost {translate: -50% -50%}
+.arena-table-page .drag-ghost[data-orientation="landscape"] {
+  width: 112px !important; height: 80px !important;
+}
+.arena-table-page .card.back[data-orientation="landscape"] {background: #10131c}
+.arena-table-page .card.back[data-orientation="landscape"]::before {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  width: calc(100% / 1.4); height: 140%;
+  background: url('/assets/dragon-ball-online-card-back.webp?v=burnt-red-1') center / contain no-repeat;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
 .arena-table-page .side-panel {padding: 18px; border-radius: 14px}
 .arena-table-page #battle-log {padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none}
 .arena-table-page #battle-log-toggle,
@@ -230,8 +247,13 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 .arena-play-reveal-art img[hidden]{display:none}
 .arena-play-reveal.is-flying .arena-play-reveal-panel{visibility:hidden}
 .arena-play-pending{visibility:hidden!important}
-.arena-play-reveal-back{position:fixed;pointer-events:none;object-fit:fill;border-radius:5%;backface-visibility:hidden;transform-origin:center;will-change:transform}
+.arena-play-reveal-back{position:fixed;pointer-events:none;overflow:hidden;border-radius:5%;backface-visibility:hidden;transform-origin:center;will-change:transform}
 .arena-play-reveal-back[hidden]{display:none}
+.arena-play-reveal-back img {display: block; width: 100%; height: 100%}
+.arena-play-reveal-back.is-landscape img {
+  position: absolute; left: 50%; top: 50%; width: calc(100% / 1.4); max-width: none; height: 140%;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
 .arena-play-reveal.is-revealing .arena-play-reveal-art img{animation:arena-card-arrival 650ms ease-out both}
 @keyframes arena-card-arrival{0%,25%,100%{filter:drop-shadow(0 4px 8px #0005)}55%{filter:drop-shadow(0 0 6px #fff9) drop-shadow(0 0 14px #7ce7f588)}}
 @media(prefers-reduced-motion:reduce){.arena-play-reveal.is-revealing .arena-play-reveal-art img{animation:none}.arena-play-reveal-back{display:none}}

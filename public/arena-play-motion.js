@@ -115,6 +115,7 @@ function showNext() {
       const back = $('arena-play-reveal-back');
       if (back && image.naturalWidth) {
         const rect = image.getBoundingClientRect();
+        back.classList.toggle('is-landscape', rect.width > rect.height);
         Object.assign(back.style,{left:`${rect.left}px`,top:`${rect.top}px`,width:`${rect.width}px`,height:`${rect.height}px`});
         back.hidden = false;
         state.backAnimation = back.animate([
