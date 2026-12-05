@@ -45,11 +45,12 @@ const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, inde
 // Main numbered checklists, including starter/Hi-Tech cards. Promos and
 // alternate printings do not replace missing numbers or delay a set's cover.
 const gtReleases = {
-  'baby-saga': {cover:'baby-saga', cards:301},
+  'baby-saga': {cover:'baby-saga', cards:301, showAfterFirstCard:true},
   'super-17-saga': {cover:'super-17-saga', cards:154},
   'shadow-dragon-saga': {cover:'shadow-dragon-saga', cards:292},
   'lost-episodes-saga': {cover:'lost-episodes-saga', cards:154}
 };
+const gtReleaseOrder = new Map(Object.keys(gtReleases).map((slug, index) => [slug, index]));
 function gtRelease(slug) {
   const name = slug.replace(/^(?:dragon-ball-)?gt-/, '')
     .replace(/^super-android-17-saga$/, 'super-17-saga')
@@ -85,7 +86,7 @@ export function catalogSets(catalog) {
         card.status === 'Ready' && card.image && card.downloadImage) {
       readyNumbers.get(card.set).add(number);
     }
-    set.directoryReady = readyNumbers.get(card.set).size === release.cards;
+    set.directoryReady = readyNumbers.get(card.set).size >= (release.showAfterFirstCard ? 1 : release.cards);
   }
   return [...sets.values()];
 }
@@ -114,7 +115,10 @@ export function browserSets(catalog) {
   if (count) {
     sets.push({...setDetails(PROMOTIONAL_SET), group:'promotional', count});
   }
-  return sets;
+  // Keep Z's Promotional Cards after the Z sagas, then list GT releases in order.
+  const order = set => set.series === 'Dragon Ball GT'
+    ? 1 + (gtReleaseOrder.get(gtRelease(set.slug)?.cover) ?? gtReleaseOrder.size) : 0;
+  return sets.sort((a, b) => order(a) - order(b));
 }
 export function comparePromoCategories(a, b) {
   // Show standalone releases in registry order, then saga categories alphabetically.
