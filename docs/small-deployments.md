@@ -24,6 +24,10 @@ A missing, invalid or mismatched proof falls back to the complete source downloa
 
 Newer pushes cancel superseded checks on the same branch. Once a full audit succeeds, subsequent site-only pushes can reuse its small verification record. The publisher checks the exact current source SHA before and immediately before updating production, so an older run cannot overwrite a newer release.
 
+### Confirm which path a release used
+
+In Security checks, open **Validate the artwork manifest and choose the checks**. A fast run reports `mode: "site"` and the fully audited source commit, then skips the complete source download and artwork test steps. A full run reports `mode: "full"` with the reason, such as changed protected inputs or an unavailable cache. All release-tooling, application, dependency and bundle checks still need to pass, followed by CodeQL, the package publisher and the production Cloudflare build.
+
 ## Image storage
 
 The private R2 bucket is `dragonball-card-assets`, bound as `CARD_ASSETS`. Every original `/assets/cards/...webp` and `/assets/cards/downloads/...webp` URL is preserved. Content-addressed keys use the complete SHA-256 of the exact original bytes. No resizing, recompression or native-source changes occur.
