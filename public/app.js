@@ -9,10 +9,12 @@ import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
-import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-draw-artwork';
+import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-hand-fan';
+import { setupArenaHand } from './arena-hand.js?v=20261205-hand-fan';
 const $ = id => document.getElementById(id);
 const battleLog = setupBattleLog();
 const arenaAudio = setupArenaAudio($('arena-sound'));
+const renderHand = setupArenaHand($('hand'), $('hand-navigation'));
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
@@ -335,8 +337,8 @@ function render() {
   for (const button of $('controls').querySelectorAll('button[data-action]')) {
     button.disabled = button.dataset.action === 'undo' ? !game.canUndo : !playing;
   }
-  $('hand-count').textContent=`· ${p.zones.hand.length}`; $('hand').innerHTML=p.zones.hand.map(c=>cardHTML(c,seat,'hand')).join('')||'<p class="empty">No opening hand. Draw three when the game reaches your Draw Step.</p>';
-  $('hand').dataset.zone='hand';$('hand').dataset.owner=seat;
+  $('hand-count').textContent=`· ${p.zones.hand.length}`;
+  renderHand(p.zones.hand, seat, cardHTML);
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   $('log').innerHTML=game.log.map(x=>`<li><time>${new Date(x.at).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</time>${esc(x.text)}</li>`).join('');$('log').scrollTop=$('log').scrollHeight;renderInspector();renderPile();
   animatePlayMotion(motion, arenaAudio.play);
@@ -432,6 +434,7 @@ document.addEventListener('click', e => {
 let dragging=null, suppressClick=false;
 function cancelCardDrag() {
  dragging?.dropTable?.classList.remove('manual-drop');
+ if (dragging?.browsing) dragging.hand.classList.remove('is-panning');
  dragging?.ghost?.remove(); dragging=null;
  $('arena-play-target').hidden=true;
  $('arena-play-target').classList.toggle('is-ready',false);
@@ -451,11 +454,22 @@ document.addEventListener('pointerdown',e=>{
  const c=e.target.closest('[data-movable]');if(dragging||!c||e.button!==0||!['playing','setup'].includes(game.status))return;
  const [owner,from,uid]=c.dataset.card.split(':');if(+owner!==seat)return;
  const play=from==='hand'&&game.status==='playing'?cardPlayPlan(game.players[seat].zones.hand.find(card=>card.uid===uid)):null;
- dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play};
+ const hand=from==='hand' ? c.closest('#hand') : null;
+ dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play,hand,startScroll:hand?.scrollLeft};
 });
 document.addEventListener('pointermove',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;
- if(!d.ghost&&Math.hypot(e.clientX-d.startX,e.clientY-d.startY)<7)return;
+ const dx=e.clientX-d.startX,dy=e.clientY-d.startY;
+ if(!d.ghost&&!d.browsing&&Math.hypot(dx,dy)<7)return;
+ if(d.hand&&!d.ghost&&(d.browsing||Math.abs(dx)>1.2*Math.abs(dy))){
+  d.browsing=true;
+  // Touch swipes use native horizontal scrolling and momentum. A mouse can grab the fan too.
+  if(e.pointerType==='mouse'){
+   d.hand.classList.add('is-panning');d.hand.setPointerCapture(e.pointerId);
+   d.hand.scrollLeft=d.startScroll-dx;e.preventDefault();
+  }
+  return;
+ }
  if(!d.ghost){
   d.ghost=d.card.cloneNode(true);d.ghost.classList.add('drag-ghost');d.ghost.removeAttribute('data-card');document.body.append(d.ghost);
   if(d.play){
@@ -475,8 +489,9 @@ document.addEventListener('pointerup',e=>{
  const target=d.ghost && !d.play ? document.elementFromPoint(e.clientX,e.clientY) : null;
  const table=target?.closest('[data-table]'), z=target?.closest('[data-zone]');
  const rect=table?.getBoundingClientRect();
- cancelCardDrag();if(!d.ghost)return;
+ cancelCardDrag();if(!d.ghost&&!d.browsing)return;
  suppressClick=true;setTimeout(()=>suppressClick=false,0);
+ if(d.browsing)return;
  const [owner,from,uid]=d.key.split(':');if(+owner!==seat)return;
  if(d.play){if(insidePlayTarget(d,e.clientX,e.clientY))send({type:'play',uid});return;}
  if(!z||+z.dataset.owner!==seat)return;

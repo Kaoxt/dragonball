@@ -17,7 +17,7 @@ test('practice refresh retains the current hand, deck count, counters and Undo; 
   await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toContainText('46');
   await page.getByRole('button', {name:'Undo', exact:true}).click();
   await expect(page.locator('#hand .card')).toHaveCount(3);
-  await page.getByRole('button', {name:'Leave table', exact:true}).click();
+  await page.getByRole('button', {name:'Leave Table', exact:true}).click();
   await page.reload();
   await expect(page.locator('#lobby')).toBeVisible();
   await expect(page.locator('#table')).toBeHidden();

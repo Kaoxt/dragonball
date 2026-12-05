@@ -1,0 +1,38 @@
+import {test, expect} from '@playwright/test';
+
+test.use({viewport:{width:390, height:844}, hasTouch:true, isMobile:true, reducedMotion:'reduce'});
+
+test('browsing the hand lifts a card without inspecting or playing it', async ({page}) => {
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.locator('#start-draw-test').click();
+  const hand = page.locator('#hand'), cards = hand.locator('button');
+  const height = await hand.evaluate(el => el.clientHeight);
+  await page.getByRole('button', {name:'Draw 3', exact:true}).click();
+  await expect(cards).toHaveCount(6);
+  expect(await hand.evaluate(el => el.clientHeight)).toBe(height);
+  await cards.nth(1).focus();
+  await page.keyboard.press('ArrowRight');
+  await expect(cards.nth(2)).toBeFocused();
+  await expect.poll(() => cards.nth(2).evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
+
+  await hand.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
+  const before = await hand.evaluate(el => el.scrollLeft);
+  const rect = await cards.nth(2).boundingBox();
+  const x = rect.x + rect.width / 2, y = rect.y + rect.height / 2;
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send('Input.dispatchTouchEvent', {type:'touchStart', touchPoints:[{x,y}]});
+  for (const delta of [16, 40, 70, 100]) {
+    await cdp.send('Input.dispatchTouchEvent', {type:'touchMove', touchPoints:[{x:x-delta,y}]});
+  }
+  await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
+  await cdp.detach();
+  await expect.poll(() => hand.evaluate(el => el.scrollLeft)).toBeGreaterThan(before + 35);
+  await expect(page.locator('#card-zoom')).toBeHidden();
+  await expect(page.locator('#arena-play-target')).toBeHidden();
+  await expect(cards).toHaveCount(6);
+
+  await page.getByRole('button', {name:'Take 1 Damage', exact:true}).click();
+  await expect(page.locator('.player-field:not(.opponent) [data-zone=discard] .zone-label')).toContainText('1');
+  await expect(page.getByRole('button', {name:'Power Up', exact:true})).toBeVisible();
+});
