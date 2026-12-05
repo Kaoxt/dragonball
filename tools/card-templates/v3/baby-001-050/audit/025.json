@@ -1,0 +1,115 @@
+{
+  "bounds": {
+    "card-title": [
+      169.616,
+      44.5,
+      719.768,
+      69.0
+    ],
+    "card-category": [
+      318.814,
+      891.391,
+      421.372,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      796.044,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.844,
+      1392.65,
+      42.612,
+      33.708
+    ],
+    "rules-line-1": [
+      195.531,
+      1013.53,
+      667.939,
+      45.521
+    ],
+    "rules-line-2": [
+      169.399,
+      1072.53,
+      720.202,
+      45.521
+    ],
+    "rules-line-3": [
+      94.87,
+      1131.53,
+      869.26,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Play 1 Setup or Drill from your",
+      "baseline": 1049.3,
+      "width": 670.4180000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile. Choose 1 of your opponent's",
+      "baseline": 1108.3,
+      "width": 722.5540000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "personalities to lose 5 stages, to a minimum of 0.",
+      "baseline": 1167.3,
+      "width": 872.837,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 25,
+  "id": "baby-025-black-star-dragon-ball-2",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-025-black-star-dragon-ball-2.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1e4a6f7621e934dc2c7d17b8b42a397d4cb12964ed34329bbc788e05b895543c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-025-black-star-dragon-ball-2.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b2b842779627a090898f1ab8533af2c91c18366a759324036fa3758db7efd97f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f5ef8c250913a1dec22de766149853aa20c7c0f9ae9fff7aa273c5dbe1b2c1ee",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Ultimate-Shenron-Full-Art.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

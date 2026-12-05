@@ -1,0 +1,103 @@
+{
+  "bounds": {
+    "card-title": [
+      175.767,
+      44.5,
+      707.465,
+      69.0
+    ],
+    "card-category": [
+      318.814,
+      891.391,
+      421.372,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      794.984,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      854.784,
+      1392.65,
+      44.732,
+      33.708
+    ],
+    "rules-line-1": [
+      125.275,
+      1013.53,
+      808.451,
+      45.521
+    ],
+    "rules-line-2": [
+      184.246,
+      1072.53,
+      690.508,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Draw the bottom card of your discard",
+      "baseline": 1049.3,
+      "width": 812.4199999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "pile. Raise your MP to its highest stage.",
+      "baseline": 1108.3,
+      "width": 694.085,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 24,
+  "id": "baby-024-black-star-dragon-ball-1",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-024-black-star-dragon-ball-1.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "554f93c6f1ba090dfda24fddcf668989f5f4e8253c007a62f21865176dd3308f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-024-black-star-dragon-ball-1.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b1d0d3ad856576a24e49240af178f937278712c3e804d73c7129c0380fad7c41",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "eb98df26a736f2942f83ebdc51c2a52776d0bf1b147404d23c23ab24b73b5f92",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Ultimate-Shenron-Full-Art.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

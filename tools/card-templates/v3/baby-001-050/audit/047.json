@@ -1,0 +1,152 @@
+{
+  "bounds": {
+    "card-title": [
+      222.097,
+      44.5,
+      614.805,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      795.859,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.658,
+      1392.65,
+      42.983,
+      33.708
+    ],
+    "rules-line-1": [
+      262.742,
+      1015.0,
+      533.516,
+      44.443
+    ],
+    "rules-line-2": [
+      187.088,
+      1072.53,
+      684.824,
+      45.913
+    ],
+    "rules-line-3": [
+      234.618,
+      1131.53,
+      589.764,
+      45.521
+    ],
+    "rules-line-4": [
+      194.903,
+      1191.61,
+      669.193,
+      44.835
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 8 life cards.",
+      "baseline": 1108.3,
+      "width": 687.9110000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent's physical attacks",
+      "baseline": 1167.3,
+      "width": 591.7730000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cost +2 stages for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 672.2800000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 47,
+  "id": "baby-047-goku-s-energy-spray",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-047-goku-s-energy-spray.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8f11c7dd970bec3c8b839068f47a22a0a20e67c638bdb28a0e9af4628cf49b8a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-047-goku-s-energy-spray.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ad4a480002c0c51c47bd67e55d0c0d0a82bfc3c6ae735dd917e9e87527d1eb03",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "54f2e6b0838a651880ee63d970a926ab841e9f4a30ab99548a8d8101f60fc673",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-047.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": {
+    "pur": 6,
+    "stages": [
+      7100000,
+      6800000,
+      6500000,
+      6200000,
+      5900000,
+      5600000
+    ],
+    "stage_mapping": "top_six_positional",
+    "character": "Goku",
+    "style_restriction": null,
+    "verified": true,
+    "power": "Endurance 1. Energy attack costing 2 stages. DAMAGE: 8 life cards. Your opponent's physical attacks cost +2 stages for the rest of Combat.",
+    "cost_stages": 2,
+    "endurance": 1,
+    "source_card_id": "baby-047-goku-s-energy-spray",
+    "source_scan": "originals/047.png",
+    "attack": {
+      "type": "energy",
+      "damage": "8 life cards",
+      "cost_stages": 2
+    }
+  },
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": true
+  }
+}

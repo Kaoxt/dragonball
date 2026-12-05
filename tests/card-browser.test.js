@@ -252,7 +252,7 @@ test('Cards opens the set directory without fetching a card results grid',()=>{
  assert.equal(b.location.pathname,'/cards/');
  assert.equal(b.document.title,'Card sets | Dragon Ball OCG');
  const markup=b.elements['set-grid'].innerHTML;
- for(const set of browserSets(catalog))assert.ok(markup.includes(`href="${set.path}"`));
+ for(const set of browserSets(catalog))assert.equal(markup.includes(`href="${set.path}"`),set.directoryReady !== false,set.name);
  for(const slug of ['saiyan-saga','frieza-saga','trunks-saga'])assert.ok(markup.includes(`${slug}-cover.webp`));
  assert.equal(b.removed(),1);
  b.events.pageshow();assert.equal(grid(b).length,0);

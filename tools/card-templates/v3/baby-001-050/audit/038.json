@@ -1,0 +1,102 @@
+{
+  "bounds": {
+    "card-title": [
+      187.339,
+      44.5,
+      684.322,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      795.567,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.367,
+      1392.65,
+      43.566,
+      33.708
+    ],
+    "rules-line-1": [
+      117.9,
+      1014.46,
+      823.2,
+      44.982
+    ],
+    "rules-line-2": [
+      155.826,
+      1072.53,
+      747.348,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Prevent all damage from",
+      "baseline": 1049.3,
+      "width": 827.022,
+      "icon_inline": false
+    },
+    {
+      "text": "an attack. Gain 6 stages. Banish after use.",
+      "baseline": 1108.3,
+      "width": 750.0430000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 38,
+  "id": "baby-038-blue-power-absorption",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-038-blue-power-absorption.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "481ce96d1ffeb2eb12fcf4c7e49fbd3e57b582911af7bbf4802b606333efd3b8",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-038-blue-power-absorption.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "899ccd3c6d7ad5fc3041dbbc7e696e893b5a31f457e43d209c428ed162ca61e1",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c8b28fde08171597962e73ac9273eeb27de7cd7f1fbe4ecd7b2d014d6f6f5614",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-038.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "bounds": {
+    "card-title": [
+      194.007,
+      44.5,
+      670.986,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      807.863,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.663,
+      1392.65,
+      18.974,
+      33.708
+    ],
+    "rules-line-1": [
+      171.373,
+      1013.53,
+      716.254,
+      45.521
+    ],
+    "rules-line-2": [
+      222.221,
+      1073.61,
+      614.558,
+      44.443
+    ],
+    "rules-line-3": [
+      230.673,
+      1131.53,
+      597.653,
+      45.521
+    ],
+    "rules-line-4": [
+      219.232,
+      1190.53,
+      620.536,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 719.9779473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Place the bottom 3 Red Style cards",
+      "baseline": 1108.3,
+      "width": 617.498,
+      "icon_inline": false
+    },
+    {
+      "text": "of your discard pile on the bottom",
+      "baseline": 1167.3,
+      "width": 600.8380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 623.623,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 7,
+  "id": "baby-007-red-ducking-coverage",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-007-red-ducking-coverage.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "95794d241971fae103cf4083119c99a6c8c1d735aa046e8adbd26c1c5dde2cc2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-007-red-ducking-coverage.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b754c86442adb3bc00822af9bc3f70b274eb34e0fe6cc5be3c54f388a68dff03",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0b83f7ab8bb43f55a861d02e05cdd06bdec29e14ce5736b121e16af5e2b78598",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-007.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

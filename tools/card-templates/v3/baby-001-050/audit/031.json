@@ -1,0 +1,126 @@
+{
+  "bounds": {
+    "card-title": [
+      327.576,
+      50.2213,
+      403.848,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      800.125,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.925,
+      1392.65,
+      34.45,
+      33.708
+    ],
+    "rules-line-1": [
+      191.376,
+      1014.61,
+      676.249,
+      44.835
+    ],
+    "rules-line-2": [
+      226.459,
+      1072.53,
+      606.081,
+      45.913
+    ],
+    "rules-line-3": [
+      224.108,
+      1131.53,
+      610.785,
+      45.913
+    ],
+    "rules-line-4": [
+      233.883,
+      1190.53,
+      591.234,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Prevent 7 stages",
+      "baseline": 1049.3,
+      "width": 679.2379999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from a physical attack.",
+      "baseline": 1108.3,
+      "width": 609.1680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If all damage is prevented, discard",
+      "baseline": 1167.3,
+      "width": 614.8030000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "1 of your opponent's Drills in play.",
+      "baseline": 1226.3,
+      "width": 593.243,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 31,
+  "id": "baby-031-blue-fallback",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-031-blue-fallback.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9d10def1bdf2b6f375006034f0e8c01dc2212c9e3d8e8afed44440b9ecb98967",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-031-blue-fallback.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6e855e7c7ee3f5cd3e0bddda78675ebd5f16b450b8fea4f5c7189e02fdc94f07",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7ef0e45c611fea87d18386ba7e08b50adc99adc86acb8108eda6e369f3c5dfb1",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-031.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

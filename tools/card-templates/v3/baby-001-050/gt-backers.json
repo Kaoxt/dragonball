@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "set": "baby-saga",
+  "backers": [
+    {
+      "id": "baby-010-baby-vegeta-s-immobile-defense",
+      "number": 10,
+      "name": "Baby Vegeta's Immobile Defense",
+      "pur": 3,
+      "stages": [
+        11600000,
+        10600000,
+        9600000,
+        8600000,
+        7600000,
+        6600000
+      ],
+      "stage_mapping": "top_six_positional",
+      "character": "Baby Vegeta",
+      "style_restriction": null,
+      "verified": true,
+      "power": "Endurance 1. Stops an energy attack. Any stage damage dealt by your next attack this Combat is dealt as life cards instead.",
+      "cost_stages": null,
+      "endurance": 1,
+      "source_card_id": "baby-010-baby-vegeta-s-immobile-defense",
+      "source_scan": "originals/010.png",
+      "attack": null
+    },
+    {
+      "id": "baby-011-baby-vegeta-s-viciousness",
+      "number": 11,
+      "name": "Baby Vegeta's Viciousness",
+      "pur": 6,
+      "stages": [
+        8920000,
+        8610000,
+        8300000,
+        7990000,
+        7680000,
+        7370000
+      ],
+      "stage_mapping": "top_six_positional",
+      "character": "Baby Vegeta",
+      "style_restriction": null,
+      "verified": true,
+      "power": "Endurance 3. Physical attack. DAMAGE: AT +5 stages.",
+      "cost_stages": 0,
+      "endurance": 3,
+      "source_card_id": "baby-011-baby-vegeta-s-viciousness",
+      "source_scan": "originals/011.png",
+      "attack": {
+        "type": "physical",
+        "damage": "AT +5 stages",
+        "cost_stages": 0
+      }
+    },
+    {
+      "id": "baby-012-baby-s-evil-plans",
+      "number": 12,
+      "name": "Baby's Evil Plans",
+      "pur": 5,
+      "stages": [
+        1300000,
+        1200000,
+        1150000,
+        1100000,
+        1050000,
+        1000000
+      ],
+      "stage_mapping": "top_six_positional",
+      "character": "Baby",
+      "style_restriction": null,
+      "verified": true,
+      "power": "Endurance 1. Physical attack. DAMAGE: AT +4 stages. HIT: If you have an Ally in play, your opponent discards 1 life card at the start of each of their Attack Phases for the rest of Combat.",
+      "cost_stages": 0,
+      "endurance": 1,
+      "source_card_id": "baby-012-baby-s-evil-plans",
+      "source_scan": "originals/012.png",
+      "attack": {
+        "type": "physical",
+        "damage": "AT +4 stages",
+        "cost_stages": 0
+      }
+    },
+    {
+      "id": "baby-042-fiesta-pan",
+      "number": 42,
+      "name": "Fiesta Pan",
+      "pur": 7,
+      "stages": [
+        1330000,
+        1270000,
+        1210000,
+        1150000,
+        1090000,
+        1030000
+      ],
+      "stage_mapping": "top_six_positional",
+      "character": "Pan",
+      "style_restriction": null,
+      "verified": true,
+      "power": "Endurance 2. POWER: Return 1 of your opponent's Setups or Drills in play to its owner's hand.",
+      "cost_stages": null,
+      "endurance": 2,
+      "source_card_id": "baby-042-fiesta-pan",
+      "source_scan": "originals/042.png",
+      "attack": null
+    },
+    {
+      "id": "baby-044-general-rilldo-s-rocket-punch",
+      "number": 44,
+      "name": "General Rilldo's Rocket Punch",
+      "pur": 3,
+      "stages": [
+        5000000,
+        4900000,
+        4800000,
+        4700000,
+        4600000,
+        4500000
+      ],
+      "stage_mapping": "top_six_positional",
+      "character": "General Rilldo",
+      "style_restriction": null,
+      "verified": true,
+      "power": "Endurance 1. Physical attack. DAMAGE: AT +4 stages. HIT: If used by General Rilldo, your opponent's MP loses 1 stage, to a minimum of 0, at the start of each of their Attack Phases for the rest of Combat.",
+      "cost_stages": 0,
+      "endurance": 1,
+      "source_card_id": "baby-044-general-rilldo-s-rocket-punch",
+      "source_scan": "originals/044.png",
+      "attack": {
+        "type": "physical",
+        "damage": "AT +4 stages",
+        "cost_stages": 0
+      }
+    },
+    {
+      "id": "baby-046-goku-s-chin-break",
+      "number": 46,
+      "name": "Goku's Chin Break",
+      "pur": 4,
+      "stages": [
+        11600000,
+        11500000,
+        11400000,
+        11300000,
+        11200000,
+        11100000
+      ],
+      "stage_mapping": "top_six_positional",
+      "character": "Goku",
+      "style_restriction": null,
+      "verified": true,
+      "power": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. If used by Goku, your opponent's energy attacks cost +2 stages for the rest of Combat.",
+      "cost_stages": 0,
+      "endurance": 1,
+      "source_card_id": "baby-046-goku-s-chin-break",
+      "source_scan": "originals/046.png",
+      "attack": {
+        "type": "physical",
+        "damage": "AT +5 stages",
+        "cost_stages": 0
+      }
+    },
+    {
+      "id": "baby-047-goku-s-energy-spray",
+      "number": 47,
+      "name": "Goku's Energy Spray",
+      "pur": 6,
+      "stages": [
+        7100000,
+        6800000,
+        6500000,
+        6200000,
+        5900000,
+        5600000
+      ],
+      "stage_mapping": "top_six_positional",
+      "character": "Goku",
+      "style_restriction": null,
+      "verified": true,
+      "power": "Endurance 1. Energy attack costing 2 stages. DAMAGE: 8 life cards. Your opponent's physical attacks cost +2 stages for the rest of Combat.",
+      "cost_stages": 2,
+      "endurance": 1,
+      "source_card_id": "baby-047-goku-s-energy-spray",
+      "source_scan": "originals/047.png",
+      "attack": {
+        "type": "energy",
+        "damage": "8 life cards",
+        "cost_stages": 2
+      }
+    }
+  ]
+}

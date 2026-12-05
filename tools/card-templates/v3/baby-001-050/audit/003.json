@@ -1,0 +1,114 @@
+{
+  "bounds": {
+    "card-title": [
+      371.626,
+      44.5,
+      315.748,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      807.678,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.477,
+      1392.65,
+      19.345,
+      33.708
+    ],
+    "rules-line-1": [
+      177.572,
+      1014.61,
+      703.857,
+      44.835
+    ],
+    "rules-line-2": [
+      253.032,
+      1073.61,
+      552.936,
+      44.835
+    ],
+    "rules-line-3": [
+      261.102,
+      1132.95,
+      536.795,
+      43.463
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 707.580947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Stops an energy attack on your",
+      "baseline": 1108.3,
+      "width": 554.6310000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's next Attack Phase.",
+      "baseline": 1167.3,
+      "width": 539.8820000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 3,
+  "id": "baby-003-saiyan-lift",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-003-saiyan-lift.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "13d35a42e9687687d9dc485740baee6c17ef8683d337380bb0815862840d90a8",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-003-saiyan-lift.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "25d5ec8beab504eaeaa6b49dfd0e724c9701d521914da9d67ccf9be597413b51",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "059a8bb8c9b5a4ed208fd1cabbe0144ea38d3fff95d6f7de36d1d8fc288f1f39",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-003.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

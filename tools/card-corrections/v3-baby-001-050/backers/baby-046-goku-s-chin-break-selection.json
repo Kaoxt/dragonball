@@ -1,0 +1,56 @@
+{
+  "pur": {
+    "text": "4",
+    "ids": [
+      "concept-pur-number"
+    ]
+  },
+  "stages": [
+    {
+      "text": "11,600,000",
+      "ids": [
+        "backer-stage-value-0"
+      ]
+    },
+    {
+      "text": "11,500,000",
+      "ids": [
+        "backer-stage-value-1"
+      ]
+    },
+    {
+      "text": "11,400,000",
+      "ids": [
+        "backer-stage-value-2"
+      ]
+    },
+    {
+      "text": "11,300,000",
+      "ids": [
+        "backer-stage-value-3"
+      ]
+    },
+    {
+      "text": "11,200,000",
+      "ids": [
+        "backer-stage-value-4"
+      ]
+    },
+    {
+      "text": "11,100,000",
+      "ids": [
+        "backer-stage-value-5"
+      ]
+    }
+  ],
+  "power": {
+    "text": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. If used by Goku, your opponent's energy attacks cost +2 stages for the rest of Combat.",
+    "ids": [
+      "rules-line-1",
+      "rules-line-2",
+      "rules-line-3",
+      "rules-line-4",
+      "power-icon"
+    ]
+  }
+}

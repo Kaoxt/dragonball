@@ -1,0 +1,11 @@
+# Baby Saga cards 001–050 publication
+
+Publishes the first 50 Dragon Ball GT Baby Saga cards at /cards/baby-saga/. The existing GT checklist rule keeps the set cover hidden until all 301 main numbers are ready, while these cards are immediately available at their own URLs, in the set filter and Browse all cards. Existing Kid Buu GT previews remain with Kid Buu; Promotional Cards stays at 403.
+
+All 433 supplied files are retained byte for byte. The 100 lossless WebPs, editable SVGs, linked artwork, original scans, approved Baby emblem, GT footer and production audits are unchanged. Cards 1–9 retain Fixed/four-star rarity; 10–50 retain Common/one-star rarity. Black Star Dragon Balls 1–2 remain Freestyle with their black vector stars.
+
+catalog-import.json maps source category/modern_rules/rarity_stars/printed_cost to the site's normal type/rules/rarityStars/printedCost fields, keeps printed numbers as strings, and adds hash-based image revisions. Source CRD reviews and explicit costs, including zero, are retained. Permanent deck IDs are appended in number order. No Personality charts are added.
+
+The seven Backers retain their ordinary printed card types. Their named eligibility, PUR, top-six stage order and power/attack data map to gtBacker. Native PUR, stage numerals, power text and icons are extracted from the approved outlined master with the existing tools/gt-backers/extract-components.py; selections and exact extracted components are retained in backers/. Native text labels are checked against the supplied semantic values. Original Endurance remains separate metadata; no additional inheritance field or Hi-Tech mask is invented. No GT Hi-Tech cards are included in this batch. Tests use clearly synthetic Hi-Tech fixtures outside the catalog to check the existing composition and deck workflow.
+
+package-index.json pins every file to the 449,941,802-byte ZIP's SHA-256. Display files map to public/assets/cards/, downloads to public/assets/cards/downloads/, and other package files to tools/card-templates/v3/baby-001-050/. The archive itself is not duplicated in Git. Reversible revisions and before snapshots enter through pre-baby-001-050, followed by Batch 05 and the earlier audit history. Publication uses Security checks and the generated Cloudflare production branch.

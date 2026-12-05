@@ -1,0 +1,102 @@
+{
+  "bounds": {
+    "card-title": [
+      245.929,
+      50.2213,
+      567.142,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      795.912,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.711,
+      1392.65,
+      42.877,
+      33.708
+    ],
+    "rules-line-1": [
+      262.742,
+      1015.0,
+      533.516,
+      44.443
+    ],
+    "rules-line-2": [
+      178.684,
+      1072.53,
+      701.631,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 10 life cards.",
+      "baseline": 1108.3,
+      "width": 704.7180000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 20,
+  "id": "baby-020-black-laser-beams",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-020-black-laser-beams.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "036dff19ee04b5758589c980b4949704088edb1eb48b34af3836d9c7cbfffa52",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-020-black-laser-beams.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4ef5289b84c9ddab652f39ee6b616366a25d3d1fca277d1ba292fff5ca6ef67b",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "716d439297d5d22d09c79fd6df6e68480861de56112b601d61a1920b66ae86ad",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-020.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

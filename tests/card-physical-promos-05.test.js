@@ -2,9 +2,14 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {beforeBaby001050File} from './helpers/pre-baby-001-050.js';
+const beforeBabyArray = path => {
+  const text = beforeBaby001050File(path).toString();
+  return JSON.parse(text.slice(text.indexOf('['), text.lastIndexOf(']') + 1));
+};
+const catalog = beforeBabyArray('public/cards/catalog.js');
 import {browserSets, cardInSet, cardPath, catalogRoute, promoCategory, PROMOTIONAL_SET, setPath, subsetCollections} from '../public/cards/card-links.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+const codeCardIds = beforeBabyArray('public/decks/code-card-ids.js');
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
 import {powerChart} from '../public/personality-power.js';
 import {addCard, createDeck, snapshot} from '../public/decks/store.js';

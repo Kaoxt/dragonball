@@ -1,0 +1,102 @@
+{
+  "bounds": {
+    "card-title": [
+      233.712,
+      50.2213,
+      591.576,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      796.15,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.95,
+      1392.65,
+      42.4,
+      33.708
+    ],
+    "rules-line-1": [
+      244.195,
+      1013.53,
+      570.609,
+      45.521
+    ],
+    "rules-line-2": [
+      327.988,
+      1073.61,
+      403.025,
+      44.835
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages.",
+      "baseline": 1108.3,
+      "width": 406.7490000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 29,
+  "id": "baby-029-blue-distorted-knee",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-029-blue-distorted-knee.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "4675f59c132a9fe851c32e7fa797a230c54e6dd9d4a769f7f50f296bf04e976c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-029-blue-distorted-knee.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "3e5de1fd8a347d15a0154acb59dcfd4e8f63a83d7af13be17243a2dbbb3ab29a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "902a998653026b87669962369a134420448b01b33bd4dd6ff721649c4389409a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-029.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

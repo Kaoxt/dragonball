@@ -1,0 +1,114 @@
+{
+  "bounds": {
+    "card-title": [
+      311.315,
+      44.5,
+      436.369,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      811.361,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      871.161,
+      1392.65,
+      11.978,
+      33.708
+    ],
+    "rules-line-1": [
+      166.68,
+      1013.53,
+      725.641,
+      45.521
+    ],
+    "rules-line-2": [
+      98.937,
+      1072.53,
+      861.126,
+      45.913
+    ],
+    "rules-line-3": [
+      102.171,
+      1131.53,
+      854.658,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Raise your MP to its",
+      "baseline": 1049.3,
+      "width": 728.6299999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. If used by General Rilldo, shuffle 5",
+      "baseline": 1108.3,
+      "width": 864.1149999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your discard pile into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 857.7450000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 1,
+  "id": "baby-001-metal-mending",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-001-metal-mending.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "b20c0b42e4b2f5d1726443885200e67be1036672df9c79019a91b7703148c5ea",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-001-metal-mending.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "888ca7b6e8a26f333f1d2a822f6967cb4477e126596e4adc307f7234d1505bd6",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6400744481c248132883f8e6ea4e10291b6d5fe6dd514612d68ca30afd68321b",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-001.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

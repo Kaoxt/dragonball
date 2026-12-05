@@ -1,0 +1,55 @@
+{
+  "pur": {
+    "text": "3",
+    "ids": [
+      "concept-pur-number"
+    ]
+  },
+  "stages": [
+    {
+      "text": "11,600,000",
+      "ids": [
+        "backer-stage-value-0"
+      ]
+    },
+    {
+      "text": "10,600,000",
+      "ids": [
+        "backer-stage-value-1"
+      ]
+    },
+    {
+      "text": "9,600,000",
+      "ids": [
+        "backer-stage-value-2"
+      ]
+    },
+    {
+      "text": "8,600,000",
+      "ids": [
+        "backer-stage-value-3"
+      ]
+    },
+    {
+      "text": "7,600,000",
+      "ids": [
+        "backer-stage-value-4"
+      ]
+    },
+    {
+      "text": "6,600,000",
+      "ids": [
+        "backer-stage-value-5"
+      ]
+    }
+  ],
+  "power": {
+    "text": "Endurance 1. Stops an energy attack. Any stage damage dealt by your next attack this Combat is dealt as life cards instead.",
+    "ids": [
+      "rules-line-1",
+      "rules-line-2",
+      "rules-line-3",
+      "power-icon"
+    ]
+  }
+}

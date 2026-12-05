@@ -1,0 +1,124 @@
+{
+  "bounds": {
+    "card-title": [
+      375.368,
+      50.2213,
+      308.263,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      795.302,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.102,
+      1392.65,
+      44.096,
+      33.708
+    ],
+    "rules-line-1": [
+      95.017,
+      1014.61,
+      868.966,
+      44.443
+    ],
+    "rules-line-2": [
+      153.841,
+      1072.53,
+      751.317,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Return 1 of your opponent's",
+      "baseline": 1049.3,
+      "width": 871.955,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups or Drills in play to its owner's hand.",
+      "baseline": 1108.3,
+      "width": 754.2080000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 42,
+  "id": "baby-042-fiesta-pan",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-042-fiesta-pan.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "4eb658bd61a529209a74699b1beb20a9b1993b7e3aa17dfb293fbee9e45f9fb2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-042-fiesta-pan.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a8a438dff1f754e58dc0d0dc64ba042c7f7e9ba69cab4f03017f4e42097a57b2",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "22f8629d016eaa16ed5d1d867fb385be1879acab58649ee005ed5d962bb1cb3f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-042.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": {
+    "pur": 7,
+    "stages": [
+      1330000,
+      1270000,
+      1210000,
+      1150000,
+      1090000,
+      1030000
+    ],
+    "stage_mapping": "top_six_positional",
+    "character": "Pan",
+    "style_restriction": null,
+    "verified": true,
+    "power": "Endurance 2. POWER: Return 1 of your opponent's Setups or Drills in play to its owner's hand.",
+    "cost_stages": null,
+    "endurance": 2,
+    "source_card_id": "baby-042-fiesta-pan",
+    "source_scan": "originals/042.png",
+    "attack": null
+  },
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": true
+  }
+}

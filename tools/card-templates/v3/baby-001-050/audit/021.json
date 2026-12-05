@@ -1,0 +1,138 @@
+{
+  "bounds": {
+    "card-title": [
+      253.5,
+      44.5,
+      552.0,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      800.496,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      860.296,
+      1392.65,
+      33.708,
+      33.708
+    ],
+    "rules-line-1": [
+      177.572,
+      1014.61,
+      703.857,
+      44.835
+    ],
+    "rules-line-2": [
+      198.223,
+      1072.53,
+      662.555,
+      45.521
+    ],
+    "rules-line-3": [
+      175.72,
+      1131.53,
+      707.56,
+      44.884
+    ],
+    "rules-line-4": [
+      195.222,
+      1190.53,
+      668.556,
+      36.162
+    ],
+    "rules-line-5": [
+      188.999,
+      1249.53,
+      681.002,
+      40.572
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 707.580947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Reveal the top card of your Life Deck,",
+      "baseline": 1108.3,
+      "width": 666.351,
+      "icon_inline": false
+    },
+    {
+      "text": "then return it face down. Your opponent",
+      "baseline": 1167.3,
+      "width": 709.128,
+      "icon_inline": false
+    },
+    {
+      "text": "discards X life cards. X = the revealed",
+      "baseline": 1226.3,
+      "width": 671.937,
+      "icon_inline": false
+    },
+    {
+      "text": "card's Endurance, to a maximum of 10.",
+      "baseline": 1285.3,
+      "width": 684.0889999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 21,
+  "id": "baby-021-black-laser-dodge",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-021-black-laser-dodge.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c6e88382fed49550c89fedd06765b715189aa7e919771b63d3aa9b5d9fa584ff",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-021-black-laser-dodge.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "aa0793ced8fb855c251c036ebc34d0741580d425ba220928ce269ec5775e2410",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7c7f3e2dae1351ff79d39430530d4ade9f12061c2e44029436899ef8a38401cf",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-021.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

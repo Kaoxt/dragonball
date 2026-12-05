@@ -1,0 +1,114 @@
+{
+  "bounds": {
+    "card-title": [
+      223.947,
+      44.5,
+      611.106,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      807.704,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.504,
+      1392.65,
+      19.292,
+      33.708
+    ],
+    "rules-line-1": [
+      244.195,
+      1013.53,
+      570.609,
+      45.521
+    ],
+    "rules-line-2": [
+      182.2,
+      1073.61,
+      694.601,
+      44.835
+    ],
+    "rules-line-3": [
+      147.349,
+      1131.53,
+      764.302,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. If used by Goku,",
+      "baseline": 1108.3,
+      "width": 698.397,
+      "icon_inline": false
+    },
+    {
+      "text": "discard 1 of your opponent's Setups in play.",
+      "baseline": 1167.3,
+      "width": 767.3890000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 2,
+  "id": "baby-002-goku-s-finger-throw",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-002-goku-s-finger-throw.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3dc47aa73d5b8763d83c30198d22ee1838ac9d8c2a664cf8e030cfed449fdde8",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-002-goku-s-finger-throw.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "517b555aa24171b4dc03db9e8a0a04a3171d482f2bf82f55b71f78bb7288bdfa",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "1b37b06567ba18f73e7e470643e2d2d69dd930b5a8250ca405f40c91463db31a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-002.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

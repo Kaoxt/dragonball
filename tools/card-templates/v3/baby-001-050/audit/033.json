@@ -1,0 +1,102 @@
+{
+  "bounds": {
+    "card-title": [
+      270.191,
+      50.2213,
+      518.618,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      796.256,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.056,
+      1392.65,
+      42.188,
+      33.708
+    ],
+    "rules-line-1": [
+      164.303,
+      1014.46,
+      730.394,
+      44.982
+    ],
+    "rules-line-2": [
+      157.492,
+      1072.53,
+      744.016,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Prevent 7 stages of",
+      "baseline": 1049.3,
+      "width": 733.579,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from a physical attack. Remain 2.",
+      "baseline": 1108.3,
+      "width": 747.1030000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 33,
+  "id": "baby-033-blue-full-defense",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-033-blue-full-defense.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9ffbc129db4d81c01db8f0f80e62ea7cce04408128311e65a017824004ab5bb1",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-033-blue-full-defense.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "fe900b7fe640cf6247ffb9a045b5dfdc9327a4fca2ef3bd0e97a0ee4522914ff",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6e5b8727e9cc1ba637b50579b6f8565438c06d30c280884d138d2692efc619d5",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-033.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "bounds": {
+    "card-title": [
+      276.815,
+      44.5,
+      505.369,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      799.887,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.687,
+      1392.65,
+      34.927,
+      33.708
+    ],
+    "rules-line-1": [
+      244.195,
+      1013.53,
+      570.609,
+      45.521
+    ],
+    "rules-line-2": [
+      184.344,
+      1073.61,
+      690.312,
+      44.835
+    ],
+    "rules-line-3": [
+      187.652,
+      1131.53,
+      683.697,
+      45.521
+    ],
+    "rules-line-4": [
+      198.422,
+      1190.53,
+      662.157,
+      36.162
+    ],
+    "rules-line-5": [
+      196.482,
+      1250.61,
+      666.036,
+      35.084
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. HIT: If you have",
+      "baseline": 1108.3,
+      "width": 693.791,
+      "icon_inline": false
+    },
+    {
+      "text": "an Ally in play, your opponent discards",
+      "baseline": 1167.3,
+      "width": 685.6569999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "1 life card at the start of each of their",
+      "baseline": 1226.3,
+      "width": 662.97,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phases for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 668.2620000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 12,
+  "id": "baby-012-baby-s-evil-plans",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-012-baby-s-evil-plans.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3db8048c39ff9a3c99eba790e188dfe52982b3a4be53412604ce96531d47526c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-012-baby-s-evil-plans.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "563b36e0aee90fb4d0c596551623b4211eb2f5e07ac8d984c811d1034c2587ad",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "af1d4deb28ff063cacce12f338d6fb0f890b4fd99724cd587790d052583eb3ad",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-012.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": {
+    "pur": 5,
+    "stages": [
+      1300000,
+      1200000,
+      1150000,
+      1100000,
+      1050000,
+      1000000
+    ],
+    "stage_mapping": "top_six_positional",
+    "character": "Baby",
+    "style_restriction": null,
+    "verified": true,
+    "power": "Endurance 1. Physical attack. DAMAGE: AT +4 stages. HIT: If you have an Ally in play, your opponent discards 1 life card at the start of each of their Attack Phases for the rest of Combat.",
+    "cost_stages": 0,
+    "endurance": 1,
+    "source_card_id": "baby-012-baby-s-evil-plans",
+    "source_scan": "originals/012.png",
+    "attack": {
+      "type": "physical",
+      "damage": "AT +4 stages",
+      "cost_stages": 0
+    }
+  },
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": true
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "pur": {
+    "text": "6",
+    "ids": [
+      "concept-pur-number"
+    ]
+  },
+  "stages": [
+    {
+      "text": "7,100,000",
+      "ids": [
+        "backer-stage-value-0"
+      ]
+    },
+    {
+      "text": "6,800,000",
+      "ids": [
+        "backer-stage-value-1"
+      ]
+    },
+    {
+      "text": "6,500,000",
+      "ids": [
+        "backer-stage-value-2"
+      ]
+    },
+    {
+      "text": "6,200,000",
+      "ids": [
+        "backer-stage-value-3"
+      ]
+    },
+    {
+      "text": "5,900,000",
+      "ids": [
+        "backer-stage-value-4"
+      ]
+    },
+    {
+      "text": "5,600,000",
+      "ids": [
+        "backer-stage-value-5"
+      ]
+    }
+  ],
+  "power": {
+    "text": "Endurance 1. Energy attack costing 2 stages. DAMAGE: 8 life cards. Your opponent's physical attacks cost +2 stages for the rest of Combat.",
+    "ids": [
+      "rules-line-1",
+      "rules-line-2",
+      "rules-line-3",
+      "rules-line-4",
+      "power-icon"
+    ]
+  }
+}

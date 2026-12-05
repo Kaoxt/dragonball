@@ -1,0 +1,57 @@
+{
+  "pur": {
+    "text": "5",
+    "ids": [
+      "concept-pur-number"
+    ]
+  },
+  "stages": [
+    {
+      "text": "1,300,000",
+      "ids": [
+        "backer-stage-value-0"
+      ]
+    },
+    {
+      "text": "1,200,000",
+      "ids": [
+        "backer-stage-value-1"
+      ]
+    },
+    {
+      "text": "1,150,000",
+      "ids": [
+        "backer-stage-value-2"
+      ]
+    },
+    {
+      "text": "1,100,000",
+      "ids": [
+        "backer-stage-value-3"
+      ]
+    },
+    {
+      "text": "1,050,000",
+      "ids": [
+        "backer-stage-value-4"
+      ]
+    },
+    {
+      "text": "1,000,000",
+      "ids": [
+        "backer-stage-value-5"
+      ]
+    }
+  ],
+  "power": {
+    "text": "Endurance 1. Physical attack. DAMAGE: AT +4 stages. HIT: If you have an Ally in play, your opponent discards 1 life card at the start of each of their Attack Phases for the rest of Combat.",
+    "ids": [
+      "rules-line-1",
+      "rules-line-2",
+      "rules-line-3",
+      "rules-line-4",
+      "rules-line-5",
+      "power-icon"
+    ]
+  }
+}

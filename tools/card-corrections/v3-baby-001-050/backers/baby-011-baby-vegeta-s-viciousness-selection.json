@@ -1,0 +1,54 @@
+{
+  "pur": {
+    "text": "6",
+    "ids": [
+      "concept-pur-number"
+    ]
+  },
+  "stages": [
+    {
+      "text": "8,920,000",
+      "ids": [
+        "backer-stage-value-0"
+      ]
+    },
+    {
+      "text": "8,610,000",
+      "ids": [
+        "backer-stage-value-1"
+      ]
+    },
+    {
+      "text": "8,300,000",
+      "ids": [
+        "backer-stage-value-2"
+      ]
+    },
+    {
+      "text": "7,990,000",
+      "ids": [
+        "backer-stage-value-3"
+      ]
+    },
+    {
+      "text": "7,680,000",
+      "ids": [
+        "backer-stage-value-4"
+      ]
+    },
+    {
+      "text": "7,370,000",
+      "ids": [
+        "backer-stage-value-5"
+      ]
+    }
+  ],
+  "power": {
+    "text": "Endurance 3. Physical attack. DAMAGE: AT +5 stages.",
+    "ids": [
+      "rules-line-1",
+      "rules-line-2",
+      "power-icon"
+    ]
+  }
+}

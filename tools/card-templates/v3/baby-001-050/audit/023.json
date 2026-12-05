@@ -1,0 +1,114 @@
+{
+  "bounds": {
+    "card-title": [
+      236.465,
+      44.5,
+      586.07,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      796.627,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.427,
+      1392.65,
+      41.446,
+      33.708
+    ],
+    "rules-line-1": [
+      240.422,
+      1013.53,
+      578.155,
+      45.521
+    ],
+    "rules-line-2": [
+      125.544,
+      1073.61,
+      807.912,
+      44.835
+    ],
+    "rules-line-3": [
+      126.132,
+      1131.53,
+      806.736,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Look at and rearrange",
+      "baseline": 1108.3,
+      "width": 811.391,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 10 cards of your opponent's Life Deck.",
+      "baseline": 1167.3,
+      "width": 808.941,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 23,
+  "id": "baby-023-black-robot-wallop",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-023-black-robot-wallop.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5cb87dd93200a74f3ca60d8a8da7665de553c10af3e415143782bc6426c8ce8f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-023-black-robot-wallop.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "68fed23c8b51f10132606e815756a787498a202c69ff1709bb6c5c7479234fee",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3258e53cd53cfd11b7dca8199a303bb61b3fa537b6cac30f6e838d307f959660",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-023.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}

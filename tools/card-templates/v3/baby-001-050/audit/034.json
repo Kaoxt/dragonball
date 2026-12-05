@@ -1,0 +1,126 @@
+{
+  "bounds": {
+    "card-title": [
+      265.072,
+      44.5,
+      528.857,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      163.634,
+      1361.4993206539075,
+      96.23280063795853,
+      95.9999793460925
+    ],
+    "footer-rarity": [
+      794.613,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      854.413,
+      1392.65,
+      45.474,
+      33.708
+    ],
+    "rules-line-1": [
+      166.557,
+      1013.53,
+      725.886,
+      36.162
+    ],
+    "rules-line-2": [
+      228.517,
+      1073.85,
+      601.965,
+      44.5954
+    ],
+    "rules-line-3": [
+      145.168,
+      1131.53,
+      768.663,
+      45.913
+    ],
+    "rules-line-4": [
+      171.628,
+      1190.53,
+      715.743,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Prevent 9 life cards",
+      "baseline": 1049.3,
+      "width": 728.875,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from an energy attack.",
+      "baseline": 1108.3,
+      "width": 605.0520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Choose 1 Dragon Ball in play. Your opponent",
+      "baseline": 1167.3,
+      "width": 771.26,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot capture it for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 718.83,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "complete",
+  "number": 34,
+  "id": "baby-034-blue-gliding-shirk",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/baby-034-blue-gliding-shirk.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9697752a8e86948123fffbd6a351b74bb3d4f2deb47648a10fd07705f183b12b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/baby-034-blue-gliding-shirk.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9b525712ed3481d802cab2e8deb61f6642305aebc334a95626164f9cac79d991",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b614564a9649511d10d27da0b239d4cd2feaddfd8147e6a20a7f2be7a893732a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "art-034.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "Baby-Saga-Set-Emblem.png"
+  ],
+  "approved_baby_emblem": true,
+  "gt_footer": true,
+  "backer_fields": null,
+  "visual_review": {
+    "title_and_rules_legible": true,
+    "footer_logo_and_number_visible": true,
+    "artwork_reviewed": true,
+    "backer_values_legible": null
+  }
+}
