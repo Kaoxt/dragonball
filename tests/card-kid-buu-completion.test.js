@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog as liveCatalog} from '../public/cards/catalog.js';
+import {beforeKidBuuLogoFile, beforeKidBuuLogoHash} from './helpers/pre-kid-buu-logo.js';
 import {browserSets, cardInSet, cardFromPath, cardPath, promoCategory, PROMOTIONAL_SET} from '../public/cards/card-links.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
@@ -15,6 +15,7 @@ import {beforeKidBuuCompletionFile} from './helpers/pre-kid-buu-completion.js';
 import {beforeKidBuuTitleFile} from './helpers/pre-kid-buu-059-title.js';
 import titleRevision from '../tools/card-corrections/v3-kid-buu-059-title/release.json' with {type:'json'};
 
+const liveCatalog = previousArray('public/cards/catalog.js', beforeKidBuuLogoFile);
 const catalog = previousArray('public/cards/catalog.js', beforeKidBuuTitleFile);
 const setCards = catalog.filter(card => card.set === release.set);
 const byNumber = new Map(setCards.map(card => [card.number, card]));
@@ -80,7 +81,7 @@ test('Kid Buu 59 has a centered two-line title in both published image sizes', (
   const expected = {...prior};
   assert.deepEqual(titleRevision.exports.map(row => row.field), ['image', 'downloadImage']);
   for (const row of titleRevision.exports) {
-    const bytes = readFileSync(row.path);
+    const bytes = beforeKidBuuLogoFile(row.path);
     const hash = createHash('sha256').update(bytes).digest('hex');
     assert.equal(hash, row.sha256);
     assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
@@ -102,7 +103,7 @@ test('all 82 finished card images retain the original lossless bytes, size and c
       const filename = directory + row.id + '.webp';
       assert.equal(card[field], filename + '?v=' + row[field].slice(0,12));
       const image = readFileSync('public' + filename);
-      assert.equal(createHash('sha256').update(image).digest('hex'),row[field],filename);
+      assert.equal(beforeKidBuuLogoHash(image),row[field],filename);
       assert.equal(image.toString('ascii',8,16),'WEBPVP8L');
       assert.equal(image[20],47);
       const bits = image.readUInt32LE(21);

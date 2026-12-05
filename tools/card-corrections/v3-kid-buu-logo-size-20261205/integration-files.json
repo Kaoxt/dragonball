@@ -1,0 +1,128 @@
+[
+  {
+    "path": "tests/card-physical-promos-01.test.js",
+    "before_sha256": "4fa618747d0fd3bdab41e554809a821629df19454ff126689c074feb2c6fae9b",
+    "after_sha256": "abcf7de5bef1359572a6cbfb8eb1ee143ec39f519c632e9fb99f0d05c3f714d1",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/tests/card-physical-promos-01.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-kid-buu-001-050.test.js",
+    "before_sha256": "c9ce1168159c98c254dab9eea53cc5a4d012f7c4de612448e8209a6125653815",
+    "after_sha256": "e9ed18d7b97c463af0de6abcf64580360ff75dc2efc9db5212bd486a02c0b5a5",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/tests/card-kid-buu-001-050.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-kid-buu-051-100.test.js",
+    "before_sha256": "3c1363e54f06e6b20f6a0ac7c2955ce0e7d9efd7d15f47fb5e3088dac77a3219",
+    "after_sha256": "0b23d400cb69bba21e3ca6ec5f84600e4e4e2e80ec209f308374e32e436273f4",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/tests/card-kid-buu-051-100.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-kid-buu-completion.test.js",
+    "before_sha256": "9b9fcc5517ba9f8a06d04b57a2b9ab56bb1e49977b3c0e3b0a27df558b8a419f",
+    "after_sha256": "3891d7c90d618015baf308e5d04829d31a9f9a3e4af44f321c0bcc1e9542ddaa",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/tests/card-kid-buu-completion.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-cell-eyes-dragon-balls.test.js",
+    "before_sha256": "e317f9dc89c4fd19d2a28b55af980a21e85ca9b284936f93706efbb8d9e18bd4",
+    "after_sha256": "c5e1b2654735680d04530adafb0555fc474d423fcc2aa138d5c782e48b705c13",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/tests/card-cell-eyes-dragon-balls.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "5eb39641b795c0d6a1843ba7e24003646bc1a948ed24aa99b30448746d2ddb49",
+    "after_sha256": "4442aa056ca3185261813b5e0e2720d22fb684acebe93f72c963ca9b0f32f11f",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "e24619e594c4177028de72697f4089603c9e9b14939bc158eaf164b895e9e8fe",
+    "after_sha256": "75102fea97c6cd4ba6a05caa2e44fb7a032bbd20cdbf4b5c7e1b095fab4c998a",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "AGENTS.md",
+    "before_sha256": "e492d32329205c1043b1217fabbaceda2be03293e60a3d57a2e8316f0f795695",
+    "after_sha256": "301d23c3afca1abb592899193a3198a47a13b15065e13894b18aa840dc0c328d",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/AGENTS.md.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "e73bf7d3d47747715b0eb9abec258489da5731cbbb40cbd93211cbc0b0e9cfa0",
+    "after_sha256": "26be991417249da58d51848dfe697e5b3605bce4439bd589ec7134314e76283c",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+    "before_sha256": "9fa5ca7bac501687bdf7a3174b9cd8aafaed841066aef6ac8e42c6be2dcdee50",
+    "after_sha256": "e21cf07e70b781730a4e64d4999e00853f3cbd904acbc4f44caab7e896cfeb91",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+    "before_sha256": "67c455a3e828e22cb12bbadc2305ec5e68233b90c01a449f31c94d8922f3bed2",
+    "after_sha256": "1869b4d29e9c42e2c77e4121a8e7f6204bef402f252296badf69fa69bf11f90b",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+    "before_sha256": "0d2770a4e74053f5e45f112a2c28363034f3a64088e7981da628985a589b2b1e",
+    "after_sha256": "005c963ca036d1085fe050646c14a2769a87a6231a6b73b3691550d45f81fb14",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+    "before_sha256": "0f19854cc92c9fc6abcad1a9adaa4e32423c49108f987b2fca201ad1195e76d6",
+    "after_sha256": "6289231dce373bde42b16583667eed610eb705f4c4a0e1c9e093c9bde503ea1a",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_sha256": "f28d7fcaf3de6fccb55751799802c74fcd718f2942dcd568f8d2380180c486b7",
+    "after_sha256": "ab2a7fb9a738138f92b2cd4939ea3420a05957246c81f36fed29da740d5aebe0",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_sha256": "add3de7f3b6693c689881a3268b83cbea07c2452e1f1b374a03f56ee15b6fa35",
+    "after_sha256": "f9c9cadfd5c73842a740cfbeefe4f5b60639d145566baffc4ee0214384c49d47",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+    "before_sha256": "b3289e612c01b114b12bae7702dbc06b869c148f67787aaec33fe6f504d85d46",
+    "after_sha256": "07c20c4d4db15d76a8bd011fdaa3c952b775a4cbe09a02750c91e1327dc03df2",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+    "before_sha256": "61e2c963d5e6714f5648fc0e1d2eeae99151a459556981166acc2a67be379d56",
+    "after_sha256": "16469103b12ca240f5b8f71984bb79403f7470782479e120283b783149e979a7",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/public/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "tests/helpers/pre-kid-buu-banner.js",
+    "before_sha256": "fc0b2f6a9fae8c58ebeb24b74a698608b68393917be89978fd070a48b1149ebf",
+    "after_sha256": "8944165eaea3696f28c62bb324de601798b072c968344346d8b4644a2babd96f",
+    "before_file": "tools/card-corrections/v3-kid-buu-logo-size-20261205/before/tests/helpers/pre-kid-buu-banner.js.gz",
+    "before_encoding": "gzip"
+  }
+]

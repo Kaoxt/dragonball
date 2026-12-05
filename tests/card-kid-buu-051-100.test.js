@@ -1,3 +1,4 @@
+import {beforeKidBuuLogoHash} from './helpers/pre-kid-buu-logo.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import test from 'node:test';
@@ -45,7 +46,7 @@ test('the 50 approved display and download pairs match the delivered lossless ex
       const filename = directory + card.id + '.webp';
       assert.equal(card[field], filename + '?v=' + row[field].slice(0, 12));
       const bytes = beforeCellEyesAndStarsFile('public' + filename);
-      assert.equal(createHash('sha256').update(bytes).digest('hex'), row[field], filename);
+      assert.equal(beforeKidBuuLogoHash(bytes), row[field], filename);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       assert.equal(bytes[20], 0x2f);
       const dimensions = bytes.readUInt32LE(21);

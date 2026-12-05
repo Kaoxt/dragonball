@@ -1,0 +1,54 @@
+name: Assemble approved Kid Buu footer logos
+on:
+  push:
+    branches: [kid-buu-logo-approved-20261205]
+    paths:
+      - .github/workflows/kid-buu-logo.yml
+      - tools/card-corrections/v3-kid-buu-logo-size-20261205/**
+      - tests/**
+permissions:
+  contents: read
+concurrency:
+  group: kid-buu-logo-approved-20261205
+  cancel-in-progress: true
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/
+            /.github/
+            /tests/
+            /public/cards/
+            /public/assets/cards/kid-buu-*
+            /public/assets/cards/downloads/kid-buu-*
+            /tools/card-corrections/v3-kid-buu-logo-size-20261205/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install exact lossless encoder
+        run: python -m pip install Pillow==13.0.0
+      - name: Assemble reviewed exports and verify every protected pixel
+        run: |
+          python tools/card-corrections/v3-kid-buu-logo-size-20261205/verify.py --apply
+          python tools/card-corrections/v3-kid-buu-logo-size-20261205/verify.py
+      - name: Check all numbered cards, promos, centering and unchanged catalog values
+        run: node --test tests/card-kid-buu-logo.test.js
+      - name: Commit exact verified exports to the working branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/cards/kid-buu-*.webp public/assets/cards/downloads/kid-buu-*.webp public/cards/catalog.js tools/card-corrections/v3-kid-buu-logo-size-20261205/release.json
+          git commit -m "Apply smaller centered Kid Buu logo to all 125 cards and sixteen promos"
+          git -c pack.window=0 push origin HEAD:refs/heads/kid-buu-logo-approved-20261205

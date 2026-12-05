@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {beforeKidBuuLogoFile, beforeKidBuuLogoHash} from './helpers/pre-kid-buu-logo.js';
+const catalog = previousArray('public/cards/catalog.js', beforeKidBuuLogoFile);
 import {browserSets, cardInSet, cardPath, catalogRoute, promoCategory, PROMOTIONAL_SET, subsetCollections} from '../public/cards/card-links.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
@@ -93,7 +94,7 @@ test('all 100 display and download files match the original lossless exports', (
       const path = '/assets/cards/' + dir + card.id + '.webp';
       assert.equal(card[field], path + '?v=' + row[field].slice(0, 12));
       const bytes = readFileSync('public' + path);
-      assert.equal(hash(bytes), row[field], path);
+      assert.equal(beforeKidBuuLogoHash(bytes), row[field], path);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       assert.equal(bytes[20], 47);
       const bits = bytes.readUInt32LE(21);

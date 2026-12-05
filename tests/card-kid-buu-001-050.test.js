@@ -1,3 +1,4 @@
+import {beforeKidBuuLogoHash} from './helpers/pre-kid-buu-logo.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -40,7 +41,7 @@ test('all 100 lossless Kid Buu exports have the source hashes, dimensions and ca
     for (const [field, scale] of [['image',1], ['downloadImage',2]]) {
       const [path, revision] = card[field].split('?v=');
       const bytes = beforeSecondKidBuuFile('public' + path);
-      assert.equal(createHash('sha256').update(bytes).digest('hex'), row[field], path);
+      assert.equal(beforeKidBuuLogoHash(bytes), row[field], path);
       assert.equal(revision, row[field].slice(0, 12));
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       const dimensions = bytes.readUInt32LE(21);

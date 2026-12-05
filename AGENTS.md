@@ -1,3 +1,19 @@
+## Kid Buu smaller centered footer emblem — December 5, 2026
+
+All 125 numbered Kid Buu Saga cards, promos P1–P10, and six Kid Buu Saga
+preview promos use the approved exact
+emblem at 85% of its former size: visible alpha height 81.6 native units,
+center (211.75,1409.5). Preserve the original transparent emblem asset and
+scale uniformly around its optical center; never compound this reduction.
+The six GT previews retain their separate Baby emblem. Both published sizes
+preserve every pixel outside the native emblem delta, including the current
+#59 two-line title and #3/#33/#93 Dragon Ball star corrections.
+Sources, reversible footer crops, byte-preserving native updater and independent
+pixel verification are in `tools/card-corrections/v3-kid-buu-logo-size-20261205/`.
+Historical releases enter through `tests/helpers/pre-kid-buu-logo.js` before
+the existing site and card revision history. Use the original archives for all other native
+assets and the source path pinned per card; do not regenerate card artwork.
+
 ## Cell Saga Hi-Tech eye backgrounds and Dragon Ball stars — December 5, 2026
 
 Cell Saga #191–200 use the reviewed eye backgrounds and retain their original
