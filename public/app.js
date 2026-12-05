@@ -2,13 +2,15 @@ import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck } from './practice-deck.js?v=20261127-catalog';
 import { cardPlayPlan } from './card-play.js';
-import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261128-center-reveal';
+import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-pocket-effects';
 import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261205-deck-shuffle';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
-import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-deck-shuffle';
+import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
+import { setupArenaAudio } from './arena-audio.js?v=20261205-pocket-effects';
 const $ = id => document.getElementById(id);
 const battleLog = setupBattleLog();
+const arenaAudio = setupArenaAudio($('arena-sound'));
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
@@ -23,7 +25,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
-  resetPlayMotion(); resetDeckShuffle();
+  resetPlayMotion(); resetDeckShuffle(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
   connected = false;
@@ -233,8 +235,8 @@ function render() {
   $('hand').dataset.zone='hand';$('hand').dataset.owner=seat;
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   $('log').innerHTML=game.log.map(x=>`<li><time>${new Date(x.at).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</time>${esc(x.text)}</li>`).join('');$('log').scrollTop=$('log').scrollHeight;renderInspector();renderPile();
-  animatePlayMotion(motion);
-  animateDeckShuffle(game);
+  animatePlayMotion(motion, arenaAudio.play);
+  animateDeckShuffle(game, arenaAudio.play);
 }
 function getSelected() {
   if (!selected) return null;

@@ -222,7 +222,7 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 .arena-play-reveal{position:fixed;inset:0;z-index:1100;margin:0;padding:0;border:0;width:100%;height:100%;max-width:none;max-height:none;display:grid;place-items:center;background:transparent;color:#f5f6fa;pointer-events:none}
 .arena-play-reveal[hidden]{display:none}
 .arena-play-reveal::backdrop{background:transparent;pointer-events:none}
-.arena-play-reveal-panel{box-sizing:border-box;width:min(700px,calc(100vw - 24px));height:min(740px,calc(100dvh - 32px));display:grid;grid-template-rows:minmax(0,1fr);padding:0;border:0;background:transparent;contain:layout paint}
+.arena-play-reveal-panel{box-sizing:border-box;width:min(700px,calc(100vw - 24px));height:min(740px,calc(100dvh - 32px));display:grid;grid-template-rows:minmax(0,1fr);padding:0;border:0;background:transparent;contain:layout;backface-visibility:hidden;transform-origin:center}
 /* Keep the play announcement available to screen readers without covering the table. */
 .arena-play-reveal-player,.arena-play-reveal-caption{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .arena-play-reveal-art{min-width:0;min-height:0;display:flex;align-items:center;justify-content:center}
@@ -230,7 +230,12 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 .arena-play-reveal-art img[hidden]{display:none}
 .arena-play-reveal.is-flying .arena-play-reveal-panel{visibility:hidden}
 .arena-play-pending{visibility:hidden!important}
+.arena-play-reveal-back{position:fixed;pointer-events:none;object-fit:fill;border-radius:5%;backface-visibility:hidden;transform-origin:center;will-change:transform}
+.arena-play-reveal-back[hidden]{display:none}
+.arena-play-reveal.is-revealing .arena-play-reveal-art img{animation:arena-card-arrival 650ms ease-out both}
+@keyframes arena-card-arrival{0%,25%,100%{filter:drop-shadow(0 4px 8px #0005)}55%{filter:drop-shadow(0 0 6px #fff9) drop-shadow(0 0 14px #7ce7f588)}}
+@media(prefers-reduced-motion:reduce){.arena-play-reveal.is-revealing .arena-play-reveal-art img{animation:none}.arena-play-reveal-back{display:none}}
 
 /* A shuffle uses card backs at the Life Deck; it never reveals private cards. */
 .arena-table-page .card.back.is-shuffling{z-index:3;overflow:visible}
-.arena-table-page .card.back img.arena-shuffle-card{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit;pointer-events:none;transform-origin:50% 70%;box-shadow:0 1px 4px #0008;will-change:transform}
+.arena-table-page .card.back img.arena-shuffle-card{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit;pointer-events:none;transform-origin:center;box-shadow:0 1px 0 #cfb4a9,0 2px 0 #573e38,0 3px 0 #cfb4a9,0 4px 0 #573e38,0 7px 12px #0009;will-change:transform}

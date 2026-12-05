@@ -37,6 +37,10 @@ function finish(state) {
   active = null;
   clearTimeout(state.timer); clearTimeout(state.fallback);
   state.animation?.cancel(); state.ghost?.remove();
+  state.backAnimation?.cancel();
+  state.sounds?.forEach(sound => sound?.cancel());
+  const back = $('arena-play-reveal-back');
+  if (back) back.hidden = true;
   const image = $('arena-play-reveal-image');
   image.onload = image.onerror = null;
   $('arena-play-reveal').hidePopover?.();
@@ -55,8 +59,13 @@ export function resetPlayMotion() {
 
 function flyToDestination(state) {
   if (active !== state) return;
-  if (document.hidden || reduced()) { finish(state); return; }
+  if (document.hidden || reduced()) {
+    if (!document.hidden && stillPublic(state.motion)) state.motion.sound?.('land');
+    finish(state); return;
+  }
   const image = $('arena-play-reveal-image'), start = image.getBoundingClientRect();
+  const back = $('arena-play-reveal-back');
+  if (back) back.hidden = true;
   const destination = destinationFor(state.motion.play);
   if (!destination || !image.naturalWidth || !image.animate) { finish(state); return; }
   // Keep the reveal centered even when the player is scrolled down to their hand.
@@ -69,20 +78,30 @@ function flyToDestination(state) {
   Object.assign(ghost.style,{left:`${start.left}px`,top:`${start.top}px`,width:`${start.width}px`,height:`${start.height}px`});
   $('arena-play-reveal').append(ghost); state.ghost = ghost;
   $('arena-play-reveal').classList.add('is-flying');
+  state.sounds.push(state.motion.sound?.('travel'));
+  const x = end.left-start.left, y = end.top-start.top, sx = end.width/start.width, sy = end.height/start.height;
   const animation = ghost.animate([
     {transform:'translate(0,0) scale(1)',opacity:1},
-    {transform:`translate(${end.left-start.left}px,${end.top-start.top}px) scale(${end.width/start.width},${end.height/start.height})`,opacity:1}
+    {transform:`translate(${x*.55}px,${y*.55-18}px) scale(${1+(sx-1)*.55},${1+(sy-1)*.55}) rotate(-3deg)`,opacity:1,offset:.48},
+    {transform:`translate(${x}px,${y-2}px) scale(${sx*1.04},${sy*1.04})`,opacity:1,offset:.86},
+    {transform:`translate(${x}px,${y}px) scale(${sx},${sy})`,opacity:1}
   ],{duration:380,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});
   state.animation = animation;
-  animation.onfinish = animation.oncancel = () => finish(state);
-  state.fallback = setTimeout(() => finish(state), 550);
+  const land = () => {
+    if (active !== state) return;
+    if (!document.hidden && stillPublic(state.motion)) state.motion.sound?.('land');
+    finish(state);
+  };
+  animation.onfinish = land;
+  animation.oncancel = () => finish(state);
+  state.fallback = setTimeout(land, 550);
 }
 function showNext() {
   if (active || document.hidden) return;
   let motion;
   while ((motion = queue.shift()) && !stillPublic(motion)) { /* Skip undone or privately moved cards. */ }
   if (!motion) { syncDestinations(); return; }
-  const state = active = {motion};
+  const state = active = {motion, sounds:[]};
   const overlay = $('arena-play-reveal'), panel = $('arena-play-reveal-panel'), image = $('arena-play-reveal-image');
   $('arena-play-reveal-player').textContent = `${motion.mine ? 'You' : motion.player} ${motion.play.from === 'hand' ? 'played' : 'used'}`;
   $('arena-play-reveal-name').textContent = motion.name;
@@ -91,6 +110,28 @@ function showNext() {
   const hold = () => {
     if (active !== state || state.holding) return;
     state.holding = true; clearTimeout(state.timer);
+    state.sounds.push(motion.sound?.('reveal'));
+    if (!reduced() && panel.animate) {
+      const back = $('arena-play-reveal-back');
+      if (back && image.naturalWidth) {
+        const rect = image.getBoundingClientRect();
+        Object.assign(back.style,{left:`${rect.left}px`,top:`${rect.top}px`,width:`${rect.width}px`,height:`${rect.height}px`});
+        back.hidden = false;
+        state.backAnimation = back.animate([
+          {transform:'perspective(1200px) translateY(24px) rotateZ(-4deg) rotateY(0deg) scale(.82)'},
+          {transform:'perspective(1200px) translateY(-6px) rotateZ(1deg) rotateY(98deg) scale(1.03)',offset:.48},
+          {transform:'perspective(1200px) translateY(0) rotateZ(0deg) rotateY(180deg) scale(1)'}
+        ],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)',fill:'forwards'});
+        state.backAnimation.onfinish = () => { if (active === state) back.hidden = true; };
+      }
+      state.animation = panel.animate([
+        {transform:'perspective(1200px) translateY(24px) rotateZ(-4deg) rotateY(-180deg) scale(.82)',opacity:1},
+        {transform:'perspective(1200px) translateY(-6px) rotateZ(1deg) rotateY(-82deg) scale(1.03)',opacity:1,offset:.48},
+        {transform:'perspective(1200px) translateY(-2px) rotateZ(0deg) rotateY(0deg) scale(1.02)',opacity:1,offset:.85},
+        {transform:'perspective(1200px) translateY(0) rotateZ(0deg) rotateY(0deg) scale(1)',opacity:1}
+      ],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)'});
+      overlay.classList.add('is-revealing');
+    }
     state.timer = setTimeout(() => flyToDestination(state), 2200);
   };
   image.onload = hold;
@@ -98,17 +139,14 @@ function showNext() {
   if (motion.image) image.src = motion.image;
   else image.removeAttribute('src');
   overlay.hidden = false;
-  overlay.classList.remove('is-flying');
+  overlay.classList.remove('is-flying','is-revealing');
   overlay.showPopover?.();
-  if (!reduced() && panel.animate) state.animation = panel.animate([
-    {transform:'scale(.88)',opacity:0}, {transform:'scale(1)',opacity:1}
-  ],{duration:180,easing:'ease-out'});
   if (!motion.image || image.complete) hold();
   else state.timer = setTimeout(hold, 1500);
   syncDestinations();
 }
-export function animatePlayMotion(motion) {
-  if (motion) queue.push(motion);
+export function animatePlayMotion(motion, sound) {
+  if (motion) queue.push({...motion, sound});
   syncDestinations(); showNext();
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) clearVisuals(); });
