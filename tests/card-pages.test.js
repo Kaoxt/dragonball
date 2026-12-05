@@ -20,7 +20,7 @@ test('Fusion Saga has a working set URL with the published count and banner meta
  const count=catalog.filter(card=>card.set==='Fusion Saga').length;
  assert.ok(count>0);
  assert.ok(body.includes(`Browse ${count} Fusion Saga cards`));
- assert.ok(body.includes('property="og:image" content="https://dragonballocg.com/assets/sets/fusion-saga-logo.png?v=20261203-matched-spacing"'));
+ assert.ok(body.includes('property="og:image" content="https://dragonballocg.com/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem"'));
  assert.ok(body.includes('rel="canonical" href="https://dragonballocg.com/cards/fusion-saga/"'));
  const released=browserSets(catalog).filter(set=>set.name==='Fusion Saga');
  assert.equal(released.length,1);
