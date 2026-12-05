@@ -34,9 +34,9 @@ The first migration transfers approximately 5.4 GB. It may need more than one bu
 
 The Worker accepts only manifest-listed paths, preserves HEAD/conditional/range requests and security headers, and caches by content hash. Missing storage objects fail with a noncached 503. R2 is not made public and has no separate public hostname.
 
-## One-time Cloudflare switch
+## Cloudflare configuration
 
-Sign into the existing `dragonball` Worker under account `c258dd1982f4b993816f209b2b7b57b5` and change its Git build configuration:
+The existing `dragonball` Worker under account `c258dd1982f4b993816f209b2b7b57b5` uses this Git build configuration. Preserve it for subsequent releases:
 
 | Setting | Value |
 | --- | --- |
@@ -51,7 +51,7 @@ Sign into the existing `dragonball` Worker under account `c258dd1982f4b993816f20
 
 The build/deploy environment needs `CLOUDFLARE_API_TOKEN` with R2 storage edit permission as well as the existing Worker deployment permissions. Cloudflare's automatically generated Workers Builds token normally includes R2 edit; verify availability in the actual deploy environment. If it is unavailable, add a securely stored build secret via Cloudflare's dashboard. Do not paste tokens into chat or Git. The script fails before deployment if authentication or permissions are absent. Existing Durable Objects, mail/upload buckets, rate limits, Worker identity and production routes remain unchanged.
 
-Retry the build after saving these settings. Verify the live catalog has 949 cards, including Cell Games Saga 001–050; verify all 100 new display/download exports against their approved SHA-256 records and their 50 card-page routes. Until this succeeds, the Cell Games release is not published.
+After publication, verify the production commit names the intended source SHA, its Cloudflare build succeeded, and the changed files are served by the live site. For artwork releases, verify the added or replaced display/download exports against their approved SHA-256 records and card-page routes. Use that release's catalog and manifest counts; historical card totals are not a current deployment check.
 
 ## Local package verification
 

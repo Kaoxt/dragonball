@@ -34,29 +34,20 @@ Open the local URL. Use two different browser profiles (or one private window) f
 
 ## Deploy on Cloudflare
 
-Deploy this repository as a **Worker with static assets**, not as a Pages-only project: the game server requires a Durable Object. It can use the existing Workers Paid account.
+The existing `dragonball` Worker serves [dragonballocg.com](https://dragonballocg.com). It uses static assets, Durable Objects and private R2 card storage. Keep Cloudflare connected to the generated `cloudflare-production` branch; `main` contains the much larger source and artwork archive.
 
-### Connect this GitHub repository in Cloudflare
+### Publish a site update
 
-1. Open **Workers & Pages**, create a Worker, and connect **Kaoxt/dragonball** through the Git repository flow.
-2. Choose the `main` branch and repository root.
-3. Use `npm ci && npm test` as the build command and `npx wrangler deploy` as the deploy command. If dependencies are installed automatically, running `npm test` as the build command is also sufficient.
-4. Keep the Worker name `dregonball`, matching `wrangler.jsonc`.
-5. Deploy. Wrangler creates the `ROOMS` binding and SQLite Durable Object migration. Static assets are in `public`; there is no separate frontend build output directory.
-6. Open the assigned `workers.dev` URL. Create a table, import a deck, and share the invite with a friend. A custom domain can be added later.
+1. Commit the reviewed source changes to `main`.
+2. Wait for **Security checks**. Routine UI changes reuse the verified artwork audit when every protected input matches. Application tests, the dependency audit, Wrangler checks and CodeQL still run. Artwork, card data, core rules, dependencies, tests and unknown paths require a full audit, as does a missing cache.
+3. **Publish Cloudflare package** creates the small production commit after the checks pass. It rejects superseded source commits; never edit the generated branch directly or merge `main` into it.
+4. Wait for **Workers Builds: dragonball** on that production commit, then verify the changed page on the live site. A successful source check alone does not mean the update is live.
 
-Dashboard wording may vary. The CLI route below is the equivalent deploy operation.
+The first run after an artwork/audit-input change creates the small reusable verification record. Later site-only updates avoid downloading the full card archive. The scheduled weekly check always performs the complete audit; the manual **Security checks** action also offers `full_audit`.
 
-### CLI deployment
+### Deployment configuration and local verification
 
-```sh
-npm ci
-npx wrangler login
-npm test
-npm run deploy
-```
-
-No Cloudflare credentials are stored in this repository. Deployment needs access to the owner's Cloudflare account. GitHub commits alone do not deploy until the Cloudflare Git integration is connected.
+See [Small Cloudflare deployments](docs/small-deployments.md) for the exact build settings, local package verification, image-storage guarantees and rollback procedure. Keep original image bytes and immutable storage receipts intact. Do not replace this flow with a direct source-branch Cloudflare build or a complete Git-object cache.
 
 ## Importing decks
 
