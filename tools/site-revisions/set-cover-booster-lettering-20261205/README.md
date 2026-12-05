@@ -15,6 +15,6 @@ a fresh cache revision. Set names, card records, routes and search are unchanged
 identities. The new Babidi, Buu, Fusion, Kid Buu and Promotional collection covers
 remain separate review artwork in this release.
 
-Earlier release manifests are immutable. The small reversible UI snapshots enter
+Earlier release manifests are immutable. The small reversible UI and guidelines snapshots enter
 the history through `tests/helpers/pre-set-cover-lettering.js` before the previous
 seven-cover and card-artwork revision chains.
