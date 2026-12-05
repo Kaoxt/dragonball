@@ -38,7 +38,8 @@ export const subsetCollections = {
   "Irwin Toys": {"group": "promos-subsets", "category": "Irwin Toys"},
   "World Championships": {"group": "promos-subsets", "category": "World Championships"},
   "Movie 8: Broly – The Legendary Super Saiyan": {"group": "promos-subsets", "category": "Movie 8", "parentSet": "Majin Buu Saga", "totalCards": 36},
-  "Movie 9: Bojack Unbound": {"group": "promos-subsets", "category": "Movie 9", "parentSet": "Kid Buu Saga", "totalCards": 36}
+  "Movie 9: Bojack Unbound": {"group": "promos-subsets", "category": "Movie 9", "parentSet": "Kid Buu Saga", "totalCards": 36},
+  "Cosmic Anthology": {"group": "promos-subsets", "category": "Cosmic Anthology"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 const gtSetSlugs = new Set(['baby-saga', 'super-17-saga', 'shadow-dragon-saga', 'lost-episodes', 'lost-episodes-saga']);

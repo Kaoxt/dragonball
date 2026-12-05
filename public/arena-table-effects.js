@@ -152,6 +152,11 @@ function flyCard(state, job) {
     const target = state.mine ? ownHandCard(state.owner, job.uid) : byId('arena-hand-count-' + state.owner);
     const rect = target?.getBoundingClientRect();
     const end = endpoint(rect, state.mine ? rect?.width || 56 : 21, true, state.mine);
+    // A large hand can scroll past this card. Land at the visible edge of its fan.
+    if (state.mine && rect) {
+      const fan = byId('hand').getBoundingClientRect();
+      end.x = Math.max(fan.left + end.width / 2, Math.min(fan.right - end.width / 2, end.x));
+    }
     const landing = transform(end, width, state.mine ? 0 : -4);
     ghost.style.transform = landing;
     ghost.animate([

@@ -79,11 +79,11 @@ body.arena-table-page .player-field {padding: 14px; margin: 0 0 16px; border-rad
 .arena-action-layout {display: grid; grid-template-areas: 'deck' 'player' 'game'; gap: 4px 8px}
 .arena-action-layout > [role="group"] {display: grid; min-width: 0; gap: 4px}
 .arena-deck-actions {grid-area: deck; grid-template-columns: repeat(2, minmax(min-content, 3fr)) repeat(2, minmax(0, 7fr))}
-.arena-player-actions {grid-area: player; grid-template-columns: minmax(0, 1.15fr) minmax(min-content, .85fr) minmax(min-content, 1fr)}
+.arena-player-actions {grid-area: player; grid-template-columns: minmax(min-content, 1.15fr) minmax(min-content, .85fr) minmax(min-content, 1fr)}
 .arena-game-actions {grid-area: game; grid-template-columns: minmax(min-content, 4fr) minmax(min-content, 6fr)}
 .arena-deck-actions :is([data-action="draw3"], [data-action="draw"], span), .arena-player-actions [data-action="powerUp"] {white-space: nowrap}
 .arena-table-page #controls button {
-  min-width: 0; min-height: 32px; padding: 2px 3px; font-size: 12px; line-height: 1.15; text-align: center;
+  min-width: 0; min-height: 32px; padding: 1px 3px; font-size: 12px; line-height: 1.15; text-align: center;
 }
 .arena-table-page #controls [data-action="concede"] {background: transparent; border-color: #675056; color: #e6c5c9}
 .arena-table-page #controls [data-action="concede"]:is(:hover:not(:disabled), :focus-visible) {
@@ -93,14 +93,50 @@ body.arena-table-page .player-field {padding: 14px; margin: 0 0 16px; border-rad
   .arena-action-layout {grid-template-areas: 'deck deck' 'player game'; grid-template-columns: minmax(0, 2.05fr) minmax(6.5rem, 1fr)}
 }
 @container arena-actions (min-width: 36rem) {
-  .arena-action-layout {grid-template-areas: 'deck player game'; grid-template-columns: minmax(0, 4.7fr) minmax(0, 3.4fr) minmax(6.5rem, 1.6fr)}
+  .arena-action-layout {grid-template-areas: 'deck player game'; grid-template-columns: minmax(0, 4.7fr) minmax(min-content, 3.4fr) minmax(6.5rem, 1.6fr)}
 }
 @media (any-pointer: coarse) {
   .arena-table-page #controls button {min-height: 36px}
 }
 body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 .arena-table-page .hand-panel .section-label {margin-bottom: 16px; color: #c8c8d0}
-.arena-table-page #hand {gap: 12px}
+.arena-table-page .play-column {min-width: 0}
+.arena-table-page .player-hand {padding: 10px 12px 5px}
+.player-hand .hand-heading {display: flex; align-items: center; justify-content: space-between; gap: 12px}
+.arena-table-page .player-hand .section-label {margin: 0}
+#hand-navigation {display: flex; gap: 4px}
+#hand-navigation[hidden] {display: none}
+.arena-table-page #hand-navigation button {display: grid; place-items: center; width: 32px; height: 28px; padding: 0}
+#hand-navigation button::before {content: ''; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0}
+#hand-previous::before {transform: rotate(135deg)}
+#hand-next::before {transform: rotate(-45deg)}
+.arena-table-page #hand {
+  --hand-width: clamp(76px, 23vw, 112px);
+  position: relative; isolation: isolate; display: flex; flex-wrap: nowrap; align-items: center; gap: 0;
+  height: calc(var(--hand-width) * 1.64 + 18px); overflow-x: auto; overflow-y: hidden;
+  overscroll-behavior-x: contain; scroll-snap-type: x proximity; overflow-anchor: none;
+  scrollbar-width: thin; scrollbar-color: #58636b transparent;
+}
+#hand:has(.hand-slot)::before, #hand:has(.hand-slot)::after {
+  content: ''; flex: 0 0 calc((100% - var(--hand-width)) / 2);
+}
+#hand .hand-slot {
+  position: relative; flex: 0 0 var(--hand-width); height: calc(var(--hand-width) * 1.4);
+  scroll-snap-align: center; pointer-events: none;
+}
+#hand .hand-slot + .hand-slot {margin-inline-start: calc(var(--hand-width) * -.38)}
+.arena-table-page #hand .card {
+  width: 100%; height: 100%; min-height: 0; pointer-events: auto; touch-action: pan-x pinch-zoom;
+  transform-origin: center;
+  transform: translateY(var(--fan-y, 0px)) rotate(var(--fan-turn, 0deg)) scale(var(--fan-scale, 1));
+  transition: transform 100ms ease-out;
+}
+.arena-table-page #hand .card:focus-visible {outline: 2px solid #d8dee2; outline-offset: 2px}
+.arena-table-page #hand.is-panning {scroll-snap-type: none; cursor: grabbing; user-select: none}
+.arena-table-page #hand:has(> .empty) {height: auto; min-height: 38px}
+@media (pointer: coarse) { .arena-table-page #hand {scrollbar-width: none} }
+@media (prefers-reduced-motion: reduce) { .arena-table-page #hand .card {transition: none} }
+.arena-table-page #arena-sound {text-transform: capitalize}
 /* Match the clockwise Cards gallery thumbnail inside a normal hand slot. */
 .arena-table-page .card[data-orientation="sideways"] img {
   position: absolute; left: 50%; top: 50%;
