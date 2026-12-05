@@ -262,3 +262,21 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 /* A shuffle uses card backs at the Life Deck; it never reveals private cards. */
 .arena-table-page .card.back.is-shuffling{z-index:3;overflow:visible}
 .arena-table-page .card.back img.arena-shuffle-card{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit;pointer-events:none;transform-origin:center;box-shadow:0 7px 12px #0009;will-change:transform}
+
+#arena-draw-layer, #arena-effect-notice {position:fixed; margin:0; pointer-events:none}
+#arena-draw-layer {inset:0; z-index:1100; width:100%; height:100%; max-width:none; max-height:none; padding:0; border:0; overflow:hidden; background:transparent}
+#arena-draw-layer::backdrop, #arena-effect-notice::backdrop {background:transparent; pointer-events:none}
+#arena-draw-layer[hidden], #arena-effect-notice[hidden] {display:none}
+.arena-draw-pending {visibility:hidden}
+.arena-draw-card {position:absolute; top:0; left:0; aspect-ratio:5/7; perspective:1100px}
+.arena-draw-turn {position:absolute; inset:0; transform-style:preserve-3d}
+.arena-draw-back, .arena-draw-face {position:absolute; inset:0; width:100%; height:100%; border-radius:5%; backface-visibility:hidden; -webkit-backface-visibility:hidden}
+.arena-draw-face {display:grid; place-content:center; overflow:hidden; background:#17191d; color:#eee; text-align:center; transform:rotateY(180deg)}
+.arena-draw-face img {position:absolute; inset:0; width:100%; height:100%; object-fit:contain}
+.arena-draw-face img.sideways {inset:50% auto auto 50%; width:140%; max-width:none; height:calc(100% / 1.4); transform:translate(-50%,-50%) rotate(90deg)}
+#arena-effect-notice {inset:max(16px, env(safe-area-inset-top)) auto auto 50%; transform:translateX(-50%); z-index:1110; display:flex; align-items:center; gap:12px; width:max-content; max-width:min(430px, calc(100vw - 28px)); padding:10px 16px; border:1px solid #545057; border-left:3px solid #b43742; border-radius:10px; color:#f5f5f6; background:#1c1d21; box-shadow:0 5px 20px #0006; text-align:left}
+#arena-effect-art {width:43px; height:auto; aspect-ratio:5/7; object-fit:contain; border-radius:3px}
+#arena-effect-notice strong, #arena-effect-notice span, #arena-effect-notice small {display:block}
+#arena-effect-player, #arena-effect-detail {font-size:12px; line-height:1.4; color:#d6d5d8}
+#arena-effect-title {font-size:15px; line-height:1.3}
+#arena-effect-detail:not(:empty) {margin-top:3px}
