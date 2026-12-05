@@ -54,9 +54,16 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await expect.poll(()=>page.locator('#builder-cover img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
  await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
  if(width<=1000){
+  const brush=locator=>locator.evaluate(el=>getComputedStyle(el,'::before').maskImage);
+  const headerBrush=await brush(page.locator('.site-header-brush'));
+  expect(headerBrush).toContain('navigation-title-v2-mask.svg');
+  expect(await brush(page.locator('#deck-tab'))).toBe(headerBrush);
+  expect(await brush(page.locator('#cards-tab'))).toBe('none');
   await page.locator('#cards-tab').click();
   await expect(page.locator('#browse-panel')).toBeVisible();
   await expect(page.locator('#deck-panel')).toBeHidden();
+  expect(await brush(page.locator('#cards-tab'))).toBe(headerBrush);
+  expect(await brush(page.locator('#deck-tab'))).toBe('none');
  }
  await page.locator('#destination').selectOption('mastery');
  await expect(page.locator('#type')).toHaveValue('Mastery');
