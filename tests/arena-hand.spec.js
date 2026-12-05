@@ -15,6 +15,13 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await page.keyboard.press('ArrowRight');
   await expect(cards.nth(2)).toBeFocused();
   await expect.poll(() => cards.nth(2).evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
+  for (const viewport of [{width:844, height:390}, {width:390, height:844}]) {
+    await page.setViewportSize(viewport);
+    await expect.poll(() => cards.nth(2).evaluate(card => {
+      const slot = card.parentElement.getBoundingClientRect(), fan = card.closest('#hand').getBoundingClientRect();
+      return Math.abs(slot.left + slot.width / 2 - fan.left - fan.width / 2);
+    })).toBeLessThan(2);
+  }
 
   await hand.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
   const before = await hand.evaluate(el => el.scrollLeft);

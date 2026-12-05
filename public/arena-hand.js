@@ -1,15 +1,17 @@
 export function setupArenaHand(hand, navigation) {
   const previous = navigation.querySelector('#hand-previous');
   const next = navigation.querySelector('#hand-next');
-  let slots = [], stride = 0, width = 0, frame = 0, hovered = -1, lastMarkup;
+  let slots = [], stride = 0, width = 0, centerIndex = 0, frame = 0, hovered = -1, lastMarkup;
 
   function position() {
+    if (hand.clientWidth !== width) return centerIndex;
     return stride ? Math.max(0, Math.min(slots.length - 1, hand.scrollLeft / stride)) : 0;
   }
 
   function paint() {
     frame = 0;
     const center = position();
+    centerIndex = Math.round(center);
     const peak = hovered < 0 ? center : hovered;
     for (let i = 0; i < slots.length; i++) {
       const distance = Math.max(-2.6, Math.min(2.6, i - center));
@@ -29,6 +31,7 @@ export function setupArenaHand(hand, navigation) {
   }
 
   function centerOn(index) {
+    centerIndex = index;
     hovered = -1;
     hand.scrollLeft = index * stride;
     schedulePaint();
@@ -41,7 +44,7 @@ export function setupArenaHand(hand, navigation) {
   }
 
   new ResizeObserver(() => {
-    if (hand.clientWidth && width !== hand.clientWidth) measure(Math.round(position()));
+    if (hand.clientWidth && width !== hand.clientWidth) measure(centerIndex);
   }).observe(hand);
 
   hand.addEventListener('scroll', () => { hovered = -1; schedulePaint(); }, {passive: true});

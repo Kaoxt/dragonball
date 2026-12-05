@@ -10,7 +10,7 @@ import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-hand-fan';
-import { setupArenaHand } from './arena-hand.js?v=20261205-hand-fan';
+import { setupArenaHand } from './arena-hand.js?v=20261205-hand-rotation';
 const $ = id => document.getElementById(id);
 const battleLog = setupBattleLog();
 const arenaAudio = setupArenaAudio($('arena-sound'));
