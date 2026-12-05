@@ -3,7 +3,11 @@ export const setSlug = value => String(value).normalize('NFKD').replace(/[\u0300
 export const numberSlug = value => /^\d+$/.test(String(value)) ? String(Number(value)).padStart(3, '0') : String(value).toLowerCase();
 export const cardPath = card => `/cards/${setSlug(card.set)}/${encodeURIComponent(numberSlug(card.number))}`;
 export const setPath = name => `/cards/${setSlug(name)}/`;
-const covers = Object.fromEntries(['saiyan-saga','frieza-saga','trunks-saga','android-saga','cell-saga','cell-games-saga','world-games-saga'].map(slug => [slug, `/assets/sets/${slug}-cover.webp?v=20261205-booster-lettering`]));
+const covers = Object.fromEntries([
+  'saiyan-saga', 'frieza-saga', 'trunks-saga', 'android-saga',
+  'cell-saga', 'cell-games-saga', 'world-games-saga', 'babidi-saga',
+  'majin-buu-saga', 'fusion-saga', 'kid-buu-saga', 'promotional-cards'
+].map(slug => [slug, `/assets/sets/${slug}-cover.webp?v=20261205-booster-lettering`]));
 const logos = {
   'kid-buu-saga':'/assets/sets/kid-buu-saga-logo.png?v=20261205-approved-banner',
   'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem',
@@ -56,10 +60,13 @@ export function browserSets(catalog) {
   const sets = catalogSets(catalog).filter(set => set.group !== 'promos-subsets');
   // Keep the approved next-set banner available before its first card release.
   if (!sets.some(set => set.name === 'Fusion Saga')) {
-    sets.push({name:'Fusion Saga', slug:'fusion-saga', path:setPath('Fusion Saga'), image:logos['fusion-saga'], group:'saga', count:0, comingSoon:true});
+    sets.push({name:'Fusion Saga', slug:'fusion-saga', path:setPath('Fusion Saga'), image:logos['fusion-saga'], cover:covers['fusion-saga'], group:'saga', count:0, comingSoon:true});
   }
   const count = catalog.filter(card => promoCategory(card)).length;
-  if (count) sets.push({name:PROMOTIONAL_SET, slug:setSlug(PROMOTIONAL_SET), path:setPath(PROMOTIONAL_SET), image:'', group:'promotional', count});
+  if (count) {
+    const slug = setSlug(PROMOTIONAL_SET);
+    sets.push({name:PROMOTIONAL_SET, slug, path:setPath(PROMOTIONAL_SET), image:'', cover:covers[slug], group:'promotional', count});
+  }
   return sets;
 }
 export function comparePromoCategories(a, b) {
