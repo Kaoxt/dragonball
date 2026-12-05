@@ -28,7 +28,7 @@ const previousArray = path => {
 };
 const entries = new Map(manifest.files.map(row => [row.path,row]));
 
-test('50 Baby Saga cards append without changing existing records, IDs, Personality charts or GT cover rules', () => {
+test('50 Baby Saga cards preserve existing records, IDs, Personality charts and the original cover-rule revision', () => {
   const previous = previousArray('public/cards/catalog.js');
   const previousIDs = previousArray('public/decks/code-card-ids.js');
   assert.equal(previous.length, 2203);
@@ -41,16 +41,18 @@ test('50 Baby Saga cards append without changing existing records, IDs, Personal
   assert.equal(new Set(codeCardIds).size, 1471);
   assert.equal(new Set(catalog.map(cardPath)).size, catalog.length);
   assert.equal(hash(readFileSync('public/personality-power.js')), release.personalityPowerSha256);
-  assert.equal(hash(readFileSync('public/cards/card-links.js')), release.cardLinksSha256);
+  assert.equal(hash(beforeBaby001050File('public/cards/card-links.js')), release.cardLinksSha256);
 });
 
-test('Baby Saga 1–50 have GT routes and filters while the 301-card cover checklist remains incomplete', () => {
+test('Baby Saga 1–50 have GT routes, filters and the approved visible cover', () => {
   const sets = browserSets(catalog), baby = sets.find(set => set.name === 'Baby Saga');
   assert.equal(baby.count, 50);
   assert.equal(baby.series, 'Dragon Ball GT');
-  assert.equal(baby.directoryReady, false);
+  assert.equal(baby.directoryReady, true);
   assert.equal(baby.path, '/cards/baby-saga/');
-  assert.ok(!setDirectoryHTML(sets).includes('href="/cards/baby-saga/"'));
+  assert.ok(setDirectoryHTML(sets).includes('href="/cards/baby-saga/"'));
+  assert.equal(baby.cover, '/assets/sets/baby-saga-cover.webp?v=20261205-gt-covers');
+  assert.equal(sets[sets.findIndex(set=>set.name===PROMOTIONAL_SET)+1], baby);
   assert.equal(catalogRoute(setPath('Baby Saga'), catalog).set, 'Baby Saga');
   assert.deepEqual(imported.map(card => card.number), Array.from({length:50},(_,i)=>String(i+1)));
   for (const card of imported) {
