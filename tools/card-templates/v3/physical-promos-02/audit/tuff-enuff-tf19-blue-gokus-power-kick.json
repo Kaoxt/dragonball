@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      175.466,
+      50.2213,
+      708.067,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      778.157,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.956,
+      1392.65,
+      78.387,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      176.675,
+      1072.53,
+      705.649,
+      45.913
+    ],
+    "rules-line-3": [
+      208.036,
+      1131.53,
+      642.929,
+      45.521
+    ],
+    "rules-line-4": [
+      213.891,
+      1190.53,
+      631.218,
+      45.521
+    ],
+    "rules-line-5": [
+      218.718,
+      1249.53,
+      621.565,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. If Goku uses this",
+      "baseline": 1108.3,
+      "width": 708.638,
+      "icon_inline": false
+    },
+    {
+      "text": "and you declared a Tokui-Waza, this",
+      "baseline": 1167.3,
+      "width": 644.889,
+      "icon_inline": false
+    },
+    {
+      "text": "card stays in play to be used 1 more",
+      "baseline": 1226.3,
+      "width": 634.06,
+      "icon_inline": false
+    },
+    {
+      "text": "time this Combat. Banish after use.",
+      "baseline": 1285.3,
+      "width": 623.77,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF19",
+  "id": "tuff-enuff-tf19-blue-gokus-power-kick",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf19-blue-gokus-power-kick.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "0ace099c023c5194e05ba5d43fdd63dcb0bfc025d2e3bf8f188f9dfd771b6d94",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf19-blue-gokus-power-kick.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "758859cd9d4ccf29ba585ba204c827d98399524507612c7161721e14be55f34c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2cea946f844aca77dc88406ee94735a8e656230f7dd1336091e4719fcdb0d112",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf19-blue-gokus-power-kick.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

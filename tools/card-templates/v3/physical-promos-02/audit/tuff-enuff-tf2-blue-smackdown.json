@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      272.256,
+      50.2213,
+      514.489,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      786.398,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      846.198,
+      1392.65,
+      61.904,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      191.67,
+      1073.61,
+      675.661,
+      44.835
+    ],
+    "rules-line-3": [
+      212.274,
+      1131.53,
+      634.452,
+      36.162
+    ],
+    "rules-line-4": [
+      198.529,
+      1190.53,
+      661.941,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. If you declared",
+      "baseline": 1108.3,
+      "width": 679.6790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza and have more than 3",
+      "baseline": 1167.3,
+      "width": 637.147,
+      "icon_inline": false
+    },
+    {
+      "text": "anger, this attack cannot be stopped.",
+      "baseline": 1226.3,
+      "width": 664.6360000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF2",
+  "id": "tuff-enuff-tf2-blue-smackdown",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf2-blue-smackdown.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "f8742c32de3a9f6d2e5775eeaf319232372b760ee47a773f69fa9cea8048f6d7",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf2-blue-smackdown.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "82047475e307d122541c054431f9ec0e9d61732317db581c4364236e049a4b45",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "88337ed49eea055ffda94e57af8c6cd9ca5755991bc51a625e59808f5f74538f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf2-blue-smackdown.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

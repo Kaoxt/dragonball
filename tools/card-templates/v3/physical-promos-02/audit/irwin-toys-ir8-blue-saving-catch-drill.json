@@ -1,0 +1,94 @@
+{
+  "bounds": {
+    "card-title": [
+      191.641,
+      44.5,
+      675.718,
+      69.0
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      788.81,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      848.609,
+      1392.65,
+      57.081,
+      33.708
+    ],
+    "rules-line-1": [
+      253.004,
+      1013.53,
+      552.992,
+      44.884
+    ],
+    "rules-line-2": [
+      280.899,
+      1072.53,
+      497.203,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Your Allies",
+      "baseline": 1049.3,
+      "width": 555.9807500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "in play cannot be discarded.",
+      "baseline": 1108.3,
+      "width": 500.241,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR8",
+  "id": "irwin-toys-ir8-blue-saving-catch-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir8-blue-saving-catch-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7d04e6f9da75e779d2662d8a59a91464bd31c271d8719c792286483bef085867",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir8-blue-saving-catch-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "fd76e38b4276ec7cb07aa662ce79f0ad6d6ea0b8548b7430fbc1eeacb0b421a1",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e0235e9cc2c99375ad5595aa41afd3fcf2fe4dd314976743f9def40ffca9693a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir8-blue-saving-catch-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

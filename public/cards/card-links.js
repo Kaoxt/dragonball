@@ -30,7 +30,13 @@ export const subsetCollections = {
   'Burger King': {group: 'promos-subsets', category: 'Burger King'},
   'Cell Games Redemptions': {group: 'promos-subsets', category: 'Cell Games Redemptions'},
   'Cell Saga Wrapper Redemptions': {group: 'promos-subsets', category: 'Cell Saga Wrapper Redemptions'},
-  'X Promos': {group: 'promos-subsets', category: 'X Promos'}
+  'X Promos': {group: 'promos-subsets', category: 'X Promos'},
+  "Tuff Enuff": {"group": "promos-subsets", "category": "Tuff Enuff"},
+  "Broly Movie Promos": {"group": "promos-subsets", "category": "Broly Movie Promos"},
+  "Cooler Movie Promos": {"group": "promos-subsets", "category": "Cooler Movie Promos"},
+  "Infogrames / Game Boy": {"group": "promos-subsets", "category": "Infogrames / Game Boy"},
+  "Irwin Toys": {"group": "promos-subsets", "category": "Irwin Toys"},
+  "World Championships": {"group": "promos-subsets", "category": "World Championships"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 export function catalogSets(catalog) {

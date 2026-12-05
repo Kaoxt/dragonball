@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      234.744,
+      44.5,
+      589.511,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      782.741,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.541,
+      1392.65,
+      69.218,
+      33.708
+    ],
+    "rules-line-1": [
+      317.261,
+      1013.53,
+      479.024,
+      45.521
+    ],
+    "rules-line-2": [
+      217.566,
+      1072.53,
+      623.868,
+      45.913
+    ],
+    "rules-line-3": [
+      248.289,
+      1131.53,
+      562.422,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 5",
+      "baseline": 1049.3,
+      "width": 534.6971555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "stages, or 10 stages if you declared",
+      "baseline": 1108.3,
+      "width": 626.9060000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza. Banish after use.",
+      "baseline": 1167.3,
+      "width": 565.117,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB5",
+  "id": "infogrames-game-boy-gb5-saiyan-cross-punch",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb5-saiyan-cross-punch.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "08c3b261ebd8ab19d4bb19f8c1030cd779b0cdf0828b9af22e476db955badb1b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb5-saiyan-cross-punch.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4b85602f22201973ca03b60d3b78236107d403af245e0455b7d0002855c5d449",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b0466a99c31ec5af3c548e777826fef680e70330d9577126d79036ba876cf4b3",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb5-saiyan-cross-punch.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

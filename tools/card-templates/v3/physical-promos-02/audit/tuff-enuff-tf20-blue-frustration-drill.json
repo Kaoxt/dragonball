@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      219.645,
+      50.2213,
+      619.709,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      774.606,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      834.406,
+      1392.65,
+      85.489,
+      33.708
+    ],
+    "rules-line-1": [
+      132.317,
+      1014.85,
+      794.366,
+      44.2034
+    ],
+    "rules-line-2": [
+      171.114,
+      1073.61,
+      716.772,
+      44.835
+    ],
+    "rules-line-3": [
+      153.142,
+      1132.61,
+      752.717,
+      44.835
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Whenever your opponent",
+      "baseline": 1049.3,
+      "width": 796.47275,
+      "icon_inline": true
+    },
+    {
+      "text": "stops one of your attacks, lose 2 stages.",
+      "baseline": 1108.3,
+      "width": 719.516,
+      "icon_inline": false
+    },
+    {
+      "text": "All your attacks deal +2 stages of damage.",
+      "baseline": 1167.3,
+      "width": 754.943,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF20",
+  "id": "tuff-enuff-tf20-blue-frustration-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf20-blue-frustration-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ff6d4e5d853f6e77659970e0278d27a762b5e844b656ba8ec06536bf5f0a0c2a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf20-blue-frustration-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "611af00baf67f916960ffb4c4d7f9fa2ea2314db80f3723829a9e5ed75dbe952",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "53d0a115e70a35628b6db598963caa6443380b88c21d2393b7c7aa95d51ab48e",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf20-blue-frustration-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

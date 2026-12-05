@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      245.8,
+      44.5,
+      567.4,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      169.586,
+      1372.03,
+      84.3288,
+      74.8993
+    ],
+    "footer-rarity": [
+      784.888,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      844.687,
+      1392.65,
+      64.925,
+      33.708
+    ],
+    "rules-line-1": [
+      108.945,
+      1023.19,
+      841.11,
+      33.2303
+    ],
+    "rules-line-2": [
+      86.5422,
+      1082.97,
+      885.916,
+      32.7296
+    ],
+    "rules-line-3": [
+      122.849,
+      1140.15,
+      813.302,
+      34.2677
+    ],
+    "rules-line-4": [
+      88.134,
+      1199.15,
+      882.732,
+      34.5538
+    ],
+    "rules-line-5": [
+      125.138,
+      1259.19,
+      808.724,
+      33.5165
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 2 per deck. Sensei Deck. Dustin Morabito only. POWER: Your",
+      "baseline": 1049.3,
+      "width": 1154.7339999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent cannot use Trunks Energy Sphere for the rest of the game.",
+      "baseline": 1108.3,
+      "width": 1216.6699999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "If you declared a Tokui-Waza, choose Non-Combat (Setups and",
+      "baseline": 1167.3,
+      "width": 1118.1309999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Drills), Ally, Battleground, Location, or Sensei. Your opponent cannot",
+      "baseline": 1226.3,
+      "width": 1212.3089999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "use the chosen type for the rest of the game. Banish after use.",
+      "baseline": 1285.3,
+      "width": 1111.075,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "SZ9",
+  "id": "world-championships-sz9-ultimate-champion",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/world-championships-sz9-ultimate-champion.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "49e932d66698f28842e350ab1c90150fed1080e9a47bfb339c344eb6f411b65b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/world-championships-sz9-ultimate-champion.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b8b97723f1e2bbefb7750ad6b9b82c58469450af096bb8745ef5aab600d8ebf1",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "30908315aceadd94d50f7fc80f9b11ec92e22152ab2418d25ad6ef9dac43d93b",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "world-championships-sz9-ultimate-champion.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "world-championships-winner"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "26be991417249da58d51848dfe697e5b3605bce4439bd589ec7134314e76283c",
+    "after_sha256": "6eb6b9dba0a8cbbab4cf59b36e2f58a3b3efffead0c572602b28bf420fe009a7",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "27e2b27b6242f2a5a6375e3e2a96bfd346d722595f3067ba0ed3a19c451b5a9a",
+    "after_sha256": "7e91beeca96903027c47c57cb114256ed6eef667519a4ffd613ac439f2b01e0a",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "414f083e9d4c64549923e5974050d3b2cac04e9e255d71ac74f7bef190a658d6",
+    "after_sha256": "100744822720b0dac92b4962311de22de459e8d164ce37e983511d9a3b336467",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/public/cards/card-links.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "ff3321cee78d849195b73ad504eef99547852f1549397246bea47d8d47751893",
+    "after_sha256": "475df43d5134680e8cf8a4c0de5fcc559a564b71fea376703c3d8d9a4e800bb5",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/public/personality-power.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "4442aa056ca3185261813b5e0e2720d22fb684acebe93f72c963ca9b0f32f11f",
+    "after_sha256": "2a19cd033fa892fc5a880a7ceb524c41cce6a7b78ae38db44d7b5deaa90d41f4",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "75102fea97c6cd4ba6a05caa2e44fb7a032bbd20cdbf4b5c7e1b095fab4c998a",
+    "after_sha256": "75914a888464f7ebfe785bdcf40bcd2398fd859a580ad61f226d806cd4c069b9",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-set-cover-lettering.js",
+    "before_sha256": "800bda5bbc16f63eb924ba96155bbb48ac64fb77d70003ee2880cff810959df4",
+    "after_sha256": "f199dbc0109aa5a99c88b46da9d856278aeaccf34148d2f532fa8dd7a671fd4f",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/tests/helpers/pre-set-cover-lettering.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-kid-buu-logo.test.js",
+    "before_sha256": "fde3a773c679bdfae27d93693492eab09c8e2fd27a28ec640399f342419dae7d",
+    "after_sha256": "7b6379ad3b5f3a8f145ae998fca1efa0ed2118e786fdb5c1203f7004c70089c0",
+    "before_file": "tools/card-corrections/v3-physical-promos-02/before/tests/card-kid-buu-logo.test.js.gz",
+    "before_encoding": "gzip"
+  }
+]

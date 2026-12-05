@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      234.271,
+      44.5,
+      590.458,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      779.27,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      839.07,
+      1392.65,
+      76.161,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      255.565,
+      1073.61,
+      547.869,
+      44.835
+    ],
+    "rules-line-3": [
+      280.482,
+      1132.46,
+      498.036,
+      44.982
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 stages for each",
+      "baseline": 1108.3,
+      "width": 551.6910000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "anger level you are above 0.",
+      "baseline": 1167.3,
+      "width": 500.7310000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF17",
+  "id": "tuff-enuff-tf17-saiyan-anger-strike",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf17-saiyan-anger-strike.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7f4970006b20ad4b0709b7bc01d975177539037c082ef449b21c7d7230f6b4eb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf17-saiyan-anger-strike.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "8fcf9005fcaf202658698e43a84de5556e33b17726d086c08e0d2212360855c5",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "07a0dbeaa4ae3bf8028ddc4f1c3f9cd0ab042984fab075532a5c5b3290241d5f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf17-saiyan-anger-strike.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

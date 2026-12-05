@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      178.693,
+      44.5,
+      701.615,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      169.586,
+      1372.03,
+      84.3288,
+      74.8993
+    ],
+    "footer-rarity": [
+      784.676,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      844.475,
+      1392.65,
+      65.349,
+      33.708
+    ],
+    "rules-line-1": [
+      141.962,
+      1022.11,
+      775.076,
+      34.596
+    ],
+    "rules-line-2": [
+      159.785,
+      1081.11,
+      780.923,
+      34.8939
+    ],
+    "rules-line-3": [
+      118.315,
+      1140.11,
+      822.371,
+      34.596
+    ],
+    "rules-line-4": [
+      93.5872,
+      1199.11,
+      871.826,
+      34.8939
+    ],
+    "rules-line-5": [
+      144.997,
+      1258.11,
+      769.006,
+      34.8939
+    ]
+  },
+  "rules": [
+    {
+      "text": "If you declared a Tokui-Waza, this card matches its Style.",
+      "baseline": 1049.3,
+      "width": 1023.5609999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Focused physical attack. DAMAGE: AT +4 stages. Choose a",
+      "baseline": 1108.3,
+      "width": 1083.6441555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "duration: the rest of Combat or until your opponent deals you",
+      "baseline": 1167.3,
+      "width": 1085.4479999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "at least 1 life card of damage. For that duration, banish life cards",
+      "baseline": 1226.3,
+      "width": 1149.0989999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from your attacks instead of discarding them.",
+      "baseline": 1285.3,
+      "width": 1014.937,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "SZ8",
+  "id": "world-championships-sz8-world-champion-punch",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/world-championships-sz8-world-champion-punch.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "6aaa84e60ab43735fc8971e018e4e8489250b3fe30cf4c5901345b46d89ef283",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/world-championships-sz8-world-champion-punch.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "3f1d63573196231a5b9fce8bb51d54c9e48b4acd2c986456dec2833166886847",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "ed82efeb2b3f108cce832d8d08ea2964186656d1f751f6ca19d58a4b31992e88",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "world-championships-sz8-world-champion-punch.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "world-championships-top-cut"
+}

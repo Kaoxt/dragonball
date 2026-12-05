@@ -1,0 +1,108 @@
+{
+  "bounds": {
+    "card-title": [
+      237.799,
+      44.5,
+      583.403,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      783.192,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.992,
+      1392.65,
+      68.317,
+      33.708
+    ],
+    "rules-line-1": [
+      207.379,
+      1013.53,
+      698.789,
+      45.913
+    ],
+    "rules-line-2": [
+      164.146,
+      1072.53,
+      730.708,
+      45.913
+    ],
+    "rules-line-3": [
+      101.754,
+      1131.53,
+      855.491,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Gain 1 anger. For the rest of Combat, your",
+      "baseline": 1108.3,
+      "width": 732.7460000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Style attacks deal +1 life card of damage.",
+      "baseline": 1167.3,
+      "width": 858.3820000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "BR2",
+  "id": "broly-movie-promos-br2-broly-super-saiyan",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/broly-movie-promos-br2-broly-super-saiyan.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bbbfbbdccbbe1ed045b7a7f49dd603e4d70b2acc0bf73cfd5f58d3b2eb689567",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/broly-movie-promos-br2-broly-super-saiyan.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "869ecddd9c07df07584a431617d7dda4e5a16a7382f439f3a21c54e0f81815b9",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c59c0dcd737aac6b844c9c653e4ba1ff9794d96d951e8197b738d8f17e698d33",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "broly-movie-promos-br2-broly-super-saiyan.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

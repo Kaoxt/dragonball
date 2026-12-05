@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      231.475,
+      44.5,
+      596.05,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      783.96,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      843.76,
+      1392.65,
+      66.78,
+      33.708
+    ],
+    "rules-line-1": [
+      146.016,
+      1013.53,
+      766.968,
+      45.521
+    ],
+    "rules-line-2": [
+      181.517,
+      1072.53,
+      695.967,
+      45.913
+    ],
+    "rules-line-3": [
+      179.186,
+      1131.53,
+      700.628,
+      45.521
+    ],
+    "rules-line-4": [
+      196.521,
+      1190.53,
+      665.959,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Raise all your Personalities to their",
+      "baseline": 1049.3,
+      "width": 769.447,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. Search your Life Deck or",
+      "baseline": 1108.3,
+      "width": 698.2009999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile for an Ally and put it in play",
+      "baseline": 1167.3,
+      "width": 702.807,
+      "icon_inline": false
+    },
+    {
+      "text": "at 3 stages above 0. Banish after use.",
+      "baseline": 1226.3,
+      "width": 668.654,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB7",
+  "id": "infogrames-game-boy-gb7-gathering-of-heroes",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb7-gathering-of-heroes.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bc454c08cf24f11fde2bbc1a9dd4a6f1306f5f3948298569a8e9b80e34956241",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb7-gathering-of-heroes.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "73bcb2fb9868910acdae26dbdb90e86e5e987e0b730b5286a38db073d4889f5b",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5a4a7d55df1262dcb02a14a21f5e129e92f224f05fdd1955f5e2462c305e041a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb7-gathering-of-heroes.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

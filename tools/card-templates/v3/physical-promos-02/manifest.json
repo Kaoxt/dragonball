@@ -1,0 +1,2126 @@
+{
+  "release": "Physical Promotional Cards • Batch 02",
+  "delivery": "ZIP for Codex",
+  "cards": 50,
+  "collectionCounts": {
+    "Tuff Enuff": 22,
+    "Broly Movie Promos": 7,
+    "Cooler Movie Promos": 3,
+    "Infogrames / Game Boy": 9,
+    "Irwin Toys": 6,
+    "World Championships": 3
+  },
+  "individualImageExports": 100,
+  "nativeMasters": 50,
+  "newIllustrations": 50,
+  "originalPrintingReferences": 50,
+  "verification": {
+    "allDownloadsAndDisplaysPixelMatchedToNativeRasterization": true,
+    "allNativeArtworkAndFooterReferencesResolved": true,
+    "allSourceIllustrationsHaveUniqueHashes": true,
+    "rulesSource": "sources/expanded-crd-excerpts.txt",
+    "localCatalogIntegration": "See catalog-verification.json."
+  },
+  "items": [
+    {
+      "id": "tuff-enuff-tf1-black-smackdown",
+      "number": "TF1",
+      "name": "Black Smackdown",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF1.jpg",
+        "sha256": "80d6b6c8ccb01d00e58d61fc0f7fe778cb7eb83a8739a14987b0c0a8c1280162"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf1-black-smackdown.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "a2938e1d17067fd3d27663aa83c8a6c7043bed5af49697de26260e266c07b8c0"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf1-black-smackdown.svg",
+        "sha256": "a2ad406a5f01e8f0878d2e0432113aa01905cd3b970eca073925bd422d360455"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf1-black-smackdown.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "344eb92f096551533b4778d49c4c4e1936e815b9d933c198ab850da42602a41b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf1-black-smackdown.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c610833094ec6e050278a4262fde9d3de3bf38610beec00844660c2052daca33",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf2-blue-smackdown",
+      "number": "TF2",
+      "name": "Blue Smackdown",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF2.jpg",
+        "sha256": "3de0039980acf4b9070de704df7632e9c008d47dd913b5a248096c610a78aa68"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf2-blue-smackdown.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "9f05806dfd3da272c775a378c72cd6884b3df75371d696bb98bf82b5ff7b9da3"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf2-blue-smackdown.svg",
+        "sha256": "88337ed49eea055ffda94e57af8c6cd9ca5755991bc51a625e59808f5f74538f"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf2-blue-smackdown.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "f8742c32de3a9f6d2e5775eeaf319232372b760ee47a773f69fa9cea8048f6d7",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf2-blue-smackdown.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "82047475e307d122541c054431f9ec0e9d61732317db581c4364236e049a4b45",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf3-namekian-smackdown",
+      "number": "TF3",
+      "name": "Namekian Smackdown",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF3.jpg",
+        "sha256": "ef7980fec39aab7096f0a0b071ecb539c01f1a1896a6cdf9498efcb37523ff06"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf3-namekian-smackdown.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "09b3b5aea0e1f35d82610be286c2154c484b0185b734891cad550137d19102fc"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf3-namekian-smackdown.svg",
+        "sha256": "68f1d33fd5bdf07330ee154e64f8b275e82747f88926ab7f08ef333a7ecd48ed"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf3-namekian-smackdown.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c4cc3efcc8abb2d3a3f6f8c6e8b1c9f474a137eb1e627a664159ef9c4ca7bd7d",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf3-namekian-smackdown.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "53e4ade80e2f1856ca15a38d8f2526770192d4e4108bb4333139b2fde01174c2",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf4-orange-smackdown",
+      "number": "TF4",
+      "name": "Orange Smackdown",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF4.jpg",
+        "sha256": "5666ac57cb4527eb25cc9bf87c1ba119334cd7be7c1311c9a52ab070f0fa0b32"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf4-orange-smackdown.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "7f83500f8df237a87cad05047f27de82f4674919a31e3207c5160234d71ff896"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf4-orange-smackdown.svg",
+        "sha256": "c3125ad4b66bea4790ec6e4229b4bef0e09a1cc50883de96d3eceab2496c1a0f"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf4-orange-smackdown.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "7ff6b2b0deabc7122df7379071d2aa4bbc1cb49f6d084b3478fd81eb6ffa504a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf4-orange-smackdown.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "b513a32295dc814c7ab6671b838a0658e627cacf78043193be7176acac93e0ee",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf5-red-smackdown",
+      "number": "TF5",
+      "name": "Red Smackdown",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF5.jpg",
+        "sha256": "1e8b07541d84190f4d7d5a829dfc54c3aa21c962eaac3860eb319b59f982b2c2"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf5-red-smackdown.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "a53c5765e275d8dfe93dbdd40ecadf14ebc83cb2df065904e00e27744285d54c"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf5-red-smackdown.svg",
+        "sha256": "83e0bf8a0c5d4002111c2701f361b0f97ae3512a9eb2cb1eef9979321db430ce"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf5-red-smackdown.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3412c0e71012c0477297042428c5d086c6563f419d992dae2205605287559cae",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf5-red-smackdown.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "5793df0ed5054f640833232428440f3ababe68ab6f01c56efcd370c2ba214dfe",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf6-saiyan-smackdown",
+      "number": "TF6",
+      "name": "Saiyan Smackdown",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF6.jpg",
+        "sha256": "8879e90f1f3e20a15f0fa460cb0c5700e670d50f829f6fa3c3e9f304e4b2a417"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf6-saiyan-smackdown.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "1db20d04975a2a112081a07e32a7cbd5fa588c5545786f2763ee0f8a93d45008"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf6-saiyan-smackdown.svg",
+        "sha256": "08e927f7880b97a7f5394ec35ecec352ee3c0644e1fe72307f3822642c761688"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf6-saiyan-smackdown.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3af95bc73bb696f22ed95f1b295415d15226d38b92bd02746d564f4f40d4f396",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf6-saiyan-smackdown.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "7a2dc7d7b6f599b3625582391d3d22e905b10bbb88984ab7f120f635a38b5c63",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf7-garlic-jr-s-palm-blast",
+      "number": "TF7",
+      "name": "Garlic Jr.'s Palm Blast",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF7.jpg",
+        "sha256": "c652ecc7a606329717eda0f84821a25d414a19f2a2327056856478789072103b"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf7-garlic-jr-s-palm-blast.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6277a2d9a4bfa198cb04fa8a313ea139d43a8bce7651ef9176b78bd300a51a42"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf7-garlic-jr-s-palm-blast.svg",
+        "sha256": "995177fb7c067d26303e1c6d19c2733fa4ffee962c7ceea2e7281f2632153a6e"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf7-garlic-jr-s-palm-blast.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "76f80aa1d7ae7b457cbda0a9d728ba70504f99cbcfd7cfede4d8247eb56dfc89",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf7-garlic-jr-s-palm-blast.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a5d1fa64b042f30bd93ed4df4660d37163a073a1160fd10a87b384873657327c",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf8-loser-with-style-drill",
+      "number": "TF8",
+      "name": "Loser With Style Drill",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF8.jpg",
+        "sha256": "17a65ad624ceb38931fce5d505ceb25d022392cc35e599f774a1f3b6f782fc3d"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf8-loser-with-style-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "f89093689ee6c3573b2f422da24592b7d7120cb81a8417cfe4bc91e15e047b98"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf8-loser-with-style-drill.svg",
+        "sha256": "85232fe8899da9b138f39a59ba8fa8fb9409a8dfee9f8d3f4e8507e489da6a2f"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf8-loser-with-style-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "571792ab18a660c96631d52823a04e41a449f4f3febeffddbd6726f855446d71",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf8-loser-with-style-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "6fe6d3de1221ea8331ebe62def193032a1ff9ee70d4542ba31291b881fe16645",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf9-krillins-coolness-drill",
+      "number": "TF9",
+      "name": "Krillin's Coolness Drill",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF9.jpg",
+        "sha256": "3abc9a8541321af6e5c53b862aa47e3ff0fff140fd68dd0897ebc774c4ce1fda"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf9-krillins-coolness-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "2e9b6f1c6c6fec8f1d58a3141b27620c02183d2b7115af0ff9725a381d214f7c"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf9-krillins-coolness-drill.svg",
+        "sha256": "b1c24d8b0d0855ef5fdde75dcb718996edde5022f5bf9c1d9b5a7ff3844beb1b"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf9-krillins-coolness-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "a4fd6449203efc2cc7d64c4167b1066946e6f105bbd5780b526319641f7abb07",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf9-krillins-coolness-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a0495ffcb251cb7dd88169643ab845930318f29c4c8c5ec18c3f0fdc2f983fa8",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf10-are-you-tuff-enuff",
+      "number": "TF10",
+      "name": "Are You Tuff Enuff???",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF10.jpg",
+        "sha256": "6661b9177537edfbb562c3fb885a86732763231eeb91b238f11aa7a0ef4a16ac"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf10-are-you-tuff-enuff.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d3e45a747e055971079a6ddbff0d6dff234956065b7d540c4baf3f717d40d5d1"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf10-are-you-tuff-enuff.svg",
+        "sha256": "771c1c083caf969a0d7bc038e57d6d1edb961799a3fcc2667a3f0087450ea4cb"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf10-are-you-tuff-enuff.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "98dfcccab5abbf79890504d9194caf21ad0cf4f15624e491238c18b8d1f69199",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf10-are-you-tuff-enuff.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "6cd9e9d5f128a70e7fa7228fe7619302b11213dd7639af571c212e5239485f31",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf11-bubbles-drill",
+      "number": "TF11",
+      "name": "Bubbles' Drill",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF11.jpg",
+        "sha256": "2963620c88714abc4f293764521d196d77e49590b0b83580f0f2ac177e5321d2"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf11-bubbles-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "39606dedd6e74e0bea155be600e2a2cace81efebd2e6a5a7ddedc6608a2442ee"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf11-bubbles-drill.svg",
+        "sha256": "88c9257f8beeb378f328940ef481b61ef384e1eaaa5278fe49c7b995cafb8fe9"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf11-bubbles-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9865e811550d4f83b6362e1a36cdcf51ade10ef34ee521640281150c6a4f0177",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf11-bubbles-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "e1f8cf9a14f8e4248bb52381d4768f43ae8b697a22265cfc65a86065c14941b6",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf12-namekian-side-swipe",
+      "number": "TF12",
+      "name": "Namekian Side Swipe",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF12.jpg",
+        "sha256": "5dd2810b8cdd66862ae186c56f2e143c1677b204ce5be07cadc63298b5c71d93"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf12-namekian-side-swipe.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "09d27498a13a51264a72a946ee63575fbb270ee27883f207f32235a4d9727123"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf12-namekian-side-swipe.svg",
+        "sha256": "deee9f669ec1c1526bf61d5e6a3b273a403178e236b35a4edeb7078a731e175f"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf12-namekian-side-swipe.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "43c459ddef304a492822f881ca841190f17354e0b5c396d70ad9530b7ebb6d9f",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf12-namekian-side-swipe.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "12724f1688ccb693a8ee2d1656d722e6888da8bee6b689907a2247516f837c35",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf13-orange-energy-stance",
+      "number": "TF13",
+      "name": "Orange Energy Stance",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF13.jpg",
+        "sha256": "f7ac9836f6df991a44e09c15ae5be5e04c9c6e3528ebc5a62edeb10a0b1031ff"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf13-orange-energy-stance.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ea7068e34c96eb243586244453dabe7cec6a5c5f11edcf798f2b63ae57661785"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf13-orange-energy-stance.svg",
+        "sha256": "522ffeb2dea9bc12e8ceadb85801329bc3b2af310d1df7e89469ace667ffee17"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf13-orange-energy-stance.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9cdbac30d443b474d0eb13818d88d0542796a3e089717b03aaee3bf7d1bf406a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf13-orange-energy-stance.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "987e5d2c4c3a736a39cd22c88ed6f6a13f57c3c675e7784c6041b128e1ffdb33",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf14-namekian-charging-stance",
+      "number": "TF14",
+      "name": "Namekian Charging Stance",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF14.jpg",
+        "sha256": "453e08b6aef5e31c9ec3b494a73179e78481918b1a6b2f1b962ab2e39a46922f"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf14-namekian-charging-stance.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "329eee7a9747099950e7fb5c71206236b9bcf273670ebedbcfd926ce679727a5"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf14-namekian-charging-stance.svg",
+        "sha256": "f4e1ecaa2aada67e1521779445c8154cc490f176152e2710ab488c547509f72b"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf14-namekian-charging-stance.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "5716f62f6564975b0b6fc0fcb6303f8f8e1cce57ff35df76ab2e3abc2f0d6c58",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf14-namekian-charging-stance.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4a063254cb04dca707842e5aa5094eb0882644c1f9e450bbba7bcbca3f2c93d2",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf15-blue-show-off",
+      "number": "TF15",
+      "name": "Blue Show Off",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF15.jpg",
+        "sha256": "f0f9bda6fa8d72e5fc070dbb8fd1cce21179bb79d4a78d3fe92b45d6564dcb05"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf15-blue-show-off.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "602222abfb3448673fbdcee0c9f022a39c241b3f132508f7872b5ef9b2a25bff"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf15-blue-show-off.svg",
+        "sha256": "f541a9637d3fc1bc142e7abf1a6f478405f6c02a78b17f23578b25a504b4f56d"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf15-blue-show-off.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3fa1c3863ad192f75712b499a70c4355649024988010e9d2ccd478af8805e4af",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf15-blue-show-off.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "d562b7acd51f866ea399d1cd731614984e8116dc98f3b737a34f713f2c279b0e",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf16-straining-double-strike-move",
+      "number": "TF16",
+      "name": "Straining Double Strike Move",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF16.jpg",
+        "sha256": "252514a4d8c073517367bf997949ab5568dd177d9cd7fdca8b848dbc7abe32f5"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf16-straining-double-strike-move.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0dc9c09a857e18275d4b07ea27d820705fa4c24b8bdd97bf934fccd973e4fd6e"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf16-straining-double-strike-move.svg",
+        "sha256": "4ebb3bf98bef41fcbbe854d5ec6585f93bd6d7d937cae1ab475f815155f35e5c"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf16-straining-double-strike-move.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "38ea31487b4dbd8f1d55927a7adb0c5ebf0dc5b8b7d7e19f45dbd826942d2d23",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf16-straining-double-strike-move.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9c3a48d4db2d531eaa3bdd7d4ac853518da57f040f355845388aa35a647e587e",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf17-saiyan-anger-strike",
+      "number": "TF17",
+      "name": "Saiyan Anger Strike",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF17.jpg",
+        "sha256": "ed5131e6b12badf03b81133c528ebdd1977e79902de6c0014c5116efa1a3c5a3"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf17-saiyan-anger-strike.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6543903ba10cb7be6edc8bb7e542b46ac21ad51807eb70976f4c348265d9f798"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf17-saiyan-anger-strike.svg",
+        "sha256": "07a0dbeaa4ae3bf8028ddc4f1c3f9cd0ab042984fab075532a5c5b3290241d5f"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf17-saiyan-anger-strike.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "7f4970006b20ad4b0709b7bc01d975177539037c082ef449b21c7d7230f6b4eb",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf17-saiyan-anger-strike.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "8fcf9005fcaf202658698e43a84de5556e33b17726d086c08e0d2212360855c5",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf18-black-energy-stance",
+      "number": "TF18",
+      "name": "Black Energy Stance",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF18.jpg",
+        "sha256": "b4ec61481a1c4b7aa549bba5348e00ad915e1a7a124e9034d7ba0744cb2562fa"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf18-black-energy-stance.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "137e21baff9c13662611ee6256665adde2ceb15243e6e0869060e27d3a006a43"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf18-black-energy-stance.svg",
+        "sha256": "3f287661d4b6d172ec9ea1772bb611fa2523a41446c2a9e1825c35638ff8f822"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf18-black-energy-stance.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "8031794ab80c07a8c1f1e741e1993adc8031f1cd61a6aee23559da77018e7b1f",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf18-black-energy-stance.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c52c2adc55488503a0e0d3043ddd964ae1e22ea6c2c57f6c87830be2b56ae7b0",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf19-blue-gokus-power-kick",
+      "number": "TF19",
+      "name": "Blue Goku's Power Kick",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF19.jpg",
+        "sha256": "97b128b2acdfbd3da670be1f1e57dc4fb447a403b58761bcb8e344653a4fd905"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf19-blue-gokus-power-kick.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "1a34a965667ef9f0feabc085800cc3d46ddfb1878e167bdb005cbc93a961bc5b"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf19-blue-gokus-power-kick.svg",
+        "sha256": "2cea946f844aca77dc88406ee94735a8e656230f7dd1336091e4719fcdb0d112"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf19-blue-gokus-power-kick.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "0ace099c023c5194e05ba5d43fdd63dcb0bfc025d2e3bf8f188f9dfd771b6d94",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf19-blue-gokus-power-kick.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "758859cd9d4ccf29ba585ba204c827d98399524507612c7161721e14be55f34c",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf20-blue-frustration-drill",
+      "number": "TF20",
+      "name": "Blue Frustration Drill",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF20.jpg",
+        "sha256": "6c0d19100f92e3f9d12adf4b10dde45278047ab67a16d80a286a2e1b34c19d50"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf20-blue-frustration-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "aaeba011b3656a9fe9730752185a9c2b31fb884a569dc1a6c0243c7e0224d935"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf20-blue-frustration-drill.svg",
+        "sha256": "53d0a115e70a35628b6db598963caa6443380b88c21d2393b7c7aa95d51ab48e"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf20-blue-frustration-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "ff6d4e5d853f6e77659970e0278d27a762b5e844b656ba8ec06536bf5f0a0c2a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf20-blue-frustration-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "611af00baf67f916960ffb4c4d7f9fa2ea2314db80f3723829a9e5ed75dbe952",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf21-black-transformation",
+      "number": "TF21",
+      "name": "Black Transformation",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF21.jpg",
+        "sha256": "a63b8d86ea00471c529c5be309e014245d2516bf8f9ebda6172c10a22666fea4"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf21-black-transformation.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6e9dea69aa0fd82a64272835fea87a97c6a45033139a5ad708e5127b3aa0ab80"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf21-black-transformation.svg",
+        "sha256": "b278d1aa1e5bd97208402cda4c2b1136980637d82966fc48edba0de1696ae18b"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf21-black-transformation.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "39a420e43591bc5bcd4e11d87d9fd20b35cdb96aa0d7078efa47088b33f92e6d",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf21-black-transformation.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9d5e6ed1c5e4783605f392b660f83af52106f63f3df4b3eb4dfc14b36e1ed9c5",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "tuff-enuff-tf22-tien-and-yamcha-strike",
+      "number": "TF22",
+      "name": "Tien and Yamcha Strike",
+      "subset": "Tuff Enuff",
+      "footerEmblem": "tuff-enuff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/TF22.jpg",
+        "sha256": "1f1163412304c1dcfb11d568119c84e8242d68f97f17484e479293f3f0b8908b"
+      },
+      "illustration": {
+        "path": "native/assets/tuff-enuff-tf22-tien-and-yamcha-strike.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "01fc986a37809446d9175bf1a3a06fd5912458b699e4c61efc0127c56eacd0c3"
+      },
+      "native": {
+        "path": "native/masters/tuff-enuff-tf22-tien-and-yamcha-strike.svg",
+        "sha256": "668040cc9da5f52d5ea0cd7bf0f87f96cd239a1dd7dd5f17ea924450395290e7"
+      },
+      "exports": [
+        {
+          "path": "display/tuff-enuff-tf22-tien-and-yamcha-strike.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "a9307d2bdf2018c295c3f0df2fcffd7f058dc00ed6f0cc5d82229301bbd468f5",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/tuff-enuff-tf22-tien-and-yamcha-strike.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "476d38a026377bd3bf17f5338964370389028f1cfa2c9992d2474d39eae660c1",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "broly-movie-promos-br1-broly-the-calm",
+      "number": "BR1",
+      "name": "Broly, the Calm",
+      "subset": "Broly Movie Promos",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/BR1.jpg",
+        "sha256": "e77f400e055c53cbf0547b4a43160bcb7ec221e30def0a8d767d07f2ca0985b6"
+      },
+      "illustration": {
+        "path": "native/assets/broly-movie-promos-br1-broly-the-calm.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "1602a292b07a82747a1fb124f026e54707be755e297acdc26d77133a38106ebf"
+      },
+      "native": {
+        "path": "native/masters/broly-movie-promos-br1-broly-the-calm.svg",
+        "sha256": "eaefe32d5fbbf8757672a108490c5b592c4b2d740f80d36ab503cfedd3d2061d"
+      },
+      "exports": [
+        {
+          "path": "display/broly-movie-promos-br1-broly-the-calm.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "71def70e6fbc6daf794489c155bfeca17512a060da5b8fe50671bd5a3036bdfb",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/broly-movie-promos-br1-broly-the-calm.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "ac555490bf7b21027ea199128295812220ebe661358d05917386d27601eb0353",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "broly-movie-promos-br2-broly-super-saiyan",
+      "number": "BR2",
+      "name": "Broly, Super Saiyan",
+      "subset": "Broly Movie Promos",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/BR2.jpg",
+        "sha256": "023f41d10a310913c2579fd663310319f963cba306a89ef8b47a56fb3006ef64"
+      },
+      "illustration": {
+        "path": "native/assets/broly-movie-promos-br2-broly-super-saiyan.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b2632daecf8013e7479538e02873b1e9bb357f6f025c84207e066d693d38ee37"
+      },
+      "native": {
+        "path": "native/masters/broly-movie-promos-br2-broly-super-saiyan.svg",
+        "sha256": "c59c0dcd737aac6b844c9c653e4ba1ff9794d96d951e8197b738d8f17e698d33"
+      },
+      "exports": [
+        {
+          "path": "display/broly-movie-promos-br2-broly-super-saiyan.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bbbfbbdccbbe1ed045b7a7f49dd603e4d70b2acc0bf73cfd5f58d3b2eb689567",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/broly-movie-promos-br2-broly-super-saiyan.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "869ecddd9c07df07584a431617d7dda4e5a16a7382f439f3a21c54e0f81815b9",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "broly-movie-promos-br3-broly-empowered",
+      "number": "BR3",
+      "name": "Broly, Empowered",
+      "subset": "Broly Movie Promos",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/BR3.jpg",
+        "sha256": "9ef55e9eafb2916d98485131dc3ad10160f141f70c69a09fcbb057bcd6fdec01"
+      },
+      "illustration": {
+        "path": "native/assets/broly-movie-promos-br3-broly-empowered.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0256f6f97a41242f53fcdb7f1d5e642d34ca6915e4668e6e8dc461417dbb67c8"
+      },
+      "native": {
+        "path": "native/masters/broly-movie-promos-br3-broly-empowered.svg",
+        "sha256": "7a03f0ea853ffe57a91ac4f16f918e354824561b00b045dc1d710c6e8f44c1e8"
+      },
+      "exports": [
+        {
+          "path": "display/broly-movie-promos-br3-broly-empowered.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "0622f3fd099ea39169858f41b2d43dc8f3c596b74fa98c757503cbf7d7de23c1",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/broly-movie-promos-br3-broly-empowered.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "f1eb4f3fdbe4ecc4006b2d40f90b978ea8b960e1879a7809548c793ae51833fb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "broly-movie-promos-b1-broly-the-gentle",
+      "number": "B1",
+      "name": "Broly, the Gentle",
+      "subset": "Broly Movie Promos",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/B1.jpg",
+        "sha256": "51a16f14624aaa6a5a8de32c84a8e2f5bf8d4b83dc2d7c59b5ea7f5ca05ed821"
+      },
+      "illustration": {
+        "path": "native/assets/broly-movie-promos-b1-broly-the-gentle.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "c58cf7a0b3f8cf6c34de7fadd521067a8225a3d3c19bff66249e44a6c2bea3ef"
+      },
+      "native": {
+        "path": "native/masters/broly-movie-promos-b1-broly-the-gentle.svg",
+        "sha256": "89ffd52c405390eb42988e75e945307b6e74b21c5f6f5c10fe6b17d06e5789b6"
+      },
+      "exports": [
+        {
+          "path": "display/broly-movie-promos-b1-broly-the-gentle.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "18f05d843c0d2f20b79969f3bc4f7220add8d37c6062a1ad6b08a07b0f082063",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/broly-movie-promos-b1-broly-the-gentle.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "2d4a54a0b7edecf09c6ffee28853fdc58fa53e4205b2c73fabedfffaadff9c24",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "broly-movie-promos-b2-broly-the-electrified",
+      "number": "B2",
+      "name": "Broly, the Electrified",
+      "subset": "Broly Movie Promos",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/B2.jpg",
+        "sha256": "ef4abbee1a6b471dc00a10fd3ff2fbed27584f899807de081d64748162b20cf0"
+      },
+      "illustration": {
+        "path": "native/assets/broly-movie-promos-b2-broly-the-electrified.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b2a78c8b3d588a3aa47b1867d9d2601c8cfec695a5e4d2f8a154c8c1f202fbf4"
+      },
+      "native": {
+        "path": "native/masters/broly-movie-promos-b2-broly-the-electrified.svg",
+        "sha256": "5332d6bacc4c85a97c42d4e68f6f9d4bc50286575110e8d404ea69c943b552ca"
+      },
+      "exports": [
+        {
+          "path": "display/broly-movie-promos-b2-broly-the-electrified.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "a7e96045c9a28870e48d5f47bfe95c467711017aa069518a3edc71457a9a5b5b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/broly-movie-promos-b2-broly-the-electrified.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "fe53b6596df184c4b2554eef301282926bb2d715aa4ac6cdf00b7e9dc2e1c4c4",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "broly-movie-promos-b3-broly-the-ferocious",
+      "number": "B3",
+      "name": "Broly, the Ferocious",
+      "subset": "Broly Movie Promos",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/B3.jpg",
+        "sha256": "6bf629962accacbe59335aabe96af8b89c46743290597829a90f6b28aa145f78"
+      },
+      "illustration": {
+        "path": "native/assets/broly-movie-promos-b3-broly-the-ferocious.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "fd5fbe8d836028a462aa01c1ad00e416fa79d0f87d6bfe8dd58765770903a2ec"
+      },
+      "native": {
+        "path": "native/masters/broly-movie-promos-b3-broly-the-ferocious.svg",
+        "sha256": "d6426e8a96f14f7b132fd271c91bbad0f65f4f5d9d2a7f3f6981eada438b0c2a"
+      },
+      "exports": [
+        {
+          "path": "display/broly-movie-promos-b3-broly-the-ferocious.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "34ebd1b9f80cb3dcc92b61d1519dece978b9eef8ef005307677cb4d401189cf2",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/broly-movie-promos-b3-broly-the-ferocious.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "3a4a7b33770d7fb6eaa44ce2924813bc2733ff3ca584ff685600ec5b2ddf0641",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "broly-movie-promos-b4-broly-the-unbeatable",
+      "number": "B4",
+      "name": "Broly, the Unbeatable",
+      "subset": "Broly Movie Promos",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/B4.jpg",
+        "sha256": "007a6130d2c6d27aaefe7a47098279ff6d339d4c25b220e3ea0829c6e5210204"
+      },
+      "illustration": {
+        "path": "native/assets/broly-movie-promos-b4-broly-the-unbeatable.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "c5b3c0ded2fe1a72e740f07dae9aec7206cf6fe270b755a8e632bd8527c37f6e"
+      },
+      "native": {
+        "path": "native/masters/broly-movie-promos-b4-broly-the-unbeatable.svg",
+        "sha256": "2a58a966cd432d793e67367124e09aff9e27400243127f53a637b2731f35d099"
+      },
+      "exports": [
+        {
+          "path": "display/broly-movie-promos-b4-broly-the-unbeatable.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9930f257d162ff5619355a8362b7582b4fde4eafad49220d79c6e849dfaaad66",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/broly-movie-promos-b4-broly-the-unbeatable.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "db023a29b48b63c265849d3d5dfc5f4b8f62a00c478baa34dddd79878d291ed6",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cooler-movie-promos-m1-cooler",
+      "number": "M1",
+      "name": "Cooler",
+      "subset": "Cooler Movie Promos",
+      "footerEmblem": "coolers-revenge",
+      "rarityStars": 5,
+      "originalPrint": {
+        "path": "sources/original-printings/M1.jpg",
+        "sha256": "1b812962edf002cfc1a08031926a47880897c5e326ec3a1cf0c5de2f2faa2ab1"
+      },
+      "illustration": {
+        "path": "native/assets/cooler-movie-promos-m1-cooler.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "f08a6f3c9b1de786c694844c8d29a2e450de5c52b444c6b00877cef951600d64"
+      },
+      "native": {
+        "path": "native/masters/cooler-movie-promos-m1-cooler.svg",
+        "sha256": "4aafa73fb75eaf44a583fbfcaad0968a4db51876fa032b6553737543a8cf618d"
+      },
+      "exports": [
+        {
+          "path": "display/cooler-movie-promos-m1-cooler.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "70801c06fcbfecf99a2ce01719a06cd4977c7482fffc8d22b845e6a99f3aefd0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cooler-movie-promos-m1-cooler.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "5e591578f834105c05753f136f5a256a5c0858837a5e7452d6671c254bb752e0",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cooler-movie-promos-m2-cooler-the-mighty",
+      "number": "M2",
+      "name": "Cooler, the Mighty",
+      "subset": "Cooler Movie Promos",
+      "footerEmblem": "coolers-revenge",
+      "rarityStars": 5,
+      "originalPrint": {
+        "path": "sources/original-printings/M2.jpg",
+        "sha256": "30f4911f503ec50beeeb29e033638f22d82c3bab459f72b9597d9409a4ae278d"
+      },
+      "illustration": {
+        "path": "native/assets/cooler-movie-promos-m2-cooler-the-mighty.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b933ad74ec8a370f7efacb742203c0a0f1b54c251f6546b11fa260c66556d517"
+      },
+      "native": {
+        "path": "native/masters/cooler-movie-promos-m2-cooler-the-mighty.svg",
+        "sha256": "7e8d92de8fccb61318910c984143f17107ff514a6520e9e8a2009a03c0674bea"
+      },
+      "exports": [
+        {
+          "path": "display/cooler-movie-promos-m2-cooler-the-mighty.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d7bfcc02a2a2302e1b9c594f948d49d8b293ac712904298a2e3b30d129247ec0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cooler-movie-promos-m2-cooler-the-mighty.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9c70b841c059fcd2f87c9f3b2fa5fdf3bd2976e9ce7013f5d48e2e39b97f17ac",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cooler-movie-promos-m3-cooler-the-shredder",
+      "number": "M3",
+      "name": "Cooler, the Shredder",
+      "subset": "Cooler Movie Promos",
+      "footerEmblem": "coolers-revenge",
+      "rarityStars": 5,
+      "originalPrint": {
+        "path": "sources/original-printings/M3.jpg",
+        "sha256": "b2bda15dba4453d493106f1363c1caef1e5ff73887465a0098bca6f02682262e"
+      },
+      "illustration": {
+        "path": "native/assets/cooler-movie-promos-m3-cooler-the-shredder.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "69ebfd32bb11401661d5e069acb877dd45a13b7e36f6c933e1d6081fc9fa3e95"
+      },
+      "native": {
+        "path": "native/masters/cooler-movie-promos-m3-cooler-the-shredder.svg",
+        "sha256": "cb4b9e650230e0e9e6324fe24b8c675056ef9cb6387a659c68d42529d078217c"
+      },
+      "exports": [
+        {
+          "path": "display/cooler-movie-promos-m3-cooler-the-shredder.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "dadf9666f221ac3ea903033f8fc992b5b4f649c06127d4ac63dce5394d21c607",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cooler-movie-promos-m3-cooler-the-shredder.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "ceb570cd674bb16c0c6c41431e6a1ba25712619f87926d4fb31b7867e7fc4d75",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb2-blue-happiness",
+      "number": "GB2",
+      "name": "Blue Happiness",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB2.jpg",
+        "sha256": "b6325b28852fe9ba5895a7ea605f8945eeb0a6352e38f841fdb12d01b6863e94"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb2-blue-happiness.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "deccbb5805b37ae3f5087c7ca02b3885756c1827639a4a0f6610ba933818cdf6"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb2-blue-happiness.svg",
+        "sha256": "ab7397b8614715cfd0d3584246eaf01987d4b2a14e150f98da5fcba8f06d95fb"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb2-blue-happiness.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c0b10881b4195bb20393c42015053fe90b27962365049ab5a4c7bc81c3555941",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb2-blue-happiness.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "87802c0f71263a08036d09dc328ab690efb9de15fe1aa0ebcf9f2140a938dc7b",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb3-orange-scatter-shot",
+      "number": "GB3",
+      "name": "Orange Scatter Shot",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB3.jpg",
+        "sha256": "0885f6142b24ade9004601ca5512952aef4c61305e751508245515010a12cca4"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb3-orange-scatter-shot.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ec7b9ccecac6f419f307f23b1ce8efda18dd73f24a8fa06a59e6a472251e37e9"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb3-orange-scatter-shot.svg",
+        "sha256": "835011a0bf35002dee2818123539828c92147299451c348d1611dea572b2999d"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb3-orange-scatter-shot.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "e913567f4d74cd35d9af6cb3fb708834541e049f675cafdcac13c89f7706f8aa",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb3-orange-scatter-shot.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a96ae51dd90f0c94a7e52964c6bf6ff41264afe33c64f60dc00f2ad06631ed18",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb4-namekian-dash",
+      "number": "GB4",
+      "name": "Namekian Dash",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB4.jpg",
+        "sha256": "d23bf19ed4ca363c47e7ad48902986b8d33ca8f02fc6910a8def36866ce498d7"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb4-namekian-dash.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "f20e57e6b906d325f16ee073145c11303855959ae5b3835425584c37cdb6fec1"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb4-namekian-dash.svg",
+        "sha256": "b90293dc845fbb314fdc2d6f9b1d586284fc059ae64f835e3259fa7722a32cab"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb4-namekian-dash.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "49c46d5a7706cdecbdf9ba57fd8a5974b4e8e8f586f267bc1fb40f7cf0d8866a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb4-namekian-dash.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "e6b21997d9e5d264ae67f9551b323c4e807c1004633f139246846d5fef926341",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb5-saiyan-cross-punch",
+      "number": "GB5",
+      "name": "Saiyan Cross Punch",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB5.jpg",
+        "sha256": "51a53a71a2f33852a4dbd5e45dbdbb737ae5430be24669c91f9f70539fe431ac"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb5-saiyan-cross-punch.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d97eaadc3e25175f9808cb2199d44eee316581e2978134fca7ba7d494f354027"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb5-saiyan-cross-punch.svg",
+        "sha256": "b0466a99c31ec5af3c548e777826fef680e70330d9577126d79036ba876cf4b3"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb5-saiyan-cross-punch.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "08c3b261ebd8ab19d4bb19f8c1030cd779b0cdf0828b9af22e476db955badb1b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb5-saiyan-cross-punch.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4b85602f22201973ca03b60d3b78236107d403af245e0455b7d0002855c5d449",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb6-black-body-destruction",
+      "number": "GB6",
+      "name": "Black Body Destruction",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB6.jpg",
+        "sha256": "6fe2fc751c7c3e81d13eb941302d0da2ce6d309c8b660c0e2d4d7081e483a0eb"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb6-black-body-destruction.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ca0301dbacfba83f5361fbb9f852b99db6cef5aa27e45546ba473c1d8ed5f07d"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb6-black-body-destruction.svg",
+        "sha256": "925078bf9491889d7f3f7f71e205fe6e11a67a58790f2c01998e7b43c89f3808"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb6-black-body-destruction.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c79cf1fab99ca0cd328fa332a3a3cadb8761ba30abe2504d7b49c66df8e097be",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb6-black-body-destruction.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "fc7c69e00d4d63578f974ea8aea080539dae1a3990d95fca0386012286d97d69",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb7-gathering-of-heroes",
+      "number": "GB7",
+      "name": "Gathering of Heroes",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB7.jpg",
+        "sha256": "c4a200d0a5703d31c9cacd93cd5b2fdaeb2f5fc73dbc05dc0395b634f8f8657c"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb7-gathering-of-heroes.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "c0839ff01db5b783e3e2efec2e4a1bfe226ca3aba6448d45d9afd37cdde74bbc"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb7-gathering-of-heroes.svg",
+        "sha256": "5a4a7d55df1262dcb02a14a21f5e129e92f224f05fdd1955f5e2462c305e041a"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb7-gathering-of-heroes.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bc454c08cf24f11fde2bbc1a9dd4a6f1306f5f3948298569a8e9b80e34956241",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb7-gathering-of-heroes.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "73bcb2fb9868910acdae26dbdb90e86e5e987e0b730b5286a38db073d4889f5b",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb8-warriors-clash",
+      "number": "GB8",
+      "name": "Warriors Clash",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB8.jpg",
+        "sha256": "89f407f726ae304db5e00333fd835702d1711e484d35f2051646d95070bba4f9"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb8-warriors-clash.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "4b98a8891ab8cb0f377a943dc882a785f8f95086d0845db750af473c179136c6"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb8-warriors-clash.svg",
+        "sha256": "15fa3d0e410f871dffb6fce41658eb06db8881072577a607519ed2e136c8f977"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb8-warriors-clash.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "0b22802b2093347688c79999ef4d826949e9de290c305358bd8c2de9ba4d1abd",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb8-warriors-clash.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "cbb65d943221cc65b1a69fb5fe98755ce6f1323ac895f07d247182f5ad2da197",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-gb9-taunting-drill",
+      "number": "GB9",
+      "name": "Taunting Drill",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/GB9.jpg",
+        "sha256": "e902dc99503dd51f733e9f55217f01983fe68e05acecd4125f549e407b6c0fa6"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-gb9-taunting-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "43e2bbf41810621aa7e75461418ab713ade375e9cf104324ed8e006b9c3d5b32"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-gb9-taunting-drill.svg",
+        "sha256": "4cd8de3feb02683a3d245ae6a35b8bfaa7b26d50991e44f0bd58d23808e47b2b"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-gb9-taunting-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "ee91ded17efafae3e02cf3dc1a39ca8bec31158116c69bafeee5e1485197774b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-gb9-taunting-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a3a2c0d0652132d63a43eb70efe20ad32789c9405660ac18370c961b9ab2f4bf",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "infogrames-game-boy-inf1-red-overbearing-attack",
+      "number": "INF1",
+      "name": "Red Overbearing Attack",
+      "subset": "Infogrames / Game Boy",
+      "footerEmblem": "game-boy-infogrames",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/INF1.jpg",
+        "sha256": "13fa21e3a9c747bfb119402c54d20eaddc0a9677a8cdba30316e5b79cc8db790"
+      },
+      "illustration": {
+        "path": "native/assets/infogrames-game-boy-inf1-red-overbearing-attack.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "29675d08b5fc51e13f101447d3a85383e9f74ad88bd902b0ba2e28f33390c9ff"
+      },
+      "native": {
+        "path": "native/masters/infogrames-game-boy-inf1-red-overbearing-attack.svg",
+        "sha256": "489f1da6de8f9be703ddb97a74e4c2bb44d301972413ab34c907e7f8b1b008e7"
+      },
+      "exports": [
+        {
+          "path": "display/infogrames-game-boy-inf1-red-overbearing-attack.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3551d02c8da291d6192997d2959b94e461b2bb527d02960191cc7d3ca7336ff3",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/infogrames-game-boy-inf1-red-overbearing-attack.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a4debec4885b465b62b2a21ff361b6b43708b6d09a80b874000cb94efc33cebc",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir3-play-fighting",
+      "number": "IR3",
+      "name": "Play Fighting",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR3.jpg",
+        "sha256": "585f0f9302e84925c3e3bae0e941357088d5571ba2cdd73207a70d2bae60ba88"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir3-play-fighting.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0cdda7ad4fe1a26f00b54fc15a9e4c3211f14c947e818520faa33ac55fc7de21"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir3-play-fighting.svg",
+        "sha256": "dfa767db720f951e060e840b1f82a36d48318fc209c5de23f3c5302bad6fe5f3"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir3-play-fighting.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "0f5f7d52d76f274e1f544f451bbd982316d50b2455700fe5b82fa9da1594a53b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir3-play-fighting.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "17d88fb8705dc49908b175a630e262cd787e7b2010f9c53cfc5958f1d0658a23",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir4-videls-head-kick",
+      "number": "IR4",
+      "name": "Videl's Head Kick",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR4.jpg",
+        "sha256": "c3ee1716dc5e349427c5927bf25918683964f2fa7a76d49bb4bb88c19d9c0317"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir4-videls-head-kick.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ade4d5745a5fa3abf39cfa9582d88c06f669a1b2b80fdb8c63d782fa8ebe74f2"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir4-videls-head-kick.svg",
+        "sha256": "f8ae27e75956824df02486acd9bc079c087650116edea418f67ca95859550db0"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir4-videls-head-kick.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "ebee58077e6814e3c90e976a33c677a43eab79317afec1a8787bf01e8cb7535b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir4-videls-head-kick.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "2e45a38576f4d70354051f11d4ab1b3f47e592ea9fe88249d3adbd00268a71f0",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir5-huge-drill",
+      "number": "IR5",
+      "name": "Huge Drill",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR5.jpg",
+        "sha256": "364eba9530f9548274f326045e4950af424ce3107e8c3c4847c1ac24a9cf243c"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir5-huge-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0cdca0a8dd41dd907719b87cee22622038a5ea194511d7db11aa60ebfa99d6ef"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir5-huge-drill.svg",
+        "sha256": "f1f6cf496d622a6069b4740d6b2e42a83318aae44cbbde0c007423828a7c4038"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir5-huge-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "562e8a49b0ae1e623257acd5d068d774eb21f1e8f8056ab062fc930de282399a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir5-huge-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "7b6133f4320aea74f5828bd441dc50d01955c312bf58f847d8b45cb5791e5570",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir6-saiyan-gravity-training",
+      "number": "IR6",
+      "name": "Saiyan Gravity Training",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR6.jpg",
+        "sha256": "51be60cd24d2cdedf707d5f85daff54618a5d29eff6c2731c9f29c926a4726c8"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir6-saiyan-gravity-training.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "06914d3ea56234b94f612fbe04f891e4b6712f0b8a26e9bb0183eb53caa304aa"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir6-saiyan-gravity-training.svg",
+        "sha256": "b21287836dd5fc7b90d622e504764eadfc64c6a0a533ca236fe3e822b80862ec"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir6-saiyan-gravity-training.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "8d7794e21ebb8f8ee12bebdfc98a5f0cc89f96c8d4a7960f8370b6c9b29eeb63",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir6-saiyan-gravity-training.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "15c597f0ee8f16e704a1fb99dcbaf9ab0a2a61c22545c6bfb000114780daacbe",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir7-gokus-reunion",
+      "number": "IR7",
+      "name": "Goku's Reunion",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR7.jpg",
+        "sha256": "3dee6a4d569881774f4d0313fd8f4ff36a8fd53b8900adf28aef35bf6535bb28"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir7-gokus-reunion.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d7f6b900d0aadea0ca14dc007e8d55f1ba637132808d6ec40d2df7ce8b9ca165"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir7-gokus-reunion.svg",
+        "sha256": "d1d1f0ee0c2681f4757d5e482df635e60e39904bca1595ffe6550abe7be158e4"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir7-gokus-reunion.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "360909437e22221034f8c0de1556b15c29df94512a75e86684c791d65044e628",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir7-gokus-reunion.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "52b218b0bc2f929dd4b99503064a1683583cd875fce23756d6a1a5687504b374",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir8-blue-saving-catch-drill",
+      "number": "IR8",
+      "name": "Blue Saving Catch Drill",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR8.jpg",
+        "sha256": "a57cf7af750edebc7cb05b57d1de058f8189aed95a8efbd86d4f9fcabb660a1b"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir8-blue-saving-catch-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "9d39be63efc71782bffb7dc3dbba1e1a07f72c031658b693f75a3c3b1d2e7e86"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir8-blue-saving-catch-drill.svg",
+        "sha256": "e0235e9cc2c99375ad5595aa41afd3fcf2fe4dd314976743f9def40ffca9693a"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir8-blue-saving-catch-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "7d04e6f9da75e779d2662d8a59a91464bd31c271d8719c792286483bef085867",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir8-blue-saving-catch-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "fd76e38b4276ec7cb07aa662ce79f0ad6d6ea0b8548b7430fbc1eeacb0b421a1",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "world-championships-sz7-let-the-games-begin",
+      "number": "SZ7",
+      "name": "Let the Games Begin!",
+      "subset": "World Championships",
+      "footerEmblem": "world-championships-2003",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/SZ7.jpg",
+        "sha256": "9490245f5ca56ac0ef42701879af8b2b2c7d864cb41300fa0c720813fd3f5ebc"
+      },
+      "illustration": {
+        "path": "native/assets/world-championships-sz7-let-the-games-begin.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d946649610a6e3c8d8050ae9ae960a21af7ce043a6462881b7873f67a8695dbd"
+      },
+      "native": {
+        "path": "native/masters/world-championships-sz7-let-the-games-begin.svg",
+        "sha256": "6ab578995b685d756a8a1326245ec5979d4cf125b4e634272073643f87c05c26"
+      },
+      "exports": [
+        {
+          "path": "display/world-championships-sz7-let-the-games-begin.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "fc8899cf1366516c36cf3f5d596188964c4468b9c1e495701c2d62bd75166118",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/world-championships-sz7-let-the-games-begin.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "6bf029f88a133e54edba117aff88fab1d72b7a14edf7d52755ba6363f7634168",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "world-championships-sz8-world-champion-punch",
+      "number": "SZ8",
+      "name": "World Champion Punch",
+      "subset": "World Championships",
+      "footerEmblem": "world-championships-top-cut",
+      "rarityStars": 7,
+      "originalPrint": {
+        "path": "sources/original-printings/SZ8.jpg",
+        "sha256": "1320a890955a83f0bb2d134141826d5896cd3dca3b0c2105b176fb1750bb4329"
+      },
+      "illustration": {
+        "path": "native/assets/world-championships-sz8-world-champion-punch.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "3ba684266cc684c2b2794df68fa91eb8bd4fff8cf93fcf43e861d79db6540cda"
+      },
+      "native": {
+        "path": "native/masters/world-championships-sz8-world-champion-punch.svg",
+        "sha256": "ed82efeb2b3f108cce832d8d08ea2964186656d1f751f6ca19d58a4b31992e88"
+      },
+      "exports": [
+        {
+          "path": "display/world-championships-sz8-world-champion-punch.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "6aaa84e60ab43735fc8971e018e4e8489250b3fe30cf4c5901345b46d89ef283",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/world-championships-sz8-world-champion-punch.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "3f1d63573196231a5b9fce8bb51d54c9e48b4acd2c986456dec2833166886847",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "world-championships-sz9-ultimate-champion",
+      "number": "SZ9",
+      "name": "Ultimate Champion",
+      "subset": "World Championships",
+      "footerEmblem": "world-championships-winner",
+      "rarityStars": 7,
+      "originalPrint": {
+        "path": "sources/original-printings/SZ9.jpg",
+        "sha256": "10f8b587a70b52f6fe526f60c6e784454a177d5a2c7bbf8b874da8cd40fab7b2"
+      },
+      "illustration": {
+        "path": "native/assets/world-championships-sz9-ultimate-champion.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "3c36aaefdb9480cc989985f7307f4020f791fc83558a2cdfa2dadf4de661801f"
+      },
+      "native": {
+        "path": "native/masters/world-championships-sz9-ultimate-champion.svg",
+        "sha256": "30908315aceadd94d50f7fc80f9b11ec92e22152ab2418d25ad6ef9dac43d93b"
+      },
+      "exports": [
+        {
+          "path": "display/world-championships-sz9-ultimate-champion.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "49e932d66698f28842e350ab1c90150fed1080e9a47bfb339c344eb6f411b65b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/world-championships-sz9-ultimate-champion.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "b8b97723f1e2bbefb7750ad6b9b82c58469450af096bb8745ef5aab600d8ebf1",
+          "lossless_verified": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      282.365,
+      50.2213,
+      494.271,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      785.736,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      845.536,
+      1392.65,
+      63.229,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      174.568,
+      1073.61,
+      709.863,
+      44.835
+    ],
+    "rules-line-3": [
+      172.927,
+      1131.53,
+      713.146,
+      44.884
+    ],
+    "rules-line-4": [
+      191.4,
+      1190.53,
+      676.2,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. If you declared a",
+      "baseline": 1108.3,
+      "width": 713.5380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza and have no Setups or Drills",
+      "baseline": 1167.3,
+      "width": 715.155,
+      "icon_inline": false
+    },
+    {
+      "text": "in play, this attack cannot be stopped.",
+      "baseline": 1226.3,
+      "width": 679.238,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF5",
+  "id": "tuff-enuff-tf5-red-smackdown",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf5-red-smackdown.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3412c0e71012c0477297042428c5d086c6563f419d992dae2205605287559cae",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf5-red-smackdown.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "5793df0ed5054f640833232428440f3ababe68ab6f01c56efcd370c2ba214dfe",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "83e0bf8a0c5d4002111c2701f361b0f97ae3512a9eb2cb1eef9979321db430ce",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf5-red-smackdown.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

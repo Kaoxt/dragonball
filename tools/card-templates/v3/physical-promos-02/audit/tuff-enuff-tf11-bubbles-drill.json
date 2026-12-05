@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      331.921,
+      50.2213,
+      395.158,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      782.503,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.302,
+      1392.65,
+      69.695,
+      33.708
+    ],
+    "rules-line-1": [
+      132.306,
+      1013.53,
+      794.388,
+      45.521
+    ],
+    "rules-line-2": [
+      128.226,
+      1072.53,
+      802.548,
+      45.913
+    ],
+    "rules-line-3": [
+      112.902,
+      1131.53,
+      833.196,
+      36.162
+    ],
+    "rules-line-4": [
+      89.0635,
+      1190.53,
+      880.873,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Tuff Enuff only. Bubbles and",
+      "baseline": 1049.3,
+      "width": 798.4060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Gregory only. POWER: When entering Combat,",
+      "baseline": 1108.3,
+      "width": 805.8539999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "name a card and discard 1 life card. The named",
+      "baseline": 1167.3,
+      "width": 836.9200000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card cannot be played for the rest of this Combat.",
+      "baseline": 1226.3,
+      "width": 883.9599999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF11",
+  "id": "tuff-enuff-tf11-bubbles-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf11-bubbles-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9865e811550d4f83b6362e1a36cdcf51ade10ef34ee521640281150c6a4f0177",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf11-bubbles-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e1f8cf9a14f8e4248bb52381d4768f43ae8b697a22265cfc65a86065c14941b6",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "88c9257f8beeb378f328940ef481b61ef384e1eaaa5278fe49c7b995cafb8fe9",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf11-bubbles-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

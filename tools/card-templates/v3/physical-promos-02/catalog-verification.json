@@ -1,0 +1,21 @@
+{
+  "mode": "Offline import test against the site catalog snapshot. No site changes.",
+  "collection": "Promotional Cards",
+  "page": "/cards/promotional-cards/",
+  "repositoryCommit": "9a45e90bd9fe6618d49f1ed347fcd762919afd9c",
+  "countsBeforeAndAfter": {
+    "before": 227,
+    "after": 277
+  },
+  "subsetCounts": {
+    "Tuff Enuff": 22,
+    "Broly Movie Promos": 7,
+    "Cooler Movie Promos": 3,
+    "Infogrames / Game Boy": 9,
+    "Irwin Toys": 6,
+    "World Championships": 3
+  },
+  "verifiedNewCardLinks": 50,
+  "verifiedNewPermanentDeckIDs": 50,
+  "verifiedArenaPowerCharts": 10
+}

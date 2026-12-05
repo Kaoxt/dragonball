@@ -1,0 +1,94 @@
+{
+  "bounds": {
+    "card-title": [
+      183.037,
+      44.5,
+      692.925,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      788.81,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      848.609,
+      1392.65,
+      57.081,
+      33.708
+    ],
+    "rules-line-1": [
+      184.173,
+      1013.53,
+      690.655,
+      44.884
+    ],
+    "rules-line-2": [
+      158.57,
+      1072.53,
+      741.86,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. POWER: Your PUR is +1",
+      "baseline": 1049.3,
+      "width": 694.575,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of the game. Banish after use.",
+      "baseline": 1108.3,
+      "width": 744.3100000000002,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR6",
+  "id": "irwin-toys-ir6-saiyan-gravity-training",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir6-saiyan-gravity-training.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8d7794e21ebb8f8ee12bebdfc98a5f0cc89f96c8d4a7960f8370b6c9b29eeb63",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir6-saiyan-gravity-training.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "15c597f0ee8f16e704a1fb99dcbaf9ab0a2a61c22545c6bfb000114780daacbe",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b21287836dd5fc7b90d622e504764eadfc64c6a0a533ca236fe3e822b80862ec",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir6-saiyan-gravity-training.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

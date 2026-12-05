@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      329.512,
+      44.5,
+      399.976,
+      69.0
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      782.847,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.647,
+      1392.65,
+      69.006,
+      33.708
+    ],
+    "rules-line-1": [
+      106.446,
+      1013.53,
+      846.109,
+      45.913
+    ],
+    "rules-line-2": [
+      164.278,
+      1073.85,
+      730.443,
+      44.5954
+    ],
+    "rules-line-3": [
+      182.899,
+      1131.53,
+      693.203,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: When entering Combat as the defender,",
+      "baseline": 1049.3,
+      "width": 849.856,
+      "icon_inline": false
+    },
+    {
+      "text": "you may draw 1 card for each Dragon Ball",
+      "baseline": 1108.3,
+      "width": 732.7460000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you control instead of drawing 3 cards.",
+      "baseline": 1167.3,
+      "width": 695.408,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB9",
+  "id": "infogrames-game-boy-gb9-taunting-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb9-taunting-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ee91ded17efafae3e02cf3dc1a39ca8bec31158116c69bafeee5e1485197774b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb9-taunting-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a3a2c0d0652132d63a43eb70efe20ad32789c9405660ac18370c961b9ab2f4bf",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "4cd8de3feb02683a3d245ae6a35b8bfaa7b26d50991e44f0bd58d23808e47b2b",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb9-taunting-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

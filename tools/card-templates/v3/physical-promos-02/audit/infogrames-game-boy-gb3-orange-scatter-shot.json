@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      230.142,
+      44.5,
+      598.717,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      783.324,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      843.124,
+      1392.65,
+      68.052,
+      33.708
+    ],
+    "rules-line-1": [
+      278.159,
+      1013.53,
+      557.277,
+      45.913
+    ],
+    "rules-line-2": [
+      190.444,
+      1072.53,
+      678.111,
+      45.521
+    ],
+    "rules-line-3": [
+      122.628,
+      1131.53,
+      813.743,
+      45.521
+    ],
+    "rules-line-4": [
+      155.875,
+      1190.53,
+      747.25,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. If you declared a",
+      "baseline": 1108.3,
+      "width": 681.7860000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, this card stays in play to be used",
+      "baseline": 1167.3,
+      "width": 816.781,
+      "icon_inline": false
+    },
+    {
+      "text": "1 more time this Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 749.259,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB3",
+  "id": "infogrames-game-boy-gb3-orange-scatter-shot",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb3-orange-scatter-shot.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e913567f4d74cd35d9af6cb3fb708834541e049f675cafdcac13c89f7706f8aa",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb3-orange-scatter-shot.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a96ae51dd90f0c94a7e52964c6bf6ff41264afe33c64f60dc00f2ad06631ed18",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "835011a0bf35002dee2818123539828c92147299451c348d1611dea572b2999d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb3-orange-scatter-shot.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

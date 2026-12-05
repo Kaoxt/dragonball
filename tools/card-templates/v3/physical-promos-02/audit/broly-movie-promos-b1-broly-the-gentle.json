@@ -1,0 +1,96 @@
+{
+  "bounds": {
+    "card-title": [
+      282.365,
+      44.5,
+      494.271,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      799.41,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.209,
+      1392.65,
+      35.881,
+      33.708
+    ],
+    "rules-line-1": [
+      287.124,
+      1013.53,
+      551.325,
+      45.913
+    ],
+    "rules-line-2": [
+      201.077,
+      1072.53,
+      656.845,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Whenever your anger is raised,",
+      "baseline": 1049.3,
+      "width": 619.5387500000002,
+      "icon_inline": true
+    },
+    {
+      "text": "double the amount of anger you gain.",
+      "baseline": 1108.3,
+      "width": 659.9320000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "B1",
+  "id": "broly-movie-promos-b1-broly-the-gentle",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/broly-movie-promos-b1-broly-the-gentle.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "18f05d843c0d2f20b79969f3bc4f7220add8d37c6062a1ad6b08a07b0f082063",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/broly-movie-promos-b1-broly-the-gentle.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2d4a54a0b7edecf09c6ffee28853fdc58fa53e4205b2c73fabedfffaadff9c24",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "89ffd52c405390eb42988e75e945307b6e74b21c5f6f5c10fe6b17d06e5789b6",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "broly-movie-promos-b1-broly-the-gentle.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

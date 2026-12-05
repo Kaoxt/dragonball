@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      236.379,
+      44.5,
+      586.242,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      785.63,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      845.43,
+      1392.65,
+      63.441,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      230.551,
+      1073.61,
+      597.898,
+      44.835
+    ],
+    "rules-line-3": [
+      237.681,
+      1131.53,
+      583.639,
+      45.521
+    ],
+    "rules-line-4": [
+      190.126,
+      1190.53,
+      678.748,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 stages. If you declared",
+      "baseline": 1108.3,
+      "width": 601.9160000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza and your MP is at 0",
+      "baseline": 1167.3,
+      "width": 586.236,
+      "icon_inline": false
+    },
+    {
+      "text": "stages, this attack cannot be stopped.",
+      "baseline": 1226.3,
+      "width": 681.4920000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF6",
+  "id": "tuff-enuff-tf6-saiyan-smackdown",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf6-saiyan-smackdown.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3af95bc73bb696f22ed95f1b295415d15226d38b92bd02746d564f4f40d4f396",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf6-saiyan-smackdown.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "7a2dc7d7b6f599b3625582391d3d22e905b10bbb88984ab7f120f635a38b5c63",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "08e927f7880b97a7f5394ec35ecec352ee3c0644e1fe72307f3822642c761688",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf6-saiyan-smackdown.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

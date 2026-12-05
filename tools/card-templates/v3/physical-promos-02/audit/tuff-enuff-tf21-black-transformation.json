@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      206.439,
+      50.2213,
+      646.122,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      779.19,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.99,
+      1392.65,
+      76.32,
+      33.708
+    ],
+    "rules-line-1": [
+      194.075,
+      1013.53,
+      670.851,
+      45.521
+    ],
+    "rules-line-2": [
+      248.093,
+      1073.85,
+      562.814,
+      44.5954
+    ],
+    "rules-line-3": [
+      147.961,
+      1131.53,
+      763.077,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Stops a physical or",
+      "baseline": 1049.3,
+      "width": 672.3989473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. If you declared a",
+      "baseline": 1108.3,
+      "width": 565.8520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, gain 1 anger. Banish after use.",
+      "baseline": 1167.3,
+      "width": 765.8210000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF21",
+  "id": "tuff-enuff-tf21-black-transformation",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf21-black-transformation.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "39a420e43591bc5bcd4e11d87d9fd20b35cdb96aa0d7078efa47088b33f92e6d",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf21-black-transformation.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9d5e6ed1c5e4783605f392b660f83af52106f63f3df4b3eb4dfc14b36e1ed9c5",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b278d1aa1e5bd97208402cda4c2b1136980637d82966fc48edba0de1696ae18b",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf21-black-transformation.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

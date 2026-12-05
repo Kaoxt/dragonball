@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      299.099,
+      50.2213,
+      460.803,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      790.135,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      849.935,
+      1392.65,
+      54.431,
+      33.708
+    ],
+    "rules-line-1": [
+      181.135,
+      1013.53,
+      696.731,
+      44.884
+    ],
+    "rules-line-2": [
+      169.472,
+      1073.61,
+      720.055,
+      44.443
+    ],
+    "rules-line-3": [
+      172.829,
+      1131.53,
+      713.342,
+      45.521
+    ],
+    "rules-line-4": [
+      152.431,
+      1190.53,
+      754.138,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 699.916,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, whenever a card power lets you",
+      "baseline": 1108.3,
+      "width": 723.583,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for any number of",
+      "baseline": 1167.3,
+      "width": 715.547,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies, you may search for 1 additional Ally.",
+      "baseline": 1226.3,
+      "width": 756.364,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR7",
+  "id": "irwin-toys-ir7-gokus-reunion",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir7-gokus-reunion.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "360909437e22221034f8c0de1556b15c29df94512a75e86684c791d65044e628",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir7-gokus-reunion.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "52b218b0bc2f929dd4b99503064a1683583cd875fce23756d6a1a5687504b374",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d1d1f0ee0c2681f4757d5e482df635e60e39904bca1595ffe6550abe7be158e4",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir7-gokus-reunion.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

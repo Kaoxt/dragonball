@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      48.8437,
+      760.0,
+      60.3127
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      777.945,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.744,
+      1392.65,
+      78.811,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      106.973,
+      1072.53,
+      845.054,
+      45.913
+    ],
+    "rules-line-3": [
+      170.942,
+      1131.53,
+      717.115,
+      45.521
+    ],
+    "rules-line-4": [
+      218.718,
+      1190.53,
+      621.565,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 stages. Your opponent gains 1 anger.",
+      "baseline": 1108.3,
+      "width": 848.7779999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "This card stays in play to be used 1 more",
+      "baseline": 1167.3,
+      "width": 719.614,
+      "icon_inline": false
+    },
+    {
+      "text": "time this Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 623.77,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF16",
+  "id": "tuff-enuff-tf16-straining-double-strike-move",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf16-straining-double-strike-move.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "38ea31487b4dbd8f1d55927a7adb0c5ebf0dc5b8b7d7e19f45dbd826942d2d23",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf16-straining-double-strike-move.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9c3a48d4db2d531eaa3bdd7d4ac853518da57f040f355845388aa35a647e587e",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "4ebb3bf98bef41fcbbe854d5ec6585f93bd6d7d937cae1ab475f815155f35e5c",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf16-straining-double-strike-move.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      215.171,
+      44.5,
+      628.657,
+      69.0
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      785.63,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      845.43,
+      1392.65,
+      63.441,
+      33.708
+    ],
+    "rules-line-1": [
+      159.341,
+      1014.61,
+      740.318,
+      44.443
+    ],
+    "rules-line-2": [
+      142.988,
+      1072.53,
+      773.024,
+      45.521
+    ],
+    "rules-line-3": [
+      190.934,
+      1131.53,
+      677.131,
+      45.521
+    ],
+    "rules-line-4": [
+      191.449,
+      1190.53,
+      676.102,
+      45.913
+    ],
+    "rules-line-5": [
+      180.277,
+      1249.53,
+      698.446,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. POWER: Once per Combat,",
+      "baseline": 1049.3,
+      "width": 743.134,
+      "icon_inline": false
+    },
+    {
+      "text": "in place of an attack, you may draw 2 cards",
+      "baseline": 1108.3,
+      "width": 775.3269999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "if you have taken 10 or more life cards",
+      "baseline": 1167.3,
+      "width": 679.4340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage this Combat. You may have",
+      "baseline": 1226.3,
+      "width": 678.9440000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "only 1 copy of this Drill in play at a time.",
+      "baseline": 1285.3,
+      "width": 701.5330000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF8",
+  "id": "tuff-enuff-tf8-loser-with-style-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf8-loser-with-style-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "571792ab18a660c96631d52823a04e41a449f4f3febeffddbd6726f855446d71",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf8-loser-with-style-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6fe6d3de1221ea8331ebe62def193032a1ff9ee70d4542ba31291b881fe16645",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "85232fe8899da9b138f39a59ba8fa8fb9409a8dfee9f8d3f4e8507e489da6a2f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf8-loser-with-style-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

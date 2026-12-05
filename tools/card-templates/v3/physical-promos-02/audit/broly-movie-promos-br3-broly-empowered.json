@@ -1,0 +1,108 @@
+{
+  "bounds": {
+    "card-title": [
+      257.501,
+      44.5,
+      543.999,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      783.112,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.912,
+      1392.65,
+      68.476,
+      33.708
+    ],
+    "rules-line-1": [
+      284.635,
+      1013.53,
+      555.982,
+      45.521
+    ],
+    "rules-line-2": [
+      160.996,
+      1072.53,
+      737.009,
+      45.521
+    ],
+    "rules-line-3": [
+      168.419,
+      1131.53,
+      722.162,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "After use, put your Saiyan Style",
+      "baseline": 1049.3,
+      "width": 623.55675,
+      "icon_inline": true
+    },
+    {
+      "text": "attacks on the bottom of your Life Deck if",
+      "baseline": 1108.3,
+      "width": 739.165,
+      "icon_inline": false
+    },
+    {
+      "text": "they do not banish themselves after use.",
+      "baseline": 1167.3,
+      "width": 724.367,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "BR3",
+  "id": "broly-movie-promos-br3-broly-empowered",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/broly-movie-promos-br3-broly-empowered.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "0622f3fd099ea39169858f41b2d43dc8f3c596b74fa98c757503cbf7d7de23c1",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/broly-movie-promos-br3-broly-empowered.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f1eb4f3fdbe4ecc4006b2d40f90b978ea8b960e1879a7809548c793ae51833fb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7a03f0ea853ffe57a91ac4f16f918e354824561b00b045dc1d710c6e8f44c1e8",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "broly-movie-promos-br3-broly-empowered.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

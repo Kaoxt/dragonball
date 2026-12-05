@@ -2,7 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {catalog} from '../public/cards/catalog.js';
+import {beforePhysicalPromos02File} from './helpers/pre-physical-promos-02.js';
+const currentText = beforePhysicalPromos02File('public/cards/catalog.js').toString();
+const catalog = JSON.parse(currentText.slice(currentText.indexOf('['), currentText.lastIndexOf(']') + 1));
 import {beforeKidBuuLogoFile} from './helpers/pre-kid-buu-logo.js';
 import release from '../tools/card-corrections/v3-kid-buu-logo-size-20261205/release.json' with {type:'json'};
 

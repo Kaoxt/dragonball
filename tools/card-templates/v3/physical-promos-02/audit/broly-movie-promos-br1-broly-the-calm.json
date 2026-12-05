@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      303.529,
+      44.5,
+      451.941,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      786.981,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      846.781,
+      1392.65,
+      60.738,
+      33.708
+    ],
+    "rules-line-1": [
+      173.013,
+      1013.53,
+      779.226,
+      45.768
+    ],
+    "rules-line-2": [
+      140.77,
+      1072.53,
+      777.46,
+      45.521
+    ],
+    "rules-line-3": [
+      144.375,
+      1131.53,
+      770.251,
+      45.913
+    ],
+    "rules-line-4": [
+      128.925,
+      1190.53,
+      801.15,
+      45.521
+    ],
+    "rules-line-5": [
+      126.646,
+      1249.53,
+      805.707,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "At the start of your Rejuvenation Step, if the",
+      "baseline": 1049.3,
+      "width": 846.8007499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "top card of your discard pile is Saiyan Style,",
+      "baseline": 1108.3,
+      "width": 779.7370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "gain 2 anger. If Goku is in play, gain 3 anger",
+      "baseline": 1167.3,
+      "width": 772.1419999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "instead and shuffle the bottom 2 Saiyan Style",
+      "baseline": 1226.3,
+      "width": 803.943,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your discard pile into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 808.7940000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "BR1",
+  "id": "broly-movie-promos-br1-broly-the-calm",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/broly-movie-promos-br1-broly-the-calm.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "71def70e6fbc6daf794489c155bfeca17512a060da5b8fe50671bd5a3036bdfb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/broly-movie-promos-br1-broly-the-calm.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ac555490bf7b21027ea199128295812220ebe661358d05917386d27601eb0353",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "eaefe32d5fbbf8757672a108490c5b592c4b2d740f80d36ab503cfedd3d2061d",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "broly-movie-promos-br1-broly-the-calm.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

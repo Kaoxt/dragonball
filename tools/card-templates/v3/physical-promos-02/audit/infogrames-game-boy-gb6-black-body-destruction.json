@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      179.897,
+      44.5,
+      699.206,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      782.635,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.435,
+      1392.65,
+      69.43,
+      33.708
+    ],
+    "rules-line-1": [
+      207.379,
+      1013.53,
+      698.789,
+      45.913
+    ],
+    "rules-line-2": [
+      151.71,
+      1072.53,
+      755.58,
+      45.521
+    ],
+    "rules-line-3": [
+      151.024,
+      1131.53,
+      756.952,
+      40.572
+    ],
+    "rules-line-4": [
+      178.268,
+      1190.53,
+      702.464,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Or, stops a physical attack. If you declared",
+      "baseline": 1108.3,
+      "width": 759.1080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza, discard a random card from",
+      "baseline": 1167.3,
+      "width": 759.745,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 704.6690000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB6",
+  "id": "infogrames-game-boy-gb6-black-body-destruction",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb6-black-body-destruction.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c79cf1fab99ca0cd328fa332a3a3cadb8761ba30abe2504d7b49c66df8e097be",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb6-black-body-destruction.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "fc7c69e00d4d63578f974ea8aea080539dae1a3990d95fca0386012286d97d69",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "925078bf9491889d7f3f7f71e205fe6e11a67a58790f2c01998e7b43c89f3808",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb6-black-body-destruction.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

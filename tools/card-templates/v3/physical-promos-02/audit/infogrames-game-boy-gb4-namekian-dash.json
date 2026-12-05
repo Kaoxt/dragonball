@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      297.722,
+      50.2213,
+      463.556,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      781.681,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.481,
+      1392.65,
+      71.338,
+      33.708
+    ],
+    "rules-line-1": [
+      208.481,
+      1013.53,
+      696.584,
+      45.913
+    ],
+    "rules-line-2": [
+      171.717,
+      1072.53,
+      715.567,
+      45.521
+    ],
+    "rules-line-3": [
+      194.021,
+      1131.53,
+      670.957,
+      45.913
+    ],
+    "rules-line-4": [
+      219.011,
+      1190.53,
+      620.977,
+      45.521
+    ],
+    "rules-line-5": [
+      203.062,
+      1249.53,
+      652.876,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "If you declared a Tokui-Waza, raise your",
+      "baseline": 1108.3,
+      "width": 718.0949999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "MP to their highest stage, then shuffle",
+      "baseline": 1167.3,
+      "width": 674.289,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 4 cards of your discard pile",
+      "baseline": 1226.3,
+      "width": 622.9370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 655.914,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB4",
+  "id": "infogrames-game-boy-gb4-namekian-dash",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb4-namekian-dash.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "49c46d5a7706cdecbdf9ba57fd8a5974b4e8e8f586f267bc1fb40f7cf0d8866a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb4-namekian-dash.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e6b21997d9e5d264ae67f9551b323c4e807c1004633f139246846d5fef926341",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b90293dc845fbb314fdc2d6f9b1d586284fc059ae64f835e3259fa7722a32cab",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb4-namekian-dash.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

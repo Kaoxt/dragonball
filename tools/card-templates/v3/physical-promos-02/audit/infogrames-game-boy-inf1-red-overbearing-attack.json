@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      174.95,
+      44.5,
+      709.1,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      782.344,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.143,
+      1392.65,
+      70.013,
+      33.708
+    ],
+    "rules-line-1": [
+      207.379,
+      1013.53,
+      698.789,
+      45.913
+    ],
+    "rules-line-2": [
+      267.239,
+      1072.53,
+      524.522,
+      45.521
+    ],
+    "rules-line-3": [
+      260.024,
+      1131.53,
+      538.951,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If you declared a Tokui-Waza,",
+      "baseline": 1108.3,
+      "width": 528.318,
+      "icon_inline": false
+    },
+    {
+      "text": "gain 2 anger. Banish after use.",
+      "baseline": 1167.3,
+      "width": 542.038,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "INF1",
+  "id": "infogrames-game-boy-inf1-red-overbearing-attack",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-inf1-red-overbearing-attack.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3551d02c8da291d6192997d2959b94e461b2bb527d02960191cc7d3ca7336ff3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-inf1-red-overbearing-attack.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a4debec4885b465b62b2a21ff361b6b43708b6d09a80b874000cb94efc33cebc",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "489f1da6de8f9be703ddb97a74e4c2bb44d301972413ab34c907e7f8b1b008e7",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-inf1-red-overbearing-attack.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

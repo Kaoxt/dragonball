@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      304.992,
+      50.2213,
+      449.016,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      782.635,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.435,
+      1392.65,
+      69.43,
+      33.708
+    ],
+    "rules-line-1": [
+      217.982,
+      1013.53,
+      623.035,
+      45.521
+    ],
+    "rules-line-2": [
+      317.555,
+      1072.53,
+      478.436,
+      45.521
+    ],
+    "rules-line-3": [
+      226.631,
+      1132.85,
+      605.738,
+      44.5954
+    ],
+    "rules-line-4": [
+      198.064,
+      1190.53,
+      662.872,
+      36.309
+    ]
+  },
+  "rules": [
+    {
+      "text": "Play as your first attack in Combat.",
+      "baseline": 1049.3,
+      "width": 626.71,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: 3",
+      "baseline": 1108.3,
+      "width": 534.5501555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "stages +1 stage for each stage the",
+      "baseline": 1167.3,
+      "width": 608.2370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attacker is above 0. Banish after use.",
+      "baseline": 1226.3,
+      "width": 665.567,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB8",
+  "id": "infogrames-game-boy-gb8-warriors-clash",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb8-warriors-clash.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "0b22802b2093347688c79999ef4d826949e9de290c305358bd8c2de9ba4d1abd",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb8-warriors-clash.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "cbb65d943221cc65b1a69fb5fe98755ce6f1323ac895f07d247182f5ad2da197",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "15fa3d0e410f871dffb6fce41658eb06db8881072577a607519ed2e136c8f977",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb8-warriors-clash.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      254.661,
+      50.2213,
+      549.677,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      790.188,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      849.988,
+      1392.65,
+      54.325,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      191.743,
+      1073.61,
+      675.514,
+      44.835
+    ],
+    "rules-line-3": [
+      238.219,
+      1131.53,
+      582.561,
+      45.521
+    ],
+    "rules-line-4": [
+      236.799,
+      1190.53,
+      585.403,
+      45.913
+    ],
+    "rules-line-5": [
+      212.886,
+      1249.53,
+      633.227,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. If you declared",
+      "baseline": 1108.3,
+      "width": 679.5320000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza and your opponent",
+      "baseline": 1167.3,
+      "width": 584.6190000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "has a Battleground or Location in",
+      "baseline": 1226.3,
+      "width": 588.931,
+      "icon_inline": false
+    },
+    {
+      "text": "play, this attack cannot be stopped.",
+      "baseline": 1285.3,
+      "width": 636.8040000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF1",
+  "id": "tuff-enuff-tf1-black-smackdown",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf1-black-smackdown.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "344eb92f096551533b4778d49c4c4e1936e815b9d933c198ab850da42602a41b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf1-black-smackdown.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c610833094ec6e050278a4262fde9d3de3bf38610beec00844660c2052daca33",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "a2ad406a5f01e8f0878d2e0432113aa01905cd3b970eca073925bd422d360455",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf1-black-smackdown.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

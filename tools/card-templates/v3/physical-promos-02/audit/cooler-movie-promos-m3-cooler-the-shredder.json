@@ -1,0 +1,108 @@
+{
+  "bounds": {
+    "card-title": [
+      221.796,
+      50.2213,
+      615.408,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      791.937,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      851.737,
+      1392.65,
+      50.827,
+      33.708
+    ],
+    "rules-line-1": [
+      212.902,
+      1013.53,
+      699.965,
+      45.913
+    ],
+    "rules-line-2": [
+      142.608,
+      1072.53,
+      773.785,
+      45.913
+    ],
+    "rules-line-3": [
+      113.809,
+      1132.85,
+      831.383,
+      44.5954
+    ]
+  },
+  "rules": [
+    {
+      "text": "Your physical attacks deal +4 stages of",
+      "baseline": 1049.3,
+      "width": 767.7637499999998,
+      "icon_inline": true
+    },
+    {
+      "text": "damage. If you declared a Blue Tokui-Waza,",
+      "baseline": 1108.3,
+      "width": 776.944,
+      "icon_inline": false
+    },
+    {
+      "text": "your energy attacks deal +3 stages of damage.",
+      "baseline": 1167.3,
+      "width": 833.588,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "M3",
+  "id": "cooler-movie-promos-m3-cooler-the-shredder",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cooler-movie-promos-m3-cooler-the-shredder.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "dadf9666f221ac3ea903033f8fc992b5b4f649c06127d4ac63dce5394d21c607",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cooler-movie-promos-m3-cooler-the-shredder.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ceb570cd674bb16c0c6c41431e6a1ba25712619f87926d4fb31b7867e7fc4d75",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "cb4b9e650230e0e9e6324fe24b8c675056ef9cb6387a659c68d42529d078217c",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cooler-movie-promos-m3-cooler-the-shredder.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "coolers-revenge"
+}

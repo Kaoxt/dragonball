@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      298.539,
+      44.5,
+      461.921,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      182.265,
+      1380.01,
+      58.9709,
+      58.9709
+    ],
+    "footer-rarity": [
+      783.404,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      843.204,
+      1392.65,
+      67.893,
+      33.708
+    ],
+    "rules-line-1": [
+      180.889,
+      1014.46,
+      697.221,
+      44.982
+    ],
+    "rules-line-2": [
+      167.135,
+      1072.53,
+      724.73,
+      45.521
+    ],
+    "rules-line-3": [
+      183.56,
+      1131.53,
+      691.88,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Set your opponent's anger to 0.",
+      "baseline": 1049.3,
+      "width": 700.8960000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you declared a Tokui-Waza, lower your",
+      "baseline": 1108.3,
+      "width": 727.2579999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's MP 1 level. Banish after use.",
+      "baseline": 1167.3,
+      "width": 694.9670000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "GB2",
+  "id": "infogrames-game-boy-gb2-blue-happiness",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/infogrames-game-boy-gb2-blue-happiness.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c0b10881b4195bb20393c42015053fe90b27962365049ab5a4c7bc81c3555941",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/infogrames-game-boy-gb2-blue-happiness.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "87802c0f71263a08036d09dc328ab690efb9de15fe1aa0ebcf9f2140a938dc7b",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "ab7397b8614715cfd0d3584246eaf01987d4b2a14e150f98da5fcba8f06d95fb",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "infogrames-game-boy-gb2-blue-happiness.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "game-boy-infogrames"
+}

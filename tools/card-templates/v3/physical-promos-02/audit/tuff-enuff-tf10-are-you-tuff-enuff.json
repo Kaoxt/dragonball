@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      205.019,
+      50.2213,
+      648.961,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      777.918,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.718,
+      1392.65,
+      78.864,
+      33.708
+    ],
+    "rules-line-1": [
+      139.974,
+      1014.46,
+      779.051,
+      44.59
+    ],
+    "rules-line-2": [
+      136.29,
+      1072.53,
+      786.421,
+      45.521
+    ],
+    "rules-line-3": [
+      108.468,
+      1131.53,
+      842.065,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. ENDURANCE 100. You cannot",
+      "baseline": 1049.3,
+      "width": 781.1580000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "win by Most Powerful Personality Victory for",
+      "baseline": 1108.3,
+      "width": 787.5769999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "the rest of the game. All players gain 100 anger.",
+      "baseline": 1167.3,
+      "width": 844.2699999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF10",
+  "id": "tuff-enuff-tf10-are-you-tuff-enuff",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf10-are-you-tuff-enuff.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "98dfcccab5abbf79890504d9194caf21ad0cf4f15624e491238c18b8d1f69199",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf10-are-you-tuff-enuff.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6cd9e9d5f128a70e7fa7228fe7619302b11213dd7639af571c212e5239485f31",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "771c1c083caf969a0d7bc038e57d6d1edb961799a3fcc2667a3f0087450ea4cb",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf10-are-you-tuff-enuff.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

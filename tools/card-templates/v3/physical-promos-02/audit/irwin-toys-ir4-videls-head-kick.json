@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      267.825,
+      50.2213,
+      523.35,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      787.856,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      847.656,
+      1392.65,
+      58.989,
+      33.708
+    ],
+    "rules-line-1": [
+      208.555,
+      1013.53,
+      696.437,
+      45.913
+    ],
+    "rules-line-2": [
+      226.352,
+      1072.53,
+      606.297,
+      45.913
+    ],
+    "rules-line-3": [
+      254.291,
+      1131.53,
+      550.417,
+      45.913
+    ],
+    "rules-line-4": [
+      224.843,
+      1190.53,
+      609.315,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If your opponent's MP has a higher",
+      "baseline": 1108.3,
+      "width": 608.825,
+      "icon_inline": false
+    },
+    {
+      "text": "power rating than your MP, this",
+      "baseline": 1167.3,
+      "width": 553.2590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack deals AT +6 stages instead.",
+      "baseline": 1226.3,
+      "width": 612.01,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR4",
+  "id": "irwin-toys-ir4-videls-head-kick",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir4-videls-head-kick.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ebee58077e6814e3c90e976a33c677a43eab79317afec1a8787bf01e8cb7535b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir4-videls-head-kick.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2e45a38576f4d70354051f11d4ab1b3f47e592ea9fe88249d3adbd00268a71f0",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f8ae27e75956824df02486acd9bc079c087650116edea418f67ca95859550db0",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir4-videls-head-kick.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

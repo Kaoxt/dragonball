@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      223.345,
+      44.5,
+      612.31,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.606,
+      1376.34,
+      78.2876,
+      66.3252
+    ],
+    "footer-rarity": [
+      777.945,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.744,
+      1392.65,
+      78.811,
+      33.708
+    ],
+    "rules-line-1": [
+      194.075,
+      1013.53,
+      670.851,
+      45.521
+    ],
+    "rules-line-2": [
+      123.339,
+      1073.85,
+      812.322,
+      44.5954
+    ],
+    "rules-line-3": [
+      148.99,
+      1131.53,
+      761.019,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Stops a physical or",
+      "baseline": 1049.3,
+      "width": 672.3989473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. If your opponent has 3 or more",
+      "baseline": 1108.3,
+      "width": 815.164,
+      "icon_inline": false
+    },
+    {
+      "text": "anger, they discard a card from their hand.",
+      "baseline": 1167.3,
+      "width": 763.7140000000002,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "TF18",
+  "id": "tuff-enuff-tf18-black-energy-stance",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/tuff-enuff-tf18-black-energy-stance.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8031794ab80c07a8c1f1e741e1993adc8031f1cd61a6aee23559da77018e7b1f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/tuff-enuff-tf18-black-energy-stance.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c52c2adc55488503a0e0d3043ddd964ae1e22ea6c2c57f6c87830be2b56ae7b0",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3f287661d4b6d172ec9ea1772bb611fa2523a41446c2a9e1825c35638ff8f822",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "tuff-enuff-tf18-black-energy-stance.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "bcae91ad04ee75317dc3119ec0d142fcb066cb79d233c3d4071a13b4f7a53e74.png"
+  ],
+  "approved_emblem": "tuff-enuff"
+}

@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      256.382,
+      44.5,
+      546.236,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      792.016,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      851.816,
+      1392.65,
+      50.668,
+      33.708
+    ],
+    "rules-line-1": [
+      234.021,
+      1013.53,
+      658.658,
+      45.913
+    ],
+    "rules-line-2": [
+      193.826,
+      1072.53,
+      671.349,
+      45.913
+    ],
+    "rules-line-3": [
+      175.622,
+      1132.61,
+      707.756,
+      44.443
+    ],
+    "rules-line-4": [
+      120.83,
+      1190.53,
+      817.34,
+      45.913
+    ],
+    "rules-line-5": [
+      170.061,
+      1250.85,
+      718.879,
+      44.5954
+    ]
+  },
+  "rules": [
+    {
+      "text": "Prevent all life card damage from the",
+      "baseline": 1049.3,
+      "width": 727.68175,
+      "icon_inline": true
+    },
+    {
+      "text": "first energy attack performed against",
+      "baseline": 1108.3,
+      "width": 673.162,
+      "icon_inline": false
+    },
+    {
+      "text": "you each Combat. If you declared a Blue",
+      "baseline": 1167.3,
+      "width": 709.7160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, your opponent cannot gain anger",
+      "baseline": 1226.3,
+      "width": 818.8879999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from cards that perform energy attacks.",
+      "baseline": 1285.3,
+      "width": 721.329,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "M2",
+  "id": "cooler-movie-promos-m2-cooler-the-mighty",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cooler-movie-promos-m2-cooler-the-mighty.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d7bfcc02a2a2302e1b9c594f948d49d8b293ac712904298a2e3b30d129247ec0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cooler-movie-promos-m2-cooler-the-mighty.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9c70b841c059fcd2f87c9f3b2fa5fdf3bd2976e9ce7013f5d48e2e39b97f17ac",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7e8d92de8fccb61318910c984143f17107ff514a6520e9e8a2009a03c0674bea",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cooler-movie-promos-m2-cooler-the-mighty.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "coolers-revenge"
+}

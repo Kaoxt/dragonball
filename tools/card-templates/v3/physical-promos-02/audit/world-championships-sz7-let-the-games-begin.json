@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      215.688,
+      44.5,
+      627.625,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      169.586,
+      1372.03,
+      84.3288,
+      74.8993
+    ],
+    "footer-rarity": [
+      786.001,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      845.8,
+      1392.65,
+      62.699,
+      33.708
+    ],
+    "rules-line-1": [
+      122.937,
+      1013.53,
+      813.126,
+      45.913
+    ],
+    "rules-line-2": [
+      101.167,
+      1072.53,
+      856.667,
+      45.521
+    ],
+    "rules-line-3": [
+      140.048,
+      1131.53,
+      778.904,
+      45.913
+    ],
+    "rules-line-4": [
+      118.229,
+      1191.61,
+      822.542,
+      44.443
+    ],
+    "rules-line-5": [
+      110.991,
+      1249.53,
+      837.018,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Use when entering Combat while your",
+      "baseline": 1049.3,
+      "width": 815.605,
+      "icon_inline": false
+    },
+    {
+      "text": "MP is at level 1. You cannot win by Most Powerful",
+      "baseline": 1108.3,
+      "width": 860.342,
+      "icon_inline": false
+    },
+    {
+      "text": "Personality Victory for the rest of the game.",
+      "baseline": 1167.3,
+      "width": 782.579,
+      "icon_inline": false
+    },
+    {
+      "text": "Advance your MP to level 2. Shuffle the bottom",
+      "baseline": 1226.3,
+      "width": 824.866,
+      "icon_inline": false
+    },
+    {
+      "text": "5 cards of your discard pile into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 840.105,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "SZ7",
+  "id": "world-championships-sz7-let-the-games-begin",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/world-championships-sz7-let-the-games-begin.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "fc8899cf1366516c36cf3f5d596188964c4468b9c1e495701c2d62bd75166118",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/world-championships-sz7-let-the-games-begin.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6bf029f88a133e54edba117aff88fab1d72b7a14edf7d52755ba6363f7634168",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6ab578995b685d756a8a1326245ec5979d4cf125b4e634272073643f87c05c26",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "world-championships-sz7-let-the-games-begin.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "world-championships-2003"
+}
