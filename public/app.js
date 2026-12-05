@@ -5,7 +5,9 @@ import { cardPlayPlan } from './card-play.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261128-center-reveal';
 import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261127-play-routing';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
+import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 const $ = id => document.getElementById(id);
+const battleLog = setupBattleLog();
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
@@ -26,6 +28,7 @@ function disconnect() {
   connected = false;
 }
 function returnToLobby() {
+  battleLog.close();
   resumeAttempt++; intentional = true; disconnect(); clearArenaSession();
   room = ''; game = practiceGame = null; selected = openPile = null;
   history.replaceState(null, '', location.pathname + location.search);
