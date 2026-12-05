@@ -2,7 +2,8 @@ import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck } from './practice-deck.js?v=20261127-catalog';
 import { cardPlayPlan } from './card-play.js';
-import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-pocket-effects';
+import { catalog } from './cards/catalog.js';
+import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-play-areas';
 import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261205-deck-shuffle';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
@@ -127,6 +128,10 @@ function practice() {
   act(practiceGame, 0, { type: 'load', deck: demo() }); act(practiceGame, 1, { type: 'load', deck: practiceDeck(true) }); act(practiceGame, 0, { type: 'start' });
   game = view(practiceGame, seat); selected = null; status('Solo practice · both seats'); render();
 }
+// Arena snapshots retain the catalog ID even when they omit the printed type.
+const landscapeCardIds = new Set(catalog
+  .filter(card => card.type === 'Battleground' || card.type === 'Location')
+  .map(card => card.id));
 const labels = { deck: 'Life Deck', hand: 'Hand', combat: 'Combat cards', noncombat: 'Setups', drills: 'Drills', allies: 'Allies', dragonballs: 'Dragon Balls', location: 'Battleground / Location', discard: 'Discard', removed: 'Banished', senseiDeck: 'Sensei Deck', mp: 'Main Personality', mastery: 'Mastery', sensei: 'Sensei' };
 function startDrawTest() {
   if (!practiceGame || practiceGame.status !== 'setup') return;
@@ -139,10 +144,14 @@ function startDrawTest() {
   $('hand').scrollIntoView({ behavior: 'smooth', block: 'center' });
   toast('Three cards drawn. Use Draw 1 or Draw 3 to draw more, or tap a card and choose Play. Drag into the Play here square to play it.');
 }
-function cardHTML(c, owner, zone) {
+function cardHTML(c, owner, zone, onMat = false) {
   c = {...c, image: cardImage(c)};
   const mine = owner === seat, key = `${owner}:${zone}:${c.uid}`, hidden = c.faceDown && !mine;
-  return `<button class="card ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}" ${mine ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name)}">${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
+  const landscape = (onMat && zone === 'location') ||
+    ((onMat || zone === 'hand') && !hidden && landscapeCardIds.has(c.id));
+  const orientation = landscape ? ` data-orientation="${onMat ? 'landscape' : 'sideways'}"` : '';
+  const position = onMat && c.position ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
+  return `<button class="card ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name)}">${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
 }
 function zoneHTML(p, owner, zone) {
   const data = p.zones[zone], hidden = !Array.isArray(data), count = hidden ? data.count : data.length;
@@ -175,29 +184,100 @@ function renderPile() {
   if(zone==='mp') { $('pile-cards').innerHTML=cards.map((c,i)=>`<div class="mp-stack-card ${i+1===player.level?'active-level':''}"><strong>Level ${i+1}${i+1===player.level?' · Current':''}</strong><button class="card has-image" data-mp-preview="${owner}:${i}" aria-label="View ${esc(c.name)}, level ${i+1}">${c.image?`<img src="${esc(c.image)}" alt="${esc(c.name)}">`:esc(c.name)}</button></div>`).join('');return; }
   $('pile-cards').innerHTML = [...cards].reverse().map(c => cardHTML(c, owner, zone).replace('data-movable="true"', '')).join('') || '<p class="empty">This pile is empty.</p>';
 }
-const playZones=['combat','noncombat','drills','allies','dragonballs','location'];
-function tableHTML(p,owner){
-  const fixed=z=>z==='mp'?p.personalities[p.level-1]:p[z];
-  let n=0;
-  const placed=(c,z)=>{const q=c.position||{x:(n%6)/6,y:Math.min(.9,Math.floor(n/6)*.22)};n++;return cardHTML(c,owner,z).replace('<button ',`<button data-x="${q.x}" data-y="${q.y}" `);};
-  const slot=z=>`<div class="zone starting-slot" data-zone="${z}" data-owner="${owner}"><div class="zone-label">${z==='mp'?`Main Personality · L${p.level}`:labels[z]}</div>${fixed(z)&&!fixed(z).position?cardHTML(fixed(z),owner,z):'<span class="empty pile-cover">'+(fixed(z)?'Drop here to return':'No card')+'</span>'}</div>`;
-  return `<div class="arena-mat"><div class="free-table" data-table="${owner}" data-owner="${owner}" data-zone="combat">${['mp','mastery'].map(z=>fixed(z)?.position?placed(fixed(z),z):'').join('')}${playZones.map(z=>`<div class="free-zone" data-zone="${z}" data-owner="${owner}">${p.zones[z].map(c=>placed(c,z)).join('')}</div>`).join('')}</div><div class="arena-dock">${['removed','discard','deck'].map(z=>zoneHTML(p,owner,z)).join('')}${['mp','mastery'].map(slot).join('')}${zoneHTML(p,owner,'senseiDeck')}</div></div>`;
+const playZones=['allies','dragonballs','location','noncombat','drills','combat'];
+
+function tableHTML(player, owner) {
+  const fixed = zone => zone === 'mp' ? player.personalities[player.level - 1] : player[zone];
+  const startingSlot = zone => {
+    const card = fixed(zone);
+    const label = zone === 'mp' ? `Main Personality · L${player.level}` : labels[zone];
+    const content = card && !card.position ? cardHTML(card, owner, zone)
+      : `<span class="empty pile-cover">${card ? 'Drop here to return' : 'No card'}</span>`;
+    return `<div class="zone starting-slot" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${label}</div>${content}</div>`;
+  };
+  const played = playZones.map(zone => {
+    const cards = player.zones[zone].map(card => cardHTML(card, owner, zone, true)).join('');
+    return `<div class="free-zone" data-zone="${zone}" data-owner="${owner}" role="group" aria-label="${labels[zone]}">${cards}</div>`;
+  }).join('');
+  const moved = ['mp', 'mastery'].filter(zone => fixed(zone)?.position)
+    .map(zone => cardHTML(fixed(zone), owner, zone, true)).join('');
+  return `<div class="arena-mat"><div class="free-table" data-table="${owner}" data-owner="${owner}" data-zone="combat">${played}${moved}</div><div class="arena-dock">${['removed','discard','deck'].map(zone => zoneHTML(player, owner, zone)).join('')}${['mp','mastery'].map(startingSlot).join('')}${zoneHTML(player, owner, 'senseiDeck')}</div></div>`;
 }
-function layoutPlayedCards(){
- document.querySelectorAll('.free-table').forEach(table=>{
-  const cards=[...table.querySelectorAll('[data-card]')];
-  const cardWidth=Math.min(70,table.parentElement.querySelector('.arena-dock .pile-cover')?.getBoundingClientRect().width || 70), cardHeight=cardWidth*1.4, rowHeight=cardHeight+16;
-  const columns=Math.max(1,Math.floor(table.clientWidth/(cardHeight+12)));
-  const rows=Math.max(1,Math.ceil(cards.length/columns)), used=new Set(), cell=table.clientWidth/columns;
-  table.style.height=rows*rowHeight+'px';
-  table.dataset.cardWidth=cardWidth;table.dataset.cardHeight=cardHeight;
-  cards.forEach((card,index)=>{
-   const parts=card.dataset.card.split(':'),p=game.players[+parts[0]],source=parts[1]==='mp'?p.personalities[p.level-1]:['mastery','sensei'].includes(parts[1])?p[parts[1]]:p.zones[parts[1]].find(c=>c.uid===parts[2]);
-   let slot=source?.position?Math.round(source.position.x*(columns-1))+Math.round(source.position.y*(rows-1))*columns:index;
-   while(used.has(slot))slot=(slot+1)%(rows*columns);
-   used.add(slot);card.style.width=cardWidth+'px';card.style.height=cardHeight+'px';card.style.left=(slot%columns*cell+(cell-cardWidth)/2)+'px';card.style.top=(Math.floor(slot/columns)*rowHeight+8)+'px';
-  });
- });
+
+function layoutPlayedCards() {
+  for (const table of document.querySelectorAll('.free-table')) {
+    const width = table.clientWidth;
+    if (!width) continue;
+    const dockCard = table.parentElement.querySelector('.arena-dock .pile-cover');
+    const short = Math.min(70, dockCard?.getBoundingClientRect().width || 70, width / 1.4);
+    const long = short * 1.4;
+    const rowHeight = long + 16;
+    const byZone = new Map();
+    for (const card of table.querySelectorAll('[data-card]')) {
+      const from = card.dataset.card.split(':')[1];
+      const zone = ['mp', 'mastery', 'sensei'].includes(from) ? 'combat' : from;
+      if (!byZone.has(zone)) byZone.set(zone, []);
+      byZone.get(zone).push(card);
+    }
+
+    // Unmarked regions keep their left-to-right order even when a neighbor is empty.
+    // On a phone the terrain gets its own row, leaving room for the four portrait groups.
+    const bands = width >= 480 ? [['allies','dragonballs','location'], ['noncombat','drills']]
+      : [['allies','dragonballs'], ['noncombat','drills'], ['location']];
+    // Reserve earlier rows so playing an Ally later cannot move a lone Drill up or down.
+    const lastOccupied = bands.findLastIndex(band => band.some(zone => byZone.has(zone)));
+    const visibleBands = bands.slice(0, lastOccupied + 1);
+    if (byZone.has('combat')) visibleBands.push(['combat']);
+    const areas = [];
+    let top = 0;
+    for (const band of visibleBands) {
+      const areaWidth = width / band.length;
+      const columns = Math.max(1, Math.floor(areaWidth / (long + 8)));
+      let bandRows = 1;
+      band.forEach((zone, index) => {
+        const cards = byZone.get(zone);
+        if (!cards) return;
+        const rows = Math.ceil(cards.length / columns);
+        areas.push({cards, left: index * areaWidth, top, columns, rows, cellWidth: areaWidth / columns});
+        bandRows = Math.max(bandRows, rows);
+      });
+      top += bandRows * rowHeight;
+    }
+
+    const height = Math.max(rowHeight, top);
+    table.style.height = `${height}px`;
+    table.dataset.cardWidth = short;
+    table.dataset.cardHeight = long;
+    for (const area of areas) placeInArea(area, {width, height, short, long, rowHeight});
+  }
+}
+
+function placeInArea(area, board) {
+  const {cards, left, top, columns, rows, cellWidth} = area;
+  const {width, height, short, long, rowHeight} = board;
+  const used = new Set();
+  const clamp = (index, count) => Math.max(0, Math.min(index, count - 1));
+  // Honor explicit drags first. A saved position can only claim a cell in its own area.
+  const ordered = [...cards].sort((a, b) => Number(b.dataset.x != null) - Number(a.dataset.x != null));
+  let next = 0;
+  for (const card of ordered) {
+    const landscape = card.dataset.orientation === 'landscape';
+    const w = landscape ? long : short, h = landscape ? short : long;
+    let slot = next;
+    if (card.dataset.x != null) {
+      const x = Number(card.dataset.x) * (width - w) + w / 2;
+      const y = Number(card.dataset.y) * (height - h) + h / 2;
+      slot = clamp(Math.floor((x - left) / cellWidth), columns)
+        + clamp(Math.floor((y - top) / rowHeight), rows) * columns;
+    }
+    while (used.has(slot)) slot = (slot + 1) % (rows * columns);
+    used.add(slot);
+    while (used.has(next)) next++;
+    card.style.width = `${w}px`;
+    card.style.height = `${h}px`;
+    card.style.left = `${left + (slot % columns + .5) * cellWidth - w / 2}px`;
+    card.style.top = `${top + (Math.floor(slot / columns) + .5) * rowHeight - h / 2}px`;
+  }
 }
 window.addEventListener('resize',()=>{if(game)layoutPlayedCards();});
 function counterHTML(p, owner, name, title) { return `<div class="counter"><span>${title}</span><strong>${p[name]}</strong>${owner === seat && ['setup','playing'].includes(game.status) ? `<button data-counter="${name}" data-delta="-1" aria-label="Decrease ${title}">−</button><button data-counter="${name}" data-delta="1" aria-label="Increase ${title}">+</button>` : ''}</div>`; }
@@ -348,7 +428,7 @@ document.addEventListener('pointermove',e=>{
    const scroll=()=>{if(dragging!==d)return;if(d.y<65)window.scrollBy(0,-9);else if(d.y>innerHeight-65)window.scrollBy(0,9);requestAnimationFrame(scroll);};requestAnimationFrame(scroll);
   }
  }
- d.y=e.clientY;e.preventDefault();d.ghost.style.left=(e.clientX-35)+'px';d.ghost.style.top=(e.clientY-45)+'px';
+ d.y=e.clientY;e.preventDefault();d.ghost.style.left=e.clientX+'px';d.ghost.style.top=e.clientY+'px';
  if(d.play)$('arena-play-target').classList.toggle('is-ready',insidePlayTarget(d,e.clientX,e.clientY));
 },{passive:false});
 document.addEventListener('pointerup',e=>{
@@ -360,9 +440,23 @@ document.addEventListener('pointerup',e=>{
  const target=document.elementFromPoint(e.clientX,e.clientY),table=target?.closest('[data-table]'),z=target?.closest('[data-zone]');
  if(!z||+z.dataset.owner!==seat)return;
  const fixed=['mp','mastery','sensei'].includes(from);
- if(table){const r=table.getBoundingClientRect(),width=Number(table.dataset.cardWidth)||80,height=Number(table.dataset.cardHeight)||114,position={x:Math.max(0,Math.min(1,(e.clientX-r.left-width/2)/Math.max(1,r.width-width))),y:Math.max(0,Math.min(1,(e.clientY-r.top-height/2)/Math.max(1,r.height-height)))};
- if(fixed||playZones.includes(from))send({type:'position',from,uid,position});
- else send({type:'move',from,uid,to:'combat',position});
+ if (table) {
+   const rect = table.getBoundingClientRect();
+   const width = d.card.offsetWidth || Number(table.dataset.cardWidth);
+   const height = d.card.offsetHeight || Number(table.dataset.cardHeight);
+   const position = {
+     x: Math.max(0, Math.min(1, (e.clientX - rect.left - width / 2) / Math.max(1, rect.width - width))),
+     y: Math.max(0, Math.min(1, (e.clientY - rect.top - height / 2) / Math.max(1, rect.height - height)))
+   };
+   if (fixed || playZones.includes(from)) {
+     send({type:'position', from, uid, position});
+   } else {
+     const player = game.players[seat];
+     const source = from === 'deck' ? player.searchCards : player.zones[from];
+     const planned = cardPlayPlan(source?.find(card => card.uid === uid))?.to;
+     const to = playZones.includes(planned) ? planned : 'combat';
+     send({type:'move', from, uid, to, ...(to === 'combat' ? {position} : {})});
+   }
  }else if(fixed){if(z.dataset.zone===from)send({type:'position',from,uid,position:null});}
  else if(!['mp','mastery','sensei'].includes(z.dataset.zone)&&z.dataset.zone!==from)send({type:'move',from,uid,to:z.dataset.zone});
 });
