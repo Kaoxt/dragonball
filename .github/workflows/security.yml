@@ -19,9 +19,7 @@ permissions:
 
 concurrency:
   group: security-${{ github.event_name }}-${{ github.ref }}
-  # Finish main's audit so its small verified manifest can serve the next push.
-  # GitHub keeps only the newest pending run; older source cannot be published.
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+  cancel-in-progress: true
 
 jobs:
   checks:
@@ -35,10 +33,13 @@ jobs:
           sparse-checkout: |
             .github
             tools/deployment
+            tests
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+      - name: Check release selection and packaging before downloading artwork
+        run: node --test tests/site-release.test.mjs
       - name: Identify unchanged artwork audit inputs
         id: audit-key
         run: node tools/deployment/site-release.mjs key
@@ -89,7 +90,10 @@ jobs:
         run: npm test
       - name: Run all application tests
         if: steps.plan.outputs.mode == 'site'
-        run: npm run test:site -- "$RUNNER_TEMP/verified-card-audit/audit.json"
+        run: node tools/deployment/site-release.mjs test "$RUNNER_TEMP/verified-card-audit/audit.json"
+      - name: Check every card page and shared viewer after a full audit
+        if: steps.plan.outputs.mode == 'full'
+        run: node --test tests/site-pages.test.mjs
       - run: npm run check
       - name: Prepare the small production package
         shell: bash

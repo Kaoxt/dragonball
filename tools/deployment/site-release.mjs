@@ -138,7 +138,7 @@ async function main() {
   } else if (command === 'test') {
     const pkg = JSON.parse(await readFile(resolve(root, 'package.json'), 'utf8'));
     const artwork = JSON.parse(await readFile(resolve(root, 'tools/deployment/artwork-tests.json'), 'utf8'));
-    const tests = siteTests(pkg.scripts.test, artwork);
+    const tests = ['tests/site-pages.test.mjs', ...siteTests(pkg.scripts.test, artwork)];
     console.log(`Running all ${tests.length} application test files; unchanged artwork uses its verified audit.`);
     const audit = path ? JSON.parse(await readFile(path, 'utf8')) : undefined;
     await withVerifiedImages(root, audit, () => execFileSync(process.execPath, ['--test', ...tests], { cwd: root, stdio: 'inherit' }));

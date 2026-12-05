@@ -134,11 +134,11 @@ test('application checks include new tests by default and reject unreviewed test
   }
 });
 
-test('the checked-in registry retains every application suite and registers these release checks', async () => {
+test('the checked-in registry retains every application suite', async () => {
   const pkg = JSON.parse(await readFile(new URL('../package.json', import.meta.url)));
   const artwork = JSON.parse(await readFile(new URL('../tools/deployment/artwork-tests.json', import.meta.url)));
   const selected = siteTests(pkg.scripts.test, artwork);
-  for (const path of ['tests/site-release.test.mjs', 'tests/game.test.js', 'tests/community.test.js', 'tests/card-browser.test.js', 'tests/deck-builder.test.js', 'tests/deployment-assets.test.mjs']) {
+  for (const path of ['tests/game.test.js', 'tests/community.test.js', 'tests/card-browser.test.js', 'tests/deck-builder.test.js', 'tests/deployment-assets.test.mjs']) {
     assert.ok(selected.includes(path), path);
   }
 });

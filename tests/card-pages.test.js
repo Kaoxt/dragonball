@@ -45,27 +45,6 @@ test('every catalog card has a unique share link that resolves across sets and p
   assert.equal(cardFromPath('/cards/frieza-saga/%zz', catalog), null);
 });
 
-test('the current page template serves every published card and set with matching sharing metadata', async () => {
-  const attribute = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-  for (const card of catalog) {
-    const url = 'https://dragonballocg.com' + cardPath(card);
-    const response = await cardPage(new Request(url), assets);
-    const body = await response.text();
-    assert.equal(response.status, 200, card.id);
-    assert.ok(body.includes(`rel="canonical" href="${attribute(url)}"`), card.id);
-    assert.ok(body.includes(`property="og:image" content="${attribute(new URL(card.image, url).href)}"`), card.id);
-    assert.ok(body.includes(`property="og:image:alt" content="${attribute(card.name)}"`), card.id);
-    assert.ok(body.includes('id="card-grid"'), card.id);
-  }
-  for (const set of catalogSets(catalog)) {
-    const response = await cardPage(new Request('https://dragonballocg.com' + set.path), assets);
-    const body = await response.text();
-    assert.equal(response.status, 200, set.name);
-    assert.ok(body.includes(attribute(set.name)), set.name);
-    assert.ok(body.includes('property="og:image"'), set.name);
-  }
-});
-
 test('fresh card URLs serve the database with card-specific sharing metadata', async () => {
   for (const path of ['/cards/frieza-saga/011', '/cards/saiyan-saga/p1', '/cards/trunks-saga/003']) {
     const response = await cardPage(new Request('https://dragonballocg.com'+path), assets);
