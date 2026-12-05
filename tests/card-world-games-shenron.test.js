@@ -5,6 +5,7 @@ import {createHash} from 'node:crypto';
 import {catalog} from './helpers/personality-centering-history.js';
 import {catalog as beforeCatalog,shenronRelease,beforeWorldGamesShenronFile} from './helpers/world-games-shenron-history.js';
 import {beforeSaiyanStrokeHash} from './helpers/saiyan-stroke-history.js';
+import {beforeHiTechFile} from './helpers/world-games-hi-tech-history.js';
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const json=cards=>'export const catalog = '+JSON.stringify(cards,null,2)+';\n';
 
@@ -31,7 +32,7 @@ test('every current World Games Dragon Ball uses the approved artwork and only i
 
 test('both lossless exports preserve opaque UI and the historical export chain',()=>{
  for(const row of shenronRelease.cards)for(const e of row.exports){
-  const bytes=fs.readFileSync(e.path);
+  const bytes=beforeHiTechFile(e.path);
   assert.equal(hash(bytes),e.after_sha256);
   assert.equal(beforeSaiyanStrokeHash(e.path),e.before_sha256);
   assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');

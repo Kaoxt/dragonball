@@ -1117,11 +1117,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-075-earth-dragon-ball-3.webp?v=85c61acf3255",
+    "image": "/assets/cards/saiyan-075-earth-dragon-ball-3.webp?v=e4d0c3393c95",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp?v=eab2c513085a",
+    "downloadImage": "/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp?v=786993991817",
     "templateVersion": 3
   },
   {
@@ -1147,11 +1147,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-077-earth-dragon-ball-5.webp?v=62e981946932",
+    "image": "/assets/cards/saiyan-077-earth-dragon-ball-5.webp?v=5b696e56c3b9",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp?v=29e40ca268f9",
+    "downloadImage": "/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp?v=64edba85e887",
     "templateVersion": 3
   },
   {
@@ -2781,11 +2781,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-186-earth-dragon-ball-6.webp?v=7a2332820245",
+    "image": "/assets/cards/saiyan-186-earth-dragon-ball-6.webp?v=f0a2d42d16a7",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp?v=a61b34440996",
+    "downloadImage": "/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp?v=c16f99723e59",
     "templateVersion": 3
   },
   {
@@ -7887,11 +7887,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-079-namek-dragon-ball-3.webp?v=88241889f039",
+    "image": "/assets/cards/trunks-079-namek-dragon-ball-3.webp?v=9d4fe6eb6664",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-79",
-    "downloadImage": "/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp?v=39ecbd51989d",
+    "downloadImage": "/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp?v=747ff0f3bb82",
     "rules": "POWER: Draw up to the bottom 3 cards of your discard pile into your hand.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -8657,11 +8657,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-113-namek-dragon-ball-6.webp?v=1ae7e7c273bb",
+    "image": "/assets/cards/trunks-113-namek-dragon-ball-6.webp?v=0ae06941db40",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-113",
-    "downloadImage": "/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp?v=ff441c0f2255",
+    "downloadImage": "/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp?v=e029314904db",
     "rules": "POWER: Raise your anger 2 levels or lower an opponent's anger 2 levels.",
     "rarity": "Rare",
     "templateVersion": 3
@@ -9048,11 +9048,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-136-namek-dragon-ball-5.webp?v=27d1715e2340",
+    "image": "/assets/cards/trunks-136-namek-dragon-ball-5.webp?v=13ebbfaafb59",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-136",
-    "downloadImage": "/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp?v=146ce2121aa5",
+    "downloadImage": "/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp?v=1e32f30f1787",
     "rules": "POWER: Raise your Main Personality to its highest stage. Raise your anger 1 level. Place the top 2 cards of your discard pile on the bottom of your Life Deck.",
     "rarity": "Rare",
     "templateVersion": 3
@@ -14808,8 +14808,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-73",
     "rules": "Raise your Main Personality to its highest stage. Draw the top 3 cards of your discard pile.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-073-dende-dragon-ball-3.webp?v=d5509e815792",
-    "downloadImage": "/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp?v=2975b73d0d63",
+    "image": "/assets/cards/cell-073-dende-dragon-ball-3.webp?v=e21184d79486",
+    "downloadImage": "/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp?v=f16008e86c4b",
     "templateVersion": 3
   },
   {
@@ -14842,8 +14842,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-75",
     "rules": "Raise your Main Personality to its highest stage. Choose up to 5 cards in your discard pile and shuffle them into your Life Deck.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-075-dende-dragon-ball-5.webp?v=02256f1ee1e4",
-    "downloadImage": "/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp?v=372f4beb56e2",
+    "image": "/assets/cards/cell-075-dende-dragon-ball-5.webp?v=4afbd0c08560",
+    "downloadImage": "/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp?v=a3df6adaa080",
     "templateVersion": 3
   },
   {
@@ -15854,8 +15854,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-121",
     "rules": "POWER: Raise your Main Personality to its highest stage. Set all of your opponent's personalities to 4 stages above 0.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-121-dende-dragon-ball-6.webp?v=8f1c55977720",
-    "downloadImage": "/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp?v=c5d9dddf44cd",
+    "image": "/assets/cards/cell-121-dende-dragon-ball-6.webp?v=beffe8f8a553",
+    "downloadImage": "/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp?v=b72d9bfc4887",
     "templateVersion": 3
   },
   {
@@ -16765,8 +16765,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-191-goku-earth-s-hero.webp?v=84ada9dbcde3",
-    "downloadImage": "/assets/cards/downloads/cell-191-goku-earth-s-hero.webp?v=13c388bf0b4e"
+    "image": "/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp?v=82fc53f36c20",
+    "downloadImage": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp?v=e92b87bc331f"
   },
   {
     "id": "cell-192-gohan-super-saiyan",
@@ -16799,8 +16799,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-192-gohan-super-saiyan.webp?v=9233e7548927",
-    "downloadImage": "/assets/cards/downloads/cell-192-gohan-super-saiyan.webp?v=721bdad0e549"
+    "image": "/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp?v=dc8374e9901b",
+    "downloadImage": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp?v=8eb100e9983f"
   },
   {
     "id": "cell-193-vegeta-the-last-prince",
@@ -16834,8 +16834,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-193-vegeta-the-last-prince.webp?v=ff6c305e5fb4",
-    "downloadImage": "/assets/cards/downloads/cell-193-vegeta-the-last-prince.webp?v=a9b37d93b08d"
+    "image": "/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp?v=84049af56774",
+    "downloadImage": "/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp?v=02426e224f0f"
   },
   {
     "id": "cell-194-piccolo-earth-s-protector",
@@ -16869,8 +16869,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-194-piccolo-earth-s-protector.webp?v=50295b0cef43",
-    "downloadImage": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector.webp?v=fcb4acb4993a"
+    "image": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp?v=d1b1b7ecbc0b",
+    "downloadImage": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp?v=a48022695b36"
   },
   {
     "id": "cell-195-trunks-time-s-hero",
@@ -16904,8 +16904,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-195-trunks-time-s-hero.webp?v=1486c209fc1e",
-    "downloadImage": "/assets/cards/downloads/cell-195-trunks-time-s-hero.webp?v=aa1e0c922db2"
+    "image": "/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp?v=e0287b2525ad",
+    "downloadImage": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp?v=53af418880e5"
   },
   {
     "id": "cell-196-android-16-the-fighter",
@@ -16937,8 +16937,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-196-android-16-the-fighter.webp?v=39e92e806449",
-    "downloadImage": "/assets/cards/downloads/cell-196-android-16-the-fighter.webp?v=b54ea47f444a"
+    "image": "/assets/cards/cell-196-android-16-the-fighter-eye-background.webp?v=d62cfa359f3c",
+    "downloadImage": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp?v=a62b95ec084f"
   },
   {
     "id": "cell-197-android-17-the-destroyer",
@@ -16970,8 +16970,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-197-android-17-the-destroyer.webp?v=380598078081",
-    "downloadImage": "/assets/cards/downloads/cell-197-android-17-the-destroyer.webp?v=392c9d73d4ac"
+    "image": "/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp?v=52b88f747c65",
+    "downloadImage": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp?v=4fcc5fe116cd"
   },
   {
     "id": "cell-198-android-18-the-smart-one",
@@ -17003,8 +17003,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-198-android-18-the-smart-one.webp?v=4b604971197c",
-    "downloadImage": "/assets/cards/downloads/cell-198-android-18-the-smart-one.webp?v=e4d2f5c5621e"
+    "image": "/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp?v=c026605d8fee",
+    "downloadImage": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp?v=201ef9f3bdc2"
   },
   {
     "id": "cell-199-android-20-the-destructor",
@@ -17036,8 +17036,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-199-android-20-the-destructor.webp?v=771029e0db53",
-    "downloadImage": "/assets/cards/downloads/cell-199-android-20-the-destructor.webp?v=ddf61450ed85"
+    "image": "/assets/cards/cell-199-android-20-the-destructor-eye-background.webp?v=cdaefaa24d73",
+    "downloadImage": "/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp?v=59ac2fd6a7e7"
   },
   {
     "id": "cell-200-cell-the-perfect-warrior",
@@ -17071,8 +17071,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-200-cell-the-perfect-warrior.webp?v=cb24fd0e834c",
-    "downloadImage": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior.webp?v=7907102b881a"
+    "image": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp?v=6ad339e69d26",
+    "downloadImage": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp?v=e05dda943534"
   },
   {
     "id": "cell-games-001-black-explosion",
@@ -19058,8 +19058,8 @@ export const catalog = [
     "rules": "POWER: Draw 3 cards. Place the top card of your discard pile at the bottom of your Life Deck.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-015-earth-dragon-ball-3.webp?v=7e0dba49f923",
-    "downloadImage": "/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp?v=58ed59e135a7"
+    "image": "/assets/cards/world-games-015-earth-dragon-ball-3.webp?v=0689d17ce1a0",
+    "downloadImage": "/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp?v=b02260b8a7d8"
   },
   {
     "id": "world-games-016-namekian-battle-stance",
@@ -29674,8 +29674,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp?v=bbb7b0bcdad3",
-    "downloadImage": "/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp?v=5a1e16c7a2e8"
+    "image": "/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp?v=21b1565fdccc",
+    "downloadImage": "/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp?v=2bfd7037f985"
   },
   {
     "id": "majin-buu-039-alt-dende-dragon-ball-4",
@@ -29710,8 +29710,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp?v=7597e2e26ed7",
-    "downloadImage": "/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp?v=2f79941265e3"
+    "image": "/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp?v=3f24e6b94687",
+    "downloadImage": "/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp?v=977806fce1c2"
   },
   {
     "id": "majin-buu-041-bee",
@@ -32265,8 +32265,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp?v=7094fd75c5c9",
-    "downloadImage": "/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp?v=548c90f4e05a"
+    "image": "/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp?v=f1a4910561d1",
+    "downloadImage": "/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp?v=5d5e986304e2"
   },
   {
     "id": "majin-buu-122-alt-dende-dragon-ball-7",
@@ -34806,8 +34806,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-201-earth-dragon-ball-3.webp?v=3f76721484a7",
-    "downloadImage": "/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp?v=e7ef3561396e"
+    "image": "/assets/cards/majin-buu-201-earth-dragon-ball-3.webp?v=75d2abe48185",
+    "downloadImage": "/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp?v=14ae664519fa"
   },
   {
     "id": "majin-buu-160-goku",
@@ -37635,8 +37635,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=8655bda96eef",
-    "downloadImage": "/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=f7584b34695b"
+    "image": "/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=9fa5ca7bac50",
+    "downloadImage": "/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=67c455a3e828"
   },
   {
     "id": "kid-buu-004-black-exertion",
@@ -38175,8 +38175,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=9414c352ab7f",
-    "downloadImage": "/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=95089f1de7d4"
+    "image": "/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=0d2770a4e740",
+    "downloadImage": "/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=0f19854cc92c"
   },
   {
     "id": "kid-buu-034-android-18-the-mom",
@@ -39486,8 +39486,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=bed52ef0a474",
-    "downloadImage": "/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=163a70547309"
+    "image": "/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=b3289e612c01",
+    "downloadImage": "/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=61e2c963d5e6"
   },
   {
     "id": "kid-buu-094-alternate-namek-dragon-ball-7",

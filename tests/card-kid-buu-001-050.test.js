@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
 import {browserSets, cardPath, cardFromPath} from '../public/cards/card-links.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
@@ -40,7 +39,7 @@ test('all 100 lossless Kid Buu exports have the source hashes, dimensions and ca
     assert.deepEqual([card.width, card.height], [1060, 1484]);
     for (const [field, scale] of [['image',1], ['downloadImage',2]]) {
       const [path, revision] = card[field].split('?v=');
-      const bytes = readFileSync('public' + path);
+      const bytes = beforeSecondKidBuuFile('public' + path);
       assert.equal(createHash('sha256').update(bytes).digest('hex'), row[field], path);
       assert.equal(revision, row[field].slice(0, 12));
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');

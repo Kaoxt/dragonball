@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {catalog} from './helpers/pre-cell-starters-catalog.js';
+import {catalog as liveCatalog} from '../public/cards/catalog.js';
 import {catalog as beforeWorldGamesRefinement} from './helpers/world-games-hi-tech-history.js';
 import {codeCardIds} from './helpers/pre-cell-games-101-125.js';
 import {cardPath,cardFromPath,catalogSets} from '../public/cards/card-links.js';
@@ -104,7 +105,9 @@ test('Cell Hi-Tech routes retain their images and out-of-set numbers remain abse
  for(const c of cards){
   assert.equal(cardPath(c),'/cards/cell-saga/'+c.number);assert.equal(cardFromPath(cardPath(c),catalog),c);
   const response=await cardPage(new Request('https://dragonballocg.com'+cardPath(c)),assets);
-  assert.equal(response.status,200);assert.ok((await response.text()).includes(c.image));
+  const current = cardFromPath(cardPath(c),liveCatalog);
+  assert.equal(current.id,c.id);
+  assert.equal(response.status,200);assert.ok((await response.text()).includes(current.image));
  }
  for(const n of [201])assert.equal((await cardPage(new Request('https://dragonballocg.com/cards/cell-saga/'+n),assets)).status,404);
 });

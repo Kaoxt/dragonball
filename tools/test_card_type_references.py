@@ -76,6 +76,9 @@ class CardTypeReferences(unittest.TestCase):
         remaining_release = json.loads((remaining_base / 'manifest.json').read_text())
         remaining_revisions = {row['id']: row for row in remaining_release['cards'] if row.get('exports')}
         remaining_checks = {row['path']: row for row in json.loads((remaining_base / 'pixel-verification.json').read_text())}
+        stars = ROOT / 'tools/card-corrections/v3-cell-eyes-dragon-balls-20261205/audit/dragon-balls/release.json'
+        star_images = {row['id']: next(e for e in row['exports'] if e['field'] == 'image')
+                       for row in json.loads(stars.read_text())['cards']}
         title_release = ROOT / 'tools/card-corrections/v3-title-footer-width/release.json'
         title_revisions = {row['id']: row for row in json.loads(title_release.read_text())['cards']} if title_release.exists() else {}
         stroke_release = ROOT / 'tools/card-corrections/v3-saiyan-stroke-weight/release.json'
@@ -98,6 +101,12 @@ class CardTypeReferences(unittest.TestCase):
                     reviewed_image = card['image']
                     image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
                     current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
+                    if card['id'] in star_images:
+                        export = star_images[card['id']]
+                        self.assertEqual(current_hash, export['after_sha256'])
+                        self.assertEqual(reviewed_image, '/' + image_path + '?v=' + current_hash[:12])
+                        self.assertEqual(export['pixels_changed_outside_star_delta'], 0)
+                        current_hash, reviewed_image = export['before_sha256'], export['before_url']
                     if card['id'] in remaining_revisions:
                         revision = remaining_revisions[card['id']]
                         export = next(e for e in revision['exports'] if e['scale'] == 1)

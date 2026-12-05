@@ -1,0 +1,2488 @@
+{
+  "revision": "dragon-ball-reference-star-layouts-2026-12-04-r2",
+  "status": "Prepared handoff; not published",
+  "scope": "Every catalog Dragon Ball 3, 5 and 6, including Kid Buu; left orb star placement only.",
+  "card_count": 17,
+  "image_count": 34,
+  "normalized_offsets": {
+    "3": [
+      [
+        0,
+        -0.25
+      ],
+      [
+        -0.29,
+        0.28
+      ],
+      [
+        0.29,
+        0.28
+      ]
+    ],
+    "5": [
+      [
+        0,
+        -0.4
+      ],
+      [
+        -0.3,
+        0
+      ],
+      [
+        0.3,
+        0
+      ],
+      [
+        -0.3,
+        0.44
+      ],
+      [
+        0.3,
+        0.44
+      ]
+    ],
+    "6": [
+      [
+        -0.3,
+        -0.36
+      ],
+      [
+        0.3,
+        -0.36
+      ],
+      [
+        -0.43,
+        0.17
+      ],
+      [
+        0.43,
+        0.17
+      ],
+      [
+        0,
+        0.48
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "cards": [
+    {
+      "id": "saiyan-075-earth-dragon-ball-3",
+      "set": "Saiyan Saga",
+      "number": "75",
+      "star_count": 3,
+      "source_path": "tools/card-templates/v3/saiyan-051-100/saiyan-075-earth-dragon-ball-3.svg",
+      "before_native_sha256": "c95411b2413e236b39d726f31448a9f563318debfb9966a17e0399b1a6fb86c3",
+      "after_native_sha256": "ffd7587342cd8f99df34ab37bf1134ad7d0aeecfe6d394ea396d8b0168c25929",
+      "portable_native_sha256": "ffd7587342cd8f99df34ab37bf1134ad7d0aeecfe6d394ea396d8b0168c25929",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png",
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"98.764706,837.925882 104.882140,854.285957 122.331886,855.048441 108.662922,865.922008 113.330024,882.753323 98.764706,873.113482 84.199387,882.753323 88.866490,865.922008 75.197525,855.048441 92.647272,854.285957\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"98.764706,837.925882 104.882140,854.285957 122.331886,855.048441 108.662922,865.922008 113.330024,882.753323 98.764706,873.113482 84.199387,882.753323 88.866490,865.922008 75.197525,855.048441 92.647272,854.285957\" fill=\"#d93209\" transform=\"translate(31.235294 -5.205882)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"161.235294,837.925882 167.352728,854.285957 184.802475,855.048441 171.133510,865.922008 175.800613,882.753323 161.235294,873.113482 146.669976,882.753323 151.337078,865.922008 137.668114,855.048441 155.117860,854.285957\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"161.235294,837.925882 167.352728,854.285957 184.802475,855.048441 171.133510,865.922008 175.800613,882.753323 161.235294,873.113482 146.669976,882.753323 151.337078,865.922008 137.668114,855.048441 155.117860,854.285957\" fill=\"#d93209\" transform=\"translate(-65.455294 57.334118)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,893.455294 136.117434,909.815369 153.567180,910.577853 139.898216,921.451419 144.565319,938.282735 130.000000,928.642894 115.434681,938.282735 120.101784,921.451419 106.432820,910.577853 123.882566,909.815369\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,893.455294 136.117434,909.815369 153.567180,910.577853 139.898216,921.451419 144.565319,938.282735 130.000000,928.642894 115.434681,938.282735 120.101784,921.451419 106.432820,910.577853 123.882566,909.815369\" fill=\"#d93209\" transform=\"translate(34.220000 1.804706)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          98.7647058,
+          862.7058822000001
+        ],
+        [
+          161.2352942,
+          862.7058822000001
+        ],
+        [
+          130.0,
+          918.2352940000001
+        ]
+      ],
+      "after_centers": [
+        [
+          129.9999998,
+          857.5000002000002
+        ],
+        [
+          95.7800002,
+          920.0400002000001
+        ],
+        [
+          164.22,
+          920.0400000000001
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/saiyan-075-earth-dragon-ball-3.webp",
+          "file": "display/saiyan-075-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/saiyan-075-earth-dragon-ball-3.webp?v=85c61acf3255",
+          "before_sha256": "85c61acf3255cb4db9ada4dbcb02e459a6ca3c91e9e34aae7389ef4a9cc7684c",
+          "after_sha256": "e4d0c3393c95d8fa2744db49d60e0899b42df27733eb927f48085b8d94b75408",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 6609,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            70,
+            830,
+            190,
+            943
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/saiyan-075-earth-dragon-ball-3-1x.png",
+          "mask_sha256": "2a3725a8782894d12ac34e2d6645ea120eb8890ce288fb97e63869bc08ad0daf"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp",
+          "file": "lossless/saiyan-075-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp?v=eab2c513085a",
+          "before_sha256": "eab2c513085a6b0c106c88a5bdfa7fe4a58dcc606751e8d239a5ffacfea36843",
+          "after_sha256": "786993991817111356eb9707e3a2dc85e35bbc2151d7a3193d66ae394234710d",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 18731,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            144,
+            1665,
+            376,
+            1881
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/saiyan-075-earth-dragon-ball-3-2x.png",
+          "mask_sha256": "bde8eb1231f37de37c564e3c005f44c17efbf2a44448e3aa10a672afb6ea1192"
+        }
+      ]
+    },
+    {
+      "id": "saiyan-077-earth-dragon-ball-5",
+      "set": "Saiyan Saga",
+      "number": "77",
+      "star_count": 5,
+      "source_path": "tools/card-templates/v3/saiyan-051-100/saiyan-077-earth-dragon-ball-5.svg",
+      "before_native_sha256": "42a11e505a822ad546f1420e7f36c7aca84c7a71122d7a2cf3f213503d0be5ac",
+      "after_native_sha256": "6f8b8e55a1cd28fd2cdba40d8aca732d2d0d96f738dd3c05491ff7d46e5bc7ef",
+      "portable_native_sha256": "6f8b8e55a1cd28fd2cdba40d8aca732d2d0d96f738dd3c05491ff7d46e5bc7ef",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png",
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\" transform=\"translate(0.000000 -47.200000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"93.944444,826.164444 100.061878,842.524519 117.511625,843.287003 103.842660,854.160570 108.509763,870.991886 93.944444,861.352044 79.379126,870.991886 84.046229,854.160570 70.377264,843.287003 87.827011,842.524519\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"93.944444,826.164444 100.061878,842.524519 117.511625,843.287003 103.842660,854.160570 108.509763,870.991886 93.944444,861.352044 79.379126,870.991886 84.046229,854.160570 70.377264,843.287003 87.827011,842.524519\" fill=\"#d93209\" transform=\"translate(0.655556 36.055556)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"166.055556,826.164444 172.172989,842.524519 189.622736,843.287003 175.953771,854.160570 180.620874,870.991886 166.055556,861.352044 151.490237,870.991886 156.157340,854.160570 142.488375,843.287003 159.938122,842.524519\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"166.055556,826.164444 172.172989,842.524519 189.622736,843.287003 175.953771,854.160570 180.620874,870.991886 166.055556,861.352044 151.490237,870.991886 156.157340,854.160570 142.488375,843.287003 159.938122,842.524519\" fill=\"#d93209\" transform=\"translate(-0.655556 36.055556)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"93.944444,898.275556 100.061878,914.635630 117.511625,915.398114 103.842660,926.271681 108.509763,943.102997 93.944444,933.463156 79.379126,943.102997 84.046229,926.271681 70.377264,915.398114 87.827011,914.635630\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"93.944444,898.275556 100.061878,914.635630 117.511625,915.398114 103.842660,926.271681 108.509763,943.102997 93.944444,933.463156 79.379126,943.102997 84.046229,926.271681 70.377264,915.398114 87.827011,914.635630\" fill=\"#d93209\" transform=\"translate(0.655556 15.864444)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"166.055556,898.275556 172.172989,914.635630 189.622736,915.398114 175.953771,926.271681 180.620874,943.102997 166.055556,933.463156 151.490237,943.102997 156.157340,926.271681 142.488375,915.398114 159.938122,914.635630\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"166.055556,898.275556 172.172989,914.635630 189.622736,915.398114 175.953771,926.271681 180.620874,943.102997 166.055556,933.463156 151.490237,943.102997 156.157340,926.271681 142.488375,915.398114 159.938122,914.635630\" fill=\"#d93209\" transform=\"translate(-0.655556 15.864444)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          887.0
+        ],
+        [
+          93.9444444,
+          850.9444444000001
+        ],
+        [
+          166.0555556,
+          850.9444444000001
+        ],
+        [
+          93.9444444,
+          923.0555555999999
+        ],
+        [
+          166.0555556,
+          923.0555555999999
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          839.8
+        ],
+        [
+          94.6000004,
+          887.0000004000001
+        ],
+        [
+          165.3999996,
+          887.0000004000001
+        ],
+        [
+          94.6000004,
+          938.9199996
+        ],
+        [
+          165.3999996,
+          938.9199996
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/saiyan-077-earth-dragon-ball-5.webp",
+          "file": "display/saiyan-077-earth-dragon-ball-5.webp",
+          "before_url": "/assets/cards/saiyan-077-earth-dragon-ball-5.webp?v=62e981946932",
+          "before_sha256": "62e981946932a0914ec034b37a7833e2d906d2adc98ba311e818fb22447729b8",
+          "after_sha256": "5b696e56c3b99f0d40242e61d77417ad6caa48a0df957856c2349860c729cbcb",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 10090,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            68,
+            813,
+            192,
+            962
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/saiyan-077-earth-dragon-ball-5-1x.png",
+          "mask_sha256": "5323087d607b6964e264b9e49113a9625b84a56c92e8a939311f095f0425f91e"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp",
+          "file": "lossless/saiyan-077-earth-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp?v=29e40ca268f9",
+          "before_sha256": "29e40ca268f97817a8ac0f8fb44e227c6ed6e7a1be1f41b8eb86da98482585a6",
+          "after_sha256": "64edba85e887ecae387603ce318c0c874e7f87c9a30f969cd403477401b12335",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 27558,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            140,
+            1630,
+            380,
+            1918
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/saiyan-077-earth-dragon-ball-5-2x.png",
+          "mask_sha256": "21ab5b24e6c0abbf9b8fb3f3d6afb956d8f91d79354fca0aaac6e323cfbdbe67"
+        }
+      ]
+    },
+    {
+      "id": "saiyan-186-earth-dragon-ball-6",
+      "set": "Saiyan Saga",
+      "number": "186",
+      "star_count": 6,
+      "source_path": "tools/card-templates/v3/saiyan-171-220/saiyan-186-earth-dragon-ball-6.svg",
+      "before_native_sha256": "3c1c393119144b64b83e0246c5089b55e5c61282c2ac5fe5eaca605be35f5d54",
+      "after_native_sha256": "e5682c4ac0e316b95f2f9a102cfb7c5cbad1a0357b08a31989d27a8c66d245d6",
+      "portable_native_sha256": "e5682c4ac0e316b95f2f9a102cfb7c5cbad1a0357b08a31989d27a8c66d245d6",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png",
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,800.860000 136.117434,817.220075 153.567180,817.982559 139.898216,828.856125 144.565319,845.687441 130.000000,836.047600 115.434681,845.687441 120.101784,828.856125 106.432820,817.982559 123.882566,817.220075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,800.860000 136.117434,817.220075 153.567180,817.982559 139.898216,828.856125 144.565319,845.687441 130.000000,836.047600 115.434681,845.687441 120.101784,828.856125 106.432820,817.982559 123.882566,817.220075\" fill=\"#d93209\" transform=\"translate(-35.400000 18.880000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"183.139320,831.540000 189.256754,847.900075 206.706500,848.662559 193.037536,859.536125 197.704638,876.367441 183.139320,866.727600 168.574001,876.367441 173.241104,859.536125 159.572139,848.662559 177.021886,847.900075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"183.139320,831.540000 189.256754,847.900075 206.706500,848.662559 193.037536,859.536125 197.704638,876.367441 183.139320,866.727600 168.574001,876.367441 173.241104,859.536125 159.572139,848.662559 177.021886,847.900075\" fill=\"#d93209\" transform=\"translate(-17.739320 -11.800000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"183.139320,892.900000 189.256754,909.260075 206.706500,910.022559 193.037536,920.896125 197.704638,937.727441 183.139320,928.087600 168.574001,937.727441 173.241104,920.896125 159.572139,910.022559 177.021886,909.260075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"183.139320,892.900000 189.256754,909.260075 206.706500,910.022559 193.037536,920.896125 197.704638,937.727441 183.139320,928.087600 168.574001,937.727441 173.241104,920.896125 159.572139,910.022559 177.021886,909.260075\" fill=\"#d93209\" transform=\"translate(-103.879320 -10.620000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,923.580000 136.117434,939.940075 153.567180,940.702559 139.898216,951.576125 144.565319,968.407441 130.000000,958.767600 115.434681,968.407441 120.101784,951.576125 106.432820,940.702559 123.882566,939.940075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,923.580000 136.117434,939.940075 153.567180,940.702559 139.898216,951.576125 144.565319,968.407441 130.000000,958.767600 115.434681,968.407441 120.101784,951.576125 106.432820,940.702559 123.882566,939.940075\" fill=\"#d93209\" transform=\"translate(50.740000 -41.300000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"76.860680,892.900000 82.978114,909.260075 100.427861,910.022559 86.758896,920.896125 91.425999,937.727441 76.860680,928.087600 62.295362,937.727441 66.962464,920.896125 53.293500,910.022559 70.743246,909.260075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"76.860680,892.900000 82.978114,909.260075 100.427861,910.022559 86.758896,920.896125 91.425999,937.727441 76.860680,928.087600 62.295362,937.727441 66.962464,920.896125 53.293500,910.022559 70.743246,909.260075\" fill=\"#d93209\" transform=\"translate(53.139320 25.960000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"76.860680,831.540000 82.978114,847.900075 100.427861,848.662559 86.758896,859.536125 91.425999,876.367441 76.860680,866.727600 62.295362,876.367441 66.962464,859.536125 53.293500,848.662559 70.743246,847.900075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"76.860680,831.540000 82.978114,847.900075 100.427861,848.662559 86.758896,859.536125 91.425999,876.367441 76.860680,866.727600 62.295362,876.367441 66.962464,859.536125 53.293500,848.662559 70.743246,847.900075\" fill=\"#d93209\" transform=\"translate(53.139320 30.680000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          825.64
+        ],
+        [
+          183.1393198,
+          856.32
+        ],
+        [
+          183.1393198,
+          917.68
+        ],
+        [
+          130.0,
+          948.36
+        ],
+        [
+          76.8606802,
+          917.68
+        ],
+        [
+          76.8606802,
+          856.32
+        ]
+      ],
+      "after_centers": [
+        [
+          94.6,
+          844.52
+        ],
+        [
+          165.39999980000002,
+          844.5200000000001
+        ],
+        [
+          79.2599998,
+          907.06
+        ],
+        [
+          180.74,
+          907.0600000000001
+        ],
+        [
+          130.0000002,
+          943.64
+        ],
+        [
+          130.0000002,
+          887.0
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/saiyan-186-earth-dragon-ball-6.webp",
+          "file": "display/saiyan-186-earth-dragon-ball-6.webp",
+          "before_url": "/assets/cards/saiyan-186-earth-dragon-ball-6.webp?v=7a2332820245",
+          "before_sha256": "7a23328202450c6814b61b12d44b00c0c5cb6cfdec4c2c952d93a74e47d344d7",
+          "after_sha256": "f0a2d42d16a7201bbc502c31eb81ab2929374f9e91b785e39b3c40658928b206",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 10182,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            51,
+            799,
+            209,
+            971
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/saiyan-186-earth-dragon-ball-6-1x.png",
+          "mask_sha256": "816794fb7c205f76f4ce83408ffea0407e3b5bbb4ae45ebc561a06474b4ecdac"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp",
+          "file": "lossless/saiyan-186-earth-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp?v=a61b34440996",
+          "before_sha256": "a61b34440996b6912f08f48ebbdb13f2923312d58eb602069e1d6b90c503ff41",
+          "after_sha256": "c16f99723e59a8ce8195361b768c29998b39afee1eb13c137981bc666df2d509",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 26186,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            106,
+            1601,
+            414,
+            1937
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/saiyan-186-earth-dragon-ball-6-2x.png",
+          "mask_sha256": "fb484396a62e001d0bf1cc4da0ffb1c66c1ef962867cb2e237dddc85b3b63e6a"
+        }
+      ]
+    },
+    {
+      "id": "trunks-079-namek-dragon-ball-3",
+      "set": "Trunks Saga",
+      "number": "79",
+      "star_count": 3,
+      "source_path": "tools/card-templates/v3/trunks-056-105/trunks-079-namek-dragon-ball-3.svg",
+      "before_native_sha256": "ce30b80c5788dccc829d03b6c82c2c27bc4fe08f9ff10a8d68024f8a5e4efbfa",
+      "after_native_sha256": "68f2099da97581ccab1db2b76dbfe1a4f9c9a424994423b3d00167ef2266e665",
+      "portable_native_sha256": "68f2099da97581ccab1db2b76dbfe1a4f9c9a424994423b3d00167ef2266e665",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/88807481197c253dfc95aa56a9f699fd8162ba7490911018cc78276361191be5.png",
+          "../assets/88807481197c253dfc95aa56a9f699fd8162ba7490911018cc78276361191be5.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"98.764706,837.925882 104.882140,854.285957 122.331886,855.048441 108.662922,865.922008 113.330024,882.753323 98.764706,873.113482 84.199387,882.753323 88.866490,865.922008 75.197525,855.048441 92.647272,854.285957\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"98.764706,837.925882 104.882140,854.285957 122.331886,855.048441 108.662922,865.922008 113.330024,882.753323 98.764706,873.113482 84.199387,882.753323 88.866490,865.922008 75.197525,855.048441 92.647272,854.285957\" fill=\"#d93209\" transform=\"translate(31.235294 -5.205882)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"161.235294,837.925882 167.352728,854.285957 184.802475,855.048441 171.133510,865.922008 175.800613,882.753323 161.235294,873.113482 146.669976,882.753323 151.337078,865.922008 137.668114,855.048441 155.117860,854.285957\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"161.235294,837.925882 167.352728,854.285957 184.802475,855.048441 171.133510,865.922008 175.800613,882.753323 161.235294,873.113482 146.669976,882.753323 151.337078,865.922008 137.668114,855.048441 155.117860,854.285957\" fill=\"#d93209\" transform=\"translate(-65.455294 57.334118)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,893.455294 136.117434,909.815369 153.567180,910.577853 139.898216,921.451419 144.565319,938.282735 130.000000,928.642894 115.434681,938.282735 120.101784,921.451419 106.432820,910.577853 123.882566,909.815369\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,893.455294 136.117434,909.815369 153.567180,910.577853 139.898216,921.451419 144.565319,938.282735 130.000000,928.642894 115.434681,938.282735 120.101784,921.451419 106.432820,910.577853 123.882566,909.815369\" fill=\"#d93209\" transform=\"translate(34.220000 1.804706)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          98.7647058,
+          862.7058822000001
+        ],
+        [
+          161.2352942,
+          862.7058822000001
+        ],
+        [
+          130.0,
+          918.2352940000001
+        ]
+      ],
+      "after_centers": [
+        [
+          129.9999998,
+          857.5000002000002
+        ],
+        [
+          95.7800002,
+          920.0400002000001
+        ],
+        [
+          164.22,
+          920.0400000000001
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/trunks-079-namek-dragon-ball-3.webp",
+          "file": "display/trunks-079-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/trunks-079-namek-dragon-ball-3.webp?v=88241889f039",
+          "before_sha256": "88241889f0391f12decc36a6b98b942bf0b3c8e7af468839277b697222b925ab",
+          "after_sha256": "9d4fe6eb666453f197083d8732d463d4baf7a094eaba24b826d59f1e216e7756",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 6610,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            70,
+            830,
+            190,
+            943
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/trunks-079-namek-dragon-ball-3-1x.png",
+          "mask_sha256": "5e125b7c4c32554b14d43df9b0733c40ba7b80f828a3a31627952183416962ef"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp",
+          "file": "lossless/trunks-079-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp?v=39ecbd51989d",
+          "before_sha256": "39ecbd51989d501aa34b4b3d99e2553e6d117a1ea5e1ac75800195d64412feaa",
+          "after_sha256": "747ff0f3bb82cfc693c73d06c192eac2a1c96e5b15e8d4d5e52cd65c6fc61d7b",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 18731,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            144,
+            1665,
+            376,
+            1881
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/trunks-079-namek-dragon-ball-3-2x.png",
+          "mask_sha256": "bde8eb1231f37de37c564e3c005f44c17efbf2a44448e3aa10a672afb6ea1192"
+        }
+      ]
+    },
+    {
+      "id": "trunks-113-namek-dragon-ball-6",
+      "set": "Trunks Saga",
+      "number": "113",
+      "star_count": 6,
+      "source_path": "tools/card-templates/v3/trunks-106-155/trunks-113-namek-dragon-ball-6.svg",
+      "before_native_sha256": "9456605dfca9daed3cb8210d77a21a69cb05a47c2bd81e7738b4ed10ec253a4e",
+      "after_native_sha256": "0d98ed30a0a00db4b6cc4e4a2c74eb53c25f45f1c31e432ad2f4a06347c058a9",
+      "portable_native_sha256": "0d98ed30a0a00db4b6cc4e4a2c74eb53c25f45f1c31e432ad2f4a06347c058a9",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/88807481197c253dfc95aa56a9f699fd8162ba7490911018cc78276361191be5.png",
+          "../assets/88807481197c253dfc95aa56a9f699fd8162ba7490911018cc78276361191be5.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,800.860000 136.117434,817.220075 153.567180,817.982559 139.898216,828.856125 144.565319,845.687441 130.000000,836.047600 115.434681,845.687441 120.101784,828.856125 106.432820,817.982559 123.882566,817.220075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,800.860000 136.117434,817.220075 153.567180,817.982559 139.898216,828.856125 144.565319,845.687441 130.000000,836.047600 115.434681,845.687441 120.101784,828.856125 106.432820,817.982559 123.882566,817.220075\" fill=\"#d93209\" transform=\"translate(-35.400000 18.880000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"183.139320,831.540000 189.256754,847.900075 206.706500,848.662559 193.037536,859.536125 197.704638,876.367441 183.139320,866.727600 168.574001,876.367441 173.241104,859.536125 159.572139,848.662559 177.021886,847.900075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"183.139320,831.540000 189.256754,847.900075 206.706500,848.662559 193.037536,859.536125 197.704638,876.367441 183.139320,866.727600 168.574001,876.367441 173.241104,859.536125 159.572139,848.662559 177.021886,847.900075\" fill=\"#d93209\" transform=\"translate(-17.739320 -11.800000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"183.139320,892.900000 189.256754,909.260075 206.706500,910.022559 193.037536,920.896125 197.704638,937.727441 183.139320,928.087600 168.574001,937.727441 173.241104,920.896125 159.572139,910.022559 177.021886,909.260075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"183.139320,892.900000 189.256754,909.260075 206.706500,910.022559 193.037536,920.896125 197.704638,937.727441 183.139320,928.087600 168.574001,937.727441 173.241104,920.896125 159.572139,910.022559 177.021886,909.260075\" fill=\"#d93209\" transform=\"translate(-103.879320 -10.620000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,923.580000 136.117434,939.940075 153.567180,940.702559 139.898216,951.576125 144.565319,968.407441 130.000000,958.767600 115.434681,968.407441 120.101784,951.576125 106.432820,940.702559 123.882566,939.940075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,923.580000 136.117434,939.940075 153.567180,940.702559 139.898216,951.576125 144.565319,968.407441 130.000000,958.767600 115.434681,968.407441 120.101784,951.576125 106.432820,940.702559 123.882566,939.940075\" fill=\"#d93209\" transform=\"translate(50.740000 -41.300000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"76.860680,892.900000 82.978114,909.260075 100.427861,910.022559 86.758896,920.896125 91.425999,937.727441 76.860680,928.087600 62.295362,937.727441 66.962464,920.896125 53.293500,910.022559 70.743246,909.260075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"76.860680,892.900000 82.978114,909.260075 100.427861,910.022559 86.758896,920.896125 91.425999,937.727441 76.860680,928.087600 62.295362,937.727441 66.962464,920.896125 53.293500,910.022559 70.743246,909.260075\" fill=\"#d93209\" transform=\"translate(53.139320 25.960000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"76.860680,831.540000 82.978114,847.900075 100.427861,848.662559 86.758896,859.536125 91.425999,876.367441 76.860680,866.727600 62.295362,876.367441 66.962464,859.536125 53.293500,848.662559 70.743246,847.900075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"76.860680,831.540000 82.978114,847.900075 100.427861,848.662559 86.758896,859.536125 91.425999,876.367441 76.860680,866.727600 62.295362,876.367441 66.962464,859.536125 53.293500,848.662559 70.743246,847.900075\" fill=\"#d93209\" transform=\"translate(53.139320 30.680000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          825.64
+        ],
+        [
+          183.1393198,
+          856.32
+        ],
+        [
+          183.1393198,
+          917.68
+        ],
+        [
+          130.0,
+          948.36
+        ],
+        [
+          76.8606802,
+          917.68
+        ],
+        [
+          76.8606802,
+          856.32
+        ]
+      ],
+      "after_centers": [
+        [
+          94.6,
+          844.52
+        ],
+        [
+          165.39999980000002,
+          844.5200000000001
+        ],
+        [
+          79.2599998,
+          907.06
+        ],
+        [
+          180.74,
+          907.0600000000001
+        ],
+        [
+          130.0000002,
+          943.64
+        ],
+        [
+          130.0000002,
+          887.0
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/trunks-113-namek-dragon-ball-6.webp",
+          "file": "display/trunks-113-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/trunks-113-namek-dragon-ball-6.webp?v=1ae7e7c273bb",
+          "before_sha256": "1ae7e7c273bbae7a69afcbc04f418ed724ba7d2e82d33542117536e5c4fa9df0",
+          "after_sha256": "0ae06941db409bfbfb414ce8f693b630f91830f65a2691899d4b763586808f2b",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 10167,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            51,
+            799,
+            209,
+            971
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/trunks-113-namek-dragon-ball-6-1x.png",
+          "mask_sha256": "9b107cd23170f0ff562b66d961b34d3c6a92774c4573683ec5ed429093483675"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp",
+          "file": "lossless/trunks-113-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp?v=ff441c0f2255",
+          "before_sha256": "ff441c0f2255a8f2f462fd514ff6917b130617bf9099e08ac4d17f41214f288c",
+          "after_sha256": "e029314904db9a3d1d16c383e41d667211289f840472712c23eddd4ac62e447f",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 26186,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            106,
+            1601,
+            414,
+            1937
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/trunks-113-namek-dragon-ball-6-2x.png",
+          "mask_sha256": "fb484396a62e001d0bf1cc4da0ffb1c66c1ef962867cb2e237dddc85b3b63e6a"
+        }
+      ]
+    },
+    {
+      "id": "trunks-136-namek-dragon-ball-5",
+      "set": "Trunks Saga",
+      "number": "136",
+      "star_count": 5,
+      "source_path": "tools/card-templates/v3/trunks-106-155/trunks-136-namek-dragon-ball-5.svg",
+      "before_native_sha256": "5cf2acadd4a74b4bda3eb5a4c67e204a2aa8ab4060914d28ae889e1e97e64ec6",
+      "after_native_sha256": "73276ad67377bcc62c9d98a9352a5f9c14592f8aeec25db034dd06ca051eb78f",
+      "portable_native_sha256": "73276ad67377bcc62c9d98a9352a5f9c14592f8aeec25db034dd06ca051eb78f",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/88807481197c253dfc95aa56a9f699fd8162ba7490911018cc78276361191be5.png",
+          "../assets/88807481197c253dfc95aa56a9f699fd8162ba7490911018cc78276361191be5.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\" transform=\"translate(0.000000 -47.200000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"93.944444,826.164444 100.061878,842.524519 117.511625,843.287003 103.842660,854.160570 108.509763,870.991886 93.944444,861.352044 79.379126,870.991886 84.046229,854.160570 70.377264,843.287003 87.827011,842.524519\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"93.944444,826.164444 100.061878,842.524519 117.511625,843.287003 103.842660,854.160570 108.509763,870.991886 93.944444,861.352044 79.379126,870.991886 84.046229,854.160570 70.377264,843.287003 87.827011,842.524519\" fill=\"#d93209\" transform=\"translate(0.655556 36.055556)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"166.055556,826.164444 172.172989,842.524519 189.622736,843.287003 175.953771,854.160570 180.620874,870.991886 166.055556,861.352044 151.490237,870.991886 156.157340,854.160570 142.488375,843.287003 159.938122,842.524519\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"166.055556,826.164444 172.172989,842.524519 189.622736,843.287003 175.953771,854.160570 180.620874,870.991886 166.055556,861.352044 151.490237,870.991886 156.157340,854.160570 142.488375,843.287003 159.938122,842.524519\" fill=\"#d93209\" transform=\"translate(-0.655556 36.055556)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"93.944444,898.275556 100.061878,914.635630 117.511625,915.398114 103.842660,926.271681 108.509763,943.102997 93.944444,933.463156 79.379126,943.102997 84.046229,926.271681 70.377264,915.398114 87.827011,914.635630\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"93.944444,898.275556 100.061878,914.635630 117.511625,915.398114 103.842660,926.271681 108.509763,943.102997 93.944444,933.463156 79.379126,943.102997 84.046229,926.271681 70.377264,915.398114 87.827011,914.635630\" fill=\"#d93209\" transform=\"translate(0.655556 15.864444)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"166.055556,898.275556 172.172989,914.635630 189.622736,915.398114 175.953771,926.271681 180.620874,943.102997 166.055556,933.463156 151.490237,943.102997 156.157340,926.271681 142.488375,915.398114 159.938122,914.635630\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"166.055556,898.275556 172.172989,914.635630 189.622736,915.398114 175.953771,926.271681 180.620874,943.102997 166.055556,933.463156 151.490237,943.102997 156.157340,926.271681 142.488375,915.398114 159.938122,914.635630\" fill=\"#d93209\" transform=\"translate(-0.655556 15.864444)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          887.0
+        ],
+        [
+          93.9444444,
+          850.9444444000001
+        ],
+        [
+          166.0555556,
+          850.9444444000001
+        ],
+        [
+          93.9444444,
+          923.0555555999999
+        ],
+        [
+          166.0555556,
+          923.0555555999999
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          839.8
+        ],
+        [
+          94.6000004,
+          887.0000004000001
+        ],
+        [
+          165.3999996,
+          887.0000004000001
+        ],
+        [
+          94.6000004,
+          938.9199996
+        ],
+        [
+          165.3999996,
+          938.9199996
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/trunks-136-namek-dragon-ball-5.webp",
+          "file": "display/trunks-136-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/trunks-136-namek-dragon-ball-5.webp?v=27d1715e2340",
+          "before_sha256": "27d1715e2340a74b3caae8b0ce60328fed756154722950c85dd2219704a90825",
+          "after_sha256": "13ebbfaafb59a01c420354c3bf83aa2b4f81b5fef64d733b94592a6eccfe96e8",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 10093,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            68,
+            813,
+            192,
+            962
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/trunks-136-namek-dragon-ball-5-1x.png",
+          "mask_sha256": "75f238af3c27e092a6eb4bac5b5906c750f0c11917ddb3850d00069abb4bcb9b"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp",
+          "file": "lossless/trunks-136-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp?v=146ce2121aa5",
+          "before_sha256": "146ce2121aa503dae277c86763f4ca666ae36c4dc854c81aae81f624a00c211f",
+          "after_sha256": "1e32f30f17873f12818cb1931c5124d0ee25e902399a073781dd6607b102e725",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 27558,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            140,
+            1630,
+            380,
+            1918
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/trunks-136-namek-dragon-ball-5-2x.png",
+          "mask_sha256": "21ab5b24e6c0abbf9b8fb3f3d6afb956d8f91d79354fca0aaac6e323cfbdbe67"
+        }
+      ]
+    },
+    {
+      "id": "cell-073-dende-dragon-ball-3",
+      "set": "Cell Saga",
+      "number": "73",
+      "star_count": 3,
+      "source_path": "tools/card-templates/v3/cell-051-100/cell-073-dende-dragon-ball-3.svg",
+      "before_native_sha256": "239d2dba2684d9f979aaf093bd425632f9be9812a712e8daf6ddb91b306d7b2f",
+      "after_native_sha256": "1f1218ae84e8258eacfd99d40398519bda49da5b98aa42c5ee39db00ec46385d",
+      "portable_native_sha256": "1f1218ae84e8258eacfd99d40398519bda49da5b98aa42c5ee39db00ec46385d",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/679a751c59c0c59c6bf3ce41ed6371fceb3397996a4e9e352de6eed9020edf0e.png",
+          "../assets/679a751c59c0c59c6bf3ce41ed6371fceb3397996a4e9e352de6eed9020edf0e.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png",
+          "../assets/4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.700047,835.298177 155.811674,836.133279 140.840903,848.042423 145.952492,866.476721 130.000000,855.918800 114.047508,866.476721 119.159097,848.042423 104.188326,836.133279 123.299953,835.298177\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.700047,835.298177 155.811674,836.133279 140.840903,848.042423 145.952492,866.476721 130.000000,855.918800 114.047508,866.476721 119.159097,848.042423 104.188326,836.133279 123.299953,835.298177\" fill=\"#d93209\" transform=\"translate(0.000000 12.980000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"89.880000,889.360000 96.580047,907.278177 115.691674,908.113279 100.720903,920.022423 105.832492,938.456721 89.880000,927.898800 73.927508,938.456721 79.039097,920.022423 64.068326,908.113279 83.179953,907.278177\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"89.880000,889.360000 96.580047,907.278177 115.691674,908.113279 100.720903,920.022423 105.832492,938.456721 89.880000,927.898800 73.927508,938.456721 79.039097,920.022423 64.068326,908.113279 83.179953,907.278177\" fill=\"#d93209\" transform=\"translate(5.900000 3.540000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"170.120000,889.360000 176.820047,907.278177 195.931674,908.113279 180.960903,920.022423 186.072492,938.456721 170.120000,927.898800 154.167508,938.456721 159.279097,920.022423 144.308326,908.113279 163.419953,907.278177\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"170.120000,889.360000 176.820047,907.278177 195.931674,908.113279 180.960903,920.022423 186.072492,938.456721 170.120000,927.898800 154.167508,938.456721 159.279097,920.022423 144.308326,908.113279 163.419953,907.278177\" fill=\"#d93209\" transform=\"translate(-5.900000 3.540000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          844.5200000000001
+        ],
+        [
+          89.88,
+          916.5
+        ],
+        [
+          170.12,
+          916.5
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          857.5000000000001
+        ],
+        [
+          95.78,
+          920.04
+        ],
+        [
+          164.22,
+          920.04
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-073-dende-dragon-ball-3.webp",
+          "file": "display/cell-073-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/cell-073-dende-dragon-ball-3.webp?v=d5509e815792",
+          "before_sha256": "d5509e815792d8d07689bbf50182b4336ac3954232a210b061b2ac845e66405d",
+          "after_sha256": "e21184d7948619710f8a78881791e8eee76571d3db68a219fa61895967ee146c",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 4733,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            63,
+            815,
+            199,
+            945
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/cell-073-dende-dragon-ball-3-1x.png",
+          "mask_sha256": "2d5c744220fd884a56daec26e09a24be64b67cce31c188bcaabf19119a7d820e"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp",
+          "file": "lossless/cell-073-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp?v=2975b73d0d63",
+          "before_sha256": "2975b73d0d63a6432f2bb728292f61155603fc6b3aa84307a0e4dd8edf0e526e",
+          "after_sha256": "f16008e86c4b4a7024a85b7425a08e91e80d741908ea563572d550b37364231d",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 10754,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            128,
+            1634,
+            392,
+            1884
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/cell-073-dende-dragon-ball-3-2x.png",
+          "mask_sha256": "d46b14fd6087ddab8dfe24c95b8ec121c489dc0c980dd928088ff7022ae9cc6d"
+        }
+      ]
+    },
+    {
+      "id": "cell-075-dende-dragon-ball-5",
+      "set": "Cell Saga",
+      "number": "75",
+      "star_count": 5,
+      "source_path": "tools/card-templates/v3/cell-051-100/cell-075-dende-dragon-ball-5.svg",
+      "before_native_sha256": "e396f722a904551a0c330bbd1eff162bdb82bf66d56a9431962633d86849da87",
+      "after_native_sha256": "1486d3afd51c282001a641f6559481d148a04ced2d31033199d921ecdfd565d5",
+      "portable_native_sha256": "1486d3afd51c282001a641f6559481d148a04ced2d31033199d921ecdfd565d5",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/679a751c59c0c59c6bf3ce41ed6371fceb3397996a4e9e352de6eed9020edf0e.png",
+          "../assets/679a751c59c0c59c6bf3ce41ed6371fceb3397996a4e9e352de6eed9020edf0e.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png",
+          "../assets/4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,805.580000 136.117434,821.940075 153.567180,822.702559 139.898216,833.576125 144.565319,850.407441 130.000000,840.767600 115.434681,850.407441 120.101784,833.576125 106.432820,822.702559 123.882566,821.940075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,805.580000 136.117434,821.940075 153.567180,822.702559 139.898216,833.576125 144.565319,850.407441 130.000000,840.767600 115.434681,850.407441 120.101784,833.576125 106.432820,822.702559 123.882566,821.940075\" fill=\"#d93209\" transform=\"translate(0.000000 9.440000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"75.720000,848.060000 81.837434,864.420075 99.287180,865.182559 85.618216,876.056125 90.285319,892.887441 75.720000,883.247600 61.154681,892.887441 65.821784,876.056125 52.152820,865.182559 69.602566,864.420075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"75.720000,848.060000 81.837434,864.420075 99.287180,865.182559 85.618216,876.056125 90.285319,892.887441 75.720000,883.247600 61.154681,892.887441 65.821784,876.056125 52.152820,865.182559 69.602566,864.420075\" fill=\"#d93209\" transform=\"translate(18.880000 14.160000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"184.280000,848.060000 190.397434,864.420075 207.847180,865.182559 194.178216,876.056125 198.845319,892.887441 184.280000,883.247600 169.714681,892.887441 174.381784,876.056125 160.712820,865.182559 178.162566,864.420075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"184.280000,848.060000 190.397434,864.420075 207.847180,865.182559 194.178216,876.056125 198.845319,892.887441 184.280000,883.247600 169.714681,892.887441 174.381784,876.056125 160.712820,865.182559 178.162566,864.420075\" fill=\"#d93209\" transform=\"translate(-18.880000 14.160000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"96.960000,911.780000 103.077434,928.140075 120.527180,928.902559 106.858216,939.776125 111.525319,956.607441 96.960000,946.967600 82.394681,956.607441 87.061784,939.776125 73.392820,928.902559 90.842566,928.140075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"96.960000,911.780000 103.077434,928.140075 120.527180,928.902559 106.858216,939.776125 111.525319,956.607441 96.960000,946.967600 82.394681,956.607441 87.061784,939.776125 73.392820,928.902559 90.842566,928.140075\" fill=\"#d93209\" transform=\"translate(-2.360000 2.360000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"163.040000,911.780000 169.157434,928.140075 186.607180,928.902559 172.938216,939.776125 177.605319,956.607441 163.040000,946.967600 148.474681,956.607441 153.141784,939.776125 139.472820,928.902559 156.922566,928.140075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"163.040000,911.780000 169.157434,928.140075 186.607180,928.902559 172.938216,939.776125 177.605319,956.607441 163.040000,946.967600 148.474681,956.607441 153.141784,939.776125 139.472820,928.902559 156.922566,928.140075\" fill=\"#d93209\" transform=\"translate(2.360000 2.360000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          830.36
+        ],
+        [
+          75.72,
+          872.8399999999999
+        ],
+        [
+          184.28,
+          872.8399999999999
+        ],
+        [
+          96.96000000000001,
+          936.5600000000001
+        ],
+        [
+          163.04000000000002,
+          936.5600000000001
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          839.8000000000001
+        ],
+        [
+          94.6,
+          886.9999999999999
+        ],
+        [
+          165.4,
+          886.9999999999999
+        ],
+        [
+          94.60000000000001,
+          938.9200000000001
+        ],
+        [
+          165.40000000000003,
+          938.9200000000001
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-075-dende-dragon-ball-5.webp",
+          "file": "display/cell-075-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/cell-075-dende-dragon-ball-5.webp?v=02256f1ee1e4",
+          "before_sha256": "02256f1ee1e48d1fb1e4680b6731690bf131276cb63a88f70a8404720d8a12aa",
+          "after_sha256": "4afbd0c08560cb6a61df1541219dbab4314aa8af20c1a1f9f1b67eee2a791be5",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 7313,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            51,
+            804,
+            209,
+            962
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/cell-075-dende-dragon-ball-5-1x.png",
+          "mask_sha256": "3d1cde4d33ed36080228f5ec29bfc1ae1411ed421d0c62321b5c2d4e9d36b1bc"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp",
+          "file": "lossless/cell-075-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp?v=372f4beb56e2",
+          "before_sha256": "372f4beb56e2ecfb73a28d93ca2e465d7e1ca9490f75ffea5bb1788a765bf506",
+          "after_sha256": "a3df6adaa080ab1d106a8c5a2324bbace62d0b1f2c5ae154ecf3a00b58158bd3",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 17698,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            104,
+            1611,
+            416,
+            1918
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/cell-075-dende-dragon-ball-5-2x.png",
+          "mask_sha256": "008c6d943a141b2286bfc9c4ef5b9ddbcc30499270215e6c1eb94852a9700372"
+        }
+      ]
+    },
+    {
+      "id": "cell-121-dende-dragon-ball-6",
+      "set": "Cell Saga",
+      "number": "121",
+      "star_count": 6,
+      "source_path": "tools/card-templates/v3/cell-101-150/cell-121-dende-dragon-ball-6.svg",
+      "before_native_sha256": "bd6013df249c6c47f2d29294a5019526eda6e7963ea96af9cbb9b7c7081823ab",
+      "after_native_sha256": "11335c53390062aee6ced68c3da9be6b99680748a172744c5c7e9fcd4f9baf2e",
+      "portable_native_sha256": "11335c53390062aee6ced68c3da9be6b99680748a172744c5c7e9fcd4f9baf2e",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/679a751c59c0c59c6bf3ce41ed6371fceb3397996a4e9e352de6eed9020edf0e.png",
+          "../assets/679a751c59c0c59c6bf3ce41ed6371fceb3397996a4e9e352de6eed9020edf0e.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png",
+          "../assets/4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"91.060000,812.660000 96.303515,826.682921 111.260440,827.336479 99.544185,836.656679 103.544559,851.083521 91.060000,842.820800 78.575441,851.083521 82.575815,836.656679 70.859560,827.336479 85.816485,826.682921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"91.060000,812.660000 96.303515,826.682921 111.260440,827.336479 99.544185,836.656679 103.544559,851.083521 91.060000,842.820800 78.575441,851.083521 82.575815,836.656679 70.859560,827.336479 85.816485,826.682921\" fill=\"#d93209\" transform=\"translate(3.540000 10.620000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"168.940000,812.660000 174.183515,826.682921 189.140440,827.336479 177.424185,836.656679 181.424559,851.083521 168.940000,842.820800 156.455441,851.083521 160.455815,836.656679 148.739560,827.336479 163.696485,826.682921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"168.940000,812.660000 174.183515,826.682921 189.140440,827.336479 177.424185,836.656679 181.424559,851.083521 168.940000,842.820800 156.455441,851.083521 160.455815,836.656679 148.739560,827.336479 163.696485,826.682921\" fill=\"#d93209\" transform=\"translate(-3.540000 10.620000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"67.460000,885.820000 72.703515,899.842921 87.660440,900.496479 75.944185,909.816679 79.944559,924.243521 67.460000,915.980800 54.975441,924.243521 58.975815,909.816679 47.259560,900.496479 62.216485,899.842921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"67.460000,885.820000 72.703515,899.842921 87.660440,900.496479 75.944185,909.816679 79.944559,924.243521 67.460000,915.980800 54.975441,924.243521 58.975815,909.816679 47.259560,900.496479 62.216485,899.842921\" fill=\"#d93209\" transform=\"translate(11.800000 -0.000000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"192.540000,885.820000 197.783515,899.842921 212.740440,900.496479 201.024185,909.816679 205.024559,924.243521 192.540000,915.980800 180.055441,924.243521 184.055815,909.816679 172.339560,900.496479 187.296485,899.842921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"192.540000,885.820000 197.783515,899.842921 212.740440,900.496479 201.024185,909.816679 205.024559,924.243521 192.540000,915.980800 180.055441,924.243521 184.055815,909.816679 172.339560,900.496479 187.296485,899.842921\" fill=\"#d93209\" transform=\"translate(-11.800000 -0.000000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"130.000000,930.660000 135.243515,944.682921 150.200440,945.336479 138.484185,954.656679 142.484559,969.083521 130.000000,960.820800 117.515441,969.083521 121.515815,954.656679 109.799560,945.336479 124.756485,944.682921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"130.000000,930.660000 135.243515,944.682921 150.200440,945.336479 138.484185,954.656679 142.484559,969.083521 130.000000,960.820800 117.515441,969.083521 121.515815,954.656679 109.799560,945.336479 124.756485,944.682921\" fill=\"#d93209\" transform=\"translate(0.000000 -8.260000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"130.000000,865.760000 135.243515,879.782921 150.200440,880.436479 138.484185,889.756679 142.484559,904.183521 130.000000,895.920800 117.515441,904.183521 121.515815,889.756679 109.799560,880.436479 124.756485,879.782921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"130.000000,865.760000 135.243515,879.782921 150.200440,880.436479 138.484185,889.756679 142.484559,904.183521 130.000000,895.920800 117.515441,904.183521 121.515815,889.756679 109.799560,880.436479 124.756485,879.782921\" fill=\"#d93209\" transform=\"translate(0.000000 0.000000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          91.06,
+          833.9
+        ],
+        [
+          168.94,
+          833.9
+        ],
+        [
+          67.46000000000001,
+          907.0600000000001
+        ],
+        [
+          192.54000000000002,
+          907.0600000000001
+        ],
+        [
+          130.0,
+          951.9
+        ],
+        [
+          130.0,
+          887.0
+        ]
+      ],
+      "after_centers": [
+        [
+          94.60000000000001,
+          844.52
+        ],
+        [
+          165.4,
+          844.52
+        ],
+        [
+          79.26,
+          907.0600000000001
+        ],
+        [
+          180.74,
+          907.0600000000001
+        ],
+        [
+          130.0,
+          943.64
+        ],
+        [
+          130.0,
+          887.0
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-121-dende-dragon-ball-6.webp",
+          "file": "display/cell-121-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/cell-121-dende-dragon-ball-6.webp?v=8f1c55977720",
+          "before_sha256": "8f1c559777203ebe762efa18b37504b11fc1ce318c2551c3d69c86f57d0867bc",
+          "after_sha256": "beffe8f8a553c3547b771d88a0f836264d4fdaa6704c46b70431ed3334428763",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 6120,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            46,
+            811,
+            215,
+            971
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/cell-121-dende-dragon-ball-6-1x.png",
+          "mask_sha256": "01026e4bb1440d9fe731786803a797366484eeab873315fa3e7af2086c3fbe2f"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp",
+          "file": "lossless/cell-121-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp?v=c5d9dddf44cd",
+          "before_sha256": "c5d9dddf44cdca1176cb3ed9e39179c8fb361705ba27e01ed4d969cc8b444f81",
+          "after_sha256": "b72d9bfc488726619b5ba7bfaec937468a58f8b2485db904dc314bbb03aee9bb",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 14281,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            94,
+            1625,
+            426,
+            1939
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/cell-121-dende-dragon-ball-6-2x.png",
+          "mask_sha256": "782c2204e5038ffdd25f560644cf18bb80d93299fbae410cdf8cb7054e01dab0"
+        }
+      ]
+    },
+    {
+      "id": "world-games-015-earth-dragon-ball-3",
+      "set": "World Games Saga",
+      "number": "15",
+      "star_count": 3,
+      "source_path": "tools/card-templates/v3/world-games-001-050/world-games-015-earth-dragon-ball-3.svg",
+      "before_native_sha256": "aa65fb8c9d2d52d26425e7ba86d3fa68f255eeec17a2d74c0fb04775b4eddebd",
+      "after_native_sha256": "56b1de59db4f231f23f16ec4c2c3f1ff2d378cbd929ada672d25130e796b120d",
+      "portable_native_sha256": "56b1de59db4f231f23f16ec4c2c3f1ff2d378cbd929ada672d25130e796b120d",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/f06231c99579ee5261833446e2d1be95aef43e65e357d0f8543be36d4c8c4ad0.png",
+          "../assets/f06231c99579ee5261833446e2d1be95aef43e65e357d0f8543be36d4c8c4ad0.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/81f5e828b2cf5832ab1034204f711cd7b6de8bdfdcdbfef298f62b100876e8ac.png",
+          "../assets/81f5e828b2cf5832ab1034204f711cd7b6de8bdfdcdbfef298f62b100876e8ac.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"98.764706,837.925882 104.882140,854.285957 122.331886,855.048441 108.662922,865.922008 113.330024,882.753323 98.764706,873.113482 84.199387,882.753323 88.866490,865.922008 75.197525,855.048441 92.647272,854.285957\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"98.764706,837.925882 104.882140,854.285957 122.331886,855.048441 108.662922,865.922008 113.330024,882.753323 98.764706,873.113482 84.199387,882.753323 88.866490,865.922008 75.197525,855.048441 92.647272,854.285957\" fill=\"#d93209\" transform=\"translate(31.235294 -5.205882)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"161.235294,837.925882 167.352728,854.285957 184.802475,855.048441 171.133510,865.922008 175.800613,882.753323 161.235294,873.113482 146.669976,882.753323 151.337078,865.922008 137.668114,855.048441 155.117860,854.285957\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"161.235294,837.925882 167.352728,854.285957 184.802475,855.048441 171.133510,865.922008 175.800613,882.753323 161.235294,873.113482 146.669976,882.753323 151.337078,865.922008 137.668114,855.048441 155.117860,854.285957\" fill=\"#d93209\" transform=\"translate(-65.455294 57.334118)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,893.455294 136.117434,909.815369 153.567180,910.577853 139.898216,921.451419 144.565319,938.282735 130.000000,928.642894 115.434681,938.282735 120.101784,921.451419 106.432820,910.577853 123.882566,909.815369\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,893.455294 136.117434,909.815369 153.567180,910.577853 139.898216,921.451419 144.565319,938.282735 130.000000,928.642894 115.434681,938.282735 120.101784,921.451419 106.432820,910.577853 123.882566,909.815369\" fill=\"#d93209\" transform=\"translate(34.220000 1.804706)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          98.7647058,
+          862.7058822000001
+        ],
+        [
+          161.2352942,
+          862.7058822000001
+        ],
+        [
+          130.0,
+          918.2352940000001
+        ]
+      ],
+      "after_centers": [
+        [
+          129.9999998,
+          857.5000002000002
+        ],
+        [
+          95.7800002,
+          920.0400002000001
+        ],
+        [
+          164.22,
+          920.0400000000001
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/world-games-015-earth-dragon-ball-3.webp",
+          "file": "display/world-games-015-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/world-games-015-earth-dragon-ball-3.webp?v=7e0dba49f923",
+          "before_sha256": "7e0dba49f923029885a517740a426798e438f065d425715fdc8442709ea97cfb",
+          "after_sha256": "0689d17ce1a0e9e2f539d3228ddaf6f963919a16b63192258a6397799ed6d8b8",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 6612,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            70,
+            830,
+            190,
+            943
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/world-games-015-earth-dragon-ball-3-1x.png",
+          "mask_sha256": "0799adb4f01fd0b0d898544fc556fd2df56c955be0c49973b228240eb5309780"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp",
+          "file": "lossless/world-games-015-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp?v=58ed59e135a7",
+          "before_sha256": "58ed59e135a74caa6afecb8264fa9c7efc317d9c36c17d4bbe147e96d2e74621",
+          "after_sha256": "b02260b8a7d816cb213dfa6325089891139700c6b999a068dc0342b6b21d63de",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 18731,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            144,
+            1665,
+            376,
+            1881
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "mask": "audit/masks/world-games-015-earth-dragon-ball-3-2x.png",
+          "mask_sha256": "bde8eb1231f37de37c564e3c005f44c17efbf2a44448e3aa10a672afb6ea1192"
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-038-alt-dende-dragon-ball-3",
+      "set": "Majin Buu Saga",
+      "number": "38",
+      "star_count": 3,
+      "source_path": "tools/card-corrections/v3-majin-buu-dende-summoning/production/native/masters/majin-buu-038-alt-dende-dragon-ball-3.svg",
+      "before_native_sha256": "429d2b2e42727b4621d0666e2f21e890c7b56f4c2ab69e2c3911e2b278391078",
+      "after_native_sha256": "45af8a55af66aa5dc9d438471f1eef99e7de7cbc5beb74fd5dc8add2f44c64e7",
+      "portable_native_sha256": "a090c94073b4987d963a0e5f448d3986e42765bd7108705614764a6d9890d5de",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/Dende-Summoning-Background-Extension.png",
+          "../assets/0868f366ff1e694387a050596f6f72dd864afd2e644da864d559184855767d7f.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png",
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.117434,833.740075 153.567180,834.502559 139.898216,845.376125 144.565319,862.207441 130.000000,852.567600 115.434681,862.207441 120.101784,845.376125 106.432820,834.502559 123.882566,833.740075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.117434,833.740075 153.567180,834.502559 139.898216,845.376125 144.565319,862.207441 130.000000,852.567600 115.434681,862.207441 120.101784,845.376125 106.432820,834.502559 123.882566,833.740075\" fill=\"#d93209\" transform=\"translate(0.000000 15.340000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"85.160000,897.620000 91.277434,913.980075 108.727180,914.742559 95.058216,925.616125 99.725319,942.447441 85.160000,932.807600 70.594681,942.447441 75.261784,925.616125 61.592820,914.742559 79.042566,913.980075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"85.160000,897.620000 91.277434,913.980075 108.727180,914.742559 95.058216,925.616125 99.725319,942.447441 85.160000,932.807600 70.594681,942.447441 75.261784,925.616125 61.592820,914.742559 79.042566,913.980075\" fill=\"#d93209\" transform=\"translate(10.620000 -2.360000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"174.840000,897.620000 180.957434,913.980075 198.407180,914.742559 184.738216,925.616125 189.405319,942.447441 174.840000,932.807600 160.274681,942.447441 164.941784,925.616125 151.272820,914.742559 168.722566,913.980075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"174.840000,897.620000 180.957434,913.980075 198.407180,914.742559 184.738216,925.616125 189.405319,942.447441 174.840000,932.807600 160.274681,942.447441 164.941784,925.616125 151.272820,914.742559 168.722566,913.980075\" fill=\"#d93209\" transform=\"translate(-10.620000 -2.360000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          842.1600000000001
+        ],
+        [
+          85.16,
+          922.4
+        ],
+        [
+          174.84,
+          922.4
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          857.5000000000001
+        ],
+        [
+          95.78,
+          920.04
+        ],
+        [
+          164.22,
+          920.04
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "file": "display/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp?v=bbb7b0bcdad3",
+          "before_sha256": "bbb7b0bcdad36a392cd2d0972982909da95b06d90084afc0a5e7afc3129e6155",
+          "after_sha256": "21b1565fdccc3ff06335440adabc186e99717ff5ee545343ef0ee0dd140f5690",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 3174,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            61,
+            817,
+            199,
+            943
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-1x",
+          "mask": "audit/masks/majin-buu-038-alt-dende-dragon-ball-3-1x.png",
+          "mask_sha256": "3e8a935d88187cb0acea5ba7430b5826e6b6598ed4874e36d2ab27b0ef00abce"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "file": "lossless/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp?v=5a1e16c7a2e8",
+          "before_sha256": "5a1e16c7a2e883cc66d98e3c477d5e03df6fcba20dedc217bf01204102babe5c",
+          "after_sha256": "2bfd7037f985181cfc548420371a13cbbcf9ae2979e8b9dc4b08a0cdd7a428c2",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 11535,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            123,
+            1634,
+            397,
+            1885
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-2x",
+          "mask": "audit/masks/majin-buu-038-alt-dende-dragon-ball-3-2x.png",
+          "mask_sha256": "1700fd9dde927a30c1a9633055984287a652d16eab19bb851061ef60bde242a0"
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-040-alt-dende-dragon-ball-5",
+      "set": "Majin Buu Saga",
+      "number": "40",
+      "star_count": 5,
+      "source_path": "tools/card-corrections/v3-majin-buu-dende-summoning/production/native/masters/majin-buu-040-alt-dende-dragon-ball-5.svg",
+      "before_native_sha256": "11fdea76a3baa7f5af6f5fa17b53d744f24e68ebe4f4b62ef4ef7e6735b8c7b6",
+      "after_native_sha256": "35f86f42e50f47b1cc2142502184a557bf37d0f9debbb2aee098e79640478c93",
+      "portable_native_sha256": "2f0317b7a4421767f2dec76724692b67b4d5eb19cc4b04903829a157dad87369",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/Dende-Summoning-Background-Extension.png",
+          "../assets/0868f366ff1e694387a050596f6f72dd864afd2e644da864d559184855767d7f.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png",
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"82.800000,815.020000 88.917434,831.380075 106.367180,832.142559 92.698216,843.016125 97.365319,859.847441 82.800000,850.207600 68.234681,859.847441 72.901784,843.016125 59.232820,832.142559 76.682566,831.380075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"82.800000,815.020000 88.917434,831.380075 106.367180,832.142559 92.698216,843.016125 97.365319,859.847441 82.800000,850.207600 68.234681,859.847441 72.901784,843.016125 59.232820,832.142559 76.682566,831.380075\" fill=\"#d93209\" transform=\"translate(47.200000 0.000000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"177.200000,815.020000 183.317434,831.380075 200.767180,832.142559 187.098216,843.016125 191.765319,859.847441 177.200000,850.207600 162.634681,859.847441 167.301784,843.016125 153.632820,832.142559 171.082566,831.380075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"177.200000,815.020000 183.317434,831.380075 200.767180,832.142559 187.098216,843.016125 191.765319,859.847441 177.200000,850.207600 162.634681,859.847441 167.301784,843.016125 153.632820,832.142559 171.082566,831.380075\" fill=\"#d93209\" transform=\"translate(-82.600000 47.200000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\" transform=\"translate(35.400000 0.000000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"82.800000,909.420000 88.917434,925.780075 106.367180,926.542559 92.698216,937.416125 97.365319,954.247441 82.800000,944.607600 68.234681,954.247441 72.901784,937.416125 59.232820,926.542559 76.682566,925.780075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"82.800000,909.420000 88.917434,925.780075 106.367180,926.542559 92.698216,937.416125 97.365319,954.247441 82.800000,944.607600 68.234681,954.247441 72.901784,937.416125 59.232820,926.542559 76.682566,925.780075\" fill=\"#d93209\" transform=\"translate(11.800000 4.720000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"177.200000,909.420000 183.317434,925.780075 200.767180,926.542559 187.098216,937.416125 191.765319,954.247441 177.200000,944.607600 162.634681,954.247441 167.301784,937.416125 153.632820,926.542559 171.082566,925.780075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"177.200000,909.420000 183.317434,925.780075 200.767180,926.542559 187.098216,937.416125 191.765319,954.247441 177.200000,944.607600 162.634681,954.247441 167.301784,937.416125 153.632820,926.542559 171.082566,925.780075\" fill=\"#d93209\" transform=\"translate(-11.800000 4.720000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          82.8,
+          839.8
+        ],
+        [
+          177.2,
+          839.8
+        ],
+        [
+          130.0,
+          887.0
+        ],
+        [
+          82.8,
+          934.2
+        ],
+        [
+          177.2,
+          934.2
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          839.8
+        ],
+        [
+          94.6,
+          887.0
+        ],
+        [
+          165.4,
+          887.0
+        ],
+        [
+          94.6,
+          938.9200000000001
+        ],
+        [
+          165.39999999999998,
+          938.9200000000001
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "file": "display/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp?v=7597e2e26ed7",
+          "before_sha256": "7597e2e26ed7d97eb13662366fba59caddcde2cc4648864eac6758d3e7f8755d",
+          "after_sha256": "3f24e6b9468724fc0f74f08d96fb88c83d5d2fdda5bd4ffd13ba04e8464b6cd7",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 7174,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            59,
+            815,
+            201,
+            959
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-1x",
+          "mask": "audit/masks/majin-buu-040-alt-dende-dragon-ball-5-1x.png",
+          "mask_sha256": "5dfbcdafb548cb473d6ad59cfbcfcb2321d7e1dbe590404e822ca0a01e4380b0"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "file": "lossless/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp?v=2f79941265e3",
+          "before_sha256": "2f79941265e3f3095402909802048e18fe83349c01a254fdb5f122bfcb7e22d4",
+          "after_sha256": "977806fce1c2cff5bd0933ddebc7bb0dbd135df04a61b5113a833c07e8be5650",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 26730,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            118,
+            1630,
+            402,
+            1918
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-2x",
+          "mask": "audit/masks/majin-buu-040-alt-dende-dragon-ball-5-2x.png",
+          "mask_sha256": "df356a6a4f02b7e982b4461565daa72b58d075d2d9d1ca0de54813c7b56116d3"
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-121-alt-dende-dragon-ball-6",
+      "set": "Majin Buu Saga",
+      "number": "121",
+      "star_count": 6,
+      "source_path": "tools/card-templates/v3/majin-buu-101-150/native/masters/majin-buu-121-alt-dende-dragon-ball-6.svg",
+      "before_native_sha256": "f5a1cc0a82dc3d45ea170c5cbe1ee910779a3d234feb3b8978cb6b3049003218",
+      "after_native_sha256": "b3635bb4b690273f848d46276c789e3c98f66f55b29f62cecc7f573e89feae81",
+      "portable_native_sha256": "27adec038bc4ccf5de849d03e6774a9518beb8840871eaafbdf81f5c9ccd5dec",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/Dende-Summoning-Background-Extension.png",
+          "../assets/0868f366ff1e694387a050596f6f72dd864afd2e644da864d559184855767d7f.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png",
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"94.600000,815.020000 100.717434,831.380075 118.167180,832.142559 104.498216,843.016125 109.165319,859.847441 94.600000,850.207600 80.034681,859.847441 84.701784,843.016125 71.032820,832.142559 88.482566,831.380075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"94.600000,815.020000 100.717434,831.380075 118.167180,832.142559 104.498216,843.016125 109.165319,859.847441 94.600000,850.207600 80.034681,859.847441 84.701784,843.016125 71.032820,832.142559 88.482566,831.380075\" fill=\"#d93209\" transform=\"translate(0.000000 4.720000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"165.400000,815.020000 171.517434,831.380075 188.967180,832.142559 175.298216,843.016125 179.965319,859.847441 165.400000,850.207600 150.834681,859.847441 155.501784,843.016125 141.832820,832.142559 159.282566,831.380075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"165.400000,815.020000 171.517434,831.380075 188.967180,832.142559 175.298216,843.016125 179.965319,859.847441 165.400000,850.207600 150.834681,859.847441 155.501784,843.016125 141.832820,832.142559 159.282566,831.380075\" fill=\"#d93209\" transform=\"translate(0.000000 4.720000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"71.000000,871.660000 77.117434,888.020075 94.567180,888.782559 80.898216,899.656125 85.565319,916.487441 71.000000,906.847600 56.434681,916.487441 61.101784,899.656125 47.432820,888.782559 64.882566,888.020075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"71.000000,871.660000 77.117434,888.020075 94.567180,888.782559 80.898216,899.656125 85.565319,916.487441 71.000000,906.847600 56.434681,916.487441 61.101784,899.656125 47.432820,888.782559 64.882566,888.020075\" fill=\"#d93209\" transform=\"translate(8.260000 10.620000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,871.660000 136.117434,888.020075 153.567180,888.782559 139.898216,899.656125 144.565319,916.487441 130.000000,906.847600 115.434681,916.487441 120.101784,899.656125 106.432820,888.782559 123.882566,888.020075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,871.660000 136.117434,888.020075 153.567180,888.782559 139.898216,899.656125 144.565319,916.487441 130.000000,906.847600 115.434681,916.487441 120.101784,899.656125 106.432820,888.782559 123.882566,888.020075\" fill=\"#d93209\" transform=\"translate(50.740000 10.620000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"189.000000,871.660000 195.117434,888.020075 212.567180,888.782559 198.898216,899.656125 203.565319,916.487441 189.000000,906.847600 174.434681,916.487441 179.101784,899.656125 165.432820,888.782559 182.882566,888.020075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"189.000000,871.660000 195.117434,888.020075 212.567180,888.782559 198.898216,899.656125 203.565319,916.487441 189.000000,906.847600 174.434681,916.487441 179.101784,899.656125 165.432820,888.782559 182.882566,888.020075\" fill=\"#d93209\" transform=\"translate(-59.000000 47.200000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"130.000000,923.580000 136.117434,939.940075 153.567180,940.702559 139.898216,951.576125 144.565319,968.407441 130.000000,958.767600 115.434681,968.407441 120.101784,951.576125 106.432820,940.702559 123.882566,939.940075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"130.000000,923.580000 136.117434,939.940075 153.567180,940.702559 139.898216,951.576125 144.565319,968.407441 130.000000,958.767600 115.434681,968.407441 120.101784,951.576125 106.432820,940.702559 123.882566,939.940075\" fill=\"#d93209\" transform=\"translate(0.000000 -61.360000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          94.6,
+          839.8
+        ],
+        [
+          165.4,
+          839.8
+        ],
+        [
+          71.0,
+          896.4399999999999
+        ],
+        [
+          130.0,
+          896.4399999999999
+        ],
+        [
+          189.0,
+          896.4399999999999
+        ],
+        [
+          130.0,
+          948.36
+        ]
+      ],
+      "after_centers": [
+        [
+          94.6,
+          844.52
+        ],
+        [
+          165.4,
+          844.52
+        ],
+        [
+          79.26,
+          907.06
+        ],
+        [
+          180.74,
+          907.06
+        ],
+        [
+          130.0,
+          943.64
+        ],
+        [
+          130.0,
+          887.0
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "file": "display/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp?v=7094fd75c5c9",
+          "before_sha256": "7094fd75c5c9c31c22ba158e79291ee3b33b8cd1c02db69303ae413138724de3",
+          "after_sha256": "f1a4910561d17fa14283cde87a3c607661f6f8d7898970dc9dce879ebfcbb54e",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 5131,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            47,
+            815,
+            213,
+            969
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-1x",
+          "mask": "audit/masks/majin-buu-121-alt-dende-dragon-ball-6-1x.png",
+          "mask_sha256": "73c7d5befced173a1e3d6856fc2c80469338e427b631fcfc5157939160da371d"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "file": "lossless/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp?v=548c90f4e05a",
+          "before_sha256": "548c90f4e05a2b51d569b99224af9e0e54bcb9d4cd429f8fa31eaec991648609",
+          "after_sha256": "5d5e986304e210f19191a7e43cb505ca5e98e3f8c56443a7e4b79deddf62bdea",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 18048,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            95,
+            1630,
+            425,
+            1937
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-2x",
+          "mask": "audit/masks/majin-buu-121-alt-dende-dragon-ball-6-2x.png",
+          "mask_sha256": "ac5fbe8d1e1719c18e35bd22a9441680b3534149a468897a25056ddac95b73b3"
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-201-earth-dragon-ball-3",
+      "set": "Majin Buu Saga",
+      "number": "201",
+      "star_count": 3,
+      "source_path": "tools/card-templates/v3/majin-buu-completion/native/masters/majin-buu-201-earth-dragon-ball-3.svg",
+      "before_native_sha256": "af896d941638696d72d6a30402d88ef76495df4ff362710fa91f41e7e3c995dd",
+      "after_native_sha256": "32dba4f359576e1013cad345a4c54a90547c915972d029b2eca68b271092577e",
+      "portable_native_sha256": "32dba4f359576e1013cad345a4c54a90547c915972d029b2eca68b271092577e",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png",
+          "../assets/928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png",
+          "../assets/ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.117434,833.740075 153.567180,834.502559 139.898216,845.376125 144.565319,862.207441 130.000000,852.567600 115.434681,862.207441 120.101784,845.376125 106.432820,834.502559 123.882566,833.740075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.117434,833.740075 153.567180,834.502559 139.898216,845.376125 144.565319,862.207441 130.000000,852.567600 115.434681,862.207441 120.101784,845.376125 106.432820,834.502559 123.882566,833.740075\" fill=\"#d93209\" transform=\"translate(0.000000 15.340000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"85.160000,897.620000 91.277434,913.980075 108.727180,914.742559 95.058216,925.616125 99.725319,942.447441 85.160000,932.807600 70.594681,942.447441 75.261784,925.616125 61.592820,914.742559 79.042566,913.980075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"85.160000,897.620000 91.277434,913.980075 108.727180,914.742559 95.058216,925.616125 99.725319,942.447441 85.160000,932.807600 70.594681,942.447441 75.261784,925.616125 61.592820,914.742559 79.042566,913.980075\" fill=\"#d93209\" transform=\"translate(10.620000 -2.360000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"174.840000,897.620000 180.957434,913.980075 198.407180,914.742559 184.738216,925.616125 189.405319,942.447441 174.840000,932.807600 160.274681,942.447441 164.941784,925.616125 151.272820,914.742559 168.722566,913.980075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"174.840000,897.620000 180.957434,913.980075 198.407180,914.742559 184.738216,925.616125 189.405319,942.447441 174.840000,932.807600 160.274681,942.447441 164.941784,925.616125 151.272820,914.742559 168.722566,913.980075\" fill=\"#d93209\" transform=\"translate(-10.620000 -2.360000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          842.1600000000001
+        ],
+        [
+          85.16,
+          922.4
+        ],
+        [
+          174.84,
+          922.4
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          857.5000000000001
+        ],
+        [
+          95.78,
+          920.04
+        ],
+        [
+          164.22,
+          920.04
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-201-earth-dragon-ball-3.webp",
+          "file": "display/majin-buu-201-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/majin-buu-201-earth-dragon-ball-3.webp?v=3f76721484a7",
+          "before_sha256": "3f76721484a74beb1e4de9c631a03ffcf1812864d6cc9acba85896981422d741",
+          "after_sha256": "75d2abe48185edceca39c1af21a3a9c5826fe958d557752d6b719f12f3a23e57",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 3174,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            61,
+            817,
+            199,
+            943
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-1x",
+          "mask": "audit/masks/majin-buu-201-earth-dragon-ball-3-1x.png",
+          "mask_sha256": "3e8a935d88187cb0acea5ba7430b5826e6b6598ed4874e36d2ab27b0ef00abce"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp",
+          "file": "lossless/majin-buu-201-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp?v=e7ef3561396e",
+          "before_sha256": "e7ef3561396e249f4cde8ee8995fed3b1b0c5ecb7818e0e2f88c90fa65e2c758",
+          "after_sha256": "14ae664519fae17e54f6cbfc207003c56a72c42501e1d8ea718b6f52307cff4d",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 11535,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            123,
+            1634,
+            397,
+            1885
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-2x",
+          "mask": "audit/masks/majin-buu-201-earth-dragon-ball-3-2x.png",
+          "mask_sha256": "1700fd9dde927a30c1a9633055984287a652d16eab19bb851061ef60bde242a0"
+        }
+      ]
+    },
+    {
+      "id": "kid-buu-003-alternate-namek-dragon-ball-3",
+      "set": "Kid Buu Saga",
+      "number": "3",
+      "star_count": 3,
+      "source_path": "/workspace/scratch/b3bef05498b5/kid_buu_work/Kid-Buu-Saga-001-050/native/masters/kid-buu-003-alternate-namek-dragon-ball-3.svg",
+      "before_native_sha256": "b1009eff4ae3676ea1a132aab2cc8fb8b542ab8eb303348d5facee4a3bb86d5a",
+      "after_native_sha256": "ab3eaa1008ad4a3b5a33733a9927c754f7632d742bab39c476f66cc9cb9fb7f2",
+      "portable_native_sha256": "e59a161fbb30b6957230a327f1186582c0882dcca502af4f0d2a32e152cd392c",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/Porunga-Full-Art.png",
+          "../assets/2d656ef2d577adba9927c4293527f6b202670b45a961c18527ad2ab7273e24f1.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/Kid-Buu-Saga-Card-Emblem.png",
+          "../assets/fc357a74ca007049257055f0189e3afdba0bb6cf23f4de27c783637cf500f614.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.117434,833.740075 153.567180,834.502559 139.898216,845.376125 144.565319,862.207441 130.000000,852.567600 115.434681,862.207441 120.101784,845.376125 106.432820,834.502559 123.882566,833.740075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"130.000000,817.380000 136.117434,833.740075 153.567180,834.502559 139.898216,845.376125 144.565319,862.207441 130.000000,852.567600 115.434681,862.207441 120.101784,845.376125 106.432820,834.502559 123.882566,833.740075\" fill=\"#d93209\" transform=\"translate(0.000000 15.340000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"85.160000,897.620000 91.277434,913.980075 108.727180,914.742559 95.058216,925.616125 99.725319,942.447441 85.160000,932.807600 70.594681,942.447441 75.261784,925.616125 61.592820,914.742559 79.042566,913.980075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"85.160000,897.620000 91.277434,913.980075 108.727180,914.742559 95.058216,925.616125 99.725319,942.447441 85.160000,932.807600 70.594681,942.447441 75.261784,925.616125 61.592820,914.742559 79.042566,913.980075\" fill=\"#d93209\" transform=\"translate(10.620000 -2.360000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"174.840000,897.620000 180.957434,913.980075 198.407180,914.742559 184.738216,925.616125 189.405319,942.447441 174.840000,932.807600 160.274681,942.447441 164.941784,925.616125 151.272820,914.742559 168.722566,913.980075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"174.840000,897.620000 180.957434,913.980075 198.407180,914.742559 184.738216,925.616125 189.405319,942.447441 174.840000,932.807600 160.274681,942.447441 164.941784,925.616125 151.272820,914.742559 168.722566,913.980075\" fill=\"#d93209\" transform=\"translate(-10.620000 -2.360000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          130.0,
+          842.1600000000001
+        ],
+        [
+          85.16,
+          922.4
+        ],
+        [
+          174.84,
+          922.4
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          857.5000000000001
+        ],
+        [
+          95.78,
+          920.04
+        ],
+        [
+          164.22,
+          920.04
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "file": "display/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=8655bda96eef",
+          "before_sha256": "8655bda96eef2b9f5ae147d1d8566f10b3c6aaf6f01c7e9a773099b2e20d7dac",
+          "after_sha256": "9fa5ca7bac501687bdf7a3174b9cd8aafaed841066aef6ac8e42c6be2dcdee50",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 3174,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            61,
+            817,
+            199,
+            943
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-1x",
+          "mask": "audit/masks/kid-buu-003-alternate-namek-dragon-ball-3-1x.png",
+          "mask_sha256": "3e8a935d88187cb0acea5ba7430b5826e6b6598ed4874e36d2ab27b0ef00abce"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "file": "lossless/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=f7584b34695b",
+          "before_sha256": "f7584b34695ba64111d745b5ddcc1318311f7f5ea62928fb42c853c6a80d4225",
+          "after_sha256": "67c455a3e828e22cb12bbadc2305ec5e68233b90c01a449f31c94d8922f3bed2",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 11535,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            123,
+            1634,
+            397,
+            1885
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-2x",
+          "mask": "audit/masks/kid-buu-003-alternate-namek-dragon-ball-3-2x.png",
+          "mask_sha256": "1700fd9dde927a30c1a9633055984287a652d16eab19bb851061ef60bde242a0"
+        }
+      ]
+    },
+    {
+      "id": "kid-buu-033-alternate-namek-dragon-ball-5",
+      "set": "Kid Buu Saga",
+      "number": "33",
+      "star_count": 5,
+      "source_path": "/workspace/scratch/b3bef05498b5/kid_buu_work/Kid-Buu-Saga-001-050/native/masters/kid-buu-033-alternate-namek-dragon-ball-5.svg",
+      "before_native_sha256": "55e4e11eea3216039ca4c1ef94aa3077fd5a7edcb9f3e333688c21648f1bb49b",
+      "after_native_sha256": "54c9850857597b2c73e644bf0935495b19f815fcc78484793e47c99d78595891",
+      "portable_native_sha256": "2c88abc6b06d8647d04353a4dee4ac95af6090db3cc3447555620064c1e3eb31",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/Porunga-Full-Art.png",
+          "../assets/2d656ef2d577adba9927c4293527f6b202670b45a961c18527ad2ab7273e24f1.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/Kid-Buu-Saga-Card-Emblem.png",
+          "../assets/fc357a74ca007049257055f0189e3afdba0bb6cf23f4de27c783637cf500f614.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"82.800000,815.020000 88.917434,831.380075 106.367180,832.142559 92.698216,843.016125 97.365319,859.847441 82.800000,850.207600 68.234681,859.847441 72.901784,843.016125 59.232820,832.142559 76.682566,831.380075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"82.800000,815.020000 88.917434,831.380075 106.367180,832.142559 92.698216,843.016125 97.365319,859.847441 82.800000,850.207600 68.234681,859.847441 72.901784,843.016125 59.232820,832.142559 76.682566,831.380075\" fill=\"#d93209\" transform=\"translate(47.200000 0.000000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"177.200000,815.020000 183.317434,831.380075 200.767180,832.142559 187.098216,843.016125 191.765319,859.847441 177.200000,850.207600 162.634681,859.847441 167.301784,843.016125 153.632820,832.142559 171.082566,831.380075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"177.200000,815.020000 183.317434,831.380075 200.767180,832.142559 187.098216,843.016125 191.765319,859.847441 177.200000,850.207600 162.634681,859.847441 167.301784,843.016125 153.632820,832.142559 171.082566,831.380075\" fill=\"#d93209\" transform=\"translate(-82.600000 47.200000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"130.000000,862.220000 136.117434,878.580075 153.567180,879.342559 139.898216,890.216125 144.565319,907.047441 130.000000,897.407600 115.434681,907.047441 120.101784,890.216125 106.432820,879.342559 123.882566,878.580075\" fill=\"#d93209\" transform=\"translate(35.400000 0.000000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"82.800000,909.420000 88.917434,925.780075 106.367180,926.542559 92.698216,937.416125 97.365319,954.247441 82.800000,944.607600 68.234681,954.247441 72.901784,937.416125 59.232820,926.542559 76.682566,925.780075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"82.800000,909.420000 88.917434,925.780075 106.367180,926.542559 92.698216,937.416125 97.365319,954.247441 82.800000,944.607600 68.234681,954.247441 72.901784,937.416125 59.232820,926.542559 76.682566,925.780075\" fill=\"#d93209\" transform=\"translate(11.800000 4.720000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"177.200000,909.420000 183.317434,925.780075 200.767180,926.542559 187.098216,937.416125 191.765319,954.247441 177.200000,944.607600 162.634681,954.247441 167.301784,937.416125 153.632820,926.542559 171.082566,925.780075\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"177.200000,909.420000 183.317434,925.780075 200.767180,926.542559 187.098216,937.416125 191.765319,954.247441 177.200000,944.607600 162.634681,954.247441 167.301784,937.416125 153.632820,926.542559 171.082566,925.780075\" fill=\"#d93209\" transform=\"translate(-11.800000 4.720000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          82.8,
+          839.8
+        ],
+        [
+          177.2,
+          839.8
+        ],
+        [
+          130.0,
+          887.0
+        ],
+        [
+          82.8,
+          934.2
+        ],
+        [
+          177.2,
+          934.2
+        ]
+      ],
+      "after_centers": [
+        [
+          130.0,
+          839.8
+        ],
+        [
+          94.6,
+          887.0
+        ],
+        [
+          165.4,
+          887.0
+        ],
+        [
+          94.6,
+          938.9200000000001
+        ],
+        [
+          165.39999999999998,
+          938.9200000000001
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "file": "display/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=9414c352ab7f",
+          "before_sha256": "9414c352ab7f3fd3186a1f76a5193f62be4c7ba34cbd2e71f4ba21dec025a887",
+          "after_sha256": "0d2770a4e74053f5e45f112a2c28363034f3a64088e7981da628985a589b2b1e",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 7174,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            59,
+            815,
+            201,
+            959
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-1x",
+          "mask": "audit/masks/kid-buu-033-alternate-namek-dragon-ball-5-1x.png",
+          "mask_sha256": "5dfbcdafb548cb473d6ad59cfbcfcb2321d7e1dbe590404e822ca0a01e4380b0"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "file": "lossless/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=95089f1de7d4",
+          "before_sha256": "95089f1de7d477b9f1c7465785bbc256f1cb996fc41f1f2e28e6c01e86b1fc39",
+          "after_sha256": "0f19854cc92c9fc6abcad1a9adaa4e32423c49108f987b2fca201ad1195e76d6",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 26732,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            118,
+            1630,
+            402,
+            1918
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-2x",
+          "mask": "audit/masks/kid-buu-033-alternate-namek-dragon-ball-5-2x.png",
+          "mask_sha256": "de1c6f6e374ef868624cff399e5930605ecc364ef063200283871e339f448e5a"
+        }
+      ]
+    },
+    {
+      "id": "kid-buu-093-alternate-namek-dragon-ball-6",
+      "set": "Kid Buu Saga",
+      "number": "93",
+      "star_count": 6,
+      "source_path": "/workspace/scratch/6f06fa564dca/card-work/Kid-Buu-Saga-051-100/native/masters/kid-buu-093-alternate-namek-dragon-ball-6.svg",
+      "before_native_sha256": "98ff989e940a0aa0d042c742c202d150ecc55795968e0a3d2bd2f36c6c4922fd",
+      "after_native_sha256": "37cb68c71c4943b4957f1ed360d06d4c2c26538c04d9b6c518f7d254f2564363",
+      "portable_native_sha256": "366450a5b0957a7d8800ceef5827cbad3f26bb9813b687ee1169f2fdaeb2fc17",
+      "href_rewrites": [
+        [
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+          "../assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+        ],
+        [
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+          "../assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+        ],
+        [
+          "../assets/Porunga-Full-Art.png",
+          "../assets/2d656ef2d577adba9927c4293527f6b202670b45a961c18527ad2ab7273e24f1.png"
+        ],
+        [
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+          "../assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+        ],
+        [
+          "../assets/Kid-Buu-Saga-Card-Emblem.png",
+          "../assets/fc357a74ca007049257055f0189e3afdba0bb6cf23f4de27c783637cf500f614.png"
+        ]
+      ],
+      "reversible_edits": [
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"96.960000,816.200000 102.203515,830.222921 117.160440,830.876479 105.444185,840.196679 109.444559,854.623521 96.960000,846.360800 84.475441,854.623521 88.475815,840.196679 76.759560,830.876479 91.716485,830.222921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-1\" points=\"96.960000,816.200000 102.203515,830.222921 117.160440,830.876479 105.444185,840.196679 109.444559,854.623521 96.960000,846.360800 84.475441,854.623521 88.475815,840.196679 76.759560,830.876479 91.716485,830.222921\" fill=\"#d93209\" transform=\"translate(-2.360000 7.080000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"163.040000,816.200000 168.283515,830.222921 183.240440,830.876479 171.524185,840.196679 175.524559,854.623521 163.040000,846.360800 150.555441,854.623521 154.555815,840.196679 142.839560,830.876479 157.796485,830.222921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-2\" points=\"163.040000,816.200000 168.283515,830.222921 183.240440,830.876479 171.524185,840.196679 175.524559,854.623521 163.040000,846.360800 150.555441,854.623521 154.555815,840.196679 142.839560,830.876479 157.796485,830.222921\" fill=\"#d93209\" transform=\"translate(2.360000 7.080000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"72.180000,868.120000 77.423515,882.142921 92.380440,882.796479 80.664185,892.116679 84.664559,906.543521 72.180000,898.280800 59.695441,906.543521 63.695815,892.116679 51.979560,882.796479 66.936485,882.142921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-3\" points=\"72.180000,868.120000 77.423515,882.142921 92.380440,882.796479 80.664185,892.116679 84.664559,906.543521 72.180000,898.280800 59.695441,906.543521 63.695815,892.116679 51.979560,882.796479 66.936485,882.142921\" fill=\"#d93209\" transform=\"translate(7.080000 17.700000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,868.120000 135.243515,882.142921 150.200440,882.796479 138.484185,892.116679 142.484559,906.543521 130.000000,898.280800 117.515441,906.543521 121.515815,892.116679 109.799560,882.796479 124.756485,882.142921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-4\" points=\"130.000000,868.120000 135.243515,882.142921 150.200440,882.796479 138.484185,892.116679 142.484559,906.543521 130.000000,898.280800 117.515441,906.543521 121.515815,892.116679 109.799560,882.796479 124.756485,882.142921\" fill=\"#d93209\" transform=\"translate(50.740000 17.700000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"187.820000,868.120000 193.063515,882.142921 208.020440,882.796479 196.304185,892.116679 200.304559,906.543521 187.820000,898.280800 175.335441,906.543521 179.335815,892.116679 167.619560,882.796479 182.576485,882.142921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-5\" points=\"187.820000,868.120000 193.063515,882.142921 208.020440,882.796479 196.304185,892.116679 200.304559,906.543521 187.820000,898.280800 175.335441,906.543521 179.335815,892.116679 167.619560,882.796479 182.576485,882.142921\" fill=\"#d93209\" transform=\"translate(-57.820000 54.280000)\"/>"
+        },
+        {
+          "before": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"130.000000,922.400000 135.243515,936.422921 150.200440,937.076479 138.484185,946.396679 142.484559,960.823521 130.000000,952.560800 117.515441,960.823521 121.515815,946.396679 109.799560,937.076479 124.756485,936.422921\" fill=\"#d93209\"/>",
+          "after": "<ns0:polygon id=\"dragon-ball-emblem-star-6\" points=\"130.000000,922.400000 135.243515,936.422921 150.200440,937.076479 138.484185,946.396679 142.484559,960.823521 130.000000,952.560800 117.515441,960.823521 121.515815,946.396679 109.799560,937.076479 124.756485,936.422921\" fill=\"#d93209\" transform=\"translate(0.000000 -56.640000)\"/>"
+        }
+      ],
+      "before_centers": [
+        [
+          96.96000000000001,
+          837.4399999999999
+        ],
+        [
+          163.04000000000002,
+          837.4399999999999
+        ],
+        [
+          72.17999999999999,
+          889.36
+        ],
+        [
+          130.0,
+          889.36
+        ],
+        [
+          187.82,
+          889.36
+        ],
+        [
+          130.0,
+          943.64
+        ]
+      ],
+      "after_centers": [
+        [
+          94.60000000000001,
+          844.52
+        ],
+        [
+          165.40000000000003,
+          844.52
+        ],
+        [
+          79.25999999999999,
+          907.0600000000001
+        ],
+        [
+          180.74,
+          907.0600000000001
+        ],
+        [
+          130.0,
+          943.64
+        ],
+        [
+          130.0,
+          887.0
+        ]
+      ],
+      "unrelated_native_bytes_unchanged": true,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "file": "display/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=bed52ef0a474",
+          "before_sha256": "bed52ef0a474daf314ea0f8de94d66289f28a44c9981e43a12c7a9abce638832",
+          "after_sha256": "b3289e612c01b114b12bae7702dbc06b869c148f67787aaec33fe6f504d85d46",
+          "size": [
+            1060,
+            1484
+          ],
+          "changed_pixels": 3909,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            52,
+            816,
+            208,
+            925
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-1x",
+          "mask": "audit/masks/kid-buu-093-alternate-namek-dragon-ball-6-1x.png",
+          "mask_sha256": "8e8b3beff71c2a1426a4d287eb13c73f7ef0315e72c64032cf9f7f39ed49f88c"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "file": "lossless/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=163a70547309",
+          "before_sha256": "163a70547309a0c94a7a02e9a53d05a953067435801bfae71ed22d96fcc6e853",
+          "after_sha256": "61e2c963d5e6714f5648fc0e1d2eeae99151a459556981166acc2a67be379d56",
+          "size": [
+            2120,
+            2968
+          ],
+          "changed_pixels": 13874,
+          "pixels_changed_outside_star_delta": 0,
+          "changed_bounds": [
+            104,
+            1632,
+            416,
+            1849
+          ],
+          "native_baseline_max_channel_error": 1,
+          "lossless_round_trip": true,
+          "render_method": "native-2x",
+          "mask": "audit/masks/kid-buu-093-alternate-namek-dragon-ball-6-2x.png",
+          "mask_sha256": "abc314acddb38f70bafee21bbb61ec79bda1281b3453a29bf040a8a0471001b4"
+        }
+      ]
+    }
+  ]
+}

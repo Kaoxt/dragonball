@@ -1,0 +1,737 @@
+{
+  "description": "All ten Cell Saga Hi-Tech backgrounds match the cropped-eye brush style while retaining existing foreground and native UI.",
+  "card_count": 10,
+  "export_count": 20,
+  "cards": [
+    {
+      "id": "cell-191-goku-earth-s-hero",
+      "number": "191",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-191-goku-earth-s-hero.svg",
+      "native_sha256": "cd3f8297eaa9d87622542aecba061b51a8b6907ee877c1b554f1db6a3d6015c7",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-191-goku-earth-s-hero.svg",
+      "original_native_sha256": "b2a38662f00a6c9d6fb80397183f70d2fd2ccfc01614b2cefa1abe668b71d4dd",
+      "original_artwork": "tools/card-templates/v3/assets/a00edc3f1d0e33cbf5731fc66d5ca8f21496a4411ee0b718fcdbb60175076c50.png",
+      "original_artwork_sha256": "a00edc3f1d0e33cbf5731fc66d5ca8f21496a4411ee0b718fcdbb60175076c50",
+      "background": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/backgrounds/goku-ss.png",
+      "background_sha256": "cf8d67d5c8227442eed6dde1d847a43b3483b1c5516cbc997466e25027b933c8",
+      "background_y": 0,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/191-foreground.svg",
+      "foreground_mask_sha256": "de2e9dbdce976de774b03c5548638c5dd08cfee0464a55627eea2dc120b96234",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp",
+          "before_path": "public/assets/cards/cell-191-goku-earth-s-hero.webp",
+          "before_sha256": "84ada9dbcde3a704be4e7457872de4d3401f6f18b6d18edc311be402aa6ebed1",
+          "after_sha256": "82fc53f36c2037024969857e504adc3980da031938203c900836ddcd8b0f8268",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/191-1-approved-pixels.png",
+          "mask_sha256": "8e7ccb8f9e8f9f00e2ea1acb34e6397ae5557bef6c9caf8ed293dc6ae7907844",
+          "changed_pixels": 306804,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 48,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/191-1.png",
+          "patch_sha256": "84b6de519afe6c29ab5d8892265d92f95f74cf72e2fc340d51c2073d70f2511f",
+          "decoded_rgb_sha256": "863446de9ac8e54e8636122e2ce3d38246a13bf2bc4df08e6cde060c4c55c36a"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-191-goku-earth-s-hero.webp",
+          "before_sha256": "13c388bf0b4e192374b6c73b76883496702fc6bc01dffd617d80f6d6b333c9e8",
+          "after_sha256": "e92b87bc331fc770a478d4abea302e1becafaba5ae83d798aa51d3e82ba9298a",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/191-2-approved-pixels.png",
+          "mask_sha256": "047291a5c8cdbc688e6c5b67e210b72700d53670ae7835c5d40bf56319b1c8b7",
+          "changed_pixels": 1230117,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/191-2.png",
+          "patch_sha256": "78d781812493c08a83368194b20ae9ad8030f09452bd738d371d4c377cfcbe60",
+          "decoded_rgb_sha256": "0ed81ce85d80398a1b3f04f5e948c58a5bbf44f49298a518a9ef68656fd8c0ff"
+        }
+      ]
+    },
+    {
+      "id": "cell-192-gohan-super-saiyan",
+      "number": "192",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-192-gohan-super-saiyan.svg",
+      "native_sha256": "7dd52f9112ee630b98cd6c693ba6857132e7324da1389c477aa14838c784f0d0",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-192-gohan-super-saiyan.svg",
+      "original_native_sha256": "84258897640c5d641402608406665c5af2a6e167b95459828ecfea0485fc7970",
+      "original_artwork": "tools/card-templates/v3/assets/4b2d81ac3bcd786b745a43191107c77e400a32bdc59e1f3866b4eddee40d1bf0.png",
+      "original_artwork_sha256": "4b2d81ac3bcd786b745a43191107c77e400a32bdc59e1f3866b4eddee40d1bf0",
+      "background": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/backgrounds/gohan-ss.png",
+      "background_sha256": "bae6b33a29b3af379d6e7081c3df6a9fd05792930d32b5036e456d966b281230",
+      "background_y": -130,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/192-foreground.svg",
+      "foreground_mask_sha256": "ad74d8e791881bf11e891aee449502a016e5ead83c663a313ab36691a2a1bf3c",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp",
+          "before_path": "public/assets/cards/cell-192-gohan-super-saiyan.webp",
+          "before_sha256": "9233e7548927029df9fe1c549de1e22d2216da3d7ab27e94f6b27159b2bf3704",
+          "after_sha256": "dc8374e9901b24a2c52a0239b1fa46d831d4c7bebd899b385b80e9ef73678e1b",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/192-1-approved-pixels.png",
+          "mask_sha256": "066fff51dc6871e9096576183f70072eb042f77c43c556131801c558eeccee82",
+          "changed_pixels": 187441,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 72,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/192-1.png",
+          "patch_sha256": "c81ebe5fff483cee071317867aa46f74d5d3c0122d9a8a0c5db843a3ed5f1d79",
+          "decoded_rgb_sha256": "3d36391c28ac891d58efef8c347813739c0466c0f771aa99a8a97fda7ceaf428"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-192-gohan-super-saiyan.webp",
+          "before_sha256": "721bdad0e549fc071d5befca03c916c01845afb1f016ce2045e81ca08bbe9785",
+          "after_sha256": "8eb100e9983f06f8b5f5df28824d5f21b63a0d2f36a411c2756c31776f16596b",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/192-2-approved-pixels.png",
+          "mask_sha256": "9a19a0eed51eec3cba6ea2f5b398741533ab5cbe719520294f6a6e20c59fb4e6",
+          "changed_pixels": 752451,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/192-2.png",
+          "patch_sha256": "bb47e609a6572e8dbcb9fd391716eed1c0dad781dd606c3c6a99d7dd728fd837",
+          "decoded_rgb_sha256": "8df40b087c67fbb066967ca7c884e6b4ac82836463be586f9c3dde480d0139f4"
+        }
+      ]
+    },
+    {
+      "id": "cell-193-vegeta-the-last-prince",
+      "number": "193",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-193-vegeta-the-last-prince.svg",
+      "native_sha256": "1c0e9b4daba22bb33566d0f3a9407dfc5d22ca6b26f1425c32b5f85de6c3a342",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-193-vegeta-the-last-prince.svg",
+      "original_native_sha256": "bb82ac0a9076ef5f62ea88b9c59e5c74d558571a3d042eeafbce8f066851dce1",
+      "original_artwork": "tools/card-templates/v3/assets/6d6a88ab0351bb64bd1630e46a30f6783d975dc7745331afbbbef9807e8ea4ba.png",
+      "original_artwork_sha256": "6d6a88ab0351bb64bd1630e46a30f6783d975dc7745331afbbbef9807e8ea4ba",
+      "background": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/backgrounds/vegeta-ss.png",
+      "background_sha256": "b48ba8871637ec23822130abfcd962a86fd44adb95a567a0c26acc86e1972015",
+      "background_y": -90,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/193-foreground.svg",
+      "foreground_mask_sha256": "aba9d59c7b35c8cf8dc44613b841fe628d7b31469983ae5365dc477295a8cde5",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp",
+          "before_path": "public/assets/cards/cell-193-vegeta-the-last-prince.webp",
+          "before_sha256": "ff6c305e5fb48c6b377a9aa44d6848832a322e000e98bf7a0b4718f92bd6ac21",
+          "after_sha256": "84049af567746a15cd56a9dbde399f8023dd9629dd22d70b9856d2fe35bbfd53",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/193-1-approved-pixels.png",
+          "mask_sha256": "97094ce942e7af6916cdead714933bc5d884be89043e52a4d72e95513f8b179f",
+          "changed_pixels": 256054,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 65,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/193-1.png",
+          "patch_sha256": "5ad1792945292d497bc323860d0ddfdb27820145d82a92afbf7e233490312ebc",
+          "decoded_rgb_sha256": "0f23fd71d067c94eef2908c23d1aa1e321dd39500c4aa8b1a6ae5d886f6a831e"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-193-vegeta-the-last-prince.webp",
+          "before_sha256": "a9b37d93b08dc8457c8d877025949ba3f884064c58c7ac2d8d0a5c39ab070d20",
+          "after_sha256": "02426e224f0f6051dbc7b3d17831a72a82199e7a64dbf4f50dc59b35e4871457",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/193-2-approved-pixels.png",
+          "mask_sha256": "7632dd77576116153978f8b64608046373afa56dc4c4e6f5c7e8bed62d49ed1e",
+          "changed_pixels": 1027267,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/193-2.png",
+          "patch_sha256": "f4153b11e6d62ef207e7c890b01d83efd3d0acb238fadfe8e427ae767319e612",
+          "decoded_rgb_sha256": "07a923a6462d4b68907dcda2d67a941266aaab34ac1991a88df0585f887a6eb5"
+        }
+      ]
+    },
+    {
+      "id": "cell-194-piccolo-earth-s-protector",
+      "number": "194",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-194-piccolo-earth-s-protector.svg",
+      "native_sha256": "cdc13dceea53b4e424bfa74b3ed026389572a282d5aa73a996558d9ba61a7520",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-194-piccolo-earth-s-protector.svg",
+      "original_native_sha256": "4a116cc52eb2829404d108be181521850020e21fa57c389204376a62b7e19b53",
+      "original_artwork": "tools/card-templates/v3/assets/02687b7762e66cd65550bb56e56b269ca48e6b6ae0736a752f7c7fe033de6d68.png",
+      "original_artwork_sha256": "02687b7762e66cd65550bb56e56b269ca48e6b6ae0736a752f7c7fe033de6d68",
+      "background": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/backgrounds/piccolo.png",
+      "background_sha256": "387149259fb57eedf96144097cbcb590226b2df436e8336bea5e545002d939d0",
+      "background_y": -240,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/194-foreground.svg",
+      "foreground_mask_sha256": "a150c1a6ead8013716a351faae26846823901fc365034b92850a8517274ed4b3",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp",
+          "before_path": "public/assets/cards/cell-194-piccolo-earth-s-protector.webp",
+          "before_sha256": "50295b0cef4398b3bb1016727ee47582e7e437319f83dd4a80f4e0732ca0059b",
+          "after_sha256": "d1b1b7ecbc0b4f21c3d554ffc7103456f4b712233181ff9db7ddc46f10b23703",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/194-1-approved-pixels.png",
+          "mask_sha256": "ee1cb1ce46a994b08a69a268765ac1144ad46bb98321ea53a91e3158a78a4ca9",
+          "changed_pixels": 188100,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1063
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 53,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/194-1.png",
+          "patch_sha256": "5e2db51b963e9139b303e9f5ea9855af56b5915849d998c02487420ce5bacc54",
+          "decoded_rgb_sha256": "dcb9bbf610f1d62a8df6e97524cc7fc8c009521df9015a1d5a0b8ea3839c28e2"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-194-piccolo-earth-s-protector.webp",
+          "before_sha256": "fcb4acb4993acde56529177617f791ae0b5a79f12898f1995bb6c560ac89fb86",
+          "after_sha256": "a48022695b3664ff6a0b7331470615dd3bb4971dbe4f9d41940857d2df4d5b67",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/194-2-approved-pixels.png",
+          "mask_sha256": "73062182598e149ad34bcdd4a1cfa29e740326eb033aeef9f668a24a0c72f84a",
+          "changed_pixels": 753841,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2126
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/194-2.png",
+          "patch_sha256": "6d4b37c0c823840ceea3ed043c4f067a68a2f35bc991207e67bde6c24742b8a1",
+          "decoded_rgb_sha256": "b9a64fdc5ca64f37564a6bf1d8bada7039dd387d7b20954629979c75b35eabe1"
+        }
+      ]
+    },
+    {
+      "id": "cell-195-trunks-time-s-hero",
+      "number": "195",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-195-trunks-time-s-hero.svg",
+      "native_sha256": "a61e4db87a979d593e6f08c6a66e53ecf103dca18a89f4dbd28b14cc73dcca96",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-195-trunks-time-s-hero.svg",
+      "original_native_sha256": "6aa1be09162a7aed34064bf069274bc57dc4a91b7222f8b87ee1e895e16a7b27",
+      "original_artwork": "tools/card-templates/v3/assets/210d55ac69bc297ded7f67b1b2948634726259ccb9d22a6b291f69f86024388a.png",
+      "original_artwork_sha256": "210d55ac69bc297ded7f67b1b2948634726259ccb9d22a6b291f69f86024388a",
+      "background": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/backgrounds/trunks-ss.png",
+      "background_sha256": "af6b72128cac4a56028f30aed2ba3d5e13e17461e1217afd9c66fb28c8e6dfcc",
+      "background_y": -80,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/195-foreground.svg",
+      "foreground_mask_sha256": "04cded31cc70c7b597718e8b8f956e6295fecf1f80f891ec9cbb77232f8099fd",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp",
+          "before_path": "public/assets/cards/cell-195-trunks-time-s-hero.webp",
+          "before_sha256": "1486c209fc1e3988558e104965e1a26a25d0ccd8739cff513b3041da32d17ffc",
+          "after_sha256": "e0287b2525ad3ea9b354e3d75e47b3c58c9a4059652294f5717223340b1f2b75",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/195-1-approved-pixels.png",
+          "mask_sha256": "0efe4f48d0396b4a882307258055e77b26c194bc4cb33ac6aaa04b35d2600fc9",
+          "changed_pixels": 46514,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 84,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/195-1.png",
+          "patch_sha256": "dde6832cce49a8d38a98e836cc3b65640facf7e6272768f732c6ed80fbf55420",
+          "decoded_rgb_sha256": "f1a19da1458fcc18426fa888e8ef9d2f0359bcd2ecbdeccca46d75659698b8b1"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-195-trunks-time-s-hero.webp",
+          "before_sha256": "aa1e0c922db2b2fb016647cca72c07183993e11fb82da7f2318033ed30150800",
+          "after_sha256": "53af418880e5e0e4f5e7c83f0a8bff20408f2e63cb97c8512fc6a1ae40f55f8a",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/195-2-approved-pixels.png",
+          "mask_sha256": "59275a8c4dad57b2a545d8e409b10d3b4728fa2bfd01626f40b860809a534ee6",
+          "changed_pixels": 187825,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/195-2.png",
+          "patch_sha256": "0f7f7cbbeafe40a1ceb654d120d3542da27363cc232b768ae3027e4a7743fbc4",
+          "decoded_rgb_sha256": "d7ec08a32bdb3d6d3f3a62dfcf3a966a5211595549f3671cf82defd3fffd2fb2"
+        }
+      ]
+    },
+    {
+      "id": "cell-196-android-16-the-fighter",
+      "number": "196",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-196-android-16-the-fighter.svg",
+      "native_sha256": "095b137981a6c9c138cb1a31ad29bb6533acd348728d9ca3bfcaa1b11d57799a",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-196-android-16-the-fighter.svg",
+      "original_native_sha256": "5a2a2fec8b48ca0966aed5ede9f734e30a71a4f488cfb7fba9bdb1f2b2bad62a",
+      "original_artwork": "tools/card-templates/v3/assets/5576a6744baff5fedd363c786db7ca7202ca61f6a5c78e67c65d0d7555d2e67e.png",
+      "original_artwork_sha256": "5576a6744baff5fedd363c786db7ca7202ca61f6a5c78e67c65d0d7555d2e67e",
+      "background": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/backgrounds/android-16.png",
+      "background_sha256": "ee0f20b2b4f0fc8ef45333f7eb3bc9a2bb4c076b708d13a4607fda561c3ddb2d",
+      "background_y": -330,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/196-foreground.svg",
+      "foreground_mask_sha256": "c220c8cf5f9f953abd13e52870d5eacfc1ede24dae69c76b52dc43e5a6f44f81",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-196-android-16-the-fighter-eye-background.webp",
+          "before_path": "public/assets/cards/cell-196-android-16-the-fighter.webp",
+          "before_sha256": "39e92e806449c2ee6974150b9a0799ca215d7a2802e50bc3d4f9f088428cdc7a",
+          "after_sha256": "d62cfa359f3cc86734fc65c53164d861c08d0f4ac5ba332d87df574cb2d25933",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/196-1-approved-pixels.png",
+          "mask_sha256": "63d90e349c7849dbcbdd5f9c1a99eb5283f05d8c492c0b9d5eaa80dcc06433ee",
+          "changed_pixels": 90314,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 55,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/196-1.png",
+          "patch_sha256": "2042cd08cfe43bb255d5476b6f670d3483081d17cd0c5f82a4f6c51738a78f04",
+          "decoded_rgb_sha256": "55839cc0c6bc63a0b5da78684e5301a41484195091e6d96430ef55f6315d2d84"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-196-android-16-the-fighter.webp",
+          "before_sha256": "b54ea47f444a0a52945492f4f75335f06a32394a97343bd885cff451cf023862",
+          "after_sha256": "a62b95ec084fb60b6372682fc5d2fb3d73b845256f30f012a720694506920ec1",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/196-2-approved-pixels.png",
+          "mask_sha256": "5a5957706fc02d8253c3f45079d3ff7cbced22aabdd26fdf4fe52405e86a0b6f",
+          "changed_pixels": 364173,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/196-2.png",
+          "patch_sha256": "36628e3f2659ee4046cfa13123513c9065aeaf4a1e67755c17a0535b6d7b8d6d",
+          "decoded_rgb_sha256": "eb60e41806a6adb81dd22644359aec3e1902546d5a92c9108a52bc4211b8d8a1"
+        }
+      ]
+    },
+    {
+      "id": "cell-197-android-17-the-destroyer",
+      "number": "197",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-197-android-17-the-destroyer.svg",
+      "native_sha256": "f80924a4dab7671b68bcc76f79475fb7a7fc7f7e4737d752b5a21fcadde13279",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-197-android-17-the-destroyer.svg",
+      "original_native_sha256": "089682c600f1a216b205f28578026a62ecea31c89f5a7dbae6f5f512c4ef25cb",
+      "original_artwork": "tools/card-templates/v3/assets/b48478a1d017ec048ff3f53e51736b5a5be891f8a48e8e823af1406245fa26f1.png",
+      "original_artwork_sha256": "b48478a1d017ec048ff3f53e51736b5a5be891f8a48e8e823af1406245fa26f1",
+      "background": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/backgrounds/android-17.png",
+      "background_sha256": "432966246620a0b36318f2f9bc86ec02dfefa0cd077839b87156a2d3c1cf642a",
+      "background_y": -55,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/197-foreground.svg",
+      "foreground_mask_sha256": "299e2d277ea3d1f712f4c08f1d0517dca892a07e85d18ee48acfc3bab6a02740",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp",
+          "before_path": "public/assets/cards/cell-197-android-17-the-destroyer.webp",
+          "before_sha256": "38059807808171afeff67c816e8358155d434105dba6c85a90650a32ea52d59c",
+          "after_sha256": "52b88f747c65766abda6987ca10571a823d242acfca16438587a9d4c490ac566",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/197-1-approved-pixels.png",
+          "mask_sha256": "1a96166c255099a11951f6e2fb906598122588c6af203f87eec6a6662d3f9a5b",
+          "changed_pixels": 405390,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 56,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/197-1.png",
+          "patch_sha256": "ef4431f69b03f4b4a8af171946ea0c3bbf9ef7cef109725fd4118abf0b3bf834",
+          "decoded_rgb_sha256": "0f6a9d001ac4ecdd8b3d1b52c42e96b8c08e2d81cbc0c55b711f529dd074de70"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-197-android-17-the-destroyer.webp",
+          "before_sha256": "392c9d73d4ac4f8d220d8d1237f920bb67c42c40f09f7e5df8b5c31452d74131",
+          "after_sha256": "4fcc5fe116cd021a86a2ef3a7672cc4db651bbce7e39361cdeee44c1e8b69434",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/197-2-approved-pixels.png",
+          "mask_sha256": "cb2006d98ee8618719366579d2765cc6bef044d6c10b8667a23c2ab10029fba0",
+          "changed_pixels": 1624833,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/197-2.png",
+          "patch_sha256": "06ab22a22d6a892fe44893dc32f7f508865efe88ded4aaae5bcaf3ed91cb4068",
+          "decoded_rgb_sha256": "47096cc386d2ad88ca020272eafbef95e7e1e83b5ea4a052485ed458546a7d34"
+        }
+      ]
+    },
+    {
+      "id": "cell-198-android-18-the-smart-one",
+      "number": "198",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-198-android-18-the-smart-one.svg",
+      "native_sha256": "ac4d1e9b63ef154228c0f0bab468d19e69d2bf52caf5dff692a858fff323a9d1",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-198-android-18-the-smart-one.svg",
+      "original_native_sha256": "fca36ce481bd1722cffe27b2d48b7db79de6a0dda82cb872bec31f3c7dd62ebe",
+      "original_artwork": "tools/card-templates/v3/assets/958dd546c8435b5a7c106de0da82408a6e2e4d489744c66d70f79f6278c95b60.png",
+      "original_artwork_sha256": "958dd546c8435b5a7c106de0da82408a6e2e4d489744c66d70f79f6278c95b60",
+      "background": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/backgrounds/android-18.png",
+      "background_sha256": "820c802fe578924ab0c44cdd8cbab28ea07ba76ac36cf415b7b2c0fddbdc190b",
+      "background_y": -100,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/198-foreground.svg",
+      "foreground_mask_sha256": "934e3c70aa9c06fe5fc7919ce325dbed4decd3bed260398b78119cb0ea6607df",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp",
+          "before_path": "public/assets/cards/cell-198-android-18-the-smart-one.webp",
+          "before_sha256": "4b604971197c9b9eba6bc3ac476ba5e1a03496a0fe76cacac4314eb92f85eb81",
+          "after_sha256": "c026605d8feed8ef984910a59d90c8c1173e8da0cf4346bad00e0704d7717434",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/198-1-approved-pixels.png",
+          "mask_sha256": "160eb5f5425661ea5602b6647976eef1822db159ccd18592becabce1c193dd1e",
+          "changed_pixels": 309020,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 70,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/198-1.png",
+          "patch_sha256": "d1386469d64bb8b75756eda917eff6001fc8ec00cf9454f1e17007417df221cf",
+          "decoded_rgb_sha256": "ae6d3135f7d001998e813a55aeda60857acfa5a70e7d44a3ebf918784ae7834f"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-198-android-18-the-smart-one.webp",
+          "before_sha256": "e4d2f5c5621e0e7aa11514f39301a39c60ec5ce003a7fa2c03cbf03dc3f49b8a",
+          "after_sha256": "201ef9f3bdc2d3d7e1d678f27a1fc7ced916c3df6115302cf9ef669343e2ce9e",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/198-2-approved-pixels.png",
+          "mask_sha256": "63dbd125a7f8816302a161e2c0de54c32d4d2826851fef3f2103d91e5f31d87c",
+          "changed_pixels": 1239727,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/198-2.png",
+          "patch_sha256": "bd0adc1fb79b21c34c5e555cb6d1d3ee318ae79dc377df70bf23d3c3e44bfdca",
+          "decoded_rgb_sha256": "509c370618807afb8b9b86918dad8e2fa0c1f847826ef05507d5d3d2924ba2dc"
+        }
+      ]
+    },
+    {
+      "id": "cell-199-android-20-the-destructor",
+      "number": "199",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-199-android-20-the-destructor.svg",
+      "native_sha256": "72c69f2eaee279d06b7aebef04c659e8dd235db16c68b1cc0a6b42525630242a",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-199-android-20-the-destructor.svg",
+      "original_native_sha256": "2a8674901427ec25ad7c2dcfe46742829105a2e7c47aa413f037d857ae928096",
+      "original_artwork": "tools/card-templates/v3/assets/ae4d9736c8a798ebd3fd942f4f62505b45c0e824a01f128f18a542a19d872204.png",
+      "original_artwork_sha256": "ae4d9736c8a798ebd3fd942f4f62505b45c0e824a01f128f18a542a19d872204",
+      "background": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/backgrounds/android-20.png",
+      "background_sha256": "031e79be3ac35618a1d933dc8b9efff6aa8504127735481dac27a40591ad793c",
+      "background_y": -90,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/199-foreground.svg",
+      "foreground_mask_sha256": "25ca4e3f34b52e574c655686d669d9b04b6d67bd7ecfe1cedbab3f0a61119b17",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-199-android-20-the-destructor-eye-background.webp",
+          "before_path": "public/assets/cards/cell-199-android-20-the-destructor.webp",
+          "before_sha256": "771029e0db53f8e4464f58a36db2b8c1e9237ac0fff1eaba1fc6dc1fcf69b353",
+          "after_sha256": "cdaefaa24d73b92f1ce54b74421cb09f6bbf9e13c246f79fff888d61d3c96479",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/199-1-approved-pixels.png",
+          "mask_sha256": "aa2dc3a77e2e684196dd7073c38372849c469f2ff64046709104261457b102d6",
+          "changed_pixels": 304609,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 55,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/199-1.png",
+          "patch_sha256": "25c91993477e7f5f502c9ffc147ccac8b4e255fcd34f28ddc88d40025b88dc99",
+          "decoded_rgb_sha256": "70cddefa61957b83d2abe11af83f88f490b2232160779b061369d566bb374ae4"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-199-android-20-the-destructor.webp",
+          "before_sha256": "ddf61450ed85a79c74bd729049e2f3ffffd1d6708df68860d2d5b451775523ee",
+          "after_sha256": "59ac2fd6a7e7e16da745f42aad47eeb3749560951636d7b539f85fc7a81895bd",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/199-2-approved-pixels.png",
+          "mask_sha256": "a1dcd801eb81fbf77a7be00cb6cf53179cf6b8367414c0e710e069ff34240216",
+          "changed_pixels": 1221618,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/199-2.png",
+          "patch_sha256": "4ca6a162300eb91901455d3454aed7101e73dd9be82b46f912db46e70737a7c6",
+          "decoded_rgb_sha256": "ec50aa30458c6877058d6d9f8fb2c34e1599098b471ca59b583c651106229883"
+        }
+      ]
+    },
+    {
+      "id": "cell-200-cell-the-perfect-warrior",
+      "number": "200",
+      "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-200-cell-the-perfect-warrior.svg",
+      "native_sha256": "6c0807d01b38c82747ff95e77e2365d4d6e955637acbf8669b90b036f2fb9a48",
+      "original_native": "tools/card-templates/v3/cell-191-200/cell-200-cell-the-perfect-warrior.svg",
+      "original_native_sha256": "ee3ce65083949e3326c3950426ddb2db3f29b60549353fee5a19b2d4f2c009b7",
+      "original_artwork": "tools/card-templates/v3/assets/0202d252c66e1a1a62bc01495daf2edd0ceee2fb5369cfd29cc5eff8c338343e.png",
+      "original_artwork_sha256": "0202d252c66e1a1a62bc01495daf2edd0ceee2fb5369cfd29cc5eff8c338343e",
+      "background": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/backgrounds/cell-perfect.png",
+      "background_sha256": "42d36eb4236b12d9e8553d08f48a05097461e978f29761c33769e2649b1d1ab3",
+      "background_y": -130,
+      "foreground_mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/200-foreground.svg",
+      "foreground_mask_sha256": "2e3da87890974343839443fc0daf5b3fb68e3c4100829bf9743fb0db5e3c5137",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp",
+          "before_path": "public/assets/cards/cell-200-cell-the-perfect-warrior.webp",
+          "before_sha256": "cb24fd0e834cd32600fda7a531d7e3ed180d0e004f492bc364d6c419e56da34e",
+          "after_sha256": "6ad339e69d26ba99025fa971f6661a4a727b6e193b25d025964830d94f951bd9",
+          "size": [
+            1060,
+            1484
+          ],
+          "scale": 1,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/200-1-approved-pixels.png",
+          "mask_sha256": "ebc3193bab22faa03a5fba6658fef801ad8c2597d996ed970cd61d3e23626405",
+          "changed_pixels": 234290,
+          "changed_bbox": [
+            0,
+            0,
+            1060,
+            1484
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 38,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/200-1.png",
+          "patch_sha256": "59f6c121fc1c1421460b2f4dcb31089b651a53d6973868feb431697b48439fd0",
+          "decoded_rgb_sha256": "c6390000854f7b0bbc4480962212bcce6cb47c8a2b3297d10d7a06dfaea049c1"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp",
+          "before_path": "public/assets/cards/downloads/cell-200-cell-the-perfect-warrior.webp",
+          "before_sha256": "7907102b881ae5780ec5ec5b831ae45f615cda9ce9acde85ae6fa40564c8e0ee",
+          "after_sha256": "e05dda943534e28b0a2f6af91060984bdd7b424ee0c664a0b1e9b925f205ba76",
+          "size": [
+            2120,
+            2968
+          ],
+          "scale": 2,
+          "mask": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/masks/200-2-approved-pixels.png",
+          "mask_sha256": "036ada0827d87c934fdde803ab407a4445ae55784f46b858ec9cb1eb5cb4fef0",
+          "changed_pixels": 939775,
+          "changed_bbox": [
+            0,
+            0,
+            2120,
+            2968
+          ],
+          "changed_pixels_outside_background": 0,
+          "changed_native_ui_pixels": 0,
+          "lossless_roundtrip": true,
+          "native_baseline_max_difference": 0,
+          "patch": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/patches/200-2.png",
+          "patch_sha256": "cc5d6e44ed62764082d5028ea994fbade45b2c379e80dd31adf22a751d9ff885",
+          "decoded_rgb_sha256": "eb04fef94334ea2427656955d822c62f44161e48c5acb55eeea753c8090c2236"
+        }
+      ]
+    }
+  ]
+}

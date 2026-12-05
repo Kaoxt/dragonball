@@ -1,8 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
 import {browserSets, cardFromPath, cardPath} from '../public/cards/card-links.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
@@ -11,7 +9,9 @@ import {powerChart} from '../public/personality-power.js';
 import release from '../tools/card-corrections/v3-kid-buu-051-100/release.json' with {type:'json'};
 import {previousArray} from './helpers/pre-fusion-001-050.js';
 import {beforeSecondKidBuuFile} from './helpers/pre-kid-buu-001-050.js';
+import {beforeCellEyesAndStarsFile} from './helpers/pre-cell-eyes-dragon-balls.js';
 
+const catalog = previousArray('public/cards/catalog.js', beforeCellEyesAndStarsFile);
 const setCards = catalog.filter(card => card.set === release.set);
 const cards = setCards.filter(card => Number(card.number) >= 51 && Number(card.number) <= 100);
 const byNumber = new Map(cards.map(card => [Number(card.number), card]));
@@ -44,7 +44,7 @@ test('the 50 approved display and download pairs match the delivered lossless ex
     for (const [field, directory, scale] of [['image','/assets/cards/',1], ['downloadImage','/assets/cards/downloads/',2]]) {
       const filename = directory + card.id + '.webp';
       assert.equal(card[field], filename + '?v=' + row[field].slice(0, 12));
-      const bytes = readFileSync('public' + filename);
+      const bytes = beforeCellEyesAndStarsFile('public' + filename);
       assert.equal(createHash('sha256').update(bytes).digest('hex'), row[field], filename);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       assert.equal(bytes[20], 0x2f);

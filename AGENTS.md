@@ -1,3 +1,16 @@
+## Cell Saga Hi-Tech eye backgrounds and Dragon Ball stars — December 5, 2026
+
+Cell Saga #191–200 use the reviewed eye backgrounds and retain their original
+foregrounds. Their native sources, masks and verifier are in
+`tools/card-corrections/v3-cell-hi-tech-eyes-20261204/`.
+The 17 Dragon Ball 3, 5 and 6 cards across Saiyan, Trunks, Cell, World Games,
+Majin Buu and Kid Buu use the left-orb positions in
+`tools/card-corrections/v3-cell-eyes-dragon-balls-20261205/audit/dragon-balls/star_layout.py`.
+Use those normalized offsets for future left orbs with those counts.
+The portable masters, image manifest and exact pre-update Dragon Ball WebPs
+are in the same release directory. Historical tests enter the earlier release
+chain through `tests/helpers/pre-cell-eyes-dragon-balls.js`.
+
 ## Fusion Saga approved emblem — December 4, 2026
 
 All 135 Fusion cards (1–125 and P1–P10) use the approved thicker, shorter

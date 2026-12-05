@@ -1,8 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
-import {catalog, codeCardIds} from './helpers/pre-majin-buu-151-200.js';
+import {catalog, codeCardIds, beforeMajinBuu151File} from './helpers/pre-majin-buu-151-200.js';
 import {browserSets, cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
@@ -39,7 +38,7 @@ test('published pages preserve the supplied rules, orientation and both lossless
     assert.deepEqual([card.width, card.height], landscape ? [1484, 1060] : [1060, 1484]);
     for (const [field, file] of [['image', input.display_path], ['downloadImage', input.download_path]]) {
       const [path, revision] = card[field].split('?v=');
-      const bytes = readFileSync('public' + path);
+      const bytes = beforeMajinBuu151File('public' + path);
       const expected = files.get(file);
       assert.equal(bytes.length, expected.bytes);
       assert.equal(createHash('sha256').update(bytes).digest('hex'), expected.sha256);

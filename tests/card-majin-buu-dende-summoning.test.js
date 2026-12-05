@@ -46,13 +46,13 @@ test('only five existing Majin Buu image pairs change; gameplay and all permanen
 });
 
 test('ten published files match approved lossless exports and portable native sources', () => {
-  for (const [file, digest] of Object.entries(checksums)) assert.equal(hash(readFileSync(file)), digest, file);
+  for (const [file, digest] of Object.entries(checksums)) assert.equal(hash(beforeBabidiCompletionFile(file)), digest, file);
   for (const [index, row] of release.cards.entries()) {
     const audit = JSON.parse(readFileSync(row.audit));
     assert.equal(audit.all_non_artwork_native_layers_identical, true);
     for (const [field, folder, size] of [['image','display',[1060,1484]],['downloadImage','downloads',[2120,2968]]]) {
       const [pathname, version] = row.card[field].split('?v=');
-      const bytes = readFileSync('public' + pathname);
+      const bytes = beforeBabidiCompletionFile('public' + pathname);
       const exportRow = audit.exports.find(e => e.path.startsWith(folder + '/'));
       const delivery = release.delivery_containers?.find(e => e.path === 'public' + pathname);
       const approved = delivery ? readFileSync(delivery.approved_source) : bytes;

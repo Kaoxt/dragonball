@@ -1,0 +1,983 @@
+{
+  "status": "Prepared handoff; not published by this packaging task.",
+  "repository": "Kaoxt/dragonball",
+  "site": "https://dragonballocg.com",
+  "baseline_commit": "1d3df9f4f9f85cfd49fb72a31e20701cd256c81c",
+  "card_count": 27,
+  "image_count": 54,
+  "cards": [
+    {
+      "id": "cell-191-goku-earth-s-hero",
+      "set": "Cell Saga",
+      "number": "191",
+      "name": "Goku, Earth's Hero",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-191-goku-earth-s-hero.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp",
+          "destination": "public/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp",
+          "before_url": "/assets/cards/cell-191-goku-earth-s-hero.webp?v=84ada9dbcde3",
+          "after_url": "/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp?v=82fc53f36c20",
+          "before_sha256": "84ada9dbcde3a704be4e7457872de4d3401f6f18b6d18edc311be402aa6ebed1",
+          "sha256": "82fc53f36c2037024969857e504adc3980da031938203c900836ddcd8b0f8268",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-191-goku-earth-s-hero.webp?v=13c388bf0b4e",
+          "after_url": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp?v=e92b87bc331f",
+          "before_sha256": "13c388bf0b4e192374b6c73b76883496702fc6bc01dffd617d80f6d6b333c9e8",
+          "sha256": "e92b87bc331fc770a478d4abea302e1becafaba5ae83d798aa51d3e82ba9298a",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-192-gohan-super-saiyan",
+      "set": "Cell Saga",
+      "number": "192",
+      "name": "Gohan, Super Saiyan",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-192-gohan-super-saiyan.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp",
+          "destination": "public/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp",
+          "before_url": "/assets/cards/cell-192-gohan-super-saiyan.webp?v=9233e7548927",
+          "after_url": "/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp?v=dc8374e9901b",
+          "before_sha256": "9233e7548927029df9fe1c549de1e22d2216da3d7ab27e94f6b27159b2bf3704",
+          "sha256": "dc8374e9901b24a2c52a0239b1fa46d831d4c7bebd899b385b80e9ef73678e1b",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-192-gohan-super-saiyan.webp?v=721bdad0e549",
+          "after_url": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp?v=8eb100e9983f",
+          "before_sha256": "721bdad0e549fc071d5befca03c916c01845afb1f016ce2045e81ca08bbe9785",
+          "sha256": "8eb100e9983f06f8b5f5df28824d5f21b63a0d2f36a411c2756c31776f16596b",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-193-vegeta-the-last-prince",
+      "set": "Cell Saga",
+      "number": "193",
+      "name": "Vegeta, the Last Prince",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-193-vegeta-the-last-prince.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp",
+          "destination": "public/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp",
+          "before_url": "/assets/cards/cell-193-vegeta-the-last-prince.webp?v=ff6c305e5fb4",
+          "after_url": "/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp?v=84049af56774",
+          "before_sha256": "ff6c305e5fb48c6b377a9aa44d6848832a322e000e98bf7a0b4718f92bd6ac21",
+          "sha256": "84049af567746a15cd56a9dbde399f8023dd9629dd22d70b9856d2fe35bbfd53",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-193-vegeta-the-last-prince.webp?v=a9b37d93b08d",
+          "after_url": "/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp?v=02426e224f0f",
+          "before_sha256": "a9b37d93b08dc8457c8d877025949ba3f884064c58c7ac2d8d0a5c39ab070d20",
+          "sha256": "02426e224f0f6051dbc7b3d17831a72a82199e7a64dbf4f50dc59b35e4871457",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-194-piccolo-earth-s-protector",
+      "set": "Cell Saga",
+      "number": "194",
+      "name": "Piccolo, Earth's Protector",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-194-piccolo-earth-s-protector.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp",
+          "destination": "public/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp",
+          "before_url": "/assets/cards/cell-194-piccolo-earth-s-protector.webp?v=50295b0cef43",
+          "after_url": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp?v=d1b1b7ecbc0b",
+          "before_sha256": "50295b0cef4398b3bb1016727ee47582e7e437319f83dd4a80f4e0732ca0059b",
+          "sha256": "d1b1b7ecbc0b4f21c3d554ffc7103456f4b712233181ff9db7ddc46f10b23703",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector.webp?v=fcb4acb4993a",
+          "after_url": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp?v=a48022695b36",
+          "before_sha256": "fcb4acb4993acde56529177617f791ae0b5a79f12898f1995bb6c560ac89fb86",
+          "sha256": "a48022695b3664ff6a0b7331470615dd3bb4971dbe4f9d41940857d2df4d5b67",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-195-trunks-time-s-hero",
+      "set": "Cell Saga",
+      "number": "195",
+      "name": "Trunks, Time's Hero",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-195-trunks-time-s-hero.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp",
+          "destination": "public/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp",
+          "before_url": "/assets/cards/cell-195-trunks-time-s-hero.webp?v=1486c209fc1e",
+          "after_url": "/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp?v=e0287b2525ad",
+          "before_sha256": "1486c209fc1e3988558e104965e1a26a25d0ccd8739cff513b3041da32d17ffc",
+          "sha256": "e0287b2525ad3ea9b354e3d75e47b3c58c9a4059652294f5717223340b1f2b75",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-195-trunks-time-s-hero.webp?v=aa1e0c922db2",
+          "after_url": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp?v=53af418880e5",
+          "before_sha256": "aa1e0c922db2b2fb016647cca72c07183993e11fb82da7f2318033ed30150800",
+          "sha256": "53af418880e5e0e4f5e7c83f0a8bff20408f2e63cb97c8512fc6a1ae40f55f8a",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-196-android-16-the-fighter",
+      "set": "Cell Saga",
+      "number": "196",
+      "name": "Android 16, the Fighter",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-196-android-16-the-fighter.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-196-android-16-the-fighter-eye-background.webp",
+          "destination": "public/assets/cards/cell-196-android-16-the-fighter-eye-background.webp",
+          "before_url": "/assets/cards/cell-196-android-16-the-fighter.webp?v=39e92e806449",
+          "after_url": "/assets/cards/cell-196-android-16-the-fighter-eye-background.webp?v=d62cfa359f3c",
+          "before_sha256": "39e92e806449c2ee6974150b9a0799ca215d7a2802e50bc3d4f9f088428cdc7a",
+          "sha256": "d62cfa359f3cc86734fc65c53164d861c08d0f4ac5ba332d87df574cb2d25933",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-196-android-16-the-fighter.webp?v=b54ea47f444a",
+          "after_url": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp?v=a62b95ec084f",
+          "before_sha256": "b54ea47f444a0a52945492f4f75335f06a32394a97343bd885cff451cf023862",
+          "sha256": "a62b95ec084fb60b6372682fc5d2fb3d73b845256f30f012a720694506920ec1",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-197-android-17-the-destroyer",
+      "set": "Cell Saga",
+      "number": "197",
+      "name": "Android 17, the Destroyer",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-197-android-17-the-destroyer.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp",
+          "destination": "public/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp",
+          "before_url": "/assets/cards/cell-197-android-17-the-destroyer.webp?v=380598078081",
+          "after_url": "/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp?v=52b88f747c65",
+          "before_sha256": "38059807808171afeff67c816e8358155d434105dba6c85a90650a32ea52d59c",
+          "sha256": "52b88f747c65766abda6987ca10571a823d242acfca16438587a9d4c490ac566",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-197-android-17-the-destroyer.webp?v=392c9d73d4ac",
+          "after_url": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp?v=4fcc5fe116cd",
+          "before_sha256": "392c9d73d4ac4f8d220d8d1237f920bb67c42c40f09f7e5df8b5c31452d74131",
+          "sha256": "4fcc5fe116cd021a86a2ef3a7672cc4db651bbce7e39361cdeee44c1e8b69434",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-198-android-18-the-smart-one",
+      "set": "Cell Saga",
+      "number": "198",
+      "name": "Android 18, the Smart One",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-198-android-18-the-smart-one.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp",
+          "destination": "public/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp",
+          "before_url": "/assets/cards/cell-198-android-18-the-smart-one.webp?v=4b604971197c",
+          "after_url": "/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp?v=c026605d8fee",
+          "before_sha256": "4b604971197c9b9eba6bc3ac476ba5e1a03496a0fe76cacac4314eb92f85eb81",
+          "sha256": "c026605d8feed8ef984910a59d90c8c1173e8da0cf4346bad00e0704d7717434",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-198-android-18-the-smart-one.webp?v=e4d2f5c5621e",
+          "after_url": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp?v=201ef9f3bdc2",
+          "before_sha256": "e4d2f5c5621e0e7aa11514f39301a39c60ec5ce003a7fa2c03cbf03dc3f49b8a",
+          "sha256": "201ef9f3bdc2d3d7e1d678f27a1fc7ced916c3df6115302cf9ef669343e2ce9e",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-199-android-20-the-destructor",
+      "set": "Cell Saga",
+      "number": "199",
+      "name": "Android 20, the Destructor",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-199-android-20-the-destructor.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-199-android-20-the-destructor-eye-background.webp",
+          "destination": "public/assets/cards/cell-199-android-20-the-destructor-eye-background.webp",
+          "before_url": "/assets/cards/cell-199-android-20-the-destructor.webp?v=771029e0db53",
+          "after_url": "/assets/cards/cell-199-android-20-the-destructor-eye-background.webp?v=cdaefaa24d73",
+          "before_sha256": "771029e0db53f8e4464f58a36db2b8c1e9237ac0fff1eaba1fc6dc1fcf69b353",
+          "sha256": "cdaefaa24d73b92f1ce54b74421cb09f6bbf9e13c246f79fff888d61d3c96479",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-199-android-20-the-destructor.webp?v=ddf61450ed85",
+          "after_url": "/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp?v=59ac2fd6a7e7",
+          "before_sha256": "ddf61450ed85a79c74bd729049e2f3ffffd1d6708df68860d2d5b451775523ee",
+          "sha256": "59ac2fd6a7e7e16da745f42aad47eeb3749560951636d7b539f85fc7a81895bd",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-200-cell-the-perfect-warrior",
+      "set": "Cell Saga",
+      "number": "200",
+      "name": "Cell, the Perfect Warrior",
+      "change": "Approved cropped-eye brush background; original foreground and native UI preserved.",
+      "native_source": "native-source/tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-200-cell-the-perfect-warrior.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp",
+          "destination": "public/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp",
+          "before_url": "/assets/cards/cell-200-cell-the-perfect-warrior.webp?v=cb24fd0e834c",
+          "after_url": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp?v=6ad339e69d26",
+          "before_sha256": "cb24fd0e834cd32600fda7a531d7e3ed180d0e004f492bc364d6c419e56da34e",
+          "sha256": "6ad339e69d26ba99025fa971f6661a4a727b6e193b25d025964830d94f951bd9",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp",
+          "destination": "public/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp",
+          "before_url": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior.webp?v=7907102b881a",
+          "after_url": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp?v=e05dda943534",
+          "before_sha256": "7907102b881ae5780ec5ec5b831ae45f615cda9ce9acde85ae6fa40564c8e0ee",
+          "sha256": "e05dda943534e28b0a2f6af91060984bdd7b424ee0c664a0b1e9b925f205ba76",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saiyan-075-earth-dragon-ball-3",
+      "set": "Saiyan Saga",
+      "number": "75",
+      "name": "Earth Dragon Ball 3",
+      "change": "Tighter upright triangle, matching the three-star reference.",
+      "native_source": "native-source/dragon-balls/masters/saiyan-075-earth-dragon-ball-3.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/saiyan-075-earth-dragon-ball-3.webp",
+          "destination": "public/assets/cards/saiyan-075-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/saiyan-075-earth-dragon-ball-3.webp?v=85c61acf3255",
+          "after_url": "/assets/cards/saiyan-075-earth-dragon-ball-3.webp?v=e4d0c3393c95",
+          "before_sha256": "85c61acf3255cb4db9ada4dbcb02e459a6ca3c91e9e34aae7389ef4a9cc7684c",
+          "sha256": "e4d0c3393c95d8fa2744db49d60e0899b42df27733eb927f48085b8d94b75408",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp",
+          "destination": "public/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp?v=eab2c513085a",
+          "after_url": "/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp?v=786993991817",
+          "before_sha256": "eab2c513085a6b0c106c88a5bdfa7fe4a58dcc606751e8d239a5ffacfea36843",
+          "sha256": "786993991817111356eb9707e3a2dc85e35bbc2151d7a3193d66ae394234710d",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saiyan-077-earth-dragon-ball-5",
+      "set": "Saiyan Saga",
+      "number": "77",
+      "name": "Earth Dragon Ball 5",
+      "change": "One top star followed by two aligned pairs, matching the five-star reference.",
+      "native_source": "native-source/dragon-balls/masters/saiyan-077-earth-dragon-ball-5.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/saiyan-077-earth-dragon-ball-5.webp",
+          "destination": "public/assets/cards/saiyan-077-earth-dragon-ball-5.webp",
+          "before_url": "/assets/cards/saiyan-077-earth-dragon-ball-5.webp?v=62e981946932",
+          "after_url": "/assets/cards/saiyan-077-earth-dragon-ball-5.webp?v=5b696e56c3b9",
+          "before_sha256": "62e981946932a0914ec034b37a7833e2d906d2adc98ba311e818fb22447729b8",
+          "sha256": "5b696e56c3b99f0d40242e61d77417ad6caa48a0df957856c2349860c729cbcb",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp",
+          "destination": "public/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp?v=29e40ca268f9",
+          "after_url": "/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp?v=64edba85e887",
+          "before_sha256": "29e40ca268f97817a8ac0f8fb44e227c6ed6e7a1be1f41b8eb86da98482585a6",
+          "sha256": "64edba85e887ecae387603ce318c0c874e7f87c9a30f969cd403477401b12335",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saiyan-186-earth-dragon-ball-6",
+      "set": "Saiyan Saga",
+      "number": "186",
+      "name": "Earth Dragon Ball 6",
+      "change": "Five outer stars with one centered, bottom star centered, matching the six-star reference.",
+      "native_source": "native-source/dragon-balls/masters/saiyan-186-earth-dragon-ball-6.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/saiyan-186-earth-dragon-ball-6.webp",
+          "destination": "public/assets/cards/saiyan-186-earth-dragon-ball-6.webp",
+          "before_url": "/assets/cards/saiyan-186-earth-dragon-ball-6.webp?v=7a2332820245",
+          "after_url": "/assets/cards/saiyan-186-earth-dragon-ball-6.webp?v=f0a2d42d16a7",
+          "before_sha256": "7a23328202450c6814b61b12d44b00c0c5cb6cfdec4c2c952d93a74e47d344d7",
+          "sha256": "f0a2d42d16a7201bbc502c31eb81ab2929374f9e91b785e39b3c40658928b206",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp",
+          "destination": "public/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp?v=a61b34440996",
+          "after_url": "/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp?v=c16f99723e59",
+          "before_sha256": "a61b34440996b6912f08f48ebbdb13f2923312d58eb602069e1d6b90c503ff41",
+          "sha256": "c16f99723e59a8ce8195361b768c29998b39afee1eb13c137981bc666df2d509",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trunks-079-namek-dragon-ball-3",
+      "set": "Trunks Saga",
+      "number": "79",
+      "name": "Namek Dragon Ball 3",
+      "change": "Tighter upright triangle, matching the three-star reference.",
+      "native_source": "native-source/dragon-balls/masters/trunks-079-namek-dragon-ball-3.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/trunks-079-namek-dragon-ball-3.webp",
+          "destination": "public/assets/cards/trunks-079-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/trunks-079-namek-dragon-ball-3.webp?v=88241889f039",
+          "after_url": "/assets/cards/trunks-079-namek-dragon-ball-3.webp?v=9d4fe6eb6664",
+          "before_sha256": "88241889f0391f12decc36a6b98b942bf0b3c8e7af468839277b697222b925ab",
+          "sha256": "9d4fe6eb666453f197083d8732d463d4baf7a094eaba24b826d59f1e216e7756",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp",
+          "destination": "public/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp?v=39ecbd51989d",
+          "after_url": "/assets/cards/downloads/trunks-079-namek-dragon-ball-3.webp?v=747ff0f3bb82",
+          "before_sha256": "39ecbd51989d501aa34b4b3d99e2553e6d117a1ea5e1ac75800195d64412feaa",
+          "sha256": "747ff0f3bb82cfc693c73d06c192eac2a1c96e5b15e8d4d5e52cd65c6fc61d7b",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trunks-113-namek-dragon-ball-6",
+      "set": "Trunks Saga",
+      "number": "113",
+      "name": "Namek Dragon Ball 6",
+      "change": "Five outer stars with one centered, bottom star centered, matching the six-star reference.",
+      "native_source": "native-source/dragon-balls/masters/trunks-113-namek-dragon-ball-6.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/trunks-113-namek-dragon-ball-6.webp",
+          "destination": "public/assets/cards/trunks-113-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/trunks-113-namek-dragon-ball-6.webp?v=1ae7e7c273bb",
+          "after_url": "/assets/cards/trunks-113-namek-dragon-ball-6.webp?v=0ae06941db40",
+          "before_sha256": "1ae7e7c273bbae7a69afcbc04f418ed724ba7d2e82d33542117536e5c4fa9df0",
+          "sha256": "0ae06941db409bfbfb414ce8f693b630f91830f65a2691899d4b763586808f2b",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp",
+          "destination": "public/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp?v=ff441c0f2255",
+          "after_url": "/assets/cards/downloads/trunks-113-namek-dragon-ball-6.webp?v=e029314904db",
+          "before_sha256": "ff441c0f2255a8f2f462fd514ff6917b130617bf9099e08ac4d17f41214f288c",
+          "sha256": "e029314904db9a3d1d16c383e41d667211289f840472712c23eddd4ac62e447f",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trunks-136-namek-dragon-ball-5",
+      "set": "Trunks Saga",
+      "number": "136",
+      "name": "Namek Dragon Ball 5",
+      "change": "One top star followed by two aligned pairs, matching the five-star reference.",
+      "native_source": "native-source/dragon-balls/masters/trunks-136-namek-dragon-ball-5.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/trunks-136-namek-dragon-ball-5.webp",
+          "destination": "public/assets/cards/trunks-136-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/trunks-136-namek-dragon-ball-5.webp?v=27d1715e2340",
+          "after_url": "/assets/cards/trunks-136-namek-dragon-ball-5.webp?v=13ebbfaafb59",
+          "before_sha256": "27d1715e2340a74b3caae8b0ce60328fed756154722950c85dd2219704a90825",
+          "sha256": "13ebbfaafb59a01c420354c3bf83aa2b4f81b5fef64d733b94592a6eccfe96e8",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp",
+          "destination": "public/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp?v=146ce2121aa5",
+          "after_url": "/assets/cards/downloads/trunks-136-namek-dragon-ball-5.webp?v=1e32f30f1787",
+          "before_sha256": "146ce2121aa503dae277c86763f4ca666ae36c4dc854c81aae81f624a00c211f",
+          "sha256": "1e32f30f17873f12818cb1931c5124d0ee25e902399a073781dd6607b102e725",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-073-dende-dragon-ball-3",
+      "set": "Cell Saga",
+      "number": "73",
+      "name": "Dende Dragon Ball 3",
+      "change": "Tighter upright triangle, matching the three-star reference.",
+      "native_source": "native-source/dragon-balls/masters/cell-073-dende-dragon-ball-3.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-073-dende-dragon-ball-3.webp",
+          "destination": "public/assets/cards/cell-073-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/cell-073-dende-dragon-ball-3.webp?v=d5509e815792",
+          "after_url": "/assets/cards/cell-073-dende-dragon-ball-3.webp?v=e21184d79486",
+          "before_sha256": "d5509e815792d8d07689bbf50182b4336ac3954232a210b061b2ac845e66405d",
+          "sha256": "e21184d7948619710f8a78881791e8eee76571d3db68a219fa61895967ee146c",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp",
+          "destination": "public/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp?v=2975b73d0d63",
+          "after_url": "/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp?v=f16008e86c4b",
+          "before_sha256": "2975b73d0d63a6432f2bb728292f61155603fc6b3aa84307a0e4dd8edf0e526e",
+          "sha256": "f16008e86c4b4a7024a85b7425a08e91e80d741908ea563572d550b37364231d",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-075-dende-dragon-ball-5",
+      "set": "Cell Saga",
+      "number": "75",
+      "name": "Dende Dragon Ball 5",
+      "change": "One top star followed by two aligned pairs, matching the five-star reference.",
+      "native_source": "native-source/dragon-balls/masters/cell-075-dende-dragon-ball-5.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-075-dende-dragon-ball-5.webp",
+          "destination": "public/assets/cards/cell-075-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/cell-075-dende-dragon-ball-5.webp?v=02256f1ee1e4",
+          "after_url": "/assets/cards/cell-075-dende-dragon-ball-5.webp?v=4afbd0c08560",
+          "before_sha256": "02256f1ee1e48d1fb1e4680b6731690bf131276cb63a88f70a8404720d8a12aa",
+          "sha256": "4afbd0c08560cb6a61df1541219dbab4314aa8af20c1a1f9f1b67eee2a791be5",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp",
+          "destination": "public/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp?v=372f4beb56e2",
+          "after_url": "/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp?v=a3df6adaa080",
+          "before_sha256": "372f4beb56e2ecfb73a28d93ca2e465d7e1ca9490f75ffea5bb1788a765bf506",
+          "sha256": "a3df6adaa080ab1d106a8c5a2324bbace62d0b1f2c5ae154ecf3a00b58158bd3",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-121-dende-dragon-ball-6",
+      "set": "Cell Saga",
+      "number": "121",
+      "name": "Dende Dragon Ball 6",
+      "change": "Five outer stars with one centered, bottom star centered, matching the six-star reference.",
+      "native_source": "native-source/dragon-balls/masters/cell-121-dende-dragon-ball-6.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/cell-121-dende-dragon-ball-6.webp",
+          "destination": "public/assets/cards/cell-121-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/cell-121-dende-dragon-ball-6.webp?v=8f1c55977720",
+          "after_url": "/assets/cards/cell-121-dende-dragon-ball-6.webp?v=beffe8f8a553",
+          "before_sha256": "8f1c559777203ebe762efa18b37504b11fc1ce318c2551c3d69c86f57d0867bc",
+          "sha256": "beffe8f8a553c3547b771d88a0f836264d4fdaa6704c46b70431ed3334428763",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp",
+          "destination": "public/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp?v=c5d9dddf44cd",
+          "after_url": "/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp?v=b72d9bfc4887",
+          "before_sha256": "c5d9dddf44cdca1176cb3ed9e39179c8fb361705ba27e01ed4d969cc8b444f81",
+          "sha256": "b72d9bfc488726619b5ba7bfaec937468a58f8b2485db904dc314bbb03aee9bb",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world-games-015-earth-dragon-ball-3",
+      "set": "World Games Saga",
+      "number": "15",
+      "name": "Earth Dragon Ball 3",
+      "change": "Tighter upright triangle, matching the three-star reference.",
+      "native_source": "native-source/dragon-balls/masters/world-games-015-earth-dragon-ball-3.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/world-games-015-earth-dragon-ball-3.webp",
+          "destination": "public/assets/cards/world-games-015-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/world-games-015-earth-dragon-ball-3.webp?v=7e0dba49f923",
+          "after_url": "/assets/cards/world-games-015-earth-dragon-ball-3.webp?v=0689d17ce1a0",
+          "before_sha256": "7e0dba49f923029885a517740a426798e438f065d425715fdc8442709ea97cfb",
+          "sha256": "0689d17ce1a0e9e2f539d3228ddaf6f963919a16b63192258a6397799ed6d8b8",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp",
+          "destination": "public/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp?v=58ed59e135a7",
+          "after_url": "/assets/cards/downloads/world-games-015-earth-dragon-ball-3.webp?v=b02260b8a7d8",
+          "before_sha256": "58ed59e135a74caa6afecb8264fa9c7efc317d9c36c17d4bbe147e96d2e74621",
+          "sha256": "b02260b8a7d816cb213dfa6325089891139700c6b999a068dc0342b6b21d63de",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-038-alt-dende-dragon-ball-3",
+      "set": "Majin Buu Saga",
+      "number": "38",
+      "name": "Alt. Dende Dragon Ball 3",
+      "change": "Tighter upright triangle, matching the three-star reference.",
+      "native_source": "native-source/dragon-balls/masters/majin-buu-038-alt-dende-dragon-ball-3.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "destination": "public/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp?v=bbb7b0bcdad3",
+          "after_url": "/assets/cards/majin-buu-038-alt-dende-dragon-ball-3.webp?v=21b1565fdccc",
+          "before_sha256": "bbb7b0bcdad36a392cd2d0972982909da95b06d90084afc0a5e7afc3129e6155",
+          "sha256": "21b1565fdccc3ff06335440adabc186e99717ff5ee545343ef0ee0dd140f5690",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "destination": "public/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp?v=5a1e16c7a2e8",
+          "after_url": "/assets/cards/downloads/majin-buu-038-alt-dende-dragon-ball-3.webp?v=2bfd7037f985",
+          "before_sha256": "5a1e16c7a2e883cc66d98e3c477d5e03df6fcba20dedc217bf01204102babe5c",
+          "sha256": "2bfd7037f985181cfc548420371a13cbbcf9ae2979e8b9dc4b08a0cdd7a428c2",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-040-alt-dende-dragon-ball-5",
+      "set": "Majin Buu Saga",
+      "number": "40",
+      "name": "Alt. Dende Dragon Ball 5",
+      "change": "One top star followed by two aligned pairs, matching the five-star reference.",
+      "native_source": "native-source/dragon-balls/masters/majin-buu-040-alt-dende-dragon-ball-5.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "destination": "public/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp?v=7597e2e26ed7",
+          "after_url": "/assets/cards/majin-buu-040-alt-dende-dragon-ball-5.webp?v=3f24e6b94687",
+          "before_sha256": "7597e2e26ed7d97eb13662366fba59caddcde2cc4648864eac6758d3e7f8755d",
+          "sha256": "3f24e6b9468724fc0f74f08d96fb88c83d5d2fdda5bd4ffd13ba04e8464b6cd7",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "destination": "public/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp?v=2f79941265e3",
+          "after_url": "/assets/cards/downloads/majin-buu-040-alt-dende-dragon-ball-5.webp?v=977806fce1c2",
+          "before_sha256": "2f79941265e3f3095402909802048e18fe83349c01a254fdb5f122bfcb7e22d4",
+          "sha256": "977806fce1c2cff5bd0933ddebc7bb0dbd135df04a61b5113a833c07e8be5650",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-121-alt-dende-dragon-ball-6",
+      "set": "Majin Buu Saga",
+      "number": "121",
+      "name": "Alt. Dende Dragon Ball 6",
+      "change": "Five outer stars with one centered, bottom star centered, matching the six-star reference.",
+      "native_source": "native-source/dragon-balls/masters/majin-buu-121-alt-dende-dragon-ball-6.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "destination": "public/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp?v=7094fd75c5c9",
+          "after_url": "/assets/cards/majin-buu-121-alt-dende-dragon-ball-6.webp?v=f1a4910561d1",
+          "before_sha256": "7094fd75c5c9c31c22ba158e79291ee3b33b8cd1c02db69303ae413138724de3",
+          "sha256": "f1a4910561d17fa14283cde87a3c607661f6f8d7898970dc9dce879ebfcbb54e",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "destination": "public/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp?v=548c90f4e05a",
+          "after_url": "/assets/cards/downloads/majin-buu-121-alt-dende-dragon-ball-6.webp?v=5d5e986304e2",
+          "before_sha256": "548c90f4e05a2b51d569b99224af9e0e54bcb9d4cd429f8fa31eaec991648609",
+          "sha256": "5d5e986304e210f19191a7e43cb505ca5e98e3f8c56443a7e4b79deddf62bdea",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-201-earth-dragon-ball-3",
+      "set": "Majin Buu Saga",
+      "number": "201",
+      "name": "Earth Dragon Ball 3",
+      "change": "Tighter upright triangle, matching the three-star reference.",
+      "native_source": "native-source/dragon-balls/masters/majin-buu-201-earth-dragon-ball-3.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/majin-buu-201-earth-dragon-ball-3.webp",
+          "destination": "public/assets/cards/majin-buu-201-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/majin-buu-201-earth-dragon-ball-3.webp?v=3f76721484a7",
+          "after_url": "/assets/cards/majin-buu-201-earth-dragon-ball-3.webp?v=75d2abe48185",
+          "before_sha256": "3f76721484a74beb1e4de9c631a03ffcf1812864d6cc9acba85896981422d741",
+          "sha256": "75d2abe48185edceca39c1af21a3a9c5826fe958d557752d6b719f12f3a23e57",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp",
+          "destination": "public/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp?v=e7ef3561396e",
+          "after_url": "/assets/cards/downloads/majin-buu-201-earth-dragon-ball-3.webp?v=14ae664519fa",
+          "before_sha256": "e7ef3561396e249f4cde8ee8995fed3b1b0c5ecb7818e0e2f88c90fa65e2c758",
+          "sha256": "14ae664519fae17e54f6cbfc207003c56a72c42501e1d8ea718b6f52307cff4d",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kid-buu-003-alternate-namek-dragon-ball-3",
+      "set": "Kid Buu Saga",
+      "number": "3",
+      "name": "Alternate Namek Dragon Ball 3",
+      "change": "Tighter upright triangle, matching the three-star reference.",
+      "native_source": "native-source/dragon-balls/masters/kid-buu-003-alternate-namek-dragon-ball-3.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "destination": "public/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=8655bda96eef",
+          "after_url": "/assets/cards/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=9fa5ca7bac50",
+          "before_sha256": "8655bda96eef2b9f5ae147d1d8566f10b3c6aaf6f01c7e9a773099b2e20d7dac",
+          "sha256": "9fa5ca7bac501687bdf7a3174b9cd8aafaed841066aef6ac8e42c6be2dcdee50",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "destination": "public/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp",
+          "before_url": "/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=f7584b34695b",
+          "after_url": "/assets/cards/downloads/kid-buu-003-alternate-namek-dragon-ball-3.webp?v=67c455a3e828",
+          "before_sha256": "f7584b34695ba64111d745b5ddcc1318311f7f5ea62928fb42c853c6a80d4225",
+          "sha256": "67c455a3e828e22cb12bbadc2305ec5e68233b90c01a449f31c94d8922f3bed2",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kid-buu-033-alternate-namek-dragon-ball-5",
+      "set": "Kid Buu Saga",
+      "number": "33",
+      "name": "Alternate Namek Dragon Ball 5",
+      "change": "One top star followed by two aligned pairs, matching the five-star reference.",
+      "native_source": "native-source/dragon-balls/masters/kid-buu-033-alternate-namek-dragon-ball-5.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "destination": "public/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=9414c352ab7f",
+          "after_url": "/assets/cards/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=0d2770a4e740",
+          "before_sha256": "9414c352ab7f3fd3186a1f76a5193f62be4c7ba34cbd2e71f4ba21dec025a887",
+          "sha256": "0d2770a4e74053f5e45f112a2c28363034f3a64088e7981da628985a589b2b1e",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "destination": "public/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp",
+          "before_url": "/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=95089f1de7d4",
+          "after_url": "/assets/cards/downloads/kid-buu-033-alternate-namek-dragon-ball-5.webp?v=0f19854cc92c",
+          "before_sha256": "95089f1de7d477b9f1c7465785bbc256f1cb996fc41f1f2e28e6c01e86b1fc39",
+          "sha256": "0f19854cc92c9fc6abcad1a9adaa4e32423c49108f987b2fca201ad1195e76d6",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kid-buu-093-alternate-namek-dragon-ball-6",
+      "set": "Kid Buu Saga",
+      "number": "93",
+      "name": "Alternate Namek Dragon Ball 6",
+      "change": "Five outer stars with one centered, bottom star centered, matching the six-star reference.",
+      "native_source": "native-source/dragon-balls/masters/kid-buu-093-alternate-namek-dragon-ball-6.svg",
+      "images": [
+        {
+          "field": "image",
+          "file": "public/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "destination": "public/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=bed52ef0a474",
+          "after_url": "/assets/cards/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=b3289e612c01",
+          "before_sha256": "bed52ef0a474daf314ea0f8de94d66289f28a44c9981e43a12c7a9abce638832",
+          "sha256": "b3289e612c01b114b12bae7702dbc06b869c148f67787aaec33fe6f504d85d46",
+          "size": [
+            1060,
+            1484
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "file": "public/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "destination": "public/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp",
+          "before_url": "/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=163a70547309",
+          "after_url": "/assets/cards/downloads/kid-buu-093-alternate-namek-dragon-ball-6.webp?v=61e2c963d5e6",
+          "before_sha256": "163a70547309a0c94a7a02e9a53d05a953067435801bfae71ed22d96fcc6e853",
+          "sha256": "61e2c963d5e6714f5648fc0e1d2eeae99151a459556981166acc2a67be379d56",
+          "size": [
+            2120,
+            2968
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": "2026-12-04-r2-all-3-5-6-stars"
+}
