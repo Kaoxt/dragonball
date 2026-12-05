@@ -134,9 +134,9 @@ test('completed GT sets get their own gallery while Kid Buu GT previews stay wit
   assert.equal(catalogRoute('/cards/baby-saga/', releases).set, 'Baby Saga');
 });
 
-test('each GT cover appears when its last numbered card is ready, independently of other sets', () => {
+test('unreleased GT covers appear when their last numbered card is ready, independently of Baby Saga', () => {
   const releases = [
-    ['Baby Saga',301,'baby-saga'], ['Super 17 Saga',154,'super-17-saga'],
+    ['Super 17 Saga',154,'super-17-saga'],
     ['Shadow Dragon Saga',292,'shadow-dragon-saga'], ['Lost Episodes',154,'lost-episodes-saga']
   ];
   assert.doesNotMatch(setDirectoryHTML(browserSets([])), /id="set-series-gt"/);
@@ -162,18 +162,18 @@ test('each GT cover appears when its last numbered card is ready, independently 
 });
 
 test('GT completion requires every ready numbered export; duplicates, promos and placeholders cannot fill a gap', () => {
-  const complete = gtChecklist('Baby Saga',301);
+  const complete = gtChecklist('Super 17 Saga',154);
   const missing = complete.filter(card=>card.number!=='050');
-  const extra = {...complete[0],number:'302'};
+  const extra = {...complete[0],number:'155'};
   const promo = {...complete[0],number:'PR1'};
   const duplicate = {...complete[0],number:'1'};
   for (const replacement of [duplicate,promo,extra,
     {...complete[49],status:'Pending'}, {...complete[49],image:''}, {...complete[49],downloadImage:''}]) {
     const sets = browserSets([...missing,replacement]);
-    assert.equal(sets.find(set=>set.name==='Baby Saga').directoryReady,false);
+    assert.equal(sets.find(set=>set.name==='Super 17 Saga').directoryReady,false);
     assert.doesNotMatch(setDirectoryHTML(sets),/id="set-series-gt"/);
   }
-  assert.equal(browserSets([...complete,promo,duplicate]).find(set=>set.name==='Baby Saga').directoryReady,true);
+  assert.equal(browserSets([...complete,promo,duplicate]).find(set=>set.name==='Super 17 Saga').directoryReady,true);
 });
 
 test('GT release aliases use the same approved cover and completion checklist', () => {
@@ -184,11 +184,40 @@ test('GT release aliases use the same approved cover and completion checklist', 
     ['Lost Episodes Saga',154,'lost-episodes-saga']
   ]) {
     const partial = catalogSets(gtChecklist(name,count-1))[0];
-    assert.equal(partial.directoryReady,false);
+    assert.equal(partial.directoryReady,slug==='baby-saga');
     const set = catalogSets(gtChecklist(name,count))[0];
     assert.equal(set.series,'Dragon Ball GT');
     assert.equal(set.directoryReady,true);
     assert.equal(set.cover,`/assets/sets/${slug}-cover.webp?v=20261205-gt-covers`);
+  }
+});
+
+test('Baby Saga shows its approved cover as soon as numbered cards are published', async () => {
+  const [first] = gtChecklist('Baby Saga',1);
+  for (const card of [{...first,status:'Pending'}, {...first,image:''}, {...first,downloadImage:''}, {...first,number:'PR1'}]) {
+    assert.doesNotMatch(setDirectoryHTML(browserSets([card])),/id="set-series-gt"/);
+  }
+  assert.match(setDirectoryHTML(browserSets([first])),/href="\/cards\/baby-saga\/"/);
+  const published = catalog.filter(card=>card.set==='Baby Saga');
+  assert.ok(published.length>0);
+  const body = await (await cardPage(new Request('https://dragonballocg.com/cards/'),assets)).text();
+  assert.ok(body.includes(`<a class="set-tile" href="/cards/baby-saga/" aria-label="Baby Saga, ${published.length} cards">`));
+  assert.ok(body.includes('/assets/sets/baby-saga-cover.webp?v=20261205-gt-covers'));
+  assert.ok(body.includes('/assets/sets/baby-saga-cover-large.webp?v=20261205-gt-covers'));
+});
+
+test('Baby Saga follows Z Promotional Cards in set selectors even when GT catalog rows arrive first', async () => {
+  const input = [...gtChecklist('Shadow Dragon Saga',1), ...gtChecklist('Baby Saga',1),
+    ...gtChecklist('Super 17 Saga',1), {set:'Kid Buu Saga',number:'001'},
+    {set:'Kid Buu Saga',number:'PR1'}];
+  const names = browserSets(input).map(set=>set.name);
+  const promo = names.indexOf('Promotional Cards');
+  assert.deepEqual(names.slice(promo),['Promotional Cards','Baby Saga','Super 17 Saga','Shadow Dragon Saga']);
+  for (const path of ['/cards/','/cards/all/','/cards/baby-saga/']) {
+    const body = await (await cardPage(new Request('https://dragonballocg.com'+path),assets)).text();
+    const select = body.match(/<select id="set">(.*?)<\/select>/s)[1];
+    const options = [...select.matchAll(/<option value="([^"]*)"/g)].map(match=>match[1]);
+    assert.equal(options[options.indexOf('Promotional Cards')+1],'Baby Saga',path);
   }
 });
 

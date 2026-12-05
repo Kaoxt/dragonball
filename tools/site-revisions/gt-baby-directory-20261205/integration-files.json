@@ -1,0 +1,26 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "d6270ae314ac65a3c0e784240e1bf00e52092ae96377664587fc452997e64a37",
+    "after_sha256": "ee748e1529b6e9f41fa34205fcc1bda90eecf3cbc289609a21672cbed39dfd95",
+    "before_file": "tools/site-revisions/gt-baby-directory-20261205/before/public/cards/card-links.js.gz"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "7c24d015e85d08e0898d2a6b5dfc356702a23a7cd89cc06fad0291254a3a355f",
+    "after_sha256": "0d28084e0e8656fdbb0f9d1db03b954ad8778b72442ec7c5107bb73d1d66692c",
+    "before_file": "tools/site-revisions/gt-baby-directory-20261205/before/public/cards/cards.js.gz"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "efcc39becf5cf700a77dc21a9c963cd9dccb8e490fced36d61468d411a3c9f52",
+    "after_sha256": "c7b19ab50f2195b3d9a840830dcbbb0eacb364d670f7c9891964b559e2590703",
+    "before_file": "tools/site-revisions/gt-baby-directory-20261205/before/public/cards/index.html.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "3ec9c1b42790308a5d1ca35c5b95bbca4bb6fdc25204d0c4e4cd3d9906bdd02e",
+    "after_sha256": "573726351c60569a2dfbc851e77fba385f73a9b8f467e4c6f439fbcb6648e23d",
+    "before_file": "tools/site-revisions/gt-baby-directory-20261205/before/tests/card-pages.test.js.gz"
+  }
+]
