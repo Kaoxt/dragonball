@@ -120,3 +120,21 @@ test('missing destinations and slow/broken images still show the card name and c
     h.advance(5000);assert.equal(reveal(h).hidden,true);assert.equal(h.timers.size,0);
   }
 });
+
+test('both seats see the attack and chosen block by name, including the printed damage, once in order',()=>{
+  const g=table(['saiyan-006-red-lunge-punch']), clients=[harness(),harness({reduced:true})];
+  const card=g.players[0].zones.hand[0], block={...catalog.find(c=>c.id==='frieza-p9-red-blocking-hand'),uid:'chosen-block'};
+  g.players[1].zones.hand.push(block);
+  const present=()=>clients.forEach((h,seat)=>h.present(view(g,seat),seat));
+  present();act(g,0,{type:'attack',from:'hand',uid:card.uid});present();
+  act(g,1,{type:'respond',choice:'card',attackVersion:g.pendingAttack.version,from:'hand',uid:block.uid});present();
+  for(const [seat,h] of clients.entries()){
+    assert.equal(text(h,'player'),(seat?'Alice':'You')+' · Physical attack');
+    assert.equal(text(h,'name'),card.name);assert.equal(text(h,'destination'),'Damage · AT stages');
+    h.advance(2250);
+    assert.equal(text(h,'name'),block.name);assert.equal(text(h,'player'),(seat?'You':'Bob')+' · Physical block');
+    assert.equal(text(h,'destination'),'Stopped Red Lunge Punch');
+    h.advance(2250);assert.equal(reveal(h).hidden,true);assert.equal(h.timers.size,0);
+    if(seat)assert.equal(h.animations.length,0);
+  }
+});

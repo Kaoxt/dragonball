@@ -202,6 +202,12 @@ export function animateTableEffect(game, seat, sound) {
   const owner = event.owner, player = game.players[owner], mine = seat === owner;
   if (!player) return;
   const actor = mine ? 'You' : player.name;
+  if (event.type === 'attackResponse') {
+    const tookHit = event.choice === 'take';
+    showNotice(actor + (tookHit ? ' took the hit' : ' chose manual defense'), event.name,
+      tookHit ? 'Resolve damage and HIT effects.' : 'Resolve the defense on the table.', '');
+    return;
+  }
   if (event.type === 'mastery' && player.mastery) {
     showNotice(actor + ' used', player.mastery.name, event.detail, player.mastery.image);
     const card = document.querySelector(`[data-card="${CSS.escape(owner + ':mastery:' + player.mastery.uid)}"]`);

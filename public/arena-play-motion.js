@@ -1,12 +1,18 @@
 let initialized = false, lastVersion = -1, currentGame, active = null;
 const queue = [];
 const $ = id => document.getElementById(id);
-const areas = {discard:'Discard pile', removed:'Banished pile', noncombat:'Setups', drills:'Drills', allies:'Allies', dragonballs:'Dragon Balls', location:'Battleground / Location', combat:'Combat cards'};
+const areas = {mp:'Main Personality', mastery:'Mastery', discard:'Discard pile', removed:'Banished pile', noncombat:'Setups', drills:'Drills', allies:'Allies', dragonballs:'Dragon Balls', location:'Battleground / Location', combat:'Combat cards'};
 const cardNode = (owner, zone, uid) => document.querySelector(`[data-card="${CSS.escape(`${owner}:${zone}:${uid}`)}"]`);
 const visible = r => r && r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const cardsAt = play => currentGame?.players[play.owner]?.zones[play.to];
-const stillPublic = motion => cardsAt(motion.play)?.some(c => c.uid === motion.play.uid && !c.faceDown);
+function cardsAt(play) {
+  const p = currentGame?.players[play.owner];
+  if (play.to === 'mp') return p?.personalities.slice(p.level-1, p.level);
+  if (play.to === 'mastery') return p?.mastery ? [p.mastery] : [];
+  return p?.zones[play.to];
+}
+const stillPublic = motion => motion.play.version !== currentGame?.undonePlayVersion &&
+  cardsAt(motion.play)?.some(c => c.uid === motion.play.uid && !c.faceDown);
 const destinationFor = play => cardNode(play.owner, play.to, play.uid) || document.querySelector(`[data-owner="${play.owner}"][data-zone="${play.to}"] .pile-cover`);
 
 // The server commits once. This small client-only queue presents confirmed public plays
@@ -70,7 +76,10 @@ function flyToDestination(state) {
   if (!destination || !image.naturalWidth || !image.animate) { finish(state); return; }
   // Keep the reveal centered even when the player is scrolled down to their hand.
   // Only after the reading pause, bring the receiving pile/area into view.
-  if (!visible(destination.getBoundingClientRect())) destination.scrollIntoView({block:'center',behavior:'instant'});
+  if (!visible(destination.getBoundingClientRect())) {
+    if (state.motion.play.cue) { finish(state); return; }
+    destination.scrollIntoView({block:'center',behavior:'instant'});
+  }
   const end = destination.getBoundingClientRect();
   if (!visible(end)) { finish(state); return; }
   const ghost = image.cloneNode(false);
@@ -103,15 +112,22 @@ function showNext() {
   if (!motion) { syncDestinations(); return; }
   const state = active = {motion, sounds:[]};
   const overlay = $('arena-play-reveal'), panel = $('arena-play-reveal-panel'), image = $('arena-play-reveal-image');
-  $('arena-play-reveal-player').textContent = `${motion.mine ? 'You' : motion.player} ${motion.play.from === 'hand' ? 'played' : 'used'}`;
+  const cue = motion.play.cue, who = motion.mine ? 'You' : motion.player;
+  if (cue) overlay.setAttribute('data-combat', cue.kind);
+  else overlay.removeAttribute('data-combat');
+  $('arena-play-reveal-player').textContent = cue ? `${who} · ${cue.label}` : `${who} ${motion.play.from === 'hand' ? 'played' : 'used'}`;
   $('arena-play-reveal-name').textContent = motion.name;
-  $('arena-play-reveal-destination').textContent = `Next: ${areas[motion.play.to]}`;
+  $('arena-play-reveal-destination').textContent = cue
+    ? (cue.kind === 'attack' && cue.detail ? 'Damage · ' : '') + cue.detail
+    : `Next: ${areas[motion.play.to]}`;
   image.hidden = !motion.image;
   const hold = () => {
     if (active !== state || state.holding) return;
     state.holding = true; clearTimeout(state.timer);
     state.sounds.push(motion.sound?.('reveal'));
-    if (!reduced() && panel.animate) {
+    if (cue && !reduced()) {
+      overlay.classList.add('is-revealing');
+    } else if (!reduced() && panel.animate) {
       const back = $('arena-play-reveal-back');
       if (back && image.naturalWidth) {
         const rect = image.getBoundingClientRect();
@@ -133,7 +149,7 @@ function showNext() {
       ],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)'});
       overlay.classList.add('is-revealing');
     }
-    state.timer = setTimeout(() => flyToDestination(state), 2200);
+    state.timer = setTimeout(() => flyToDestination(state), cue ? 1650 : 2200);
   };
   image.onload = hold;
   image.onerror = () => { image.hidden = true; hold(); };
