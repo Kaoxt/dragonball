@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      213.064,
+      50.2213,
+      632.873,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      795.912,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.711,
+      1392.65,
+      42.877,
+      33.708
+    ],
+    "rules-line-1": [
+      278.11,
+      1013.53,
+      557.375,
+      45.913
+    ],
+    "rules-line-2": [
+      135.123,
+      1072.53,
+      788.753,
+      45.521
+    ],
+    "rules-line-3": [
+      127.344,
+      1131.53,
+      804.312,
+      45.913
+    ],
+    "rules-line-4": [
+      125.96,
+      1190.53,
+      807.079,
+      45.521
+    ],
+    "rules-line-5": [
+      134.829,
+      1249.53,
+      789.341,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. Lower your opponent's",
+      "baseline": 1108.3,
+      "width": 791.7420000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "anger 1. If Tien performs this attack, you may",
+      "baseline": 1167.3,
+      "width": 806.0989999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "banish 4 Tien Named cards from your discard",
+      "baseline": 1226.3,
+      "width": 810.803,
+      "icon_inline": false
+    },
+    {
+      "text": "pile to put this card into your hand after use.",
+      "baseline": 1285.3,
+      "width": 792.9180000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "20",
+  "id": "movie-9-bojack-unbound-020-tiens-focused-beam",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-020-tiens-focused-beam.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "861cc57eefae6cc1b70448efe85a77c0a7ece8b3dae66cefac8dcf97714b97b5",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-020-tiens-focused-beam.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2a89a7069e182c4d0d20453826314fdec436bd9e314ed85ea0738672c00b6741",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "13f4c465a6bc068e467d0918fa5c3be870a13fec562f1ace83c353fbda9eeb06",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-020-tiens-focused-beam.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

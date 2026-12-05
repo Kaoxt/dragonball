@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      376.487,
+      50.2213,
+      306.026,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      777.812,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.612,
+      1392.65,
+      79.076,
+      33.708
+    ],
+    "rules-line-1": [
+      297.561,
+      1014.85,
+      531.627,
+      44.2034
+    ],
+    "rules-line-2": [
+      196.618,
+      1072.53,
+      665.763,
+      45.913
+    ],
+    "rules-line-3": [
+      195.369,
+      1131.53,
+      668.262,
+      45.521
+    ],
+    "rules-line-4": [
+      166.238,
+      1190.53,
+      726.523,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "In place of an attack, you may",
+      "baseline": 1049.3,
+      "width": 600.03675,
+      "icon_inline": true
+    },
+    {
+      "text": "discard a card from your hand to give",
+      "baseline": 1108.3,
+      "width": 668.605,
+      "icon_inline": false
+    },
+    {
+      "text": "this Drill to your opponent. All attacks",
+      "baseline": 1167.3,
+      "width": 669.7320000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "performed against you deal +2 life cards.",
+      "baseline": 1226.3,
+      "width": 730.1000000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR28",
+  "id": "irwin-toys-ir28-catch-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir28-catch-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e688c4e334d5a92cf0319f8fc9c5eecc135cd7cf602bdab284d266f0f4fc0e4c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir28-catch-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a32fbc74f7c4ec2b69d57b9a1ac22284d69a9cb4afb86c81ec1c4a325ea2e0fb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2fde5ebd28a74f1413983db491d96d0c477fb071536f74de15e69ca35f242cb1",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir28-catch-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

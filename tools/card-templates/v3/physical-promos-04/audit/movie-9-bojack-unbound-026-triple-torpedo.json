@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      314.886,
+      44.5,
+      429.228,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      795.938,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.738,
+      1392.65,
+      42.824,
+      33.708
+    ],
+    "rules-line-1": [
+      92.7364,
+      1013.53,
+      873.527,
+      45.913
+    ],
+    "rules-line-2": [
+      92.162,
+      1072.53,
+      874.676,
+      45.521
+    ],
+    "rules-line-3": [
+      113.367,
+      1131.53,
+      832.265,
+      45.913
+    ],
+    "rules-line-4": [
+      126.328,
+      1190.53,
+      806.344,
+      45.521
+    ],
+    "rules-line-5": [
+      124.956,
+      1249.53,
+      809.088,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE 2. Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 877.2511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards, +2 life cards per Ally in play",
+      "baseline": 1108.3,
+      "width": 877.492,
+      "icon_inline": false
+    },
+    {
+      "text": "with the Bojack Unbound emblem. Gain 1 anger.",
+      "baseline": 1167.3,
+      "width": 834.6170000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "This card stays in play to be used 1 more time",
+      "baseline": 1226.3,
+      "width": 808.843,
+      "icon_inline": false
+    },
+    {
+      "text": "by an Ally with that emblem. Banish after use.",
+      "baseline": 1285.3,
+      "width": 812.518,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "26",
+  "id": "movie-9-bojack-unbound-026-triple-torpedo",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-026-triple-torpedo.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "637e4c8f46a9aa26e187c24f00956d4bbe376442f13745ac8d4812d058d33fb4",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-026-triple-torpedo.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4b6b6adf9ecc752c275c1b548b876df53239e1ec60341ac422465a1a1c76d1af",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3600e5823c6227345abacff8982ac7b4dd43c299d96f5c5f488502b5275801df",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-026-triple-torpedo.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

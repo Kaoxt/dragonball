@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      287.097,
+      44.5,
+      484.807,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      778.501,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.301,
+      1392.65,
+      77.698,
+      33.708
+    ],
+    "rules-line-1": [
+      208.555,
+      1013.53,
+      696.437,
+      45.913
+    ],
+    "rules-line-2": [
+      222.687,
+      1073.61,
+      613.627,
+      44.835
+    ],
+    "rules-line-3": [
+      234.128,
+      1131.53,
+      590.744,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Your opponent pays +2 stages",
+      "baseline": 1108.3,
+      "width": 616.6160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for their next attack this Combat.",
+      "baseline": 1167.3,
+      "width": 593.1940000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR23",
+  "id": "irwin-toys-ir23-saiyan-face-jab",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir23-saiyan-face-jab.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ccc0a9e2ae045a1fcee73d05d61629099d982a8851220a6c7fd9b7fc076fed8f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir23-saiyan-face-jab.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "d139c1008048f49479f50e9ba8a5773da3eed0cfa9fc70751cc2f4df340b3dea",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5db6cf7e076edc8ceae2d633d8e129eb83ced6814185edff6dfd5823e9398a72",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir23-saiyan-face-jab.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

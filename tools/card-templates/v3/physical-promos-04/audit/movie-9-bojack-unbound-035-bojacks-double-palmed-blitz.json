@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      49.3858,
+      760.0,
+      59.2285
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      795.673,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.473,
+      1392.65,
+      43.354,
+      33.708
+    ],
+    "rules-line-1": [
+      186.12,
+      1019.97,
+      686.76,
+      37.6487
+    ],
+    "rules-line-2": [
+      102.889,
+      1078.97,
+      853.222,
+      37.6487
+    ],
+    "rules-line-3": [
+      87.3392,
+      1137.97,
+      884.322,
+      37.3272
+    ],
+    "rules-line-4": [
+      102.849,
+      1196.97,
+      853.303,
+      37.5298
+    ],
+    "rules-line-5": [
+      109.659,
+      1255.97,
+      839.682,
+      37.3272
+    ]
+  },
+  "rules": [
+    {
+      "text": "Bojack only. Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 841.2361555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. Damage from your attacks cannot be",
+      "baseline": 1108.3,
+      "width": 1043.994,
+      "icon_inline": false
+    },
+    {
+      "text": "prevented for the rest of Combat. If you have at least 2 Allies",
+      "baseline": 1167.3,
+      "width": 1081.2829999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "in play with the Bojack Unbound emblem, this card stays in",
+      "baseline": 1226.3,
+      "width": 1043.7489999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "play to be used 1 more time this Combat. Banish after use.",
+      "baseline": 1285.3,
+      "width": 1027.579,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "35",
+  "id": "movie-9-bojack-unbound-035-bojacks-double-palmed-blitz",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "eb515400694c9572b847267ce929eda404532f84e9e8f7422415e89741ceea5b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "917a80c93f139b0cf66a799f9492c3c452c9d41a554e55fc30c3ad57cec1d694",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "ff891fff7559131771986bd2649c2da9794078360b0d1522fd22a874d8b7fc45",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

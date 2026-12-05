@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      173.401,
+      44.5,
+      712.197,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      797.263,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      857.063,
+      1392.65,
+      40.174,
+      33.708
+    ],
+    "rules-line-1": [
+      300.735,
+      1016.75,
+      507.211,
+      41.7808
+    ],
+    "rules-line-2": [
+      101.637,
+      1075.75,
+      855.727,
+      41.7808
+    ],
+    "rules-line-3": [
+      133.028,
+      1134.75,
+      792.944,
+      41.6489
+    ],
+    "rules-line-4": [
+      112.561,
+      1193.75,
+      833.878,
+      41.4241
+    ],
+    "rules-line-5": [
+      90.7121,
+      1252.75,
+      877.576,
+      41.4241
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. Lower your opponent's anger 3.",
+      "baseline": 1108.3,
+      "width": 944.0830000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If Bojack performs this attack and your opponent",
+      "baseline": 1167.3,
+      "width": 874.454,
+      "icon_inline": false
+    },
+    {
+      "text": "has 5 or more Setups and Drills in play, they discard",
+      "baseline": 1226.3,
+      "width": 920.0729999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "those cards one at a time until they have 4 left in play.",
+      "baseline": 1285.3,
+      "width": 966.574,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "27",
+  "id": "movie-9-bojack-unbound-027-bojacks-overhead-toss",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-027-bojacks-overhead-toss.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5d40ba710a0cdba492ff14ebec3be550dd599c0c993b0a68e954d2363a5b3808",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-027-bojacks-overhead-toss.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b56d6bb5eb8596608a59148fe288c8d767f116f9a1eeafe37aa393c14c12e06a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "04bfa544e9dbcb306556ada18e641a88170cb0a744c60ea15ebce871fa3209ff",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-027-bojacks-overhead-toss.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

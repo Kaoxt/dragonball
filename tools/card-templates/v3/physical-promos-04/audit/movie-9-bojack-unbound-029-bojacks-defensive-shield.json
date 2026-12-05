@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      45.1716,
+      760.0,
+      67.6568
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      796.15,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.95,
+      1392.65,
+      42.4,
+      33.708
+    ],
+    "rules-line-1": [
+      181.712,
+      1013.53,
+      695.576,
+      45.913
+    ],
+    "rules-line-2": [
+      155.14,
+      1073.61,
+      748.72,
+      44.835
+    ],
+    "rules-line-3": [
+      173.49,
+      1131.53,
+      712.019,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Bojack only. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 699.299947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Stop all of your opponent's energy attacks",
+      "baseline": 1108.3,
+      "width": 750.8760000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. Banish after use.",
+      "baseline": 1167.3,
+      "width": 714.469,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "29",
+  "id": "movie-9-bojack-unbound-029-bojacks-defensive-shield",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c6aad46dcbb2d0c80bed9e1a8a8ab429e9102829772d51bb0ed89562f44e7ab4",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "559eb045046b70fde2dc308cc2c2f8337979100b108dcda994dd72ddd8e56989",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "275095e018b6612a68aec215af562d40bd7745f5bd0056f0c45a35388f085a16",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-029-bojacks-defensive-shield.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

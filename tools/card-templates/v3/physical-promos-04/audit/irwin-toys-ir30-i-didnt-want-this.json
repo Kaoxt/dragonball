@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      266.792,
+      50.2213,
+      525.415,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      777.362,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.162,
+      1392.65,
+      79.977,
+      33.708
+    ],
+    "rules-line-1": [
+      182.433,
+      1013.53,
+      694.134,
+      45.521
+    ],
+    "rules-line-2": [
+      204.556,
+      1072.53,
+      649.887,
+      45.913
+    ],
+    "rules-line-3": [
+      212.69,
+      1131.53,
+      633.619,
+      45.913
+    ],
+    "rules-line-4": [
+      187.357,
+      1190.53,
+      684.285,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Use after you take life cards of",
+      "baseline": 1049.3,
+      "width": 697.27,
+      "icon_inline": false
+    },
+    {
+      "text": "damage. Shuffle the cards discarded",
+      "baseline": 1108.3,
+      "width": 653.2680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "as damage into your Life Deck, then",
+      "baseline": 1167.3,
+      "width": 636.412,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the same number of life cards.",
+      "baseline": 1226.3,
+      "width": 687.3720000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR30",
+  "id": "irwin-toys-ir30-i-didnt-want-this",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir30-i-didnt-want-this.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7a5f3961dfd57775f71223a25b888852df74998514588874e55a595d4bf08111",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir30-i-didnt-want-this.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "68ff332d13f35206d8c3f53cba188b6941befb50fe6e3eedd1a565981d3eda4d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "03fc81b886e8acc9ea80fb11817ac87bd3e231fed7c2b19677119a3104021c28",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir30-i-didnt-want-this.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

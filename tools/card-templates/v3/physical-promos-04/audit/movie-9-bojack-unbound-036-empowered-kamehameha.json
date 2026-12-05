@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      45.425,
+      760.0,
+      67.1499
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      795.567,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.367,
+      1392.65,
+      43.566,
+      33.708
+    ],
+    "rules-line-1": [
+      228.611,
+      1016.75,
+      651.46,
+      41.7808
+    ],
+    "rules-line-2": [
+      104.045,
+      1075.75,
+      850.911,
+      41.7808
+    ],
+    "rules-line-3": [
+      125.069,
+      1134.75,
+      808.863,
+      40.8444
+    ],
+    "rules-line-4": [
+      114.969,
+      1193.75,
+      829.062,
+      41.4241
+    ],
+    "rules-line-5": [
+      95.0819,
+      1252.75,
+      868.836,
+      41.4241
+    ]
+  },
+  "rules": [
+    {
+      "text": "Focused energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 772.0531555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. Lower your opponent's anger 1.",
+      "baseline": 1108.3,
+      "width": 938.791,
+      "icon_inline": false
+    },
+    {
+      "text": "EMPOWER 3. This attack deals +1 life card per card",
+      "baseline": 1167.3,
+      "width": 892.8779999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "in your discard pile with \"Kamehameha\" in the title.",
+      "baseline": 1226.3,
+      "width": 914.0949999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Shuffle up to 6 of those cards into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 958.489,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "36",
+  "id": "movie-9-bojack-unbound-036-empowered-kamehameha",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-036-empowered-kamehameha.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bf3ecc9c1043de0ba5eea45eeae8770c4ca8bcc3d5626211b2fa69b547e4a428",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-036-empowered-kamehameha.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4248d36754d12a95f687ecc1eaabb160eca2d153fb4a1c5a45c7161eb16734bb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5945cc53736931438f5c03f4778c3b06cd028e108e31a9c40797bca9bee42017",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-036-empowered-kamehameha.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

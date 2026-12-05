@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      255.909,
+      44.5,
+      547.182,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      796.627,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.427,
+      1392.65,
+      41.446,
+      33.708
+    ],
+    "rules-line-1": [
+      176.653,
+      1017.82,
+      753.738,
+      40.4034
+    ],
+    "rules-line-2": [
+      150.454,
+      1076.82,
+      758.093,
+      40.4034
+    ],
+    "rules-line-3": [
+      99.7876,
+      1135.82,
+      859.425,
+      40.4034
+    ],
+    "rules-line-4": [
+      139.048,
+      1194.82,
+      780.903,
+      40.0585
+    ],
+    "rules-line-5": [
+      138.639,
+      1253.82,
+      781.722,
+      40.4034
+    ]
+  },
+  "rules": [
+    {
+      "text": "Focused physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 912.6831555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Kogu may use this card to stop a physical attack",
+      "baseline": 1108.3,
+      "width": 864.6049999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "instead. If Kogu uses this card, your opponent discards",
+      "baseline": 1167.3,
+      "width": 978.922,
+      "icon_inline": false
+    },
+    {
+      "text": "a card from their hand. HIT: Search your Life Deck",
+      "baseline": 1226.3,
+      "width": 889.497,
+      "icon_inline": false
+    },
+    {
+      "text": "for an Ally and put it into play at 4 stages above 0.",
+      "baseline": 1285.3,
+      "width": 890.7709999999997,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "23",
+  "id": "movie-9-bojack-unbound-023-kogus-dual-strike",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-023-kogus-dual-strike.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "894f7b28d524bae565f20ecf79b48741b550bb9a80012d9d38ec960d1951f21c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-023-kogus-dual-strike.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "8d130a2089bf8fe1d5f7e43ba36eaf533147f155e2a6d680b70e5585786e09fe",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "79f6e7bf5273018687354ee9668a3c85d774988d1561160856161f285c985f3a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-023-kogus-dual-strike.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

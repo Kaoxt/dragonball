@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      234.228,
+      44.5,
+      590.544,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      771.717,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      831.517,
+      1392.65,
+      91.266,
+      33.708
+    ],
+    "rules-line-1": [
+      137.268,
+      1016.75,
+      834.145,
+      41.7808
+    ],
+    "rules-line-2": [
+      134.99,
+      1075.75,
+      789.02,
+      41.7808
+    ],
+    "rules-line-3": [
+      125.247,
+      1134.75,
+      808.506,
+      40.8444
+    ],
+    "rules-line-4": [
+      152.483,
+      1195.09,
+      754.035,
+      40.4431
+    ],
+    "rules-line-5": [
+      125.715,
+      1252.75,
+      807.569,
+      41.7808
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 1 stage. DAMAGE: 4 life cards.",
+      "baseline": 1049.3,
+      "width": 972.8061555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If your opponent hit with an energy attack during",
+      "baseline": 1108.3,
+      "width": 870.8280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "their previous Attacker Attacks phase, this attack",
+      "baseline": 1167.3,
+      "width": 890.085,
+      "icon_inline": false
+    },
+    {
+      "text": "deals the same damage that attack dealt. Your",
+      "baseline": 1226.3,
+      "width": 830.501,
+      "icon_inline": false
+    },
+    {
+      "text": "other effects cannot modify this attack's damage.",
+      "baseline": 1285.3,
+      "width": 890.5260000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA25",
+  "id": "cosmic-anthology-ca25-returning-the-favor",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca25-returning-the-favor.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9e651910189f0e5f55340a8a81f70e8405bb2fbfda0dd45215ca4f918d7293b8",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca25-returning-the-favor.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b9cd2971b5ed92d5987e7e4ea164eb769b68ae28a2fe4522874cbbce64eae4b0",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c5a5e6c9877558bffbdcb7d5a10e713f269466e1505c930094cc8f73eee8d259",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca25-returning-the-favor.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "coolers-revenge"
+}

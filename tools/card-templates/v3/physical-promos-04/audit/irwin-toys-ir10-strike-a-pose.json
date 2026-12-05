@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      333.814,
+      50.2213,
+      391.373,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      781.098,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      840.898,
+      1392.65,
+      72.504,
+      33.708
+    ],
+    "rules-line-1": [
+      144.09,
+      1013.53,
+      770.819,
+      36.162
+    ],
+    "rules-line-2": [
+      170.023,
+      1072.53,
+      718.954,
+      45.913
+    ],
+    "rules-line-3": [
+      210.731,
+      1131.53,
+      637.539,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Your next attack this Combat costs",
+      "baseline": 1049.3,
+      "width": 773.759,
+      "icon_inline": false
+    },
+    {
+      "text": "2 fewer stages. If that attack is stopped,",
+      "baseline": 1108.3,
+      "width": 721.77,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent discards 3 life cards.",
+      "baseline": 1167.3,
+      "width": 639.744,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR10",
+  "id": "irwin-toys-ir10-strike-a-pose",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir10-strike-a-pose.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "2230f7108be2a273baca8366bd809fbe57ea8665d0de30b4958fd1408ff4ce51",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir10-strike-a-pose.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c551daf8f5eea650d9273a0acb4520b7b9e26899a4a14063bf7148c4aa902cc2",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "eb87cc7d49d89f59afa04a20c4d04455a16c60a0c4e26f35bfd21eb639c913e8",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir10-strike-a-pose.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

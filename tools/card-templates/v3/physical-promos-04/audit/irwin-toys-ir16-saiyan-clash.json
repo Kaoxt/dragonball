@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      338.287,
+      44.5,
+      382.425,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      781.125,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      840.925,
+      1392.65,
+      72.451,
+      33.708
+    ],
+    "rules-line-1": [
+      205.696,
+      1013.53,
+      698.299,
+      45.521
+    ],
+    "rules-line-2": [
+      161.917,
+      1072.53,
+      735.167,
+      45.521
+    ],
+    "rules-line-3": [
+      190.396,
+      1131.53,
+      678.209,
+      45.521
+    ],
+    "rules-line-4": [
+      186.23,
+      1190.53,
+      686.539,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Stops a physical attack. If you declared",
+      "baseline": 1049.3,
+      "width": 750.8529473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "a Tokui-Waza, reveal the top card of your",
+      "baseline": 1108.3,
+      "width": 736.6659999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. If it is a physical attack, put",
+      "baseline": 1167.3,
+      "width": 681.296,
+      "icon_inline": false
+    },
+    {
+      "text": "it into your hand. Otherwise, discard it.",
+      "baseline": 1226.3,
+      "width": 689.5770000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR16",
+  "id": "irwin-toys-ir16-saiyan-clash",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir16-saiyan-clash.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "efcd56e1f2966058e8c88dfa3735a16f9083b6fb6bdceb9bcd07475a92cea6f3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir16-saiyan-clash.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "42b3a63ae041c8a1d0a65b33c266e35b725b150f48f5f92c3cd91adfd45dcf32",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "bb15003a457fec7385afebdfcee40b46b82ef8ebcecddc0948be497bc51bd892",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir16-saiyan-clash.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

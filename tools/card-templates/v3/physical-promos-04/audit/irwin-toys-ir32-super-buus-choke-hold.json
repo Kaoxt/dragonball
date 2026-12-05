@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      174.434,
+      44.5,
+      710.132,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      778.157,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.956,
+      1392.65,
+      78.387,
+      33.708
+    ],
+    "rules-line-1": [
+      234.868,
+      1013.53,
+      643.811,
+      45.913
+    ],
+    "rules-line-2": [
+      166.9,
+      1072.53,
+      725.2,
+      44.884
+    ],
+    "rules-line-3": [
+      153.548,
+      1131.53,
+      751.905,
+      45.521
+    ],
+    "rules-line-4": [
+      174.691,
+      1190.53,
+      709.618,
+      45.913
+    ],
+    "rules-line-5": [
+      173.27,
+      1249.53,
+      712.46,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages.",
+      "baseline": 1049.3,
+      "width": 699.9251555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Your opponent discards the top card",
+      "baseline": 1108.3,
+      "width": 729.2180000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of their Life Deck at the start of every turn",
+      "baseline": 1167.3,
+      "width": 755.09,
+      "icon_inline": false
+    },
+    {
+      "text": "until their MP deals life cards of damage",
+      "baseline": 1226.3,
+      "width": 712.607,
+      "icon_inline": false
+    },
+    {
+      "text": "with a physical attack. Banish after use.",
+      "baseline": 1285.3,
+      "width": 714.8120000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR32",
+  "id": "irwin-toys-ir32-super-buus-choke-hold",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir32-super-buus-choke-hold.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ddcaf72396bcde3702085735c8f59eec3087fb28d1b15a20cd2b9b74297b87b2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir32-super-buus-choke-hold.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "24428aab351ff985a9a041a7f21cd481251c8a1ee531096fd61264991327b6c5",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d5189e4d6f75f37f7d10d17cd8442a9b2df8a8a6124b12d55bf4c07de9abe4f3",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir32-super-buus-choke-hold.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

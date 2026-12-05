@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      243.864,
+      50.2213,
+      571.272,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      776.858,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.658,
+      1392.65,
+      80.984,
+      33.708
+    ],
+    "rules-line-1": [
+      208.555,
+      1013.53,
+      696.437,
+      45.913
+    ],
+    "rules-line-2": [
+      109.129,
+      1073.61,
+      840.742,
+      44.835
+    ],
+    "rules-line-3": [
+      89.725,
+      1131.53,
+      879.55,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: For the rest of Combat, prevent 3 stages of",
+      "baseline": 1108.3,
+      "width": 843.927,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from each attack performed against you.",
+      "baseline": 1167.3,
+      "width": 882.6370000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR24",
+  "id": "irwin-toys-ir24-gotenks-head-butt",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir24-gotenks-head-butt.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "67faa77685c23ec5f4dc907420380a53cd6b84158431f4c9002cef659c38d3c5",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir24-gotenks-head-butt.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b82c0ddb0d476ed656cacd02ceea5720f82e3299177b8f0c84c5eb7dedb294bb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2bf7c4887f71ff891b98771f52891a96fda441b04182c91d2815f96e9de9f5c0",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir24-gotenks-head-butt.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

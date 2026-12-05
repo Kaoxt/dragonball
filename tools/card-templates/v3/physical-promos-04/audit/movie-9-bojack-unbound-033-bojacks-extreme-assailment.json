@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      49.101,
+      760.0,
+      59.7979
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      796.256,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.056,
+      1392.65,
+      42.188,
+      33.708
+    ],
+    "rules-line-1": [
+      198.853,
+      1013.53,
+      715.89,
+      45.913
+    ],
+    "rules-line-2": [
+      86.8585,
+      1072.53,
+      885.283,
+      45.913
+    ],
+    "rules-line-3": [
+      156.757,
+      1131.53,
+      745.486,
+      45.521
+    ],
+    "rules-line-4": [
+      182.836,
+      1190.53,
+      693.329,
+      45.768
+    ],
+    "rules-line-5": [
+      203.062,
+      1249.53,
+      652.876,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Focused energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 772.0531555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. Set each player's anger to 2.",
+      "baseline": 1108.3,
+      "width": 889.0070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: You may shuffle any of your banished",
+      "baseline": 1167.3,
+      "width": 749.504,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies with the Bojack Unbound emblem",
+      "baseline": 1226.3,
+      "width": 695.653,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 655.914,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "33",
+  "id": "movie-9-bojack-unbound-033-bojacks-extreme-assailment",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-033-bojacks-extreme-assailment.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1308aa0be3a5bf47dca9d8af2541712fdd5af515906f607ea6f71490455057bf",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-033-bojacks-extreme-assailment.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c194cbe4cebe0ae8299ab94249b9173df95352dbb655592c81da35ac2a641b4c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "1ba8359e54f932dbc9b08c55d9695bf097471e5b15ce6931abac908bdff2366e",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-033-bojacks-extreme-assailment.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

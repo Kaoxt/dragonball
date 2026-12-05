@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      256.941,
+      50.2213,
+      545.117,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      785.683,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      845.483,
+      1392.65,
+      63.335,
+      33.708
+    ],
+    "rules-line-1": [
+      269.163,
+      1013.53,
+      520.674,
+      45.521
+    ],
+    "rules-line-2": [
+      133.458,
+      1072.53,
+      792.085,
+      45.521
+    ],
+    "rules-line-3": [
+      164.891,
+      1131.53,
+      729.218,
+      45.913
+    ],
+    "rules-line-4": [
+      143.086,
+      1190.53,
+      772.828,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Villains only.",
+      "baseline": 1049.3,
+      "width": 524.398,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Shuffle this card into your Life Deck.",
+      "baseline": 1108.3,
+      "width": 795.76,
+      "icon_inline": false
+    },
+    {
+      "text": "If it is later discarded as damage from an",
+      "baseline": 1167.3,
+      "width": 733.04,
+      "icon_inline": false
+    },
+    {
+      "text": "attack, your opponent discards 5 life cards.",
+      "baseline": 1226.3,
+      "width": 775.5229999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR11",
+  "id": "irwin-toys-ir11-babidis-evil-plans",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir11-babidis-evil-plans.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d4decc8c9e215577756b1a89568b8541698e78abd689c58e0ea395052f1077a5",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir11-babidis-evil-plans.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "039721b1f35d0a0fa61b4bf3589b721008aae9e38fd583805209c65da61a6ada",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "1dd62135c5b4aba4615d45b204414cfa20ace86d90a6c0ed90ea37e6fe711a94",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir11-babidis-evil-plans.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

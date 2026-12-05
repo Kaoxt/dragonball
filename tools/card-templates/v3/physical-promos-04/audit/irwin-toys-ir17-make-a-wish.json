@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      339.019,
+      50.2213,
+      380.963,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      782.45,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.249,
+      1392.65,
+      69.801,
+      33.708
+    ],
+    "rules-line-1": [
+      150.877,
+      1014.61,
+      757.246,
+      44.835
+    ],
+    "rules-line-2": [
+      197.255,
+      1072.53,
+      664.489,
+      36.162
+    ],
+    "rules-line-3": [
+      181.404,
+      1131.53,
+      696.192,
+      45.913
+    ],
+    "rules-line-4": [
+      164.034,
+      1190.53,
+      730.933,
+      36.309
+    ],
+    "rules-line-5": [
+      157.247,
+      1249.53,
+      744.506,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: You must control at least 3 Dragon",
+      "baseline": 1049.3,
+      "width": 761.0190000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Balls of the same set to use this card.",
+      "baseline": 1108.3,
+      "width": 668.2130000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle all Dragon Balls you control into",
+      "baseline": 1167.3,
+      "width": 698.9850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "their owners' Life Decks. Shuffle 10 cards",
+      "baseline": 1226.3,
+      "width": 732.403,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 746.9559999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR17",
+  "id": "irwin-toys-ir17-make-a-wish",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir17-make-a-wish.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3a88e236736f460059f5b7bf7e251c37614ba15479bb5c50046157bda012f021",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir17-make-a-wish.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "96af6d23959c00054000ab02ba4417b1b3e2f3ff37a6a09bf8d69e9141bd263e",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "1d0cf098efad1110300b8fb7da5a15762b6c511dad9d50e819d8366a76ba261a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir17-make-a-wish.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

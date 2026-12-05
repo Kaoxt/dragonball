@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      209.063,
+      44.5,
+      640.874,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      799.224,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.024,
+      1392.65,
+      36.252,
+      33.708
+    ],
+    "rules-line-1": [
+      200.61,
+      1013.53,
+      657.78,
+      45.521
+    ],
+    "rules-line-2": [
+      175.744,
+      1073.61,
+      707.511,
+      44.835
+    ],
+    "rules-line-3": [
+      107.438,
+      1131.53,
+      844.123,
+      45.521
+    ],
+    "rules-line-4": [
+      86.932,
+      1190.53,
+      885.136,
+      45.913
+    ],
+    "rules-line-5": [
+      90.8275,
+      1249.53,
+      877.345,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Sensei Deck only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 660.6711555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. If you declared a",
+      "baseline": 1108.3,
+      "width": 711.1860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza and your opponent declared Saiyan",
+      "baseline": 1167.3,
+      "width": 846.9650000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, you take at most 3 stages of damage",
+      "baseline": 1226.3,
+      "width": 887.6349999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from each of their attacks for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 879.7949999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "15",
+  "id": "movie-9-bojack-unbound-015-orange-brick-breaker",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-015-orange-brick-breaker.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "424cc396b6792d9f6c96d50af5bf26a0ca66ad615301f9b7a79a9188c5ef5d2a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-015-orange-brick-breaker.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "78293257ac8db79a4d1856d8658533c5615bc4f9bfa947ff83ef647f85e2e96b",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "172325177931ef55ef8492e8c92e539f8d97b6137a14a7d4623fd889f6cfef3e",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-015-orange-brick-breaker.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

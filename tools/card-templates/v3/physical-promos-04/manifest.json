@@ -1,0 +1,2187 @@
+{
+  "release": "Physical Promotional Cards · Batch 04",
+  "delivery": "Codex ZIP",
+  "cards": 50,
+  "collectionCounts": {
+    "Movie 9: Bojack Unbound": 22,
+    "Cosmic Anthology": 3,
+    "Irwin Toys": 25
+  },
+  "displayResolution": [
+    1060,
+    1484
+  ],
+  "downloadResolution": [
+    2120,
+    2968
+  ],
+  "illustrationResolution": [
+    2066,
+    1412
+  ],
+  "individualImageExports": 100,
+  "nativeMasters": 50,
+  "standaloneIllustrations": 50,
+  "newIllustrations": 48,
+  "restoredOriginalIllustrations": 2,
+  "originalPrintingReferences": 50,
+  "verification": {
+    "decodedLosslessExportsMatchNativeRender": true,
+    "uniqueIllustrations": 50,
+    "resolvedSVGImageDependencies": true,
+    "approvedEmblemAndRarityChecked": true,
+    "printedRulesAndCrdReviewed": 50
+  },
+  "items": [
+    {
+      "id": "movie-9-bojack-unbound-015-orange-brick-breaker",
+      "number": "15",
+      "name": "Orange Brick Breaker",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-15.jpg",
+        "sha256": "4be77c9648ee786f976f90d7549783536193b9399b92b3c551057ce8ad064671",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/15.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-015-orange-brick-breaker.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "7c301d67ff71d816697db00c6674c10907a97ff07209f505dc532efa754199db"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-015-orange-brick-breaker.svg",
+        "sha256": "172325177931ef55ef8492e8c92e539f8d97b6137a14a7d4623fd889f6cfef3e"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-015-orange-brick-breaker.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "424cc396b6792d9f6c96d50af5bf26a0ca66ad615301f9b7a79a9188c5ef5d2a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-015-orange-brick-breaker.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "78293257ac8db79a4d1856d8658533c5615bc4f9bfa947ff83ef647f85e2e96b",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-016-red-plasma-catapult",
+      "number": "16",
+      "name": "Red Plasma Catapult",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-16.jpg",
+        "sha256": "7bb8e833b05730997a425faf85948f60cb8a59ceae53cf2d8abf7d542bee1ed8",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/16.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-016-red-plasma-catapult.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ca2bc6b52140af7cba7da89cd1d8afe1498ab0124fbc10fba97ccab85e9a9251"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-016-red-plasma-catapult.svg",
+        "sha256": "5be4cb27b496cce2143432288d1d63434b41c295c9c912a031155d32cab23a28"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "253691f41c61ba45aa48d2dfcd68bf37d6dabecff9f02c0a366f9a5b0cf34674",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9e62a1ff0569d155a1cad5041466902c9faeda4725a11a44a42f24a20649e114",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-017-black-eradication",
+      "number": "17",
+      "name": "Black Eradication",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-17.jpg",
+        "sha256": "91ebc12d2037e144bf1f3ac1469ae5c057708594ad06bd358ab15a2222c7441b",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/17.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-017-black-eradication.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "2582f3c1b0c173e32b885788f267560b57c8dcbbc5c5361da4c67ad13031cbce"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-017-black-eradication.svg",
+        "sha256": "f10f08f01fe9ebe7a204f167d28762327efb2b6df97957ff1a75e05427d2a5ee"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-017-black-eradication.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3e387b2b1c33cea0f33370788f80d7de0eeacfc7bdcbb9f44b61537089a2e0c2",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-017-black-eradication.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "476b4a2782564a3fb6330755d2ef1b7f6417ba16d908b5dedf35125063a5fd4c",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-018-master-roshis-gawking-drill",
+      "number": "18",
+      "name": "Master Roshi's Gawking Drill",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-18.jpg",
+        "sha256": "2e9768bedeb5a16e5e7c19845837f302cf45cbf280db89adeb696e0273aac013",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/18.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-018-master-roshis-gawking-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "c25659541fd0cadfa42638561d0ff73bcbff5b13cf4b15f83ea09054ebfb90fa"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-018-master-roshis-gawking-drill.svg",
+        "sha256": "38f4f520783e8757fd679016c63fcef8dad70ef66418d1aacf4825360367bf1d"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "689c02f61913eac3e55d741fa8f95795d38e2b237f16ebd9b7955e384e06f9be",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "f18ee4d659e575f8a33b8469265c293bc9bd3247a9200de485e02fa8ca6ee0ad",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off",
+      "number": "19",
+      "name": "Bulma and Chi-Chi's Stare Off",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-19.jpg",
+        "sha256": "aff3275ca961e88c3fb2e25a8fe6219957aa9316e5cca54bec3ce6ffd4ca70e7",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/19.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "f239fc15275aec95c6f3efc1b348afecb7703ff2d5052b9c592b71e72b4f3ba0"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.svg",
+        "sha256": "98b6b35a7a59dfb8b9a61b15762cce7ad3b93ce432fc71dc627fafe08debe2e4"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "a93c1a3bd4349f0db032986c373d0927be3adbac2caa4ab826c650d5b55196e9",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "891916c1550c330577749e76f1e1c48a5a5ac0098729b510cb3917d6f1092f87",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-020-tiens-focused-beam",
+      "number": "20",
+      "name": "Tien's Focused Beam",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-20.jpg",
+        "sha256": "fc654ef6388a89697b8cedecf547930c539bce9c18d535c25dc626a8b467e7f9",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/20.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-020-tiens-focused-beam.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "eaea32f9a203c753cb945c33451c32638d9fcafda382c1fdd1d036a19462ba4d"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-020-tiens-focused-beam.svg",
+        "sha256": "13f4c465a6bc068e467d0918fa5c3be870a13fec562f1ace83c353fbda9eeb06"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-020-tiens-focused-beam.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "861cc57eefae6cc1b70448efe85a77c0a7ece8b3dae66cefac8dcf97714b97b5",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-020-tiens-focused-beam.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "2a89a7069e182c4d0d20453826314fdec436bd9e314ed85ea0738672c00b6741",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-021-trunks-back-bash",
+      "number": "21",
+      "name": "Trunks' Back Bash",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-21.jpg",
+        "sha256": "ec423f698d040ab20d9b82e93668e3c6c5048883fa84fc25e31ba178ec6b8f38",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/21.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-021-trunks-back-bash.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ec6e853921a92de39a21e4288b9636e1125f351df53055019abaac8c951b08c3"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-021-trunks-back-bash.svg",
+        "sha256": "c4c2dbfb31381a87ba1665c4215c419e86dfc27c04e3dccefb4289cd33c45167"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-021-trunks-back-bash.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "2e9090df2da209b4e1ad1b692814cb2d1dc8e8266abc38cf96117d678ae0f9a0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-021-trunks-back-bash.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "8cd2fc89d10f03fbbb5bf21e66bc30a78e72eb858b17b8390fd5265fa3987f2b",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-022-zangyas-leaping-rush-down",
+      "number": "22",
+      "name": "Zangya's Leaping Rush Down",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-22.jpg",
+        "sha256": "26355dfe2df0fd5de7de78f6156ab7d5eff3a08848601639a048a77a8588e4ed",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/22.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-022-zangyas-leaping-rush-down.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "06bc3acfe09b936ec99758e631ea9d469da066285645eac78e6c81f500e12edc"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-022-zangyas-leaping-rush-down.svg",
+        "sha256": "f0e8a37a165fdf0bf59c16d7181119cafacb26e01a3be3689398deea385c3b96"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-022-zangyas-leaping-rush-down.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "5845fc927beea7677e92c47c4139a74118e3ae28031cc10add86a5ddac12c691",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-022-zangyas-leaping-rush-down.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "ddb0f11dd54ce23e53e76b88ba58ac56afd91db48a1e340d2d0089259a9c9b80",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-023-kogus-dual-strike",
+      "number": "23",
+      "name": "Kogu's Dual Strike",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-23.jpg",
+        "sha256": "01224a383d70f50abcdd96ef7b5e96745a6359fc5379033940c3061300a6eee3",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/23.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-023-kogus-dual-strike.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "272ace1d8241826cca9f6da1458adc0f61ff187f065b682b49f9df4134195417"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-023-kogus-dual-strike.svg",
+        "sha256": "79f6e7bf5273018687354ee9668a3c85d774988d1561160856161f285c985f3a"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-023-kogus-dual-strike.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "894f7b28d524bae565f20ecf79b48741b550bb9a80012d9d38ec960d1951f21c",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-023-kogus-dual-strike.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "8d130a2089bf8fe1d5f7e43ba36eaf533147f155e2a6d680b70e5585786e09fe",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-024-trunks-deadly-impact",
+      "number": "24",
+      "name": "Trunks' Deadly Impact",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-24.jpg",
+        "sha256": "9646b2954fcbac5bd2ca22845e48345de7ec3fc864a6819fa0e626558b9dd83f",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/24.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-024-trunks-deadly-impact.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "c84fcdc37fbc87a87c786ad63bf0a6c11f3857c4dc50fe4db7621db20c083daa"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-024-trunks-deadly-impact.svg",
+        "sha256": "c30db672e849499d05c4311cbec2d84f12b1d4f1831d84b75956b37de10040da"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-024-trunks-deadly-impact.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "47ecf284cad7bcab85f6fc170736e08047fd0f512e135d4ca9e76c61ad44700d",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-024-trunks-deadly-impact.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "f555683274e0fce7f1bdd83325269bb25c18087033b82bcb4b84a55ee6e81b7a",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-025-heroic-power-shot",
+      "number": "25",
+      "name": "Heroic Power Shot",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-25.jpg",
+        "sha256": "1f1b7d432d640a83e3506c91df6e1b7b08d19526f7b3d6c3e28d0b6ef6762aba",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/25.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-025-heroic-power-shot.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "28cee3daaaaac14abb3fa8987a27476c437b188244a6cbf095a921db42e1a058"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-025-heroic-power-shot.svg",
+        "sha256": "0498495cdd83729ebba177099bd0810babf86bc7369ccc1454e340b4fa235c3f"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-025-heroic-power-shot.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bdf57887b5ed773d8a1426aeeee2424603e89c9f9a1176155c274fe173d11633",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-025-heroic-power-shot.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "1c08f59e9ccaefa91b2d7b01b3870f962ced9a111cf887ce88a9a201ee8cbd7d",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-026-triple-torpedo",
+      "number": "26",
+      "name": "Triple Torpedo",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-26.jpg",
+        "sha256": "5070da77402d8177679871f6a5e649f7bb31a55e92cdc966fe4a22c754e000ba",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/26.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-026-triple-torpedo.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "94897c8eb8c9f4fd5dad550ae42de2f88a82db52c7c9cf4ac4261cc670a578a9"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-026-triple-torpedo.svg",
+        "sha256": "3600e5823c6227345abacff8982ac7b4dd43c299d96f5c5f488502b5275801df"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-026-triple-torpedo.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "637e4c8f46a9aa26e187c24f00956d4bbe376442f13745ac8d4812d058d33fb4",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-026-triple-torpedo.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4b6b6adf9ecc752c275c1b548b876df53239e1ec60341ac422465a1a1c76d1af",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-027-bojacks-overhead-toss",
+      "number": "27",
+      "name": "Bojack's Overhead Toss",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-27.jpg",
+        "sha256": "c804de95c1edad1ae7f994a201d9de905eefddd5ab4d10897d996fdf6aa3a334",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/27.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-027-bojacks-overhead-toss.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6f90529993aa6ee3a5c003667a48d09d84f25c0d1b9e83ca5c2698846a7266e3"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-027-bojacks-overhead-toss.svg",
+        "sha256": "04bfa544e9dbcb306556ada18e641a88170cb0a744c60ea15ebce871fa3209ff"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-027-bojacks-overhead-toss.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "5d40ba710a0cdba492ff14ebec3be550dd599c0c993b0a68e954d2363a5b3808",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-027-bojacks-overhead-toss.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "b56d6bb5eb8596608a59148fe288c8d767f116f9a1eeafe37aa393c14c12e06a",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-028-bojacks-left-palm-charge",
+      "number": "28",
+      "name": "Bojack's Left Palm Charge",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-28.jpg",
+        "sha256": "8153b15f42f0c5f23894a4c4e59f4dea95874bdaccb316f2522ceb864579ba04",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/28.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-028-bojacks-left-palm-charge.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0d755d6abe8937c6d783fc6b0381b0e6234f8d694ac6445e02ed290896b98d49"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-028-bojacks-left-palm-charge.svg",
+        "sha256": "0fb46cbf8bef1f497fed2b9635a534836287d65b6869c14694edf3cef85b7285"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "0f5a8aa8fd1a21264dc9f94bac140e12d4500aadcc79629db12ae74905969ea9",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "21a6703a48f9d15e491dbf2557898fdc23d4851d53c1a4b49c8def25906d61de",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-029-bojacks-defensive-shield",
+      "number": "29",
+      "name": "Bojack's Defensive Shield",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-29.jpg",
+        "sha256": "f7d31ca36cf06280f5008da13c2fc61a1cc19b25cbaf65c60b2c03071f8c1e24",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/29.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-029-bojacks-defensive-shield.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ad477bad1b551d9354e8352679e9e8afba7ca27201f53583de8e322c28b791e4"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-029-bojacks-defensive-shield.svg",
+        "sha256": "275095e018b6612a68aec215af562d40bd7745f5bd0056f0c45a35388f085a16"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c6aad46dcbb2d0c80bed9e1a8a8ab429e9102829772d51bb0ed89562f44e7ab4",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "559eb045046b70fde2dc308cc2c2f8337979100b108dcda994dd72ddd8e56989",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-030-zangyas-entrapping-strings",
+      "number": "30",
+      "name": "Zangya's Entrapping Strings",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-30.jpg",
+        "sha256": "31b4039156eb0462ec23b7fe3b3ba905121be165830842d4ae4123cc3d4e3f7a",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/30.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-030-zangyas-entrapping-strings.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "97acc902dac5cbafcfee10d3bb71e7686e3818de36a8463bdd834f2ea04186f0"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-030-zangyas-entrapping-strings.svg",
+        "sha256": "2d110dfcd8f6d6adfb3bdf3ab7a49f0e8bc90e3916d2b4346a3fd889d8fcb427"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "88db1521b7c9598c80301ea67d52a11ccdef0af7a3d1bfa92bbb99b84ba49a4d",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9bac116f8cd918197864ba58e2064072f087528debccd8f0a39e34fd9a3bfb8a",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-031-gohans-obliteration",
+      "number": "31",
+      "name": "Gohan's Obliteration",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-31.jpg",
+        "sha256": "a88492640758ef12ffaf591a293672c9bcd56d3d0a8f153642c2837bc23c151d",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/31.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-031-gohans-obliteration.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "4877f0e2e58b5b5d5881fdccb068813cdb097700faf189b497f5a950ec673075"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-031-gohans-obliteration.svg",
+        "sha256": "f1443d5df030232e4f32439c635f34fbe20f8cb1a93e274adc60f40b9542ec83"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-031-gohans-obliteration.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d72da892d8ce0c29e2277203c746b4f2b530078746f1c3f869091b5b3f010ab7",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-031-gohans-obliteration.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c743ec705d2ee81438b619b8f2e516406c8b52bc23ab825dede7d677a37cb0a6",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-032-power-overwhelming",
+      "number": "32",
+      "name": "Power Overwhelming",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-32.jpg",
+        "sha256": "8eb8e1ff4d5f6bcfa6739f48f8086a60b3c141e0aaff4dfcd4637b1cd0609527",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/32.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-032-power-overwhelming.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "c6f4c7375906fdb04703d84996c1fbe867c1d690970265806df4024733c101cc"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-032-power-overwhelming.svg",
+        "sha256": "18f7e0c35a80d83486cd0642267cf6c946a8dbbb2031689689ac56fc04eb5709"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-032-power-overwhelming.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "107539811ccbd5bc0bf74332a140b06ad559e43341631feaac3478488cfbea75",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-032-power-overwhelming.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c80f9de87c46f77439604de4fbf1283f5d1006d59ab845a25bdaa39a4b3606a7",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-033-bojacks-extreme-assailment",
+      "number": "33",
+      "name": "Bojack's Extreme Assailment",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-33.jpg",
+        "sha256": "7a48b91163d9b5853e113d91fa18be1ff8d520e9128aa01d09fafd504b825a3d",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/33.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-033-bojacks-extreme-assailment.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "f1b45102acf3efcd0c452128cd0938da9fadb3c25700e9068baa536bee82ae53"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-033-bojacks-extreme-assailment.svg",
+        "sha256": "1ba8359e54f932dbc9b08c55d9695bf097471e5b15ce6931abac908bdff2366e"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-033-bojacks-extreme-assailment.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "1308aa0be3a5bf47dca9d8af2541712fdd5af515906f607ea6f71490455057bf",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-033-bojacks-extreme-assailment.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c194cbe4cebe0ae8299ab94249b9173df95352dbb655592c81da35ac2a641b4c",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-034-bidos-charge",
+      "number": "34",
+      "name": "Bido's Charge",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-34.jpg",
+        "sha256": "3a3031eac2dfd5518b3955d81170370cf24d54fe6196b642a30311f7fab9ddd4",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/34.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-034-bidos-charge.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "916ff88694e798b3a4ee608c9e68eb1795b927f8480dd8786d3cfd2c81179501"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-034-bidos-charge.svg",
+        "sha256": "7bde9aadda07703f71abd40f42dd4ea1736274c65808b32d59935dbf4e1317ba"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-034-bidos-charge.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "10eb4227ef1db85bc84462b38da8fbc6f38677d8c00abc1518a9c5d973fe1a7a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-034-bidos-charge.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "bac6a7765a9e1b22e578680325160352688dcbba7fceb07e850d386c39bf686e",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-035-bojacks-double-palmed-blitz",
+      "number": "35",
+      "name": "Bojack's Double-Palmed Blitz",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-35.jpg",
+        "sha256": "6bfa4c31fd35e78ea007ce2afd9ffb93942404d70cfa1903ec6dad56b56a6e67",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/35.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "57ce5fcc1852f7a299ab7b1e22011041dea75463e41f922cd240fcb938f474e4"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.svg",
+        "sha256": "ff891fff7559131771986bd2649c2da9794078360b0d1522fd22a874d8b7fc45"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "eb515400694c9572b847267ce929eda404532f84e9e8f7422415e89741ceea5b",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "917a80c93f139b0cf66a799f9492c3c452c9d41a554e55fc30c3ad57cec1d694",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-036-empowered-kamehameha",
+      "number": "36",
+      "name": "Empowered Kamehameha",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-36.jpg",
+        "sha256": "3522d713949b08cce67e31b649c67c17d3e0012c613e394fd196000c93f5174b",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/36.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-036-empowered-kamehameha.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "862c16f1a40cc0a7a17e96c5ea8ebba7661139551cc3aca5e5dcf6e40532be4a"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-036-empowered-kamehameha.svg",
+        "sha256": "5945cc53736931438f5c03f4778c3b06cd028e108e31a9c40797bca9bee42017"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-036-empowered-kamehameha.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bf3ecc9c1043de0ba5eea45eeae8770c4ca8bcc3d5626211b2fa69b547e4a428",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-036-empowered-kamehameha.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4248d36754d12a95f687ecc1eaabb160eca2d153fb4a1c5a45c7161eb16734bb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca24-coolers-surprise-attack",
+      "number": "CA24",
+      "name": "Cooler's Surprise Attack",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "coolers-revenge",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA24.jpg",
+        "sha256": "643f64b237cdbd25248b81b0d50386a937c186194bf079b5bf6429671f1d63c8",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA24.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca24-coolers-surprise-attack.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "55ea34f6587a4f6c3e6a7364bf33df53cfc16c156f799f7857da052ce84a271f"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca24-coolers-surprise-attack.svg",
+        "sha256": "33fc2235a8383ca82f9b2a64e723988517d3d92e29b75d122629524b83372790"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca24-coolers-surprise-attack.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3194e0a3ca0f6274bc57a5b33394eefd979562e0ba44d1fed9fd7194cfcab674",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca24-coolers-surprise-attack.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "485f4f857c5a992c30ecac944efce53b283522822c52a5f52e8d377cec459f2d",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca25-returning-the-favor",
+      "number": "CA25",
+      "name": "Returning the Favor",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "coolers-revenge",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA25.jpg",
+        "sha256": "94209decf56bdf393a07e0ebedbb6df861dcd5384969c9185e856e96426744ec",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA25.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca25-returning-the-favor.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "2e415f67ac8667edc5d0d933e551327b45ad2b45abfe7db3f2b59af8fe118a7d"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca25-returning-the-favor.svg",
+        "sha256": "c5a5e6c9877558bffbdcb7d5a10e713f269466e1505c930094cc8f73eee8d259"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca25-returning-the-favor.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9e651910189f0e5f55340a8a81f70e8405bb2fbfda0dd45215ca4f918d7293b8",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca25-returning-the-favor.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "b9cd2971b5ed92d5987e7e4ea164eb769b68ae28a2fe4522874cbbce64eae4b0",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca26-ingrain-in-the-membrane",
+      "number": "CA26",
+      "name": "Ingrain in the Membrane",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "coolers-revenge",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA26.jpg",
+        "sha256": "f18e4fad5205dcf1adcf9a754c28415991a69f25e8e0f86db54ad1d59df85023",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA26.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca26-ingrain-in-the-membrane.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "dfef8233a1efe24f51bdfd1ee3ee1e62694d43218076abdbb81717dab8b2fa4a"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca26-ingrain-in-the-membrane.svg",
+        "sha256": "51972b6b164e42e56474a6bc3fdd542ce34d5412ed194fea3e6cc8c7ca7dea94"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca26-ingrain-in-the-membrane.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d3c9fc7889467c5e906c8f8a150a69a59a8b6636ffc613dc1c19ff0f55c2ee90",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca26-ingrain-in-the-membrane.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4b6d843b4a5986fadc5345250f330193dc15cb4c63b4061fcad34430fce6cd13",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir9-excitement",
+      "number": "IR9",
+      "name": "Excitement",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR9.jpg",
+        "sha256": "ca31f6ac013465dd4f1d4fcff4279c043d6b0bf1f5bac490053d9ec92639a7de",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR9.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir9-excitement.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "e2c97a85a6852cd61624e2b76ff89ad22a39683d01f9e3a27f7d50588391188e"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir9-excitement.svg",
+        "sha256": "9ce03429b60c660e8191bfefd9c4c93c9acbe9dac03541429cd1bdc20d09330a"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir9-excitement.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "eff95e0a712b83a15419bf8a90464ff43c4965aedb6f3da02bf3ae67b03238ad",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir9-excitement.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "fd38472a2a576e1b4c20a651ccc6f9c9a22c07eb864d82f363ff7eeb368e368d",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir10-strike-a-pose",
+      "number": "IR10",
+      "name": "Strike a Pose",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR10.jpg",
+        "sha256": "19e0794bfd15c5b8c8e6be6d2b7aac64c154805a13979dfce8f7ef9623660ee2",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR10.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir10-strike-a-pose.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "1d8456b3dc20f09c414c8e515730d235373d13ff5c888ca22867daa88383d7e3"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir10-strike-a-pose.svg",
+        "sha256": "eb87cc7d49d89f59afa04a20c4d04455a16c60a0c4e26f35bfd21eb639c913e8"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir10-strike-a-pose.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "2230f7108be2a273baca8366bd809fbe57ea8665d0de30b4958fd1408ff4ce51",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir10-strike-a-pose.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c551daf8f5eea650d9273a0acb4520b7b9e26899a4a14063bf7148c4aa902cc2",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir11-babidis-evil-plans",
+      "number": "IR11",
+      "name": "Babidi's Evil Plans",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR11.jpg",
+        "sha256": "eae8025c80730df0b39bb04f70b7f94c8b210eca690e4751996896a94b9d4ad6",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR11.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir11-babidis-evil-plans.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d222b65af83c1e37ca7eca363510ca2f5bad87ca86ce3b29e8a743bfabbb5763"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir11-babidis-evil-plans.svg",
+        "sha256": "1dd62135c5b4aba4615d45b204414cfa20ace86d90a6c0ed90ea37e6fe711a94"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir11-babidis-evil-plans.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d4decc8c9e215577756b1a89568b8541698e78abd689c58e0ea395052f1077a5",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir11-babidis-evil-plans.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "039721b1f35d0a0fa61b4bf3589b721008aae9e38fd583805209c65da61a6ada",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir12-red-blowing-steam-drill",
+      "number": "IR12",
+      "name": "Red Blowing Steam Drill",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR12.jpg",
+        "sha256": "a116d9758f643dbd03ecb9c2898db928b5d5657456a7806fd57ca9a75c491099",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR12.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir12-red-blowing-steam-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "046ea0b47bd010ed88c1d3b02ec63ff3664d4edb801f38a8d6acf6345d2455f2"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir12-red-blowing-steam-drill.svg",
+        "sha256": "444a50a94a92d23c983c0c4310f8942af51cdd839d415b21b3c20219f3505194"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir12-red-blowing-steam-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "2d2824d428ef6735b9ad5bedce67ccae883ea2982485bb349605b3718e9e0005",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir12-red-blowing-steam-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "841212f17851b3e9ae4d0dd02a156ed4ddeeaed23ba507dba255536875fe5d48",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir13-saiyan-straight-shot",
+      "number": "IR13",
+      "name": "Saiyan Straight Shot",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR13.jpg",
+        "sha256": "5381e7942e5b9250d1fce4281656fa3522a05ceaa90f779d2a05c925f3c245c6",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR13.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir13-saiyan-straight-shot.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "5964aa0e33c0b910d5e0e527ac258b907a5eef4d465193f3108de91c4103b06e"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir13-saiyan-straight-shot.svg",
+        "sha256": "63f516eb8dc4321622258ae3c8bea9e9ea4452685717f98d5cc9f14e8e1ada05"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir13-saiyan-straight-shot.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "92e57b6280addbc2f1e84d0bbdf2e1cb01e5f53c7f49f08a58463d7285673dc0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir13-saiyan-straight-shot.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c8764998bf241990f4c7f4ec801c454c94d287d296f9ec1e547322dc472fb287",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir14-stop-fighting",
+      "number": "IR14",
+      "name": "Stop Fighting",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR14.jpg",
+        "sha256": "5fc93cb948fcaab3ff426f748368827b8775193556d2a39e43feb82d25bce939",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR14.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir14-stop-fighting.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "54267da94b965cf7a4ead1863c8d0f88eeaaeb4a170f2532df489f3cdb50874c"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir14-stop-fighting.svg",
+        "sha256": "d09bf93325bd9431cf077bdd6f56add43699eb9133d39a05f8b99a0105a467cd"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir14-stop-fighting.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "4b1011c07c773827bffb627eca1210886a8a42107a539f38d1c34ee5eb437aae",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir14-stop-fighting.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "6b28374331affef50d7307364a90282ac89cdfab4737a0a50f47a6e806cff316",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir15-z-warriors-band-together",
+      "number": "IR15",
+      "name": "Z Warriors Band Together",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR15.jpg",
+        "sha256": "e31b0f377aab69ff5544bdcbaf5051a6a230da4760de3d7383a041d4059767c4",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR15.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir15-z-warriors-band-together.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "90ddeee35f8f796ebc2abeb8829dd68aa6137a0fcc85feb248bba1b5dd1c1d91"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir15-z-warriors-band-together.svg",
+        "sha256": "2c44c9514d1878a964d489d2dcc3591d5c90772934926468cd78e81e4b4dc800"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir15-z-warriors-band-together.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "1df4805cd014251c4061e13c0479f9c41dc8189d995c6563768c5731c988aa90",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4bf6bce74db936cdc3fe0733e6ed67f8a3c8f848a502cd20cecba1fe259def47",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir16-saiyan-clash",
+      "number": "IR16",
+      "name": "Saiyan Clash",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR16.jpg",
+        "sha256": "fc17fed8516f0d5beb7086a569d9cc28c950419b7105203b4303ce42363badac",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR16.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir16-saiyan-clash.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "af3d4ac11d099060bb8460229567324998f5ccc284a3b9eee0535d5b4c5dd452"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir16-saiyan-clash.svg",
+        "sha256": "bb15003a457fec7385afebdfcee40b46b82ef8ebcecddc0948be497bc51bd892"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir16-saiyan-clash.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "efcd56e1f2966058e8c88dfa3735a16f9083b6fb6bdceb9bcd07475a92cea6f3",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir16-saiyan-clash.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "42b3a63ae041c8a1d0a65b33c266e35b725b150f48f5f92c3cd91adfd45dcf32",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir17-make-a-wish",
+      "number": "IR17",
+      "name": "Make a Wish",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR17.jpg",
+        "sha256": "1b2b9ac858ce560c55dca4b835dabe92af55cb87f7fae04df3fef7947ebe0775",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR17.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir17-make-a-wish.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "90056b16e2dd038062959baf28516204d701ed93b75cf7fe6edb235c2cbc7524"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir17-make-a-wish.svg",
+        "sha256": "1d0cf098efad1110300b8fb7da5a15762b6c511dad9d50e819d8366a76ba261a"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir17-make-a-wish.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3a88e236736f460059f5b7bf7e251c37614ba15479bb5c50046157bda012f021",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir17-make-a-wish.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "96af6d23959c00054000ab02ba4417b1b3e2f3ff37a6a09bf8d69e9141bd263e",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir18-gokus-head-pull",
+      "number": "IR18",
+      "name": "Goku's Head Pull",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR18.jpg",
+        "sha256": "9b10fcae1c9f5892ebbc573f9e743f78702c87a865cf845893c079e08c236442",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR18.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir18-gokus-head-pull.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "4126b5a495a962d91597dbd71803cfdaec04834021197b4b57087f94209f46f8"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir18-gokus-head-pull.svg",
+        "sha256": "cafa44e5267c4d52af32e0cddcc3c4539ed9c6ee51fb578da9f4c9b0cc7f24fc"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir18-gokus-head-pull.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "89cef12f15cb96f3cb4dd370dcce3bc6a932ea177c3e2f8a8312481b9cd0bddf",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir18-gokus-head-pull.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "7e64e95f1df816d15e344fc03da0a527b029dea72cf873ecb83eee5a517db915",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir19-pose-with-style",
+      "number": "IR19",
+      "name": "Pose with Style",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR19.jpg",
+        "sha256": "0d74e7ea6ed83dc72e10284d034f1bc5cbdaeffa78477caadc1851f84f20d3cf",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR19.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir19-pose-with-style.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "50466442067366b8c5020ab07501919fedf3c6e8f97c7008910b008a48e51d7c"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir19-pose-with-style.svg",
+        "sha256": "02d2b89d1b0766051ebf405b9f26b1f4e75c6800939d0c0c74c19b23e7a3bc6f"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir19-pose-with-style.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3a630355b20f0d9ba62ee6862f054dd6eb05182527ebfb4830c99d2f97aaef5a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir19-pose-with-style.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "73ffa3170d2c622538e588a7b3751150a46b849eaf562cb5addfc380d5e06b30",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir20-releasing-the-sword",
+      "number": "IR20",
+      "name": "Releasing the Sword",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR20.jpg",
+        "sha256": "2eecbc5cf0507ddc6906710d9759b1a946d797d2ad82a7b911fa1c0671228464",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR20.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir20-releasing-the-sword.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "e076e443c3dbf5808e8853c5e958b931e1df91d1005c390d6e86130297b2e11a"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir20-releasing-the-sword.svg",
+        "sha256": "898c9a089f85a6ac3d833541b19f143e2db79a527f7f53a244d8a33d51580074"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir20-releasing-the-sword.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "776631b786791087c1f4144dc8384ef3fa60fe0b78d3c53ddbd1441fe8fb95af",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir20-releasing-the-sword.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "09cecc73e8359868cd37baa37f4f4829a4737128c75abfa3902ee8663d206eff",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir21-long-journey",
+      "number": "IR21",
+      "name": "Long Journey",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR21.jpg",
+        "sha256": "e0608f78362ad28f3297586a720ab612babb9a766f4df4199b5961af50bfb600",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR21.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir21-long-journey.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "1573cb90ce6d0f7a20a4943f52db6ebaab3ba6d744cc9c33193aa108b0dfc5d0"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir21-long-journey.svg",
+        "sha256": "500552b71971a2660ba6c2414a3883c9881a01d3842ef09af6ae8eaa1ab412e8"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir21-long-journey.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "a9a0610af0229a88b67912fb4bbd76307578f01cb21a333cf1ba4dd754ba181e",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir21-long-journey.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "921aa6691f358495dc5e523e271e161771ec897aba13241f003547e3a762d8bb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir22-black-upward-dodge",
+      "number": "IR22",
+      "name": "Black Upward Dodge",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR22.jpg",
+        "sha256": "1e203737a8d9f8f95277778d2926d907f8c4c4749c4c34037335891720c55a87",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR22.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir22-black-upward-dodge.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0949d9d07e56bba9442b8e534ebc1bdf5145317e7a36f4b8e5e5dfac4b26a41b"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir22-black-upward-dodge.svg",
+        "sha256": "976c5f6b7ef7edec895e9749a5d484e39728f371d6830043c977ad23ced4d4c2"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir22-black-upward-dodge.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "2e2f6d8cba1c6a622aa619802290fbc92ed6adffba7ab149a9b3ee9b7348d939",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir22-black-upward-dodge.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "7cb86cf859d0f6a7fac4397d47f8d9d13dcd765afd12d34c8576e6ec795078dc",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir23-saiyan-face-jab",
+      "number": "IR23",
+      "name": "Saiyan Face Jab",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR23.jpg",
+        "sha256": "e012c6551432d02e21e28a48cc0c58697016edbcc18d9e70cdefe449b60bbaf8",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR23.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir23-saiyan-face-jab.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "9d6d1a5d537fca6e15a448f7469736be8a25805176724965c288f8f5f2b27d53"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir23-saiyan-face-jab.svg",
+        "sha256": "5db6cf7e076edc8ceae2d633d8e129eb83ced6814185edff6dfd5823e9398a72"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir23-saiyan-face-jab.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "ccc0a9e2ae045a1fcee73d05d61629099d982a8851220a6c7fd9b7fc076fed8f",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir23-saiyan-face-jab.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "d139c1008048f49479f50e9ba8a5773da3eed0cfa9fc70751cc2f4df340b3dea",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir24-gotenks-head-butt",
+      "number": "IR24",
+      "name": "Gotenk's Head Butt",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR24.jpg",
+        "sha256": "e9b47fc4c931ede50bcb99f4ec5e07783618cde3ed4f8b83037597a582a52914",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR24.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir24-gotenks-head-butt.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b9afc4d84fd1e5beba856b26ac78000f1b60d41bcadfb848f893f740a8f0256f"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir24-gotenks-head-butt.svg",
+        "sha256": "2bf7c4887f71ff891b98771f52891a96fda441b04182c91d2815f96e9de9f5c0"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir24-gotenks-head-butt.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "67faa77685c23ec5f4dc907420380a53cd6b84158431f4c9002cef659c38d3c5",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir24-gotenks-head-butt.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "b82c0ddb0d476ed656cacd02ceea5720f82e3299177b8f0c84c5eb7dedb294bb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir25-tiens-power-stance",
+      "number": "IR25",
+      "name": "Tien's Power Stance",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR25.jpg",
+        "sha256": "29a32425276027aa97c1571f33b5e385e3cab7b22417310f7834ce4b5195d633",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR25.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir25-tiens-power-stance.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "9b4b4d1a3af11b14da7b3870fe334d6bcae7dc159b0ce3f910c87249c0fafd78"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir25-tiens-power-stance.svg",
+        "sha256": "d1a5483ffe5c33acd2e3e62fb92300c4af15d481e0ac7b017beb16c98095d2e7"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir25-tiens-power-stance.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c15dd6235cca68e630c8a7294253af10f077f3aa89e31361b779d2adfb6af7b7",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir25-tiens-power-stance.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9a80835b23134db08197f5ec64299a088c9bc28d73d91645f4f6a5ba23a516f9",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir26-vegitos-gut-punch",
+      "number": "IR26",
+      "name": "Vegito's Gut Punch",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR26.jpg",
+        "sha256": "aca9c5d08d562da7774a83a989830d2386687a956f12abe185f72850ccd24690",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR26.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir26-vegitos-gut-punch.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d7437a75654887f39c9d895bc39b7c3cd5dc084952976b1f1c9824a3ff3f5b55"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir26-vegitos-gut-punch.svg",
+        "sha256": "5e7a67a293de32ae6677b11feb91553f2135a3094a0486c7a6f13754f68951be"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir26-vegitos-gut-punch.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "07070847a41ff7c626c6d9ad3c0f528092243bb7bb70905350398eea78617f63",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir26-vegitos-gut-punch.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "8fa4ca6b881c13803678dfa8753e2f26752ca14c46ccac2f01ca1384416fba4c",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir27-super-buus-absorption",
+      "number": "IR27",
+      "name": "Super Buu's Absorption",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR27.jpg",
+        "sha256": "d56bc66e76a03850d0205268cafbe0ee72b32b81c359fb67521797b3a07d3179",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR27.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir27-super-buus-absorption.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d6779ecf7c03683a6ea4c0baa6e55cbf27129cacf195e0e5e3a18319b851ecd2"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir27-super-buus-absorption.svg",
+        "sha256": "d47d2d969e6b61b172514d494c93c9599c7357d744b1a6b96012bd1d0b19feb2"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir27-super-buus-absorption.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "079e13f60d9062c55b42376c8281d5aae24cf6e7cd4a28bd9af5dea8383c1106",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir27-super-buus-absorption.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "850be2568a7986b904cde34fdefa92381cf111adbb3fea5238c3d91d29d80d6e",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir28-catch-drill",
+      "number": "IR28",
+      "name": "Catch Drill",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR28.jpg",
+        "sha256": "65e990109b5f7636ab62a48bb308996239265b0d0ab6069d9984a34d79a37c7b",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR28.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir28-catch-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b5beea16091d40340b611defe451127945be3e35ec219efb234d0dc1b6b382a7"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir28-catch-drill.svg",
+        "sha256": "2fde5ebd28a74f1413983db491d96d0c477fb071536f74de15e69ca35f242cb1"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir28-catch-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "e688c4e334d5a92cf0319f8fc9c5eecc135cd7cf602bdab284d266f0f4fc0e4c",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir28-catch-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a32fbc74f7c4ec2b69d57b9a1ac22284d69a9cb4afb86c81ec1c4a325ea2e0fb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir29-orange-prepared-stance",
+      "number": "IR29",
+      "name": "Orange Prepared Stance",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR29.jpg",
+        "sha256": "890a2117a7ef778fdec51ceb419dc6e0bf04a926c0637f32e1cd7530fe2adf5c",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR29.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir29-orange-prepared-stance.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "9d41eb405025ef7fe64ac7451a2e34ab2ac25df3df1cd89755c2244055e73c1c"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir29-orange-prepared-stance.svg",
+        "sha256": "fc9a0e5b76acb14553dea9338505092b4a32619df6a33b82638a20b718a2ea24"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir29-orange-prepared-stance.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "1cc49c4f6adbcd210c08e4ba02fcbd8fe5d3c2d85fdaab460615e1cda7361c00",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir29-orange-prepared-stance.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "379defc7ae1ff2c04d50671733cd8a92690ec6f89723ce8114b51fa4333db1c1",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir30-i-didnt-want-this",
+      "number": "IR30",
+      "name": "I Didn't Want This",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR30.jpg",
+        "sha256": "9c692648c65f12bba57cf2b3a858f1f31a5bdcfb53c7f96e7add9f0394d0c346",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR30.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir30-i-didnt-want-this.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "362c7cb4573aa3eed5021d4ca8ae8b4b9850fda9223938244fcaf21cfb23624a"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir30-i-didnt-want-this.svg",
+        "sha256": "03fc81b886e8acc9ea80fb11817ac87bd3e231fed7c2b19677119a3104021c28"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir30-i-didnt-want-this.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "7a5f3961dfd57775f71223a25b888852df74998514588874e55a595d4bf08111",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir30-i-didnt-want-this.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "68ff332d13f35206d8c3f53cba188b6941befb50fe6e3eedd1a565981d3eda4d",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir31-pikkons-leg-catch",
+      "number": "IR31",
+      "name": "Pikkon's Leg Catch",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR31.jpg",
+        "sha256": "fcba31b2faed2501d17bd0c667cc6a85d173320fc9eb053332e13bc7f7614d02",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR31.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir31-pikkons-leg-catch.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "585456dcc21c7b4450ba30146514c1f2b87461c59c32d888879e42fef978f284"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir31-pikkons-leg-catch.svg",
+        "sha256": "f851eca7ac830009c055c71fb43bf83e166e16245b67cd9a79c0667f83ee2f08"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir31-pikkons-leg-catch.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "e67e355e569f906e1d03f2d43e62be0a9ec3b8cde05d78908d2fec2d98bf2d63",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir31-pikkons-leg-catch.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c35ce846dd03106a5b2b38983d1515a56f1d9d98ed7ea953637e49e218f1366f",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir32-super-buus-choke-hold",
+      "number": "IR32",
+      "name": "Super Buu's Choke Hold",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR32.jpg",
+        "sha256": "f22828a4747f5afd73c6b82796d861cdd7c294666ae500ef0995498288eaec74",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR32.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir32-super-buus-choke-hold.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "3d0107ab1de527fc97b8dab55a3fae11d1eb05ad13c0554f6b1fb4ce812bb2fc"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir32-super-buus-choke-hold.svg",
+        "sha256": "d5189e4d6f75f37f7d10d17cd8442a9b2df8a8a6124b12d55bf4c07de9abe4f3"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir32-super-buus-choke-hold.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "ddcaf72396bcde3702085735c8f59eec3087fb28d1b15a20cd2b9b74297b87b2",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir32-super-buus-choke-hold.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "24428aab351ff985a9a041a7f21cd481251c8a1ee531096fd61264991327b6c5",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir33-gohans-nimbus-cloud",
+      "number": "IR33",
+      "name": "Gohan's Nimbus Cloud",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR33.jpg",
+        "sha256": "ff06a6c3c32417e80af115571eab454a0bcdd0157db77ccec71ae32a3313e594",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR33.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir33-gohans-nimbus-cloud.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ca92510f5c730649f6fd07162d262bb25bc7184771e61add8593322d88ffacc6"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir33-gohans-nimbus-cloud.svg",
+        "sha256": "32a14d719e0ef203a130f08b02ed7adc5491a942533bf1248ac7a9a62404d503"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir33-gohans-nimbus-cloud.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "6aa0c6850f96bb82411cb9127b9b6c265ed38eeb7a2da6ac6e3a4cd7cb107599",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir33-gohans-nimbus-cloud.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "537b832ad7d8aa9a71e93ee8e872281875776d2ad142f3e97940899fd408e9f0",
+          "lossless_verified": true
+        }
+      ]
+    }
+  ]
+}

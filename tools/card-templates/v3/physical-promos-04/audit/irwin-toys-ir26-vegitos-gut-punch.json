@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      247.994,
+      44.5,
+      563.012,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      777.812,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.612,
+      1392.65,
+      79.076,
+      33.708
+    ],
+    "rules-line-1": [
+      246.572,
+      1013.53,
+      565.856,
+      45.521
+    ],
+    "rules-line-2": [
+      177.754,
+      1073.61,
+      703.493,
+      44.835
+    ],
+    "rules-line-3": [
+      253.287,
+      1131.53,
+      552.426,
+      40.572
+    ],
+    "rules-line-4": [
+      214.454,
+      1190.53,
+      630.091,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Heroes only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 569.5801555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 stages. If your opponent",
+      "baseline": 1108.3,
+      "width": 706.58,
+      "icon_inline": false
+    },
+    {
+      "text": "is a Villain, this attack deals its",
+      "baseline": 1167.3,
+      "width": 554.729,
+      "icon_inline": false
+    },
+    {
+      "text": "stage damage as life cards instead.",
+      "baseline": 1226.3,
+      "width": 632.835,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR26",
+  "id": "irwin-toys-ir26-vegitos-gut-punch",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir26-vegitos-gut-punch.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "07070847a41ff7c626c6d9ad3c0f528092243bb7bb70905350398eea78617f63",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir26-vegitos-gut-punch.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "8fa4ca6b881c13803678dfa8753e2f26752ca14c46ccac2f01ca1384416fba4c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5e7a67a293de32ae6677b11feb91553f2135a3094a0486c7a6f13754f68951be",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir26-vegitos-gut-punch.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

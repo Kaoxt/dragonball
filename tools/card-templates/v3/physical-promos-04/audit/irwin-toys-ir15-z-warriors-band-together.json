@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      45.0321,
+      760.0,
+      67.9358
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      781.231,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.031,
+      1392.65,
+      72.239,
+      33.708
+    ],
+    "rules-line-1": [
+      112.804,
+      1013.53,
+      833.392,
+      45.521
+    ],
+    "rules-line-2": [
+      99.721,
+      1072.53,
+      859.558,
+      45.521
+    ],
+    "rules-line-3": [
+      98.1285,
+      1131.53,
+      862.743,
+      45.521
+    ],
+    "rules-line-4": [
+      132.478,
+      1190.53,
+      794.045,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Heroes only. POWER: Choose a",
+      "baseline": 1049.3,
+      "width": 837.067,
+      "icon_inline": false
+    },
+    {
+      "text": "number of cards in your discard pile equal to the",
+      "baseline": 1108.3,
+      "width": 862.7429999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "number of your Allies in play, to a maximum of 5.",
+      "baseline": 1167.3,
+      "width": 866.1729999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle the chosen cards into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 796.9359999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR15",
+  "id": "irwin-toys-ir15-z-warriors-band-together",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir15-z-warriors-band-together.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1df4805cd014251c4061e13c0479f9c41dc8189d995c6563768c5731c988aa90",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4bf6bce74db936cdc3fe0733e6ed67f8a3c8f848a502cd20cecba1fe259def47",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2c44c9514d1878a964d489d2dcc3591d5c90772934926468cd78e81e4b4dc800",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir15-z-warriors-band-together.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      223.732,
+      44.5,
+      611.536,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      781.814,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.614,
+      1392.65,
+      71.073,
+      33.708
+    ],
+    "rules-line-1": [
+      278.11,
+      1013.53,
+      557.375,
+      45.913
+    ],
+    "rules-line-2": [
+      203.111,
+      1072.53,
+      652.778,
+      36.162
+    ],
+    "rules-line-3": [
+      170.415,
+      1131.53,
+      718.17,
+      45.521
+    ],
+    "rules-line-4": [
+      207.545,
+      1190.53,
+      643.909,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. If this attack is",
+      "baseline": 1108.3,
+      "width": 655.7670000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "stopped and you declared a Tokui-Waza,",
+      "baseline": 1167.3,
+      "width": 720.9860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle this card into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 646.653,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR13",
+  "id": "irwin-toys-ir13-saiyan-straight-shot",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir13-saiyan-straight-shot.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "92e57b6280addbc2f1e84d0bbdf2e1cb01e5f53c7f49f08a58463d7285673dc0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir13-saiyan-straight-shot.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c8764998bf241990f4c7f4ec801c454c94d287d296f9ec1e547322dc472fb287",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "63f516eb8dc4321622258ae3c8bea9e9ea4452685717f98d5cc9f14e8e1ada05",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir13-saiyan-straight-shot.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

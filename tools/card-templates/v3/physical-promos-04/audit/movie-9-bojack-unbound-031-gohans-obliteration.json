@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      225.151,
+      50.2213,
+      608.697,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      800.125,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.925,
+      1392.65,
+      34.45,
+      33.708
+    ],
+    "rules-line-1": [
+      150.303,
+      1015.68,
+      809.667,
+      43.1582
+    ],
+    "rules-line-2": [
+      133.694,
+      1074.68,
+      791.612,
+      43.1582
+    ],
+    "rules-line-3": [
+      118.29,
+      1133.68,
+      822.42,
+      43.1582
+    ],
+    "rules-line-4": [
+      86.1264,
+      1192.68,
+      886.747,
+      42.7897
+    ],
+    "rules-line-5": [
+      120.487,
+      1251.68,
+      818.026,
+      42.7897
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages. If an Ally",
+      "baseline": 1049.3,
+      "width": 916.554155543859,
+      "icon_inline": true
+    },
+    {
+      "text": "takes damage from this attack, banish that Ally",
+      "baseline": 1108.3,
+      "width": 843.4369999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "after dealing damage. HIT: Choose up to 3 of your",
+      "baseline": 1167.3,
+      "width": 876.4139999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Drills in play. They cannot use those Drills",
+      "baseline": 1226.3,
+      "width": 945.6999999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "until the start of your next turn. Banish after use.",
+      "baseline": 1285.3,
+      "width": 873.4739999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "31",
+  "id": "movie-9-bojack-unbound-031-gohans-obliteration",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-031-gohans-obliteration.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d72da892d8ce0c29e2277203c746b4f2b530078746f1c3f869091b5b3f010ab7",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-031-gohans-obliteration.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c743ec705d2ee81438b619b8f2e516406c8b52bc23ab825dede7d677a37cb0a6",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f1443d5df030232e4f32439c635f34fbe20f8cb1a93e274adc60f40b9542ec83",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-031-gohans-obliteration.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

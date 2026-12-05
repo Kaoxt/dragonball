@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      333.685,
+      44.5,
+      391.631,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      780.171,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      839.97,
+      1392.65,
+      74.359,
+      33.708
+    ],
+    "rules-line-1": [
+      87.828,
+      1013.53,
+      883.344,
+      45.521
+    ],
+    "rules-line-2": [
+      151.637,
+      1072.53,
+      755.727,
+      45.521
+    ],
+    "rules-line-3": [
+      141.396,
+      1131.53,
+      776.209,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless Bulma is your MP. Stops",
+      "baseline": 1049.3,
+      "width": 886.3329473684208,
+      "icon_inline": true
+    },
+    {
+      "text": "a physical attack. End Combat. Both Bulma",
+      "baseline": 1108.3,
+      "width": 758.373,
+      "icon_inline": false
+    },
+    {
+      "text": "and Chi-Chi must be in play to use this card.",
+      "baseline": 1167.3,
+      "width": 778.904,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR14",
+  "id": "irwin-toys-ir14-stop-fighting",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir14-stop-fighting.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "4b1011c07c773827bffb627eca1210886a8a42107a539f38d1c34ee5eb437aae",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir14-stop-fighting.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6b28374331affef50d7307364a90282ac89cdfab4737a0a50f47a6e806cff316",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d09bf93325bd9431cf077bdd6f56add43699eb9133d39a05f8b99a0105a467cd",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir14-stop-fighting.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

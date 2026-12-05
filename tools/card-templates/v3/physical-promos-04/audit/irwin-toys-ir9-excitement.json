@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      361.99,
+      50.2213,
+      335.02,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      789.022,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      848.821,
+      1392.65,
+      56.657,
+      33.708
+    ],
+    "rules-line-1": [
+      166.435,
+      1013.53,
+      726.131,
+      45.913
+    ],
+    "rules-line-2": [
+      182.776,
+      1073.61,
+      693.448,
+      44.443
+    ],
+    "rules-line-3": [
+      110.011,
+      1131.53,
+      838.978,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Use during Combat in place of an",
+      "baseline": 1049.3,
+      "width": 729.904,
+      "icon_inline": false
+    },
+    {
+      "text": "attack. Show your opponent your hand.",
+      "baseline": 1108.3,
+      "width": 696.143,
+      "icon_inline": false
+    },
+    {
+      "text": "Draw 1 card for each Setup or Drill in your hand.",
+      "baseline": 1167.3,
+      "width": 842.702,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR9",
+  "id": "irwin-toys-ir9-excitement",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir9-excitement.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "eff95e0a712b83a15419bf8a90464ff43c4965aedb6f3da02bf3ae67b03238ad",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir9-excitement.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "fd38472a2a576e1b4c20a651ccc6f9c9a22c07eb864d82f363ff7eeb368e368d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "9ce03429b60c660e8191bfefd9c4c93c9acbe9dac03541429cd1bdc20d09330a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir9-excitement.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

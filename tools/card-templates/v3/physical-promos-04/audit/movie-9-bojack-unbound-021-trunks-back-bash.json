@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      253.199,
+      50.2213,
+      552.602,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      800.496,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      860.296,
+      1392.65,
+      33.708,
+      33.708
+    ],
+    "rules-line-1": [
+      230.328,
+      1013.53,
+      598.343,
+      45.521
+    ],
+    "rules-line-2": [
+      152.274,
+      1072.53,
+      754.453,
+      45.913
+    ],
+    "rules-line-3": [
+      130.003,
+      1131.53,
+      798.994,
+      45.521
+    ],
+    "rules-line-4": [
+      158.766,
+      1190.53,
+      741.468,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 602.0671555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Gain 1 anger. HIT: If",
+      "baseline": 1108.3,
+      "width": 757.6379999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Trunks performed this attack, your opponent",
+      "baseline": 1167.3,
+      "width": 801.101,
+      "icon_inline": false
+    },
+    {
+      "text": "must pass during their next Attack phase.",
+      "baseline": 1226.3,
+      "width": 744.8489999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "21",
+  "id": "movie-9-bojack-unbound-021-trunks-back-bash",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-021-trunks-back-bash.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "2e9090df2da209b4e1ad1b692814cb2d1dc8e8266abc38cf96117d678ae0f9a0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-021-trunks-back-bash.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "8cd2fc89d10f03fbbb5bf21e66bc30a78e72eb858b17b8390fd5265fa3987f2b",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c4c2dbfb31381a87ba1665c4215c419e86dfc27c04e3dccefb4289cd33c45167",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-021-trunks-back-bash.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

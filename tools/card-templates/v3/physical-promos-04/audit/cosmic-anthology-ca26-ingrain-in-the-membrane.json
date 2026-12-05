@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      163.852,
+      44.5,
+      731.297,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      771.611,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      831.411,
+      1392.65,
+      91.478,
+      33.708
+    ],
+    "rules-line-1": [
+      145.225,
+      1017.82,
+      768.551,
+      40.0585
+    ],
+    "rules-line-2": [
+      102.31,
+      1076.82,
+      854.38,
+      40.4034
+    ],
+    "rules-line-3": [
+      111.227,
+      1135.82,
+      836.545,
+      35.7034
+    ],
+    "rules-line-4": [
+      96.7908,
+      1194.82,
+      865.418,
+      31.8226
+    ],
+    "rules-line-5": [
+      157.547,
+      1253.82,
+      743.906,
+      31.8226
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Attach to 1 of your Setups or Drills in play",
+      "baseline": 1049.3,
+      "width": 876.1199999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "other than Orange Focusing Drill. If another card effect",
+      "baseline": 1108.3,
+      "width": 973.3359999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "would discard or banish the attached card, discard or",
+      "baseline": 1167.3,
+      "width": 951.776,
+      "icon_inline": false
+    },
+    {
+      "text": "banish this card instead. This cannot save the attached",
+      "baseline": 1226.3,
+      "width": 987.154,
+      "icon_inline": false
+    },
+    {
+      "text": "card when it is discarded or banished after use.",
+      "baseline": 1285.3,
+      "width": 848.435,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA26",
+  "id": "cosmic-anthology-ca26-ingrain-in-the-membrane",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca26-ingrain-in-the-membrane.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d3c9fc7889467c5e906c8f8a150a69a59a8b6636ffc613dc1c19ff0f55c2ee90",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca26-ingrain-in-the-membrane.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4b6d843b4a5986fadc5345250f330193dc15cb4c63b4061fcad34430fce6cd13",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "51972b6b164e42e56474a6bc3fdd542ce34d5412ed194fea3e6cc8c7ca7dea94",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca26-ingrain-in-the-membrane.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "coolers-revenge"
+}

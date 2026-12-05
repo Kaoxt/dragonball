@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      324.049,
+      44.5,
+      410.903,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      794.613,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      854.413,
+      1392.65,
+      45.474,
+      33.708
+    ],
+    "rules-line-1": [
+      207.379,
+      1013.53,
+      698.789,
+      45.913
+    ],
+    "rules-line-2": [
+      129.332,
+      1072.53,
+      800.337,
+      45.521
+    ],
+    "rules-line-3": [
+      118.537,
+      1131.53,
+      821.926,
+      45.521
+    ],
+    "rules-line-4": [
+      137.343,
+      1190.53,
+      784.314,
+      45.913
+    ],
+    "rules-line-5": [
+      116.43,
+      1249.53,
+      826.14,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If Bido performs this attack, discard 1 of your",
+      "baseline": 1108.3,
+      "width": 802.865,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Setups or Drills in play and capture",
+      "baseline": 1167.3,
+      "width": 824.768,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball. HIT: Search your Life Deck for",
+      "baseline": 1226.3,
+      "width": 785.813,
+      "icon_inline": false
+    },
+    {
+      "text": "an Ally and put it into play at 4 stages above 0.",
+      "baseline": 1285.3,
+      "width": 828.835,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "34",
+  "id": "movie-9-bojack-unbound-034-bidos-charge",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-034-bidos-charge.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "10eb4227ef1db85bc84462b38da8fbc6f38677d8c00abc1518a9c5d973fe1a7a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-034-bidos-charge.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "bac6a7765a9e1b22e578680325160352688dcbba7fceb07e850d386c39bf686e",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7bde9aadda07703f71abd40f42dd4ea1736274c65808b32d59935dbf4e1317ba",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-034-bidos-charge.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

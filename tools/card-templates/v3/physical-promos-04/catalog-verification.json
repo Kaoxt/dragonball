@@ -1,0 +1,96 @@
+{
+  "mode": "Offline import simulation using captured Dragon Ball Online catalog, card-link and deck-code modules.",
+  "capturedModulesSha256": {
+    "catalog-live.mjs": "6eb6b9dba0a8cbbab4cf59b36e2f58a3b3efffead0c572602b28bf420fe009a7",
+    "web-links.mjs": "47594dafd53d1456c162679d92dc6645f345a35331f2ce75f82ce61b9e10db94",
+    "web-deckids.mjs": "7e91beeca96903027c47c57cb114256ed6eef667519a4ffd613ac439f2b01e0a"
+  },
+  "priorHandoffCardsChecked": 150,
+  "overlapWithPriorHandoffs": 0,
+  "cardsChecked": 50,
+  "routeRoundTrips": 50,
+  "idempotentImport": true,
+  "existingDeckIndexPositionsPreserved": 1295,
+  "simulation": {
+    "siteSnapshot": {
+      "catalogBefore": 2077,
+      "catalogAfter": 2127,
+      "promosBefore": 277,
+      "promosAfter": 327,
+      "newEntries": 50,
+      "subsets": {
+        "Movie 9: Bojack Unbound": {
+          "inHandoff": 22,
+          "before": 0,
+          "after": 22
+        },
+        "Cosmic Anthology": {
+          "inHandoff": 3,
+          "before": 0,
+          "after": 3
+        },
+        "Irwin Toys": {
+          "inHandoff": 25,
+          "before": 6,
+          "after": 31
+        }
+      }
+    },
+    "siteSnapshotWithBatches01To03": {
+      "catalogBefore": 2127,
+      "catalogAfter": 2177,
+      "promosBefore": 327,
+      "promosAfter": 377,
+      "newEntries": 50,
+      "subsets": {
+        "Movie 9: Bojack Unbound": {
+          "inHandoff": 22,
+          "before": 14,
+          "after": 36
+        },
+        "Cosmic Anthology": {
+          "inHandoff": 3,
+          "before": 0,
+          "after": 3
+        },
+        "Irwin Toys": {
+          "inHandoff": 25,
+          "before": 6,
+          "after": 31
+        }
+      }
+    }
+  },
+  "sampleRoutes": [
+    {
+      "set": "Movie 9: Bojack Unbound",
+      "number": "15",
+      "route": "/cards/movie-9-bojack-unbound/015"
+    },
+    {
+      "set": "Movie 9: Bojack Unbound",
+      "number": "36",
+      "route": "/cards/movie-9-bojack-unbound/036"
+    },
+    {
+      "set": "Cosmic Anthology",
+      "number": "CA24",
+      "route": "/cards/cosmic-anthology/ca24"
+    },
+    {
+      "set": "Cosmic Anthology",
+      "number": "CA26",
+      "route": "/cards/cosmic-anthology/ca26"
+    },
+    {
+      "set": "Irwin Toys",
+      "number": "IR9",
+      "route": "/cards/irwin-toys/ir9"
+    },
+    {
+      "set": "Irwin Toys",
+      "number": "IR33",
+      "route": "/cards/irwin-toys/ir33"
+    }
+  ]
+}

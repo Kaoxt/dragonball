@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      252.166,
+      50.2213,
+      554.667,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      796.044,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.844,
+      1392.65,
+      42.612,
+      33.708
+    ],
+    "rules-line-1": [
+      196.17,
+      1016.03,
+      666.66,
+      43.1097
+    ],
+    "rules-line-2": [
+      98.5217,
+      1073.6,
+      861.957,
+      44.5356
+    ],
+    "rules-line-3": [
+      169.787,
+      1132.6,
+      719.427,
+      44.1554
+    ],
+    "rules-line-4": [
+      150.911,
+      1191.6,
+      757.178,
+      44.1554
+    ],
+    "rules-line-5": [
+      190.469,
+      1250.6,
+      678.063,
+      44.1554
+    ]
+  },
+  "rules": [
+    {
+      "text": "Heroes only. Focused energy attack",
+      "baseline": 1049.3,
+      "width": 690.4141555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 4 life cards, +1 life card",
+      "baseline": 1108.3,
+      "width": 891.996,
+      "icon_inline": false
+    },
+    {
+      "text": "per card in your discard pile with \"Heroic\"",
+      "baseline": 1167.3,
+      "width": 744.457,
+      "icon_inline": false
+    },
+    {
+      "text": "in the title. If your opponent's MP is a Villain,",
+      "baseline": 1226.3,
+      "width": 783.7059999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "you may discard a Setup or Drill in play.",
+      "baseline": 1285.3,
+      "width": 701.239,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "25",
+  "id": "movie-9-bojack-unbound-025-heroic-power-shot",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-025-heroic-power-shot.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bdf57887b5ed773d8a1426aeeee2424603e89c9f9a1176155c274fe173d11633",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-025-heroic-power-shot.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1c08f59e9ccaefa91b2d7b01b3870f962ced9a111cf887ce88a9a201ee8cbd7d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0498495cdd83729ebba177099bd0810babf86bc7369ccc1454e340b4fa235c3f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-025-heroic-power-shot.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

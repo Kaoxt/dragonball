@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      193.19,
+      44.5,
+      672.621,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      794.984,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      854.784,
+      1392.65,
+      44.732,
+      33.708
+    ],
+    "rules-line-1": [
+      336.812,
+      1013.53,
+      439.971,
+      45.521
+    ],
+    "rules-line-2": [
+      210.877,
+      1072.53,
+      637.245,
+      45.913
+    ],
+    "rules-line-3": [
+      153.303,
+      1131.53,
+      752.395,
+      45.521
+    ],
+    "rules-line-4": [
+      146.541,
+      1191.85,
+      765.919,
+      44.2034
+    ],
+    "rules-line-5": [
+      163.838,
+      1249.53,
+      731.325,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Focused physical attack.",
+      "baseline": 1049.3,
+      "width": 496.13415554385944,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Gain 1 anger.",
+      "baseline": 1108.3,
+      "width": 640.969,
+      "icon_inline": false
+    },
+    {
+      "text": "You may discard any number of cards that",
+      "baseline": 1167.3,
+      "width": 754.5019999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "perform attacks from your hand. Add those",
+      "baseline": 1226.3,
+      "width": 769.251,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks' damage modifiers to this attack.",
+      "baseline": 1285.3,
+      "width": 734.02,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "24",
+  "id": "movie-9-bojack-unbound-024-trunks-deadly-impact",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-024-trunks-deadly-impact.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "47ecf284cad7bcab85f6fc170736e08047fd0f512e135d4ca9e76c61ad44700d",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-024-trunks-deadly-impact.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f555683274e0fce7f1bdd83325269bb25c18087033b82bcb4b84a55ee6e81b7a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c30db672e849499d05c4311cbec2d84f12b1d4f1831d84b75956b37de10040da",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-024-trunks-deadly-impact.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      267.524,
+      50.2213,
+      523.953,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      800.443,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      860.243,
+      1392.65,
+      33.814,
+      33.708
+    ],
+    "rules-line-1": [
+      200.61,
+      1013.53,
+      657.78,
+      45.521
+    ],
+    "rules-line-2": [
+      232.756,
+      1073.61,
+      593.488,
+      44.835
+    ],
+    "rules-line-3": [
+      155.728,
+      1131.53,
+      747.544,
+      45.521
+    ],
+    "rules-line-4": [
+      205.205,
+      1190.53,
+      648.59,
+      45.521
+    ],
+    "rules-line-5": [
+      207.545,
+      1249.53,
+      643.909,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Sensei Deck only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 660.6711555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. HIT: If you",
+      "baseline": 1108.3,
+      "width": 597.5060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "declared a Tokui-Waza and your opponent",
+      "baseline": 1167.3,
+      "width": 749.994,
+      "icon_inline": false
+    },
+    {
+      "text": "declared Freestyle Tokui-Waza, they",
+      "baseline": 1226.3,
+      "width": 650.7690000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard their hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 646.9960000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "17",
+  "id": "movie-9-bojack-unbound-017-black-eradication",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-017-black-eradication.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3e387b2b1c33cea0f33370788f80d7de0eeacfc7bdcbb9f44b61537089a2e0c2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-017-black-eradication.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "476b4a2782564a3fb6330755d2ef1b7f6417ba16d908b5dedf35125063a5fd4c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f10f08f01fe9ebe7a204f167d28762327efb2b6df97957ff1a75e05427d2a5ee",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-017-black-eradication.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

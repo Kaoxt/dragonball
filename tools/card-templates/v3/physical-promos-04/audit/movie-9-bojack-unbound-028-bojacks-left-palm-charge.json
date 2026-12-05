@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      45.4988,
+      760.0,
+      67.0023
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      795.938,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.738,
+      1392.65,
+      42.824,
+      33.708
+    ],
+    "rules-line-1": [
+      278.11,
+      1013.53,
+      557.375,
+      45.913
+    ],
+    "rules-line-2": [
+      239.934,
+      1072.53,
+      579.131,
+      36.162
+    ],
+    "rules-line-3": [
+      222.098,
+      1131.53,
+      614.803,
+      45.521
+    ],
+    "rules-line-4": [
+      212.004,
+      1190.53,
+      634.991,
+      45.913
+    ],
+    "rules-line-5": [
+      180.228,
+      1249.53,
+      698.544,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. HIT: Attach",
+      "baseline": 1108.3,
+      "width": 582.9530000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "this card to 1 of your Personalities.",
+      "baseline": 1167.3,
+      "width": 617.0080000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "While attached, energy attacks that",
+      "baseline": 1226.3,
+      "width": 636.902,
+      "icon_inline": false
+    },
+    {
+      "text": "Personality performs deal +2 life cards.",
+      "baseline": 1285.3,
+      "width": 702.219,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "28",
+  "id": "movie-9-bojack-unbound-028-bojacks-left-palm-charge",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "0f5a8aa8fd1a21264dc9f94bac140e12d4500aadcc79629db12ae74905969ea9",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "21a6703a48f9d15e491dbf2557898fdc23d4851d53c1a4b49c8def25906d61de",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0fb46cbf8bef1f497fed2b9635a534836287d65b6869c14694edf3cef85b7285",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-028-bojacks-left-palm-charge.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

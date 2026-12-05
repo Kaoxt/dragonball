@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      48.4507,
+      760.0,
+      61.0986
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      799.118,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      858.918,
+      1392.65,
+      36.464,
+      33.708
+    ],
+    "rules-line-1": [
+      298.845,
+      1015.0,
+      527.562,
+      44.443
+    ],
+    "rules-line-2": [
+      192.625,
+      1072.53,
+      673.75,
+      45.521
+    ],
+    "rules-line-3": [
+      181.502,
+      1131.53,
+      695.996,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "All your attacks deal +1 stage.",
+      "baseline": 1049.3,
+      "width": 595.3817500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "When you perform an attack, banish a",
+      "baseline": 1108.3,
+      "width": 676.249,
+      "icon_inline": false
+    },
+    {
+      "text": "card from your opponent's discard pile.",
+      "baseline": 1167.3,
+      "width": 699.0830000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "18",
+  "id": "movie-9-bojack-unbound-018-master-roshis-gawking-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "689c02f61913eac3e55d741fa8f95795d38e2b237f16ebd9b7955e384e06f9be",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f18ee4d659e575f8a33b8469265c293bc9bd3247a9200de485e02fa8ca6ee0ad",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "38f4f520783e8757fd679016c63fcef8dad70ef66418d1aacf4825360367bf1d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-018-master-roshis-gawking-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

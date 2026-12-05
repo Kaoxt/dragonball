@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      49.0187,
+      760.0,
+      59.9626
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      796.707,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.506,
+      1392.65,
+      41.287,
+      33.708
+    ],
+    "rules-line-1": [
+      188.682,
+      1018.9,
+      728.042,
+      39.0261
+    ],
+    "rules-line-2": [
+      126.245,
+      1077.9,
+      806.511,
+      39.0261
+    ],
+    "rules-line-3": [
+      92.9664,
+      1136.9,
+      873.067,
+      39.0261
+    ],
+    "rules-line-4": [
+      92.7998,
+      1195.9,
+      873.4,
+      38.6929
+    ],
+    "rules-line-5": [
+      151.964,
+      1254.9,
+      755.073,
+      39.0261
+    ]
+  },
+  "rules": [
+    {
+      "text": "Focused physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 912.6831555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If Zangya performs this attack, your opponent's Allies",
+      "baseline": 1108.3,
+      "width": 951.8249999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot take control of Combat or have damage redirected",
+      "baseline": 1167.3,
+      "width": 1030.5189999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "to them for the rest of Combat. HIT: Search your Life Deck",
+      "baseline": 1226.3,
+      "width": 1029.147,
+      "icon_inline": false
+    },
+    {
+      "text": "for an Ally and put it into play at 4 stages above 0.",
+      "baseline": 1285.3,
+      "width": 890.7709999999997,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "22",
+  "id": "movie-9-bojack-unbound-022-zangyas-leaping-rush-down",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-022-zangyas-leaping-rush-down.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5845fc927beea7677e92c47c4139a74118e3ae28031cc10add86a5ddac12c691",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-022-zangyas-leaping-rush-down.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ddb0f11dd54ce23e53e76b88ba58ac56afd91db48a1e340d2d0089259a9c9b80",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f0e8a37a165fdf0bf59c16d7181119cafacb26e01a3be3689398deea385c3b96",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-022-zangyas-leaping-rush-down.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

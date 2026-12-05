@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      210.483,
+      44.5,
+      638.035,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      796.336,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.135,
+      1392.65,
+      42.029,
+      33.708
+    ],
+    "rules-line-1": [
+      208.457,
+      1013.53,
+      696.633,
+      45.913
+    ],
+    "rules-line-2": [
+      252.919,
+      1072.53,
+      553.161,
+      45.913
+    ],
+    "rules-line-3": [
+      242.286,
+      1131.53,
+      574.427,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +8 stages.",
+      "baseline": 1049.3,
+      "width": 752.7471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Gain 3 stages. Banish life cards",
+      "baseline": 1108.3,
+      "width": 555.6600000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "lost as damage from this attack.",
+      "baseline": 1167.3,
+      "width": 577.6610000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "32",
+  "id": "movie-9-bojack-unbound-032-power-overwhelming",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-032-power-overwhelming.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "107539811ccbd5bc0bf74332a140b06ad559e43341631feaac3478488cfbea75",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-032-power-overwhelming.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c80f9de87c46f77439604de4fbf1283f5d1006d59ab845a25bdaa39a4b3606a7",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "18f7e0c35a80d83486cd0642267cf6c946a8dbbb2031689689ac56fc04eb5709",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-032-power-overwhelming.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

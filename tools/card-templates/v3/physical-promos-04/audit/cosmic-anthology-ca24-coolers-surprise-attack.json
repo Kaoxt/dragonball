@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      164.798,
+      44.5,
+      729.404,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      770.657,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      830.457,
+      1392.65,
+      93.386,
+      33.708
+    ],
+    "rules-line-1": [
+      174.678,
+      1015.65,
+      709.643,
+      43.49
+    ],
+    "rules-line-2": [
+      105.19,
+      1073.6,
+      848.62,
+      44.5356
+    ],
+    "rules-line-3": [
+      106.293,
+      1132.6,
+      846.414,
+      44.1554
+    ],
+    "rules-line-4": [
+      93.0558,
+      1191.6,
+      872.888,
+      44.1554
+    ],
+    "rules-line-5": [
+      116.227,
+      1251.88,
+      826.547,
+      43.2575
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE 2. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 735.3149473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Gain 1 anger. If Cooler uses this card, search your",
+      "baseline": 1108.3,
+      "width": 876.904,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Freestyle Drill, put it into play, and",
+      "baseline": 1167.3,
+      "width": 876.61,
+      "icon_inline": false
+    },
+    {
+      "text": "have your opponent discard 1 life card per life card",
+      "baseline": 1226.3,
+      "width": 903.6089999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage the stopped attack would have dealt.",
+      "baseline": 1285.3,
+      "width": 855.1969999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA24",
+  "id": "cosmic-anthology-ca24-coolers-surprise-attack",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca24-coolers-surprise-attack.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3194e0a3ca0f6274bc57a5b33394eefd979562e0ba44d1fed9fd7194cfcab674",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca24-coolers-surprise-attack.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "485f4f857c5a992c30ecac944efce53b283522822c52a5f52e8d377cec459f2d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "33fc2235a8383ca82f9b2a64e723988517d3d92e29b75d122629524b83372790",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca24-coolers-surprise-attack.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "coolers-revenge"
+}

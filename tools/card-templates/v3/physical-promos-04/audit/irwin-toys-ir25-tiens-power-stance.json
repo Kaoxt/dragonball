@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      224.377,
+      50.2213,
+      610.246,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      777.918,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.718,
+      1392.65,
+      78.864,
+      33.708
+    ],
+    "rules-line-1": [
+      168.199,
+      1013.53,
+      722.603,
+      45.521
+    ],
+    "rules-line-2": [
+      176.491,
+      1072.53,
+      706.018,
+      45.913
+    ],
+    "rules-line-3": [
+      143.037,
+      1131.53,
+      772.926,
+      45.913
+    ],
+    "rules-line-4": [
+      137.035,
+      1190.53,
+      784.931,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Tien only. POWER: Raise",
+      "baseline": 1049.3,
+      "width": 726.082,
+      "icon_inline": false
+    },
+    {
+      "text": "Tien to his highest power stage. He may",
+      "baseline": 1108.3,
+      "width": 707.854,
+      "icon_inline": false
+    },
+    {
+      "text": "perform his next energy attack this Combat",
+      "baseline": 1167.3,
+      "width": 775.866,
+      "icon_inline": false
+    },
+    {
+      "text": "1 more time, including its secondary effects.",
+      "baseline": 1226.3,
+      "width": 786.9399999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR25",
+  "id": "irwin-toys-ir25-tiens-power-stance",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir25-tiens-power-stance.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c15dd6235cca68e630c8a7294253af10f077f3aa89e31361b779d2adfb6af7b7",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir25-tiens-power-stance.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9a80835b23134db08197f5ec64299a088c9bc28d73d91645f4f6a5ba23a516f9",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d1a5483ffe5c33acd2e3e62fb92300c4af15d481e0ac7b017beb16c98095d2e7",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir25-tiens-power-stance.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

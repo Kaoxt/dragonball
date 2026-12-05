@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      54.2536,
+      760.0,
+      49.4928
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      799.33,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.13,
+      1392.65,
+      36.04,
+      33.708
+    ],
+    "rules-line-1": [
+      130.877,
+      1017.82,
+      797.246,
+      35.7034
+    ],
+    "rules-line-2": [
+      122.814,
+      1076.82,
+      813.373,
+      40.4034
+    ],
+    "rules-line-3": [
+      105.511,
+      1135.82,
+      847.978,
+      40.4034
+    ],
+    "rules-line-4": [
+      123.978,
+      1194.82,
+      811.044,
+      40.0585
+    ],
+    "rules-line-5": [
+      87.0457,
+      1253.82,
+      884.909,
+      40.4034
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: At the end of Combat, the MP with the most",
+      "baseline": 1049.3,
+      "width": 908.999,
+      "icon_inline": false
+    },
+    {
+      "text": "stages above 0 gains 2 anger. On a tie, neither gains",
+      "baseline": 1108.3,
+      "width": 926.2959999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "anger. If Bulma or Chi-Chi uses this, you cannot win by",
+      "baseline": 1167.3,
+      "width": 965.398,
+      "icon_inline": false
+    },
+    {
+      "text": "Most Powerful Personality Victory for the rest of the",
+      "baseline": 1226.3,
+      "width": 924.9729999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "game, and you advance your MP 1 level. Banish after use.",
+      "baseline": 1285.3,
+      "width": 1008.665,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "19",
+  "id": "movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "a93c1a3bd4349f0db032986c373d0927be3adbac2caa4ab826c650d5b55196e9",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "891916c1550c330577749e76f1e1c48a5a5ac0098729b510cb3917d6f1092f87",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "98b6b35a7a59dfb8b9a61b15762cce7ad3b93ce432fc71dc627fafe08debe2e4",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      247.865,
+      44.5,
+      563.271,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      781.946,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.746,
+      1392.65,
+      70.808,
+      33.708
+    ],
+    "rules-line-1": [
+      192.001,
+      1013.53,
+      725.69,
+      45.521
+    ],
+    "rules-line-2": [
+      111.726,
+      1072.53,
+      835.548,
+      45.913
+    ],
+    "rules-line-3": [
+      126.646,
+      1131.53,
+      805.707,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Stops a physical attack. Raise your MP to",
+      "baseline": 1049.3,
+      "width": 777.8519473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "their highest power stage. Shuffle the bottom 3",
+      "baseline": 1108.3,
+      "width": 837.7529999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your discard pile into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 808.7940000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR31",
+  "id": "irwin-toys-ir31-pikkons-leg-catch",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir31-pikkons-leg-catch.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e67e355e569f906e1d03f2d43e62be0a9ec3b8cde05d78908d2fec2d98bf2d63",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir31-pikkons-leg-catch.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c35ce846dd03106a5b2b38983d1515a56f1d9d98ed7ea953637e49e218f1366f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f851eca7ac830009c055c71fb43bf83e166e16245b67cd9a79c0667f83ee2f08",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir31-pikkons-leg-catch.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

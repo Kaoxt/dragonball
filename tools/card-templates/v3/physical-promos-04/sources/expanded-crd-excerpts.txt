@@ -1,0 +1,59 @@
+Expanded CRD · supplied project copy
+SHA-256 d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488
+
+0639  
+0640  
+0641  There are 2 kinds of attacks: physical attacks and energy attacks. Physical attacks use
+0642  the Physical Attack Table and deal power stages of damage equal to the number found by
+0643  comparing power ratings on the Physical Attack Table. Energy attacks cost 2 power stages
+0644  to perform and deal 4 life cards of damage and this damage is dealt by flipping cards from the
+0645  top of your Life Deck into your discard pile.
+0646  
+0647  
+0648  Energy attacks that don’t have their cost listed always cost 2 power stages.
+0649  
+0650  
+0651  Cards that state damage: Some Physical and energy attacks state what damage is. When
+0652  that happens, the damage from the attack is what is stated on the card itself.
+
+1583  What is Empower?
+1584  Empower is a keyword that appears on cards that perform attacks. Empower can appear
+1585  anywhere in a card’s secondary effect text. Empower allows you to add damage to your
+1586  attacks at the cost of the rest of the text on the card.
+1587  
+1588  
+1589  What does Empower do?
+1590  Empower always appears as “Empower X” where X is the card’s Empower Number. When
+1591  you perform an attack with Empower, after you pay any costs for the attack, you may declare
+1592  to use the Empower. If you do, the attack will do +X life cards, however any text that appears
+1593  on the card after the Empower is deleted for that attack.
+
+2533  Excitement (Irwin Toy - #IR9) - Treat this card as if it read, “Show your opponent your hand.
+2534  Draw a card for each Non-Combat card in your hand.” This card is used during Combat in
+2535  place of an attack.
+
+2868  Ingrain in the Membrane (Cosmic Anthology - #CA26) – Ingrain in the Membrane does not
+2869  keep the Non-Combat card it is attached to from being discarded or removed from the game
+2870  because the Non-Combat card was used.
+
+3351  Pose With Style (Irwin Toy - #IR19) – You cannot use this card for Non-Combat cards that
+3352  are restricted or Limit 1 per deck.
+
+3527  Releasing the Sword (Irwin Toy - #IR20) – This card gains, “Limit 1 per deck. Remove from
+3528  the game after use.”
+
+3629  Saiyan Knee Block (Irwin Toy - #IR16) – This card is being clarified to be titled “Saiyan
+3630  Clash.”
+
+3940  Trunks Back Bash (Bojack Unbound - #21) - This card as if it read, “Endurance 2. Physical
+3941  attack doing +4 power stages of damage. Raise your anger 1 level. If successful and used by
+3942  Trunks, your opponent must pass during his next Attack Phase.”
+
+4167  
+4168  When your opponent plays a Battleground or Location card during his Non-Combat
+4169  Step or uses a card effect that says he must skip or pass Combat that turn (and the next turn
+4170  in the case of Long Journey), you can still use You’re Invited during their Power Up Step to
+4171  make them “declare”, but the Combat Step is skipped entirely and never happens.
+
+4174  Zangya - Any cards that say “Zanya” or have “Zanya” in the title should be treated as if they read
+4175  “Zangya” instead.
