@@ -4,6 +4,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve, dirname, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { validateManifest } from './sync-card-assets.mjs';
+import { validateAudit } from './site-release.mjs';
 
 const releaseTests = ['tests/card-assets.test.js', 'tests/deployment-assets.test.mjs',
   'tests/game.test.js', 'tests/deck-code.test.js', 'tests/card-pages.test.js'];
@@ -12,7 +13,7 @@ const git = (root, args) => execFileSync('git', args, { cwd: root, encoding: 'ut
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const blobHash = bytes => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
 
-export async function packageRelease(root, output, sourceCommit) {
+export async function packageRelease(root, output, sourceCommit, { audit } = {}) {
   root = resolve(root); output = resolve(output);
   if (output === root || output.startsWith(root + sep)) throw new Error('Release output must be outside the source checkout');
   sourceCommit ||= git(root, ['rev-parse', 'HEAD']).trim();
@@ -22,6 +23,9 @@ export async function packageRelease(root, output, sourceCommit) {
     return { mode, type, oid, path };
   });
   const manifest = { schema: 1, repository: 'Kaoxt/dragonball', sourceCommit, assets: {} };
+  // A matching successful full audit supplies the exact original image hashes.
+  // Validate against Git again here so a stale plan cannot package changed cards.
+  const verifiedCards = audit ? validateAudit(audit, records) : null;
   const included = new Map();
   let originalBytes = 0;
   for (const record of records) {
@@ -31,6 +35,12 @@ export async function packageRelease(root, output, sourceCommit) {
       ['package.json', 'package-lock.json', 'wrangler.jsonc'].includes(path);
     if (!runtime) continue;
     if (mode !== '100644' && mode !== '100755') throw new Error(`Unsupported release file: ${path}`);
+    if (card && verifiedCards) {
+      const asset = verifiedCards[path.slice('public'.length)];
+      manifest.assets[path.slice('public'.length)] = asset;
+      originalBytes += asset.size;
+      continue;
+    }
     const bytes = await readFile(resolve(root, path));
     if (blobHash(bytes) !== oid) throw new Error(`Uncommitted or mismatched source: ${path}`);
     originalBytes += bytes.length;
@@ -73,7 +83,8 @@ export async function packageRelease(root, output, sourceCommit) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-  if (!process.argv[2]) throw new Error('Usage: node tools/deployment/package-release.mjs /absolute/output [source-commit]');
-  packageRelease(root, resolve(process.argv[2]), process.argv[3]).then(result => console.log(JSON.stringify(result, null, 2)))
+  if (!process.argv[2]) throw new Error('Usage: node tools/deployment/package-release.mjs /absolute/output [source-commit] [verified-audit]');
+  const audit = process.argv[4] ? JSON.parse(await readFile(process.argv[4], 'utf8')) : undefined;
+  packageRelease(root, resolve(process.argv[2]), process.argv[3], { audit }).then(result => console.log(JSON.stringify(result, null, 2)))
     .catch(error => { console.error(error.message); process.exitCode = 1; });
 }

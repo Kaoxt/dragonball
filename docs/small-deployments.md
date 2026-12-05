@@ -1,6 +1,6 @@
 # Small Cloudflare deployments
 
-The source checkout currently contains about 8.4 GB, including native card sources and 1,922 lossless WebP exports. Cloudflare failed while checking out Git, before any build command ran. Removing `.git` after checkout cannot fix that phase.
+The source repository contains many gigabytes of native card sources, historical audit evidence and lossless WebP exports. Cloudflare failed while checking out Git, before any build command ran. Removing `.git` after checkout cannot fix that phase.
 
 ## Source and production
 
@@ -8,15 +8,21 @@ The source checkout currently contains about 8.4 GB, including native card sourc
 
 `cloudflare-production` is generated from a verified source commit. It contains the site code, non-card public files, runtime tests and two matching image manifests. It excludes `public/assets/cards/` and production/editing archives. Its initial parent is the repository's original README-only commit, not `main`; subsequent releases append only small production commits. Never merge `main` into this branch.
 
-The full source tests and CodeQL remain required. After a successful push to `main`, Security checks saves a production artifact. The separate Publish Cloudflare package workflow consumes only artifacts from a successful push of this repository's `main`, checks that the source is still current, and updates the production branch without force. The publisher uses GitHub's built-in workflow token and does not require a Cloudflare deployment secret. Old runs cannot overwrite a newer source release.
+Security checks runs the dependency audit, application tests, Wrangler checks and CodeQL for every release. Artwork changes, changed audit inputs, missing verification and the weekly scheduled run also require the complete source and artwork tests. After a successful push to `main`, Security checks saves a production artifact. The separate Publish Cloudflare package workflow consumes only artifacts from a successful push of this repository's `main`, checks that the source is still current, and updates the production branch without force. The publisher uses GitHub's built-in workflow token and does not require a Cloudflare deployment secret. Old runs cannot overwrite a newer source release.
 
-## Source checkout cache
+## Fast site updates and full artwork audits
 
-Security checks first checks out only the workflow and deployment instructions with a shallow, blobless checkout. It then restores Git objects from the Actions cache and materializes the **complete current commit** with four checkout workers before running the unchanged dependency audit, source tests, and Wrangler checks. No source files or tests are omitted.
+The earlier source-object cache grew beyond 15 GiB and was repeatedly missing on later builds. A cold release spent about 13 minutes fetching it before any tests ran. Do not cache the entire `.git/objects` directory again.
 
-Only `.git/objects` is cached; Git configuration, credentials, refs, and the index are freshly initialized on each runner. The cache key follows the Git tree revisions of the card exports, native templates, and correction evidence. Ordinary code changes reuse the cache; changed assets are fetched by Git using their current object IDs. A previous asset revision may supply unchanged objects, but it cannot select the checked-out commit. `git diff --exit-code HEAD` checks the materialized working tree before tests.
+Security checks now caches only a small verified image manifest after a successful full main-branch audit. `tools/deployment/site-release.mjs` fingerprints every Git path except a conservative set of reviewed site UI files, community code and Markdown documentation. Card exports, catalog records, core game/deck rules, native sources, audit evidence, test files, dependencies, workflows, deployment tooling and unknown paths remain protected inputs. The image membership and Git blob IDs must also match exactly.
 
-Only successful push jobs save this cache. GitHub's branch scoping keeps pull-request caches out of `main`. Newer pushes cancel superseded checks on the same branch; scheduled and pull-request checks have separate concurrency groups. CodeQL keeps its existing independent sparse checkout. A missing or evicted cache uses an unfiltered, shallow fetch of the exact source commit before materialization, so the first run or a cold cache still requires a complete source download. Cache entries are an acceleration only; the full source repository remains authoritative.
+When that proof matches, a sparse checkout materializes the site code and non-card assets. `npm run test:site` runs every registered application test; only the explicitly reviewed files in `tools/deployment/artwork-tests.json` and the artwork reference audit reuse their unchanged results. Newly registered tests run by default. The dependency audit, syntax/bundle checks and independent CodeQL job still run. Packaging validates the proof again, reads and verifies every runtime file against Git, and reuses the original image SHA-256 values without downloading card exports or native editing archives. Image URLs, bytes, private storage and deployment permissions do not change.
+
+The application checks validate every current card and set URL against the live page template, including card-specific sharing images and names. Shared viewer/mask revision checks live in the application suite so HTML and CSS changes still exercise them without native artwork archives. Tests that need the card inventory receive the validated production manifest temporarily; the runner removes it even when a test fails and never overwrites an existing local manifest.
+
+A missing, invalid or mismatched proof falls back to the complete source download and unchanged `npm test` command. The weekly scheduled check always performs that full audit. A manual Security checks run can also request `full_audit`. Only successful full checks on `main` write the cache; pull requests and other branches cannot write a main-branch proof. The first release of this workflow needs one full audit to seed it. A new artwork revision, dependency/test change or cache eviction also needs a full audit before subsequent site-only updates can use the faster path.
+
+Main-branch checks are allowed to finish so a newer UI push does not discard a nearly completed audit. GitHub retains the newest pending run. The publisher still checks the exact current source SHA before and immediately before updating production, so an older run cannot overwrite a newer release. Other branches and pull requests retain cancellation of superseded checks.
 
 ## Image storage
 

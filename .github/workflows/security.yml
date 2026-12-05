@@ -7,13 +7,21 @@ on:
     branches: [main]
   schedule:
     - cron: '23 8 * * 1'
+  workflow_dispatch:
+    inputs:
+      full_audit:
+        description: Run the complete artwork audit even when its inputs are unchanged
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 concurrency:
   group: security-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: true
+  # Finish main's audit so its small verified manifest can serve the next push.
+  # GitHub keeps only the newest pending run; older source cannot be published.
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   checks:
@@ -27,42 +35,72 @@ jobs:
           sparse-checkout: |
             .github
             tools/deployment
-      - name: Identify the source asset revision
-        id: source-assets
-        shell: bash
-        run: |
-          revision="$(git rev-parse HEAD:public/assets/cards HEAD:tools/card-templates HEAD:tools/card-corrections | sha256sum | cut -d ' ' -f 1)"
-          echo "key=source-git-v1-${RUNNER_OS}-$revision" >> "$GITHUB_OUTPUT"
-      - name: Restore downloaded source objects
-        id: source-cache
-        uses: actions/cache/restore@v4
-        with:
-          path: .git/objects
-          key: ${{ steps.source-assets.outputs.key }}
-          restore-keys: source-git-v1-${{ runner.os }}-
-      - name: Fetch the complete snapshot when no source cache exists
-        if: steps.source-cache.outputs.cache-matched-key == ''
-        shell: bash
-        run: |
-          git -c protocol.version=2 fetch --refetch --no-filter --no-tags --no-recurse-submodules --no-auto-maintenance --depth=1 origin "$(git rev-parse HEAD)"
-      - name: Materialize the complete source for all checks
-        shell: bash
-        run: |
-          git -c checkout.workers=4 sparse-checkout disable
-          git diff --exit-code HEAD
-          git count-objects -vH
-          df -h .
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+      - name: Identify unchanged artwork audit inputs
+        id: audit-key
+        run: node tools/deployment/site-release.mjs key
+      - name: Restore the small verified artwork manifest
+        id: audit-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/verified-card-audit
+          key: ${{ steps.audit-key.outputs.key }}
+      - name: Validate the artwork manifest and choose the checks
+        id: plan
+        env:
+          FULL_CARD_AUDIT: ${{ inputs.full_audit }}
+        run: node tools/deployment/site-release.mjs plan "$RUNNER_TEMP/verified-card-audit/audit.json"
+      - name: Check out site code without card sources or exports
+        if: steps.plan.outputs.mode == 'site'
+        shell: bash
+        run: |
+          git sparse-checkout set --no-cone --stdin <<'PATHS'
+          /.github/
+          /public/
+          !/public/assets/cards/
+          /src/
+          /tests/
+          /tools/deployment/
+          /tools/cloudflare-build-metadata.mjs
+          /package.json
+          /package-lock.json
+          /wrangler.jsonc
+          /wrangler-mail.jsonc
+          PATHS
+      - name: Fetch and materialize all source files for a full audit
+        if: steps.plan.outputs.mode == 'full'
+        shell: bash
+        run: |
+          git -c protocol.version=2 fetch --refetch --no-filter --no-tags --no-recurse-submodules --no-auto-maintenance --depth=1 origin "$(git rev-parse HEAD)"
+          git -c checkout.workers=4 sparse-checkout disable
+      - name: Verify the checked out source
+        shell: bash
+        run: |
+          git diff --exit-code HEAD
+          git count-objects -vH
+          df -h .
       - run: npm ci
       - run: npm audit --audit-level=high
-      - run: npm test
+      - name: Run the full source and artwork tests
+        if: steps.plan.outputs.mode == 'full'
+        run: npm test
+      - name: Run all application tests
+        if: steps.plan.outputs.mode == 'site'
+        run: npm run test:site -- "$RUNNER_TEMP/verified-card-audit/audit.json"
       - run: npm run check
       - name: Prepare the small production package
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: node tools/deployment/package-release.mjs "$RUNNER_TEMP/cloudflare-production"
+        shell: bash
+        env:
+          CHECK_MODE: ${{ steps.plan.outputs.mode }}
+        run: |
+          if [ "$CHECK_MODE" = site ]; then
+            node tools/deployment/package-release.mjs "$RUNNER_TEMP/cloudflare-production" "$GITHUB_SHA" "$RUNNER_TEMP/verified-card-audit/audit.json"
+          else
+            node tools/deployment/package-release.mjs "$RUNNER_TEMP/cloudflare-production" "$GITHUB_SHA"
+          fi
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         with:
@@ -72,12 +110,15 @@ jobs:
           retention-days: 7
           if-no-files-found: error
 
-      - name: Save source objects for subsequent builds
-        if: github.event_name == 'push' && steps.source-cache.outputs.cache-hit != 'true'
+      - name: Record the successful full artwork audit
+        if: github.ref == 'refs/heads/main' && steps.plan.outputs.mode == 'full' && steps.audit-cache.outputs.cache-hit != 'true'
+        run: node tools/deployment/site-release.mjs record "$RUNNER_TEMP/cloudflare-production/deployment/card-assets.json" "$RUNNER_TEMP/verified-card-audit/audit.json"
+      - name: Save the small artwork audit for subsequent site updates
+        if: github.ref == 'refs/heads/main' && steps.plan.outputs.mode == 'full' && steps.audit-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: .git/objects
-          key: ${{ steps.source-assets.outputs.key }}
+          path: ${{ runner.temp }}/verified-card-audit
+          key: ${{ steps.audit-key.outputs.key }}
 
   codeql:
     name: CodeQL

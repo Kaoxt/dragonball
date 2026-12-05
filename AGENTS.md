@@ -1,3 +1,18 @@
+## Fast site releases — December 5, 2026
+
+Keep Security checks and the normal Cloudflare package publisher in the release
+path. Site-only updates may reuse the small verified artwork audit only when
+`tools/deployment/site-release.mjs` matches every protected Git input and image
+blob. Never cache the complete Git object database or bypass a failed audit.
+Artwork, card data, core rules, test/dependency changes and unknown files require
+a full source audit; the weekly scheduled check always runs it.
+When adding an artwork-only test that reads native sources or historical image
+archives, retain it in `npm test` and review its entry in
+`tools/deployment/artwork-tests.json`. Application tests must run on the fast
+path; newly registered tests are included by default. Changes to release
+selection or packaging require `tests/site-release.test.mjs` and the deployment
+checks. Keep native card evidence and exact image bytes unchanged.
+
 ## Cell Saga Hi-Tech eye backgrounds and Dragon Ball stars — December 5, 2026
 
 Cell Saga #191–200 use the reviewed eye backgrounds and retain their original

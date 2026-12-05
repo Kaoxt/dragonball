@@ -5,6 +5,18 @@ import {isHiTech,isUltraRare,finishForImage,cardGeometry} from '../public/card-s
 import {ultraRareMask} from '../public/ultra-rare-profiles.js';
 import {existsSync, readFileSync} from 'node:fs';
 
+// Viewer revisions remain application checks even when native artwork is unchanged.
+test('every shared viewer and Hi-Tech mask loads the corrected revision', () => {
+  const css = readFileSync(new URL('../public/card-surface.css', import.meta.url), 'utf8');
+  for (const name of ['hi-tech-mask', 'hi-tech-background', 'vegeta-background']) {
+    assert.ok(css.includes(`/card-effects/${name}.svg?v=20261115-middle-contour`), name);
+  }
+  for (const page of ['cards', 'decks', 'arena', 'foil-test']) {
+    const html = readFileSync(new URL(`../public/${page}/index.html`, import.meta.url), 'utf8');
+    assert.ok(html.includes('/card-surface.css?v=20261115-middle-contour'), page);
+  }
+});
+
 test('all current Hi-Tech cards are recognized from metadata or the legacy HT identifier', () => {
   const cards=catalog.filter(isHiTech);
   assert.equal(cards.filter(c=>c.set==='Saiyan Saga').length,7);
