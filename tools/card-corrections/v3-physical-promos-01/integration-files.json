@@ -1,0 +1,50 @@
+[
+  {
+    "path": "package.json",
+    "before_sha256": "a488837dfc4d9e02d15436b43aff188494c07613ebd765239699c0b0644e3614",
+    "after_sha256": "5eb39641b795c0d6a1843ba7e24003646bc1a948ed24aa99b30448746d2ddb49",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/package.json.gz"
+  },
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "93ab5225dabe2db6c703404ed23d281e809ac9dfadb7e9c8cbeaea6771590ca0",
+    "after_sha256": "d3c635fe7a5e6c32ed33d25f85c6abe177386d4805e11c3cff22e46dec6ccb5b",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/public/cards/card-links.js.gz"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "ba24a8ed6b695ed1ddf524aa2e91aa8bb973193bdab25a27edcf342e3366460e",
+    "after_sha256": "e73bf7d3d47747715b0eb9abec258489da5731cbbb40cbd93211cbc0b0e9cfa0",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "f81fc83a29afa2875dd92a6b3d397172c0af7b2f34d4c368cebe0fd7df982d5d",
+    "after_sha256": "27e2b27b6242f2a5a6375e3e2a96bfd346d722595f3067ba0ed3a19c451b5a9a",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/public/decks/code-card-ids.js.gz"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "c2f0eceb935fd744a939e19c0d99f259115355d9d5265f282767328ab81b46bc",
+    "after_sha256": "ff3321cee78d849195b73ad504eef99547852f1549397246bea47d8d47751893",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/public/personality-power.js.gz"
+  },
+  {
+    "path": "tests/card-browser.test.js",
+    "before_sha256": "c5968a526252db531d0b06a8d0c3b2dc683967869be26b60ee66e23c85963e44",
+    "after_sha256": "d9090ccd4979e936933094501eb03949e9a7e8637f2f6ec82736635fe412dd23",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/tests/card-browser.test.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-kid-buu-059-title.js",
+    "before_sha256": "f6716eb44c7277a0f943da1b2165b3207a59ce72c2037713c5287ff1ca9b6b1a",
+    "after_sha256": "1b616bd6b6fe1ccf22c90971964bf314af7381091c63b6f521c1787d1f44df32",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/tests/helpers/pre-kid-buu-059-title.js.gz"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "408c8c9a964901bc29383d9bec9c30d3a4f78176e49b2959ca9dfe84f30d854e",
+    "after_sha256": "e24619e594c4177028de72697f4089603c9e9b14939bc158eaf164b895e9e8fe",
+    "before_file": "tools/card-corrections/v3-physical-promos-01/before/tools/deployment/artwork-tests.json.gz"
+  }
+]

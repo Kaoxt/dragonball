@@ -157,7 +157,8 @@ test('Subset chooser filters promotional categories and preserves selections thr
 });
 
 test('every promo subset is selectable, and stale subset parameters cannot hide ordinary set cards',()=>{
- const expected={'Movie 7':34,'Android Saga Promos':11,'Babidi Saga Previews':7,'Babidi Saga Promos':10,'Majin Buu Saga Promos':10,'Majin Buu Saga Previews':8,'Cell Games Saga Previews':6,'Cell Games Saga Promos':10,'Cell Saga Promos':10,'Frieza Saga Promos':11,'Fusion Saga Promos':10,'Saiyan Saga Promos':7,'Trunks Saga Promos':10,'World Games Saga Previews':7,'World Games Saga Promos':10};
+ const expected={'Movie 7':34,'Android Saga Promos':11,'Babidi Saga Previews':7,'Babidi Saga Promos':10,'Majin Buu Saga Promos':10,'Majin Buu Saga Previews':8,'Cell Games Saga Previews':6,'Cell Games Saga Promos':10,'Cell Saga Promos':10,'Frieza Saga Promos':11,'Fusion Saga Promos':10,'Saiyan Saga Promos':7,'Trunks Saga Promos':10,'World Games Saga Previews':7,'World Games Saga Promos':10,
+  'Burger King':7,'Cell Games Redemptions':4,'Cell Saga Wrapper Redemptions':4,'X Promos':5,'Trunks Saga Previews':6,'Androids Saga Previews':6,'Cell Saga Previews':6,'Fusion Saga Previews':6,'Kid Buu Saga Previews':6,'Kid Buu Saga Promos':10,'GT Previews':6};
  for(const [category,count] of Object.entries(expected)){
   const b=browser('/cards/promotional-cards/?subset='+encodeURIComponent(category));
   assert.equal(b.elements.subset.value,category);
@@ -224,16 +225,16 @@ test('Cell Games Saga exposes 142 reviewed cards across three pages and resolves
  }
 });
 
-test('complete Android Saga includes 125 numbered cards, P1–P11, and a reachable third page',()=>{
+test('Android Saga includes 125 numbered cards, P1–P11 and Cell previews C1–C6 across three pages',()=>{
  const android=catalog.filter(c=>c.set==='Android Saga');
- assert.equal(android.length,136);
- assert.equal(new Set(android.map(c=>c.number)).size,136);
- for(const n of [...Array.from({length:125},(_,i)=>String(i+1)),...Array.from({length:11},(_,i)=>`P${i+1}`)])
+ assert.equal(android.length,142);
+ assert.equal(new Set(android.map(c=>c.number)).size,142);
+ for(const n of [...Array.from({length:125},(_,i)=>String(i+1)),...Array.from({length:11},(_,i)=>`P${i+1}`),...Array.from({length:6},(_,i)=>`C${i+1}`)])
   assert.ok(android.some(c=>c.number===n),`Missing Android ${n}`);
  const b=browser('/cards/android-saga/?page=3');
  const expected=[...android].sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(104).map(cardPath);
  assert.deepEqual(grid(b).map(c=>c.href),expected);
- assert.equal(b.elements['results-count'].textContent,'Showing 105–136 of 136 cards in Android Saga');
+ assert.equal(b.elements['results-count'].textContent,'Showing 105–142 of 142 cards in Android Saga');
  assert.equal(android.find(c=>c.number==='P10').width,1484);
  assert.equal(android.find(c=>c.number==='P10').type,'Location');
  for(const c of android.filter(c=>Number(c.number)>=114 && Number(c.number)<=123)){
@@ -336,7 +337,7 @@ test('old all-cards links still open the grid and normalize to Cards',()=>{
  assert.equal(b.location.pathname,'/cards/');assert.equal(b.location.search,'?page=2');
 });
 
-test('Trunks Saga shows all 210 cards across five pages, with its wordmark and working detail links',()=>{
+test('Trunks Saga shows all 216 cards across five pages, with its wordmark and working detail links',()=>{
  const b=browser('/cards/trunks-saga/?sort=number'),el=b.elements;
  assert.equal(grid(b).length,52);
  assert.equal(el['collection-logo-trunks'].hidden,false);
@@ -367,8 +368,8 @@ test('Trunks Saga shows all 210 cards across five pages, with its wordmark and w
  assert.equal(grid(b).length,52);
  assert.deepEqual(grid(b).map(c=>c.href),[...Array.from({length:44},(_,i)=>`/cards/trunks-saga/${157+i}`),...Array.from({length:8},(_,i)=>`/cards/trunks-saga/p${i+1}`)]);
  b.click(pageLink(b,5));
- assert.equal(grid(b).length,2);
- assert.deepEqual(grid(b).map(c=>c.href),Array.from({length:2},(_,i)=>`/cards/trunks-saga/p${i+9}`));
+ assert.equal(grid(b).length,8);
+ assert.deepEqual(grid(b).map(c=>c.href),['p9','p10','pre1','pre2','pre3','pre4','pre5','pre6'].map(n=>'/cards/trunks-saga/'+n));
  b.click(grid(b)[1]);
  assert.equal(el['card-detail'].open,true);
  assert.equal(b.location.pathname,'/cards/trunks-saga/p10');

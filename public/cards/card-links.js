@@ -15,13 +15,18 @@ const logos = {
   'cell-games-saga':'/assets/sets/cell-games-saga-logo-brushed-green.webp?v=20261104-cell-games-banner',
   'world-games-saga':'/assets/sets/world-games-saga-logo-brushed-blue-spaced.svg?v=20261107-world-games-spaced'
 };
-// Subsets have their own numbering and URLs, while retaining their parent saga.
+// Standalone promotional releases keep their own numbers and card URLs.
 export const subsetCollections = {
   'Movie 7: Super Android 13': {
     group: 'promos-subsets', category: 'Movie 7', parentSet: 'Babidi Saga', totalCards: 34,
     image: '/assets/sets/movie-7-emblem.svg?v=20261124'
-  }
+  },
+  'Burger King': {group: 'promos-subsets', category: 'Burger King'},
+  'Cell Games Redemptions': {group: 'promos-subsets', category: 'Cell Games Redemptions'},
+  'Cell Saga Wrapper Redemptions': {group: 'promos-subsets', category: 'Cell Saga Wrapper Redemptions'},
+  'X Promos': {group: 'promos-subsets', category: 'X Promos'}
 };
+const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 export function catalogSets(catalog) {
   const sets = new Map();
   for (const card of catalog) {
@@ -56,10 +61,10 @@ export function browserSets(catalog) {
   return sets;
 }
 export function comparePromoCategories(a, b) {
-  // Named releases such as Movie 7 come first, followed by saga promos/previews.
-  const aSubset = subsetCollections[a.set]?.group === 'promos-subsets';
-  const bSubset = subsetCollections[b.set]?.group === 'promos-subsets';
-  return Number(bSubset) - Number(aSubset) || promoCategory(a).localeCompare(promoCategory(b));
+  // Show standalone releases in registry order, then saga categories alphabetically.
+  const aOrder = promoReleaseOrder.get(a.set) ?? promoReleaseOrder.size;
+  const bOrder = promoReleaseOrder.get(b.set) ?? promoReleaseOrder.size;
+  return aOrder - bOrder || promoCategory(a).localeCompare(promoCategory(b));
 }
 export function cardFromPath(pathname, catalog) {
   const match = /^\/cards\/([^/]+)\/([^/]+)\/?$/.exec(pathname);

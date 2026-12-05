@@ -1,0 +1,521 @@
+{
+  "sourceArchive": "DBZ-Physical-Promos-01.zip",
+  "sourceUrl": "https://drive.google.com/file/d/1aADqOjbYNc6MBPOsrglVVDXO5enEXl1S/view",
+  "archiveSha256": "00b017632c6d4ad8da434d53ab0eea6bcc5e5a2ef8a370e4fd61b6e3233b33d2",
+  "catalogImportSha256": "39276219769f0a231efddaa4678b07181d9593335c63b498571c3c0549ba1431",
+  "physicalPromos": 20,
+  "sagaPreviews": 30,
+  "subsets": {
+    "Burger King": 7,
+    "Cell Games Redemptions": 4,
+    "Cell Saga Wrapper Redemptions": 4,
+    "X Promos": 5,
+    "Trunks Saga Previews": 6,
+    "Androids Saga Previews": 6,
+    "Cell Saga Previews": 6,
+    "Fusion Saga Previews": 6,
+    "Kid Buu Saga Previews": 6
+  },
+  "cards": [
+    {
+      "id": "burger-king-01-gokus-attack",
+      "number": "BK1",
+      "set": "Burger King",
+      "promoCategory": "Burger King",
+      "nativeSvgSha256": "d391c48dccbecddf6804579a8c5b0ee535c4ca1c20bb9f8513651701a444b36b",
+      "artworkSha256": "15131d0ac7a2e447fef71f342dc543063f931655309d6dfb887594ffb98219ed",
+      "image": "b0f44f4abdb7133c30d483bd519971c7040f752aa2830895cf5134a7b9a9a14a",
+      "downloadImage": "5979bc1e3f05a07913890741d6d5afd4d0ce759289d7d8bc345266e99a8b2af4"
+    },
+    {
+      "id": "burger-king-02-gohans-anger",
+      "number": "BK2",
+      "set": "Burger King",
+      "promoCategory": "Burger King",
+      "nativeSvgSha256": "0f0d6e004748a4ad72d61a621db99719f31223c0b864805197f9c77b7aad4f51",
+      "artworkSha256": "6c3543d05f3238909166a6098af48e2dbba665c9d6cf34f8183372f54d3865a9",
+      "image": "0c534d10ebe7689dade0d23bf1182a671e9b0cb95f68bf23b91a4619c4f7c3fc",
+      "downloadImage": "a68840a85cb466fc90dfd57c86eadf1e871f5fb44c39859580eb010dd6bead04"
+    },
+    {
+      "id": "burger-king-03-krillins-trick",
+      "number": "BK3",
+      "set": "Burger King",
+      "promoCategory": "Burger King",
+      "nativeSvgSha256": "eca4429cb12af5fc3a6dec13d3df751699bde8c956b1d3993a1ca6eebb1a35e9",
+      "artworkSha256": "b56b66680bf90b14cbc0c427397a0e8264e59fb1df0e30226674645b89e5d936",
+      "image": "3d40d98a3d62afd16bf287ea6ccc5ab9116bbbc7e83e2478dc4d84a9266c5260",
+      "downloadImage": "0c27c3ffb5810b2ae20db682cfafd21c7d95565e84e3309dcdbd3ab7a503c1e1"
+    },
+    {
+      "id": "burger-king-04-piccolos-revenge",
+      "number": "BK4",
+      "set": "Burger King",
+      "promoCategory": "Burger King",
+      "nativeSvgSha256": "a3c91a6fa3b27e7c396173b4782aa9be9aa99344c1fe64b5332303a7f4aa839b",
+      "artworkSha256": "da34bb5f9bf6cef4bfc7d682e6260418f5fd374124beacc4a5220ddf85584fa1",
+      "image": "76e60953f00dcd82859316188f3801e520309a83e5d1eabad14b730a2112deba",
+      "downloadImage": "1a6bbf4d9c23e01c954bde1ea281d07f30453f1a8c24ac3b7452015970b5dfdc"
+    },
+    {
+      "id": "burger-king-05-friezas-spirit",
+      "number": "BK5",
+      "set": "Burger King",
+      "promoCategory": "Burger King",
+      "nativeSvgSha256": "7703581e45f42e9a59ee4786ffd246440beab0ceb86f72a605476d194764ecd3",
+      "artworkSha256": "e97a632d0af56004ac393bc5f8f72c9b851ac7b36019d58f9c1c46dded8a38f9",
+      "image": "09bd75fe7e8cfe162002e842531848dd2c4485b632de387d2ad6142030d5b01a",
+      "downloadImage": "f034296c458ee4a14c22962bec8786c5d71e4ec36709f7705c4c9b9ca5ddc7d9"
+    },
+    {
+      "id": "burger-king-06-super-saiyan-gokus-power",
+      "number": "BK6",
+      "set": "Burger King",
+      "promoCategory": "Burger King",
+      "nativeSvgSha256": "50ecce60b98eeb9d72c136025ac03e55bc1dcfe2d60c2d5969976b96f3ea7fd9",
+      "artworkSha256": "49e2b3cca5ff8a659db78ce2fb87bb1be302aaec624fa71c7638ab7572fa25b6",
+      "image": "4dd3bad330e491653ad8d5fb0a9344fd5c23610153d0cb666d829015f4c887d1",
+      "downloadImage": "2deb7e9f069b78056f6c1be1cf46979c7d0468c29d44d2630d2ab5c0372e336c"
+    },
+    {
+      "id": "burger-king-07-vegetas-smirk",
+      "number": "BK7",
+      "set": "Burger King",
+      "promoCategory": "Burger King",
+      "nativeSvgSha256": "3dd3031aee2a8a41434860db941b283ab8293d5bc32ec8f03af1b6781742c846",
+      "artworkSha256": "350430c7275e379f96a956e18813678408179e488ae69b68d17b65edbbef91b9",
+      "image": "c55ec4f2297765af23fc8ad48761df05a491370060851989c8674156e9c03ea1",
+      "downloadImage": "1072289918698ba722c53423583bc4e4e10f9be4bff44db7f72bb044de8d128f"
+    },
+    {
+      "id": "cell-games-redemptions-01-cells-charge",
+      "number": "CGR1",
+      "set": "Cell Games Redemptions",
+      "promoCategory": "Cell Games Redemptions",
+      "nativeSvgSha256": "7577ae8df7a76128ab6d296744f93e4b87a14cab73e1290fa0f69f5986ceacd9",
+      "artworkSha256": "492d6a9a4038f990739d7a5cec74787b8fa097a727a11d09e27d2bdfc5f92b4b",
+      "image": "a2138deadfb8115fd4b7f64378b92b190523eaa6bbb1b2d1f96b5aa335ff95db",
+      "downloadImage": "ded01f0bd58e6e55628d6fd7f69739520167cd930484fef5180e5b93da20af8b"
+    },
+    {
+      "id": "cell-games-redemptions-02-flashy-move",
+      "number": "CGR2",
+      "set": "Cell Games Redemptions",
+      "promoCategory": "Cell Games Redemptions",
+      "nativeSvgSha256": "8574fcf63a7d104f948312d41a478213e079f61c397e30a3969cbc596b0418a5",
+      "artworkSha256": "1ae7e555bbe00290621eedd1c0a72a8878aabbaed4b0bbf04cc91048379b1d92",
+      "image": "3bbab823cfed9a07b480880a136f26d336352fae46bd6fc5ccb3d25213cc2d3a",
+      "downloadImage": "c5b4791abffce28edc291af98d7a238067678fd71dbe061b1ac37472c17ed461"
+    },
+    {
+      "id": "cell-games-redemptions-03-big-man-on-campus",
+      "number": "CGR3",
+      "set": "Cell Games Redemptions",
+      "promoCategory": "Cell Games Redemptions",
+      "nativeSvgSha256": "f56c53ba2d33b158b8657c692d76b7cbc1b339d60529fb39331f1d78acfbf944",
+      "artworkSha256": "dd86baa1ed759906a7adc2406fc2dd874dbd0dd6b4176e71cd5e58f9857cf9bf",
+      "image": "c8a40b79705bfa0585ddd20c01503f6b937b9b4ecfcbe690513b4cf13a4b0c6a",
+      "downloadImage": "9870a7cbc99f23d15405c3e1760a5848a26e039c8d4604d9bca10e01e1062505"
+    },
+    {
+      "id": "cell-games-redemptions-04-gohans-heroic-uppercut",
+      "number": "CGR4",
+      "set": "Cell Games Redemptions",
+      "promoCategory": "Cell Games Redemptions",
+      "nativeSvgSha256": "953ceb73b60d4b39e3667df0c1a5d0f5877153846866202d5b94c99b0b8242dd",
+      "artworkSha256": "3a6477970974c912da84f5122bac8eb21927ffe59e943b8af32597e1cbff819f",
+      "image": "af0cc10832a5f342361815c7d247edc10038582d73f1279ea49f9e48d3a385df",
+      "downloadImage": "971229a492fb41986c19383ca835e3ddb3db813a739ad6ff8852d11dd90399fe"
+    },
+    {
+      "id": "cell-saga-wrapper-redemptions-01-interesting-information",
+      "number": "CR1",
+      "set": "Cell Saga Wrapper Redemptions",
+      "promoCategory": "Cell Saga Wrapper Redemptions",
+      "nativeSvgSha256": "5c545d3068286d73cab601c7283f7f3ea7bee30e9d46b441c4db51a5b0210de1",
+      "artworkSha256": "b83d2801e6aa241c6b86ec40bc5f036c4add1220f3fa5d083c5a1bfbb1765620",
+      "image": "a3300a119e8db2a0cdc3d92613c200f05b4a711652c04fa6e36ef1d289fa9797",
+      "downloadImage": "23ae1d5565cce1e34d5b2d4d259aba8962dc10426587465175afdede5be0700f"
+    },
+    {
+      "id": "cell-saga-wrapper-redemptions-02-remote-control",
+      "number": "CR2",
+      "set": "Cell Saga Wrapper Redemptions",
+      "promoCategory": "Cell Saga Wrapper Redemptions",
+      "nativeSvgSha256": "8f77df90627a93d7576b1fe367dcc4e7be817fe61458abacd9e8eb4fd31d7f40",
+      "artworkSha256": "6d0e24c6f91ddaac8261ead4c17e05bfd9328736c21c050c13b5a04853aea5ae",
+      "image": "d24df4523bdce34bcfba253502036099f541383ba2097ffaa4b8cfa8343430ce",
+      "downloadImage": "19dc45aa022d6b35fb41190be4810ddecff227ee715a127e7ae98a9c66f45a71"
+    },
+    {
+      "id": "cell-saga-wrapper-redemptions-03-cells-choke-hold",
+      "number": "CR3",
+      "set": "Cell Saga Wrapper Redemptions",
+      "promoCategory": "Cell Saga Wrapper Redemptions",
+      "nativeSvgSha256": "a902eb444ce0ac2b0dfb44b0d1c9de0e77d023ab703ea0cb526b1bc41ae916e0",
+      "artworkSha256": "e250a187a69716d515cb9ef22baad9ff52dc9073cd70d6c37d56178bc9844313",
+      "image": "ee61d27d23e595ccc1b0f7c61c80f2a5909e0fa6a38c9e579ce39ad881060a4b",
+      "downloadImage": "766c1299e63aeffe247f139f086a5ab7d6d2e38e318c596da9c916cc2106dd43"
+    },
+    {
+      "id": "cell-saga-wrapper-redemptions-04-peekaboo",
+      "number": "CR4",
+      "set": "Cell Saga Wrapper Redemptions",
+      "promoCategory": "Cell Saga Wrapper Redemptions",
+      "nativeSvgSha256": "1d3fdee25beffa0aafae8ac97a91b6503fadd9399d86edfe7bb433b3db60de5a",
+      "artworkSha256": "c2747b085a418619310ea1a77cd877c9e3d8ee90b0c851bc7409214d8c827d51",
+      "image": "463d3d7a12fff5c3fc4bd957df02146625f9a1fcf4ab4344b88734f037e0e24f",
+      "downloadImage": "420a42d829c0003156b570969cfb1d4ef4bebe21b4fcdd56c27bc86106dab1fb"
+    },
+    {
+      "id": "x-promos-01-friezas-anger-blast",
+      "number": "X1",
+      "set": "X Promos",
+      "promoCategory": "X Promos",
+      "nativeSvgSha256": "b7333019fb9b84fc72d8bb308a3b1f6599696b77bd2977fcf407a87646f7123b",
+      "artworkSha256": "5d032097810c6aeacd241f091a3accaca267152f882f6149e050fdbf91d3d3a7",
+      "image": "13daa3680cb765507dbae8e503b280b84595e10de44db315bd93931cc3b6b331",
+      "downloadImage": "10bb8b3dbfc2900b43d68215bdf2d29cba1daaf86489357e13daff82a0f64999"
+    },
+    {
+      "id": "x-promos-02-vegetas-energy-focus",
+      "number": "X2",
+      "set": "X Promos",
+      "promoCategory": "X Promos",
+      "nativeSvgSha256": "4ff5c5f0d1b18139d87485f4c8d32d2329400a7f4b3753d1d54ae7a9cbeaab5b",
+      "artworkSha256": "276f1274288ddaba7e21a967b7153dc8d545a7670968f865e1b0e9dfdc8e8a1d",
+      "image": "f34c4595daffba03f89ffdc371c7689ef328dd7966d6d825ef685d2340b9ea9d",
+      "downloadImage": "de46e64e6d6ba334abd0a11912a62290ca0328a9ec154abefec0b641e883fa40"
+    },
+    {
+      "id": "x-promos-03-motherly-rage",
+      "number": "X3",
+      "set": "X Promos",
+      "promoCategory": "X Promos",
+      "nativeSvgSha256": "c79093e7026a017011cbe3e6ea6e9b6b4c7e68cc1719b3a54d81c962226f3e6a",
+      "artworkSha256": "1eedff0ae9db3cb6009ca28de22e0ffd0830f1ab506a99f9de0c5b9b4908697a",
+      "image": "ec600f01cecbe48556355128c1cc682eed698258fdee6bc6e330087a02d15ba5",
+      "downloadImage": "047d9a8fca5a1781cb62f8cd1c851f6860f24f37845a6147b5cdb0cff8ea29fe"
+    },
+    {
+      "id": "x-promos-04-body-slam",
+      "number": "X4",
+      "set": "X Promos",
+      "promoCategory": "X Promos",
+      "nativeSvgSha256": "e7eb5e02d02085076cfa06b3e28ac4a2dc97e52c290144d1f6bbb6924d886d0d",
+      "artworkSha256": "fd9bb068b7cb52a946a5772057a0573221eb9cfb2f069693e221cf2d6eba7256",
+      "image": "730a7e3e5d50cb73a1a7f334e854c8523116223518de63cc988cf15ee5c92e95",
+      "downloadImage": "7ca5602b9202d4922c5ebddf8fa818833b12e86565d3510d93c466bb913afbe5"
+    },
+    {
+      "id": "x-promos-05-piccolos-power-ball",
+      "number": "X5",
+      "set": "X Promos",
+      "promoCategory": "X Promos",
+      "nativeSvgSha256": "ce8117525875f9c0657ab0faf576671000b74ce0b2ea0aeb6aae582afba86c41",
+      "artworkSha256": "c944e34a95803bb1e7cd25afde5a4587e0bac57f761e678f7638e775524d6127",
+      "image": "c04d39be0d0c0ae1f10b6fe10d0d0635b9440412402ce9fd801ee78e9b522a66",
+      "downloadImage": "eb7ca037ce5a8b0e8093daad004f3ee1ae89ff572c1ca17ba6c8a1cc790b374e"
+    },
+    {
+      "id": "trunks-saga-previews-01-the-talking-ends-here",
+      "number": "Pre1",
+      "set": "Frieza Saga",
+      "promoCategory": "Trunks Saga Previews",
+      "nativeSvgSha256": "db760c8e0b37d4d09e1efc8abe61530df607cf52225536af7fc7e1cff2d0a79c",
+      "artworkSha256": "a87666a237e3d17dfa57e2201d4a535a316afd84e4381cf57a33107cb8c3f99b",
+      "image": "3812e4e8df20786d8d98cffb51bcba34546afa9fed6ff210005c056eac5c7360",
+      "downloadImage": "9c067844ee174affc8355154707080dc8c32a6a18874fb44981d790bc63ab62b"
+    },
+    {
+      "id": "trunks-saga-previews-02-just-kidding",
+      "number": "Pre2",
+      "set": "Frieza Saga",
+      "promoCategory": "Trunks Saga Previews",
+      "nativeSvgSha256": "891d9632aedd81d2202b326282a429fd50144bcf60f90bdc3f10a3fd9eb2209f",
+      "artworkSha256": "6566687197f4cc57bff0147a48110186b37970e8d79cc0b721115b5bf33049f3",
+      "image": "f1c7ffa2dd2b4d7e4a8543c7fbcffe3fc3822ec29d9ab4aa20acad8a7ffcd13b",
+      "downloadImage": "6f7c4d1810f2f1ca9a2e3ff2d07372959a9352a2c43514ecd591c50fecd09a15"
+    },
+    {
+      "id": "trunks-saga-previews-03-no-really-drill",
+      "number": "Pre3",
+      "set": "Frieza Saga",
+      "promoCategory": "Trunks Saga Previews",
+      "nativeSvgSha256": "185a5149d66fca4511c9ad36465036789147b3ce847aaef2ea5ee382df2879b1",
+      "artworkSha256": "a48835d3fdfe6bd1469f1b8435ef5cc71d44ce8f1143025d2857017e7cfcd758",
+      "image": "fdc0fb773044c4f129a3b157a5cec1b61ead78c912040163e942b0fed4f6ef39",
+      "downloadImage": "d01906b6452896a8519134ade1d39c818210b71b744040c23564523dbfa4a9f9"
+    },
+    {
+      "id": "trunks-saga-previews-04-good-advice",
+      "number": "Pre4",
+      "set": "Frieza Saga",
+      "promoCategory": "Trunks Saga Previews",
+      "nativeSvgSha256": "d2cf6e5eb5595efbff64640e3acbdb07e2426807b862fc68dd7d385b793a62ce",
+      "artworkSha256": "99885df8c50c8f537ee6e463a2e36ac07681ba0942e942378e80f998e30e460b",
+      "image": "e8977baffa96ea3763f05dac923e7de516a2b8ce7f90290f7354a42d51a40eb4",
+      "downloadImage": "7308e148e47f8a340719f3e926520d2aa1d43dd519001d8892553c6c39735ab0"
+    },
+    {
+      "id": "trunks-saga-previews-05-the-luck-of-trunks",
+      "number": "Pre5",
+      "set": "Frieza Saga",
+      "promoCategory": "Trunks Saga Previews",
+      "nativeSvgSha256": "c9525c180047648a966e216a9df09c4a00cba6c66385054e13b9c7694202f7ed",
+      "artworkSha256": "95391f4f0a1b217aaed13fe02a29f3a6c75c9d26385aceb13d4111a2d3b84714",
+      "image": "e94f67780258d3bdf034de7ca302e8fe4da8ea46923acb9149c5b8f6f785f8b9",
+      "downloadImage": "5e08badce5f890374e90e4eeea330e17ab46c2c986cc5a29b8eda1610015e0ce"
+    },
+    {
+      "id": "trunks-saga-previews-06-trunks-makes-himself-clear",
+      "number": "Pre6",
+      "set": "Frieza Saga",
+      "promoCategory": "Trunks Saga Previews",
+      "nativeSvgSha256": "26ac90a30345b19c6125f5926c6a3769d35a35fdf2ee06debd9e1fbe8fd55ba4",
+      "artworkSha256": "cf898751f125c06d562db2195b95ff6bf5af06ce9bc5d878d1bb579cdcb70f8d",
+      "image": "8d471bdbffe31db2ce79f198f6cf2cf528859c8d7274f28d56fb3fcf4cf05bef",
+      "downloadImage": "bcaeb7634291df949dd8df5097ea90c23d9d6c8874fc785b3ff2fe68f8f55f97"
+    },
+    {
+      "id": "androids-saga-previews-01-android-20-absorbing-drill",
+      "number": "Pre1",
+      "set": "Trunks Saga",
+      "promoCategory": "Androids Saga Previews",
+      "nativeSvgSha256": "f5878ef816da95cb7df5b0b4637f9e895214dd538ce79b971f7b68f56b5a0eb7",
+      "artworkSha256": "62ca4f07107a54fa4158362dd6b33a160185f5af15d2363bd7e7a50bc68236f7",
+      "image": "3f4cc0305ff7c0fd1a2e42477eac7e7c4bb4c0f2d0d65b5c74d37661dc8d5cc7",
+      "downloadImage": "f172f15806aedc88321d9a03db8ee0c73ad507314e5533814b8e2ab09a887ad7"
+    },
+    {
+      "id": "androids-saga-previews-02-android-20-powers-up",
+      "number": "Pre2",
+      "set": "Trunks Saga",
+      "promoCategory": "Androids Saga Previews",
+      "nativeSvgSha256": "c1b48eda180ebf5ce23cef86764343c398e4f4389343cc01758ba9eda9cdf3bf",
+      "artworkSha256": "4c145b8423b2dc5ca957ad16901f13eb9f50cf00d3490479b6ae82683228c226",
+      "image": "b135531e11ef9b6c96949c5279cc69aa5576083fd96c9c4aec0239abd41c91bb",
+      "downloadImage": "bae754a7b1a9e28e09a8c932304ac44f1e09eaba05d71610a65f83b67400803b"
+    },
+    {
+      "id": "androids-saga-previews-03-android-effect",
+      "number": "Pre3",
+      "set": "Trunks Saga",
+      "promoCategory": "Androids Saga Previews",
+      "nativeSvgSha256": "e59a045cb50aebcb4698c30af074ca6df6ff317ad650522f42eafda8fc92860e",
+      "artworkSha256": "fd36b4defd13579974e9bb10e9d5c6e8a9fe94d96dcbcf0bbff9fe622ca52dce",
+      "image": "ced30d2d3b9fb540cab148432550222fdf93acd50c44283365f290b12845e9e6",
+      "downloadImage": "30330703b5754ae7881f6cee81db6520ff0df0bfae5d24bae935018a21d6af34"
+    },
+    {
+      "id": "androids-saga-previews-04-super-saiyan-effect",
+      "number": "Pre4",
+      "set": "Trunks Saga",
+      "promoCategory": "Androids Saga Previews",
+      "nativeSvgSha256": "586721ab06ab2c4fe9c6181f007747ef12bcc0013acea3278e18390ce47dfa38",
+      "artworkSha256": "80931b36219d1e510e919d1c822d5f103e66deedd92dbff6ed660b36a5cdf523",
+      "image": "33d96e567cf5a37ee4505aeb727ec3e085b1a755c56835e02b71d5b0f5d4800d",
+      "downloadImage": "9409d829502f799e3ce798967b20b263965e800a255b4097fe4a90584e1b6d4f"
+    },
+    {
+      "id": "androids-saga-previews-05-too-late",
+      "number": "Pre5",
+      "set": "Trunks Saga",
+      "promoCategory": "Androids Saga Previews",
+      "nativeSvgSha256": "6fa81a46f655b19ebe512e534d6f16bc76ca5e407ebea68aefc805ab549fa696",
+      "artworkSha256": "0c78b91d02008b6d5a4c140b0936f3f6b92ef24de167547c7ab70f942cc85183",
+      "image": "fc47ab1437eaaae136b75bff3de54f250e7f71493b8deac4ff9fd8d95cae988b",
+      "downloadImage": "69561eafbc93053db5047d71353a5cdc27f089b8b06bf924127b0d2f9c07b54b"
+    },
+    {
+      "id": "androids-saga-previews-06-trunks-finds-the-answer",
+      "number": "Pre6",
+      "set": "Trunks Saga",
+      "promoCategory": "Androids Saga Previews",
+      "nativeSvgSha256": "d4537ee2dbecad697893211cf6322cdf9ec1dcbd4f0d44ac631e734950faf951",
+      "artworkSha256": "8fdb9dbcb19d86f0195dd040549e5a16b2b06130fcc4c644748a3899be4b9d66",
+      "image": "ef681249f2253e40848f47ce13eef345ac104e75647567e7f45d2663169b913e",
+      "downloadImage": "b338a096a36368ba3c2b9d50e6fd9384fc303629ccbed325819535b133cab913"
+    },
+    {
+      "id": "cell-saga-previews-01-cell-smiles",
+      "number": "C1",
+      "set": "Android Saga",
+      "promoCategory": "Cell Saga Previews",
+      "nativeSvgSha256": "36c772fd3820ef6684325d0e84634ced8a0022e4346655d0e0f6a210dd6a50cc",
+      "artworkSha256": "9a8a92f8636948dbf9d259b2b4f1bb2f6917617ce43fb4b510a1f66cbc99a21e",
+      "image": "7fa069239e1b6d2874c8adc1674b80a878f7dbf580d9e16972620708705b49a1",
+      "downloadImage": "a2d87288ad140535e728e0a1404888339fb7bf5631635e56cdf3ceb26a36f0e6"
+    },
+    {
+      "id": "cell-saga-previews-02-cells-dark-attack",
+      "number": "C2",
+      "set": "Android Saga",
+      "promoCategory": "Cell Saga Previews",
+      "nativeSvgSha256": "a40183dd24451c548a903da29f51a6ec91451b7bae41d9178f297b13b38c003d",
+      "artworkSha256": "5cb21162e75ad40078d5f8f4f6a198789196a5041783d82b864cdf4600cc1606",
+      "image": "e8b1a59dfbaac5a4a7e271215eb52d3eb6526a88383ceac3e906726f713094c2",
+      "downloadImage": "f17ccc83b9a96400b22402683691d4928047b3c59d233b3d1f99bca3eebe9aaf"
+    },
+    {
+      "id": "cell-saga-previews-03-cells-energy-blast",
+      "number": "C3",
+      "set": "Android Saga",
+      "promoCategory": "Cell Saga Previews",
+      "nativeSvgSha256": "134aa8f97c4b0d4ae4ffb66ba72405e1384a6462c0b6145d861ec5ecab742e30",
+      "artworkSha256": "09bd391b2620e46423ac5e89ef0d3a49e9ffdf90ff427e28d1e499c9160fb047",
+      "image": "fbbc2b7b84b694860ccf4e9b79bd534ccefd29e1c0ef2dcd71309e2ef9c8a3ce",
+      "downloadImage": "8f6478a2c7bd6f0d9e1e729ac79290c1abddb9a11905d0770895577352e6cb9f"
+    },
+    {
+      "id": "cell-saga-previews-04-cells-defense",
+      "number": "C4",
+      "set": "Android Saga",
+      "promoCategory": "Cell Saga Previews",
+      "nativeSvgSha256": "4a5ec33684042a1a6440e1d46e51138044e503a841daeb65f9da2318b06a0c41",
+      "artworkSha256": "a465478b167f1dafbfdbe504098e841b250144aea3828642ac3a378b091260c9",
+      "image": "c81d72b2cf7171be442edb8422aa5d5b5a4b0c6d9e07f2f55413dc0a5829c6d5",
+      "downloadImage": "7184321df0e9f307acf99c71199f203779fea526b5ea033cedfa755fa472a8fe"
+    },
+    {
+      "id": "cell-saga-previews-05-awful-abrasions",
+      "number": "C5",
+      "set": "Android Saga",
+      "promoCategory": "Cell Saga Previews",
+      "nativeSvgSha256": "2305a33ea002903377f00ed14bffcd3c2a1f301ca130dbf5ed9bb8a8f3335420",
+      "artworkSha256": "c5d7c586596dc6dc1c5d28934ec76dcd354714ae1f5db65d2745c0082bd73a38",
+      "image": "47bb874a57449c107ee5f6e1097db6b10bba59131977f07eee8dde699b3149f0",
+      "downloadImage": "4a4b024ef970b4f4b1613f8a3dd74ee74e921a04964e8bd455954f7cbbdcb7a3"
+    },
+    {
+      "id": "cell-saga-previews-06-cells-threatening-position",
+      "number": "C6",
+      "set": "Android Saga",
+      "promoCategory": "Cell Saga Previews",
+      "nativeSvgSha256": "8ba9bd5800271073fdd9eba4297925cf4e4ffb782cbdd383def90f908efcf224",
+      "artworkSha256": "b6f793bdac78a5c039022505ebea367b022acb7945343ae01c9dd07801459f46",
+      "image": "13dde331b7ff33a63e08f131f2f634c6454a88dfd2452f8f922c1e0729569c1f",
+      "downloadImage": "a1310d8c36268ffd86831830656f8bc06537c7f58b47c4fa2d97f1f26bb508c6"
+    },
+    {
+      "id": "fusion-saga-previews-01-red-pulverize",
+      "number": "Pre1",
+      "set": "Majin Buu Saga",
+      "promoCategory": "Fusion Saga Previews",
+      "nativeSvgSha256": "518212dd4d0e70d4a16a231838a9eab1a70a2725bd44e7cf2600098eab26245b",
+      "artworkSha256": "ff71b382246b588812a0cef0be9a1bd52e38cdf92d7089216f708afe26aa87fc",
+      "image": "d959b2e0431964b58bcb898e43dccaf3d9136c993a91b929920af6ca1a32e57d",
+      "downloadImage": "da16388b051351c4870f7cfb41d6f29601df80f520e8e5a270cd8f7c7370ffe9"
+    },
+    {
+      "id": "fusion-saga-previews-02-surrounded",
+      "number": "Pre2",
+      "set": "Majin Buu Saga",
+      "promoCategory": "Fusion Saga Previews",
+      "nativeSvgSha256": "3f154bea6f49b66f819bae6230a5295ab43df9c8d86e3f660322519cec604939",
+      "artworkSha256": "a7d1eee8244df68a00ad9c9b3d04b1764d7a4bb082d93e4bdddbfb001d77ad8b",
+      "image": "7873cb76c2a51c6cd9f1cde452f53cbf59eb13e1a2dab8662d75dd9dcb42f4bd",
+      "downloadImage": "b0025b99a40fa3039b7ebf1fa0ea455cca6004fc5788b137ee7c5f36ddde3d5e"
+    },
+    {
+      "id": "fusion-saga-previews-03-orange-5-finger-focus",
+      "number": "Pre3",
+      "set": "Majin Buu Saga",
+      "promoCategory": "Fusion Saga Previews",
+      "nativeSvgSha256": "6fd4739344167544d267af685dfbc7d9509405fbbb9993da0b3d2c28ed2fa09b",
+      "artworkSha256": "0926716009c35f9902ed389bdf5b47bab86b5a0a31d9997de39caf710a8f44a7",
+      "image": "915e1ac0c02e621b9de252708b117ae41122576ee809107d78eb2b7742229884",
+      "downloadImage": "d61aa5f8031a6d40e85bfa980eaa532a3edb4937457dd962eee7af91f37be9f7"
+    },
+    {
+      "id": "fusion-saga-previews-04-watching-from-afar",
+      "number": "Pre4",
+      "set": "Majin Buu Saga",
+      "promoCategory": "Fusion Saga Previews",
+      "nativeSvgSha256": "77139c6b4492878eafc1ab2871bdf0bd1a5865ece259d76fd3979613019eb320",
+      "artworkSha256": "d08487cf612adbbd57c209e5ec197b714a6ff7f36d6794e7142471073ce67636",
+      "image": "0f0afb3ae3c6ec3c35dc535a8e9d6570da7124f092c434f2cd6c4fdfdfe77dd7",
+      "downloadImage": "2a1f55af14c4d6836ecb4a9b6229277ba70ce6d2d7793037e364d2fa5e23d8aa"
+    },
+    {
+      "id": "fusion-saga-previews-05-vegetas-pride-drill",
+      "number": "Pre5",
+      "set": "Majin Buu Saga",
+      "promoCategory": "Fusion Saga Previews",
+      "nativeSvgSha256": "89c3d3714ff52c97fb2bff328db0d411080aa06fe2d86ea5f7bd3986efdecb22",
+      "artworkSha256": "151a59300924ad255f778776c59bb320206a1e162a654eab556006598fda0522",
+      "image": "7b110004e623c416db4e7c26217a793ed6c8f26f099ed924ba9dcc0f5b0606bc",
+      "downloadImage": "d69206cdc8d1fd69f784ed1aa69c605c973e1e39e1b02c034e571def04e9a641"
+    },
+    {
+      "id": "fusion-saga-previews-06-gohan-mystic",
+      "number": "Pre6",
+      "set": "Majin Buu Saga",
+      "promoCategory": "Fusion Saga Previews",
+      "nativeSvgSha256": "d917dbe9b1f69fdb923e84ebe5dbfb77e7377dba8dc5e1c7b8d021ea3df8c5bc",
+      "artworkSha256": "4a3e64ed7570994f6ec3e337178d4d765a90f32e147fed41a3d82a697f094694",
+      "image": "6e72aa6e53d480923df3da4ca08c44060323223a1264903844250c53334f5845",
+      "downloadImage": "f79001a6ad685a4e2856561ee76bacff73923638c8510dabaf1efa5dba4a3162"
+    },
+    {
+      "id": "kid-buu-saga-previews-01-gokus-flight",
+      "number": "Pre1",
+      "set": "Fusion Saga",
+      "promoCategory": "Kid Buu Saga Previews",
+      "nativeSvgSha256": "536cf8dd4aef0de82b3808f9f6d2a42419394cef6fa7c3b3aaa99ec42490d696",
+      "artworkSha256": "7cf52ee6e07ec15c65260c39759aaa0b364e4ef3ec74e2a4c885d3f6e8aad1ad",
+      "image": "e0a7532730340038ced1d002e2f23c4a1367395d329ea7d9720394aa6fcbb3aa",
+      "downloadImage": "16d7fa005d2080228113378cdc0d0b4f54ed2132771dc2e2303d56b1fdbfd56d"
+    },
+    {
+      "id": "kid-buu-saga-previews-02-majin-buus-choke-hold",
+      "number": "Pre2",
+      "set": "Fusion Saga",
+      "promoCategory": "Kid Buu Saga Previews",
+      "nativeSvgSha256": "09c01956da6aad27eba2b8590c4005c5124d2f2149eb790ef9bd27b4fb443c79",
+      "artworkSha256": "a3c4fa9740aa59a41a17be596c05e72cf1754976cef63ea3ea60f47c94a11d2d",
+      "image": "4f72f7f74e5b8b10ebedb3fcfd6de6fc8fdb7241604b1513d30d770e134b10a6",
+      "downloadImage": "f881321e6964bac8d8b7aa58bb25497807920ced5404238805048abb4f5b9a62"
+    },
+    {
+      "id": "kid-buu-saga-previews-03-majin-bibidi-the-mastermind",
+      "number": "Pre3",
+      "set": "Fusion Saga",
+      "promoCategory": "Kid Buu Saga Previews",
+      "nativeSvgSha256": "22e9188c2ec9c3cab1a4c70276788f31a75abf6631d026889d26d11787890847",
+      "artworkSha256": "2ae6d93bfb7c5a720d1d1a65c7b6bad9c37734a81ea377d3df735cb291177f73",
+      "image": "39f3177006afbfae2c0c2d97266a5fc90c79c554f7e3f5cc40c24d32aca65cf9",
+      "downloadImage": "0a7f3647a2e4c1172d260c94dd0591d12dc8585dd106f62dd04ad1419c1a59e8"
+    },
+    {
+      "id": "kid-buu-saga-previews-04-peaceful-times",
+      "number": "Pre4",
+      "set": "Fusion Saga",
+      "promoCategory": "Kid Buu Saga Previews",
+      "nativeSvgSha256": "86ae2f8b50c7212684b7caacd55e9df989508f558e7b59dfd024aca9b595fc12",
+      "artworkSha256": "c22b95124be26ddb9bddae75019bc7ac187a0fa22c0b7c0a983b279b0a051e98",
+      "image": "8f95ce5494c73b77f1e52a77e35299479a914f0c4357ba3d61ba226bcf0c5b97",
+      "downloadImage": "2f4f710f1adf87e4257ca665dc2f9b69fc5f43bfd243d22b214cb7b7fc1abc5e"
+    },
+    {
+      "id": "kid-buu-saga-previews-05-the-power-of-porunga",
+      "number": "Pre5",
+      "set": "Fusion Saga",
+      "promoCategory": "Kid Buu Saga Previews",
+      "nativeSvgSha256": "6b9ec42d9c55814a5181ccbbce7268b1a06ac17e8a52e2d28214d8d835a99a97",
+      "artworkSha256": "1c2e941be32b9272a0d6517d99939526c0930f2c21c7ddab51a54227703812fa",
+      "image": "27807af468f28d1a6f09e155f9a0a9263bed22f8e15ead0969b2217aca6522dc",
+      "downloadImage": "008385453beed04816a3647188fda35518606d249f236ac4ef6d1de01e99e978"
+    },
+    {
+      "id": "kid-buu-saga-previews-06-devastation-drill",
+      "number": "Pre6",
+      "set": "Fusion Saga",
+      "promoCategory": "Kid Buu Saga Previews",
+      "nativeSvgSha256": "53e721ed0c1f2bd6807643ba5bd9efbac1af55659c61e9b40186df18e03938e8",
+      "artworkSha256": "a836997c708ff4bfff97a6509aa4814d3094871dab1ec3f897c159410263802a",
+      "image": "4e32e5d46964c484f961a13d179aef603c578119506bbb3c93d38f6b131abe66",
+      "downloadImage": "1112ea2224d75ea1c0cc348e404a780d2c8166cb9611bb789c50ed528562cb5b"
+    }
+  ]
+}
