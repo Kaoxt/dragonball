@@ -3,8 +3,9 @@ import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck } from './practice-deck.js?v=20261127-catalog';
 import { cardPlayPlan } from './card-play.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261128-center-reveal';
-import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261127-play-routing';
+import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261205-deck-shuffle';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
+import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-deck-shuffle';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 const $ = id => document.getElementById(id);
 const battleLog = setupBattleLog();
@@ -22,7 +23,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
-  resetPlayMotion();
+  resetPlayMotion(); resetDeckShuffle();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
   connected = false;
@@ -233,6 +234,7 @@ function render() {
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   $('log').innerHTML=game.log.map(x=>`<li><time>${new Date(x.at).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</time>${esc(x.text)}</li>`).join('');$('log').scrollTop=$('log').scrollHeight;renderInspector();renderPile();
   animatePlayMotion(motion);
+  animateDeckShuffle(game);
 }
 function getSelected() {
   if (!selected) return null;
