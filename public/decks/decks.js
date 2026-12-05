@@ -3,7 +3,7 @@ import {cardTypeLabel} from '../cards/card-types.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
 import {setupDeckImages} from './deck-image.js';
 import {catalog} from '../cards/catalog.js';
-import {coverChoices, deckCover, sortedDecks} from './gallery.js';
+import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
 import {parseDeck} from '../game.js';
 import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removalTarget, deckSize, deckLimit} from './store.js';
 const catalogById = new Map(catalog.map(card => [card.id, card]));
@@ -58,7 +58,12 @@ function coverArt(container, d){
  const card=deckCover(d,catalogById);
  container.dataset.kind=card?.type==='Mastery'?'mastery':'personality';
  container.replaceChildren();
- if(card){const img=node('img');img.src=card.image;img.alt='';img.loading='lazy';img.decoding='async';container.append(img);}
+ if(card){
+  const styleImage=masteryCoverImage(card);
+  const img=node('img');
+  if(styleImage)img.className='mastery-style-cover';
+  img.src=styleImage||card.image;img.alt='';img.loading='lazy';img.decoding='async';container.append(img);
+ }
  else container.append(node('span','Choose an image','cover-placeholder'));
 }
 function library(){
