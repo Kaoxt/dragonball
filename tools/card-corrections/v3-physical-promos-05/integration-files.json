@@ -1,0 +1,51 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "bc8521d5cbcf597bfcfaae1eda4038359292a0516936a74a2752cb0fe346d758",
+    "after_sha256": "e8b2342bf3bccf88262c568279213db221107676493b5843c392dba82e58e47b",
+    "before_file": "tools/card-corrections/v3-physical-promos-05/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "06c1a5545fb80594e5b7056fafa7cf318df53b36740e9631c6c2a86fac32d1ac",
+    "after_sha256": "0aaf19572109c4b6234ad398dacc44b4a0a4a83a04c8105cc557520b64d8a1c3",
+    "before_file": "tools/card-corrections/v3-physical-promos-05/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "58c32ce1cd97bb06e2eac49a582e6cfeb5c65fa8215e27d84931c24e794a06f8",
+    "after_sha256": "edb483d74279a7f7a638a08688f0c6b2f89f591fdafffbc75756c1cf81da80e8",
+    "before_file": "tools/card-corrections/v3-physical-promos-05/before/public/personality-power.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "c9d757cc8052f4618ff47ee984c47b59de37e16199e70940b02cd31329868750",
+    "after_sha256": "adbeb5aae3072776a51202685392c659b9bd3ba27476a28567d9329f14d48ff6",
+    "before_file": "tools/card-corrections/v3-physical-promos-05/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "c4dbf1e462e8a1f68d9e6b3741c7fe499f4e028a0addd51c93bd0d25b6e784da",
+    "after_sha256": "cd334f60acc53362f16d3d9c719890e0ff86d20b451593d9ceb816b5fe079b62",
+    "before_file": "tools/card-corrections/v3-physical-promos-05/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-physical-promos-04.js",
+    "before_sha256": "76645923d88c0e57cf2b98ad7856f15b3ee619fbee459c461a4d0c0405383734",
+    "after_sha256": "b6f9e3f75f504007969bbc0b7437b54d62a7a94f93c91b46a9f62a5a9c06c695",
+    "before_file": "tools/card-corrections/v3-physical-promos-05/before/tests/helpers/pre-physical-promos-04.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-physical-promos-04.test.js",
+    "before_sha256": "f9b0a223010f25fcf4309a37b040b7769c09cf77e6ff9abb0b4210a5479c1611",
+    "after_sha256": "561cc8ddca3d08f3599c45bfac5dc2a12199d9566d676c00720488e359e4df97",
+    "before_file": "tools/card-corrections/v3-physical-promos-05/before/tests/card-physical-promos-04.test.js.gz",
+    "before_encoding": "gzip"
+  }
+]

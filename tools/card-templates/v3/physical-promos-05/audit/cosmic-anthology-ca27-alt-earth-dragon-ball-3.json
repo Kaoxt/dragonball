@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      183.855,
+      44.5,
+      691.291,
+      69.0
+    ],
+    "card-category": [
+      318.814,
+      891.391,
+      421.372,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.639,
+      1378.0,
+      56.2219,
+      62.9514
+    ],
+    "footer-rarity": [
+      772.936,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      832.736,
+      1392.65,
+      88.828,
+      33.708
+    ],
+    "rules-line-1": [
+      143.65,
+      1013.53,
+      771.701,
+      45.913
+    ],
+    "rules-line-2": [
+      151.784,
+      1072.53,
+      755.433,
+      45.521
+    ],
+    "rules-line-3": [
+      117.68,
+      1131.53,
+      823.641,
+      45.913
+    ],
+    "rules-line-4": [
+      172.119,
+      1190.53,
+      714.763,
+      36.162
+    ],
+    "rules-line-5": [
+      126.745,
+      1249.53,
+      805.511,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Draw 2 cards. While you control this Dragon",
+      "baseline": 1049.3,
+      "width": 775.523,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball, Styled cards in your Life Deck without",
+      "baseline": 1108.3,
+      "width": 758.52,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance gain ENDURANCE 1. Your opponent's",
+      "baseline": 1167.3,
+      "width": 826.63,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks must deal at least 7 life cards of",
+      "baseline": 1226.3,
+      "width": 716.919,
+      "icon_inline": false
+    },
+    {
+      "text": "damage to capture a Dragon Ball instead of 5.",
+      "baseline": 1285.3,
+      "width": 808.5979999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA27",
+  "id": "cosmic-anthology-ca27-alt-earth-dragon-ball-3",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca27-alt-earth-dragon-ball-3.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "78a3d6d7a7ddc3f1f9073e542c0fd8b279bb73ca460a9cfa90166ef7054de2a0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca27-alt-earth-dragon-ball-3.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "3b78e0ce7324c9a31851cef2bf015d0942eb4d37181b873e3800d8bb0aa3fcfb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f88fde5cc36563c76e39c8fcf0f2db5577de9ba27e19800f40c127fdd67ffb15",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "cosmic-anthology-ca27-alt-earth-dragon-ball-3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png"
+  ],
+  "approved_emblem": "cosmic-red-staff"
+}

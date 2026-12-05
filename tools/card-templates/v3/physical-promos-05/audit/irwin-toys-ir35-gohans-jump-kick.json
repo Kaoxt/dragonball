@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      244.638,
+      44.5,
+      569.723,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      777.494,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.294,
+      1392.65,
+      79.712,
+      33.708
+    ],
+    "rules-line-1": [
+      211.176,
+      1013.53,
+      691.194,
+      45.913
+    ],
+    "rules-line-2": [
+      167.405,
+      1072.53,
+      724.191,
+      45.521
+    ],
+    "rules-line-3": [
+      183.829,
+      1131.53,
+      691.341,
+      36.162
+    ],
+    "rules-line-4": [
+      238.954,
+      1190.53,
+      581.091,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT -3 stages.",
+      "baseline": 1049.3,
+      "width": 747.3081555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: If Gohan performed this attack, your",
+      "baseline": 1108.3,
+      "width": 726.719,
+      "icon_inline": false
+    },
+    {
+      "text": "next attack this Combat is focused and",
+      "baseline": 1167.3,
+      "width": 695.065,
+      "icon_inline": false
+    },
+    {
+      "text": "its damage cannot be prevented.",
+      "baseline": 1226.3,
+      "width": 584.129,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR35",
+  "id": "irwin-toys-ir35-gohans-jump-kick",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir35-gohans-jump-kick.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "a20d6a831b0a4274eb9bd1dc5d8cf65c8d46b550a937758cb59dafe5ced9f447",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir35-gohans-jump-kick.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4d4c05e78762ac1011684c19232146d75ec27831748d3006f4e8f24a22081534",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6b5f1b31365f20248a9963aba34546349209d2e771873c5cebdc030a83b26be6",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir35-gohans-jump-kick.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

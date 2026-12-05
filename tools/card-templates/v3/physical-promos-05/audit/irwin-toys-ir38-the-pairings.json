@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      344.181,
+      44.5,
+      370.638,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      777.388,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.188,
+      1392.65,
+      79.924,
+      33.708
+    ],
+    "rules-line-1": [
+      133.555,
+      1013.53,
+      791.889,
+      40.572
+    ],
+    "rules-line-2": [
+      91.881,
+      1073.61,
+      875.238,
+      43.806
+    ],
+    "rules-line-3": [
+      158.791,
+      1131.53,
+      741.419,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: For the rest of Combat, Allies cannot",
+      "baseline": 1049.3,
+      "width": 794.9270000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "take control of Combat and all attacks performed",
+      "baseline": 1108.3,
+      "width": 877.737,
+      "icon_inline": false
+    },
+    {
+      "text": "by an MP deal +2 stages. Banish after use.",
+      "baseline": 1167.3,
+      "width": 744.8489999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR38",
+  "id": "irwin-toys-ir38-the-pairings",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir38-the-pairings.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8626d807b2242c7da46d7915f03284a9f340e86357a10d054867feae7792bf6d",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir38-the-pairings.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "39a80b77cd1935ced09163419cf76bfb574cd143fc3a27f4a732eb68893c2b75",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e35938c961d5e9cb06e7661b5bd1d6620e7e8300d69a82aeccd0d168a1eb7ea2",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir38-the-pairings.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

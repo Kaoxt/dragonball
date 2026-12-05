@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      240.595,
+      44.5,
+      577.81,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      776.434,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.234,
+      1392.65,
+      81.832,
+      33.708
+    ],
+    "rules-line-1": [
+      194.866,
+      1013.53,
+      669.268,
+      45.913
+    ],
+    "rules-line-2": [
+      224.759,
+      1072.53,
+      609.482,
+      45.521
+    ],
+    "rules-line-3": [
+      234.299,
+      1131.53,
+      590.401,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Vegeta only. POWER: Use immediately",
+      "baseline": 1049.3,
+      "width": 671.0060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "when a Trunks Ally is discarded or",
+      "baseline": 1108.3,
+      "width": 610.638,
+      "icon_inline": false
+    },
+    {
+      "text": "banished from play. Gain 2 anger.",
+      "baseline": 1167.3,
+      "width": 593.8310000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR34",
+  "id": "irwin-toys-ir34-emotional-baggage",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir34-emotional-baggage.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "f8f13c1a0900ab9e02d69b6d7384b4c1c6b7ef4ced2895cef8f94ee13e104fc2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir34-emotional-baggage.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "89e230c3f036b24c381e06fb4a1fb424b7fd825a80761bad5199d017577971ae",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e2e6592bb12c440c362e621a6fff5212e0b4fd9b05f484ab1ed1b50dd4e5ddb9",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir34-emotional-baggage.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      406.083,
+      44.5,
+      246.834,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      179.723,
+      1377.39,
+      64.0538,
+      64.2199
+    ],
+    "footer-rarity": [
+      777.388,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.188,
+      1392.65,
+      79.924,
+      33.708
+    ],
+    "rules-line-1": [
+      182.139,
+      1013.53,
+      694.722,
+      45.521
+    ],
+    "rules-line-2": [
+      177.435,
+      1072.53,
+      704.13,
+      45.913
+    ],
+    "rules-line-3": [
+      167.317,
+      1131.53,
+      724.367,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Use only if your opponent dealt",
+      "baseline": 1049.3,
+      "width": 697.7600000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you 6 or more life cards of damage with",
+      "baseline": 1108.3,
+      "width": 706.433,
+      "icon_inline": false
+    },
+    {
+      "text": "a single attack this Combat. End Combat.",
+      "baseline": 1167.3,
+      "width": 727.062,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "IR36",
+  "id": "irwin-toys-ir36-ring-out",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/irwin-toys-ir36-ring-out.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "6b2f78f54c78d804e262dd4a609bb4bd9cb2d59dc95c932f167bab93b480f46a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/irwin-toys-ir36-ring-out.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "88fc0a59d67ba7b9e6878cb1ade11d8e1ae4af6fd9ef4286ec190197e1360304",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "43f158387553484f42cb0da5e65b3d5bc392cb65873ced201e1a3853cbed866c",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "irwin-toys-ir36-ring-out.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png"
+  ],
+  "approved_emblem": "irwin-toys"
+}

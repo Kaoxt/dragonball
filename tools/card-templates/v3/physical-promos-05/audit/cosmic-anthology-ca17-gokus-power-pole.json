@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      251.392,
+      50.2213,
+      556.216,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.639,
+      1378.0,
+      56.2219,
+      62.9514
+    ],
+    "footer-rarity": [
+      776.249,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.049,
+      1392.65,
+      82.203,
+      33.708
+    ],
+    "rules-line-1": [
+      149.838,
+      1013.53,
+      759.324,
+      45.521
+    ],
+    "rules-line-2": [
+      130.518,
+      1072.53,
+      797.965,
+      45.521
+    ],
+    "rules-line-3": [
+      165.234,
+      1131.53,
+      728.532,
+      45.913
+    ],
+    "rules-line-4": [
+      128.214,
+      1190.53,
+      802.571,
+      45.521
+    ],
+    "rules-line-5": [
+      141.812,
+      1249.53,
+      775.376,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Goku only. POWER: Attach this card to your",
+      "baseline": 1049.3,
+      "width": 761.3620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Goku in play. While attached, all your attacks",
+      "baseline": 1108.3,
+      "width": 800.4639999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +2 stages and gain \"HIT: Discard 1 of",
+      "baseline": 1167.3,
+      "width": 731.0799999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's Allies in play.\" You may have",
+      "baseline": 1226.3,
+      "width": 804.5310000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "only 1 Goku's Power Pole attached at a time.",
+      "baseline": 1285.3,
+      "width": 778.463,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA17",
+  "id": "cosmic-anthology-ca17-gokus-power-pole",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca17-gokus-power-pole.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3f0617b2826c694c1e4ce56324f74f897080a79abd7a5b708d88b4cc84cc6f84",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca17-gokus-power-pole.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a279cf4152b4a6ebcf3436dd9d9dc121c73157a58885a4556c7770dc207cc4fc",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6ddb01e01a7212f5fd615bfab6a95dac0d501b8cc7d8c4d8478e53d65003c992",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca17-gokus-power-pole.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-red-staff"
+}

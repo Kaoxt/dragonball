@@ -1,0 +1,53 @@
+Expanded CRD · supplied project copy
+SHA-256 d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488
+
+0615  Modified Damage
+0616  If an effect inside a card power modifies the damage from an attack, it is always added on top
+0617  of the Base Damage of the attack, even if the attack doesn’t deal the kind of damage that is
+0618  being modified.
+0619  
+
+0639  
+0640  
+0641  There are 2 kinds of attacks: physical attacks and energy attacks. Physical attacks use
+0642  the Physical Attack Table and deal power stages of damage equal to the number found by
+0643  comparing power ratings on the Physical Attack Table. Energy attacks cost 2 power stages
+0644  to perform and deal 4 life cards of damage and this damage is dealt by flipping cards from the
+0645  top of your Life Deck into your discard pile.
+0646  
+0647  
+0648  Energy attacks that don’t have their cost listed always cost 2 power stages.
+0649  
+0650  
+0651  Cards that state damage: Some Physical and energy attacks state what damage is. When
+0652  that happens, the damage from the attack is what is stated on the card itself.
+
+1330  
+1331  Saiyan Heritage Personalities
+1332  The following personalities have Saiyan Heritage and can be used as a Main Personality in a
+1333  Saiyan Tokui-Waza deck as well as use cards that say “Saiyan Heritage only".
+1334  
+1335  
+1336   Goku
+1337   Gohan
+1338   Vegeta
+1339   Nappa
+1340   Raditz
+1341   Trunks (Future)
+1342   Future Gohan
+1343   Goten
+1344   Kid Trunks
+1345   Majin Vegeta
+1346   Broly
+1347   Paragus
+1348   Cell
+1349   Trunks (GT)
+1350   Turles
+1351   Bardock
+
+1450  Dr. Willow
+1451  Dr. Willow cannot win by the Most Powerful Personality Victory.
+
+1544  Turles
+1545  The insert in Fusion Saga packs is wrong; Turles can win by the Most Powerful Personality
+1546  Victory.

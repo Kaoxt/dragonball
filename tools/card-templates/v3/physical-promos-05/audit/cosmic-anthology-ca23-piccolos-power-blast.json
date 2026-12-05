@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      203.514,
+      50.2213,
+      651.973,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      772.3,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      832.1,
+      1392.65,
+      90.1,
+      33.708
+    ],
+    "rules-line-1": [
+      97.173,
+      1013.53,
+      864.654,
+      45.521
+    ],
+    "rules-line-2": [
+      278.159,
+      1072.53,
+      557.277,
+      45.913
+    ],
+    "rules-line-3": [
+      190.004,
+      1131.53,
+      678.993,
+      36.162
+    ],
+    "rules-line-4": [
+      242.286,
+      1190.53,
+      574.427,
+      45.913
+    ],
+    "rules-line-5": [
+      121.33,
+      1249.53,
+      816.34,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "If Piccolo is your MP, this card has ENDURANCE 3.",
+      "baseline": 1049.3,
+      "width": 868.3779999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1108.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. Banish life cards",
+      "baseline": 1167.3,
+      "width": 681.982,
+      "icon_inline": false
+    },
+    {
+      "text": "lost as damage from this attack.",
+      "baseline": 1226.3,
+      "width": 577.6610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle this card into your Life Deck after use.",
+      "baseline": 1285.3,
+      "width": 819.231,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA23",
+  "id": "cosmic-anthology-ca23-piccolos-power-blast",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca23-piccolos-power-blast.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "2e7ee44369f3ee23babb2bd10c5d274e6fb0f2e88d8af09e95b299b34c30e760",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca23-piccolos-power-blast.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e87460d8cc0af16a096cb479f15ae74f44c7f5365a82e1f432a74f6b4a6d0039",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "515fb2586a44a0c8949cc5c5cba8121e031bcfaf4db736e34c16456d140777da",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca23-piccolos-power-blast.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-silver-oval"
+}

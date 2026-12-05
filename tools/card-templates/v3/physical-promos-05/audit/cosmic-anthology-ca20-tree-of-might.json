@@ -1,0 +1,94 @@
+{
+  "bounds": {
+    "card-title": [
+      544.394,
+      44.5,
+      394.212,
+      69.0
+    ],
+    "card-category": [
+      499.578,
+      668.057,
+      483.844,
+      34.2188
+    ],
+    "saga-emblem": [
+      270.731,
+      953.996,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      1110.78,
+      961.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      1170.59,
+      968.646,
+      91.531,
+      33.708
+    ],
+    "rules-line-1": [
+      220.829,
+      780.213,
+      1107.59,
+      45.913
+    ],
+    "rules-line-2": [
+      153.941,
+      839.213,
+      1175.12,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "All attacks deal +2 stages. When entering Combat, each player",
+      "baseline": 815.983333333333,
+      "width": 1174.21875,
+      "icon_inline": true
+    },
+    {
+      "text": "may search their Life Deck for a Freestyle Drill and put it into play.",
+      "baseline": 874.983333333333,
+      "width": 1178.499,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA20",
+  "id": "cosmic-anthology-ca20-tree-of-might",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca20-tree-of-might.webp",
+      "size": [
+        1484,
+        1060
+      ],
+      "sha256": "bc1a5ae530bee4e3fe74fc5d32056e37d49d7a6b45fe6d8f281dbbedaa569334",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca20-tree-of-might.webp",
+      "size": [
+        2968,
+        2120
+      ],
+      "sha256": "7d11847119826a90fbb2972e32b3d691ab62d8e74f933b4a109d37672cdc8f70",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c88314d5163299b42d9a0f99f99c73aa6a696b1b7483622550bcf432a3066f0f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "fd36c19e370a8d8f4f.png",
+    "cosmic-anthology-ca20-tree-of-might.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "6f3e9685b8f722a801.png"
+  ],
+  "approved_emblem": "cosmic-turles"
+}

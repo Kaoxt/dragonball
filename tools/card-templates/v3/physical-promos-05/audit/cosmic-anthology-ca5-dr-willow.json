@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      374.164,
+      50.2213,
+      310.672,
+      57.5574
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      782.715,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.515,
+      1392.65,
+      69.271,
+      33.708
+    ],
+    "rules-line-1": [
+      155.042,
+      1013.53,
+      748.916,
+      45.521
+    ],
+    "rules-line-2": [
+      89.9945,
+      1072.53,
+      879.011,
+      45.521
+    ],
+    "rules-line-3": [
+      145.364,
+      1131.53,
+      768.271,
+      45.521
+    ],
+    "rules-line-4": [
+      112.892,
+      1190.53,
+      833.216,
+      45.521
+    ],
+    "rules-line-5": [
+      128.754,
+      1249.53,
+      801.493,
+      40.572
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Discard 3 cards from your hand to",
+      "baseline": 1049.3,
+      "width": 752.4929999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "search your opponent's Life Deck for any 5 cards.",
+      "baseline": 1108.3,
+      "width": 881.755,
+      "icon_inline": false
+    },
+    {
+      "text": "They choose 1 of those cards and put it into",
+      "baseline": 1167.3,
+      "width": 770.917,
+      "icon_inline": false
+    },
+    {
+      "text": "their hand. Banish the rest. If Dr. Willow is your",
+      "baseline": 1226.3,
+      "width": 834.2249999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "MP, advance him 1 level at the end of Combat.",
+      "baseline": 1285.3,
+      "width": 805.0699999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA5",
+  "id": "cosmic-anthology-ca5-dr-willow",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca5-dr-willow.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "47fa2d04fddd7bca9abc7ca9637f5c5b67a0932098760c295a71c11cb5dabac0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca5-dr-willow.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c7139239de4e830176c65ddeee6901ce851be67d892d0c409ddda41fd6c6cbbc",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "fa7c890e60c9f98995d5bf89b42a2424e940ce4d147fadc342625941b2c35a5e",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca5-dr-willow.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-dr-willow"
+}

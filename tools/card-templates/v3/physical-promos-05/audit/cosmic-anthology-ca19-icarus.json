@@ -1,0 +1,96 @@
+{
+  "bounds": {
+    "card-title": [
+      437.099,
+      51.6409,
+      184.803,
+      54.7182
+    ],
+    "card-category": [
+      450.823,
+      891.391,
+      157.354,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      775.136,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      834.935,
+      1392.65,
+      84.429,
+      33.708
+    ],
+    "rules-line-1": [
+      284.438,
+      1013.53,
+      490.124,
+      45.521
+    ],
+    "rules-line-2": [
+      270.976,
+      1072.53,
+      517.048,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: If Gohan is your MP,",
+      "baseline": 1049.3,
+      "width": 493.87100000000004,
+      "icon_inline": false
+    },
+    {
+      "text": "draw a card and gain 1 anger.",
+      "baseline": 1108.3,
+      "width": 520.1350000000002,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA19",
+  "id": "cosmic-anthology-ca19-icarus",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca19-icarus.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "cadd1c2977f2f994ccd8e7c7e132d748b59a29f208a8fa33ffde21383696bd8f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca19-icarus.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ca6f8ca08b72f37cde3a82cf925fca43bae84bc4d4efb4c2861ec23864ea4a59",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2e11260b1ffbc83feadb406db43c74c11c00707bf53b6ecf220b37c93c98faf3",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+    "cosmic-anthology-ca19-icarus.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-turles"
+}

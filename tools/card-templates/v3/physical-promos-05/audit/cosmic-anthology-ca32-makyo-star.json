@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      361.388,
+      44.5,
+      336.224,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      771.956,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      831.756,
+      1392.65,
+      90.789,
+      33.708
+    ],
+    "rules-line-1": [
+      134.903,
+      1013.53,
+      789.194,
+      45.913
+    ],
+    "rules-line-2": [
+      169.228,
+      1072.53,
+      720.545,
+      45.913
+    ],
+    "rules-line-3": [
+      190.077,
+      1132.95,
+      678.846,
+      44.492
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Attach to a Battleground or Location",
+      "baseline": 1049.3,
+      "width": 792.967,
+      "icon_inline": false
+    },
+    {
+      "text": "in play. While attached, your MP gains +2",
+      "baseline": 1108.3,
+      "width": 722.8479999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "PUR and all your attacks deal +1 stage.",
+      "baseline": 1167.3,
+      "width": 682.521,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA32",
+  "id": "cosmic-anthology-ca32-makyo-star",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca32-makyo-star.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bd771db0d45a3247b996c0931d4a4875d663781f7f40e95be0a37eaddc26d103",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca32-makyo-star.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a8b36cd2efab61b4f1d9ce8671e56828b59d868891a5ded969be3c72774cb6d5",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "823f49b043498c1c927f84ef1c4a239e269104f19e5a54c4dcfbae881091afc0",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca32-makyo-star.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-rc"
+}

@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      310.111,
+      44.5,
+      438.778,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      774.924,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      834.723,
+      1392.65,
+      84.853,
+      33.708
+    ],
+    "rules-line-1": [
+      105.61,
+      1015.68,
+      847.78,
+      43.1582
+    ],
+    "rules-line-2": [
+      111.082,
+      1074.68,
+      836.837,
+      42.7897
+    ],
+    "rules-line-3": [
+      96.513,
+      1133.68,
+      865.974,
+      43.1582
+    ],
+    "rules-line-4": [
+      135.802,
+      1192.68,
+      787.396,
+      43.1582
+    ],
+    "rules-line-5": [
+      108.604,
+      1251.68,
+      841.793,
+      43.1582
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Raise your MP to their highest power stage",
+      "baseline": 1049.3,
+      "width": 905.324,
+      "icon_inline": false
+    },
+    {
+      "text": "and attach this card to them. While attached, your",
+      "baseline": 1108.3,
+      "width": 891.751,
+      "icon_inline": false
+    },
+    {
+      "text": "MP gains +2 PUR. If Tree of Might is in play, you need",
+      "baseline": 1167.3,
+      "width": 925.12,
+      "icon_inline": false
+    },
+    {
+      "text": "1 less anger to advance a Personality level. You",
+      "baseline": 1226.3,
+      "width": 839.958,
+      "icon_inline": false
+    },
+    {
+      "text": "may have only 1 Energetic Fruit attached at a time.",
+      "baseline": 1285.3,
+      "width": 898.905,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA18",
+  "id": "cosmic-anthology-ca18-energetic-fruit",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca18-energetic-fruit.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "6817f17b99adc0e288da4750c834d05f52b3addd10e3216e378a2f5f03994d44",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca18-energetic-fruit.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a9099b3c11f85d9f02ff70ab95f4e080c59bae83607c05f41684907f512e01b6",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "355423ef4e7a99439cba72101e8656a8e3febac2be572f9ee5c0ed74d28dd23f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca18-energetic-fruit.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-turles"
+}

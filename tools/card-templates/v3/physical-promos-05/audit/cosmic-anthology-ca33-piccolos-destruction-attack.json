@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      53.4374,
+      760.0,
+      51.1252
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      771.876,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      831.676,
+      1392.65,
+      90.948,
+      33.708
+    ],
+    "rules-line-1": [
+      230.328,
+      1013.53,
+      598.343,
+      45.521
+    ],
+    "rules-line-2": [
+      197.55,
+      1072.53,
+      663.901,
+      45.913
+    ],
+    "rules-line-3": [
+      134.572,
+      1131.53,
+      789.857,
+      45.913
+    ],
+    "rules-line-4": [
+      155.973,
+      1190.53,
+      747.054,
+      45.521
+    ],
+    "rules-line-5": [
+      98.2755,
+      1249.53,
+      862.449,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 602.0671555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Gain 4 stages.",
+      "baseline": 1108.3,
+      "width": 667.625,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: If this attack dealt life cards of damage,",
+      "baseline": 1167.3,
+      "width": 793.6529999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "banish up to 2 cards from your opponent's",
+      "baseline": 1226.3,
+      "width": 749.749,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile for each life card of damage it dealt.",
+      "baseline": 1285.3,
+      "width": 865.5359999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA33",
+  "id": "cosmic-anthology-ca33-piccolos-destruction-attack",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "b3110c9edae689dcf7ab1f4daf2dd2d9ec38a512fc7651934740acf0a15841ce",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1577246d55e4548ba93b8e47c952d4f4a1ff03354f2061d719d336b43b819188",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2680d1069d0f711cef63d8ed20dc43fcd0023d07953cb29226cb6580320074a1",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca33-piccolos-destruction-attack.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-rc"
+}

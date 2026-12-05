@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      234.271,
+      44.5,
+      590.458,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      771.611,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      831.411,
+      1392.65,
+      91.478,
+      33.708
+    ],
+    "rules-line-1": [
+      214.614,
+      1013.53,
+      680.463,
+      45.521
+    ],
+    "rules-line-2": [
+      165.749,
+      1072.53,
+      727.503,
+      45.913
+    ],
+    "rules-line-3": [
+      195.981,
+      1132.61,
+      667.037,
+      44.835
+    ],
+    "rules-line-4": [
+      191.327,
+      1191.85,
+      676.347,
+      44.2034
+    ]
+  },
+  "rules": [
+    {
+      "text": "Stops a physical attack. Raise your MP",
+      "baseline": 1049.3,
+      "width": 732.1349473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "to their highest power stage. For the rest",
+      "baseline": 1108.3,
+      "width": 729.071,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, prevent 1 stage of damage",
+      "baseline": 1167.3,
+      "width": 669.879,
+      "icon_inline": false
+    },
+    {
+      "text": "from each of your opponent's attacks.",
+      "baseline": 1226.3,
+      "width": 678.797,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA28",
+  "id": "cosmic-anthology-ca28-gokus-quick-dodge",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca28-gokus-quick-dodge.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d71ff564444cdffd27c95f59e71e02d607c98072a68c2c8b588af23ed40fc94d",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca28-gokus-quick-dodge.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4ae7058728dc99e8bfcc4aa10f1d1eddc40c1ed4d65ec0563151b5ec008586bb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e10664fbc85b4156250d81e0ea989ac20986a8d601ab932038b0df9d613515e5",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca28-gokus-quick-dodge.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-dr-willow"
+}

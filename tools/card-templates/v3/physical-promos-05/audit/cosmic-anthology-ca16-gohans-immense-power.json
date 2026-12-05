@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      158.087,
+      50.2213,
+      742.825,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.639,
+      1378.0,
+      56.2219,
+      62.9514
+    ],
+    "footer-rarity": [
+      774.924,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      834.723,
+      1392.65,
+      84.853,
+      33.708
+    ],
+    "rules-line-1": [
+      210.843,
+      1013.53,
+      637.314,
+      45.521
+    ],
+    "rules-line-2": [
+      205.095,
+      1072.53,
+      648.809,
+      45.913
+    ],
+    "rules-line-3": [
+      174.078,
+      1131.53,
+      710.843,
+      45.521
+    ],
+    "rules-line-4": [
+      150.668,
+      1190.53,
+      757.664,
+      45.521
+    ],
+    "rules-line-5": [
+      172.78,
+      1249.53,
+      713.44,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Gohan only. POWER: If Gohan is your",
+      "baseline": 1049.3,
+      "width": 639.352,
+      "icon_inline": false
+    },
+    {
+      "text": "MP, you may give up winning by Most",
+      "baseline": 1108.3,
+      "width": 651.749,
+      "icon_inline": false
+    },
+    {
+      "text": "Powerful Personality Victory this turn to",
+      "baseline": 1167.3,
+      "width": 714.4200000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "advance him 2 levels, if possible. If you do,",
+      "baseline": 1226.3,
+      "width": 760.4309999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "lower him 2 levels at the end of the turn.",
+      "baseline": 1285.3,
+      "width": 716.6740000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA16",
+  "id": "cosmic-anthology-ca16-gohans-immense-power",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca16-gohans-immense-power.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "54f52ddb2ba4175fd148fadfaf70d082696d0eba2b177433ec6e296271cb05df",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca16-gohans-immense-power.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a600e8f14d6b6da3b4a1d308c9b9bb18aca610d6310394e57c19e7aa6e0c8e75",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7e162a8f8cfc3110f3fc8ecdbc0b7d031be6b29c0fb4d7ca4d543a1fa6a4e760",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca16-gohans-immense-power.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-red-staff"
+}

@@ -1,0 +1,88 @@
+{
+  "mode": "Offline import simulation using captured Dragon Ball Online catalog, card links, deck codes and Arena power charts.",
+  "capturedModulesSha256": {
+    "catalog-live.mjs": "0b86e77a9222b3bade127b3dd9804d152271ac3dccfa865196781953fe52b871",
+    "web-links.mjs": "45be943ca44f7536ecf1135d8d3c09fbd145f837e1b62346c900899c533549dc",
+    "web-deckids.mjs": "fe5327db838236e70b64b26fbbf4e84af8eb6f75c40e5b3063ee0ecf9bdd46de",
+    "web-arena.mjs": "ff3321cee78d849195b73ad504eef99547852f1549397246bea47d8d47751893"
+  },
+  "priorHandoffCardsChecked": 200,
+  "overlapWithPriorHandoffs": 0,
+  "cardsChecked": 26,
+  "routeRoundTrips": 26,
+  "personalityChartsResolvedByArena": 7,
+  "idempotentImport": true,
+  "existingDeckIndexPositionsPreserved": 1345,
+  "simulation": {
+    "siteSnapshot": {
+      "catalogBefore": 2127,
+      "catalogAfter": 2153,
+      "promosBefore": 327,
+      "promosAfter": 353,
+      "newEntries": 26,
+      "subsets": {
+        "Irwin Toys": {
+          "inHandoff": 5,
+          "before": 6,
+          "after": 11
+        },
+        "Cosmic Anthology": {
+          "inHandoff": 21,
+          "before": 0,
+          "after": 21
+        }
+      }
+    },
+    "siteSnapshotWithBatches01To04": {
+      "catalogBefore": 2177,
+      "catalogAfter": 2203,
+      "promosBefore": 377,
+      "promosAfter": 403,
+      "newEntries": 26,
+      "subsets": {
+        "Irwin Toys": {
+          "inHandoff": 5,
+          "before": 31,
+          "after": 36
+        },
+        "Cosmic Anthology": {
+          "inHandoff": 21,
+          "before": 3,
+          "after": 24
+        }
+      }
+    }
+  },
+  "sampleRoutes": [
+    {
+      "set": "Irwin Toys",
+      "number": "IR34",
+      "route": "/cards/irwin-toys/ir34"
+    },
+    {
+      "set": "Irwin Toys",
+      "number": "IR38",
+      "route": "/cards/irwin-toys/ir38"
+    },
+    {
+      "set": "Cosmic Anthology",
+      "number": "CA4",
+      "route": "/cards/cosmic-anthology/ca4"
+    },
+    {
+      "set": "Cosmic Anthology",
+      "number": "CA20",
+      "route": "/cards/cosmic-anthology/ca20"
+    },
+    {
+      "set": "Cosmic Anthology",
+      "number": "CA27",
+      "route": "/cards/cosmic-anthology/ca27"
+    },
+    {
+      "set": "Cosmic Anthology",
+      "number": "CA33",
+      "route": "/cards/cosmic-anthology/ca33"
+    }
+  ]
+}

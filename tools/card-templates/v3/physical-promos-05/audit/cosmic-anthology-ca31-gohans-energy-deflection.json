@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      45.722,
+      760.0,
+      66.556
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      775.745,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      835.545,
+      1392.65,
+      83.21,
+      33.708
+    ],
+    "rules-line-1": [
+      167.478,
+      1014.61,
+      724.045,
+      44.835
+    ],
+    "rules-line-2": [
+      146.908,
+      1072.53,
+      765.184,
+      45.913
+    ],
+    "rules-line-3": [
+      149.481,
+      1131.53,
+      760.039,
+      45.913
+    ],
+    "rules-line-4": [
+      217.198,
+      1190.53,
+      624.603,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE 1. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 727.7689473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Gain 1 anger. If Gohan uses this card, gain 3",
+      "baseline": 1108.3,
+      "width": 768.418,
+      "icon_inline": false
+    },
+    {
+      "text": "stages and your Allies cannot be discarded",
+      "baseline": 1167.3,
+      "width": 763.077,
+      "icon_inline": false
+    },
+    {
+      "text": "or banished for the rest of the turn.",
+      "baseline": 1226.3,
+      "width": 627.6900000000002,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA31",
+  "id": "cosmic-anthology-ca31-gohans-energy-deflection",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8a7e9c2a199b2b429bfefae603c37e28ac9cbeb63df8fdcc24c2d97e4ebfaf6d",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "16bff8a166f2b5bb0f5576353391a1cb3193f27d0f977285a760ca3d021481a4",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5d7bf97f504bf221b221f95a64e3d200eca7d4084ebe0fe68369ea03ad9e941a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca31-gohans-energy-deflection.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-rc"
+}

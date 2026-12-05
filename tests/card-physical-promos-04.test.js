@@ -2,9 +2,14 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {beforePhysicalPromos05File} from './helpers/pre-physical-promos-05.js';
+const before05Array = path => {
+  const text = beforePhysicalPromos05File(path).toString();
+  return JSON.parse(text.slice(text.indexOf('['), text.lastIndexOf(']') + 1));
+};
+const catalog = before05Array('public/cards/catalog.js');
 import {browserSets, cardInSet, cardPath, catalogRoute, promoCategory, PROMOTIONAL_SET, setPath, subsetCollections} from '../public/cards/card-links.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+const codeCardIds = before05Array('public/decks/code-card-ids.js');
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
 import {addCard, createDeck} from '../public/decks/store.js';
 import {beforePhysicalPromos04File} from './helpers/pre-physical-promos-04.js';
@@ -34,7 +39,7 @@ test('50 exact supplied rows extend the catalog and permanent IDs without changi
   assert.equal(new Set(catalog.map(card => card.id)).size, 2177);
   assert.equal(new Set(codeCardIds).size, 1395);
   assert.equal(new Set(catalog.map(cardPath)).size, catalog.length);
-  assert.equal(hash(readFileSync('public/personality-power.js')), release.personalityPowerSha256);
+  assert.equal(hash(beforePhysicalPromos05File('public/personality-power.js')), release.personalityPowerSha256);
 });
 
 test('three distinct subsets extend Promotional Cards to 377 and complete Bojack numbering', () => {

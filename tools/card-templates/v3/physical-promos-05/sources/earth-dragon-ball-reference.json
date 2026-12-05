@@ -1,0 +1,42 @@
+{
+  "reference": "World Games Saga #15, approved alternate Earth Shenron",
+  "artworkSha256": "f06231c99579ee5261833446e2d1be95aef43e65e357d0f8543be36d4c8c4ad0",
+  "nativeCorrectionArchive": "Cell-Hi-Tech-and-Dragon-Ball-Updated-Images.zip",
+  "nativeCorrectionFile": "Cell-Hi-Tech-and-Dragon-Ball-Updated-Images/native-source/dragon-balls/exact-native/world-games-015-earth-dragon-ball-3.svg",
+  "nativeStars": [
+    {
+      "id": "dragon-ball-emblem-star-1",
+      "points": "98.764706,837.925882 104.882140,854.285957 122.331886,855.048441 108.662922,865.922008 113.330024,882.753323 98.764706,873.113482 84.199387,882.753323 88.866490,865.922008 75.197525,855.048441 92.647272,854.285957",
+      "fill": "#d93209",
+      "transform": "translate(31.235294 -5.205882)"
+    },
+    {
+      "id": "dragon-ball-emblem-star-2",
+      "points": "161.235294,837.925882 167.352728,854.285957 184.802475,855.048441 171.133510,865.922008 175.800613,882.753323 161.235294,873.113482 146.669976,882.753323 151.337078,865.922008 137.668114,855.048441 155.117860,854.285957",
+      "fill": "#d93209",
+      "transform": "translate(-65.455294 57.334118)"
+    },
+    {
+      "id": "dragon-ball-emblem-star-3",
+      "points": "130.000000,893.455294 136.117434,909.815369 153.567180,910.577853 139.898216,921.451419 144.565319,938.282735 130.000000,928.642894 115.434681,938.282735 120.101784,921.451419 106.432820,910.577853 123.882566,909.815369",
+      "fill": "#d93209",
+      "transform": "translate(34.220000 1.804706)"
+    }
+  ],
+  "normalizedStarCenters": [
+    [
+      0,
+      -0.25
+    ],
+    [
+      -0.29,
+      0.28
+    ],
+    [
+      0.29,
+      0.28
+    ]
+  ],
+  "originalPrinting": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA27.jpg",
+  "note": "The printed CA27 power, card number and red-staff Cosmic Anthology emblem are specific to this printing."
+}

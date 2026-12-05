@@ -1,0 +1,1171 @@
+{
+  "release": "Physical Promotional Cards · Batch 05",
+  "delivery": "Codex ZIP",
+  "cards": 26,
+  "collectionCounts": {
+    "Irwin Toys": 5,
+    "Cosmic Anthology": 21
+  },
+  "displayResolution": {
+    "portrait": [
+      1060,
+      1484
+    ],
+    "landscape": [
+      1484,
+      1060
+    ]
+  },
+  "downloadResolution": {
+    "portrait": [
+      2120,
+      2968
+    ],
+    "landscape": [
+      2968,
+      2120
+    ]
+  },
+  "individualImageExports": 52,
+  "nativeMasters": 26,
+  "standaloneIllustrations": 26,
+  "newIllustrations": 25,
+  "retainedApprovedIllustrations": 1,
+  "originalPrintingReferences": 26,
+  "printedPersonalityCharts": 7,
+  "verification": {
+    "decodedLosslessExportsMatchNativeRender": true,
+    "uniqueIllustrations": 26,
+    "resolvedSVGImageDependencies": true,
+    "approvedEmblemAndRarityChecked": true,
+    "printedRulesAndCrdReviewed": 26,
+    "threeStarGeometryMatchesApprovedMaster": true,
+    "approvedPrintingsByBatch": {
+      "02": 50,
+      "03": 50,
+      "04": 50,
+      "05": 26
+    },
+    "approvedPrintingsRemaining": 0
+  },
+  "items": [
+    {
+      "id": "irwin-toys-ir34-emotional-baggage",
+      "number": "IR34",
+      "name": "Emotional Baggage",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR34.jpg",
+        "sha256": "9fd4645caf2e8ffd6c5b4989f0912000b2d56428414d00929a4195c17a3d80e6",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR34.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir34-emotional-baggage.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "a30cb808239bf79500437fb5e15d4caa9d3d3301c33dd7043415d8cd8c76da68"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir34-emotional-baggage.svg",
+        "sha256": "e2e6592bb12c440c362e621a6fff5212e0b4fd9b05f484ab1ed1b50dd4e5ddb9"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir34-emotional-baggage.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "f8f13c1a0900ab9e02d69b6d7384b4c1c6b7ef4ced2895cef8f94ee13e104fc2",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir34-emotional-baggage.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "89e230c3f036b24c381e06fb4a1fb424b7fd825a80761bad5199d017577971ae",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir35-gohans-jump-kick",
+      "number": "IR35",
+      "name": "Gohan's Jump Kick",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR35.jpg",
+        "sha256": "ff8be1c946d7a3e3fcdd33796265c4920384dff172c5716c438fe2a63853af72",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR35.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir35-gohans-jump-kick.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6014a4ca1c642ff659c3dc3ed9bb3f862cd1baa537317dad4c180f26b72b9593"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir35-gohans-jump-kick.svg",
+        "sha256": "6b5f1b31365f20248a9963aba34546349209d2e771873c5cebdc030a83b26be6"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir35-gohans-jump-kick.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "a20d6a831b0a4274eb9bd1dc5d8cf65c8d46b550a937758cb59dafe5ced9f447",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir35-gohans-jump-kick.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4d4c05e78762ac1011684c19232146d75ec27831748d3006f4e8f24a22081534",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir36-ring-out",
+      "number": "IR36",
+      "name": "Ring Out",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR36.jpg",
+        "sha256": "68fa009137dfe023869590d288e6eae21557b4b2ee5da44256315d419b799638",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR36.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir36-ring-out.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "040a089cd5158c53f02afdd7fa774d8767f68a4fc8138d8d4348c58eb7b702c5"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir36-ring-out.svg",
+        "sha256": "43f158387553484f42cb0da5e65b3d5bc392cb65873ced201e1a3853cbed866c"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir36-ring-out.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "6b2f78f54c78d804e262dd4a609bb4bd9cb2d59dc95c932f167bab93b480f46a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir36-ring-out.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "88fc0a59d67ba7b9e6878cb1ade11d8e1ae4af6fd9ef4286ec190197e1360304",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir37-black-sweeping-strike",
+      "number": "IR37",
+      "name": "Black Sweeping Strike",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR37.jpg",
+        "sha256": "d855723f001b2d4a11288fbdc6ff19a9e728fb82e57ef5287bb47005af71ae04",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR37.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir37-black-sweeping-strike.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "20189f2ecd73d8596b49874292508493fbf84947eeddfb9f2ce9305bb31d1325"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir37-black-sweeping-strike.svg",
+        "sha256": "463c91fbe0ad92c56a835cddfa021c0cf953af91de16d6164d74fd36df84854b"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir37-black-sweeping-strike.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "962761e94c652ecb0d4fb8ea5e25c07c876c913f1aa9e0126f26203298d013fc",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir37-black-sweeping-strike.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "28c95894998487bda2de7aa5f8c22134096ecc39a110c9aab43027ae8d24a2b8",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "irwin-toys-ir38-the-pairings",
+      "number": "IR38",
+      "name": "The Pairings",
+      "subset": "Irwin Toys",
+      "footerEmblem": "irwin-toys",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/IR38.jpg",
+        "sha256": "f9c93e4774d46dbc7bf8958f1d9ac8571b4c522ae6d4e676a4541637770e64b2",
+        "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR38.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/irwin-toys-ir38-the-pairings.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "9ca715d6f83172147400b3571bf53cbda71401bea3b2d9df0aab6bafa114c3e7"
+      },
+      "native": {
+        "path": "native/masters/irwin-toys-ir38-the-pairings.svg",
+        "sha256": "e35938c961d5e9cb06e7661b5bd1d6620e7e8300d69a82aeccd0d168a1eb7ea2"
+      },
+      "exports": [
+        {
+          "path": "display/irwin-toys-ir38-the-pairings.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "8626d807b2242c7da46d7915f03284a9f340e86357a10d054867feae7792bf6d",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/irwin-toys-ir38-the-pairings.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "39a80b77cd1935ced09163419cf76bfb574cd143fc3a27f4a732eb68893c2b75",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca4-dr-willow",
+      "number": "CA4",
+      "name": "Dr. Willow",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-dr-willow",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA4.jpg",
+        "sha256": "340fd250b25240d286e24f11226443d19f7a5aaaa9fe595637e1e6624eb224b2",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA4.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca4-dr-willow.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6e273d7afa7021f32deceae74ed355626b440a1eb6cf6b903232b42a40266c84"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca4-dr-willow.svg",
+        "sha256": "f11739275dd06bf5a1ebc9d20545d6133f83193ccda045ea5ce29b8275f21af6"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca4-dr-willow.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "221d6bee0ca1ca36328e2b4290f80380f2d895de77f5adbaa5a740fbace917c6",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca4-dr-willow.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "0d28db762e552433247005ae5d56c435a14c6830b9650544c2538c0041e2b759",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca5-dr-willow",
+      "number": "CA5",
+      "name": "Dr. Willow",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-dr-willow",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA5.jpg",
+        "sha256": "2d1a1a40a434424199d397f6a9f9b10882b59b94ef1dca25202a6bbab4505779",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA5.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca5-dr-willow.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "04e2b2eb7e15cd289b04fc731bbd0816285a9a9eedb1f0f87e2b498385d303ae"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca5-dr-willow.svg",
+        "sha256": "fa7c890e60c9f98995d5bf89b42a2424e940ce4d147fadc342625941b2c35a5e"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca5-dr-willow.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "47fa2d04fddd7bca9abc7ca9637f5c5b67a0932098760c295a71c11cb5dabac0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca5-dr-willow.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c7139239de4e830176c65ddeee6901ce851be67d892d0c409ddda41fd6c6cbbc",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca6-dr-willow",
+      "number": "CA6",
+      "name": "Dr. Willow",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-dr-willow",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA6.jpg",
+        "sha256": "17f672ae2f87a41dbd125c9ed1c678a6573650ae2939959f665d9df49cd89372",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA6.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca6-dr-willow.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6ef0a7278512d3954fcfafb55bcdafdf3ad99a5ab1130cdef2d42ad230da41ad"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca6-dr-willow.svg",
+        "sha256": "7ce5195cf44f7628303107f9655eff173aee8290192eba55d294a185ec82a433"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca6-dr-willow.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "926dd3e044ebdcdb76985af7de58fa56b184c8e18b894cc98df18fff2b6bd278",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca6-dr-willow.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "76bcb6af557ca127b792c4196b827c91f7988054e1bf9aa063484e1487ac766e",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca10-turles-the-mysterious",
+      "number": "CA10",
+      "name": "Turles, the Mysterious",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-turles",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA10.jpg",
+        "sha256": "66f75630159c1709d33191a3de701f97af57d71d1e91d243b3db6eb09030e6d2",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA10.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca10-turles-the-mysterious.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "addeaf809a7f8136b157d7fbc8ae1dffd2ed66d8b5b8a580e37b1427219f7e51"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca10-turles-the-mysterious.svg",
+        "sha256": "af3e07836c199c8a505d5bd5f3601b23be53b321f59608860ce199e4100636ea"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca10-turles-the-mysterious.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "aaf38b7841e42e883090049b1ddbb8db321a3d6e79ebdb3f5210c29061ef132a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca10-turles-the-mysterious.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "e1bdee52beb44ed9ec02f90e00aabd02269d612ccdf4a4d24d7562d908808bfe",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca11-turles-the-proud",
+      "number": "CA11",
+      "name": "Turles, the Proud",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-turles",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA11.jpg",
+        "sha256": "732d9ee8c3ec7358094ef52fbf68c36bbd0e983875e5823dc874dacd4840e7c6",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA11.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca11-turles-the-proud.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "179d62bbf6fa6633eff21dfad2f8b8aef341d51ae2b1a1105d61de5f11c3c727"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca11-turles-the-proud.svg",
+        "sha256": "8d16700b9edccd84fb5dd0e1cea8076335cd780dda1a528d1ff0022bf9dae91a"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca11-turles-the-proud.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d2b62e55d5c52b392ef806262361fa94d9762a3648b418654ec55fe22746f9da",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca11-turles-the-proud.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "96969a1c6c41c88efb985062012084ec7befc4078af94f208b562d4c52a9a443",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca12-turles-the-saiyan-warrior",
+      "number": "CA12",
+      "name": "Turles, the Saiyan Warrior",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-turles",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA12.jpg",
+        "sha256": "e5863c9a8e95a22579fb61839f33e45811c3719406f2a635cc937775f1b80ec1",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA12.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca12-turles-the-saiyan-warrior.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "da3d72a62799d40f4f57be567888da13d3a1c05b3bdf7703ec7ab62c4dad569d"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca12-turles-the-saiyan-warrior.svg",
+        "sha256": "cf30c079b5a9125c96e7fdf2443844caf8ea07372835282020ae55230009f66a"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c44571e114d36e5fb250a4523c8f8f8ad6166da985784c51a17abb5d79f801a3",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "1ac600e486dc85167ef9ed83eda265449b3aa338721099d2843ddd724e4d9bdd",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca16-gohans-immense-power",
+      "number": "CA16",
+      "name": "Gohan's Immense Power",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-red-staff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA16.jpg",
+        "sha256": "926be95f3230bddb4a227f1282b98fe30bb9d1ff2626c9c5292b003a1e8f4d10",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA16.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca16-gohans-immense-power.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "afc842b05bcc6756d27ee0beae8567e58eb2bc1daf1770e93bf9736d83fb577b"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca16-gohans-immense-power.svg",
+        "sha256": "7e162a8f8cfc3110f3fc8ecdbc0b7d031be6b29c0fb4d7ca4d543a1fa6a4e760"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca16-gohans-immense-power.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "54f52ddb2ba4175fd148fadfaf70d082696d0eba2b177433ec6e296271cb05df",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca16-gohans-immense-power.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a600e8f14d6b6da3b4a1d308c9b9bb18aca610d6310394e57c19e7aa6e0c8e75",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca17-gokus-power-pole",
+      "number": "CA17",
+      "name": "Goku's Power Pole",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-red-staff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA17.jpg",
+        "sha256": "2ab9ff63083b2b8d627393a282fd83019657beb9c5ccc03e7969d8b8ff36ac64",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA17.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca17-gokus-power-pole.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "324cd04824722ed652364370d8bd57a0c47b449b401fc5317b187ca9e5c14c99"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca17-gokus-power-pole.svg",
+        "sha256": "6ddb01e01a7212f5fd615bfab6a95dac0d501b8cc7d8c4d8478e53d65003c992"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca17-gokus-power-pole.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "3f0617b2826c694c1e4ce56324f74f897080a79abd7a5b708d88b4cc84cc6f84",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca17-gokus-power-pole.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a279cf4152b4a6ebcf3436dd9d9dc121c73157a58885a4556c7770dc207cc4fc",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca18-energetic-fruit",
+      "number": "CA18",
+      "name": "Energetic Fruit",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-turles",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA18.jpg",
+        "sha256": "2af0dad1498758e4f451dc537c47aa487ad591213c7d220f80093f31d00d9edd",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA18.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca18-energetic-fruit.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "fc840ff356b47c3b4f022fec36868a35dd41afd866dda375363d133cfc8d34a0"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca18-energetic-fruit.svg",
+        "sha256": "355423ef4e7a99439cba72101e8656a8e3febac2be572f9ee5c0ed74d28dd23f"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca18-energetic-fruit.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "6817f17b99adc0e288da4750c834d05f52b3addd10e3216e378a2f5f03994d44",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca18-energetic-fruit.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a9099b3c11f85d9f02ff70ab95f4e080c59bae83607c05f41684907f512e01b6",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca19-icarus",
+      "number": "CA19",
+      "name": "Icarus",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-turles",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA19.jpg",
+        "sha256": "cd1cc6c17176a025c5feae18ee6202ff8f8db81721d87a50184088cf0c4bf322",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA19.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca19-icarus.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "157c59471d456ccd3056772674cd919d7354afd9e8b9db78d16e6e084bf4833c"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca19-icarus.svg",
+        "sha256": "2e11260b1ffbc83feadb406db43c74c11c00707bf53b6ecf220b37c93c98faf3"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca19-icarus.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "cadd1c2977f2f994ccd8e7c7e132d748b59a29f208a8fa33ffde21383696bd8f",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca19-icarus.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "ca6f8ca08b72f37cde3a82cf925fca43bae84bc4d4efb4c2861ec23864ea4a59",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca20-tree-of-might",
+      "number": "CA20",
+      "name": "Tree of Might",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-turles",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA20.jpg",
+        "sha256": "30e9dbe96e734f9e877150caa8d4d31abaa4c685b6c5bd5dc8c7441c00d05074",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA20.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca20-tree-of-might.png",
+        "width": 2902,
+        "height": 968,
+        "sha256": "ffd868a0a94ea49a71d361a60aaecf7609ee76459cc11bc4a405fed4c65f402c"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca20-tree-of-might.svg",
+        "sha256": "c88314d5163299b42d9a0f99f99c73aa6a696b1b7483622550bcf432a3066f0f"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca20-tree-of-might.webp",
+          "size": [
+            1484,
+            1060
+          ],
+          "sha256": "bc1a5ae530bee4e3fe74fc5d32056e37d49d7a6b45fe6d8f281dbbedaa569334",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca20-tree-of-might.webp",
+          "size": [
+            2968,
+            2120
+          ],
+          "sha256": "7d11847119826a90fbb2972e32b3d691ab62d8e74f933b4a109d37672cdc8f70",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca21-gokus-super-saiyan-catch",
+      "number": "CA21",
+      "name": "Goku's Super Saiyan Catch",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-silver-oval",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA21.jpg",
+        "sha256": "7db5425c071aed31bf0fc9c69e05773c074c9628ad1f6c1eaaff83b4f6855950",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA21.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca21-gokus-super-saiyan-catch.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "078e8fe25b666302ac0a0fb4ca39aed23b5599c9d2ac3bae18170b41e9372730"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca21-gokus-super-saiyan-catch.svg",
+        "sha256": "9d13e85bb8ef539076ba8ce9aa0e94c1acabea7b204557c97e3288210091e86d"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca21-gokus-super-saiyan-catch.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "5794a87a0644134c231c22776c9b4b039aa3e60728c0ebfb13d5f8abc043935a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca21-gokus-super-saiyan-catch.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "2af56f31da0b50bcdf6fe3b8af30c7252851b6af09ab0763b528dcb9c183a824",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca22-knowledge-transfer",
+      "number": "CA22",
+      "name": "Knowledge Transfer",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-silver-oval",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA22.jpg",
+        "sha256": "3d9dece7c88c1f40d935f3951b3798b1c2a6be96f89b6e604404e10edae32aba",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA22.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca22-knowledge-transfer.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ac004d48d893930e3b212b17d4b8c23ffae11ce02f44547e1a5924129d18d690"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca22-knowledge-transfer.svg",
+        "sha256": "f892a873241a15189b05b82249682ec3c66f2d8252c53bb949fc6aad48ddf02f"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca22-knowledge-transfer.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "1ea12daf6704eeb0db7b30fe55869633688403a172a0bd4b159527cf0b862978",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca22-knowledge-transfer.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "036808f0bc88127d9e5fe56c4065abe5be1596ad06ee15f01299d5382d127666",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca23-piccolos-power-blast",
+      "number": "CA23",
+      "name": "Piccolo's Power Blast",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-silver-oval",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA23.jpg",
+        "sha256": "086a585abd7424847cceb010d2a6cf2037ac9180cab3614edcf2a7833cbdb2d2",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA23.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca23-piccolos-power-blast.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "54a05da753a1d04e89a2e8ee91da4408569e0c06824168dbb94dc2a173f43c18"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca23-piccolos-power-blast.svg",
+        "sha256": "515fb2586a44a0c8949cc5c5cba8121e031bcfaf4db736e34c16456d140777da"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca23-piccolos-power-blast.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "2e7ee44369f3ee23babb2bd10c5d274e6fb0f2e88d8af09e95b299b34c30e760",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca23-piccolos-power-blast.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "e87460d8cc0af16a096cb479f15ae74f44c7f5365a82e1f432a74f6b4a6d0039",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca27-alt-earth-dragon-ball-3",
+      "number": "CA27",
+      "name": "Alt. Earth Dragon Ball 3",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-red-staff",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA27.jpg",
+        "sha256": "c229cb31fbacb8838c4a65e5e3c31edbe7283b08db7ca2214ab5f99da42636ae",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA27.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca27-alt-earth-dragon-ball-3.png",
+        "width": 1060,
+        "height": 1484,
+        "sha256": "f06231c99579ee5261833446e2d1be95aef43e65e357d0f8543be36d4c8c4ad0"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca27-alt-earth-dragon-ball-3.svg",
+        "sha256": "f88fde5cc36563c76e39c8fcf0f2db5577de9ba27e19800f40c127fdd67ffb15"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca27-alt-earth-dragon-ball-3.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "78a3d6d7a7ddc3f1f9073e542c0fd8b279bb73ca460a9cfa90166ef7054de2a0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca27-alt-earth-dragon-ball-3.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "3b78e0ce7324c9a31851cef2bf015d0942eb4d37181b873e3800d8bb0aa3fcfb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca28-gokus-quick-dodge",
+      "number": "CA28",
+      "name": "Goku's Quick Dodge",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-dr-willow",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA28.jpg",
+        "sha256": "defc906783a5476fb2d3b5df0879999b48513fc51193daef99fb0eee7f41b404",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA28.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca28-gokus-quick-dodge.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "a1e0be87751a5ce0fbec4ed9d367144fa2f1b889f61fa9b6079100d8734af4dc"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca28-gokus-quick-dodge.svg",
+        "sha256": "e10664fbc85b4156250d81e0ea989ac20986a8d601ab932038b0df9d613515e5"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca28-gokus-quick-dodge.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d71ff564444cdffd27c95f59e71e02d607c98072a68c2c8b588af23ed40fc94d",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca28-gokus-quick-dodge.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4ae7058728dc99e8bfcc4aa10f1d1eddc40c1ed4d65ec0563151b5ec008586bb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca29-energy-pouch",
+      "number": "CA29",
+      "name": "Energy Pouch",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-dr-willow",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA29.jpg",
+        "sha256": "46402218009d30f399ce16db7d76ba8031867cbc547b144519e9ba7501538752",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA29.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca29-energy-pouch.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "edcfa58c3871d560867d6ff1a49dad81b3f65f8132596b05f380e68bcee5413a"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca29-energy-pouch.svg",
+        "sha256": "312f8d7f40544ec1047368e6d4684be513c32fe6a2d12a6998d7887d5c06abdb"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca29-energy-pouch.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "1805b1738c56e2c524e8a8cc6d48d3627c16fbfc6ce2eb96d898369ab2dc0050",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca29-energy-pouch.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "95a2b96aa1ef91d1541dfbbc232b3b7ec0a2069641414fb4fef59bcdf34d3e63",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca30-master-roshis-back-kick",
+      "number": "CA30",
+      "name": "Master Roshi's Back Kick",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-dr-willow",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA30.jpg",
+        "sha256": "ab051ed38375456a82c6f5260935d1bf7dbc6bab7d8e6c2e5b480b407644a221",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA30.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca30-master-roshis-back-kick.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "063ceef4a9e2c41f35c8b163624940f0754696d1fcd5e5448f9dbd46ac3f8c88"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca30-master-roshis-back-kick.svg",
+        "sha256": "16b15574c83172aa145347b41d7bd670f63645aec284e21f39fba48636cba0d6"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca30-master-roshis-back-kick.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "63ce75ad1cc310dbcbc5ffbc1735e1f9eabd167c8e0202814ff80196d75e106e",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca30-master-roshis-back-kick.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "bf0d2f490a2aee41651d0d07dbf3b5ec8f80eb34bae1da5cfb19212e859d14a2",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca31-gohans-energy-deflection",
+      "number": "CA31",
+      "name": "Gohan's Energy Deflection",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-rc",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA31.jpg",
+        "sha256": "50a3de43aed167cd0b1fe3778d9a1fc9b8d49c1f699ad52d9260ea3d36c18411",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA31.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca31-gohans-energy-deflection.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "55a4a8bb17f860de145886ceda2a7ca49bff49ecbf92f36ffaa2152feeaa0099"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca31-gohans-energy-deflection.svg",
+        "sha256": "5d7bf97f504bf221b221f95a64e3d200eca7d4084ebe0fe68369ea03ad9e941a"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "8a7e9c2a199b2b429bfefae603c37e28ac9cbeb63df8fdcc24c2d97e4ebfaf6d",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "16bff8a166f2b5bb0f5576353391a1cb3193f27d0f977285a760ca3d021481a4",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca32-makyo-star",
+      "number": "CA32",
+      "name": "Makyo Star",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-rc",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA32.jpg",
+        "sha256": "295258f7692ad6797362ee540d5135931c1bc614d04e0093fbb43ffc10bd3f02",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA32.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca32-makyo-star.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d0ac8ec52096e9c5ffab8bb9ab444eb2fb6414bb055d365f4be887a1e4214d63"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca32-makyo-star.svg",
+        "sha256": "823f49b043498c1c927f84ef1c4a239e269104f19e5a54c4dcfbae881091afc0"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca32-makyo-star.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bd771db0d45a3247b996c0931d4a4875d663781f7f40e95be0a37eaddc26d103",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca32-makyo-star.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a8b36cd2efab61b4f1d9ce8671e56828b59d868891a5ded969be3c72774cb6d5",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "cosmic-anthology-ca33-piccolos-destruction-attack",
+      "number": "CA33",
+      "name": "Piccolo's Destruction Attack",
+      "subset": "Cosmic Anthology",
+      "footerEmblem": "cosmic-rc",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/CA33.jpg",
+        "sha256": "0df47f9878367661a672caeec289f9a0bc974a345225195b8d182a12462563fe",
+        "url": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA33.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/cosmic-anthology-ca33-piccolos-destruction-attack.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "5b07f88f4e0391ea06336b56cfad71f865263d87eacc16843c8b492160191128"
+      },
+      "native": {
+        "path": "native/masters/cosmic-anthology-ca33-piccolos-destruction-attack.svg",
+        "sha256": "2680d1069d0f711cef63d8ed20dc43fcd0023d07953cb29226cb6580320074a1"
+      },
+      "exports": [
+        {
+          "path": "display/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "b3110c9edae689dcf7ab1f4daf2dd2d9ec38a512fc7651934740acf0a15841ce",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "1577246d55e4548ba93b8e47c952d4f4a1ff03354f2061d719d336b43b819188",
+          "lossless_verified": true
+        }
+      ]
+    }
+  ]
+}

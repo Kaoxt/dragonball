@@ -1,0 +1,1488 @@
+{
+  "originalZIPsha256": "f6f8bbd6a4822ae97ede53e97c09aa477389e0a0b150d8a9577ad341467f4dca",
+  "archiveMembers": 247,
+  "members": [
+    {
+      "name": "DBZ-Physical-Promos-05/README.md",
+      "sha256": "516113cf5195bd721c138ef2cc141748ff9dcab1a2a939ab142073947bf4fec1",
+      "bytes": 4264,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca10-turles-the-mysterious.json",
+      "sha256": "6e09eb5ae48edf64cbe91deac47dae084a7d2feb56cab639f24b6e6e59662db1",
+      "bytes": 2769,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca11-turles-the-proud.json",
+      "sha256": "a65a18bd0d51a4931751a62f0aef93f5c8f51b9b4b41b37227f10a864d4bfd8e",
+      "bytes": 2774,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca12-turles-the-saiyan-warrior.json",
+      "sha256": "303bc1949085692ed9ed10d7629512a8c4491fa8f748f876e8d06fc4327e2aee",
+      "bytes": 3085,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca16-gohans-immense-power.json",
+      "sha256": "14d8e728517c2f461fbec0a9785fc3eb20ef82f6f37ceb02f7bf9dc377d0f428",
+      "bytes": 2799,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca17-gokus-power-pole.json",
+      "sha256": "c5d4f513dd21ac8ecf9fe54d7d2b228b32e978ec9878b4ce985c858d7a627d21",
+      "bytes": 2818,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca18-energetic-fruit.json",
+      "sha256": "3616cf5349bd4558756a1245407b6e8aac3efa09691e72ad6ba666549729164d",
+      "bytes": 2797,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca19-icarus.json",
+      "sha256": "81ff12f84fd5871efdc47700e824023c17eba573e961f69469f74e4fdebd5ef6",
+      "bytes": 2234,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca20-tree-of-might.json",
+      "sha256": "87b2a95788d72f4fb8d82d6ddfc0889e9908a9766e980ca8717cd52567672815",
+      "bytes": 2089,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca21-gokus-super-saiyan-catch.json",
+      "sha256": "a458cbe09e2a3a3c595052a72d187861f0413e78dc57c7367dcd278c788ff24e",
+      "bytes": 2592,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca22-knowledge-transfer.json",
+      "sha256": "e6ba1608a3c62b1b51607aad69d929a54bad015be203f4904992bf127bdc1f81",
+      "bytes": 2781,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca23-piccolos-power-blast.json",
+      "sha256": "be9e66558647835cc4499cf8491558cb7b1bde58e6dc48d5bfdee3585fec7b5d",
+      "bytes": 2794,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca27-alt-earth-dragon-ball-3.json",
+      "sha256": "7fabf8ea8a9c8742db92ee3479a61e8c38d75164a7c310c185cfaf1188b8570b",
+      "bytes": 2878,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca28-gokus-quick-dodge.json",
+      "sha256": "ff3a8791645bcab359d826bee587c255984e204e55d4cc7f572f65395e3aea12",
+      "bytes": 2523,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca29-energy-pouch.json",
+      "sha256": "e50f6df75bc59781ee3069533654e441c4c0714037205f3a37b81aa093950a81",
+      "bytes": 2531,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca30-master-roshis-back-kick.json",
+      "sha256": "713c1eaff8efc8608149af985d93f0b0efac4258ab244ade51b50b479a983cb1",
+      "bytes": 2812,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca31-gohans-energy-deflection.json",
+      "sha256": "432b362a15ab938158dde504eb2cf8268d3edc3971a9ebc0b88b315ecedb128d",
+      "bytes": 2559,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca32-makyo-star.json",
+      "sha256": "c5ccec93ce868d05892c64b4ef1aa1455e9f51536d8b9acd7608eb0474ac6434",
+      "bytes": 2263,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca33-piccolos-destruction-attack.json",
+      "sha256": "33332decab84af772994007fad01738670509a9639b2037df527c0470ddefae0",
+      "bytes": 2822,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca4-dr-willow.json",
+      "sha256": "e447b7e1f1c3c60eed9113d83861d62f6f3c6b88b1bb2d1b122ece5c1468c588",
+      "bytes": 2503,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca5-dr-willow.json",
+      "sha256": "c4ca48da57c543e159c1afffe84b079798ebbcf280a4a7f6996fefc40f5ec4de",
+      "bytes": 3010,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/cosmic-anthology-ca6-dr-willow.json",
+      "sha256": "0184634f55078242de5fd2693bab9a6f31d489b47a601f156b6deed3001ccc23",
+      "bytes": 2727,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/irwin-toys-ir34-emotional-baggage.json",
+      "sha256": "2f0618dd08d33ee6fde55454e6a011bc590c24ff79ec17c03f7e64f5b8fd19c2",
+      "bytes": 2333,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/irwin-toys-ir35-gohans-jump-kick.json",
+      "sha256": "218305ec75a15f745eda504776eefc61682cae3ed766c7ea44c5069fa03c4949",
+      "bytes": 2560,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/irwin-toys-ir36-ring-out.json",
+      "sha256": "e0f270664927ad0947ca49da563f8cd032722496f7b579f612d0a918e91ed0d0",
+      "bytes": 2302,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/irwin-toys-ir37-black-sweeping-strike.json",
+      "sha256": "828462919e8f210d843b05adbe486283e4335df63152293503989de75b1ffa67",
+      "bytes": 2336,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/audit/irwin-toys-ir38-the-pairings.json",
+      "sha256": "ea8f8476cbc44c2abfc04146ef5a17183214181efe81fc3c732dbda12723e4b4",
+      "bytes": 2345,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/card-checklist.csv",
+      "sha256": "d978d7cb2548ba479e19aa309392f104349022570f8d8d710d4323999ca0a0fb",
+      "bytes": 6364,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/card-preview.jpg",
+      "sha256": "8b508edbf4960bff5c7e8b83222b0899b1ee4d0788bc68e9f5d55436abdecb7d",
+      "bytes": 1412767,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/catalog-import.json",
+      "sha256": "db74dc3e237a1c226a0975fd80a7086e768fa410d0e4078a28d0fa9abc09a3af",
+      "bytes": 29512,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/catalog-verification.json",
+      "sha256": "1f4741225e43eb3b423e53a22facbaa7edcbe4ec655199ecaecfbd7393341e77",
+      "bytes": 2307,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/checklist-coverage.json",
+      "sha256": "6d4b1760ecf320c6d818728cbffc0eb6a05fd89c34384e3fcce9ea6873898494",
+      "bytes": 57933,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/deck-code-ids.json",
+      "sha256": "58a925928786bb8732c22d5fa0b7817d0c7ffed75de0339e3e8174eb64ecb04b",
+      "bytes": 1129,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca10-turles-the-mysterious.webp",
+      "sha256": "aaf38b7841e42e883090049b1ddbb8db321a3d6e79ebdb3f5210c29061ef132a",
+      "bytes": 1516520,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca11-turles-the-proud.webp",
+      "sha256": "d2b62e55d5c52b392ef806262361fa94d9762a3648b418654ec55fe22746f9da",
+      "bytes": 1467880,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp",
+      "sha256": "c44571e114d36e5fb250a4523c8f8f8ad6166da985784c51a17abb5d79f801a3",
+      "bytes": 1588622,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca16-gohans-immense-power.webp",
+      "sha256": "54f52ddb2ba4175fd148fadfaf70d082696d0eba2b177433ec6e296271cb05df",
+      "bytes": 1433916,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca17-gokus-power-pole.webp",
+      "sha256": "3f0617b2826c694c1e4ce56324f74f897080a79abd7a5b708d88b4cc84cc6f84",
+      "bytes": 1436286,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca18-energetic-fruit.webp",
+      "sha256": "6817f17b99adc0e288da4750c834d05f52b3addd10e3216e378a2f5f03994d44",
+      "bytes": 1218022,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca19-icarus.webp",
+      "sha256": "cadd1c2977f2f994ccd8e7c7e132d748b59a29f208a8fa33ffde21383696bd8f",
+      "bytes": 1514442,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca20-tree-of-might.webp",
+      "sha256": "bc1a5ae530bee4e3fe74fc5d32056e37d49d7a6b45fe6d8f281dbbedaa569334",
+      "bytes": 1222846,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca21-gokus-super-saiyan-catch.webp",
+      "sha256": "5794a87a0644134c231c22776c9b4b039aa3e60728c0ebfb13d5f8abc043935a",
+      "bytes": 1484880,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca22-knowledge-transfer.webp",
+      "sha256": "1ea12daf6704eeb0db7b30fe55869633688403a172a0bd4b159527cf0b862978",
+      "bytes": 1394752,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca23-piccolos-power-blast.webp",
+      "sha256": "2e7ee44369f3ee23babb2bd10c5d274e6fb0f2e88d8af09e95b299b34c30e760",
+      "bytes": 1601628,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca27-alt-earth-dragon-ball-3.webp",
+      "sha256": "78a3d6d7a7ddc3f1f9073e542c0fd8b279bb73ca460a9cfa90166ef7054de2a0",
+      "bytes": 1513244,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca28-gokus-quick-dodge.webp",
+      "sha256": "d71ff564444cdffd27c95f59e71e02d607c98072a68c2c8b588af23ed40fc94d",
+      "bytes": 1469110,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca29-energy-pouch.webp",
+      "sha256": "1805b1738c56e2c524e8a8cc6d48d3627c16fbfc6ce2eb96d898369ab2dc0050",
+      "bytes": 1320710,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca30-master-roshis-back-kick.webp",
+      "sha256": "63ce75ad1cc310dbcbc5ffbc1735e1f9eabd167c8e0202814ff80196d75e106e",
+      "bytes": 1438376,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+      "sha256": "8a7e9c2a199b2b429bfefae603c37e28ac9cbeb63df8fdcc24c2d97e4ebfaf6d",
+      "bytes": 1546210,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca32-makyo-star.webp",
+      "sha256": "bd771db0d45a3247b996c0931d4a4875d663781f7f40e95be0a37eaddc26d103",
+      "bytes": 1358022,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+      "sha256": "b3110c9edae689dcf7ab1f4daf2dd2d9ec38a512fc7651934740acf0a15841ce",
+      "bytes": 1449204,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca4-dr-willow.webp",
+      "sha256": "221d6bee0ca1ca36328e2b4290f80380f2d895de77f5adbaa5a740fbace917c6",
+      "bytes": 1444050,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca5-dr-willow.webp",
+      "sha256": "47fa2d04fddd7bca9abc7ca9637f5c5b67a0932098760c295a71c11cb5dabac0",
+      "bytes": 1493040,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/cosmic-anthology-ca6-dr-willow.webp",
+      "sha256": "926dd3e044ebdcdb76985af7de58fa56b184c8e18b894cc98df18fff2b6bd278",
+      "bytes": 1568242,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/irwin-toys-ir34-emotional-baggage.webp",
+      "sha256": "f8f13c1a0900ab9e02d69b6d7384b4c1c6b7ef4ced2895cef8f94ee13e104fc2",
+      "bytes": 1546526,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/irwin-toys-ir35-gohans-jump-kick.webp",
+      "sha256": "a20d6a831b0a4274eb9bd1dc5d8cf65c8d46b550a937758cb59dafe5ced9f447",
+      "bytes": 1385674,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/irwin-toys-ir36-ring-out.webp",
+      "sha256": "6b2f78f54c78d804e262dd4a609bb4bd9cb2d59dc95c932f167bab93b480f46a",
+      "bytes": 1446594,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/irwin-toys-ir37-black-sweeping-strike.webp",
+      "sha256": "962761e94c652ecb0d4fb8ea5e25c07c876c913f1aa9e0126f26203298d013fc",
+      "bytes": 1478738,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/display/irwin-toys-ir38-the-pairings.webp",
+      "sha256": "8626d807b2242c7da46d7915f03284a9f340e86357a10d054867feae7792bf6d",
+      "bytes": 1436206,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca10-turles-the-mysterious.webp",
+      "sha256": "e1bdee52beb44ed9ec02f90e00aabd02269d612ccdf4a4d24d7562d908808bfe",
+      "bytes": 5025822,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca11-turles-the-proud.webp",
+      "sha256": "96969a1c6c41c88efb985062012084ec7befc4078af94f208b562d4c52a9a443",
+      "bytes": 4820310,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp",
+      "sha256": "1ac600e486dc85167ef9ed83eda265449b3aa338721099d2843ddd724e4d9bdd",
+      "bytes": 5131260,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca16-gohans-immense-power.webp",
+      "sha256": "a600e8f14d6b6da3b4a1d308c9b9bb18aca610d6310394e57c19e7aa6e0c8e75",
+      "bytes": 4670916,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca17-gokus-power-pole.webp",
+      "sha256": "a279cf4152b4a6ebcf3436dd9d9dc121c73157a58885a4556c7770dc207cc4fc",
+      "bytes": 4727624,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca18-energetic-fruit.webp",
+      "sha256": "a9099b3c11f85d9f02ff70ab95f4e080c59bae83607c05f41684907f512e01b6",
+      "bytes": 3999708,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca19-icarus.webp",
+      "sha256": "ca6f8ca08b72f37cde3a82cf925fca43bae84bc4d4efb4c2861ec23864ea4a59",
+      "bytes": 4974992,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca20-tree-of-might.webp",
+      "sha256": "7d11847119826a90fbb2972e32b3d691ab62d8e74f933b4a109d37672cdc8f70",
+      "bytes": 3803860,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca21-gokus-super-saiyan-catch.webp",
+      "sha256": "2af56f31da0b50bcdf6fe3b8af30c7252851b6af09ab0763b528dcb9c183a824",
+      "bytes": 5000014,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca22-knowledge-transfer.webp",
+      "sha256": "036808f0bc88127d9e5fe56c4065abe5be1596ad06ee15f01299d5382d127666",
+      "bytes": 4635438,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca23-piccolos-power-blast.webp",
+      "sha256": "e87460d8cc0af16a096cb479f15ae74f44c7f5365a82e1f432a74f6b4a6d0039",
+      "bytes": 5307912,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca27-alt-earth-dragon-ball-3.webp",
+      "sha256": "3b78e0ce7324c9a31851cef2bf015d0942eb4d37181b873e3800d8bb0aa3fcfb",
+      "bytes": 4022694,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca28-gokus-quick-dodge.webp",
+      "sha256": "4ae7058728dc99e8bfcc4aa10f1d1eddc40c1ed4d65ec0563151b5ec008586bb",
+      "bytes": 4904286,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca29-energy-pouch.webp",
+      "sha256": "95a2b96aa1ef91d1541dfbbc232b3b7ec0a2069641414fb4fef59bcdf34d3e63",
+      "bytes": 4320806,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca30-master-roshis-back-kick.webp",
+      "sha256": "bf0d2f490a2aee41651d0d07dbf3b5ec8f80eb34bae1da5cfb19212e859d14a2",
+      "bytes": 4803176,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+      "sha256": "16bff8a166f2b5bb0f5576353391a1cb3193f27d0f977285a760ca3d021481a4",
+      "bytes": 4930074,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca32-makyo-star.webp",
+      "sha256": "a8b36cd2efab61b4f1d9ce8671e56828b59d868891a5ded969be3c72774cb6d5",
+      "bytes": 4548144,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+      "sha256": "1577246d55e4548ba93b8e47c952d4f4a1ff03354f2061d719d336b43b819188",
+      "bytes": 4809034,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca4-dr-willow.webp",
+      "sha256": "0d28db762e552433247005ae5d56c435a14c6830b9650544c2538c0041e2b759",
+      "bytes": 4771988,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca5-dr-willow.webp",
+      "sha256": "c7139239de4e830176c65ddeee6901ce851be67d892d0c409ddda41fd6c6cbbc",
+      "bytes": 4823986,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/cosmic-anthology-ca6-dr-willow.webp",
+      "sha256": "76bcb6af557ca127b792c4196b827c91f7988054e1bf9aa063484e1487ac766e",
+      "bytes": 5092946,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/irwin-toys-ir34-emotional-baggage.webp",
+      "sha256": "89e230c3f036b24c381e06fb4a1fb424b7fd825a80761bad5199d017577971ae",
+      "bytes": 5165920,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/irwin-toys-ir35-gohans-jump-kick.webp",
+      "sha256": "4d4c05e78762ac1011684c19232146d75ec27831748d3006f4e8f24a22081534",
+      "bytes": 4645560,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/irwin-toys-ir36-ring-out.webp",
+      "sha256": "88fc0a59d67ba7b9e6878cb1ade11d8e1ae4af6fd9ef4286ec190197e1360304",
+      "bytes": 4880234,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/irwin-toys-ir37-black-sweeping-strike.webp",
+      "sha256": "28c95894998487bda2de7aa5f8c22134096ecc39a110c9aab43027ae8d24a2b8",
+      "bytes": 4949962,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/downloads/irwin-toys-ir38-the-pairings.webp",
+      "sha256": "39a80b77cd1935ced09163419cf76bfb574cd143fc3a27f4a732eb68893c2b75",
+      "bytes": 4770162,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/manifest.json",
+      "sha256": "e86b94f7c83959be0b886bed00a741f924b126d468db58bf3a5cc3b74064ea78",
+      "bytes": 40312,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea.png",
+      "sha256": "049db0cbfbe97267808639f09e544d34f416ee0a9620fd6ee87e4d56be74fdea",
+      "bytes": 1546052,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd.png",
+      "sha256": "10ecc4679d7c725b53be2d470661799541dcbd9ba4786a180462849d915d74dd",
+      "bytes": 1502353,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+      "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9",
+      "bytes": 1227451,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+      "sha256": "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed",
+      "bytes": 2986672,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/6f3e9685b8f722a801.png",
+      "sha256": "6f3e9685b8f722a801644002aef221f1feb3ff340f20c19dd33ee392bc20ddd6",
+      "bytes": 1673553,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099",
+      "bytes": 3144450,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7",
+      "bytes": 98108,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca10-turles-the-mysterious.png",
+      "sha256": "addeaf809a7f8136b157d7fbc8ae1dffd2ed66d8b5b8a580e37b1427219f7e51",
+      "bytes": 3600624,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca11-turles-the-proud.png",
+      "sha256": "179d62bbf6fa6633eff21dfad2f8b8aef341d51ae2b1a1105d61de5f11c3c727",
+      "bytes": 3278728,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca12-turles-the-saiyan-warrior.png",
+      "sha256": "da3d72a62799d40f4f57be567888da13d3a1c05b3bdf7703ec7ab62c4dad569d",
+      "bytes": 3735087,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca16-gohans-immense-power.png",
+      "sha256": "afc842b05bcc6756d27ee0beae8567e58eb2bc1daf1770e93bf9736d83fb577b",
+      "bytes": 3262151,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca17-gokus-power-pole.png",
+      "sha256": "324cd04824722ed652364370d8bd57a0c47b449b401fc5317b187ca9e5c14c99",
+      "bytes": 3196341,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca18-energetic-fruit.png",
+      "sha256": "fc840ff356b47c3b4f022fec36868a35dd41afd866dda375363d133cfc8d34a0",
+      "bytes": 2330679,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca19-icarus.png",
+      "sha256": "157c59471d456ccd3056772674cd919d7354afd9e8b9db78d16e6e084bf4833c",
+      "bytes": 3365960,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca20-tree-of-might.png",
+      "sha256": "ffd868a0a94ea49a71d361a60aaecf7609ee76459cc11bc4a405fed4c65f402c",
+      "bytes": 2776409,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca21-gokus-super-saiyan-catch.png",
+      "sha256": "078e8fe25b666302ac0a0fb4ca39aed23b5599c9d2ac3bae18170b41e9372730",
+      "bytes": 3603914,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca22-knowledge-transfer.png",
+      "sha256": "ac004d48d893930e3b212b17d4b8c23ffae11ce02f44547e1a5924129d18d690",
+      "bytes": 3128812,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca23-piccolos-power-blast.png",
+      "sha256": "54a05da753a1d04e89a2e8ee91da4408569e0c06824168dbb94dc2a173f43c18",
+      "bytes": 4109591,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca27-alt-earth-dragon-ball-3.png",
+      "sha256": "f06231c99579ee5261833446e2d1be95aef43e65e357d0f8543be36d4c8c4ad0",
+      "bytes": 2227223,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca28-gokus-quick-dodge.png",
+      "sha256": "a1e0be87751a5ce0fbec4ed9d367144fa2f1b889f61fa9b6079100d8734af4dc",
+      "bytes": 3554752,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca29-energy-pouch.png",
+      "sha256": "edcfa58c3871d560867d6ff1a49dad81b3f65f8132596b05f380e68bcee5413a",
+      "bytes": 2779404,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca30-master-roshis-back-kick.png",
+      "sha256": "063ceef4a9e2c41f35c8b163624940f0754696d1fcd5e5448f9dbd46ac3f8c88",
+      "bytes": 3455243,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca31-gohans-energy-deflection.png",
+      "sha256": "55a4a8bb17f860de145886ceda2a7ca49bff49ecbf92f36ffaa2152feeaa0099",
+      "bytes": 3372502,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca32-makyo-star.png",
+      "sha256": "d0ac8ec52096e9c5ffab8bb9ab444eb2fb6414bb055d365f4be887a1e4214d63",
+      "bytes": 3068868,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca33-piccolos-destruction-attack.png",
+      "sha256": "5b07f88f4e0391ea06336b56cfad71f865263d87eacc16843c8b492160191128",
+      "bytes": 3468213,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca4-dr-willow.png",
+      "sha256": "6e273d7afa7021f32deceae74ed355626b440a1eb6cf6b903232b42a40266c84",
+      "bytes": 2752721,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca5-dr-willow.png",
+      "sha256": "04e2b2eb7e15cd289b04fc731bbd0816285a9a9eedb1f0f87e2b498385d303ae",
+      "bytes": 2858325,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/cosmic-anthology-ca6-dr-willow.png",
+      "sha256": "6ef0a7278512d3954fcfafb55bcdafdf3ad99a5ab1130cdef2d42ad230da41ad",
+      "bytes": 3678610,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb",
+      "bytes": 2701711,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/e04e6ebb4874fbac64.png",
+      "sha256": "e04e6ebb4874fbac64ca30d095412f391d87eae7d62cea0b580ff276dd2a80e9",
+      "bytes": 1908245,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/e1080f50af3ce6123b.png",
+      "sha256": "e1080f50af3ce6123bd32fa7737998215185638fa20aac80e344d3721e9315dd",
+      "bytes": 7467,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/ef1526ceb08c71f78ee313b0e64657868f535a987c862f101747f5893dd6753d.png",
+      "sha256": "ef1526ceb08c71f78ee313b0e64657868f535a987c862f101747f5893dd6753d",
+      "bytes": 2000792,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245",
+      "bytes": 2199819,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/fd36c19e370a8d8f4f.png",
+      "sha256": "fd36c19e370a8d8f4f746a16bbc771b6407e7916ff48d25a7ff437320b508809",
+      "bytes": 3659944,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/irwin-toys-ir34-emotional-baggage.png",
+      "sha256": "a30cb808239bf79500437fb5e15d4caa9d3d3301c33dd7043415d8cd8c76da68",
+      "bytes": 3822052,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/irwin-toys-ir35-gohans-jump-kick.png",
+      "sha256": "6014a4ca1c642ff659c3dc3ed9bb3f862cd1baa537317dad4c180f26b72b9593",
+      "bytes": 3075852,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/irwin-toys-ir36-ring-out.png",
+      "sha256": "040a089cd5158c53f02afdd7fa774d8767f68a4fc8138d8d4348c58eb7b702c5",
+      "bytes": 3347937,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/irwin-toys-ir37-black-sweeping-strike.png",
+      "sha256": "20189f2ecd73d8596b49874292508493fbf84947eeddfb9f2ce9305bb31d1325",
+      "bytes": 3400328,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/irwin-toys-ir38-the-pairings.png",
+      "sha256": "9ca715d6f83172147400b3571bf53cbda71401bea3b2d9df0aab6bafa114c3e7",
+      "bytes": 3314224,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/power-icons/constant-power.svg",
+      "sha256": "58db2f79c4f6b67e23fb5239f798acd4c85a5bdce192e0b81e71162b01feddc8",
+      "bytes": 1385,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/ally.svg",
+      "sha256": "7197547e22eb1e8e880ac7d7167f125a81293d5b640c9d0c428857ccf8e80218",
+      "bytes": 974,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/battleground.svg",
+      "sha256": "ca73ca32bf6cb932c68e30883202618b2b3ea03f2866e6d44367b22e74ccdc6c",
+      "bytes": 4985,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/dragon-ball.svg",
+      "sha256": "1e7073d8734f4bdd20b15f9e090efedcce00bb6d44cb4113269da3559ec9b7bb",
+      "bytes": 4451,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/drill.svg",
+      "sha256": "d708db14da1b352383e64c21d98c3241ec9efe3c94608fadc3a466063990545c",
+      "bytes": 1768,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/energy-combat.svg",
+      "sha256": "53be7ccbaafa23fe3921c1725457ef2fe05ab6cfc82347dfdd3cd4786a182f32",
+      "bytes": 5075,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/event.svg",
+      "sha256": "df97b103156ca515c05752ad5c90bc46ce234b015640015dc6136ee988027953",
+      "bytes": 1097,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/hero-personality.svg",
+      "sha256": "5e09669c4898c705b550d1b12f782d6fa853cb2ab78dc8f4ac2d9c7f85fe44b6",
+      "bytes": 5856,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/hero.svg",
+      "sha256": "0af7e5abc86dfdb36a7ccc27a9b755fa10e84b7b3eee665d863926d9f721b9f3",
+      "bytes": 2154,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/location.svg",
+      "sha256": "e15711bf1bd57d15134a7feabd659810a3af8bbd7525c547c2e8b94bc90de78f",
+      "bytes": 3685,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/manifest.json",
+      "sha256": "6cdd9e17946ff46bcd44c72be75e291f2e1ce3b4e6667f7e5fee39ab5b1dd76a",
+      "bytes": 5520,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/mastery.svg",
+      "sha256": "75bf32fc0299e5b0a8a7d8af2b8e673898c993b440a2732a6dce86185738c6d3",
+      "bytes": 2741,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/physical-combat.svg",
+      "sha256": "7e8d83ee2ceb7baf14aea9621db2a035b7526c4cb031eccd964e815bbf2c4f35",
+      "bytes": 6174,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/sensei.svg",
+      "sha256": "ca36d6f404a8d6f5940bc848de85baffa029473b90dcb9bbccd6d7c8de88d66f",
+      "bytes": 3171,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/setup.svg",
+      "sha256": "23a6e9ab060f491588a14a61b1e5de1487959e6db95c874f96ecec9db5a8b1ea",
+      "bytes": 2779,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/villain-personality.svg",
+      "sha256": "4dfb71c535a0149a4c25a6220edb66f1d1a73a84c5c1d34ac9dd957066b7f14f",
+      "bytes": 4902,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/categories/villain.svg",
+      "sha256": "a4e1b160f23a0a795606aadefbd23bab928d3c94eb1ce7351eba1ce1e45a18b9",
+      "bytes": 1199,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/assets/text/personality-levels.json",
+      "sha256": "42777500747f324e86009403c597a7c6070b7df40af7c4275f25e8b1b22ad3f7",
+      "bytes": 3057,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/build_new_cards.py",
+      "sha256": "6caabeb77cf353733c7cdb3870f30a93efa7e68e0ff13afb648ee71428bed445",
+      "bytes": 12256,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/donors/battleground.svg",
+      "sha256": "34ce588a6380fb1495336e30c6a58cc1e8e73c80040695eaa6b721ccd736f2b6",
+      "bytes": 78842,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/donors/dragon-ball.svg",
+      "sha256": "09375c914dfcc107b8c7e49fc8c6ebf47371cecc3a5590802ed28e7e6b8feeb3",
+      "bytes": 140454,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/donors/personality-hero.svg",
+      "sha256": "5054f2244d16b10d7550a7708e18b2c4a3c9d9478899b8bd5f47c06cea5aa90d",
+      "bytes": 142173,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/donors/personality-villain.svg",
+      "sha256": "bbf7720875ae35e2fb5b8b88ba3b9b28e2c1dc4e24b580709867c64448c06540",
+      "bytes": 189488,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/donors/saiyan-024-gokus-surprise-attack.svg",
+      "sha256": "ae59c8a543cb0fce207180a9a023fbcf92cf8327d86c1d6bc99c4f30024c807f",
+      "bytes": 118290,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/donors/saiyan-065-black-fore-fist-punch.svg",
+      "sha256": "5b1046629ba7dceddd9306c1296e6633cc55ef6f150753a21419cf36dfdaa444",
+      "bytes": 181807,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/emblems/cosmic-dr-willow.svg",
+      "sha256": "560874d1770d65a159cd2548d99d4fa220fb660b7fbb2ad3e853cea0b5a9bbe0",
+      "bytes": 5301,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/emblems/cosmic-rc.svg",
+      "sha256": "c3990dbda3e7537aff731117474261c6bb724346bec712166f54cea9f73f67ba",
+      "bytes": 10027,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/emblems/cosmic-red-staff.svg",
+      "sha256": "de94a50dc89f066d79aa5f9e997480617745fb02aea409d3a1709d2422958342",
+      "bytes": 4204,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/emblems/cosmic-silver-oval.svg",
+      "sha256": "1190adda733437ceb2b9d4fb5a40068f6ea8b64ddd484b7f0f5a9bdd64941cd0",
+      "bytes": 5782,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/emblems/cosmic-turles.svg",
+      "sha256": "1b98b8b54059caab8d98ddfc4f5f284a344e91e981a61beeb62e80d58b48db64",
+      "bytes": 4300,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/emblems/irwin-toys.svg",
+      "sha256": "e34dcf6d0c473ebdfe1f0a0674e90951f371455172ec118fac50cfb4b7ca944c",
+      "bytes": 2006475,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/emblems/landscape/cosmic-turles.svg",
+      "sha256": "76772ab427f3ecd0bac54544c9151504c202415f7788b96e6c8743548a276386",
+      "bytes": 4320,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/BarlowCondensed-Bold.ttf",
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+      "bytes": 109912,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/BarlowCondensed-OFL.txt",
+      "sha256": "f15bcb147f45ca7edb47109f4a887a3eecd09d29fc251f3fbb2d748b32abdaa2",
+      "bytes": 4378,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/BarlowCondensed-Regular.ttf",
+      "sha256": "583cec5da3b84bc4dc7c9c72e2a565c94d34e431518b19d7e250b7830ad5f996",
+      "bytes": 102480,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/Michroma-OFL.txt",
+      "sha256": "794cd6af4f25094b76d08f6324ced0f2e860742771c261dfe6612f5f95d73dbd",
+      "bytes": 4396,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/Michroma-Regular.ttf",
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87",
+      "bytes": 64344,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/NimbusSans-Bold.otf",
+      "sha256": "7f33328e6b4d4cd21b45fa625791928c9407dc702db6780e56b09ca9a3ecaa67",
+      "bytes": 83264,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/NimbusSans-license.txt",
+      "sha256": "1315a62758a603a3e6e87a79b8389563789c59c1740b9db8bc2b20e2e2145458",
+      "bytes": 52517,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/Rajdhani-OFL.txt",
+      "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+      "bytes": 4373,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/Rajdhani-SemiBold.ttf",
+      "sha256": "94bbd25a18ca665999feb05a537de9fd2b860dcfb78bbe9ca00270825bf235da",
+      "bytes": 390340,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/RussoOne-OFL.txt",
+      "sha256": "3ac1301549523d9861fedca12871f24e575fbd26d520632fc00ba849b471d275",
+      "bytes": 4390,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/RussoOne-Regular.ttf",
+      "sha256": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df",
+      "bytes": 39124,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/Teko-OFL.txt",
+      "sha256": "87373a80b1915a60ddb8386983b57c403c210c3bfa29742eeccf88f9cd27b5ea",
+      "bytes": 4384,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/fonts/Teko-SemiBold.ttf",
+      "sha256": "c6e312589232623060ab3d55b86d2b2978c5f5af958e96781acaf0f7043bc9b3",
+      "bytes": 173812,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca10-turles-the-mysterious.svg",
+      "sha256": "af3e07836c199c8a505d5bd5f3601b23be53b321f59608860ce199e4100636ea",
+      "bytes": 245741,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca11-turles-the-proud.svg",
+      "sha256": "8d16700b9edccd84fb5dd0e1cea8076335cd780dda1a528d1ff0022bf9dae91a",
+      "bytes": 257049,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca12-turles-the-saiyan-warrior.svg",
+      "sha256": "cf30c079b5a9125c96e7fdf2443844caf8ea07372835282020ae55230009f66a",
+      "bytes": 348605,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca16-gohans-immense-power.svg",
+      "sha256": "7e162a8f8cfc3110f3fc8ecdbc0b7d031be6b29c0fb4d7ca4d543a1fa6a4e760",
+      "bytes": 233520,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca17-gokus-power-pole.svg",
+      "sha256": "6ddb01e01a7212f5fd615bfab6a95dac0d501b8cc7d8c4d8478e53d65003c992",
+      "bytes": 253912,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca18-energetic-fruit.svg",
+      "sha256": "355423ef4e7a99439cba72101e8656a8e3febac2be572f9ee5c0ed74d28dd23f",
+      "bytes": 291840,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca19-icarus.svg",
+      "sha256": "2e11260b1ffbc83feadb406db43c74c11c00707bf53b6ecf220b37c93c98faf3",
+      "bytes": 144249,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca20-tree-of-might.svg",
+      "sha256": "c88314d5163299b42d9a0f99f99c73aa6a696b1b7483622550bcf432a3066f0f",
+      "bytes": 185819,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca21-gokus-super-saiyan-catch.svg",
+      "sha256": "9d13e85bb8ef539076ba8ce9aa0e94c1acabea7b204557c97e3288210091e86d",
+      "bytes": 240563,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca22-knowledge-transfer.svg",
+      "sha256": "f892a873241a15189b05b82249682ec3c66f2d8252c53bb949fc6aad48ddf02f",
+      "bytes": 254111,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca23-piccolos-power-blast.svg",
+      "sha256": "515fb2586a44a0c8949cc5c5cba8121e031bcfaf4db736e34c16456d140777da",
+      "bytes": 261642,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca27-alt-earth-dragon-ball-3.svg",
+      "sha256": "f88fde5cc36563c76e39c8fcf0f2db5577de9ba27e19800f40c127fdd67ffb15",
+      "bytes": 268273,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca28-gokus-quick-dodge.svg",
+      "sha256": "e10664fbc85b4156250d81e0ea989ac20986a8d601ab932038b0df9d613515e5",
+      "bytes": 216282,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca29-energy-pouch.svg",
+      "sha256": "312f8d7f40544ec1047368e6d4684be513c32fe6a2d12a6998d7887d5c06abdb",
+      "bytes": 207737,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca30-master-roshis-back-kick.svg",
+      "sha256": "16b15574c83172aa145347b41d7bd670f63645aec284e21f39fba48636cba0d6",
+      "bytes": 242315,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca31-gohans-energy-deflection.svg",
+      "sha256": "5d7bf97f504bf221b221f95a64e3d200eca7d4084ebe0fe68369ea03ad9e941a",
+      "bytes": 227475,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca32-makyo-star.svg",
+      "sha256": "823f49b043498c1c927f84ef1c4a239e269104f19e5a54c4dcfbae881091afc0",
+      "bytes": 177426,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca33-piccolos-destruction-attack.svg",
+      "sha256": "2680d1069d0f711cef63d8ed20dc43fcd0023d07953cb29226cb6580320074a1",
+      "bytes": 267377,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca4-dr-willow.svg",
+      "sha256": "f11739275dd06bf5a1ebc9d20545d6133f83193ccda045ea5ce29b8275f21af6",
+      "bytes": 215530,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca5-dr-willow.svg",
+      "sha256": "fa7c890e60c9f98995d5bf89b42a2424e940ce4d147fadc342625941b2c35a5e",
+      "bytes": 306370,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/cosmic-anthology-ca6-dr-willow.svg",
+      "sha256": "7ce5195cf44f7628303107f9655eff173aee8290192eba55d294a185ec82a433",
+      "bytes": 266459,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/irwin-toys-ir34-emotional-baggage.svg",
+      "sha256": "e2e6592bb12c440c362e621a6fff5212e0b4fd9b05f484ab1ed1b50dd4e5ddb9",
+      "bytes": 159210,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/irwin-toys-ir35-gohans-jump-kick.svg",
+      "sha256": "6b5f1b31365f20248a9963aba34546349209d2e771873c5cebdc030a83b26be6",
+      "bytes": 215250,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/irwin-toys-ir36-ring-out.svg",
+      "sha256": "43f158387553484f42cb0da5e65b3d5bc392cb65873ced201e1a3853cbed866c",
+      "bytes": 166060,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/irwin-toys-ir37-black-sweeping-strike.svg",
+      "sha256": "463c91fbe0ad92c56a835cddfa021c0cf953af91de16d6164d74fd36df84854b",
+      "bytes": 150477,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/masters/irwin-toys-ir38-the-pairings.svg",
+      "sha256": "e35938c961d5e9cb06e7661b5bd1d6620e7e8300d69a82aeccd0d168a1eb7ea2",
+      "bytes": 188416,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/native_helpers.py",
+      "sha256": "74017ee147c11407af236e93c396ac7a92cd75ea17ac1cef962da4b0247fa036",
+      "bytes": 8895,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/personality-levels.json",
+      "sha256": "e995bc5403470fc59101364719ac0410c0d16ec7a20c1482e4f2ebadf47fb990",
+      "bytes": 3679,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/align_power_icon.py",
+      "sha256": "f81dae1265a6ac2baf0a0819b092aae5d7aa039801da4f6c646a1c51553a0744",
+      "bytes": 7385,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/clean_brush_alpha.py",
+      "sha256": "316e465127d38710d49b22b1762f5b6a5195327978a2991d60bbc67a64ec9dde",
+      "bytes": 3830,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/dragon_ball_v3.py",
+      "sha256": "cc70c7428c4d900272adceeb9db36188ec749a7d2697b13912415956f3492816",
+      "bytes": 3036,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/footer_revision.py",
+      "sha256": "3a4e9f4dec46f4fdf1ca580d821d5461e6f95bb7539b33a9246bf82264b04a9b",
+      "bytes": 1308,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/footer_spacing.py",
+      "sha256": "ce94cf7af8fe4be60f87cb4b1d9f1ec43825dbcfb1dbf3f8a8d90ba745a03d36",
+      "bytes": 3444,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/middle_label_v3.py",
+      "sha256": "4b379235bd1bd6b16ed565dba76c1cf03aba13593916630fa61827da4d18fcae",
+      "bytes": 2832,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/personality_corners_v3.py",
+      "sha256": "117dcebe388e1f5bbc591b3adef6d32e1c63dce4df04855527a3806cac4b80dc",
+      "bytes": 1734,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/personality_levels.py",
+      "sha256": "5f91e8e4ca862e03187b12247430013ea752b0112bffe76772c2d1b68235be16",
+      "bytes": 1188,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/personality_middle_v3.py",
+      "sha256": "2970c9f1d75073d688cc8035e0f36f21311da1db607a03c1dab44b9c3e1c08ac",
+      "bytes": 3461,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/power_icons.py",
+      "sha256": "030feb6b0e3ee9a225a9cc60ebeb8bfc12eebc37f217f5b3eac262e982b24df6",
+      "bytes": 3039,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/render_v3.py",
+      "sha256": "82f2f813d7cdebbee13a8a95cb1e034649411723e58d86c1f1c25e90adefe329",
+      "bytes": 2378,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/sensei_emblem_v3.py",
+      "sha256": "d6e7862d8dd6b43c9ebd35d698b6dc280e8d5109e5af907a7dfe732d816ff71c",
+      "bytes": 4184,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/text_layout_v3.py",
+      "sha256": "3c151edee1c34084628e3daf1af1aae560351b117770ef0408c245848029cb16",
+      "bytes": 2878,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/text_v3.py",
+      "sha256": "ecbb0354be817e46a578807dc5c3fd3838815848669d213bf32994a42c4a03a0",
+      "bytes": 1837,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/title_fit_v3.py",
+      "sha256": "fd1c1629562ad87a7d35a97390a4a3842a8a81433b6a810315188b3f968b7d34",
+      "bytes": 2870,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/title_width_v3.py",
+      "sha256": "c063d91931bce7d9ce214dfda1aa0d9dc915289805ec6f59b1841a34a59dff3f",
+      "bytes": 3785,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/native/scripts/tokui_backing.py",
+      "sha256": "967839339ecd1ecfee08fb9967618ac0b3120e9c6d596132762ffa9054446194",
+      "bytes": 3570,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/new-cards.json",
+      "sha256": "9f10a81f7da8d18dbd3c367662a86087c5b0c61b71adb71c75988bca88a9f2cd",
+      "bytes": 50908,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/requirements.txt",
+      "sha256": "3fe957410c7a4a2ecf9b1e51398796600f07d1393804bf2a9d8422dd5774a0fd",
+      "bytes": 58,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/earth-dragon-ball-reference.json",
+      "sha256": "e1991b74c96a5cc9805d1a81518a45123e6c63242645e2f7de62820c466c3121",
+      "bytes": 1873,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/expanded-crd-excerpts.txt",
+      "sha256": "68fafe6c863b87c344377868dee621f29fe878505bee809197d6d7288b2b673c",
+      "bytes": 1854,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA10.jpg",
+      "sha256": "66f75630159c1709d33191a3de701f97af57d71d1e91d243b3db6eb09030e6d2",
+      "bytes": 220591,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA11.jpg",
+      "sha256": "732d9ee8c3ec7358094ef52fbf68c36bbd0e983875e5823dc874dacd4840e7c6",
+      "bytes": 204157,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA12.jpg",
+      "sha256": "e5863c9a8e95a22579fb61839f33e45811c3719406f2a635cc937775f1b80ec1",
+      "bytes": 223715,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA16.jpg",
+      "sha256": "926be95f3230bddb4a227f1282b98fe30bb9d1ff2626c9c5292b003a1e8f4d10",
+      "bytes": 222298,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA17.jpg",
+      "sha256": "2ab9ff63083b2b8d627393a282fd83019657beb9c5ccc03e7969d8b8ff36ac64",
+      "bytes": 193204,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA18.jpg",
+      "sha256": "2af0dad1498758e4f451dc537c47aa487ad591213c7d220f80093f31d00d9edd",
+      "bytes": 198554,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA19.jpg",
+      "sha256": "cd1cc6c17176a025c5feae18ee6202ff8f8db81721d87a50184088cf0c4bf322",
+      "bytes": 211869,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA20.jpg",
+      "sha256": "30e9dbe96e734f9e877150caa8d4d31abaa4c685b6c5bd5dc8c7441c00d05074",
+      "bytes": 212405,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA21.jpg",
+      "sha256": "7db5425c071aed31bf0fc9c69e05773c074c9628ad1f6c1eaaff83b4f6855950",
+      "bytes": 203902,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA22.jpg",
+      "sha256": "3d9dece7c88c1f40d935f3951b3798b1c2a6be96f89b6e604404e10edae32aba",
+      "bytes": 208373,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA23.jpg",
+      "sha256": "086a585abd7424847cceb010d2a6cf2037ac9180cab3614edcf2a7833cbdb2d2",
+      "bytes": 230510,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA27.jpg",
+      "sha256": "c229cb31fbacb8838c4a65e5e3c31edbe7283b08db7ca2214ab5f99da42636ae",
+      "bytes": 227028,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA28.jpg",
+      "sha256": "defc906783a5476fb2d3b5df0879999b48513fc51193daef99fb0eee7f41b404",
+      "bytes": 217461,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA29.jpg",
+      "sha256": "46402218009d30f399ce16db7d76ba8031867cbc547b144519e9ba7501538752",
+      "bytes": 202814,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA30.jpg",
+      "sha256": "ab051ed38375456a82c6f5260935d1bf7dbc6bab7d8e6c2e5b480b407644a221",
+      "bytes": 217004,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA31.jpg",
+      "sha256": "50a3de43aed167cd0b1fe3778d9a1fc9b8d49c1f699ad52d9260ea3d36c18411",
+      "bytes": 222459,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA32.jpg",
+      "sha256": "295258f7692ad6797362ee540d5135931c1bc614d04e0093fbb43ffc10bd3f02",
+      "bytes": 199483,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA33.jpg",
+      "sha256": "0df47f9878367661a672caeec289f9a0bc974a345225195b8d182a12462563fe",
+      "bytes": 231234,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA4.jpg",
+      "sha256": "340fd250b25240d286e24f11226443d19f7a5aaaa9fe595637e1e6624eb224b2",
+      "bytes": 201027,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA5.jpg",
+      "sha256": "2d1a1a40a434424199d397f6a9f9b10882b59b94ef1dca25202a6bbab4505779",
+      "bytes": 215661,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/CA6.jpg",
+      "sha256": "17f672ae2f87a41dbd125c9ed1c678a6573650ae2939959f665d9df49cd89372",
+      "bytes": 219692,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/IR34.jpg",
+      "sha256": "9fd4645caf2e8ffd6c5b4989f0912000b2d56428414d00929a4195c17a3d80e6",
+      "bytes": 190699,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/IR35.jpg",
+      "sha256": "ff8be1c946d7a3e3fcdd33796265c4920384dff172c5716c438fe2a63853af72",
+      "bytes": 174967,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/IR36.jpg",
+      "sha256": "68fa009137dfe023869590d288e6eae21557b4b2ee5da44256315d419b799638",
+      "bytes": 32508,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/IR37.jpg",
+      "sha256": "d855723f001b2d4a11288fbdc6ff19a9e728fb82e57ef5287bb47005af71ae04",
+      "bytes": 169124,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/original-printings/IR38.jpg",
+      "sha256": "f9c93e4774d46dbc7bf8958f1d9ac8571b4c522ae6d4e676a4541637770e64b2",
+      "bytes": 30711,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/sources/printing-index.json",
+      "sha256": "0876f373ffdb632431e570846dd02ecc48180227df2f4e2985771d79c0b9617a",
+      "bytes": 50313,
+      "origin": "supplied ZIP"
+    },
+    {
+      "name": "DBZ-Physical-Promos-05/subset-collections.json",
+      "sha256": "b5bed328d79129223f6c49a31eceb30006c31620d9c82a0830d6776ce946e8ec",
+      "bytes": 181,
+      "origin": "supplied ZIP"
+    }
+  ]
+}

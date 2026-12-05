@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      46.1453,
+      760.0,
+      65.7094
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      776.169,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      835.969,
+      1392.65,
+      82.362,
+      33.708
+    ],
+    "rules-line-1": [
+      165.42,
+      1013.53,
+      728.161,
+      45.521
+    ],
+    "rules-line-2": [
+      133.752,
+      1072.53,
+      791.497,
+      45.913
+    ],
+    "rules-line-3": [
+      109.202,
+      1131.53,
+      840.595,
+      45.913
+    ],
+    "rules-line-4": [
+      128.851,
+      1190.53,
+      801.297,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE 1. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 731.8849473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Gain 1 anger. If a Personality with \"Saiyan\" in",
+      "baseline": 1108.3,
+      "width": 794.829,
+      "icon_inline": false
+    },
+    {
+      "text": "its title uses this card, gain 2 anger instead and",
+      "baseline": 1167.3,
+      "width": 843.9270000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "put this card on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 804.874,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA21",
+  "id": "cosmic-anthology-ca21-gokus-super-saiyan-catch",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca21-gokus-super-saiyan-catch.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5794a87a0644134c231c22776c9b4b039aa3e60728c0ebfb13d5f8abc043935a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca21-gokus-super-saiyan-catch.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2af56f31da0b50bcdf6fe3b8af30c7252851b6af09ab0763b528dcb9c183a824",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "9d13e85bb8ef539076ba8ce9aa0e94c1acabea7b204557c97e3288210091e86d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca21-gokus-super-saiyan-catch.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-silver-oval"
+}

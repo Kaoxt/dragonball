@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      326.888,
+      44.5,
+      405.224,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      771.823,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      831.623,
+      1392.65,
+      91.054,
+      33.708
+    ],
+    "rules-line-1": [
+      279.735,
+      1013.53,
+      550.221,
+      45.913
+    ],
+    "rules-line-2": [
+      226.655,
+      1072.53,
+      605.689,
+      45.913
+    ],
+    "rules-line-3": [
+      151.882,
+      1131.53,
+      755.237,
+      45.521
+    ],
+    "rules-line-4": [
+      151.146,
+      1190.53,
+      756.707,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Stops an energy attack, even if",
+      "baseline": 1049.3,
+      "width": 601.941947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "it cannot be stopped. Gain 1 anger.",
+      "baseline": 1108.3,
+      "width": 608.7270000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Put the top card of your discard pile on the",
+      "baseline": 1167.3,
+      "width": 758.6669999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom of your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 760.1370000000002,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA29",
+  "id": "cosmic-anthology-ca29-energy-pouch",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca29-energy-pouch.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1805b1738c56e2c524e8a8cc6d48d3627c16fbfc6ce2eb96d898369ab2dc0050",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca29-energy-pouch.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "95a2b96aa1ef91d1541dfbbc232b3b7ec0a2069641414fb4fef59bcdf34d3e63",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "312f8d7f40544ec1047368e6d4684be513c32fe6a2d12a6998d7887d5c06abdb",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca29-energy-pouch.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-dr-willow"
+}

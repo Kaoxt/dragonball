@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      150.172,
+      50.2213,
+      758.656,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      771.161,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      830.96,
+      1392.65,
+      92.379,
+      33.708
+    ],
+    "rules-line-1": [
+      208.555,
+      1013.53,
+      696.437,
+      45.913
+    ],
+    "rules-line-2": [
+      159.427,
+      1072.53,
+      740.145,
+      45.521
+    ],
+    "rules-line-3": [
+      206.908,
+      1131.53,
+      645.183,
+      44.884
+    ],
+    "rules-line-4": [
+      240.841,
+      1190.53,
+      577.318,
+      45.521
+    ],
+    "rules-line-5": [
+      218.693,
+      1249.53,
+      621.614,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Discard 1 of your opponent's Allies in play.",
+      "baseline": 1108.3,
+      "width": 743.8690000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent discards the top card",
+      "baseline": 1167.3,
+      "width": 648.2210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of their Life Deck for each Ally in",
+      "baseline": 1226.3,
+      "width": 580.5030000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "their discard pile. Banish after use.",
+      "baseline": 1285.3,
+      "width": 623.819,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA30",
+  "id": "cosmic-anthology-ca30-master-roshis-back-kick",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca30-master-roshis-back-kick.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "63ce75ad1cc310dbcbc5ffbc1735e1f9eabd167c8e0202814ff80196d75e106e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca30-master-roshis-back-kick.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "bf0d2f490a2aee41651d0d07dbf3b5ec8f80eb34bae1da5cfb19212e859d14a2",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "16b15574c83172aa145347b41d7bd670f63645aec284e21f39fba48636cba0d6",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca30-master-roshis-back-kick.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-dr-willow"
+}

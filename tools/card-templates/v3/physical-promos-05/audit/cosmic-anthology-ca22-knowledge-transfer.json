@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      227.345,
+      44.5,
+      604.309,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      772.38,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      832.18,
+      1392.65,
+      89.941,
+      33.708
+    ],
+    "rules-line-1": [
+      113.0,
+      1014.61,
+      833.0,
+      44.443
+    ],
+    "rules-line-2": [
+      201.925,
+      1072.53,
+      655.15,
+      44.884
+    ],
+    "rules-line-3": [
+      133.654,
+      1131.53,
+      791.693,
+      36.162
+    ],
+    "rules-line-4": [
+      197.549,
+      1190.53,
+      663.901,
+      45.521
+    ],
+    "rules-line-5": [
+      220.677,
+      1249.53,
+      617.645,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE 3. POWER: Look at your opponent's",
+      "baseline": 1049.3,
+      "width": 835.9889999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "hand. Look at the top 5 cards of their",
+      "baseline": 1108.3,
+      "width": 657.384,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck and return them in the same order.",
+      "baseline": 1167.3,
+      "width": 795.417,
+      "icon_inline": false
+    },
+    {
+      "text": "They skip their next Attacker Attacks",
+      "baseline": 1226.3,
+      "width": 665.9100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "phase, and their MP loses 2 stages.",
+      "baseline": 1285.3,
+      "width": 621.2220000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA22",
+  "id": "cosmic-anthology-ca22-knowledge-transfer",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca22-knowledge-transfer.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1ea12daf6704eeb0db7b30fe55869633688403a172a0bd4b159527cf0b862978",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca22-knowledge-transfer.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "036808f0bc88127d9e5fe56c4065abe5be1596ad06ee15f01299d5382d127666",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f892a873241a15189b05b82249682ec3c66f2d8252c53bb949fc6aad48ddf02f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca22-knowledge-transfer.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-silver-oval"
+}

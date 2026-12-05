@@ -1,0 +1,120 @@
+{
+  "bounds": {
+    "card-title": [
+      209.5,
+      46.0552,
+      640.0,
+      66.8755
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      185.931,
+      1378.0,
+      51.6378,
+      62.9514
+    ],
+    "footer-rarity": [
+      774.897,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      834.697,
+      1392.65,
+      84.906,
+      33.708
+    ],
+    "rules-line-1": [
+      188.582,
+      1014.61,
+      681.835,
+      44.835
+    ],
+    "rules-line-2": [
+      164.742,
+      1072.53,
+      729.516,
+      45.521
+    ],
+    "rules-line-3": [
+      243.551,
+      1132.61,
+      571.899,
+      44.835
+    ],
+    "rules-line-4": [
+      244.467,
+      1190.53,
+      570.066,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "CONSTANT: Damage from your attacks",
+      "baseline": 1049.3,
+      "width": 684.3340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot be redirected. Physical attack.",
+      "baseline": 1108.3,
+      "width": 732.6031555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT stages, +1 stage per",
+      "baseline": 1167.3,
+      "width": 574.427,
+      "icon_inline": false
+    },
+    {
+      "text": "Personality in play. Gain 1 anger.",
+      "baseline": 1226.3,
+      "width": 573.7410000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA10",
+  "id": "cosmic-anthology-ca10-turles-the-mysterious",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca10-turles-the-mysterious.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "aaf38b7841e42e883090049b1ddbb8db321a3d6e79ebdb3f5210c29061ef132a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca10-turles-the-mysterious.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e1bdee52beb44ed9ec02f90e00aabd02269d612ccdf4a4d24d7562d908808bfe",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "af3e07836c199c8a505d5bd5f3601b23be53b321f59608860ce199e4100636ea",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca10-turles-the-mysterious.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "cosmic-turles"
+}
