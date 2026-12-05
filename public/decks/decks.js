@@ -73,7 +73,7 @@ function library(){
   const copy=node('span',undefined,'deck-tile-copy');copy.append(node('strong',d.name||'Untitled deck'));
   const stamp=Date.parse(d.updatedAt||d.createdAt||'');
   if(Number.isFinite(stamp))copy.append(node('span',new Date(stamp).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}),'deck-date'));
-  copy.append(node('span',`${deckSize(d)} cards · ${d.visibility==='public'?'Public':'Private'}`,'deck-tile-meta'));
+  copy.append(node('span',`${deckSize(d)} card${deckSize(d)===1?'':'s'} · ${d.visibility==='public'?'Public':'Private'}`,'deck-tile-meta'));
   open.append(art,copy);
   const options=button('⋮',`Options for ${d.name||'Untitled deck'}`,()=>{selectDeck(d);$('tile-actions-title').textContent=d.name||'Untitled deck';$('tile-actions-dialog').showModal();},'deck-tile-options');
   tile.append(open,options);return tile;
@@ -89,7 +89,7 @@ function showView(view,updateURL=true){
  $('deck-gallery').hidden=view!=='library';$('builder-view').hidden=view!=='builder';
  for(const name of ['library','builder'])$(name+'-tab').setAttribute('aria-current',name===view?'page':'false');
  document.title=(view==='library'?'My Decks':deck.name||'Untitled deck')+' | Dragon Ball OCG';
- if(updateURL){const url=view==='library'?'/decks/':'/decks/?view=builder&deck='+encodeURIComponent(deck.id);history.pushState(null,'',url);}
+ if(updateURL){const url=view==='library'?'/decks/':'/decks/?view=builder&deck='+encodeURIComponent(deck.id);history.pushState(null,'',url);window.scrollTo(0,0);}
  if(view==='library')library();
 }
 function selectDeck(next){deck=next;renderDeck();renderCounts();}

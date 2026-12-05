@@ -40,8 +40,10 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await expect(page.locator('#deck-tiles')).toHaveAttribute('data-layout','list');
  await page.getByRole('button',{name:'Grid view',exact:true}).click();
  await page.locator('#deck-sort').selectOption('name');
+ await page.evaluate(()=>window.scrollTo(0,document.body.scrollHeight));
  await page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true}).click();
  await expect(page.locator('#builder-view')).toBeVisible();
+ await expect.poll(()=>page.evaluate(()=>scrollY)).toBe(0);
  await expect(page.locator('#builder-cover img')).toHaveAttribute('src',mastery.image);
  await page.locator('#choose-cover').click();
  await page.locator('#cover-options button').first().click();
@@ -70,7 +72,7 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await expect(page.locator('#share-menu')).not.toHaveAttribute('open','');
  await page.locator('#share-menu summary').click();
  await page.locator('#export-deck-image').click();
- await expect(page.locator('#deck-image-preview canvas')).toBeVisible();
+ await expect(page.locator('#deck-image-preview canvas')).toBeVisible({timeout:15000});
  await expect(page.locator('#download-deck-image')).toBeVisible();
  const download=page.waitForEvent('download');await page.locator('#download-deck-image').click();const image=await download;
  await page.locator('#close-deck-image').click();

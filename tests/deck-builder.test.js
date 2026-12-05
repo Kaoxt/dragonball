@@ -38,7 +38,7 @@ async function builder(){
   querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
  const deck=store.createDeck(),data={active:deck.id,decks:[deck]};
  const context=vm.createContext({...store,...eligibility,...gallery,catalog,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
-  window:{addEventListener(){}},localStorage:{getItem(){return null;}},
+  window:{addEventListener(){},scrollTo(){}},localStorage:{getItem(){return null;}},
   location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
   Option:class{constructor(text,value){this.text=text;this.value=value;}},
   fetch:async()=>({ok:true,status:200,json:async()=>({userId:'test-user',version:1,data})}),
