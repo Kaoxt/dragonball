@@ -1,8 +1,9 @@
 import { cardPlayPlan } from './card-play.js';
 import {gtBackers} from './cards/gt-backers.js';
-import { assertDeckEligible } from './decks/eligibility.js';
+import { assertDeckEligible, assertPersonalityCharacters } from './decks/eligibility.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import { catalog } from './cards/catalog.js';
+import {personalityMetadata, currentPersonalityStack} from './cards/personality-identity.js';
 const catalogById = new Map(catalog.map(c => [c.id, c]));
 export const ZONES = ['deck', 'hand', 'combat', 'noncombat', 'drills', 'allies', 'dragonballs', 'location', 'discard', 'removed', 'senseiDeck'];
 export const PHASES = ['Draw', 'Planning', 'Power Up', 'Declare', 'Combat', 'Discard', 'Rejuvenation'];
@@ -23,14 +24,17 @@ export function cardImage(v, backers = gtBackers) {
   // Refresh matching catalog artwork without rewriting custom images or saved decks.
   return current && (!v?.image || ownImage) ? current.image : image;
 }
-function card(v) { check(v && typeof v === 'object', 'Invalid card.'); const id = clean(v.id, 160); check(id, 'Every card needs an ID.'); return { uid: crypto.randomUUID(), id, name: clean(v.name || id), image: cardImage(v), rested: false, faceDown: false, stages: 0, pur: catalogById.get(id)?.pur === 'X' ? 'X' : integer(v.pur, 1), maxStages: powerChart(v)?.length-1 || integer(v.maxStages, 10), ...(powerChart(v)?{powerLevels:[...powerChart(v)]}:{}) }; }
+function card(v) { check(v && typeof v === 'object', 'Invalid card.'); const id = clean(v.id, 160); check(id, 'Every card needs an ID.'); const pur=personalityMetadata({...v,id}).pur; return { uid: crypto.randomUUID(), id, name: clean(v.name || id), image: cardImage(v), rested: false, faceDown: false, stages: 0, pur: pur === 'X' ? 'X' : integer(pur, integer(v.pur, 1)), maxStages: powerChart(v)?.length-1 || integer(v.maxStages, 10), ...(powerChart(v)?{powerLevels:[...powerChart(v)]}:{}) }; }
 function expand(items, max = 90) { check(Array.isArray(items) && items.length <= max, 'Invalid card list.'); const result = []; for (const item of items) { const qty = Number(item.qty ?? 1); check(Number.isInteger(qty) && qty > 0 && qty <= max && result.length + qty <= max, 'Invalid quantity or too many cards.'); for (let i = 0; i < qty; i++) result.push(card(item)); } return result; }
 export function parseDeck(input, {backers = gtBackers} = {}) {
   check(input && Array.isArray(input.personalities), 'Supply 3–5 Main Personality cards in level order.');
   check(input.personalities.length >= 3 && input.personalities.length <= (backers.needsBacker(input)?6:5), 'Use consecutive Main Personality levels: at least three, up to five (six for GT).');
   assertDeckEligible(input);
+  assertPersonalityCharacters(input);
   const backing = backers.validateDeck(input,{required:true});
-  const personalities = input.personalities.map(value => {
+  const ordered=currentPersonalityStack(input.personalities);
+  check(ordered.every(value=>!!value)&&ordered.every((value,index)=>{const level=personalityMetadata(value).level??value.level;return level==null||level===index+1;}), 'Use consecutive Main Personality levels starting at level 1.');
+  const personalities = ordered.map(value => {
     const entry = card(value);
     if (backers.isHiTech(value)) {
       const resolved = backers.resolve(value,backing,input.tokui);
