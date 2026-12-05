@@ -2,18 +2,19 @@
 (() => {
   const admin = location.pathname.startsWith('/forums/admin');
   const files = admin ? ['media', 'common', 'admin'] : ['media', 'common', 'editor', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
+  const scriptURL = name => '/forum/' + name + '.js?v=' + (name === 'forum' ? '20261205-topic-actions' : '20261104-navigation-layout');
   // Fetch in parallel, but execute only once each preceding dependency is ready.
   for (const name of files) {
     const preload = document.createElement('link');
     preload.rel = 'preload'; preload.as = 'script';
-    preload.href = '/forum/' + name + '.js?v=20261104-navigation-layout';
+    preload.href = scriptURL(name);
     document.head.append(preload);
   }
   let next = 0, busy = false;
   function script(name) {
     return new Promise((resolve, reject) => {
       const node = document.createElement('script');
-      node.src = '/forum/' + name + '.js?v=20261104-navigation-layout';
+      node.src = scriptURL(name);
       node.onload = () => resolve();
       node.onerror = () => { node.remove(); reject(new Error('Unable to load this page. Check your connection and try again.')); };
       document.head.append(node);
