@@ -71,9 +71,38 @@ body.arena-table-page .player-field {padding: 14px; margin: 0 0 16px; border-rad
 .arena-table-page .mp-stack-card {background: #191919; border-color: var(--arena-border)}
 .arena-table-page .mp-stack-card.active-level {background: #29292d; border-color: #b8b8c0}
 
-/* Action rows stay easy to scan without tinting the playing area. */
-.arena-table-page #controls {gap: 8px; padding: 0 0 16px}
-.arena-table-page #controls button {min-height: 40px; padding: 9px 15px; font-size: 12px}
+/* Fit the actions to the play column, which shares desktop space with the Battle Log. */
+.arena-table-page #controls {
+  container: arena-actions / inline-size;
+  display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 12px;
+  margin: 0 0 16px; padding: 12px;
+  background: var(--surface-panel, #1e2428); border: 1px solid var(--arena-border); border-radius: 10px;
+}
+.arena-table-page #controls fieldset {grid-column: 1 / -1; min-width: 0; margin: 0; padding: 0; border: 0}
+.arena-table-page #controls legend {
+  display: flex; align-items: center; gap: 8px; width: 100%; margin: 0 0 6px; padding: 0;
+  color: #c2c8cd; font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .1em; text-transform: uppercase;
+}
+.arena-table-page #controls legend::after {content: ''; flex: 1; height: 1px; background: var(--arena-border)}
+.arena-action-buttons {display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px}
+.arena-table-page #controls button {
+  min-width: 0; min-height: 38px; padding: 6px 5px; font-size: 13px; line-height: 1.25; text-align: center;
+}
+.arena-table-page #controls [data-action="concede"] {background: transparent; border-color: #675056; color: #e6c5c9}
+.arena-table-page #controls [data-action="concede"]:is(:hover:not(:disabled), :focus-visible) {
+  background: #38292d; border-color: #96616a; color: #fff;
+}
+@container arena-actions (min-width: 30rem) {
+  .arena-table-page #controls .arena-player-actions {grid-column: span 6}
+  .arena-table-page #controls .arena-game-actions {grid-column: span 4}
+}
+@container arena-actions (min-width: 46rem) {
+  .arena-table-page #controls .arena-deck-actions, .arena-table-page #controls .arena-player-actions {grid-column: span 4}
+  .arena-table-page #controls .arena-game-actions {grid-column: span 2}
+}
+@media (any-pointer: coarse) {
+  .arena-table-page #controls button {min-height: 44px}
+}
 body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 .arena-table-page .hand-panel .section-label {margin-bottom: 16px; color: #c8c8d0}
 .arena-table-page #hand {gap: 12px}
@@ -206,8 +235,6 @@ body.arena-table-page #card-zoom {
   .arena-table-page .arena-mat {padding: 6px}
   .arena-table-page .arena-dock {gap: 4px}
   .sensei-stack-card {width: calc((100% - 14px) / 2)}
-  .arena-table-page #controls {gap: 7px}
-  .arena-table-page #controls button {padding: 8px 12px}
   .arena-table-page #card-zoom {padding: 12px 14px 20px}
   .arena-card-layout {grid-template-columns: minmax(0, 1fr); gap: 18px}
   .arena-table-page #card-zoom .card-motion-view {--card-motion-height: 48dvh}
