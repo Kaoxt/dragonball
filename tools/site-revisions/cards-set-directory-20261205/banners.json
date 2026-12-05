@@ -1,0 +1,65 @@
+[
+  {
+    "set": "saiyan-saga",
+    "approved_source": "Saiyan Saga: Raditz and Goku.png",
+    "source_sha256": "8d88f4338216792f599ad2f15db79332fbf4eaf88751d471f881ed20d73a3e5d",
+    "source_dimensions": [
+      1060,
+      1484
+    ],
+    "exports": [
+      {
+        "path": "public/assets/sets/saiyan-saga-cover-large.webp",
+        "sha256": "9eb4c6d5aa54d0e7bb2cd8bedb3f8e55b0392614cb21d6059d86fca763cc8799",
+        "bytes": 188108
+      },
+      {
+        "path": "public/assets/sets/saiyan-saga-cover.webp",
+        "sha256": "a51b4d5fd609b7c85c7b406c431e4a216d64ef47608489ae7cc17389cd6466a5",
+        "bytes": 74676
+      }
+    ]
+  },
+  {
+    "set": "frieza-saga",
+    "approved_source": "Frieza Saga Emerald Clash.png",
+    "source_sha256": "fa2abf5aaa509c9bc72da291c99c2d0d4665b1c3b286dd6c7e4e1ff5e6255d5b",
+    "source_dimensions": [
+      1060,
+      1484
+    ],
+    "exports": [
+      {
+        "path": "public/assets/sets/frieza-saga-cover-large.webp",
+        "sha256": "de141ca69e1f341914144a774f1feb15379bae2b4529d51b3f288c356b830710",
+        "bytes": 214828
+      },
+      {
+        "path": "public/assets/sets/frieza-saga-cover.webp",
+        "sha256": "b5807e2c74970e49cd5239643ef9cb6c4e3b837f1831e05a39e9b4f4c77e9cd6",
+        "bytes": 81934
+      }
+    ]
+  },
+  {
+    "set": "trunks-saga",
+    "approved_source": "Mecha Frieza and Future Trunks.png",
+    "source_sha256": "c8dc3fcbb3a52124f4d9f06559c03232952928fe7018a600b52cb3595a3b0f3a",
+    "source_dimensions": [
+      1060,
+      1484
+    ],
+    "exports": [
+      {
+        "path": "public/assets/sets/trunks-saga-cover-large.webp",
+        "sha256": "f94fbbc64f0a2d0e3d583d0fcfbab889a23065cd1f97b5b71c18c8190e61b32e",
+        "bytes": 229270
+      },
+      {
+        "path": "public/assets/sets/trunks-saga-cover.webp",
+        "sha256": "9eb0b777cd907cf6facbf3578e393e8c7384cca0d1b0251326e24ff90f97531b",
+        "bytes": 85362
+      }
+    ]
+  }
+]

@@ -1,12 +1,13 @@
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {catalog} from '../public/cards/catalog.js';
 import {catalogRoute, catalogSets, browserSets, PROMOTIONAL_SET} from '../public/cards/card-links.js';
+import {setDirectoryHTML} from '../public/cards/set-directory.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
 export async function cardPage(request, assets) {
   const url = new URL(request.url);
-  const route = catalogRoute(url.pathname, catalog);
+  const route = catalogRoute(url.pathname, catalog, url.search);
   if (!route) return null;
   if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', {status:405, headers:{Allow:'GET, HEAD'}});
   if (route.path && url.pathname !== route.path) {
@@ -18,11 +19,19 @@ export async function cardPage(request, assets) {
   let html = await response.text();
   const card = route.card;
   const sets = browserSets(catalog);
+  if (route.kind === 'directory') {
+    html = html.replace('<div id="set-grid" class="set-grid"></div>', `<div id="set-grid" class="set-grid">${setDirectoryHTML(sets)}</div>`);
+  } else {
+    html = html.replace('id="set-directory"', 'id="set-directory" hidden');
+    html = html.replace('id="card-browser" hidden', 'id="card-browser"');
+    html = html.replace('id="cards-breadcrumbs" hidden', 'id="cards-breadcrumbs"');
+    if (route.kind === 'all' && url.searchParams.has('query')) html = html.replace('id="search-options"', 'id="search-options" open');
+  }
   const set = [...sets, ...catalogSets(catalog)].find(set => set.name === route.set);
   const selectedSet = set?.group === 'promos-subsets' ? PROMOTIONAL_SET : route.set;
   const title = card ? `${card.name} · ${card.set} #${card.number} | Dragon Ball OCG`
     : route.kind === 'missing' ? 'Cards not found | Dragon Ball OCG'
-    : `${route.set || 'All cards'} | Dragon Ball OCG`;
+    : `${route.set || (route.kind === 'directory' ? 'Card sets' : 'All cards')} | Dragon Ball OCG`;
   html = html.replace(/<title>.*?<\/title>/, `<title>${escapeHTML(title)}</title>`);
   html = html.replace('<select id="set"><option value="">All sets</option></select>', `<select id="set"><option value=""${!set?' selected':''}>All sets</option>${sets.map(item => `<option value="${escapeHTML(item.name)}"${item.name===selectedSet?' selected':''}>${escapeHTML(item.name)}</option>`).join('')}</select>`);
   if (set) {

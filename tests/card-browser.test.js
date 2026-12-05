@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
+import {setDirectoryHTML} from '../public/cards/set-directory.js';
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {catalog} from '../public/cards/catalog.js';
 import {cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from '../public/cards/card-links.js';
@@ -35,7 +36,7 @@ function browser(path='/cards/',navigatorOverrides={}) {
     replaceState(state,unused,path){entries[position]={path,state};setLocation(path);},
     back(){if(position){position--;move();}},forward(){if(position<entries.length-1){position++;move();}}};
   const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),title:''};
-  const context=vm.createContext({cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,
+  const context=vm.createContext({cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,
     Option:class{constructor(text,value){this.text=text;this.value=value;}},
     localStorage:{removeItem(){removed++;}},navigator:{clipboard:{writeText:async value=>{copied=value;}},...navigatorOverrides}});
   vm.runInContext(source,context);
@@ -168,7 +169,7 @@ test('every promo subset is selectable, and stale subset parameters cannot hide 
  const invalid=browser('/cards/promotional-cards/?subset=Missing');
  assert.equal(invalid.elements.subset.value,'');
  assert.equal(invalid.location.search,'');
- for(const path of ['/cards/','/cards/saiyan-saga/']){
+ for(const path of ['/cards/all/','/cards/saiyan-saga/']){
   const b=browser(path+'?subset=Movie+7');
   assert.equal(b.elements['subset-field'].hidden,true);
   assert.equal(b.elements.subset.disabled,true);
@@ -243,21 +244,38 @@ test('Android Saga includes 125 numbered cards, P1–P11 and Cell previews C1–
  }
 });
 
-test('Cards opens all sets directly with 52 cards and no set directory',()=>{
+test('Cards opens the set directory without fetching a card results grid',()=>{
  const b=browser();
- assert.equal(grid(b).length,52);
- assert.equal(b.elements['set-directory'],undefined);
- assert.equal(b.elements.set.value,'');
- assert.equal(b.elements.sort.value,'number');
- assert.equal(b.elements['pagination-top'].hidden,false);
- assert.equal(b.elements['pagination-bottom'].hidden,false);
- assert.equal(b.elements['results-count'].textContent,`Showing 1–52 of ${catalog.length} cards`);
+ assert.equal(grid(b).length,0);
+ assert.equal(b.elements['set-directory'].hidden,false);
+ assert.equal(b.elements['card-browser'].hidden,true);
+ assert.equal(b.location.pathname,'/cards/');
+ assert.equal(b.document.title,'Card sets | Dragon Ball OCG');
+ const markup=b.elements['set-grid'].innerHTML;
+ for(const set of browserSets(catalog))assert.ok(markup.includes(`href="${set.path}"`));
+ for(const slug of ['saiyan-saga','frieza-saga','trunks-saga'])assert.ok(markup.includes(`${slug}-cover.webp`));
  assert.equal(b.removed(),1);
+ b.events.pageshow();assert.equal(grid(b).length,0);
+});
+
+test('global card search finds matches across every set and keeps the search on refresh',()=>{
+ const b=browser('/cards/all/?query=goku'),el=b.elements;
+ assert.equal(el['set-directory'].hidden,true);
+ assert.equal(el['card-browser'].hidden,false);
+ assert.equal(el['search-options'].open,true);
+ assert.equal(el.set.value,'');
+ assert.ok(grid(b).length>0);
+ const matching=catalog.filter(c=>c.name.toLowerCase().includes('goku'));
+ assert.ok(new Set(matching.map(c=>c.set)).size>1);
+ assert.deepEqual(grid(b).map(c=>c.href),matching.sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(0,52).map(cardPath));
+ b.events.pageshow();assert.equal(el.query.value,'goku');
+ b.click(grid(b)[0]);b.click(el['close-detail']);
+ assert.equal(b.location.pathname,'/cards/all/');assert.equal(el.query.value,'goku');
 });
 
 test('every page contains its 52-card slice without omissions or duplicates',()=>{
  const expected=[...catalog].sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).map(cardPath),seen=[];
- const b=browser();
+ const b=browser('/cards/all/');
  for(let n=1;n<=Math.ceil(catalog.length/52);n++){
   if(n>1)b.click(pageLink(b,n));
   assert.deepEqual(grid(b).map(c=>c.href),expected.slice((n-1)*52,n*52));
@@ -314,7 +332,7 @@ test('set pages and Reset stay within their set; small sets hide pagination',()=
  b.click(el.clear);assert.equal(el.set.value,'Frieza Saga');assert.equal(el.sort.value,'number');
  assert.equal(b.location.search,'');assert.deepEqual(grid(b).map(c=>c.href),expected);
  el.set.value='Saiyan Saga';el.set.onchange();assert.equal(b.location.assigned,'/cards/saiyan-saga/');
- el.set.value='';el.set.onchange();assert.equal(b.location.assigned,'/cards/');
+ el.set.value='';el.set.onchange();assert.equal(b.location.assigned,'/cards/all/');
 });
 
 test('card modal preserves page, set and filters through Close, Back and Forward',async()=>{
@@ -332,9 +350,9 @@ test('card modal preserves page, set and filters through Close, Back and Forward
  assert.equal(direct.location.pathname,'/cards/frieza-saga/');assert.equal(direct.elements['card-detail'].open,false);
 });
 
-test('old all-cards links still open the grid and normalize to Cards',()=>{
+test('all-cards links keep their own route and pagination',()=>{
  const b=browser('/cards/all/?page=2');assert.equal(grid(b).length,52);
- assert.equal(b.location.pathname,'/cards/');assert.equal(b.location.search,'?page=2');
+ assert.equal(b.location.pathname,'/cards/all/');assert.equal(b.location.search,'?page=2');
 });
 
 test('Trunks Saga shows all 216 cards across five pages, with its wordmark and working detail links',()=>{

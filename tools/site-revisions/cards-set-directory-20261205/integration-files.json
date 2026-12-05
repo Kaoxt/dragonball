@@ -1,0 +1,56 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "d3c635fe7a5e6c32ed33d25f85c6abe177386d4805e11c3cff22e46dec6ccb5b",
+    "after_sha256": "c57486d6f9323104db19a2e1dd0c3d9e2e28895e577a29d0dfd8a610d9047833",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/public/cards/card-links.js.gz"
+  },
+  {
+    "path": "public/cards/cards.css",
+    "before_sha256": "2bc5a24dbd3ad329f197e9d80eb6db19691d116ee091b6cf4d447c1273b83738",
+    "after_sha256": "451562574fcf4233990d1a74bf7dc7f08d34485b4a4f085eb64677275a0e7713",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/public/cards/cards.css.gz"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "cffe620059e6a2a1b84efe2e11dcbda2caec346cf4faac2dd67496dca8f288e1",
+    "after_sha256": "8345d1a164f5a5e7d0271972d803c183270f36fdf5c2d4b9e7b2821f886d4931",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/public/cards/cards.js.gz"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "a850beb1574927ef3f8baa8123758a7d37dc43da1919cfa3bb466a636b003507",
+    "after_sha256": "bc88ed2d7917cc0997eeae70220fe7aef6448d3626872674c8363603c730f9d6",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/public/cards/index.html.gz"
+  },
+  {
+    "path": "src/card-pages.js",
+    "before_sha256": "fedc7006f46d773f6ecb9c3fd91ed8c101259b50380deeb50c3ee80924f4d81c",
+    "after_sha256": "2404ed6d52c20c71495a631d57114c81835da1836d354618fe177354d41f6f1d",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/src/card-pages.js.gz"
+  },
+  {
+    "path": "tests/card-browser.test.js",
+    "before_sha256": "d9090ccd4979e936933094501eb03949e9a7e8637f2f6ec82736635fe412dd23",
+    "after_sha256": "e4ed2fc9960c79a2607620daf4707b4258e3ce8716a93adee9827b4abe61c58f",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/tests/card-browser.test.js.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "9ee63f8c92f1fa661b88f636665d268e11efd72fb184fe00a03105ad9ec0250c",
+    "after_sha256": "25f20a9dc94d06b41675fa402b68ffa96282bc3556a46f2904bffc1c55932fbc",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/tests/card-pages.test.js.gz"
+  },
+  {
+    "path": "tests/cards-filter-memory.spec.js",
+    "before_sha256": "0bdcbb9ef2a2bc0fa573903c37a727d4c6b858a199a6d93accdb79b0590b05d4",
+    "after_sha256": "80f720700de3cb7073c9f3b55358d4791c05484c873d254ac7c1f44cc0d56d40",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/tests/cards-filter-memory.spec.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-physical-promos-01.js",
+    "before_sha256": "51a8fdcc36e2b2110c6915b6b958529ba83db4472426f92f0b89b1f02795970c",
+    "after_sha256": "f9b02187fdaf4e2ce615595ea627d62bcfd7e80df9ef21d63f60dc1fc0c4657d",
+    "before_file": "tools/site-revisions/cards-set-directory-20261205/before/tests/helpers/pre-physical-promos-01.js.gz"
+  }
+]

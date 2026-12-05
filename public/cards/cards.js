@@ -1,6 +1,7 @@
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
-import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261204-fusion-emblem';
+import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261205-set-directory';
+import {setDirectoryHTML} from './set-directory.js?v=20261205';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
 const collections=browserSets(catalog);
@@ -19,7 +20,7 @@ function resetFilters(){
  currentPage=1;
 }
 function browserURL(page=currentPage){
- const url=new URL(activeSet?setPath(activeSet):'/cards/',location.origin);
+ const url=new URL(activeSet?setPath(activeSet):'/cards/all/',location.origin);
  for(const key of ['query','type','style'])if($(key).value)url.searchParams.set(key,$(key).value);
  if(activeSet===PROMOTIONAL_SET&&$('subset').value)url.searchParams.set('subset',$('subset').value);
  if($('sort').value!==DEFAULT_SORT)url.searchParams.set('sort',$('sort').value);
@@ -126,12 +127,12 @@ function openCard(c){
  $('preview-note').hidden=c.status!=='Preview';if(!$('card-detail').open)$('card-detail').showModal();
 }
 function syncRoute(){
- const route=catalogRoute(location.pathname,catalog)||{kind:'missing'};
+ const route=catalogRoute(location.pathname,catalog,location.search)||{kind:'missing'};
  let base=route;
  let url=new URL(location.pathname+location.search,location.origin);
  if(route.kind==='card'&&history.state?.dbocgCard){
-  const previousURL=new URL(history.state.cardReturnPath||'/cards/',location.origin);
-  const previous=catalogRoute(previousURL.pathname,catalog);
+  const previousURL=new URL(history.state.cardReturnPath||'/cards/all/',location.origin);
+  const previous=catalogRoute(previousURL.pathname,catalog,previousURL.search);
   if(previous&&['set','all'].includes(previous.kind)){base=previous;url=previousURL;}
  }
  activeSet=base.set||'';
@@ -145,8 +146,19 @@ function syncRoute(){
  const page=Number(url.searchParams.get('page'));
  currentPage=Number.isSafeInteger(page)&&page>0?page:1;
  $('card-link-error').hidden=route.kind!=='missing';
- $('cards-breadcrumbs').hidden=!activeSet;
- $('breadcrumb-current').textContent=activeSet;
+ const directory=route.kind==='directory';
+ $('set-directory').hidden=!directory;
+ $('card-browser').hidden=directory;
+ $('cards-breadcrumbs').hidden=directory;
+ $('breadcrumb-current').textContent=activeSet||'All cards';
+ if(directory){
+  $('set-grid').innerHTML=setDirectoryHTML(collections);
+  $('card-grid').replaceChildren();
+  renderCollectionBrand();
+  if($('card-detail').open)$('card-detail').close();
+  document.title='Card sets | Dragon Ball OCG';
+  return;
+ }
  render();
  if(route.kind==='card'){openCard(route.card);return;}
  if($('card-detail').open)$('card-detail').close();
@@ -162,7 +174,7 @@ function changeFilters(){
  currentPage=1;render();history.replaceState(null,'',browserURL());
 }
 $('filters').onsubmit=e=>e.preventDefault();$('query').oninput=changeFilters;
-$('set').onchange=()=>location.assign($('set').value?setPath($('set').value):'/cards/');
+$('set').onchange=()=>location.assign($('set').value?setPath($('set').value):'/cards/all/');
 for(const key of ['subset','type','style','sort'])$(key).onchange=changeFilters;
 $('clear').onclick=()=>{
  resetFilters();changeFilters();$('query').focus();
@@ -184,6 +196,7 @@ $('card-detail').addEventListener('cancel',e=>{e.preventDefault();closeCard();})
 $('card-detail').addEventListener('click',e=>{if(e.target===$('card-detail')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeCard();}});
 window.addEventListener('popstate',()=>syncRoute());
 window.addEventListener('pageshow',()=>syncRoute());
+if(new URLSearchParams(location.search).has('query'))$('search-options').open=true;
 syncRoute();
 
 
