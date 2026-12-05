@@ -4,6 +4,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { packageRelease } from '../tools/deployment/package-release.mjs';
 import { auditFingerprint, isSiteFile, nodeTests, releasePlan, saveAudit, siteTests, sourceRecords, validateAudit, withVerifiedImages } from '../tools/deployment/site-release.mjs';
 
@@ -159,4 +160,69 @@ test('verification never overwrites an existing local deployment manifest', asyn
   await f.write('deployment/card-assets.json', 'existing local file');
   await assert.rejects(withVerifiedImages(f.root, f.audit, () => assert.fail('must not run')), { code: 'EEXIST' });
   assert.equal(await readFile(join(f.root, 'deployment/card-assets.json'), 'utf8'), 'existing local file');
+});
+
+const artworkCheckout = fileURLToPath(new URL('../tools/deployment/checkout-artwork.py', import.meta.url));
+const command = (cwd, executable, args) => execFileSync(executable, args, {
+  cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
+});
+
+test('full artwork checkouts reuse exact blobs and fetch changed files from a pinned revision', async t => {
+  const f = await fixture(t);
+  f.git('config', 'uploadpack.allowFilter', 'true');
+  f.git('config', 'uploadpack.allowAnySHA1InWant', 'true');
+  const discarded = 'public/assets/cards/old.webp';
+  await f.write(discarded, 'removed image');
+  f.commit();
+  const pack = join(f.directory, 'images.pack');
+  assert.match(command(f.root, 'python3', [artworkCheckout, 'seed', pack]), /Saved 3 unique image blobs/);
+  await f.write('public/assets/cards/a.webp', 'changed display bytes');
+  await f.write('public/assets/cards/new.webp', 'new card image');
+  await f.write('tools/card-templates/card.svg', '<svg>updated native master</svg>');
+  await rm(join(f.root, discarded));
+  const head = f.commit();
+
+  const sparse = name => {
+    const target = join(f.directory, name);
+    command(f.directory, 'git', ['clone', '--quiet', '--depth=1', '--sparse', '--filter=blob:none',
+      pathToFileURL(f.root).href, target]);
+    return target;
+  };
+  const invalid = join(f.directory, 'broken.pack');
+  await writeFile(invalid, 'incomplete optional cache');
+  for (const [name, source, expected] of [
+    ['warm', pack, /Reused 1 current objects?/],
+    ['cold', join(f.directory, 'absent.pack'), /Fetching \d+ missing Git objects/],
+    ['damaged', invalid, /Image source cache unavailable/],
+  ]) {
+    const checkout = sparse(name);
+    const log = command(checkout, 'python3', [artworkCheckout, 'checkout', source]);
+    assert.match(log, expected);
+    assert.doesNotMatch(log, /Retrying with the complete pinned source/);
+    assert.equal(command(checkout, 'git', ['rev-parse', 'HEAD']).trim(), head);
+    assert.equal(command(checkout, 'git', ['status', '--porcelain']), '');
+    assert.equal(await readFile(join(checkout, 'public/assets/cards/a.webp'), 'utf8'), 'changed display bytes');
+    assert.equal(await readFile(join(checkout, 'public/assets/cards/downloads/a.webp'), 'utf8'), 'original lossless download bytes');
+    assert.equal(await readFile(join(checkout, 'public/assets/cards/new.webp'), 'utf8'), 'new card image');
+    assert.equal(await readFile(join(checkout, 'tools/card-templates/card.svg'), 'utf8'), '<svg>updated native master</svg>');
+    await assert.rejects(readFile(join(checkout, discarded)), { code: 'ENOENT' });
+  }
+  const offline = sparse('offline');
+  command(offline, 'git', ['remote', 'set-url', 'origin', join(f.directory, 'missing-origin')]);
+  assert.throws(() => command(offline, 'python3', [artworkCheckout, 'checkout', pack]));
+});
+
+test('the source cache is size bounded and only stores unique published WebP blobs', async t => {
+  const f = await fixture(t);
+  await f.write('public/assets/cards/other.webp', 'original display image bytes');
+  await f.write('public/assets/cards/notes.txt', 'small');
+  f.commit();
+  const pack = join(f.directory, 'bounded.pack');
+  const script = 'import pathlib,runpy,sys; runpy.run_path(sys.argv[1])["write_image_pack"](pathlib.Path(sys.argv[2]), int(sys.argv[3]))';
+  const size = Buffer.byteLength('original display image bytes');
+  assert.match(command(f.root, 'python3', ['-c', script, artworkCheckout, pack, String(size)]), /Saved 1 unique image blobs/);
+  command(f.root, 'git', ['index-pack', pack]);
+  const indexed = command(f.root, 'git', ['verify-pack', '-v', join(f.directory, 'bounded.idx')]);
+  const blobs = [...indexed.matchAll(/^([0-9a-f]{40}) blob /gm)].map(match => match[1]);
+  assert.deepEqual(blobs, [f.git('rev-parse', 'HEAD:public/assets/cards/a.webp')]);
 });

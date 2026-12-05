@@ -14,7 +14,7 @@ Security checks runs the dependency audit, application tests, Wrangler checks an
 
 The earlier source-object cache grew beyond 15 GiB and was repeatedly missing on later builds. A cold release spent about 13 minutes fetching it before any tests ran. Do not cache the entire `.git/objects` directory again.
 
-Security checks now caches only a small verified image manifest after a successful full main-branch audit. `tools/deployment/site-release.mjs` fingerprints every Git path except a conservative set of reviewed site UI files, community code and Markdown documentation. Card exports, catalog records, core game/deck rules, native sources, audit evidence, test files, dependencies, workflows, deployment tooling and unknown paths remain protected inputs. The image membership and Git blob IDs must also match exactly.
+Security checks saves a small verified image manifest after a successful full main-branch audit. `tools/deployment/site-release.mjs` fingerprints every Git path except a conservative set of reviewed site UI files, community code and Markdown documentation. Card exports, catalog records, core game/deck rules, native sources, audit evidence, test files, dependencies, workflows, deployment tooling and unknown paths remain protected inputs. The image membership and Git blob IDs must also match exactly.
 
 Release-selection and packaging checks run before any large download. When the proof matches, a sparse checkout materializes the site code and non-card assets. `node tools/deployment/site-release.mjs test <audit-path>` runs every registered application test; only the explicitly reviewed files in `tools/deployment/artwork-tests.json` and the artwork reference audit reuse their unchanged results. Newly registered tests run by default. The dependency audit, syntax/bundle checks and independent CodeQL job still run. Packaging validates the proof again, reads and verifies every runtime file against Git, and reuses the original image SHA-256 values without downloading card exports or native editing archives. Image URLs, bytes, private storage and deployment permissions do not change.
 
@@ -23,6 +23,12 @@ The separate `tests/site-pages.test.mjs` checks every current card and set URL a
 A missing, invalid or mismatched proof falls back to the complete source download and unchanged `npm test` command. The weekly scheduled check always performs that full audit. A manual Security checks run can also request `full_audit`. Only successful full checks on `main` write the cache; pull requests and other branches cannot write a main-branch proof. The first release of this workflow needs one full audit to seed it. A new artwork revision, dependency/test change or cache eviction also needs a full audit before subsequent site-only updates can use the faster path.
 
 Newer pushes cancel superseded checks on the same branch. Once a full audit succeeds, subsequent site-only pushes can reuse its small verification record. The publisher checks the exact current source SHA before and immediately before updating production, so an older run cannot overwrite a newer release.
+
+## Full artwork checkout
+
+For a card correction, GitHub still checks the complete source tree and runs the full artwork suite. It first restores a reusable pack of published WebP files. Git verifies the pack and uses only the objects referenced by the current commit. Up to four independent Git transfers fetch missing objects. A partial transfer falls back to the pinned full snapshot. The checkout must contain every object before tests can run.
+
+The first successful full push to `main` after a source-cache miss seeds one shared pack with up to 6 GiB of unique image bytes. Display images take priority, followed by high-resolution downloads. The cache key stays stable across card revisions so unchanged files remain reusable. Git fetches added and revised files by their new object IDs. A missing or damaged pack is optional. The separate verified audit manifest controls eligibility for site-only checks.
 
 ## Image storage
 

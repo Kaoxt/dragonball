@@ -71,12 +71,17 @@ jobs:
           /wrangler.jsonc
           /wrangler-mail.jsonc
           PATHS
-      - name: Fetch and materialize all source files for a full audit
+      - name: Restore reusable card image bytes for a full audit
+        id: image-source
         if: steps.plan.outputs.mode == 'full'
-        shell: bash
-        run: |
-          git -c protocol.version=2 fetch --refetch --no-filter --no-tags --no-recurse-submodules --no-auto-maintenance --depth=1 origin "$(git rev-parse HEAD)"
-          git -c checkout.workers=4 sparse-checkout disable
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/card-image-source/images.pack
+          key: card-image-source-v1
+      - name: Fetch the missing files and check out the complete artwork source
+        if: steps.plan.outputs.mode == 'full'
+        run: python3 tools/deployment/checkout-artwork.py checkout "$RUNNER_TEMP/card-image-source/images.pack"
       - name: Verify the checked out source
         shell: bash
         run: |
@@ -123,6 +128,18 @@ jobs:
         with:
           path: ${{ runner.temp }}/verified-card-audit
           key: ${{ steps.audit-key.outputs.key }}
+      - name: Prepare a bounded source cache from verified card images
+        id: seed-images
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.plan.outputs.mode == 'full' && steps.image-source.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: python3 tools/deployment/checkout-artwork.py seed "$RUNNER_TEMP/card-image-source/images.pack"
+      - name: Save reusable card image bytes
+        if: steps.seed-images.outcome == 'success'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/card-image-source/images.pack
+          key: card-image-source-v1
 
   codeql:
     name: CodeQL
