@@ -65,6 +65,11 @@ jobs:
           /src/
           /tests/
           /tools/deployment/
+          /tools/card-corrections/v3-saiyan-051-100/cards.json
+          /tools/card-corrections/v3-saiyan-101-150/cards.json
+          /tools/card-corrections/v3-saiyan-151-170/cards.json
+          /tools/card-corrections/v3-saiyan-171-220/cards.json
+          /tools/card-corrections/v3-saiyan-221-250-promos/cards.json
           /tools/cloudflare-build-metadata.mjs
           /package.json
           /package-lock.json
