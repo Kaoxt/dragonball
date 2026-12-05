@@ -134,11 +134,16 @@ body.arena-table-page .table-management {margin-top: 18px; padding: 16px 0 0; bo
 body.arena-table-page :is(#deck-dialog, #pile-dialog) {background: #191919; border: 1px solid var(--arena-border)}
 body.arena-table-page #toast {background: #29292e; border: 1px solid #505058; color: #fff; box-shadow: 0 8px 28px #0006}
 
+/* Match the compact corners on Decks actions, including controls added during play. */
+body.arena-table-page :is(main, dialog) button:not(.card, .pile-open, .site-close, #battle-log-toggle) {
+  border-radius: 6px;
+}
+
 /* Primary buttons reuse the News page's red fill and hover treatment. */
 body.arena-table-page main :is(#create, #join-form button, #start-draw-test, #turn-bar button, #setup-bar [data-action], #controls [data-action="draw3"]),
 body.arena-table-page dialog :is(#move-selected, #deck-form button[type="submit"]) {
   background: var(--arena-red); border: 1px solid var(--arena-red-border); color: #f5f5f5;
-  border-radius: 999px; box-shadow: none; font-weight: 600;
+  box-shadow: none; font-weight: 600;
   transition: background-color .18s ease, border-color .18s ease;
 }
 body.arena-table-page main :is(#create, #join-form button, #start-draw-test, #turn-bar button, #setup-bar [data-action], #controls [data-action="draw3"]):hover:not(:disabled),

@@ -39,10 +39,23 @@ export const subsetCollections = {
   "World Championships": {"group": "promos-subsets", "category": "World Championships"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
+const gtSetSlugs = new Set(['baby-saga', 'super-17-saga', 'shadow-dragon-saga', 'lost-episodes', 'lost-episodes-saga']);
+
+function setDetails(name) {
+  const slug = setSlug(name);
+  // The release determines the series. A GT preview can belong to a Dragon Ball Z set.
+  const gt = gtSetSlugs.has(slug) || /^(?:dragon-ball-)?gt-/.test(slug);
+  return {
+    name, slug, path:setPath(name), series:gt ? 'Dragon Ball GT' : 'Dragon Ball Z',
+    image:logos[slug] || '',
+    cover:covers[slug] || (gt ? `/assets/sets/${slug}-cover.webp` : '')
+  };
+}
+
 export function catalogSets(catalog) {
   const sets = new Map();
   for (const card of catalog) {
-    if (!sets.has(card.set)) sets.set(card.set, {name:card.set, slug:setSlug(card.set), path:setPath(card.set), image:logos[setSlug(card.set)] || '', cover:covers[setSlug(card.set)] || '', group:'saga', ...subsetCollections[card.set], count:0});
+    if (!sets.has(card.set)) sets.set(card.set, {...setDetails(card.set), group:'saga', ...subsetCollections[card.set], count:0});
     sets.get(card.set).count++;
   }
   return [...sets.values()];
@@ -66,12 +79,11 @@ export function browserSets(catalog) {
   const sets = catalogSets(catalog).filter(set => set.group !== 'promos-subsets');
   // Keep the approved next-set banner available before its first card release.
   if (!sets.some(set => set.name === 'Fusion Saga')) {
-    sets.push({name:'Fusion Saga', slug:'fusion-saga', path:setPath('Fusion Saga'), image:logos['fusion-saga'], cover:covers['fusion-saga'], group:'saga', count:0, comingSoon:true});
+    sets.push({...setDetails('Fusion Saga'), group:'saga', count:0, comingSoon:true});
   }
   const count = catalog.filter(card => promoCategory(card)).length;
   if (count) {
-    const slug = setSlug(PROMOTIONAL_SET);
-    sets.push({name:PROMOTIONAL_SET, slug, path:setPath(PROMOTIONAL_SET), image:'', cover:covers[slug], group:'promotional', count});
+    sets.push({...setDetails(PROMOTIONAL_SET), group:'promotional', count});
   }
   return sets;
 }

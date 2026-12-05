@@ -1,0 +1,38 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "100744822720b0dac92b4962311de22de459e8d164ce37e983511d9a3b336467",
+    "after_sha256": "47594dafd53d1456c162679d92dc6645f345a35331f2ce75f82ce61b9e10db94",
+    "before_file": "tools/site-revisions/set-series-20261205/before/public/cards/card-links.js.gz"
+  },
+  {
+    "path": "public/cards/cards.css",
+    "before_sha256": "734ad4b58b02473c156da07da96cb196b9fbce09e2027fb9b179f0243ceb7de7",
+    "after_sha256": "46443bb7ed825a27cd282a11c555c08b37e6e13ce49c482cba0724419888c87b",
+    "before_file": "tools/site-revisions/set-series-20261205/before/public/cards/cards.css.gz"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "247a997ae8fe2d767cb8a4f718bd561fcdb1e9195c499640b44d191060d98ceb",
+    "after_sha256": "7c1e55e2362dbb1989431022fa8f4c1b5241e580db3f5cf93d1a52b2f5616bd0",
+    "before_file": "tools/site-revisions/set-series-20261205/before/public/cards/cards.js.gz"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "998a522963ceb49a05e45a2e9788484fd246646c2c6cd4f7a89d60a3c5a94008",
+    "after_sha256": "161a5bdb0ff82acc8b121489ddb43d58eb69486c48f08de4dcc1cf0fa64fdbbf",
+    "before_file": "tools/site-revisions/set-series-20261205/before/public/cards/index.html.gz"
+  },
+  {
+    "path": "src/card-pages.js",
+    "before_sha256": "2404ed6d52c20c71495a631d57114c81835da1836d354618fe177354d41f6f1d",
+    "after_sha256": "6a1060949403756e57bca28b6d3ecf29f11a10eb1c0f1a3a749c00380e00f834",
+    "before_file": "tools/site-revisions/set-series-20261205/before/src/card-pages.js.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "79d0d884906592b36e3a5a54a5d3430b551f494b77919437527b6bf8ffd889a9",
+    "after_sha256": "7a2e7cb5b1ab54df57ee4d9e6b43c418f90ae8e402993ee7ad69ce88dbf892a3",
+    "before_file": "tools/site-revisions/set-series-20261205/before/tests/card-pages.test.js.gz"
+  }
+]
