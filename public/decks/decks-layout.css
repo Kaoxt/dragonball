@@ -182,6 +182,7 @@ body.deck-builder #deck-workspace {
 .deck-builder .gallery-actions { display: flex; gap: 8px; align-items: center; }
 .deck-builder #deck-workspace :is(.gallery-toolbar button, .builder-toolbar button, .action-menu summary) { min-height: 44px; border-radius: 7px; font-size: 14px; }
 body.deck-builder #deck-workspace .deck-action { min-height: 44px; padding: 10px 16px; border-radius: 6px; font-size: 14px; line-height: 22px; }
+body.deck-builder #card-preview .deck-action { background: var(--action-red, #b50d1b); border-color: var(--action-red, #b50d1b); color: #fff; }
 .deck-builder #gallery-import { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 16px; white-space: nowrap; line-height: 22px; }
 .deck-builder .gallery-actions svg { display: block; flex: 0 0 18px; }
 .deck-builder .gallery-display { margin-left: auto; display: flex; gap: 12px; align-items: center; }
