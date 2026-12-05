@@ -112,8 +112,9 @@ body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
   position: relative; isolation: isolate; display: flex; flex-wrap: nowrap; align-items: center; gap: 0;
   height: calc(var(--hand-width) * 1.64 + 18px); overflow-x: auto; overflow-y: hidden;
   overscroll-behavior-x: contain; scroll-snap-type: x proximity; overflow-anchor: none;
-  scrollbar-width: thin; scrollbar-color: #58636b transparent;
+  scrollbar-width: none;
 }
+.arena-table-page #hand::-webkit-scrollbar {display: none}
 #hand:has(.hand-slot)::before, #hand:has(.hand-slot)::after {
   content: ''; flex: 0 0 calc((100% - var(--hand-width)) / 2);
 }
@@ -130,7 +131,6 @@ body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 }
 .arena-table-page #hand.is-panning {scroll-snap-type: none; cursor: grabbing; user-select: none}
 .arena-table-page #hand:has(> .empty) {height: auto; min-height: 38px}
-@media (pointer: coarse) { .arena-table-page #hand {scrollbar-width: none} }
 @media (prefers-reduced-motion: reduce) { .arena-table-page #hand .card {transition: none} }
 .arena-table-page #arena-sound {text-transform: capitalize}
 /* Match the clockwise Cards gallery thumbnail inside a normal hand slot. */
