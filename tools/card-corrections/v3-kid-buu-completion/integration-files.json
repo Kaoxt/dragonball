@@ -1,0 +1,44 @@
+[
+  {
+    "path": "package.json",
+    "before_sha256": "2f790482ac0f1a3e331262112e9920fb82a6aa59b16bb2c5244a8cdd12a7cf6f",
+    "after_sha256": "a488837dfc4d9e02d15436b43aff188494c07613ebd765239699c0b0644e3614",
+    "before_file": "tools/card-corrections/v3-kid-buu-completion/before/package.json.gz"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "ddc32e47ffd1daac123bce9e79705840e2cb4a15ccf5bcbb6e604a1c3e09b5e5",
+    "after_sha256": "ac04868df85443244a8d630c500a7ad0b3a678379f86befe7ab72b1ea0113d00",
+    "before_file": "tools/card-corrections/v3-kid-buu-completion/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "5c0ddb6ce46009a24ede1f78043727890e7adfed3f4a2d01874accc27cc14a5f",
+    "after_sha256": "f81fc83a29afa2875dd92a6b3d397172c0af7b2f34d4c368cebe0fd7df982d5d",
+    "before_file": "tools/card-corrections/v3-kid-buu-completion/before/public/decks/code-card-ids.js.gz"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "9d4b67e76e4610e590107fcabd0c56145396cacac1cd2e100d701038ce1cb162",
+    "after_sha256": "c2f0eceb935fd744a939e19c0d99f259115355d9d5265f282767328ab81b46bc",
+    "before_file": "tools/card-corrections/v3-kid-buu-completion/before/public/personality-power.js.gz"
+  },
+  {
+    "path": "tests/card-cell-eyes-dragon-balls.test.js",
+    "before_sha256": "d11fc7c7777f7ab665af8864a654036df35706b7eba15a926d0dad449198e4e5",
+    "after_sha256": "e317f9dc89c4fd19d2a28b55af980a21e85ca9b284936f93706efbb8d9e18bd4",
+    "before_file": "tools/card-corrections/v3-kid-buu-completion/before/tests/card-cell-eyes-dragon-balls.test.js.gz"
+  },
+  {
+    "path": "tests/card-surface.test.js",
+    "before_sha256": "417a33c043505057a32f395bd7628c34aaa57822a788a45435b0e3d90fff3ac4",
+    "after_sha256": "193cda70ce75f21b78b0f4a1203746ac3034a1e2196ab3dbfbd74fc4056da26a",
+    "before_file": "tools/card-corrections/v3-kid-buu-completion/before/tests/card-surface.test.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-cell-eyes-dragon-balls.js",
+    "before_sha256": "76269c3345945915ea8c3dde3e0b230a8012b53825953eeb4859d845ca2f81fc",
+    "after_sha256": "a6ee0ab5df8ca71184b85e1b629abd2a452f4518ae3921934d8860f52ead5e40",
+    "before_file": "tools/card-corrections/v3-kid-buu-completion/before/tests/helpers/pre-cell-eyes-dragon-balls.js.gz"
+  }
+]
