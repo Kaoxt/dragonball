@@ -150,7 +150,7 @@ function cardHTML(c, owner, zone, onMat = false) {
   const landscape = (onMat && zone === 'location') ||
     ((onMat || zone === 'hand') && !hidden && landscapeCardIds.has(c.id));
   const orientation = landscape ? ` data-orientation="${onMat ? 'landscape' : 'sideways'}"` : '';
-  const position = onMat && c.position ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
+  const position = onMat && Number.isFinite(Number(c.position?.x)) && Number.isFinite(Number(c.position?.y)) ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
   return `<button class="card ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name)}">${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
 }
 function zoneHTML(p, owner, zone) {
@@ -205,79 +205,101 @@ function tableHTML(player, owner) {
 }
 
 function layoutPlayedCards() {
+  const gap = 8, padding = 4;
+  const anchors = {allies: 0, dragonballs: 0.25, location: 0.5, noncombat: 0.75, drills: 1};
   for (const table of document.querySelectorAll('.free-table')) {
     const width = table.clientWidth;
     if (!width) continue;
     const dockCard = table.parentElement.querySelector('.arena-dock .pile-cover');
     const short = Math.min(70, dockCard?.getBoundingClientRect().width || 70, width / 1.4);
     const long = short * 1.4;
-    const rowHeight = long + 16;
-    const byZone = new Map();
+    table.dataset.cardWidth = short;
+    table.dataset.cardHeight = long;
+
+    // Leave room at the outer edges to turn a card. Inside a row, only the
+    // current footprint counts, so a portrait card doesn't consume a square.
+    const inset = Math.max(0, Math.min((long - short) / 2 + 1, (width - long) / 2));
+    const available = width - 2 * inset;
+    const rows = [], groups = new Map();
     for (const card of table.querySelectorAll('[data-card]')) {
       const from = card.dataset.card.split(':')[1];
       const zone = ['mp', 'mastery', 'sensei'].includes(from) ? 'combat' : from;
-      if (!byZone.has(zone)) byZone.set(zone, []);
-      byZone.get(zone).push(card);
+      const landscape = card.dataset.orientation === 'landscape';
+      const w = landscape ? long : short, h = landscape ? short : long;
+      const turned = card.classList?.contains('rested');
+      const visibleW = turned ? h : w, visibleH = turned ? w : h;
+      let row = rows.at(-1);
+      if (!row || row.used + gap + visibleW > available) {
+        row = {slots: [], used: 0, height: 0};
+        rows.push(row);
+      }
+      const start = row.used + (row.slots.length ? gap : 0);
+      const slot = {card, zone, w, h, visibleW, start};
+      row.slots.push(slot);
+      row.used = start + visibleW;
+      row.height = Math.max(row.height, visibleH);
+      const key = zone + ':' + w + ':' + visibleW;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(slot);
     }
 
-    // Unmarked regions keep their left-to-right order even when a neighbor is empty.
-    // On a phone the terrain gets its own row, leaving room for the four portrait groups.
-    const bands = width >= 480 ? [['allies','dragonballs','location'], ['noncombat','drills']]
-      : [['allies','dragonballs'], ['noncombat','drills'], ['location']];
-    // Reserve earlier rows so playing an Ally later cannot move a lone Drill up or down.
-    const lastOccupied = bands.findLastIndex(band => band.some(zone => byZone.has(zone)));
-    const visibleBands = bands.slice(0, lastOccupied + 1);
-    if (byZone.has('combat')) visibleBands.push(['combat']);
-    const areas = [];
-    let top = 0;
-    for (const band of visibleBands) {
-      const areaWidth = width / band.length;
-      const columns = Math.max(1, Math.floor(areaWidth / (long + 8)));
-      let bandRows = 1;
-      band.forEach((zone, index) => {
-        const cards = byZone.get(zone);
-        if (!cards) return;
-        const rows = Math.ceil(cards.length / columns);
-        areas.push({cards, left: index * areaWidth, top, columns, rows, cellWidth: areaWidth / columns});
-        bandRows = Math.max(bandRows, rows);
-      });
-      top += bandRows * rowHeight;
+    let top = padding;
+    for (const row of rows) {
+      const spare = available - row.used;
+      let anchor = 0;
+      for (const slot of row.slots) {
+        const start = inset + slot.start;
+        // Empty groups claim only spare horizontal space, never another row.
+        anchor = anchors[slot.zone] ?? anchor;
+        slot.left = start + spare * anchor;
+        slot.maxLeft = start + spare;
+        slot.centerY = top + row.height / 2;
+      }
+      top += row.height + gap;
     }
-
-    const height = Math.max(rowHeight, top);
+    const height = rows.length ? top - gap + padding : 0;
     table.style.height = `${height}px`;
-    table.dataset.cardWidth = short;
-    table.dataset.cardHeight = long;
-    for (const area of areas) placeInArea(area, {width, height, short, long, rowHeight});
+    for (const slots of groups.values()) assignDraggedCards(slots, width, height);
+
+    for (const row of rows) {
+      let nextLeft = inset;
+      for (const slot of row.slots) {
+        const {card, w, h, visibleW} = slot;
+        const preferred = card.dataset.x == null ? slot.left
+          : Number(card.dataset.x) * (width - w) + (w - visibleW) / 2;
+        const left = Math.max(nextLeft, Math.min(preferred, slot.maxLeft));
+        card.style.width = `${w}px`;
+        card.style.height = `${h}px`;
+        card.style.left = `${left + (visibleW - w) / 2}px`;
+        card.style.top = `${slot.centerY - h / 2}px`;
+        nextLeft = left + visibleW + gap;
+      }
+    }
   }
 }
 
-function placeInArea(area, board) {
-  const {cards, left, top, columns, rows, cellWidth} = area;
-  const {width, height, short, long, rowHeight} = board;
-  const used = new Set();
-  const clamp = (index, count) => Math.max(0, Math.min(index, count - 1));
-  // Honor explicit drags first. A saved position can only claim a cell in its own area.
-  const ordered = [...cards].sort((a, b) => Number(b.dataset.x != null) - Number(a.dataset.x != null));
-  let next = 0;
-  for (const card of ordered) {
-    const landscape = card.dataset.orientation === 'landscape';
-    const w = landscape ? long : short, h = landscape ? short : long;
-    let slot = next;
-    if (card.dataset.x != null) {
-      const x = Number(card.dataset.x) * (width - w) + w / 2;
-      const y = Number(card.dataset.y) * (height - h) + h / 2;
-      slot = clamp(Math.floor((x - left) / cellWidth), columns)
-        + clamp(Math.floor((y - top) / rowHeight), rows) * columns;
+// Keep saved drags within their card group, including after a viewport change.
+// Equal footprints can exchange slots without growing a row or covering a neighbor.
+function assignDraggedCards(slots, width, height) {
+  const cards = slots.map(slot => slot.card);
+  const dragged = cards.filter(card => card.dataset.x != null);
+  if (!dragged.length) return;
+  const available = new Set(slots);
+  const {w, h} = slots[0];
+  for (const card of dragged) {
+    const x = Number(card.dataset.x) * (width - w) + w / 2;
+    const y = Number(card.dataset.y) * (height - h) + h / 2;
+    let closest, distance = Infinity;
+    for (const slot of available) {
+      const d = Math.hypot(x - slot.left - slot.visibleW / 2, y - slot.centerY);
+      if (d < distance) { closest = slot; distance = d; }
     }
-    while (used.has(slot)) slot = (slot + 1) % (rows * columns);
-    used.add(slot);
-    while (used.has(next)) next++;
-    card.style.width = `${w}px`;
-    card.style.height = `${h}px`;
-    card.style.left = `${left + (slot % columns + .5) * cellWidth - w / 2}px`;
-    card.style.top = `${top + (Math.floor(slot / columns) + .5) * rowHeight - h / 2}px`;
+    closest.card = card;
+    available.delete(closest);
   }
+  const automatic = cards.filter(card => card.dataset.x == null);
+  let index = 0;
+  for (const slot of available) slot.card = automatic[index++];
 }
 window.addEventListener('resize',()=>{if(game)layoutPlayedCards();});
 function counterHTML(p, owner, name, title) { return `<div class="counter"><span>${title}</span><strong>${p[name]}</strong>${owner === seat && ['setup','playing'].includes(game.status) ? `<button data-counter="${name}" data-delta="-1" aria-label="Decrease ${title}">−</button><button data-counter="${name}" data-delta="1" aria-label="Increase ${title}">+</button>` : ''}</div>`; }
@@ -396,6 +418,7 @@ document.addEventListener('click', e => {
 });
 let dragging=null, suppressClick=false;
 function cancelCardDrag() {
+ dragging?.dropTable?.classList.remove('manual-drop');
  dragging?.ghost?.remove(); dragging=null;
  $('arena-play-target').hidden=true;
  $('arena-play-target').classList.toggle('is-ready',false);
@@ -425,6 +448,8 @@ document.addEventListener('pointermove',e=>{
   if(d.play){
    showPlayTarget(d);
   }else{
+   d.dropTable=$('board')?.querySelector('.player-field:not(.opponent) .free-table');
+   d.dropTable?.classList.add('manual-drop');
    const scroll=()=>{if(dragging!==d)return;if(d.y<65)window.scrollBy(0,-9);else if(d.y>innerHeight-65)window.scrollBy(0,9);requestAnimationFrame(scroll);};requestAnimationFrame(scroll);
   }
  }
@@ -433,15 +458,17 @@ document.addEventListener('pointermove',e=>{
 },{passive:false});
 document.addEventListener('pointerup',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;
+ // Hit-test before collapsing the temporary space for a manual drop.
+ const target=d.ghost && !d.play ? document.elementFromPoint(e.clientX,e.clientY) : null;
+ const table=target?.closest('[data-table]'), z=target?.closest('[data-zone]');
+ const rect=table?.getBoundingClientRect();
  cancelCardDrag();if(!d.ghost)return;
  suppressClick=true;setTimeout(()=>suppressClick=false,0);
  const [owner,from,uid]=d.key.split(':');if(+owner!==seat)return;
  if(d.play){if(insidePlayTarget(d,e.clientX,e.clientY))send({type:'play',uid});return;}
- const target=document.elementFromPoint(e.clientX,e.clientY),table=target?.closest('[data-table]'),z=target?.closest('[data-zone]');
  if(!z||+z.dataset.owner!==seat)return;
  const fixed=['mp','mastery','sensei'].includes(from);
  if (table) {
-   const rect = table.getBoundingClientRect();
    const width = d.card.offsetWidth || Number(table.dataset.cardWidth);
    const height = d.card.offsetHeight || Number(table.dataset.cardHeight);
    const position = {
