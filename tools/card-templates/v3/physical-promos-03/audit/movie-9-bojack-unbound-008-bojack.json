@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      427.42,
+      44.5,
+      204.161,
+      69.0
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      807.333,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.133,
+      1392.65,
+      20.034,
+      33.708
+    ],
+    "rules-line-1": [
+      192.241,
+      1015.68,
+      738.204,
+      43.022
+    ],
+    "rules-line-2": [
+      149.067,
+      1074.68,
+      760.865,
+      43.022
+    ],
+    "rules-line-3": [
+      94.6353,
+      1133.68,
+      869.729,
+      42.7897
+    ],
+    "rules-line-4": [
+      122.353,
+      1192.68,
+      814.295,
+      43.1582
+    ],
+    "rules-line-5": [
+      159.73,
+      1251.68,
+      739.539,
+      43.1582
+    ]
+  },
+  "rules": [
+    {
+      "text": "If Bojack is your MP, your Allies may use this",
+      "baseline": 1049.3,
+      "width": 853.9057499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "power. Personalities with the Bojack Unbound",
+      "baseline": 1108.3,
+      "width": 813.302,
+      "icon_inline": false
+    },
+    {
+      "text": "emblem may control Combat even if this Personality",
+      "baseline": 1167.3,
+      "width": 927.4229999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "is 2 or more stages above 0. Your attacks deal +1",
+      "baseline": 1226.3,
+      "width": 869.5050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "stage for each Ally in play with that emblem.",
+      "baseline": 1285.3,
+      "width": 789.488,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "8",
+  "id": "movie-9-bojack-unbound-008-bojack",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-008-bojack.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8cd4f7061410e9653e142b61034c6ee89a2a957ca979e97d1b5900f6d5e7c25c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-008-bojack.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "23a3eae6900305f206498b0642fd25b0a1f27610b66e21f90a7d0e881aac17bf",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "836c3afdd6ab594d9d805c687221d1040c3b392be898d03eb3b14c68bd95bdf4",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-008-bojack.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

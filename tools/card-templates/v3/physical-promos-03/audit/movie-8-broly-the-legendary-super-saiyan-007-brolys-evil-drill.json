@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      295.012,
+      44.5,
+      468.976,
+      69.0
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      807.863,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.663,
+      1392.65,
+      18.974,
+      33.708
+    ],
+    "rules-line-1": [
+      118.161,
+      1015.68,
+      822.678,
+      43.1582
+    ],
+    "rules-line-2": [
+      94.0257,
+      1074.68,
+      870.949,
+      42.7897
+    ],
+    "rules-line-3": [
+      105.347,
+      1133.68,
+      848.305,
+      42.7897
+    ],
+    "rules-line-4": [
+      121.247,
+      1192.68,
+      816.506,
+      43.1582
+    ],
+    "rules-line-5": [
+      165.05,
+      1251.68,
+      728.899,
+      42.7897
+    ]
+  },
+  "rules": [
+    {
+      "text": "Villains only. When entering Combat as the active",
+      "baseline": 1049.3,
+      "width": 877.5899999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "player, you may search your Life Deck for a \"Villains",
+      "baseline": 1108.3,
+      "width": 929.3829999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "only\" card and put it into your hand. If Broly is your",
+      "baseline": 1167.3,
+      "width": 904.3439999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "MP, you may also do this as the defending player.",
+      "baseline": 1226.3,
+      "width": 872.2000000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "You may have only 1 Broly's Evil Drill in play.",
+      "baseline": 1285.3,
+      "width": 778.169,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "7",
+  "id": "movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "981d990f65ef3724a63829f603277d979d8074d67a5af0e882aca7f29bb5a794",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "0c87f081ff3ba1c57251673c677a24a19a9997f0e5fb57ac43f8289e2b0069ea",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6061ef961ea2f4cd94fb27bac6c514829e09e4bccccfa83e1b6aa86d25311f5d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

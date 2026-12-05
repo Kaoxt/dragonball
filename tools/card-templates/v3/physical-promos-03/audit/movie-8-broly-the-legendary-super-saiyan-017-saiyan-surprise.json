@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      294.108,
+      44.5,
+      470.783,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      800.443,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      860.243,
+      1392.65,
+      33.814,
+      33.708
+    ],
+    "rules-line-1": [
+      207.379,
+      1013.53,
+      698.789,
+      45.913
+    ],
+    "rules-line-2": [
+      188.328,
+      1072.53,
+      682.345,
+      45.913
+    ],
+    "rules-line-3": [
+      231.213,
+      1131.53,
+      596.575,
+      44.884
+    ],
+    "rules-line-4": [
+      227.586,
+      1190.53,
+      603.827,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If the attacker's power rating is higher",
+      "baseline": 1108.3,
+      "width": 684.8729999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "than the defender's, discard up to",
+      "baseline": 1167.3,
+      "width": 598.682,
+      "icon_inline": false
+    },
+    {
+      "text": "2 of your opponent's Allies in play.",
+      "baseline": 1226.3,
+      "width": 606.5710000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "17",
+  "id": "movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "6b356d923c71c59a2c002d6dbfa0ed063fd1ec080ccfcfa8feae2e3a4111c0bb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f21d4fb398e5885157e6f8983c2808d9ea89b00d189432b25204e95de02755cc",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "788f0bf32ee0f97f834d6cf31f3deda4c6d710c8c777ea20d621a59f1ac2cebe",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

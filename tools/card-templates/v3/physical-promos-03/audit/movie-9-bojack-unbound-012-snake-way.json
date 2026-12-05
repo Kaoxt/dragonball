@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      572.915,
+      44.5,
+      337.171,
+      69.0
+    ],
+    "card-category": [
+      593.699,
+      668.057,
+      295.602,
+      34.2188
+    ],
+    "saga-emblem": [
+      260.875,
+      954.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      1139.09,
+      961.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      1198.88,
+      968.646,
+      34.927,
+      33.708
+    ],
+    "rules-line-1": [
+      204.484,
+      750.713,
+      1074.03,
+      45.521
+    ],
+    "rules-line-2": [
+      220.385,
+      809.713,
+      1042.23,
+      45.913
+    ],
+    "rules-line-3": [
+      271.786,
+      868.713,
+      939.428,
+      36.309
+    ]
+  },
+  "rules": [
+    {
+      "text": "When a player puts an Ally into play, their opponent discards",
+      "baseline": 786.483333333333,
+      "width": 1075.844,
+      "icon_inline": false
+    },
+    {
+      "text": "the top card of their Life Deck. Allies enter play at 6 stages",
+      "baseline": 845.483333333333,
+      "width": 1043.6999999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "above 0 unless another card effect states otherwise.",
+      "baseline": 904.483333333333,
+      "width": 942.1229999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "12",
+  "id": "movie-9-bojack-unbound-012-snake-way",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-012-snake-way.webp",
+      "size": [
+        1484,
+        1060
+      ],
+      "sha256": "b4b5ab67f95d5acd473f7e958df446d2028bbc05dd7b24dbdc23e63747751ccb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-012-snake-way.webp",
+      "size": [
+        2968,
+        2120
+      ],
+      "sha256": "610f4299f42877987ddc492065a5b283de7b4ffd1e86acff9117737bdc375967",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "65b7c2f55898f5612f069e63aa41f04585998a34d32a26e5c0dfdae0fef7e164",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "fd36c19e370a8d8f4f.png",
+    "movie-9-bojack-unbound-012-snake-way.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "6f3e9685b8f722a801.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

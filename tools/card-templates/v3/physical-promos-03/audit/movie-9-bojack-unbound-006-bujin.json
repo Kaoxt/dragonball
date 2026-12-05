@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      455.596,
+      44.5,
+      147.808,
+      69.0
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      807.386,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.186,
+      1392.65,
+      19.928,
+      33.708
+    ],
+    "rules-line-1": [
+      138.945,
+      1017.82,
+      829.154,
+      40.4034
+    ],
+    "rules-line-2": [
+      167.314,
+      1076.82,
+      724.373,
+      40.0585
+    ],
+    "rules-line-3": [
+      139.523,
+      1135.82,
+      779.955,
+      40.4034
+    ],
+    "rules-line-4": [
+      143.447,
+      1195.77,
+      772.107,
+      39.1098
+    ],
+    "rules-line-5": [
+      112.249,
+      1253.82,
+      834.501,
+      40.4034
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages. DAMAGE: 6 life cards.",
+      "baseline": 1049.3,
+      "width": 998.3841555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: You may discard a card from your hand to",
+      "baseline": 1108.3,
+      "width": 826.777,
+      "icon_inline": false
+    },
+    {
+      "text": "choose Physical Combat, Energy Combat or Event.",
+      "baseline": 1167.3,
+      "width": 889.399,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, your opponent cannot use",
+      "baseline": 1226.3,
+      "width": 880.8730000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "that type unless their MP is 5 or more stages above 0.",
+      "baseline": 1285.3,
+      "width": 950.502,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "6",
+  "id": "movie-9-bojack-unbound-006-bujin",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-006-bujin.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bd7bdb77c958266368ec2b1cd46a68b358b34dd653de57029cd1ebc9df27d37e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-006-bujin.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6ee3660ab693e8dfd76748c875f7ee676e8788d4d8f5ae42720653d0b8b79cdb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "708b68cab138ffd091f6230de2fe4dbe7e80af7dcddb601a6d22da031bb39703",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-006-bujin.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

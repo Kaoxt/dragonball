@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      237.799,
+      44.5,
+      583.403,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      807.678,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.477,
+      1392.65,
+      19.345,
+      33.708
+    ],
+    "rules-line-1": [
+      180.064,
+      1014.6,
+      751.782,
+      44.5356
+    ],
+    "rules-line-2": [
+      109.311,
+      1073.6,
+      840.378,
+      44.1554
+    ],
+    "rules-line-3": [
+      116.607,
+      1132.6,
+      825.786,
+      44.1554
+    ],
+    "rules-line-4": [
+      94.8524,
+      1191.6,
+      869.295,
+      44.5356
+    ],
+    "rules-line-5": [
+      111.806,
+      1250.6,
+      835.387,
+      35.0771
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages. The",
+      "baseline": 1049.3,
+      "width": 830.9021555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "first time you use this attack each Combat, if the",
+      "baseline": 1108.3,
+      "width": 868.5740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "top card of your discard pile is Saiyan Style, you",
+      "baseline": 1167.3,
+      "width": 853.825,
+      "icon_inline": false
+    },
+    {
+      "text": "may use this attack again this Combat and all your",
+      "baseline": 1226.3,
+      "width": 898.3659999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks deal +2 life cards for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 863.9189999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "3",
+  "id": "movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "539a1167f03278d0cbe5d0495cf0617019a9a3add537367bbbad8dd9fbaa17f1",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "df8270e87fbf65ba654df4e1bcfcbd7c877009adfa582b2bec1a120c7f027b3a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7f0c0686aca21185f8f229fd62e1446ea63ee4f11a2de06710c68469e682517f",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

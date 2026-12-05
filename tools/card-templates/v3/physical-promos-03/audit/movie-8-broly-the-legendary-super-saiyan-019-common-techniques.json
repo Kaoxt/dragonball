@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      218.699,
+      44.5,
+      621.602,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      799.33,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.13,
+      1392.65,
+      36.04,
+      33.708
+    ],
+    "rules-line-1": [
+      234.868,
+      1013.53,
+      643.811,
+      45.913
+    ],
+    "rules-line-2": [
+      181.367,
+      1072.53,
+      696.267,
+      45.521
+    ],
+    "rules-line-3": [
+      197.452,
+      1131.53,
+      664.097,
+      45.521
+    ],
+    "rules-line-4": [
+      179.934,
+      1190.53,
+      699.132,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages.",
+      "baseline": 1049.3,
+      "width": 699.9251555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Choose a rarity. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 699.5730000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "all cards in your discard pile have the",
+      "baseline": 1167.3,
+      "width": 666.547,
+      "icon_inline": false
+    },
+    {
+      "text": "chosen rarity while in your discard pile.",
+      "baseline": 1226.3,
+      "width": 702.2190000000002,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "19",
+  "id": "movie-8-broly-the-legendary-super-saiyan-019-common-techniques",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-019-common-techniques.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "22e7182b8b6b042c80046196f8955c3188eed7785cae03a59130e92495d4937f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-019-common-techniques.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4718c0c2f4bafe3e10c6219f6933660c412e1113a8bea609d7d96090e0c9ebe4",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "8b6fcc56e4d42595a33f46d11ff775f94a9f4657cc67d9f93e44dc6c85ebada6",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-019-common-techniques.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

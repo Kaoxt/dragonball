@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      231.217,
+      50.2213,
+      596.566,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      796.336,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.135,
+      1392.65,
+      42.029,
+      33.708
+    ],
+    "rules-line-1": [
+      150.167,
+      1013.53,
+      758.667,
+      45.521
+    ],
+    "rules-line-2": [
+      106.067,
+      1073.85,
+      846.867,
+      44.2034
+    ],
+    "rules-line-3": [
+      128.263,
+      1132.61,
+      802.473,
+      44.443
+    ],
+    "rules-line-4": [
+      140.22,
+      1190.53,
+      778.561,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Heroes only. Choose 1 of your Allies in play.",
+      "baseline": 1049.3,
+      "width": 762.391,
+      "icon_inline": false
+    },
+    {
+      "text": "If you chose an Ally, draw a card. For the rest of",
+      "baseline": 1108.3,
+      "width": 850.052,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, that Ally may take control of Combat",
+      "baseline": 1167.3,
+      "width": 805.0699999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "even if your MP is 2 or more stages above 0.",
+      "baseline": 1226.3,
+      "width": 781.6479999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "32",
+  "id": "movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "2834c616d542938b79a39e5d8e220d291015adb18befdeb9fb2926f5224ea952",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "7c53aee5ba4a64b468b0ce1fdc9f0d18232fbb6f649129de9fad0f5922201a21",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f09789c5a8087a6e8c9e70996238f18de18b0e75a19ba225cef31928c4b8aac0",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

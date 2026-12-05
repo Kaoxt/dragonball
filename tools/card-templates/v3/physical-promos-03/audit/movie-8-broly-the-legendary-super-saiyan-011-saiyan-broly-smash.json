@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      232.507,
+      44.5,
+      593.985,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      803.676,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      863.476,
+      1392.65,
+      27.348,
+      33.708
+    ],
+    "rules-line-1": [
+      227.2,
+      1014.6,
+      604.601,
+      44.1554
+    ],
+    "rules-line-2": [
+      221.028,
+      1073.6,
+      616.943,
+      44.1554
+    ],
+    "rules-line-3": [
+      97.6424,
+      1132.6,
+      863.715,
+      44.5356
+    ],
+    "rules-line-4": [
+      159.907,
+      1191.6,
+      739.187,
+      44.5356
+    ],
+    "rules-line-5": [
+      156.152,
+      1250.6,
+      746.696,
+      44.1554
+    ]
+  },
+  "rules": [
+    {
+      "text": "ENDURANCE X. X is 6 if Broly is your",
+      "baseline": 1049.3,
+      "width": 625.828,
+      "icon_inline": false
+    },
+    {
+      "text": "MP, otherwise 3. Physical attack.",
+      "baseline": 1108.3,
+      "width": 639.6011555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT stages +2 life cards. If Broly performs",
+      "baseline": 1167.3,
+      "width": 893.4169999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "this attack, it deals +3 stages and discards",
+      "baseline": 1226.3,
+      "width": 763.518,
+      "icon_inline": false
+    },
+    {
+      "text": "1 of your opponent's Setups or Drills in play.",
+      "baseline": 1285.3,
+      "width": 771.799,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "11",
+  "id": "movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bea4fd85b58180d4844ad988bf330cdcce616af4fcb284287272237352f4d00c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "15ebfac42b1b26fa2a0b93e925cb8a0339e7f2c3ba52bd44e52ac98945d90b58",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "100b29aabdd06e4af07cc25b1239c1d34d41ecd1080e6286b57e3363feff564e",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

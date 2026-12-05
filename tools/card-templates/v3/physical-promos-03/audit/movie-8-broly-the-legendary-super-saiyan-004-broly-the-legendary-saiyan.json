@@ -1,0 +1,108 @@
+{
+  "bounds": {
+    "card-title": [
+      209.5,
+      52.659,
+      640.0,
+      53.4702
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      805.584,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      865.384,
+      1392.65,
+      23.532,
+      33.708
+    ],
+    "rules-line-1": [
+      219.109,
+      1014.61,
+      620.781,
+      44.835
+    ],
+    "rules-line-2": [
+      243.477,
+      1072.53,
+      572.046,
+      45.521
+    ],
+    "rules-line-3": [
+      250.053,
+      1131.53,
+      558.894,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Once per game, shuffle the",
+      "baseline": 1049.3,
+      "width": 624.211,
+      "icon_inline": false
+    },
+    {
+      "text": "top 15 Saiyan Style cards in your",
+      "baseline": 1108.3,
+      "width": 573.0550000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 561.981,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "4",
+  "id": "movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "55542d4030468a07856b739fdd3589445412c54f3b9c1e2af5b5420cdf108507",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "aa8c00752fc7d2bf9b12d6360186a385458315a5d0b59b53381d8002bd74db4b",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "566d0de5665e5b0a64cf39f36840449cbec8c5aefa18e82384b1c48a367cc6c4",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      178.736,
+      44.5,
+      701.529,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      799.092,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      858.892,
+      1392.65,
+      36.517,
+      33.708
+    ],
+    "rules-line-1": [
+      188.082,
+      1013.53,
+      682.836,
+      45.521
+    ],
+    "rules-line-2": [
+      93.2155,
+      1072.53,
+      872.569,
+      45.913
+    ],
+    "rules-line-3": [
+      95.556,
+      1131.53,
+      867.888,
+      36.162
+    ],
+    "rules-line-4": [
+      104.229,
+      1190.53,
+      850.542,
+      45.521
+    ],
+    "rules-line-5": [
+      151.661,
+      1249.53,
+      755.678,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 2 per deck. Broly only. Stops a",
+      "baseline": 1049.3,
+      "width": 686.5109473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical or energy attack. This card stays in play",
+      "baseline": 1108.3,
+      "width": 875.2379999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "to be used 1 more time this Combat. If used twice",
+      "baseline": 1167.3,
+      "width": 869.848,
+      "icon_inline": false
+    },
+    {
+      "text": "this Combat, banish it. If used only once, shuffle",
+      "baseline": 1226.3,
+      "width": 852.502,
+      "icon_inline": false
+    },
+    {
+      "text": "it into your Life Deck at the end of Combat.",
+      "baseline": 1285.3,
+      "width": 758.716,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "10",
+  "id": "movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "0d2869b54225570d625afd7350148628247f5473cb9f46231efcaf0b62be40bc",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "d2866b7ca11bba88aa54800ade99bfce2cb6b79e71fe0ea1cc7a78b189e84bdd",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e8db26f2ddb61bb34c4ad3dd5803e7f6f272576473aad9d626f2d67897a99a80",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

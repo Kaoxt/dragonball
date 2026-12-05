@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      332.867,
+      44.5,
+      393.266,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      807.333,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.133,
+      1392.65,
+      20.034,
+      33.708
+    ],
+    "rules-line-1": [
+      278.11,
+      1013.53,
+      557.375,
+      45.913
+    ],
+    "rules-line-2": [
+      189.808,
+      1072.53,
+      679.385,
+      45.521
+    ],
+    "rules-line-3": [
+      166.239,
+      1133.0,
+      726.523,
+      44.051
+    ],
+    "rules-line-4": [
+      173.49,
+      1190.53,
+      712.019,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. If Broly uses this",
+      "baseline": 1108.3,
+      "width": 682.374,
+      "icon_inline": false
+    },
+    {
+      "text": "attack, your opponent cannot use Events",
+      "baseline": 1167.3,
+      "width": 728.483,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 714.469,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "8",
+  "id": "movie-8-broly-the-legendary-super-saiyan-008-brolys-might",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-008-brolys-might.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "237bd0c346fead7e7ecf8a1d73b2695f14a1603ddb692547459d7977d85a58e0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-008-brolys-might.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "10ac1a7e50328a95c80debe16f6a8f56447b1473192a6992994b6c164c412881",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b2cf1fa0d7f29f5eaf6f4bcfce9d9db73d51d86d9913811041f76a71aec24c29",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-008-brolys-might.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

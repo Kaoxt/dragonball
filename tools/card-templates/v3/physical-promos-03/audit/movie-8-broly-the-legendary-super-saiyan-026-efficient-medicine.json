@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      259.608,
+      50.2213,
+      539.783,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      795.938,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.738,
+      1392.65,
+      42.824,
+      33.708
+    ],
+    "rules-line-1": [
+      208.555,
+      1013.53,
+      696.437,
+      45.913
+    ],
+    "rules-line-2": [
+      163.372,
+      1072.53,
+      732.256,
+      45.521
+    ],
+    "rules-line-3": [
+      185.633,
+      1131.53,
+      687.735,
+      45.521
+    ],
+    "rules-line-4": [
+      196.986,
+      1190.53,
+      665.028,
+      45.521
+    ],
+    "rules-line-5": [
+      189.905,
+      1249.53,
+      679.189,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "You may discard 1 of your Setups or Drills",
+      "baseline": 1108.3,
+      "width": 734.2649999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "in play. HIT: If you discarded a card for",
+      "baseline": 1167.3,
+      "width": 689.577,
+      "icon_inline": false
+    },
+    {
+      "text": "this effect, your opponent cannot use",
+      "baseline": 1226.3,
+      "width": 666.9880000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups or Drills for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 682.08,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "26",
+  "id": "movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c73f8f9eb53bbbe7b9750e25ce69281ebd2b3f7c1ac064c1c0f586e14019b3c2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "bfa929e4fc88b326a651013ed3174c6b83a43e82588ce3ef25cc184933050129",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "bccdf23a41b6693fa8f39620c15976b74c017a0c527de9cd991cd6ea07bec440",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

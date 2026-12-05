@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      50.0552,
+      760.0,
+      57.8896
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      807.386,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.186,
+      1392.65,
+      19.928,
+      33.708
+    ],
+    "rules-line-1": [
+      262.791,
+      1013.53,
+      533.418,
+      45.521
+    ],
+    "rules-line-2": [
+      148.329,
+      1073.61,
+      762.342,
+      44.835
+    ],
+    "rules-line-3": [
+      127.43,
+      1131.53,
+      804.139,
+      45.521
+    ],
+    "rules-line-4": [
+      160.309,
+      1190.53,
+      738.381,
+      45.913
+    ],
+    "rules-line-5": [
+      141.151,
+      1250.61,
+      776.699,
+      43.806
+    ]
+  },
+  "rules": [
+    {
+      "text": "Broly only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 537.1421555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. If the top 2 cards of",
+      "baseline": 1108.3,
+      "width": 765.527,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile are Saiyan Style, this attack",
+      "baseline": 1167.3,
+      "width": 805.7560000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "is focused and damage from your attacks",
+      "baseline": 1226.3,
+      "width": 740.6840000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot be prevented for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 779.786,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "9",
+  "id": "movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "94ec365c1129ad4d7803aeb8ebe598b37e4d281a2181cd26842dff3812cc78f3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "75b16f47cc8c6135a7a6d8423d983b5a93042fa10355fca271164f441b395f7a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "4dac25b9cbc0b54fec9a6f8d97467d3b91b8f1102efc4d41c13fbc49ce293433",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

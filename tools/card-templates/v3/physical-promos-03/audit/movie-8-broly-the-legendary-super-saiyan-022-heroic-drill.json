@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      364.012,
+      50.2213,
+      330.976,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      796.707,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.506,
+      1392.65,
+      41.287,
+      33.708
+    ],
+    "rules-line-1": [
+      95.36,
+      1013.53,
+      868.28,
+      45.913
+    ],
+    "rules-line-2": [
+      144.85,
+      1072.53,
+      769.3,
+      45.521
+    ],
+    "rules-line-3": [
+      136.961,
+      1131.53,
+      785.078,
+      45.521
+    ],
+    "rules-line-4": [
+      181.404,
+      1190.53,
+      696.192,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Heroes only. When entering Combat as the active",
+      "baseline": 1049.3,
+      "width": 871.759,
+      "icon_inline": false
+    },
+    {
+      "text": "player, you may search your Life Deck for a",
+      "baseline": 1108.3,
+      "width": 772.828,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Heroes only\" card and put it into your hand.",
+      "baseline": 1167.3,
+      "width": 787.3810000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may have only 1 Heroic Drill in play.",
+      "baseline": 1226.3,
+      "width": 698.936,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "22",
+  "id": "movie-8-broly-the-legendary-super-saiyan-022-heroic-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-022-heroic-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1dbb2ab5f86b7eed1f978a9d7f5ac4e0eb8bbcba29fcf3f11bdcde6446c2a582",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-022-heroic-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "794d143e1d9b243cff5ea46a68c8abd2d2140e0260066ba9962a63895c445c8f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6f6aaa1224650a46314121192d13e89f8cd07916be8686a20e9dd14fe0ad196d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-022-heroic-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

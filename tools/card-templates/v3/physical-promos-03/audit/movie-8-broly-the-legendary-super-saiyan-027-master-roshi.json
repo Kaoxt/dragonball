@@ -1,0 +1,108 @@
+{
+  "bounds": {
+    "card-title": [
+      335.405,
+      50.2213,
+      388.19,
+      57.5574
+    ],
+    "card-category": [
+      450.823,
+      891.391,
+      157.354,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      797.263,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      857.063,
+      1392.65,
+      40.174,
+      33.708
+    ],
+    "rules-line-1": [
+      223.328,
+      1013.53,
+      666.89,
+      45.521
+    ],
+    "rules-line-2": [
+      182.693,
+      1073.61,
+      693.615,
+      44.443
+    ],
+    "rules-line-3": [
+      141.259,
+      1131.53,
+      776.482,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 3 life cards.",
+      "baseline": 1049.3,
+      "width": 723.0041555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, all attacks your",
+      "baseline": 1108.3,
+      "width": 696.143,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies perform deal +1 stage and +1 life card.",
+      "baseline": 1167.3,
+      "width": 778.7080000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "27",
+  "id": "movie-8-broly-the-legendary-super-saiyan-027-master-roshi",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7b325fcb85f718cc39aa6c5b16c37cf68374754a8b9a88b24c22c4c273233e08",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "410c4773039198e49b0ed80b51518911624c81e72d0d834c133aa45eb1b9d995",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "cdc662856554b279b68cfba403be86c45d22ea0f5ae53132bbf14a420005a3db",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+    "movie-8-broly-the-legendary-super-saiyan-027-master-roshi.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

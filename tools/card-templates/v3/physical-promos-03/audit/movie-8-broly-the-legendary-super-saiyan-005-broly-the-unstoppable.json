@@ -1,0 +1,120 @@
+{
+  "bounds": {
+    "card-title": [
+      209.5,
+      46.5591,
+      640.0,
+      65.8526
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      807.466,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.266,
+      1392.65,
+      19.769,
+      33.708
+    ],
+    "rules-line-1": [
+      320.531,
+      1013.53,
+      484.512,
+      45.913
+    ],
+    "rules-line-2": [
+      213.989,
+      1072.53,
+      631.022,
+      45.521
+    ],
+    "rules-line-3": [
+      141.285,
+      1131.53,
+      776.431,
+      45.521
+    ],
+    "rules-line-4": [
+      131.792,
+      1191.61,
+      795.417,
+      43.806
+    ]
+  },
+  "rules": [
+    {
+      "text": "When entering Combat, you",
+      "baseline": 1049.3,
+      "width": 552.94775,
+      "icon_inline": true
+    },
+    {
+      "text": "may discard a card from your hand.",
+      "baseline": 1108.3,
+      "width": 634.403,
+      "icon_inline": false
+    },
+    {
+      "text": "If you do, all Saiyan Style attacks your Broly",
+      "baseline": 1167.3,
+      "width": 779.247,
+      "icon_inline": false
+    },
+    {
+      "text": "performs are focused for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 798.9939999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "5",
+  "id": "movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "f909c1ecaaa215b1eb5e7121a81479e1a5edab7a74322a8ff8d0aded7337fb34",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "3c8aeb42538144e00f8a40ac53c1bcf1b30a1614f87202f61469e525364ffe68",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0449bfcde8ef6d7fe6301597d77713881036032a32b7899e46c6e8ce30a9fd0b",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

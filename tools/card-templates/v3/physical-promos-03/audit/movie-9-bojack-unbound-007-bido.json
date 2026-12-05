@@ -1,0 +1,96 @@
+{
+  "bounds": {
+    "card-title": [
+      465.361,
+      50.2213,
+      128.278,
+      57.5574
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      807.863,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.663,
+      1392.65,
+      18.974,
+      33.708
+    ],
+    "rules-line-1": [
+      208.481,
+      1013.53,
+      696.584,
+      45.913
+    ],
+    "rules-line-2": [
+      121.82,
+      1072.53,
+      815.36,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Discard 1 of your opponent's Drills in play.",
+      "baseline": 1108.3,
+      "width": 819.084,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "7",
+  "id": "movie-9-bojack-unbound-007-bido",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-007-bido.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "193eae13892c192545f2f9c0e8762ba6e25cb18e253ebdb8d9e4b98f555ebd15",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-007-bido.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f1a9c033f9bc206ecdd4a0bfcfc76ffca91b08140f26dc246292d9fd9c65276c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6ef605fa902a47fdcb4749b2bf74ad08ae92293fff305d8491832db914eee502",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-007-bido.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      166.39,
+      44.5,
+      726.221,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      800.496,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      860.296,
+      1392.65,
+      33.708,
+      33.708
+    ],
+    "rules-line-1": [
+      175.636,
+      1013.53,
+      707.728,
+      45.521
+    ],
+    "rules-line-2": [
+      96.781,
+      1073.61,
+      865.438,
+      44.835
+    ],
+    "rules-line-3": [
+      190.199,
+      1131.53,
+      678.601,
+      45.913
+    ],
+    "rules-line-4": [
+      173.49,
+      1190.53,
+      712.019,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Heroes only. Stops a",
+      "baseline": 1049.3,
+      "width": 711.402947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "non-focused energy attack. Stop all non-focused",
+      "baseline": 1108.3,
+      "width": 869.162,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attacks performed against you",
+      "baseline": 1167.3,
+      "width": 681.9820000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 714.469,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "21",
+  "id": "movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "30ebc1826a6eb9f7b998377ed93a7b7d9560665c968043064e75bd1563bbd72a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a8361c06746c1e3bfb56db2dd9fb5d368334de74cc1f5dfc6e9193483e2ddb55",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0084ff91ac3ee861962ee40aaf60151f24b9bcfae9ea004e7afe34ca23b5fd20",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

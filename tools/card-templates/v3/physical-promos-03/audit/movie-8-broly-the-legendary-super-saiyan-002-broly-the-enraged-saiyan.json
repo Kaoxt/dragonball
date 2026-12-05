@@ -1,0 +1,120 @@
+{
+  "bounds": {
+    "card-title": [
+      209.5,
+      50.2738,
+      640.0,
+      58.3121
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      807.704,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.504,
+      1392.65,
+      19.292,
+      33.708
+    ],
+    "rules-line-1": [
+      158.454,
+      1013.53,
+      808.667,
+      45.913
+    ],
+    "rules-line-2": [
+      126.745,
+      1072.53,
+      805.511,
+      45.521
+    ],
+    "rules-line-3": [
+      108.296,
+      1131.53,
+      842.408,
+      45.913
+    ],
+    "rules-line-4": [
+      195.957,
+      1191.61,
+      667.086,
+      44.835
+    ]
+  },
+  "rules": [
+    {
+      "text": "When entering Combat, if the top card of your",
+      "baseline": 1049.3,
+      "width": 875.6127499999998,
+      "icon_inline": true
+    },
+    {
+      "text": "discard pile is Saiyan Style, you may banish it",
+      "baseline": 1108.3,
+      "width": 807.9609999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "to gain 2 anger. If you do, your physical attacks",
+      "baseline": 1167.3,
+      "width": 843.8780000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +2 stages for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 670.173,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "2",
+  "id": "movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5ad9fb2db481ac11cb193c97592a879ee2f49ebc339f33a54db29cfcb23db67c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "0fbf62022096ed27f4e563907595c8d5ab9627b1241501ddd00484e3ac4ba9c4",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3d9d279627a30e4b61a17766a66e79a88451c7d7ac7e32cf3df735db29c3e7b4",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

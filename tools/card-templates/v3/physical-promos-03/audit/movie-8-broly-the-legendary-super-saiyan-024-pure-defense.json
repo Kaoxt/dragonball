@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      330.759,
+      50.2213,
+      397.481,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      794.984,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      854.784,
+      1392.65,
+      44.732,
+      33.708
+    ],
+    "rules-line-1": [
+      163.152,
+      1013.53,
+      732.697,
+      45.521
+    ],
+    "rules-line-2": [
+      168.042,
+      1072.53,
+      722.917,
+      45.913
+    ],
+    "rules-line-3": [
+      139.618,
+      1132.85,
+      779.765,
+      44.2034
+    ],
+    "rules-line-4": [
+      172.951,
+      1191.85,
+      713.097,
+      34.8444
+    ],
+    "rules-line-5": [
+      177.827,
+      1249.53,
+      703.346,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Use when your opponent",
+      "baseline": 1049.3,
+      "width": 735.784,
+      "icon_inline": false
+    },
+    {
+      "text": "performs an attack during their Attacker",
+      "baseline": 1108.3,
+      "width": 725.298,
+      "icon_inline": false
+    },
+    {
+      "text": "Attacks phase. All secondary effects of that",
+      "baseline": 1167.3,
+      "width": 781.3539999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attack become HIT effects. Draw a card.",
+      "baseline": 1226.3,
+      "width": 715.7920000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may still defend against the attack.",
+      "baseline": 1285.3,
+      "width": 706.0900000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "24",
+  "id": "movie-8-broly-the-legendary-super-saiyan-024-pure-defense",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-024-pure-defense.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d3bbefa5e074d8c1ffd94b7a2dd689bba4628b33eb42fb92d9d9e4215ddfa9c7",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-024-pure-defense.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e67cefbc63106e636e4def56d07ebe13d38358be6b397a814c0bdbd65ad59e97",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "dc6ad6a6d5db5e8fd6dcb850c90ffd9ddbd47e12551b258a715041339e3b0b1f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-024-pure-defense.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

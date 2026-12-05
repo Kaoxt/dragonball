@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      408.019,
+      45.9196,
+      242.963,
+      66.1608
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      800.125,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.925,
+      1392.65,
+      34.45,
+      33.708
+    ],
+    "rules-line-1": [
+      241.42,
+      1013.53,
+      643.86,
+      45.913
+    ],
+    "rules-line-2": [
+      188.619,
+      1072.53,
+      681.763,
+      45.913
+    ],
+    "rules-line-3": [
+      189.332,
+      1131.53,
+      680.336,
+      45.913
+    ],
+    "rules-line-4": [
+      155.63,
+      1190.53,
+      747.74,
+      45.521
+    ],
+    "rules-line-5": [
+      207.594,
+      1249.53,
+      643.811,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Paragus may use this power without",
+      "baseline": 1049.3,
+      "width": 712.4917500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "controlling Combat. If Broly is your MP,",
+      "baseline": 1108.3,
+      "width": 684.922,
+      "icon_inline": false
+    },
+    {
+      "text": "card effects cannot lower his anger or",
+      "baseline": 1167.3,
+      "width": 682.227,
+      "icon_inline": false
+    },
+    {
+      "text": "Personality level. Only Mind Control Device",
+      "baseline": 1226.3,
+      "width": 751.1700000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "can prevent him from gaining anger.",
+      "baseline": 1285.3,
+      "width": 646.898,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "31",
+  "id": "movie-8-broly-the-legendary-super-saiyan-031-paragus",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-031-paragus.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5876f5452c3a9ee2fa60909f2a87bf697df1766fadac5ef37fe1c35ec8d5fa35",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c9a16505c51f8cb1d5eaabc75a2221446121e575fbd83a6626094757deb91eb1",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "fe9475e3b4515490c1aaf0500342c8acfb0e124b072d5f2a4b3d57f041ec5d77",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-031-paragus.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

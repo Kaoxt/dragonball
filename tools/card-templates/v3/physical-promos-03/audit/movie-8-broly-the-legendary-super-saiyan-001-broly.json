@@ -1,0 +1,96 @@
+{
+  "bounds": {
+    "card-title": [
+      451.767,
+      44.5,
+      155.465,
+      69.0
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      811.361,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      871.161,
+      1392.65,
+      11.978,
+      33.708
+    ],
+    "rules-line-1": [
+      189.382,
+      1013.53,
+      746.809,
+      45.913
+    ],
+    "rules-line-2": [
+      189.073,
+      1072.53,
+      680.855,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "When you perform an attack, gain 1 anger.",
+      "baseline": 1049.3,
+      "width": 814.9507500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "If Goku is in play, gain 2 anger instead.",
+      "baseline": 1108.3,
+      "width": 684.579,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "1",
+  "id": "movie-8-broly-the-legendary-super-saiyan-001-broly",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-001-broly.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "036dcd0fba600f7150265d22de29e11164a38019c352dd53e3e0ab59d0f36e1e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-001-broly.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f49b9fa874cf061523266528ee1d7b8b8138c9d13b34d7b78e631e23109aaea1",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c4226d6cf3aca0c7b6be302112fdf28cad4dfb1805c335bc47262c01a242ac90",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-001-broly.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

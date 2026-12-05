@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      52.0899,
+      760.0,
+      53.8203
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      796.256,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.056,
+      1392.65,
+      42.188,
+      33.708
+    ],
+    "rules-line-1": [
+      254.148,
+      1013.53,
+      601.25,
+      45.521
+    ],
+    "rules-line-2": [
+      175.891,
+      1073.85,
+      707.217,
+      44.5954
+    ],
+    "rules-line-3": [
+      231.261,
+      1132.95,
+      596.477,
+      44.492
+    ],
+    "rules-line-4": [
+      197.059,
+      1190.53,
+      664.881,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "You may discard a card from your",
+      "baseline": 1049.3,
+      "width": 652.166947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "hand that can perform an energy attack",
+      "baseline": 1108.3,
+      "width": 710.0590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "to stop an energy attack. Your MP",
+      "baseline": 1167.3,
+      "width": 598.094,
+      "icon_inline": false
+    },
+    {
+      "text": "gains +2 PUR while this Drill is in play.",
+      "baseline": 1226.3,
+      "width": 667.9680000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "33",
+  "id": "movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "efc4ac8787650081e837a048afeb7d42dab1a63fe67da8fb719f4323cd31dad3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "215f03533861fac7e657bb44a0e08305ac6fd13ede359a302446a1762ccfae42",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "edf7c20450fd765aa4ecdeb15b9b6698d7cc3273a84baa1dc46a3f95401db9da",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

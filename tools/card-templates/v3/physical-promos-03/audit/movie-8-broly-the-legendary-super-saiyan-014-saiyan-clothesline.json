@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      251.005,
+      44.5,
+      556.99,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      798.164,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      857.964,
+      1392.65,
+      38.372,
+      33.708
+    ],
+    "rules-line-1": [
+      208.555,
+      1013.53,
+      696.437,
+      45.913
+    ],
+    "rules-line-2": [
+      250.151,
+      1072.53,
+      558.698,
+      45.913
+    ],
+    "rules-line-3": [
+      227.219,
+      1131.53,
+      604.562,
+      45.913
+    ],
+    "rules-line-4": [
+      212.96,
+      1190.53,
+      633.08,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If the attacker's power rating is",
+      "baseline": 1108.3,
+      "width": 561.687,
+      "icon_inline": false
+    },
+    {
+      "text": "higher than the defender's, double",
+      "baseline": 1167.3,
+      "width": 607.7470000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the base AT damage for this attack.",
+      "baseline": 1226.3,
+      "width": 635.2850000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "14",
+  "id": "movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "52ea611eaefd13a106b5f8e44afbd18387109331d5e22ecc884847e136bc56ac",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ac17d432327cf225311f736598beea46d1e12b91dfec7f999707f5c90fbd9bcc",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "668c39de6d5c127b1173855d46c52e47fc5ae5140efc0c2c71cd29f5a8146ead",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

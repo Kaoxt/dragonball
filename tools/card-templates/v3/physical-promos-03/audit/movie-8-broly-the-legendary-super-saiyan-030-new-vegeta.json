@@ -1,0 +1,82 @@
+{
+  "bounds": {
+    "card-title": [
+      565.042,
+      45.9196,
+      352.915,
+      66.1608
+    ],
+    "card-category": [
+      499.578,
+      668.057,
+      483.844,
+      34.2188
+    ],
+    "saga-emblem": [
+      268.048,
+      956.998,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      1134.74,
+      961.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      1194.54,
+      968.646,
+      43.619,
+      33.708
+    ],
+    "rules-line-1": [
+      176.163,
+      809.713,
+      1130.67,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "When entering Combat, discard 1 of your Setups or Drills in play.",
+      "baseline": 845.483333333333,
+      "width": 1133.2229999999997,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "30",
+  "id": "movie-8-broly-the-legendary-super-saiyan-030-new-vegeta",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-030-new-vegeta.webp",
+      "size": [
+        1484,
+        1060
+      ],
+      "sha256": "0639b69e6132b99bba510da98b30034c72924bda8d2ed94c8dcdaf58257bb260",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-030-new-vegeta.webp",
+      "size": [
+        2968,
+        2120
+      ],
+      "sha256": "c28b07767a0155c1e9475dd556962e0c1dac91bb712afd7cec037eee7b467566",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b78a110ea9f893fbb0671cae466f3a9d402d5e771d9eb2acf52e91d14ed60a38",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "fd36c19e370a8d8f4f.png",
+    "movie-8-broly-the-legendary-super-saiyan-030-new-vegeta.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "6f3e9685b8f722a801.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

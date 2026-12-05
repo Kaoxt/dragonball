@@ -1,0 +1,2172 @@
+{
+  "release": "Physical Promotional Cards · Batch 03",
+  "delivery": "ZIP for Codex",
+  "cards": 50,
+  "collectionCounts": {
+    "Movie 8: Broly – The Legendary Super Saiyan": 36,
+    "Movie 9: Bojack Unbound": 14
+  },
+  "individualImageExports": 100,
+  "nativeMasters": 50,
+  "newIllustrations": 50,
+  "originalPrintingReferences": 50,
+  "verification": {
+    "losslessExportsComparedAgainstNativeRenders": true,
+    "nativeIllustrationAndEmblemReferencesResolved": true,
+    "allFiftyPrintingsAndIllustrationsUnique": true,
+    "personalityChartsChecked": 15
+  },
+  "items": [
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-001-broly",
+      "number": "1",
+      "name": "Broly",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-01.jpg",
+        "sha256": "843adace65cd89b2800bc7f5a87a089e2621b15239de88303678085a27516626",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/1.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-001-broly.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "7472e3d3b69d6a9c99fb1cc38f4a787e78d08cc1073f3217d348516fce32c194"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-001-broly.svg",
+        "sha256": "c4226d6cf3aca0c7b6be302112fdf28cad4dfb1805c335bc47262c01a242ac90"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-001-broly.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "036dcd0fba600f7150265d22de29e11164a38019c352dd53e3e0ab59d0f36e1e",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-001-broly.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "f49b9fa874cf061523266528ee1d7b8b8138c9d13b34d7b78e631e23109aaea1",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan",
+      "number": "2",
+      "name": "Broly, the Enraged Saiyan",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-02.jpg",
+        "sha256": "d3d96ace58d964f7c34cfec69c3ca6e80b603ab2b1033e2980ccc7ccf532df73",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/2.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "f60f8d96f6671006d3dafbf036725ee3eb022f8061199e35abf04597f7e47f4a"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.svg",
+        "sha256": "3d9d279627a30e4b61a17766a66e79a88451c7d7ac7e32cf3df735db29c3e7b4"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "5ad9fb2db481ac11cb193c97592a879ee2f49ebc339f33a54db29cfcb23db67c",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "0fbf62022096ed27f4e563907595c8d5ab9627b1241501ddd00484e3ac4ba9c4",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan",
+      "number": "3",
+      "name": "Broly, Super Saiyan",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-03.jpg",
+        "sha256": "b96a32cd0d39064a28b2dd048105e90c7ba456e02c48cfdd47c7ac17e10c364e",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/3.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "8b1b4795ac1addcbaaa260c261f81134bf4d637b0ff292450586ae0b53c585aa"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.svg",
+        "sha256": "7f0c0686aca21185f8f229fd62e1446ea63ee4f11a2de06710c68469e682517f"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "539a1167f03278d0cbe5d0495cf0617019a9a3add537367bbbad8dd9fbaa17f1",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "df8270e87fbf65ba654df4e1bcfcbd7c877009adfa582b2bec1a120c7f027b3a",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan",
+      "number": "4",
+      "name": "Broly, the Legendary Saiyan",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-04.jpg",
+        "sha256": "ae3c003ae1bb26fe1e1a96322c8f005dc75a64c7d801bc067fd45bc4d89959dd",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/4.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "91d62ff822b715b32c38c8e0ec31f18839ed4e8f36d9c319a33bf7d134c429de"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.svg",
+        "sha256": "566d0de5665e5b0a64cf39f36840449cbec8c5aefa18e82384b1c48a367cc6c4"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "55542d4030468a07856b739fdd3589445412c54f3b9c1e2af5b5420cdf108507",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "aa8c00752fc7d2bf9b12d6360186a385458315a5d0b59b53381d8002bd74db4b",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable",
+      "number": "5",
+      "name": "Broly, the Unstoppable",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-05.jpg",
+        "sha256": "f42c6745d67c48bce628ec746075a98925ab8dc87ee63245737bedff530ec655",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/5.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0ff2f326eea30a8ad2f8abb4c777d00391b8677d479aef361ec9eb97b71a3d1c"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.svg",
+        "sha256": "0449bfcde8ef6d7fe6301597d77713881036032a32b7899e46c6e8ce30a9fd0b"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "f909c1ecaaa215b1eb5e7121a81479e1a5edab7a74322a8ff8d0aded7337fb34",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "3c8aeb42538144e00f8a40ac53c1bcf1b30a1614f87202f61469e525364ffe68",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst",
+      "number": "6",
+      "name": "Broly's Energy Burst",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-06.jpg",
+        "sha256": "4257539ffc2a48c0a030e4e1a4aa67dcf7199c17d41a5a9bf1c3a0ad84a9ed30",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/6.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "59566136a21a92fd5dfdaa3eff0d344e46e4de37062de0d43def3f510299998d"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.svg",
+        "sha256": "21af5a6e8246286f6bc88205af37bf224b3a16f0d7f724e5141a26feee2791fd"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "a4836bf89a1391ca9cd51eeb6cdca080f2b2c71786a1d66178f24156b7e606ba",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "157b0579beb216973bc43fc80f8513d3c9bf63bb21a9ce63520efbc612acdad7",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill",
+      "number": "7",
+      "name": "Broly's Evil Drill",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-07.jpg",
+        "sha256": "7ac1500fa92d8a894c81c01887fcdf797838379b0ab5a638185a982a288d32e9",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/7.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "eec500a2e3781352828fe1e8f4cab6767b4f50bab610c82aaef9d249ebc96e73"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.svg",
+        "sha256": "6061ef961ea2f4cd94fb27bac6c514829e09e4bccccfa83e1b6aa86d25311f5d"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "981d990f65ef3724a63829f603277d979d8074d67a5af0e882aca7f29bb5a794",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "0c87f081ff3ba1c57251673c677a24a19a9997f0e5fb57ac43f8289e2b0069ea",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-008-brolys-might",
+      "number": "8",
+      "name": "Broly's Might",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-08.jpg",
+        "sha256": "068503abecaa71367a678605f7c283427537507c868e6fd51e435ee67915daaf",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/8.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-008-brolys-might.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b9543f2d926bd599459135b05bedba9f466e1f850a332dc80ec58841c0e05549"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-008-brolys-might.svg",
+        "sha256": "b2cf1fa0d7f29f5eaf6f4bcfce9d9db73d51d86d9913811041f76a71aec24c29"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-008-brolys-might.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "237bd0c346fead7e7ecf8a1d73b2695f14a1603ddb692547459d7977d85a58e0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-008-brolys-might.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "10ac1a7e50328a95c80debe16f6a8f56447b1473192a6992994b6c164c412881",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks",
+      "number": "9",
+      "name": "Broly's Overwhelming Attacks",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-09.jpg",
+        "sha256": "9dca829e598edc03c206fa41702cccdd389d1f9d19adacdd628c513a2d7c0d81",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/9.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "a230e3c3c36e2dcfae0a103a8cf64f61340958b78019d81ab69a3b2b188990c9"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.svg",
+        "sha256": "4dac25b9cbc0b54fec9a6f8d97467d3b91b8f1102efc4d41c13fbc49ce293433"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "94ec365c1129ad4d7803aeb8ebe598b37e4d281a2181cd26842dff3812cc78f3",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "75b16f47cc8c6135a7a6d8423d983b5a93042fa10355fca271164f441b395f7a",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power",
+      "number": "10",
+      "name": "Broly's Supreme Power",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-10.jpg",
+        "sha256": "a1f4733d93f94ee32eb7608614025824c1e57ec8ea4a25f549bc18700f06776b",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/10.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "3cd0364a0a40502920bdf684202bf9a82e7ce8b98129c711abebe71ae339a89c"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power.svg",
+        "sha256": "e8db26f2ddb61bb34c4ad3dd5803e7f6f272576473aad9d626f2d67897a99a80"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "0d2869b54225570d625afd7350148628247f5473cb9f46231efcaf0b62be40bc",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "d2866b7ca11bba88aa54800ade99bfce2cb6b79e71fe0ea1cc7a78b189e84bdd",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash",
+      "number": "11",
+      "name": "Saiyan Broly Smash",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-11.jpg",
+        "sha256": "651de6825fbe4c516d44c35c198f8f0e0374370e7dda8a2ce5d50b98162baef7",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/11.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b55caf3c3febed590a9319b2a38c1f5136ad6ce421dbfeb13f2aed9bc8938c98"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash.svg",
+        "sha256": "100b29aabdd06e4af07cc25b1239c1d34d41ecd1080e6286b57e3363feff564e"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bea4fd85b58180d4844ad988bf330cdcce616af4fcb284287272237352f4d00c",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "15ebfac42b1b26fa2a0b93e925cb8a0339e7f2c3ba52bd44e52ac98945d90b58",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge",
+      "number": "12",
+      "name": "Saiyan Charge",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-12.jpg",
+        "sha256": "f9f63cc9d38de44b7b25edd974908aaa2100fe3f419851452b7665d3d7d059ac",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/12.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b2df5368964492ad9492e69be6263238a5777b2662e1ca1ce982a009bf501383"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge.svg",
+        "sha256": "11a89042261f94a456119a7d93b7f88aa73a0d365bded495c09a88b973afbc0b"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "7021a8ec3a7fb66dfec91fbcce764dc54f71c3d1340e36a2e328d76e5b466770",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9e9d916805ee0bbb1c9c5236cabc9289758e384e09a438efaf0b93b84a16256c",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam",
+      "number": "13",
+      "name": "Saiyan Cliff Slam",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-13.jpg",
+        "sha256": "3962d41ab798a7a4c4df672e51e30f63f72413ca16b428bd16203bd29375da63",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/13.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "966401350a8b0db89b8c73e6b25b7ae5630e16bc68ec8a9ae8f5c09c62d64fde"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.svg",
+        "sha256": "347cdbab874effc3d7f945e8c36449927235d8b7fb6718865a1feb799a3b088e"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9c78c17c50d33203b2fae061e263a2af1000815d71c0aeca2b105d37a98b7a51",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "2623a5fd622adae81dcd08cb2bccb6cdc0d2d61608cf96b92210c830b5f87962",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline",
+      "number": "14",
+      "name": "Saiyan Clothesline",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-14.jpg",
+        "sha256": "dc0674ff825735ac4ed54cb19ed0eb9d4b3e076675a9f35a1ac1b33f58862d5b",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/14.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "7855a3fba33fd422fe9ce2e5597b0e60b4ed973d9d0fded22a618278158b3b3e"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.svg",
+        "sha256": "668c39de6d5c127b1173855d46c52e47fc5ae5140efc0c2c71cd29f5a8146ead"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "52ea611eaefd13a106b5f8e44afbd18387109331d5e22ecc884847e136bc56ac",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "ac17d432327cf225311f736598beea46d1e12b91dfec7f999707f5c90fbd9bcc",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged",
+      "number": "15",
+      "name": "Saiyan Enraged",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-15.jpg",
+        "sha256": "cef03e178cfe82e00f70039bdfa07e2c724a050b451c598e49ca921a2febd899",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/15.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0ab86524604cdd4dafa0768789e11575c92225e6670f32460fb22d85ac74abc6"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.svg",
+        "sha256": "f9fce374734d2fda73acbd7d1055a2ee65b689f82dc3e73b9c2e248d7e0c2f2c"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bd9110f60aa551c63aeb3d1a8e4ad474b1dec74ba36d627e860586a4ea39f431",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "9da80116860b6987ab64958d1efd8dbe0934fb66bb90b5aa2c2a1557f9cbf609",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup",
+      "number": "16",
+      "name": "Saiyan Setup",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-16.jpg",
+        "sha256": "87051a006a802148966cfbd83f308589dc13e7c39273f20f20b1de511aabc22f",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/16.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "4c75d3e0b3b594fbe5a69c3ae2878b88306f55531fe20490e0b22d0cec0dfd6b"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.svg",
+        "sha256": "734daab5577cacf6053dccb7073fe5497de27adfd0ba410bfe3eb8e57deeaaae"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "10123df37cde9505ebe2b20051b7fefeaf318e6c2c311549035de50c12a3f686",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "3dbbe09024ef38ad4dd276026e4c68efa3f4092624ed0b74b31dd98744345281",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise",
+      "number": "17",
+      "name": "Saiyan Surprise",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-17.jpg",
+        "sha256": "8e20e4cf5bea4418d10348a7f0ee53e22a3389113de510356d9e55eb7bb40f28",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/17.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "edc8d5831059dc7d2ef32f15c644f3c3910f286637bcb9fad6ae4f2d6a4b85a8"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.svg",
+        "sha256": "788f0bf32ee0f97f834d6cf31f3deda4c6d710c8c777ea20d621a59f1ac2cebe"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "6b356d923c71c59a2c002d6dbfa0ed063fd1ec080ccfcfa8feae2e3a4111c0bb",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "f21d4fb398e5885157e6f8983c2808d9ea89b00d189432b25204e95de02755cc",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-018-battle-of-the-saiyans",
+      "number": "18",
+      "name": "Battle of the Saiyans",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-18.jpg",
+        "sha256": "05a68eef72888bd5ec6b211ba8a284d4ddf10bbb1d7e69e4ec3b77b84eac207a",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/18.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-018-battle-of-the-saiyans.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "4872a2f215b8b05501e012148d062a942ac4d28862d2d661beb49273ef9a3d01"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-018-battle-of-the-saiyans.svg",
+        "sha256": "ce044f726c6e8d3a4bdc55f4c1bdb8efe67ad8f3c8fcb4c86e64eedf971fdd7b"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-018-battle-of-the-saiyans.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d95b74d9a02d62f051408c2a61e4c2459063fae0252313cedb72745d8eb26471",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-018-battle-of-the-saiyans.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "bcf91ae2884ce9fae33852e50ff29e9e55f13443d01347203b628192bfb16a36",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-019-common-techniques",
+      "number": "19",
+      "name": "Common Techniques",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-19.jpg",
+        "sha256": "4e5251f86f2bd18da98d3f0d8c17c7b8c916597dd19a959763ba70807fd0281d",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/19.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-019-common-techniques.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "1d1770bd9e695cdd6257e5a9260d818b2353b88e162958d10cdd4e302f568b02"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-019-common-techniques.svg",
+        "sha256": "8b6fcc56e4d42595a33f46d11ff775f94a9f4657cc67d9f93e44dc6c85ebada6"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-019-common-techniques.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "22e7182b8b6b042c80046196f8955c3188eed7785cae03a59130e92495d4937f",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-019-common-techniques.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4718c0c2f4bafe3e10c6219f6933660c412e1113a8bea609d7d96090e0c9ebe4",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation",
+      "number": "20",
+      "name": "Goku's Instant Teleportation",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-20.jpg",
+        "sha256": "6a3eaebf338d48839c4089ad6324d97e0f6908d661cf41ab604e2c8a8d845617",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/20.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "89bb124af546dd7cc0da2e6a34a7bd379f56edfbe5c38e648e3025e29f0ea2fa"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation.svg",
+        "sha256": "18b40815a9dc4d7a10287a45d0a3962420bfa61ec89829570f29e336c4a798ff"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "74e0f9449945e10677139b55e6f0372b9bac2c94ae0e4c904bdcbfc810908d0e",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "e1ba21d3a2b335cd6fc4c9c8ce2bf39439619e553e270e47edc7134a8f26db5a",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense",
+      "number": "21",
+      "name": "Goku's Running Defense",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-21.jpg",
+        "sha256": "eb04c3137e8148c525f1c3afaa4f0d160df41f836d656df141f391b173235bcf",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/21.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "1ff4b41e50c92794307ff384e874f0843be52e47298ebcb7a1ac7e14d458814a"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense.svg",
+        "sha256": "0084ff91ac3ee861962ee40aaf60151f24b9bcfae9ea004e7afe34ca23b5fd20"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "30ebc1826a6eb9f7b998377ed93a7b7d9560665c968043064e75bd1563bbd72a",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-021-gokus-running-defense.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a8361c06746c1e3bfb56db2dd9fb5d368334de74cc1f5dfc6e9193483e2ddb55",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-022-heroic-drill",
+      "number": "22",
+      "name": "Heroic Drill",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-22.jpg",
+        "sha256": "f7d6a0f178c2bb9bf9228a7b693e0be806403575958fb69a2190f5638b945db5",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/22.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-022-heroic-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "8f59f12466d3ebf1e8d6ccf5b33422f02f096b5b868995bbb5bd6070fe93863a"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-022-heroic-drill.svg",
+        "sha256": "6f6aaa1224650a46314121192d13e89f8cd07916be8686a20e9dd14fe0ad196d"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-022-heroic-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "1dbb2ab5f86b7eed1f978a9d7f5ac4e0eb8bbcba29fcf3f11bdcde6446c2a582",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-022-heroic-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "794d143e1d9b243cff5ea46a68c8abd2d2140e0260066ba9962a63895c445c8f",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-023-power-smack",
+      "number": "23",
+      "name": "Power Smack",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-23.jpg",
+        "sha256": "eb3c45169bec33624dd66a8e44945602ac50e3a9e2c0e1330b97682896af24ab",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/23.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-023-power-smack.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "773a475d44bf202aa4452dc3c54e32f1cc273275ca531ae18eb7acad4894f26f"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-023-power-smack.svg",
+        "sha256": "360c633f23c112833e82924722768c1238b42815f6508b3d3f9d813ae9c57f4f"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-023-power-smack.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9414e04e28ddfbab6e4886c5fce70b53fc201321ed188d7041684184a6c67da9",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-023-power-smack.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "3950ede1b7e668160b6be89ed84ae14953c44684801125c11bf9e7203507a9d1",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-024-pure-defense",
+      "number": "24",
+      "name": "Pure Defense",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-24.jpg",
+        "sha256": "bd4b372f07e5e44a0806a06e35d44c93ca00f3d3cefe1bef57dc7b70afae0958",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/24.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-024-pure-defense.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "04130631054a22045fbd0a0bf3d375def217c3cb65055c01f21532e499da3373"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-024-pure-defense.svg",
+        "sha256": "dc6ad6a6d5db5e8fd6dcb850c90ffd9ddbd47e12551b258a715041339e3b0b1f"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-024-pure-defense.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "d3bbefa5e074d8c1ffd94b7a2dd689bba4628b33eb42fb92d9d9e4215ddfa9c7",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-024-pure-defense.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "e67cefbc63106e636e4def56d07ebe13d38358be6b397a814c0bdbd65ad59e97",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-025-krillins-quick-kicks",
+      "number": "25",
+      "name": "Krillin's Quick Kicks",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-25.jpg",
+        "sha256": "64172e26a6240495a24e5f4a5545f1ee0dcea45db1b7a1c3720b452235a9661d",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/25.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-025-krillins-quick-kicks.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "fed4e376f89f3e25d5eba53605431b4e924825b1ce14b59c26203f10ed73b5cb"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-025-krillins-quick-kicks.svg",
+        "sha256": "4680b865121d5bfb912f742d2c56a635e950d4bb2fd41bd9878629688b50c85f"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-025-krillins-quick-kicks.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "6daba0d221e09a3068e784aa837030c581e920442c09f9abc81d46d9e5e15b69",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-025-krillins-quick-kicks.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "f0d8094d3b945b92bb6c6fa0df13230e0582e114926d156fc8e90be0bfdb1bda",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine",
+      "number": "26",
+      "name": "Efficient Medicine",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-26.jpg",
+        "sha256": "bbd0b31e48e5f23ac54987a08d50d39a290fc5bc261f9787f6a7d3d8c40fedd0",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/26.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d829355e294e7b4eb554db064d624cafdb118c5900997d4cbab8fc969a4ef192"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine.svg",
+        "sha256": "bccdf23a41b6693fa8f39620c15976b74c017a0c527de9cd991cd6ea07bec440"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c73f8f9eb53bbbe7b9750e25ce69281ebd2b3f7c1ac064c1c0f586e14019b3c2",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-026-efficient-medicine.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "bfa929e4fc88b326a651013ed3174c6b83a43e82588ce3ef25cc184933050129",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-027-master-roshi",
+      "number": "27",
+      "name": "Master Roshi",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-27.jpg",
+        "sha256": "19464c42295c7322cbaaa6b1f1884d86303eb6ef13833e698730efcabd0a08f8",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/27.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "0b891547f0c78346cf43ad9fc9e8d7d8042b860a6cfd9d707644c7834ad3b5ea"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.svg",
+        "sha256": "cdc662856554b279b68cfba403be86c45d22ea0f5ae53132bbf14a420005a3db"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "7b325fcb85f718cc39aa6c5b16c37cf68374754a8b9a88b24c22c4c273233e08",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "410c4773039198e49b0ed80b51518911624c81e72d0d834c133aa45eb1b9d995",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire",
+      "number": "28",
+      "name": "Comet Kumoire",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-28.jpg",
+        "sha256": "e4a949ab6ab0aab229071e5f5a86cc5caa08507ba1238fea07f803f945a9d893",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/28.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "06cb711d479aae06da08f3ed36b99892e4ca0ed636a1de49b5f1dd18f52bdd91"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire.svg",
+        "sha256": "24dbdeecf5ad65af556db7a168849c1c65b39ba4266d8a3c8295d03a55f0f5da"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "7a67f7388485244fc030f822a4ed74f22bf981b6b73980c9a4cab739c80d29aa",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "34ba64cb891542cfad4272e0e9fde8e803aedbcfb3d0f45f372aa2b39360fa11",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-029-mind-control-device",
+      "number": "29",
+      "name": "Mind Control Device",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-29.jpg",
+        "sha256": "3d41e37894937d34ba2fcb3dc6b68b297fb8a188806dd8ca822155ad21540046",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/29.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-029-mind-control-device.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6268f4b826e85ba9de3c59d2a2a6c6b4e840446dba9380348e1fde99dbb776f3"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-029-mind-control-device.svg",
+        "sha256": "1b1f941a826e7cfe93d08e2c0474379f47efeadef30b41226eede6414877b81d"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-029-mind-control-device.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "591e7f25fd85d3926c94b56bcb2f41fdc5213ebda9b172ddc6d4488c6af9c0da",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-029-mind-control-device.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "41ff44b06483226b0339c39ec92d837ec82d7baf50fb84c61642c1f148b93d75",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-030-new-vegeta",
+      "number": "30",
+      "name": "New Vegeta",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-30.jpg",
+        "sha256": "787b767b440a8d54d025f6e0c21d986b510c4d1a8323fb3d471d6f7cb5845e39",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/30.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-030-new-vegeta.png",
+        "width": 2902,
+        "height": 968,
+        "sha256": "d7197751236e9144ad34461ee1355faad76fbd5f55bf874da6b51bdb53fe2c81"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-030-new-vegeta.svg",
+        "sha256": "b78a110ea9f893fbb0671cae466f3a9d402d5e771d9eb2acf52e91d14ed60a38"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-030-new-vegeta.webp",
+          "size": [
+            1484,
+            1060
+          ],
+          "sha256": "0639b69e6132b99bba510da98b30034c72924bda8d2ed94c8dcdaf58257bb260",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-030-new-vegeta.webp",
+          "size": [
+            2968,
+            2120
+          ],
+          "sha256": "c28b07767a0155c1e9475dd556962e0c1dac91bb712afd7cec037eee7b467566",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-031-paragus",
+      "number": "31",
+      "name": "Paragus",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-31.jpg",
+        "sha256": "f9f6d286dbd346ac3f8228b13e33199b879a8c889772d9b76259cd9066a523d3",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/31.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-031-paragus.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "cebe5b90470aad4c313a2d0ea18ad7a7241ac0ffc0f9a285f2e8b42ab7da4f85"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-031-paragus.svg",
+        "sha256": "fe9475e3b4515490c1aaf0500342c8acfb0e124b072d5f2a4b3d57f041ec5d77"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-031-paragus.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "5876f5452c3a9ee2fa60909f2a87bf697df1766fadac5ef37fe1c35ec8d5fa35",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "c9a16505c51f8cb1d5eaabc75a2221446121e575fbd83a6626094757deb91eb1",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team",
+      "number": "32",
+      "name": "Heroic Double Team",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-32.jpg",
+        "sha256": "50c885e3461da244640ddecdbf800cf15e75319d6431dfc9c086ea92b5171816",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/32.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "2ec5e15a5fe912775dceefd267d3e7e8fd283cb933a2dbd33dee62a7d7a81fb8"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.svg",
+        "sha256": "f09789c5a8087a6e8c9e70996238f18de18b0e75a19ba225cef31928c4b8aac0"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "2834c616d542938b79a39e5d8e220d291015adb18befdeb9fb2926f5224ea952",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "7c53aee5ba4a64b468b0ce1fdc9f0d18232fbb6f649129de9fad0f5922201a21",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill",
+      "number": "33",
+      "name": "Namekian Precise Aim Drill",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-33.jpg",
+        "sha256": "ed50357921fc2a084df5a6f37046815547949c7f0aeec90b524bdd3ce2caf8cb",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/33.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "cf43114d6134e8460b23df987bba97bff13f4fc358032f1c4d0079278a17a76c"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill.svg",
+        "sha256": "edf7c20450fd765aa4ecdeb15b9b6698d7cc3273a84baa1dc46a3f95401db9da"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "efc4ac8787650081e837a048afeb7d42dab1a63fe67da8fb719f4323cd31dad3",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "215f03533861fac7e657bb44a0e08305ac6fd13ede359a302446a1762ccfae42",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-034-power-transfer",
+      "number": "34",
+      "name": "Power Transfer",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-34.jpg",
+        "sha256": "87a3e858dcc4dc4015c4e2ba0b0b4cd0b774f7733b9d7b4486b2fd3cc0d85b76",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/34.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-034-power-transfer.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6bbbe428b39464348f99f131c37e9245f990bda4bbcc279b9ee1342ad84f35a7"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-034-power-transfer.svg",
+        "sha256": "06b0e444ec37e52bdc9ad99380eba5726443f6b40511c816d2e08179d482df48"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-034-power-transfer.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "160b003421f98a15b8e589beccdf157a409452328f1542cbf745907c889db552",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-034-power-transfer.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "e957bc5f1a621a7a3dc9b138e5ac548e34f9f63d7458e733fce4af15d1f678ab",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss",
+      "number": "35",
+      "name": "Saiyan Energy Toss",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-35.jpg",
+        "sha256": "49529818846e6f579a431ab99eee8b110770213b548c3cc693ac626e30916178",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/35.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "dbfa2532e173e6e8b3bce6a6c7eeb6499af9039002cb169dc733f37afad9b6e4"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss.svg",
+        "sha256": "55e40e43f64a765b560de8a4179f26c27de5af6276fd6b9c0e7b352ab9e83467"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "0df3f56033b9b0d1a4c91c205359708bf97a33569df3895173cc6c4f46e7e135",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "6bff553dc2de8189b404232a146e85bf2eafff71f27a9b970dd9272ac7bdf87f",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation",
+      "number": "36",
+      "name": "Vegeta's Energy Detonation",
+      "subset": "Movie 8: Broly – The Legendary Super Saiyan",
+      "footerEmblem": "broly-movie",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M8-36.jpg",
+        "sha256": "dead404f64cda73f0884d022e378b624823d74ac5db5769547e6badcfd5487a4",
+        "url": "https://static.zbindr.io/cards/dbz-score/broly-movie-8/36.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "833e9759a1b30e9672655019808898b49953da3a8e5344478677130444c3a869"
+      },
+      "native": {
+        "path": "native/masters/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.svg",
+        "sha256": "8c04413cbc75f831dd3fe20d6b895dbd5c2cdedf8b68183f55f0738f10a9a750"
+      },
+      "exports": [
+        {
+          "path": "display/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "c4db670a237f925e85f4fdf91098284deb9d6c2f62aeb8a0dbcf4b2ca86d8bae",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "4c1b900e2183261c45af2125fe8470a972386de164d13db12d6fcbf48d54055d",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-001-ohhhhhhhhhhhh-yeah",
+      "number": "1",
+      "name": "Ohhhhhhhhhhhh YEAH!",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-01.jpg",
+        "sha256": "47303f18404e612ea2397d600c4c524e0254635f0ac7b5226f17228dbd1e068a",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/1.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-001-ohhhhhhhhhhhh-yeah.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "a481918b52b4409635c73a34eb00a48b16b74d73e6073bb681f5a91057b96691"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-001-ohhhhhhhhhhhh-yeah.svg",
+        "sha256": "37bea8c6ab99ac3b407338b3c0811cb487a8481951a3359bb82b94bfcf8a02c5"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-001-ohhhhhhhhhhhh-yeah.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "31073437c666dc22b2f91a87322e9751375c74cbd5660de400c00ebbf1292ee0",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-001-ohhhhhhhhhhhh-yeah.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "8f2ed15cd81c5cce564472bff7f2263039f5269423863968f047bad1dd6f291a",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-002-krillins-smoothness-drill",
+      "number": "2",
+      "name": "Krillin's Smoothness Drill",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-02.jpg",
+        "sha256": "c6239273b3c337d06cf7ddba4ed9a3015ad4f55da9f3a150f33242c541833711",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/2.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-002-krillins-smoothness-drill.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "e2211ee3d53c55b335f5ce84be11b9c694379f093ecba76c284fcce0473a43aa"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-002-krillins-smoothness-drill.svg",
+        "sha256": "d6617c34991354a46c3b52211c9788f7542a4eb9e245140784d7c9fbded8ec92"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-002-krillins-smoothness-drill.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "36a2180c158863543b646239a731280c44f7dea3b5febb9bb7de556f9d23c4ed",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-002-krillins-smoothness-drill.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "a036b8a8d5e8a4d08bb321025e654386bd2d5dc65941e8faab9ebe8e8b56b228",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-003-trunks-the-weaponsmaster",
+      "number": "3",
+      "name": "Trunks, the Weaponsmaster",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-03.jpg",
+        "sha256": "a09c610716ffce1608d0dd4585f881e7a1289cca146a7db6fc849657c8c57154",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/3.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "50ac1b4a1cab315ecd1026a5481a15d8c3375d145ca4827fb85edcf1bb0af7c5"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.svg",
+        "sha256": "4e3c71c4caf21375cbd48ed6465eb9fbeb24503111d56263128c731567432a07"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "83a2f033b76fc35750203460d16e5d0041fe326814bafcb559adf68d9c671ac3",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "87c2b20d027a9eed202fea0966fe46e28b0e5192bbf14aa615baa014eafd8a78",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-004-kogu",
+      "number": "4",
+      "name": "Kogu",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-04.jpg",
+        "sha256": "179b5a7903b0ae1e8115bd44ddb305fcada8cc995b7010c7faea2819f6ebc72a",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/4.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-004-kogu.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "e7278d3e627d4d80edd17330975415795af4bb2bccc10f670fee5ab3d977ceb4"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-004-kogu.svg",
+        "sha256": "6bcdaf4856add18a8c1927bcb9769e7f8f6c4cb0bd3c3a0b328812dbf8708200"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-004-kogu.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "1f948902cf3abafd50799672b9499abf3b033a57737dbcac66484d7f86fbac90",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-004-kogu.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "55f20271cd85a9f3daf2d6192d35496eb4aa70f2938bc75b1eeb8efdc6eb25b7",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-005-zangya",
+      "number": "5",
+      "name": "Zangya",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-05.jpg",
+        "sha256": "94bec95ff8e8effc8af708ee403eb73a19126d3a45f04d3e26aa7bd1dc166bdc",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/5.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-005-zangya.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "bc91269c3e00db6a2c193a7907337b380b5479d25501d0f293657bcf5980edeb"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-005-zangya.svg",
+        "sha256": "56ed7df11bc691c56a2fabbc50bfb243535184883a05d50ba06ffa9638f4a0e6"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-005-zangya.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "256644ab6345f0b9ba96e229dfd7d2aa2d5e517e4ad8e7a30375072e75befa51",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-005-zangya.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "fe5b94d3c58d6419744bc8b37c8e01e0926480998bcccce93289f406ffbc25c9",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-006-bujin",
+      "number": "6",
+      "name": "Bujin",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-06.jpg",
+        "sha256": "4e0f56f689738df9ea64d0ed4f1d0e43f391aff24a8ec2cdefc3c3b09c7494dc",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/6.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-006-bujin.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "828b17f9164ae16e3c5ca58a5ba794cfd5af2164d919bdd39f2a28d5c2cace27"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-006-bujin.svg",
+        "sha256": "708b68cab138ffd091f6230de2fe4dbe7e80af7dcddb601a6d22da031bb39703"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-006-bujin.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "bd7bdb77c958266368ec2b1cd46a68b358b34dd653de57029cd1ebc9df27d37e",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-006-bujin.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "6ee3660ab693e8dfd76748c875f7ee676e8788d4d8f5ae42720653d0b8b79cdb",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-007-bido",
+      "number": "7",
+      "name": "Bido",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-07.jpg",
+        "sha256": "14c51cad3f18a8b7238c712fff9f31805bbcbdc44f0a5db49117b2563f17ae80",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/7.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-007-bido.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "b82b1736b908ed07169df415fe7a71bbb357277bc5727b93dc370acb5a3005fc"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-007-bido.svg",
+        "sha256": "6ef605fa902a47fdcb4749b2bf74ad08ae92293fff305d8491832db914eee502"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-007-bido.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "193eae13892c192545f2f9c0e8762ba6e25cb18e253ebdb8d9e4b98f555ebd15",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-007-bido.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "f1a9c033f9bc206ecdd4a0bfcfc76ffca91b08140f26dc246292d9fd9c65276c",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-008-bojack",
+      "number": "8",
+      "name": "Bojack",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-08.jpg",
+        "sha256": "ce32d68a13b9821570d159ded9f4bb089ce978370aecfbc9e76643df16bc6da0",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/8.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-008-bojack.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "42840588e6ded64a018c13717f9b3260d680928e46ffdeea0410c2d930fcf851"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-008-bojack.svg",
+        "sha256": "836c3afdd6ab594d9d805c687221d1040c3b392be898d03eb3b14c68bd95bdf4"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-008-bojack.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "8cd4f7061410e9653e142b61034c6ee89a2a957ca979e97d1b5900f6d5e7c25c",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-008-bojack.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "23a3eae6900305f206498b0642fd25b0a1f27610b66e21f90a7d0e881aac17bf",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-009-bojack-the-villainous",
+      "number": "9",
+      "name": "Bojack, the Villainous",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-09.jpg",
+        "sha256": "c77a11be03cf65bf00f2e2b68b15c23713098a653cabc6194f8edee0160c3474",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/9.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-009-bojack-the-villainous.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "14cff208b8186f84058f089403797c561d4ed2321242220824f0f7d5808ec165"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-009-bojack-the-villainous.svg",
+        "sha256": "b8a1a74020657be5a8079c95803916dccfe2d6fa8b18a9c613c3275f94841ef3"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-009-bojack-the-villainous.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "66ee9340332d0873311ca7ac584b2fa901997ed0e7e19316c6a789794d5f232f",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-009-bojack-the-villainous.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "0947bea3ebc3f15b5597b245f8197d25083100520dc6cc65c99f8fbbb205c6ec",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-010-bojack-the-notorious",
+      "number": "10",
+      "name": "Bojack, the Notorious",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-10.jpg",
+        "sha256": "3c7d9d8334482315dcce1ed4253144de8a7adde51124f904cc41f1b54074259d",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/10.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-010-bojack-the-notorious.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "f49d58d8952e9dd6059d81f600b4f1624ee5f97758eb421c431e7e05cae718a2"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-010-bojack-the-notorious.svg",
+        "sha256": "594a439d1a26332b67ed905f3f2e008ae94cddb50f5b05eceef342d09f07a7a8"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-010-bojack-the-notorious.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "80decb54ac7a4aa67b863ed0ee0dcaf64dbf0054e04ac952f555f4bb536a5cd4",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-010-bojack-the-notorious.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "5acf109d354d5cd0c9a05aa78d2c5788d4cbb870db7d7c89bfd90f92e2ae2c43",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-011-the-sword-of-trunks",
+      "number": "11",
+      "name": "The Sword of Trunks",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-11.jpg",
+        "sha256": "5f7cf60732a607d49604a1cab7915d11ec13546966f9389984c8f9bc1edf72b0",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/11.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-011-the-sword-of-trunks.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "d1eb63b3c1ada3c905f2d76ca39022c05c07d451522363755a46aa0fb22352ad"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-011-the-sword-of-trunks.svg",
+        "sha256": "e9f48e9a176a2d9d80bcf0f0c68a33a88a26e840ebd9bbaf8166003ce5eb3fa7"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-011-the-sword-of-trunks.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "4efdc996d2d873d4548a08764d0c9be7bb29c2806999b684e54c50730d7781c3",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-011-the-sword-of-trunks.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "0c9d0aa9cbb19942ad806a845b984e20b1de2e73a5471f923c1f502d093d0a32",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-012-snake-way",
+      "number": "12",
+      "name": "Snake Way",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-12.jpg",
+        "sha256": "a8c86c5a81cf79d96e464a500ec0c0db03acfb6756a093539f47d7de93d118da",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/12.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-012-snake-way.png",
+        "width": 2902,
+        "height": 968,
+        "sha256": "7b04f0c82111e3a527911a04a81dac2d40f1132dad8c38a3aaefca638080ad35"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-012-snake-way.svg",
+        "sha256": "65b7c2f55898f5612f069e63aa41f04585998a34d32a26e5c0dfdae0fef7e164"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-012-snake-way.webp",
+          "size": [
+            1484,
+            1060
+          ],
+          "sha256": "b4b5ab67f95d5acd473f7e958df446d2028bbc05dd7b24dbdc23e63747751ccb",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-012-snake-way.webp",
+          "size": [
+            2968,
+            2120
+          ],
+          "sha256": "610f4299f42877987ddc492065a5b283de7b4ffd1e86acff9117737bdc375967",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-013-saiyan-outburst",
+      "number": "13",
+      "name": "Saiyan Outburst",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-13.jpg",
+        "sha256": "1e2fd6e55bea6cf006bffe0edfaad2baceedfdfae2afe457257ed0eea782f50f",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/13.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-013-saiyan-outburst.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "6523e19ea4b463ddd7fe2b71d05eb58cb6f78b503659c9464fad18c3519ecd86"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-013-saiyan-outburst.svg",
+        "sha256": "fdb641b30ea244fba87a147cd7939702484aeb62d4c603dd041fd593ca0f2e14"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9d5c6629d0d5073fd222f082730b098a1721c8b9ee0b2831ffcf6ea87ea5baf1",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "5e12ac354d37c557a8ff416b0d3073f9d1b73c9c6b29d18a2285c99b2748cfb3",
+          "lossless_verified": true
+        }
+      ]
+    },
+    {
+      "id": "movie-9-bojack-unbound-014-vegetas-elbow-slam",
+      "number": "14",
+      "name": "Vegeta's Elbow Slam",
+      "subset": "Movie 9: Bojack Unbound",
+      "footerEmblem": "bojack-unbound",
+      "rarityStars": 2,
+      "originalPrint": {
+        "path": "sources/original-printings/M9-14.jpg",
+        "sha256": "d60cf875aefb445d648b26b70de615f37abb4bb2577238a1b5aae2a884c13238",
+        "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/14.jpg"
+      },
+      "illustration": {
+        "path": "native/assets/movie-9-bojack-unbound-014-vegetas-elbow-slam.png",
+        "width": 2066,
+        "height": 1412,
+        "sha256": "ce34fd8738ba0e6ac9e3f8a8be2be60ec35ffe08262aba161ae75e941deba193"
+      },
+      "native": {
+        "path": "native/masters/movie-9-bojack-unbound-014-vegetas-elbow-slam.svg",
+        "sha256": "f3c66bae293da5deca8736d81e1ae310736dcea5456d3f241c82be7b2aecc423"
+      },
+      "exports": [
+        {
+          "path": "display/movie-9-bojack-unbound-014-vegetas-elbow-slam.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "9d28feb0fc1dbe6cd4c66d4c462814863bde5b7ef02e12e06af1c602b6dec4e5",
+          "lossless_verified": true
+        },
+        {
+          "path": "downloads/movie-9-bojack-unbound-014-vegetas-elbow-slam.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "1ef471b2d510af31eed8f0fc46358f894fc0c2a80c1285bfd3bdca53341cd88d",
+          "lossless_verified": true
+        }
+      ]
+    }
+  ],
+  "originalPrintingArchive": "DBZ-Physical-Promos-03-Score-Scans.zip"
+}

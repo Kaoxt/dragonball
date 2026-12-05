@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      48.1101,
+      760.0,
+      61.7798
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      795.912,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.711,
+      1392.65,
+      42.877,
+      33.708
+    ],
+    "rules-line-1": [
+      192.992,
+      1013.53,
+      673.015,
+      45.521
+    ],
+    "rules-line-2": [
+      134.854,
+      1072.53,
+      789.292,
+      45.913
+    ],
+    "rules-line-3": [
+      125.397,
+      1132.85,
+      808.206,
+      44.5954
+    ],
+    "rules-line-4": [
+      184.992,
+      1190.53,
+      689.017,
+      45.521
+    ],
+    "rules-line-5": [
+      189.783,
+      1249.53,
+      679.434,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Goku only. Search your Life Deck for a",
+      "baseline": 1049.3,
+      "width": 676.2,
+      "icon_inline": false
+    },
+    {
+      "text": "Battleground or Location and put it into play.",
+      "baseline": 1108.3,
+      "width": 793.016,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of the turn, no other Battleground",
+      "baseline": 1167.3,
+      "width": 812.2240000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "or Location can enter play and the new",
+      "baseline": 1226.3,
+      "width": 691.292,
+      "icon_inline": false
+    },
+    {
+      "text": "card cannot be discarded or banished.",
+      "baseline": 1285.3,
+      "width": 682.5210000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "20",
+  "id": "movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "74e0f9449945e10677139b55e6f0372b9bac2c94ae0e4c904bdcbfc810908d0e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e1ba21d3a2b335cd6fc4c9c8ce2bf39439619e553e270e47edc7134a8f26db5a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "18b40815a9dc4d7a10287a45d0a3962420bfa61ec89829570f29e336c4a798ff",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-020-gokus-instant-teleportation.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

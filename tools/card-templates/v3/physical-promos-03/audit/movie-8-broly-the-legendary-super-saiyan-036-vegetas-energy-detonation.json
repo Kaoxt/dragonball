@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      47.5458,
+      760.0,
+      62.9085
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      795.567,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.367,
+      1392.65,
+      43.566,
+      33.708
+    ],
+    "rules-line-1": [
+      278.11,
+      1013.53,
+      557.375,
+      45.913
+    ],
+    "rules-line-2": [
+      173.392,
+      1072.53,
+      712.215,
+      45.913
+    ],
+    "rules-line-3": [
+      148.476,
+      1131.53,
+      762.048,
+      45.521
+    ],
+    "rules-line-4": [
+      202.474,
+      1190.53,
+      654.052,
+      45.913
+    ],
+    "rules-line-5": [
+      175.353,
+      1249.53,
+      708.295,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. If Vegeta uses this",
+      "baseline": 1108.3,
+      "width": 715.2040000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack, the bottom 15 cards of your discard",
+      "baseline": 1167.3,
+      "width": 765.037,
+      "icon_inline": false
+    },
+    {
+      "text": "pile are Vegeta Named cards while in",
+      "baseline": 1226.3,
+      "width": 657.7270000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 710.5,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "36",
+  "id": "movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c4db670a237f925e85f4fdf91098284deb9d6c2f62aeb8a0dbcf4b2ca86d8bae",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4c1b900e2183261c45af2125fe8470a972386de164d13db12d6fcbf48d54055d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "8c04413cbc75f831dd3fe20d6b895dbd5c2cdedf8b68183f55f0738f10a9a750",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      300.733,
+      50.2213,
+      457.534,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      795.938,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.738,
+      1392.65,
+      42.824,
+      33.708
+    ],
+    "rules-line-1": [
+      123.044,
+      1015.68,
+      812.913,
+      42.7897
+    ],
+    "rules-line-2": [
+      105.485,
+      1074.68,
+      848.029,
+      42.7897
+    ],
+    "rules-line-3": [
+      101.948,
+      1133.68,
+      855.104,
+      42.7897
+    ],
+    "rules-line-4": [
+      103.929,
+      1192.68,
+      851.143,
+      43.1582
+    ],
+    "rules-line-5": [
+      91.6767,
+      1251.68,
+      875.647,
+      43.1582
+    ]
+  },
+  "rules": [
+    {
+      "text": "Put this card into play with the bottom 3 cards of",
+      "baseline": 1049.3,
+      "width": 867.9369999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck under it. At the start of each of your",
+      "baseline": 1108.3,
+      "width": 903.1679999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "turns, banish 1 of those cards. When you banish the",
+      "baseline": 1167.3,
+      "width": 911.645,
+      "icon_inline": false
+    },
+    {
+      "text": "last one, discard all Battlegrounds and Locations in",
+      "baseline": 1226.3,
+      "width": 908.8029999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "play. Neither may be played for the rest of the game.",
+      "baseline": 1285.3,
+      "width": 935.1159999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "28",
+  "id": "movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7a67f7388485244fc030f822a4ed74f22bf981b6b73980c9a4cab739c80d29aa",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "34ba64cb891542cfad4272e0e9fde8e803aedbcfb3d0f45f372aa2b39360fa11",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "24dbdeecf5ad65af556db7a168849c1c65b39ba4266d8a3c8295d03a55f0f5da",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-028-comet-kumoire.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

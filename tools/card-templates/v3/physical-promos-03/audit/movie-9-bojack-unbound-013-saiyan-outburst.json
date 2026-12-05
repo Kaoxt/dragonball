@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      290.839,
+      44.5,
+      477.322,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      799.807,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.607,
+      1392.65,
+      35.086,
+      33.708
+    ],
+    "rules-line-1": [
+      105.14,
+      1021.04,
+      848.72,
+      36.2713
+    ],
+    "rules-line-2": [
+      102.413,
+      1080.04,
+      854.175,
+      35.9616
+    ],
+    "rules-line-3": [
+      98.7467,
+      1139.04,
+      861.507,
+      32.0519
+    ],
+    "rules-line-4": [
+      104.028,
+      1198.04,
+      850.944,
+      36.2713
+    ],
+    "rules-line-5": [
+      103.438,
+      1257.04,
+      852.123,
+      35.9616
+    ]
+  },
+  "rules": [
+    {
+      "text": "Sensei Deck only. Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 1077.2201555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "EMPOWER 2. If you declared a Tokui-Waza and your opponent",
+      "baseline": 1108.3,
+      "width": 1084.321,
+      "icon_inline": false
+    },
+    {
+      "text": "declared Black Tokui-Waza, for the rest of Combat, whenever",
+      "baseline": 1167.3,
+      "width": 1092.4059999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "a non-damage card effect they use discards or banishes any",
+      "baseline": 1226.3,
+      "width": 1078.9309999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "of your cards, they discard the top 3 cards of their Life Deck.",
+      "baseline": 1285.3,
+      "width": 1081.724,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "13",
+  "id": "movie-9-bojack-unbound-013-saiyan-outburst",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9d5c6629d0d5073fd222f082730b098a1721c8b9ee0b2831ffcf6ea87ea5baf1",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "5e12ac354d37c557a8ff416b0d3073f9d1b73c9c6b29d18a2285c99b2748cfb3",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "fdb641b30ea244fba87a147cd7939702484aeb62d4c603dd041fd593ca0f2e14",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-013-saiyan-outburst.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

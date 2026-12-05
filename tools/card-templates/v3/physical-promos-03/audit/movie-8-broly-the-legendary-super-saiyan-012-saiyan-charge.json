@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      314.757,
+      44.5,
+      429.486,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      799.887,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      859.687,
+      1392.65,
+      34.927,
+      33.708
+    ],
+    "rules-line-1": [
+      248.171,
+      1013.53,
+      617.204,
+      45.913
+    ],
+    "rules-line-2": [
+      144.115,
+      1072.53,
+      770.77,
+      45.913
+    ],
+    "rules-line-3": [
+      161.191,
+      1132.85,
+      736.617,
+      44.2034
+    ],
+    "rules-line-4": [
+      108.713,
+      1190.53,
+      841.575,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 7 stages.",
+      "baseline": 1049.3,
+      "width": 673.3181555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If the attacker's power rating is higher than",
+      "baseline": 1108.3,
+      "width": 774.5919999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "the defender's, your opponent cannot use",
+      "baseline": 1167.3,
+      "width": 738.5770000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Mastery or Sensei cards for the rest of the turn.",
+      "baseline": 1226.3,
+      "width": 845.1519999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "12",
+  "id": "movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7021a8ec3a7fb66dfec91fbcce764dc54f71c3d1340e36a2e328d76e5b466770",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9e9d916805ee0bbb1c9c5236cabc9289758e384e09a438efaf0b93b84a16256c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "11a89042261f94a456119a7d93b7f88aa73a0d365bded495c09a88b973afbc0b",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-012-saiyan-charge.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

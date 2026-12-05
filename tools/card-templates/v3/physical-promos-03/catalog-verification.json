@@ -1,0 +1,52 @@
+{
+  "tested": "Offline import against the captured Dragon Ball Online site modules and the two prior handoffs.",
+  "simulation": {
+    "capturedSite": {
+      "catalogBefore": 2027,
+      "catalogAfter": 2077,
+      "promosBefore": 227,
+      "promosAfter": 277,
+      "newSubsetCounts": {
+        "Movie 8": 36,
+        "Movie 9": 14
+      }
+    },
+    "capturedSiteWithPriorHandoffs": {
+      "catalogBefore": 2077,
+      "catalogAfter": 2127,
+      "promosBefore": 277,
+      "promosAfter": 327,
+      "newSubsetCounts": {
+        "Movie 8": 36,
+        "Movie 9": 14
+      }
+    }
+  },
+  "unchangedEarlierDeckIdPositions": 1245,
+  "uniqueNewDeckIds": 50,
+  "routeRoundTrips": 50,
+  "personalityPowerCharts": 15,
+  "previousPrintingOverlap": 0,
+  "sampleRoutes": [
+    {
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "number": "1",
+      "route": "/cards/movie-8-broly-the-legendary-super-saiyan/001"
+    },
+    {
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "number": "36",
+      "route": "/cards/movie-8-broly-the-legendary-super-saiyan/036"
+    },
+    {
+      "set": "Movie 9: Bojack Unbound",
+      "number": "1",
+      "route": "/cards/movie-9-bojack-unbound/001"
+    },
+    {
+      "set": "Movie 9: Bojack Unbound",
+      "number": "14",
+      "route": "/cards/movie-9-bojack-unbound/014"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      239.519,
+      44.5,
+      579.961,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      795.673,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.473,
+      1392.65,
+      43.354,
+      33.708
+    ],
+    "rules-line-1": [
+      278.11,
+      1013.53,
+      557.375,
+      45.913
+    ],
+    "rules-line-2": [
+      195.369,
+      1072.53,
+      668.262,
+      36.162
+    ],
+    "rules-line-3": [
+      153.02,
+      1131.53,
+      752.96,
+      45.913
+    ],
+    "rules-line-4": [
+      190.665,
+      1190.53,
+      677.67,
+      45.913
+    ],
+    "rules-line-5": [
+      171.825,
+      1249.53,
+      715.351,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. If the attacker's",
+      "baseline": 1108.3,
+      "width": 671.2510000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "power rating is higher than the defender's,",
+      "baseline": 1167.3,
+      "width": 756.6090000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "gain 1 anger and all your other attacks",
+      "baseline": 1226.3,
+      "width": 680.022,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +2 life cards for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 718.438,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "35",
+  "id": "movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "0df3f56033b9b0d1a4c91c205359708bf97a33569df3895173cc6c4f46e7e135",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6bff553dc2de8189b404232a146e85bf2eafff71f27a9b970dd9272ac7bdf87f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "55e40e43f64a765b560de8a4179f26c27de5af6276fd6b9c0e7b352ab9e83467",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-035-saiyan-energy-toss.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      231.088,
+      50.2213,
+      596.824,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      796.15,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      855.95,
+      1392.65,
+      42.4,
+      33.708
+    ],
+    "rules-line-1": [
+      133.406,
+      1013.53,
+      792.188,
+      45.521
+    ],
+    "rules-line-2": [
+      128.3,
+      1072.53,
+      802.401,
+      45.913
+    ],
+    "rules-line-3": [
+      123.633,
+      1131.53,
+      811.734,
+      45.521
+    ],
+    "rules-line-4": [
+      104.817,
+      1190.53,
+      849.366,
+      45.521
+    ],
+    "rules-line-5": [
+      124.245,
+      1249.53,
+      810.509,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Attach to a Main Personality. While attached,",
+      "baseline": 1049.3,
+      "width": 794.4860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "reduce each anger gain from a card effect by",
+      "baseline": 1108.3,
+      "width": 804.9230000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "1 before modifiers unless that Personality has",
+      "baseline": 1167.3,
+      "width": 813.008,
+      "icon_inline": false
+    },
+    {
+      "text": "used Goku's Farewell. Only 1 Mind Control Device",
+      "baseline": 1226.3,
+      "width": 852.3549999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "may be attached to that Personality at a time.",
+      "baseline": 1285.3,
+      "width": 813.8900000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "29",
+  "id": "movie-8-broly-the-legendary-super-saiyan-029-mind-control-device",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-029-mind-control-device.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "591e7f25fd85d3926c94b56bcb2f41fdc5213ebda9b172ddc6d4488c6af9c0da",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-029-mind-control-device.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "41ff44b06483226b0339c39ec92d837ec82d7baf50fb84c61642c1f148b93d75",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "1b1f941a826e7cfe93d08e2c0474379f47efeadef30b41226eede6414877b81d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-029-mind-control-device.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

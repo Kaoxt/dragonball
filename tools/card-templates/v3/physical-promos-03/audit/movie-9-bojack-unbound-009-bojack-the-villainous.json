@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      209.5,
+      45.1067,
+      640.0,
+      68.8008
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      807.386,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.186,
+      1392.65,
+      19.928,
+      33.708
+    ],
+    "rules-line-1": [
+      203.004,
+      1016.75,
+      714.644,
+      41.6489
+    ],
+    "rules-line-2": [
+      92.5403,
+      1075.75,
+      873.919,
+      41.6489
+    ],
+    "rules-line-3": [
+      122.808,
+      1134.75,
+      813.384,
+      41.4241
+    ],
+    "rules-line-4": [
+      122.527,
+      1194.6,
+      813.946,
+      40.9336
+    ],
+    "rules-line-5": [
+      104.825,
+      1252.75,
+      849.35,
+      41.7808
+    ]
+  },
+  "rules": [
+    {
+      "text": "If Bojack is your MP, your Allies may use this",
+      "baseline": 1049.3,
+      "width": 853.9057499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "power. Personalities with the Bojack Unbound emblem",
+      "baseline": 1108.3,
+      "width": 964.026,
+      "icon_inline": false
+    },
+    {
+      "text": "may control Combat even if this Personality is 2 or",
+      "baseline": 1167.3,
+      "width": 896.0139999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "more stages above 0. Your attacks deal +3 stages.",
+      "baseline": 1226.3,
+      "width": 897.827,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish life cards lost as damage from those attacks.",
+      "baseline": 1285.3,
+      "width": 937.076,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "9",
+  "id": "movie-9-bojack-unbound-009-bojack-the-villainous",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-009-bojack-the-villainous.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "66ee9340332d0873311ca7ac584b2fa901997ed0e7e19316c6a789794d5f232f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-009-bojack-the-villainous.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "0947bea3ebc3f15b5597b245f8197d25083100520dc6cc65c99f8fbbb205c6ec",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b8a1a74020657be5a8079c95803916dccfe2d6fa8b18a9c613c3275f94841ef3",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-009-bojack-the-villainous.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

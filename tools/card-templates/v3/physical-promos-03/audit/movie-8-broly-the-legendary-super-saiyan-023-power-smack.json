@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      324.608,
+      50.2213,
+      409.784,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      183.248,
+      1381.0,
+      57.0044,
+      57.0044
+    ],
+    "footer-rarity": [
+      796.627,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.427,
+      1392.65,
+      41.446,
+      33.708
+    ],
+    "rules-line-1": [
+      278.649,
+      1013.53,
+      556.248,
+      45.521
+    ],
+    "rules-line-2": [
+      178.538,
+      1072.53,
+      701.925,
+      45.913
+    ],
+    "rules-line-3": [
+      185.373,
+      1131.53,
+      688.254,
+      45.913
+    ],
+    "rules-line-4": [
+      251.695,
+      1191.61,
+      555.611,
+      44.835
+    ]
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3",
+      "baseline": 1049.3,
+      "width": 612.3621555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "stages and +X life cards. X is the PUR of",
+      "baseline": 1108.3,
+      "width": 704.1299999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "the Personality performing this attack.",
+      "baseline": 1167.3,
+      "width": 690.4590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Lower your opponent's anger 2.",
+      "baseline": 1226.3,
+      "width": 559.335,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "23",
+  "id": "movie-8-broly-the-legendary-super-saiyan-023-power-smack",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-8-broly-the-legendary-super-saiyan-023-power-smack.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9414e04e28ddfbab6e4886c5fce70b53fc201321ed188d7041684184a6c67da9",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-8-broly-the-legendary-super-saiyan-023-power-smack.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "3950ede1b7e668160b6be89ed84ae14953c44684801125c11bf9e7203507a9d1",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "360c633f23c112833e82924722768c1238b42815f6508b3d3f9d813ae9c57f4f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-8-broly-the-legendary-super-saiyan-023-power-smack.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "broly-movie"
+}

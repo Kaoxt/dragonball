@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      209.5,
+      53.116,
+      640.0,
+      52.5426
+    ],
+    "card-category": [
+      450.823,
+      891.391,
+      157.354,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      807.678,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      867.477,
+      1392.65,
+      19.345,
+      33.708
+    ],
+    "rules-line-1": [
+      101.583,
+      1013.53,
+      855.834,
+      45.913
+    ],
+    "rules-line-2": [
+      87.8287,
+      1072.53,
+      883.343,
+      45.521
+    ],
+    "rules-line-3": [
+      104.156,
+      1131.53,
+      850.689,
+      45.521
+    ],
+    "rules-line-4": [
+      101.583,
+      1190.53,
+      855.834,
+      45.521
+    ],
+    "rules-line-5": [
+      109.056,
+      1249.53,
+      840.889,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: When entering Combat, search the top 8",
+      "baseline": 1049.3,
+      "width": 859.4110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your Life Deck for a card with \"Sword\" or",
+      "baseline": 1108.3,
+      "width": 885.234,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Swordplay\" in its title. Put it into your hand and",
+      "baseline": 1167.3,
+      "width": 853.286,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle the rest into your Life Deck. You may put",
+      "baseline": 1226.3,
+      "width": 857.941,
+      "icon_inline": false
+    },
+    {
+      "text": "a \"Swordplay\" card you found into play instead.",
+      "baseline": 1285.3,
+      "width": 843.5839999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "3",
+  "id": "movie-9-bojack-unbound-003-trunks-the-weaponsmaster",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "83a2f033b76fc35750203460d16e5d0041fe326814bafcb559adf68d9c671ac3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "87c2b20d027a9eed202fea0966fe46e28b0e5192bbf14aa615baa014eafd8a78",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "4e3c71c4caf21375cbd48ed6465eb9fbeb24503111d56263128c731567432a07",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+    "movie-9-bojack-unbound-003-trunks-the-weaponsmaster.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}

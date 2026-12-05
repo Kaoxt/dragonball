@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      223.646,
+      50.2213,
+      611.708,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.075,
+      1378.05,
+      71.3494,
+      62.9482
+    ],
+    "footer-rarity": [
+      803.676,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      863.476,
+      1392.65,
+      27.348,
+      33.708
+    ],
+    "rules-line-1": [
+      152.652,
+      1013.53,
+      753.697,
+      45.521
+    ],
+    "rules-line-2": [
+      139.827,
+      1072.53,
+      779.345,
+      45.521
+    ],
+    "rules-line-3": [
+      155.042,
+      1131.53,
+      748.916,
+      36.162
+    ],
+    "rules-line-4": [
+      96.879,
+      1191.85,
+      865.242,
+      44.5954
+    ],
+    "rules-line-5": [
+      103.371,
+      1249.53,
+      852.257,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Attach to your MP. While attached, attacks",
+      "baseline": 1049.3,
+      "width": 755.1880000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "performed by cards with \"Sword\" in the title",
+      "baseline": 1108.3,
+      "width": 782.6770000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +3 life cards. Banish life cards lost as",
+      "baseline": 1167.3,
+      "width": 751.268,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from those attacks. You may have only 1",
+      "baseline": 1226.3,
+      "width": 868.5249999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "copy of The Sword of Trunks attached at a time.",
+      "baseline": 1285.3,
+      "width": 855.344,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "11",
+  "id": "movie-9-bojack-unbound-011-the-sword-of-trunks",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/movie-9-bojack-unbound-011-the-sword-of-trunks.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "4efdc996d2d873d4548a08764d0c9be7bb29c2806999b684e54c50730d7781c3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/movie-9-bojack-unbound-011-the-sword-of-trunks.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "0c9d0aa9cbb19942ad806a845b984e20b1de2e73a5471f923c1f502d093d0a32",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e9f48e9a176a2d9d80bcf0f0c68a33a88a26e840ebd9bbaf8166003ce5eb3fa7",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "movie-9-bojack-unbound-011-the-sword-of-trunks.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "bojack-unbound"
+}
