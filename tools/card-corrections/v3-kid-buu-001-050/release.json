@@ -1,0 +1,363 @@
+{
+  "set": "Kid Buu Saga",
+  "range": [
+    1,
+    50
+  ],
+  "sourceArchive": "Kid-Buu-Saga-001-050-Complete.zip",
+  "archiveSha256": "697eadd2cb09d9d3dc57502d7ea5ac46b8d9c3e18bffde72cd06c6b15d32e2d8",
+  "approvedEmblemSha256": "fc357a74ca007049257055f0189e3afdba0bb6cf23f4de27c783637cf500f614",
+  "pendingNumbers": [],
+  "cards": [
+    {
+      "id": "kid-buu-001-alternate-namek-dragon-ball-1",
+      "number": 1,
+      "nativeSvgSha256": "8e287b02a30e50cc58c73f3b7b185962f65504e27eec3bddc924982ad3a47858",
+      "image": "ff3a848151a2d1f4fc6f11d158e93f56842f57e59f611566bf5d37c8e8163c89",
+      "downloadImage": "5b015eb048e1921d63a51bde0fee18b0e6922f429578cc39e16ca8b6442768a0"
+    },
+    {
+      "id": "kid-buu-002-alternate-namek-dragon-ball-2",
+      "number": 2,
+      "nativeSvgSha256": "88b7f5a9737ea10d41ba7935ed83a139f8971aa126ad9dd9f000aa5dcc5b964e",
+      "image": "687a5d7fae6af697eed03a3b42c1fc188722dd9dc521b29670a179369eedcf1f",
+      "downloadImage": "ac07d9ef3356eeb313b1324bc6e3234dcf957ff364ff824c7b34b73600366a64"
+    },
+    {
+      "id": "kid-buu-003-alternate-namek-dragon-ball-3",
+      "number": 3,
+      "nativeSvgSha256": "b1009eff4ae3676ea1a132aab2cc8fb8b542ab8eb303348d5facee4a3bb86d5a",
+      "image": "8655bda96eef2b9f5ae147d1d8566f10b3c6aaf6f01c7e9a773099b2e20d7dac",
+      "downloadImage": "f7584b34695ba64111d745b5ddcc1318311f7f5ea62928fb42c853c6a80d4225"
+    },
+    {
+      "id": "kid-buu-004-black-exertion",
+      "number": 4,
+      "nativeSvgSha256": "7f4723679919fb3fa5e097a17107ec0b7e7e22840a103264d753355b5bea50c8",
+      "image": "6112067bd6abc975e4993aa4a454f332e26c9c7c447c7126d19af689462d32eb",
+      "downloadImage": "e3184378878b4226f771ae006a082b10883f5faa1f6e9d7b1b02315e6c3ee8e5"
+    },
+    {
+      "id": "kid-buu-005-black-groveling-drill",
+      "number": 5,
+      "nativeSvgSha256": "7e7a3785d40b57c7a40762a00f60d0fafc9adaab2c969aed98a11e426a3d7bbb",
+      "image": "caf71c21426e5f0765b789b15d923899393b9fa4ff5322ca85732ad65dc04d50",
+      "downloadImage": "bd80794badea8561dd15fb5f4aae11a518b60296a36ec70038c26b84df999421"
+    },
+    {
+      "id": "kid-buu-006-black-magic",
+      "number": 6,
+      "nativeSvgSha256": "75eb5e098135c49b3e8f743960096cf1c57b60d13f64694b51f01bb59c75c502",
+      "image": "be1adf60176d18b794a3d9e121aeae00301dc938561181d0d616d1696f71a977",
+      "downloadImage": "149112830118c6a28715f72d508c5c879a271019ca153c92b615edc8a8ca89f2"
+    },
+    {
+      "id": "kid-buu-007-black-parry",
+      "number": 7,
+      "nativeSvgSha256": "35c4326391d26cfb8a3c0daa11cc62ccb3e8a47cd11faaedba8bc396b62fb21f",
+      "image": "89d2aefa0f410665a84ec3ca2a86b8b1c4f347a1c5ac7f821edf67cfdfa2ff7a",
+      "downloadImage": "ea03c114cb808dfd84dcfab656a457dc6264d795077d462f5abb3c60d6bac259"
+    },
+    {
+      "id": "kid-buu-008-blue-biting-drill",
+      "number": 8,
+      "nativeSvgSha256": "57cbacf36e2bd90ba94b75d03285fb9f2eb935bdfd8890d3d64db6dd0eafb561",
+      "image": "870b1420497de4957be6c665de73190ce7db59bea85503afdea4b99ba319c708",
+      "downloadImage": "d189313d54ca8dfe0eaefde933afe946006177b44ee78a235c6078c9c134beb6"
+    },
+    {
+      "id": "kid-buu-009-blue-double-blast",
+      "number": 9,
+      "nativeSvgSha256": "1e6fc273c0da4a9982fa93e4c3ba53c82ca74151f9fb5819fb338ef280464da6",
+      "image": "533ba4b8c69155fa008927852f7f17a12dbf65aa59adc1815ae0f69b49198cfe",
+      "downloadImage": "daaa1cedf3827d6ebae3e192eb1e56534abb444d627c6af9c70090792152ffd6"
+    },
+    {
+      "id": "kid-buu-010-blue-ki-build-up",
+      "number": 10,
+      "nativeSvgSha256": "b301e2a0f5ee5d6089a603ecbcb1f1e84fb47b3dd032d48186286c4aace22b5f",
+      "image": "6724c4a8fd34efb11adad0ab20603e927f03d0eb5e8d8ea24f5a5d4979d7c8e1",
+      "downloadImage": "73ffac4f54430ae1d5c29fa54796795e8cfa6e9930760876b0c4f2b3956d94be"
+    },
+    {
+      "id": "kid-buu-011-blue-sledgehammer",
+      "number": 11,
+      "nativeSvgSha256": "11ab1d7cbc806827b865cdc29be9fa1a8fd2729d361478f2459ad3f3ee71b327",
+      "image": "c867446fad65c93b8cb4f335b5708f1ece937cae8dcdd323c5cd26ef9fe372cb",
+      "downloadImage": "545a2f8455a2f52be2441105610ae44e40e9f966a89b9738182fcab5ed464bf6"
+    },
+    {
+      "id": "kid-buu-012-blue-stretch-kick",
+      "number": 12,
+      "nativeSvgSha256": "830635fccb8fdcbd4f473b9c274490c2456b63ef341b021d1b64565b1f3e092a",
+      "image": "2f6cad0f07bf45164ab531c9b47cc8c56a75cad1cd7ba7e7b634b03985464a81",
+      "downloadImage": "f68431027828025a2e01d860f8dc4e60d83c76b2c68f363823cd70fc433336ff"
+    },
+    {
+      "id": "kid-buu-013-fierce-left-kick",
+      "number": 13,
+      "nativeSvgSha256": "053e1d0fafceea9f80fb2fc26e331776ebc27f195f7bcaa2f05776799134c77a",
+      "image": "13071555b8caba4b160278aa4e4943a4c37556c8b37e81ab5f8679985bd50c5b",
+      "downloadImage": "ddf59b74ba14239ac78f3e3b9fe512e506c69fa3721745a895cdd415ee83e252"
+    },
+    {
+      "id": "kid-buu-014-hercule-s-realization",
+      "number": 14,
+      "nativeSvgSha256": "16a663ec9843eb993cce8dd47e0d85c3f4914375cb37338585bf61ef201043bd",
+      "image": "98049d9929e947243d754449e3029a43327d33b36e6054047d13cdaad0bc1e16",
+      "downloadImage": "95a5577d1cf145b13dcd3d789097bb5cfd63a29f0ca51cc20d177ef725a7ee91"
+    },
+    {
+      "id": "kid-buu-015-heroic-power-detonation",
+      "number": 15,
+      "nativeSvgSha256": "a0d7fc69931dee60f31b6e03673b36291f7c74ac67ef4d7beda6bf93aa61519d",
+      "image": "2ef6e6130ae5a570e321bc4b6e06760124e1f2a28b6dcb8c1d83b387ae8f0b84",
+      "downloadImage": "3e3ade18b62f694b3c67434b59f917dae53deda6b07f00e6dd770a1b1868a1d8"
+    },
+    {
+      "id": "kid-buu-016-ki-catalyst",
+      "number": 16,
+      "nativeSvgSha256": "9c8ec4a712a29f48cf610765cfc0523aea49cc5482bfa238ebc7254ff217f3bf",
+      "image": "98e042863c641742614316e7d2a2929934903e24419139f385df3bf76fac86c1",
+      "downloadImage": "ee4e3aa2f9113d9096624790eea89d7cc0ba14144e5ae6f57492d449caacced3"
+    },
+    {
+      "id": "kid-buu-017-majin-hair-pull",
+      "number": 17,
+      "nativeSvgSha256": "258c98f5e8a63f548d28f9cbb367203e52f5592fd815152146256554ac820e63",
+      "image": "904c7393920b73e1f41ccb5370efb574ee4849707ed63a5b9c037d7e469efa1a",
+      "downloadImage": "0b5d6d4aeca696aaa5f842d34dc11c4f25a72c54b020de7bb6f31de59811e422"
+    },
+    {
+      "id": "kid-buu-018-namekian-remedy-drill",
+      "number": 18,
+      "nativeSvgSha256": "dc206bda776e64a66ca4fb5f041805973a7a569a48bc3fe0f2e3bf61913c1c93",
+      "image": "3829436536b368a30c38a2872e434ca0de3dd47b7e0e7a12f6c405b7e8ccabc5",
+      "downloadImage": "249d5dc33daa1fbd70df3dbef685068c9081f6bce6fd69564261a99171b5ac20"
+    },
+    {
+      "id": "kid-buu-019-orange-arm-break",
+      "number": 19,
+      "nativeSvgSha256": "4a3264dac7d638e13ce64fdf2ce5d8d5b4ad062affd0773b14aee3c77762a5e8",
+      "image": "a1ca8cf0bca11f8a91d7237389d4fc8cb438c1b538b34a72027fec8673979d31",
+      "downloadImage": "918dd6d24b3402946c57821b5b06d4e0cb9eca5d3126691740bd7c21a8c337d2"
+    },
+    {
+      "id": "kid-buu-020-orange-discharge-drill",
+      "number": 20,
+      "nativeSvgSha256": "a151b34056235411535d9da30f41610f090a434f0dd54c4e00ab4723fa1c7a01",
+      "image": "2be99487dfc9df028985bf2aa24835a77ac711c758882d5b5ff7ec50125686f7",
+      "downloadImage": "0e3d11730f2c9784e3dbdb00cf8ae9fffb028751447365c1ad9f860bb1d4e15e"
+    },
+    {
+      "id": "kid-buu-021-orange-hand-clasp-drill",
+      "number": 21,
+      "nativeSvgSha256": "d94e3c6c923ff9846e6aa96f7efad6ad6e410b7ff4ec33a9c2f59ec1c5d7ac43",
+      "image": "0a0525822ae9354b7bbe65a94b6177c99adeb09d3cc9a8ba2fa07ae7bdb0331f",
+      "downloadImage": "f6d7b3f4ceb8488044b515e4adaa0b544bfffc1512d09f6c4be98a7582bb855c"
+    },
+    {
+      "id": "kid-buu-022-overwhelmed",
+      "number": 22,
+      "nativeSvgSha256": "113e7fe8e14a56287a9f4f35e41348e60cef599a5e3b5ff5ff9a976f65ede990",
+      "image": "1de30c7ef713b15d335ab5098b9a271b160c00676f9d53ebdf2b914b250d8cd4",
+      "downloadImage": "796127a5da5c098d67d1d53e7b223f37c14e1337f410d1b3e6adbfc3da42d1f6"
+    },
+    {
+      "id": "kid-buu-023-pan-s-high-slap",
+      "number": 23,
+      "nativeSvgSha256": "cd79bba52db47ec802f9fbd6ecc0760a6c642e92743965d447d870e80125c91a",
+      "image": "64688eca6964b4bfed353d20bb1d5af151f88145d3a70299238d388d49875635",
+      "downloadImage": "96fe046b9083f57eb751f990e1cd541748b4861999752ba29324214b51cd5baa"
+    },
+    {
+      "id": "kid-buu-024-red-bullrush-drill",
+      "number": 24,
+      "nativeSvgSha256": "f634b47e511a1e255517f5c1f4f6efe554b2e766b4b233a43a6f128ff057cc05",
+      "image": "1ccc6a851ba0d1db039e8d2dfb85f2e259e91cda297e336ff99e4fcfbe98487c",
+      "downloadImage": "a2b0265cd7b97166fc2c6495f288b7f9f28c53b578437270d8ddd783240dd112"
+    },
+    {
+      "id": "kid-buu-025-red-kaio-ken-drill",
+      "number": 25,
+      "nativeSvgSha256": "df676e42df387e16a0883b54428ec7a9c42c4c728fa41484767739b1ec52cae9",
+      "image": "650bcf4d9c500e19bdaea3ec3692c910a1c7b8a24c7ceeaac17a7a6fe3d54322",
+      "downloadImage": "f168258680a72162faa03d2dba63cdc849c7905762fa6d0e0d69a01a6db65574"
+    },
+    {
+      "id": "kid-buu-026-red-puppy-slap",
+      "number": 26,
+      "nativeSvgSha256": "ae53af37853e1b03768cfdeca5cbfa20c3dcb9c2b92e39bb64b9ccd565bf7b7e",
+      "image": "4e42e3c9c533225d4f7781c808dd1c80e50653f0fa1bf72e63d8a6658b48a0fa",
+      "downloadImage": "c5bfbe847333579670c70e530f710ea2262d4fe9e2033467e9a0dbaa562cb914"
+    },
+    {
+      "id": "kid-buu-027-saiyan-aggression-drill",
+      "number": 27,
+      "nativeSvgSha256": "54fc63b9f4e592113fb1bc1fefaa21a3e7e400d1baca5929a60d3c6d079f69af",
+      "image": "02ef047c55e6efc26f1bd3bcc41a415681e8fbc007bb55e72d965e0ee79ca3b9",
+      "downloadImage": "ebd3ad39ab2f7cb2810028186d4a388a72cebaf2cd6636aa6389f41c680ae3c1"
+    },
+    {
+      "id": "kid-buu-028-saiyan-dashing-kick",
+      "number": 28,
+      "nativeSvgSha256": "4413492bd972aae73b2884c31339f57120d937e46899b5bc20de06aeee4d8d7e",
+      "image": "d0056428e3c1e6fa4412b87631d32ba0b61a08af84ee7578fdab06e5ad7dd301",
+      "downloadImage": "46dd1f874e04533a24012f45befaef584188e5b75f27fe17ae7511df75de94be"
+    },
+    {
+      "id": "kid-buu-029-saiyan-stop",
+      "number": 29,
+      "nativeSvgSha256": "1ac07028d30a581898ebd1797e78c460e00f9de25d1a9c2e43a2f22df67f6c9c",
+      "image": "9a2bbedcb7dd1a19d7f9c5391403c050ecab7125e268593f1560ff32d4970445",
+      "downloadImage": "9012df51a2cc5f0d9e89268a3b307ef95eaae557a50c1ce3cf83954f3ec4b87f"
+    },
+    {
+      "id": "kid-buu-030-stupendous-strike",
+      "number": 30,
+      "nativeSvgSha256": "51547bfa4656faf6aedad3a7f184279d4a09c43d0e2e64f8f1fb88078a49b83d",
+      "image": "0875c9a2fd264439ca9b24b25c52a1bb43b756ab947c75f8a6ce50558aeae9e1",
+      "downloadImage": "8e25942e326c2af68e6a3c61b897e652c5a1658c28e4b84603b96da2c163ab23"
+    },
+    {
+      "id": "kid-buu-031-the-help-of-earth",
+      "number": 31,
+      "nativeSvgSha256": "6cd8bd47c33b4a521bc9eb84a0065dfa55577378b06795f2408c8b05ee895e82",
+      "image": "7c5251a92d930623eb1b189a5f7630149ce3a607bbbc6ac9d88f48c856105361",
+      "downloadImage": "2015951015821aa18e4715655493c6cadc3ed9626b6dddc1cc66dc766b896f68"
+    },
+    {
+      "id": "kid-buu-032-alternate-namek-dragon-ball-4",
+      "number": 32,
+      "nativeSvgSha256": "2fc4f5fca08ef44a06fb29272c7be8226004ca9d244c7e77cbe81691d77289d9",
+      "image": "e201d4e1444442a98c7a449f91e364fdd8f86e5b96ca515a566d5dec375b1838",
+      "downloadImage": "a77846e994c87cc9e2430e31d97a103ca36abc6858b1184bed61f971a428389e"
+    },
+    {
+      "id": "kid-buu-033-alternate-namek-dragon-ball-5",
+      "number": 33,
+      "nativeSvgSha256": "55e4e11eea3216039ca4c1ef94aa3077fd5a7edcb9f3e333688c21648f1bb49b",
+      "image": "9414c352ab7f3fd3186a1f76a5193f62be4c7ba34cbd2e71f4ba21dec025a887",
+      "downloadImage": "95089f1de7d477b9f1c7465785bbc256f1cb996fc41f1f2e28e6c01e86b1fc39"
+    },
+    {
+      "id": "kid-buu-034-android-18-the-mom",
+      "number": 34,
+      "nativeSvgSha256": "c2705682cb4bcca082a23897d0fee47edc5c534c2655c1d11c6b53a32f68d4ae",
+      "image": "54a2a492b804609326e7f4359f63237c8787f398d0c6bfbffcd17e2298196f02",
+      "downloadImage": "9538cc38e2be1eb1f26498ff32b6319058b9aa381f257b4214979a8ff4c6a814"
+    },
+    {
+      "id": "kid-buu-035-black-bicycle-kick",
+      "number": 35,
+      "nativeSvgSha256": "ba7cc5c7cdde1b7eb92608d7fb8c633e7a2a55be0344446b343d64234043f785",
+      "image": "2c422c3ff3c02f1e306d875b4b9f9ff0d1d6ca85ba1fdc900b53af994ffa4466",
+      "downloadImage": "e0d63d36083e64c5e75e11010f4c7488ba631ee40d25ca3e6b101d23280d4800"
+    },
+    {
+      "id": "kid-buu-036-black-buffer-block",
+      "number": 36,
+      "nativeSvgSha256": "f39553c53b2290a6b1ac255f48f89f5b323c59cd81b7feb539571d5c4e0e7497",
+      "image": "1383b6350bece060f76b9fcfb1a47adb9fcadb3210bfad67079f01ae197dd7de",
+      "downloadImage": "af62310d928aabf418e13f24b2dc15487557a50ffdbd31c2f287e40656627996"
+    },
+    {
+      "id": "kid-buu-037-black-impressive-slap",
+      "number": 37,
+      "nativeSvgSha256": "6504c5426b4b2c750c5742717f40c3230e9b57385e4c76636cd3fad24cdcb9d1",
+      "image": "18334e602cb3063fdcf7cccf028ab6020fb64d747d6340be97c5f19950f7b378",
+      "downloadImage": "06e19a95487743a2e0f4517855b2e58f96bd70755b409c94f1875febd3e271f2"
+    },
+    {
+      "id": "kid-buu-038-black-swivel-attack",
+      "number": 38,
+      "nativeSvgSha256": "17f5e28cd6a8a636ba2f548363ec15d2bff3fbcca64ff4268e12d812ed374eff",
+      "image": "1607f85377016eb02641c597c85e0a4e02eb687b82a0451a67b7f2b1132f4ee9",
+      "downloadImage": "88e955db5d840e7559101f8823014a6926b3b239604092650fb35abeb7f8f476"
+    },
+    {
+      "id": "kid-buu-039-blue-alliance",
+      "number": 39,
+      "nativeSvgSha256": "55586290e0ccfc8699cb770e28056a835640bd687d4b13b883b649ad3c0c0780",
+      "image": "1aa7ca091c2679bb4cfedc7cd76cf1d0ed220043af2c4a0e5d5016ffee453619",
+      "downloadImage": "ce97d99cbc82e52b52f262350a3583bb39f86566da58322712f12f36ab5998cf"
+    },
+    {
+      "id": "kid-buu-040-blue-deviation-drill",
+      "number": 40,
+      "nativeSvgSha256": "27101df4b7e5d6f5bc38773257f28ab6960610e64a50cef4b66f1ebab7b1e179",
+      "image": "e3f543c334662998a8295a668811e8ce0ac00fdf62714c20a3dff0d4d050d2bf",
+      "downloadImage": "1c8f6e3f87c45915e96bbccbc9edc4fca8019af48ed543047d116c0717c66f6b"
+    },
+    {
+      "id": "kid-buu-041-blue-dikaio-blast",
+      "number": 41,
+      "nativeSvgSha256": "7425e2fc4b5a22e92c3549b5b25bcbe45a0bd2fc68fc2d9b55521f4cb9c0b701",
+      "image": "2fbd03c4bd2cf8355591e71a761c02d1fe03b2b0f9270da810b817ed2e9ae482",
+      "downloadImage": "3ddd8a36f20a0b66bc463f53a198f431946f8dd8f539f658deb361f2b6c68397"
+    },
+    {
+      "id": "kid-buu-042-blue-face-crunch",
+      "number": 42,
+      "nativeSvgSha256": "32c1f2a40a3e9c2f7226c4781dcf536f1e0e39c8fd5b260ad6c71d812a06d11b",
+      "image": "fe448929892c1458dcc750cb768922939bf9852d622c529dc0f080c0953a092b",
+      "downloadImage": "11a1cdcc3a5969ff5771a27b923f08b04a740e577c2ff5d9f08a2f6b623c50da"
+    },
+    {
+      "id": "kid-buu-043-blue-impulse",
+      "number": 43,
+      "nativeSvgSha256": "1a829d4123252111e9002aa80ab524b5c11257f6ea2beed81eba063d5c389637",
+      "image": "a797a98129bbc0839a4d3ca6926b44fb30db36eabb450bcaccbadd7ce862babb",
+      "downloadImage": "eab1cd31355deb627272aac9f86538d1faae0904d16654322c388e8943c10a32"
+    },
+    {
+      "id": "kid-buu-044-blue-villains-drill",
+      "number": 44,
+      "nativeSvgSha256": "787029dea8655451443b5e01a71ea7532da4ea3b2c684ba542ebf7af2eea3072",
+      "image": "721e9347c527e3a59d62942688270156a8c4de7eb3def1424e222cf23468a7d0",
+      "downloadImage": "ebd04863a9486aa3e09a0d59379eaa88eab9d111b85c31811000f7c3f706ab52"
+    },
+    {
+      "id": "kid-buu-045-bulma-the-wife",
+      "number": 45,
+      "nativeSvgSha256": "3598fb5ab784d1fad4cb381767962e892cd49f3f43f1dbe8a5072240e88bff53",
+      "image": "07adfab8a7d53f38202cc22e9e74222c8e0ea7f4046d6048060227afbbb13c9b",
+      "downloadImage": "8fdc639b41acc3c1bc5597e2625bd7d05adf330ea7d21c7eec6d3d435cde4456"
+    },
+    {
+      "id": "kid-buu-046-charge",
+      "number": 46,
+      "nativeSvgSha256": "268c914379ba1ced713c0828f682cfc152bbf2b11b13986f34576f03d510eb74",
+      "image": "2acb1fbd4241467dfe17cf7696432ab2eef1489a74b594ca9586d3b93c4a4cf4",
+      "downloadImage": "b25566b6c0b6ef9346ddb871be64b6eb8f1414cc269bf60498a0ffd1c72c5c9d"
+    },
+    {
+      "id": "kid-buu-047-chi-chi-the-grandmother",
+      "number": 47,
+      "nativeSvgSha256": "6b7aea123b0723b051e4597549146344e0f22cdca393ca451c6e18f3343547eb",
+      "image": "1a50eeb418db23ee979e6e146db3dffbcecb3cfe9bc52998741afc90389ad880",
+      "downloadImage": "8f8e0c50cb7f2c94ce042b135ebf0e504a9df00ae3a4cd2ef84845a731d05a46"
+    },
+    {
+      "id": "kid-buu-048-earth-s-demise",
+      "number": 48,
+      "nativeSvgSha256": "d4ca29159fb517bc2742119485574f401f1f195be7cdcd0d3f13e85f7e6c6974",
+      "image": "9f4e2886173a28f93cda696516e88d5cc4da95cc72d0bcdc971d4c0f4343f943",
+      "downloadImage": "b85e76f5c63438a88d7bc85d7dc227f12cd0f7844aec8b1c38aaba80742d2394"
+    },
+    {
+      "id": "kid-buu-049-energy-lob",
+      "number": 49,
+      "nativeSvgSha256": "3e6fb23042d747e33989630ea81e0beaa5eaabbfbfc5ac6329cd6a8410877e5c",
+      "image": "f83c4e246b69239306f949c19e056ec9ee92d74931b6bdcfeb0d640dc60216c6",
+      "downloadImage": "57a67b2bd8929a1201ec7f59354f143118645e4dc408146010fc7a00995feae3"
+    },
+    {
+      "id": "kid-buu-050-goku-s-setup-strike",
+      "number": 50,
+      "nativeSvgSha256": "8eece41404b3a48d9295ab0fc9aa35c47b4dcc04e7a2d80e80351b7236ae4332",
+      "image": "580c44eb88ff827863c2f3fb96778983dd3db2c55a82115ae4ad12ffda63e990",
+      "downloadImage": "4040a22aeff63973d6b356f93dc4ab917c1655560e05c7451b7e50985db38110"
+    }
+  ]
+}

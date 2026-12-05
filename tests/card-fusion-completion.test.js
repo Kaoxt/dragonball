@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const catalog = previousArray('public/cards/catalog.js', beforeFusionEmblemFile);
 import {cardFromPath, cardPath, promoCategory} from '../public/cards/card-links.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+const codeCardIds = previousArray('public/decks/code-card-ids.js', beforeFusionEmblemFile);
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
 import {powerChart} from '../public/personality-power.js';

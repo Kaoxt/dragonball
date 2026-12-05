@@ -1,0 +1,44 @@
+[
+  {
+    "path": "package.json",
+    "before_sha256": "0391fe4d255745ab08f0bd10dd8d5f779333967277900cbcd247f52afdebfabb",
+    "after_sha256": "d96f91fff31ee0ff7f535ceddca309c095e3db84f474cf7677b4be6468cbbaf3",
+    "before_file": "tools/card-corrections/v3-kid-buu-001-050/before/package.json.gz"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "cb8551abb9dd2671aca9f9740f3a326153364cd6ecc2e352bc8d621e234ff843",
+    "after_sha256": "dbb5c0626cc9778f502839d466103981b96ee8c6a191079dde1013fc73f27311",
+    "before_file": "tools/card-corrections/v3-kid-buu-001-050/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "0cd54eaf37e7ba600e504cb02aa91059603d72535fbede0f0fff19193f6d6726",
+    "after_sha256": "daa1cda4b59230de4919a43abfe8c898eeece9769d041055fa5adca78b592ff4",
+    "before_file": "tools/card-corrections/v3-kid-buu-001-050/before/public/decks/code-card-ids.js.gz"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "d35df0aaa88125ac19fb5089ba29ef1dafeaa945610fa549ff5fd04f1f080469",
+    "after_sha256": "d5fab97b8347fef173ec10229fce058b674966f2227cfdbeb62c385c8fafbed8",
+    "before_file": "tools/card-corrections/v3-kid-buu-001-050/before/public/personality-power.js.gz"
+  },
+  {
+    "path": "tests/card-fusion-completion.test.js",
+    "before_sha256": "247fcc0bf0a1dfb5e7bf7139a45b32b177bf1c293f92e02447d5605992860fd0",
+    "after_sha256": "3ca1952de8444e7961e9b702c3c6291414fbcb16a2224bee140835be2f88cfe1",
+    "before_file": "tools/card-corrections/v3-kid-buu-001-050/before/tests/card-fusion-completion.test.js.gz"
+  },
+  {
+    "path": "tests/card-fusion-emblem.test.js",
+    "before_sha256": "30ab8d4a8f186481e03914c38d073d5ac1d4030399764aafdc9bf8c415fd37ac",
+    "after_sha256": "77ce6adc7f878e56fa33255eabeef260d8313cf35283f9f8edb034dba713540a",
+    "before_file": "tools/card-corrections/v3-kid-buu-001-050/before/tests/card-fusion-emblem.test.js.gz"
+  },
+  {
+    "path": "tests/helpers/pre-fusion-emblem.js",
+    "before_sha256": "041d2d12879b7970becd5d67d378a04ec1840317d9f5f55fcf302a7b7e97a3b4",
+    "after_sha256": "80b52236f01ff006210130e08f59170e63a61374b69b266a23c55882fba9f112",
+    "before_file": "tools/card-corrections/v3-kid-buu-001-050/before/tests/helpers/pre-fusion-emblem.js.gz"
+  }
+]

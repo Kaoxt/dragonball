@@ -2,14 +2,15 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {catalog} from '../public/cards/catalog.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+import {previousArray} from './helpers/pre-fusion-001-050.js';
+import {beforeKidBuuFile} from './helpers/pre-kid-buu-001-050.js';
 import {beforeFusionEmblemFile} from './helpers/pre-fusion-emblem.js';
 import release from '../tools/card-corrections/v3-fusion-emblem-20261204/release.json' with {type:'json'};
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-const oldText = beforeFusionEmblemFile('public/cards/catalog.js').toString();
-const previous = JSON.parse(oldText.slice(oldText.indexOf('['), oldText.lastIndexOf(']') + 1));
+const catalog = previousArray('public/cards/catalog.js', beforeKidBuuFile);
+const codeCardIds = previousArray('public/decks/code-card-ids.js', beforeKidBuuFile);
+const previous = previousArray('public/cards/catalog.js', beforeFusionEmblemFile);
 const withoutImages = ({image,downloadImage,...card}) => card;
 const revised = new Map(release.cards.map(card => [card.id,card]));
 
@@ -18,7 +19,7 @@ test('all 135 Fusion cards receive only image revisions; gameplay, routes and de
   assert.equal(release.export_count,270);
   assert.equal(revised.size,135);
   assert.deepEqual(catalog.map(withoutImages),previous.map(withoutImages));
-  assert.deepEqual(codeCardIds,JSON.parse(beforeFusionEmblemFile('public/decks/code-card-ids.js').toString().split('=',2)[1].trim().replace(/;$/,'')));
+  assert.deepEqual(codeCardIds,previousArray('public/decks/code-card-ids.js', beforeFusionEmblemFile));
   assert.deepEqual(catalog.filter(c=>c.set!=='Fusion Saga'),previous.filter(c=>c.set!=='Fusion Saga'));
   assert.deepEqual(new Set(release.cards.map(c=>c.number)),new Set([...Array.from({length:125},(_,i)=>String(i+1)),...Array.from({length:10},(_,i)=>'P'+(i+1))]));
 });
