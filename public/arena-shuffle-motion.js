@@ -12,6 +12,7 @@ function finish(owner) {
   const state = active.get(owner);
   if (!state) return;
   clearTimeout(state.timer); removeCards(state); active.delete(owner);
+  state.sound?.cancel();
 }
 function clearVisuals() { [...active.keys()].forEach(finish); }
 export function resetDeckShuffle() {
@@ -20,12 +21,15 @@ export function resetDeckShuffle() {
 
 // Only a confirmed shuffle event starts this effect. It never changes cards or
 // derives a shuffle from a play/reveal, a deck count change, or a chat message.
-export function animateDeckShuffle(game) {
+export function animateDeckShuffle(game, sound) {
   const event = game.lastShuffle;
   if (!initialized) { initialized = true; lastVersion = game.version ?? -1; return; }
   const fresh = event && event.version > lastVersion;
   lastVersion = Math.max(lastVersion, game.version ?? -1);
-  if (document.hidden || !['setup','playing'].includes(game.status) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced && fresh && !document.hidden && ['setup','playing'].includes(game.status) &&
+      event.owners.some(owner => [0,1].includes(owner) && (game.players[owner]?.zones.deck.count ?? 0) > 1)) sound?.('shuffle');
+  if (document.hidden || !['setup','playing'].includes(game.status) || reduced) {
     clearVisuals(); return;
   }
   for (const [owner,state] of active) {
@@ -35,7 +39,7 @@ export function animateDeckShuffle(game) {
     for (const owner of event.owners) {
       if (![0,1].includes(owner) || (game.players[owner]?.zones.deck.count ?? 0) < 2) continue;
       finish(owner);
-      const state = {version:event.version, started:performance.now()};
+      const state = {version:event.version, started:performance.now(), sound:sound?.('shuffle')};
       active.set(owner,state);
       state.timer = setTimeout(() => finish(owner),duration);
     }
@@ -53,14 +57,22 @@ export function animateDeckShuffle(game) {
       card.className = 'arena-shuffle-card'; card.src = cardBack;
       card.alt = ''; card.draggable = false; card.setAttribute('aria-hidden','true');
       pile.append(card); state.cards.push(card);
-      const direction = layer === 1 ? -1 : 1, spread = (layer+1)*16*direction;
+      // Three packets lift, cut vertically past each other, and square up.
+      // Keep the entire motion on transforms so mobile browsers can composite it.
+      const direction = layer === 1 ? -1 : 1, spread = (layer+1)*8*direction;
+      // Lift above the dock before cutting, leaving room for the lower packet
+      // even on the short phone playmat.
+      const cut = layer === 1 ? 6 : -78 - layer*3;
       const animation = card.animate([
-        {transform:'translate(0,0) rotate(0deg)',offset:0},
-        {transform:`translate(${spread}%, -8%) rotate(${direction*9}deg)`,offset:.22},
-        {transform:'translate(0,0) rotate(0deg)',offset:.46},
-        {transform:`translate(${-spread}%, -4%) rotate(${-direction*7}deg)`,offset:.7},
-        {transform:'translate(0,0) rotate(0deg)',offset:1}
-      ],{duration,easing:'ease-in-out'});
+        {transform:'translate3d(0,0,0) rotate(0deg) scale(1)',offset:0},
+        {transform:'translate3d(0,-32%,0) rotate(-2deg) scale(1.06)',offset:.12},
+        {transform:`translate3d(${spread}%,${cut}%,0) rotate(${direction*3}deg) scale(1.06)`,offset:.28},
+        {transform:'translate3d(0,-32%,0) rotate(-1deg) scale(1.06)',offset:.42},
+        {transform:`translate3d(${-spread}%,${-cut-72}%,0) rotate(${-direction*3}deg) scale(1.06)`,offset:.58},
+        {transform:'translate3d(0,-28%,0) rotate(1deg) scale(1.04)',offset:.74},
+        {transform:'translate3d(0,2%,0) rotate(0deg) scale(.99)',offset:.9},
+        {transform:'translate3d(0,0,0) rotate(0deg) scale(1)',offset:1}
+      ],{duration,easing:'cubic-bezier(.42,0,.24,1)'});
       animation.currentTime = performance.now()-state.started;
       state.animations.push(animation);
     }
