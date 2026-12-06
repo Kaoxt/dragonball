@@ -10,12 +10,14 @@ import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './gam
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
+import { setupArenaFullscreen } from './arena-fullscreen.js';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-combat-response';
 import { setupArenaHand } from './arena-hand.js?v=20261205-borderless-hand';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog();
+const arenaFullscreen = setupArenaFullscreen(toast, layoutPlayedCards);
 const arenaAudio = setupArenaAudio($('arena-sound'));
 const renderHand = setupArenaHand($('hand'));
 const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), cardImage);
@@ -39,6 +41,7 @@ function disconnect() {
   connected = false;
 }
 function returnToLobby() {
+  arenaFullscreen.close();
   battleLog.close(); renderCombat(null, seat, false);
   resumeAttempt++; intentional = true; disconnect(); clearArenaSession();
   room = ''; game = practiceGame = null; selected = openPile = null;
