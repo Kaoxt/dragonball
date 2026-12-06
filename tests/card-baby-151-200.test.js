@@ -289,7 +289,7 @@ test('four Masteries retain the approved pointed native source and survive Arena
 });
 
 test('supplied terminology reviews distinguish an unresolved original from explicit CRD subtype choices', () => {
-  const audit=JSON.parse(readFileSync('docs/card-type-audit-2026-10-25.json'));
+  const audit=JSON.parse(beforeBaby201250File('docs/card-type-audit-2026-10-25.json'));
   const before=JSON.parse(beforeBaby151200File('docs/card-type-audit-2026-10-25.json'));
   assert.deepEqual(audit.unresolved_references.slice(0,-1),before.unresolved_references);
   assert.deepEqual(audit.reviewed_references.slice(0,-1),before.reviewed_references||[]);

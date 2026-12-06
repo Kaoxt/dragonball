@@ -48,7 +48,7 @@ const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, inde
 // alternate printings do not replace missing numbers or delay a set's cover.
 const gtReleases = {
   'baby-saga': {cover:'baby-saga', cards:301, showAfterFirstCard:true, banner:'/assets/sets/baby-saga-logo.png?v=c940697397dc'},
-  'super-17-saga': {cover:'super-17-saga', cards:154, showAfterFirstCard:true},
+  'super-17-saga': {cover:'super-17-saga', cards:154, showAfterFirstCard:true, banner:'/assets/sets/super-17-saga-logo.webp?v=d084cc77dc65'},
   'shadow-dragon-saga': {cover:'shadow-dragon-saga', cards:292},
   'lost-episodes-saga': {cover:'lost-episodes-saga', cards:154}
 };
