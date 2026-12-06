@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-06",
+  "catalogCommit": "752ae72529404c796062086477378886a223d2fd",
+  "cards": [
+    {
+      "id": "trunks-144-red-style-mastery",
+      "name": "Red Style Mastery",
+      "set": "Trunks Saga",
+      "rules": "Once per Combat, in place of an attack, you may banish the top card of your discard pile to raise your anger 1 level, or 2 levels instead if it is a Red Style card.",
+      "actions": [
+        {
+          "key": "red-trunks",
+          "when": "attack",
+          "label": "Raise anger",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "trunks-145-black-style-mastery",
+      "name": "Black Style Mastery",
+      "set": "Trunks Saga",
+      "rules": "Your successful attacks deal +1 life card and +1 stage. Your successful Black Style attacks deal +2 life cards and +2 stages instead.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "trunks-146-orange-style-mastery",
+      "name": "Orange Style Mastery",
+      "set": "Trunks Saga",
+      "rules": "Your Main Personality's energy attacks deal +1 life card or cost 1 less stage (minimum 1). Your Orange Style energy attacks deal +1 life card and cost 1 less stage (minimum 1) instead.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "trunks-147-namekian-style-mastery",
+      "name": "Namekian Style Mastery",
+      "set": "Trunks Saga",
+      "rules": "When entering Combat, you may draw the bottom card of your discard pile. If it is a Namekian Style card, raise your Main Personality to its highest stage.",
+      "actions": [
+        {
+          "key": "namekian-trunks",
+          "when": "entry",
+          "label": "Draw the bottom discard",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "trunks-148-saiyan-style-mastery",
+      "name": "Saiyan Style Mastery",
+      "set": "Trunks Saga",
+      "rules": "When entering Combat, draw a card. If it is a Saiyan Style card, you may reveal it to your opponent to make their Main Personality lose 4 stages, to a minimum of 0.",
+      "actions": [
+        {
+          "key": "saiyan-trunks",
+          "when": "entry",
+          "label": "Draw and reveal",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "trunks-149-blue-style-mastery",
+      "name": "Blue Style Mastery",
+      "set": "Trunks Saga",
+      "rules": "Your opponent needs 6 anger to advance a Personality level. Your successful Blue Style attacks lower your opponent's anger 1 level.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "cell-126-blue-style-mastery",
+      "name": "Blue Style Mastery",
+      "set": "Cell Saga",
+      "rules": "Once per Combat, you may discard a card from your hand to stop a physical or energy attack. If it is Blue Style, lower your opponent's anger 2 levels.",
+      "actions": [
+        {
+          "key": "blue-cell",
+          "when": "defense",
+          "label": "Discard to defend",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "cell-129-black-style-mastery",
+      "name": "Black Style Mastery",
+      "set": "Cell Saga",
+      "rules": "POWER: Once per Combat, instead of attacking, you may discard a card from your hand. If it is Black Style, your opponent discards a random card; otherwise, they choose and discard a card.",
+      "actions": [
+        {
+          "key": "black-cell",
+          "when": "attack",
+          "label": "Discard a card",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "cell-130-saiyan-style-mastery",
+      "name": "Saiyan Style Mastery",
+      "set": "Cell Saga",
+      "rules": "When entering Combat, discard the top card of your Life Deck. Draw 2 cards if it is Saiyan Style; otherwise, draw 1 card.",
+      "actions": [
+        {
+          "key": "saiyan-cell",
+          "when": "entry",
+          "label": "Discard the top Life Deck card",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "cell-131-red-style-mastery",
+      "name": "Red Style Mastery",
+      "set": "Cell Saga",
+      "rules": "When entering Combat, you may banish the top card of your discard pile to make your physical attacks deal +1 stage of damage this Combat, or +3 stages if that card is Red Style.",
+      "actions": [
+        {
+          "key": "red-cell",
+          "when": "entry",
+          "label": "Banish for physical damage",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "cell-140-orange-style-mastery",
+      "name": "Orange Style Mastery",
+      "set": "Cell Saga",
+      "rules": "Your energy attacks deal +1 life card of damage. Whenever your Orange Style energy attack hits, your opponent cannot play a Physical Combat card during their next attack phase.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "cell-141-namekian-style-mastery",
+      "name": "Namekian Style Mastery",
+      "set": "Cell Saga",
+      "rules": "When entering Combat, shuffle the top card of your discard pile into your Life Deck. If it is Namekian Style, draw a card.",
+      "actions": [
+        {
+          "key": "namekian-cell",
+          "when": "entry",
+          "label": "Shuffle the top discard",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-119-black-style-mastery",
+      "name": "Black Style Mastery",
+      "set": "World Games Saga",
+      "rules": "All your attacks gain \"HIT: Discard a Drill in play.\" Your Black Style physical attacks may discard a Setup or Drill instead.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-120-blue-style-mastery",
+      "name": "Blue Style Mastery",
+      "set": "World Games Saga",
+      "rules": "Your energy attacks do +1 life card of damage. Your Blue Style energy attacks gain \"HIT: Raise your anger 1 level.\"",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-125-east-kai-sensei",
+      "name": "East Kai Sensei",
+      "set": "World Games Saga",
+      "rules": "POWER: Once per game during any Planning Step, raise your Main Personality to its highest power stage.",
+      "actions": [
+        {
+          "key": "east-kai",
+          "when": "anyPlanning",
+          "label": "Raise your MP to full power",
+          "limit": "game"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-126-freestyle-mastery",
+      "name": "Freestyle Mastery",
+      "set": "World Games Saga",
+      "rules": "When entering Combat, banish the top card of your discard pile. If it is a Named card matching your Main Personality, name a non-Dragon Ball card. Your opponent searches their Life Deck and discards a copy.",
+      "actions": [
+        {
+          "key": "freestyle-world",
+          "when": "entry",
+          "label": "Banish and name a card",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-139-namekian-style-mastery",
+      "name": "Namekian Style Mastery",
+      "set": "World Games Saga",
+      "rules": "When entering Combat, draw the bottom card of your Life Deck. If it is Namekian Style, you may show it to your opponent and draw another card from the bottom of your Life Deck.",
+      "actions": [
+        {
+          "key": "namekian-world",
+          "when": "entry",
+          "label": "Draw from the bottom",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-140-north-kai-sensei",
+      "name": "North Kai Sensei",
+      "set": "World Games Saga",
+      "rules": "POWER: Twice per game during your Planning Step, you may choose an opponent. They cannot use their Mastery for the rest of the turn.",
+      "actions": [
+        {
+          "key": "north-kai",
+          "when": "planning",
+          "label": "Disable the opposing Mastery",
+          "limit": "game2"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-142-orange-style-mastery",
+      "name": "Orange Style Mastery",
+      "set": "World Games Saga",
+      "rules": "Your physical attacks do +2 stages of damage. After each successful Orange Style physical attack, your other physical attacks this Combat do an additional +1 base damage.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-147-red-style-mastery",
+      "name": "Red Style Mastery",
+      "set": "World Games Saga",
+      "rules": "Whenever you perform an energy attack, lower your opponent's anger 1 level. If they stop one of your Red Style energy attacks, they discard the top 2 cards of their Life Deck.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-148-saiyan-style-mastery",
+      "name": "Saiyan Style Mastery",
+      "set": "World Games Saga",
+      "rules": "When entering Combat, draw a card. Prevent 4 stages of damage from the first attack against you this Combat. If the card is Saiyan Style, you may reveal it to also prevent 4 life cards of damage from that attack.",
+      "actions": [
+        {
+          "key": "saiyan-world",
+          "when": "entry",
+          "label": "Draw and prepare prevention",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-149-south-kai-sensei",
+      "name": "South Kai Sensei",
+      "set": "World Games Saga",
+      "rules": "POWER: Once per game during your Planning Step, you may search your Life Deck for a Level 1 Ally and place it in play at 3 stages above 0.",
+      "actions": [
+        {
+          "key": "south-kai",
+          "when": "planning",
+          "label": "Search for a Level 1 Ally",
+          "limit": "game"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "world-games-156-west-kai-sensei",
+      "name": "West Kai Sensei",
+      "set": "World Games Saga",
+      "rules": "POWER: Once per game during your Attacker Attacks phase, you may discard up to 2 of your opponent's Drills in play.",
+      "actions": [
+        {
+          "key": "west-kai",
+          "when": "attack",
+          "label": "Discard opposing Drills",
+          "limit": "game"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-126-black-style-mastery",
+      "name": "Black Style Mastery",
+      "set": "Majin Buu Saga",
+      "rules": "Your non-Drill Black Style cards that stop attacks also stop focused attacks. During your Attack Phase, you may discard a Black Style card from your hand to raise your anger 1 and have a Main Personality gain 6 stages.",
+      "actions": [
+        {
+          "key": "black-buu",
+          "when": "attack",
+          "label": "Discard Black to gain anger and stages",
+          "limit": ""
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-128-blue-style-mastery",
+      "name": "Blue Style Mastery",
+      "set": "Majin Buu Saga",
+      "rules": "Your Blue Style physical attacks deal +2 life cards of damage. In your Defense Phase, instead of defending, you may Banish Blue Style cards from your discard pile to prevent 2 life cards of damage from the attack per card Banished.",
+      "actions": [
+        {
+          "key": "blue-buu",
+          "when": "defense",
+          "label": "Banish Blue cards to prevent damage",
+          "limit": ""
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-138-elder-kai-sensei",
+      "name": "Elder Kai Sensei",
+      "set": "Majin Buu Saga",
+      "rules": "",
+      "actions": [],
+      "notes": "No printed power in the published card; capacity 21 is enforced."
+    },
+    {
+      "id": "majin-buu-139-namekian-style-mastery",
+      "name": "Namekian Style Mastery",
+      "set": "Majin Buu Saga",
+      "rules": "When your non-Namekian Style cards go to your discard pile, Banish them instead. Your Namekian Style attacks gain \"HIT: Put the bottom 2 cards of your discard pile on the bottom of your Life Deck and gain 3 stages.\"",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-142-orange-style-mastery",
+      "name": "Orange Style Mastery",
+      "set": "Majin Buu Saga",
+      "rules": "Once per Combat in your Attack Phase, you may discard your Orange Style Drill in play to search your Life Deck for 2 different Drills and play them. During Rejuvenation, you may put your top discarded Drill on the bottom of your Life Deck.",
+      "actions": [
+        {
+          "key": "orange-buu",
+          "when": "attack",
+          "label": "Trade an Orange Drill for two Drills",
+          "limit": "combat"
+        },
+        {
+          "key": "orange-rejuvenate",
+          "when": "rejuvenation",
+          "label": "Rejuvenate your top discarded Drill",
+          "limit": "turn"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-144-red-style-mastery",
+      "name": "Red Style Mastery",
+      "set": "Majin Buu Saga",
+      "rules": "When you perform a Red Style attack, you may discard the top card of your Life Deck to make it focused. After you stop an attack with a Red Style card that does not Banish itself, put that card on the bottom of your Life Deck.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-153-master-roshi-sensei",
+      "name": "Master Roshi Sensei",
+      "set": "Majin Buu Saga",
+      "rules": "Your attacks deal +1 life card of damage. Your opponent's attacks deal -1 life card of damage.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-131-freestyle-mastery",
+      "name": "Freestyle Mastery",
+      "set": "Majin Buu Saga",
+      "rules": "Your Drills cannot be discarded while in play. When entering Combat, you may discard a Named card matching your Main Personality to search your Life Deck for a Named card matching your Main Personality and put it into your hand.",
+      "actions": [
+        {
+          "key": "freestyle-buu",
+          "when": "entry",
+          "label": "Exchange a Named card",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "majin-buu-146-saiyan-style-mastery",
+      "name": "Saiyan Style Mastery",
+      "set": "Majin Buu Saga",
+      "rules": "You cannot win by Most Powerful Personality Victory. Your Saiyan Style attacks gain \"Raise your anger 1. Gain 3 stages.\" During Rejuvenation, if you put Saiyan Style cards into your Life Deck, raise your anger 2 and your Main Personality gains 4 stages.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "kid-buu-102-goku-sensei",
+      "name": "Goku Sensei",
+      "set": "Kid Buu Saga",
+      "rules": "Cannot win by MPPV. Opposing effects cannot lower your MP level or anger, stop/reduce anger gains, or let Winter Countryside affect your anger.",
+      "actions": [],
+      "notes": "Prevents opposing automated anger loss and MPPV. Generic manual counter corrections remain available; manual effects must respect its printed protection."
+    },
+    {
+      "id": "kid-buu-125-piccolo-sensei",
+      "name": "Piccolo Sensei",
+      "set": "Kid Buu Saga",
+      "rules": "When swapping Sensei Deck cards before the game, search your Life Deck for the cards to swap instead of taking cards from the top.",
+      "actions": [],
+      "notes": "Private selected outgoing cards in pregame Sensei swap; incoming choices are public."
+    },
+    {
+      "id": "baby-187-black-science-mastery",
+      "name": "Black Science Mastery",
+      "set": "Baby Saga",
+      "rules": "Banish all non-Dragon Ball cards your Black Style cards discard from your opponent's Life Deck. At the end of your turn, if you banished at least 5 cards from their Life Deck this turn, capture a Dragon Ball.",
+      "actions": [],
+      "notes": "Attack damage is automatic. For another card’s manual Life Deck discard, select the card causing the move; banishment and end-turn capture then trigger."
+    },
+    {
+      "id": "baby-188-black-energetic-mastery",
+      "name": "Black Energetic Mastery",
+      "set": "Baby Saga",
+      "rules": "At the start of your Rejuvenation Step, your opponent discards 1 card from their hand. When 1 of your other Black Style cards discards or banishes the last card in their hand or discard pile, advance your MP 1 level.",
+      "actions": [],
+      "notes": "Rejuvenation discard is automatic. Select the other Black card causing a manual discard/banishment to trigger advancement."
+    },
+    {
+      "id": "baby-196-blue-summoning-mastery",
+      "name": "Blue Summoning Mastery",
+      "set": "Baby Saga",
+      "rules": "Once per Combat, you may discard 2 Blue Style cards from your hand as a defense to stop any attack. Your opponent must deal 2 additional life cards of damage to capture a Dragon Ball.",
+      "actions": [
+        {
+          "key": "blue-summoning",
+          "when": "defense",
+          "label": "Discard two Blue cards to defend",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "baby-197-blue-destruction-mastery",
+      "name": "Blue Destruction Mastery",
+      "set": "Baby Saga",
+      "rules": "During your Attack Phase, you may discard 1 of your Blue Setups in play to discard 1 of your opponent's Setups or Drills in play. Your Blue energy attacks deal +4 life cards and cost 1 fewer stage, to a minimum of 0.",
+      "actions": [
+        {
+          "key": "blue-destruction",
+          "when": "attack",
+          "label": "Trade a Blue Setup",
+          "limit": ""
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "baby-220-orange-aura-mastery",
+      "name": "Orange Aura Mastery",
+      "set": "Baby Saga",
+      "rules": "Your Personalities gain +2 PUR. You may play Allies above your MP's level. Once per Combat, an Ally may take control until your next Attack Phase regardless of your MP's stage, except while defending during your opponent's Attack Phase.",
+      "actions": [
+        {
+          "key": "orange-aura",
+          "when": "combat",
+          "label": "Let an Ally take control",
+          "limit": "combat"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "baby-221-orange-technique-mastery",
+      "name": "Orange Technique Mastery",
+      "set": "Baby Saga",
+      "rules": "At the start of the first turn of the game, search your Life Deck for an Orange Drill and play it. You may have 2 copies of each of your Orange Drills in play.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "baby-229-red-rush-mastery",
+      "name": "Red Rush Mastery",
+      "set": "Baby Saga",
+      "rules": "When a Red Style card puts or shuffles cards into your Life Deck, you may put 1 of those Red Style cards in your hand instead. Your Red Style attacks deal +1 stage for each card in your hand. You cannot play Dragon Balls.",
+      "actions": [],
+      "notes": "Damage and Dragon Ball restriction are automatic. Select the Red source on manual returns to receive the one-card replacement choice."
+    },
+    {
+      "id": "baby-230-red-blazing-mastery",
+      "name": "Red Blazing Mastery",
+      "set": "Baby Saga",
+      "rules": "Your Red Style attacks gain \"HIT: Capture a Dragon Ball.\" Your Red attacks deal +1 life card for each Dragon Ball you control.",
+      "actions": [],
+      "notes": "Damage bonus and capture choice are automatic. Printed powers on the captured Dragon Ball still resolve on the table."
+    },
+    {
+      "id": "baby-238-saiyan-blitz-mastery",
+      "name": "Saiyan Blitz Mastery",
+      "set": "Baby Saga",
+      "rules": "Your Saiyan Style attacks deal +2 stages. When you perform a Saiyan Style attack with the \"Saiyan Heritage only\" restriction, your opponent skips their next Attack Phase.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented."
+    },
+    {
+      "id": "baby-239-saiyan-supreme-mastery",
+      "name": "Saiyan Supreme Mastery",
+      "set": "Baby Saga",
+      "rules": "Your MP starts at level 2. When you banish cards from your discard pile to advance a level, put the Saiyan Style cards on the bottom of your Life Deck instead. You cannot win by MPPV. Vegeta cannot use Kid Buu #122 as his level 2.",
+      "actions": [],
+      "notes": "Starts at level 2, prevents MPPV, rejects Kid Buu #122 Vegeta. Choose 10-discards advancement in setup for GT advancement."
+    }
+  ]
+}

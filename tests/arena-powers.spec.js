@@ -1,0 +1,55 @@
+import {test,expect} from '@playwright/test';
+import {newGame,addPlayer,act,view} from '../public/game.js';
+import {practiceDeck} from '../public/practice-deck.js';
+import {catalog} from '../public/cards/catalog.js';
+const card=id=>({...catalog.find(c=>c.id===id),uid:crypto.randomUUID(),stages:0,faceDown:false});
+async function clients(browser,baseURL,configure){
+ const game=newGame(),sockets=new Map(),errors=[],room='b'.repeat(32);
+ addPlayer(game,'a','Alice');addPlayer(game,'b','Bob');
+ for(let i=0;i<2;i++)act(game,i,{type:'load',deck:practiceDeck(false)});
+ act(game,0,{type:'start'});act(game,0,{type:'ready'});act(game,1,{type:'ready'});configure(game);
+ const pages=[await browser.newPage({baseURL,viewport:{width:1120,height:840}}),await browser.newPage({baseURL,viewport:{width:390,height:844}})];
+ const broadcast=()=>{for(const [seat,socket] of sockets)socket.send(JSON.stringify({type:'state',seat,game:view(game,seat)}));};
+ for(const [seat,page] of pages.entries()){
+  page.on('pageerror',error=>errors.push(error.message));
+  await page.route('**/api/room/*/resume',route=>route.fulfill({json:{id:room,seat}}));
+  await page.routeWebSocket('**/api/room/*/socket',socket=>{
+   sockets.set(seat,socket);socket.onMessage(message=>{
+    if(message==='ping'){socket.send('pong');return;}
+    try{act(game,seat,JSON.parse(message));broadcast();}catch(error){socket.send(JSON.stringify({type:'error',error:error.message}));}
+   });socket.send(JSON.stringify({type:'state',seat,game:view(game,seat)}));
+  });await page.goto('/arena/#'+room);await expect(page.locator('#table')).toBeVisible();
+ }
+ return {game,pages,errors,broadcast,close:()=>Promise.all(pages.map(p=>p.close()))};
+}
+test('Cell Black private choices survive reconnect without leaking the opposing hand',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=0;g.players[0].mastery=card('cell-129-black-style-mastery');g.players[0].zones.hand=[card('saiyan-006-red-lunge-punch')];g.players[1].zones.hand=[card('cell-001-blue-sliding-dodge'),card('frieza-p9-red-blocking-hand')];});
+ const [host,guest]=run.pages;
+ try{
+  await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();await host.getByRole('button',{name:'Discard a card',exact:true}).click();
+  await expect(host.locator('#power-response')).toContainText('Choose a card to discard');
+  await host.locator('#power-response input[type=radio]').check();await host.getByRole('button',{name:'Confirm choice',exact:true}).click();
+  await expect(host.locator('#power-response')).toContainText('Waiting for Bob');await expect(host.locator('#power-response input')).toHaveCount(0);
+  await guest.reload();await expect(guest.locator('#power-response input[type=radio]')).toHaveCount(2);
+  await guest.locator('#power-response input[type=radio]').first().check();await guest.getByRole('button',{name:'Confirm choice',exact:true}).click();
+  for(const page of run.pages){await expect(page.locator('#power-response')).toBeHidden();await expect(page.locator('[data-owner="0"][data-zone="discard"] .zone-label')).toContainText('1');await expect(page.locator('[data-owner="1"][data-zone="discard"] .zone-label')).toContainText('1');}
+  expect(run.game.players[0].zones.hand).toHaveLength(0);expect(run.game.combatActor).toBe(1);expect(run.errors).toEqual([]);
+  await guest.screenshot({path:test.info().outputPath('mastery-opponent-choice-mobile.png')});
+ }finally{await run.close();}
+});
+test('East Kai stages, animation, usage limit and Undo reach both clients',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{g.phase='Planning';g.players[1].sensei=card('world-games-125-east-kai-sensei');g.players[1].stages=0;});const [host,guest]=run.pages;
+ try{
+  await guest.locator('[data-pile="1:senseiDeck"]').click();await guest.locator('#pile-cards [data-card*=":sensei:"]').click();await guest.getByRole('button',{name:'Raise your MP to full power',exact:true}).click();
+  for(const page of run.pages)await expect(page.locator('.arena-power-counter')).toContainText('+10 Stages');expect(run.game.players[1].stages).toBe(10);
+  await guest.locator('[data-pile="1:senseiDeck"]').click();await guest.locator('#pile-cards [data-card*=":sensei:"]').click();await expect(guest.getByRole('button',{name:'Raise your MP to full power',exact:true})).toBeDisabled();
+  await guest.getByRole('button',{name:'Close enlarged card',exact:true}).click();await guest.locator('[data-action=undo]').click();expect(run.game.players[1].stages).toBe(0);await expect(host.locator('#arena-mastery-layer')).toBeHidden();expect(run.errors).toEqual([]);
+ }finally{await run.close();}
+});
+test('Cell Blue appears in defenses, asks for a cost and applies the block',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.players[1].mastery=card('cell-126-blue-style-mastery');g.players[1].zones.hand=[card('saiyan-006-red-lunge-punch')];const c=card('saiyan-007-red-reverse-punch');g.players[0].zones.hand=[c];act(g,0,{type:'attack',from:'hand',uid:c.uid});});const guest=run.pages[1];
+ try{
+  await guest.locator('#choose-defense').click();await guest.getByRole('button',{name:'Blue Style Mastery · Discard to defend',exact:true}).click();await expect(guest.locator('#combat-response')).toBeHidden();
+  await guest.locator('#power-response input[type=radio]').check();await guest.getByRole('button',{name:'Confirm choice',exact:true}).click();await expect(guest.locator('#power-response')).toBeHidden();expect(run.game.lastDamage.life+run.game.lastDamage.stages).toBe(0);expect(run.game.players[1].zones.discard).toHaveLength(1);expect(run.errors).toEqual([]);
+ }finally{await run.close();}
+});

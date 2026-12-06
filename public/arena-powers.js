@@ -1,0 +1,138 @@
+const $ = id => document.getElementById(id);
+export function setupTablePowerChoices(send, switchSeat, imageFor) {
+  const panel = document.createElement('section');
+  panel.id = 'power-response';
+  panel.className = 'arena-power-response';
+  panel.hidden = true;
+  panel.setAttribute('aria-live', 'polite');
+  $('turn-bar').after(panel);
+  let currentId = null,
+    selected = new Set(),
+    query = '',
+    lastView = '';
+  return function render(game, seat, practice) {
+    const power = game?.pendingPower;
+    panel.hidden = !power;
+    if (!power) {
+      panel.replaceChildren();
+      currentId = null;
+      lastView = '';
+      return;
+    }
+    if (currentId !== power.id) {
+      currentId = power.id;
+      selected = new Set();
+      query = '';
+      lastView = '';
+    }
+    const key = JSON.stringify([power, seat]);
+    if (key === lastView) return;
+    lastView = key;
+    panel.replaceChildren();
+    const title = document.createElement('h3'),
+      description = document.createElement('p');
+    title.textContent = power.sourceName;
+    description.textContent = power.prompt;
+    panel.append(title, description);
+    if (power.chooser !== seat) {
+      if (practice) {
+        const button = document.createElement('button');
+        button.textContent = 'Switch to ' + game.players[power.chooser].name;
+        button.onclick = switchSeat;
+        panel.append(button);
+      }
+      return;
+    }
+    const options = power.options || [],
+      id = power.id,
+      answer = values => send({
+        type: 'powerChoice',
+        id,
+        values
+      });
+    if (options.length <= 3 && options.every(o => !o.card) && power.min === 1 && power.max === 1) {
+      const row = document.createElement('div');
+      row.className = 'toolbar';
+      for (const o of options) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = o.label;
+        b.onclick = () => answer([o.value]);
+        row.append(b);
+      }
+      panel.append(row);
+      return;
+    }
+    const form = document.createElement('form'),
+      list = document.createElement('div'),
+      status = document.createElement('p'),
+      button = document.createElement('button');
+    list.className = 'arena-power-options';
+    status.className = 'fine';
+    button.type = 'submit';
+    button.className = 'primary';
+    button.textContent = power.min === 0 ? 'Continue' : 'Confirm choice';
+    const update = () => {
+      const valid = selected.size >= power.min && selected.size <= power.max && (!power.distinctNames ||
+        new Set([...selected].map(v => options.find(o => o.value === v)?.label)).size === selected.size);
+      button.disabled = !valid;
+      status.textContent = selected.size + ' selected · ' + (power.min === power.max ? 'Choose ' + power
+        .min : 'Choose ' + power.min + '–' + power.max);
+    };
+    const paint = () => {
+      const filtered = options.filter(o => o.label.toLocaleLowerCase().includes(query));
+      list.replaceChildren();
+      for (const o of filtered.slice(0, 100)) {
+        const label = document.createElement('label'),
+          input = document.createElement('input'),
+          text = document.createElement('span');
+        input.type = power.max === 1 ? 'radio' : 'checkbox';
+        input.name = 'power-choice';
+        input.value = o.value;
+        input.checked = selected.has(o.value);
+        input.onchange = () => {
+          if (power.max === 1) selected.clear();
+          if (input.checked) selected.add(o.value);
+          else selected.delete(o.value);
+          update();
+        };
+        text.textContent = o.label;
+        label.append(input);
+        if (o.card) {
+          const img = document.createElement('img');
+          img.alt = '';
+          img.loading = 'lazy';
+          img.src = imageFor(o.card);
+          label.append(img);
+        }
+        label.append(text);
+        list.append(label);
+      }
+      if (filtered.length > 100) {
+        const more = document.createElement('p');
+        more.textContent = 'Type more of the card name to narrow the list.';
+        list.append(more);
+      }
+    };
+    if (options.length > 8) {
+      const search = document.createElement('input');
+      search.type = 'search';
+      search.placeholder = 'Find a card';
+      search.setAttribute('aria-label', 'Find a card for this power');
+      search.value = query;
+      search.oninput = () => {
+        query = search.value.toLocaleLowerCase();
+        paint();
+      };
+      form.append(search);
+    }
+    form.onsubmit = e => {
+      e.preventDefault();
+      if (!button.disabled) answer([...selected]);
+    };
+    form.append(list, status, button);
+    panel.append(form);
+    paint();
+    update();
+  };
+}
