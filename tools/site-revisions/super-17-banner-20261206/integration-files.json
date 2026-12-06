@@ -1,0 +1,37 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "fe24c38d417aef2e0e38e8a42e6d98d9a50adfa623e1fecae1bb5659a5a3cccf",
+    "after_sha256": "c258700505b576219f56e8496f4566404900a7c2c00f297feceb3adda4c8e138",
+    "before_file": "tools/site-revisions/super-17-banner-20261206/before/public/cards/card-links.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "90a2e4b95f114ea0a822c54c95ecd79dca959c2e3bdfb8f5a2affde488153a9d",
+    "after_sha256": "2a33647759f3d091af3eb012bb36df5ef6bf4f730cff08e4260326d3a3f07715",
+    "before_file": "tools/site-revisions/super-17-banner-20261206/before/public/cards/cards.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "ef7c2c2fb4123b9fb38a6719f87f0687026113f9788f969d31c44c605c4fe8b3",
+    "after_sha256": "7079ee87f7a625dee0e303055ac48792041d52b66ff4ad983ee07861f3dda346",
+    "before_file": "tools/site-revisions/super-17-banner-20261206/before/public/cards/index.html.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "78a3ca94ac6a162182a0b680ab7818ea3c5a057b7723042d521fa8ab42d5f1de",
+    "after_sha256": "5b6f460d8c1281395dc78943823c9f45bc3e4ab8106983c74d19c5e57e26a05a",
+    "before_file": "tools/site-revisions/super-17-banner-20261206/before/tests/card-pages.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-super-17-051-100.js",
+    "before_sha256": "5096a463134faeab6b05feaa6920bf9c44f0c1945490056c49ec4b703a343149",
+    "after_sha256": "e27a8bfc37e3f5a4813dfdcb67e6ae33389114c9f1506e57c5a88aa97b9e9584",
+    "before_file": "tools/site-revisions/super-17-banner-20261206/before/tests/helpers/pre-super-17-051-100.js.gz",
+    "before_encoding": "gzip"
+  }
+]

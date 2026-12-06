@@ -6,6 +6,8 @@ Baby Saga and Super 17 Saga each show their approved cover as soon as one number
 
 Shadow Dragon Saga and Lost Episodes appear when every number in their main checklist has ready display and download images. The Worker and browser use the same visibility rules.
 
+The Baby Saga and Super 17 Saga set pages use horizontal banners on a transparent 2172 × 724 canvas. Both leave 64 clear pixels between the visible emblem and the lettering. Super 17 pairs the gold RR shield from its card masters with the silver-and-gold set name.
+
 | Set | Main checklist | Cover filename |
 | --- | --- | --- |
 | Baby Saga | 1–301 | `baby-saga-cover.webp` |
