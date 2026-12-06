@@ -168,7 +168,7 @@ function row(c,zone,index){
  const el=node('div',undefined,'deck-row');const title=button('',`Preview ${c.name}`,()=>openPreview(card),'row-name');
  if(card.image){const img=node('img',undefined,'row-thumbnail');img.src=card.image;img.alt='';img.loading='lazy';img.decoding='async';img.width=32;img.height=44;title.append(img);}
  const copy=node('span',undefined,'row-copy');copy.append(node('span',c.name,'row-title'));
- if(c.number)copy.append(node('span',`#${c.number}${c.set?' · '+c.set:''}`,'row-meta'));title.append(copy);el.append(title);
+ if(card.number)copy.append(node('span',`#${card.number}${card.set?' · '+card.set:''}`,'row-meta'));title.append(copy);el.append(title);
  const controls=node('div',undefined,'quantity');
  if(zone==='cards'||zone==='senseiDeck'){
  controls.append(button('−',`Remove one ${c.name}`,()=>remove(zone,c,index),'small-control'),node('span',c.qty),button('+',`Add one ${c.name}`,()=>{try{addCard(deck,c,zone);changed();}catch(e){message(e.message);}},'small-control'));

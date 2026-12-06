@@ -99,7 +99,7 @@ test('promos render in named categories across 52-card pages without duplicates 
  assert.equal(links.length,promos.length);
  assert.deepEqual(new Set(links),new Set(promos.map(cardPath)));
  assert.equal(headings[0],'Movie 7');
- for(const category of ['Saiyan Saga Promos','Frieza Saga Promos','Trunks Saga Promos','Android Saga Promos','Cell Saga Promos','Cell Games Saga Promos','World Games Saga Promos','Cell Games Saga Previews','World Games Saga Previews','Babidi Saga Previews','Fusion Saga Promos'])assert.ok(headings.includes(category));
+ for(const category of ['Saiyan Saga Promos','Frieza Saga Promos','Trunks Saga Promos','Androids Saga Promos','Cell Saga Promos','Cell Games Saga Promos','World Games Saga Promos','Cell Games Saga Previews','World Games Saga Previews','Babidi Saga Previews','Fusion Saga Promos'])assert.ok(headings.includes(category));
  assert.deepEqual(links.slice(0,34),Array.from({length:34},(_,i)=>`/cards/movie-7-super-android-13/m${i+1}`));
  for(const card of catalog.filter(c=>/^P(?:R)?\d+$/.test(c.number)))assert.ok(links.includes(cardPath(card)));
  assert.ok(!links.includes('/cards/world-games-saga/201'));
@@ -158,7 +158,7 @@ test('Subset chooser filters promotional categories and preserves selections thr
 });
 
 test('every promo subset is selectable, and stale subset parameters cannot hide ordinary set cards',()=>{
- const expected={'Movie 7':34,'Android Saga Promos':11,'Babidi Saga Previews':7,'Babidi Saga Promos':10,'Majin Buu Saga Promos':10,'Majin Buu Saga Previews':8,'Cell Games Saga Previews':6,'Cell Games Saga Promos':10,'Cell Saga Promos':10,'Frieza Saga Promos':11,'Fusion Saga Promos':10,'Saiyan Saga Promos':7,'Trunks Saga Promos':10,'World Games Saga Previews':7,'World Games Saga Promos':10,
+ const expected={'Movie 7':34,'Androids Saga Promos':11,'Babidi Saga Previews':7,'Babidi Saga Promos':10,'Majin Buu Saga Promos':10,'Majin Buu Saga Previews':8,'Cell Games Saga Previews':6,'Cell Games Saga Promos':10,'Cell Saga Promos':10,'Frieza Saga Promos':11,'Fusion Saga Promos':10,'Saiyan Saga Promos':7,'Trunks Saga Promos':10,'World Games Saga Previews':7,'World Games Saga Promos':10,
   'Burger King':7,'Cell Games Redemptions':4,'Cell Saga Wrapper Redemptions':4,'X Promos':5,'Trunks Saga Previews':6,'Androids Saga Previews':6,'Cell Saga Previews':6,'Fusion Saga Previews':6,'Kid Buu Saga Previews':6,'Kid Buu Saga Promos':10,'GT Previews':6};
  for(const [category,count] of Object.entries(expected)){
   const b=browser('/cards/promotional-cards/?subset='+encodeURIComponent(category));
@@ -166,6 +166,10 @@ test('every promo subset is selectable, and stale subset parameters cannot hide 
   assert.equal(grid(b)[0].textContent,category);
   assert.equal(grid(b).length,count+1);
  }
+ const bookmarked=browser('/cards/promotional-cards/?subset=Android+Saga+Promos');
+ assert.equal(bookmarked.elements.subset.value,'Androids Saga Promos');
+ assert.equal(grid(bookmarked).length,12);
+ assert.equal(new URLSearchParams(bookmarked.location.search).get('subset'),'Androids Saga Promos');
  const invalid=browser('/cards/promotional-cards/?subset=Missing');
  assert.equal(invalid.elements.subset.value,'');
  assert.equal(invalid.location.search,'');
@@ -226,8 +230,8 @@ test('Cell Games Saga exposes 142 reviewed cards across three pages and resolves
  }
 });
 
-test('Android Saga includes 125 numbered cards, P1–P11 and Cell previews C1–C6 across three pages',()=>{
- const android=catalog.filter(c=>c.set==='Android Saga');
+test('Androids Saga includes 125 numbered cards, P1–P11 and Cell previews C1–C6 across three pages',()=>{
+ const android=catalog.filter(c=>c.set==='Androids Saga');
  assert.equal(android.length,142);
  assert.equal(new Set(android.map(c=>c.number)).size,142);
  for(const n of [...Array.from({length:125},(_,i)=>String(i+1)),...Array.from({length:11},(_,i)=>`P${i+1}`),...Array.from({length:6},(_,i)=>`C${i+1}`)])
@@ -235,7 +239,7 @@ test('Android Saga includes 125 numbered cards, P1–P11 and Cell previews C1–
  const b=browser('/cards/android-saga/?page=3');
  const expected=[...android].sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(104).map(cardPath);
  assert.deepEqual(grid(b).map(c=>c.href),expected);
- assert.equal(b.elements['results-count'].textContent,'Showing 105–142 of 142 cards in Android Saga');
+ assert.equal(b.elements['results-count'].textContent,'Showing 105–142 of 142 cards in Androids Saga');
  assert.equal(android.find(c=>c.number==='P10').width,1484);
  assert.equal(android.find(c=>c.number==='P10').type,'Location');
  for(const c of android.filter(c=>Number(c.number)>=114 && Number(c.number)<=123)){
@@ -396,12 +400,12 @@ test('Trunks Saga shows all 216 cards across five pages, with its wordmark and w
 
 test('Android set shows its banner through refresh and hides it outside that set',()=>{
  const b=browser('/cards/android-saga/'),el=b.elements;
- assert.equal(el.set.value,'Android Saga');
+ assert.equal(el.set.value,'Androids Saga');
  assert.equal(el['collection-logo-android'].hidden,false);
- assert.equal(el['collection-logo-android'].src,'/assets/sets/android-saga-logo-brushed-crimson.webp?v=20261026-set-banners');
+ assert.equal(el['collection-logo-android'].src,'/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids');
  assert.equal(el['collection-name'].hidden,true);
  for(const id of ['collection-logo','collection-logo-frieza','collection-logo-trunks'])assert.equal(el[id].hidden,true);
- const expected=catalog.filter(c=>c.set==='Android Saga').sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(0,52).map(cardPath);
+ const expected=catalog.filter(c=>c.set==='Androids Saga').sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(0,52).map(cardPath);
  assert.ok(expected.length>0);assert.deepEqual(grid(b).map(c=>c.href),expected);
  b.events.pageshow();assert.equal(el['collection-logo-android'].hidden,false);
  assert.equal(browser('/cards/').elements['collection-logo-android'].hidden,true);
@@ -430,7 +434,7 @@ test('Share opens native sharing for the active card and leaves the clipboard un
  await b.elements['share-card'].onclick();
  assert.equal(shared.length,1);
  assert.equal(shared[0].title,'A Burst of Energy');
- assert.equal(shared[0].url,'https://dragonballocg.com/cards/android-saga/p3');
+ assert.equal(shared[0].url,'https://dragonballocg.com/cards/androids-saga/p3');
  assert.equal(b.copied(),'');
  assert.equal(b.elements['share-status'].textContent,'');
  b.elements['close-detail'].onclick();b.click(grid(b)[0]);
@@ -448,9 +452,9 @@ test('unavailable sharing falls back to copying, then a selectable URL when clip
  const share=async()=>{throw Object.assign(new Error('Blocked'),{name:'NotAllowedError'});};
  const b=browser('/cards/android-saga/p3',{share});
  await b.elements['share-card'].onclick();
- assert.equal(b.copied(),'https://dragonballocg.com/cards/android-saga/p3');
+ assert.equal(b.copied(),'https://dragonballocg.com/cards/androids-saga/p3');
  assert.equal(b.elements['share-status'].textContent,'Link copied.');
  const blocked=browser('/cards/android-saga/p3',{clipboard:undefined});
  await blocked.elements['share-card'].onclick();
- assert.equal(blocked.elements['share-status'].textContent,'Copy this link: https://dragonballocg.com/cards/android-saga/p3');
+ assert.equal(blocked.elements['share-status'].textContent,'Copy this link: https://dragonballocg.com/cards/androids-saga/p3');
 });

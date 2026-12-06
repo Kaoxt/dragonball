@@ -18,7 +18,7 @@ import {powerChart} from '../public/personality-power.js';
 import {samePersonalityCharacter,personalityStackError} from '../public/cards/personality-identity.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import {gtFixture} from './support/gt-backer-fixture.js';
-import {beforeBaby201250File} from './helpers/pre-baby-201-250.js';
+import {beforeAndroidsNameFile, beforeBaby201250File} from './helpers/pre-baby-201-250.js';
 import release from '../tools/card-corrections/v3-baby-201-250/release.json' with {type:'json'};
 import archive from '../tools/card-corrections/v3-baby-201-250/package-index.json' with {type:'json'};
 import imported from '../tools/card-corrections/v3-baby-201-250/catalog-import.json' with {type:'json'};
@@ -28,8 +28,8 @@ import manifest from '../tools/card-templates/v3/baby-201-250/cards-manifest.jso
 import backers from '../tools/card-templates/v3/baby-201-250/gt-backers.json' with {type:'json'};
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-const previousArray = path => {
-  const text = beforeBaby201250File(path).toString();
+const previousArray = (path, read = beforeBaby201250File) => {
+  const text = read(path).toString();
   return JSON.parse(text.slice(text.indexOf('['), text.lastIndexOf(']') + 1));
 };
 const entries = new Map(manifest.files.map(row => [row.path,row]));
@@ -40,7 +40,7 @@ test('50 Baby Saga cards preserve existing records, IDs, Personality charts and 
   assert.equal(previous.length, 2403);
   assert.equal(hash(beforeBaby201250File('public/cards/catalog.js')), release.existingCatalogFileSha256);
   assert.equal(previousIDs.length, 1621);
-  assert.deepEqual(catalog, [...previous, ...imported]);
+  assert.deepEqual(previousArray('public/cards/catalog.js', beforeAndroidsNameFile), [...previous, ...imported]);
   assert.deepEqual(codeCardIds, [...previousIDs, ...suppliedIDs]);
   assert.deepEqual(suppliedIDs, supplied.map(card => card.id));
   assert.equal(new Set(catalog.map(card => card.id)).size, 2453);

@@ -8,6 +8,8 @@ const covers = Object.fromEntries([
   'cell-saga', 'cell-games-saga', 'world-games-saga', 'babidi-saga',
   'majin-buu-saga', 'fusion-saga', 'kid-buu-saga', 'promotional-cards'
 ].map(slug => [slug, `/assets/sets/${slug}-cover.webp?v=20261205-booster-lettering`]));
+// Keep the published booster-cover file shared with older cached pages.
+covers['androids-saga'] = covers['android-saga'];
 const logos = {
   'kid-buu-saga':'/assets/sets/kid-buu-saga-logo.png?v=20261205-approved-banner',
   'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem',
@@ -16,7 +18,7 @@ const logos = {
   'saiyan-saga':'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners',
   'frieza-saga':'/assets/sets/frieza-saga-logo-brushed-green.webp?v=20261026-set-banners',
   'trunks-saga':'/assets/sets/trunks-saga-logo-brushed-purple.webp?v=20261026-set-banners',
-  'android-saga':'/assets/sets/android-saga-logo-brushed-crimson.webp?v=20261026-set-banners',
+  'androids-saga':'/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids',
   'cell-saga':'/assets/sets/cell-saga-logo-brushed-blue.png?v=20261028-cell-banner',
   'cell-games-saga':'/assets/sets/cell-games-saga-logo-brushed-green.webp?v=20261104-cell-games-banner',
   'world-games-saga':'/assets/sets/world-games-saga-logo-brushed-blue-spaced.svg?v=20261107-world-games-spaced'
@@ -127,13 +129,17 @@ export function comparePromoCategories(a, b) {
   const bOrder = promoReleaseOrder.get(b.set) ?? promoReleaseOrder.size;
   return aOrder - bOrder || promoCategory(a).localeCompare(promoCategory(b));
 }
+// Printed set names can change while previously shared URLs remain in use.
+function matchesSetSlug(slug, requested) {
+  return slug === requested || (slug === 'androids-saga' && requested === 'android-saga');
+}
 export function cardFromPath(pathname, catalog) {
   const match = /^\/cards\/([^/]+)\/([^/]+)\/?$/.exec(pathname);
   if (!match) return null;
   try {
     const set = decodeURIComponent(match[1]).toLowerCase();
     const number = numberSlug(decodeURIComponent(match[2]));
-    return catalog.find(card => setSlug(card.set) === set && numberSlug(card.number) === number) || null;
+    return catalog.find(card => numberSlug(card.number) === number && matchesSetSlug(setSlug(card.set), set)) || null;
   } catch { return null; }
 }
 
@@ -150,7 +156,8 @@ export function catalogRoute(pathname, catalog, search = '') {
   const match = /^\/cards\/([^/.]+)\/?$/.exec(pathname);
   if (match) {
     try {
-      const set = [...browserSets(catalog), ...catalogSets(catalog)].find(set => set.slug === decodeURIComponent(match[1]).toLowerCase());
+      const requested = decodeURIComponent(match[1]).toLowerCase();
+      const set = [...browserSets(catalog), ...catalogSets(catalog)].find(set => matchesSetSlug(set.slug, requested));
       if (set) return {kind:'set', path:set.path, set:set.name};
     } catch { /* Malformed URLs become a useful not-found page. */ }
     return {kind:'missing'};

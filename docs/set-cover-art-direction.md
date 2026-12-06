@@ -15,7 +15,7 @@ Early-set titles can remain compact on slim black bars. Later sets retain their 
 | Saiyan Saga | Compact title-case "Saiyan Saga Series", squared oblique lettering on a slim black bar. |
 | Frieza Saga | Compact title-case "Frieza Saga Series", spaced squared oblique lettering on a slim black bar. |
 | Trunks Saga | Compact title-case "Trunks Saga" with the original bold oblique lettering. |
-| Android Saga | The booster reads "Androids Saga". Retain that wording and its compact technical oblique title on the cover; the site category remains Android Saga. |
+| Androids Saga | Retain the booster’s compact technical oblique "Androids Saga" lettering. |
 | Cell Saga | Single-line "Cell Saga" with the original sharp angular terminals and pointed g, on a slim black bar. |
 | Cell Games Saga | Large stacked "Cell" / "Games" / smaller "saga". Black angular forward-slanted letters, white/silver outlines, pointed descenders, silver sweep and small green wreath-C emblem. |
 | World Games Saga | Large stacked "World" / "Games", smaller "saga" at the lower right, black angular lettering with silver outlines and the original ringed Dragon Ball/star treatment. |

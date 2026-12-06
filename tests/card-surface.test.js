@@ -30,8 +30,8 @@ test('all catalog Ultra Rares use their catalog identity and the appropriate mas
   assert.deepEqual(cards.filter(c => c.set === 'Fusion Saga').map(c => c.number), ['124','125']);
   assert.deepEqual(cards.filter(c => c.set === 'Majin Buu Saga').map(c => c.number), ['150','151','152','153']);
   assert.deepEqual(cards.filter(c => c.set === 'Babidi Saga').map(c => c.number), ['122','123']);
-  assert.deepEqual(Object.fromEntries(['Saiyan Saga','Frieza Saga','Trunks Saga','Android Saga','Cell Saga','Cell Games Saga','World Games Saga'].map(set => [set,cards.filter(c=>c.set===set).length])),
-    {'Saiyan Saga':4,'Frieza Saga':2,'Trunks Saga':5,'Android Saga':2,'Cell Saga':4,'Cell Games Saga':2,'World Games Saga':4});
+  assert.deepEqual(Object.fromEntries(['Saiyan Saga','Frieza Saga','Trunks Saga','Androids Saga','Cell Saga','Cell Games Saga','World Games Saga'].map(set => [set,cards.filter(c=>c.set===set).length])),
+    {'Saiyan Saga':4,'Frieza Saga':2,'Trunks Saga':5,'Androids Saga':2,'Cell Saga':4,'Cell Games Saga':2,'World Games Saga':4});
   for (const card of cards) {
     for (const src of [card.image,card.downloadImage,card.image.split('?')[0]+'?v=old',card.image.replace('.webp','.jpg')]) {
       assert.equal(finishForImage(src)?.id,card.id);

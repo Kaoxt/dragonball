@@ -1,0 +1,50 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "92a2ae79b1c6e14cf6f3e67852cd3d51850630b639b4f975b6b7f1e784a7709c",
+    "after_sha256": "ce4f90846dec82de015f56fb1af22a6ae4e37079d13f3dbfa8134e0318a51190",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/public/cards/card-links.js.gz"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "8d00d798cfc96b1448a56c383ad6f007fb3dbd339114ce1f425c2c3e887d02e5",
+    "after_sha256": "51220a8089a42042ba619e4b51d349596ad9c18d8ddc27f0740897cf28bd7dc4",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/public/cards/cards.js.gz"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "d66aae4eaa3644f8ad316148b525e99b7259f575866ef4c5b6394f36f19658ff",
+    "after_sha256": "f60adc5cbb02342159e8a3f71a7b8361a9e4bb867b54b01fc27efb3c731f4ac8",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/public/cards/catalog.js.gz"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "34360b80bf8ec240fe7d0fb8074922ff1df23dda19ae59fb485564beb8281919",
+    "after_sha256": "162d938e0e556ef2bb67741437b0e330136b6baeab5c0e2c96ae7a172a1fb2a9",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/public/cards/index.html.gz"
+  },
+  {
+    "path": "public/decks/decks.js",
+    "before_sha256": "02d4d85c6f6e90877ca04d9f721f6368b88fae645d8d2e4128ce3859790c22db",
+    "after_sha256": "efbc39946e683cd47f400ca9d7fe68509ff08b7922e489f2eed3f4a2c45e0c43",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/public/decks/decks.js.gz"
+  },
+  {
+    "path": "tests/card-browser.test.js",
+    "before_sha256": "9ce7cdde5a7a923583140f04436398dfa628128ee26e05f97fad5c66d6902765",
+    "after_sha256": "341ad5e9aef0dc3c9f5f8ab5079fea724b66b6ae3fbb08e4c6777ccdad7f6d79",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/tests/card-browser.test.js.gz"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "88d34ea4cde94b0e07fc1cec6366acdcedc7107c2b3fd70fdea61b77902b6439",
+    "after_sha256": "8600e1c0fca8e0dd9a9d624d503959c6c27ee0d4efd47b0211b499fabfe247dc",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/tests/card-pages.test.js.gz"
+  },
+  {
+    "path": "tests/card-surface.test.js",
+    "before_sha256": "7e2b84d00fab90d392497a1674581568addf9d9d9cd08aefb5cb901cf39d4d91",
+    "after_sha256": "64420d5622528b12b6080f5d12bac2bcb5c34f2b96004e3386d57be23ed78ab3",
+    "before_file": "tools/site-revisions/androids-saga-name-20261205/before/tests/card-surface.test.js.gz"
+  }
+]
