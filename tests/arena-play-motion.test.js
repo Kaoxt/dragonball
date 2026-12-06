@@ -27,13 +27,13 @@ function harness({reduced=false,hidden=false,offscreen=false,missing=false,loade
   function advance(ms){const end=now+ms;for(;;){const entry=[...timers].sort((a,b)=>a[1].at-b[1].at).find(([,t])=>t.at<=end);if(!entry)break;now=entry[1].at;timers.delete(entry[0]);entry[1].fn();}now=end;}
   return {context,document,elements,destination,animations,ghosts,events,timers,present,advance,scrolls:()=>scrolls};
 }
-function table(ids=['saiyan-006-red-lunge-punch']) {
+function table(ids=['frieza-013-empowerment']) {
   const g=newGame();addPlayer(g,'a','Alice');addPlayer(g,'b','Bob');
   const d=practiceDeck();d.cards=ids.map(id=>catalog.find(c=>c.id===id));
   act(g,0,{type:'load',deck:d});act(g,1,{type:'load',deck:practiceDeck(true)});act(g,0,{type:'start'});
   act(g,0,{type:'ready'});act(g,1,{type:'ready'});
   // Retain one life card so these animation fixtures do not end in survival.
-  g.players[0].zones.deck.push({...g.players[0].zones.deck[0],uid:crypto.randomUUID()});
+  g.players[0].zones.deck.push(...Array.from({length:10},()=>({...g.players[0].zones.deck[0],uid:crypto.randomUUID()})));
   for(const id of ids) act(g,0,{type:'draw'});
   return g;
 }
@@ -46,7 +46,7 @@ test('both seats see the public card centered before its flight, once per confir
   h.present(view(g,0));opponent.present(view(g,1),1);
   for(const client of [h,opponent]){
     assert.equal(reveal(client).hidden,false);assert.equal(reveal(client).open,true);
-    assert.equal(text(client,'name'),c.name);assert.equal(text(client,'destination'),'Next: Discard pile');
+    assert.equal(text(client,'name'),c.name);assert.equal(text(client,'destination'),'Next: Setups');
     assert.equal(client.elements['arena-play-reveal-image'].src,cardImage(c));
     assert.equal(client.destination.classList.values.has('arena-play-pending'),true);
     client.advance(2199);assert.equal(client.ghosts.length,0,'the full card stays up for a reading pause');
@@ -60,19 +60,19 @@ test('both seats see the public card centered before its flight, once per confir
 });
 
 test('banishment and every persistent area are announced, including Setup use',()=>{
-  for(const [id,destination] of [['frieza-014-gokus-righteous-force','Banished pile'],['frieza-013-empowerment','Setups'],['frieza-065-red-energy-defense-drill','Drills'],['trunks-025-namek-dragon-ball-1','Dragon Balls'],['android-008-gravity-chamber','Battleground / Location'],['trunks-154-krillin','Allies']]){
+  for(const [id,destination] of [['saiyan-043-senzu-bean','Banished pile'],['frieza-013-empowerment','Setups'],['frieza-065-red-energy-defense-drill','Drills'],['trunks-025-namek-dragon-ball-1','Dragon Balls'],['android-008-gravity-chamber','Battleground / Location'],['trunks-154-krillin','Allies']]){
     const g=table([id]),h=harness();h.present(view(g,1),1);
     const uid=g.players[0].zones.hand[0].uid;act(g,0,{type:'play',uid});h.present(view(g,1),1);
     assert.equal(text(h,'destination'),'Next: '+destination);
     if(destination==='Setups'){
-      h.advance(2750);act(g,0,{type:'resolve',from:'noncombat',uid});h.present(view(g,1),1);
+      h.advance(2750);g.phase='Combat';act(g,0,{type:'resolve',from:'noncombat',uid});h.present(view(g,1),1);
       assert.equal(text(h,'player'),'Alice used');assert.equal(text(h,'destination'),'Next: Banished pile');
     }
   }
 });
 
 test('rapid consecutive plays are shown in order without interrupting the first reveal',()=>{
-  const g=table(['saiyan-006-red-lunge-punch','frieza-014-gokus-righteous-force']),h=harness();h.present(view(g,0));
+  const g=table(['frieza-013-empowerment','frieza-065-red-energy-defense-drill']),h=harness();h.present(view(g,0));
   const [a,b]=g.players[0].zones.hand;
   act(g,0,{type:'play',uid:a.uid});h.present(view(g,0));
   act(g,0,{type:'play',uid:b.uid});h.present(view(g,0));
@@ -84,7 +84,7 @@ test('Undo and moving a card privately cancel its reveal and restore the destina
   for(const undo of [true,false]){
     const g=table(),h=harness();h.present(view(g,1),1);const uid=g.players[0].zones.hand[0].uid;
     act(g,0,{type:'play',uid});h.present(view(g,1),1);
-    act(g,0,undo?{type:'undo'}:{type:'move',from:'discard',to:'hand',uid});h.present(view(g,1),1);
+    act(g,0,undo?{type:'undo'}:{type:'move',from:'noncombat',to:'hand',uid});h.present(view(g,1),1);
     assert.equal(reveal(h).hidden,true);h.advance(5000);assert.equal(h.ghosts.length,0);
     assert.equal(h.destination.classList.values.has('arena-play-pending'),false);
   }
@@ -128,7 +128,7 @@ test('both seats see the attack and chosen block by name, including the printed 
   const card=g.players[0].zones.hand[0], block={...catalog.find(c=>c.id==='frieza-p9-red-blocking-hand'),uid:'chosen-block'};
   g.players[1].zones.hand.push(block);
   const present=()=>clients.forEach((h,seat)=>h.present(view(g,seat),seat));
-  present();act(g,0,{type:'attack',from:'hand',uid:card.uid});present();
+  g.phase='Combat';present();act(g,0,{type:'attack',from:'hand',uid:card.uid});present();
   act(g,1,{type:'respond',choice:'card',attackVersion:g.pendingAttack.version,from:'hand',uid:block.uid});present();
   for(const [seat,h] of clients.entries()){
     assert.equal(text(h,'player'),(seat?'Alice':'You')+' · Physical attack');

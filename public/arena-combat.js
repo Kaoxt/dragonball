@@ -1,6 +1,6 @@
-import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-table-powers';
+import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-card-effects';
 
-import { damageLabel } from './attack-damage.js?v=20261206-table-powers';
+import { damageLabel } from './attack-damage.js?v=20261206-card-effects';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};

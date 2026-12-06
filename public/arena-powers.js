@@ -97,7 +97,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
           update();
         };
         text.textContent = o.label;
-        label.append(input);
+        if(power.max!==0)label.append(input);
         if (o.card) {
           const img = document.createElement('img');
           img.alt = '';

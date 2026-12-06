@@ -275,7 +275,7 @@ test('Cell Blue pays its cost, lowers anger, stops damage and rejects a replay',
   attack(g);
   use(g, 1);
   const id = choose(g, [cost.uid]);
-  assert.equal(g.players[0].anger, 1);
+  assert.equal(g.players[0].anger, 2); // Red Lunge's +1 resolves before Cell Blue's -2.
   assert.equal(g.lastDamage.life + g.lastDamage.stages, 0);
   assert.throws(() => act(g, 1, {
     type: 'powerChoice',
@@ -292,7 +292,7 @@ test('focused attacks bypass Cell Blue stopping while retaining its secondary ef
   attack(g, black);
   use(g, 1);
   choose(g, [cost.uid]);
-  assert.equal(g.players[0].anger, 0);
+  assert.equal(g.players[0].anger, 1); // The focused attack's HIT power raises anger again.
   assert.ok(g.lastDamage.life + g.lastDamage.stages > 0);
 });
 test('Blue Summoning requires two distinct Blue costs atomically', () => {
@@ -542,7 +542,7 @@ test('World Games Red applies declaration anger loss and stopped-attack discards
   const c = card(blue);
   g.players[1].zones.hand = [c];
   attack(g, energy);
-  assert.equal(g.players[1].anger, 1);
+  assert.equal(g.players[1].anger, 0); // Mastery and Red Energy Disk both lower anger.
   reply(g, 'card', {
     from: 'hand',
     uid: c.uid
@@ -598,9 +598,10 @@ test('Buu Namekian banishes non-Namekian discards and recovers the bottom two on
     b = styleCard('Namekian');
   g.players[0].zones.discard = [a, b];
   g.players[0].stages = 2;
+  g.players[0].personalities[0].id='saiyan-161-piccolo';
   attack(g, styledAttack('Namekian', 'physical', 'AT stages'));
   reply(g);
-  assert.equal(g.players[0].stages, 5);
+  assert.equal(g.players[0].stages, 9); // Braced Attack's HIT also gains 4 stages.
   assert.deepEqual(g.players[0].zones.deck.slice(-2).map(c => c.id), [a.id, b.id]);
 });
 test('Buu Saiyan applies declaration and Rejuvenation bonuses', () => {
@@ -664,6 +665,7 @@ test('Black Science banishes Black damage and captures at the end of its turn', 
   });
   choose(g, [g.players[1].zones.dragonballs[0].uid]);
   assert.equal(g.players[0].zones.dragonballs.length, 1);
+  choose(g,['no']); // Complete the captured Dragon Ball's all-or-none power choice.
   assert.equal(g.turn, 1);
 });
 test('Black Energetic gives the opponent their discard choice and advances for another Black effect', () => {

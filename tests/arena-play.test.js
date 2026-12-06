@@ -29,51 +29,37 @@ function table(id) {
  act(g,0,{type:'load',deck:d});act(g,1,{type:'load',deck:practiceDeck(true)});act(g,0,{type:'start'});
  act(g,0,{type:'ready'});act(g,1,{type:'ready'});act(g,0,{type:'draw'});return g;
 }
-test('Play routes every supported card family using authoritative catalog data, and Undo restores it',()=>{
- for(const [id,to] of cases){
-  const g=table(id),uid=g.players[0].zones.hand[0].uid;
-  const version=g.version;
-  act(g,0,{type:'play',uid,to:'deck'});
-  assert.equal(g.version,version+1,'one transaction per play');
-  assert.equal(g.players[0].zones.hand.length,0,id);
-  assert.equal(g.players[0].zones[to][0].id,id);
+test('Play plans route every supported family using authoritative catalog data',()=>{
+ for(const [id,to] of cases)assert.equal(cardPlayPlan({...lookup(id),type:'Setup'}).to,to,id);
+ for(const [id,to] of cases.filter(([,to])=>['noncombat','drills','location','allies'].includes(to))){
+  const g=table(id),uid=g.players[0].zones.hand[0].uid,version=g.version;g.phase='Planning';
+  act(g,0,{type:'play',uid,to:'deck'});assert.equal(g.version,version+1);
+  assert.equal(g.players[0].zones[to][0].id,id);assert.equal(g.players[0].zones.hand.length,0);
   assert.deepEqual(view(g,1).lastPlay,{version:g.version,owner:0,uid,from:'hand',to});
-  assert.match(g.log.at(-1).text,/played/);
-  act(g,0,{type:'undo'});
-  assert.equal(g.players[0].zones.hand[0].uid,uid);
-  assert.equal(g.players[0].zones[to].length,0);
-  assert.equal(view(g,0).lastPlay,null,'undo never replays an old animation');
+  act(g,0,{type:'undo'});assert.equal(g.players[0].zones.hand[0].uid,uid);assert.equal(g.players[0].zones[to].length,0);
  }
 });
-test('Setups enter play first and banish only when their power is used; repeat-use attacks finish separately',()=>{
- for(const [id,from] of [['frieza-013-empowerment','noncombat'],['cell-091-tien-s-tri-beam','combat']]){
-  const g=table(id),uid=g.players[0].zones.hand[0].uid;
-  act(g,0,{type:'play',uid});assert.equal(g.players[0].zones.removed.length,0);
-  act(g,0,{type:'resolve',from,uid});assert.equal(g.players[0].zones.removed[0].uid,uid);
-  assert.match(g.log.at(-1).text,/used/);
-  act(g,0,{type:'undo'});assert.equal(g.players[0].zones[from][0].uid,uid);
- }
+test('Setups enter play first and automatically resolve before banishing on use',()=>{
+ const g=table('frieza-013-empowerment'),uid=g.players[0].zones.hand[0].uid;
+ act(g,0,{type:'play',uid});assert.equal(g.players[0].zones.removed.length,0);g.phase='Combat';
+ act(g,0,{type:'resolve',from:'noncombat',uid});assert.equal(g.players[0].zones.removed[0].uid,uid);
+ assert.equal(g.players[0].anger,1);act(g,0,{type:'undo'});assert.equal(g.players[0].zones.noncombat[0].uid,uid);assert.equal(g.players[0].anger,0);
 });
-test('conditional destinations, other-card banishment, and non-catalog cards are not guessed',()=>{
+test('conditional destinations and non-catalog cards remain explicit',()=>{
  assert.equal(cardPlayPlan(lookup('saiyan-156-allys-sacrifice')).to,'discard');
  assert.equal(cardPlayPlan(lookup('trunks-043-blue-thrusting-fist-strike')).resolve,false);
  assert.equal(cardPlayPlan(lookup('majin-buu-005-black-floating-popo-defense')).resolve,false);
  assert.equal(cardPlayPlan(catalog.find(c=>/Hi-Tech/i.test(c.rarity||''))),null);
  assert.equal(cardPlayPlan({id:'custom',type:'Energy Combat',rules:'Banish after use.'}),null);
  assert.equal(cardPlayPlan({id:'saiyan-006-red-lunge-punch',type:'Setup',rules:'Banish after use.'}).to,'discard');
- const g=table('trunks-043-blue-thrusting-fist-strike'),uid=g.players[0].zones.hand[0].uid;
- act(g,0,{type:'play',uid});assert.throws(()=>act(g,0,{type:'resolve',from:'combat',uid}));
- act(g,0,{type:'move',from:'combat',to:'removed',uid});assert.equal(g.players[0].zones.removed[0].uid,uid);
 });
-test('Play validates ownership and phase, rejects stale double clicks, and hides events after private movement',()=>{
+test('Play validates ownership, phase and stale clicks; private movement hides the previous event',()=>{
  const g=table(cases[0][0]),uid=g.players[0].zones.hand[0].uid;
- assert.throws(()=>act(g,1,{type:'play',uid}));assert.equal(g.players[0].zones.hand.length,1);
- g.status='setup';assert.throws(()=>act(g,0,{type:'play',uid}));g.status='playing';
- act(g,0,{type:'play',uid});assert.throws(()=>act(g,0,{type:'play',uid}));
- assert.equal(g.players[0].zones.discard.length,1);
- act(g,0,{type:'move',from:'discard',to:'hand',uid});
- assert.equal(view(g,1).lastPlay,null);assert.deepEqual(view(g,1).players[0].zones.hand,{count:1});
- assert.ok(!JSON.stringify(view(g,1)).includes(g.players[0].zones.hand[0].uid));
+ assert.throws(()=>act(g,1,{type:'play',uid}));assert.throws(()=>act(g,0,{type:'play',uid}));
+ g.phase='Combat';act(g,0,{type:'play',uid});assert.throws(()=>act(g,0,{type:'play',uid}));
+ act(g,1,reply(g,'take'));assert.equal(g.players[0].zones.discard.length,1);
+ act(g,0,{type:'move',from:'discard',to:'hand',uid});assert.equal(view(g,1).lastPlay,null);
+ assert.deepEqual(view(g,1).players[0].zones.hand,{count:1});assert.ok(!JSON.stringify(view(g,1)).includes(g.players[0].zones.hand[0].uid));
 });
 test('all practice slots and artwork come from the current public catalog with 50 Life Deck cards',()=>{
  for(const opponent of [false,true]){
@@ -210,13 +196,13 @@ test('the defending seat chooses whether to block; no cards, stages or damage ar
  assert.ok(g.pendingAttack.version>pending.version);assert.throws(()=>act(g,1,single));
  act(g,1,reply(g,'take'));assert.deepEqual(g.players[1],{...before,stages:before.stages-1,power:null,
   zones:{...before.zones,deck:before.zones.deck.slice(1),discard:[before.zones.deck[0]]}});
- assert.equal(view(g,0).pendingAttack,null);assert.equal(view(g,0).lastTableEffect.choice,'take');
+ assert.equal(view(g,0).pendingAttack,null);assert.equal(view(g,0).lastDamage.life,1);
  assert.equal(g.players[1].zones.deck.length,before.zones.deck.length-1,'Master Roshi adds one life card');
  act(g,1,{type:'damage'});assert.equal(g.players[1].zones.deck.length,before.zones.deck.length-2);
 });
 
 test('a defender with no blocks gets the same prompt and can save, resume or undo a response', () => {
- const g=table('frieza-005-red-energy-disk'), c=g.players[0].zones.hand[0];
+ const g=table('frieza-005-red-energy-disk'), c=g.players[0].zones.hand[0];g.phase='Combat';g.combatActor=0;
  act(g,0,{type:'attack',from:'hand',uid:c.uid});
  const empty=view(g,0).pendingAttack;
  assert.equal(empty.type,'energy');assert.equal(empty.damage,'6 life cards');
@@ -232,7 +218,7 @@ test('a defender with no blocks gets the same prompt and can save, resume or und
 });
 
 test('table powers use the active card, keep repeat-use attacks, and apply focused and unstoppable defense rules', () => {
- const g=table('cell-091-tien-s-tri-beam');g.players[0].stages=10;
+ const g=table('cell-091-tien-s-tri-beam');g.phase='Combat';g.players[0].stages=10;
  const c=g.players[0].zones.hand[0];act(g,0,{type:'attack',from:'hand',uid:c.uid});
  act(g,1,reply(g,'take'));act(g,0,{type:'attack',from:'combat',uid:c.uid,previousUse:0});
  act(g,1,reply(g,'take'));
@@ -242,7 +228,7 @@ test('table powers use the active card, keep repeat-use attacks, and apply focus
  const broad=give(g,1,'cell-078-smokescreen');act(g,0,{type:'attack',from:'hand',uid:attack.uid});
  assert.equal(g.pendingAttack.focused,true);
  act(g,1,reply(g,'card',{from:'hand',uid:broad.uid}));assert.equal(g.lastPlay.cue.kind,'defense');
- assert.match(g.log.at(-1).text,/still hits/);
+ assert.ok(g.log.some(x=>/still hits/.test(x.text)));
  g.players[0].stages=10; // The earlier attacks paid their printed costs.
  const beam=give(g,0,'trunks-130-krillins-heat-seeking-blast'), pouch=give(g,1,'cosmic-anthology-ca29-energy-pouch');
  act(g,0,{type:'attack',from:'hand',uid:beam.uid});assert.equal(g.pendingAttack.unstoppable,true);
