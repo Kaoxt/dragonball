@@ -1,0 +1,93 @@
+{
+  "id": "baby-214-orange-augmenting-drill",
+  "number": 214,
+  "source_scan_sha256": "64282f6009d31f832a6a2755e2ff346ac0a2f1c8a84334d724b4ea43bd36b6dd",
+  "svg_sha256": "87595d6b03286d0ddba6d05c88a3f39ab6360e0e7d6d01431d8e09bbb5562cbf",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Your Orange Style",
+      "baseline": 1049.3,
+      "width": 626.24675,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attacks deal +1 life card for each of your",
+      "baseline": 1108.3,
+      "width": 850.0519999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "other Orange Style Drills in play. You may have",
+      "baseline": 1167.3,
+      "width": 825.4540000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "only 1 Orange Augmenting Drill in play at a time.",
+      "baseline": 1226.3,
+      "width": 840.5459999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      460.22,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      526.99,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      460.22,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "21b96948545a952f99c95cd644f7da73955f682c7ccb4f92baa373eba3282821",
+      "sha256": "f35304b6b73dca82bc862c0a05c0bef576ab2ce4189317ae5a14c5de0dc4bf96",
+      "bytes": 1517668,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ee9d3b9cda5321d31faabca836aa9bdf67070fe3b32ac9f327882d5aec2e1306",
+      "sha256": "f7b77b58d74629734c3bb7c9d8010770746aa9ded2f41d6a0ef5968318c4a048",
+      "bytes": 4994176,
+      "native_png_pixel_match": true
+    }
+  }
+}

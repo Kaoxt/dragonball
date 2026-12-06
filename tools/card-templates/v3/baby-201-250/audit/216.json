@@ -1,0 +1,59 @@
+{
+  "id": "baby-216-orange-family",
+  "number": 216,
+  "source_scan_sha256": "4e3f70fd36f1ef0bb136f59d06b37fb32b9993b0a2dd146bc6833412736b39e1",
+  "svg_sha256": "b4ed687b185ee2b166180182a8570305822d178889c40250d3222eb50714b454",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Your opponent",
+      "baseline": 1049.3,
+      "width": 640.4300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top X cards of their Life Deck.",
+      "baseline": 1108.3,
+      "width": 758.6180000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "X is the number of Allies you have in play.",
+      "baseline": 1167.3,
+      "width": 737.5970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b9c2c59f16de6bf1816ea63f5aeea18ba7d2c75e229cc74de1e79b54b7a66815",
+      "sha256": "3f3e3e56e4838d3e1649331fbbd349cd688bf9ae1dadf037b1e45fd094753462",
+      "bytes": 1794208,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "81165a13d9ca7c30096d23f4e5e670a7020423f88b03075c7477288de26d0aca",
+      "sha256": "bce69d34fcab23401b3195ec6f7feaa43798d43d10b0021b2377bd9237dfcfa6",
+      "bytes": 5925820,
+      "native_png_pixel_match": true
+    }
+  }
+}

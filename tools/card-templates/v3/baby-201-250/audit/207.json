@@ -1,0 +1,105 @@
+{
+  "id": "baby-207-goku-s-brawling",
+  "number": 207,
+  "source_scan_sha256": "84de2c81f1c5cda7f539be17e3a51336588285cfcf10a370d93451638d0ce941",
+  "svg_sha256": "606027dcfc7b817ca635394e3c4e45733b0bcb0c81aa0e5ad8bf79fc86453bd7",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. HIT: Capture a Dragon Ball.",
+      "baseline": 1108.3,
+      "width": 889.056,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Goku",
+    "style_restriction": null,
+    "pur": 2,
+    "stages": [
+      6700000,
+      6600000,
+      6500000,
+      6400000,
+      6300000,
+      6200000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "Physical attack. DAMAGE: AT +5 stages. HIT: Capture a Dragon Ball.",
+    "cost_stages": 0,
+    "attack": {
+      "type": "physical",
+      "cost_stages": 0,
+      "damage": "AT +5 stages"
+    },
+    "endurance": 1,
+    "source_card_id": "baby-207-goku-s-brawling",
+    "source_scan": "originals/207.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "76d5e70f40e3ff01055b08c2bf1010f030134efeaf2780fa3b0fad72769ba8a9",
+      "sha256": "139b283da908675c59de66ed76bbbe3ef653aa8af1df985d9947d442ef8451a5",
+      "bytes": 1473156,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b1042cf067c7d80deb0107116c5b98eca65abf40b158e65f24400abe3257cb77",
+      "sha256": "eb2d5e81dc3f1f453837729e37ca8bd124c922745ba4764ff58800557d45cdd5",
+      "bytes": 5023942,
+      "native_png_pixel_match": true
+    }
+  }
+}

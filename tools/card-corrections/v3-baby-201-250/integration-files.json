@@ -1,0 +1,72 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "404fe2538632dee1902b88172aac652bb359b569595873dfc003d3b3ce737946",
+    "after_sha256": "d66aae4eaa3644f8ad316148b525e99b7259f575866ef4c5b6394f36f19658ff",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "b95f4899d2e14a98dfd991d3b259ecd5390d6c95e3692c5d28dacab495b43faf",
+    "after_sha256": "acb0ec014e822a4ba5baa3bb0808ecac4ceda93f2d088f1d6877fc005bc3af2b",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "ff209d1fed1fd2644998c828babbfebea2a6648b9d1099686c383eca6c069cbc",
+    "after_sha256": "67c7249fa8928d1510efc8c1c30004dff28096b0f4c7adcd40dafd4adaa26e73",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/public/personality-power.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "5e5d517e4986d8098825b8edae802a70554f6f79d5211d697ddf3ff8d2b53533",
+    "after_sha256": "3a15ae25458dc0b50967eaac0a3ac22c07749d358614a5c4cc969eb6ae4558e6",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "5222dd7d97ef12f08b9c8137f0c089da30a37e2a9d1dad11abd942b02891cc17",
+    "after_sha256": "8d37e7efc17f7ef7f083ca1838fb6bc9d0025ce64b1442e12b605221cf11e763",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-baby-151-200.js",
+    "before_sha256": "8aef75d8226b92c5d96b57f0113f3d583c9db6a4918de3bfc6dd35b90a13c506",
+    "after_sha256": "83aa90967d162f403dbced8fb1b9fc6619acb70d9b93c2ff45c647fb0ebe44f7",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/tests/helpers/pre-baby-151-200.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-baby-151-200.test.js",
+    "before_sha256": "5142321c644d7a92a98525323a1517c0cd5082ab0542e648753abce561bbabda",
+    "after_sha256": "1f249a4a37cefebde3748a61968e9494382be41bbcc07e6a863a9baae95411e1",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/tests/card-baby-151-200.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/card-finish.js",
+    "before_sha256": "40bd209fe6f50985a32c6ae88fe175e7699475f3158ac293349685ce6ad94e8c",
+    "after_sha256": "9424c805d5f603e526e381352a4a911e39ba39614c75b89f03292bb065ca582d",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/public/cards/card-finish.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "af33f7fcb947d9cb533e4772f7aaad98dfa9a0b62f1f641414e8281aeb057aa2",
+    "after_sha256": "34360b80bf8ec240fe7d0fb8074922ff1df23dda19ae59fb485564beb8281919",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/public/cards/index.html.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-surface.test.js",
+    "before_sha256": "193cda70ce75f21b78b0f4a1203746ac3034a1e2196ab3dbfbd74fc4056da26a",
+    "after_sha256": "7e2b84d00fab90d392497a1674581568addf9d9d9cd08aefb5cb901cf39d4d91",
+    "before_file": "tools/card-corrections/v3-baby-201-250/before/tests/card-surface.test.js.gz",
+    "before_encoding": "gzip"
+  }
+]

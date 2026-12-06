@@ -1,0 +1,81 @@
+{
+  "id": "baby-237-saiyan-rage-drill",
+  "number": 237,
+  "source_scan_sha256": "d128b2095bcf3342b6920659c70db70f24ca1c2f87ea656cd7cb28c640817e5e",
+  "svg_sha256": "dc3bdfcd9244cbf6de50ca972cf3662bc440004abc7195f94c2c1894766068de",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. You may banish 5 fewer cards",
+      "baseline": 1049.3,
+      "width": 844.6887499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "from your discard pile to advance a level.",
+      "baseline": 1108.3,
+      "width": 736.47,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      350.019,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      416.789,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      350.019,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "42d9b97d7ba12df606b3c81c2715e13e41da54d4380b870366ca5994c0e65e2f",
+      "sha256": "2d2597e04a4dbb19bf962011cc4c75fbe85f476db8be327873c19a45996e0d3d",
+      "bytes": 1471198,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "74e89d7fc2d71df7582f4bbebe28499b778eadaae65869ccab974a359ced7222",
+      "sha256": "734ae56794a4a271203d832b95dbaee965e9bc83c03ba56fff0e662a9fb15739",
+      "bytes": 4930420,
+      "native_png_pixel_match": true
+    }
+  }
+}

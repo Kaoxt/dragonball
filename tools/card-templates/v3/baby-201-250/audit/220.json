@@ -1,0 +1,99 @@
+{
+  "id": "baby-220-orange-aura-mastery",
+  "number": 220,
+  "source_scan_sha256": "c01aef7fb10ec0b7a43b922eb92893275073d996d84588a905af6bb7f92c6a35",
+  "svg_sha256": "303291cd014309cecb9f6341ad15f7bf013ad4e94f89f70b1573596c3014895d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Your Personalities gain +2 PUR. You may play",
+      "baseline": 1049.3,
+      "width": 866.4987499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "Allies above your MP's level. Once per Combat,",
+      "baseline": 1108.3,
+      "width": 819.476,
+      "icon_inline": false
+    },
+    {
+      "text": "an Ally may take control until your next Attack",
+      "baseline": 1167.3,
+      "width": 824.474,
+      "icon_inline": false
+    },
+    {
+      "text": "Phase regardless of your MP's stage, except while",
+      "baseline": 1226.3,
+      "width": 887.2429999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "defending during your opponent's Attack Phase.",
+      "baseline": 1285.3,
+      "width": 851.5219999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      96.5807,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      163.35,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      96.5807,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f4a722eff523c5989edc4a69f68338cd91f9f6991d74b831d7816d58b3684219",
+      "sha256": "d43594bc5b2c27d727144261f743788c148a245d9eab81786d609ce09abe7ab2",
+      "bytes": 1605570,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2032fae38b653da37ca345c65588dc8a56a78f4ec57f4c026fcba147fb63b83d",
+      "sha256": "7b2a05e9c02668102e62ffce8b02a9050ef007612683f8982b5ba6eafe6f9213",
+      "bytes": 5004148,
+      "native_png_pixel_match": true
+    }
+  }
+}

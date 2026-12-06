@@ -1,0 +1,89 @@
+{
+  "id": "baby-244-majuub",
+  "number": 244,
+  "source_scan_sha256": "5006ac0d834d9200de96917380194316c3b313d7a923bb63b6308ea0fb8cd68e",
+  "svg_sha256": "63b98ece1d7e283d187786c56d865575645101fc3fb46b78a0197078a673c614",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Shuffle 7 cards from your",
+      "baseline": 1049.3,
+      "width": 599.417,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck.",
+      "baseline": 1108.3,
+      "width": 561.981,
+      "icon_inline": false
+    },
+    {
+      "text": "All damage from your next attack this",
+      "baseline": 1167.3,
+      "width": 671.447,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat is banished instead of discarded.",
+      "baseline": 1226.3,
+      "width": 732.844,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish 3 cards from your opponent's discard pile.",
+      "baseline": 1285.3,
+      "width": 879.844,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 4,
+  "pur": 8,
+  "stages": [
+    11000000,
+    10650000,
+    10300000,
+    9950000,
+    9600000,
+    9250000,
+    8900000,
+    8550000,
+    8200000,
+    7850000,
+    7500000,
+    7150000,
+    6800000,
+    6450000,
+    6100000,
+    5750000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7b041097701e459eb2983ae686e75b0da11892603507ccd0372fc2a5932c90db",
+      "sha256": "6cd0c02bd7aeb08c1fdeabf6ea6af74cf186388c0661e0ffadcb767ae2ce7a47",
+      "bytes": 1612876,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8c8dd8e2d66a44784ef5a6d62b41a21e71a039c34bcb1f38df2f36aca4710493",
+      "sha256": "82a71c3ab3b9cbaab9b4bff3893765973e9d55ee8fb76a2285477090b5fdfc50",
+      "bytes": 5242702,
+      "native_png_pixel_match": true
+    }
+  }
+}

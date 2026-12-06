@@ -1,0 +1,65 @@
+{
+  "id": "baby-219-orange-removal-system",
+  "number": 219,
+  "source_scan_sha256": "5de0ecb97b2999c89c87918538f4369e4244c3fd8b1674ecc291e6ba96bfffb0",
+  "svg_sha256": "0fb38179ea3c5f5f73e38ca43eb1a8fd2e5dc949efaf86085a323e7ad4be437b",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: If you declared",
+      "baseline": 1049.3,
+      "width": 654.9340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza, end Combat. Search",
+      "baseline": 1108.3,
+      "width": 617.988,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for an Ally and play it",
+      "baseline": 1167.3,
+      "width": 640.1360000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "at 5 stages above 0. Banish after use.",
+      "baseline": 1226.3,
+      "width": 668.8009999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "df3290cb9dfbf931badbf3cbd090f7a5c1c620fd3bd305088677ef3967b1620f",
+      "sha256": "09bd21395f6822ec60e00f6c41ff22e0d69f4a9f3ad7136e9bb2a1eacfb25228",
+      "bytes": 1398306,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f1caf5b9a5bc194b3471c82873a0c6e377826206e6d0580c9bff178afe98ed06",
+      "sha256": "20b1abfff8e5718f170d6ea43d002c5eea5edf6bf2c54cc1587a73c23179a64b",
+      "bytes": 4689300,
+      "native_png_pixel_match": true
+    }
+  }
+}

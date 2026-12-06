@@ -1,0 +1,91 @@
+{
+  "id": "baby-205-general-rilldo-s-invulnerability",
+  "number": 205,
+  "source_scan_sha256": "69db9d50925ab8fd8f232ab91ef4aae29cc55e6accbf533c8190e940bafb8bdb",
+  "svg_sha256": "a2da37dea0d53eadbf2b9209998e0d3ff02d912c3e487aa6d3f766dde7bc271a",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 1 per deck. General Rilldo only. Endurance 0. POWER: If",
+      "baseline": 1049.3,
+      "width": 903.4717999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "you would lose by Survival Victory and have at least 1 Setup",
+      "baseline": 1108.3,
+      "width": 899.6816499999999,
+      "icon_inline": false
+    },
+    {
+      "text": "in play, you do not lose. Shuffle the bottom 3 cards of your",
+      "baseline": 1167.3,
+      "width": 879.4813999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck. Discard 3 of your Setups",
+      "baseline": 1226.3,
+      "width": 854.4497499999998,
+      "icon_inline": false
+    },
+    {
+      "text": "in play. You cannot reuse this power in a Dragon Ball Loop.",
+      "baseline": 1285.3,
+      "width": 881.9387499999998,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "General Rilldo",
+    "style_restriction": null,
+    "pur": 3,
+    "stages": [
+      9000000,
+      8000000,
+      7000000,
+      6000000,
+      5000000,
+      4000000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "General Rilldo only. POWER: If you would lose by Survival Victory and have at least 1 Setup in play, you do not lose. Shuffle the bottom 3 cards of your discard pile into your Life Deck. Discard 3 of your Setups in play. You cannot reuse this power in a Dragon Ball Loop.",
+    "cost_stages": null,
+    "attack": null,
+    "endurance": 0,
+    "source_card_id": "baby-205-general-rilldo-s-invulnerability",
+    "source_scan": "originals/205.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e9d5914fadb7c7cb40668278c012bd89e73a93568356549e91b1eafe41f136ab",
+      "sha256": "889b8a8a6b4b5b319929f270a94ad7df48dcc38ab449e354ec3e13af9f6be635",
+      "bytes": 1554574,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9ffe223ea0cc423fd37aa7b17288832f24dd0579f6ec4572ac1e2fa42db0db19",
+      "sha256": "ab18cca31fd0bfd4da9c87f3ad103de3012ff28a8c878476b0aa4b40c0c5a7f1",
+      "bytes": 5091702,
+      "native_png_pixel_match": true
+    }
+  }
+}

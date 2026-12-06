@@ -1,0 +1,99 @@
+{
+  "id": "baby-233-saiyan-jump-kick",
+  "number": 233,
+  "source_scan_sha256": "9ed23701b6ee420c972cf4aef09f458d7bc9e841273adb633134fdc8f8381e8c",
+  "svg_sha256": "d7cad26b820997c5866a4dd607cbee71914c36f0bded735230735953c111c401",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1108.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Empower 3. HIT: If your opponent has not used",
+      "baseline": 1167.3,
+      "width": 827.0220000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "a card during their Attack Phase this Combat,",
+      "baseline": 1226.3,
+      "width": 807.3729999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "they cannot use Events for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 827.414,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f7b1b48219cc0a04ea405337457aaf51bdedc6a21669b5acc3f56fbc20c5667b",
+      "sha256": "0bb121b30e26bd4af9a747f8a784539e8713a80f724a49e19dcbd3c717476401",
+      "bytes": 1521744,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c40fcbcc15ac0eb06a5a4c9173832f1e100879a969a9588d8e2de073fe7c12d7",
+      "sha256": "a92db64d19dc289f0ffa473e2eea8b76539e80c3ddef93fd10cbd5c276aed9b0",
+      "bytes": 4963748,
+      "native_png_pixel_match": true
+    }
+  }
+}

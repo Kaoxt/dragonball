@@ -1,0 +1,87 @@
+{
+  "id": "baby-232-saiyan-firm-stance",
+  "number": 232,
+  "source_scan_sha256": "2c4aee45315809a5265fe76c38079e600d850e05f07187acb81488f562911b44",
+  "svg_sha256": "e32a2da2c3c25a8d585ad970924af6b244d37a584d31b565cd17312b129962a7",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops any attack. If your MP's",
+      "baseline": 1049.3,
+      "width": 817.5369473684209,
+      "icon_inline": true
+    },
+    {
+      "text": "power rating is higher than your opponent's",
+      "baseline": 1108.3,
+      "width": 775.4740000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "MP's power rating, this card gains Remain 1.",
+      "baseline": 1167.3,
+      "width": 775.2289999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      364.33,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      415.022,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      364.33,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c6bac28656e200c2078ac1921c996111ba4b2c5d5cc744fc1e244759c2c74ec3",
+      "sha256": "388d8577df4858f698a1420f95b7237f2709a44ff8801d7e2be4892e4d11ce93",
+      "bytes": 1540272,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "36970e5d81c3a3b7abdea825ec4ce39622738f00d7c5f757125797a6c772e4fe",
+      "sha256": "10716685e96d3cf57a4fac7cf6b35a64a133736741e225188395aa53863e080b",
+      "bytes": 5054874,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "baby-246-baby-vegeta-golden-oozaru",
+  "number": 246,
+  "source_scan_sha256": "e264a4204aa8b307e3ac8c6e409956fb9df8b0fefec2388ca7c9ac4d862d0120",
+  "svg_sha256": "14bbf01fff65a0bff13ad1c13cf4ca0aa3109517ea115fda03156e743b810273",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: 20 stages.",
+      "baseline": 1049.3,
+      "width": 697.0341555438592,
+      "icon_inline": true
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      181.767,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      236.313,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      181.767,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 5,
+  "pur": 7,
+  "stages": [
+    16000000,
+    15600000,
+    15200000,
+    14800000,
+    14400000,
+    14000000,
+    13600000,
+    13200000,
+    12800000,
+    12400000,
+    12000000,
+    11600000,
+    11200000,
+    10800000,
+    10400000,
+    10000000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ca6f7a9b752091f64c5699abd480bfb0e75aba3d9e80c7416b2fecc22fc3905a",
+      "sha256": "d297f6c04ecf1e937b3b421d846b8c726ca460a76e8a0dcdb1f6776421805342",
+      "bytes": 1634808,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9e7b1842985efd320801f3dbd7f685f8440656a4791ed21e09cf74bf84c9766e",
+      "sha256": "d643bb8b8c7af402a8e33ae397d1504a44fcab47df55db6695c129c281aec02c",
+      "bytes": 5382132,
+      "native_png_pixel_match": true
+    }
+  }
+}

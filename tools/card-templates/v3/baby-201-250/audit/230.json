@@ -1,0 +1,87 @@
+{
+  "id": "baby-230-red-blazing-mastery",
+  "number": 230,
+  "source_scan_sha256": "0f6f77c425df4555b9787de93e9b2efde33a4b22f6ca83ef46e94d1d0934f349",
+  "svg_sha256": "e2124c6eca0b0f9275d5d36ab146c91cea9db44b3e59bcc2adde34cf4a54f5fe",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Your Red Style attacks gain \"HIT:",
+      "baseline": 1049.3,
+      "width": 651.78075,
+      "icon_inline": true
+    },
+    {
+      "text": "Capture a Dragon Ball.\" Your Red attacks",
+      "baseline": 1108.3,
+      "width": 724.6610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +1 life card for each Dragon Ball you control.",
+      "baseline": 1167.3,
+      "width": 868.77,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      205.006,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      271.776,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      205.006,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "47de6dab06eb12c4ee21037376fde4ed824aba6ae402552c50e3fa0d3104d121",
+      "sha256": "9632fdd106bb011a3799967488ada4062f0d329b25e87e721452239b4a66d9fb",
+      "bytes": 1581766,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8cfb98cf44e5bd5ae478148455a07ed4daeade31485820537be5bb8692f09a62",
+      "sha256": "936ee5d787d38aa84e4c314d576857c739b1d48d93ad0b5c364b9f7666ee281d",
+      "bytes": 4871456,
+      "native_png_pixel_match": true
+    }
+  }
+}

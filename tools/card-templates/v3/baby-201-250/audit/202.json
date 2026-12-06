@@ -1,0 +1,93 @@
+{
+  "id": "baby-202-epic-battle-of-saiyans",
+  "number": 202,
+  "source_scan_sha256": "55051fe6e7bdc19d188c0f8c8b2ec6d52c243bba453f92aba3bef91ae74a05fd",
+  "svg_sha256": "bae55ff1356e3a63dbb72c47a27d8fc58fca8ebb000cd30f8f4284451cbc5f0a",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 1 total per deck with Time is a Warrior's",
+      "baseline": 1049.3,
+      "width": 801.6400000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tool. Endurance 0. Stops any attack. Stop",
+      "baseline": 1108.3,
+      "width": 790.5869473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "all physical and energy attacks your opponent",
+      "baseline": 1167.3,
+      "width": 820.8969999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "performs for the rest of Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 888.8600000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 16,
+    "previous_visible_bounds": [
+      475.83,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      526.521,
+      1073.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      475.83,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fdbfcdf5f979c95dad9d0329351c2d5bd6ff29466222692cf1484ed864e8784b",
+      "sha256": "13de5bc0e08dd0d25b438d19eeb05331ca9294d090f107beee2f2d84346d3622",
+      "bytes": 1602954,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cd00b57fd97c51b16223f728888a9b15480d82f0b9a3c5206fe167660f79e1b5",
+      "sha256": "e89709449ac62102a43665f47cc853104833de8efeb902b32e982196f0b3399a",
+      "bytes": 5422684,
+      "native_png_pixel_match": true
+    }
+  }
+}

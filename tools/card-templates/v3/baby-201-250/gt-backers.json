@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "set": "baby-saga",
+  "backers": [
+    {
+      "id": "baby-205-general-rilldo-s-invulnerability",
+      "number": 205,
+      "name": "General Rilldo's Invulnerability",
+      "character": "General Rilldo",
+      "style_restriction": null,
+      "pur": 3,
+      "stages": [
+        9000000,
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "General Rilldo only. POWER: If you would lose by Survival Victory and have at least 1 Setup in play, you do not lose. Shuffle the bottom 3 cards of your discard pile into your Life Deck. Discard 3 of your Setups in play. You cannot reuse this power in a Dragon Ball Loop.",
+      "cost_stages": null,
+      "attack": null,
+      "endurance": 0,
+      "source_card_id": "baby-205-general-rilldo-s-invulnerability",
+      "source_scan": "originals/205.jpg",
+      "native_path": "native/backers/baby-205-general-rilldo-s-invulnerability.json",
+      "native_sha256": "bb3180b6009a9d024ce0494ef19d6d5ccb4eb695e4093438b3e0977bd6233f21"
+    },
+    {
+      "id": "baby-207-goku-s-brawling",
+      "number": 207,
+      "name": "Goku's Brawling",
+      "character": "Goku",
+      "style_restriction": null,
+      "pur": 2,
+      "stages": [
+        6700000,
+        6600000,
+        6500000,
+        6400000,
+        6300000,
+        6200000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +5 stages. HIT: Capture a Dragon Ball.",
+      "cost_stages": 0,
+      "attack": {
+        "type": "physical",
+        "cost_stages": 0,
+        "damage": "AT +5 stages"
+      },
+      "endurance": 1,
+      "source_card_id": "baby-207-goku-s-brawling",
+      "source_scan": "originals/207.jpg",
+      "native_path": "native/backers/baby-207-goku-s-brawling.json",
+      "native_sha256": "6787124dd5593215ef0b956b1239bded8a2fc2f44929ae790ab58513a3cd7108"
+    }
+  ]
+}

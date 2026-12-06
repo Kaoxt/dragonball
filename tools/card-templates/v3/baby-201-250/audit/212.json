@@ -1,0 +1,71 @@
+{
+  "id": "baby-212-meanacing-evil",
+  "number": 212,
+  "source_scan_sha256": "c49d6d76cd7845c843bf1817b6be6e8d5dedf775bc20cecab9f8430ab5477051",
+  "svg_sha256": "9ba29c60487158ea1fc6605a329dc094e121a8927fee571d52e587023696ea96",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 3 total per deck with Android 18's",
+      "baseline": 1049.3,
+      "width": 685.8530000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Stare Down, or 4 if your MP is Android 18.",
+      "baseline": 1108.3,
+      "width": 721.672,
+      "icon_inline": false
+    },
+    {
+      "text": "Villains only. Endurance 0. POWER: Look",
+      "baseline": 1167.3,
+      "width": 710.647,
+      "icon_inline": false
+    },
+    {
+      "text": "at your opponent's hand and choose 1 card",
+      "baseline": 1226.3,
+      "width": 755.8250000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "for them to put on top of their Life Deck.",
+      "baseline": 1285.3,
+      "width": 713.2440000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "aec1e78849763db4ef7e5c614647b18bf20c78896b06755484638a34c01802cb",
+      "sha256": "cf95e6aca6ea953b4bb27a1480db76b88c9e6cf390a9e8ae426e8d21f68787f7",
+      "bytes": 1409682,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1b25dd39b68a38f24b80948e0fb3c534404a27b6dfddd78610613608dd427203",
+      "sha256": "26a78b827761581981797b2afd5b5a1a08c1d964f0fa0a413f87752eac6b6d68",
+      "bytes": 4760840,
+      "native_png_pixel_match": true
+    }
+  }
+}

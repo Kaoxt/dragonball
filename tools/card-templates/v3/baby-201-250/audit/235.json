@@ -1,0 +1,99 @@
+{
+  "id": "baby-235-saiyan-power-punch",
+  "number": 235,
+  "source_scan_sha256": "e104ab6a7ed3de6a02e2c0456c33624043b41e96942079320a3bbecb70624e8b",
+  "svg_sha256": "4932f29999bcdf16e92567f2252887ac53caa84ba8422e7c064c21f1022e5912",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack. DAMAGE: AT +4 stages. If your",
+      "baseline": 1049.3,
+      "width": 815.0582535470172,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent has used no card in their Attack Phase this Combat, they",
+      "baseline": 1108.3,
+      "width": 862.27162,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot use Freestyle cards that do not stop attacks for the rest of",
+      "baseline": 1167.3,
+      "width": 858.3369199999997,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat. Their MP and Dragon Balls are exempt. Affected Allies cannot",
+      "baseline": 1226.3,
+      "width": 905.0167699999998,
+      "icon_inline": false
+    },
+    {
+      "text": "take control, pay costs, use powers or take redirected damage.",
+      "baseline": 1285.3,
+      "width": 822.74577,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      293.585,
+      1019.63,
+      29.5206,
+      25.039
+    ],
+    "capital_visible_bounds": [
+      333.403,
+      1019.59,
+      14.3795,
+      25.0748
+    ],
+    "new_visible_bounds": [
+      293.585,
+      1019.61,
+      29.5206,
+      25.039
+    ],
+    "vertical_shift": -0.022099999999909414,
+    "center_error": 0.0020999999999276042,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c8a847c8194036fdea7332d5e192821be0e7d8958f19f3d4ee0dcfb188c1c333",
+      "sha256": "1b7266ff1e31fa35f55112217e80dcecd750a23c751b95836a37194f0ac476e8",
+      "bytes": 1478190,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fcd5a9bffd3202e2e93bd90fc7955ff46342c25882133529895a60f09b3f1d7a",
+      "sha256": "5da775d9dc8570cf67e3d446ff441a7ae74ef96620aaaf957b0d583e91d000fe",
+      "bytes": 4831222,
+      "native_png_pixel_match": true
+    }
+  }
+}

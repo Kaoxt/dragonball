@@ -1,0 +1,87 @@
+{
+  "id": "baby-218-orange-gameshow-drill",
+  "number": 218,
+  "source_scan_sha256": "4dbeb2fe782abaa2f6b0a8258113b648c9ba5561087af258468ca910e3b582f3",
+  "svg_sha256": "99ac197e16783c72fcd94acfc78a9ab669e3156adfb9432fbb0370cc4c2bde31",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 3. Your Allies may",
+      "baseline": 1049.3,
+      "width": 583.32275,
+      "icon_inline": true
+    },
+    {
+      "text": "take control of Combat if your",
+      "baseline": 1108.3,
+      "width": 532.4830000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "MP is 5 stages above 0 or lower.",
+      "baseline": 1167.3,
+      "width": 568.008,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      480.518,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      547.287,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      480.518,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "301db080f156cf138d16ce7a8f57d77e550c72c5d26a2a2ab47f4ef2c817fcf5",
+      "sha256": "9a4a9f996a7841fb4382b85e0e8a6ada40d76448fbcb3801c3d975b202ac7a64",
+      "bytes": 1548674,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "efdb8255a9c9cd39af5584933669557c26838ce9002972b0c435682c20202817",
+      "sha256": "fe8ebab51ca7d32db02f1ad6e749cf54fb065a26bac1037d9311a4dff642d0b8",
+      "bytes": 5160688,
+      "native_png_pixel_match": true
+    }
+  }
+}

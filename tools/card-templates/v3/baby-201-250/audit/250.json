@@ -1,0 +1,53 @@
+{
+  "id": "baby-250-it-s-the-inside-that-counts",
+  "number": 250,
+  "source_scan_sha256": "f094d90a6229cd6983bb197c838ccac300fc20f74e8890c8dc5758742db77d6e",
+  "svg_sha256": "b08404d9a12713aeceaf453b01f2c3c1ea3b923aa35a47d1817da2fea13084b2",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 634.354,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your opponent cannot play Events.",
+      "baseline": 1108.3,
+      "width": 770.6229999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ccb717ead0954da3ae508f731932255ec9c8d4def5f320e286c1549404c0305e",
+      "sha256": "7d0349fd40c78eb6bdac774dcd026f5b2fb0f11aaa967757a251bb977d027cf4",
+      "bytes": 1343534,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "068050b3509be0f6b40c223319156d1f28f9699b1d467863dbbcc440719f048c",
+      "sha256": "80cc5bf9ae681c8f1399c6be6baba7b5132270558afdae16b1dc29046368ed1e",
+      "bytes": 4659234,
+      "native_png_pixel_match": true
+    }
+  }
+}

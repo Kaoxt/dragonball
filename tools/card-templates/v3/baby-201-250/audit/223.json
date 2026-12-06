@@ -1,0 +1,99 @@
+{
+  "id": "baby-223-red-blowback",
+  "number": 223,
+  "source_scan_sha256": "14d37ee598f7d03f113613dcb09967eccad9f41b97852c595fdc07d2f75e9aa6",
+  "svg_sha256": "f949d9705bc6756661dd04418d5f270be0d2661e0782e3f1728c5b6620d8f2b2",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 stages. If every card in your discard",
+      "baseline": 1108.3,
+      "width": 839.0269999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "pile is Red Style, search your Life Deck for",
+      "baseline": 1167.3,
+      "width": 748.818,
+      "icon_inline": false
+    },
+    {
+      "text": "a Red Style attack other than Red Blowback",
+      "baseline": 1226.3,
+      "width": 773.6610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and put it in your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 720.202,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "684bd2ff9a0c301ae77230f5884250ae4460f23e9dd27d02511a8e8f38ccfc7e",
+      "sha256": "c518d98c8ffef66f7982211d1a8f3485775ec8a6c88a205488f766829c537500",
+      "bytes": 1450830,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ae7dcb7229dd7100dcd3ad80ce271b481b7a5ba706fb9a8c4d0b84b01f66d593",
+      "sha256": "a7de260e5e91176f6bdb2cd8f2db3da9563ff85ddde76a58ef41407dab687739",
+      "bytes": 4669104,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "baby-242-the-dragon-awaits",
+  "number": 242,
+  "source_scan_sha256": "7368d0d12cc8020c05a30d3b4eed6f925f22d1cd82d02fdd986a288818143945",
+  "svg_sha256": "165cf950d4b813e1c194e9b9900d5adf1ab7f09a645f03145087c6848e627cd0",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: Shuffle up",
+      "baseline": 1049.3,
+      "width": 569.625,
+      "icon_inline": false
+    },
+    {
+      "text": "to 2 Dragon Balls your opponent",
+      "baseline": 1108.3,
+      "width": 564.97,
+      "icon_inline": false
+    },
+    {
+      "text": "controls into their owners' Life Decks.",
+      "baseline": 1167.3,
+      "width": 674.7300000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7ef3644bc1d221a7d6cf8250d01d48c22905ea7c7c7f2f4cfabe83fbece95597",
+      "sha256": "910e27c3b4bb78f7c867c40a49abe8570c3c1ba82b0af47208f28fe41e52b177",
+      "bytes": 1496050,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f0d831c998bfee24980d7fb51f8ee24dfb0df6753da7a76acc45fdbd858320b7",
+      "sha256": "c05f50eae4698f72423b5151168c36245bec2df84f71e6c8d3cb834c725c6ed1",
+      "bytes": 5079472,
+      "native_png_pixel_match": true
+    }
+  }
+}

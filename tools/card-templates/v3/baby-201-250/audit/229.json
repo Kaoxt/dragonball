@@ -1,0 +1,99 @@
+{
+  "id": "baby-229-red-rush-mastery",
+  "number": 229,
+  "source_scan_sha256": "bf639c1eede9f9f93d77a70f7055ad6873656ed3652390d9eb75e4e8fa5b42fe",
+  "svg_sha256": "4670b862550c8fe4757b0e16b1852456dabbee50b7072e2a8d598a180ffc0cd0",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "When a Red Style card puts or shuffles",
+      "baseline": 1049.3,
+      "width": 751.20175,
+      "icon_inline": true
+    },
+    {
+      "text": "cards into your Life Deck, you may put 1 of",
+      "baseline": 1108.3,
+      "width": 752.003,
+      "icon_inline": false
+    },
+    {
+      "text": "those Red Style cards in your hand instead.",
+      "baseline": 1167.3,
+      "width": 766.8500000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your Red Style attacks deal +1 stage for each",
+      "baseline": 1226.3,
+      "width": 799.778,
+      "icon_inline": false
+    },
+    {
+      "text": "card in your hand. You cannot play Dragon Balls.",
+      "baseline": 1285.3,
+      "width": 857.5,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      154.316,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      220.889,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      154.316,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "80814e983db97e0972e6c9307e275895d56f43e40623c116f2b25cf31b4b2b08",
+      "sha256": "d1ef05ea5a0d00a902694ddb40cb74695a410b89d39e04d37c2665c021cc33fd",
+      "bytes": 1566582,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "640d3b4b077eec1e0bb1caf246bf0eace2744e6c195dc260a6129fce4b8c7d73",
+      "sha256": "ceb75df2e4632b270cd76a2e16afead1969ed87b3076efa2e3a66be3da88f46e",
+      "bytes": 4802102,
+      "native_png_pixel_match": true
+    }
+  }
+}

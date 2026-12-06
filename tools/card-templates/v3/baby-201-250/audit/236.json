@@ -1,0 +1,53 @@
+{
+  "id": "baby-236-saiyan-quest",
+  "number": 236,
+  "source_scan_sha256": "1fa6110d63b12356c9f1b9561d217254fe92d58b42dc6b928eeec56d71f19c7a",
+  "svg_sha256": "3f249d4c828b1b54e48fb00dbff07c9cc7f41c8e599d26445065b1a9867e979f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: Capture",
+      "baseline": 1049.3,
+      "width": 529.5430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball. Banish after use.",
+      "baseline": 1108.3,
+      "width": 555.3170000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1545791d0476ddbab1225eeb7162155caff0a1926917a9ee060e7b1bfeea2b7d",
+      "sha256": "75aa9939a7b918cff2b61f79eedc2128b06a98782678360625f043a0bb14fefe",
+      "bytes": 1520276,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3e0b9f9997be107938283ffbf68de2591b2834f20c639e518c1fe84531537661",
+      "sha256": "8b9dcbda6b4cbbedaea308289516b1d0eda0bd6e3ed5a6dcfe233e9d0ceb7e6b",
+      "bytes": 5139618,
+      "native_png_pixel_match": true
+    }
+  }
+}

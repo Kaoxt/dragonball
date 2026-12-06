@@ -1,0 +1,117 @@
+{
+  "id": "baby-210-majin-buu-the-benevolent",
+  "number": 210,
+  "source_scan_sha256": "d2a7d95fc1a9fedcdf7d9f823745f78f18efc36bcd42cc8e55aadf1dd629a353",
+  "svg_sha256": "be6f5cc0f022d7194188571fdc024834c867e2449496ada3793a03de153756de",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages",
+      "baseline": 1049.3,
+      "width": 743.9761555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "and AT life cards. Shuffle 4 cards from",
+      "baseline": 1108.3,
+      "width": 685.8530000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 651.9449999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent's attacks deal -2 stages",
+      "baseline": 1226.3,
+      "width": 694.918,
+      "icon_inline": false
+    },
+    {
+      "text": "and -2 life cards for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 703.493,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      157.928,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      212.475,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      157.928,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 3,
+  "pur": 5,
+  "stages": [
+    8540000,
+    8340000,
+    8140000,
+    7940000,
+    7740000,
+    7540000,
+    7340000,
+    7140000,
+    6940000,
+    6740000,
+    6540000,
+    6340000,
+    6140000,
+    5940000,
+    5740000,
+    5540000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ef0c6d4c18ab15f3baa90bedbb30da3b51d581bb52a42f2661c43ef5d6c7516c",
+      "sha256": "2969504a7de23235eba2ed83815abd44837993f827a2cfa89be4e12764db1fdb",
+      "bytes": 1551804,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a1f5d9b4aaf5c08f26c238a34978f34a155dbd7c684c9116d0da4da53430a487",
+      "sha256": "58816daf117917a777489ad874d0154ffe07af4df4f13037fd62bc524e664c0b",
+      "bytes": 5062860,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "baby-204-general-rilldo-s-force-field",
+  "number": 204,
+  "source_scan_sha256": "5e86bca045eb4098f2d2e0f9939ac1744d430363c67704d3f01f00cd497fc73c",
+  "svg_sha256": "5f7e5b730a33628945f2b4e188abdc1f283a1ef852a2cf1277c56bbe926300a1",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 1 total per deck with Nappa's Energy Aura.",
+      "baseline": 1049.3,
+      "width": 845.25,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance 0. Stops an energy attack.",
+      "baseline": 1108.3,
+      "width": 715.8619473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Stop all energy attacks your opponent performs",
+      "baseline": 1167.3,
+      "width": 850.689,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 714.469,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      415.535,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      466.227,
+      1073.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      415.535,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "25eac53a7e3afa03fec3ebd1fd36c448f2036bd613bd2c8cc09b6ea46619b74a",
+      "sha256": "ff5db8eb7facc6c74505e770f66822fe7856fdd250f8fa5f9ad5ab363a4967dd",
+      "bytes": 1337198,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b208189649307cfb4eb1abef23ddb3018c0c2e93d94df02650ba87908db05d55",
+      "sha256": "279e1e5f2e2e8828683652a012aa4556b82e96904586d0d6cdb615dc6e60bb7f",
+      "bytes": 4395226,
+      "native_png_pixel_match": true
+    }
+  }
+}

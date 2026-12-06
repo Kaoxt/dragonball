@@ -1,0 +1,93 @@
+{
+  "id": "baby-224-red-bolstered-defense",
+  "number": 224,
+  "source_scan_sha256": "5a9ac423c5d1666b1612ac21a95d3d42d38cb461be34133b4a03b918c929330a",
+  "svg_sha256": "d1cfddb60ba30748a311bde89d10121c5d42783ddfb160511f20d7d9022e69dc",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 603.9459473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "You may discard the top card of your",
+      "baseline": 1108.3,
+      "width": 657.1879999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. If it is a Red Style card,",
+      "baseline": 1167.3,
+      "width": 594.2230000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "put it in your hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 644.8399999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      471.493,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      522.185,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      471.493,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2dab2a0e99240480d95efd42987acfc1a3b6a5e220f14ddb66c2fdb7d80ee7a7",
+      "sha256": "e33e49a66dcabaa4f870a167a8b57e5b4b2982feb8c2e66c5b7ad6395b27cc0d",
+      "bytes": 1502632,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9a97142752f2a9e2811604a54a91455f449176876f5d292966839d675ed0dcfd",
+      "sha256": "5ae490b70bc68d631494ecc4e0d9b86a73ac1c058cea70e9bffbb12d39812eaa",
+      "bytes": 4941582,
+      "native_png_pixel_match": true
+    }
+  }
+}

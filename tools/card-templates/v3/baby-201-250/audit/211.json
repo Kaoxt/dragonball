@@ -1,0 +1,99 @@
+{
+  "id": "baby-211-masterful-defense",
+  "number": 211,
+  "source_scan_sha256": "7e330fdf94ed60660f04cac3f8aaf1537cf4f93a71c09962851174d385bb52e0",
+  "svg_sha256": "c22360eb2d801a4e665a75ded14f343b252e5a5e0b8564f12d75c278197d3ae9",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 1 total per deck with Vegeta's",
+      "baseline": 1049.3,
+      "width": 620.095,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical Stance and Nappa's Physical Resistance.",
+      "baseline": 1108.3,
+      "width": 884.7930000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance 0. Stops a physical attack.",
+      "baseline": 1167.3,
+      "width": 719.9779473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Stop all physical attacks your opponent performs",
+      "baseline": 1226.3,
+      "width": 876.708,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. Banish after use.",
+      "baseline": 1285.3,
+      "width": 714.469,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      413.477,
+      1133.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      464.169,
+      1132.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      413.477,
+      1133.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d21ed75544df2c51bc5f6f187da88fcd059d1aab796c9207ac3d34719e0ad50e",
+      "sha256": "adf3cb229ff5f61311c94d21c19a366be1965cbfc5fbb248d72dc7818ed6cc2d",
+      "bytes": 1434818,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cf65ecb46e7d875b55c8f97643c4dbd46293339fa445a6997a7f0adc0611806d",
+      "sha256": "b2ed0787915a85d198b8ca0a6b36a4d7b44553532380703ef075f34cbc0b39cb",
+      "bytes": 4700336,
+      "native_png_pixel_match": true
+    }
+  }
+}

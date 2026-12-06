@@ -1,0 +1,65 @@
+{
+  "id": "baby-248-blue-narrow-escape",
+  "number": 248,
+  "source_scan_sha256": "7f9fb5143c3cd58ce9212f42ca969d7086d2392c14500409b7bec32e286aa43a",
+  "svg_sha256": "ce74a7cf804837c0d65623f90aefae3e81a307957fb9b5d32b0506d82e6af5e9",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: If you declared",
+      "baseline": 1049.3,
+      "width": 646.6530000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza, end Combat.",
+      "baseline": 1108.3,
+      "width": 484.169,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle 5 cards from your discard pile",
+      "baseline": 1167.3,
+      "width": 670.8590000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 655.914,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dfb778263e07f29da237872e4b88a7f2e968b758ee52ef96528161ccb2b5cb14",
+      "sha256": "43f94508845f147649e02a334d32f64d7262b9a067ae7f5ee3d6b4fc160b130d",
+      "bytes": 1696602,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d05ba198a599b696733f2bfd14d8363f998010981162b1b8f87d5a5ec9aaa198",
+      "sha256": "f1ec02c2d1bf59e5423e89e90d03acb743378d2550c8b7e3998599fc48770bcf",
+      "bytes": 5694802,
+      "native_png_pixel_match": true
+    }
+  }
+}

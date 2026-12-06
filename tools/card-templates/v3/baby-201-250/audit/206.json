@@ -1,0 +1,111 @@
+{
+  "id": "baby-206-goku-golden-oozaru",
+  "number": 206,
+  "source_scan_sha256": "bdb3e500468c5e3f5b835c7889e98a761157e74909f92f9d6f67ece838df23d6",
+  "svg_sha256": "c9ed69c98d70a6ac12f720a4d87f8ca4c1c0b0a048dc0bed7c04059faeb1dbde",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 15 life cards. Search your",
+      "baseline": 1108.3,
+      "width": 612.696,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a \"Saiyan Heritage",
+      "baseline": 1167.3,
+      "width": 564.8720000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "only\" card and put it in your hand.",
+      "baseline": 1226.3,
+      "width": 600.7400000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 4,
+  "pur": 6,
+  "stages": [
+    14000000,
+    13775000,
+    13550000,
+    13225000,
+    13000000,
+    12775000,
+    12550000,
+    12225000,
+    12000000,
+    11775000,
+    11550000,
+    11225000,
+    11000000,
+    10775000,
+    10550000,
+    10225000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ee934aa422c77a0eaea3c7ee2d1144a4f08091fe20273f5ef425b99455cd732b",
+      "sha256": "c4d46d0a89ea8f5327ac42ead26432fa3b762a9b8164e6af6f100ffc786df476",
+      "bytes": 1606104,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c457c20d4cd55bce519ad7399592c6082be1217477a03bd43d731d8e1886d137",
+      "sha256": "9ff8e74b47cad5d893dbe22c2a53e852141fcdfa72737107540638413a063cfd",
+      "bytes": 5332156,
+      "native_png_pixel_match": true
+    }
+  }
+}

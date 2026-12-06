@@ -1,0 +1,81 @@
+{
+  "id": "baby-215-orange-escaping-drill",
+  "number": 215,
+  "source_scan_sha256": "5ef25c02acc876d047cd986edf2d62784b4ca6d64b8636f229d355d6dde7f7b8",
+  "svg_sha256": "34e927eaa1f5fdf1ff8b16a5e21650181a939ede2f88884534acf8b1abf25d8e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Once per turn, you may",
+      "baseline": 1049.3,
+      "width": 695.6739473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "use this Drill to stop a physical attack.",
+      "baseline": 1108.3,
+      "width": 680.6590000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "O",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      416.894,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      467.929,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      416.894,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4b5f53c6beec32de04f9db91546edffddebc9ff66d25515c9a6af1ec6a048fa8",
+      "sha256": "fbdd860ab8cac20da1bdf57ca95e67a03b9c2bd0bc371073b48511f4fec2af80",
+      "bytes": 1601410,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f7c03e5bb762751a39be8aef5bc873786387d7860ce03399c80f7f3b65007fb5",
+      "sha256": "fae3b13f9b8cf501f48ca9f116427102bbc989274a1641182983cbde989193e6",
+      "bytes": 5414956,
+      "native_png_pixel_match": true
+    }
+  }
+}

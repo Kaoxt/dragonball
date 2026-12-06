@@ -1,0 +1,81 @@
+{
+  "id": "baby-247-black-crosscheck",
+  "number": 247,
+  "source_scan_sha256": "6e032e51b5c5dfaf3ce24efd9c6aa26479bf1056e430bf8a51d084b02798d86d",
+  "svg_sha256": "634dfdaae6bf43ced1ac92afb5552cb498016d696b8edd60220c90386350afba",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Stops any attack. Your opponent",
+      "baseline": 1049.3,
+      "width": 864.576947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "discards the top 3 cards of their Life Deck.",
+      "baseline": 1108.3,
+      "width": 756.7070000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      332.578,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      383.27,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      332.578,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "79a30a3d31780be1031e4fd2c25838b1a83352b7e42d16442d8ce33826d09863",
+      "sha256": "0659c7de3e404014d1b0060efba1f70f7ad424153219e41aac28f838247ef6c5",
+      "bytes": 1509030,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "09cf0fcc1a9955de4dcc292dae57d96ec180a174dbd8d92b4daea4d08eac15ee",
+      "sha256": "cc9d6709ab3d41fd3fed5cc2537c369f6b28c69b318b8e3202792a7ea64a3a74",
+      "bytes": 5086158,
+      "native_png_pixel_match": true
+    }
+  }
+}

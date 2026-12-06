@@ -1,0 +1,99 @@
+{
+  "id": "baby-226-red-jumping-smash",
+  "number": 226,
+  "source_scan_sha256": "7aec0ccbbb7fc671240267ab70b6eef93f3a2ccea2cd4398d7053e57a050229c",
+  "svg_sha256": "fd0d1ae808afd04b1ebf725eb80ca9892756d9e10122dc83c84bb547599785c7",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 stages. Remain 0. This card",
+      "baseline": 1108.3,
+      "width": 687.421,
+      "icon_inline": false
+    },
+    {
+      "text": "gains Remain +1 for every 3 Dragon Balls",
+      "baseline": 1167.3,
+      "width": 718.242,
+      "icon_inline": false
+    },
+    {
+      "text": "you control. You may rearrange the top",
+      "baseline": 1226.3,
+      "width": 696.2900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "6 or bottom 6 cards of your discard pile.",
+      "baseline": 1285.3,
+      "width": 711.9210000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4b652dbe88b0fac59bf58f1876cfc3dd8d7edb9c04fc857f99008b1fc474762a",
+      "sha256": "56ddc4b4cdbcc21a15ca53f41f0a6824f0f66b1483c83b511a3143d97687f4c7",
+      "bytes": 1520478,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "82f169de71f37c93e644cb30ca6626d13968159ebb30fdc36e39f3fd2db24f4b",
+      "sha256": "70b5c85c5b57e7f44a2bae4a03d8b00ffe7924916348ac8d9cb2004576ee525c",
+      "bytes": 5010662,
+      "native_png_pixel_match": true
+    }
+  }
+}

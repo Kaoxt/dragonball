@@ -1,0 +1,99 @@
+{
+  "id": "baby-227-red-personal-vendetta",
+  "number": 227,
+  "source_scan_sha256": "b565f4fc957e9c19a4a61554086a1896e63766351890b6527c058b27b708ca84",
+  "svg_sha256": "538b07f9580244c2b9b2bf4c3be1b81f1b0700b5d06a24b4ff2b7581bdb1e574",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 7 life cards. Empower 5.",
+      "baseline": 1108.3,
+      "width": 590.8910000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You cannot play another Red Personal",
+      "baseline": 1167.3,
+      "width": 674.3380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Vendetta this turn. HIT: Search your",
+      "baseline": 1226.3,
+      "width": 637.0490000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Dragon Ball and play it.",
+      "baseline": 1285.3,
+      "width": 675.759,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6b28bcabf01ab5254fa64c0d4ee461deee7dda1c1299d16af470cbe4fdd16cd4",
+      "sha256": "659672f706a740869f34082b0f5924230804736ccf0c5655097317adfa9b995b",
+      "bytes": 1598178,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e0ac34c1ee834d85ef87a8eeddcc111c85673d0d8e4141ed6a1f2161fadf11cc",
+      "sha256": "06b483be976e5620e0ac1fdf9eed8498ebed2ac6e75eb10aee8a3817432d4a9b",
+      "bytes": 5070384,
+      "native_png_pixel_match": true
+    }
+  }
+}

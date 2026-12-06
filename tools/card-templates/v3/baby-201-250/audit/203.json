@@ -1,0 +1,87 @@
+{
+  "id": "baby-203-fistful-of-pain",
+  "number": 203,
+  "source_scan_sha256": "486de4bd50e6b881b2a3a9dbd7d2f78e66cdb00f00d90cba406ba4e6fbb2bfca",
+  "svg_sha256": "353c3ae81a7513588766f0f55d126b767d549434002a84a4aa091740f8393604",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages.",
+      "baseline": 1108.3,
+      "width": 404.54400000000004,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Discard up to 2 Setups in play.",
+      "baseline": 1167.3,
+      "width": 615.832,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6f3bcbbf10a587d515511cd7e52af0d8bf5be4f792ddb4ad0edccba88de33fdc",
+      "sha256": "9c472c746997eaadc7afb83f6aea82f6b8fa54c286db1552ab7ccbd2aa24402e",
+      "bytes": 1444256,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d43a7c7f97171134bfa65ae01d38f1c89596e8b8f6535b2def2a1bad394e0232",
+      "sha256": "54e1ad9c42874a58cd7f107088d3cb775c591e0d900ca940593ef32f2c97fafd",
+      "bytes": 4836254,
+      "native_png_pixel_match": true
+    }
+  }
+}

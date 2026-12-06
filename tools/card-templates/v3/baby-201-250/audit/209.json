@@ -1,0 +1,111 @@
+{
+  "id": "baby-209-hercule-the-colossal",
+  "number": 209,
+  "source_scan_sha256": "0f7f67392aa84775e782a265167c0bec91b7293ccf4016e1fb97dc4d6cc703e0",
+  "svg_sha256": "9b76808736f8b3e072c892c67f9ce0b3083da06ce07fc5446db18fd2730d5235",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: 5 life cards. HIT: If",
+      "baseline": 1049.3,
+      "width": 839.8201555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "you have at least 1 card in your hand, you may",
+      "baseline": 1108.3,
+      "width": 818.0550000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard your hand to end Combat. You cannot",
+      "baseline": 1167.3,
+      "width": 806.6869999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "use this power during the next Combat Step.",
+      "baseline": 1226.3,
+      "width": 786.058,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      110.104,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      164.651,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      110.104,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 3,
+  "pur": 1,
+  "stages": [
+    1637,
+    1537,
+    1437,
+    1337,
+    1237,
+    1137,
+    1037,
+    937,
+    837,
+    737,
+    637,
+    537,
+    437,
+    337,
+    237,
+    137,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c20619788d50937a27858030031bbce2d9ee8f18335eec643f3e447afb3ea6c6",
+      "sha256": "f6245655b8e8eed320afef7037c72804b08390ecd97d4f84a76675736006c8bf",
+      "bytes": 1426974,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ba036e9f3f94c4ad1872bebab458586a373e25fc2799f93a44efd00d6281b9b8",
+      "sha256": "938f9dc6a33d43827959fa919f33b3532fe31f805fc7e6bd957c1aff4edc6907",
+      "bytes": 4740452,
+      "native_png_pixel_match": true
+    }
+  }
+}

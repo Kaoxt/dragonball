@@ -1,0 +1,105 @@
+{
+  "id": "baby-243-trunks-the-brilliant",
+  "number": 243,
+  "source_scan_sha256": "0b545b8b00d34a883213429d9e46021f082d69699805f19c0c924e462399c329",
+  "svg_sha256": "5838c566249dc90933d7732494af35e5118e38a362c839c73a508be35caf6e3b",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Prevent 2 life cards and 2 stages of",
+      "baseline": 1049.3,
+      "width": 695.24375,
+      "icon_inline": true
+    },
+    {
+      "text": "damage from your opponent's attacks",
+      "baseline": 1108.3,
+      "width": 676.9840000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Dragon Ball you control.",
+      "baseline": 1167.3,
+      "width": 581.1890000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      182.393,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      250.093,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      182.393,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.022399999999834108,
+    "center_error": 0.002399999999852298,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 4,
+  "pur": 6,
+  "stages": [
+    4000000,
+    3925000,
+    3850000,
+    3775000,
+    3700000,
+    3625000,
+    3550000,
+    3475000,
+    3400000,
+    3325000,
+    3250000,
+    3175000,
+    3100000,
+    3025000,
+    2950000,
+    2875000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "969daa1062fae1dcd3d991c8d577090b76e45d6f61ad8c1d6129e07ce272f7ac",
+      "sha256": "2811945a81e511e1f4a21357f35b2ad844fc70074414572b33860c0cb6ecd7c6",
+      "bytes": 1641590,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e77ee5101cea76e7caca42ff91377a02f03c9c0e0f278f543dd78363469f5df7",
+      "sha256": "cec62cf06c6b422900d2c2755c49a312148b001c5ce873203dc9bae2d698c466",
+      "bytes": 5432556,
+      "native_png_pixel_match": true
+    }
+  }
+}

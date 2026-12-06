@@ -1,0 +1,99 @@
+{
+  "id": "baby-208-goku-s-mixing-drill",
+  "number": 208,
+  "source_scan_sha256": "22f1f8eb9c6a81e1d608e0ec8d3b34308276501656928ee44f86f15376de9b52",
+  "svg_sha256": "7d176b3c453768b2a5d37daf81886cf92ff49e46b9f0752c586f19846d1afc38",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. You may have Drills of different",
+      "baseline": 1049.3,
+      "width": 870.4137499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "Martial Arts Styles in play at the same time.",
+      "baseline": 1108.3,
+      "width": 770.427,
+      "icon_inline": false
+    },
+    {
+      "text": "If this Drill leaves play, choose a Martial",
+      "baseline": 1167.3,
+      "width": 705.0120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Arts Style. Keep your Drills of that style in",
+      "baseline": 1226.3,
+      "width": 739.0669999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "play and discard your other Styled Drills.",
+      "baseline": 1285.3,
+      "width": 719.565,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      337.206,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      403.975,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      337.206,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0557ea8d3f005ce4e882f2d7e86bc7de1679a823b6217169aaaec9b8b94c5f35",
+      "sha256": "8243821ab146c92d9d43e4b461d0a76d381a4ac4a865221b8c57e3a84142af7d",
+      "bytes": 1519868,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5e92d68789871147fc70775fda0facbc3e95153f6453ae59006763c2dbf61e14",
+      "sha256": "a4772551a258327805d8b1d66e4873f3a9b21b7c2b8a5714f459bf6b94a83325",
+      "bytes": 5129048,
+      "native_png_pixel_match": true
+    }
+  }
+}

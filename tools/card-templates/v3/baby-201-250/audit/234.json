@@ -1,0 +1,99 @@
+{
+  "id": "baby-234-saiyan-outrage",
+  "number": 234,
+  "source_scan_sha256": "a79291a60d091361448fa09bf51a15171bdd2c00c2db3e940f272bc78d9e9f6a",
+  "svg_sha256": "fa3527bb4e4f77c23cacda723960b8099d6fdf6a6fad9560c1ee6f804c28f7e4",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1108.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT life cards. Empower 4. HIT: If you",
+      "baseline": 1167.3,
+      "width": 810.4599999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attacked during your previous Attack Phase,",
+      "baseline": 1226.3,
+      "width": 792.379,
+      "icon_inline": false
+    },
+    {
+      "text": "discard up to X Setups in play. X is your MP's level.",
+      "baseline": 1285.3,
+      "width": 892.1429999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1074.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6e86a42b5f07e32810b28e9dcebb3ee03cfbb618de79407b4c2770800bba8a9d",
+      "sha256": "2e78dd3afd2c0bbcd6622ef33a377eddf108bffc4a47875df78c2a0d9104b437",
+      "bytes": 1442538,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "239b7e725e9b6e04cdd0e9c52f6b9124b84814aa4db751b74872a05c869ae370",
+      "sha256": "43b49b9f9f947fa0979e46c44fa4de7ac46275515ef56e364edf9335a0a1f9d3",
+      "bytes": 4716618,
+      "native_png_pixel_match": true
+    }
+  }
+}

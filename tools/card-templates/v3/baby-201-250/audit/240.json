@@ -1,0 +1,93 @@
+{
+  "id": "baby-240-saiyan-trickery-drill",
+  "number": 240,
+  "source_scan_sha256": "611211560950531c8d022b96ba3b05caf767a34de1176758798aa5c7162d388f",
+  "svg_sha256": "8117992e28f0e595c35407859ba6d9b6a2225a01514e4a70c33e0b57c32bbdfb",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Once per Combat, when",
+      "baseline": 1049.3,
+      "width": 718.8077499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "your opponent stops 1 of your Saiyan Style",
+      "baseline": 1108.3,
+      "width": 751.17,
+      "icon_inline": false
+    },
+    {
+      "text": "physical attacks, you may put that attack in your",
+      "baseline": 1167.3,
+      "width": 871.906,
+      "icon_inline": false
+    },
+    {
+      "text": "hand and discard a different Saiyan Style attack.",
+      "baseline": 1226.3,
+      "width": 867.104,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      405.83,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      473.09,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      405.83,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "91d6d30284477a02156ee288fffe37d381e1d8f130cf2ad1a1ed5258ae533672",
+      "sha256": "30f78dccde808a5ad148361f3e935bd0cb1f0a0cb380ade25c855bdb1242fc63",
+      "bytes": 1518836,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4f862f30df3fda1ed9577b94b4e00516bed81a2640a2c08d82dae95364783f45",
+      "sha256": "5b426ab2cae304cf5e04633bc1c600e057fb122404e34183680b057dd46789b0",
+      "bytes": 5028566,
+      "native_png_pixel_match": true
+    }
+  }
+}

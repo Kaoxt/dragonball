@@ -1,0 +1,99 @@
+{
+  "id": "baby-249-goku-super-saiyan-4",
+  "number": 249,
+  "source_scan_sha256": "94b019f8748e6c7122ed08d47fc0daaaaa2540debcd9bda932901247526325e2",
+  "svg_sha256": "590f0083b3b285c74c9622b3b1a32d7bf2b6ff7edca2eca0aef47554c0027053",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 20 life cards.",
+      "baseline": 1108.3,
+      "width": 397.1450000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 5,
+  "pur": 7,
+  "stages": [
+    16000000,
+    15800000,
+    15600000,
+    15400000,
+    15200000,
+    15000000,
+    14800000,
+    14600000,
+    14400000,
+    14200000,
+    14000000,
+    13800000,
+    13600000,
+    13400000,
+    13200000,
+    13000000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c7a4c61e741155970c29c89bb0fbdcf3db882ac6f51cad66a7f39e43b67d7909",
+      "sha256": "8e8aecce25762396704f951fcba67df534c65aff9d02ea507311230f0dd3c695",
+      "bytes": 1676566,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b42153e46dddd12adfa385d8869866f7dec0bb63e7ff0e01b54bb8b350d75d06",
+      "sha256": "e35ec109abc06eb4b3491c48162ea93b598b9f45054f234566a569b5ba8d3cbf",
+      "bytes": 5476466,
+      "native_png_pixel_match": true
+    }
+  }
+}

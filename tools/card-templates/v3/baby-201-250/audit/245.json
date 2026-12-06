@@ -1,0 +1,87 @@
+{
+  "id": "baby-245-vegeta-s-quickness-drill",
+  "number": 245,
+  "source_scan_sha256": "86c508210fdf4c497ac120756acab727f89a4418b518ded617835739523bea0b",
+  "svg_sha256": "79e365ad8ef623cd44ec377f2c7e820113b0c70e980eae95bbb6c67abd0e42e4",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 1 per deck. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 531.601,
+      "icon_inline": false
+    },
+    {
+      "text": "When entering Combat, draw the",
+      "baseline": 1108.3,
+      "width": 645.5577499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "bottom card of your discard pile.",
+      "baseline": 1167.3,
+      "width": 581.6790000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      207.383,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      273.956,
+      1074.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      207.383,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "31e45cc3f1f7b4dd81d27320fe3c06d9b0cfbd19396310e356947c355717392d",
+      "sha256": "b7027398a106cc91b14bb92d41b2d0b13f9b34463451574cb5523e6bc5398f53",
+      "bytes": 1471292,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "61043d17944ad84993d1c5fe968e85404f1db912284240335fa1f8bb9a694207",
+      "sha256": "9f9eef9596de3eaa3948936134900ac88c497e1571653a8fe33c3c3e3c540300",
+      "bytes": 4970228,
+      "native_png_pixel_match": true
+    }
+  }
+}

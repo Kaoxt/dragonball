@@ -1,0 +1,87 @@
+{
+  "id": "baby-241-super-gallic-gun",
+  "number": 241,
+  "source_scan_sha256": "6739fed8cdb269184a69121e2e926752c2edce9a035fbab6ebb4e47cc6e4bc5f",
+  "svg_sha256": "a82b7e83eb0a8309fa7c250046f0b35ed6d0d49f47e175062aa0eab68522320e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 6 stages.",
+      "baseline": 1049.3,
+      "width": 849.6151555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. HIT: Lower your opponent",
+      "baseline": 1108.3,
+      "width": 842.0649999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "1 level, to a minimum of 1. Banish after use.",
+      "baseline": 1167.3,
+      "width": 762.3420000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.377,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      394.973,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.377,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "986cd6eaeb9337bb99f7f69b38836c1b00bdc6a3699db5a6d80bc0e2ca7b23fa",
+      "sha256": "56e1aa9143b8b798cd31b1379706434606f22c5d651fec70e769a218df45c970",
+      "bytes": 1611122,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3daa93d16b2392026e5b716a82636279c74051dfe4c2518eae09b0b934c90899",
+      "sha256": "7ed66fe38b0976c6d506f6b28123791c386867a89587ce1587434fa437fde77a",
+      "bytes": 5410172,
+      "native_png_pixel_match": true
+    }
+  }
+}

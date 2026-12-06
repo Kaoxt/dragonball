@@ -1,0 +1,117 @@
+{
+  "id": "baby-222-pan-the-spirited",
+  "number": 222,
+  "source_scan_sha256": "76fe85139fb2423233404e1fe0f9168ea5a2ff779951416f20882e35506d0901",
+  "svg_sha256": "bf2eacf72b86426f1beabb02d41028313b1020fd39d39e18bd67d8d634f7219e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 16 life cards. Discard 1 of your",
+      "baseline": 1108.3,
+      "width": 693.546,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Setups or Drills in play. HIT: You",
+      "baseline": 1167.3,
+      "width": 769.643,
+      "icon_inline": false
+    },
+    {
+      "text": "may ignore the stage costs of this Personality's",
+      "baseline": 1226.3,
+      "width": 845.2010000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attacks for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 681.2470000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 4,
+  "pur": 9,
+  "stages": [
+    3825000,
+    3670000,
+    3515000,
+    3360000,
+    3205000,
+    3050000,
+    2895000,
+    2740000,
+    2585000,
+    2430000,
+    2275000,
+    2120000,
+    1965000,
+    1810000,
+    1655000,
+    1500000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "170780e9a89fa2928197afa704cea0fb79938052b6e539bb043a18d5d6884191",
+      "sha256": "ee279bf4d5d7f2cbadcc3b9c517fb2085ce2b1fea8575e4ed596cb1e306b2186",
+      "bytes": 1601152,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "514a256a6c0a4e2312849866f356e59cc752b8ed8ed57cc17b9aa57851127d45",
+      "sha256": "7f994e52df243648c04d55630bb5561659312f87c394352c2419f554009f58d6",
+      "bytes": 5288372,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "baby-201-dr-myuu",
+  "number": 201,
+  "source_scan_sha256": "183ef6660c555f77628ccfc13000641b2e60c35a6e2f2f86c9cd49321a3c7fea",
+  "svg_sha256": "97b74dadfefe43a0654a1e3dbd8dbecdb98e51e68ba9dc4aa18e3bcb72548629",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Search your Life Deck for any",
+      "baseline": 1049.3,
+      "width": 672.868,
+      "icon_inline": false
+    },
+    {
+      "text": "card, including a Dragon Ball, and put",
+      "baseline": 1108.3,
+      "width": 659.491,
+      "icon_inline": false
+    },
+    {
+      "text": "it in your hand without revealing it.",
+      "baseline": 1167.3,
+      "width": 621.0260000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 4,
+  "pur": 5,
+  "stages": [
+    1400000,
+    1350000,
+    1300000,
+    1250000,
+    1200000,
+    1100000,
+    1000000,
+    900000,
+    800000,
+    700000,
+    600000,
+    500000,
+    400000,
+    300000,
+    200000,
+    100000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "99bb5bcc8ad6910acac5acd9b3d0b8732e27aa4d6e29e470188728de762b931d",
+      "sha256": "203d87477db529ad067c15cf327bbbea34ef83dbc75fd70a5fa3c9128e47972c",
+      "bytes": 1585154,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a6943182ab800e84d4bff6a203d08895284b30a1f15ec6750135ed8600ac49c0",
+      "sha256": "59a26b0958e927850ce287fdff5d03a1f416e86f98ef4e274e5defd025219a4b",
+      "bytes": 5259566,
+      "native_png_pixel_match": true
+    }
+  }
+}

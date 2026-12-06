@@ -1,0 +1,87 @@
+{
+  "id": "baby-217-orange-focusing-drill",
+  "number": 217,
+  "source_scan_sha256": "b27ace38fbb9d861faa3e7228df64b990a71fb37e2b7cfb47b452cff7e34db35",
+  "svg_sha256": "38020b6396503bf5d326d42e1cd277566811e0de6a22f077fd29863fbe4960e2",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Your Drills in play other than",
+      "baseline": 1049.3,
+      "width": 814.50475,
+      "icon_inline": true
+    },
+    {
+      "text": "Orange Focusing Drill cannot be discarded or",
+      "baseline": 1108.3,
+      "width": 795.1229999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "banished unless you advance or lose a level.",
+      "baseline": 1167.3,
+      "width": 789.9779999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      366.263,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      433.032,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      366.263,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dd3e536845cbf55151b3bc5c8c0ff59e7ac900521d04dd035af95ef8241b8475",
+      "sha256": "dfe6c07e34b641c8722b27e91d6c8117e3b832a2d5aece8183edd11b9044c57e",
+      "bytes": 1624286,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9e6c997b9fd6be909f820c1bba9c8449f0e2a5df1f1d060c7cab05a1f896c0ab",
+      "sha256": "04feb87508285f7e8c7dc390947f3e2e1f6559cfe7e669795aeffd2f91838013",
+      "bytes": 5363888,
+      "native_png_pixel_match": true
+    }
+  }
+}
