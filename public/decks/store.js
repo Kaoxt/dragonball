@@ -21,7 +21,7 @@ export function refreshPersonalityMetadata(deck) {
   return deck;
 }
 export function snapshot(card) {
-  return {id: card.id, name: card.name, image: card.image, type: card.type, number: card.number, set: card.set, ...(card.level ? {level:Number(card.level)} : {}), ...(card.pur !== undefined ? {pur:card.pur === 'X' ? 'X' : Number(card.pur)} : {}), ...personalityMetadata(card)};
+  return {id: card.id, name: card.name, image: card.image, type: card.type, number: card.number, set: card.set, ...(card.level ? {level:Number(card.level)} : {}), ...(card.pur != null ? {pur:card.pur === 'X' ? 'X' : Number(card.pur)} : {}), ...personalityMetadata(card)};
 }
 export function count(cards) { return cards.reduce((n,c) => n + (c.qty || 1), 0); }
 export function exportDeck(deck) {

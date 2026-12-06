@@ -11,6 +11,9 @@ export function isHiTech(card) {
 export function isUltraRare(card) {
   return /^ultra[\s-]+rare$/i.test(card?.rarity?.trim() || '');
 }
+export function usesBrushedFoil(card) {
+  return isUltraRare(card) || card?.foilProfile === 'brushed-v3';
+}
 const finishImages = new Map(catalog.filter(card => isHiTech(card) || isUltraRare(card)).flatMap(card => [card.image, card.downloadImage].filter(Boolean).map(source => [source.split('?')[0], card])));
 export function finishForImage(source, origin = 'https://dragonballocg.com') {
   if (!source) return null;
@@ -60,9 +63,9 @@ export function setupCardSurface(image) {
     effects.children[1].append(reflection);
   }
   face.append(effects);
-  let lastX, lastY, ultraFoil, ultraRare = false, selectedFinish = 'foil';
+  let lastX, lastY, ultraFoil, brushedFoil = false, selectedFinish = 'foil';
   function reflect(x = 0, y = 0) {
-    if (ultraRare) {ultraFoil?.reflect(x, y);return;}
+    if (brushedFoil) {ultraFoil?.reflect(x, y);return;}
     if (effects.hidden || (x === lastX && y === lastY)) return;
     lastX = x; lastY = y;
     if (lightweight) {
@@ -94,11 +97,11 @@ export function setupCardSurface(image) {
     const source = image.getAttribute('src');
     const card = finishForImage(source, globalThis.location?.origin || 'https://dragonballocg.com');
     const foiled = Boolean(card) && selectedFinish === 'foil';
-    ultraRare = foiled && isUltraRare(card);
-    element.dataset.finish = ultraRare ? 'ultra-rare' : foiled ? 'hi-tech' : 'standard';
+    brushedFoil = foiled && usesBrushedFoil(card);
+    element.dataset.finish = brushedFoil ? 'ultra-rare' : foiled ? 'hi-tech' : 'standard';
     element.dataset.foilMask = card?.id === 'trunks-195-vegeta' ? 'vegeta' : 'personality';
     effects.hidden = !foiled;
-    if (ultraRare) {
+    if (brushedFoil) {
       element.style.setProperty('--ultra-mask', `url("${ultraRareMask(card)}")`);
       ultraFoil ||= createUltraRareFoil(image, effects);
       ultraFoil.refresh(card);
