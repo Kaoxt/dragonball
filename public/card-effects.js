@@ -24,7 +24,7 @@ function manualChoice(g,job,key,text) {
 }
 function condition(g,seat,text) {
   const p=g.players[seat],q=g.players[1-seat], t=text.toLowerCase();let m;
-  if((m=t.match(/^your (?:main personality|mp) is (piccolo or nail|piccolo|nail|goku|gohan|vegeta|cell|majin buu)$/)))return m[1].split(' or ').some(n=>personalityCharacter(controlledPersonality(g,seat)).startsWith(n));
+  if((m=t.match(/^your (?:main personality|mp) is (piccolo or nail|piccolo|nail|goku|gohan|vegeta|cell|majin buu)$/)))return m[1].split(' or ').some(n=>personalityCharacter(mp(p)).startsWith(n));
   if(t==='named:majin')return /^(?:majin |dabura|pui pui|yakon|yamu|spopovitch)/.test(personalityCharacter(controlledPersonality(g,seat)));
   if(t.startsWith('named:'))return t.slice(6).split(' and ').some(n=>personalityCharacter(controlledPersonality(g,seat)).startsWith(n));
   if(t==='saiyanheritage')return /^(?:goku|gohan|vegeta|nappa|raditz|trunks|future gohan|goten|kid trunks|majin vegeta|broly|paragus|cell|turles|bardock|baby gohan|baby goten|baby vegeta|bulla|pan|mighty mask|gogeta|vegito|gotenks|den-goku|hercule-goku|cell jr)(?:[ .,-]|$)/.test(personalityCharacter(controlledPersonality(g,seat)));
@@ -149,7 +149,7 @@ function targetsForMove(g,job,op) {
   });
 }
 function performMove(g,job,op,key) {
-  let candidates=targetsForMove(g,job,op),selected;
+  let candidates=targetsForMove(g,job,op),selected;if(op.amount===0)return true;
   if(op.cost)require(candidates.length>=op.amount,'Not enough cards to pay this cost.');
   if(op.random){const pool=[...candidates];selected=[];while(pool.length&&selected.length<op.amount)selected.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);}
   else if(op.choose) {
@@ -212,7 +212,7 @@ export function runCardEffectJob(g,job) {
       for(const c of targets)gainStages(g,job,seat,op.amount-(c===mp(player)?player.stages:c.stages),{ally:c===mp(player)?null:c});
     } else if(op.op==='levelDown') {
       const player=g.players[seat],before=player.level;player.level=Math.max(1,player.level-1);
-      if(before!==player.level){player.stages=mp(player).maxStages||10;player.power=null;if(player.tablePowers)delete player.tablePowers.allyControl;for(const c of [...player.zones.drills])moveForPower(g,job,seat,'drills','discard',c);event(g,job).counters.push({owner:seat,counter:'level',before,after:player.level});}
+      if(before!==player.level){player.stages=Math.min(5,mp(player).maxStages||10);player.power=null;if(player.tablePowers)delete player.tablePowers.allyControl;for(const c of [...player.zones.drills])moveForPower(g,job,seat,'drills','discard',c);event(g,job).counters.push({owner:seat,counter:'level',before,after:player.level});}
     } else if(op.op==='edgeCount') {
       const max=Math.min(op.amount,p.zones.discard.length),r=choose(g,job,key,'How many cards from the '+op.edge+' of your discard pile?',Array.from({length:max+1},(_,i)=>({value:String(i),label:String(i)})));if(r===null)return false;
       job.ops.splice(job.pc+1,0,{op:'move',target:'self',from:'discard',to:op.to,edge:op.edge,amount:Number(r[0])});
@@ -222,7 +222,7 @@ export function runCardEffectJob(g,job) {
       if(g.phase==='Combat'&&!job.context.captured)job.ops.splice(job.pc+1,0,{op:'endCombat'});
     } else if(op.op==='returnBall') {
       const cards=g.players.flatMap((p,seat)=>p.zones.dragonballs.map(c=>({seat,c}))),r=choose(g,job,key,'Shuffle a Dragon Ball into its original owner’s Life Deck?',cards.map(x=>({...cardOptions([x.c])[0],value:x.seat+':'+x.c.uid})),{min:0,max:1});if(r===null)return false;
-      if(r.length){const x=cards.find(x=>x.seat+':'+x.c.uid===r[0]),owner=x.c.originalOwner??x.seat;g.players[x.seat].zones.dragonballs=g.players[x.seat].zones.dragonballs.filter(c=>c.uid!==x.c.uid);event(g,job).moves.push({owner:x.seat,toOwner:owner,from:'dragonballs',to:'deck',id:x.c.id,name:cardName(x.c)});g.players[owner].zones.deck.push(x.c);shuffle(g,owner);}
+      if(r.length){const x=cards.find(x=>x.seat+':'+x.c.uid===r[0]),owner=x.c.originalOwner??x.seat;g.players[x.seat].zones.dragonballs=g.players[x.seat].zones.dragonballs.filter(c=>c.uid!==x.c.uid);event(g,job).moves.push({owner:x.seat,toOwner:owner,from:'dragonballs',to:'deck',id:x.c.id,name:cardName(x.c)});x.c.uid=crypto.randomUUID();g.players[owner].zones.deck.push(x.c);shuffle(g,owner);}
     } else if(op.op==='supportLimit'||op.op==='supportMatch') {
       const owners=op.op==='supportMatch'?[1-job.owner]:[job.owner,1-job.owner];
       for(const owner of owners)for(const zone of op.op==='supportMatch'?['noncombat','drills']:['table']) {
@@ -343,11 +343,11 @@ export function cardDamageModifiers(g,attack) {
   for(const x of active){out[x.unit]+=x.amount;out.notes.push(x.sourceName+': +'+x.amount+' '+x.unit);}
   return out;
 }
-export function cardPurBonus(g,seat) {
+export function cardPurBonus(g,seat,personality=mp(g.players[seat])) {
   const p=g.players[seat];let value=0;
-  for(const c of [...p.zones.drills,...p.zones.dragonballs].filter(c=>!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false))for(const x of compileCard(c).constants){const m=x.text.match(/^(?:Your PUR|Your Main Personality's PUR) is \+(\d+)$/i);if(m)value+=Number(m[1]);}
-  if(ballEffect(g,seat,'pur3'))value+=3;
-  if(ballEffect(g,seat,'namekPur'))value+=namekCount(g);
+  for(const c of [...p.zones.drills,...p.zones.dragonballs].filter(c=>!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false))for(const x of compileCard(c).constants){const m=x.text.match(/^(?:Your PUR|Your Main Personality's PUR) is \+(\d+)$/i);if(m&&(!/Main Personality/i.test(x.text)||personality.uid===mp(p).uid))value+=Number(m[1]);}
+  if(personality.uid===mp(p).uid&&ballEffect(g,seat,'pur3'))value+=3;
+  if(personality.uid===mp(p).uid&&ballEffect(g,seat,'namekPur'))value+=namekCount(g);
   return value;
 }
 export function revealedHand(g,seat) {return (g.players[1-seat]?.zones.drills||[]).some(c=>!c.faceDown&&/Your opponents play with their hands revealed/i.test(cardRules(c)));}

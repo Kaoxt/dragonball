@@ -953,7 +953,7 @@ export function controlledPersonality(g, seat) {
 export function personalityPur(g,seat,c=controlledPersonality(g,seat)) {
  let value=c?.pur;
  if(value==='X'){const other=mp(g.players[1-seat]);value=other.backerId?other.pur:data(other).pur??other.pur;}
- return value!==null&&value!==undefined&&Number.isFinite(Number(value))?Number(value)+(has(g,seat,'baby-220-orange-aura-mastery')?2:0)+cardPurBonus(g,seat):null;
+ return value!==null&&value!==undefined&&Number.isFinite(Number(value))?Number(value)+(has(g,seat,'baby-220-orange-aura-mastery')?2:0)+cardPurBonus(g,seat,c):null;
 }
 export function tableDamageModifiers(g, attack) {
   const seat = attack.owner,
