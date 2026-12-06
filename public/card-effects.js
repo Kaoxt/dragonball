@@ -104,7 +104,7 @@ export function cardPowerPlan(g,seat,c,zone) {
   if(zone==='allies'&&controlledPersonality(g,seat).uid!==c.uid)actions.push({key:'control',label:'Take control of Combat',reason:allyControlPlan(g,seat,c),previousUse:c.lastPowerVersion||0});
   if(zone==='dragonballs'&&g.players[seat].cardEffects?.floating?.[c.uid]?.endCombat)actions.push({key:'endBallCombat',label:'End Combat and power up',reason,previousUse:c.lastPowerVersion||0});
   const exceptions=program.audited?[]:[...new Set([...program.warnings,...program.constants.filter(x=>!supportedConstant(x.text)).map(x=>x.text)])];const unsupported=exceptions.length;
-  return {actions,exceptions,note:unsupported?'Supported effects resolve automatically. Printed exceptions are shown for table resolution.':zone==='dragonballs'?'Powers resolve when played or captured. Continuous powers apply while controlled.':'Effects and target choices resolve automatically.'};
+  return {actions,exceptions,attackReason:reason,note:unsupported?'Supported effects resolve automatically. Printed exceptions are shown for table resolution.':zone==='dragonballs'?'Powers resolve when played or captured. Continuous powers apply while controlled.':'Effects and target choices resolve automatically.'};
 }
 export function activateCardPower(g,seat,a) {
   const c=find(g,seat,a.from,a.uid);require(c,'Choose a card you control.');
@@ -199,9 +199,9 @@ export function runCardEffectJob(g,job) {
       if(all.some(c=>matches(c,op.filter)===null)){if(!manualChoice(g,job,key,'Search '+op.from+' for '+op.filter+' and place in '+op.to+'. Shuffle after searching your Life Deck.'))return false;}
       else {
         let candidates=all.filter(c=>matches(c,op.filter));
-        if(op.to==='play')candidates=candidates.filter(c=>cardData(c).type==='Drill'?validDrills(g,job.owner,[c]).length:cardData(c).type==='Setup');
+        if(op.to==='play')candidates=candidates.filter(c=>{const to=cardPlayPlan(c)?.to;if(!['noncombat','drills','allies','dragonballs','location'].includes(to))return false;if(to==='dragonballs'&&g.players.some(p=>p.zones.dragonballs.some(b=>dragonBallKey(cardName(b))===dragonBallKey(cardName(c)))))return false;try{validateTablePlay(g,job.owner,c,to);validateCardPlacement(g,job.owner,c);return true;}catch{return false;}});
         const r=pick(g,job,key,'Choose '+op.filter+'.',candidates,{min:op.optional?0:Math.min(op.amount,candidates.length),max:op.amount});if(r===null)return false;
-        for(const c of r){const to=op.to==='play'?cardPlayPlan(c)?.to:op.to;if(to){validateTablePlay(g,job.owner,c,to);note(g,job,'Found '+cardName(c)+'.');moveForPower(g,job,job.owner,op.from,to,c);}}
+        for(const c of r){const to=op.to==='play'?cardPlayPlan(c)?.to:op.to;if(to){validateTablePlay(g,job.owner,c,to);note(g,job,'Found '+cardName(c)+'.');moveForPower(g,job,job.owner,op.from,to,c);if(op.to==='play'){if(to==='allies')c.stages=Math.min(3,c.maxStages||10);if(to==='dragonballs')dragonBallPlayed(g,job.owner,c);if(['noncombat','drills','allies'].includes(to))queuePassiveTriggers(g,job.owner,'onPlay',{playedCard:c});}}}
         if(op.from==='deck')shuffle(g,job.owner);
       }
     } else if(op.op==='branch') {
