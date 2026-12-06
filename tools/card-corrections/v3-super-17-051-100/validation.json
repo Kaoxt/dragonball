@@ -29,5 +29,16 @@
   "personalityMetadataTests": {
     "passed": 7,
     "failed": 0
+  },
+  "firstProductionAudit": {
+    "passed": 755,
+    "failed": 1,
+    "run": 47699221017,
+    "failure": "Baby 151\u2013200 terminology test read the current audit rather than its release snapshot.",
+    "fix": "Read the existing beforeBaby201250File historical snapshot; all original assertions remain.",
+    "focusedRetest": {
+      "passed": 1,
+      "failed": 0
+    }
   }
 }
