@@ -7,6 +7,12 @@ const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
 const collections=browserSets(catalog);
 for(const set of collections) if(![...$('set').options].some(option=>option.value===set.name))$('set').add(new Option(set.name,set.name));
+const setOptions=new Map([...$('set').options].map(option=>[option.value,option]));
+for(const series of [...new Set(collections.map(set=>set.series))]){
+ const group=document.createElement('optgroup');group.label=series;
+ group.append(...collections.filter(set=>set.series===series).map(set=>setOptions.get(set.name)));
+ $('set').append(group);
+}
 for(const category of [...new Set(catalog.filter(c=>promoCategory(c)).sort(comparePromoCategories).map(promoCategory))])$('subset').add(new Option(category,category));
 for(const key of ['type','style']) for(const value of [...new Set(catalog.map(c=>c[key]))].sort()) if(![...$(key).options].some(option=>option.value===value))$(key).add(new Option(key==='type'?cardTypeLabel(value):value,value));
 // The URL selects the set; older browser-saved searches never override it.
