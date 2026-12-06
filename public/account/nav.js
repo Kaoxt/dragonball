@@ -12,6 +12,13 @@
  let busy=false,identity='',authVersion=0,refreshQueued=false;
  const cachePreview=value=>{try{if(value)sessionStorage.setItem(cacheKey,JSON.stringify(value));else sessionStorage.removeItem(cacheKey);}catch{}};
  const safeAvatar=value=>{if(/^\/api\/avatars\/[0-9a-f-]{36}$/.test(value||''))return value;try{const url=new URL(value);if(url.protocol==='https:')return url.href;}catch{}return '/assets/default-avatar-dragonball.webp?v=20261103-card-back';};
+ function showCardView(view){
+  const design=view==='classic'?'classic':'v3';
+  if(document.documentElement.dataset.cardView===design)return;
+  document.documentElement.dataset.cardView=design;
+  window.dispatchEvent(new Event('dragon:card-view-change'));
+ }
+ window.addEventListener('dragon:card-view-saved',event=>{authVersion++;showCardView(event.detail);update();});
  function initialPreview(){
   let cached;try{cached=JSON.parse(sessionStorage.getItem(cacheKey));}catch{}
   if(typeof cached?.name!=='string'||!cached.name.trim())return '<a id="account-nav" class="account-nav-link" href="/account/">Log In</a>';
@@ -25,6 +32,7 @@
   try{
    const response=await (window.DragonNetwork?.fetch || fetch)('/api/auth/session',{credentials:'same-origin',cache:'no-store'});if(version!==authVersion)return;if(!response.ok)return;
    const {user}=await response.json();if(version!==authVersion)return;
+   showCardView(user?.cardView);
    if(!user){cachePreview(null);identity='';actions.classList.remove('is-signed-in');actions.innerHTML='<a id="account-nav" class="account-nav-link" href="/account/">Log In</a>';document.getElementById('mobile-alert-count')?.remove();const fa=document.getElementById('forum-alerts');if(fa)fa.hidden=true;return;}
    actions.classList.add('is-signed-in');
    const raw=user.username||user.displayName||'',name=raw.charAt(0).toUpperCase()+raw.slice(1);
@@ -58,7 +66,8 @@
  }
  document.addEventListener('click',e=>{if(!isMobileMenu()&&!e.target.closest('.account-dropdown'))document.querySelector('.account-dropdown')?.removeAttribute('open');});
  document.addEventListener('keydown',e=>{const menu=document.querySelector('.account-dropdown[open]');if(e.key==='Escape'&&menu&&!isMobileMenu()){e.stopImmediatePropagation();menu.open=false;menu.querySelector('summary').focus();}},true);
- window.addEventListener('dragon:alerts',update);window.addEventListener('dragon:auth-signed-in',()=>{authVersion++;update();});window.addEventListener('dragon:auth-signed-out',()=>{authVersion++;cachePreview(null);identity='';const actions=document.getElementById('account-nav-actions');if(actions){actions.classList.remove('is-signed-in');actions.innerHTML='<a id="account-nav" class="account-nav-link" href="/account/">Log In</a>';}update();});
+ window.addEventListener('dragon:alerts',update);window.addEventListener('dragon:auth-signed-in',()=>{authVersion++;update();});window.addEventListener('dragon:auth-signed-out',()=>{authVersion++;showCardView('v3');cachePreview(null);identity='';const actions=document.getElementById('account-nav-actions');if(actions){actions.classList.remove('is-signed-in');actions.innerHTML='<a id="account-nav" class="account-nav-link" href="/account/">Log In</a>';}update();});
+ window.addEventListener('pageshow',event=>{if(event.persisted)update();});
  setInterval(()=>{if(!document.hidden)update();},30000);update();
 })();
 

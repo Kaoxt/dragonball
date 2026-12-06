@@ -87,14 +87,15 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   assert.ok(body.includes('id="set-search-query" name="query"'));
   for(const set of browserSets(catalog).filter(set=>set.directoryReady!==false))assert.ok(body.includes(`class="set-tile" href="${set.path}"`));
   const illustratedSets = [
-    'saiyan-saga', 'frieza-saga', 'trunks-saga', 'android-saga',
+    'saiyan-saga', 'frieza-saga', 'trunks-saga', 'androids-saga',
     'cell-saga', 'cell-games-saga', 'world-games-saga', 'babidi-saga',
     'majin-buu-saga', 'fusion-saga', 'kid-buu-saga', 'promotional-cards'
   ];
   for (const slug of illustratedSets) {
+    const coverSlug = slug === 'androids-saga' ? 'android-saga' : slug;
     const tile = body.match(new RegExp(`<a class="set-tile" href="/cards/${slug}/"[^>]*>.*?</a>`))?.[0];
-    assert.ok(tile?.includes(`/assets/sets/${slug}-cover.webp`), slug);
-    assert.ok(tile.includes(`/assets/sets/${slug}-cover-large.webp`), slug);
+    assert.ok(tile?.includes(`/assets/sets/${coverSlug}-cover.webp`), slug);
+    assert.ok(tile.includes(`/assets/sets/${coverSlug}-cover-large.webp`), slug);
   }
   assert.equal(catalogRoute('/cards/',catalog).kind,'directory');
   const legacy=await cardPage(new Request('https://dragonballocg.com/cards/?query=goku&page=2'),assets);
@@ -261,12 +262,25 @@ test('actual Worker dispatch routes card links and still delegates database asse
   assert.equal(await plain.text(),'module');
 });
 
-test('Android set sharing metadata uses its matching crimson banner',async()=>{
- const response=await cardPage(new Request('https://dragonballocg.com/cards/android-saga/'),assets);
+test('Androids Saga serves the corrected name, matching banner and existing card bookmarks',async()=>{
+ const response=await cardPage(new Request('https://dragonballocg.com/cards/androids-saga/'),assets);
  const body=await response.text();
  assert.equal(response.status,200);
- assert.ok(body.includes('property="og:image" content="https://dragonballocg.com/assets/sets/android-saga-logo-brushed-crimson.webp?v=20261026-set-banners"'));
- assert.ok(body.includes('<option value="Android Saga" selected>'));
+ assert.ok(body.includes('property="og:image" content="https://dragonballocg.com/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids"'));
+ assert.ok(body.includes('<option value="Androids Saga" selected>Androids Saga</option>'));
+ assert.ok(body.includes('<title>Androids Saga | Dragon Ball OCG</title>'));
+ assert.ok(body.includes('aria-current="page">Androids Saga</'));
+ assert.ok(body.includes('Browse 142 Androids Saga cards'));
+ const cards = catalog.filter(card => card.set === 'Androids Saga');
+ for (const card of cards) {
+   const canonical = cardPath(card);
+   assert.equal(cardFromPath(canonical.replace('/androids-saga/', '/android-saga/'), catalog), card);
+ }
+ for (const suffix of ['/?page=2', '/001', '/p3', '/c2']) {
+   const legacy = await cardPage(new Request('https://dragonballocg.com/cards/android-saga'+suffix), assets);
+   assert.equal(legacy.status, 308);
+   assert.equal(legacy.headers.get('location'), 'https://dragonballocg.com/cards/androids-saga'+suffix);
+ }
 });
 
 

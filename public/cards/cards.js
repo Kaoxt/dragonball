@@ -1,6 +1,7 @@
+import {cardViewImage} from './card-view.js';
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
-import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261205-baby-banner';
+import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261205-androids';
 import {setDirectoryHTML} from './set-directory.js?v=20261205-gt-covers';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
@@ -61,7 +62,7 @@ const collectionBranding = {
  'saiyan saga': {image:'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners', name:'Saiyan Saga', element:'collection-logo'},
  'frieza saga': {image:'/assets/sets/frieza-saga-logo-brushed-green.webp?v=20261026-set-banners', name:'Frieza Saga', element:'collection-logo-frieza'},
  'trunks saga': {image:'/assets/sets/trunks-saga-logo-brushed-purple.webp?v=20261026-set-banners', name:'Trunks Saga', element:'collection-logo-trunks'},
- 'android saga': {image:'/assets/sets/android-saga-logo-brushed-crimson.webp?v=20261026-set-banners', name:'Android Saga', element:'collection-logo-android'},
+ 'androids saga': {image:'/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids', name:'Androids Saga', element:'collection-logo-android'},
  'cell saga': {image:'/assets/sets/cell-saga-logo-brushed-blue.png?v=20261028-cell-banner', name:'Cell Saga', element:'collection-logo-cell'},
  'cell games saga': {image:'/assets/sets/cell-games-saga-logo-brushed-green.webp?v=20261104-cell-games-banner', name:'Cell Games Saga', element:'collection-logo-cell-games'},
  'world games saga': {image:'/assets/sets/world-games-saga-logo-brushed-blue-spaced.svg?v=20261107-world-games-spaced', name:'World Games Saga', element:'collection-logo-world-games'},
@@ -109,7 +110,7 @@ function render(){
    const heading=document.createElement('h2');heading.className='promo-category-heading';heading.textContent=category;children.push(heading);
   }
   const button=document.createElement('a');button.className='catalog-card';button.href=cardPath(c);button.setAttribute('aria-label',`View ${c.name}, card ${c.number}`);
-  const img=document.createElement('img');img.src=c.image;img.alt=c.name;img.loading='lazy';img.width=c.width||1070;img.height=c.height||1470;
+  const img=document.createElement('img');img.src=cardViewImage(c.image);img.alt=c.name;img.loading='lazy';img.width=c.width||1070;img.height=c.height||1470;
   const art=document.createElement('span');art.className='catalog-card-art'+(['Battleground','Location'].includes(c.type)?' catalog-card-art-sideways':'');art.append(img);
   const title=document.createElement(promotional?'h3':'h2');title.textContent=c.name;
   const meta=document.createElement('p');meta.textContent=`#${c.number} · ${cardTypeLabel(c.type)}`;
@@ -124,10 +125,10 @@ function render(){
 function openCard(c){
  currentCard=c;
  document.title=`${c.name} · ${c.set} #${c.number} | Dragon Ball OCG`;
- $('detail-image').src=c.image;$('detail-image').alt=c.name;$('detail-name').textContent=c.name;$('detail-status').textContent=[c.status==='Preview'?'DESIGN PREVIEW':'',c.banned?'BANNED FROM DECKS':''].filter(Boolean).join(' · ');
+ $('detail-image').src=cardViewImage(c.image);$('detail-image').alt=c.name;$('detail-name').textContent=c.name;$('detail-status').textContent=[c.status==='Preview'?'DESIGN PREVIEW':'',c.banned?'BANNED FROM DECKS':''].filter(Boolean).join(' · ');
  $('detail-status').hidden=!$('detail-status').textContent;
  $('detail-meta').replaceChildren(...[['Number',c.number],['Type',cardTypeLabel(c.type)],['Style',c.style],['Set',c.set]].flatMap(([name,value])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=name;dd.textContent=value;return[dt,dd];}));
- $('download').href=c.downloadImage||c.image;$('download').download=c.id+'.webp';
+ $('download').href=cardViewImage(c.downloadImage||c.image);$('download').download=c.id+'.webp';
  $('share-status').textContent='';
  $('preview-note').hidden=c.status!=='Preview';if(!$('card-detail').open)$('card-detail').showModal();
 }
@@ -146,7 +147,8 @@ function syncRoute(){
   const value=url.searchParams.get(key);
   if(value!==null&&(key==='query'||[...$(key).options].some(option=>option.value===value)))$(key).value=value;
  }
- const subset=url.searchParams.get('subset');
+ const savedSubset=url.searchParams.get('subset');
+ const subset=savedSubset==='Android Saga Promos'?'Androids Saga Promos':savedSubset;
  if(activeSet===PROMOTIONAL_SET&&[...$('subset').options].some(option=>option.value===subset))$('subset').value=subset;
  const page=Number(url.searchParams.get('page'));
  currentPage=Number.isSafeInteger(page)&&page>0?page:1;

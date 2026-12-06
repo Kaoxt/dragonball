@@ -1,3 +1,4 @@
+import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck } from './practice-deck.js?v=20261127-catalog';
@@ -5,7 +6,7 @@ import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=202612
 import { setupCombatResponse } from './arena-combat.js?v=20261205-combat-response';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-combat-response';
-import { newGame, addPlayer, act, view, cardImage } from './game.js?v=20261205-combat-response';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261205-combat-response';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
@@ -13,6 +14,7 @@ import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-combat-response';
 import { setupArenaHand } from './arena-hand.js?v=20261205-borderless-hand';
 const $ = id => document.getElementById(id);
+const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog();
 const arenaAudio = setupArenaAudio($('arena-sound'));
 const renderHand = setupArenaHand($('hand'));
