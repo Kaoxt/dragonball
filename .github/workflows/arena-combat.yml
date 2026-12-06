@@ -1,0 +1,40 @@
+name: Arena combat browser checks
+on:
+  push:
+    branches: [main, security-arena-auto-damage]
+    paths: ['public/**', 'tests/arena-damage*', '.github/workflows/arena-combat.yml']
+  pull_request:
+    branches: [main]
+    paths: ['public/**', 'tests/arena-damage*', '.github/workflows/arena-combat.yml']
+permissions:
+  contents: read
+concurrency:
+  group: arena-combat-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /public/
+            !/public/assets/
+            /tests/
+            /package.json
+            /package-lock.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test --config tests/arena-damage.config.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arena-combat-browser-results
+          path: test-results
+          retention-days: 7

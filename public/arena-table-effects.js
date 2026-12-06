@@ -205,7 +205,7 @@ export function animateTableEffect(game, seat, sound) {
   if (event.type === 'attackResponse') {
     const tookHit = event.choice === 'take';
     showNotice(actor + (tookHit ? ' took the hit' : ' chose manual defense'), event.name,
-      tookHit ? 'Resolve damage and HIT effects.' : 'Resolve the defense on the table.', '');
+      tookHit ? 'Damage resolves automatically. Resolve printed HIT effects.' : 'Resolve the defense on the table.', '');
     return;
   }
   if (event.type === 'mastery' && player.mastery) {
@@ -234,3 +234,4 @@ export function animateTableEffect(game, seat, sound) {
   startNextDraw();
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) clearEffects(); });
+
