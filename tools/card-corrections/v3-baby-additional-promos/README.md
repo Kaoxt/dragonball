@@ -9,3 +9,5 @@ HT1/HT2 are level 5 and HT3 level 1. Only their six explicitly blank upper stage
 OP1 is a named Dr. Myuu Backer: PUR 2 and six positional values from 2,999,999 through 2,999,994. Endurance 2 remains separate from its power. OP13 retains the Hercule exception to its one-copy limit. All supplied rules, attack panels, printed costs and provenance remain exact. The optional deckLimitRule is also exposed as the established conditionalDeckLimit metadata. Gameplay continues through the existing manual Arena controls.
 
 Historical readers first restore pre-baby-additional-promos, then the previous playable-extras and numbered releases. Historical Backer audits use their own release catalog so new legal choices do not rewrite their immutable evidence.
+
+The terminology audit explicitly pins HT1–HT3 as reviewed blank-power images. Their source rules are empty by design and their complete powers come from the selected Backer. The review checks exact image/native hashes and verified inheritance, without exempting other cards.

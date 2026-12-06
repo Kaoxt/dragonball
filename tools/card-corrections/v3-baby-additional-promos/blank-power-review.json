@@ -1,0 +1,32 @@
+[
+  {
+    "id": "baby-ht1-goku-the-victorious",
+    "image": "/assets/cards/baby-ht1-goku-the-victorious.webp?v=31b9f35da3e5",
+    "imageSha256": "31b9f35da3e50575f9ac89ec563b369f0413a0dd8036705d648e402ebc68b79d",
+    "native": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-ht1-goku-the-victorious.svg",
+    "nativeSha256": "6c404e54df46662cfc72a1104bf11b34d546b3359af5e9d5a5595b226fa0b4ad",
+    "audit": "tools/card-templates/v3/baby-additional-promos/audit/HT1.json",
+    "hiTechRevision": "bc391306d1a6f840",
+    "review": "Blank power panel verified against the supplied master and both finished exports. The selected eligible Backer supplies the complete power."
+  },
+  {
+    "id": "baby-ht2-baby-vegeta-the-maniacal",
+    "image": "/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp?v=fb9d51cd90d1",
+    "imageSha256": "fb9d51cd90d16f8e29b78ed622d00eb6a78ad4a527ea624210ffc4fe3dfbf966",
+    "native": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-ht2-baby-vegeta-the-maniacal.svg",
+    "nativeSha256": "2533bcc9e1951f66e5c22efcb6dfb72d0970851d8ff2acccaf1db2ee54653f09",
+    "audit": "tools/card-templates/v3/baby-additional-promos/audit/HT2.json",
+    "hiTechRevision": "df6136560936cf48",
+    "review": "Blank power panel verified against the supplied master and both finished exports. The selected eligible Backer supplies the complete power."
+  },
+  {
+    "id": "baby-ht3-super-android-17",
+    "image": "/assets/cards/baby-ht3-super-android-17.webp?v=c27e5d0715ff",
+    "imageSha256": "c27e5d0715ff4688b98f7f8e9bcfd45e8d7980846b13745031aac9da3bc6f914",
+    "native": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-ht3-super-android-17.svg",
+    "nativeSha256": "a1a8a4feb678a6cbbec7830870c207a6bb14131ded1a87a9e38a30a75915fcb8",
+    "audit": "tools/card-templates/v3/baby-additional-promos/audit/HT3.json",
+    "hiTechRevision": "7290cc8d005e652d",
+    "review": "Blank power panel verified against the supplied master and both finished exports. The selected eligible Backer supplies the complete power."
+  }
+]

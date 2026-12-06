@@ -82,6 +82,21 @@ class CardTypeReferences(unittest.TestCase):
         sensei_audit = json.loads((ROOT / 'tools/card-templates/v3/majin-buu-101-150/audit/138.json').read_text())
         sensei_image = next(row for row in sensei_audit['exports'] if row['path'].startswith('display/'))
         image_reviews[sensei_audit['id']] = '/assets/cards/' + Path(sensei_image['path']).name + '?v=' + sensei_image['sha256'][:12]
+        # These three supplied GT bases intentionally inherit their entire power.
+        # Pin the reviewed blank image and native master; do not exempt other HTs.
+        blank_powers = json.loads((ROOT / 'tools/card-corrections/v3-baby-additional-promos/blank-power-review.json').read_text())
+        self.assertEqual(len(blank_powers), 3)
+        for blank in blank_powers:
+            card = next(card for card in cards if card['id'] == blank['id'])
+            self.assertEqual(card['image'], blank['image'])
+            self.assertEqual(card['gtHiTech']['revision'], blank['hiTechRevision'])
+            self.assertTrue(card['gtHiTech']['inherit']['power'])
+            self.assertEqual(card['rules'], '')
+            self.assertEqual(card['gtHiTech']['power']['rules'], '')
+            self.assertEqual(hashlib.sha256((ROOT / blank['native']).read_bytes()).hexdigest(), blank['nativeSha256'])
+            self.assertEqual(json.loads((ROOT / blank['audit']).read_text())['rules'], [])
+            self.assertEqual(hashlib.sha256((ROOT / 'public' / blank['image'].split('?', 1)[0].lstrip('/')).read_bytes()).hexdigest(), blank['imageSha256'])
+            image_reviews[blank['id']] = blank['image']
         remaining_base = ROOT / 'tools/card-corrections/remaining-personality-fixes-20261115'
         remaining_release = json.loads((remaining_base / 'manifest.json').read_text())
         remaining_revisions = {row['id']: row for row in remaining_release['cards'] if row.get('exports')}

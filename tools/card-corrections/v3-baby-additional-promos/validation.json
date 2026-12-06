@@ -12,5 +12,18 @@
     "passed": 14,
     "failed": 0
   },
-  "buildDryRun": "passed"
+  "buildDryRun": "passed",
+  "fullNodeChecks": {
+    "passed": 725,
+    "failed": 0,
+    "run": 47686249235
+  },
+  "terminologyTests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "reviewRetest": {
+    "passed": 28,
+    "failed": 0
+  }
 }

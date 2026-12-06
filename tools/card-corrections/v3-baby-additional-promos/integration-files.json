@@ -68,5 +68,12 @@
     "after_sha256": "0726f10c1537f6aab53b7a33883bdb2a0a100df4feab0f2828c4a833430fc15a",
     "before_file": "tools/card-corrections/v3-baby-additional-promos/before/tests/card-baby-251-301.test.js.gz",
     "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "3ff1973b4627d7231a595685e7cebdb905b15912d28fe05c7b9f9f023c7ce9b9",
+    "after_sha256": "828c5bccee3b23c40f75db95139b04c5ecd537afcbf3fb0391a5b75ed131ba39",
+    "before_file": "tools/card-corrections/v3-baby-additional-promos/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip"
   }
 ]
