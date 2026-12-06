@@ -1,3 +1,4 @@
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261206-table-powers';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -25,7 +26,7 @@ function rating(p, card) {
 }
 function attacker(g, attack) {
   const p = g.players[attack.owner];
-  return attack.from === 'allies' ? p.zones.allies.find(c => c.uid === attack.uid) : mp(p);
+  return attack.from === 'allies' ? p.zones.allies.find(c => c.uid === attack.uid) : controlledPersonality(g,attack.owner);
 }
 function attackCard(g, attack) {
   const p=g.players[attack.owner];
@@ -40,12 +41,12 @@ function printedX(g, attack, card, at) {
   if (/X (?:is|=) (?:the )?number of Common cards in your discard pile/i.test(rules)) return Math.min(10,p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => current(c)?.rarity === 'Common').length);
   if (/X (?:is|=) (?:the )?number of Namek Dragon Balls in play/i.test(rules)) return inPlay(g).filter(c => /^Namek Dragon Ball/.test(current(c)?.name)).length;
   if (/X (?:is|=) the AT value/i.test(rules)) return at;
-  if (/X (?:is|=) (?:your Main Personality's|Krillin's current) PUR/i.test(rules)) return Number(attacker(g,attack)?.pur);
-  if (/X = attacker's PUR \+ Level/i.test(rules)) return Number(attacker(g,attack)?.pur) + p.level;
-  if (/X = the sum of all your Allies' PURs/i.test(rules)) return p.zones.allies.reduce((n,c) => n + Number(c.pur),0);
+  if (/X (?:is|=) (?:your Main Personality's|Krillin's current) PUR/i.test(rules)) return personalityPur(g,attack.owner,attacker(g,attack));
+  if (/X = attacker's PUR \+ Level/i.test(rules)) return personalityPur(g,attack.owner,attacker(g,attack))==null?null:personalityPur(g,attack.owner,attacker(g,attack))+p.level;
+  if (/X = the sum of all your Allies' PURs/i.test(rules)) return p.zones.allies.reduce((n,c) => n + (personalityPur(g,attack.owner,c)??NaN),0);
   if (/X = Majin only cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => /Majin only/.test(printedRules(c))).length;
   if (/X = Straining Move cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => /Straining .*Move/.test(current(c)?.name)).length;
-  if (/X is the PUR of the Personality performing this attack/i.test(rules)) return Number(attacker(g,attack)?.pur);
+  if (/X is the PUR of the Personality performing this attack/i.test(rules)) return personalityPur(g,attack.owner,attacker(g,attack));
   return null;
 }
 function sumExpression(expression, at, x) {
@@ -147,7 +148,7 @@ function resolveDamageText(g,attack,printed) {
 }
 function baseDamage(g, attack, card) {
   const p = g.players[attack.owner], q = g.players[1-attack.owner];
-  let at = attackTable(rating(p,attacker(g,attack)),rating(q,mp(q)));
+  let at = attackTable(rating(p,attacker(g,attack)),rating(q,controlledPersonality(g,1-attack.owner)));
   if (at != null && attack.type === 'physical') {
     if (attacker(g,attack)?.id === 'majin-buu-193-majin-vegeta') at += 2;
     if (mp(q)?.id === 'majin-buu-193-majin-vegeta') at = clamp(at - 2);
@@ -171,8 +172,8 @@ function baseDamage(g, attack, card) {
 }
 const typeMatches = (text, attack) => !/physical|energy/i.test(text) || new RegExp(attack.type,'i').test(text);
 const passiveZones = ['mp','mastery','sensei','drills'];
-function passiveCards(p) {
-  return passiveZones.flatMap(zone => (zone==='mp'?[mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones.drills).filter(c=>c&&!c.faceDown).map(card=>({card,zone})));
+function passiveCards(p,g=null,seat=null) {
+  return passiveZones.flatMap(zone => (zone==='mp'?[mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones.drills).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))).map(card=>({card,zone})));
 }
 export function automaticReduction(card, zone) {
   if (card?.id === 'saiyan-173-vegeta' && zone === 'mp') return true;
@@ -184,9 +185,11 @@ export function automaticReduction(card, zone) {
 function addModifiers(g, attack, damage, notes) {
   const p=g.players[attack.owner];
   if (/damage cannot be modified/i.test(printedRules(attackCard(g,attack)))) return;
-  for (const {card} of passiveCards(p)) {
+  const mastery=tableDamageModifiers(g,attack);damage.stages+=mastery.stages;damage.life+=mastery.life;if(mastery.stages||mastery.life)notes.push(mastery.name+': +'+damageLabel(mastery));
+  for (const {card,zone} of passiveCards(p,g,attack.owner)) {
     // Exact, complete constant clauses only. Activated powers and HIT effects do
     // not become permanent modifiers merely because their text mentions damage.
+    if(zone==='mastery')continue;
     const rules = printedRules(card);
     for (const match of rules.matchAll(/(?:^|\.\s+|CONSTANT:\s*)(?:All (?:of )?)?[Yy]our (successful )?(physical |energy )?attacks (?:deal|do) \+(\d+) (stages?|life cards?) of damage(?=[.,]|$)/g)) {
       if (!typeMatches(match[2]||'',attack)) continue;
@@ -199,18 +202,19 @@ function addModifiers(g, attack, damage, notes) {
 }
 export function damageTraits(g, attack) {
   const p=g.players[attack.owner], rules=printedRules(attackCard(g,attack));
-  const constants=passiveCards(p).filter(({card})=>!/^Physical attack|^Energy attack/.test(printedRules(card))).map(({card})=>printedRules(card)).join(' ');
+  const constants=passiveCards(p,g,attack.owner).filter(({card})=>!/^Physical attack|^Energy attack/.test(printedRules(card))).map(({card})=>printedRules(card)).join(' ');
   const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
   const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
   const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/.test(constants);
-  const banish=/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
+  const banish=masteryBanishesDamage(g,attack)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
   return {unpreventable,unreducible,noEndurance,banish};
 }
 function reductionPlan(g, attack, defense) {
   const p=g.players[1-attack.owner], reductions=[];
   if (damageTraits(g,attack).unreducible) return reductions;
-  for (const {card,zone} of passiveCards(p)) {
+  for (const {card,zone} of passiveCards(p,g,1-attack.owner)) {
+    if (zone === 'mastery') continue; // Audited Mastery prevention is handled below.
     if (!automaticReduction(card,zone)) continue;
     const text=printedRules(card);
     if (!typeMatches(text,attack)) continue;
@@ -229,6 +233,7 @@ function reductionPlan(g, attack, defense) {
     if (/for each Dragon Ball you control/i.test(text)) terms=terms.map(t=>({...t,value:t.value*p.zones.dragonballs.length}));
     for(const term of terms)reductions.push({mode:cap?'to':'by',modifier,value:term.value,unit:term.unit.startsWith('life')?'life':'stages',name:current(card)?.name});
   }
+  reductions.push(...tablePrevention(g,attack));
   if(defense?.outcome==='reduced')reductions.push({...defense.reduction,name:defense.label});
   return reductions;
 }
@@ -257,22 +262,23 @@ export function attackDamage(g, attack, defense) {
     }
   }
   prevent('stages');
-  const p=g.players[1-attack.owner], overflow=clamp(damage.stages-p.stages);
-  damage.stages=Math.min(p.stages,damage.stages);damage.life+=overflow;
+  const p=g.players[1-attack.owner],target=controlledPersonality(g,1-attack.owner),stages=target===mp(p)?p.stages:target.stages,overflow=clamp(damage.stages-stages);
+  damage.stages=Math.min(stages,damage.stages);damage.life+=overflow;
   prevent('life');
   return {...damage,notes};
 }
 
-export function enduranceValue(card, player) {
+export function enduranceValue(card, player, game=null, seat=null) {
   if (!player.tokui || !player.mastery || /You cannot use Endurance/i.test(printedRules(mp(player)))) return 0;
   const rules=printedRules(card), printed=Number(current(card)?.endurance);
   let value=Number.isFinite(printed)?printed:Number(rules.match(/\bENDURANCE\s+(\d+)/i)?.[1]||0);
   if (/Endurance X/i.test(rules)) {
     if (/X (?:=|is) (?:the number of )?Dragon Balls you control/i.test(rules))value=player.zones.dragonballs.length;
     else if (/X (?:=|is) your (?:current )?anger/i.test(rules))value=player.anger;
-    else if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules))value=clamp(Number(mp(player).pur)-1);
+    else if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules))value=clamp((game?personalityPur(game,seat,mp(player)):Number(mp(player).pur))-1);
   }
   return Number.isFinite(value)?value:0;
 }
 export const isDragonBall = card => current(card)?.type === 'Dragon Ball';
 export const sameDragonBall = (a,b) => isDragonBall(a) && isDragonBall(b) && current(a)?.name===current(b)?.name;
+

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import vm from 'node:vm';
 import {catalog} from '../public/cards/catalog.js';
 import {cardPath, cardFromPath, catalogSets, catalogRoute, browserSets, promoCategory} from '../public/cards/card-links.js';
@@ -212,13 +213,19 @@ test('Baby Saga and Super 17 show their covers in GT release order from the firs
   }
 });
 
-test('Baby Saga uses its horizontal banner on the set page and in sharing metadata', async () => {
-  const banner = '/assets/sets/baby-saga-logo.png?v=c940697397dc';
-  const setPage = await (await cardPage(new Request('https://dragonballocg.com/cards/baby-saga/'),assets)).text();
-  assert.ok(setPage.includes(`id="collection-logo-gt" alt="Baby Saga" src="${banner}"`));
-  assert.ok(setPage.includes(`property="og:image" content="https://dragonballocg.com${banner}"`));
-  const [alias] = catalogSets(gtChecklist('Dragon Ball GT Baby Saga',1));
-  assert.equal(alias.gtBanner,banner);
+test('Baby and Super 17 use their horizontal banners on set pages and in sharing metadata', async () => {
+  for (const [name, slug, alias, banner] of [
+    ['Baby Saga','baby-saga','Dragon Ball GT Baby Saga','/assets/sets/baby-saga-logo.png?v=c940697397dc'],
+    ['Super 17 Saga','super-17-saga','Super Android 17 Saga','/assets/sets/super-17-saga-logo.webp?v=d084cc77dc65']
+  ]) {
+    const url = new URL(banner,'https://dragonballocg.com');
+    const bytes = readFileSync(new URL('../public'+url.pathname,import.meta.url));
+    assert.equal(createHash('sha256').update(bytes).digest('hex').slice(0,12),url.searchParams.get('v'));
+    const setPage = await (await cardPage(new Request(`${url.origin}/cards/${slug}/`),assets)).text();
+    assert.ok(setPage.includes(`id="collection-logo-gt" alt="${name}" src="${banner}"`));
+    assert.ok(setPage.includes(`property="og:image" content="${url.href}"`));
+    assert.equal(catalogSets(gtChecklist(alias,1))[0].gtBanner,banner);
+  }
 });
 
 test('Baby Saga follows Z Promotional Cards in set selectors even when GT catalog rows arrive first', async () => {

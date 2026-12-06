@@ -1,4 +1,4 @@
-import { animateMasteryEffect, syncMasteryEffect, resetMasteryEffects } from './arena-mastery-effects.js?v=20261206-mastery-effects';
+import { animateMasteryEffect, syncMasteryEffect, resetMasteryEffects } from './arena-mastery-effects.js?v=20261206-table-powers';
 
 // Present only confirmed actions. A fresh connection or a practice seat change
 // starts at the current version and never replays a previous private draw.
@@ -212,10 +212,11 @@ export function animateTableEffect(game, seat, sound, cardImage) {
       tookHit ? 'Damage resolves automatically. Resolve printed HIT effects.' : 'Resolve the defense on the table.', '');
     return;
   }
-  if (event.type === 'mastery' && player.mastery) {
-    showNotice(actor + ' used', player.mastery.name, event.detail, player.mastery.image);
+  if (event.type === 'mastery') {
+    const source=event.sourceType==='sensei'?player.sensei:player.mastery;
+    showNotice(actor + ' used', event.sourceName||source?.name||'Card power', event.detail, event.sourceImage||source?.image);
     animateMasteryEffect(event, player, cardImage);
-    const card = document.querySelector(`[data-card="${CSS.escape(owner + ':mastery:' + player.mastery.uid)}"]`);
+    const card = document.querySelector(`[data-card="${CSS.escape(owner + ':' + (event.sourceType||'mastery') + ':' + (event.sourceUid||source?.uid))}"]`);
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       card?.animate?.([{filter:'brightness(1)'},{filter:'brightness(1.45)',offset:.4},{filter:'brightness(1)'}],
         {duration:680, easing:'ease-out'});
@@ -239,4 +240,5 @@ export function animateTableEffect(game, seat, sound, cardImage) {
   startNextDraw();
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) clearEffects(); });
+
 
