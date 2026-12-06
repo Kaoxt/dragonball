@@ -1,0 +1,144 @@
+import {dragonBallEffects} from './dragon-ball-effects.js';
+import { catalog } from './cards/catalog.js';
+import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
+import { legacyPlayRules,legacyAlignments } from './cards/legacy-play-rules.js';
+const cards = new Map(catalog.map(c => [c.id, c]));
+export const cardData = c => {const data=cards.get(c?.id)||c||{};return !data.alignment&&legacyAlignments[data.id]?{...data,alignment:legacyAlignments[data.id]}:data;};
+export const cardRules = c => c?.gtPower?.rules || cardData(c).rules || legacyPlayRules[c?.id] || saiyanPlayRules[c?.id] || '';
+export const cardName = c => cardData(c).name || c?.name || 'Card';
+const number = s => /^(?:a|an|one|the)$/i.test(s) ? 1 : Number(s);
+const quantity = '(\\d+|a|an|one|the)';
+const normalize = s => s.replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').trim();
+const cache = new Map();
+const manual = text => ({op:'manual', text});
+
+// Each rule must consume a whole clause. Unrecognized conditions remain explicit
+// table choices; a substring must never silently activate part of a different power.
+export function compileClause(input) {
+  let text = normalize(input).replace(/[.]$/,'').trim().replace(/that opponent's/gi,"your opponent's"), m;
+  if (!text) return [];
+  if (/^(?:You may )?Use this power (?:twice|\d+ times) per Combat$|^Use during your Attack Phase$|^Do not use the AT$/i.test(text)) return [];
+  if (/^(?:This (?:card|attack) stays|Remains) in play to be used \d+ more times? this Combat$/i.test(text)) return [];
+  if (/^(?:Shuffle|Place|Put) this(?: card)? (?:into|on the bottom of) your Life Deck after use$/i.test(text)) return [];
+  if ((m=text.match(/^(?:Physical|Energy) attack costing (\d+) life cards?$/i))) return [{op:'fixedLifeCost',amount:Number(m[1])}];
+  if (/^Capture a Dragon Ball(?: from your opponent)?$/i.test(text)) return [{op:'capture'}];
+  if ((m=text.match(/^Choose (\d+) cards? from your discard pile and (?:put|place) them on the bottom of your Life Deck$/i))) return [{op:'move',target:'self',from:'discard',to:'deck',choose:true,bottom:true,amount:Number(m[1])}];
+  if ((m=text.match(/^(?:Put|Place) the (top|bottom) card of your discard pile into your hand$/i))) return [{op:'move',target:'self',from:'discard',to:'hand',edge:m[1].toLowerCase(),amount:1}];
+  if ((m=text.match(/^Shuffle the (top|bottom) card of your discard pile into your Life Deck$/i))) return [{op:'move',target:'self',from:'discard',to:'deck',edge:m[1].toLowerCase(),amount:1,shuffle:true}];
+  if (/^Raise your Personality to its highest power stage$/i.test(text)) return [{op:'stages',target:'performer',full:true}];
+  if (/^You must have an Ally in play to use this card$/i.test(text)) return [{op:'require',condition:'you have an ally in play',text}];
+  if ((m=text.match(/^Your opponent discards (\d+) random cards? from their hand$/i))) return [{op:'move',target:'opponent',from:'hand',to:'discard',random:true,amount:Number(m[1])}];
+  if (/^(?:\(?Limit [\s\S]+?\)?|Endurance:? (?:\d+|X)|Sensei Deck(?: only)?|Starburst|Banish after use|This attack (?:is focused|is unstoppable|cannot be stopped(?: or prevented)?))$/i.test(text)) return [];
+  if (/^(?:Focused |Unstoppable )?(?:Physical|Energy) attack(?: costing \d+ (?:power )?stages?)?$/i.test(text) || /^DAMAGE: /i.test(text)) return [];
+  if (/^Stops? (?:a|an|any|one|all) (?:(?:physical|energy|or|and|focused|non-focused) )*attacks?$/i.test(text)) return [];
+  if(/^(?:This )?Damage(?: from this attack)? cannot be (?:reduced or )?prevented$/i.test(text)||/^X (?:=|is) /i.test(text))return [];
+  if(/^Remain:? \d+$|^Remains in play to be used \d+ more times this Combat$/i.test(text))return [];
+  if(/^Stops? an? (?:physical|energy) attack, even if (?:it|the attack) cannot be stopped$/i.test(text))return [];
+  if (/^Empower(?: |: )\d+$/i.test(text)) return [];
+  if((m=text.match(/^Choose any cards in your discard pile and banish them$/i)))return [{op:'move',target:'self',from:'discard',to:'removed',choose:true,optional:true,amount:99}];
+  if((m=text.match(/^Energy attack costing X life cards, where X is (\d+)-(\d+)$/i)))return [{op:'lifeCost',min:Number(m[1]),max:Number(m[2])}];
+  if((m=text.match(/^(Saiyan|Namekian) Heritage only$/i)))return [{op:'require',condition:m[1].toLowerCase()+'Heritage',text}];
+  if(/^Prevent \d+ stages? and \d+ life cards? of damage from an? attack$/i.test(text))return [];
+  if((m=text.match(/^(Piccolo and Nail|Vegeta and Majin Vegeta|Krillin|Piccolo|Nail|Trunks|Goten|Bojack|Majin|Cell|Vegeta|Goku|Gohan|Uub|Majin Buu|Android \d+) only$/i)))return [{op:'require',condition:'named:'+m[1],text}];
+  if ((m=text.match(/^(?:Heroes|Villains) only$/i))) return [{op:'require',condition:/Heroes/i.test(text)?'hero':'villain',text}];
+  if ((m=text.match(/^You may (.+)$/i))) return [{op:'optional',text,ops:compileClause(m[1])}];
+  if ((m=text.match(/^If (.+?), (.+)$/i))) return [{op:'if',condition:m[1],text,ops:compileClause(m[2])}];
+  if ((m=text.match(/^(Raise|Lower) (your|your opponent's|an opponent's|each opponent's) anger (\d+)(?: levels?)?$/i))) return [{op:'anger',target:/^your$/i.test(m[2])?'self':'opponent',amount:Number(m[3])*(/^lower$/i.test(m[1])?-1:1)}];
+  if ((m=text.match(/^(?:Raise|Lower|Set) (your|your opponent's|an opponent's) anger to (\d+)$/i))) return [{op:'angerSet',target:m[1]==='your'?'self':'opponent',amount:Number(m[2])}];
+  if((m=text.match(/^Gain (\d+) anger$/i)))return [{op:'anger',target:'self',amount:Number(m[1])}];
+  if((m=text.match(/^Gain up to (\d+) stages?$/i)))return [{op:'stageChoice',amount:Number(m[1])}];
+  if ((m=text.match(/^Gain (\d+) (?:power )?stages?$/i))) return [{op:'stages',target:'performer',amount:Number(m[1])}];
+  if (/^(?:Raise|Set) your (?:Main Personality|MP) to (?:its|his|her|their) highest (?:power )?stage$/i.test(text)) return [{op:'stages',target:'mp',full:true}];
+  if ((m=text.match(/^(?:Raise|Lower) (your Main Personality|your MP|your opponent's (?:Main Personality|MP|Personality)|an opponent's Personality|1 of your personalities) (\d+) (?:power )?stages?(?:,? to a minimum of 0)?$/i))) return [{op:'stages',target:m[1].startsWith('1 ')?'ownPersonality':/opponent/.test(m[1])?'opponentPersonality':'mp',amount:Number(m[2])*(/^Lower/i.test(text)?-1:1)}];
+  if (/^Raise (?:1|one|any one) of your personalities to (?:its|his|her|their) highest (?:power )?stage$/i.test(text)) return [{op:'stages',target:'ownPersonality',full:true}];
+  if(/^Draw the bottom card of your Life Deck$/i.test(text))return [{op:'draw',amount:1,bottom:true}];
+  if ((m=text.match(/^Draw (a|an|one|\d+) cards?(?: from your Life Deck)?$/i))) return [{op:'draw',amount:number(m[1])}];
+  if ((m=text.match(/^Draw (?:cards )?until you have (\d+) cards in your hand$/i))) return [{op:'draw',until:Number(m[1])}];
+  if ((m=text.match(/^Draw the (top|bottom) (?:(\d+) )?cards? (?:of|from) your discard pile$/i))) return [{op:'move',from:'discard',to:'hand',target:'self',edge:m[1],amount:Number(m[2]||1)}];
+  if ((m=text.match(new RegExp('^(?:Place|Put|Return) (?:the )?(top|bottom) (?:(\\d+) )?cards? (?:of|from) your discard pile (?:on|at|to) (?:the )?(top|bottom) of your Life Deck$','i')))) return [{op:'move',target:'self',from:'discard',to:'deck',edge:m[1],bottom:m[3]==='bottom',amount:Number(m[2]||1)}];
+  if ((m=text.match(/^(?:Place|Put|Return|Shuffle) (?:up to )?(\d+|a|an|one) cards? (?:from|in) your discard pile (?:on|at|to|into) (?:the )?(top|bottom)? ?(?:of )?your (Life Deck|hand)$/i))) return [{op:'move',target:'self',from:'discard',to:/hand/i.test(m[3])?'hand':'deck',amount:number(m[1]),choose:true,optional:/up to/i.test(text),bottom:m[2]==='bottom',shuffle:/^shuffle/i.test(text),ordered:m[2]==='top'}];
+  if ((m=text.match(/^Choose (?:up to )?(\d+) cards? in your discard pile and (?:place|put|shuffle) (?:it|them) (?:on|at|to|into) (?:the )?(top|bottom)? ?(?:of )?your Life Deck$/i))) return [{op:'move',target:'self',from:'discard',to:'deck',amount:Number(m[1]),choose:true,optional:/up to/i.test(text),bottom:m[2]==='bottom',shuffle:/and shuffle/i.test(text),ordered:m[2]==='top'}];
+  if ((m=text.match(/^(?:Banish|Discard) (?:the )?(top|bottom) (?:(\d+) )?cards? (?:of|from) (your|your opponent's|an opponent's) (Life Deck|discard pile)$/i))) return [{op:'move',target:m[3]==='your'?'self':'opponent',from:/Life Deck/i.test(m[4])?'deck':'discard',to:/^Banish/i.test(text)?'removed':'discard',edge:m[1],amount:Number(m[2]||1)}];
+  if ((m=text.match(/^(?:Your opponent|An opponent) (?:must )?(?:discard|discards|banish|banishes) (\d+|a|an|one) cards? from (?:their|his|her) hand$/i))) return [{op:'move',target:'opponent',chooser:'opponent',from:'hand',to:/banish/i.test(text)?'removed':'discard',choose:true,amount:number(m[1])}];
+  if ((m=text.match(/^(Discard|Banish) (\d+|a|an|one) cards? from your hand(?: to (.+))?$/i))) {
+    const cost={op:'move',target:'self',from:'hand',to:/banish/i.test(m[1])?'removed':'discard',amount:number(m[2]),choose:true,cost:!!m[3]};
+    return m[3]?[cost,...compileClause(m[3])]:[cost];
+  }
+  text=text.replace(/^(Discard|Banish) all of /i,'$1 all ').replace(/^banish an opponent's /i,"Banish your opponent's ");
+  text=text.replace(/^(Discard|Banish) (up to )?(\d+) of (your|your opponent's|your opponents') /i,'$1 $2$3 $4 ');
+  if ((m=text.match(/^(Discard|Banish) (?:up to )?(?:(\d+|a|an|one|all) )?(?:(your|your opponent's|your opponents'|an opponent's|each opponent's) )?(Setups? or Drills?|Setups? and Drills?|Drills? or All(?:y|ies)|Setups?|Drills?|All(?:y|ies))(?: in play)?$/i))) return [{op:'move',target:m[3]==='your'?'self':m[3]?'opponent':'either',from:'table',filter:m[4],to:/banish/i.test(m[1])?'removed':'discard',choose:m[2]!=='all',amount:m[2]==='all'?99:number(m[2]||'a'),optional:/up to/i.test(text)}];
+  if ((m=text.match(/^(?:Search your Life Deck for|Search your discard pile for) (?:up to )?(\d+|a|an|one) (.+?) and (?:put|place) (?:it|them) (into your hand|in your hand|in play|into play|on top of your Life Deck)(?:, then shuffle your Life Deck)?$/i))) return [{op:'search',from:/^Search your discard/i.test(text)?'discard':'deck',filter:m[2],amount:number(m[1]),optional:/up to/i.test(text),to:/hand/.test(m[3])?'hand':/top/.test(m[3])?'deck':'play'}];
+  if ((m=text.match(/^Shuffle (\d+|a|one) cards? from your discard pile into your Life Deck$/i))) return [{op:'move',target:'self',from:'discard',to:'deck',amount:number(m[1]),choose:true,shuffle:true}];
+  if(/^After damage, if any, end Combat$/i.test(text))return [{op:'endCombat'}];
+  if((m=text.match(/^Pay (\d+) stages? to stops? (?:a|an) (?:physical|energy|or|and| )+attack$/i)))return [{op:'stages',target:'performer',amount:-Number(m[1]),cost:true}];
+  if((m=text.match(/^Your opponent loses (\d+) stages?(?: \(minimum 0\))?$/i)))return [{op:'stages',target:'opponentPerformer',amount:-Number(m[1])}];
+  if(/^Stop one named opponent from performing a physical attack during their next phase$/i.test(text))return [{op:'forbidAttack',attackType:'physical',target:'opponent'}];
+  if (/^(?:End Combat|Combat ends)$/i.test(text)) return [{op:'endCombat'}];
+  if (/^Your opponent skips their next (?:Attack Phase|Attacker Attacks phase)$/i.test(text)) return [{op:'skipAttack',target:'opponent'}];
+  if ((m=text.match(/^Capture (?:an opponent's|your opponent's|any other) Dragon Ball$/i))) return [{op:'capture'}];
+  if((m=text.match(/^Your opponent discards the top (?:(\d+) )?cards? of their Life Deck$/i)))return [{op:'move',target:'opponent',from:'deck',to:'discard',edge:'top',amount:Number(m[1]||1)}];
+  if((m=text.match(/^(?:Prevent (?:up to )?\d+ (?:stages?|life cards?) of damage from (?:a physical|an energy) attack|Reduce damage from (?:a physical|an energy) attack (?:against you )?by \d+ (?:stages?|life cards?))$/i)))return [];
+  if((m=text.match(/^(?:Lose|Pay) (\d+) stages?$/i)))return [{op:'stages',target:'performer',amount:-Number(m[1]),cost:/^Pay/i.test(text)}];
+  if((m=text.match(/^One of your personalities gains (\d+) stages?, up to its highest stage$/i)))return [{op:'stages',target:'ownPersonality',amount:Number(m[1])}];
+  if((m=text.match(/^Your Main Personality gains (\d+) stages?$/i)))return [{op:'stages',target:'mp',amount:Number(m[1])}];
+  if((m=text.match(/^Banish (?:up to )?(\d+) cards? from your opponent's discard pile$/i)))return [{op:'move',target:'opponent',from:'discard',to:'removed',choose:true,optional:/up to/i.test(text),amount:Number(m[1])}];
+  if((m=text.match(/^Shuffle the (top|bottom) (\d+) cards? of your discard pile into your Life Deck$/i)))return [{op:'move',target:'self',from:'discard',to:'deck',edge:m[1],amount:Number(m[2]),shuffle:true}];
+  if((m=text.match(/^Look at your opponent's hand$/i)))return [{op:'lookHand',target:'opponent'}];
+  if (/^Shuffle your Life Deck$/i.test(text)) return [{op:'shuffle'}];
+  if ((m=text.match(/^Your (next )?(physical|energy)? ?attacks? (?:deal|do) \+(\d+) (stages?|life cards?) of damage(?: (?:for the rest of|for the remainder of|during|this) (?:this )?(Combat|turn))?$/i))) return [{op:'modifier',next:!!m[1],attackType:m[2]||'',amount:Number(m[3]),unit:/life/.test(m[4])?'life':'stages',duration:(m[5]||'combat').toLowerCase()}];
+  // Splitting a conjunction is safe only when each side is a complete supported instruction.
+  for (const separator of [' and then ', ', then ', ' and ']) {
+    const at=text.indexOf(separator); if(at<0)continue;
+    const left=compileClause(text.slice(0,at)),right=compileClause(text.slice(at+separator.length));
+    if(![...left,...right].some(x=>x.op==='manual'))return [...left,...right];
+  }
+  return [manual(text)];
+}
+
+export function supportedCondition(text) {
+  return /^(?:hero|villain|(?:saiyan|namekian)Heritage|named:.+|you (?:have |declared )?(?:a )?tokui[- ]waza|your opponent has \d+ or (?:fewer|more) cards in (?:their|his|her) (?:hand|life deck)|(?:you|your opponent) (?:have|has) an ally in play|you have no cards in your hand|your opponent has no cards in their hand|your (?:main personality|mp) is (?:a )?(?:hero|villain|piccolo or nail|piccolo|nail|goku|gohan|vegeta|cell|majin buu)|your opponent's anger is \d+|you (?:have|control) at least \d+ (?:dragon balls|(?:black|blue|red|orange|saiyan|namekian) setups)(?: in play)?)$/i.test(text);
+}
+export function compileCard(card) {
+  const rules=normalize(cardRules(card)),key=card.id+'\0'+rules;if(cache.has(key))return cache.get(key);
+  const d=cardData(card),result={rules,immediate:[],hit:[],afterHit:[],afterBlock:[],afterDamaged:[],onAttack:[],onPlay:[],entry:[],turnStart:[],endTurn:[],endCombat:[],constants:[],empower:[],warnings:[],limit:'combat',uses:1,remain:Number(rules.match(/\bRemain:? (\d+)/i)?.[1]||rules.match(/(?:Remains|This (?:card|attack) stays) in play to be used (\d+) more times? this Combat/i)?.[1]||0)};
+  if(/once per (?:game|turn)/i.test(rules))result.limit=rules.match(/once per (game|turn)/i)[1].toLowerCase();
+  result.uses=/use this power twice per Combat/i.test(rules)?2:Number(rules.match(/(?:used|use(?: this power)?) (\d+) times per Combat/i)?.[1]||1);
+  let scope='immediate',activationScope='immediate',trigger={};
+  const sentences=rules.replace(/\(Limit ([^)]*)\)/gi,'Limit $1.').split(/\.\s+(?=[A-Z(])|\n/).map(x=>x.replace(/\.$/,'').trim()).filter(Boolean);
+  for(let index=0;index<sentences.length;index++) {
+    let text=sentences[index],m;
+    if((m=text.match(/^Empower:? (\d+)$/i))){result.empower.push({amount:Number(m[1]),index});continue;}
+    if(/^Use at the end of Combat$/i.test(text)){activationScope=scope='endCombat';trigger={};continue;}
+    if(/^Use at the end of (?:any|each) turn$/i.test(text)){activationScope=scope='endTurn';trigger={};continue;}
+    if(/^POWER:\s*/i.test(text)){scope=activationScope;trigger={};text=text.replace(/^POWER:\s*/i,'');}
+    if(/^HIT:\s*/i.test(text)){scope='hit';trigger={};text=text.replace(/^HIT:\s*/i,'');}
+    if((m=text.match(/^(Shuffle|Place|Put) this(?: card)? (into|on the bottom of) your Life Deck after use$/i))) result.afterUse={to:'deck',bottom:/bottom/i.test(m[2]),shuffle:/shuffle/i.test(m[1]),index,scope};
+    if(/^CONSTANT:\s*/i.test(text)){scope='constants';trigger={};text=text.replace(/^CONSTANT:\s*/i,'');}
+    if((m=text.match(/^Use when entering Combat(?: as the (attacker|defender))?$/i))){activationScope=scope='entry';trigger={entryRole:m[1]||''};continue;}
+    const limit=text.match(/^Once per (Combat|turn|game),? /i)?.[1]?.toLowerCase()||'';
+    text=text.replace(/^Once per (?:Combat|turn|game),? /i,'').replace(/^(?:during your turn )?in place of (?:an|your) attack,? /i,'');
+    if((m=text.match(/^(?:When entering Combat(?: as the (attacker|defender|active player|defending player))?|At the beginning of (?:each|every) Combat),? (.+)$/i))){scope='entry';trigger={entryRole:m[1]||'',triggerLimit:limit};text=m[2];}
+    else if((m=text.match(/^(?:At the beginning|At the start) of (each|your|every) turn,? (.+)$/i))){scope='turnStart';trigger={ownTurn:m[1].toLowerCase()==='your'};text=m[2];}
+    else if((m=text.match(/^At the end of (your|each player's|every|each) turn,? (.+)$/i))){scope='endTurn';trigger={ownTurn:m[1].toLowerCase()==='your'};text=m[2];}
+    else if((m=text.match(/^At the end of (?:each|every|this) Combat,? (.+)$/i))){scope='endCombat';trigger={};text=m[1];}
+    else if((m=text.match(/^(?:After (?:each of )?your (physical |energy )?attack (?:hits(?: (?:an opponent|your opponent))?|is successful)|After (?:each of )?your successful (physical |energy )?attack),? (.+)$/i))){scope='afterHit';trigger={triggerAttackType:(m[1]||m[2]||'').trim().toLowerCase(),triggerLimit:limit};text=m[3];}
+    else if((m=text.match(/^You may (.+) after performing a successful attack$/i))){scope='afterHit';trigger={triggerLimit:limit};text='You may '+m[1];}
+    else if((m=text.match(/^(?:When|After) you stop (?:a |an )?(physical |energy )?attack,? (.+)$/i))){scope='afterBlock';trigger={triggerAttackType:(m[1]||'').trim().toLowerCase(),triggerLimit:limit};text=m[2];}
+    else if((m=text.match(/^After (?:taking|you take) damage from (?:a successful |an? )?(physical|energy) attack,? (.+)$/i))){scope='afterDamaged';trigger={triggerAttackType:m[1].toLowerCase(),triggerLimit:limit};text=m[2];}
+    else if((m=text.match(/^When you perform an? attack,? (.+)$/i))){scope='onAttack';trigger={triggerLimit:limit};text=m[1];}
+    else if((m=text.match(/^When you (?:play|put) (a Setup or Drill|an Ally)(?: into play)?,? (.+)$/i))){scope='onPlay';trigger={playFilter:m[1].replace(/^(?:a|an) /,''),triggerLimit:limit};text=m[2];}
+    else if((m=text.match(/^When you (?:place|play) this card in play, immediately (.+)$/i)))text=m[1];
+    if(/^Limit |^Endurance:? (?:\d+|X)$|^Sensei Deck(?: only)?$|^Starburst$/i.test(text))continue;
+    if(/^(?:Heroes|Villains|Saiyan Heritage|Namekian Heritage) only$/i.test(text)){result.immediate.push(...compileClause(text));continue;}
+    const passive=scope==='constants'||d.type==='Drill'&&scope==='immediate'&&!/^POWER:|^Once per|^You may/i.test(sentences[index]);
+    if(passive||/^(?:While you control|Your (?:successful )?(?:physical |energy )?attacks (?:deal|do)|Your PUR |Your Main Personality's PUR |(?:All |Reduce |Prevent )[\s\S]*attacks? against you)/i.test(text)&&!/^Once per/i.test(sentences[index])&&!/this Combat|rest of|remainder of|next |this turn/i.test(text)){result.constants.push({text,index});continue;}
+    const replacement=sentences[index+1]?.match(/^If (.+?), (.+) instead$/i);
+    if(replacement){result[scope].push({op:'conditional',condition:replacement[1],yes:compileClause(replacement[2]),no:compileClause(text),text:text+'. '+sentences[index+1],index,...trigger});index++;}
+    else result[scope].push(...compileClause(text).map(op=>({...op,index,...trigger}))); 
+  }
+  if(!rules)result.immediate=[manual('This card has no recorded gameplay text. Check its printed power.')];
+  const warnings=ops=>ops.flatMap(x=>x.op==='manual'?[x.text]:x.condition&&!supportedCondition(x.condition)?[x.text||x.condition]:x.ops?warnings(x.ops):x.yes?[...warnings(x.yes),...warnings(x.no)]:[]);
+  result.warnings=warnings(['immediate','hit','afterHit','afterBlock','afterDamaged','onAttack','onPlay','entry','turnStart','endTurn','endCombat'].flatMap(k=>result[k]));
+  if(dragonBallEffects[card.id])Object.assign(result,structuredClone(dragonBallEffects[card.id]));
+  cache.set(key,result);return result;
+}

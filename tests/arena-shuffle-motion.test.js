@@ -10,7 +10,7 @@ function table({setup=false}={}) {
   const g = newGame(); addPlayer(g,'a','Alice'); addPlayer(g,'b','Bob');
   for (const seat of [0,1]) {
     const deck = practiceDeck(Boolean(seat));
-    deck.cards = [{id:'frieza-006-red-energy-disk-blasting',qty:5}];
+    deck.cards = [{id:'frieza-013-empowerment',qty:5}];
     deck.senseiDeck = [{id:'saiyan-006-red-lunge-punch'}];
     act(g,seat,{type:'load',deck});
   }
@@ -79,7 +79,7 @@ test('playing, drawing and moving cards never starts a shuffle animation',()=>{
   const g=table(),h=harness();h.render(g);
   act(g,0,{type:'draw'});h.render(g);
   const uid=g.players[0].zones.hand[0].uid;act(g,0,{type:'play',uid});h.render(g);
-  act(g,0,{type:'move',from:'discard',to:'hand',uid});h.render(g);
+  act(g,0,{type:'move',from:'noncombat',to:'hand',uid});h.render(g);
   assert.equal(h.cards.length,0);assert.equal(h.timers.size,0);
 });
 
@@ -110,3 +110,4 @@ test('restored sessions, hidden tabs, reduced motion and fewer than two cards do
   h.context.resetDeckShuffle();h.render(g);assert.equal(h.visible().length,0);
   g.players[0].zones.deck.length=1;act(g,0,{type:'shuffle'});h.render(g);assert.equal(h.visible().length,0);
 });
+

@@ -202,8 +202,8 @@ test('Play and Use actions are reachable from the card preview and route without
   a.click('[data-card-action]',{cardAction:'play'});
   assert.ok(p.zones.noncombat.some(c=>c.uid===card.uid));
   assert.equal(a.elements['card-zoom'].open,false);
-  a.tap('noncombat',card); assert.match(a.elements.inspect.innerHTML,/Use Setup/);
-  a.click('[data-card-action]',{cardAction:'resolve'});
+  a.game.phase='Combat';a.refresh();a.tap('noncombat',card); assert.match(a.elements.inspect.innerHTML,/Use Setup/);
+  a.click('[data-card-action]',{cardAction:'usePower',powerKey:'card',previousUse:'0'});
   assert.ok(p.zones.removed.some(c=>c.uid===card.uid));
 });
 
@@ -272,3 +272,4 @@ test('opponent cards and setup do not show an automatic play square', () => {
   a.events.pointermove({pointerId:1,clientX:200,clientY:200,preventDefault(){}});
   assert.equal(a.elements['arena-play-target'].hidden,true);
 });
+

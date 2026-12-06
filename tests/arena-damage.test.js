@@ -127,14 +127,17 @@ test('conditional board counts and X use current state rather than supplied dama
  const g=table(), p=g.players[0];p.tokui='Blue';p.zones.allies.push(copy('trunks-154-krillin'));
  attack(g,'android-057-blue-rush');assert.equal(view(g,1).pendingAttack.damageEstimate.stages,5);
  act(g,1,reply(g,'take'));
+ assert.equal(g.phase,'Discard');g.phase='Combat'; // Blue Rush ended the previous Combat.
  attack(g,'cell-150-android-16-s-battle-charge');assert.equal(view(g,1).pendingAttack.damageEstimate.life,3,'AT 2 + one Ally, zero opposing stages');
  act(g,1,{...reply(g,'take'),life:0,stages:0});assert.equal(g.lastDamage.life,3);
 });
-test('unresolved choice expressions stay explicit and never silently become zero or partial damage',()=>{
+test('variable damage waits for its cost choice and ignores client-supplied damage',()=>{
  const g=table();attack(g,'frieza-024-straining-blocking-move');const before=structuredClone(g.players);
  assert.ok(view(g,1).pendingAttack.damageEstimate.reason);
  assert.throws(()=>act(g,1,reply(g,'take')));assert.deepEqual(g.players,before);
- defend(g,'cell-001-blue-sliding-dodge');assert.equal(g.lastDamage.life,0,'a valid block still resolves without evaluating X');
+ act(g,0,{type:'powerChoice',id:g.pendingPower.id,values:['3']});
+ assert.equal(g.pendingAttack.x,3);assert.equal(view(g,1).pendingAttack.damageEstimate.life,3);
+ defend(g,'cell-001-blue-sliding-dodge');assert.equal(g.lastDamage.life,0);
 });
 
 test('focused attacks bypass generic prevention, including constants, but allow typed reduction',()=>{

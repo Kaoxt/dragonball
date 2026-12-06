@@ -1,3 +1,4 @@
+import { cardRules } from './card-rules.js';
 import { isHiTechPersonality } from './decks/eligibility.js';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js?v=20261205-combat-response';
@@ -11,15 +12,16 @@ const persistent = {Setup:'noncombat', 'Non-Combat':'noncombat', Drill:'drills',
 export function cardPlayPlan(card) {
   const current = byId.get(card?.id);
   if (!current || current.banned || current.status === 'Banned' || isHiTechPersonality(current)) return null;
-  const rules = current.rules || saiyanPlayRules[current.id] || '';
+  const rules = cardRules(card);
   const afterUse = /(?:^|[.!?]\s*)Banish after use\.(?:\s|$)/i.test(rules) ? 'removed' : 'discard';
   // Do not throw away repeat-use attacks, attachments, or cards with a conditional destination.
+  const remains=/\bRemain:? \d+/i.test(rules);
   const stays = /(?:this (?:card|attack)|this|it) (?:stays|remains) in play|keep in play|(?:^|[.!?]\s*)Remains in play|\battach (?:this|to)\b/i.test(rules);
   const conditional = /banish after use/i.test(rules) && afterUse !== 'removed';
-  const returns = /(?:shuffle|return|place|put) (?:this(?: card)?|it)\b[^.!?]*\b(?:hand|life deck)\b|\b(?:shuffled|returned|placed) (?:into|in|to|on|at)\b[^.!?]*\b(?:hand|life deck)\b[^.!?]*after use\b/i.test(rules);
+  const returns = /(?:shuffle|return|place|put) this(?: card)?\b[^.!?]*\b(?:hand|life deck)\b|(?:shuffle|return|place|put) it\b[^.!?]*\b(?:hand|life deck)\b[^.!?]*after use\b|\b(?:shuffled|returned|placed) (?:into|in|to|on|at)\b[^.!?]*\b(?:hand|life deck)\b[^.!?]*after use\b/i.test(rules);
   if (persistent[current.type]) return {to:persistent[current.type], afterUse, resolve:!stays && !conditional && !returns, label:'Put into play'};
   if (!['Physical Combat','Energy Combat','Event','Combat'].includes(current.type)) return null;
-  return {resolve:!conditional && !returns, to:stays || conditional || returns ? 'combat' : afterUse, afterUse, label:'Play card',
+  return {resolve:!conditional && !returns, to:stays || remains || conditional || returns ? 'combat' : afterUse, afterUse, label:'Play card',
     ...(stays || conditional || returns ? {note:'This card has a repeat use, attachment, or destination condition. Keep it in play until resolved; use Move to for exceptions.'} : {})};
 }
 
@@ -38,7 +40,7 @@ function combatText(card, zone) {
   const current = byId.get(card?.id);
   if (!current || card.faceDown || current.banned || current.status === 'Banned' || !combatZones.includes(zone)) return '';
   if (zone === 'hand' && !['Physical Combat','Energy Combat','Combat','Event'].includes(current.type)) return '';
-  return card.gtPower?.rules || current.rules || saiyanPlayRules[current.id] || '';
+  return cardRules(card);
 }
 export function attackPower(card, zone) {
   const rules = combatText(card, zone);
@@ -84,11 +86,12 @@ export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {
   const prerequisite = stop ? rules.slice(0, stop.index + stop[0].length).replace(/(?:Sensei Deck only|Limit [^.]+)\./gi,'') : '';
   const conditional = /\b(?:only|to use|to stop|instead)\b/i.test(prerequisite) ||
     (attack.unstoppable && /if [^.!?]*can stop unstoppable/i.test(rules));
+  if(/\b(?:instead|or)\b[\s\S]*?(?:pay|lose|discard|banish)/i.test(prerequisite))return {outcome:'manual',label:'Choose the printed defensive mode',rules,conditional:true};
   let outcome = 'blocked';
   if ((attack.focused && generic && !ignoresFocused) || (attack.unstoppable && !ignoresUnstoppable)) outcome = 'effect';
-  else if (!stop || attack.restricted || conditional) outcome = 'manual';
-  let reduction;
-  if (!stop && outcome !== 'effect' && !attack.restricted && !/\b(?:if|may|choose|once|instead|discard|banish|pay)\b/i.test(rules)) {
+  else if (!stop || attack.restricted) outcome = 'manual';
+  let reduction, reductions;
+  if (!stop && outcome !== 'effect' && !attack.restricted && !/\b(?:if|instead)\b/i.test(prevent?.[0]||'')) {
     const value = rules.match(/\b(?:by|to) (\d+) (stages?|life cards?)\b/i);
     const preventValue = rules.match(/\bprevent (\d+) (stages?|life cards?) (?:of )?damage/i);
     const match = value || preventValue;
@@ -96,9 +99,11 @@ export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {
       reduction = {mode:value && /\bto /i.test(value[0])?'to':'by',value:Number(match[1]),unit:match[2].toLowerCase().startsWith('stage')?'stages':'life'};
       outcome = 'reduced';
     }
+    const mixed=rules.match(/\bPrevent (\d+) stages? and (\d+) life cards? of damage from an? attack\b/i);
+    if(mixed){reductions=[{mode:'by',unit:'stages',value:Number(mixed[1])},{mode:'by',unit:'life',value:Number(mixed[2])}];outcome='reduced';}
   }
   const label = outcome === 'blocked' ? (attack.type === 'physical' ? 'Physical block' : 'Energy block') : 'Defensive power';
-  return {outcome, label, rules, ...(reduction ? {reduction} : {})};
+  return {outcome, label, rules, conditional, ...(reduction ? {reduction} : {}),...(reductions?{reductions}:{})};
 }
 
 

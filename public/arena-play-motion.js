@@ -11,9 +11,14 @@ function cardsAt(play) {
   if (play.to === 'mastery') return p?.mastery ? [p.mastery] : [];
   return p?.zones[play.to];
 }
-const stillPublic = motion => motion.play.version !== currentGame?.undonePlayVersion &&
-  cardsAt(motion.play)?.some(c => c.uid === motion.play.uid && !c.faceDown);
-const destinationFor = play => cardNode(play.owner, play.to, play.uid) || document.querySelector(`[data-owner="${play.owner}"][data-zone="${play.to}"] .pile-cover`);
+function currentPublicZone(play) {
+  return Object.keys(areas).find(to=>cardsAt({...play,to})?.some(c=>c.uid===play.uid&&!c.faceDown));
+}
+const stillPublic = motion => motion.play.version !== currentGame?.undonePlayVersion && !!currentPublicZone(motion.play);
+const destinationFor = play => {
+  const to=currentPublicZone(play)||play.to;
+  return cardNode(play.owner,to,play.uid)||document.querySelector(`[data-owner="${play.owner}"][data-zone="${to}"] .pile-cover`);
+};
 
 // The server commits once. This small client-only queue presents confirmed public plays
 // to both seats without timers, extra messages or animation work on the server.
@@ -167,3 +172,4 @@ export function animatePlayMotion(motion, sound) {
   syncDestinations(); showNext();
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) clearVisuals(); });
+

@@ -1,0 +1,18 @@
+import {writeFileSync} from 'node:fs';
+import {catalog} from '../../public/cards/catalog.js';
+import {compileCard,cardRules} from '../../public/card-rules.js';
+import {supportedConstant} from '../../public/card-effects.js';
+import {attackPower} from '../../public/card-play.js';
+const counts={},cards=[];
+for(const card of catalog.filter(c=>!['Mastery','Sensei'].includes(c.type))){
+ const program=compileCard(card),exceptions=[...new Set([...program.warnings,...program.constants.filter(x=>!supportedConstant(x.text)).map(x=>x.text)])];
+ const row={id:card.id,name:card.name,set:card.set,type:card.type,explicitHandler:!!program.audited,attack:!!attackPower(card,card.type==='Main Personality'?'mp':'hand'),exceptions};
+ counts[card.type]??={cards:0,explicitHandlers:0,noUnrecognizedEffectText:0,printedExceptions:0};
+ const n=counts[card.type];n.cards++;if(row.explicitHandler)n.explicitHandlers++;if(exceptions.length)n.printedExceptions++;else n.noUnrecognizedEffectText++;cards.push(row);
+}
+const report={method:'Static effect-text coverage, not a claim of complete rules conformance. Numeric damage and its conditions are evaluated separately at runtime. Unrecognized activated clauses pause for table resolution; unrecognized continuous clauses are identified in the inspector. GT Hi-Tech fronts inherit their selected backer at runtime.',counts,cards};
+if(process.argv.includes('--write')){
+ const rows=Object.entries(counts).map(([type,n])=>`| ${type} | ${n.cards} | ${n.explicitHandlers} | ${n.noUnrecognizedEffectText} | ${n.printedExceptions} |`).join('\n');
+ writeFileSync(new URL('../../docs/arena-card-effects-audit.md',import.meta.url),`# Arena card effects — December 6, 2026\n\nPhysical and energy attacks now run their supported immediate text before the defender responds and HIT text only after an unstopped attack. Setups, Drills, MP/Ally powers, and Dragon Balls share a resumable authoritative effect queue with private target/cost choices, Undo, and movement/counter animations.\n\n${report.method}\n\n| Type | Published cards | Explicit handlers | No unrecognized effect text | Printed exceptions remain |\n| --- | ---: | ---: | ---: | ---: |\n${rows}\n\nAll 45 Dragon Balls have explicit handlers reviewed against the published native wording and the supplied Expanded CRD. Capture asks whether to use all or none of the powers; continuous/floating powers transfer or cancel accordingly. Seven played Balls win immediately; seven captured Balls must be retained until the next turn.\n\nSupported shared operations include anger, stages, fixed/X life costs, draw/recovery, private card search and selection, discard/banishment, common damage/PUR modifiers, successful-attack/block/entry/turn triggers, Empower, Remain, and supported conditional/optional effects. Ally control uses its own stages and power usage limit. Early Saiyan rules and alignments are restored from reviewed native source records without editing card images.\n\nComplex attachments, copied non-Dragon-Ball powers, arbitrary text replacement, sequential multiple attacks, some conditional modifiers/restrictions, and exceptional searches still require table resolution. Static recognition is conservative and does not count these as complete automation. Run \`npm run audit:arena-cards\` for the per-card exception list; rerun with \`-- --write\` to refresh this summary.\n\nValidation covers both players, hidden choices/reconnect, duplicate actions, costs, block/HIT timing, card destinations, all 45 Dragon Ball immediate programs, continuous effects, and gameplay regression tests. Browser tests run on desktop and mobile-sized clients.\n`);
+ console.log(JSON.stringify(counts,null,2));
+}else console.log(JSON.stringify(report,null,2));

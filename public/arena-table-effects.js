@@ -1,4 +1,4 @@
-import { animateMasteryEffect, syncMasteryEffect, resetMasteryEffects } from './arena-mastery-effects.js?v=20261206-table-powers';
+import { animateMasteryEffect, syncMasteryEffect, resetMasteryEffects } from './arena-mastery-effects.js?v=20261206-card-effects';
 
 // Present only confirmed actions. A fresh connection or a practice seat change
 // starts at the current version and never replays a previous private draw.
