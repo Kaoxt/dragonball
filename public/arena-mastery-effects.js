@@ -62,7 +62,9 @@ export function animateMasteryEffect(event, player, cardImage) {
     label.textContent = `+${gain} Anger`; value.textContent = `${event.anger.before} → ${event.anger.after}`;
     badge.append(label, value); layer.append(badge);
     const rect = counter.getBoundingClientRect(), target = point(rect, 62);
-    target.y = Math.max(84, Math.min(innerHeight - 44, target.y - rect.height / 2 - 30));
+    const notice = byId('arena-effect-notice');
+    const top = notice && !notice.hidden ? notice.getBoundingClientRect().bottom + 34 : 44;
+    target.y = Math.min(innerHeight - 44, Math.max(top, target.y - rect.height / 2 - 30));
     badge.style.transform = position(target);
     if (motion) {
       animate(badge, [
