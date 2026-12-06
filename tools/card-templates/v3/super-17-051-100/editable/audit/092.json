@@ -1,0 +1,54 @@
+{
+  "id": "super-17-092-red-essence-eruption-drill",
+  "number": "92",
+  "svg_sha256": "3e66b84391362c458216150c2d758454363dba7ed05c2f820dc38c8c9cb04855",
+  "art_sha256": "37fe07ad8e09de9a78f98c81e71dfb12dc35c8dcca24100ad5f790e042aef15a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. While your MP\u2019s PUR is greater",
+      "baseline": 1049.3,
+      "width": 772.4359999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "than the opposing MP\u2019s PUR, your Dragon",
+      "baseline": 1108.3,
+      "width": 722.9950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Balls cannot be captured through damage.",
+      "baseline": 1167.3,
+      "width": 752.444,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "aee8ae9eea255544ceba469738357a67c738da0a98ab010a2d3237d5697f6349",
+      "sha256": "afa99ee0c307f78ed207da78c74bcc4ef11451440ffe7bdc6983a69b57b781ce",
+      "bytes": 1651214,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "da880573dceb1192ef9953c696da19764a6bd000ad6839ed0c47fb3db9b0a69f",
+      "sha256": "8734de0d9c9fa3738e50ee31f7e2cdfbfd96d8865a923c029574086f023969f0",
+      "bytes": 5366028,
+      "native_png_pixel_match": true
+    }
+  }
+}

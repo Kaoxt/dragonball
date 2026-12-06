@@ -1,0 +1,54 @@
+{
+  "id": "super-17-065-blue-imprisonment-drill",
+  "number": "65",
+  "svg_sha256": "84322d7df99aa6e79b76ae4d576e34af1b1873443d918c6e726cb8ad3a1510a7",
+  "art_sha256": "b2a0ca00e03705dba1f353cb63d0873f5ef1161018cf9e7560fd7cf8ee3b3d08",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Prevent 2 stages of damage from",
+      "baseline": 1049.3,
+      "width": 833.9309999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "each opposing physical attack and 2 life cards",
+      "baseline": 1108.3,
+      "width": 825.944,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from each opposing energy attack.",
+      "baseline": 1167.3,
+      "width": 819.133,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c35ceb5164f34ecb582c1dccedf4822e4b2690486631f1d022356b8774be2b7e",
+      "sha256": "64a6888dcee5ea6da4dfb60961238eae4af37ab3ee2b56dd098a818eae18df28",
+      "bytes": 1678708,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9a6801a229161d9af97ec56d67cf0fa02e3f332b7dce2e94b2ef317281df3fc7",
+      "sha256": "e51479cc3504cd55d924c7829962751eb7003134e71a09c13965410fe676faa9",
+      "bytes": 5561530,
+      "native_png_pixel_match": true
+    }
+  }
+}

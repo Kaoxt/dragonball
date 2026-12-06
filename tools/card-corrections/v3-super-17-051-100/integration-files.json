@@ -1,0 +1,58 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "b3f7309b0911a26650e760a21ec660403cb2b25888d0732d1627bbb053ac30a0",
+    "after_sha256": "baf06d9a7e899d5df2fa46a65a7a7013cee9c3cc53a561dae905e45fd8a4a7f1",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "4a5ea964da9ea699b162543befe6ff6fb2decbb055d902cab8ab04bebaa1640f",
+    "after_sha256": "988b589dcf99e8560f705da1b9a84b445295d0834bec46d38aca61b2e8154387",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "62d61afde7eabd316c8dede444d282c68105636ba92357d76c2e9d7774ba9952",
+    "after_sha256": "5d4e67e9b25f06c0634e2396a18a38185ddd11d7286ad76be01555f1bb0e5528",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/public/personality-power.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "4f43221f44dccd4b5cb1c8331fabfc6c9f9ae71effd79e55159b2eba9f66ea14",
+    "after_sha256": "e3dfbbd201b5c77c7e0c0641951566cf2f68c1a3f25a113d10ba8730d3f3b261",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "48dbf24818f84c039b2c0010d636d96af43c6eead3a163d5b8a5d303e66f85aa",
+    "after_sha256": "e89362138c4ef03b50cf9e1ad2ed698382bee6871d3fd9a1533bdf29774dff68",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-super-17-001-050.js",
+    "before_sha256": "4f2ea58a2bb37e2ea475791f9228e44d724695c215dc9a5f0029b370b3e28e0d",
+    "after_sha256": "241e2e1ef296c13a4095473c05fe8c9077fee53140e776ca2c6394effd9b3353",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/tests/helpers/pre-super-17-001-050.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-super-17-001-050.test.js",
+    "before_sha256": "81db038b2d861dcffd48bd59694e72611f3dbcbf6c64c8d410eaff3511cbbaa7",
+    "after_sha256": "0442ee7086b79e3a4d12976152b1665b72562ad7797068a64f8a6636a15f892d",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/tests/card-super-17-001-050.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "docs/card-type-audit-2026-10-25.json",
+    "before_sha256": "96f84dc4f714b8245c6dca147a73246333c0c03250b9fe4f39413d21548aade0",
+    "after_sha256": "44557fe95d5de2e550f4e0a1dae227ccc3e30e21f50ee40153d2a1658df8931f",
+    "before_file": "tools/card-corrections/v3-super-17-051-100/before/docs/card-type-audit-2026-10-25.json.gz",
+    "before_encoding": "gzip"
+  }
+]

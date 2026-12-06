@@ -1,0 +1,2086 @@
+[
+  {
+    "name": "Super-17-Saga-051-100-Editable-Sources.zip",
+    "bytes": 221598683,
+    "sha256": "0c4c020d2c2441da0fa06d564163056bb86b083a5bbeeadbecbfee5315d360a1",
+    "members": [
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/README.md",
+        "bytes": 1957,
+        "sha256": "bdf064273478f7447170609461a88d6dbf3ddbca4ce7f6c6f771043991547990",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/README.md"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/051.json",
+        "bytes": 1911,
+        "sha256": "e3887b2b825c99a834b6b982e97fb391bf34e61809862e75f75700de7ef2bb58",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/051.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/052.json",
+        "bytes": 2369,
+        "sha256": "8a1849f9a9007541fff9a978f5a36431adb44ed199c94ed8c7031ee93dc0d852",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/052.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/053.json",
+        "bytes": 2362,
+        "sha256": "e9b9979ec4b3cef7c7967fdd5fdef62488933e477e1ac7cb8f56538b0082db90",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/053.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/054.json",
+        "bytes": 2544,
+        "sha256": "2e89c94276e40a0c5e59e8f547db12b0a8296e5edfed49567efba20f494a87ac",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/054.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/054b.json",
+        "bytes": 2556,
+        "sha256": "c9262eeafda208188631995a7938fcbd9d3eec8cdd654d65a1ef5a510e109436",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/054b.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/055.json",
+        "bytes": 2480,
+        "sha256": "2f8a8d238f224f2d359b5cac3daa531aa8d34eab4fb70c33840258b2737de0ff",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/055.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/055b.json",
+        "bytes": 2492,
+        "sha256": "2b425577a4a1a0af292b9f7f35a634f8c8a0a343e29eb1a8df7241b637b6c340",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/055b.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/056.json",
+        "bytes": 2241,
+        "sha256": "f58666b735c40428ab32e61f510d426abfc83d8ccd59a8defb9ccd4b8ed91f4d",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/056.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/057.json",
+        "bytes": 2525,
+        "sha256": "2d52abccde8affc148eca5487723a041b4f09cccb1323752b60533d25b051628",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/057.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/058.json",
+        "bytes": 2600,
+        "sha256": "6dac4af3b63d5390962bd1b12ec3e026982aa0d8e330918ec986bfadf0c1aa81",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/058.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/059.json",
+        "bytes": 2558,
+        "sha256": "d36afdd1b3fff679998b193108450c3e1956461a28447a00bb4048eb7b0ea033",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/059.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/060.json",
+        "bytes": 1768,
+        "sha256": "c93c7320068f30bd15176a0498f6e3b527922e3a57efed328fa0dda135456ca7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/060.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/061.json",
+        "bytes": 2564,
+        "sha256": "ede3743fb7034f958ff64d3c8caf4d6cd86a2a2d926a4ccf85e18cddb32dd124",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/061.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/062.json",
+        "bytes": 1592,
+        "sha256": "6efdcaa1fae9585e1b27dc64b00f0b23f0253ab6587a342029c05f447e903db2",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/062.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/063.json",
+        "bytes": 2580,
+        "sha256": "deb427e824166bff2575387a6e01fa621a9edd4db871a2154d5f69c4bd57fc82",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/063.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/064.json",
+        "bytes": 2241,
+        "sha256": "bcb5e808941e872e8915b092ff8f6fe50d0205e3d60a444ebc1e7a6c0dc4d2ba",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/064.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/065.json",
+        "bytes": 1620,
+        "sha256": "5b7602ff8e7d444399302a9e9308446a6635f2b27766d4d00b6af09e6946ff40",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/065.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/066.json",
+        "bytes": 1462,
+        "sha256": "b1ebef2db574b1cd8bbaf3de784262d0087f00f0cf4d11936468f4aa05b7d4eb",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/066.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/067.json",
+        "bytes": 1470,
+        "sha256": "49c1969a6ad8de545326e4467e977dcaf0806d8836adb4dd560898d73587f5fc",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/067.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/068.json",
+        "bytes": 2518,
+        "sha256": "80226ccd03cc6c3b3b3cb2c3d41d70a9ffd7551027ba039878076f36c3749bbb",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/068.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/069.json",
+        "bytes": 2528,
+        "sha256": "05f1111c48016d3b2eaf5963ce0e3e77f6cd9912bff963f9c7315088a76d942a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/069.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/070.json",
+        "bytes": 2355,
+        "sha256": "8cd75da3ee08ba8494fcbd980f10ee2ff1ed1596f7588a82789516f3bddd74ff",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/070.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/071.json",
+        "bytes": 1454,
+        "sha256": "31177bda99799835e79f7d617822634df2f0fc693e26f1925781da37b743b214",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/071.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/072.json",
+        "bytes": 2481,
+        "sha256": "ed74beca9782fb3e84f2c463d790f344c6c3174904db7ee23f55643a0c165c64",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/072.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/073.json",
+        "bytes": 2503,
+        "sha256": "0c6ec1b0bc7b925e247d4d38875ae73d69fab54c0f265ad04c5fd73b91dc1ca1",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/073.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/074.json",
+        "bytes": 2396,
+        "sha256": "ad1a4a0387c8786bd46586da9562b7cc6c08ae890c369517976a7b9077e6fa6d",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/074.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/075.json",
+        "bytes": 2206,
+        "sha256": "929fca85da426be06ccc54a979aff1124ac83b39af3c6d80cc419c85562dea93",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/075.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/076.json",
+        "bytes": 1781,
+        "sha256": "2510396baefdda8a011fb54c9275b3b264aa09c8ed6d8714550cf0b713beb356",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/076.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/077.json",
+        "bytes": 1906,
+        "sha256": "2bee86678e181bcca443d5b92acd0809b702740ef83d2c2f178da547df50944b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/077.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/078.json",
+        "bytes": 2175,
+        "sha256": "94edeba403ed49d6b07107ed5871a28542a58722c659b4239dedf251dc168a62",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/078.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/079.json",
+        "bytes": 2235,
+        "sha256": "b46ccd55de0cbf035a4e5589aeaa8180f973bc5fae637496c9d0718cfc1d9733",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/079.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/080.json",
+        "bytes": 1612,
+        "sha256": "38b7a08a5fd1fdf93079ce3b6c150efc6a496c1cb51c333733e49b919768acc1",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/080.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/081.json",
+        "bytes": 1624,
+        "sha256": "ea19d614f0b101747c4e6fbe71adce93a5e7740fd37d78811be774cf8e6a4556",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/081.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/082.json",
+        "bytes": 1971,
+        "sha256": "329a1ab85e46a0929c5a4d54ca143ed6bda0566eebc67392662a46096af7e41d",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/082.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/083.json",
+        "bytes": 2531,
+        "sha256": "1b69b55f2c69e83b2b28423f3c285036ce17623f68579b4b15ea4415552150d4",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/083.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/084.json",
+        "bytes": 1889,
+        "sha256": "89a731ee4cf2da5a89ae22197504be7f773a173054a49b4fa44b95fce4341e05",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/084.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/085.json",
+        "bytes": 2322,
+        "sha256": "b74d0f8959c34fe0b2cca72acc701d900298fc4e68648fbb7f3d4c4a724aed48",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/085.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/086.json",
+        "bytes": 1436,
+        "sha256": "47f8950057a8a3434233debc75b11c6fd9fe60c461ecf35591103aafd14ca2df",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/086.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/087.json",
+        "bytes": 2309,
+        "sha256": "e27ef74a869b7aa9f340866f4639454612ce83975de8af6cacb93f34c6be6568",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/087.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/088.json",
+        "bytes": 2259,
+        "sha256": "3085868009756d3098922e9972617b4609d2e2682580df83bf44375cc749e143",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/088.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/089.json",
+        "bytes": 2565,
+        "sha256": "a64fa6a2c813afcbae7ddd6d5172e9ee89ebd7e4b2bfe91b18c91cb503f68b26",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/089.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/090.json",
+        "bytes": 1984,
+        "sha256": "bb630d3b6b92362451fcfadc03da1675254e18c8d9ad1c92834a277268e79717",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/090.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/091.json",
+        "bytes": 1439,
+        "sha256": "42e54850f63988043d63ab028587dbd829330c95a6fc6f58048d13da36886063",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/091.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/092.json",
+        "bytes": 1632,
+        "sha256": "9337f19c7119ac0b22c41db2a5bdbfbef30da71602b57c7e01dd5fb6f35d50e6",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/092.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/093.json",
+        "bytes": 1453,
+        "sha256": "27b149478fb1bae41afb69b36d1afb02c10fa64e1c6bf8305deae3838f6c2581",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/093.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/094.json",
+        "bytes": 2337,
+        "sha256": "931951a8cf7994535619e514a2916a5c1a362b73a8afa4d3cebd7730b3bb88c1",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/094.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/095.json",
+        "bytes": 2601,
+        "sha256": "70334fbb1df3409f4d8886a2cfbb96327653f38a2a94e7e2a5036ed78c5dc05d",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/095.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/096.json",
+        "bytes": 2540,
+        "sha256": "0f21c6e6af58541e3172238156d148914f60b900f0a6ac4058a165dc972d48cb",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/096.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/097.json",
+        "bytes": 2380,
+        "sha256": "859eaacf5b9c84db957a05e0be87779c3d2b476f5416f3b957eb47cf2c222a89",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/097.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/098.json",
+        "bytes": 2029,
+        "sha256": "dae48c4f4d4100305e1bb682ec0e0d5713e27866718c122744257f0976712cef",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/098.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/099.json",
+        "bytes": 2365,
+        "sha256": "be11c24707e10533c8468197e58f4cc9515fa7ed15cae7eb5d9fc5bfbd571111",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/099.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/100.json",
+        "bytes": 2184,
+        "sha256": "3ec3984c314c9703356515eccf6ec492a32917898484a74a0148586af9d43da9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/100.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/audit/release.json",
+        "bytes": 13951,
+        "sha256": "128e94e65cf08d1c59361539a399193edadc2bfcc1aa5c93237af212dd6f636b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/audit/release.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/cards.json",
+        "bytes": 81227,
+        "sha256": "e2eadc6453031f60e2de47101c1492064cdbd1a3d8c77811d7539a929e307dae",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/cards.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/checklist.csv",
+        "bytes": 14578,
+        "sha256": "bf776812312054863339b7c358410b196fd4f28ae92a31e2bdb751a54bfb0a7f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/checklist.csv"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/gt-backers.json",
+        "bytes": 5958,
+        "sha256": "c5bbd632f7ca52e527e81d496b2556eefc957519e608abb84c2f6f7453fbcf87",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/gt-backers.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/manifest.json",
+        "bytes": 39234,
+        "sha256": "ae12687f5528a9e4fba39a2a8eab7a44954ad5c3a6015bb1c1f98b955e589754",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/manifest.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+        "bytes": 1227451,
+        "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+        "bytes": 2986672,
+        "sha256": "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+        "bytes": 3144450,
+        "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/Super-17-Saga-Emblem.svg",
+        "bytes": 2260,
+        "sha256": "22526b3d371bf2da9d4f8c71b2d646bea6a5cd04c9c60e8cc0aac31145ba9278",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/Super-17-Saga-Emblem.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+        "bytes": 98108,
+        "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/051.png",
+        "bytes": 4029565,
+        "sha256": "09acc52a27febc64e64ecc4d24005efa49f650eafeace9fdb4c631c394ce84ba",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/051.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/052.png",
+        "bytes": 3671598,
+        "sha256": "be3b0579f413e477cf4a0da3e1b316008eaa3b220f4a827d4905d22de97e86bc",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/052.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/053.png",
+        "bytes": 4022570,
+        "sha256": "20a9b4b5d0678e145e27639cb234d97b04de694835b0267b8c71e159e53e4499",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/053.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/054.png",
+        "bytes": 3431722,
+        "sha256": "d5b274a4881a3bde373362acc4b888bab10508a4c0e2417ce488bb1f4ca88cb9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/054.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/054b.png",
+        "bytes": 4085912,
+        "sha256": "d4eb006a911073e3db5a7e1dc0e2d20028e41903684f2343402ba9265be2783f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/054b.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/055.png",
+        "bytes": 3879999,
+        "sha256": "bed46ae8b2c8bc4a779c2a1730ed7b7a340e0a717de01c8bdcd1d36ab47dbf4b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/055.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/055b.png",
+        "bytes": 3518676,
+        "sha256": "a12bc2df9fd97255de7911a8a1b6ece3d1df6c28bf3103bb0af8a75734c1257a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/055b.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/056.png",
+        "bytes": 4159377,
+        "sha256": "28c1d663ae60aef517719bef153b6e773ddcc493bf14277f7aac6cc13a5cf30e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/056.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/057.png",
+        "bytes": 4044566,
+        "sha256": "b6d083f6b940686efe547265a12f75d8490d4c4dc3e395d72c5a2bf5edf19bf5",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/057.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/058.png",
+        "bytes": 3739879,
+        "sha256": "1136a6e527b7296d3754241cf1967683ca602633b366638b89dc69a477bcb062",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/058.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/059.png",
+        "bytes": 3698019,
+        "sha256": "64d01775cd1714a2de71ecbfcda7b056563a0a5677a7741aeaf821d7bca619fd",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/059.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/060.png",
+        "bytes": 3716975,
+        "sha256": "e3a43a49530acdde0b95f7d6eaaa5af1dce1642199bb2d2b981d06a0f0274753",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/060.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/061.png",
+        "bytes": 3935124,
+        "sha256": "f90ef758c87768d80bddf64b8b0ee7634aeb034fe776ecda45a10239efd84db5",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/061.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/062.png",
+        "bytes": 4766565,
+        "sha256": "c6baebd92560843b33799649e5bdbdf9847f4ab5e31737b5648597c4b0448c68",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/062.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/063.png",
+        "bytes": 4290215,
+        "sha256": "da24f16a70d7075084aaeaa9640f0300cbd57cd58fa7e2e528b9c7cb9e943675",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/063.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/064.png",
+        "bytes": 3939852,
+        "sha256": "bee2531ddfe59d3cb05ac5d16651d53358465da6fa3cfbcbba8e2e90e678cf1a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/064.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/065.png",
+        "bytes": 4294399,
+        "sha256": "b2a0ca00e03705dba1f353cb63d0873f5ef1161018cf9e7560fd7cf8ee3b3d08",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/065.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/066.png",
+        "bytes": 3817137,
+        "sha256": "1cb48aa53ed5bd128d205454149d059cef0c6c92b0acc9ba2c5ab2c0c59d451a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/066.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/067.png",
+        "bytes": 4080359,
+        "sha256": "6d3128c9dd75a71ea1a02378a7dbaf16922b83b774c64b98c63e32830c6370de",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/067.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/068.png",
+        "bytes": 3890482,
+        "sha256": "2559d3ca0bc9c20eee4ede72f8eca3cbcfbfac4dbc83dc6498ad5efce0d718db",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/068.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/069.png",
+        "bytes": 3271978,
+        "sha256": "26fc83d1df1a7c2c48939f59e288a4d4a9e53a291bfddacb0ff549c7ec601dc3",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/069.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/070.png",
+        "bytes": 4206491,
+        "sha256": "b1d7ff9ab4881ac1d5479cbd5278db045daee0b35a8fb8751496e02415b2a5d0",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/070.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/071.png",
+        "bytes": 3859135,
+        "sha256": "f1ea76e3fde35ad53e2387b19a28234e234a4b99cac81e22cce7d196dd6c08d7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/071.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/072.png",
+        "bytes": 3725051,
+        "sha256": "3e3ed2210e404d83109c34b2c672783295d20c362218550e47bcfe6e7c565934",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/072.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/073.png",
+        "bytes": 3476332,
+        "sha256": "4a2f163853c67732e3e48d1162785b6bce3eff9a20da8f89e63f6a867c02a638",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/073.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/074.png",
+        "bytes": 4097444,
+        "sha256": "ce6479e0140bdf5e602cd0e878b947cec95fefbcffaf28859bcbdc70b19bda5b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/074.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/075.png",
+        "bytes": 3817502,
+        "sha256": "93f374010abccca7bc19acfe17b886f13fcbfd9879be76d0edc8607d41fb3e81",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/075.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/076.png",
+        "bytes": 4461243,
+        "sha256": "dff28289799e4b1da328dbe497c145e42ca05f013e8e250ac77c3f00750dd3d0",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/076.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/077.png",
+        "bytes": 3327248,
+        "sha256": "ef70ff59d3ded3840efee37e6ec87cff2a7d68a0ad9036d5beea897e61fe8cc6",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/077.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/078.png",
+        "bytes": 4034974,
+        "sha256": "7d0122001419934ad96a76c7e6bb885951d30dbcd13f75ce43e83770d502cab0",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/078.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/079.png",
+        "bytes": 3609640,
+        "sha256": "46ca2e373a7ee8939a1dcd4118878c90882ef2b25de6cf879e921abab872dbd4",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/079.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/080.png",
+        "bytes": 4238411,
+        "sha256": "c59578a7be6da27b0e2a84f83715463dfdf89eaa80a0ad7c6b72d4a33ffff363",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/080.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/081.png",
+        "bytes": 3837141,
+        "sha256": "81e09e9885a4c8963cd8789e328146a6803904807a7b8e5f5e200fabdc79a338",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/081.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/082.png",
+        "bytes": 4267590,
+        "sha256": "6854e9d212cbc701dc0baf3548bb314ccb0d848c6a1fa7972b8430475dbac64c",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/082.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/083.png",
+        "bytes": 3991000,
+        "sha256": "46caa5a9452817fc2e7f46ecab14afca87e4defd4050fa3a664aa36a8deb2284",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/083.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/084.png",
+        "bytes": 3648034,
+        "sha256": "084f124dc178efbcb8dfcb10ad190092abaced30dd40d6fcd3a8b6d6e41e5ef7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/084.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/085.png",
+        "bytes": 4357769,
+        "sha256": "5074417f892289344a690a19f3a91b4b9fbe5a9f959c3cd194ba51a4d4a85e42",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/085.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/086.png",
+        "bytes": 3767941,
+        "sha256": "8d667f3ce6c0956860ebdf9f598de2e57ae6daa6d67b48dab564928c67f5fa23",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/086.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/087.png",
+        "bytes": 3932193,
+        "sha256": "e85c9f878b8893525a0d1d487191798d201b790de960f1f664979aebb2c30f8e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/087.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/088.png",
+        "bytes": 3752469,
+        "sha256": "39576cb7e0b528bc19966235e72cb6b527c8bf771e47d5c033090ee1e7fc26c5",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/088.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/089.png",
+        "bytes": 4590723,
+        "sha256": "2c1a0fc8c2f5c75868e5768e6360e6db308f86021d4f57c4180175d6cba1952e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/089.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/090.png",
+        "bytes": 4011395,
+        "sha256": "9cc2923d597256632b843f93b6ad98f9f2e9780a0e73ce8e6049eab8ad203f64",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/090.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/091.png",
+        "bytes": 3986102,
+        "sha256": "53234f6114b21f43032fe63e6c2ca04cced6d8516be44bdabe03b3cc23a25aa7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/091.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/092.png",
+        "bytes": 4072982,
+        "sha256": "37fe07ad8e09de9a78f98c81e71dfb12dc35c8dcca24100ad5f790e042aef15a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/092.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/093.png",
+        "bytes": 4306486,
+        "sha256": "0715b978b16f54e58791bfe501e835288a5bc9be1464f399b6d4da551f7e7e34",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/093.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/094.png",
+        "bytes": 4115094,
+        "sha256": "3206f232f81df34e5200cb27544e2891b7eb68865df79c2eaa14dc2c3c786d75",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/094.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/095.png",
+        "bytes": 3171814,
+        "sha256": "b8cefaed6ceac847948578451061c41521abbe38e036f54d53d7f7d638fe79d7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/095.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/096.png",
+        "bytes": 3965643,
+        "sha256": "258d3847e4e8f5ec7e235d0698c7a442df2a69bfa244d41e17688c606982bd01",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/096.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/097.png",
+        "bytes": 4090061,
+        "sha256": "137fe494e3f009e277e4c10c9ad5ee851fff603b5497972488101594311bedae",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/097.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/098.png",
+        "bytes": 3689058,
+        "sha256": "afa9a34e8214a2833eaa73e811f51c92923d8b4c92c9f7530b95f54ebf6d92e4",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/098.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/099.png",
+        "bytes": 4494501,
+        "sha256": "eb266a2dacd7e7d2a1ef7aac6be93cfe2bfa196e01644f165caf0bfb628594d9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/099.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/art/100.png",
+        "bytes": 4012676,
+        "sha256": "223f7435aa672ee77e5c8fc130a7a6c71d5f833e69704fa7f2c3d95e9b535f00",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/art/100.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+        "bytes": 2701711,
+        "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+        "bytes": 2199819,
+        "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/power-icons/constant-power.svg",
+        "bytes": 1385,
+        "sha256": "58db2f79c4f6b67e23fb5239f798acd4c85a5bdce192e0b81e71162b01feddc8",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/power-icons/constant-power.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/ally.svg",
+        "bytes": 974,
+        "sha256": "7197547e22eb1e8e880ac7d7167f125a81293d5b640c9d0c428857ccf8e80218",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/ally.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/battleground.svg",
+        "bytes": 4985,
+        "sha256": "ca73ca32bf6cb932c68e30883202618b2b3ea03f2866e6d44367b22e74ccdc6c",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/battleground.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/dragon-ball.svg",
+        "bytes": 4451,
+        "sha256": "1e7073d8734f4bdd20b15f9e090efedcce00bb6d44cb4113269da3559ec9b7bb",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/dragon-ball.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/drill.svg",
+        "bytes": 1768,
+        "sha256": "d708db14da1b352383e64c21d98c3241ec9efe3c94608fadc3a466063990545c",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/energy-combat.svg",
+        "bytes": 5075,
+        "sha256": "53be7ccbaafa23fe3921c1725457ef2fe05ab6cfc82347dfdd3cd4786a182f32",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/energy-combat.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/event.svg",
+        "bytes": 1097,
+        "sha256": "df97b103156ca515c05752ad5c90bc46ce234b015640015dc6136ee988027953",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/event.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/hero-personality.svg",
+        "bytes": 5856,
+        "sha256": "5e09669c4898c705b550d1b12f782d6fa853cb2ab78dc8f4ac2d9c7f85fe44b6",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/hero-personality.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/hero.svg",
+        "bytes": 2154,
+        "sha256": "0af7e5abc86dfdb36a7ccc27a9b755fa10e84b7b3eee665d863926d9f721b9f3",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/hero.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/location.svg",
+        "bytes": 3685,
+        "sha256": "e15711bf1bd57d15134a7feabd659810a3af8bbd7525c547c2e8b94bc90de78f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/location.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/manifest.json",
+        "bytes": 5520,
+        "sha256": "6cdd9e17946ff46bcd44c72be75e291f2e1ce3b4e6667f7e5fee39ab5b1dd76a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/manifest.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/mastery.svg",
+        "bytes": 2741,
+        "sha256": "75bf32fc0299e5b0a8a7d8af2b8e673898c993b440a2732a6dce86185738c6d3",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/mastery.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/physical-combat.svg",
+        "bytes": 6174,
+        "sha256": "7e8d83ee2ceb7baf14aea9621db2a035b7526c4cb031eccd964e815bbf2c4f35",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/physical-combat.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/sensei.svg",
+        "bytes": 3171,
+        "sha256": "ca36d6f404a8d6f5940bc848de85baffa029473b90dcb9bbccd6d7c8de88d66f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/sensei.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/setup.svg",
+        "bytes": 2779,
+        "sha256": "23a6e9ab060f491588a14a61b1e5de1487959e6db95c874f96ecec9db5a8b1ea",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/setup.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/villain-personality.svg",
+        "bytes": 4902,
+        "sha256": "4dfb71c535a0149a4c25a6220edb66f1d1a73a84c5c1d34ac9dd957066b7f14f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/villain-personality.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/categories/villain.svg",
+        "bytes": 1199,
+        "sha256": "a4e1b160f23a0a795606aadefbd23bab928d3c94eb1ce7351eba1ce1e45a18b9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/categories/villain.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/personality-levels.json",
+        "bytes": 4511,
+        "sha256": "0f92966d2b4bce8ad208e28e5f515d0e39e25b1e843fba7c9356d99ea7fb1222",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/personality-levels.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/assets/text/personality-pur-6.svg",
+        "bytes": 1246,
+        "sha256": "19b026633eaf3148e20316b672b63584b200a275d1527dfd5e56d7555f585cb2",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/assets/text/personality-pur-6.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/backers/super-17-060-black-flinch.json",
+        "bytes": 151781,
+        "sha256": "e9bb514eb0cbdef80da527380e672786c0468dd6168f746649192cffeb8886a0",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/backers/super-17-060-black-flinch.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/backers/super-17-083-orange-lifting-barrage.json",
+        "bytes": 195495,
+        "sha256": "e27af00a48fd59804ae816570d92ae59724f322cb8606ff20dc2aed9bab1a25c",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/backers/super-17-083-orange-lifting-barrage.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/backers/super-17-085-orange-risky-attack.json",
+        "bytes": 136721,
+        "sha256": "bbea9e9cb26371c2afd95cb6b7295e34c762e63f8afffc418de696f7b17bbbaa",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/backers/super-17-085-orange-risky-attack.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/backers/super-17-092-red-essence-eruption-drill.json",
+        "bytes": 114997,
+        "sha256": "b1672588a86d9304183b408b53d7e2971809da5b7530e9d21b51b73966293107",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/backers/super-17-092-red-essence-eruption-drill.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/backers/super-17-093-saiyan-electric-aura-drill.json",
+        "bytes": 86915,
+        "sha256": "5001292b3a550d2b4d9a90c7e8c1346bb16e17b682d5fafbe7728d53482a4989",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/backers/super-17-093-saiyan-electric-aura-drill.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/backers/super-17-098-super-android-17s-dark-ki.json",
+        "bytes": 82003,
+        "sha256": "36c854f062045a93a468bfaa3f28fff16e91846666300ee38036a54a7c1c38e8",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/backers/super-17-098-super-android-17s-dark-ki.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/backers/super-17-099-super-android-17s-overwhelming-assault.json",
+        "bytes": 162104,
+        "sha256": "2f2ef3f951866879a7ec7ecffc38a32d2f1720e1edfbdfcc8d8ced12c9570d37",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/backers/super-17-099-super-android-17s-overwhelming-assault.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/build_backers.py",
+        "bytes": 3211,
+        "sha256": "f80d3a362690c961c4cb284b2e21dd27dcd8849f811f11855b9ef587e23f4714",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/build_backers.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/build_cards.py",
+        "bytes": 11536,
+        "sha256": "2dfdd519dd738ae452ffe2676a2d3c09304fda461c2586ea453c6732e2f9eda8",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/build_cards.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/build_catalog.py",
+        "bytes": 5031,
+        "sha256": "b61b83fe56f29ed76cd70b6433fc03a356972e8ed2a655830f00a733d84e187c",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/build_catalog.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Black.svg",
+        "bytes": 58833,
+        "sha256": "266dee20df97d919e041cf34a9f64b8fe9a10a2e114ce362b161e7e0b519bbad",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Black.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Blue.svg",
+        "bytes": 55779,
+        "sha256": "3813bc52e438274125ed78c9938784fffc179eef5e7d21a9ff864df26e6edf4a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Blue.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Freestyle-Backer.svg",
+        "bytes": 96661,
+        "sha256": "38bf87e7bf0d1c3dddfda86f36c3bd22a49e2b7732f7067a5246ee9cf072f257",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Freestyle-Backer.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Freestyle.svg",
+        "bytes": 55858,
+        "sha256": "5a5e8deec03ad75ffec27119e9d6fc50d4033ee6be757f49dd11e8893131208b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Freestyle.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Hero.svg",
+        "bytes": 89301,
+        "sha256": "fa89bf0d467e9962e94c4290f12540811440d293add0d8e088cb5ffc1078a3a9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Hero.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Orange.svg",
+        "bytes": 60385,
+        "sha256": "a8fb34df74eabfe2da232468118ed97c09112f0e5487822c98114da27928b36b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Orange.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Red.svg",
+        "bytes": 129653,
+        "sha256": "1d29b3cc6bb13f57d3d495a5febf41dee53c918356b2f243a589734bf6ea6503",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Red.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Saiyan.svg",
+        "bytes": 57513,
+        "sha256": "71a73fed93da72bef8d0e77c2c19a34f080aab1f6cf2defd797553374734e8ed",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Saiyan.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/donors/Villain.svg",
+        "bytes": 90744,
+        "sha256": "77312eea7849f7a540d119c444892d9f45934099d9a35044d615708336aa883a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/donors/Villain.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/editor_layers.py",
+        "bytes": 1331,
+        "sha256": "aecdda186ff3335c82331437d1570760bf01ee4608d94c045379a9c905827a98",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/editor_layers.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/fonts/BarlowCondensed-Bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/fonts/BarlowCondensed-Bold.ttf"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/fonts/BarlowCondensed-OFL.txt",
+        "bytes": 4378,
+        "sha256": "f15bcb147f45ca7edb47109f4a887a3eecd09d29fc251f3fbb2d748b32abdaa2",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/fonts/BarlowCondensed-OFL.txt"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/fonts/Michroma-OFL.txt",
+        "bytes": 4396,
+        "sha256": "794cd6af4f25094b76d08f6324ced0f2e860742771c261dfe6612f5f95d73dbd",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/fonts/Michroma-OFL.txt"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/fonts/Michroma-Regular.ttf",
+        "bytes": 64344,
+        "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/fonts/Michroma-Regular.ttf"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/fonts/Teko-OFL.txt",
+        "bytes": 4384,
+        "sha256": "87373a80b1915a60ddb8386983b57c403c210c3bfa29742eeccf88f9cd27b5ea",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/fonts/Teko-OFL.txt"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/fonts/Teko-SemiBold.ttf",
+        "bytes": 173812,
+        "sha256": "c6e312589232623060ab3d55b86d2b2978c5f5af958e96781acaf0f7043bc9b3",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/fonts/Teko-SemiBold.ttf"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-051-shocked.svg",
+        "bytes": 246370,
+        "sha256": "6516e45f38cb669a100b21d7aaf31900cd2ee4a298be9bfd2f58aba2c1014dcc",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-051-shocked.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-052-vegeta-the-saiyan.svg",
+        "bytes": 294122,
+        "sha256": "fd1c353826033d068b4639f77ffa3f7bd21a4501e77be821d26b15bd596aa90e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-052-vegeta-the-saiyan.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-053-aerial-elusion.svg",
+        "bytes": 240226,
+        "sha256": "635dc21ac2c510b1cfb25d97395b8a26e217aa98d026f3d26421345a710e5e70",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-053-aerial-elusion.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-054-android-17-empowered-black-shirt.svg",
+        "bytes": 340315,
+        "sha256": "fdc8769efc4af1be8d72ceac8f7420614ab6f0a1b89124cec664432b1b36c15a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-054-android-17-empowered-black-shirt.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-054-android-17-empowered.svg",
+        "bytes": 340301,
+        "sha256": "65061ca4a14b37a490396363efbd921d2d8b3e54581c992e9c31af5338abd28b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-054-android-17-empowered.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-055-android-17-the-redesigned-black-shirt.svg",
+        "bytes": 317687,
+        "sha256": "138cfe8ac9b917fc6518329c816d304b6417943dac888f6a23bbe3cd3b3302f1",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-055-android-17-the-redesigned-black-shirt.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-055-android-17-the-redesigned.svg",
+        "bytes": 317673,
+        "sha256": "84fe1832b37ad89a2a1aea0698b2f10fbbe1f8a02f7b007c711fa86b3e34f3bf",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-055-android-17-the-redesigned.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-056-android-18-the-vengeful.svg",
+        "bytes": 259967,
+        "sha256": "bcd2c5727359de4a07383547724c6fd02af06fa58821194e234529a62728287b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-056-android-18-the-vengeful.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-057-android-18-the-wife.svg",
+        "bytes": 361756,
+        "sha256": "3eb643182ee2a891ad120f879356f348bbb0220ccbf8c9ee510d6871a6cbe9c9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-057-android-18-the-wife.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-058-android-20-android-leader.svg",
+        "bytes": 343440,
+        "sha256": "f35ff2bf70629ba2db9d51799faf9f97fd5d753f0e9a9df66d7ccfe05388b95e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-058-android-20-android-leader.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-059-android-20-the-genius.svg",
+        "bytes": 324289,
+        "sha256": "fba7d8231da72cf78fc25243659b930c411e675c4c90f0d6b4046d7e6034edfe",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-059-android-20-the-genius.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-060-black-flinch.svg",
+        "bytes": 259215,
+        "sha256": "6ca9962dd64324d50466a1f2b64862ddbcb0dddf87745fc87f3294facc9666cc",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-060-black-flinch.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-061-blue-agile-evasion.svg",
+        "bytes": 279974,
+        "sha256": "6c0f62d1af4f1449e33835410aba630d8929486598766c254b24f97b6371ca31",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-061-blue-agile-evasion.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-062-blue-android-18s-abuse.svg",
+        "bytes": 169081,
+        "sha256": "a65b8ff6d3d87c1375708b31e67f02f906046d0d63e4b69efd99462beb017bb4",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-062-blue-android-18s-abuse.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-063-blue-android-18s-last-stand.svg",
+        "bytes": 311219,
+        "sha256": "cbd07f3f17ee91af2581355235170d682e96f8eb647e9a5612bc8f8d1fe5b3d8",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-063-blue-android-18s-last-stand.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-064-blue-forearm-stoppage.svg",
+        "bytes": 200278,
+        "sha256": "5ce63d90a10c49114061e43984b1fe2b3cedbd66f5fea02664fb96714e7c2f66",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-064-blue-forearm-stoppage.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-065-blue-imprisonment-drill.svg",
+        "bytes": 194755,
+        "sha256": "84322d7df99aa6e79b76ae4d576e34af1b1873443d918c6e726cb8ad3a1510a7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-065-blue-imprisonment-drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-066-bulla-the-interested.svg",
+        "bytes": 180002,
+        "sha256": "c7a9e78f72244bee8ff6becc9aa67d2e23603974f160a335c5810ba930139b7e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-066-bulla-the-interested.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-067-bulma-the-scientist.svg",
+        "bytes": 194028,
+        "sha256": "07b7208620c53cb701ab339937825d1a2a66ac23da533b3e1931f00f190270d1",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-067-bulma-the-scientist.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-068-cell-overloaded.svg",
+        "bytes": 348350,
+        "sha256": "0d32e243c12f1b07b21b98354e10b0f63c43b136dd633fcbf593162014250b7b",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-068-cell-overloaded.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-069-cell-resident-of-hfil.svg",
+        "bytes": 343986,
+        "sha256": "02ba5b905d24f871b70ed6197df0be76d0fab4fba060b8dee7f4335dd32d63e4",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-069-cell-resident-of-hfil.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-070-chi-chi-the-defender.svg",
+        "bytes": 260989,
+        "sha256": "fff124038cf4a4d9e68fdb81e122645ded278cd009693d3569267400b04e13bf",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-070-chi-chi-the-defender.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-071-dende-guardian.svg",
+        "bytes": 193762,
+        "sha256": "a6af7f0e597967dadf2599b5e3e3771e4ec4fec7da041148c87a760c4d1c2e9d",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-071-dende-guardian.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-072-frieza-resurrected.svg",
+        "bytes": 326638,
+        "sha256": "471f0007d010ce9c707e2a1123a234d491cb289628c75f6b87dba710da1c84ee",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-072-frieza-resurrected.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-073-frieza-the-maniacal.svg",
+        "bytes": 332561,
+        "sha256": "f8271575f3c28af9cd1b6c60a07140b8a445e9b5ca2351fc0cce2d42fdf78c72",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-073-frieza-the-maniacal.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-074-general-rilldo-the-assaulter.svg",
+        "bytes": 287872,
+        "sha256": "f524c23bac9c7c439b420b9d0d509e5f88a81390826a4c9e43fabc32db38064e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-074-general-rilldo-the-assaulter.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-075-goku-the-heroic-fighter.svg",
+        "bytes": 224069,
+        "sha256": "1e1b5a2b58e17615736d132b208ef8a182a62e6242f3e5899300d19ceef290e7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-075-goku-the-heroic-fighter.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-076-traffic-jam.svg",
+        "bytes": 233250,
+        "sha256": "68eb29dfaf09356f931bf447f21d46696e57d7d0fec0edab8dddf8982f4996ee",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-076-traffic-jam.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-077-gokus-realization.svg",
+        "bytes": 247403,
+        "sha256": "ab3f0eb439f3771df4a78da9bdc4569eab77ec81fb9333ef394407ffee78a016",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-077-gokus-realization.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-078-goten-super-saiyan.svg",
+        "bytes": 246949,
+        "sha256": "6fbfb51407737edbc7179a357f87a362b9256e91f1898f134eadd8f5075a0745",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-078-goten-super-saiyan.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-079-majuub-papayaman.svg",
+        "bytes": 251700,
+        "sha256": "284dc0d7ffa55be4e25062121b15e485ac22ec716071aec9a655016f0aa4ca95",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-079-majuub-papayaman.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-080-maron.svg",
+        "bytes": 217056,
+        "sha256": "5d45f966c8be6ddae1101d3c85140e2d6d46b67d889798977eb487039a772bf5",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-080-maron.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-081-orange-blinding-drill.svg",
+        "bytes": 204968,
+        "sha256": "53350c64957ff825c3f43d8e59009f0eae0de996e202a3fdc01a291c470aab38",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-081-orange-blinding-drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-082-orange-infernal-efflux.svg",
+        "bytes": 285641,
+        "sha256": "eec8cca940c405c67600639ffdb183a42a1c9e789a65a6b7a9a2242fe662e7d3",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-082-orange-infernal-efflux.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-083-orange-lifting-barrage.svg",
+        "bytes": 317023,
+        "sha256": "50511bf2387faee2101d4710a1d2899dcb918984da99d98d253f5e97e830ba83",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-083-orange-lifting-barrage.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-084-orange-proximity-drill.svg",
+        "bytes": 240267,
+        "sha256": "8b3ac159a109b26e9ba3c3775c54ad5d69a64821f5cbb55cf361fb35cbcfbeb7",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-084-orange-proximity-drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-085-orange-risky-attack.svg",
+        "bytes": 243387,
+        "sha256": "667aa2e844ae70294d689a94291023c83419fe6af7d7e85d15f3df7be5e8ab3a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-085-orange-risky-attack.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-086-outrage-drill.svg",
+        "bytes": 122989,
+        "sha256": "dbc0f2abb4bce806cc9c52f496e7ecc0b79e0610be3125448051489407530d44",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-086-outrage-drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-087-pan-juvenile-saiyan.svg",
+        "bytes": 250160,
+        "sha256": "8913ca9887e2744e10ba89abbd118a5502ee418aeb031d094a58c6db8334d809",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-087-pan-juvenile-saiyan.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-088-piccolo-earths-guardian.svg",
+        "bytes": 270643,
+        "sha256": "52fe3b62eab840eb3c9514e5607056bfb61a6c2e68630c72a2cabc827e93129f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-088-piccolo-earths-guardian.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-089-piccolo-synced.svg",
+        "bytes": 350035,
+        "sha256": "c9e358b0075e2e330abf55614582f934aabff822dccc6f7006fbbd6202199ff0",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-089-piccolo-synced.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-090-red-cells-evil-plans.svg",
+        "bytes": 360988,
+        "sha256": "b3c1c3e2c2030ba302c96c2ec1d67056fb6ba97ffd5dbcb19d0058e4779e0bad",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-090-red-cells-evil-plans.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-091-red-colossal-drill.svg",
+        "bytes": 183314,
+        "sha256": "e7421d8e66e6f7901808cd298e4fe6fd4ce7a3ce68e1eb8b5768a68b23104d58",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-091-red-colossal-drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-092-red-essence-eruption-drill.svg",
+        "bytes": 290548,
+        "sha256": "3e66b84391362c458216150c2d758454363dba7ed05c2f820dc38c8c9cb04855",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-092-red-essence-eruption-drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-093-saiyan-electric-aura-drill.svg",
+        "bytes": 181180,
+        "sha256": "1a60bb4c8bad5ffe8b0ed481f911264edd33c7047aa9288d2c6afeb2d2b1c6e6",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-093-saiyan-electric-aura-drill.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-094-saiyan-gut-hammer.svg",
+        "bytes": 188450,
+        "sha256": "54d8ff17fe56e3f4f9f98551ee706f17e4d591a8add4ec52307cf4e6eed3156d",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-094-saiyan-gut-hammer.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-095-super-android-17.svg",
+        "bytes": 356442,
+        "sha256": "ff3ffc25dc958a05e99c807f392e394f988677f91deeda974435fd5623ac6349",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-095-super-android-17.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-096-super-android-17-the-mighty.svg",
+        "bytes": 315058,
+        "sha256": "a06fa599b0a4e2492e9667cd6cc41dffae235253ca3bbb7e548e1435cb34d18e",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-096-super-android-17-the-mighty.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-097-super-android-17-the-wicked.svg",
+        "bytes": 279390,
+        "sha256": "c97f4e4eee7a416994f6464f80eb411446fc56a79da3af9cc67c90e64751e9fa",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-097-super-android-17-the-wicked.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-098-super-android-17s-dark-ki.svg",
+        "bytes": 173344,
+        "sha256": "c67dee79edb4ea3f64a8ea9d3735c164591de2c0c295d2277b589fc57a830500",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-098-super-android-17s-dark-ki.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-099-super-android-17s-overwhelming-assault.svg",
+        "bytes": 277951,
+        "sha256": "9c8e78741c3485480d4d0a1159d702f90d5ea00e1a9612d5e1bf90e1a111bd9c",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-099-super-android-17s-overwhelming-assault.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/masters/super-17-100-trunks-battle-worn.svg",
+        "bytes": 228393,
+        "sha256": "63dc53119fdb645bee29ac6a615fa18b39529e66fa204b881c8894b23e5dc20a",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-100-trunks-battle-worn.svg"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/native_helpers.py",
+        "bytes": 6129,
+        "sha256": "340e2b4186242c7b8423539d3821c94efc0b2da131755e5855ab2873a4fda582",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/native_helpers.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/production_details.py",
+        "bytes": 2136,
+        "sha256": "38f2c203bb0f35b416b986f294733ec57d1af80e01ef419ca05d81fee705ad4f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/production_details.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/align_power_icon.py",
+        "bytes": 7385,
+        "sha256": "f81dae1265a6ac2baf0a0819b092aae5d7aa039801da4f6c646a1c51553a0744",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/align_power_icon.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/dragon_ball_v3.py",
+        "bytes": 3036,
+        "sha256": "cc70c7428c4d900272adceeb9db36188ec749a7d2697b13912415956f3492816",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/dragon_ball_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/extract-components.py",
+        "bytes": 4301,
+        "sha256": "ac5b3e7e10de9d9f51f8f16ffa593354fdf219c9c0acbea8ca4813f8c1af3ea9",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/extract-components.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/footer_spacing.py",
+        "bytes": 3444,
+        "sha256": "ce94cf7af8fe4be60f87cb4b1d9f1ec43825dbcfb1dbf3f8a8d90ba745a03d36",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/footer_spacing.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/middle_label_v3.py",
+        "bytes": 2832,
+        "sha256": "4b379235bd1bd6b16ed565dba76c1cf03aba13593916630fa61827da4d18fcae",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/middle_label_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/personality_corners_v3.py",
+        "bytes": 1734,
+        "sha256": "117dcebe388e1f5bbc591b3adef6d32e1c63dce4df04855527a3806cac4b80dc",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/personality_corners_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/personality_levels.py",
+        "bytes": 1188,
+        "sha256": "5f91e8e4ca862e03187b12247430013ea752b0112bffe76772c2d1b68235be16",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/personality_levels.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/personality_middle_v3.py",
+        "bytes": 3460,
+        "sha256": "472cc4dcb3fb722f2f254fb95c8bdf6dd37d2b17ad6921041f495c560828b471",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/personality_middle_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/power_icons.py",
+        "bytes": 3039,
+        "sha256": "030feb6b0e3ee9a225a9cc60ebeb8bfc12eebc37f217f5b3eac262e982b24df6",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/power_icons.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/star_layout.py",
+        "bytes": 2505,
+        "sha256": "34eb69a7ecea30c5dae8f38b61659bfc79e9fa2a6834e12af62104edb388d14c",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/star_layout.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/text_layout_v3.py",
+        "bytes": 3640,
+        "sha256": "b458d9b377318f77cb9364b9af9a048d52013ea2a04c7868a2761ebeda1db8a4",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/text_layout_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/text_v3.py",
+        "bytes": 1837,
+        "sha256": "ecbb0354be817e46a578807dc5c3fd3838815848669d213bf32994a42c4a03a0",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/text_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/title_fit_v3.py",
+        "bytes": 2870,
+        "sha256": "fd1c1629562ad87a7d35a97390a4a3842a8a81433b6a810315188b3f968b7d34",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/title_fit_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/native/scripts/title_width_v3.py",
+        "bytes": 3785,
+        "sha256": "c063d91931bce7d9ce214dfda1aa0d9dc915289805ec6f59b1841a34a59dff3f",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/native/scripts/title_width_v3.py"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/rules-review.json",
+        "bytes": 1326,
+        "sha256": "80653189378b2f60b92bfe64ecd9b8152bd630d84611e11635fee05937610619",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/rules-review.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100-Editable-Sources/site/stage_assets.py",
+        "bytes": 1294,
+        "sha256": "efdcfc18a70c428a24b03b11718030410993307d72af36c5e3ef231135977aa0",
+        "retained": "tools/card-templates/v3/super-17-051-100/editable/site/stage_assets.py"
+      }
+    ]
+  },
+  {
+    "name": "Super-17-Saga-051-100.zip",
+    "bytes": 361570788,
+    "sha256": "a83a025095afc59168732c1905345c5be68af9f8de592c5513f8d24aca903beb",
+    "members": [
+      {
+        "name": "Super-17-Saga-051-100/README.md",
+        "bytes": 1897,
+        "sha256": "c3485ecbd9b1f8cecc7cc5ac95b0148b73c956d554be6cfeb9283d210d6dc2ae",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/README.md"
+      },
+      {
+        "name": "Super-17-Saga-051-100/audit/release.json",
+        "bytes": 13951,
+        "sha256": "128e94e65cf08d1c59361539a399193edadc2bfcc1aa5c93237af212dd6f636b",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/audit/release.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100/checklist.csv",
+        "bytes": 14578,
+        "sha256": "bf776812312054863339b7c358410b196fd4f28ae92a31e2bdb751a54bfb0a7f",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/checklist.csv"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-051-shocked.webp",
+        "bytes": 1631846,
+        "sha256": "b3b5ae58c665194de976e753d47ade8b406a62fe24cc4b978b9ada13009a8cfc",
+        "retained": "public/assets/cards/super-17-051-shocked.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-052-vegeta-the-saiyan.webp",
+        "bytes": 1569512,
+        "sha256": "6dccc58f858f5c27498fc79cae529b8820e4e60de0abd728d9aab33e39c0918b",
+        "retained": "public/assets/cards/super-17-052-vegeta-the-saiyan.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-053-aerial-elusion.webp",
+        "bytes": 1602818,
+        "sha256": "832ae7f802a6c3ecf48775fbaf42decdb57c32e313a2ea1f4b62bda7ce44bb9b",
+        "retained": "public/assets/cards/super-17-053-aerial-elusion.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-054-android-17-empowered-black-shirt.webp",
+        "bytes": 1687944,
+        "sha256": "555dc63da25f445ac0cd374dfb82e2fc7ef8a04b31c68dd5d12e09d84f7f079c",
+        "retained": "public/assets/cards/super-17-054-android-17-empowered-black-shirt.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-054-android-17-empowered.webp",
+        "bytes": 1548536,
+        "sha256": "491c3c74981569c43faa006168b67540ec0430fb3d0b8b8bc3eb728e93e85ceb",
+        "retained": "public/assets/cards/super-17-054-android-17-empowered.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-055-android-17-the-redesigned-black-shirt.webp",
+        "bytes": 1590520,
+        "sha256": "644c3762a1263b73970b0360d409d23644651f21dd51c138088d4c0f394ac384",
+        "retained": "public/assets/cards/super-17-055-android-17-the-redesigned-black-shirt.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-055-android-17-the-redesigned.webp",
+        "bytes": 1610172,
+        "sha256": "b8c5970ddc1a84f65cc1dbaee2328e6dd04fe38d122c44a04648214544cc1f00",
+        "retained": "public/assets/cards/super-17-055-android-17-the-redesigned.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-056-android-18-the-vengeful.webp",
+        "bytes": 1626450,
+        "sha256": "6f29e6b459d767f1bbfc7f86da773bde260d41433562f1d6736e58256bb96303",
+        "retained": "public/assets/cards/super-17-056-android-18-the-vengeful.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-057-android-18-the-wife.webp",
+        "bytes": 1658598,
+        "sha256": "e059dc91869458f806435f9f52043323fdfc84c2e29762c95baca29915bf5a92",
+        "retained": "public/assets/cards/super-17-057-android-18-the-wife.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-058-android-20-android-leader.webp",
+        "bytes": 1570022,
+        "sha256": "9fb4a184bd9b0698a06b0a24d27cc147995c7ce1473bf381fcd9c7fccef0225e",
+        "retained": "public/assets/cards/super-17-058-android-20-android-leader.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-059-android-20-the-genius.webp",
+        "bytes": 1546462,
+        "sha256": "b0562c3b5665391cedf5ba8ce6851bb9ef05682800b84970ca984bdfd08d8202",
+        "retained": "public/assets/cards/super-17-059-android-20-the-genius.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-060-black-flinch.webp",
+        "bytes": 1493174,
+        "sha256": "7c8bc40496a75fb06f9ee051f51417712885a3f4e4709cb68c9cac77173cc227",
+        "retained": "public/assets/cards/super-17-060-black-flinch.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-061-blue-agile-evasion.webp",
+        "bytes": 1607862,
+        "sha256": "b2c70b1d661cdd23df5e8f0aa4b7dafeadff7baa38d8d3835468fb32e6e25ec4",
+        "retained": "public/assets/cards/super-17-061-blue-agile-evasion.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-062-blue-android-18s-abuse.webp",
+        "bytes": 1842026,
+        "sha256": "3410b6018aabd878f5bc78fe808fcdaa469f24315ecadfa150de67e8c4709037",
+        "retained": "public/assets/cards/super-17-062-blue-android-18s-abuse.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-063-blue-android-18s-last-stand.webp",
+        "bytes": 1707512,
+        "sha256": "4b01fc4cf98afe1807550858159e82625c4004b88f6d92fad5bac151baf47e4e",
+        "retained": "public/assets/cards/super-17-063-blue-android-18s-last-stand.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-064-blue-forearm-stoppage.webp",
+        "bytes": 1564012,
+        "sha256": "ec366c5020b9d650738234fbc45c8534d20fe052df78415a7a934ba3e3d39520",
+        "retained": "public/assets/cards/super-17-064-blue-forearm-stoppage.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-065-blue-imprisonment-drill.webp",
+        "bytes": 1678708,
+        "sha256": "64a6888dcee5ea6da4dfb60961238eae4af37ab3ee2b56dd098a818eae18df28",
+        "retained": "public/assets/cards/super-17-065-blue-imprisonment-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-066-bulla-the-interested.webp",
+        "bytes": 1605998,
+        "sha256": "1131a3574379b22889aabd3e2e3f0b9ba02e4a06cb8bdd9b8e3671e1041b1f87",
+        "retained": "public/assets/cards/super-17-066-bulla-the-interested.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-067-bulma-the-scientist.webp",
+        "bytes": 1661962,
+        "sha256": "74cd1bc2a523e49d2ad6498c2caa254b649d5e9871a41abaca05031634913f13",
+        "retained": "public/assets/cards/super-17-067-bulma-the-scientist.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-068-cell-overloaded.webp",
+        "bytes": 1634076,
+        "sha256": "39791c518154342134225964deadbb3a074059976857362a8cc570bda0ee2663",
+        "retained": "public/assets/cards/super-17-068-cell-overloaded.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-069-cell-resident-of-hfil.webp",
+        "bytes": 1514098,
+        "sha256": "4f6db2898218754429131ff540fe15ffb7ce086dae7cd4011bffc80512244695",
+        "retained": "public/assets/cards/super-17-069-cell-resident-of-hfil.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-070-chi-chi-the-defender.webp",
+        "bytes": 1680012,
+        "sha256": "b0c427d3cfca21d6512b64e54b48f6d95873b2d791e2a4b47218f056db169221",
+        "retained": "public/assets/cards/super-17-070-chi-chi-the-defender.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-071-dende-guardian.webp",
+        "bytes": 1588990,
+        "sha256": "4d499abd4e1ad4f5e649a920fe3fbf2b3ee06ca0e7b330cca3ebf09d5a2ceffd",
+        "retained": "public/assets/cards/super-17-071-dende-guardian.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-072-frieza-resurrected.webp",
+        "bytes": 1544308,
+        "sha256": "9444367fc292445249720da117ed06d66c70bb4a214e9bf1f308c108a37ce057",
+        "retained": "public/assets/cards/super-17-072-frieza-resurrected.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-073-frieza-the-maniacal.webp",
+        "bytes": 1564618,
+        "sha256": "2e1b1955a60afccd215cd94e3b2cdcc00909c42822a894d6c4ef74859e3bfc19",
+        "retained": "public/assets/cards/super-17-073-frieza-the-maniacal.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-074-general-rilldo-the-assaulter.webp",
+        "bytes": 1628458,
+        "sha256": "94c8c8f755e5d6967bc154fc256a3032d6559d0372cce7c951815b9508f18860",
+        "retained": "public/assets/cards/super-17-074-general-rilldo-the-assaulter.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-075-goku-the-heroic-fighter.webp",
+        "bytes": 1605762,
+        "sha256": "b29a22ae876d9b00c95902be65124ce9ed49ce7143484628cf398e7081e06e4a",
+        "retained": "public/assets/cards/super-17-075-goku-the-heroic-fighter.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-076-traffic-jam.webp",
+        "bytes": 1683664,
+        "sha256": "6bb23124d93d42dc334eeed451ca8d47eb321944f0089e6ccd1964ea4ec750c8",
+        "retained": "public/assets/cards/super-17-076-traffic-jam.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-077-gokus-realization.webp",
+        "bytes": 1425638,
+        "sha256": "c0d1b1d0a6139482681b53dc41bbc22053b4ced8da4764dd96e36b80e6441c77",
+        "retained": "public/assets/cards/super-17-077-gokus-realization.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-078-goten-super-saiyan.webp",
+        "bytes": 1650560,
+        "sha256": "10bf973d475f4534bd6931874a6557a30a39dcc773871dfedffa1d1e5ec9a057",
+        "retained": "public/assets/cards/super-17-078-goten-super-saiyan.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-079-majuub-papayaman.webp",
+        "bytes": 1582422,
+        "sha256": "4379ec71d741aad78d602e52f2ad4f4d6091008767cfa939a2fb972d99a0032f",
+        "retained": "public/assets/cards/super-17-079-majuub-papayaman.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-080-maron.webp",
+        "bytes": 1722130,
+        "sha256": "22d40c0151314d441c6a15db28fba8fc6cfd9db6e974d49b8efeb2c1d24d4191",
+        "retained": "public/assets/cards/super-17-080-maron.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-081-orange-blinding-drill.webp",
+        "bytes": 1553722,
+        "sha256": "b01b43ef0199d2f16228d534ab8adbfb204d3e6aff19a8a4eee1180ac26ca09a",
+        "retained": "public/assets/cards/super-17-081-orange-blinding-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-082-orange-infernal-efflux.webp",
+        "bytes": 1704664,
+        "sha256": "96af3347a5b367c6a96a58d02d1c37478397c701d9eae89d70dafb487e3d2e29",
+        "retained": "public/assets/cards/super-17-082-orange-infernal-efflux.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-083-orange-lifting-barrage.webp",
+        "bytes": 1589852,
+        "sha256": "ca3e0b4b8dd872da23442f3e150f9a9d9df5015c5f447392daf4d2d7b4842506",
+        "retained": "public/assets/cards/super-17-083-orange-lifting-barrage.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-084-orange-proximity-drill.webp",
+        "bytes": 1560478,
+        "sha256": "d94bcd5ca80610f206ab4217be9720b0a78a45e47e96556d4cde257356140adf",
+        "retained": "public/assets/cards/super-17-084-orange-proximity-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-085-orange-risky-attack.webp",
+        "bytes": 1649280,
+        "sha256": "93e8069da601957923a888c904b22806b6090295c55280af47cbaef6d9eb22be",
+        "retained": "public/assets/cards/super-17-085-orange-risky-attack.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-086-outrage-drill.webp",
+        "bytes": 1506098,
+        "sha256": "078d1f3d3aae16492c0e97ec4dcf952adb4bf4d60acd6526d32b176fb4158047",
+        "retained": "public/assets/cards/super-17-086-outrage-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-087-pan-juvenile-saiyan.webp",
+        "bytes": 1640462,
+        "sha256": "802c96166d4090b83c2e78cddb5c5dbf211afc6cd35cdbc8aa9957053c1aeb5d",
+        "retained": "public/assets/cards/super-17-087-pan-juvenile-saiyan.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-088-piccolo-earths-guardian.webp",
+        "bytes": 1593250,
+        "sha256": "176522e125a2181e4bf0bc1c150722409cfa921afe182c3a0edc772c769d8183",
+        "retained": "public/assets/cards/super-17-088-piccolo-earths-guardian.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-089-piccolo-synced.webp",
+        "bytes": 1769338,
+        "sha256": "81c2f54d34b84f7ea345d07c596063b86e15956db7bee242ea30ae3318f3230e",
+        "retained": "public/assets/cards/super-17-089-piccolo-synced.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-090-red-cells-evil-plans.webp",
+        "bytes": 1727248,
+        "sha256": "ad40635750fbf6b08dc191b89ab2602d0b80971b38d895192322082bdf8d85a7",
+        "retained": "public/assets/cards/super-17-090-red-cells-evil-plans.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-091-red-colossal-drill.webp",
+        "bytes": 1630114,
+        "sha256": "c78ee5c39961e864a74d0d2605b4f115633130992bf5a522a28890835ce07c8c",
+        "retained": "public/assets/cards/super-17-091-red-colossal-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-092-red-essence-eruption-drill.webp",
+        "bytes": 1651214,
+        "sha256": "afa99ee0c307f78ed207da78c74bcc4ef11451440ffe7bdc6983a69b57b781ce",
+        "retained": "public/assets/cards/super-17-092-red-essence-eruption-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-093-saiyan-electric-aura-drill.webp",
+        "bytes": 1691798,
+        "sha256": "eae2eabf7719b6f1c4fa8fb55a3434a3e4fbe95d8f5c072ce62fdf55c9480b64",
+        "retained": "public/assets/cards/super-17-093-saiyan-electric-aura-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-094-saiyan-gut-hammer.webp",
+        "bytes": 1666868,
+        "sha256": "941dddce35a9e24650e3d3fe239e09df26bc084cdcecaff3b9e2243f04853124",
+        "retained": "public/assets/cards/super-17-094-saiyan-gut-hammer.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-095-super-android-17.webp",
+        "bytes": 1495618,
+        "sha256": "b82a80da7e0b144285467146c6163739a9e705483c722c683a94226158d213b1",
+        "retained": "public/assets/cards/super-17-095-super-android-17.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-096-super-android-17-the-mighty.webp",
+        "bytes": 1658698,
+        "sha256": "c4b83b62845b99517ade05953c0486a839f74f60838ab798303ec930ed7aa87a",
+        "retained": "public/assets/cards/super-17-096-super-android-17-the-mighty.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-097-super-android-17-the-wicked.webp",
+        "bytes": 1629834,
+        "sha256": "4b02320fa7629168c6c704244f48f90f02d30d49e6ff138eefdc71348ab81352",
+        "retained": "public/assets/cards/super-17-097-super-android-17-the-wicked.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-098-super-android-17s-dark-ki.webp",
+        "bytes": 1507962,
+        "sha256": "a46ddee2c96ddc51e09898fef2a1f9ae2c4901c180e7e845e06b450d079a055f",
+        "retained": "public/assets/cards/super-17-098-super-android-17s-dark-ki.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-099-super-android-17s-overwhelming-assault.webp",
+        "bytes": 1690410,
+        "sha256": "1bb8c0002bd29232d302219313b3acddfb9a2988fc6547023b88885930919595",
+        "retained": "public/assets/cards/super-17-099-super-android-17s-overwhelming-assault.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/display/super-17-100-trunks-battle-worn.webp",
+        "bytes": 1621588,
+        "sha256": "172aefa94ad02a31ba112073c481577f2574d76e58217d9a12e941396e4ff7e4",
+        "retained": "public/assets/cards/super-17-100-trunks-battle-worn.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-051-shocked.webp",
+        "bytes": 5332448,
+        "sha256": "1633825cf91d2d76f28370db1406b0b9b5d900a1462380f4d6a997f380e19f9f",
+        "retained": "public/assets/cards/downloads/super-17-051-shocked.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-052-vegeta-the-saiyan.webp",
+        "bytes": 5170850,
+        "sha256": "492d5c704d119e78168737527d29bc463e9037c453ff24192076e53d4a70ea51",
+        "retained": "public/assets/cards/downloads/super-17-052-vegeta-the-saiyan.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-053-aerial-elusion.webp",
+        "bytes": 5384938,
+        "sha256": "a85c0103c0690d881b29c6644e079b8a8593066a232c18c6d0efb7ac5e2c3a53",
+        "retained": "public/assets/cards/downloads/super-17-053-aerial-elusion.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-054-android-17-empowered-black-shirt.webp",
+        "bytes": 5450464,
+        "sha256": "9e31269cd5e73d38a0bbe286b5c40da17565989635a1082f090f061f74af47a5",
+        "retained": "public/assets/cards/downloads/super-17-054-android-17-empowered-black-shirt.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-054-android-17-empowered.webp",
+        "bytes": 5040902,
+        "sha256": "e972afee3530398bac8c6638e7d285da8e4ea4a955c8c321fb344b9953b47aca",
+        "retained": "public/assets/cards/downloads/super-17-054-android-17-empowered.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-055-android-17-the-redesigned-black-shirt.webp",
+        "bytes": 5151876,
+        "sha256": "4a39bb072b0669843f453ad14ba738399047a811783234a401f00238d14cfde0",
+        "retained": "public/assets/cards/downloads/super-17-055-android-17-the-redesigned-black-shirt.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-055-android-17-the-redesigned.webp",
+        "bytes": 5265748,
+        "sha256": "e2d2f49c3a40ed50c9738bdfcaedb6c37c00db9806d56d0417e0fd157d553808",
+        "retained": "public/assets/cards/downloads/super-17-055-android-17-the-redesigned.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-056-android-18-the-vengeful.webp",
+        "bytes": 5387150,
+        "sha256": "aa7516c72a633b9ae175c2f3355938dd1123ff118649834bd76fa2c3b8c5fb8b",
+        "retained": "public/assets/cards/downloads/super-17-056-android-18-the-vengeful.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-057-android-18-the-wife.webp",
+        "bytes": 5432856,
+        "sha256": "ef27940a98ec0cdf0a04375c569c60a1ef13cd80fbdb5d182e4f74f1f230e51d",
+        "retained": "public/assets/cards/downloads/super-17-057-android-18-the-wife.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-058-android-20-android-leader.webp",
+        "bytes": 5181964,
+        "sha256": "8885d6b7f8c46ae743565ca990c499eee1da91c30d0152174891af6fdd122e39",
+        "retained": "public/assets/cards/downloads/super-17-058-android-20-android-leader.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-059-android-20-the-genius.webp",
+        "bytes": 5134182,
+        "sha256": "1140ced8653e660fd25d117526bd9af5839f8cad6fb0c5a82f2846e23fde20a7",
+        "retained": "public/assets/cards/downloads/super-17-059-android-20-the-genius.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-060-black-flinch.webp",
+        "bytes": 5024152,
+        "sha256": "e8cda56e47e5b1e8f10d4e0009fadad60f3d1f4bb8095e8b68be4be9f01148e4",
+        "retained": "public/assets/cards/downloads/super-17-060-black-flinch.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-061-blue-agile-evasion.webp",
+        "bytes": 5308812,
+        "sha256": "e364cab885c9e3df45a82330213c261126099ce609a2866ad8d099aceaee6edb",
+        "retained": "public/assets/cards/downloads/super-17-061-blue-agile-evasion.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-062-blue-android-18s-abuse.webp",
+        "bytes": 6023714,
+        "sha256": "d7b83a110071dca394a28f72f8abd32e7677c0b22a067f382761dc44af2eb1d1",
+        "retained": "public/assets/cards/downloads/super-17-062-blue-android-18s-abuse.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-063-blue-android-18s-last-stand.webp",
+        "bytes": 5644404,
+        "sha256": "0d50246c615221adc40d9fd39fdf9e909127c5cfaa1d0f3d2726554752ad3e8c",
+        "retained": "public/assets/cards/downloads/super-17-063-blue-android-18s-last-stand.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-064-blue-forearm-stoppage.webp",
+        "bytes": 5272334,
+        "sha256": "51d259730c2b02e0b22b20f8cd3b44ddf6bda853d78ab377c734268b24a7b3f6",
+        "retained": "public/assets/cards/downloads/super-17-064-blue-forearm-stoppage.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-065-blue-imprisonment-drill.webp",
+        "bytes": 5561530,
+        "sha256": "e51479cc3504cd55d924c7829962751eb7003134e71a09c13965410fe676faa9",
+        "retained": "public/assets/cards/downloads/super-17-065-blue-imprisonment-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-066-bulla-the-interested.webp",
+        "bytes": 5318958,
+        "sha256": "2045251513e9d4c750ae0452749cc0822c572ab135b29aee123d34d7bdbc6be8",
+        "retained": "public/assets/cards/downloads/super-17-066-bulla-the-interested.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-067-bulma-the-scientist.webp",
+        "bytes": 5456734,
+        "sha256": "a62d09ffa3b465f7d7262b2a6fe2be46ae00d8911e1ba22a21d00e252a6121bb",
+        "retained": "public/assets/cards/downloads/super-17-067-bulma-the-scientist.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-068-cell-overloaded.webp",
+        "bytes": 5309332,
+        "sha256": "e1969d95d50e7fe7f0d8dc235b396f18a9c7794ec23aef4716941342b8d7daa2",
+        "retained": "public/assets/cards/downloads/super-17-068-cell-overloaded.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-069-cell-resident-of-hfil.webp",
+        "bytes": 4892718,
+        "sha256": "69378a748b4da7eba30b642c4e568dcd87d724e20fe4c9a15ea6080cbb3d01a5",
+        "retained": "public/assets/cards/downloads/super-17-069-cell-resident-of-hfil.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-070-chi-chi-the-defender.webp",
+        "bytes": 5440552,
+        "sha256": "ea2c1ce912af1f3188e7707257029355056e19cf63b0bae2dfc35f21ba6feca1",
+        "retained": "public/assets/cards/downloads/super-17-070-chi-chi-the-defender.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-071-dende-guardian.webp",
+        "bytes": 5306590,
+        "sha256": "bb85271a27b1f1bb283ff4af59cffd73838f4c710dca3a309c18d5d8737f8573",
+        "retained": "public/assets/cards/downloads/super-17-071-dende-guardian.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-072-frieza-resurrected.webp",
+        "bytes": 5136602,
+        "sha256": "21598a7adb1377f15cc5c57b45d9207db19f96c7b7f52499c5591f61539ba467",
+        "retained": "public/assets/cards/downloads/super-17-072-frieza-resurrected.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-073-frieza-the-maniacal.webp",
+        "bytes": 5037394,
+        "sha256": "ca5bc5b10fa4089bb892737cbc8d4948a3f70669ae2f0f013c294deafaf22721",
+        "retained": "public/assets/cards/downloads/super-17-073-frieza-the-maniacal.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-074-general-rilldo-the-assaulter.webp",
+        "bytes": 5373372,
+        "sha256": "b32d6560c59a3b0ebbb2baf5201730e4d2b22164f9ad0f35eec1bacd612d6964",
+        "retained": "public/assets/cards/downloads/super-17-074-general-rilldo-the-assaulter.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-075-goku-the-heroic-fighter.webp",
+        "bytes": 5300250,
+        "sha256": "72222a2adf98a774894e5a7c3f5cf01d518c11cbc8e4f34550ee10b09296f23a",
+        "retained": "public/assets/cards/downloads/super-17-075-goku-the-heroic-fighter.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-076-traffic-jam.webp",
+        "bytes": 5647512,
+        "sha256": "f636212048317e159067aac9947ab8c2afe28540457527c560c55cee7838a9ca",
+        "retained": "public/assets/cards/downloads/super-17-076-traffic-jam.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-077-gokus-realization.webp",
+        "bytes": 4767786,
+        "sha256": "a8904ba1fe981a92ac422d19494965def92db186e5ec49bec0f2e9120d9e4133",
+        "retained": "public/assets/cards/downloads/super-17-077-gokus-realization.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-078-goten-super-saiyan.webp",
+        "bytes": 5437062,
+        "sha256": "62270124e0a6d6c2a00b8e111033eb34d39619091d2cdd94dfd634b50d1c8ea7",
+        "retained": "public/assets/cards/downloads/super-17-078-goten-super-saiyan.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-079-majuub-papayaman.webp",
+        "bytes": 5193954,
+        "sha256": "d077364a4a165651291256b0551e27eeb25402cfb995544ff7c41320cca1ccc8",
+        "retained": "public/assets/cards/downloads/super-17-079-majuub-papayaman.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-080-maron.webp",
+        "bytes": 5607662,
+        "sha256": "7e358174acf2d9bfd2d8ea77489762b8a17d8ce9dcc8f943b6ad8e455e9e76ff",
+        "retained": "public/assets/cards/downloads/super-17-080-maron.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-081-orange-blinding-drill.webp",
+        "bytes": 5129266,
+        "sha256": "5b40e261a173e3d6c3fbde30fcc2d39366b4eb2093ee3e39f7f0efeb9cb95e49",
+        "retained": "public/assets/cards/downloads/super-17-081-orange-blinding-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-082-orange-infernal-efflux.webp",
+        "bytes": 5596952,
+        "sha256": "081addfadbb4cdbbf17e9d7c96ff6064a41bb53bad9f44463fb7ba18710a4148",
+        "retained": "public/assets/cards/downloads/super-17-082-orange-infernal-efflux.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-083-orange-lifting-barrage.webp",
+        "bytes": 5242032,
+        "sha256": "a477375d457d810334d49f7e466750e58fdada74888008afaa7141e0180dfac0",
+        "retained": "public/assets/cards/downloads/super-17-083-orange-lifting-barrage.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-084-orange-proximity-drill.webp",
+        "bytes": 5146120,
+        "sha256": "87de42dffdf157d73b950d0aa028d13ba0d6a8b10e54b3493821fed0217e15e5",
+        "retained": "public/assets/cards/downloads/super-17-084-orange-proximity-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-085-orange-risky-attack.webp",
+        "bytes": 5539712,
+        "sha256": "d2ae13da215bc0b0d058357db0c2804f406f824c97453629c7e9c64056010a0e",
+        "retained": "public/assets/cards/downloads/super-17-085-orange-risky-attack.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-086-outrage-drill.webp",
+        "bytes": 5097210,
+        "sha256": "fd62e153541f653d0cdee04f7dc411e3b4b11d7be2326854ca4e02cdfee1203a",
+        "retained": "public/assets/cards/downloads/super-17-086-outrage-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-087-pan-juvenile-saiyan.webp",
+        "bytes": 5369768,
+        "sha256": "c016e8c3219a3c39242bef3238f0a28154be5eaf4f44c048d8e902b91f58b9ce",
+        "retained": "public/assets/cards/downloads/super-17-087-pan-juvenile-saiyan.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-088-piccolo-earths-guardian.webp",
+        "bytes": 5290858,
+        "sha256": "67a1b0c57d17cd31698babe7b53ba5c1d96a95eb05f6cd5c77d0e1178e09635f",
+        "retained": "public/assets/cards/downloads/super-17-088-piccolo-earths-guardian.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-089-piccolo-synced.webp",
+        "bytes": 5757096,
+        "sha256": "3cf8a77738d5577b2d0b61e3038ebc1b633522e489ded24382132565cb8534c8",
+        "retained": "public/assets/cards/downloads/super-17-089-piccolo-synced.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-090-red-cells-evil-plans.webp",
+        "bytes": 5380812,
+        "sha256": "a2c616a80ed55cce57badaf17b818408e9955f98873c58dd6a015242e8c3ba14",
+        "retained": "public/assets/cards/downloads/super-17-090-red-cells-evil-plans.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-091-red-colossal-drill.webp",
+        "bytes": 5406800,
+        "sha256": "a7adef9ea348d70b3606a2c91b4bcd63285b3310a945dc8e59d561eb2ff60638",
+        "retained": "public/assets/cards/downloads/super-17-091-red-colossal-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-092-red-essence-eruption-drill.webp",
+        "bytes": 5366028,
+        "sha256": "8734de0d9c9fa3738e50ee31f7e2cdfbfd96d8865a923c029574086f023969f0",
+        "retained": "public/assets/cards/downloads/super-17-092-red-essence-eruption-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-093-saiyan-electric-aura-drill.webp",
+        "bytes": 5541364,
+        "sha256": "0338834edce7c860238dfe9c0b1e45f44572a20cfc61342af6bf3163c26bdf5b",
+        "retained": "public/assets/cards/downloads/super-17-093-saiyan-electric-aura-drill.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-094-saiyan-gut-hammer.webp",
+        "bytes": 5488542,
+        "sha256": "397db03b4f0865d6b2a455a61b3cc668158a6e1b3d2cc16119be175d3af97700",
+        "retained": "public/assets/cards/downloads/super-17-094-saiyan-gut-hammer.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-095-super-android-17.webp",
+        "bytes": 4884028,
+        "sha256": "406fbea3179a064310b76fe5b16acda2e1293b93edc49f61ed2a1627d2020455",
+        "retained": "public/assets/cards/downloads/super-17-095-super-android-17.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-096-super-android-17-the-mighty.webp",
+        "bytes": 5432370,
+        "sha256": "6f16ac082ccae00fa81d124708568cfcde5239502c91291103bbfe7be1ddb02d",
+        "retained": "public/assets/cards/downloads/super-17-096-super-android-17-the-mighty.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-097-super-android-17-the-wicked.webp",
+        "bytes": 5379172,
+        "sha256": "daba30ab4723f6b7428ebb2c9352e73f6169c1eaec508f5c0b5a91eb1bcb8ebe",
+        "retained": "public/assets/cards/downloads/super-17-097-super-android-17-the-wicked.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-098-super-android-17s-dark-ki.webp",
+        "bytes": 5070748,
+        "sha256": "78a771fa9dc67d720cae43753366de23d4170f5d31d22d38ea0c6353a6988508",
+        "retained": "public/assets/cards/downloads/super-17-098-super-android-17s-dark-ki.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-099-super-android-17s-overwhelming-assault.webp",
+        "bytes": 5611996,
+        "sha256": "653a92216fe6ee07829c0586a97d80872dc32d6387227d503b2d960875e6baaa",
+        "retained": "public/assets/cards/downloads/super-17-099-super-android-17s-overwhelming-assault.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/downloads/super-17-100-trunks-battle-worn.webp",
+        "bytes": 5348256,
+        "sha256": "f39887739821784d08bd76b4f67fe30aa7408390b304c3697262729e934a2ffe",
+        "retained": "public/assets/cards/downloads/super-17-100-trunks-battle-worn.webp"
+      },
+      {
+        "name": "Super-17-Saga-051-100/manifest.json",
+        "bytes": 20627,
+        "sha256": "4abf7ee336f77b89df9d06e56a278b097781c8e2417d2e11e6e069ed1c77eed7",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/manifest.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100/rules-review.json",
+        "bytes": 1326,
+        "sha256": "80653189378b2f60b92bfe64ecd9b8152bd630d84611e11635fee05937610619",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/rules-review.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100/site/artwork-variants.json",
+        "bytes": 2119,
+        "sha256": "87cdac584eacc87edb157f1a0568e638df2dab331942e9b7558d5aadf109668c",
+        "retained": "public/cards/super-17-051-100-artwork-variants.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100/site/asset-files.json",
+        "bytes": 24419,
+        "sha256": "333b9b3d2d025817fa6880a90d2de2046dc7bc6ef4cb86ec36497917252f477b",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/site/asset-files.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100/site/catalog-additions.json",
+        "bytes": 1105243,
+        "sha256": "04c2168594a2bf42efa114aa3c35475dd9f486d788e084ef53f092314d76dc6e",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/site/catalog-additions.json"
+      },
+      {
+        "name": "Super-17-Saga-051-100/site/stage_assets.py",
+        "bytes": 1294,
+        "sha256": "efdcfc18a70c428a24b03b11718030410993307d72af36c5e3ef231135977aa0",
+        "retained": "tools/card-templates/v3/super-17-051-100/finished/site/stage_assets.py"
+      }
+    ]
+  }
+]

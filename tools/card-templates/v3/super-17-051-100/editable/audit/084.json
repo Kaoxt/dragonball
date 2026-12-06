@@ -1,0 +1,66 @@
+{
+  "id": "super-17-084-orange-proximity-drill",
+  "number": "84",
+  "svg_sha256": "8b3ac159a109b26e9ba3c3775c54ad5d69a64821f5cbb55cf361fb35cbcfbeb7",
+  "art_sha256": "084f124dc178efbcb8dfcb10ad190092abaced30dd40d6fcd3a8b6d6e41e5ef7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When your MP performs",
+      "baseline": 1049.3,
+      "width": 656.5020000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "an energy attack, you may pay 6",
+      "baseline": 1108.3,
+      "width": 577.269,
+      "icon_inline": false
+    },
+    {
+      "text": "additional stages with that MP to make",
+      "baseline": 1167.3,
+      "width": 688.156,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent discard a card from their",
+      "baseline": 1226.3,
+      "width": 711.137,
+      "icon_inline": false
+    },
+    {
+      "text": "hand to defend against that attack.",
+      "baseline": 1285.3,
+      "width": 626.3180000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d26879085fec170ec225f00462d56f787559b19720c86057f63a7f9428459524",
+      "sha256": "d94bcd5ca80610f206ab4217be9720b0a78a45e47e96556d4cde257356140adf",
+      "bytes": 1560478,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "19d0df6c6ff9578569640eec8555beb4ce1de54191bd680421deb42ed26fb423",
+      "sha256": "87de42dffdf157d73b950d0aa028d13ba0d6a8b10e54b3493821fed0217e15e5",
+      "bytes": 5146120,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "super-17-088-piccolo-earths-guardian",
+  "number": "88",
+  "svg_sha256": "52fe3b62eab840eb3c9514e5607056bfb61a6c2e68630c72a2cabc827e93129f",
+  "art_sha256": "39576cb7e0b528bc19966235e72cb6b527c8bf771e47d5c033090ee1e7fc26c5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your opponent plays with their hand face up.",
+      "baseline": 1049.3,
+      "width": 860.86375,
+      "icon_inline": true
+    },
+    {
+      "text": "When they play or capture a Dragon Ball, you may",
+      "baseline": 1108.3,
+      "width": 879.893,
+      "icon_inline": false
+    },
+    {
+      "text": "use its power after their opportunity to use it.",
+      "baseline": 1167.3,
+      "width": 812.1750000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      99.8521,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      166.622,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      99.8521,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f7d1d104f75c546b11d0faa94900a4ea21c547d8bdad0f724ce58caefa72637c",
+      "sha256": "176522e125a2181e4bf0bc1c150722409cfa921afe182c3a0edc772c769d8183",
+      "bytes": 1593250,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c914c149917ace02cf38dc3dd3cba0ce188d0652e602e6fc0fff0cdaa420b348",
+      "sha256": "67a1b0c57d17cd31698babe7b53ba5c1d96a95eb05f6cd5c77d0e1178e09635f",
+      "bytes": 5290858,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "super-17-068-cell-overloaded",
+  "number": "68",
+  "svg_sha256": "0d32e243c12f1b07b21b98354e10b0f63c43b136dd633fcbf593162014250b7b",
+  "art_sha256": "2559d3ca0bc9c20eee4ede72f8eca3cbcfbfac4dbc83dc6498ad5efce0d718db",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 588.9025493221051,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 774.9369599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks from your other Cell Named cards",
+      "baseline": 1167.3,
+      "width": 714.02016,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +6 life cards. The next attack you perform this",
+      "baseline": 1226.3,
+      "width": 875.36736,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat from a Cell Named card gains Remain 1.",
+      "baseline": 1285.3,
+      "width": 808.9468799999997,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      235.801,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      288.213,
+      1015.69,
+      17.2637,
+      32.928
+    ],
+    "new_visible_bounds": [
+      235.801,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7198833354c043b19dca179be8e1baf49ffd2b9e64263f8d089a3abaeb590ec4",
+      "sha256": "39791c518154342134225964deadbb3a074059976857362a8cc570bda0ee2663",
+      "bytes": 1634076,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b723a77f9bb1c0069ac83e9edffb53df42f5d93d5355c0f11816384d4996f3ae",
+      "sha256": "e1969d95d50e7fe7f0d8dc235b396f18a9c7794ec23aef4716941342b8d7daa2",
+      "bytes": 5309332,
+      "native_png_pixel_match": true
+    }
+  }
+}

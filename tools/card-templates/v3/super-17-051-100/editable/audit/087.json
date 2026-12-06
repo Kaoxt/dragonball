@@ -1,0 +1,88 @@
+{
+  "id": "super-17-087-pan-juvenile-saiyan",
+  "number": "87",
+  "svg_sha256": "8913ca9887e2744e10ba89abbd118a5502ee418aeb031d094a58c6db8334d809",
+  "art_sha256": "e85c9f878b8893525a0d1d487191798d201b790de960f1f664979aebb2c30f8e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 stages. HIT: Stop",
+      "baseline": 1108.3,
+      "width": 496.9580000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the next energy attack your",
+      "baseline": 1167.3,
+      "width": 494.26300000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent performs this Combat.",
+      "baseline": 1226.3,
+      "width": 574.0350000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "724b5fc8977693796c8204ad215dd051faf01f4e50826c890a8211536a89223b",
+      "sha256": "802c96166d4090b83c2e78cddb5c5dbf211afc6cd35cdbc8aa9957053c1aeb5d",
+      "bytes": 1640462,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "98c6b6b787d08a71576d8a8f1bf256d2aea4bcb750865ea53bb42191535f43fd",
+      "sha256": "c016e8c3219a3c39242bef3238f0a28154be5eaf4f44c048d8e902b91f58b9ce",
+      "bytes": 5369768,
+      "native_png_pixel_match": true
+    }
+  }
+}

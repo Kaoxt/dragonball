@@ -1,0 +1,82 @@
+{
+  "id": "super-17-075-goku-the-heroic-fighter",
+  "number": "75",
+  "svg_sha256": "1e1b5a2b58e17615736d132b208ef8a182a62e6242f3e5899300d19ceef290e7",
+  "art_sha256": "93f374010abccca7bc19acfe17b886f13fcbfd9879be76d0edc8607d41fb3e81",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If the opposing MP is a Villain,",
+      "baseline": 1049.3,
+      "width": 591.80475,
+      "icon_inline": true
+    },
+    {
+      "text": "twice per Combat you may triple any",
+      "baseline": 1108.3,
+      "width": 649.8870000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "AT value on an attack you perform.",
+      "baseline": 1167.3,
+      "width": 624.5050000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      234.418,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      302.167,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      234.418,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bb7b00d7bd425dbb3a8b4f08840e2218b0a9e8c1ffa87b33740590a4684e2279",
+      "sha256": "b29a22ae876d9b00c95902be65124ce9ed49ce7143484628cf398e7081e06e4a",
+      "bytes": 1605762,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5b37d23a1b1d44e87ee5e094d350a98b35cadb622982b55bad4b7480fc69535a",
+      "sha256": "72222a2adf98a774894e5a7c3f5cf01d518c11cbc8e4f34550ee10b09296f23a",
+      "bytes": 5300250,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "super-17-096-super-android-17-the-mighty",
+  "number": "96",
+  "svg_sha256": "a06fa599b0a4e2492e9667cd6cc41dffae235253ca3bbb7e548e1435cb34d18e",
+  "art_sha256": "258d3847e4e8f5ec7e235d0698c7a442df2a69bfa244d41e17688c606982bd01",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Super Android 17 is a separate Personality",
+      "baseline": 1049.3,
+      "width": 745.9759999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from Android 17. If this is your MP,",
+      "baseline": 1108.3,
+      "width": 667.7987499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "you may use its lower-level Powers and",
+      "baseline": 1167.3,
+      "width": 704.8160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Constant Powers. Your cards cost X",
+      "baseline": 1226.3,
+      "width": 634.8929999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "fewer stages, where X is your MP\u2019s level.",
+      "baseline": 1285.3,
+      "width": 721.084,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 14,
+    "previous_visible_bounds": [
+      494.973,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      562.722,
+      1074.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      494.973,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c84404bc47bb4c664f1fec0a0a3e73e8fc879b0806d9d1a52a5bd0ab7e0dd495",
+      "sha256": "c4b83b62845b99517ade05953c0486a839f74f60838ab798303ec930ed7aa87a",
+      "bytes": 1658698,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "642c026d692b94575ea3cb38aa23f9147e05800a4de3129f403651146db0fc56",
+      "sha256": "6f16ac082ccae00fa81d124708568cfcde5239502c91291103bbfe7be1ddb02d",
+      "bytes": 5432370,
+      "native_png_pixel_match": true
+    }
+  }
+}

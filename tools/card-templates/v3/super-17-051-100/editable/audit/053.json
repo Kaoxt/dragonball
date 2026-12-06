@@ -1,0 +1,88 @@
+{
+  "id": "super-17-053-aerial-elusion",
+  "number": "53",
+  "svg_sha256": "635dc21ac2c510b1cfb25d97395b8a26e217aa98d026f3d26421345a710e5e70",
+  "art_sha256": "20a9b4b5d0678e145e27639cb234d97b04de694835b0267b8c71e159e53e4499",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 784.167947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, your opponent\u2019s attacks",
+      "baseline": 1108.3,
+      "width": 849.856,
+      "icon_inline": false
+    },
+    {
+      "text": "deal their life card damage as stages until the",
+      "baseline": 1167.3,
+      "width": 815.164,
+      "icon_inline": false
+    },
+    {
+      "text": "Personality taking damage reaches 0 stages.",
+      "baseline": 1226.3,
+      "width": 800.905,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      561.604,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      612.296,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      561.604,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8e81d72264ccac0c8ab3df5c24afe56520a006695de05028e6690a9f29b683f8",
+      "sha256": "832ae7f802a6c3ecf48775fbaf42decdb57c32e313a2ea1f4b62bda7ce44bb9b",
+      "bytes": 1602818,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a1b768efa5e34bed5c84b0ca73d06937e709a394683fbd09d282183229be9475",
+      "sha256": "a85c0103c0690d881b29c6644e079b8a8593066a232c18c6d0efb7ac5e2c3a53",
+      "bytes": 5384938,
+      "native_png_pixel_match": true
+    }
+  }
+}

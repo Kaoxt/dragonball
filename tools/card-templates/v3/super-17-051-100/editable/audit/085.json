@@ -1,0 +1,88 @@
+{
+  "id": "super-17-085-orange-risky-attack",
+  "number": "85",
+  "svg_sha256": "667aa2e844ae70294d689a94291023c83419fe6af7d7e85d15f3df7be5e8ab3a",
+  "art_sha256": "5074417f892289344a690a19f3a91b4b9fbe5a9f959c3cd194ba51a4d4a85e42",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 9 life cards.",
+      "baseline": 1108.3,
+      "width": 687.5680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower 3. HIT: You may play a Drill",
+      "baseline": 1167.3,
+      "width": 646.9960000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile and gain 3 stages.",
+      "baseline": 1226.3,
+      "width": 725.2,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "921e8cc7c4ef27bbae95400b683e8a60c22ee591e5b89d4508ea13972c4103d2",
+      "sha256": "93e8069da601957923a888c904b22806b6090295c55280af47cbaef6d9eb22be",
+      "bytes": 1649280,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3b2a8d10ac80f53a8dcd23922f0ead7d2534514823c03048bf5eca92c7d2222e",
+      "sha256": "d2ae13da215bc0b0d058357db0c2804f406f824c97453629c7e9c64056010a0e",
+      "bytes": 5539712,
+      "native_png_pixel_match": true
+    }
+  }
+}

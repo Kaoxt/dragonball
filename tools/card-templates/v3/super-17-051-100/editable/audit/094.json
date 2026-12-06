@@ -1,0 +1,88 @@
+{
+  "id": "super-17-094-saiyan-gut-hammer",
+  "number": "94",
+  "svg_sha256": "54d8ff17fe56e3f4f9f98551ee706f17e4d591a8add4ec52307cf4e6eed3156d",
+  "art_sha256": "3206f232f81df34e5200cb27544e2891b7eb68865df79c2eaa14dc2c3c786d75",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 616.518,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1108.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Banish one of your",
+      "baseline": 1167.3,
+      "width": 411.355,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent\u2019s Setups or Drills in play.",
+      "baseline": 1226.3,
+      "width": 612.941,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ce282205a1d3523e468116c4831fcdb9ef719bd991926c4a5fe3ab3d372c7499",
+      "sha256": "941dddce35a9e24650e3d3fe239e09df26bc084cdcecaff3b9e2243f04853124",
+      "bytes": 1666868,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "654602e412d7000212e3faed3ed2d5a1cf04d27b66dfcdd198743e88cae04b1e",
+      "sha256": "397db03b4f0865d6b2a455a61b3cc668158a6e1b3d2cc16119be175d3af97700",
+      "bytes": 5488542,
+      "native_png_pixel_match": true
+    }
+  }
+}

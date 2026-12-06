@@ -3643,6 +3643,13 @@
       "source_scan": "tools/card-templates/v3/baby-151-200/originals/184.jpg",
       "source_crd": "tools/card-templates/v3/baby-151-200/Expanded-CRD.txt",
       "status": "resolved-explicit-subtypes"
+    },
+    {
+      "id": "super-17-083-orange-lifting-barrage",
+      "rules": "Endurance 1. Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, when your opponent uses a card with Remain, that card loses its Remain and the next Combat card you use this Combat gains that Remain.",
+      "reason": "The printed GT Combat card reference applies to the broad Combat family (Physical Combat, Energy Combat and the standalone Combat type now called Event). It does not restrict the gained Remain to Event cards. The source scan matches the supplied wording and both native power components; preserve the supplied exports.",
+      "source_scan": "tools/card-corrections/v3-super-17-051-100/original-083.jpg",
+      "status": "resolved-broad-combat-family"
     }
   ]
 }

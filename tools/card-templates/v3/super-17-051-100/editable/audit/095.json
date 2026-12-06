@@ -1,0 +1,94 @@
+{
+  "id": "super-17-095-super-android-17",
+  "number": "95",
+  "svg_sha256": "ff3ffc25dc958a05e99c807f392e394f988677f91deeda974435fd5623ac6349",
+  "art_sha256": "b8cefaed6ceac847948578451061c41521abbe38e036f54d53d7f7d638fe79d7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Super Android 17 is a separate Personality from",
+      "baseline": 1049.3,
+      "width": 807.3475199999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Android 17. Using Endurance against an",
+      "baseline": 1108.3,
+      "width": 731.8739999999998,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack does not banish the card. After you",
+      "baseline": 1167.3,
+      "width": 845.9673599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "take damage from an energy attack, banish 7 cards",
+      "baseline": 1226.3,
+      "width": 879.7420799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile to advance your MP 1 level.",
+      "baseline": 1285.3,
+      "width": 842.8156799999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "U",
+    "capital_glyph_index": 10,
+    "previous_visible_bounds": [
+      359.869,
+      1081.89,
+      40.131,
+      18.522
+    ],
+    "capital_visible_bounds": [
+      424.768,
+      1074.69,
+      18.6749,
+      33.3043
+    ],
+    "new_visible_bounds": [
+      359.869,
+      1082.08,
+      40.131,
+      18.522
+    ],
+    "vertical_shift": 0.19114999999987958,
+    "center_error": -0.001150000000052387,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "abb8dc0d44b4ad44e89f77239f5e99e0ce5ccc16e6ee4420c007bba68a0df054",
+      "sha256": "b82a80da7e0b144285467146c6163739a9e705483c722c683a94226158d213b1",
+      "bytes": 1495618,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9f748b829752e637960724654937ee8f8605f54689995a7743e30d19b9590b96",
+      "sha256": "406fbea3179a064310b76fe5b16acda2e1293b93edc49f61ed2a1627d2020455",
+      "bytes": 4884028,
+      "native_png_pixel_match": true
+    }
+  }
+}

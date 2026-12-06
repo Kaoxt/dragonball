@@ -1,0 +1,94 @@
+{
+  "id": "super-17-083-orange-lifting-barrage",
+  "number": "83",
+  "svg_sha256": "50511bf2387faee2101d4710a1d2899dcb918984da99d98d253f5e97e830ba83",
+  "art_sha256": "46caa5a9452817fc2e7f46ecab14afca87e4defd4050fa3a664aa36a8deb2284",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 825.111,
+      "icon_inline": false
+    },
+    {
+      "text": "when your opponent uses a card with Remain,",
+      "baseline": 1167.3,
+      "width": 816.193,
+      "icon_inline": false
+    },
+    {
+      "text": "that card loses its Remain and the next Combat",
+      "baseline": 1226.3,
+      "width": 839.8109999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "card you use this Combat gains that Remain.",
+      "baseline": 1285.3,
+      "width": 791.105,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d37058bfa20795f18bf1e3831e1bac260a5b9f1e2ba2d6789e9c01fb2495001b",
+      "sha256": "ca3e0b4b8dd872da23442f3e150f9a9d9df5015c5f447392daf4d2d7b4842506",
+      "bytes": 1589852,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "75b89edb3ad09c705969aecdf2635b19cc3a39020b1124bf31b8e39dee7dcdc2",
+      "sha256": "a477375d457d810334d49f7e466750e58fdada74888008afaa7141e0180dfac0",
+      "bytes": 5242032,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "super-17-061-blue-agile-evasion",
+  "number": "61",
+  "svg_sha256": "6c0f62d1af4f1449e33835410aba630d8929486598766c254b24f97b6371ca31",
+  "art_sha256": "f90ef758c87768d80bddf64b8b0ee7634aeb034fe776ecda45a10239efd84db5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Prevent 9 life cards",
+      "baseline": 1049.3,
+      "width": 829.688947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "of damage from an energy attack. If you",
+      "baseline": 1108.3,
+      "width": 714.812,
+      "icon_inline": false
+    },
+    {
+      "text": "control at least 3 Dragon Balls, search the top",
+      "baseline": 1167.3,
+      "width": 810.6069999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "5 cards of your Life Deck for a Starburst card",
+      "baseline": 1226.3,
+      "width": 805.2170000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "and put it in your hand. Shuffle your Life Deck.",
+      "baseline": 1285.3,
+      "width": 821.0440000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      546.757,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      598.233,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      546.757,
+      1014.97,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f041c45fc73e8d0f3f0eca9d1ace219e594f92a7cd5be3273a18a30cde1feeb1",
+      "sha256": "b2c70b1d661cdd23df5e8f0aa4b7dafeadff7baa38d8d3835468fb32e6e25ec4",
+      "bytes": 1607862,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c09f430388e00ee0f726bf7b50f765f1f102c6bec9ca37f955cfad1f2b83795d",
+      "sha256": "e364cab885c9e3df45a82330213c261126099ce609a2866ad8d099aceaee6edb",
+      "bytes": 5308812,
+      "native_png_pixel_match": true
+    }
+  }
+}

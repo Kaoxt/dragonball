@@ -1,0 +1,82 @@
+{
+  "id": "super-17-078-goten-super-saiyan",
+  "number": "78",
+  "svg_sha256": "6fbfb51407737edbc7179a357f87a362b9256e91f1898f134eadd8f5075a0745",
+  "art_sha256": "7d0122001419934ad96a76c7e6bb885951d30dbcd13f75ce43e83770d502cab0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. If you have Valese in",
+      "baseline": 1108.3,
+      "width": 766.801,
+      "icon_inline": false
+    },
+    {
+      "text": "play, you may banish a Setup or Drill in play.",
+      "baseline": 1167.3,
+      "width": 781.011,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3a66f81a815630d88285011f5d39568ded75e0ba91976399a06e61f5be991459",
+      "sha256": "10bf973d475f4534bd6931874a6557a30a39dcc773871dfedffa1d1e5ec9a057",
+      "bytes": 1650560,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b259a94d473d033cdc501a719c0da3d8e4ccac86ebbae9e1ed263239b34c7f39",
+      "sha256": "62270124e0a6d6c2a00b8e111033eb34d39619091d2cdd94dfd634b50d1c8ea7",
+      "bytes": 5437062,
+      "native_png_pixel_match": true
+    }
+  }
+}

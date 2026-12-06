@@ -1,0 +1,94 @@
+{
+  "id": "super-17-072-frieza-resurrected",
+  "number": "72",
+  "svg_sha256": "471f0007d010ce9c707e2a1123a234d491cb289628c75f6b87dba710da1c84ee",
+  "art_sha256": "3e3ed2210e404d83109c34b2c672783295d20c362218550e47bcfe6e7c565934",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards and 3 stages.",
+      "baseline": 1108.3,
+      "width": 617.1060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, whenever you perform",
+      "baseline": 1167.3,
+      "width": 821.828,
+      "icon_inline": false
+    },
+    {
+      "text": "an attack with a Frieza Named card, your",
+      "baseline": 1226.3,
+      "width": 729.953,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent discards 2 cards from their hand.",
+      "baseline": 1285.3,
+      "width": 769.3490000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c942f2b6cb117e56a5b8305c00eea3bb957c49751193ceadf4c20593e144ae12",
+      "sha256": "9444367fc292445249720da117ed06d66c70bb4a214e9bf1f308c108a37ce057",
+      "bytes": 1544308,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b34f2493edd6f8024bd10d0ce2a5ce1b0bf5817edc9682973d31ec5e10b626a0",
+      "sha256": "21598a7adb1377f15cc5c57b45d9207db19f96c7b7f52499c5591f61539ba467",
+      "bytes": 5136602,
+      "native_png_pixel_match": true
+    }
+  }
+}

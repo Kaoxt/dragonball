@@ -1,0 +1,33 @@
+{
+  "nativeSources": 52,
+  "losslessExports": 104,
+  "compatiblePairs": 137,
+  "compositionsAtBothSizes": 274,
+  "protectedPixelChanges": 0,
+  "releaseAndHistoryAndPageTests": {
+    "passed": 61,
+    "failed": 0
+  },
+  "coreTests": {
+    "passed": 99,
+    "failed": 0
+  },
+  "browserAndBuilderTests": {
+    "passed": 32,
+    "failed": 0
+  },
+  "terminologyTests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "buildDryRun": "passed",
+  "backer83PathShapeVerification": "164 vector paths preserved under translation; maximum coordinate rounding error 1.1368683772161603e-13",
+  "releaseRetest": {
+    "passed": 16,
+    "failed": 0
+  },
+  "personalityMetadataTests": {
+    "passed": 7,
+    "failed": 0
+  }
+}
