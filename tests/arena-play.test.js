@@ -25,7 +25,7 @@ const cases = [
 ];
 function table(id) {
  const g=newGame();addPlayer(g,'a','Alice');addPlayer(g,'b','Bob');
- const d=practiceDeck();d.cards=[lookup(id)];
+ const d=practiceDeck();d.cards=[{...lookup(id),qty:8}];
  act(g,0,{type:'load',deck:d});act(g,1,{type:'load',deck:practiceDeck(true)});act(g,0,{type:'start'});
  act(g,0,{type:'ready'});act(g,1,{type:'ready'});act(g,0,{type:'draw'});return g;
 }
@@ -110,7 +110,7 @@ test('Trunks Red pays the top discard, grants the printed anger, and undoes as o
   assert.deepEqual(effect.banished,{uid:cost.uid,id:cost.id,name:cost.name});
   assert.deepEqual(effect.anger,{before:0,after:gain,gain});
   assert.equal(effect.version,g.version);
-  assert.match(g.log.at(-1).text,/Alice used Red Style Mastery/);
+  assert.match(g.log.at(-1).text,/Alice · Red Style Mastery/);
   act(g,1,{type:'chat',text:'OK'});
   assert.deepEqual(view(g,1).lastTableEffect,effect);
   assert.throws(()=>act(g,0,use),/already been processed/);
@@ -126,19 +126,15 @@ test('Trunks Red pays the top discard, grants the printed anger, and undoes as o
  }
 });
 
-test('other Masteries announce their owner and never pay the Trunks Red cost', () => {
+test('constant Masteries apply automatically and never spend the Trunks Red cost', () => {
  const g=table('frieza-013-empowerment'), p=g.players[0];
  Object.assign(p.mastery, {id:'world-games-147-red-style-mastery',name:'Red Style Mastery'});
- act(g,0,{type:'useMastery',uid:p.mastery.uid,previousUse:0});
- assert.equal(p.anger,0);
- assert.equal(view(g,1).lastTableEffect.banished,undefined);
- assert.equal(view(g,1).lastTableEffect.anger,undefined);
- assert.equal(view(g,1).lastTableEffect.owner,0);
- assert.equal(g.log.at(-1).text,'Alice used Red Style Mastery.');
- assert.equal(p.zones.hand.length,1);
+ assert.equal(view(g,0).players[0].masteryPower.actions.length,0);
+ assert.throws(()=>act(g,0,{type:'useMastery',uid:p.mastery.uid,previousUse:0}),/no activated power/);
+ assert.equal(p.anger,0);assert.equal(p.zones.hand.length,1);
 });
 
-test('Mastery anger animation records the actual capped increase and only the top public discard', () => {
+test('Mastery anger animation records automatic advancement and only the top public discard', () => {
  for (const blue of [false,true]) {
   const g=table('saiyan-006-red-lunge-punch'), p=g.players[0], cost=p.zones.hand[0];
   g.phase='Combat';p.anger=4;
@@ -147,7 +143,8 @@ test('Mastery anger animation records the actual capped increase and only the to
   p.zones.discard.push(older);
   act(g,0,{type:'move',from:'hand',to:'discard',uid:cost.uid});
   act(g,0,{type:'useMastery',uid:p.mastery.uid,costUid:cost.uid,previousUse:0});
-  assert.deepEqual(g.lastTableEffect.anger,{before:4,after:blue?6:5,gain:2});
+  assert.deepEqual(g.lastTableEffect.anger,{before:4,after:0,gain:2});
+  assert.equal(p.level,2);assert.equal(p.anger,0);
   assert.equal(p.zones.discard.length,1);
   assert.equal(p.zones.discard[0].uid,older.uid);
   assert.equal(p.zones.removed.at(-1).uid,cost.uid);
@@ -167,7 +164,8 @@ test('draw events expose only the owner and count, and cannot replay after Undo 
  act(g,1,{type:'undo'});
  assert.equal(view(g,0).lastTableEffect,null);
  assert.equal(view(g,0).players[1].zones.hand.count,0);
- assert.throws(()=>act(g,0,{type:'draw'}),/Not enough/);
+ g.players[0].zones.deck.length=2;
+ assert.throws(()=>act(g,0,{type:'draw',count:3}),/Not enough/);
  assert.equal(view(g,0).lastTableEffect,null);
  const uid=g.players[0].zones.hand[0].uid;
  act(g,0,{type:'move',from:'hand',to:'discard',uid});
@@ -234,7 +232,7 @@ test('a defender with no blocks gets the same prompt and can save, resume or und
 });
 
 test('table powers use the active card, keep repeat-use attacks, and apply focused and unstoppable defense rules', () => {
- const g=table('cell-091-tien-s-tri-beam');
+ const g=table('cell-091-tien-s-tri-beam');g.players[0].stages=10;
  const c=g.players[0].zones.hand[0];act(g,0,{type:'attack',from:'hand',uid:c.uid});
  act(g,1,reply(g,'take'));act(g,0,{type:'attack',from:'combat',uid:c.uid,previousUse:0});
  act(g,1,reply(g,'take'));
@@ -245,6 +243,7 @@ test('table powers use the active card, keep repeat-use attacks, and apply focus
  assert.equal(g.pendingAttack.focused,true);
  act(g,1,reply(g,'card',{from:'hand',uid:broad.uid}));assert.equal(g.lastPlay.cue.kind,'defense');
  assert.match(g.log.at(-1).text,/still hits/);
+ g.players[0].stages=10; // The earlier attacks paid their printed costs.
  const beam=give(g,0,'trunks-130-krillins-heat-seeking-blast'), pouch=give(g,1,'cosmic-anthology-ca29-energy-pouch');
  act(g,0,{type:'attack',from:'hand',uid:beam.uid});assert.equal(g.pendingAttack.unstoppable,true);
  act(g,1,reply(g,'card',{from:'hand',uid:pouch.uid}));assert.equal(g.lastPlay.cue.kind,'block');
@@ -254,4 +253,5 @@ test('table powers use the active card, keep repeat-use attacks, and apply focus
  assert.equal(g.pendingAttack.damage,'4 stages');assert.equal(g.lastPlay.to,'mp');
  act(g,1,{type:'concede'});assert.equal(view(g,0).pendingAttack,null);
 });
+
 

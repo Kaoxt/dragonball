@@ -1,106 +1,205 @@
-// Animate only the public changes recorded by the game. Never infer a cost or
-// anger gain from a log message, a private card, or a later table adjustment.
+// Animate public movement metadata. Unrevealed draws always use the card back.
 const byId = id => document.getElementById(id);
-const pile = (owner, zone) => document.querySelector(`[data-owner="${owner}"][data-zone="${zone}"] .pile-cover`);
+const back = '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1';
+const pile = (owner, zone) => document.querySelector('[data-owner="' + owner + '"][data-zone="' + zone +
+  '"] .pile-cover');
 let active;
 
-function point(rect, margin = 40) {
-  const clamp = (n, max) => Math.max(margin, Math.min(max - margin, n));
-  return {x:clamp(rect.left + rect.width / 2, innerWidth), y:clamp(rect.top + rect.height / 2, innerHeight)};
+function anchor(owner, zone) {
+  if (zone === 'hand') return byId('arena-hand-count-' + owner);
+  return pile(owner, zone) || document.querySelector('[data-owner="' + owner + '"][data-zone="' + zone +
+    '"]') || byId('arena-anger-' + owner);
 }
-const position = (p, scale = 1) => `translate3d(${p.x}px,${p.y}px,0) translate(-50%,-50%) scale(${scale})`;
+
+function point(rect) {
+  return {
+    x: Math.max(32, Math.min(innerWidth - 32, rect.left + rect.width / 2)),
+    y: Math.max(48, Math.min(innerHeight - 48, rect.top + rect.height / 2))
+  };
+}
+const position = (p, scale = 1) => 'translate3d(' + p.x + 'px,' + p.y + 'px,0) translate(-50%,-50%) scale(' +
+  scale + ')';
+
 function restoreTargets(state) {
   for (const node of state.hidden) node.classList.remove('arena-mastery-arriving');
   for (const node of state.counters) node.classList.remove('arena-anger-raised');
-  state.hidden.clear(); state.counters.clear();
+  state.hidden.clear();
+  state.counters.clear();
 }
 export function resetMasteryEffects() {
   if (active) {
     for (const timer of active.timers) clearTimeout(timer);
-    for (const animation of active.animations) animation.cancel();
+    for (const a of active.animations) a.cancel();
     restoreTargets(active);
     active = null;
   }
   const layer = byId('arena-mastery-layer');
-  if (layer) { layer.replaceChildren(); layer.hidePopover?.(); layer.hidden = true; }
+  if (layer) {
+    layer.replaceChildren();
+    layer.hidePopover?.();
+    layer.hidden = true;
+  }
 }
-// Board nodes are replaced on every state update, including chat. Reattach the
-// cue without replaying it, and stop immediately if the activation was undone.
 export function syncMasteryEffect(game) {
   if (!active) return;
-  const {event} = active;
-  if (game.lastTableEffect?.version !== event.version || game.lastTableEffect?.type !== 'mastery') {
-    resetMasteryEffects(); return;
+  const e = active.event;
+  if (game.lastTableEffect?.version !== e.version || game.lastTableEffect?.type !== 'mastery') {
+    resetMasteryEffects();
+    return;
   }
   restoreTargets(active);
-  const player = game.players[event.owner];
-  if (active.flying && player?.zones.removed.at(-1)?.uid === event.banished?.uid) {
-    const target = pile(event.owner, 'removed');
-    if (target) { target.classList.add('arena-mastery-arriving'); active.hidden.add(target); }
-  }
-  if (active.motion && player?.anger === event.anger?.after && event.anger.after > event.anger.before) {
-    const counter = byId(`arena-anger-${event.owner}`);
-    if (counter) { counter.classList.add('arena-anger-raised'); active.counters.add(counter); }
-  }
+  if (active.motion)
+    for (const change of active.changes) {
+      const el = byId('arena-' + change.counter + '-' + change.owner);
+      if (el) {
+        el.classList.add('arena-anger-raised');
+        active.counters.add(el);
+      }
+    }
 }
-
 export function animateMasteryEffect(event, player, cardImage) {
   resetMasteryEffects();
   const layer = byId('arena-mastery-layer');
-  if (!layer || !event.banished || !event.anger) return;
+  if (!layer) return;
   const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches && !!Element.prototype.animate;
-  const state = active = {event, motion, flying:false, timers:[], animations:[], hidden:new Set(), counters:new Set()};
-  const later = (fn, delay) => state.timers.push(setTimeout(() => { if (active === state) fn(); }, delay));
+  const changes = event.counters?.length ? event.counters : event.anger ? [{
+    owner: event.owner,
+    counter: 'anger',
+    ...event.anger
+  }] : [];
+  const moves = event.moves?.length ? event.moves : event.banished ? [{
+    owner: event.owner,
+    from: 'discard',
+    to: 'removed',
+    ...event.banished
+  }] : [];
+  if (!changes.length && !moves.length && !event.revealed) return;
+  const state = active = {
+    event,
+    motion,
+    changes,
+    timers: [],
+    animations: [],
+    hidden: new Set(),
+    counters: new Set()
+  };
+  const later = (fn, ms) => state.timers.push(setTimeout(() => {
+    if (active === state) fn();
+  }, ms));
   const animate = (node, frames, options) => state.animations.push(node.animate(frames, options));
-  layer.hidden = false; layer.showPopover?.();
-
-  const counter = byId(`arena-anger-${event.owner}`), gain = event.anger.after - event.anger.before;
-  if (counter && gain > 0) {
-    const badge = document.createElement('div');
-    badge.className = 'arena-anger-gain';
-    const label = document.createElement('strong'), value = document.createElement('span');
-    label.textContent = `+${gain} Anger`; value.textContent = `${event.anger.before} → ${event.anger.after}`;
-    badge.append(label, value); layer.append(badge);
-    const rect = counter.getBoundingClientRect(), target = point(rect, 62);
-    const notice = byId('arena-effect-notice');
-    const top = notice && !notice.hidden ? notice.getBoundingClientRect().bottom + 34 : 44;
-    target.y = Math.min(innerHeight - 44, Math.max(top, target.y - rect.height / 2 - 30));
+  layer.hidden = false;
+  layer.showPopover?.();
+  changes.forEach((change, index) => {
+    const counter = byId('arena-' + change.counter + '-' + change.owner) || byId('arena-anger-' + change
+      .owner);
+    if (!counter || change.after === change.before) return;
+    const badge = document.createElement('div'),
+      label = document.createElement('strong'),
+      value = document.createElement('span');
+    badge.className = 'arena-anger-gain arena-power-counter';
+    const delta = change.after - change.before;
+    label.textContent = (delta > 0 ? '+' : '') + delta + ' ' + ({
+      anger: 'Anger',
+      stages: 'Stages',
+      level: 'Level'
+    } [change.counter] || change.counter);
+    value.textContent = change.before + ' → ' + change.after;
+    badge.append(label, value);
+    layer.append(badge);
+    const target = point(counter.getBoundingClientRect());
+    target.y = Math.max(96, Math.min(innerHeight - 48, target.y - 44 - index * 52));
     badge.style.transform = position(target);
-    if (motion) {
-      animate(badge, [
-        {opacity:0, transform:position({...target, y:target.y + 12}, .9)},
-        {opacity:1, transform:position(target), offset:.18},
-        {opacity:1, transform:position(target), offset:.78},
-        {opacity:0, transform:position({...target, y:target.y - 12})}
-      ], {duration:1550, delay:250, fill:'both', easing:'ease-out'});
-    }
+    if (motion) animate(badge, [{
+      opacity: 0,
+      transform: position({
+        ...target,
+        y: target.y + 12
+      }, .9)
+    }, {
+      opacity: 1,
+      transform: position(target),
+      offset: .18
+    }, {
+      opacity: 1,
+      transform: position(target),
+      offset: .78
+    }, {
+      opacity: 0,
+      transform: position({
+        ...target,
+        y: target.y - 12
+      })
+    }], {
+      duration: 1550,
+      delay: 200,
+      fill: 'both',
+      easing: 'ease-out'
+    });
+  });
+  if (motion) moves.slice(0, 8).forEach((move, index) => {
+    const from = anchor(move.owner, move.from),
+      to = anchor(move.toOwner ?? move.owner, move.to);
+    if (!from || !to) return;
+    const start = point(from.getBoundingClientRect()),
+      end = point(to.getBoundingClientRect()),
+      middle = {
+        x: (start.x + end.x) / 2,
+        y: Math.max(48, Math.min(start.y, end.y) - 42)
+      };
+    const ghost = document.createElement('div'),
+      img = document.createElement('img'),
+      label = document.createElement('span');
+    ghost.className = 'arena-banish-card';
+    ghost.style.width = Math.max(36, Math.min(82, from.getBoundingClientRect().width)) + 'px';
+    img.alt = '';
+    img.referrerPolicy = 'no-referrer';
+    img.src = move.hidden ? back : cardImage?.({
+      id: move.id
+    }) || back;
+    label.textContent = move.to === 'removed' ? 'Banished' : move.to === 'hand' ? 'Drawn' : move.to ===
+      'discard' ? 'Discarded' : move.to === 'deck' ? 'Rejuvenated' : 'In play';
+    ghost.append(img, label);
+    layer.append(ghost);
+    animate(ghost, [{
+      opacity: 1,
+      transform: position(start)
+    }, {
+      opacity: 1,
+      transform: position(middle, 1.16),
+      offset: .5
+    }, {
+      opacity: 1,
+      transform: position(end),
+      offset: .9
+    }, {
+      opacity: 0,
+      transform: position(end, .92)
+    }], {
+      duration: 850,
+      delay: index * 65,
+      fill: 'both',
+      easing: 'cubic-bezier(.22,.61,.36,1)'
+    });
+    later(() => ghost.remove(), 850 + index * 65);
+  });
+  if (event.revealed) {
+    const reveal = document.createElement('div'),
+      img = document.createElement('img'),
+      label = document.createElement('span');
+    reveal.className = 'arena-banish-card';
+    reveal.style.width = '100px';
+    reveal.style.transform = position({
+      x: innerWidth / 2,
+      y: innerHeight / 2
+    });
+    img.src = cardImage?.(event.revealed) || event.revealed.image;
+    img.alt = event.revealed.name;
+    label.textContent = 'Revealed';
+    reveal.append(img, label);
+    layer.append(reveal);
   }
-
-  const source = pile(event.owner, 'discard'), destination = pile(event.owner, 'removed');
-  const cost = player.zones.removed.find(card => card.uid === event.banished.uid);
-  if (motion && source && destination && cost) {
-    const startRect = source.getBoundingClientRect(), endRect = destination.getBoundingClientRect();
-    const start = point(startRect), end = point(endRect);
-    const middle = {x:(start.x + end.x) / 2, y:Math.max(48, Math.min(start.y, end.y) - 42)};
-    const ghost = document.createElement('div'); ghost.className = 'arena-banish-card';
-    ghost.style.width = Math.max(32, Math.min(82, startRect.width)) + 'px';
-    const image = document.createElement('img'); image.alt = '';
-    image.referrerPolicy = 'no-referrer'; image.src = cardImage?.(cost) || cost.image || '';
-    const label = document.createElement('span'); label.textContent = 'Banished';
-    ghost.append(image, label); layer.append(ghost);
-    state.flying = true;
-    animate(ghost, [
-      {opacity:1, transform:position(start)},
-      {opacity:1, transform:position(middle, 1.18), offset:.5},
-      {opacity:1, transform:position(end), offset:.88},
-      {opacity:0, transform:position(end, .92)}
-    ], {duration:850, fill:'both', easing:'cubic-bezier(.22,.61,.36,1)'});
-    later(() => {
-      state.flying = false; ghost.remove();
-      for (const node of state.hidden) node.classList.remove('arena-mastery-arriving');
-      state.hidden.clear();
-    }, 850);
-  }
-  syncMasteryEffect({lastTableEffect:event, players:{[event.owner]:player}});
-  later(resetMasteryEffects, motion ? 1850 : 1600);
+  syncMasteryEffect({
+    lastTableEffect: event
+  });
+  later(resetMasteryEffects, motion ? 1950 : 1600);
 }

@@ -41,6 +41,7 @@ test('Saiyan Vegeta L1 reduces an energy attack automatically without consuming 
  assert.equal(p.zones.deck.length,28);assert.equal(p.stages,5);
  assert.equal(mp.lastCombatUse,undefined);assert.equal(g.lastDamage.life,2);
  assert.match(g.log.at(-1).text,/Vegeta: reduced to 2 life cards/);
+ g.players[0].stages=10; // Refill between the independent attack scenarios.
  attack(g,'frieza-005-red-energy-disk');defend(g,'cell-001-blue-sliding-dodge');
  assert.equal(p.zones.deck.length,28,'a complete block takes zero damage');
  assert.equal(g.lastDamage.life,0);
@@ -73,6 +74,7 @@ test('passive drill damage bonuses and energy reduction apply only from face-up 
  g.players[1].zones.drills.push(copy('frieza-065-red-energy-defense-drill'));
  attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,0).pendingAttack.damageEstimate.life,7);
  act(g,1,reply(g,'take'));assert.equal(g.lastDamage.life,7);
+ g.players[0].stages=10;
  g.players[0].zones.drills[0].faceDown=true;g.players[1].zones.drills[0].faceDown=true;
  attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,0).pendingAttack.damageEstimate.life,6);
 });
@@ -232,3 +234,4 @@ test('prevention requiring an untracked choice remains explicit and is ignored b
  assert.equal(attackDamage(g,{...g.pendingAttack,focused:true}).life,6);
  defend(g,'cell-001-blue-sliding-dodge');assert.equal(g.lastDamage.life,0);
 });
+

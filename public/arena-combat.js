@@ -1,6 +1,6 @@
-import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-auto-damage';
+import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-table-powers';
 
-import { damageLabel } from './attack-damage.js?v=20261206-auto-damage';
+import { damageLabel } from './attack-damage.js?v=20261206-table-powers';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
@@ -13,7 +13,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
   function renderOptions() {
     if (!current || !defending || current.resolution) return;
     const options = combatZones.flatMap(from => combatCardsIn(player, from).flatMap(card => {
-      const defense = defensePower(card, from, current);
+      const defense = defensePower(card, from, current,{ignoreFocused:player.blackFocused&&/^Black /.test(combatCardName(card))&&from!=='drills'});
       return defense ? [{card, from, defense}] : [];
     }));
     const key = JSON.stringify([current.version, options.map(o => [o.from, o.card.uid])]);
@@ -40,8 +40,9 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       button.onclick = () => send({type:'respond', attackVersion, choice:'card', from, uid:card.uid});
       return button;
     });
+    for(const power of player.masteryPower?.actions||[]){if(power.when!=='defense'||power.reason)continue;const button=document.createElement('button');button.type='button';button.className='defense-option';button.textContent=player.mastery.name+' · '+power.label;button.onclick=()=>{picker.close();send({type:'usePower',from:'mastery',uid:player.mastery.uid,key:power.key,previousUse:power.previousUse});};buttons.push(button);}
     list.replaceChildren(...buttons);
-    $('defense-empty').hidden = options.length > 0;
+    $('defense-empty').hidden = buttons.length > 0;
   }
   $('choose-defense').onclick = () => { if (current && defending) { renderOptions(); picker.showModal(); } };
   $('take-hit').onclick = () => respond(current?.damageEstimate?.reason ? 'manual' : 'take');
@@ -52,7 +53,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
   $('combat-switch-seat').onclick = switchSeat;
 
   return (game, seat, practice) => {
-    const attack = game?.pendingAttack;
+    const attack = game?.pendingPower?null:game?.pendingAttack;
     const newChoice = current?.version !== attack?.version || defending !== (attack?.owner === 1-seat);
     if (newChoice || !attack) {
       if (picker.open) picker.close();
@@ -89,4 +90,5 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     if (picker.open) renderOptions();
   };
 }
+
 

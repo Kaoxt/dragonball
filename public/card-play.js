@@ -55,7 +55,8 @@ export function attackPower(card, zone) {
     restricted:!unstoppable && /\b(?:cannot|can't|may not) (?:stop|be stopped|use [^.!?]*to stop)|\bif\b[^.!?]*\b(?:focused|unstoppable)\b/i.test(rules)};
 }
 
-export function defensePower(card, zone, attack) {
+export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {
+  if(zone==='mastery')return null;
   const rules = combatText(card, zone);
   if (!rules || !attack || attack.resolution) return null;
   // These reductions are always applied by the damage resolver. They do not
@@ -76,7 +77,7 @@ export function defensePower(card, zone, attack) {
   const focusedOnly = /\bfocused\b/.test(clause) && !clause.includes('non-focused');
   if ((focusedOnly && !attack.focused) || (clause.includes('non-focused') && attack.focused)) return null;
   const generic = physical === energy;
-  const ignoresFocused = focusedOnly || /(?:can|may) (?:also )?stop (?:a )?focused attack|even if (?:it is )?focused/i.test(rules);
+  const ignoresFocused = ignoreFocused || focusedOnly || /(?:can|may) (?:also )?stop (?:a )?focused attack|even if (?:it is )?focused/i.test(rules);
   const ignoresUnstoppable = /even if (?:it|the attack) cannot be stopped|(?:can|may) stop unstoppable/i.test(rules);
   // Requirements before the stop (costs, heritage or a previous hit) need a
   // player ruling. A later optional effect does not make an ordinary block conditional.
@@ -99,4 +100,5 @@ export function defensePower(card, zone, attack) {
   const label = outcome === 'blocked' ? (attack.type === 'physical' ? 'Physical block' : 'Energy block') : 'Defensive power';
   return {outcome, label, rules, ...(reduction ? {reduction} : {})};
 }
+
 
