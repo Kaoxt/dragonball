@@ -1,0 +1,94 @@
+{
+  "id": "super-17-037-red-face-snap",
+  "number": "37",
+  "svg_sha256": "4a589fb0760ece6be445e1820158b2d9697e3d7a1e86c88e9d2ccb70e17f8250",
+  "art_sha256": "c34a0124c7d0b02d300197f8a2d1de4b1cc729efef1a1834f5a69451a1781453",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 stages. HIT: If the bottom 4",
+      "baseline": 1108.3,
+      "width": 694.6239999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your discard pile are Red Style,",
+      "baseline": 1167.3,
+      "width": 707.8540000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "you may immediately play an Event",
+      "baseline": 1226.3,
+      "width": 627.053,
+      "icon_inline": false
+    },
+    {
+      "text": "without a Starburst from your discard pile.",
+      "baseline": 1285.3,
+      "width": 757.295,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "71a7bc037446690cef30ed060fe11f68ed407776f1977de79c4aebaabe7469cd",
+      "sha256": "bc83f27a6f1ba603677c392932229cd7df66eb016f4992eaae46b76ece92d4aa",
+      "bytes": 1614420,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a2ff742e83ac547d40fddb2d93729eac253201345a4e509fe00e2e8a2dba7767",
+      "sha256": "5696f839cb285923133ad9ec63c8cc09be4a0baab5f116c51e90f4225eb049cd",
+      "bytes": 5150986,
+      "native_png_pixel_match": true
+    }
+  }
+}

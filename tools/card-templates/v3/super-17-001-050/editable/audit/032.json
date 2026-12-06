@@ -1,0 +1,48 @@
+{
+  "id": "super-17-032-orange-wish",
+  "number": "32",
+  "svg_sha256": "2b8c534d0db9fc779c2163a492a303ba5cb4573e25b6eeb1bc7cb9cac713a7df",
+  "art_sha256": "258d7948ca0d2ce1c5fdd04fa34a275b497471fe684b298fcbde961002ffb87e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Play a",
+      "baseline": 1049.3,
+      "width": 488.57900000000006,
+      "icon_inline": false
+    },
+    {
+      "text": "Drill from your discard pile.",
+      "baseline": 1108.3,
+      "width": 483.72800000000007,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ac6b6835bd9d7c5b1751334b1543ce6a7fafc0117fb6b9ea5b304d1be9eb3455",
+      "sha256": "de88227ed51568625165db7f795b371918b33a7ddbb9538643549cb12a3f02f1",
+      "bytes": 1605090,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f08770f207ddd2459497e8de583ded5748995b89bd83c2b2ba3564c8a9fa5d03",
+      "sha256": "580d1d5f2b5d859cf8680dd6c81e4e3f7899aa34a8ff65c3bfffa6dca3dc0e3f",
+      "bytes": 5341540,
+      "native_png_pixel_match": true
+    }
+  }
+}

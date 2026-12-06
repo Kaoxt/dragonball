@@ -1,0 +1,82 @@
+{
+  "id": "super-17-003-android-20",
+  "number": "3",
+  "svg_sha256": "45cc84cee10802ea7ef7b05404c487e130ab249e83c695500cbf702afa735685",
+  "art_sha256": "3c84fda058a3d6a356206bc1c31543159977c2088c4886d5172dfafc00416509",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, if you use a",
+      "baseline": 1049.3,
+      "width": 591.9517500000002,
+      "icon_inline": true
+    },
+    {
+      "text": "Setup during your Attack Phase, your",
+      "baseline": 1108.3,
+      "width": 660.0790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent skips their next Attack Phase.",
+      "baseline": 1167.3,
+      "width": 710.1569999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      234.284,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      301.543,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      234.284,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4c23ede1a36ec1d85369f5a4a0b90ef515a5192fb16cda6a077132725d0b2eb7",
+      "sha256": "b0a4ba38de806b8ef83db03c0be6a74887a83114acaeb6570d26edfb8454ad6c",
+      "bytes": 1522802,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b06e0faf280e2f789212a5695749e3b39281581c1b83747172f65c00d57a1bca",
+      "sha256": "5c022d456079605d1fb1acdaf068855c778a473cab0d85e0990b25ece67e966e",
+      "bytes": 5023558,
+      "native_png_pixel_match": true
+    }
+  }
+}

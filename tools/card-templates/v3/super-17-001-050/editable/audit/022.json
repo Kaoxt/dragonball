@@ -1,0 +1,66 @@
+{
+  "id": "super-17-022-dinner-date",
+  "number": "22",
+  "svg_sha256": "21754fc6b0d04f71b961688158d352e102d4909aeb7adf4e47e559e6e1f98651",
+  "art_sha256": "3154c02797e30e54a2499487dfb89691c9eabef6e58ee04f809e51d0aff15da8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Use at the end of Combat.",
+      "baseline": 1049.3,
+      "width": 836.626,
+      "icon_inline": false
+    },
+    {
+      "text": "If your MP is at one of their bottom 2 stages and",
+      "baseline": 1108.3,
+      "width": 849.023,
+      "icon_inline": false
+    },
+    {
+      "text": "you have 2 Allies in play that did not take control",
+      "baseline": 1167.3,
+      "width": 864.801,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat this turn, shuffle 7 cards from your",
+      "baseline": 1226.3,
+      "width": 812.518,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 873.327,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c4f7165665da5098f2ba2978ffc0f35a124b764a89343cc0675b1451ad74b2f3",
+      "sha256": "8f723687552406e2069172be726426acecd92ab6b1fbdeef194839a300da4656",
+      "bytes": 1618996,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "abc6375c4f559e7387bae3506f185b1e8a7e262bd87ab17911fa75ff43c6727a",
+      "sha256": "4eaa41c03d5e477238c10efb4da1fc0416f3ea2c517a3c7cbbeae7e044af3ab5",
+      "bytes": 5332406,
+      "native_png_pixel_match": true
+    }
+  }
+}

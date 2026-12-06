@@ -1,0 +1,82 @@
+{
+  "id": "super-17-020-cell",
+  "number": "20",
+  "svg_sha256": "1869b3c322fbf3777ee9dba77b8d5d51da4d50fc5b9409a51645131859b46f80",
+  "art_sha256": "37fd8b326ab55c31575bceaeef973157c2c838abd0ac750af78bc074d28316b5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards. For the rest of Combat, your",
+      "baseline": 1108.3,
+      "width": 883.372,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks from Cell Named cards deal +3 life cards.",
+      "baseline": 1167.3,
+      "width": 875.091,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e7813c0e855d1cf9f166ebe9be36bc3a8433ab5919f6c936c2089056440c9563",
+      "sha256": "58b247d06835b8f1d1f2b32a0ea1225eacc7f8034e6343a6975e8efdaa0242bc",
+      "bytes": 1481874,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bd943f3b01864e03cd53dc13ed92f6973d548daa807db7e22af6c234afdee1f0",
+      "sha256": "4ac98393de7ec52f220ea2587c546cf416b944dd79d0623989d93a4e51d49ff4",
+      "bytes": 4821250,
+      "native_png_pixel_match": true
+    }
+  }
+}

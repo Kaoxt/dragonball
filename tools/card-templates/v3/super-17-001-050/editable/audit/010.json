@@ -1,0 +1,88 @@
+{
+  "id": "super-17-010-black-friezas-left-chop",
+  "number": "10",
+  "svg_sha256": "bbaec49056a11cb2a09567e880f950ba6ef84336cdac8bb939c31cb407373d54",
+  "art_sha256": "ca86855eb05223d1719316316f840e3516e3b63a806e33f52b6ad4d5eecdb379",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 stages. Empower 4. Your opponent",
+      "baseline": 1108.3,
+      "width": 815.36,
+      "icon_inline": false
+    },
+    {
+      "text": "reveals their hand and discards all Setups in it.",
+      "baseline": 1167.3,
+      "width": 833.833,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish the bottom 3 cards of their discard pile.",
+      "baseline": 1226.3,
+      "width": 833.735,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "89ac652cdc0b7420431271f636796ba9ac6f1f79aafa158a4b1376ddc13b763a",
+      "sha256": "087d7c07a67294a68697356110516cc9aab9e29f3a9b1f844caf38fff3cd8fe5",
+      "bytes": 1499006,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0f420bf676f63fd3c71f91602e8589df89362d62add239f31f6b6bc0458b635b",
+      "sha256": "155a2d854eeec4787f69486eeadb762c2d8d43a2f602b50ed6d5cc5b78007b2a",
+      "bytes": 4963686,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "super-17-008-black-friezas-destructo-disk",
+  "number": "8",
+  "svg_sha256": "f85bccb73cd5d31878cde117de2c210c8ec9593c3170f5a0a5837f7bc01736b4",
+  "art_sha256": "c9a95a18d428c8586872108cbf32bc466833e31290b674f2dfab75ceddd40ebe",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Empower 3.",
+      "baseline": 1108.3,
+      "width": 606.914,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Choose and discard one of your",
+      "baseline": 1167.3,
+      "width": 639.9399999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Allies, Setups, or Drills in play.",
+      "baseline": 1226.3,
+      "width": 738.9200000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "726d0725e34b8e4fee94a5efd76b92fa113a74c45850288b1ae012928b078fb0",
+      "sha256": "eff1a688ae93363202c7a9cd54026091ef47cd53ff19a7d01770390a2aebfe07",
+      "bytes": 1490392,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c3ad0bc0f67709e5826a8d5ea7a85ea59aa353663ffa97a15f203ec17f5d3558",
+      "sha256": "9326a00324aceb3bdafcebd47bd564699aebf4edb3e5e3403c304154f78698f7",
+      "bytes": 5041956,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "b95dfa37041c3528640aa8f6fd9f6f4f1dd43b0d76d6297291344fdb26fd7fe8",
+    "after_sha256": "b3f7309b0911a26650e760a21ec660403cb2b25888d0732d1627bbb053ac30a0",
+    "before_file": "tools/card-corrections/v3-super-17-001-050/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "e6fbd61ef725a3fdc68417b73bd980038de66126c54de3e66f4dedd6bea9c28b",
+    "after_sha256": "4a5ea964da9ea699b162543befe6ff6fb2decbb055d902cab8ab04bebaa1640f",
+    "before_file": "tools/card-corrections/v3-super-17-001-050/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "28e120e9ba50aa685fccf0a3e8fde9aab39ad96fcbf7babc44b50ebcbdfc5390",
+    "after_sha256": "62d61afde7eabd316c8dede444d282c68105636ba92357d76c2e9d7774ba9952",
+    "before_file": "tools/card-corrections/v3-super-17-001-050/before/public/personality-power.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "f21d91c7f5a7f7e2b013a672697deb4ad1451e77fa5af3bb16c33ed6838d5ee7",
+    "after_sha256": "4f43221f44dccd4b5cb1c8331fabfc6c9f9ae71effd79e55159b2eba9f66ea14",
+    "before_file": "tools/card-corrections/v3-super-17-001-050/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "aad9910b1153334870d9d2a81084d44764c1ed9532ea79adcbfee08bfc4cd9af",
+    "after_sha256": "48dbf24818f84c039b2c0010d636d96af43c6eead3a163d5b8a5d303e66f85aa",
+    "before_file": "tools/card-corrections/v3-super-17-001-050/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-baby-additional-promos.js",
+    "before_sha256": "36fd5acf3f203d67fa429cc1321f04a7be19f0dbd818f09548952ef62ef16deb",
+    "after_sha256": "942cca789c9dde92008c53eb95e1450190a2b1a04c6030576796020682e03b31",
+    "before_file": "tools/card-corrections/v3-super-17-001-050/before/tests/helpers/pre-baby-additional-promos.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-baby-additional-promos.test.js",
+    "before_sha256": "51d5890ee55846140a6078276bf2383564514636467fc64e75a1da6c7da5a7fb",
+    "after_sha256": "94581562db8b4231081184a13f6440541da8b7ed8ee52dfb169ea87d23ade3e9",
+    "before_file": "tools/card-corrections/v3-super-17-001-050/before/tests/card-baby-additional-promos.test.js.gz",
+    "before_encoding": "gzip"
+  }
+]

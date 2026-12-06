@@ -1,0 +1,82 @@
+{
+  "id": "super-17-033-piccolo",
+  "number": "33",
+  "svg_sha256": "56f2246e11ff0e7334e885766bbd7db336cf527d6c5594e5f06eeafdc72a5f15",
+  "art_sha256": "28a5027deb48d2f60e8a572ac85b57cfb477b43e335fb438f6b1f50786d4ac64",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When your opponent plays or captures a",
+      "baseline": 1049.3,
+      "width": 783.14975,
+      "icon_inline": true
+    },
+    {
+      "text": "Dragon Ball, you may use its power after their",
+      "baseline": 1108.3,
+      "width": 811.8810000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "opportunity to use it, even though they control it.",
+      "baseline": 1167.3,
+      "width": 870.24,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      138.685,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      205.258,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      138.685,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9309f79a6ed7ac874495c49a8c1b44ec7b2088582000cccf78a877194c2972aa",
+      "sha256": "7207dbebf95eb7dfa9e44c0b119f569b173a0d81a79be2a8371e242c98f55da6",
+      "bytes": 1541660,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "90044479eb68fb628db91d2827e775cf8398805682a4920aec1d47ae14f41077",
+      "sha256": "2bb4b1a7af113aa061f98da61dc6d2e4641556034ff5971879a61fcdd278b239",
+      "bytes": 5071766,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "nativeSources": 51,
+  "losslessExports": 102,
+  "compatiblePairs": 108,
+  "compositionsAtBothSizes": 216,
+  "protectedPixelChanges": 0,
+  "releaseAndHistoryTests": {
+    "passed": 47,
+    "failed": 0
+  },
+  "coreTests": {
+    "passed": 137,
+    "failed": 0
+  },
+  "releaseRetest": {
+    "passed": 14,
+    "failed": 0
+  },
+  "terminologyTests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "buildDryRun": "passed"
+}

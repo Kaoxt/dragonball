@@ -1,0 +1,48 @@
+{
+  "id": "super-17-030-orange-instant-transmission",
+  "number": "30",
+  "svg_sha256": "d7d40d6d832b46b3bf24ef7a6c9bcf94d8f79509090adfb7d0469b24961fbe7e",
+  "art_sha256": "01af656edef8550259b3fc9b52955e45345a30d33c408071e13e088a8d5e356e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Play any of your",
+      "baseline": 1049.3,
+      "width": 674.779,
+      "icon_inline": false
+    },
+    {
+      "text": "level 1 Allies from your discard pile.",
+      "baseline": 1108.3,
+      "width": 627.7880000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "23a182bcc680dd1a5089ee04103f3e30e04eaf4c39c41f18531dfce887316428",
+      "sha256": "7e650beaef4724ff31ba6fd5cf8d5977119e67034906e9a8dc9685b874d54e8e",
+      "bytes": 1703054,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "eb33dcf78a437a8a671717bd1ebd03710f9373e61d1b40fcd3cab4f76fbf94a3",
+      "sha256": "2718dc953c625c679bbb3535d7611269d8605697214fee34d9b89c3d4332380c",
+      "bytes": 5579242,
+      "native_png_pixel_match": true
+    }
+  }
+}

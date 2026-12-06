@@ -1,0 +1,723 @@
+{
+  "cardCount": 50,
+  "frontCount": 51,
+  "exportCount": 102,
+  "nativeMasters": 51,
+  "nativeLinks": true,
+  "records": [
+    {
+      "id": "super-17-001-android-17",
+      "code": "001",
+      "kind": "image",
+      "sha256": "8c4f22c60429dbc0daf45d520bd501a758b687be5426c38853c436ba8965fae0",
+      "decodedRGB": "113469b4d7d642d49240dc00339ba86403bc18eac2e5ed90f1404f8ef5e1f582"
+    },
+    {
+      "id": "super-17-001-android-17",
+      "code": "001",
+      "kind": "download",
+      "sha256": "6675a96d2f894070a9187506370b7ad8294bf833f6d509bb8982e6264af40bde",
+      "decodedRGB": "47e50cf51934b5db402575f12eee98332f52d86a6aa6d632def2468b694f8726"
+    },
+    {
+      "id": "super-17-001-android-17-black-shirt",
+      "code": "001b",
+      "kind": "image",
+      "sha256": "9b10d9890706e887450243bed112b81336f55c92050c2a283aa23f60e65a04d2",
+      "decodedRGB": "7724faaf26c5a223f340e1cc3103a7f24f4f0e02e0ee4fd1bba0cd2e5fcc377d"
+    },
+    {
+      "id": "super-17-001-android-17-black-shirt",
+      "code": "001b",
+      "kind": "download",
+      "sha256": "62fbb3da5306aa805483dcb4f631d4f377198c26ab7925ce13e1ceaf418f346f",
+      "decodedRGB": "f1d1277e01105cda0ed73b994b1ca534aad3a24cfa1bcb3c7eac5ba0f06f2b19"
+    },
+    {
+      "id": "super-17-002-android-18",
+      "code": "002",
+      "kind": "image",
+      "sha256": "5472b93692c5ca95d7f23d69c0597d64e45a27728ac719156d3e4ad2ae3bd7fe",
+      "decodedRGB": "9faa983cbd8a9a73d66cc22caef3aa3468c0dd0ee7da70cc15ddbd3df5812c97"
+    },
+    {
+      "id": "super-17-002-android-18",
+      "code": "002",
+      "kind": "download",
+      "sha256": "6e3f13379e6c249231b9fe8474467266e6b68b9464fc0cae89fda9502a8c6c57",
+      "decodedRGB": "e858f29afda05499468691903e9d4d2788519e12565b07d7c4351973fe45c350"
+    },
+    {
+      "id": "super-17-003-android-20",
+      "code": "003",
+      "kind": "image",
+      "sha256": "b0a4ba38de806b8ef83db03c0be6a74887a83114acaeb6570d26edfb8454ad6c",
+      "decodedRGB": "4c23ede1a36ec1d85369f5a4a0b90ef515a5192fb16cda6a077132725d0b2eb7"
+    },
+    {
+      "id": "super-17-003-android-20",
+      "code": "003",
+      "kind": "download",
+      "sha256": "5c022d456079605d1fb1acdaf068855c778a473cab0d85e0990b25ece67e966e",
+      "decodedRGB": "b06e0faf280e2f789212a5695749e3b39281581c1b83747172f65c00d57a1bca"
+    },
+    {
+      "id": "super-17-004-badge-of-rescuers",
+      "code": "004",
+      "kind": "image",
+      "sha256": "d15f1fe9064ea555843cbbbdbfd075a7ac0d423402652853c8741e3451100914",
+      "decodedRGB": "1a3c8b195ab681f95751a97de89c0023c70a4f3ab490e621b7f3b8ce79e58cee"
+    },
+    {
+      "id": "super-17-004-badge-of-rescuers",
+      "code": "004",
+      "kind": "download",
+      "sha256": "4666f625422a0395b72bce512d5cf1992f1a4a01b9c545a7fef668db036482d2",
+      "decodedRGB": "ab403985e3e4af4e7c886634666691cbb9c3509f2abde15feb14c5fba5e1d272"
+    },
+    {
+      "id": "super-17-005-black-command",
+      "code": "005",
+      "kind": "image",
+      "sha256": "7a939f1ee93902f15747e1f932b7f29df8e71cce5bbb7522594220265dae4ff8",
+      "decodedRGB": "4c13a3b37904d3ff7f40cdf0a0442ff1378e0d3064f0fcfc17c8fee8ddd5573d"
+    },
+    {
+      "id": "super-17-005-black-command",
+      "code": "005",
+      "kind": "download",
+      "sha256": "e9f709edb30cfa5460c03a18ba6d6e8ca78bb5359a7581e2ee093ed7c4a2fa80",
+      "decodedRGB": "7e31f735f795ebf5aa0156a4995344d90d4abc4914fae3a2d567c6d097555fc6"
+    },
+    {
+      "id": "super-17-006-black-deadly-crush",
+      "code": "006",
+      "kind": "image",
+      "sha256": "80315ac2c4b97b2f9e14ad6ce998efd469b16da7833d6dadabd401ace2a55cab",
+      "decodedRGB": "55c3621bde110c6fcc2a6a2cc7910431c90b0cd799b824697847d92828f52b7b"
+    },
+    {
+      "id": "super-17-006-black-deadly-crush",
+      "code": "006",
+      "kind": "download",
+      "sha256": "62e345b78fe241e47357ad243a9bbfa17e83bee9a4ed0c9aaf37f9d1c90dc787",
+      "decodedRGB": "fde6ac042421299b1faea22a42262c85fb81a51b8cf88dc491697c373aefdf34"
+    },
+    {
+      "id": "super-17-007-black-domination",
+      "code": "007",
+      "kind": "image",
+      "sha256": "f2d64128227e6c0a6b5f7a055a44de092fe6f1713728a2dc08624fab2f32d2a3",
+      "decodedRGB": "a172bf1aec9f5c49ac8ac30f0e4be42c7db73ecb13770af7fab3ba506e19b769"
+    },
+    {
+      "id": "super-17-007-black-domination",
+      "code": "007",
+      "kind": "download",
+      "sha256": "e321c6373118b265d7cb6e19c8cf427d3716c23a019670c9f440ca7f4ece47b8",
+      "decodedRGB": "f5a440e2023ed1aa72fe3b3038ce9213148896867d61cab59bdbd2213578cc31"
+    },
+    {
+      "id": "super-17-008-black-friezas-destructo-disk",
+      "code": "008",
+      "kind": "image",
+      "sha256": "eff1a688ae93363202c7a9cd54026091ef47cd53ff19a7d01770390a2aebfe07",
+      "decodedRGB": "726d0725e34b8e4fee94a5efd76b92fa113a74c45850288b1ae012928b078fb0"
+    },
+    {
+      "id": "super-17-008-black-friezas-destructo-disk",
+      "code": "008",
+      "kind": "download",
+      "sha256": "9326a00324aceb3bdafcebd47bd564699aebf4edb3e5e3403c304154f78698f7",
+      "decodedRGB": "c3ad0bc0f67709e5826a8d5ea7a85ea59aa353663ffa97a15f203ec17f5d3558"
+    },
+    {
+      "id": "super-17-009-black-friezas-fierce-detonation",
+      "code": "009",
+      "kind": "image",
+      "sha256": "41dbadf57a1f1ba7f34100a5040d8509d3822d3a759b49aa8da3e2e4e24f6aea",
+      "decodedRGB": "358abe6026748e3fddfd179f7177569650bcbeb651ac94cf321bd4b904200891"
+    },
+    {
+      "id": "super-17-009-black-friezas-fierce-detonation",
+      "code": "009",
+      "kind": "download",
+      "sha256": "d7068d6a5fa56114b8e3f319bf1663a880facfd7033d9628d0d7ce252fee8850",
+      "decodedRGB": "f1be63ed5d37a888069595c950e8a62ec0626e8b35e409122417facf5bbef451"
+    },
+    {
+      "id": "super-17-010-black-friezas-left-chop",
+      "code": "010",
+      "kind": "image",
+      "sha256": "087d7c07a67294a68697356110516cc9aab9e29f3a9b1f844caf38fff3cd8fe5",
+      "decodedRGB": "89ac652cdc0b7420431271f636796ba9ac6f1f79aafa158a4b1376ddc13b763a"
+    },
+    {
+      "id": "super-17-010-black-friezas-left-chop",
+      "code": "010",
+      "kind": "download",
+      "sha256": "155a2d854eeec4787f69486eeadb762c2d8d43a2f602b50ed6d5cc5b78007b2a",
+      "decodedRGB": "0f420bf676f63fd3c71f91602e8589df89362d62add239f31f6b6bc0458b635b"
+    },
+    {
+      "id": "super-17-011-black-guard",
+      "code": "011",
+      "kind": "image",
+      "sha256": "88dfd20de6c7d9e64d3467d46928d653a00128e4ee124548da8f45c3e533ab7d",
+      "decodedRGB": "453fb3bdc6fd3a3175ceaa5dbd0a3e22d584c507928c179547d2452e3d57246b"
+    },
+    {
+      "id": "super-17-011-black-guard",
+      "code": "011",
+      "kind": "download",
+      "sha256": "93e7c4f1edad51248da3bbc45c4618075802ee5be8576419906ff4c6257a8289",
+      "decodedRGB": "c3480a656d2e5119352d0cf678a58038d8a0dcce14d1c6b312b274d65f9d2285"
+    },
+    {
+      "id": "super-17-012-black-ki-surge",
+      "code": "012",
+      "kind": "image",
+      "sha256": "7ac375fd4ccf296b73968b0af0af003c1ed971a01b8290f3c072784db8abe7c6",
+      "decodedRGB": "e61dc3c710c0919275d3ee743fa0be687caa0015408ea51c6b980e8ac2859ec2"
+    },
+    {
+      "id": "super-17-012-black-ki-surge",
+      "code": "012",
+      "kind": "download",
+      "sha256": "343f03c16130a110112fd5fc0c13b1f8db3f294ca703341db0246c4846119d19",
+      "decodedRGB": "3b905a22f43002adb6b836a94055c7d4746035b5127e68eaef0beea5d10a2e9a"
+    },
+    {
+      "id": "super-17-013-black-shattering-knee",
+      "code": "013",
+      "kind": "image",
+      "sha256": "583d65a12cb0077d3c8c78660b6012600660687a854a8f9f880c745c1997e659",
+      "decodedRGB": "fc7c7fc1a286a655c58e25e70ac58f6610eb8e473e6652a5fdb89651e844aa8e"
+    },
+    {
+      "id": "super-17-013-black-shattering-knee",
+      "code": "013",
+      "kind": "download",
+      "sha256": "63e72428c25f80b7a3e6217826549edc03f398c4296d8f8a87544bf14b268fe9",
+      "decodedRGB": "8e3b284adb521b4fcbc2e06847b72d997a886cc1887cef00474eb03c93bd5459"
+    },
+    {
+      "id": "super-17-014-black-vengeful-impact",
+      "code": "014",
+      "kind": "image",
+      "sha256": "b749d7d8d59d4d768fa66654a5567224d4dcc2146330de9c451479d6946b5875",
+      "decodedRGB": "a43499e371ff8a8afd2124e1e43ff34e48b53a41c902637aace49c58fc71d138"
+    },
+    {
+      "id": "super-17-014-black-vengeful-impact",
+      "code": "014",
+      "kind": "download",
+      "sha256": "7de26614cd4bf4a9d5db01cacc0e0adaf1c85c79a0b77dc9235415acd87abace",
+      "decodedRGB": "4bea1012b21d637e572bfae8db25eb2e41c947aceb11712e56e11d76d6b05ee9"
+    },
+    {
+      "id": "super-17-015-blue-announcement",
+      "code": "015",
+      "kind": "image",
+      "sha256": "661dd126a422b8efab4a1d502aaffc9c8f77c5943c12522f73cc70357af9f4cc",
+      "decodedRGB": "66f0d3a1d17ca9c20e8a0da1d81ec140613df6d81d640e4af9265411aad5b4dc"
+    },
+    {
+      "id": "super-17-015-blue-announcement",
+      "code": "015",
+      "kind": "download",
+      "sha256": "7511d7a25e55fdc36a1f1aea99bbfd21b0fb32bcdd52e1fa17f6846fa38bf7c4",
+      "decodedRGB": "1bab8e5f411d2a308971243446fb492a6fdc9e9b100f933516f8358b73d38d0d"
+    },
+    {
+      "id": "super-17-016-blue-arm-breaker",
+      "code": "016",
+      "kind": "image",
+      "sha256": "956eddac635ed17ab06d59dfb95de7eb85b5d265fe007668218be66d8901a1dc",
+      "decodedRGB": "347c74d641db212c5d26b65ebd2a0cc6cb28adfd50b83af06e923a70cc1231a8"
+    },
+    {
+      "id": "super-17-016-blue-arm-breaker",
+      "code": "016",
+      "kind": "download",
+      "sha256": "5316e6416f091db871be3b7c654ad854ffdf96f0d3b04f5b7eaaeddd5deabd87",
+      "decodedRGB": "c9d516066f89cb9168c0445c7dac664dc5229bed6696bab1166d43bcd8aaf983"
+    },
+    {
+      "id": "super-17-017-blue-charged-outburst",
+      "code": "017",
+      "kind": "image",
+      "sha256": "d562057ec9487c43a36462d09afc65201640e96bf801ea4ab35a8533f412cd0c",
+      "decodedRGB": "e44639a9d3dae8e3694af1b7b8d351b00f1bdcdd419d2f5eb116fad53b173d30"
+    },
+    {
+      "id": "super-17-017-blue-charged-outburst",
+      "code": "017",
+      "kind": "download",
+      "sha256": "a229dbe391cc4876eae61614a26f5cfc73b6f1ad3cffc565c7ff6a8804cfb313",
+      "decodedRGB": "650edb691776e016a2280208c521a242eee8e0820984a665a8b1ed2b86add63f"
+    },
+    {
+      "id": "super-17-018-blue-descent",
+      "code": "018",
+      "kind": "image",
+      "sha256": "79486ad1b39d64451ce6ea7717624841ea07121b8dda1b7200fa3aadb720b571",
+      "decodedRGB": "71f823149d1210052f5280aae9ec76a81d5cee77051ccf0a8393458cc79a40a2"
+    },
+    {
+      "id": "super-17-018-blue-descent",
+      "code": "018",
+      "kind": "download",
+      "sha256": "8d67abe947aa1e4c29913ccc750fbab8f43a80efa18c41f4ca2013f546f0842f",
+      "decodedRGB": "e2b296a83276f0e496ed55cc2d3bc8ab6b6662e54f2f6777017541358d4a8ebe"
+    },
+    {
+      "id": "super-17-019-blue-steady-barrage",
+      "code": "019",
+      "kind": "image",
+      "sha256": "e6a5c8b884f5f17f8f6ffa2a9a469ae9f84aa78fa7c065116925fdb37d462296",
+      "decodedRGB": "2f66a272b266ed9e920daa0db04959d04ad04c4cfb5206f7b4ea179560d5837b"
+    },
+    {
+      "id": "super-17-019-blue-steady-barrage",
+      "code": "019",
+      "kind": "download",
+      "sha256": "721e26f7bc29bf926953a7c35c9fb718488d66997cb4b23dedcd6834e5f9250d",
+      "decodedRGB": "0985631a8160b67753abf8e9835950cb7681356c95e4a26b9636e6636a4a4e21"
+    },
+    {
+      "id": "super-17-020-cell",
+      "code": "020",
+      "kind": "image",
+      "sha256": "58b247d06835b8f1d1f2b32a0ea1225eacc7f8034e6343a6975e8efdaa0242bc",
+      "decodedRGB": "e7813c0e855d1cf9f166ebe9be36bc3a8433ab5919f6c936c2089056440c9563"
+    },
+    {
+      "id": "super-17-020-cell",
+      "code": "020",
+      "kind": "download",
+      "sha256": "4ac98393de7ec52f220ea2587c546cf416b944dd79d0623989d93a4e51d49ff4",
+      "decodedRGB": "bd943f3b01864e03cd53dc13ed92f6973d548daa807db7e22af6c234afdee1f0"
+    },
+    {
+      "id": "super-17-021-death-of-a-soul-mate",
+      "code": "021",
+      "kind": "image",
+      "sha256": "6b9ca3592a21111f6dc9cee503a63bf202884ae54a1e4f4aab031a165725660c",
+      "decodedRGB": "4a41514a0792c24dfd4faea4cdc0ea6167c1ee286c77bbd414fbf9fd91daa9b5"
+    },
+    {
+      "id": "super-17-021-death-of-a-soul-mate",
+      "code": "021",
+      "kind": "download",
+      "sha256": "27a90ac8023de96b6761846ceed398d2655e8d2de1d77ec8d17d1cba44e5ea1f",
+      "decodedRGB": "30645038f1148ca77c3c99b32378058ce686548e26f4122dc714e34aefc5be5d"
+    },
+    {
+      "id": "super-17-022-dinner-date",
+      "code": "022",
+      "kind": "image",
+      "sha256": "8f723687552406e2069172be726426acecd92ab6b1fbdeef194839a300da4656",
+      "decodedRGB": "c4f7165665da5098f2ba2978ffc0f35a124b764a89343cc0675b1451ad74b2f3"
+    },
+    {
+      "id": "super-17-022-dinner-date",
+      "code": "022",
+      "kind": "download",
+      "sha256": "4eaa41c03d5e477238c10efb4da1fc0416f3ea2c517a3c7cbbeae7e044af3ab5",
+      "decodedRGB": "abc6375c4f559e7387bae3506f185b1e8a7e262bd87ab17911fa75ff43c6727a"
+    },
+    {
+      "id": "super-17-023-double-strike",
+      "code": "023",
+      "kind": "image",
+      "sha256": "3d344653cd39eefcb9a04cff3943d5741fad9fb242745d329031a175ec0868d0",
+      "decodedRGB": "31e340efb2083a23c91ba7b62b88877c1f3f483846727b39863ca9a299b644c2"
+    },
+    {
+      "id": "super-17-023-double-strike",
+      "code": "023",
+      "kind": "download",
+      "sha256": "70f2f539a7ca87419f1d7b68e162b01d0aabe0bf12cc74171daa4b80b684169b",
+      "decodedRGB": "5ad396e98b3f46a550e9a5fc552b71edeb4c9394c250759d739339f70c790fb8"
+    },
+    {
+      "id": "super-17-024-frieza",
+      "code": "024",
+      "kind": "image",
+      "sha256": "5bc1b29d3cc4e37e9d8725f8766dec828f0fed291ad44aeda7d78ddc92b840a2",
+      "decodedRGB": "b0a9ce2ebf42c4fe571f4843decdece43ee48959d16b54d3bbfef91dbb11b816"
+    },
+    {
+      "id": "super-17-024-frieza",
+      "code": "024",
+      "kind": "download",
+      "sha256": "94da012a857bbd7961b1ea6a2dfd38bd1d526920ea38d897f3f50768d491e247",
+      "decodedRGB": "e6ca7d39c0daf5ad8bede9596d142da66452a83c896c2daa707b1b25839cd327"
+    },
+    {
+      "id": "super-17-025-hercules-crescent-punch",
+      "code": "025",
+      "kind": "image",
+      "sha256": "d7e0525e738e356cdbb473a46d65b3a321c5c80079a07d34eb4b6ba435d86d53",
+      "decodedRGB": "ddf8171af85154e9a3c35f46e5950864d9441a623ed8d388135a44994ae728c5"
+    },
+    {
+      "id": "super-17-025-hercules-crescent-punch",
+      "code": "025",
+      "kind": "download",
+      "sha256": "9dac9e8e27d6949e7b929d232217077cd568b508496cb3f398863a26d2cca083",
+      "decodedRGB": "d09d843f34e9d0198c3680b24a6f9b05926f76d3bb31b03e894489e5cfb9f027"
+    },
+    {
+      "id": "super-17-026-mass-travel",
+      "code": "026",
+      "kind": "image",
+      "sha256": "5fb9814661412ed6f17a94bc64a0493906c584872a4787120536a7e05845ef0e",
+      "decodedRGB": "317bdb1406241a97b40db017c87b8cb81fabfd23229890e1447bcf0907085301"
+    },
+    {
+      "id": "super-17-026-mass-travel",
+      "code": "026",
+      "kind": "download",
+      "sha256": "67e162d13548955bce37ffb309374f8823d44f14ee6f5a60e28c98c171b97074",
+      "decodedRGB": "c0c0328a81c612c6f8b586d4c1a94165090b4de7cc3ebda49980072286ff1bb2"
+    },
+    {
+      "id": "super-17-027-nightmares",
+      "code": "027",
+      "kind": "image",
+      "sha256": "d73010dfaa82d391ee2a159833e2445c5aa204741d294e9c1fdddd4229b23720",
+      "decodedRGB": "af41c4561cdeaa6fdffd82011fcbb59fe98db8da77290b2bb01d31aa836e9036"
+    },
+    {
+      "id": "super-17-027-nightmares",
+      "code": "027",
+      "kind": "download",
+      "sha256": "f07eb65c6ef31b1c245ec2f4054da22bf217bbeb8d52ea165197e1d3707954e1",
+      "decodedRGB": "32c7b056ace729a61373caa32c87e038a69ae010acb3665aac99499a43dfe822"
+    },
+    {
+      "id": "super-17-028-orange-android-17s-palm-blast",
+      "code": "028",
+      "kind": "image",
+      "sha256": "439749ad84a077d468ec34a70ed16c640d4c3f1c836fa4275e73425ffc851e49",
+      "decodedRGB": "0e51f0681dfa750e0bdd4463eee9f822bb19a0784ed441b48d7ef46d2028301c"
+    },
+    {
+      "id": "super-17-028-orange-android-17s-palm-blast",
+      "code": "028",
+      "kind": "download",
+      "sha256": "3a3b84b0c2c5cc65b9f970635c5545eea288c10ce7d3b57119ef4354b4924515",
+      "decodedRGB": "3f7ffaf04cc595a603fb7cef3f53c8370fe893d9c05b1204cf13690d83f1375f"
+    },
+    {
+      "id": "super-17-029-orange-coalition",
+      "code": "029",
+      "kind": "image",
+      "sha256": "efdc6470e728bbe70e71af81f93a3e57a66a168cbdd4e3f086b541fa5c6ea88e",
+      "decodedRGB": "fb7eb4a3e72d2c860c8563080117e74c8a4eca6d0e022283a07892cf8735b5a5"
+    },
+    {
+      "id": "super-17-029-orange-coalition",
+      "code": "029",
+      "kind": "download",
+      "sha256": "a315401856bb54c1d82dd3c37fda4751176b03ebffacb716c6d9a5e0edc3b43f",
+      "decodedRGB": "a7de5021e5bdfad92b47dcc394598b12f5b2858b58b9ccbc496c42dc7caa1faa"
+    },
+    {
+      "id": "super-17-030-orange-instant-transmission",
+      "code": "030",
+      "kind": "image",
+      "sha256": "7e650beaef4724ff31ba6fd5cf8d5977119e67034906e9a8dc9685b874d54e8e",
+      "decodedRGB": "23a182bcc680dd1a5089ee04103f3e30e04eaf4c39c41f18531dfce887316428"
+    },
+    {
+      "id": "super-17-030-orange-instant-transmission",
+      "code": "030",
+      "kind": "download",
+      "sha256": "2718dc953c625c679bbb3535d7611269d8605697214fee34d9b89c3d4332380c",
+      "decodedRGB": "eb33dcf78a437a8a671717bd1ebd03710f9373e61d1b40fcd3cab4f76fbf94a3"
+    },
+    {
+      "id": "super-17-031-orange-power-transfer",
+      "code": "031",
+      "kind": "image",
+      "sha256": "c5db3afafef89edb337380f2a937aae7b93868658d34f80cc8f4cdf093444ba0",
+      "decodedRGB": "7724013ef1e1240e89bba97f25f0110446941760f9a0a8aebf5215f9bb75e9f4"
+    },
+    {
+      "id": "super-17-031-orange-power-transfer",
+      "code": "031",
+      "kind": "download",
+      "sha256": "4e93370d09c61cb6e0b558d4e12b3094e8379e2236359beb7185134332c34705",
+      "decodedRGB": "2115451347c1b9b78a2f4b1720ccf63b62a9e793a6bcb3f453aca58227882b45"
+    },
+    {
+      "id": "super-17-032-orange-wish",
+      "code": "032",
+      "kind": "image",
+      "sha256": "de88227ed51568625165db7f795b371918b33a7ddbb9538643549cb12a3f02f1",
+      "decodedRGB": "ac6b6835bd9d7c5b1751334b1543ce6a7fafc0117fb6b9ea5b304d1be9eb3455"
+    },
+    {
+      "id": "super-17-032-orange-wish",
+      "code": "032",
+      "kind": "download",
+      "sha256": "580d1d5f2b5d859cf8680dd6c81e4e3f7899aa34a8ff65c3bfffa6dca3dc0e3f",
+      "decodedRGB": "f08770f207ddd2459497e8de583ded5748995b89bd83c2b2ba3564c8a9fa5d03"
+    },
+    {
+      "id": "super-17-033-piccolo",
+      "code": "033",
+      "kind": "image",
+      "sha256": "7207dbebf95eb7dfa9e44c0b119f569b173a0d81a79be2a8371e242c98f55da6",
+      "decodedRGB": "9309f79a6ed7ac874495c49a8c1b44ec7b2088582000cccf78a877194c2972aa"
+    },
+    {
+      "id": "super-17-033-piccolo",
+      "code": "033",
+      "kind": "download",
+      "sha256": "2bb4b1a7af113aa061f98da61dc6d2e4641556034ff5971879a61fcdd278b239",
+      "decodedRGB": "90044479eb68fb628db91d2827e775cf8398805682a4920aec1d47ae14f41077"
+    },
+    {
+      "id": "super-17-034-red-cells-rush-down",
+      "code": "034",
+      "kind": "image",
+      "sha256": "1f62dcb3089cfb17370f92d5af42824929a226aa9915e9251cfa68c1e20e3426",
+      "decodedRGB": "f224c7e7d59f5b6abe6bc5ae97d556a9c8a60ab82bb60986249769e791aa5c93"
+    },
+    {
+      "id": "super-17-034-red-cells-rush-down",
+      "code": "034",
+      "kind": "download",
+      "sha256": "fd9d9b6a747f8bcba6e62acca464075a5d0a4dcc522c4ba1d4dcd2d594bc68a7",
+      "decodedRGB": "9dbfbdcd2cdcae19f143a0ddb6c686f92236e443810519a52cee02f63154716c"
+    },
+    {
+      "id": "super-17-035-red-cells-sneaky-attack",
+      "code": "035",
+      "kind": "image",
+      "sha256": "026c4a80266f4b4f32cc753b978c97d30f3f46d165af2b4d0dfc11a8775fbebe",
+      "decodedRGB": "78023249a21b9b4f0f7abae7253e60c7f5a7937a171236405a80c19b646cc8b3"
+    },
+    {
+      "id": "super-17-035-red-cells-sneaky-attack",
+      "code": "035",
+      "kind": "download",
+      "sha256": "12d6392690012c34948f2c39294b4fd601d0c12221a20944ece55f5d771b02ed",
+      "decodedRGB": "7c03092611d57ff13b437f1d8b02401fdd9890b19846246c83ea59f659cf73fb"
+    },
+    {
+      "id": "super-17-036-red-cracked-balls",
+      "code": "036",
+      "kind": "image",
+      "sha256": "f45f4423108f7a5978178088a770fa1167276c8a7e02ab24c414d331c621c661",
+      "decodedRGB": "a23ee6a1378a3a7545bc050fe8e8fcebc48ffb0ba640c33293b49d9eac12d739"
+    },
+    {
+      "id": "super-17-036-red-cracked-balls",
+      "code": "036",
+      "kind": "download",
+      "sha256": "8c4e58e8826658bb9acbdacda515764ffa5ac125ec550f2da403e35231b2a5ed",
+      "decodedRGB": "2055968d26b4a483190504e95ab6651af3b14f53d256cac017bc84b4864118c8"
+    },
+    {
+      "id": "super-17-037-red-face-snap",
+      "code": "037",
+      "kind": "image",
+      "sha256": "bc83f27a6f1ba603677c392932229cd7df66eb016f4992eaae46b76ece92d4aa",
+      "decodedRGB": "71a7bc037446690cef30ed060fe11f68ed407776f1977de79c4aebaabe7469cd"
+    },
+    {
+      "id": "super-17-037-red-face-snap",
+      "code": "037",
+      "kind": "download",
+      "sha256": "5696f839cb285923133ad9ec63c8cc09be4a0baab5f116c51e90f4225eb049cd",
+      "decodedRGB": "a2ff742e83ac547d40fddb2d93729eac253201345a4e509fe00e2e8a2dba7767"
+    },
+    {
+      "id": "super-17-038-red-holdup",
+      "code": "038",
+      "kind": "image",
+      "sha256": "85e6d707cd2bd4e8ba6ef21ecf2201055619d51960c62ec1c13199a35959adc8",
+      "decodedRGB": "e87b9ea4ab8161bbab672d63806f6f6242efa86518f4ed462227f09243384bc9"
+    },
+    {
+      "id": "super-17-038-red-holdup",
+      "code": "038",
+      "kind": "download",
+      "sha256": "73ba5415f351b320e1e323ff6154b4e7ea1c101a24764935981853f4af35d5c8",
+      "decodedRGB": "f67b016d3a8e9fab912594bbcfcf792507b79ec8603749866e873029b3cc5d9f"
+    },
+    {
+      "id": "super-17-039-red-invasion",
+      "code": "039",
+      "kind": "image",
+      "sha256": "b7920f2ceff4ef6383f6fd0c23637a94ef6c970a6428e93977ca7cd10292b60c",
+      "decodedRGB": "4f47d64dccb2df6a4844f1024a896275540b37a96113babacd23efe68244601d"
+    },
+    {
+      "id": "super-17-039-red-invasion",
+      "code": "039",
+      "kind": "download",
+      "sha256": "17ee5815a304df0738cf36cd09dddd3a38e27f6475aadd17ecec5fb7e2dc4e90",
+      "decodedRGB": "1108df04621258b809acc3bfb0757e2ac4defd45a01f98dca533f292659e8a0b"
+    },
+    {
+      "id": "super-17-040-red-remorse",
+      "code": "040",
+      "kind": "image",
+      "sha256": "8c3501398c7da4674f567c2e34ea2e7784fa49046fc61ed7541169efc7fd8a96",
+      "decodedRGB": "4f5dc9454c731057bc5e2ff5c74951c468b64034c2bfbfd7198d7721ff080086"
+    },
+    {
+      "id": "super-17-040-red-remorse",
+      "code": "040",
+      "kind": "download",
+      "sha256": "794e9e71310bc55fd62fe3068e7d3f002cd60919c46a879d23407065dba4d131",
+      "decodedRGB": "69ef4c70b8dc722c0daf47d76b825f5ad3e7c946773c5963ae3cda9ece9dad56"
+    },
+    {
+      "id": "super-17-041-red-special-beam-cannon",
+      "code": "041",
+      "kind": "image",
+      "sha256": "851679982162901be8715bcd09c6ca690a21528e372a457c2cbc4bc4e3837bd7",
+      "decodedRGB": "de6a0b3d300a0b581b03373a0a27649cab11086b785b04f04b6cc195af7ae0fa"
+    },
+    {
+      "id": "super-17-041-red-special-beam-cannon",
+      "code": "041",
+      "kind": "download",
+      "sha256": "23d847198b1a8f82ffef7c3160e2870be32ad4369a0a89bf2a563e7fca842c72",
+      "decodedRGB": "66a52da7e864f9ec3d5727255cff68cf5f192c9d449fff71f2cb3dc2876860a7"
+    },
+    {
+      "id": "super-17-042-resignation",
+      "code": "042",
+      "kind": "image",
+      "sha256": "8e67f70ec20d9996737bcb5902f0b8afedf4fdb1c3d434ec2363d487ba66f121",
+      "decodedRGB": "1bcba1b91e7328bfeec30f8abc3f7b4f1647e59d5df59ea7ee1b774f1e5a93b3"
+    },
+    {
+      "id": "super-17-042-resignation",
+      "code": "042",
+      "kind": "download",
+      "sha256": "10c715fcc684bcb4263e68b97d60e738518b642521c32e25d5b22443a6c5d762",
+      "decodedRGB": "fea6a22199d8d05e15acba95491efb4e1da3df0bc489394282cc84f17aa59068"
+    },
+    {
+      "id": "super-17-043-saiyan-brawn",
+      "code": "043",
+      "kind": "image",
+      "sha256": "e5c2b2f9d5b439417b98b35a4a20223b8a8ea6853696feefb2babac8d2d9fe99",
+      "decodedRGB": "73ea95dc351cff01fcafd464d7bae233d9eed1d5f1b6805401d8e46a082e51b6"
+    },
+    {
+      "id": "super-17-043-saiyan-brawn",
+      "code": "043",
+      "kind": "download",
+      "sha256": "e19f8f68bd3b67d3a43c768077495bc1952564996274244854318571ed4c2229",
+      "decodedRGB": "d3618696c9266e2e08025900543b105ad8e75710232dced2a5475fd47126395a"
+    },
+    {
+      "id": "super-17-044-saiyan-energy-palm",
+      "code": "044",
+      "kind": "image",
+      "sha256": "4012b1cd36385825054684fc1cf84616e649909d756840d58b07ca3d09de4433",
+      "decodedRGB": "ca2805cc19bfc29a44ef0da656b151f5710d018ba0384c35c814b0eeb94f0383"
+    },
+    {
+      "id": "super-17-044-saiyan-energy-palm",
+      "code": "044",
+      "kind": "download",
+      "sha256": "22af714a1bc1f0eb31dbf12f80e6f5d01fe78333821bd5092d4117210744fc93",
+      "decodedRGB": "0d6c84bcbceac0acdbbb5c4516ec57b73840a4da1c1ee21057455d8ff1a2d617"
+    },
+    {
+      "id": "super-17-045-saiyan-energy-rush",
+      "code": "045",
+      "kind": "image",
+      "sha256": "9bb925b8dcdd5bad8e508a0b1f335d71a2b293bf794b6422fd2d151f90ef1172",
+      "decodedRGB": "0ccaa552c70b711a2a7f873a563685fa8e8ae21d5433ed5b37ad6c1f7c275adc"
+    },
+    {
+      "id": "super-17-045-saiyan-energy-rush",
+      "code": "045",
+      "kind": "download",
+      "sha256": "3abbe7b303e7008de587165549ce1e59da8d1fb1e5ea114c97c3648c60fe176e",
+      "decodedRGB": "d2d9dc60806d62973a7c89bc0fb1951f0912f59880f1968883f688f234767f22"
+    },
+    {
+      "id": "super-17-046-saiyan-finisher",
+      "code": "046",
+      "kind": "image",
+      "sha256": "3d24ae189ab9032f8eea1a0df01e60f87f40cab325f87866a64b6bf9e64c78c0",
+      "decodedRGB": "e142e1635ee84fbbb070108536e21464ecbcd9764da1a75a130c9f94d44ca0b8"
+    },
+    {
+      "id": "super-17-046-saiyan-finisher",
+      "code": "046",
+      "kind": "download",
+      "sha256": "ae87a7cb51064d569ecb492d7436f0bdb87f7103ad957c877a400d0868e28daf",
+      "decodedRGB": "3cc9011bce2c628b8d26826c21d413a104345ad9f7e89a1f86f1d64feffbd7b6"
+    },
+    {
+      "id": "super-17-047-saiyan-flying-reflection",
+      "code": "047",
+      "kind": "image",
+      "sha256": "4c953edccf2c0a8217fd51184dacff9b0b7b97f60d79ad6efd11663da682590e",
+      "decodedRGB": "6195d520c9c0c93d22896489661e2cd5838c7c813e9d88a3228e67e1192a7d9f"
+    },
+    {
+      "id": "super-17-047-saiyan-flying-reflection",
+      "code": "047",
+      "kind": "download",
+      "sha256": "b283142fe3c6aa8de5bd7aa28ffd8018f92b9fea0e397c1b2e664a9fcaa1558b",
+      "decodedRGB": "d55c4ffe1b05c11b6f6483c69464dc252c10d72cf54a31fb15cbd0b16eab71d8"
+    },
+    {
+      "id": "super-17-048-saiyan-leverage",
+      "code": "048",
+      "kind": "image",
+      "sha256": "a5cfb7eb64c771b0a477fab3b45586b2021b729f9a9365a5a43d7354bb652473",
+      "decodedRGB": "d89b1064e726c33ba29431bac620a3b684d171613298a5a37d2f45f6aa136829"
+    },
+    {
+      "id": "super-17-048-saiyan-leverage",
+      "code": "048",
+      "kind": "download",
+      "sha256": "8db74c99e8b2bb47c34ecaa1b3ec64e15e58b603f95b7d70eebaf3e415ad282d",
+      "decodedRGB": "e05b25a4dcbc74df9764c02cfbb9e61c0b3258ba212d33e893d3f9f69e1eab02"
+    },
+    {
+      "id": "super-17-049-saiyan-running-burst",
+      "code": "049",
+      "kind": "image",
+      "sha256": "24adabcd9c2a52802d3f65b35a7cc7297fc60ecd67cb46328588754b63f43648",
+      "decodedRGB": "5873131a7faf389dd8c3ed66f6ce2ccdb31c42ca9f686a6fede7aa0654b743c1"
+    },
+    {
+      "id": "super-17-049-saiyan-running-burst",
+      "code": "049",
+      "kind": "download",
+      "sha256": "55054ef238d4e44a1729cf02b3645e2dc056faf15922b0c4a06da895899a34c2",
+      "decodedRGB": "507f8bc029f1df0ec4bddc1cab63c27e18b94f35b6246a6941827556fd7892eb"
+    },
+    {
+      "id": "super-17-050-saiyan-summoning",
+      "code": "050",
+      "kind": "image",
+      "sha256": "ac211a8963bdb35d97bdbb0d338beb0031d29cc7c9ca4facaad770d13878228f",
+      "decodedRGB": "46b24030541a5fc51278185eac950fdab390d7e72887dc07b4f08f1168663766"
+    },
+    {
+      "id": "super-17-050-saiyan-summoning",
+      "code": "050",
+      "kind": "download",
+      "sha256": "2b324753b91f0c7578c352061d8eb12bdc555574083768caa5ff45a059edbb33",
+      "decodedRGB": "5ad212b72c52faef2dc415af50e240f3cc457304414365656eb6b63690ebb5be"
+    }
+  ]
+}

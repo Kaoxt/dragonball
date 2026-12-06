@@ -1,0 +1,88 @@
+{
+  "id": "super-17-017-blue-charged-outburst",
+  "number": "17",
+  "svg_sha256": "864d1d4c5f2eb3cd5f25b93009243a1a46096a995ac84abea3ff86c1d4dfbe59",
+  "art_sha256": "64d98e6b0237aeb3d0d152eaf4ad974dc72a448044fde902e57eafbc91f715d7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 849.5661555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. Empower 5. For the",
+      "baseline": 1108.3,
+      "width": 727.5519999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "rest of Combat, your opponent's card effects",
+      "baseline": 1167.3,
+      "width": 796.2500000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot discard or banish your Setups in play.",
+      "baseline": 1226.3,
+      "width": 800.807,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      394.997,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e44639a9d3dae8e3694af1b7b8d351b00f1bdcdd419d2f5eb116fad53b173d30",
+      "sha256": "d562057ec9487c43a36462d09afc65201640e96bf801ea4ab35a8533f412cd0c",
+      "bytes": 1564884,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "650edb691776e016a2280208c521a242eee8e0820984a665a8b1ed2b86add63f",
+      "sha256": "a229dbe391cc4876eae61614a26f5cfc73b6f1ad3cffc565c7ff6a8804cfb313",
+      "bytes": 5132272,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "super-17-024-frieza",
+  "number": "24",
+  "svg_sha256": "afbc82672e0cec6b053a69bf540f15244b8e4c939fd88195127270e9f530086c",
+  "art_sha256": "00e470dcd2ad69f4844aeb9eabfab09fa7b5637be3ae7004d239f1b78bdb2697",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. For the rest of",
+      "baseline": 1108.3,
+      "width": 652.4350000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your Frieza Named cards cost",
+      "baseline": 1167.3,
+      "width": 685.265,
+      "icon_inline": false
+    },
+    {
+      "text": "3 fewer stages, to a minimum of 0.",
+      "baseline": 1226.3,
+      "width": 614.656,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b0a9ce2ebf42c4fe571f4843decdece43ee48959d16b54d3bbfef91dbb11b816",
+      "sha256": "5bc1b29d3cc4e37e9d8725f8766dec828f0fed291ad44aeda7d78ddc92b840a2",
+      "bytes": 1382586,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e6ca7d39c0daf5ad8bede9596d142da66452a83c896c2daa707b1b25839cd327",
+      "sha256": "94da012a857bbd7961b1ea6a2dfd38bd1d526920ea38d897f3f50768d491e247",
+      "bytes": 4598084,
+      "native_png_pixel_match": true
+    }
+  }
+}

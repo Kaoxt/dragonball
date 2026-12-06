@@ -1,0 +1,60 @@
+{
+  "id": "super-17-027-nightmares",
+  "number": "27",
+  "svg_sha256": "ca1ba81da931927502899cf5734f8da84ae4fd5c330aea0736648a8c8322c4cb",
+  "art_sha256": "6c47c3d0ecb708b94f8b489921bcb070738ed4c936a70982c45ab1622053045d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: Attach to your opponent's",
+      "baseline": 1049.3,
+      "width": 846.573,
+      "icon_inline": false
+    },
+    {
+      "text": "MP. While attached, that MP cannot advance",
+      "baseline": 1108.3,
+      "width": 782.432,
+      "icon_inline": false
+    },
+    {
+      "text": "a level. Discard this card when your opponent",
+      "baseline": 1167.3,
+      "width": 810.9010000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deals at least 3 life cards of damage.",
+      "baseline": 1226.3,
+      "width": 656.1100000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "af41c4561cdeaa6fdffd82011fcbb59fe98db8da77290b2bb01d31aa836e9036",
+      "sha256": "d73010dfaa82d391ee2a159833e2445c5aa204741d294e9c1fdddd4229b23720",
+      "bytes": 1584276,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "32c7b056ace729a61373caa32c87e038a69ae010acb3665aac99499a43dfe822",
+      "sha256": "f07eb65c6ef31b1c245ec2f4054da22bf217bbeb8d52ea165197e1d3707954e1",
+      "bytes": 5111428,
+      "native_png_pixel_match": true
+    }
+  }
+}

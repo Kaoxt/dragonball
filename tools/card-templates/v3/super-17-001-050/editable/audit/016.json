@@ -1,0 +1,94 @@
+{
+  "id": "super-17-016-blue-arm-breaker",
+  "number": "16",
+  "svg_sha256": "034594556ea42a7cb6488311e4daf049b1b1a67c7fb63ee2f144bc9ca9a69aac",
+  "art_sha256": "57ec51ee537bcb27ae47ca94f627593a18cfa5817b92aca7d74ed6e5a77f3dd5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 528.3865031003508,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. If you control at least 3 Dragon",
+      "baseline": 1108.3,
+      "width": 884.8753199999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Balls or Blue Setups, search your Life Deck for a card",
+      "baseline": 1167.3,
+      "width": 866.93348,
+      "icon_inline": false
+    },
+    {
+      "text": "with \u201cBlue Android 18's\u201d in its title and put it in your",
+      "baseline": 1226.3,
+      "width": 834.7012799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "hand. You may play it instead if it is a Setup or Drill.",
+      "baseline": 1285.3,
+      "width": 840.4264399999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.137,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      532.319,
+      1016.33,
+      18.1222,
+      31.6011
+    ],
+    "new_visible_bounds": [
+      482.137,
+      1016.35,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": -0.017449999999826105,
+    "center_error": -0.0025500000001557055,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "347c74d641db212c5d26b65ebd2a0cc6cb28adfd50b83af06e923a70cc1231a8",
+      "sha256": "956eddac635ed17ab06d59dfb95de7eb85b5d265fe007668218be66d8901a1dc",
+      "bytes": 1596568,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c9d516066f89cb9168c0445c7dac664dc5229bed6696bab1166d43bcd8aaf983",
+      "sha256": "5316e6416f091db871be3b7c654ad854ffdf96f0d3b04f5b7eaaeddd5deabd87",
+      "bytes": 5349458,
+      "native_png_pixel_match": true
+    }
+  }
+}

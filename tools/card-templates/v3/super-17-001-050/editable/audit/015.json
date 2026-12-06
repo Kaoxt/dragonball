@@ -1,0 +1,60 @@
+{
+  "id": "super-17-015-blue-announcement",
+  "number": "15",
+  "svg_sha256": "bad5ff8c530374ab7377a61b5b78b895e002baf4443d74eb50b3dd123e4fddd8",
+  "art_sha256": "6e3018e7fc6a8aac844780375df83146152f74d41993936df93e7a7ebfe8f783",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 4. This counts as 2 cards",
+      "baseline": 1049.3,
+      "width": 644.2030000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "when discarded for your Mastery.",
+      "baseline": 1108.3,
+      "width": 595.4480000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Choose an opposing Ally. Your",
+      "baseline": 1167.3,
+      "width": 680.071,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent shuffles that Ally into their Life Deck.",
+      "baseline": 1226.3,
+      "width": 836.479,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "66f0d3a1d17ca9c20e8a0da1d81ec140613df6d81d640e4af9265411aad5b4dc",
+      "sha256": "661dd126a422b8efab4a1d502aaffc9c8f77c5943c12522f73cc70357af9f4cc",
+      "bytes": 1547884,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1bab8e5f411d2a308971243446fb492a6fdc9e9b100f933516f8358b73d38d0d",
+      "sha256": "7511d7a25e55fdc36a1f1aea99bbfd21b0fb32bcdd52e1fa17f6846fa38bf7c4",
+      "bytes": 5123028,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "super-17-029-orange-coalition",
+  "number": "29",
+  "svg_sha256": "3e0cd57d6d475c1d896848bf65827cb95769de4bb2d9197931cd63198bdca6f3",
+  "art_sha256": "b755ef46386619de89878e156c31f47204c586111614fff6e0138013f4304881",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. You may pay 4",
+      "baseline": 1108.3,
+      "width": 651.21,
+      "icon_inline": false
+    },
+    {
+      "text": "additional stages to banish life cards",
+      "baseline": 1167.3,
+      "width": 657.531,
+      "icon_inline": false
+    },
+    {
+      "text": "dealt as damage by this attack.",
+      "baseline": 1226.3,
+      "width": 558.1590000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fb7eb4a3e72d2c860c8563080117e74c8a4eca6d0e022283a07892cf8735b5a5",
+      "sha256": "efdc6470e728bbe70e71af81f93a3e57a66a168cbdd4e3f086b541fa5c6ea88e",
+      "bytes": 1613846,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a7de5021e5bdfad92b47dcc394598b12f5b2858b58b9ccbc496c42dc7caa1faa",
+      "sha256": "a315401856bb54c1d82dd3c37fda4751176b03ebffacb716c6d9a5e0edc3b43f",
+      "bytes": 5231698,
+      "native_png_pixel_match": true
+    }
+  }
+}

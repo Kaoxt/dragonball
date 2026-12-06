@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "set": "super-17-saga",
+  "backers": [
+    {
+      "id": "super-17-007-black-domination",
+      "number": "7",
+      "name": "Black Domination",
+      "pur": 6,
+      "stages": [
+        4800000,
+        4700000,
+        4600000,
+        4500000,
+        4400000,
+        4300000
+      ],
+      "style_restriction": "Black",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "POWER: Your opponent discards a random card from their hand.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-007-black-domination",
+      "endurance": 2,
+      "native_path": "native/backers/super-17-007-black-domination.json",
+      "native_sha256": "6aaab53025a179a31adc3770e7bb367f1d553052d8c9326f3a73cceeb2a9400a"
+    },
+    {
+      "id": "super-17-014-black-vengeful-impact",
+      "number": "14",
+      "name": "Black Vengeful Impact",
+      "pur": 3,
+      "stages": [
+        8100000,
+        7600000,
+        7100000,
+        6600000,
+        6100000,
+        5600000
+      ],
+      "style_restriction": "Black",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, whenever your opponent discards a card other than a Dragon Ball, banish it instead.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-014-black-vengeful-impact",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-014-black-vengeful-impact.json",
+      "native_sha256": "f8a68887b49a46140e22b193233eb74a0dd676df5fdf5e542da38a5518056827"
+    },
+    {
+      "id": "super-17-017-blue-charged-outburst",
+      "number": "17",
+      "name": "Blue Charged Outburst",
+      "pur": 6,
+      "stages": [
+        2900000,
+        2800000,
+        2700000,
+        2600000,
+        2500000,
+        2400000
+      ],
+      "style_restriction": "Blue",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 5 stages. DAMAGE: 9 life cards. Empower 5. For the rest of Combat, your opponent's card effects cannot discard or banish your Setups in play.",
+      "cost_stages": 5,
+      "source_card_id": "super-17-017-blue-charged-outburst",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-017-blue-charged-outburst.json",
+      "native_sha256": "84dd46772f426bdf34d5251f05f76341f40975bfc4d917fc68f8a971f13d4f05"
+    },
+    {
+      "id": "super-17-018-blue-descent",
+      "number": "18",
+      "name": "Blue Descent",
+      "pur": 3,
+      "stages": [
+        8200000,
+        7850000,
+        7500000,
+        7150000,
+        6800000,
+        6450000
+      ],
+      "style_restriction": "Blue",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +5 stages. Empower 3. HIT: For the rest of Combat, cards with Endurance in your Life Deck gain +2 Endurance.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-018-blue-descent",
+      "endurance": 0,
+      "native_path": "native/backers/super-17-018-blue-descent.json",
+      "native_sha256": "a597b71dda32db386681644ba17a67d52aa319320189400af3856665772c5f2a"
+    }
+  ]
+}

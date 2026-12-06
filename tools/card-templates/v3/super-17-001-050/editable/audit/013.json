@@ -1,0 +1,94 @@
+{
+  "id": "super-17-013-black-shattering-knee",
+  "number": "13",
+  "svg_sha256": "c057d7b72a6d6803f9393882b984a855676e3cbb5cc1f10c9fb4cdae690c4cd3",
+  "art_sha256": "fd88f1980196f59f1318d6250db5024691804428f8464165f23143b8fb65bbf5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Empower 4.",
+      "baseline": 1108.3,
+      "width": 626.416,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, your other attacks",
+      "baseline": 1167.3,
+      "width": 748.8670000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "gain \u201cHIT: Your opponent shuffles their hand",
+      "baseline": 1226.3,
+      "width": 789.243,
+      "icon_inline": false
+    },
+    {
+      "text": "into their Life Deck and draws 2 cards.\u201d",
+      "baseline": 1285.3,
+      "width": 702.7579999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fc7c7fc1a286a655c58e25e70ac58f6610eb8e473e6652a5fdb89651e844aa8e",
+      "sha256": "583d65a12cb0077d3c8c78660b6012600660687a854a8f9f880c745c1997e659",
+      "bytes": 1748006,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8e3b284adb521b4fcbc2e06847b72d997a886cc1887cef00474eb03c93bd5459",
+      "sha256": "63e72428c25f80b7a3e6217826549edc03f398c4296d8f8a87544bf14b268fe9",
+      "bytes": 5677844,
+      "native_png_pixel_match": true
+    }
+  }
+}
