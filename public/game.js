@@ -86,7 +86,7 @@ function useMastery(g, seat, action, say) {
   check(action.previousUse === (mastery.lastPowerVersion || 0), 'This Mastery activation has already been processed.');
   const plan = masteryPower(g, seat);
   check(plan && !plan.reason, plan?.reason || 'Mastery powers are available during play.');
-  let detail = '';
+  let detail = '', changes = {};
   if (plan.costUid) {
     check(action.costUid === plan.costUid, 'The top discard changed. Check the Mastery again.');
     const cost = p.zones.discard.at(-1), before = p.anger;
@@ -95,12 +95,13 @@ function useMastery(g, seat, action, say) {
     // not carry over. Trunks Blue raises the opposing advancement threshold to six.
     const threshold = g.players[1 - seat]?.mastery?.id === 'trunks-149-blue-style-mastery' ? 6 : 5;
     p.anger = Math.min(threshold, before + plan.gain);
+    changes = {banished:{uid:cost.uid, id:cost.id, name:cost.name}, anger:{before, after:p.anger, gain:plan.gain}};
     mastery.usedCombatTurn = g.turnNumber;
     detail = `Banished ${cost.name} for ${plan.gain} anger (${before} → ${p.anger}).`;
     if (p.anger === threshold) detail += ' Resolve MP advancement.';
   }
   mastery.lastPowerVersion = g.version + 1;
-  g.lastTableEffect = {type:'mastery', version:g.version + 1, owner:seat, detail};
+  g.lastTableEffect = {type:'mastery', version:g.version + 1, owner:seat, detail, ...changes};
   say(`used ${mastery.name}.${detail ? ' ' + detail : ''}`);
 }
 
