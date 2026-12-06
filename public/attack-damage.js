@@ -1,11 +1,14 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261206-table-powers';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261206-card-effects';
+import {cardRules,compileCard} from './card-rules.js';
+import {dragonBallKey} from './dragon-ball-effects.js';
+import {cardDamageModifiers,ballEffect} from './card-effects.js?v=20261206-card-effects';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
 
 const byId = new Map(catalog.map(card => [card.id, card]));
 const current = card => byId.get(card?.id);
-export const printedRules = card => card?.gtPower?.rules || current(card)?.rules || saiyanPlayRules[card?.id] || '';
+export const printedRules = card => cardRules(card);
 const clamp = n => Math.max(0, n);
 const amount = (n, unit) => `${n} ${unit}${n === 1 ? '' : 's'}`;
 export const damageLabel = damage => [damage.stages && amount(damage.stages, 'stage'), damage.life && amount(damage.life, 'life card')].filter(Boolean).join(' + ') || '0 damage';
@@ -171,9 +174,9 @@ function baseDamage(g, attack, card) {
   return damage;
 }
 const typeMatches = (text, attack) => !/physical|energy/i.test(text) || new RegExp(attack.type,'i').test(text);
-const passiveZones = ['mp','mastery','sensei','drills'];
+const passiveZones = ['mp','mastery','sensei','drills','dragonballs'];
 function passiveCards(p,g=null,seat=null) {
-  return passiveZones.flatMap(zone => (zone==='mp'?[mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones.drills).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))).map(card=>({card,zone})));
+  return passiveZones.flatMap(zone => (zone==='mp'?[g?controlledPersonality(g,seat):mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones[zone]).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))&&(zone!=='dragonballs'||c.ballPowerActive!==false)&&(!g||c.blankTurn!==g.turnNumber)).map(card=>({card,zone})));
 }
 export function automaticReduction(card, zone) {
   if (card?.id === 'saiyan-173-vegeta' && zone === 'mp') return true;
@@ -185,12 +188,13 @@ export function automaticReduction(card, zone) {
 function addModifiers(g, attack, damage, notes) {
   const p=g.players[attack.owner];
   if (/damage cannot be modified/i.test(printedRules(attackCard(g,attack)))) return;
+  const extra=cardDamageModifiers(g,attack);damage.stages+=extra.stages;damage.life+=extra.life;notes.push(...extra.notes);
   const mastery=tableDamageModifiers(g,attack);damage.stages+=mastery.stages;damage.life+=mastery.life;if(mastery.stages||mastery.life)notes.push(mastery.name+': +'+damageLabel(mastery));
   for (const {card,zone} of passiveCards(p,g,attack.owner)) {
     // Exact, complete constant clauses only. Activated powers and HIT effects do
     // not become permanent modifiers merely because their text mentions damage.
     if(zone==='mastery')continue;
-    const rules = printedRules(card);
+    const rules = compileCard(card).constants.map(x=>x.text).join('. ');
     for (const match of rules.matchAll(/(?:^|\.\s+|CONSTANT:\s*)(?:All (?:of )?)?[Yy]our (successful )?(physical |energy )?attacks (?:deal|do) \+(\d+) (stages?|life cards?) of damage(?=[.,]|$)/g)) {
       if (!typeMatches(match[2]||'',attack)) continue;
       const after=rules.slice(match.index+match[0].length);
@@ -220,6 +224,8 @@ function reductionPlan(g, attack, defense) {
     if (!typeMatches(text,attack)) continue;
     if (/During your opponent's turn/i.test(text) && g.turn!==attack.owner) continue;
     if (card.id === 'fusion-025-underdog-drill' && (powerChart(mp(p))?.at(-1) ?? Infinity)>=500000) continue;
+    const simple=text.match(/(?:^|\.\s+|CONSTANT:\s*)Reduce (life card|stage) damage from all (physical|energy) attacks against you by (\d+)(?:, to a minimum of 0)?(?=\.|$)/i);
+    if(simple){if(simple[2].toLowerCase()===attack.type)reductions.push({mode:'by',value:Number(simple[3]),unit:simple[1].toLowerCase()==='life card'?'life':'stages',name:current(card)?.name});continue;}
     const cap=text.match(/(?:reduced|Reduce damage[^.]*?) to (\d+) (life cards?|stages?)/i);
     const subtract=text.match(/(?:reduced by |Reduce damage[^.]*? by |(?:deal|do) -)(\d+) (life cards?|stages?)/i);
     const prevent=text.match(/[Pp]revent (\d+ (?:life cards?|stages?)(?: and \d+ (?:life cards?|stages?))?) (?:of )?damage/);
@@ -234,7 +240,7 @@ function reductionPlan(g, attack, defense) {
     for(const term of terms)reductions.push({mode:cap?'to':'by',modifier,value:term.value,unit:term.unit.startsWith('life')?'life':'stages',name:current(card)?.name});
   }
   reductions.push(...tablePrevention(g,attack));
-  if(defense?.outcome==='reduced')reductions.push({...defense.reduction,name:defense.label});
+  if(defense?.outcome==='reduced')reductions.push(...(defense.reductions||[defense.reduction]).map(r=>({...r,name:defense.label})));
   return reductions;
 }
 export function attackDamage(g, attack, defense) {
@@ -271,6 +277,8 @@ export function attackDamage(g, attack, defense) {
 export function enduranceValue(card, player, game=null, seat=null) {
   if (!player.tokui || !player.mastery || /You cannot use Endurance/i.test(printedRules(mp(player)))) return 0;
   const rules=printedRules(card), printed=Number(current(card)?.endurance);
+  const ballEndurance=game&&ballEffect(game,seat,'endurance1capture7')&&current(card)?.style&&current(card).style!=='Freestyle'&&!/Endurance/i.test(rules)&&!(printed>0);
+  if(ballEndurance)return 1;
   let value=Number.isFinite(printed)?printed:Number(rules.match(/\bENDURANCE\s+(\d+)/i)?.[1]||0);
   if (/Endurance X/i.test(rules)) {
     if (/X (?:=|is) (?:the number of )?Dragon Balls you control/i.test(rules))value=player.zones.dragonballs.length;
@@ -280,5 +288,5 @@ export function enduranceValue(card, player, game=null, seat=null) {
   return Number.isFinite(value)?value:0;
 }
 export const isDragonBall = card => current(card)?.type === 'Dragon Ball';
-export const sameDragonBall = (a,b) => isDragonBall(a) && isDragonBall(b) && current(a)?.name===current(b)?.name;
+export const sameDragonBall = (a,b) => isDragonBall(a) && isDragonBall(b) && dragonBallKey(current(a)?.name||'')===dragonBallKey(current(b)?.name||'');
 

@@ -1,3 +1,5 @@
+import {cardRules} from './card-rules.js';
+import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261206-card-effects';
 import {
   catalog
 } from './cards/catalog.js';
@@ -23,10 +25,10 @@ const mp = p => p.personalities[p.level - 1];
 const maximum = c => c?.maxStages ?? ((powerChart(c)?.length - 1) || 10);
 const state = p => p.tablePowers || (p.tablePowers = {});
 const readState = p => p.tablePowers || {};
-export const activeMastery = (g, seat) => g.players[seat]?.masteryDisabledTurn === g.turnNumber ? '' : g
+export const activeMastery = (g, seat) => g.players[seat]?.masteryDisabledTurn === g.turnNumber || g.players[1-seat]?.tokui && ballEffect(g,1-seat,'disableMastery') ? '' : g
   .players[seat]?.mastery?.id || '';
 const has = (g, seat, id) => activeMastery(g, seat) === id;
-export const activeSensei = (g, seat) => g.players[seat]?.sensei?.id || '';
+export const activeSensei = (g, seat) => ballEffect(g,1-seat,'disableSensei')?'':g.players[seat]?.sensei?.id || '';
 const used = (p, key) => p.tablePowers?.uses?.[key];
 const currentActor = g => g.combatActor ?? g.turn;
 const source = (g, seat, zone = 'mastery') => ({
@@ -43,7 +45,7 @@ export const cannotWinByAnger = (g, seat) => ['majin-buu-146-saiyan-style-master
 ].includes(activeMastery(g, seat)) || activeSensei(g, seat) === 'kid-buu-102-goku-sensei' || !!readState(g
   .players[seat]).noMppv;
 
-function event(g, job) {
+export function event(g, job) {
   if (g.lastTableEffect?.version !== g.version + 1 || g.lastTableEffect?.type !== 'mastery') g
     .lastTableEffect = {
       type: 'mastery',
@@ -60,7 +62,7 @@ function event(g, job) {
   return g.lastTableEffect;
 }
 
-function note(g, job, text) {
+export function note(g, job, text) {
   const e = event(g, job);
   e.detail += (e.detail ? ' ' : '') + text;
   g.log.push({
@@ -70,7 +72,7 @@ function note(g, job, text) {
   g.log = g.log.slice(-80);
 }
 
-function once(job, key, fn) {
+export function once(job, key, fn) {
   job.done ||= {};
   if (!job.done[key]) {
     fn();
@@ -78,7 +80,7 @@ function once(job, key, fn) {
   }
 }
 
-function shuffle(g, seat) {
+export function shuffle(g, seat) {
   const cards = g.players[seat].zones.deck;
   for (let i = cards.length - 1; i > 0; i--) {
     const limit = 4294967296 - 4294967296 % (i + 1);
@@ -106,6 +108,7 @@ export function moveForPower(g, job, owner, from, to, c, {
     note(g, job, name(c) + ' is protected from discard.');
     return false;
   }
+  if(to==='removed'&&job.owner!==owner&&['allies','noncombat'].includes(from)&&ballEffect(g,owner,'protectBanish'))to='discard';
   if (to === 'discard' && !skipReplacement) to = discardDestination(g, owner, c);
   const oldUid = c.uid,
     shown = !privateZones.has(to) || !privateZones.has(from);
@@ -133,7 +136,7 @@ export function moveForPower(g, job, owner, from, to, c, {
   return true;
 }
 
-function drawCards(g, job, seat, n, bottom = false) {
+export function drawCards(g, job, seat, n, bottom = false) {
   const p = g.players[seat],
     drawn = [];
   for (let i = 0; i < n && p.zones.deck.length; i++) {
@@ -242,7 +245,7 @@ function matchingNamed(p, c) {
     '(?:[^a-z]|$)', 'i').test(name(c)));
 }
 
-function cardOptions(cards, prefix = '') {
+export function cardOptions(cards, prefix = '') {
   return cards.map(c => ({
     value: prefix + c.uid,
     label: name(c),
@@ -254,7 +257,7 @@ function cardOptions(cards, prefix = '') {
   }));
 }
 
-function choose(g, job, key, prompt, options, {
+export function choose(g, job, key, prompt, options, {
   min = 1,
   max = 1,
   seat = job.owner,
@@ -292,7 +295,7 @@ function yesNo(g, job, key, prompt) {
   return r === null ? null : r[0] === 'yes';
 }
 
-function pick(g, job, key, prompt, cards, opts = {}) {
+export function pick(g, job, key, prompt, cards, opts = {}) {
   const r = choose(g, job, key, prompt, cardOptions(cards), opts);
   return r === null ? null : r.map(uid => cards.find(c => c.uid === uid)).filter(Boolean);
 }
@@ -322,7 +325,7 @@ function returnAfterUse(g, job) {
   }
 }
 
-function validDrills(g, seat, cards) {
+export function validDrills(g, seat, cards) {
   const board = g.players[seat].zones.drills;
   return cards.filter(c => {
     if (!isType(c, 'Drill')) return false;
@@ -342,20 +345,7 @@ function capture(g, job, key = 'capture', optional = false) {
   if (selected === null) return false;
   once(job, key, () => {
     for (const c of selected) {
-      const other = g.players[1 - job.owner];
-      other.zones.dragonballs = other.zones.dragonballs.filter(x => x.uid !== c.uid);
-      g.players[job.owner].zones.dragonballs.push(c);
-      event(g, job).moves.push({
-        owner: 1 - job.owner,
-        toOwner: job.owner,
-        from: 'dragonballs',
-        to: 'dragonballs',
-        id: c.id,
-        name: name(c),
-        uid: c.uid
-      });
-      note(g, job, 'Captured ' + name(c) +
-        '. Choose all or none of its printed Dragon Ball powers on the table.');
+      captureDragonBall(g,job.owner,c,job);
     }
   });
   return true;
@@ -371,7 +361,8 @@ export function powerPlan(g, seat, zone = 'mastery') {
     const u = used(p, a.key) || (a.key === 'red-trunks' && c.usedCombatTurn === g.turnNumber ? {combat:g.combatId??g.turnNumber}:null);
     if (g.status !== 'playing') reason = 'Available after setup.';
     else if (zone === 'mastery' && !activeMastery(g, seat)) reason =
-      'North Kai Sensei disables this Mastery for the rest of the turn.';
+      'This Mastery is currently disabled by a card effect.';
+    else if(zone==='sensei'&&!activeSensei(g,seat))reason='Alternate Namek Dragon Ball 6 disables this Sensei while controlled.';
     else if (g.pendingPower) reason = 'Finish the current power choice first.';
     else if (a.limit === 'combat' && u?.combat === (g.combatId ?? g.turnNumber)) reason =
       'Already used this Combat.';
@@ -483,6 +474,7 @@ export function publicPowerChoice(g, seat) {
     chooser: q.seat,
     sourceName: name(q.job.source),
     sourceType: q.job.source.zone,
+    manual:!!q.manual,
     canDraw: !!q.job.confirm && q.job.key !== 'saiyan-cell' && q.seat === seat,
     ...(q.seat === seat ? {
       prompt: q.prompt,
@@ -510,6 +502,7 @@ export function drainPowers(g, resume = null) {
 }
 
 function runPower(g, job) {
+  if(job.kind==='cardEffect')return runCardEffectJob(g,job);
   const seat = job.owner,
     p = g.players[seat],
     other = 1 - seat,
@@ -668,7 +661,8 @@ function runPower(g, job) {
     case 'black-cell': {
       const c = pick(g, job, 'cost', 'Choose a card to discard.', p.zones.hand);
       if (c === null) return false;
-      once(job, 'cost', () => {
+      
+  once(job, 'cost', () => {
         require(c[0], 'The cost is no longer in your hand.');
         markUse(g, job);
         ctx.black = style(c[0]) === 'Black';
@@ -754,7 +748,8 @@ function runPower(g, job) {
       const c = pick(g, job, 'cost', 'Choose your Orange Drill to discard.', protectedDrills(g, seat) ? [] : p
         .zones.drills.filter(c => style(c) === 'Orange'));
       if (c === null) return false;
-      once(job, 'cost', () => {
+      
+  once(job, 'cost', () => {
         require(c[0], 'An Orange Drill is required.');
         markUse(g, job);
         moveForPower(g, job, seat, 'drills', 'discard', c[0]);
@@ -789,7 +784,8 @@ function runPower(g, job) {
       });
       if (c === null) return false;
       if (!job.done.cost && !c.length) return true;
-      once(job, 'cost', () => {
+      
+  once(job, 'cost', () => {
         markUse(g, job);
         moveForPower(g, job, seat, 'hand', 'discard', c[0]);
       });
@@ -813,7 +809,8 @@ function runPower(g, job) {
       break;
     }
     case 'freestyle-world': {
-      once(job, 'cost', () => {
+      
+  once(job, 'cost', () => {
         markUse(g, job);
         const c = p.zones.discard.at(-1);
         ctx.named = c && matchingNamed(p, c);
@@ -949,14 +946,14 @@ function runPower(g, job) {
 export function controlledPersonality(g, seat) {
   const p = g.players[seat],
     control = readState(p).allyControl;
-  return control && control.combat === (g.combatId ?? g.turnNumber) ? p.zones.allies.find(c => c.uid ===
+  return control && control.combat === (g.combatId ?? g.turnNumber) && (p.stages<=1 || has(g,seat,'baby-220-orange-aura-mastery') || ballEffect(g,seat,'ally4') && p.stages<=4) ? p.zones.allies.find(c => c.uid ===
     control.uid) || mp(p) : mp(p);
 }
 // Current PUR includes permanent Mastery changes; printed PUR X copies the opposing printed rating.
 export function personalityPur(g,seat,c=controlledPersonality(g,seat)) {
  let value=c?.pur;
  if(value==='X'){const other=mp(g.players[1-seat]);value=other.backerId?other.pur:data(other).pur??other.pur;}
- return value!==null&&value!==undefined&&Number.isFinite(Number(value))?Number(value)+(has(g,seat,'baby-220-orange-aura-mastery')?2:0):null;
+ return value!==null&&value!==undefined&&Number.isFinite(Number(value))?Number(value)+(has(g,seat,'baby-220-orange-aura-mastery')?2:0)+cardPurBonus(g,seat,c):null;
 }
 export function tableDamageModifiers(g, attack) {
   const seat = attack.owner,
@@ -1026,7 +1023,7 @@ export function blackFocusedDefense(g, seat, c, zone) {
 export function tableAttackRestrictions(g, seat, c) {
   const p = g.players[seat],
     controller = controlledPersonality(g, seat);
-  if (controller !== mp(p) && data(c).type === 'Personality') require(c.uid === controller.uid,
+  if (controller !== mp(p) && /Personality/.test(data(c).type)) require(c.uid === controller.uid,
     'The Ally controlling Combat must perform the Personality power.');
   if (g.combatActor !== undefined) require(currentActor(g) === seat,
   'It is the other player’s Attack Phase.');
@@ -1039,7 +1036,7 @@ function printedCost(c) {
   const d = data(c);
   if (d.printedCost !== null && d.printedCost !== undefined && Number.isFinite(Number(d.printedCost)))
   return Math.max(0, Number(d.printedCost));
-  const m = (d.rules || '').match(/(?:costing|costs?|pay) (\d+) (?:power )?stages?/i);
+  const m = cardRules(c).match(/(?:physical|energy) attack costing (\d+) (?:power )?stages?/i);
   return m ? Number(m[1]) : 0;
 }
 export function prepareAttackPowers(g, seat, attack, c) {
@@ -1078,7 +1075,7 @@ function setupAttack(g, job) {
     energy = attack.type === 'energy',
     actor = attack.from === 'allies' ? p.zones.allies.find(c => c.uid === attack.uid) : controlledPersonality(
       g, seat),
-    base = printedCost(c);
+    base = printedCost(job.source);
   let cost = base;
   if (id === 'trunks-146-orange-style-mastery' && energy) {
     if (s === 'Orange') cost = Math.max(Math.min(base, 1), base - 1);
@@ -1099,6 +1096,7 @@ function setupAttack(g, job) {
     }
   }
   if (id === 'baby-197-blue-destruction-mastery' && energy && s === 'Blue') cost = Math.max(0, base - 1);
+  if(energy&&p.zones.drills.some(c=>!c.faceDown&&c.id==='frieza-072-black-energy-stamina-drill'))cost=1;
   once(job, 'cost', () => {
     const available = actor === mp(p) ? p.stages : actor.stages;
     require(available >= cost, 'Not enough power stages to pay this attack’s cost.');
@@ -1135,6 +1133,7 @@ function setupAttack(g, job) {
   return true;
 }
 export function afterAttackPowers(g, attack, blocked) {
+  afterCardAttack(g,attack,blocked);
   const seat = attack.owner,
     other = 1 - seat,
     p = g.players[seat],
@@ -1191,7 +1190,7 @@ export function afterAttackPowers(g, attack, blocked) {
       source: source(g, seat),
       context: {}
     });
-    const threshold = has(g, other, 'baby-196-blue-summoning-mastery') ? 7 : 5;
+    const threshold = has(g, other, 'baby-196-blue-summoning-mastery') || ballEffect(g,other,'endurance1capture7') ? 7 : 5;
     if ((attack.resolution?.dealt || 0) >= threshold && q.zones.dragonballs.length) enqueuePower(g, {
       key: 'capture',
       owner: seat,
@@ -1222,7 +1221,8 @@ export function advanceAttackPhase(g, previous) {
     g.combatSequence++;
   }
   g.combatActor = next;
-  delete state(g.players[next]).allyControl;
+  const effects=g.players[next].cardEffects;if(effects?.nextForbiddenAttack){effects.forbiddenAttack=effects.nextForbiddenAttack;effects.forbiddenSequence=g.combatSequence;delete effects.nextForbiddenAttack;}
+  if(g.players[next].stages>1)delete state(g.players[next]).allyControl;
   if (state(g.players[next]).noPhysicalNext) {
     delete state(g.players[next]).noPhysicalNext;
     state(g.players[next]).noPhysicalSequence = g.combatSequence;
