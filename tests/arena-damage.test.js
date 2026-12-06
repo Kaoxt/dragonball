@@ -172,3 +172,11 @@ test('older pending attacks recover their current card rules after a saved game 
  const restored=JSON.parse(JSON.stringify(g));act(restored,1,reply(restored,'take'));
  assert.equal(restored.lastDamage.life,5);
 });
+
+test('negative damage modifiers apply before Vegeta’s cap, while prevention applies afterward',()=>{
+ const g=table(true),p=g.players[1];p.zones.drills.push(copy('frieza-065-red-energy-defense-drill'));
+ attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,1).pendingAttack.damageEstimate.life,2);
+ p.zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
+ assert.equal(view(g,1).pendingAttack.damageEstimate.life,0);
+ act(g,1,reply(g,'take'));assert.equal(g.lastDamage.life,0);
+});

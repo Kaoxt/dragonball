@@ -206,13 +206,15 @@ function reductionPlan(g, attack, defense) {
   for (const {card,zone} of passiveCards(p)) {
     if (!automaticReduction(card,zone)) continue;
     const text=printedRules(card);
-    if (!typeMatches(text,attack) || attack.focused && !/physical|energy/i.test(text)) continue;
+    if (!typeMatches(text,attack)) continue;
     if (/During your opponent's turn/i.test(text) && g.turn!==attack.owner) continue;
     if (card.id === 'fusion-025-underdog-drill' && (powerChart(mp(p))?.at(-1) ?? Infinity)>=500000) continue;
     const cap=text.match(/(?:reduced|Reduce damage[^.]*?) to (\d+) (life cards?|stages?)/i);
     const subtract=text.match(/(?:reduced by |deal -|[Pp]revent )(\d+) (life cards?|stages?)/);
-    const match=cap||subtract;
-    if(match)reductions.push({mode:cap?'to':'by',value:Number(match[1]),unit:match[2].startsWith('life')?'life':'stages',name:current(card)?.name});
+    const match=cap||subtract, modifier=!!subtract?.[0].startsWith('deal -');
+    if (!modifier && attack.focused && !/physical|energy/i.test(text)) continue;
+    if (modifier && /damage cannot be modified/i.test(printedRules(attackCard(g,attack)))) continue;
+    if(match)reductions.push({mode:cap?'to':'by',modifier,value:Number(match[1]),unit:match[2].startsWith('life')?'life':'stages',name:current(card)?.name});
   }
   if(defense?.outcome==='reduced')reductions.push({...defense.reduction,name:defense.label});
   return reductions;
@@ -225,13 +227,17 @@ export function attackDamage(g, attack, defense) {
   const notes=[];
   addModifiers(g,attack,damage,notes);
   const reductions=reductionPlan(g,{...attack,cardId:card.id},defense);
+  for(const r of reductions.filter(r=>r.modifier)) {
+    const saved=Math.min(damage[r.unit],r.value);damage[r.unit]-=saved;
+    if(saved)notes.push(`${r.name}: -${amount(saved,r.unit==='life'?'life card':'stage')}`);
+  }
   for(const r of reductions.filter(r=>r.mode==='to')) {
     const before=damage.life+damage.stages;
     damage[r.unit]=Math.min(before,r.value);damage[r.unit==='life'?'stages':'life']=0;
     if(before>damage[r.unit])notes.push(`${r.name}: reduced to ${damageLabel(damage)}`);
   }
   function prevent(unit) {
-    for(const r of reductions.filter(r=>r.mode==='by'&&r.unit===unit)) {
+    for(const r of reductions.filter(r=>r.mode==='by'&&!r.modifier&&r.unit===unit)) {
       const saved=Math.min(damage[unit],r.value);damage[unit]-=saved;
       if(saved)notes.push(`${r.name}: prevented ${amount(saved,unit==='life'?'life card':'stage')}`);
     }
