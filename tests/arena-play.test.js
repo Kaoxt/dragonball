@@ -107,6 +107,9 @@ test('Trunks Red pays the top discard, grants the printed anger, and undoes as o
   const effect = view(g,1).lastTableEffect;
   assert.deepEqual(effect,view(g,0).lastTableEffect);
   assert.equal(effect.type,'mastery');
+  assert.deepEqual(effect.banished,{uid:cost.uid,id:cost.id,name:cost.name});
+  assert.deepEqual(effect.anger,{before:0,after:gain,gain});
+  assert.equal(effect.version,g.version);
   assert.match(g.log.at(-1).text,/Alice used Red Style Mastery/);
   act(g,1,{type:'chat',text:'OK'});
   assert.deepEqual(view(g,1).lastTableEffect,effect);
@@ -128,9 +131,28 @@ test('other Masteries announce their owner and never pay the Trunks Red cost', (
  Object.assign(p.mastery, {id:'world-games-147-red-style-mastery',name:'Red Style Mastery'});
  act(g,0,{type:'useMastery',uid:p.mastery.uid,previousUse:0});
  assert.equal(p.anger,0);
+ assert.equal(view(g,1).lastTableEffect.banished,undefined);
+ assert.equal(view(g,1).lastTableEffect.anger,undefined);
  assert.equal(view(g,1).lastTableEffect.owner,0);
  assert.equal(g.log.at(-1).text,'Alice used Red Style Mastery.');
  assert.equal(p.zones.hand.length,1);
+});
+
+test('Mastery anger animation records the actual capped increase and only the top public discard', () => {
+ for (const blue of [false,true]) {
+  const g=table('saiyan-006-red-lunge-punch'), p=g.players[0], cost=p.zones.hand[0];
+  g.phase='Combat';p.anger=4;
+  if(blue)g.players[1].mastery.id='trunks-149-blue-style-mastery';
+  const older={...lookup('frieza-013-empowerment'),uid:'older-public-discard'};
+  p.zones.discard.push(older);
+  act(g,0,{type:'move',from:'hand',to:'discard',uid:cost.uid});
+  act(g,0,{type:'useMastery',uid:p.mastery.uid,costUid:cost.uid,previousUse:0});
+  assert.deepEqual(g.lastTableEffect.anger,{before:4,after:blue?6:5,gain:2});
+  assert.equal(p.zones.discard.length,1);
+  assert.equal(p.zones.discard[0].uid,older.uid);
+  assert.equal(p.zones.removed.at(-1).uid,cost.uid);
+  assert.deepEqual(view(g,1).lastTableEffect,view(g,0).lastTableEffect);
+ }
 });
 
 test('draw events expose only the owner and count, and cannot replay after Undo or a failed draw', () => {
