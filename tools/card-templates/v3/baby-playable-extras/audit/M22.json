@@ -1,0 +1,88 @@
+{
+  "id": "baby-m22-orange-lockdown",
+  "number": "M22",
+  "svg_sha256": "6d24d75150b5e5e360c6b70a91fa866b408c0f45c688f50ea1c9dd72d29ce556",
+  "art_sha256": "be5df87f822233f0731109b934072ba885b3fd425c87c55b9aa4265129be1a26",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. HIT: Choose",
+      "baseline": 1108.3,
+      "width": 624.8480000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "an opposing Setup. Its powers cannot",
+      "baseline": 1167.3,
+      "width": 666.204,
+      "icon_inline": false
+    },
+    {
+      "text": "be used for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 551.152,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "97d1dcc7788c757dcbe6b9dcf9ee12920a2944f707eb6e3c1c9659762a64dc6c",
+      "sha256": "aad5858038d6ed435cae46e4462e03374f93f81d70f9467c4dd778e5e8a14c97",
+      "bytes": 1750802,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "02a8ce18e423182e0163891a81185c54b70e838b90f8d02de9a3faf84f2594ba",
+      "sha256": "6aea049b15949188b8647ee30a5a02b33d4e19d53b7230720c033de74a50d565",
+      "bytes": 5705284,
+      "native_png_pixel_match": true
+    }
+  }
+}

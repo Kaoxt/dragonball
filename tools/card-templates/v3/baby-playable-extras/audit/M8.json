@@ -1,0 +1,88 @@
+{
+  "id": "baby-m8-blue-bone-crusher",
+  "number": "M8",
+  "svg_sha256": "f3d4c344488936d26a278ca9dd46441107857e7798c57a6de7f53296e48460a1",
+  "art_sha256": "c2fbcfabb9ce4a1ea946305b4e71c559468542409dc56be1314f6caae2aa8e46",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 stages. HIT: If your",
+      "baseline": 1108.3,
+      "width": 533.4140000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent lost at least 4 stages to this",
+      "baseline": 1167.3,
+      "width": 671.7900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack, discard one of their Setups.",
+      "baseline": 1226.3,
+      "width": 626.0240000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7acb935a89a7a602ec6edc41d3f4b39dead5433247776133edee983628992d24",
+      "sha256": "53a0fa270d0cd4190a8f521c924a974db044cde589bedd6fdc8057d6140ce903",
+      "bytes": 1468496,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a5c41ff67b10740450a04c1fdc4308ea6cc1ac0d6006306b0e4a2da90cad227c",
+      "sha256": "e4fc11522a523c78d841a31931384fabfe3c6deb59627ca33e993a12ffeae9ec",
+      "bytes": 4907336,
+      "native_png_pixel_match": true
+    }
+  }
+}

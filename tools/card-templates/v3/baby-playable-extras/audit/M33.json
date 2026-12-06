@@ -1,0 +1,94 @@
+{
+  "id": "baby-m33-saiyan-nose-clip",
+  "number": "M33",
+  "svg_sha256": "437ab572999270258a4f09b7da45a2e7c06e07256291eb49a2b3f99b00aa7264",
+  "art_sha256": "4af175dace2f25e6362dc7c6c3b1c5efff8a06399e3e8c56ee03e54ad3e8c93b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1108.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Put a Saiyan Drill from your",
+      "baseline": 1167.3,
+      "width": 565.4110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your hand. You may",
+      "baseline": 1226.3,
+      "width": 646.163,
+      "icon_inline": false
+    },
+    {
+      "text": "lower your anger 1 level to play it.",
+      "baseline": 1285.3,
+      "width": 595.6440000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5706265d9459342257894c8d6b3b3fd15a08e6c21bb2fd614d92e5a42beeed72",
+      "sha256": "473830b7afd82cca3b6364894f73ecdaf46d46940cd65cd6edc1cc1f38ccff97",
+      "bytes": 1723334,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e8f9c8f2c25a40b3dcf3f3f210145958f2c6676de2ac204f7a533dbdfa7c2cd9",
+      "sha256": "972d3c66b0377a0969bdf58d75ff77bdcde2a465601859376f732b33739201a3",
+      "bytes": 5691328,
+      "native_png_pixel_match": true
+    }
+  }
+}

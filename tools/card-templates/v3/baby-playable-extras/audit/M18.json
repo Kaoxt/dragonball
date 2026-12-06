@@ -1,0 +1,60 @@
+{
+  "id": "baby-m18-dragon-radar",
+  "number": "M18",
+  "svg_sha256": "c42b53000b0819848fdabc6a19b2ab6f2fb2a7da186c7b48bf376946a1e58a8a",
+  "art_sha256": "0197061221dab984f6ae7d5160d388a0b8f3ddec4c320bbd46d4ecd6d70f10d8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 0. POWER: Look at the",
+      "baseline": 1049.3,
+      "width": 888.3699999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "top 7 cards of your Life Deck. Play a Dragon Ball",
+      "baseline": 1108.3,
+      "width": 848.7289999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from among them and shuffle the remaining",
+      "baseline": 1167.3,
+      "width": 781.6480000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cards into your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 766.7030000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bb50679d6660de04d65f3ad40c050dbd45b4eb6da58daa758615df7af9679edb",
+      "sha256": "04e8a2cdcc3602dee3df4338ef37a6bba3126f1996174102974ee95a3ac8a6ab",
+      "bytes": 1571462,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e1833f79d1543bedb4079330ba32b0f26eb342216029b332a7d69659de4e6390",
+      "sha256": "dfb63b073bdf057fb6661967293dd0134a3a76fcb20d0b72995126575c023f5b",
+      "bytes": 5270100,
+      "native_png_pixel_match": true
+    }
+  }
+}

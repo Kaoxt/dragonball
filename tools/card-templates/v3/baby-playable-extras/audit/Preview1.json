@@ -1,0 +1,82 @@
+{
+  "id": "baby-pre1-piccolo-s-knowledge-drill",
+  "number": "Preview 1",
+  "svg_sha256": "7e32fd5d1f2c192159150485b8fbd411637f243c45e9942c6c576515dc651491",
+  "art_sha256": "0cf7a1ca300be6de849eb6a884be5e4fb3910002155b626d842b7b4056f8084f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Once per Combat, when a Hero",
+      "baseline": 1049.3,
+      "width": 850.22575,
+      "icon_inline": true
+    },
+    {
+      "text": "Ally uses its power, that Ally gains 2 stages.",
+      "baseline": 1108.3,
+      "width": 778.512,
+      "icon_inline": false
+    },
+    {
+      "text": "If your MP is Piccolo, your MP also gains 1 stage.",
+      "baseline": 1167.3,
+      "width": 848.6800000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      347.569,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      414.829,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      347.569,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "94f7e042bd4f5c5bb74777392b6067d807a583a94301d978de0975ed335f2890",
+      "sha256": "564f82009732e8586d484a73b878ef54689ac23e418e9d552ff7cbf3c917f520",
+      "bytes": 1541738,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a52c2c6a8f037f18c6dea4cdf2f1612bb626922a69dd9630a857dbdd43758e0a",
+      "sha256": "74ef3bf1acc44e3ee66c9e1477d6093f76e538179254aa83f08bea5635215609",
+      "bytes": 5124766,
+      "native_png_pixel_match": true
+    }
+  }
+}

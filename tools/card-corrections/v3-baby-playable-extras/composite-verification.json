@@ -1,0 +1,888 @@
+{
+  "backer": "baby-pre4-black-clash",
+  "compositions": 48,
+  "allProtectedPixelsUnchanged": true,
+  "results": [
+    {
+      "id": "baby-278-baby",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-278-baby.webp?v=020c048cac5b",
+      "baseSHA256": "020c048cac5b3aba32a1d4ca4669f5041cf2d03425de84752ea02433707dbea3"
+    },
+    {
+      "id": "baby-278-baby",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-278-baby.webp?v=1cb45af37b15",
+      "baseSHA256": "1cb45af37b158c84fd8d4dec1313d3c827262b4260723fba18633770a0bb5dc6"
+    },
+    {
+      "id": "baby-279-baby",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-279-baby.webp?v=34bb91cd6f1e",
+      "baseSHA256": "34bb91cd6f1e35148320167a9059ddd40622990fb94f70401b7c31ecd45b81ec"
+    },
+    {
+      "id": "baby-279-baby",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-279-baby.webp?v=51dde5310229",
+      "baseSHA256": "51dde5310229561a52bfef08398f4f5b6acfa49be65439f675e31ef9d0addd86"
+    },
+    {
+      "id": "baby-280-baby",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-280-baby.webp?v=09806fa0cc6e",
+      "baseSHA256": "09806fa0cc6eeee99f0d9d584f52cacfb6dae8722f925682a07831a81bfb1e43"
+    },
+    {
+      "id": "baby-280-baby",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-280-baby.webp?v=6eca313802c7",
+      "baseSHA256": "6eca313802c706ef1bcba3ec81757d13abb5a65d6b39b38a0da2514eb33a204f"
+    },
+    {
+      "id": "baby-281-baby-vegeta",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-281-baby-vegeta.webp?v=721b5df46c52",
+      "baseSHA256": "721b5df46c52330e69596a257757b2e38be2b548c36df668d777d1519c4ddc46"
+    },
+    {
+      "id": "baby-281-baby-vegeta",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=ccf7fab5c9e8",
+      "baseSHA256": "ccf7fab5c9e820ad42bb1fd4015bc78a1d2dd9c5764a6e9cc4a864d10e986402"
+    },
+    {
+      "id": "baby-282-baby-vegeta",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-282-baby-vegeta.webp?v=9df81ee8e72f",
+      "baseSHA256": "9df81ee8e72f934862b8814706ed62c9e4868b376b99c6a5f5a91a6488770e36"
+    },
+    {
+      "id": "baby-282-baby-vegeta",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=1858c656f4ce",
+      "baseSHA256": "1858c656f4ce0a1693dd4175917dfab3b016bbb67148b8be210c86ab358122d7"
+    },
+    {
+      "id": "baby-283-baby-vegeta",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-283-baby-vegeta.webp?v=c0a90b505e5c",
+      "baseSHA256": "c0a90b505e5c726cbab04dd4c3a92a829d502ad06668ca84cb5377722b2d6d48"
+    },
+    {
+      "id": "baby-283-baby-vegeta",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=5635c6aa72ad",
+      "baseSHA256": "5635c6aa72ad5e40b7fe2373a1faacccd5753280756302fc7a890e18f2124a0c"
+    },
+    {
+      "id": "baby-284-dr-myuu",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-284-dr-myuu.webp?v=3eba6010afa6",
+      "baseSHA256": "3eba6010afa6873746993b088e684ec41a027ca8ba1ec276a0db527f16da67e2"
+    },
+    {
+      "id": "baby-284-dr-myuu",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=18c38c474a28",
+      "baseSHA256": "18c38c474a28f62ff96188b2648dc30090a9ed9fb4aa37386d40b6cda2d74bf6"
+    },
+    {
+      "id": "baby-285-dr-myuu",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-285-dr-myuu.webp?v=ee9b2b50adfd",
+      "baseSHA256": "ee9b2b50adfd425f14e8f851258e8696ab14d9ecabbbe8ffacc9f2fe0727250c"
+    },
+    {
+      "id": "baby-285-dr-myuu",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=fdc45e94f892",
+      "baseSHA256": "fdc45e94f8921625469d52571e67851ef1a68e016d22843ce68e508cd011f78c"
+    },
+    {
+      "id": "baby-286-dr-myuu",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-286-dr-myuu.webp?v=68088058d55f",
+      "baseSHA256": "68088058d55f389e1a53e893e5e9c04ef7605846b604a17bb3401b60cabf9fde"
+    },
+    {
+      "id": "baby-286-dr-myuu",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=e782dfb6c9fe",
+      "baseSHA256": "e782dfb6c9fe72c9d8f94110386e64acacea440c024cc74f9562bf7028f36511"
+    },
+    {
+      "id": "baby-287-general-rilldo",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-287-general-rilldo.webp?v=179fe807b2c8",
+      "baseSHA256": "179fe807b2c8d999043cc917cada58becbe8baf2cffdbbc93689777aca2dbdc9"
+    },
+    {
+      "id": "baby-287-general-rilldo",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=0a39bd8d3a2f",
+      "baseSHA256": "0a39bd8d3a2f792bcdddc2ac0708be5aaf69dbc9d358dbaf651656e0bac43dca"
+    },
+    {
+      "id": "baby-288-general-rilldo",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-288-general-rilldo.webp?v=8cdf3b37f006",
+      "baseSHA256": "8cdf3b37f006848ff724bd786c17cbb6d47647f331cfb16522193fc54b993447"
+    },
+    {
+      "id": "baby-288-general-rilldo",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=a413a53cb181",
+      "baseSHA256": "a413a53cb1813d79d09e59d13f218bcc07e5426ce89a4cc9c0631e83c64a8384"
+    },
+    {
+      "id": "baby-289-general-rilldo",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-289-general-rilldo.webp?v=9c9400d46f12",
+      "baseSHA256": "9c9400d46f1242045990802b967b4d8e55351d804e72ac6b9403bdb98ee4ed6c"
+    },
+    {
+      "id": "baby-289-general-rilldo",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=e7130555c398",
+      "baseSHA256": "e7130555c398d23dbf9db7cde4482327508d73d2b2fa27cf309a49ddd733b99c"
+    },
+    {
+      "id": "baby-290-goku",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-290-goku.webp?v=9c5a1af2de94",
+      "baseSHA256": "9c5a1af2de94744732418d91335798dfb7fd9278c1d2202d91bc81739e199f0e"
+    },
+    {
+      "id": "baby-290-goku",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-290-goku.webp?v=06763f2d2dbb",
+      "baseSHA256": "06763f2d2dbbb21fff27f3c33f1c85a9f6d86ad747d42cafe814e2772371db0e"
+    },
+    {
+      "id": "baby-291-goku-energized",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-291-goku-energized.webp?v=02b093a0ac0d",
+      "baseSHA256": "02b093a0ac0d6b0d5c1b01e83460be756314e13102907ed555284a161716f837"
+    },
+    {
+      "id": "baby-291-goku-energized",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=21ff7cd62e89",
+      "baseSHA256": "21ff7cd62e89d122092926baa96a0081f3fdc0ce6ae141cf8a28c4eff858cc58"
+    },
+    {
+      "id": "baby-292-goku-earth-s-protector",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=dc7fcbaeffe9",
+      "baseSHA256": "dc7fcbaeffe9101d5b48434b71a5914ffb9544964e6eddd3e5863af715eb14fb"
+    },
+    {
+      "id": "baby-292-goku-earth-s-protector",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=b0e8713046ad",
+      "baseSHA256": "b0e8713046ad3a9e55aef1dde316ba451545dc786b5dd866e8f78413a3a148ba"
+    },
+    {
+      "id": "baby-293-pan",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-293-pan.webp?v=5b869af1c9fe",
+      "baseSHA256": "5b869af1c9fe0abdc6db16dc887e54ce796a226ca30efa6c796948b8378779a4"
+    },
+    {
+      "id": "baby-293-pan",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-293-pan.webp?v=184c2e27a95b",
+      "baseSHA256": "184c2e27a95bf2be218c84a38031b1a8e050e3495371254c29665628bafd95a7"
+    },
+    {
+      "id": "baby-294-pan-the-agile",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-294-pan-the-agile.webp?v=8215af6497b6",
+      "baseSHA256": "8215af6497b65d944473ea1e3b2f749c6802a4b4270688ca70b5d79a178cccad"
+    },
+    {
+      "id": "baby-294-pan-the-agile",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=47eba684da7a",
+      "baseSHA256": "47eba684da7a39986a59c6b0cd9d0c7a73d9014310a9d9da6fab323b67ea0814"
+    },
+    {
+      "id": "baby-295-pan-the-vivacious",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-295-pan-the-vivacious.webp?v=0ef79cd337af",
+      "baseSHA256": "0ef79cd337af119603db1a16933bafed5e185cafdbcc1f3326b58ad5250ff91d"
+    },
+    {
+      "id": "baby-295-pan-the-vivacious",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=5a75f62b5cf8",
+      "baseSHA256": "5a75f62b5cf88405a2a143da45d20347e78d6aec559df3cadf5c2cab1bb59a2f"
+    },
+    {
+      "id": "baby-296-trunks",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-296-trunks.webp?v=1b4bf1ee285a",
+      "baseSHA256": "1b4bf1ee285af5364d5dccb8c942efcd7f3703874bb11615fe7b72ec16a79fa2"
+    },
+    {
+      "id": "baby-296-trunks",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-296-trunks.webp?v=0302cbfc5abb",
+      "baseSHA256": "0302cbfc5abb083e37cc147278e58b28aa282cc47fb1e0ca9583ca123dc7ebfe"
+    },
+    {
+      "id": "baby-297-trunks-teen-saiyan",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-297-trunks-teen-saiyan.webp?v=e8cdcfae0f17",
+      "baseSHA256": "e8cdcfae0f17da2b7ceabadb2c6013ff2d8591cac8a7772186f855c5b5c11a40"
+    },
+    {
+      "id": "baby-297-trunks-teen-saiyan",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp?v=978dfb291d90",
+      "baseSHA256": "978dfb291d90f396e268690d57fc98c4942a2d3d2edfc46d1d697711d45d7749"
+    },
+    {
+      "id": "baby-298-trunks",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-298-trunks.webp?v=db55122033df",
+      "baseSHA256": "db55122033df37fcf29c365ec286089cb0649aaeb505e4277093bc7d07753493"
+    },
+    {
+      "id": "baby-298-trunks",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-298-trunks.webp?v=e8efa788689d",
+      "baseSHA256": "e8efa788689dbfaee36dbeb76cd73047c78624146a78fd1ef9d7eaebc5a4d962"
+    },
+    {
+      "id": "baby-299-uub",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-299-uub.webp?v=663472c02576",
+      "baseSHA256": "663472c025769eece93c34a7054602a8f156a4c9155f2ecfc802807fae7053bd"
+    },
+    {
+      "id": "baby-299-uub",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-299-uub.webp?v=be7cda11b67f",
+      "baseSHA256": "be7cda11b67f045acb93ec003dae7d7c1636709476b6efce198d5c7870cfbee8"
+    },
+    {
+      "id": "baby-300-majuub",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 13522,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914,
+        1643
+      ],
+      "baseImage": "/assets/cards/baby-300-majuub.webp?v=480b98ec30ca",
+      "baseSHA256": "480b98ec30cae7da6a323bcaa52f00cb9b37aa03ee8c907ac71b68a8ecd9873c"
+    },
+    {
+      "id": "baby-300-majuub",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 49303,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968,
+        6250
+      ],
+      "baseImage": "/assets/cards/downloads/baby-300-majuub.webp?v=252569559858",
+      "baseSHA256": "2525695598585783f5699a5a1f1f36053ecaa04a4c04b75c8885f45077eaf6e5"
+    },
+    {
+      "id": "baby-301-majuub",
+      "scale": 1,
+      "width": 1060,
+      "height": 1484,
+      "changed": 11879,
+      "outside": 0,
+      "bySlot": [
+        2023,
+        1900,
+        2052,
+        1955,
+        2035,
+        1914
+      ],
+      "baseImage": "/assets/cards/baby-301-majuub.webp?v=3c5392696ffd",
+      "baseSHA256": "3c5392696ffd4fc45311e1129415e14a9752c4ebb3b27372a8233b7b6d987a97"
+    },
+    {
+      "id": "baby-301-majuub",
+      "scale": 2,
+      "width": 2120,
+      "height": 2968,
+      "changed": 43053,
+      "outside": 0,
+      "bySlot": [
+        7306,
+        6933,
+        7455,
+        7012,
+        7379,
+        6968
+      ],
+      "baseImage": "/assets/cards/downloads/baby-301-majuub.webp?v=2840c48782ed",
+      "baseSHA256": "2840c48782ed9746b4bfd09b9dadeb8eadedb785d382348dcb73314c13daee33"
+    }
+  ],
+  "backerRevision": "0f85d040ff784930"
+}

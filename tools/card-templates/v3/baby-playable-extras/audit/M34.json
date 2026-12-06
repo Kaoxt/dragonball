@@ -1,0 +1,82 @@
+{
+  "id": "baby-m34-sinister-onslaught",
+  "number": "M34",
+  "svg_sha256": "ac6d951c21a6cb9ada55132d69080ae01618309486044c3b5a8e7e17361de339",
+  "art_sha256": "90bf14f3e5aba2f068e476a9177c376d60ea64b912e92aad6f137459f1d74dda",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 12 stages.",
+      "baseline": 1049.3,
+      "width": 871.7141555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 18 life cards. HIT: Discard an opposing",
+      "baseline": 1108.3,
+      "width": 839.8110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Drill. If you do, your MP gains 3 stages.",
+      "baseline": 1167.3,
+      "width": 681.541,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      337.609,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      392.204,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      337.609,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9aa087492299663cd0863b59f87869c01443be0a3ee778f2ce1a11f81e4deed9",
+      "sha256": "6d64bd5c82aa2e7b73de653f654766c67233d60abbcf561f253810b81d297188",
+      "bytes": 1585894,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c6e84fab99d1f481e42ac6b1c36d6d0d53ce0ea6ed324e8f41d9af943fae9c2a",
+      "sha256": "9a5c0086d85055f257283bd4e03c420c3c03ca86bda231bf9bdd320fa2351271",
+      "bytes": 5243496,
+      "native_png_pixel_match": true
+    }
+  }
+}

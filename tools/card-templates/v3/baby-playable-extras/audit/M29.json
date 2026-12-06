@@ -1,0 +1,88 @@
+{
+  "id": "baby-m29-saiyan-broly-charge",
+  "number": "M29",
+  "svg_sha256": "14b25f24d78ef706cf0a7a3d3fed17434b977ef5a5bdd70a927cd43ec5151c47",
+  "art_sha256": "720d3ae3c757547d8053378fc92b188851067ec9ad2a362b5715b4c6b6205eef",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. If this attack",
+      "baseline": 1108.3,
+      "width": 642.3900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "is stopped, your opponent discards",
+      "baseline": 1167.3,
+      "width": 624.162,
+      "icon_inline": false
+    },
+    {
+      "text": "the top card of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 541.8420000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a0d1cff4f01c9eab302779f24fd0b5b08187d2082844bec930e1f1c60ec19d2f",
+      "sha256": "e00439574d8c4c793fd9648375830d5f0714e23bf303eff1d725b8ea4df41e74",
+      "bytes": 1716532,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dca69f4bacc2931a981f37a1f54e13fd232c5e1b17f33fc2bdc95e86243ef5da",
+      "sha256": "75e745f12caaf2e661b9ac54f486311620780898fe4e4771f685dfa8279b8210",
+      "bytes": 5640278,
+      "native_png_pixel_match": true
+    }
+  }
+}

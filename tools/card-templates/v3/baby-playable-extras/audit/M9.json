@@ -1,0 +1,88 @@
+{
+  "id": "baby-m9-blue-careen",
+  "number": "M9",
+  "svg_sha256": "51768abe152755b61ba7b1fcd26fb86f77a1e3d9c5a50edee3ec8c0a0f4373ae",
+  "art_sha256": "7ab8058d4b396ddd7c1cbd6a42bb33b23e9e0c6d5cbc36f129ce3e7bca59edd6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Prevent up to 7 stages",
+      "baseline": 1049.3,
+      "width": 682.639947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "of damage from a physical attack.",
+      "baseline": 1108.3,
+      "width": 609.1680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you prevent all its stage damage,",
+      "baseline": 1167.3,
+      "width": 625.7300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "lower your opponent's anger 1 level.",
+      "baseline": 1226.3,
+      "width": 635.5300000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      423.498,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      474.973,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      423.498,
+      1014.97,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fcbe8b8d55c4f6980b80d35cef6b72886d8c65086ad2e7a603d962eee32c2187",
+      "sha256": "3736ef1bc488bcd6bacb514b3841fb47ba7683cdd1311c3a09d44b9758ae37b5",
+      "bytes": 1687728,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ecc109a79883d7d7d1037c80966097db0dd063882a979625be4f6ea7cb80b837",
+      "sha256": "6511e9e0fcf623ba69575d019fe680ccb7adb57c9987ed33d1dee42105cc57aa",
+      "bytes": 5581366,
+      "native_png_pixel_match": true
+    }
+  }
+}

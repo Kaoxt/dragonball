@@ -1,0 +1,60 @@
+{
+  "id": "baby-m19-frightened",
+  "number": "M19",
+  "svg_sha256": "d26b1ba8a564392d44c0430ad393f6dd07d757d3adb338c892d55bd15e263ad3",
+  "art_sha256": "66bc20ec1f9e7cb2f6a549f16ec29050da7e894e05214b721a1e3daadf710ad8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Lower a",
+      "baseline": 1049.3,
+      "width": 530.3270000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "personality 3 stages. If it reaches 0",
+      "baseline": 1108.3,
+      "width": 628.1800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "stages this way, your opponent chooses",
+      "baseline": 1167.3,
+      "width": 713.5380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and discards a card from their hand.",
+      "baseline": 1226.3,
+      "width": 648.4660000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "573ac796c8b14ffdca9eaa9406ecef48b0d3bd643781bdd3b0f125491cc2064d",
+      "sha256": "d7ad2e0cf4325ac396f431189c5665c9a80e99ffda2412b12290139610089aeb",
+      "bytes": 1450264,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7ea35f4d77979a9c731d40324ccb58ec3ff794bc9c63ac46a20947407d64d223",
+      "sha256": "c35f26ca60685456ef4e6e8a3b5f6efbe621ad2323ae11ba15970ab8a4acdf7c",
+      "bytes": 4849856,
+      "native_png_pixel_match": true
+    }
+  }
+}

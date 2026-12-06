@@ -1,0 +1,88 @@
+{
+  "id": "baby-m32-saiyan-head-crush",
+  "number": "M32",
+  "svg_sha256": "d6dacfc9978f7cabbab2f1873584c29963605980341704076ed6092861fd1487",
+  "art_sha256": "e8d358f6a4a57b097996eefa19a1add5072d5c312ca79dd984bc8b8a4516d4b0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. HIT: If your",
+      "baseline": 1108.3,
+      "width": 611.177,
+      "icon_inline": false
+    },
+    {
+      "text": "MP is level 3 or higher, your opponent",
+      "baseline": 1167.3,
+      "width": 663.1660000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "discards a card from their hand.",
+      "baseline": 1226.3,
+      "width": 573.1040000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6ffa0106add99569b28c74d55e1ded187ea6fd2c4cba1d52ca406b2cf87c7d2e",
+      "sha256": "2d56b22fcde696ddec993c30a07c0d9d0a7f5a30843eec9812db6b9162ff4838",
+      "bytes": 1735836,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "046666b8a2e6c9d8543c03df93bdb5b6d0e58ac67d52b6fbb6520869761a9ab0",
+      "sha256": "0fe68b28b121d031af1935c6d50722da8f5fe3e1c1fcb962228fdc7ecfe8bae1",
+      "bytes": 5777588,
+      "native_png_pixel_match": true
+    }
+  }
+}

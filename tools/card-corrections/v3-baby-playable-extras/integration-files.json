@@ -1,0 +1,51 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "106471e05a11810590daca7d1790cbcd1dd28f95f4307df4130b929f04238e30",
+    "after_sha256": "0e3e3833c7d64976fb432ddf448b9f601b314464c5f9aeb3ffa6925da569fdda",
+    "before_file": "tools/card-corrections/v3-baby-playable-extras/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "8bd59dc39f9dc65cecd3af4790d2d98b7c4b8e8945305d59d3d09cd3d3143314",
+    "after_sha256": "87647dff1fc6ad89c295f136081c0309e0b221be443f5de51e5258cac5bfe092",
+    "before_file": "tools/card-corrections/v3-baby-playable-extras/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "1981c6f139fed00363def41da2470755c5073a989e98d394c8ee27f57c6289fd",
+    "after_sha256": "ce67a5366035bed17342df5ccdfbd69e8f2f2a9368dfd716c7e0fc45ab75e631",
+    "before_file": "tools/card-corrections/v3-baby-playable-extras/before/public/personality-power.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "ccbcd274b2bfe1930a4dd94d5118633e5f6ae0c98139005189ecb95f3f34e75a",
+    "after_sha256": "7b7ba0bcbf4d9785342671216cf53bb261f581b5f65cfa060f0a49b0100690bd",
+    "before_file": "tools/card-corrections/v3-baby-playable-extras/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "385a86ad8b53c2cee39ead9460d087daf555c320ec6c173331ef8efa27b26c0e",
+    "after_sha256": "ebbfb83a5b6ec78276dab4e6ec8ccbe675f8404221a10075dab5cc128c29f75d",
+    "before_file": "tools/card-corrections/v3-baby-playable-extras/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-baby-251-301.js",
+    "before_sha256": "c79d404f0e73debedf43614844459f14beec5c177fed8ab9e8a9cbc2bc5f4085",
+    "after_sha256": "caf6f214974903f1e879679aceac3d1cf20bd000bc7be320b355ed898d8eebca",
+    "before_file": "tools/card-corrections/v3-baby-playable-extras/before/tests/helpers/pre-baby-251-301.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-baby-251-301.test.js",
+    "before_sha256": "5045eceb38f55dc4abb6d9b2bb680ac16aec0dce4c9c450ce1f97220be89c522",
+    "after_sha256": "66fa367e0939fe773c733b05e47e2050cd61e4a06af718c324ca02a5dfc0291c",
+    "before_file": "tools/card-corrections/v3-baby-playable-extras/before/tests/card-baby-251-301.test.js.gz",
+    "before_encoding": "gzip"
+  }
+]

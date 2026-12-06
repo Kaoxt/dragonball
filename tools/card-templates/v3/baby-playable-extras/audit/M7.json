@@ -1,0 +1,82 @@
+{
+  "id": "baby-m7-blue-accelerated-volley",
+  "number": "M7",
+  "svg_sha256": "23cf8376545cf3c559ad3d22d6365828a30d4bef588f459f8b7c9ef543d82d2d",
+  "art_sha256": "41537bc88870484577fe4788ebfd68a88051273161f77ee541c0b20cb3eb53ed",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. HIT: Raise your MP",
+      "baseline": 1108.3,
+      "width": 712.2149999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "1 stage for each Dragon Ball you control.",
+      "baseline": 1167.3,
+      "width": 713.979,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ed10bfa0279bf4d4aeebd7474487c3452b6a1d168c76d2cc17683742fc2faf4a",
+      "sha256": "0fa7315f229c447380978245e9deee9fe49459477a5db4629ad17d766e70b33d",
+      "bytes": 1631062,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "658dab243a8407878c69626e9ecafa2c5308fe95f4b866cf30ca0795eb01c4fd",
+      "sha256": "a00e7b5cd439a089b2c9afaf2d3aa942b4f08d91ef4396302284700c6f5b8342",
+      "bytes": 5401890,
+      "native_png_pixel_match": true
+    }
+  }
+}

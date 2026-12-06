@@ -1,0 +1,82 @@
+{
+  "id": "baby-m25-red-palm-deflection",
+  "number": "M25",
+  "svg_sha256": "c6bba5a55b63a11a26f4a2b76693dc1756fe78ebe2094c6800f160b90251d7da",
+  "art_sha256": "b6618d709c12f97b17c749a5fedf4625d0710d1a43a9b69df87584dcec16c338",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Stops an energy attack. Reveal",
+      "baseline": 1049.3,
+      "width": 836.6469473684209,
+      "icon_inline": true
+    },
+    {
+      "text": "the bottom card of your Life Deck. If it is Red,",
+      "baseline": 1108.3,
+      "width": 804.2859999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "you may put it in your hand. Banish after use.",
+      "baseline": 1167.3,
+      "width": 804.384,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      346.911,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.602,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      346.911,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d4b7965a4ff8112f2716ccb1dc381e5bc356f256401c27d0e3111e950fb86a8e",
+      "sha256": "56e32be2a37c6d11c3e3c310a42ae6fa56f6a104868c05cd3cef8e03b5ea578b",
+      "bytes": 1564246,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "86d66ba4934fd4c623006a5b949a76e57294f3c43104051daf8471351699a591",
+      "sha256": "88564b6a5262c742c2356bd40b7f5e40e0c6ac43b6fc11785192778b8e6c878b",
+      "bytes": 5002696,
+      "native_png_pixel_match": true
+    }
+  }
+}

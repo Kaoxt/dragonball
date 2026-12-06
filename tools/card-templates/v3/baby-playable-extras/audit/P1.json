@@ -1,0 +1,88 @@
+{
+  "id": "baby-p1-black-machine-gun",
+  "number": "P1",
+  "svg_sha256": "d1a1f2233984f089ca6f74329bd9fc9d0633028c2c77ecfe1e2339a3b75c6698",
+  "art_sha256": "0917746d9feb8f68fe44fc2ed902e742c222d616bd3a99ed92618d0d836cbf08",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 stages. HIT: If this is the",
+      "baseline": 1108.3,
+      "width": 630.5319999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "second Black attack you have played",
+      "baseline": 1167.3,
+      "width": 659.7850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "this Combat, raise your MP 2 stages.",
+      "baseline": 1226.3,
+      "width": 643.2720000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "949fde0cc5c8477a8b3bb38623ff46277d819933f0031ba58ff4a02834dbb44c",
+      "sha256": "c14823874ad10c3f91b9e7dc4242733504f7e2946a659e74a92e03dbb12c8fe4",
+      "bytes": 1546142,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5d4e6bd57d2fdf69710b862db1c88881c16f7fea37382b4055abe0bda03a6c8d",
+      "sha256": "f74401b802f3602cf821662e0f06c1701322d460114059c68024cbf0487ad8a6",
+      "bytes": 5064976,
+      "native_png_pixel_match": true
+    }
+  }
+}

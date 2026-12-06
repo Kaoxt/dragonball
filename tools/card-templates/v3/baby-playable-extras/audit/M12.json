@@ -1,0 +1,88 @@
+{
+  "id": "baby-m12-broly",
+  "number": "M12",
+  "svg_sha256": "dd41319fb9bacd6f50e008755916539d9308932a98fc9c822707df7ea7e4bced",
+  "art_sha256": "fe2213007f68a50d1a79c4ba825dee78da474d1e830480bc6acafde6587055f3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 6 stages.",
+      "baseline": 1049.3,
+      "width": 613.6361555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 15 life cards. HIT: You",
+      "baseline": 1108.3,
+      "width": 546.4970000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "may banish a Saiyan card from",
+      "baseline": 1167.3,
+      "width": 549.731,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile to draw a card.",
+      "baseline": 1226.3,
+      "width": 575.8480000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.466,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.061,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.466,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7320f2e938ff9a22b2cd1c0729da34a12821bd98a9fe318f721e46123d82623a",
+      "sha256": "55851d672739564acc3832e0b95375a6be6d038f6a3ee93615716b18b2fd281d",
+      "bytes": 1616174,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "562a251793ece2d48b8c9ae2dc018b7e5e840ce6f4e9aed19c5a5e09150a4ade",
+      "sha256": "57e393219c8ffde656bd1986a81b5bdedb663c42bc7a25c2d232d5632f464631",
+      "bytes": 5337054,
+      "native_png_pixel_match": true
+    }
+  }
+}

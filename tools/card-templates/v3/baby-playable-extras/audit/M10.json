@@ -1,0 +1,82 @@
+{
+  "id": "baby-m10-blue-overhead-catch",
+  "number": "M10",
+  "svg_sha256": "0a74d608e938323ab77c149143d3248ae8129bf178206634481f3c3f1cad78ca",
+  "art_sha256": "0f012132eb19b0801c62f31690fa0391d6583c52ee1afcc6caf8fefd116daad6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Prevent up to 7 stages of",
+      "baseline": 1049.3,
+      "width": 728.6999473684209,
+      "icon_inline": true
+    },
+    {
+      "text": "damage from a physical attack. If your MP",
+      "baseline": 1108.3,
+      "width": 748.181,
+      "icon_inline": false
+    },
+    {
+      "text": "is still at 0 stages afterward, draw a card.",
+      "baseline": 1167.3,
+      "width": 743.771,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      400.566,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      452.041,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      400.566,
+      1014.97,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f833938608b7109f0ad0bb2119eb7ede152cf949bdad88305fc94b1773f48da3",
+      "sha256": "e57a8eb0c6bf8f16ac1d78df6d6a72e672da5d53ff690ff8b94e30437fb55412",
+      "bytes": 1474348,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f14b07ffcc12358f1ec923b58b0ade96a4b720e51b0deb820468bd7945b0ad61",
+      "sha256": "9e98681e00afe085427b64a990b837403fc6485350b4420ec5ca1448925c73b4",
+      "bytes": 4852568,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "baby-m4-black-diamond-throw",
+  "number": "M4",
+  "svg_sha256": "b22e6e74c1b4a42c2a5a428112d619f1dcbfe6b7385f1cad1bcf9af6f6964aeb",
+  "art_sha256": "8c72fa8d3016babcff3b0233034b66e8789c1694a7304a15574aea629b88bcec",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 stages. HIT: Your opponent",
+      "baseline": 1108.3,
+      "width": 754.4040000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "reveals their hand. You may put a Setup",
+      "baseline": 1167.3,
+      "width": 707.0210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from it on the bottom of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 703.248,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "847f21b1d11b1d719027597e90a64c2cfe8b87e1ce05958000a71fe1a0c11890",
+      "sha256": "6bfba6c2558f071f37e30d1b6a195123a8557c6008d779ef181b4bade6907f48",
+      "bytes": 1597274,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fa33e79ae1af1de65d797e607a386d3c62a7b2324a1b42296fc018a91b77947a",
+      "sha256": "143ea59655aa00f5cc5e89927748b4e7e3af86e2884a9d69e1f62c9fb431746f",
+      "bytes": 5219304,
+      "native_png_pixel_match": true
+    }
+  }
+}

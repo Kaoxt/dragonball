@@ -1,0 +1,54 @@
+{
+  "id": "baby-p3-blue-taunt",
+  "number": "P3",
+  "svg_sha256": "710f2283b1d678c9be996ad29212c8d51100d705aecff0ea1a247fe01cc7a052",
+  "art_sha256": "6378f32e45b3c7fb02b0ff2b0df4ede28b10ddbb20bc3fc794672ef7c6b0f245",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Choose an opposing Setup.",
+      "baseline": 1049.3,
+      "width": 857.7940000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Its controller may lower their anger 2 levels.",
+      "baseline": 1108.3,
+      "width": 787.3809999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "If they do not, discard that Setup.",
+      "baseline": 1167.3,
+      "width": 592.5080000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "741ec8198ca6fc05710c266e51fc9352dfa3859ca169ba9f417a8b854f661fa5",
+      "sha256": "ac8498d043a47adbc63ddf1ef8497088702f9ed975905fa3ac84618dd5d8c2b2",
+      "bytes": 1512828,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "df8811736aaf62bb17aa7a69c127275537920baa3db42f32dfbd4a77d00da8f0",
+      "sha256": "3d9b0b2caf1edfca2e14ea689c5e6e4656e7640e6d36f64ec6d51b6f102e0202",
+      "bytes": 5024284,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "baby-pre6-vegeta-super-saiyan",
+  "number": "Preview 6",
+  "svg_sha256": "48c3d9cff8f572f0ffc0baadb2afa70f0f3c01c1ff4d9219dd8ab411bbd3f625",
+  "art_sha256": "733e41ba9cb7ae92be9bc5bc7136cfbf39c3fdef4c78a23d05aaf7595606ba6a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, before paying for one of",
+      "baseline": 1049.3,
+      "width": 815.5877499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "your attacks, you may change its type from",
+      "baseline": 1108.3,
+      "width": 773.318,
+      "icon_inline": false
+    },
+    {
+      "text": "energy to physical or from physical to energy.",
+      "baseline": 1167.3,
+      "width": 817.5160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Keep its printed cost and damage.",
+      "baseline": 1226.3,
+      "width": 606.2280000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      122.221,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      189.48,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      122.221,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "750442a9a53364da0f7f9d9f9ddece697c978347cccb97db6e2fab4ea2b7573d",
+      "sha256": "090eea34a956e35d6dd0c0d59734605988077a63a77e197a9b7b740f2adf1ecb",
+      "bytes": 1585522,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0117e012b68219d90e7a035899eb0979575a8c6307a9a55259de950cf6d070c9",
+      "sha256": "f2ce75081b9a66ec203d3459efb0ee993465f7e6e4e5bc6ba637eadbb93821d3",
+      "bytes": 5125430,
+      "native_png_pixel_match": true
+    }
+  }
+}

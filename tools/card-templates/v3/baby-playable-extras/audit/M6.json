@@ -1,0 +1,88 @@
+{
+  "id": "baby-m6-black-torture-hold",
+  "number": "M6",
+  "svg_sha256": "2d19c5861cb9736382c1d6e49dd18052bd953fb547e61eb26d7dd5373d6fbbd2",
+  "art_sha256": "9ee95ead72dd7a49fbbb312ee4e5b557c2020656aba935e71897a74d8bfc56bb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. HIT: Name an Event.",
+      "baseline": 1108.3,
+      "width": 771.309,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent cannot play a card with that",
+      "baseline": 1167.3,
+      "width": 767.389,
+      "icon_inline": false
+    },
+    {
+      "text": "name during their next action this Combat.",
+      "baseline": 1226.3,
+      "width": 759.059,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "656d685254aa5b8d9929599a707253673cda3fbbda0ef57d51c56167171216cd",
+      "sha256": "8a6db51304d3efd8e6e52a87ced378a81428beb9f1636906330e7babd4800e77",
+      "bytes": 1720442,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "23f1bcd367a108a09be4859ca7653128b84c2f5c5fecbe14d2b0e2b0da59edf5",
+      "sha256": "e2439f0a5f98f3ab14c4c3df49d50cec529472597c1bc6a3adb31cba7b5a3a7e",
+      "bytes": 5812656,
+      "native_png_pixel_match": true
+    }
+  }
+}

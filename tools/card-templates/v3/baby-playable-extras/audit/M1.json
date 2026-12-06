@@ -1,0 +1,60 @@
+{
+  "id": "baby-m1-a-simple-wish",
+  "number": "M1",
+  "svg_sha256": "403a69a850e2c525af5843c61dd60e31a37ea9378afbecb6bfbca0a179ec5a9f",
+  "art_sha256": "18d7018d977c000d5ae811426397d087ee7d9e06c2b0c131973cfe54ec57cff5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Banish a Dragon",
+      "baseline": 1049.3,
+      "width": 676.8860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball you control to search your Life Deck",
+      "baseline": 1108.3,
+      "width": 719.173,
+      "icon_inline": false
+    },
+    {
+      "text": "for a card. Put it in your hand, then",
+      "baseline": 1167.3,
+      "width": 618.086,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 712.1660000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "42ff91ad2e70105b2c5475abe472e31ee612f712d11ba46df38191fc3e37822f",
+      "sha256": "6622265a22ae2d757c1cbd2622a3ea67820ee90fce4b685396caeecada69db99",
+      "bytes": 1615498,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "726956ea1759e1325e6f9344e39bd9980b4bb1a434b9809d52425d59600bff1c",
+      "sha256": "454983e96c737f2c3d974e74a64267664656697ba7db00897fe2dca6a218377f",
+      "bytes": 5206398,
+      "native_png_pixel_match": true
+    }
+  }
+}

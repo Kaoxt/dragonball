@@ -1,0 +1,88 @@
+{
+  "id": "baby-p6-red-foot-lock-drill",
+  "number": "P6",
+  "svg_sha256": "37ae4a9201e0b0d70eb5f8a2e0fa80547415ea246f5adf5c10fe52d908267d10",
+  "art_sha256": "c77a75527444c64551f868d0ad8d4ebb4d27264c59adbeb56da33f17793f9724",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Once per Combat, when",
+      "baseline": 1049.3,
+      "width": 726.35375,
+      "icon_inline": true
+    },
+    {
+      "text": "you stop a physical attack, your opponent",
+      "baseline": 1108.3,
+      "width": 744.5060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top card of their Life Deck",
+      "baseline": 1167.3,
+      "width": 694.4280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and you may lower their anger 1 level.",
+      "baseline": 1226.3,
+      "width": 669.4380000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      409.603,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      476.863,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      409.603,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5be7bdfe00542eac4a7c141f693fec8e2b289bd763c68db91f38b0bbc950d01d",
+      "sha256": "e1fe98bf9319b58ab85cc35d8f1b2af49a4d668b99b5ccaa71ea73b897b9273e",
+      "bytes": 1574490,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "483217db3fc373c8e5a568468519c603443eee7a0970ce7742c323c2aa7104a6",
+      "sha256": "05a01be09069f10ab9e8b4b7ed7d1c21bc57a4f9301e655acd2ee5c3ce47a42a",
+      "bytes": 5067994,
+      "native_png_pixel_match": true
+    }
+  }
+}

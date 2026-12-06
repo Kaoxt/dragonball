@@ -1,0 +1,54 @@
+{
+  "id": "baby-p5-orange-needles",
+  "number": "P5",
+  "svg_sha256": "f5d297756023167cf9fb47c89c1006fbbe676b3cbbd13ab76e74cc9a9fab2351",
+  "art_sha256": "e6cebea55c6ef951f9f7c36ad380731f9ca1b0ee88b3d917f546d689766f442f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Choose 3 Orange cards in",
+      "baseline": 1049.3,
+      "width": 838.341,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile. Your opponent picks one to",
+      "baseline": 1108.3,
+      "width": 803.7959999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "banish. Shuffle the other 2 into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 823.298,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "042fc16b7f75e92ace21573826c8421115ba6ac639844514354e23a71a3bc5a8",
+      "sha256": "64dc690d144a9dfb0421403807ea56c53ce171d92e2b41e519f46602db41ae38",
+      "bytes": 1509906,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8a1f759ad8fd2181db285866e3320862a39bdc4ca42fef18bad12613993cb6a3",
+      "sha256": "1ca302b92abee426d16c73429184db8ecb78b3972efb77cc6615c63ab6135476",
+      "bytes": 4942894,
+      "native_png_pixel_match": true
+    }
+  }
+}

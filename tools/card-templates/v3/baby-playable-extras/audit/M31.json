@@ -1,0 +1,94 @@
+{
+  "id": "baby-m31-saiyan-handstand-kick",
+  "number": "M31",
+  "svg_sha256": "49425043f1ea6084dd127eced3c280f829a278bf73d9d3beec420bc2ca003781",
+  "art_sha256": "52f84eef3e20d228463af21884f9baa8e71a3cbda276c9b69e3a6d90819bc3fa",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1108.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: If this was your first attack this",
+      "baseline": 1167.3,
+      "width": 643.2230000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, put a Saiyan card from your",
+      "baseline": 1226.3,
+      "width": 649.4950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile on the bottom of your Life Deck.",
+      "baseline": 1285.3,
+      "width": 786.8910000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5938a214a8c1bf1d9bfe882a5a12c65b56b3ea3d4bd95300829b22b72e1f0ce1",
+      "sha256": "55db68a53e00add77a7787379e7166f71328b77a242b790404c6bef9c1b83bd7",
+      "bytes": 1707064,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e0b127f5ac48218daf80df3c14f28066659db29f53ca2b6ed22aa6b53623ab68",
+      "sha256": "ea777dc42e99f3e0b7b94c67d8f636b4acee8fc1a00edb2e8c2418cc452af9cb",
+      "bytes": 5566542,
+      "native_png_pixel_match": true
+    }
+  }
+}

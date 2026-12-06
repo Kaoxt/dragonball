@@ -1,0 +1,88 @@
+{
+  "id": "baby-m24-orange-soul-exertion",
+  "number": "M24",
+  "svg_sha256": "fcbd2a0dbd09607f7497b83b147eed9f43ba57999502d1d507332523229dea3d",
+  "art_sha256": "4f034f463b56277008ec3ba7988ce43ea0af2db610fdb68f77acec4b0ffb93c9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 11 life cards.",
+      "baseline": 1108.3,
+      "width": 696.4370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: If your MP changes levels this Combat,",
+      "baseline": 1167.3,
+      "width": 763.126,
+      "icon_inline": false
+    },
+    {
+      "text": "keep one of your Orange Drills in play.",
+      "baseline": 1226.3,
+      "width": 671.349,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a72ccaefdbd8f606d2446393bb05a3ab7afb17497ee3104a150c4000b14227d7",
+      "sha256": "4abf58037aa4025a17fdcc9b278438c222767e7e41303a1b7b511b41a764be7a",
+      "bytes": 1532758,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4a209f5df679269234c6370a0ef210d89eba322e13b000f7428996c3f385420c",
+      "sha256": "c310a430cc2d2730133ae3ea49a7551e94b24bdada2976e859b2820eeb4bf5c9",
+      "bytes": 5017626,
+      "native_png_pixel_match": true
+    }
+  }
+}

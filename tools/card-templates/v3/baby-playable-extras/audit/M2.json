@@ -1,0 +1,60 @@
+{
+  "id": "baby-m2-baited",
+  "number": "M2",
+  "svg_sha256": "9d646a8c5dc4564e03a3a8c89067452856a886944a2f6c51cb43d11c1854b3a7",
+  "art_sha256": "5c43f90a962dab5188df40f60f39d4896e3b5053618db164f1bf1a572650bb5c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Name an attack card.",
+      "baseline": 1049.3,
+      "width": 771.4560000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "The next time your opponent plays a",
+      "baseline": 1108.3,
+      "width": 647.094,
+      "icon_inline": false
+    },
+    {
+      "text": "card with that name this Combat, they",
+      "baseline": 1167.3,
+      "width": 678.062,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the top 3 cards of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 736.519,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7771405ac4226362ca17b798b25a918800b137d1bc266cc1364869ebed0be343",
+      "sha256": "6f64c4073e6cd1005779ca14ba6061ea400e6c46b4cbf7a9841a0f5e24f3b20f",
+      "bytes": 1608670,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f766a37104730a2f0a938f2c6525a4c5a75fabbe71415e23da6cfc0f94a42d21",
+      "sha256": "77c23a1c23e943ebb050c86ee3baf01635088d381f0f6666b068b7743817bd1a",
+      "bytes": 5430044,
+      "native_png_pixel_match": true
+    }
+  }
+}

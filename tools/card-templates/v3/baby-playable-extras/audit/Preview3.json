@@ -1,0 +1,60 @@
+{
+  "id": "baby-pre3-nefarious-pact",
+  "number": "Preview 3",
+  "svg_sha256": "86490c4d4e6d15646a6a5ba9d5453488b2349ad65506aaf3c231b7b909853452",
+  "art_sha256": "044b279cd70f038d710d8be6064074c8765ad1c2a1892fb10f2bdb353bfdceaf",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Villains only. Endurance 2. POWER: Play a",
+      "baseline": 1049.3,
+      "width": 730.982,
+      "icon_inline": false
+    },
+    {
+      "text": "Villain Ally from your hand at 5 stages above 0.",
+      "baseline": 1108.3,
+      "width": 833.7349999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "You may then put a different Villain Ally",
+      "baseline": 1167.3,
+      "width": 701.386,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile into your hand.",
+      "baseline": 1226.3,
+      "width": 669.095,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4535123971bb33d4e81024f5363e470ceb51957e295797d1e1c9ade4237e7f66",
+      "sha256": "1917a2e05acafe7d2e0a949ddbfb4046f07a983867de0827e5c3d4bbe79e5ed3",
+      "bytes": 1489266,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6716d37257c16ed25ed80d2ca5b933b88b3d3820dea78531042c062ba326809f",
+      "sha256": "74f0d2954d45a7f225ec32251ce426524de1f10f63dcb5deafba89b4d42b4b73",
+      "bytes": 4970894,
+      "native_png_pixel_match": true
+    }
+  }
+}

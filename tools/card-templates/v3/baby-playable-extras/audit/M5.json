@@ -1,0 +1,82 @@
+{
+  "id": "baby-m5-black-leapfrog",
+  "number": "M5",
+  "svg_sha256": "9a3b4cd7882b67cfb4252b99c6dd6c7a1f4426c7318ecadff81fadb8389c3b0d",
+  "art_sha256": "4853e65b90532ecd5b7a566ea7dd5e50062ecaf84a8447536e1ebbd19bca9d8e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 711.696947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "You may discard a Black card from your",
+      "baseline": 1108.3,
+      "width": 710.9899999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "hand to discard one of your opponent's Drills.",
+      "baseline": 1167.3,
+      "width": 803.5510000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      460.028,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4a1969bf94d5477c1f9b5d7e3af0b5c552225bd1ffa070bfa2e8dd4463e04f06",
+      "sha256": "f04c636f2b1fde2dadc8f3baf6bf75ba7add13f24e7bc86b90ac2eea33989c94",
+      "bytes": 1760696,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4b87bfc37ff5eb0aea2a765ad7831aff11be55a9e9df4a701144fe8326f46662",
+      "sha256": "044baa74a5ff0bd9b5c00867127291251190451bf4ef341354a8e1941c8bc218",
+      "bytes": 5797218,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "baby-pre2-android-18-s-power-beam",
+  "number": "Preview 2",
+  "svg_sha256": "bd30c2b71c78b41aab1646f41f5c9c73eede6ae646249ca47779205af9d586ad",
+  "art_sha256": "ec06a96d5a93a57ea260a995a9c65831a9d20dde0145d9c8b1824444f92f6c70",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards and 1 stage.",
+      "baseline": 1108.3,
+      "width": 583.1980000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Double the first damage bonus this attack",
+      "baseline": 1167.3,
+      "width": 743.869,
+      "icon_inline": false
+    },
+    {
+      "text": "gets from another card. Banish after use.",
+      "baseline": 1226.3,
+      "width": 733.922,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bb4f25b87b2ea7c07d30d8224145013e7fa13c9642fad174284325a5f9112d68",
+      "sha256": "64c25ec2e84f51e63c2b320aa26b3b387ca0a2dd66a14ac1041364b2829cfb9e",
+      "bytes": 1539260,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "aee59e3293bf9efa9b2996fe01f537a30310b7f60feded75b66c27a9e9d0858c",
+      "sha256": "050dabd8bc90e3521a00d3e19959d337da412fd92c0d97e92c75b91f37519ceb",
+      "bytes": 5100824,
+      "native_png_pixel_match": true
+    }
+  }
+}

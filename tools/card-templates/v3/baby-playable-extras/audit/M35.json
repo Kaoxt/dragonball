@@ -1,0 +1,88 @@
+{
+  "id": "baby-m35-ultimate-kamehameha",
+  "number": "M35",
+  "svg_sha256": "f0a06d747f361713d95e19e127c277efc0aad0ef900924e21b1179e58034a9c7",
+  "art_sha256": "4e4e8e2329df2cf3b2f21a59002684b64eb14535654d263e9643f4026dd87aac",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 701.778,
+      "icon_inline": false
+    },
+    {
+      "text": "You may lower an Ally 3 stages to add",
+      "baseline": 1167.3,
+      "width": 670.81,
+      "icon_inline": false
+    },
+    {
+      "text": "3 life cards of damage to this attack.",
+      "baseline": 1226.3,
+      "width": 655.1300000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cde506e517d18b2590325c687f9d32b2799814d50070e78a4cba9e891ec17feb",
+      "sha256": "aa23512f7fb01efa20c2200683bc601db717a37fd47a64c44f92934c0ce3b8d4",
+      "bytes": 1705882,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "45335c6620c67b798a0597b3196f10beaaccaf85805822e584429602dc64af55",
+      "sha256": "d44ecd1fa9a2e207d543f7d51c221acd58fc78db222c1627f51f7317552a0b7f",
+      "bytes": 5667906,
+      "native_png_pixel_match": true
+    }
+  }
+}

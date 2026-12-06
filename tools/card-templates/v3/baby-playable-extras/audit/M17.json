@@ -1,0 +1,82 @@
+{
+  "id": "baby-m17-crazy-ritual",
+  "number": "M17",
+  "svg_sha256": "3ecb5a72822ba558c9a83ba7e5f3dd735d502e5e2103077f87a4909d38ab9ab4",
+  "art_sha256": "ac64910f3fea221af3f9b537248db337b96f725c66b13189ea56c46f7085400e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 603.2109473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "If you control a Dragon Ball, raise your MP 2",
+      "baseline": 1108.3,
+      "width": 770.28,
+      "icon_inline": false
+    },
+    {
+      "text": "stages and discard a card from your hand.",
+      "baseline": 1167.3,
+      "width": 753.5709999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      471.126,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      521.817,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      471.126,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "842ac268f8627161321d7c8ac8303a1abd6dddca54de5dba748683c2932c86de",
+      "sha256": "c48b3e6c5f4eeaa86d198d45ca4db5671a8fde1deff8262088534e0ba878da9f",
+      "bytes": 1737874,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "12a251e64e2cbba88bfe9a12f3954159d819f4fcfd497264630bc0ceed1138e1",
+      "sha256": "dd697929858f072cd353272c50a09d9edd199edd54413304e50de4580e54a396",
+      "bytes": 5781348,
+      "native_png_pixel_match": true
+    }
+  }
+}

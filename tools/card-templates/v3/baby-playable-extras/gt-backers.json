@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "set": "baby-saga",
+  "backers": [
+    {
+      "id": "baby-pre4-black-clash",
+      "number": "Preview 4",
+      "name": "Black Clash",
+      "pur": 3,
+      "stages": [
+        4600000,
+        4100000,
+        3600000,
+        3100000,
+        2600000,
+        2100000
+      ],
+      "style_restriction": "Black",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +5 stages. HIT: Your MP gains 2 stages and your opponent discards a random card from their hand.",
+      "cost_stages": 0,
+      "attack": {
+        "type": "physical",
+        "cost": 0,
+        "damage": {
+          "stages": {
+            "base": "AT",
+            "modifier": 5
+          },
+          "life_cards": null
+        }
+      },
+      "source_card_id": "baby-pre4-black-clash",
+      "endurance": 0,
+      "native_path": "native/backers/baby-pre4-black-clash.json",
+      "native_sha256": "d86f71de3ff7b501a10786855bdfec398c81dd9361ff30d5371b286fc9984b0a"
+    }
+  ]
+}

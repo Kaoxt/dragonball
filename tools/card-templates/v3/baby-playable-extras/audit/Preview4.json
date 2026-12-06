@@ -1,0 +1,88 @@
+{
+  "id": "baby-pre4-black-clash",
+  "number": "Preview 4",
+  "svg_sha256": "2edd7cd241fc6e7c7fc7c1f51e6dda70ae9889c90c9f822dca2c5d09230c3bcd",
+  "art_sha256": "8cf3ea543f0142abde7d0b93ab7d0405ca6040198d7512df26bf7e5d8ead41e5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. HIT: Your MP",
+      "baseline": 1108.3,
+      "width": 637.441,
+      "icon_inline": false
+    },
+    {
+      "text": "gains 2 stages and your opponent",
+      "baseline": 1167.3,
+      "width": 598.5840000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards a random card from their hand.",
+      "baseline": 1226.3,
+      "width": 719.075,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "785e965dcbd9ccf64bb4ad2267dafd24d3e39d1737c5036897e12fadb587b8c7",
+      "sha256": "3b78234946fc8b65d6b0d084b049d837664a6e9c398c4ba56effa8fddaa9d69d",
+      "bytes": 1476458,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "941d0c87dd422de0bc6180c37aee2c110260cd7c4a46b78a94db03e6c3ac39d2",
+      "sha256": "b78324fec872ab78a0de89b4ce3f4acf47f669a5d4bf928b15db1cb1cee38a5c",
+      "bytes": 4957052,
+      "native_png_pixel_match": true
+    }
+  }
+}

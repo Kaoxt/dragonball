@@ -1,0 +1,88 @@
+{
+  "id": "baby-m23-orange-shift",
+  "number": "M23",
+  "svg_sha256": "081e8b6544ed7a8068df71c638b734b0ecb2768f322d621191e65b6bafaa7861",
+  "art_sha256": "30222baf68a90fe71f3b055ef3ce22f5f003ff1cff4711e0a9330a83ea4e6496",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 711.696947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "An Ally you control gains 3 stages.",
+      "baseline": 1108.3,
+      "width": 608.335,
+      "icon_inline": false
+    },
+    {
+      "text": "If that Ally reaches its highest stage,",
+      "baseline": 1167.3,
+      "width": 652.337,
+      "icon_inline": false
+    },
+    {
+      "text": "lower your opponent's anger 1 level.",
+      "baseline": 1226.3,
+      "width": 635.5300000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      460.028,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      409.337,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9f8541a82e33a942e0a313d58be6686273cafa9c63b10396af27b99735ac2a41",
+      "sha256": "8b736bd306c2183f73a2c35ad96e43e70ee330acaa3ee58e8b0794d15ab4a856",
+      "bytes": 1589176,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "abd50099456dd50fe1353ba638a397be3e7eddf1088ffccaf414fa3248e3e55a",
+      "sha256": "0f40fbe42a7caf7ab5c7857d482b2379c98c1290eeb452690e525638b05d1874",
+      "bytes": 5307430,
+      "native_png_pixel_match": true
+    }
+  }
+}

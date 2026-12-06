@@ -1,0 +1,54 @@
+{
+  "id": "baby-pre5-black-smoke-dragon",
+  "number": "Preview 5",
+  "svg_sha256": "448a12c962a4c3299152de5795be3be2ef1242a3dec4c8a0714a98579ec90e1f",
+  "art_sha256": "8c5392fd3704357d97ccee63e5b03f84f6180ac7bfd0857d49f5d20a823f6de9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Banish a Black Star",
+      "baseline": 1049.3,
+      "width": 732.599,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball in play. If you do, its controller",
+      "baseline": 1108.3,
+      "width": 751.807,
+      "icon_inline": false
+    },
+    {
+      "text": "banishes the top card of their Life Deck.",
+      "baseline": 1167.3,
+      "width": 711.578,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ff958c4bad331ac0f13046eb35dcf7ae0eb680e011e265216b2295c7b2198019",
+      "sha256": "68f6978814ea03efbf81e2cf23fb4c3b5cb3c2f9efc3aa05ad4df8adb57c0547",
+      "bytes": 1550352,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "93b340e711b7fa7aa1495a4192713361b2b24dfe18b3edafb44fc70e72d818a6",
+      "sha256": "3b46a40cfa5d68db1d17f4cc0442b5600b37f108abdcb8d99f66e50b96bd5534",
+      "bytes": 5265444,
+      "native_png_pixel_match": true
+    }
+  }
+}

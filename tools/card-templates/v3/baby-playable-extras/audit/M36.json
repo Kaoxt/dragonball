@@ -1,0 +1,54 @@
+{
+  "id": "baby-m36-unexpected-arrival",
+  "number": "M36",
+  "svg_sha256": "be96ab8d487fdaa6927591335afb70dee1728e3b18188f74013cbe14f6521582",
+  "art_sha256": "edc8b27ed5eb2ce84c49c48a252a1c4c0b15f258d50ceb90b23f4a427c5a2ace",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Play a Hero Ally from your",
+      "baseline": 1049.3,
+      "width": 847.9449999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile at 3 stages above 0. If you control",
+      "baseline": 1108.3,
+      "width": 821.1419999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball, that Ally gains 2 more stages.",
+      "baseline": 1167.3,
+      "width": 779.3940000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "429560ea45549e989bc95533a1819e5ccab3e213313e6090e7c8562c646fc4cc",
+      "sha256": "19a0d2d3b46f090cdcf4d8d03524e985a0da5a634c8b3fc56ad5db7d8c10314c",
+      "bytes": 1570308,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "63536261eb8d579802d12a926a8deeefd7ca15a05e0fe21db2d53bf2fa58a234",
+      "sha256": "2d6892b615ba66d44ebbfdc9350e3c1b4e926679e9b37153fd611c3114e90134",
+      "bytes": 5263394,
+      "native_png_pixel_match": true
+    }
+  }
+}

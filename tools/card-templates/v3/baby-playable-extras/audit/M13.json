@@ -1,0 +1,82 @@
+{
+  "id": "baby-m13-broly",
+  "number": "M13",
+  "svg_sha256": "72e2a95cf5b7796b6a6bdfc9b4bd53ec490a1a061e7d60da0dfb9c84d2d687f7",
+  "art_sha256": "09933a1a19d4a61ec6032374f41d0a7de21559e64658852a291b0311015d1499",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +6 stages.",
+      "baseline": 1049.3,
+      "width": 752.7471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Your next physical attack this",
+      "baseline": 1108.3,
+      "width": 613.3330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat deals +3 stages of damage.",
+      "baseline": 1167.3,
+      "width": 630.875,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.91,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.457,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.91,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0de87c7b038a7fe114f9dfde9625599fbda59887a75e02ac609ad9ccff905367",
+      "sha256": "0a508852a2e7fed0f234f7d256ee9afa3b10dec9ba5249fa98c8b86500d0a7af",
+      "bytes": 1627290,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "abe355558f962b8b0bbfa0b4f76716de58c054e579baf2cc98765e7d4fb9b1c3",
+      "sha256": "2f928f5b94087dae5ead7a71dd68887d965dcb694123aa2b8615fb8f2309dc4d",
+      "bytes": 5415632,
+      "native_png_pixel_match": true
+    }
+  }
+}

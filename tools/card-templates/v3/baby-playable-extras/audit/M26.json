@@ -1,0 +1,88 @@
+{
+  "id": "baby-m26-red-pummel",
+  "number": "M26",
+  "svg_sha256": "c8ecae45ad0b7790aaeae608b74fd684bb7b8e45e69e54f8f611170bcb1fdc94",
+  "art_sha256": "96f1f5a4b5e09c6671df146925f85c7ebf0e5851aeb3d38321d8547a8c7f8367",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 stages. HIT: If the top",
+      "baseline": 1108.3,
+      "width": 578.4450000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "card of your discard pile is Red, raise",
+      "baseline": 1167.3,
+      "width": 661.157,
+      "icon_inline": false
+    },
+    {
+      "text": "your anger 1 level. Banish after use.",
+      "baseline": 1226.3,
+      "width": 632.933,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "783b0ad5cfc1c0b87e9ff4a737aa061403d1e7a56c31cd0ded022c14feb4e704",
+      "sha256": "e095791fdd02e1e10298a4a551d6afeac1b986b64e0520bed6f1fd010f31db56",
+      "bytes": 1721658,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8f2de238343bb438c6e3af8f1cfe506b956fd7343fcda285bbf0f32cc6c17332",
+      "sha256": "a4a14207030514e569b5eed4c4eea99bda87b198c5a96c52f95263a862a3c7be",
+      "bytes": 5574544,
+      "native_png_pixel_match": true
+    }
+  }
+}

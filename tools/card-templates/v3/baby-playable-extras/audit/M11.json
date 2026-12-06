@@ -1,0 +1,82 @@
+{
+  "id": "baby-m11-broly",
+  "number": "M11",
+  "svg_sha256": "aa4232b94d5db352c0ce1ea528d1095af616367bccbe9d4cf1b271bd2e3d63a1",
+  "art_sha256": "050860d49e6661d5904516f0755921fe9a4fa3e0ba9f8cc24415767c887c657f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +6 stages and",
+      "baseline": 1049.3,
+      "width": 817.1821555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "1 life card. HIT: Reveal the top card of your",
+      "baseline": 1108.3,
+      "width": 753.865,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. If it is Saiyan, put it in your hand.",
+      "baseline": 1167.3,
+      "width": 769.6919999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      121.84,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      176.386,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      121.84,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8646c09b4b1b044e05dae1323c58866f928112d820fa2d1c922b1b6b068414d2",
+      "sha256": "0a21d206838bfa17228fbb0f3a1714cbd6d5283897b99e090dd4ea84d4ef1eb9",
+      "bytes": 1630730,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ccc224b05911b7d88ad017d28fa4b80a3691b0bd6d4e120ddbcb9826bfdb417c",
+      "sha256": "64b1ff129733434f86b8fd1ba315d77931f4fb644c287f07155bb30508177b20",
+      "bytes": 5368464,
+      "native_png_pixel_match": true
+    }
+  }
+}

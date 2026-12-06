@@ -1,0 +1,88 @@
+{
+  "id": "baby-m3-black-broly-blast",
+  "number": "M3",
+  "svg_sha256": "03d2f1c0363fbb35f06cbed6cc3c30f2158104b57c0d09a82e0d3b67154ed58d",
+  "art_sha256": "9881f61d66db0c6e2c3c9f53067fe02c71a4ee6ea2cfd8b7d415a46a5ab02b17",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 8 life cards.",
+      "baseline": 1108.3,
+      "width": 687.8130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Your opponent puts a card from their",
+      "baseline": 1167.3,
+      "width": 739.4100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "hand on the bottom of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 670.712,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dd85f2a34eb1269f59c1d7676193343a32f07da83e41b9e326d01479a22afed4",
+      "sha256": "edcf359a5fb824f5b668461633214e06d6b3f6e9d8bb74d5cee6328a46e3bd09",
+      "bytes": 1576488,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "63034ae7bd096ec93ab664fadc1bce033353b9a008b5f481770ca2bdbd1e4524",
+      "sha256": "f914e6fa3e2dcb0fe41bbab1d9e063d79f94dda80b6a862bc621814aa36a4149",
+      "bytes": 5222234,
+      "native_png_pixel_match": true
+    }
+  }
+}

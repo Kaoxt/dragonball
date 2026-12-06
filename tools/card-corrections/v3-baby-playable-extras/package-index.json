@@ -1,0 +1,1937 @@
+{
+  "originalZIPsha256": "0fb5401d8e464afbb48c2074cd38357c0784b710521d2e3e1ec60f03d9aca1e7",
+  "members": [
+    {
+      "name": "Baby-Saga-Playable-Extras/README.md",
+      "bytes": 3445,
+      "sha256": "bdb69868ea24458aae84ea9c40eb5a2a5466affa846df1011c9eab12e304fc90",
+      "retained": "tools/card-templates/v3/baby-playable-extras/README.md"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M1.json",
+      "bytes": 1744,
+      "sha256": "16948d6d0ff814fa2a94eb558fe1e491b89dec3bc20d0aebde99b190162c37fa",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M1.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M10.json",
+      "bytes": 2216,
+      "sha256": "0cae682fadf0674d986fa7e213f26dc66e06f3a6b642c6eb8f34c0051db65d27",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M10.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M11.json",
+      "bytes": 2221,
+      "sha256": "ea24ebc70dd7725ab79920d202b0ec78bb719d7be059ecdd079cf436c9c7da05",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M11.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M12.json",
+      "bytes": 2290,
+      "sha256": "17eb32599f5ffefa0c6512ac6838ca8c420754034001988a99cac083bec4206d",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M12.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M13.json",
+      "bytes": 2193,
+      "sha256": "843fa1a8f0b5b1c9a437e5690514f6c83f897dea3a52b214509fc5a6f5c45975",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M13.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M14.json",
+      "bytes": 2187,
+      "sha256": "fdb29f90bceb540042a8ba4f7c033262a30cb398398d1fa7ca77bf44370ec501",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M14.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M15.json",
+      "bytes": 2162,
+      "sha256": "65ed3a2843cc95a7943587f9e9c8a5b6173680a2f575dcb44ebc376459d5187b",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M15.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M16.json",
+      "bytes": 2373,
+      "sha256": "30dd74101174d30ded95cde3858599747ae29a4a4c63bb76047183e3e1c341de",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M16.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M17.json",
+      "bytes": 2192,
+      "sha256": "5eb326337f5e22b33cf75d0f30983b4e0f763778424a48f0d61e0a2f51e9648a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M17.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M18.json",
+      "bytes": 1794,
+      "sha256": "ba923f29f0c8bb86cbb2df7e8d863e31c9b60b160330c0e3570cc474bd6d7cfa",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M18.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M19.json",
+      "bytes": 1747,
+      "sha256": "60529b4566002dfe866b00d0f8f161fd7d1d669d2b15044a02515bc476338fad",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M19.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M2.json",
+      "bytes": 1728,
+      "sha256": "b583682a333f931eb141cb48880ecaeaafe8de5087a8c0def09ce273542a4f69",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M2.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M20.json",
+      "bytes": 2150,
+      "sha256": "c968606fbafbadbf6c327d59f1ce535b905ac2854af237c25c804fe3f66ba63e",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M20.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M21.json",
+      "bytes": 2209,
+      "sha256": "eb0f271da022eaac7bd72b47ce98f6cda4dffb9000e41a585d41a2c8cda5ac28",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M21.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M22.json",
+      "bytes": 2336,
+      "sha256": "c16cdba6d9db000b01429a0f4038a45fc6859c4d6e5f361c0a6ac011ab71c512",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M22.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M23.json",
+      "bytes": 2331,
+      "sha256": "d798991e372bba10511c9aa84e5d609002a0e972195bd1b48b71a547a17c9936",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M23.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M24.json",
+      "bytes": 2318,
+      "sha256": "43588d0e17af7ef98909f6c9f7c6c8c90b801e2d189a9d757ebbb0f09ebf0b38",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M24.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M25.json",
+      "bytes": 2221,
+      "sha256": "5e3cbcd7c2cc1ec4981dd7fe93cd129dcd3ad4c6aaf1fbe222733b7764a3f441",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M25.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M26.json",
+      "bytes": 2340,
+      "sha256": "e59434bd45a164221ea56543ad49e2b5ffcac9ee319bc728290e22d277b2b2a1",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M26.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M27.json",
+      "bytes": 2355,
+      "sha256": "56e5c4102eaf9fe2f9ebb7549a77d47fdde596b2adccd3da67178e8835e06a11",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M27.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M28.json",
+      "bytes": 2197,
+      "sha256": "27855eb5f47c3b98cc486c7e1ece06143e8ca48a9bc85f56321de641a4b6546f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M28.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M29.json",
+      "bytes": 2352,
+      "sha256": "89433b0d14bee80ef108acc217ab92452ae9dd590227712f32e0260d425f80b2",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M29.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M3.json",
+      "bytes": 2319,
+      "sha256": "693e9d546cf1a3636a5fdab359404bb4fad3e21feb02e900a2ae472d87fbd89a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M3.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M30.json",
+      "bytes": 2184,
+      "sha256": "2877e0b63016c7575a59c0d80aef4ad15b8f69799e20e1a24f18ed40ff347c23",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M30.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M31.json",
+      "bytes": 2531,
+      "sha256": "41681646a77b7bb79122dcc2ceb46776ab5712052bcb1d667f28f47210c1cf64",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M31.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M32.json",
+      "bytes": 2352,
+      "sha256": "3e304a7a2e571e5f16ee3483fd69591ca549a187c1830e7e9ce54b1024f8d165",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M32.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M33.json",
+      "bytes": 2502,
+      "sha256": "63ec2a67effb77a74c208092a774c10c02d5ff8c0236b74b7fa97f86c80f5e0c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M33.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M34.json",
+      "bytes": 2194,
+      "sha256": "4f1446270d66cade724e636df4480c057bb4fa949c1dfca4b03740b2b5bbf016",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M34.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M35.json",
+      "bytes": 2309,
+      "sha256": "35e5301c37ef527ab0fd8e36b45c860f199147c5052b0b2fbd069096fe9a1afc",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M35.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M36.json",
+      "bytes": 1638,
+      "sha256": "aeb5b72e86ffe6bcfc6244842713089f6b65375df5b25dd824d175f10440147b",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M36.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M4.json",
+      "bytes": 2368,
+      "sha256": "a9ae8609284e611c8b4b0ccdf2e551fecd58b019776de6adb90907afe40ded22",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M4.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M5.json",
+      "bytes": 2207,
+      "sha256": "96eba63436be58c3255eaf90dcef5738e95253edcbe49fe5db67edb060b45a29",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M5.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M6.json",
+      "bytes": 2352,
+      "sha256": "adb1abda0c183d2752c173ae3027e7c4c1055b9f46fa989762fcc0ca3693c2dc",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M6.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M7.json",
+      "bytes": 2189,
+      "sha256": "16d4a4ce2b3ad3f5bc6fc3969b0582f5ecdc4f13a828ee20088d43ff05ebaf79",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M7.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M8.json",
+      "bytes": 2361,
+      "sha256": "75b228276c85a06bfad31f327952ff4e1af36e3bdbd4237a705e94062cc1038a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M8.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/M9.json",
+      "bytes": 2360,
+      "sha256": "8d15ab6fcfb7921b47590da3e0577dcce419377083b02856ffe3edfb0b68eae6",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/M9.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/P1.json",
+      "bytes": 2364,
+      "sha256": "d7a5f10d18f4f44516b9c0c10d9851eabc8a357f027191f3bd07d8dc6b650905",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/P1.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/P2.json",
+      "bytes": 1598,
+      "sha256": "16462996d6dc5c648de3480efa153b3a98cb545481ade41e59c40aac04ae46df",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/P2.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/P3.json",
+      "bytes": 1615,
+      "sha256": "6453127f8f0990bf459aa2c54408aa2b7dfdd9ba6dd9957130625bf65f1b3992",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/P3.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/P4.json",
+      "bytes": 2172,
+      "sha256": "f4f3cd656595d8ca43a5ca7941f1232d4575b2e7404950812282c0ebfa0aa52e",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/P4.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/P5.json",
+      "bytes": 1610,
+      "sha256": "e279b1cff0c95c4735c4ea762ab01307313549f60362bebffd00897634988029",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/P5.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/P6.json",
+      "bytes": 2371,
+      "sha256": "0b32556997171e27029e334e4142c339fc5b6207eca41fb36b59f2d150a28004",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/P6.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/Preview1.json",
+      "bytes": 2242,
+      "sha256": "e8f0ccd4c9a0e5985ca14803161a33003d6d9acddb6f2feea21ac507d3dde855",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/Preview1.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/Preview2.json",
+      "bytes": 2340,
+      "sha256": "64d200332102535fa22f633dd0caa39dbe66c299074592760c56abe76b2f1d0a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/Preview2.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/Preview3.json",
+      "bytes": 1758,
+      "sha256": "15cf64ed14f573f9da2f31fc1ed8c3fc85e0893f57fee167216bf3aaa5f63d3f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/Preview3.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/Preview4.json",
+      "bytes": 2344,
+      "sha256": "dbfebd6619b05ab858a3baebde482783522d3c42299b12a239740e7b19e2df6b",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/Preview4.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/Preview5.json",
+      "bytes": 1602,
+      "sha256": "7b2fea4786153b2e8bf18ea340d1204badd0436fee9e72a4bb9fee9c7550a538",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/Preview5.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/Preview6.json",
+      "bytes": 2386,
+      "sha256": "612f375914597428abd6c425d9836ae9d722125cb2ba2e29123bfdad102ee893",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/Preview6.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/backer-validation.json",
+      "bytes": 289,
+      "sha256": "34f08ba11c159bc83362cd483be35ce90fa0cb389cc8b09a4eb083184196514c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/backer-validation.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/foil-validation.json",
+      "bytes": 4164,
+      "sha256": "8aa0cc1915be71bbf70b60b4e6f4d46c8ad28c0e6cb320787a1d0db5682d30bf",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/foil-validation.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/native-roundtrip.json",
+      "bytes": 723,
+      "sha256": "d02e74fa11b168f7434936380308ee42574783ae054377decdf66a0a5ad7789c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/native-roundtrip.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/package-summary.json",
+      "bytes": 568,
+      "sha256": "783bdbc81494fbb50af303162de471e86ea9a844ed3f856ca29de9b0073e6b12",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/package-summary.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/audit/rebuild-validation.json",
+      "bytes": 259,
+      "sha256": "cc72f255913ec5854fed59430aabcf3ac8d7ebad00724ff2885cda85364253cd",
+      "retained": "tools/card-templates/v3/baby-playable-extras/audit/rebuild-validation.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/cards.json",
+      "bytes": 52773,
+      "sha256": "c9e7d69494ad3774f4c15bf1ec22e47c1bd9a02c8f55e8e07c2a0a94fd91736b",
+      "retained": "tools/card-templates/v3/baby-playable-extras/cards.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m1-a-simple-wish.webp",
+      "bytes": 1615498,
+      "sha256": "6622265a22ae2d757c1cbd2622a3ea67820ee90fce4b685396caeecada69db99",
+      "retained": "public/assets/cards/baby-m1-a-simple-wish.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m10-blue-overhead-catch.webp",
+      "bytes": 1474348,
+      "sha256": "e57a8eb0c6bf8f16ac1d78df6d6a72e672da5d53ff690ff8b94e30437fb55412",
+      "retained": "public/assets/cards/baby-m10-blue-overhead-catch.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m11-broly.webp",
+      "bytes": 1630730,
+      "sha256": "0a21d206838bfa17228fbb0f3a1714cbd6d5283897b99e090dd4ea84d4ef1eb9",
+      "retained": "public/assets/cards/baby-m11-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m12-broly.webp",
+      "bytes": 1616174,
+      "sha256": "55851d672739564acc3832e0b95375a6be6d038f6a3ee93615716b18b2fd281d",
+      "retained": "public/assets/cards/baby-m12-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m13-broly.webp",
+      "bytes": 1627290,
+      "sha256": "0a508852a2e7fed0f234f7d256ee9afa3b10dec9ba5249fa98c8b86500d0a7af",
+      "retained": "public/assets/cards/baby-m13-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m14-broly.webp",
+      "bytes": 1611746,
+      "sha256": "31123a7b35c193d05469deacb6546edda2e5b14800d856075e9ef1195d5f7a74",
+      "retained": "public/assets/cards/baby-m14-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m15-broly.webp",
+      "bytes": 1571040,
+      "sha256": "33b10b2a5fca93c4a55d24485658e6700a7418023955c603ac7c388faad427f9",
+      "retained": "public/assets/cards/baby-m15-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m16-broly-s-dashing-punch.webp",
+      "bytes": 1645722,
+      "sha256": "3171e10a7040061b3fc845397bf30795e2d845d0abd5d2976d9e4d4c308cace5",
+      "retained": "public/assets/cards/baby-m16-broly-s-dashing-punch.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m17-crazy-ritual.webp",
+      "bytes": 1737874,
+      "sha256": "c48b3e6c5f4eeaa86d198d45ca4db5671a8fde1deff8262088534e0ba878da9f",
+      "retained": "public/assets/cards/baby-m17-crazy-ritual.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m18-dragon-radar.webp",
+      "bytes": 1571462,
+      "sha256": "04e8a2cdcc3602dee3df4338ef37a6bba3126f1996174102974ee95a3ac8a6ab",
+      "retained": "public/assets/cards/baby-m18-dragon-radar.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m19-frightened.webp",
+      "bytes": 1450264,
+      "sha256": "d7ad2e0cf4325ac396f431189c5665c9a80e99ffda2412b12290139610089aeb",
+      "retained": "public/assets/cards/baby-m19-frightened.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m2-baited.webp",
+      "bytes": 1608670,
+      "sha256": "6f64c4073e6cd1005779ca14ba6061ea400e6c46b4cbf7a9841a0f5e24f3b20f",
+      "retained": "public/assets/cards/baby-m2-baited.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m20-krillin.webp",
+      "bytes": 1587724,
+      "sha256": "3edd4da721cc9fd9e43b8bbff7d29818df6d13b2baa69c373f20cf222faf5eda",
+      "retained": "public/assets/cards/baby-m20-krillin.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m21-orange-energy-toss.webp",
+      "bytes": 1619454,
+      "sha256": "340cad87ffd1ecaae37047fa060c663374b8bb7253b55cf220193a44f8b22615",
+      "retained": "public/assets/cards/baby-m21-orange-energy-toss.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m22-orange-lockdown.webp",
+      "bytes": 1750802,
+      "sha256": "aad5858038d6ed435cae46e4462e03374f93f81d70f9467c4dd778e5e8a14c97",
+      "retained": "public/assets/cards/baby-m22-orange-lockdown.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m23-orange-shift.webp",
+      "bytes": 1589176,
+      "sha256": "8b736bd306c2183f73a2c35ad96e43e70ee330acaa3ee58e8b0794d15ab4a856",
+      "retained": "public/assets/cards/baby-m23-orange-shift.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m24-orange-soul-exertion.webp",
+      "bytes": 1532758,
+      "sha256": "4abf58037aa4025a17fdcc9b278438c222767e7e41303a1b7b511b41a764be7a",
+      "retained": "public/assets/cards/baby-m24-orange-soul-exertion.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m25-red-palm-deflection.webp",
+      "bytes": 1564246,
+      "sha256": "56e32be2a37c6d11c3e3c310a42ae6fa56f6a104868c05cd3cef8e03b5ea578b",
+      "retained": "public/assets/cards/baby-m25-red-palm-deflection.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m26-red-pummel.webp",
+      "bytes": 1721658,
+      "sha256": "e095791fdd02e1e10298a4a551d6afeac1b986b64e0520bed6f1fd010f31db56",
+      "retained": "public/assets/cards/baby-m26-red-pummel.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m27-red-throwdown.webp",
+      "bytes": 1699958,
+      "sha256": "506eb2ade9a256cd70e892ed28824b3d86ac45d60aeeb9e00deae6e5d5679719",
+      "retained": "public/assets/cards/baby-m27-red-throwdown.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m28-red-uncontrolled-salvo.webp",
+      "bytes": 1733312,
+      "sha256": "13d429749431fb0b3d678aa3cdb2328d788c0c442dd596103ba36c9181ef498a",
+      "retained": "public/assets/cards/baby-m28-red-uncontrolled-salvo.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m29-saiyan-broly-charge.webp",
+      "bytes": 1716532,
+      "sha256": "e00439574d8c4c793fd9648375830d5f0714e23bf303eff1d725b8ea4df41e74",
+      "retained": "public/assets/cards/baby-m29-saiyan-broly-charge.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m3-black-broly-blast.webp",
+      "bytes": 1576488,
+      "sha256": "edcf359a5fb824f5b668461633214e06d6b3f6e9d8bb74d5cee6328a46e3bd09",
+      "retained": "public/assets/cards/baby-m3-black-broly-blast.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m30-saiyan-doubled-kamehameha.webp",
+      "bytes": 1636250,
+      "sha256": "e8e91db286576290ff56b8b094113d6168961f82c4402fa949bf5c411876ded7",
+      "retained": "public/assets/cards/baby-m30-saiyan-doubled-kamehameha.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m31-saiyan-handstand-kick.webp",
+      "bytes": 1707064,
+      "sha256": "55db68a53e00add77a7787379e7166f71328b77a242b790404c6bef9c1b83bd7",
+      "retained": "public/assets/cards/baby-m31-saiyan-handstand-kick.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m32-saiyan-head-crush.webp",
+      "bytes": 1735836,
+      "sha256": "2d56b22fcde696ddec993c30a07c0d9d0a7f5a30843eec9812db6b9162ff4838",
+      "retained": "public/assets/cards/baby-m32-saiyan-head-crush.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m33-saiyan-nose-clip.webp",
+      "bytes": 1723334,
+      "sha256": "473830b7afd82cca3b6364894f73ecdaf46d46940cd65cd6edc1cc1f38ccff97",
+      "retained": "public/assets/cards/baby-m33-saiyan-nose-clip.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m34-sinister-onslaught.webp",
+      "bytes": 1585894,
+      "sha256": "6d64bd5c82aa2e7b73de653f654766c67233d60abbcf561f253810b81d297188",
+      "retained": "public/assets/cards/baby-m34-sinister-onslaught.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m35-ultimate-kamehameha.webp",
+      "bytes": 1705882,
+      "sha256": "aa23512f7fb01efa20c2200683bc601db717a37fd47a64c44f92934c0ce3b8d4",
+      "retained": "public/assets/cards/baby-m35-ultimate-kamehameha.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m36-unexpected-arrival.webp",
+      "bytes": 1570308,
+      "sha256": "19a0d2d3b46f090cdcf4d8d03524e985a0da5a634c8b3fc56ad5db7d8c10314c",
+      "retained": "public/assets/cards/baby-m36-unexpected-arrival.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m4-black-diamond-throw.webp",
+      "bytes": 1597274,
+      "sha256": "6bfba6c2558f071f37e30d1b6a195123a8557c6008d779ef181b4bade6907f48",
+      "retained": "public/assets/cards/baby-m4-black-diamond-throw.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m5-black-leapfrog.webp",
+      "bytes": 1760696,
+      "sha256": "f04c636f2b1fde2dadc8f3baf6bf75ba7add13f24e7bc86b90ac2eea33989c94",
+      "retained": "public/assets/cards/baby-m5-black-leapfrog.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m6-black-torture-hold.webp",
+      "bytes": 1720442,
+      "sha256": "8a6db51304d3efd8e6e52a87ced378a81428beb9f1636906330e7babd4800e77",
+      "retained": "public/assets/cards/baby-m6-black-torture-hold.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m7-blue-accelerated-volley.webp",
+      "bytes": 1631062,
+      "sha256": "0fa7315f229c447380978245e9deee9fe49459477a5db4629ad17d766e70b33d",
+      "retained": "public/assets/cards/baby-m7-blue-accelerated-volley.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m8-blue-bone-crusher.webp",
+      "bytes": 1468496,
+      "sha256": "53a0fa270d0cd4190a8f521c924a974db044cde589bedd6fdc8057d6140ce903",
+      "retained": "public/assets/cards/baby-m8-blue-bone-crusher.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-m9-blue-careen.webp",
+      "bytes": 1687728,
+      "sha256": "3736ef1bc488bcd6bacb514b3841fb47ba7683cdd1311c3a09d44b9758ae37b5",
+      "retained": "public/assets/cards/baby-m9-blue-careen.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-p1-black-machine-gun.webp",
+      "bytes": 1546142,
+      "sha256": "c14823874ad10c3f91b9e7dc4242733504f7e2946a659e74a92e03dbb12c8fe4",
+      "retained": "public/assets/cards/baby-p1-black-machine-gun.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-p2-black-rejection.webp",
+      "bytes": 1534802,
+      "sha256": "1dad1fccf842224cc4d740517c408df3c8b1ced57833d5f9f9cd89e4d87cd538",
+      "retained": "public/assets/cards/baby-p2-black-rejection.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-p3-blue-taunt.webp",
+      "bytes": 1512828,
+      "sha256": "ac8498d043a47adbc63ddf1ef8497088702f9ed975905fa3ac84618dd5d8c2b2",
+      "retained": "public/assets/cards/baby-p3-blue-taunt.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-p4-blue-warped-ray.webp",
+      "bytes": 1697002,
+      "sha256": "8d8fb8d2d944a2ae9a15114e0716cc3c0fb5d0095f365c8944aa10ab0b02014a",
+      "retained": "public/assets/cards/baby-p4-blue-warped-ray.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-p5-orange-needles.webp",
+      "bytes": 1509906,
+      "sha256": "64dc690d144a9dfb0421403807ea56c53ce171d92e2b41e519f46602db41ae38",
+      "retained": "public/assets/cards/baby-p5-orange-needles.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-p6-red-foot-lock-drill.webp",
+      "bytes": 1574490,
+      "sha256": "e1fe98bf9319b58ab85cc35d8f1b2af49a4d668b99b5ccaa71ea73b897b9273e",
+      "retained": "public/assets/cards/baby-p6-red-foot-lock-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-pre1-piccolo-s-knowledge-drill.webp",
+      "bytes": 1541738,
+      "sha256": "564f82009732e8586d484a73b878ef54689ac23e418e9d552ff7cbf3c917f520",
+      "retained": "public/assets/cards/baby-pre1-piccolo-s-knowledge-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-pre2-android-18-s-power-beam.webp",
+      "bytes": 1539260,
+      "sha256": "64c25ec2e84f51e63c2b320aa26b3b387ca0a2dd66a14ac1041364b2829cfb9e",
+      "retained": "public/assets/cards/baby-pre2-android-18-s-power-beam.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-pre3-nefarious-pact.webp",
+      "bytes": 1489266,
+      "sha256": "1917a2e05acafe7d2e0a949ddbfb4046f07a983867de0827e5c3d4bbe79e5ed3",
+      "retained": "public/assets/cards/baby-pre3-nefarious-pact.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-pre4-black-clash.webp",
+      "bytes": 1476458,
+      "sha256": "3b78234946fc8b65d6b0d084b049d837664a6e9c398c4ba56effa8fddaa9d69d",
+      "retained": "public/assets/cards/baby-pre4-black-clash.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-pre5-black-smoke-dragon.webp",
+      "bytes": 1550352,
+      "sha256": "68f6978814ea03efbf81e2cf23fb4c3b5cb3c2f9efc3aa05ad4df8adb57c0547",
+      "retained": "public/assets/cards/baby-pre5-black-smoke-dragon.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/display/baby-pre6-vegeta-super-saiyan.webp",
+      "bytes": 1585522,
+      "sha256": "090eea34a956e35d6dd0c0d59734605988077a63a77e197a9b7b740f2adf1ecb",
+      "retained": "public/assets/cards/baby-pre6-vegeta-super-saiyan.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m1-a-simple-wish.webp",
+      "bytes": 5206398,
+      "sha256": "454983e96c737f2c3d974e74a64267664656697ba7db00897fe2dca6a218377f",
+      "retained": "public/assets/cards/downloads/baby-m1-a-simple-wish.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m10-blue-overhead-catch.webp",
+      "bytes": 4852568,
+      "sha256": "9e98681e00afe085427b64a990b837403fc6485350b4420ec5ca1448925c73b4",
+      "retained": "public/assets/cards/downloads/baby-m10-blue-overhead-catch.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m11-broly.webp",
+      "bytes": 5368464,
+      "sha256": "64b1ff129733434f86b8fd1ba315d77931f4fb644c287f07155bb30508177b20",
+      "retained": "public/assets/cards/downloads/baby-m11-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m12-broly.webp",
+      "bytes": 5337054,
+      "sha256": "57e393219c8ffde656bd1986a81b5bdedb663c42bc7a25c2d232d5632f464631",
+      "retained": "public/assets/cards/downloads/baby-m12-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m13-broly.webp",
+      "bytes": 5415632,
+      "sha256": "2f928f5b94087dae5ead7a71dd68887d965dcb694123aa2b8615fb8f2309dc4d",
+      "retained": "public/assets/cards/downloads/baby-m13-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m14-broly.webp",
+      "bytes": 5367888,
+      "sha256": "d806c8f5a67d00e9c650dfcf0fd54b6792a76eba3abf5cf66dc779d3962b04a7",
+      "retained": "public/assets/cards/downloads/baby-m14-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m15-broly.webp",
+      "bytes": 5149466,
+      "sha256": "d435c7933202ef4120d675d28d2e0cabd4abb231df76e9deb2cd30f170fa9b60",
+      "retained": "public/assets/cards/downloads/baby-m15-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m16-broly-s-dashing-punch.webp",
+      "bytes": 5494916,
+      "sha256": "d556e43e8f4f6e9ebaed58b87f1867b0347125434ced5e403af1369d88eeebeb",
+      "retained": "public/assets/cards/downloads/baby-m16-broly-s-dashing-punch.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m17-crazy-ritual.webp",
+      "bytes": 5781348,
+      "sha256": "dd697929858f072cd353272c50a09d9edd199edd54413304e50de4580e54a396",
+      "retained": "public/assets/cards/downloads/baby-m17-crazy-ritual.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m18-dragon-radar.webp",
+      "bytes": 5270100,
+      "sha256": "dfb63b073bdf057fb6661967293dd0134a3a76fcb20d0b72995126575c023f5b",
+      "retained": "public/assets/cards/downloads/baby-m18-dragon-radar.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m19-frightened.webp",
+      "bytes": 4849856,
+      "sha256": "c35f26ca60685456ef4e6e8a3b5f6efbe621ad2323ae11ba15970ab8a4acdf7c",
+      "retained": "public/assets/cards/downloads/baby-m19-frightened.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m2-baited.webp",
+      "bytes": 5430044,
+      "sha256": "77c23a1c23e943ebb050c86ee3baf01635088d381f0f6666b068b7743817bd1a",
+      "retained": "public/assets/cards/downloads/baby-m2-baited.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m20-krillin.webp",
+      "bytes": 5103982,
+      "sha256": "44d79e0e3cfd47b9ce09543ef09af0e33ecb44431a1b090cc34d3bac691cf077",
+      "retained": "public/assets/cards/downloads/baby-m20-krillin.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m21-orange-energy-toss.webp",
+      "bytes": 5287366,
+      "sha256": "d14fe83161a764e02d3eb5d5686dea2892eb8780614cffad3a71c782f38a3778",
+      "retained": "public/assets/cards/downloads/baby-m21-orange-energy-toss.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m22-orange-lockdown.webp",
+      "bytes": 5705284,
+      "sha256": "6aea049b15949188b8647ee30a5a02b33d4e19d53b7230720c033de74a50d565",
+      "retained": "public/assets/cards/downloads/baby-m22-orange-lockdown.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m23-orange-shift.webp",
+      "bytes": 5307430,
+      "sha256": "0f40fbe42a7caf7ab5c7857d482b2379c98c1290eeb452690e525638b05d1874",
+      "retained": "public/assets/cards/downloads/baby-m23-orange-shift.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m24-orange-soul-exertion.webp",
+      "bytes": 5017626,
+      "sha256": "c310a430cc2d2730133ae3ea49a7551e94b24bdada2976e859b2820eeb4bf5c9",
+      "retained": "public/assets/cards/downloads/baby-m24-orange-soul-exertion.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m25-red-palm-deflection.webp",
+      "bytes": 5002696,
+      "sha256": "88564b6a5262c742c2356bd40b7f5e40e0c6ac43b6fc11785192778b8e6c878b",
+      "retained": "public/assets/cards/downloads/baby-m25-red-palm-deflection.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m26-red-pummel.webp",
+      "bytes": 5574544,
+      "sha256": "a4a14207030514e569b5eed4c4eea99bda87b198c5a96c52f95263a862a3c7be",
+      "retained": "public/assets/cards/downloads/baby-m26-red-pummel.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m27-red-throwdown.webp",
+      "bytes": 5497364,
+      "sha256": "b275fabdbab1043a4da43dbd70e9b972d187879b432cc9f641ab03daacddb458",
+      "retained": "public/assets/cards/downloads/baby-m27-red-throwdown.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m28-red-uncontrolled-salvo.webp",
+      "bytes": 5618786,
+      "sha256": "0d13fd461b1b2b2435f4a2b8a87e2d853e84ef19c7798817ef9df32587603cf0",
+      "retained": "public/assets/cards/downloads/baby-m28-red-uncontrolled-salvo.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m29-saiyan-broly-charge.webp",
+      "bytes": 5640278,
+      "sha256": "75e745f12caaf2e661b9ac54f486311620780898fe4e4771f685dfa8279b8210",
+      "retained": "public/assets/cards/downloads/baby-m29-saiyan-broly-charge.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m3-black-broly-blast.webp",
+      "bytes": 5222234,
+      "sha256": "f914e6fa3e2dcb0fe41bbab1d9e063d79f94dda80b6a862bc621814aa36a4149",
+      "retained": "public/assets/cards/downloads/baby-m3-black-broly-blast.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m30-saiyan-doubled-kamehameha.webp",
+      "bytes": 5354902,
+      "sha256": "ead2352e425d17af0dd4b08ae924d76c2787151ab7924360cc2b8ddaa5e094f1",
+      "retained": "public/assets/cards/downloads/baby-m30-saiyan-doubled-kamehameha.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m31-saiyan-handstand-kick.webp",
+      "bytes": 5566542,
+      "sha256": "ea777dc42e99f3e0b7b94c67d8f636b4acee8fc1a00edb2e8c2418cc452af9cb",
+      "retained": "public/assets/cards/downloads/baby-m31-saiyan-handstand-kick.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m32-saiyan-head-crush.webp",
+      "bytes": 5777588,
+      "sha256": "0fe68b28b121d031af1935c6d50722da8f5fe3e1c1fcb962228fdc7ecfe8bae1",
+      "retained": "public/assets/cards/downloads/baby-m32-saiyan-head-crush.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m33-saiyan-nose-clip.webp",
+      "bytes": 5691328,
+      "sha256": "972d3c66b0377a0969bdf58d75ff77bdcde2a465601859376f732b33739201a3",
+      "retained": "public/assets/cards/downloads/baby-m33-saiyan-nose-clip.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m34-sinister-onslaught.webp",
+      "bytes": 5243496,
+      "sha256": "9a5c0086d85055f257283bd4e03c420c3c03ca86bda231bf9bdd320fa2351271",
+      "retained": "public/assets/cards/downloads/baby-m34-sinister-onslaught.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m35-ultimate-kamehameha.webp",
+      "bytes": 5667906,
+      "sha256": "d44ecd1fa9a2e207d543f7d51c221acd58fc78db222c1627f51f7317552a0b7f",
+      "retained": "public/assets/cards/downloads/baby-m35-ultimate-kamehameha.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m36-unexpected-arrival.webp",
+      "bytes": 5263394,
+      "sha256": "2d6892b615ba66d44ebbfdc9350e3c1b4e926679e9b37153fd611c3114e90134",
+      "retained": "public/assets/cards/downloads/baby-m36-unexpected-arrival.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m4-black-diamond-throw.webp",
+      "bytes": 5219304,
+      "sha256": "143ea59655aa00f5cc5e89927748b4e7e3af86e2884a9d69e1f62c9fb431746f",
+      "retained": "public/assets/cards/downloads/baby-m4-black-diamond-throw.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m5-black-leapfrog.webp",
+      "bytes": 5797218,
+      "sha256": "044baa74a5ff0bd9b5c00867127291251190451bf4ef341354a8e1941c8bc218",
+      "retained": "public/assets/cards/downloads/baby-m5-black-leapfrog.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m6-black-torture-hold.webp",
+      "bytes": 5812656,
+      "sha256": "e2439f0a5f98f3ab14c4c3df49d50cec529472597c1bc6a3adb31cba7b5a3a7e",
+      "retained": "public/assets/cards/downloads/baby-m6-black-torture-hold.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m7-blue-accelerated-volley.webp",
+      "bytes": 5401890,
+      "sha256": "a00e7b5cd439a089b2c9afaf2d3aa942b4f08d91ef4396302284700c6f5b8342",
+      "retained": "public/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m8-blue-bone-crusher.webp",
+      "bytes": 4907336,
+      "sha256": "e4fc11522a523c78d841a31931384fabfe3c6deb59627ca33e993a12ffeae9ec",
+      "retained": "public/assets/cards/downloads/baby-m8-blue-bone-crusher.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-m9-blue-careen.webp",
+      "bytes": 5581366,
+      "sha256": "6511e9e0fcf623ba69575d019fe680ccb7adb57c9987ed33d1dee42105cc57aa",
+      "retained": "public/assets/cards/downloads/baby-m9-blue-careen.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-p1-black-machine-gun.webp",
+      "bytes": 5064976,
+      "sha256": "f74401b802f3602cf821662e0f06c1701322d460114059c68024cbf0487ad8a6",
+      "retained": "public/assets/cards/downloads/baby-p1-black-machine-gun.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-p2-black-rejection.webp",
+      "bytes": 5089412,
+      "sha256": "4691dbafe08388b1188f9628334d5d91d884cd461c3297731e426fdf663cc6ce",
+      "retained": "public/assets/cards/downloads/baby-p2-black-rejection.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-p3-blue-taunt.webp",
+      "bytes": 5024284,
+      "sha256": "3d9b0b2caf1edfca2e14ea689c5e6e4656e7640e6d36f64ec6d51b6f102e0202",
+      "retained": "public/assets/cards/downloads/baby-p3-blue-taunt.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-p4-blue-warped-ray.webp",
+      "bytes": 5576474,
+      "sha256": "f06af136bf3fa14db49a9c01fa03d1e747851b9877e74015886bd6002a5ecdd1",
+      "retained": "public/assets/cards/downloads/baby-p4-blue-warped-ray.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-p5-orange-needles.webp",
+      "bytes": 4942894,
+      "sha256": "1ca302b92abee426d16c73429184db8ecb78b3972efb77cc6615c63ab6135476",
+      "retained": "public/assets/cards/downloads/baby-p5-orange-needles.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-p6-red-foot-lock-drill.webp",
+      "bytes": 5067994,
+      "sha256": "05a01be09069f10ab9e8b4b7ed7d1c21bc57a4f9301e655acd2ee5c3ce47a42a",
+      "retained": "public/assets/cards/downloads/baby-p6-red-foot-lock-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-pre1-piccolo-s-knowledge-drill.webp",
+      "bytes": 5124766,
+      "sha256": "74ef3bf1acc44e3ee66c9e1477d6093f76e538179254aa83f08bea5635215609",
+      "retained": "public/assets/cards/downloads/baby-pre1-piccolo-s-knowledge-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-pre2-android-18-s-power-beam.webp",
+      "bytes": 5100824,
+      "sha256": "050dabd8bc90e3521a00d3e19959d337da412fd92c0d97e92c75b91f37519ceb",
+      "retained": "public/assets/cards/downloads/baby-pre2-android-18-s-power-beam.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-pre3-nefarious-pact.webp",
+      "bytes": 4970894,
+      "sha256": "74f0d2954d45a7f225ec32251ce426524de1f10f63dcb5deafba89b4d42b4b73",
+      "retained": "public/assets/cards/downloads/baby-pre3-nefarious-pact.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-pre4-black-clash.webp",
+      "bytes": 4957052,
+      "sha256": "b78324fec872ab78a0de89b4ce3f4acf47f669a5d4bf928b15db1cb1cee38a5c",
+      "retained": "public/assets/cards/downloads/baby-pre4-black-clash.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-pre5-black-smoke-dragon.webp",
+      "bytes": 5265444,
+      "sha256": "3b46a40cfa5d68db1d17f4cc0442b5600b37f108abdcb8d99f66e50b96bd5534",
+      "retained": "public/assets/cards/downloads/baby-pre5-black-smoke-dragon.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/downloads/baby-pre6-vegeta-super-saiyan.webp",
+      "bytes": 5125430,
+      "sha256": "f2ce75081b9a66ec203d3459efb0ee993465f7e6e4e5bc6ba637eadbb93821d3",
+      "retained": "public/assets/cards/downloads/baby-pre6-vegeta-super-saiyan.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/gt-backers.json",
+      "bytes": 1062,
+      "sha256": "98b40efc33fb1d2ae561ea027732929c898c7bcbf043eb2e30f87993e440dc3f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/gt-backers.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/manifest.json",
+      "bytes": 54426,
+      "sha256": "0c8758d5b62122700e3a643429f167dfa0cbc98e2fe2e55c1f5b8192fe10cf0c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/manifest.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/artwork-briefs.json",
+      "bytes": 52973,
+      "sha256": "c983debf91fee06144e312a33d82085edf24bd035d60419376740bf45b3500f5",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/artwork-briefs.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+      "bytes": 1227451,
+      "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+      "bytes": 2986672,
+      "sha256": "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "bytes": 3144450,
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/Baby-Saga-Set-Emblem.png",
+      "bytes": 1117981,
+      "sha256": "ed28af5bcdf4edb4ce44d4d18b6850ba9ab728684b6bfacdd488e8a222c2b342",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/Baby-Saga-Set-Emblem.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "bytes": 98108,
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M1.png",
+      "bytes": 3725079,
+      "sha256": "18d7018d977c000d5ae811426397d087ee7d9e06c2b0c131973cfe54ec57cff5",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M1.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M10.png",
+      "bytes": 2989928,
+      "sha256": "0f012132eb19b0801c62f31690fa0391d6583c52ee1afcc6caf8fefd116daad6",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M10.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M11.png",
+      "bytes": 3710534,
+      "sha256": "050860d49e6661d5904516f0755921fe9a4fa3e0ba9f8cc24415767c887c657f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M11.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M12.png",
+      "bytes": 3877305,
+      "sha256": "fe2213007f68a50d1a79c4ba825dee78da474d1e830480bc6acafde6587055f3",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M12.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M13.png",
+      "bytes": 3770006,
+      "sha256": "09933a1a19d4a61ec6032374f41d0a7de21559e64658852a291b0311015d1499",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M13.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M14.png",
+      "bytes": 3815188,
+      "sha256": "d6f2376fa9706e7cc0d0b23e89c0a1c733017bf42548f0c3ef5c4adff9e7dd9f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M14.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M15.png",
+      "bytes": 3306173,
+      "sha256": "a0b40fe46770bd5d7a5cb533df0b352785f24bd6e57ac9df58171df0f36bfe05",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M15.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M16.png",
+      "bytes": 3928312,
+      "sha256": "1fbd6da342c639da98b1d93039358afebe97dc72e146c299f6f442c828e797fa",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M16.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M17.png",
+      "bytes": 4396118,
+      "sha256": "ac64910f3fea221af3f9b537248db337b96f725c66b13189ea56c46f7085400e",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M17.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M18.png",
+      "bytes": 3820743,
+      "sha256": "0197061221dab984f6ae7d5160d388a0b8f3ddec4c320bbd46d4ecd6d70f10d8",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M18.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M19.png",
+      "bytes": 3322561,
+      "sha256": "66bc20ec1f9e7cb2f6a549f16ec29050da7e894e05214b721a1e3daadf710ad8",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M19.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M2.png",
+      "bytes": 3951884,
+      "sha256": "5c43f90a962dab5188df40f60f39d4896e3b5053618db164f1bf1a572650bb5c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M2.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M20.png",
+      "bytes": 3458066,
+      "sha256": "8a6599a7afab8a2c0ea7ea328fa51dc83fc970acadb7be12719cddc0c9fbce85",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M20.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M21.png",
+      "bytes": 3750468,
+      "sha256": "156a2c9a5ddff0bb8e88f878c5a376f737299d982192a8b550d95b413de3f28a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M21.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M22.png",
+      "bytes": 4255161,
+      "sha256": "be5df87f822233f0731109b934072ba885b3fd425c87c55b9aa4265129be1a26",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M22.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M23.png",
+      "bytes": 3812897,
+      "sha256": "30222baf68a90fe71f3b055ef3ce22f5f003ff1cff4711e0a9330a83ea4e6496",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M23.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M24.png",
+      "bytes": 3438878,
+      "sha256": "4f034f463b56277008ec3ba7988ce43ea0af2db610fdb68f77acec4b0ffb93c9",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M24.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M25.png",
+      "bytes": 3324285,
+      "sha256": "b6618d709c12f97b17c749a5fedf4625d0710d1a43a9b69df87584dcec16c338",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M25.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M26.png",
+      "bytes": 3931580,
+      "sha256": "96f1f5a4b5e09c6671df146925f85c7ebf0e5851aeb3d38321d8547a8c7f8367",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M26.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M27.png",
+      "bytes": 3935007,
+      "sha256": "184f8a8594c8154d4de4467d97aa3cb3efa2e8bb78150bc1251628abab311049",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M27.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M28.png",
+      "bytes": 3970423,
+      "sha256": "03556aaf87c707e1150740510c45819fb2a3b81defe7e18bf37d39273b5bd5e7",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M28.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M29.png",
+      "bytes": 4134225,
+      "sha256": "720d3ae3c757547d8053378fc92b188851067ec9ad2a362b5715b4c6b6205eef",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M29.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M3.png",
+      "bytes": 3590680,
+      "sha256": "9881f61d66db0c6e2c3c9f53067fe02c71a4ee6ea2cfd8b7d415a46a5ab02b17",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M3.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M30.png",
+      "bytes": 3709476,
+      "sha256": "95aad2ec0df7940b030f81a8e052901a2d8a38a216a46d7ec788d13824749230",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M30.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M31.png",
+      "bytes": 4170405,
+      "sha256": "52f84eef3e20d228463af21884f9baa8e71a3cbda276c9b69e3a6d90819bc3fa",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M31.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M32.png",
+      "bytes": 4528381,
+      "sha256": "e8d358f6a4a57b097996eefa19a1add5072d5c312ca79dd984bc8b8a4516d4b0",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M32.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M33.png",
+      "bytes": 4398608,
+      "sha256": "4af175dace2f25e6362dc7c6c3b1c5efff8a06399e3e8c56ee03e54ad3e8c93b",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M33.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M34.png",
+      "bytes": 3603971,
+      "sha256": "90bf14f3e5aba2f068e476a9177c376d60ea64b912e92aad6f137459f1d74dda",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M34.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M35.png",
+      "bytes": 4213247,
+      "sha256": "4e4e8e2329df2cf3b2f21a59002684b64eb14535654d263e9643f4026dd87aac",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M35.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M36.png",
+      "bytes": 3651992,
+      "sha256": "edc8b27ed5eb2ce84c49c48a252a1c4c0b15f258d50ceb90b23f4a427c5a2ace",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M36.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M4.png",
+      "bytes": 3754337,
+      "sha256": "8c72fa8d3016babcff3b0233034b66e8789c1694a7304a15574aea629b88bcec",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M4.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M5.png",
+      "bytes": 4284487,
+      "sha256": "4853e65b90532ecd5b7a566ea7dd5e50062ecaf84a8447536e1ebbd19bca9d8e",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M5.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M6.png",
+      "bytes": 4457626,
+      "sha256": "9ee95ead72dd7a49fbbb312ee4e5b557c2020656aba935e71897a74d8bfc56bb",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M6.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M7.png",
+      "bytes": 3777995,
+      "sha256": "41537bc88870484577fe4788ebfd68a88051273161f77ee541c0b20cb3eb53ed",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M7.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M8.png",
+      "bytes": 3009906,
+      "sha256": "c2fbcfabb9ce4a1ea946305b4e71c559468542409dc56be1314f6caae2aa8e46",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M8.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/M9.png",
+      "bytes": 4134573,
+      "sha256": "7ab8058d4b396ddd7c1cbd6a42bb33b23e9e0c6d5cbc36f129ce3e7bca59edd6",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M9.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/P1.png",
+      "bytes": 3426192,
+      "sha256": "0917746d9feb8f68fe44fc2ed902e742c222d616bd3a99ed92618d0d836cbf08",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/P1.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/P2.png",
+      "bytes": 3633908,
+      "sha256": "6e51dac206aa1a839bc872a163a25bd91fd92a4005951935ccf1591e8fb05da5",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/P2.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/P3.png",
+      "bytes": 3378681,
+      "sha256": "6378f32e45b3c7fb02b0ff2b0df4ede28b10ddbb20bc3fc794672ef7c6b0f245",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/P3.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/P4.png",
+      "bytes": 4140624,
+      "sha256": "680585627ee5bf77293213038a4c1089255669237ec07b2cd3fac308a7e77468",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/P4.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/P5.png",
+      "bytes": 3273994,
+      "sha256": "e6cebea55c6ef951f9f7c36ad380731f9ca1b0ee88b3d917f546d689766f442f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/P5.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/P6.png",
+      "bytes": 3467579,
+      "sha256": "c77a75527444c64551f868d0ad8d4ebb4d27264c59adbeb56da33f17793f9724",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/P6.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/Preview1.png",
+      "bytes": 3674745,
+      "sha256": "0cf7a1ca300be6de849eb6a884be5e4fb3910002155b626d842b7b4056f8084f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/Preview1.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/Preview2.png",
+      "bytes": 3584368,
+      "sha256": "ec06a96d5a93a57ea260a995a9c65831a9d20dde0145d9c8b1824444f92f6c70",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/Preview2.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/Preview3.png",
+      "bytes": 3316119,
+      "sha256": "044b279cd70f038d710d8be6064074c8765ad1c2a1892fb10f2bdb353bfdceaf",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/Preview3.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/Preview4.png",
+      "bytes": 3580833,
+      "sha256": "8cf3ea543f0142abde7d0b93ab7d0405ca6040198d7512df26bf7e5d8ead41e5",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/Preview4.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/Preview5.png",
+      "bytes": 3721734,
+      "sha256": "8c5392fd3704357d97ccee63e5b03f84f6180ac7bfd0857d49f5d20a823f6de9",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/Preview5.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/art/Preview6.png",
+      "bytes": 3598516,
+      "sha256": "733e41ba9cb7ae92be9bc5bc7136cfbf39c3fdef4c78a23d05aaf7595606ba6a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/art/Preview6.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "bytes": 2701711,
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/emblem-approval.json",
+      "bytes": 1185,
+      "sha256": "508137196d60f2500f67cc46b5cde8a9383f09c54549c51ab9cffbe57fde5225",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/emblem-approval.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "bytes": 2199819,
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/power-icons/constant-power.svg",
+      "bytes": 1385,
+      "sha256": "58db2f79c4f6b67e23fb5239f798acd4c85a5bdce192e0b81e71162b01feddc8",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/power-icons/constant-power.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/ally.svg",
+      "bytes": 974,
+      "sha256": "7197547e22eb1e8e880ac7d7167f125a81293d5b640c9d0c428857ccf8e80218",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/ally.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/battleground.svg",
+      "bytes": 4985,
+      "sha256": "ca73ca32bf6cb932c68e30883202618b2b3ea03f2866e6d44367b22e74ccdc6c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/battleground.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/dragon-ball.svg",
+      "bytes": 4451,
+      "sha256": "1e7073d8734f4bdd20b15f9e090efedcce00bb6d44cb4113269da3559ec9b7bb",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/dragon-ball.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/drill.svg",
+      "bytes": 1768,
+      "sha256": "d708db14da1b352383e64c21d98c3241ec9efe3c94608fadc3a466063990545c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/drill.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/energy-combat.svg",
+      "bytes": 5075,
+      "sha256": "53be7ccbaafa23fe3921c1725457ef2fe05ab6cfc82347dfdd3cd4786a182f32",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/energy-combat.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/event.svg",
+      "bytes": 1097,
+      "sha256": "df97b103156ca515c05752ad5c90bc46ce234b015640015dc6136ee988027953",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/event.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/hero-personality.svg",
+      "bytes": 5856,
+      "sha256": "5e09669c4898c705b550d1b12f782d6fa853cb2ab78dc8f4ac2d9c7f85fe44b6",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/hero-personality.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/hero.svg",
+      "bytes": 2154,
+      "sha256": "0af7e5abc86dfdb36a7ccc27a9b755fa10e84b7b3eee665d863926d9f721b9f3",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/hero.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/location.svg",
+      "bytes": 3685,
+      "sha256": "e15711bf1bd57d15134a7feabd659810a3af8bbd7525c547c2e8b94bc90de78f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/location.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/manifest.json",
+      "bytes": 5520,
+      "sha256": "6cdd9e17946ff46bcd44c72be75e291f2e1ce3b4e6667f7e5fee39ab5b1dd76a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/manifest.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/mastery.svg",
+      "bytes": 2741,
+      "sha256": "75bf32fc0299e5b0a8a7d8af2b8e673898c993b440a2732a6dce86185738c6d3",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/mastery.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/physical-combat.svg",
+      "bytes": 6174,
+      "sha256": "7e8d83ee2ceb7baf14aea9621db2a035b7526c4cb031eccd964e815bbf2c4f35",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/physical-combat.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/sensei.svg",
+      "bytes": 3171,
+      "sha256": "ca36d6f404a8d6f5940bc848de85baffa029473b90dcb9bbccd6d7c8de88d66f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/sensei.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/setup.svg",
+      "bytes": 2779,
+      "sha256": "23a6e9ab060f491588a14a61b1e5de1487959e6db95c874f96ecec9db5a8b1ea",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/setup.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/villain-personality.svg",
+      "bytes": 4902,
+      "sha256": "4dfb71c535a0149a4c25a6220edb66f1d1a73a84c5c1d34ac9dd957066b7f14f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/villain-personality.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/categories/villain.svg",
+      "bytes": 1199,
+      "sha256": "a4e1b160f23a0a795606aadefbd23bab928d3c94eb1ce7351eba1ce1e45a18b9",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/categories/villain.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/assets/text/personality-levels.json",
+      "bytes": 4511,
+      "sha256": "0f92966d2b4bce8ad208e28e5f515d0e39e25b1e843fba7c9356d99ea7fb1222",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/assets/text/personality-levels.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/backers/baby-pre4-black-clash.json",
+      "bytes": 132871,
+      "sha256": "d86f71de3ff7b501a10786855bdfec398c81dd9361ff30d5371b286fc9984b0a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/backers/baby-pre4-black-clash.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/build_backers.py",
+      "bytes": 2914,
+      "sha256": "74c9c7100eb49f417bd7e8411c02cd364f8d156956569305cac253566257e1b6",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/build_backers.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/build_cards.py",
+      "bytes": 11148,
+      "sha256": "0c0adb1bae89040c4d6889c8b4e3bf3a7d2de181a51740d852e3d31e5e2b5615",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/build_cards.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Black.svg",
+      "bytes": 59042,
+      "sha256": "11bb82e1ed9cb5a5d997d5efb290fb71d97ad48b6fb77f24aaa51288e4fd1c37",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Black.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Blue.svg",
+      "bytes": 55973,
+      "sha256": "ef50fcb7c34226ffd1ac3c187c97f709c55b8e1333e2a7e37e304f94da773e75",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Blue.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Freestyle-Backer.svg",
+      "bytes": 96904,
+      "sha256": "a6390e3fe99fbf91d3ab6e3a2d2810dce8d6a12936625b3d75579aed46cf0ed7",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Freestyle-Backer.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Freestyle.svg",
+      "bytes": 56096,
+      "sha256": "43d9cee3403d7daf48b93d0ea4d2a0d9d77a1fbd7967244db589bd129fab4876",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Freestyle.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Hero.svg",
+      "bytes": 89361,
+      "sha256": "b0f0d551fda3dede609a3e15e6978a37728d92b05530374081849a5faf9aeb0c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Hero.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Orange.svg",
+      "bytes": 60637,
+      "sha256": "5191e1a8f3bd9d5b0fac7e8a8a86384dc6fe38a35931d6ba8852f805e2437c24",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Orange.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Red.svg",
+      "bytes": 129898,
+      "sha256": "71bfdc78c45481400eea919f94bc03d732795c5ca3e4f5852deb9cfe602da7f5",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Red.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Saiyan.svg",
+      "bytes": 57744,
+      "sha256": "999c0fa6ee08a618fe27b685dfe0f4bd59c33c3b362a44d3f59d0d63f1180741",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Saiyan.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/donors/Villain.svg",
+      "bytes": 90863,
+      "sha256": "5b111bf5b4d78c05c4b6ad553425e40a04cc15a3902b0062bf09da6cb10f7a8d",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/donors/Villain.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/editor_layers.py",
+      "bytes": 1327,
+      "sha256": "9f06458613bcd8bc8f79addec3afe42f3c6c8d531006d154d271e8ee4c67ff07",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/editor_layers.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/foil/brushed-foil.webp",
+      "bytes": 863096,
+      "sha256": "b2138264655e727916fc2ce4c75ee7a6c697820616b5d721240f1686e3878380",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/foil/brushed-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/foil/generic-v3.svg",
+      "bytes": 289,
+      "sha256": "c921f132449276584cc7bd87fba0bef488af770c5422ace2ac97fe5a6b7ab3a1",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/foil/generic-v3.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/foil/material.json",
+      "bytes": 901,
+      "sha256": "e1d86144612469a1a0a1fd728e73c1b79c29a28a29967f21ec5836f4085ab4df",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/foil/material.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/foil/ultra-rare-foil.js",
+      "bytes": 6525,
+      "sha256": "d243eb60f18ac6f90173c9b2dbd52434b601c31ab8d87646c15032b2fa1fa10c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/foil/ultra-rare-foil.js"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/foil_material.py",
+      "bytes": 3668,
+      "sha256": "3e2f335645ba43d9f214c643a46e1013751490a069b5a38717506564bef16a6b",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/foil_material.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/fonts/BarlowCondensed-Bold.ttf",
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/fonts/BarlowCondensed-Bold.ttf"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/fonts/BarlowCondensed-OFL.txt",
+      "bytes": 4378,
+      "sha256": "f15bcb147f45ca7edb47109f4a887a3eecd09d29fc251f3fbb2d748b32abdaa2",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/fonts/BarlowCondensed-OFL.txt"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/fonts/Michroma-OFL.txt",
+      "bytes": 4396,
+      "sha256": "794cd6af4f25094b76d08f6324ced0f2e860742771c261dfe6612f5f95d73dbd",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/fonts/Michroma-OFL.txt"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/fonts/Michroma-Regular.ttf",
+      "bytes": 64344,
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/fonts/Michroma-Regular.ttf"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/fonts/Teko-OFL.txt",
+      "bytes": 4384,
+      "sha256": "87373a80b1915a60ddb8386983b57c403c210c3bfa29742eeccf88f9cd27b5ea",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/fonts/Teko-OFL.txt"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/fonts/Teko-SemiBold.ttf",
+      "bytes": 173812,
+      "sha256": "c6e312589232623060ab3d55b86d2b2978c5f5af958e96781acaf0f7043bc9b3",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/fonts/Teko-SemiBold.ttf"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m1-a-simple-wish.svg",
+      "bytes": 200501,
+      "sha256": "403a69a850e2c525af5843c61dd60e31a37ea9378afbecb6bfbca0a179ec5a9f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m1-a-simple-wish.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m10-blue-overhead-catch.svg",
+      "bytes": 180696,
+      "sha256": "0a74d608e938323ab77c149143d3248ae8129bf178206634481f3c3f1cad78ca",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m10-blue-overhead-catch.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m11-broly.svg",
+      "bytes": 229781,
+      "sha256": "aa4232b94d5db352c0ce1ea528d1095af616367bccbe9d4cf1b271bd2e3d63a1",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m11-broly.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m12-broly.svg",
+      "bytes": 233032,
+      "sha256": "dd41319fb9bacd6f50e008755916539d9308932a98fc9c822707df7ea7e4bced",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m12-broly.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m13-broly.svg",
+      "bytes": 215605,
+      "sha256": "72e2a95cf5b7796b6a6bdfc9b4bd53ec490a1a061e7d60da0dfb9c84d2d687f7",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m13-broly.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m14-broly.svg",
+      "bytes": 216500,
+      "sha256": "02964eee24f9dd61433c6b89be05affe0c4adf4da23e5282011bb2bfafd88594",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m14-broly.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m15-broly.svg",
+      "bytes": 227733,
+      "sha256": "34ad3792837ab7cf8329895120ba0f77e5ea943264b5b91757c3f148d973cd54",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m15-broly.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m16-broly-s-dashing-punch.svg",
+      "bytes": 205118,
+      "sha256": "4bbbce86cb5e5f0a58f63934d059f2b9bc65998ddb7cbea1c3d9dae8b60ddcf1",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m16-broly-s-dashing-punch.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m17-crazy-ritual.svg",
+      "bytes": 164293,
+      "sha256": "3ecb5a72822ba558c9a83ba7e5f3dd735d502e5e2103077f87a4909d38ab9ab4",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m17-crazy-ritual.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m18-dragon-radar.svg",
+      "bytes": 231520,
+      "sha256": "c42b53000b0819848fdabc6a19b2ab6f2fb2a7da186c7b48bf376946a1e58a8a",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m18-dragon-radar.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m19-frightened.svg",
+      "bytes": 192095,
+      "sha256": "d26b1ba8a564392d44c0430ad393f6dd07d757d3adb338c892d55bd15e263ad3",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m19-frightened.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m2-baited.svg",
+      "bytes": 207236,
+      "sha256": "9d646a8c5dc4564e03a3a8c89067452856a886944a2f6c51cb43d11c1854b3a7",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m2-baited.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m20-krillin.svg",
+      "bytes": 213276,
+      "sha256": "b2e44d0a4f4326a465df8ca3471b0a07110c795b733121cf3ceb47f5d042bae0",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m20-krillin.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m21-orange-energy-toss.svg",
+      "bytes": 191964,
+      "sha256": "b0b771a992a69703d3ad90805fa32c08ffb8f16e8c0c932af5b9182ab6a87d6e",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m21-orange-energy-toss.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m22-orange-lockdown.svg",
+      "bytes": 191801,
+      "sha256": "6d24d75150b5e5e360c6b70a91fa866b408c0f45c688f50ea1c9dd72d29ce556",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m22-orange-lockdown.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m23-orange-shift.svg",
+      "bytes": 202064,
+      "sha256": "081e8b6544ed7a8068df71c638b734b0ecb2768f322d621191e65b6bafaa7861",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m23-orange-shift.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m24-orange-soul-exertion.svg",
+      "bytes": 201552,
+      "sha256": "fcbd2a0dbd09607f7497b83b147eed9f43ba57999502d1d507332523229dea3d",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m24-orange-soul-exertion.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m25-red-palm-deflection.svg",
+      "bytes": 258718,
+      "sha256": "c6bba5a55b63a11a26f4a2b76693dc1756fe78ebe2094c6800f160b90251d7da",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m25-red-palm-deflection.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m26-red-pummel.svg",
+      "bytes": 262239,
+      "sha256": "c8ecae45ad0b7790aaeae608b74fd684bb7b8e45e69e54f8f611170bcb1fdc94",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m26-red-pummel.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m27-red-throwdown.svg",
+      "bytes": 265052,
+      "sha256": "8bab1e479e32e2efb06e68b9120af16b6289b746208d52945f0e596a38916c53",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m27-red-throwdown.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m28-red-uncontrolled-salvo.svg",
+      "bytes": 267443,
+      "sha256": "3f08295c8c64455a44fe98b4a61169806b230fcb75c1bcbe59da2ce4e95f40cf",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m28-red-uncontrolled-salvo.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m29-saiyan-broly-charge.svg",
+      "bytes": 193255,
+      "sha256": "14b25f24d78ef706cf0a7a3d3fed17434b977ef5a5bdd70a927cd43ec5151c47",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m29-saiyan-broly-charge.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m3-black-broly-blast.svg",
+      "bytes": 201535,
+      "sha256": "03d2f1c0363fbb35f06cbed6cc3c30f2158104b57c0d09a82e0d3b67154ed58d",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m3-black-broly-blast.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m30-saiyan-doubled-kamehameha.svg",
+      "bytes": 178363,
+      "sha256": "72ba96167d3416d7e479fbdde1d01660feac8ad314085d6eb431b0a98e280a64",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m30-saiyan-doubled-kamehameha.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m31-saiyan-handstand-kick.svg",
+      "bytes": 245972,
+      "sha256": "49425043f1ea6084dd127eced3c280f829a278bf73d9d3beec420bc2ca003781",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m31-saiyan-handstand-kick.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m32-saiyan-head-crush.svg",
+      "bytes": 187444,
+      "sha256": "d6dacfc9978f7cabbab2f1873584c29963605980341704076ed6092861fd1487",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m32-saiyan-head-crush.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m33-saiyan-nose-clip.svg",
+      "bytes": 221838,
+      "sha256": "437ab572999270258a4f09b7da45a2e7c06e07256291eb49a2b3f99b00aa7264",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m33-saiyan-nose-clip.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m34-sinister-onslaught.svg",
+      "bytes": 185172,
+      "sha256": "ac6d951c21a6cb9ada55132d69080ae01618309486044c3b5a8e7e17361de339",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m34-sinister-onslaught.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m35-ultimate-kamehameha.svg",
+      "bytes": 199012,
+      "sha256": "f0a06d747f361713d95e19e127c277efc0aad0ef900924e21b1179e58034a9c7",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m35-ultimate-kamehameha.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m36-unexpected-arrival.svg",
+      "bytes": 181407,
+      "sha256": "be96ab8d487fdaa6927591335afb70dee1728e3b18188f74013cbe14f6521582",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m36-unexpected-arrival.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m4-black-diamond-throw.svg",
+      "bytes": 201492,
+      "sha256": "b22e6e74c1b4a42c2a5a428112d619f1dcbfe6b7385f1cad1bcf9af6f6964aeb",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m4-black-diamond-throw.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m5-black-leapfrog.svg",
+      "bytes": 176227,
+      "sha256": "9a3b4cd7882b67cfb4252b99c6dd6c7a1f4426c7318ecadff81fadb8389c3b0d",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m5-black-leapfrog.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m6-black-torture-hold.svg",
+      "bytes": 211420,
+      "sha256": "2d19c5861cb9736382c1d6e49dd18052bd953fb547e61eb26d7dd5373d6fbbd2",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m6-black-torture-hold.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m7-blue-accelerated-volley.svg",
+      "bytes": 180100,
+      "sha256": "23cf8376545cf3c559ad3d22d6365828a30d4bef588f459f8b7c9ef543d82d2d",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m7-blue-accelerated-volley.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m8-blue-bone-crusher.svg",
+      "bytes": 194967,
+      "sha256": "f3d4c344488936d26a278ca9dd46441107857e7798c57a6de7f53296e48460a1",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m8-blue-bone-crusher.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-m9-blue-careen.svg",
+      "bytes": 194114,
+      "sha256": "51768abe152755b61ba7b1fcd26fb86f77a1e3d9c5a50edee3ec8c0a0f4373ae",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m9-blue-careen.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-p1-black-machine-gun.svg",
+      "bytes": 196102,
+      "sha256": "d1a1f2233984f089ca6f74329bd9fc9d0633028c2c77ecfe1e2339a3b75c6698",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-p1-black-machine-gun.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-p2-black-rejection.svg",
+      "bytes": 178789,
+      "sha256": "2095a13e1d82ee7da1acd2c2a4d387ce3e2302061176dbd40b9fc1c8db1490fd",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-p2-black-rejection.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-p3-blue-taunt.svg",
+      "bytes": 175890,
+      "sha256": "710f2283b1d678c9be996ad29212c8d51100d705aecff0ea1a247fe01cc7a052",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-p3-blue-taunt.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-p4-blue-warped-ray.svg",
+      "bytes": 162833,
+      "sha256": "a7702de321524fa9f2f3a9d947c992a9d031eac00f8033762bb1463cb32a8ddf",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-p4-blue-warped-ray.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-p5-orange-needles.svg",
+      "bytes": 189702,
+      "sha256": "f5d297756023167cf9fb47c89c1006fbbe676b3cbbd13ab76e74cc9a9fab2351",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-p5-orange-needles.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-p6-red-foot-lock-drill.svg",
+      "bytes": 273273,
+      "sha256": "37ae4a9201e0b0d70eb5f8a2e0fa80547415ea246f5adf5c10fe52d908267d10",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-p6-red-foot-lock-drill.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-pre1-piccolo-s-knowledge-drill.svg",
+      "bytes": 182560,
+      "sha256": "7e32fd5d1f2c192159150485b8fbd411637f243c45e9942c6c576515dc651491",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-pre1-piccolo-s-knowledge-drill.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-pre2-android-18-s-power-beam.svg",
+      "bytes": 225715,
+      "sha256": "bd30c2b71c78b41aab1646f41f5c9c73eede6ae646249ca47779205af9d586ad",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-pre2-android-18-s-power-beam.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-pre3-nefarious-pact.svg",
+      "bytes": 205725,
+      "sha256": "86490c4d4e6d15646a6a5ba9d5453488b2349ad65506aaf3c231b7b909853452",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-pre3-nefarious-pact.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-pre4-black-clash.svg",
+      "bytes": 236932,
+      "sha256": "2edd7cd241fc6e7c7fc7c1f51e6dda70ae9889c90c9f822dca2c5d09230c3bcd",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-pre4-black-clash.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-pre5-black-smoke-dragon.svg",
+      "bytes": 175193,
+      "sha256": "448a12c962a4c3299152de5795be3be2ef1242a3dec4c8a0714a98579ec90e1f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-pre5-black-smoke-dragon.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/masters/baby-pre6-vegeta-super-saiyan.svg",
+      "bytes": 296319,
+      "sha256": "48c3d9cff8f572f0ffc0baadb2afa70f0f3c01c1ff4d9219dd8ab411bbd3f625",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-pre6-vegeta-super-saiyan.svg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/native_helpers.py",
+      "bytes": 6129,
+      "sha256": "340e2b4186242c7b8423539d3821c94efc0b2da131755e5855ab2873a4fda582",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/native_helpers.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/align_power_icon.py",
+      "bytes": 7385,
+      "sha256": "f81dae1265a6ac2baf0a0819b092aae5d7aa039801da4f6c646a1c51553a0744",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/align_power_icon.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/dragon_ball_v3.py",
+      "bytes": 3036,
+      "sha256": "cc70c7428c4d900272adceeb9db36188ec749a7d2697b13912415956f3492816",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/dragon_ball_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/extract-components.py",
+      "bytes": 4301,
+      "sha256": "ac5b3e7e10de9d9f51f8f16ffa593354fdf219c9c0acbea8ca4813f8c1af3ea9",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/extract-components.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/footer_spacing.py",
+      "bytes": 3444,
+      "sha256": "ce94cf7af8fe4be60f87cb4b1d9f1ec43825dbcfb1dbf3f8a8d90ba745a03d36",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/footer_spacing.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/middle_label_v3.py",
+      "bytes": 2832,
+      "sha256": "4b379235bd1bd6b16ed565dba76c1cf03aba13593916630fa61827da4d18fcae",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/middle_label_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/personality_corners_v3.py",
+      "bytes": 1734,
+      "sha256": "117dcebe388e1f5bbc591b3adef6d32e1c63dce4df04855527a3806cac4b80dc",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/personality_corners_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/personality_levels.py",
+      "bytes": 1188,
+      "sha256": "5f91e8e4ca862e03187b12247430013ea752b0112bffe76772c2d1b68235be16",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/personality_levels.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/personality_middle_v3.py",
+      "bytes": 3460,
+      "sha256": "472cc4dcb3fb722f2f254fb95c8bdf6dd37d2b17ad6921041f495c560828b471",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/personality_middle_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/power_icons.py",
+      "bytes": 3039,
+      "sha256": "030feb6b0e3ee9a225a9cc60ebeb8bfc12eebc37f217f5b3eac262e982b24df6",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/power_icons.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/star_layout.py",
+      "bytes": 2505,
+      "sha256": "34eb69a7ecea30c5dae8f38b61659bfc79e9fa2a6834e12af62104edb388d14c",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/star_layout.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/text_layout_v3.py",
+      "bytes": 3063,
+      "sha256": "5d5c0cc55f761ed7dbfe16932da1bf4257041dac36239aa4b0ce4b9a4e28ada5",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/text_layout_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/text_v3.py",
+      "bytes": 1837,
+      "sha256": "ecbb0354be817e46a578807dc5c3fd3838815848669d213bf32994a42c4a03a0",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/text_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/title_fit_v3.py",
+      "bytes": 2870,
+      "sha256": "fd1c1629562ad87a7d35a97390a4a3842a8a81433b6a810315188b3f968b7d34",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/title_fit_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/native/scripts/title_width_v3.py",
+      "bytes": 3785,
+      "sha256": "c063d91931bce7d9ce214dfda1aa0d9dc915289805ec6f59b1841a34a59dff3f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/native/scripts/title_width_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/review/01-broly-M1-M18.jpg",
+      "bytes": 421990,
+      "sha256": "18c9f6fbe449ed36b98fb6ebc8c6862561cc876ef32ec82ef45dc06e6d5ff6e6",
+      "retained": "tools/card-templates/v3/baby-playable-extras/review/01-broly-M1-M18.jpg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/review/02-broly-M19-M36.jpg",
+      "bytes": 432353,
+      "sha256": "0242a9e0e07276f6292685689e32ec8f4f67d4bc5e2b4fffefd6e191d7d5a433",
+      "retained": "tools/card-templates/v3/baby-playable-extras/review/02-broly-M19-M36.jpg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/review/03-promos-and-previews.jpg",
+      "bytes": 280924,
+      "sha256": "dce534aa44f403673b7307b9da160cd9d63578c8b9c93f2ddc4184623a7d668f",
+      "retained": "tools/card-templates/v3/baby-playable-extras/review/03-promos-and-previews.jpg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/review/04-broly-foil-finishes.jpg",
+      "bytes": 444208,
+      "sha256": "4bc6afe75f93c730a2385011ea9d56d073c6ed7348075892b1bf3854c8d3e7dc",
+      "retained": "tools/card-templates/v3/baby-playable-extras/review/04-broly-foil-finishes.jpg"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/site/catalog-additions.json",
+      "bytes": 193808,
+      "sha256": "c7eaf1615ed61f6b8245a084db7eca8834fe0f53c1098914e6c715265f52ed42",
+      "retained": "tools/card-templates/v3/baby-playable-extras/site/catalog-additions.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/site/foil-export-checksums.json",
+      "bytes": 16832,
+      "sha256": "79ab61eaedd03ef497c336ae2044ffe016fa46c033f27b50b9e58737ed74d654",
+      "retained": "tools/card-templates/v3/baby-playable-extras/site/foil-export-checksums.json"
+    },
+    {
+      "name": "Baby-Saga-Playable-Extras/site/prepare_assets.py",
+      "bytes": 5191,
+      "sha256": "c434bd52e9c83fde82ba9b81c91198b2d990b03278bcab987a91826b8cbda1c0",
+      "retained": "tools/card-templates/v3/baby-playable-extras/site/prepare_assets.py"
+    }
+  ]
+}

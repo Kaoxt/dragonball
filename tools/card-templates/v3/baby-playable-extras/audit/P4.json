@@ -1,0 +1,82 @@
+{
+  "id": "baby-p4-blue-warped-ray",
+  "number": "P4",
+  "svg_sha256": "a7702de321524fa9f2f3a9d947c992a9d031eac00f8033762bb1463cb32a8ddf",
+  "art_sha256": "680585627ee5bf77293213038a4c1089255669237ec07b2cd3fac308a7e77468",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack.",
+      "baseline": 1049.3,
+      "width": 547.5791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. HIT: If you control a",
+      "baseline": 1108.3,
+      "width": 748.671,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball, lower an opposing Ally 5 stages.",
+      "baseline": 1167.3,
+      "width": 791.8399999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      491.395,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      545.991,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      491.395,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6337a44970661b8cda686a6e5b258fcaae52d2b5bd371f75dbe9b32d735b54eb",
+      "sha256": "8d8fb8d2d944a2ae9a15114e0716cc3c0fb5d0095f365c8944aa10ab0b02014a",
+      "bytes": 1697002,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "95e192a351fe1b0d3c4f48922c48818913bc44baa2bc2521173aafa1fdf0d717",
+      "sha256": "f06af136bf3fa14db49a9c01fa03d1e747851b9877e74015886bd6002a5ecdd1",
+      "bytes": 5576474,
+      "native_png_pixel_match": true
+    }
+  }
+}

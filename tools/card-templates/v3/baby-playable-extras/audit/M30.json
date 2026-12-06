@@ -1,0 +1,82 @@
+{
+  "id": "baby-m30-saiyan-doubled-kamehameha",
+  "number": "M30",
+  "svg_sha256": "72ba96167d3416d7e479fbdde1d01660feac8ad314085d6eb431b0a98e280a64",
+  "art_sha256": "95aad2ec0df7940b030f81a8e052901a2d8a38a216a46d7ec788d13824749230",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 3 life cards plus 5 life cards",
+      "baseline": 1108.3,
+      "width": 656.8450000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each level of your current MP.",
+      "baseline": 1167.3,
+      "width": 591.332,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "edd3db4e9e744570e51495e804d6b88f93c983e98f7b6dc49992c450b160af47",
+      "sha256": "e8e91db286576290ff56b8b094113d6168961f82c4402fa949bf5c411876ded7",
+      "bytes": 1636250,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "375546b979399611bb4ffcd630e9808c1f244b323f03e944c531d278caa10f4c",
+      "sha256": "ead2352e425d17af0dd4b08ae924d76c2787151ab7924360cc2b8ddaa5e094f1",
+      "bytes": 5354902,
+      "native_png_pixel_match": true
+    }
+  }
+}

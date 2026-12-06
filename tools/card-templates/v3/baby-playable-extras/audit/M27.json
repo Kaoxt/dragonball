@@ -1,0 +1,88 @@
+{
+  "id": "baby-m27-red-throwdown",
+  "number": "M27",
+  "svg_sha256": "8bab1e479e32e2efb06e68b9120af16b6289b746208d52945f0e596a38916c53",
+  "art_sha256": "184f8a8594c8154d4de4467d97aa3cb3efa2e8bb78150bc1251628abab311049",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 stages. HIT: You may put",
+      "baseline": 1108.3,
+      "width": 637.4900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Red card from the bottom of your",
+      "baseline": 1167.3,
+      "width": 623.378,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck into your hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 753.1790000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d42c53f3ea034cea29f755cb69efb5d4a3f645f992c6a5e45d2e9c5c8f3133df",
+      "sha256": "506eb2ade9a256cd70e892ed28824b3d86ac45d60aeeb9e00deae6e5d5679719",
+      "bytes": 1699958,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "08fc1a5dfd1b856e77c278a918052773c53703c1c706a6a457ab9b7c8dcac0ad",
+      "sha256": "b275fabdbab1043a4da43dbd70e9b972d187879b432cc9f641ab03daacddb458",
+      "bytes": 5497364,
+      "native_png_pixel_match": true
+    }
+  }
+}

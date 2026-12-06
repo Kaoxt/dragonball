@@ -1,0 +1,82 @@
+{
+  "id": "baby-m21-orange-energy-toss",
+  "number": "M21",
+  "svg_sha256": "b0b771a992a69703d3ad90805fa32c08ffb8f16e8c0c932af5b9182ab6a87d6e",
+  "art_sha256": "156a2c9a5ddff0bb8e88f878c5a376f737299d982192a8b550d95b413de3f28a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards. HIT: Put an Orange Drill",
+      "baseline": 1108.3,
+      "width": 794.1429999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile on top of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 835.6949999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "df72ee4b80d0b9d99e21895d5657cfb6650c3c2cd129eb75afa4c71b53c0a31d",
+      "sha256": "340cad87ffd1ecaae37047fa060c663374b8bb7253b55cf220193a44f8b22615",
+      "bytes": 1619454,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c7f758ed0f87db53b6f375d38d3d4804a2eb4b4f275d7c45ff8085de4e02c08c",
+      "sha256": "d14fe83161a764e02d3eb5d5686dea2892eb8780614cffad3a71c782f38a3778",
+      "bytes": 5287366,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "baby-p2-black-rejection",
+  "number": "P2",
+  "svg_sha256": "2095a13e1d82ee7da1acd2c2a4d387ce3e2302061176dbd40b9fc1c8db1490fd",
+  "art_sha256": "6e51dac206aa1a839bc872a163a25bd91fd92a4005951935ccf1591e8fb05da5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: If your opponent used",
+      "baseline": 1049.3,
+      "width": 768.663,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance against your last attack, they",
+      "baseline": 1108.3,
+      "width": 721.5250000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the top 2 cards of their Life Deck.",
+      "baseline": 1167.3,
+      "width": 736.617,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5a94d80ba655dc620c7108e07a10d0594ef19507a7da515f2a3a30b31867d441",
+      "sha256": "1dad1fccf842224cc4d740517c408df3c8b1ced57833d5f9f9cd89e4d87cd538",
+      "bytes": 1534802,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0e735681588431c1653225de127821905d47d16ae2afe35d9ea89db28ab9a118",
+      "sha256": "4691dbafe08388b1188f9628334d5d91d884cd461c3297731e426fdf663cc6ce",
+      "bytes": 5089412,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,7 +1,8 @@
+import {beforeBabyExtrasFile} from './pre-baby-playable-extras.js';
 import {revisionReader} from './read-card-revision.js';
 import revisions from '../../tools/card-corrections/v3-baby-251-301/integration-files.json' with {type: 'json'};
 
-export const beforeBaby251301File = revisionReader(revisions);
+export const beforeBaby251301File = revisionReader(revisions, beforeBabyExtrasFile);
 
 function previousArray(path) {
   const text = beforeBaby251301File(new URL('../../' + path, import.meta.url)).toString();

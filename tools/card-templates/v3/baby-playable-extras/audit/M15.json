@@ -1,0 +1,82 @@
+{
+  "id": "baby-m15-broly",
+  "number": "M15",
+  "svg_sha256": "34ad3792837ab7cf8329895120ba0f77e5ea943264b5b91757c3f148d973cd54",
+  "art_sha256": "a0b40fe46770bd5d7a5cb533df0b352785f24bd6e57ac9df58171df0f36bfe05",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 15 life cards. HIT: You may return a",
+      "baseline": 1108.3,
+      "width": 784.588,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Drill from your discard pile to your hand.",
+      "baseline": 1167.3,
+      "width": 845.299,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1ed6cc3e76660a23669f6855b95716c98da7144c63712e62509e10419ef65846",
+      "sha256": "33b10b2a5fca93c4a55d24485658e6700a7418023955c603ac7c388faad427f9",
+      "bytes": 1571040,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "150e3f724a7e466a8f0625114a6cecc8430f89958547474fc1a3ef09feb2d2d2",
+      "sha256": "d435c7933202ef4120d675d28d2e0cabd4abb231df76e9deb2cd30f170fa9b60",
+      "bytes": 5149466,
+      "native_png_pixel_match": true
+    }
+  }
+}

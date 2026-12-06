@@ -1,0 +1,82 @@
+{
+  "id": "baby-m28-red-uncontrolled-salvo",
+  "number": "M28",
+  "svg_sha256": "3f08295c8c64455a44fe98b4a61169806b230fcb75c1bcbe59da2ce4e95f40cf",
+  "art_sha256": "03556aaf87c707e1150740510c45819fb2a3b81defe7e18bf37d39273b5bd5e7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. HIT: If there are at least 3",
+      "baseline": 1108.3,
+      "width": 839.713,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Balls in play, discard an opposing Drill.",
+      "baseline": 1167.3,
+      "width": 818.398,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.668,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c4d0bdca57cdd6753e2e6de76332afe6916a8d4a5503d01d3d402a996b211ed3",
+      "sha256": "13d429749431fb0b3d678aa3cdb2328d788c0c442dd596103ba36c9181ef498a",
+      "bytes": 1733312,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cd7d4ca082826a7e1232f8f466a056fdae3af51d98c44688f962e4e9d03723d3",
+      "sha256": "0d13fd461b1b2b2435f4a2b8a87e2d853e84ef19c7798817ef9df32587603cf0",
+      "bytes": 5618786,
+      "native_png_pixel_match": true
+    }
+  }
+}

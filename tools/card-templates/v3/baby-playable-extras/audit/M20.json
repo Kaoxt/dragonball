@@ -1,0 +1,82 @@
+{
+  "id": "baby-m20-krillin",
+  "number": "M20",
+  "svg_sha256": "b2e44d0a4f4326a465df8ca3471b0a07110c795b733121cf3ceb47f5d042bae0",
+  "art_sha256": "8a6599a7afab8a2c0ea7ea328fa51dc83fc970acadb7be12719cddc0c9fbce85",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. HIT: Choose a Hero",
+      "baseline": 1108.3,
+      "width": 733.775,
+      "icon_inline": false
+    },
+    {
+      "text": "you control. That Hero gains 2 stages.",
+      "baseline": 1167.3,
+      "width": 672.378,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "24e21d840dd90e0de35cb28a7fcd4bf9d6c9c2d100961f832fef0149eb83a43a",
+      "sha256": "3edd4da721cc9fd9e43b8bbff7d29818df6d13b2baa69c373f20cf222faf5eda",
+      "bytes": 1587724,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b99b4698e5e0f485dd558a4c352b5e2f493074efbf329d85b69c6a00d726c1da",
+      "sha256": "44d79e0e3cfd47b9ce09543ef09af0e33ecb44431a1b090cc34d3bac691cf077",
+      "bytes": 5103982,
+      "native_png_pixel_match": true
+    }
+  }
+}
