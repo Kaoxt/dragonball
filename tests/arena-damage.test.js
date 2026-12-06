@@ -11,7 +11,7 @@ function table(vegeta=false) {
  const g=newGame();addPlayer(g,'secret-a','Alice');addPlayer(g,'secret-b','Bob');
  for(let i=0;i<2;i++)act(g,i,{type:'load',deck:practiceDeck(i===1&&vegeta)});
  act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});g.phase='Combat';
- for(const p of g.players)p.zones.deck=Array.from({length:30},()=>copy('saiyan-006-red-lunge-punch'));
+ for(const p of g.players){p.sensei=null;p.zones.deck=Array.from({length:30},()=>copy('saiyan-006-red-lunge-punch'));}
  return g;
 }
 function attack(g,id) {
@@ -179,4 +179,56 @@ test('negative damage modifiers apply before Vegeta’s cap, while prevention ap
  p.zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
  assert.equal(view(g,1).pendingAttack.damageEstimate.life,0);
  act(g,1,reply(g,'take'));assert.equal(g.lastDamage.life,0);
+});
+
+
+test('Master Roshi Sensei modifies outgoing and incoming damage automatically',()=>{
+ const g=table();g.players[0].sensei=copy('majin-buu-153-master-roshi-sensei');
+ attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,1).pendingAttack.damageEstimate.life,7);
+ g.players[1].sensei=copy('majin-buu-153-master-roshi-sensei');assert.equal(view(g,1).pendingAttack.damageEstimate.life,6);
+ g.players[0].sensei.faceDown=true;assert.equal(view(g,1).pendingAttack.damageEstimate.life,5);
+ act(g,1,reply(g,'take'));assert.equal(g.lastDamage.life,5);
+});
+test('constant mixed prevention applies each stage and life amount without offering an activation',()=>{
+ const g=table(),p=g.players[1];p.personalities[0]={...p.personalities[0],id:'fusion-103-hercule-goku'};
+ attack(g,'frieza-005-red-energy-disk');
+ const a={...g.pendingAttack,type:'physical',damage:'4 stages +2 life cards'};
+ const d=attackDamage(g,a);assert.equal(d.stages,2);assert.equal(d.life,1);
+ assert.equal(defensePower(p.personalities[0],'mp',a),null);
+});
+test('opponent-turn constants and typed life prevention cover Buu and Bulma wording',()=>{
+ for(const id of ['majin-buu-197-majin-buu','kid-buu-045-bulma-the-wife']) {
+  const g=table(),p=g.players[1];p.personalities[0]={...p.personalities[0],id};
+  attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,1).pendingAttack.damageEstimate.life,4);
+  assert.equal(defensePower(p.personalities[0],'mp',g.pendingAttack),null);
+ }
+});
+test('conditional Blue Deviation and per-Dragon-Ball Trunks prevention use public state',()=>{
+ const g=table(),p=g.players[1];p.zones.drills.push(copy('kid-buu-040-blue-deviation-drill'));
+ attack(g,'frieza-005-red-energy-disk');const a={...g.pendingAttack,type:'physical',damage:'5 stages'};
+ assert.equal(attackDamage(g,a).stages,3);
+ g.players[0].tokui='Saiyan';assert.equal(attackDamage(g,a).stages,1);
+ p.zones.drills=[];p.personalities[0]={...p.personalities[0],id:'baby-243-trunks-the-brilliant'};
+ p.zones.dragonballs=[copy('trunks-025-namek-dragon-ball-1'),copy('trunks-003-namek-dragon-ball-2')];
+ const d=attackDamage(g,{...a,damage:'6 stages +6 life cards'});assert.equal(d.stages,2);assert.equal(d.life,2);
+});
+test('Froug stage modifiers use the same pre-prevention ordering as other modifiers',()=>{
+ const g=table(),p=g.players[1];p.personalities[0]={...p.personalities[0],id:'world-games-129-froug-the-huge'};
+ attack(g,'frieza-005-red-energy-disk');const a={...g.pendingAttack,type:'physical',damage:'4 stages',focused:true};
+ assert.equal(attackDamage(g,a).stages,1);
+});
+test('Majin Vegeta adjusts the physical AT base without changing an energy AT attack',()=>{
+ const g=table();for(const p of g.players)p.stages=0;
+ g.players[0].personalities[0]={...g.players[0].personalities[0],id:'majin-buu-193-majin-vegeta'};
+ attack(g,'saiyan-007-red-reverse-punch');const a={...g.pendingAttack,damage:'AT stages'};
+ assert.equal(attackDamage(g,a).life,3);
+ g.players[1].personalities[0]={...g.players[1].personalities[0],id:'majin-buu-193-majin-vegeta'};
+ assert.equal(attackDamage(g,a).life,1);
+ assert.equal(attackDamage(g,{...a,type:'energy'}).life,1);
+});
+test('prevention requiring an untracked choice remains explicit and is ignored by focused attacks',()=>{
+ const g=table();g.players[1].zones.drills.push(copy('frieza-063-yajirobes-gifting-drill'));
+ attack(g,'frieza-005-red-energy-disk');assert.ok(view(g,1).pendingAttack.damageEstimate.reason);
+ assert.equal(attackDamage(g,{...g.pendingAttack,focused:true}).life,6);
+ defend(g,'cell-001-blue-sliding-dodge');assert.equal(g.lastDamage.life,0);
 });

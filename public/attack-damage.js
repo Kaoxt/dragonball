@@ -32,14 +32,14 @@ function attackCard(g, attack) {
   const source=[...p.personalities,p.mastery,...Object.values(p.zones).flat()].find(c=>c?.uid===attack.uid);
   return source || {id:attack.cardId};
 }
-function printedX(g, attack, card) {
+function printedX(g, attack, card, at) {
   const p = g.players[attack.owner], q = g.players[1-attack.owner], rules = printedRules(card);
   if (attack.x !== undefined) return attack.x;
   if (/X (?:is|=) (?:the )?total anger of all players/i.test(rules)) return p.anger + q.anger;
   if (/X (?:is|=) (?:the )?number of Allies you have in play/i.test(rules)) return p.zones.allies.length;
   if (/X (?:is|=) (?:the )?number of Common cards in your discard pile/i.test(rules)) return Math.min(10,p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => current(c)?.rarity === 'Common').length);
   if (/X (?:is|=) (?:the )?number of Namek Dragon Balls in play/i.test(rules)) return inPlay(g).filter(c => /^Namek Dragon Ball/.test(current(c)?.name)).length;
-  if (/X (?:is|=) the AT value/i.test(rules)) return attackTable(rating(p,attacker(g,attack)),rating(q,mp(q)));
+  if (/X (?:is|=) the AT value/i.test(rules)) return at;
   if (/X (?:is|=) (?:your Main Personality's|Krillin's current) PUR/i.test(rules)) return Number(attacker(g,attack)?.pur);
   if (/X = attacker's PUR \+ Level/i.test(rules)) return Number(attacker(g,attack)?.pur) + p.level;
   if (/X = the sum of all your Allies' PURs/i.test(rules)) return p.zones.allies.reduce((n,c) => n + Number(c.pur),0);
@@ -147,7 +147,12 @@ function resolveDamageText(g,attack,printed) {
 }
 function baseDamage(g, attack, card) {
   const p = g.players[attack.owner], q = g.players[1-attack.owner];
-  const at = attackTable(rating(p,attacker(g,attack)),rating(q,mp(q))), x = printedX(g,attack,card);
+  let at = attackTable(rating(p,attacker(g,attack)),rating(q,mp(q)));
+  if (at != null && attack.type === 'physical') {
+    if (attacker(g,attack)?.id === 'majin-buu-193-majin-vegeta') at += 2;
+    if (mp(q)?.id === 'majin-buu-193-majin-vegeta') at = clamp(at - 2);
+  }
+  const x = printedX(g,attack,card,at);
   let text = attack.damage || (attack.type === 'energy' ? '4 life cards' : 'AT stages');
   text = resolveDamageText(g,attack,text);
   if (text == null) return {reason:'This attack needs its printed choice or condition resolved on the table.'};
@@ -165,14 +170,16 @@ function baseDamage(g, attack, card) {
   return damage;
 }
 const typeMatches = (text, attack) => !/physical|energy/i.test(text) || new RegExp(attack.type,'i').test(text);
-const passiveZones = ['mp','mastery','drills'];
+const passiveZones = ['mp','mastery','sensei','drills'];
 function passiveCards(p) {
-  return passiveZones.flatMap(zone => (zone==='mp'?[mp(p)]:zone==='mastery'?[p.mastery]:p.zones.drills).filter(c=>c&&!c.faceDown).map(card=>({card,zone})));
+  return passiveZones.flatMap(zone => (zone==='mp'?[mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones.drills).filter(c=>c&&!c.faceDown).map(card=>({card,zone})));
 }
 export function automaticReduction(card, zone) {
   if (card?.id === 'saiyan-173-vegeta' && zone === 'mp') return true;
   if (!passiveZones.includes(zone)) return false;
-  return /(?:attacks? (?:against|performed against)|damage from.*attacks? against|[Pp]revent \d+ (?:stages?|life cards?) of damage from (?:all )?your opponent's attacks)/.test(printedRules(card)) && !/once per Combat|you may|as a defense/i.test(printedRules(card));
+  const rules=printedRules(card);
+  return /attacks? (?:against|performed against)|damage from.*attacks? against|[Pp]revent [^.]*?damage from (?:all |each )?(?:your opponent's (?:physical |energy )?attacks|attacks against you|attack your opponent performs)|[Yy]our opponent's attacks (?:deal|do) -/.test(rules)
+    && !/once per Combat|you may (?:prevent|reduce)|as a defense/i.test(rules);
 }
 function addModifiers(g, attack, damage, notes) {
   const p=g.players[attack.owner];
@@ -210,11 +217,17 @@ function reductionPlan(g, attack, defense) {
     if (/During your opponent's turn/i.test(text) && g.turn!==attack.owner) continue;
     if (card.id === 'fusion-025-underdog-drill' && (powerChart(mp(p))?.at(-1) ?? Infinity)>=500000) continue;
     const cap=text.match(/(?:reduced|Reduce damage[^.]*?) to (\d+) (life cards?|stages?)/i);
-    const subtract=text.match(/(?:reduced by |deal -|[Pp]revent )(\d+) (life cards?|stages?)/);
-    const match=cap||subtract, modifier=!!subtract?.[0].startsWith('deal -');
+    const subtract=text.match(/(?:reduced by |Reduce damage[^.]*? by |(?:deal|do) -)(\d+) (life cards?|stages?)/i);
+    const prevent=text.match(/[Pp]revent (\d+ (?:life cards?|stages?)(?: and \d+ (?:life cards?|stages?))?) (?:of )?damage/);
+    const modifier=!!subtract && /(?:deal|do) -/.test(subtract[0]);
     if (!modifier && attack.focused && !/physical|energy/i.test(text)) continue;
+    if (/[Pp]revent[^.]*first (?:physical |energy )?attack|stage or \d+ life card/i.test(text)) return {reason:`${current(card)?.name} needs its printed prevention choice or attack limit resolved on the table.`};
     if (modifier && /damage cannot be modified/i.test(printedRules(attackCard(g,attack)))) continue;
-    if(match)reductions.push({mode:cap?'to':'by',modifier,value:Number(match[1]),unit:match[2].startsWith('life')?'life':'stages',name:current(card)?.name});
+    let terms=cap||subtract ? [{value:Number((cap||subtract)[1]),unit:(cap||subtract)[2]}]
+      : prevent ? [...prevent[1].matchAll(/(\d+) (life cards?|stages?)/g)].map(m=>({value:Number(m[1]),unit:m[2]})) : [];
+    if (card.id==='kid-buu-040-blue-deviation-drill' && g.players[attack.owner].tokui==='Saiyan') terms=terms.map(t=>({...t,value:4}));
+    if (/for each Dragon Ball you control/i.test(text)) terms=terms.map(t=>({...t,value:t.value*p.zones.dragonballs.length}));
+    for(const term of terms)reductions.push({mode:cap?'to':'by',modifier,value:term.value,unit:term.unit.startsWith('life')?'life':'stages',name:current(card)?.name});
   }
   if(defense?.outcome==='reduced')reductions.push({...defense.reduction,name:defense.label});
   return reductions;
@@ -227,6 +240,7 @@ export function attackDamage(g, attack, defense) {
   const notes=[];
   addModifiers(g,attack,damage,notes);
   const reductions=reductionPlan(g,{...attack,cardId:card.id},defense);
+  if (reductions.reason) return reductions;
   for(const r of reductions.filter(r=>r.modifier)) {
     const saved=Math.min(damage[r.unit],r.value);damage[r.unit]-=saved;
     if(saved)notes.push(`${r.name}: -${amount(saved,r.unit==='life'?'life card':'stage')}`);

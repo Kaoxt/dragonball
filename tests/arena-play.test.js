@@ -165,6 +165,7 @@ test('the defending seat chooses whether to block; no cards, stages or damage ar
  const g=table('saiyan-006-red-lunge-punch'), [alice,bob]=g.players;
  g.phase='Combat';
  const attack=alice.zones.hand[0], block=give(g,1,'frieza-p9-red-blocking-hand'), energy=give(g,1,'cell-001-blue-sliding-dodge');
+ bob.zones.deck.unshift({...lookup('saiyan-006-red-lunge-punch'),uid:crypto.randomUUID()});
  const before=structuredClone(bob);
  act(g,0,{type:'play',uid:attack.uid});
  const pending=view(g,0).pendingAttack;
@@ -187,10 +188,11 @@ test('the defending seat chooses whether to block; no cards, stages or damage ar
  assert.throws(()=>act(g,1,single));assert.equal(bob.zones.discard.length,1);
  act(g,1,{type:'undo'});assert.deepEqual(g.players[1],before);
  assert.ok(g.pendingAttack.version>pending.version);assert.throws(()=>act(g,1,single));
- act(g,1,reply(g,'take'));assert.deepEqual(g.players[1],{...before,stages:before.stages-1,power:null});
+ act(g,1,reply(g,'take'));assert.deepEqual(g.players[1],{...before,stages:before.stages-1,power:null,
+  zones:{...before.zones,deck:before.zones.deck.slice(1),discard:[before.zones.deck[0]]}});
  assert.equal(view(g,0).pendingAttack,null);assert.equal(view(g,0).lastTableEffect.choice,'take');
- assert.equal(g.players[1].zones.deck.length,before.zones.deck.length);
- act(g,1,{type:'damage'});assert.equal(g.players[1].zones.deck.length,before.zones.deck.length-1);
+ assert.equal(g.players[1].zones.deck.length,before.zones.deck.length-1,'Master Roshi adds one life card');
+ act(g,1,{type:'damage'});assert.equal(g.players[1].zones.deck.length,before.zones.deck.length-2);
 });
 
 test('a defender with no blocks gets the same prompt and can save, resume or undo a response', () => {
