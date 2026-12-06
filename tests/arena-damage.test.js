@@ -63,7 +63,7 @@ test('regular energy damage is moved automatically exactly once and undo restore
 test('physical stages overflow to life cards and permanent prevention applies after overflow',()=>{
  const g=table();g.players[1].stages=1;
  g.players[1].zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
- attack(g,'cell-games-012-namekian-flying-kick');
+ attack(g,'saiyan-007-red-reverse-punch');
  const preview=view(g,1).pendingAttack.damageEstimate;
  assert.equal(preview.stages,1);assert.equal(preview.life,1,'AT 1 +3, one stage, then prevent two life');
  act(g,1,reply(g,'take'));assert.equal(g.players[1].stages,0);assert.equal(g.players[1].zones.deck.length,29);
@@ -133,4 +133,35 @@ test('unresolved choice expressions stay explicit and never silently become zero
  assert.ok(view(g,1).pendingAttack.damageEstimate.reason);
  assert.throws(()=>act(g,1,reply(g,'take')));assert.deepEqual(g.players,before);
  defend(g,'cell-001-blue-sliding-dodge');assert.equal(g.lastDamage.life,0,'a valid block still resolves without evaluating X');
+});
+
+test('focused attacks bypass generic prevention, including constants, but allow typed reduction',()=>{
+ const g=table();g.players[1].stages=1;g.players[1].zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
+ attack(g,'cell-games-012-namekian-flying-kick');
+ assert.equal(view(g,1).pendingAttack.damageEstimate.life,3);
+ assert.equal(defensePower(copy('baby-035-blue-hand-clasp'),'hand',g.pendingAttack).outcome,'effect');
+ defend(g,'cell-games-027-saiyan-knee-block');assert.equal(g.lastDamage.life,0);assert.equal(g.lastDamage.stages,0);
+});
+test('life prevention does not consume the selectable partial defense before the owner chooses it',()=>{
+ const g=table();g.players[1].stages=0;attack(g,'saiyan-007-red-reverse-punch');
+ const c=copy('cell-games-027-saiyan-knee-block');g.players[1].zones.hand.push(c);
+ assert.equal(view(g,1).pendingAttack.damageEstimate.life,5);
+ act(g,1,reply(g,'card',{from:'hand',uid:c.uid}));assert.equal(g.lastDamage.life,1);
+});
+test('unpreventable damage bypasses passive reductions and Endurance without bypassing ordinary blocks',()=>{
+ const g=table();g.players[1].stages=0;g.players[1].tokui='Red';
+ g.players[1].zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
+ g.players[1].zones.deck.unshift(copy('cell-games-034-black-double-attack-drill'));
+ attack(g,'babidi-120-saiyan-headshot');act(g,1,reply(g,'take'));
+ assert.equal(g.lastDamage.life,5);assert.equal(g.lastDamage.prevented,0);assert.equal(g.pendingAttack,undefined);
+ attack(g,'babidi-120-saiyan-headshot');defend(g,'frieza-p9-red-blocking-hand');assert.equal(g.lastDamage.life,0);
+});
+test('Uub banishes damage and still lets the defender choose eligible Endurance',()=>{
+ const g=table(),p=g.players[1];
+ g.players[0].personalities[0]={...g.players[0].personalities[0],id:'kid-buu-086-uub'};
+ p.tokui='Red';p.zones.deck.unshift(copy('cell-games-034-black-double-attack-drill'));
+ attack(g,'frieza-005-red-energy-disk');act(g,1,reply(g,'take'));
+ assert.equal(g.pendingAttack.endurance.zone,'removed');
+ act(g,1,reply(g,'endurance'));
+ assert.equal(g.lastDamage.life,4);assert.equal(p.zones.removed.length,4);assert.equal(p.zones.discard.length,0);
 });

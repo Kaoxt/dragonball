@@ -69,13 +69,14 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       ? `${attack.endurance?.name} · Endurance ${attack.endurance?.value} · ${attack.resolution.remaining} life cards remaining`
       : attack.label + (estimate && !estimate.reason ? ' · ' + damageLabel(estimate) : attack.damage ? ' · ' + attack.damage : '');
     $('combat-response-detail').textContent = description;
-    $('combat-response-note').textContent = attack.resolution ? 'Banish this revealed card to prevent damage, or keep it in your discard pile.'
+    $('combat-response-note').textContent = attack.resolution ? (attack.endurance?.zone === 'removed' ? 'This card is already banished. Choose whether to use its Endurance.' : 'Banish this revealed card to prevent damage, or keep it in your discard pile.')
       : estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : 'Choose a block or take the hit. Damage resolves automatically.');
     $('choose-defense').hidden = !!attack.resolution;
     $('take-hit').hidden = !!attack.resolution;
     $('take-hit').textContent = estimate?.reason ? 'Resolve on the table' : 'Take the hit';
     $('use-endurance').hidden = !attack.resolution;
     $('skip-endurance').hidden = !attack.resolution;
+    $('skip-endurance').textContent = attack.endurance?.zone === 'removed' ? 'Continue damage' : 'Keep in discard';
     $('use-endurance').textContent = `Use Endurance ${attack.endurance?.value || ''}`;
     if (newChoice) {
       $('combat-response-status').textContent = heading;

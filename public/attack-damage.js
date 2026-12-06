@@ -32,14 +32,14 @@ function printedX(g, attack, card) {
   if (attack.x !== undefined) return attack.x;
   if (/X (?:is|=) (?:the )?total anger of all players/i.test(rules)) return p.anger + q.anger;
   if (/X (?:is|=) (?:the )?number of Allies you have in play/i.test(rules)) return p.zones.allies.length;
-  if (/X (?:is|=) (?:the )?number of Common cards in your discard pile/i.test(rules)) return Math.min(10,p.zones.discard.filter(c => current(c)?.rarity === 'Common').length);
+  if (/X (?:is|=) (?:the )?number of Common cards in your discard pile/i.test(rules)) return Math.min(10,p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => current(c)?.rarity === 'Common').length);
   if (/X (?:is|=) (?:the )?number of Namek Dragon Balls in play/i.test(rules)) return inPlay(g).filter(c => /^Namek Dragon Ball/.test(current(c)?.name)).length;
   if (/X (?:is|=) the AT value/i.test(rules)) return attackTable(rating(p,attacker(g,attack)),rating(q,mp(q)));
   if (/X (?:is|=) (?:your Main Personality's|Krillin's current) PUR/i.test(rules)) return Number(attacker(g,attack)?.pur);
   if (/X = attacker's PUR \+ Level/i.test(rules)) return Number(attacker(g,attack)?.pur) + p.level;
   if (/X = the sum of all your Allies' PURs/i.test(rules)) return p.zones.allies.reduce((n,c) => n + Number(c.pur),0);
-  if (/X = Majin only cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => /Majin only/.test(printedRules(c))).length;
-  if (/X = Straining Move cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => /Straining .*Move/.test(current(c)?.name)).length;
+  if (/X = Majin only cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => /Majin only/.test(printedRules(c))).length;
+  if (/X = Straining Move cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => /Straining .*Move/.test(current(c)?.name)).length;
   if (/X is the PUR of the Personality performing this attack/i.test(rules)) return Number(attacker(g,attack)?.pur);
   return null;
 }
@@ -185,13 +185,23 @@ function addModifiers(g, attack, damage, notes) {
     }
   }
 }
+export function damageTraits(g, attack) {
+  const p=g.players[attack.owner], rules=printedRules({id:attack.cardId});
+  const constants=passiveCards(p).filter(({card})=>!/^Physical attack|^Energy attack/.test(printedRules(card))).map(({card})=>printedRules(card)).join(' ');
+  const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
+    || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
+  const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
+  const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/.test(constants);
+  const banish=/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
+  return {unpreventable,unreducible,noEndurance,banish};
+}
 function reductionPlan(g, attack, defense) {
-  const p=g.players[1-attack.owner], rules=printedRules({id:attack.cardId}), reductions=[];
-  if (attack.unpreventable || /damage (?:from this attack )?cannot be (?:reduced or )?prevented|cannot be stopped or prevented/i.test(rules)) return reductions;
+  const p=g.players[1-attack.owner], reductions=[];
+  if (damageTraits(g,attack).unreducible) return reductions;
   for (const {card,zone} of passiveCards(p)) {
     if (!automaticReduction(card,zone)) continue;
     const text=printedRules(card);
-    if (!typeMatches(text,attack)) continue;
+    if (!typeMatches(text,attack) || attack.focused && !/physical|energy/i.test(text)) continue;
     if (/During your opponent's turn/i.test(text) && g.turn!==attack.owner) continue;
     if (card.id === 'fusion-025-underdog-drill' && (powerChart(mp(p))?.at(-1) ?? Infinity)>=500000) continue;
     const cap=text.match(/(?:reduced|Reduce damage[^.]*?) to (\d+) (life cards?|stages?)/i);

@@ -1,5 +1,5 @@
 import { attackPower, cardPlayPlan, combatCardName, combatCardsIn, defensePower } from './card-play.js?v=20261206-auto-damage';
-import { attackDamage, damageLabel, printedRules, enduranceValue, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261206-auto-damage';
+import { attackDamage, damageLabel, damageTraits, enduranceValue, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261206-auto-damage';
 import {gtBackers} from './cards/gt-backers.js';
 import { assertDeckEligible, assertPersonalityCharacters } from './decks/eligibility.js';
 import { powerChart, personalityPower } from './personality-power.js';
@@ -147,10 +147,11 @@ function continueDamage(g, seat, attack, say) {
     }
     // Reveal one card at a time. Only this public card is exposed while the
     // owner decides whether to banish it for Endurance; later cards stay hidden.
-    const endurance=r.unpreventable ? 0 : enduranceValue(card,p);
-    p.zones.deck.shift();p.zones.discard.push(card);r.remaining--;r.dealt++;
+    const endurance=r.noEndurance ? 0 : enduranceValue(card,p);
+    const destination=r.banish?'removed':'discard';
+    p.zones.deck.shift();p.zones[destination].push(card);r.remaining--;r.dealt++;
     if (endurance && r.remaining > 0) {
-      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance};
+      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance,zone:destination};
       attack.version=g.version+1;
       return;
     }
@@ -164,11 +165,12 @@ function answerAttack(g, seat, action, say) {
   check(action.attackVersion === attack.version, 'This attack is no longer awaiting that response.');
   if (attack.resolution) {
     check(attack.endurance && ['endurance','skipEndurance'].includes(action.choice), 'Choose whether to use the revealed Endurance.');
-    const e=attack.endurance, index=g.players[seat].zones.discard.findIndex(c=>c.uid===e.uid);
+    const e=attack.endurance, source=g.players[seat].zones[e.zone || 'discard'], index=source.findIndex(c=>c.uid===e.uid);
     check(index>=0,'The revealed Endurance card is no longer in your discard pile.');
     if (action.choice==='endurance') {
-      const [card]=g.players[seat].zones.discard.splice(index,1);
-      g.players[seat].zones.removed.push(card);
+      if (e.zone !== 'removed') {
+        const [card]=source.splice(index,1);g.players[seat].zones.removed.push(card);
+      }
       const saved=Math.min(e.value,attack.resolution.remaining);
       attack.resolution.remaining-=saved;attack.resolution.prevented+=saved;
       say(`used ${e.name}'s Endurance to prevent ${saved} life card${saved===1?'':'s'} of damage.`);
@@ -202,9 +204,7 @@ function answerAttack(g, seat, action, say) {
     useCombatCard(g,seat,card,action.from,{kind:stopped?'block':'defense',label:defense.label,detail:stopped?`Stopped ${attack.name}`:`Against ${attack.name}`});
   } else g.lastTableEffect={type:'attackResponse',version:g.version+1,owner:seat,choice:action.choice,name:attack.name};
   if (damage.stages) {g.players[seat].stages-=damage.stages;g.players[seat].power=null;}
-  const rules=printedRules({id:attack.cardId});
-  attack.resolution={stages:damage.stages,remaining:damage.life,dealt:0,prevented:0,notes:damage.notes,response,
-    unpreventable:/damage (?:from this attack )?cannot be (?:reduced or )?prevented|cannot be stopped or prevented/i.test(rules)};
+  attack.resolution={stages:damage.stages,remaining:damage.life,dealt:0,prevented:0,notes:damage.notes,response,...damageTraits(g,attack)};
   continueDamage(g,seat,attack,say);
 }
 

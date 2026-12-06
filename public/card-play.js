@@ -87,7 +87,7 @@ export function defensePower(card, zone, attack) {
   if ((attack.focused && generic && !ignoresFocused) || (attack.unstoppable && !ignoresUnstoppable)) outcome = 'effect';
   else if (!stop || attack.restricted || conditional) outcome = 'manual';
   let reduction;
-  if (!stop && !attack.restricted && !/\b(?:if|may|choose|once|instead|discard|banish|pay)\b/i.test(rules)) {
+  if (!stop && outcome !== 'effect' && !attack.restricted && !/\b(?:if|may|choose|once|instead|discard|banish|pay)\b/i.test(rules)) {
     const value = rules.match(/\b(?:by|to) (\d+) (stages?|life cards?)\b/i);
     const preventValue = rules.match(/\bprevent (\d+) (stages?|life cards?) (?:of )?damage/i);
     const match = value || preventValue;
