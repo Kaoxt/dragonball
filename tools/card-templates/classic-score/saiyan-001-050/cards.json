@@ -1,0 +1,4468 @@
+[
+  {
+    "number": 1,
+    "id": "saiyan-001-orange-standing-fist-punch",
+    "title": "Orange Standing Fist Punch",
+    "titleBox": [
+      24,
+      23,
+      246,
+      15
+    ],
+    "color": "orange",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "4 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/1-Orange-Standing-Fist-Punch.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack. Raise card",
+        "box": [
+          82,
+          346,
+          280,
+          17
+        ]
+      },
+      {
+        "text": "user’s anger level 1.",
+        "box": [
+          87,
+          370,
+          198,
+          16
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "So, the creatures on this",
+        "box": [
+          123,
+          486,
+          191,
+          11
+        ]
+      },
+      {
+        "text": "planet are still alive.",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "Kakarot has failed us!",
+        "box": [
+          123,
+          512,
+          192,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 1,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        88,
+        1060,
+        718
+      ],
+      "asset": "tools/card-templates/v3/assets/dd3ba77665f04892e08d0a135c3ded663037b73236fc8e08133a98abc18dcc6f.png",
+      "dimensions": [
+        1060,
+        794
+      ]
+    }
+  },
+  {
+    "number": 2,
+    "id": "saiyan-002-orange-one-knuckle-punch",
+    "title": "Orange One Knuckle Punch",
+    "titleBox": [
+      24,
+      23,
+      252,
+      15
+    ],
+    "color": "orange",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "4 of 23",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/2-Orange-One-Knuckle-Punch.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +1",
+        "box": [
+          82,
+          346,
+          246,
+          19
+        ]
+      },
+      {
+        "text": "stage of damage if",
+        "box": [
+          87,
+          369,
+          198,
+          18
+        ]
+      },
+      {
+        "text": "successful. Raise card",
+        "box": [
+          92,
+          392,
+          229,
+          14
+        ]
+      },
+      {
+        "text": "user’s anger level 1.",
+        "box": [
+          97,
+          415,
+          197,
+          16
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "But maybe you should get",
+        "box": [
+          123,
+          492,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "glasses for both of your eyes.",
+        "box": [
+          123,
+          505,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 2,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        103,
+        1448,
+        965
+      ],
+      "asset": "tools/card-templates/v3/assets/0f4d920bf4039aebd9a8ec3950b3e616941cf9b7f194328b5e38cac7b7fb2b1e.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 3,
+    "id": "saiyan-003-orange-two-knuckle-punch",
+    "title": "Orange Two Knuckle Punch",
+    "titleBox": [
+      24,
+      23,
+      252,
+      15
+    ],
+    "color": "orange",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "5 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/3-Orange-Two-Knuckle-Punch.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +1",
+        "box": [
+          82,
+          345,
+          247,
+          19
+        ]
+      },
+      {
+        "text": "stage of damage if suc-",
+        "box": [
+          87,
+          369,
+          248,
+          17
+        ]
+      },
+      {
+        "text": "cessful. Raise card user’s",
+        "box": [
+          92,
+          391,
+          262,
+          15
+        ]
+      },
+      {
+        "text": "anger level 1.",
+        "box": [
+          97,
+          415,
+          131,
+          15
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "I can tell you’re not from this planet.",
+        "box": [
+          123,
+          486,
+          187,
+          11
+        ]
+      },
+      {
+        "text": "But you’d be a fool to attack me with",
+        "box": [
+          121,
+          499,
+          205,
+          11
+        ]
+      },
+      {
+        "text": "such an insufficient power.",
+        "box": [
+          123,
+          512,
+          193,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 3,
+      "source": "approved-illustration",
+      "crop": [
+        18,
+        53,
+        1505,
+        939
+      ],
+      "asset": "tools/card-templates/v3/assets/daa289d6c50da706faa5bb9c9cb65dee9ba1edbee6930669431edcfa3536291b.png",
+      "dimensions": [
+        1505,
+        1045
+      ]
+    }
+  },
+  {
+    "number": 4,
+    "id": "saiyan-004-orange-leg-sweep",
+    "title": "Orange Leg Sweep",
+    "titleBox": [
+      24,
+      23,
+      193,
+      15
+    ],
+    "color": "orange",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "2 of 8",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/4-Orange-Leg-Sweep.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack. Raise card",
+        "box": [
+          82,
+          345,
+          281,
+          18
+        ]
+      },
+      {
+        "text": "user’s anger level 1.",
+        "box": [
+          87,
+          369,
+          199,
+          16
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Oh you men. You’re impossible!",
+        "box": [
+          127,
+          499,
+          193,
+          10
+        ]
+      }
+    ],
+    "art": {
+      "number": 4,
+      "source": "approved-illustration",
+      "crop": [
+        33,
+        50,
+        1440,
+        886
+      ],
+      "asset": "tools/card-templates/v3/assets/ab65e0d6799034151eb528bcfd315c2f8e7af452dcedde4bf28b84eacd307fa1.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 5,
+    "id": "saiyan-005-orange-arm-bar",
+    "title": "Orange Arm Bar",
+    "titleBox": [
+      24,
+      23,
+      170,
+      15
+    ],
+    "color": "orange",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "6 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/5-Orange-Arm-Bar.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +3",
+        "box": [
+          82,
+          346,
+          254,
+          19
+        ]
+      },
+      {
+        "text": "stages of damage if",
+        "box": [
+          87,
+          369,
+          209,
+          18
+        ]
+      },
+      {
+        "text": "successful. Raise card",
+        "box": [
+          92,
+          392,
+          237,
+          14
+        ]
+      },
+      {
+        "text": "user’s anger level 1.",
+        "box": [
+          97,
+          415,
+          202,
+          16
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Allow me to demonstrate a more",
+        "box": [
+          124,
+          486,
+          192,
+          11
+        ]
+      },
+      {
+        "text": "effective attack. I call this one",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "‘keep your eyes on the birdie.’",
+        "box": [
+          123,
+          512,
+          172,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 5,
+      "source": "approved-illustration",
+      "crop": [
+        8,
+        75,
+        1415,
+        911
+      ],
+      "asset": "tools/card-templates/v3/assets/4646179b2b39a40734b469dacb2778bc435b544557bca7315f7af2ec117ab93e.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 6,
+    "id": "saiyan-006-red-lunge-punch",
+    "title": "Red Lunge Punch",
+    "titleBox": [
+      24,
+      23,
+      179,
+      15
+    ],
+    "color": "red",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "4 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/6-Red-Lunge-Punch.jpg",
+    "rules": [
+      {
+        "text": "Physical attack. Raise card",
+        "box": [
+          82,
+          346,
+          278,
+          18
+        ]
+      },
+      {
+        "text": "user’s anger level 1.",
+        "box": [
+          87,
+          369,
+          198,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Huh? Piccolo! I didn’t know",
+        "box": [
+          124,
+          486,
+          193,
+          11
+        ]
+      },
+      {
+        "text": "you trained with weighted",
+        "box": [
+          124,
+          499,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "clothing.",
+        "box": [
+          124,
+          512,
+          180,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 6,
+      "source": "approved-illustration",
+      "crop": [
+        141,
+        156,
+        1386,
+        897
+      ],
+      "asset": "tools/card-templates/v3/assets/fa7b2ae2c760dd6d845bb679758527cb6253087d5ff236cb95a1e4c02ed76eb4.png",
+      "dimensions": [
+        1505,
+        1045
+      ]
+    }
+  },
+  {
+    "number": 7,
+    "id": "saiyan-007-red-reverse-punch",
+    "title": "Red Reverse Punch",
+    "titleBox": [
+      24,
+      23,
+      205,
+      15
+    ],
+    "color": "red",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "7 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/7-Red-Reverse-Punch.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +3",
+        "box": [
+          82,
+          346,
+          255,
+          18
+        ]
+      },
+      {
+        "text": "stages of damage if suc-",
+        "box": [
+          86,
+          369,
+          261,
+          17
+        ]
+      },
+      {
+        "text": "cessful. Raise card user’s",
+        "box": [
+          92,
+          391,
+          270,
+          15
+        ]
+      },
+      {
+        "text": "anger level 1.",
+        "box": [
+          97,
+          415,
+          131,
+          15
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Darn him! He can raise his",
+        "box": [
+          124,
+          486,
+          177,
+          11
+        ]
+      },
+      {
+        "text": "power level by concentrating",
+        "box": [
+          121,
+          499,
+          205,
+          11
+        ]
+      },
+      {
+        "text": "his energy onto one point!",
+        "box": [
+          124,
+          512,
+          196,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 7,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        42,
+        1431,
+        891
+      ],
+      "asset": "tools/card-templates/v3/assets/4892e19d7053797f9882899dd1b05b76f1eb2c9dc461c534fcc3d37f89d83864.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 8,
+    "id": "saiyan-008-red-knife-hand",
+    "title": "Red Knife Hand",
+    "titleBox": [
+      24,
+      23,
+      162,
+      15
+    ],
+    "color": "red",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "4 of 20",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/8-Red-Knife-Hand.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +3",
+        "box": [
+          82,
+          345,
+          254,
+          19
+        ]
+      },
+      {
+        "text": "stages of damage if suc-",
+        "box": [
+          86,
+          369,
+          259,
+          17
+        ]
+      },
+      {
+        "text": "cessful. Raise card user’s",
+        "box": [
+          92,
+          391,
+          261,
+          15
+        ]
+      },
+      {
+        "text": "anger level 1.",
+        "box": [
+          97,
+          415,
+          130,
+          16
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Just think about it, Nappa. If we can get",
+        "box": [
+          123,
+          486,
+          193,
+          11
+        ]
+      },
+      {
+        "text": "our hands on those seven Dragon Balls,",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "then we can wish for anything we want.",
+        "box": [
+          123,
+          512,
+          193,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 8,
+      "source": "approved-illustration",
+      "crop": [
+        191,
+        197,
+        1257,
+        832
+      ],
+      "asset": "tools/card-templates/v3/assets/2a053c7611703ae2af276d0b4789e80aecb4652ff133e2224c696706eb899987.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 9,
+    "id": "saiyan-009-red-palm-heel-strike",
+    "title": "Red Palm Heel Strike",
+    "titleBox": [
+      24,
+      23,
+      223,
+      15
+    ],
+    "color": "red",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "2 of 5",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/9-Red-Palm-Heel-Strike.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +3",
+        "box": [
+          82,
+          346,
+          254,
+          18
+        ]
+      },
+      {
+        "text": "stages of damage if suc-",
+        "box": [
+          87,
+          369,
+          260,
+          17
+        ]
+      },
+      {
+        "text": "cessful. Raise card user’s",
+        "box": [
+          92,
+          391,
+          270,
+          15
+        ]
+      },
+      {
+        "text": "anger level 1.",
+        "box": [
+          97,
+          415,
+          131,
+          16
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "If they think they can hide",
+        "box": [
+          124,
+          486,
+          188,
+          11
+        ]
+      },
+      {
+        "text": "anything from me, they’re",
+        "box": [
+          124,
+          499,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "crazy! Uhhh!",
+        "box": [
+          124,
+          512,
+          179,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 9,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        51,
+        1431,
+        899
+      ],
+      "asset": "tools/card-templates/v3/assets/65519120b065f54193f75f2ac5992bb15e76a04cca32bbdbe8f0e66f2aab3245.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 10,
+    "id": "saiyan-010-red-elbow-strike",
+    "title": "Red Elbow Strike",
+    "titleBox": [
+      24,
+      23,
+      179,
+      15
+    ],
+    "color": "red",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "3 of 8",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/10-Red-Elbow-Strike.jpg",
+    "rules": [
+      {
+        "text": "Physical attack. Raise card",
+        "box": [
+          82,
+          345,
+          279,
+          18
+        ]
+      },
+      {
+        "text": "user’s anger level 1.",
+        "box": [
+          87,
+          369,
+          198,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "You’re such a dweeb!",
+        "box": [
+          145,
+          500,
+          181,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 10,
+      "source": "approved-illustration",
+      "crop": [
+        42,
+        117,
+        1448,
+        952
+      ],
+      "asset": "tools/card-templates/v3/assets/030e2f116b3d0beecfe806a84c53c8a80e34552d53ba7905652d2e0a57f9811b.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 11,
+    "id": "saiyan-011-blue-forward-foot-sweep",
+    "title": "Blue Forward Foot Sweep",
+    "titleBox": [
+      24,
+      23,
+      255,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "4 of 13",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/11-Blue-Forward-Foot-Sweep.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +4 stages of",
+        "box": [
+          81,
+          345,
+          274,
+          19
+        ]
+      },
+      {
+        "text": "damage. If successful, this attack",
+        "box": [
+          86,
+          368,
+          267,
+          16
+        ]
+      },
+      {
+        "text": "stops any energy attack from an",
+        "box": [
+          91,
+          392,
+          260,
+          17
+        ]
+      },
+      {
+        "text": "opponent in his next phase.",
+        "box": [
+          96,
+          415,
+          216,
+          14
+        ]
+      },
+      {
+        "text": "Lower foe’s anger level 1.",
+        "box": [
+          118,
+          437,
+          191,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Remind me to get",
+        "box": [
+          123,
+          492,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "that guy, okay!",
+        "box": [
+          123,
+          505,
+          203,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 11,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1448,
+        865
+      ],
+      "asset": "tools/card-templates/v3/assets/fa091effd5adae80d4cd5e2fccb8204c0e28d6c8a86498ac376110e746b760b2.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 12,
+    "id": "saiyan-012-blue-hip-spring-throw",
+    "title": "Blue Hip Spring Throw",
+    "titleBox": [
+      24,
+      23,
+      230,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "5 of 13",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/12-Blue-Hip-Spring-Throw.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +2 stages",
+        "box": [
+          82,
+          345,
+          286,
+          19
+        ]
+      },
+      {
+        "text": "of damage if successful. Stops",
+        "box": [
+          87,
+          369,
+          282,
+          17
+        ]
+      },
+      {
+        "text": "a foe’s physical attack on their",
+        "box": [
+          92,
+          391,
+          275,
+          18
+        ]
+      },
+      {
+        "text": "next round. Lower foe’s",
+        "box": [
+          97,
+          414,
+          209,
+          15
+        ]
+      },
+      {
+        "text": "anger level by 1.",
+        "box": [
+          117,
+          437,
+          140,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Blockhead! I heard that",
+        "box": [
+          124,
+          486,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "you green, pointy-eared",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "iguana! How rude!",
+        "box": [
+          123,
+          512,
+          129,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 12,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1448,
+        865
+      ],
+      "asset": "tools/card-templates/v3/assets/55f734277ef6b336f5f55560ab433dffc89891333106110f63bca2218804eef9.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 13,
+    "id": "saiyan-013-blue-round-throw",
+    "title": "Blue Round Throw",
+    "titleBox": [
+      24,
+      23,
+      189,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "6 of 13",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/13-Blue-Round-Throw.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +5",
+        "box": [
+          82,
+          346,
+          254,
+          19
+        ]
+      },
+      {
+        "text": "stages of damage if suc-",
+        "box": [
+          87,
+          370,
+          259,
+          17
+        ]
+      },
+      {
+        "text": "cessful or stops an energy",
+        "box": [
+          92,
+          393,
+          276,
+          18
+        ]
+      },
+      {
+        "text": "attack. Lower foe’s",
+        "box": [
+          97,
+          415,
+          198,
+          14
+        ]
+      },
+      {
+        "text": "anger level by 1.",
+        "box": [
+          118,
+          438,
+          163,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Hm? I didn’t know the",
+        "box": [
+          124,
+          492,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "Earthlings had a military!",
+        "box": [
+          124,
+          505,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 13,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1406,
+        835
+      ],
+      "asset": "tools/card-templates/v3/assets/85c5b488ceaa73180f2790278ef5dd28d2641c188a43e9b234f0976e725caaba.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 14,
+    "id": "saiyan-014-blue-shoulder-wheel",
+    "title": "Blue Shoulder Wheel",
+    "titleBox": [
+      24,
+      23,
+      215,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "8 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/14-Blue-Shoulder-Wheel.jpg",
+    "rules": [
+      {
+        "text": "Physical Attack doing +1",
+        "box": [
+          82,
+          346,
+          239,
+          18
+        ]
+      },
+      {
+        "text": "stage of damage if success-",
+        "box": [
+          87,
+          369,
+          284,
+          17
+        ]
+      },
+      {
+        "text": "ful. Raises your anger level",
+        "box": [
+          92,
+          391,
+          277,
+          18
+        ]
+      },
+      {
+        "text": "by 1 and lowers foe’s",
+        "box": [
+          97,
+          414,
+          207,
+          16
+        ]
+      },
+      {
+        "text": "anger level by 1.",
+        "box": [
+          117,
+          437,
+          158,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Uh, excuse me, has anyone",
+        "box": [
+          124,
+          486,
+          196,
+          11
+        ]
+      },
+      {
+        "text": "seen my arm? Ha, ha, ha!",
+        "box": [
+          121,
+          499,
+          205,
+          11
+        ]
+      },
+      {
+        "text": "You can’t miss it! It’s green!",
+        "box": [
+          124,
+          512,
+          194,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 14,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        60,
+        1448,
+        922
+      ],
+      "asset": "tools/card-templates/v3/assets/3d8aee70401c30a471079f6ff354edd921abac073b273e2ea96a03593ea76e90.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 15,
+    "id": "saiyan-015-earth-dragon-ball-1",
+    "title": "Earth Dragon Ball® 1",
+    "titleBox": [
+      24,
+      23,
+      207,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "1 of 10",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/15-Earth-Dragon-Ball-1.jpg",
+    "rules": [
+      {
+        "text": "Instantly power up to full",
+        "box": [
+          82,
+          347,
+          258,
+          17
+        ]
+      },
+      {
+        "text": "and draw a card.",
+        "box": [
+          87,
+          372,
+          170,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "The earth dragon was once",
+        "box": [
+          126,
+          492,
+          200,
+          11
+        ]
+      },
+      {
+        "text": "killed by Piccolo.",
+        "box": [
+          123,
+          505,
+          203,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 15,
+      "source": "registered-print",
+      "asset": "original-art/015.png"
+    }
+  },
+  {
+    "number": 16,
+    "id": "saiyan-016-earth-dragon-ball-2",
+    "title": "Earth Dragon Ball® 2",
+    "titleBox": [
+      24,
+      23,
+      213,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "2 of 10",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/16-Earth-Dragon-Ball-2.jpg",
+    "rules": [
+      {
+        "text": "All foes have their power",
+        "box": [
+          81,
+          346,
+          257,
+          16
+        ]
+      },
+      {
+        "text": "ratings changed to 2",
+        "box": [
+          87,
+          370,
+          216,
+          16
+        ]
+      },
+      {
+        "text": "stages higher than 0.",
+        "box": [
+          92,
+          392,
+          222,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Dragon radar was",
+        "box": [
+          124,
+          486,
+          146,
+          11
+        ]
+      },
+      {
+        "text": "invented by Bulma to",
+        "box": [
+          124,
+          499,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "locate Dragon Balls.",
+        "box": [
+          124,
+          512,
+          191,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 16,
+      "source": "registered-print",
+      "asset": "original-art/016.png"
+    }
+  },
+  {
+    "number": 17,
+    "id": "saiyan-017-hidden-power-level",
+    "title": "Hidden Power Level",
+    "titleBox": [
+      24,
+      23,
+      207,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "4 of 18",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/17-Hidden-Power-Level.jpg",
+    "rules": [
+      {
+        "text": "Physical attack. Before physical damage is",
+        "box": [
+          81,
+          346,
+          289,
+          18
+        ]
+      },
+      {
+        "text": "assessed, change the power stage to the",
+        "box": [
+          86,
+          368,
+          284,
+          19
+        ]
+      },
+      {
+        "text": "personality’s maximum. They’ve been",
+        "box": [
+          92,
+          392,
+          253,
+          17
+        ]
+      },
+      {
+        "text": "hiding their true level for just",
+        "box": [
+          97,
+          414,
+          195,
+          17
+        ]
+      },
+      {
+        "text": "this attack.",
+        "box": [
+          117,
+          437,
+          77,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "This doesn’t look good!",
+        "box": [
+          139,
+          500,
+          187,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 17,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        52,
+        1448,
+        914
+      ],
+      "asset": "tools/card-templates/v3/assets/21ef3dfb1a33f22270d9c4d2a70c29bb8d0cb0fdbe442e05f6351f4f1dc7f6c1.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 18,
+    "id": "saiyan-018-saiyan-arm-throw",
+    "title": "Saiyan Arm Throw",
+    "titleBox": [
+      24,
+      23,
+      194,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "4 of 12",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/18-Saiyan-Arm-Throw.jpg",
+    "rules": [
+      {
+        "text": "Villains, Goku, and Gohan only.",
+        "box": [
+          81,
+          346,
+          275,
+          18
+        ]
+      },
+      {
+        "text": "Physical attack, plus it stops a",
+        "box": [
+          87,
+          368,
+          283,
+          18
+        ]
+      },
+      {
+        "text": "single named foe from making",
+        "box": [
+          92,
+          391,
+          278,
+          18
+        ]
+      },
+      {
+        "text": "a physical attack on",
+        "box": [
+          97,
+          415,
+          185,
+          16
+        ]
+      },
+      {
+        "text": "his next phase.",
+        "box": [
+          117,
+          438,
+          138,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Yes! Made it!",
+        "box": [
+          177,
+          500,
+          149,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 18,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        52,
+        1448,
+        914
+      ],
+      "asset": "tools/card-templates/v3/assets/430c96b09ca9de1253d72803882b71bf102f5cd6e9a814fee5b9c4befb6a1317.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 19,
+    "id": "saiyan-019-saiyan-full-spin-kick",
+    "title": "Saiyan Full Spin Kick",
+    "titleBox": [
+      24,
+      23,
+      215,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "1 of 2",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/19-Saiyan-Full-Spin-Kick.jpg",
+    "rules": [
+      {
+        "text": "Villains, Goku, and Gohan only.",
+        "box": [
+          81,
+          346,
+          274,
+          16
+        ]
+      },
+      {
+        "text": "Physical attack, plus it stops a",
+        "box": [
+          87,
+          368,
+          282,
+          18
+        ]
+      },
+      {
+        "text": "single named foe from making",
+        "box": [
+          92,
+          392,
+          277,
+          17
+        ]
+      },
+      {
+        "text": "an energy attack on",
+        "box": [
+          97,
+          417,
+          185,
+          15
+        ]
+      },
+      {
+        "text": "his next phase.",
+        "box": [
+          118,
+          438,
+          137,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Surprise! That tickled!",
+        "box": [
+          143,
+          500,
+          183,
+          12
+        ]
+      }
+    ],
+    "art": {
+      "number": 19,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1448,
+        865
+      ],
+      "asset": "tools/card-templates/v3/assets/6736df040b5f56b438f7c7b7e2a4838af443fbfcad1d6943b8e04b16864ff7f0.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 20,
+    "id": "saiyan-020-saiyan-pressure-punch",
+    "title": "Saiyan Pressure Punch",
+    "titleBox": [
+      24,
+      23,
+      243,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "5 of 12",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/20-Saiyan-Pressure-Punch.jpg",
+    "rules": [
+      {
+        "text": "Villains, Goku, and Gohan",
+        "box": [
+          81,
+          346,
+          245,
+          15
+        ]
+      },
+      {
+        "text": "only. Physical attack doing",
+        "box": [
+          87,
+          368,
+          261,
+          19
+        ]
+      },
+      {
+        "text": "+3 stages of physical",
+        "box": [
+          93,
+          391,
+          209,
+          18
+        ]
+      },
+      {
+        "text": "damage if successful.",
+        "box": [
+          97,
+          414,
+          213,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Hey! No Fair! That was a",
+        "box": [
+          124,
+          494,
+          202,
+          12
+        ]
+      },
+      {
+        "text": "cheap shot!",
+        "box": [
+          123,
+          509,
+          86,
+          9
+        ]
+      }
+    ],
+    "art": {
+      "number": 20,
+      "source": "approved-illustration",
+      "crop": [
+        17,
+        17,
+        1448,
+        865
+      ],
+      "asset": "tools/card-templates/v3/assets/16639a50d86afbbb4a789425a99c97ff68936dfc66ae548fb91aabd8e1355b81.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 21,
+    "id": "saiyan-021-saiyan-neck-hold",
+    "title": "Saiyan Neck Hold",
+    "titleBox": [
+      24,
+      23,
+      181,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "5 of 20",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/21-Saiyan-Neck-Hold.jpg",
+    "rules": [
+      {
+        "text": "Villains, Goku, and Gohan only. Physical",
+        "box": [
+          81,
+          346,
+          282,
+          19
+        ]
+      },
+      {
+        "text": "attack, plus it stops a single named",
+        "box": [
+          87,
+          370,
+          260,
+          16
+        ]
+      },
+      {
+        "text": "foe from making a physical attack on",
+        "box": [
+          92,
+          391,
+          272,
+          18
+        ]
+      },
+      {
+        "text": "his next phase. It costs 2",
+        "box": [
+          97,
+          415,
+          186,
+          14
+        ]
+      },
+      {
+        "text": "power stages to perform.",
+        "box": [
+          117,
+          440,
+          184,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "So, we meet at last!",
+        "box": [
+          148,
+          501,
+          178,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 21,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1448,
+        865
+      ],
+      "asset": "tools/card-templates/v3/assets/0d4349ce8eb03d28ee529621c710bf77543098655c000a3b9e5f82550ff180e9.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 22,
+    "id": "saiyan-022-power-up",
+    "title": "Power Up!",
+    "titleBox": [
+      24,
+      23,
+      105,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "5 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/22-Power-Up.jpg",
+    "rules": [
+      {
+        "text": "Powers up 5 stages for a personality,",
+        "box": [
+          81,
+          346,
+          285,
+          18
+        ]
+      },
+      {
+        "text": "going no higher than their maximum",
+        "box": [
+          86,
+          367,
+          276,
+          17
+        ]
+      },
+      {
+        "text": "stage. Take the top discarded card",
+        "box": [
+          90,
+          387,
+          266,
+          17
+        ]
+      },
+      {
+        "text": "and place at the bottom of",
+        "box": [
+          95,
+          408,
+          209,
+          14
+        ]
+      },
+      {
+        "text": "your life deck.",
+        "box": [
+          117,
+          428,
+          98,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Kaio-Ken!!!...Times two!!",
+        "box": [
+          141,
+          500,
+          162,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 22,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        161,
+        1351,
+        965
+      ],
+      "asset": "tools/card-templates/v3/assets/87498c0cf37d15bc4ccf90a69d50fbf47c5e3728e4a277897f56cba82b435f6b.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 23,
+    "id": "saiyan-023-burning-rage",
+    "title": "Burning Rage!",
+    "titleBox": [
+      24,
+      23,
+      144,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "5 of 23",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/23-Burning-Rage.jpg",
+    "rules": [
+      {
+        "text": "Increase your anger level by 2. Take the",
+        "box": [
+          81,
+          347,
+          289,
+          17
+        ]
+      },
+      {
+        "text": "bottom 2 cards from your discard pile",
+        "box": [
+          86,
+          369,
+          272,
+          15
+        ]
+      },
+      {
+        "text": "and place them at the bottom of your",
+        "box": [
+          91,
+          392,
+          276,
+          15
+        ]
+      },
+      {
+        "text": "life deck. Discard this card",
+        "box": [
+          97,
+          414,
+          188,
+          15
+        ]
+      },
+      {
+        "text": "from the game after use.",
+        "box": [
+          117,
+          437,
+          183,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Hey, make a mental note",
+        "box": [
+          123,
+          486,
+          188,
+          11
+        ]
+      },
+      {
+        "text": "of this, would ya? “Tails",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "grow back!”",
+        "box": [
+          123,
+          512,
+          191,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 23,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1448,
+        865
+      ],
+      "asset": "tools/card-templates/v3/assets/51e042cde01d509c3ec332050c2f71aa371d5628f0fd9bd4b568da93a5bcdb5e.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 24,
+    "id": "saiyan-024-gokus-surprise-attack",
+    "title": "Goku’s® Surprise Attack",
+    "titleBox": [
+      24,
+      23,
+      250,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "6 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/24-Gokus-Surprise-Attack.jpg",
+    "rules": [
+      {
+        "text": "Physical attack striking out",
+        "box": [
+          82,
+          346,
+          282,
+          18
+        ]
+      },
+      {
+        "text": "for 5 stages of physical",
+        "box": [
+          87,
+          368,
+          246,
+          19
+        ]
+      },
+      {
+        "text": "damage on a selected foe.",
+        "box": [
+          92,
+          392,
+          276,
+          17
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Kaio-Ken...Times five!",
+        "box": [
+          146,
+          500,
+          180,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 24,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        116,
+        1294,
+        886
+      ],
+      "asset": "tools/card-templates/v3/assets/799d66db18267b3a36e956dad40244e43286b99c29bed92b356261374044198a.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 25,
+    "id": "saiyan-025-gokus-physical-attack",
+    "title": "Goku’s® Physical Attack",
+    "titleBox": [
+      24,
+      23,
+      249,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "7 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/25-Gokus-Physical-Attack.jpg",
+    "rules": [
+      {
+        "text": "Physical attack, plus draw the bottom",
+        "box": [
+          82,
+          346,
+          277,
+          17
+        ]
+      },
+      {
+        "text": "card from the discard pile into your",
+        "box": [
+          87,
+          369,
+          255,
+          17
+        ]
+      },
+      {
+        "text": "hand. If used by Goku, it stays on the",
+        "box": [
+          92,
+          391,
+          278,
+          18
+        ]
+      },
+      {
+        "text": "table to be used one more",
+        "box": [
+          97,
+          414,
+          193,
+          14
+        ]
+      },
+      {
+        "text": "time in this combat.",
+        "box": [
+          118,
+          438,
+          145,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "It’s a horrible power, too.",
+        "box": [
+          124,
+          494,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "I’m trembling. Impossible!",
+        "box": [
+          124,
+          508,
+          191,
+          12
+        ]
+      }
+    ],
+    "art": {
+      "number": 25,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1448,
+        865
+      ],
+      "asset": "tools/card-templates/v3/assets/2032724b40da1c8927ab4bef89071f91b3d8acb65103134b493ccf943841c687.png",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  },
+  {
+    "number": 26,
+    "id": "saiyan-026-gohans-physical-attack",
+    "title": "Gohan’s® Physical Attack",
+    "titleBox": [
+      24,
+      23,
+      261,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "6 of 12",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/26-Gohans-Physical-Attack.jpg",
+    "rules": [
+      {
+        "text": "Physical attack. Gohan",
+        "box": [
+          82,
+          345,
+          236,
+          18
+        ]
+      },
+      {
+        "text": "gains 1 anger level.",
+        "box": [
+          87,
+          369,
+          191,
+          17
+        ]
+      },
+      {
+        "text": "Increases Gohan’s power",
+        "box": [
+          92,
+          391,
+          254,
+          15
+        ]
+      },
+      {
+        "text": "rating by 5 stages.",
+        "box": [
+          97,
+          413,
+          196,
+          18
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Get ready to rumble ya",
+        "box": [
+          123,
+          492,
+          174,
+          11
+        ]
+      },
+      {
+        "text": "big ol’ pink piece of putty!",
+        "box": [
+          123,
+          505,
+          203,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 26,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        93,
+        1413,
+        936
+      ],
+      "asset": "tools/card-templates/v3/assets/f2e06cb2f385e0feb07cbd249e793a58eff1fe6a003577a6a2ad1386875d6e1c.png",
+      "dimensions": [
+        1413,
+        1113
+      ]
+    }
+  },
+  {
+    "number": 27,
+    "id": "saiyan-027-tiens-physical-attack",
+    "title": "Tien’s™ Physical Attack",
+    "titleBox": [
+      24,
+      23,
+      240,
+      15
+    ],
+    "color": "red",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "3 of 7",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/27-Tiens-Physical-Attack.jpg",
+    "rules": [
+      {
+        "text": "Physical attack doing 5 life",
+        "box": [
+          82,
+          346,
+          278,
+          18
+        ]
+      },
+      {
+        "text": "card draws if successful.",
+        "box": [
+          87,
+          369,
+          254,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Tien...Multi-Form!!",
+        "box": [
+          162,
+          500,
+          164,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 27,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1414,
+        845
+      ],
+      "asset": "tools/card-templates/v3/assets/295b7a04611f5ac5163d4cb6ff9a91ab424a55140cc565a0d543aba979a168d7.png",
+      "dimensions": [
+        1414,
+        1113
+      ]
+    }
+  },
+  {
+    "number": 28,
+    "id": "saiyan-028-vegetas-physical-stance",
+    "title": "Vegeta’s® Physical Stance",
+    "titleBox": [
+      24,
+      23,
+      273,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "burst",
+    "collector": "6 of 20",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/28-Vegetas-Physical-Attack.jpg",
+    "rules": [
+      {
+        "text": "No physical attacks will",
+        "box": [
+          82,
+          346,
+          237,
+          18
+        ]
+      },
+      {
+        "text": "work against Vegeta this",
+        "box": [
+          87,
+          370,
+          254,
+          18
+        ]
+      },
+      {
+        "text": "combat. Remove from",
+        "box": [
+          92,
+          392,
+          232,
+          15
+        ]
+      },
+      {
+        "text": "game after use.",
+        "box": [
+          97,
+          417,
+          164,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Aaaaaaahhh!",
+        "box": [
+          174,
+          502,
+          152,
+          10
+        ]
+      }
+    ],
+    "art": {
+      "number": 28,
+      "source": "approved-illustration",
+      "crop": [
+        18,
+        89,
+        1504,
+        975
+      ],
+      "asset": "tools/card-templates/v3/assets/f13092e9ea27b0ee9b6bcd14b21bde6c0997dd72915ca6f48976f8cd26c23433.png",
+      "dimensions": [
+        1504,
+        1046
+      ]
+    }
+  },
+  {
+    "number": 29,
+    "id": "saiyan-029-yajirobes-physical-attack",
+    "title": "Yajirobe’s™ Physical Attack",
+    "titleBox": [
+      24,
+      23,
+      265,
+      15
+    ],
+    "color": "red",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "3 of 10",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/29-Yajirobes-Physical-Attack.jpg",
+    "rules": [
+      {
+        "text": "Physical attack doing 2",
+        "box": [
+          82,
+          346,
+          240,
+          19
+        ]
+      },
+      {
+        "text": "draws from the life deck if",
+        "box": [
+          87,
+          369,
+          273,
+          15
+        ]
+      },
+      {
+        "text": "not stopped. Remove from",
+        "box": [
+          92,
+          392,
+          279,
+          15
+        ]
+      },
+      {
+        "text": "game after use.",
+        "box": [
+          97,
+          417,
+          165,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Can I take these weighted",
+        "box": [
+          124,
+          492,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "clothes off now?",
+        "box": [
+          123,
+          505,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 29,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1413,
+        845
+      ],
+      "asset": "tools/card-templates/v3/assets/ca96d5d49a94573796999993deb161146fc30fa18d636a4cb0327cb5a6d9a641.png",
+      "dimensions": [
+        1413,
+        1113
+      ]
+    }
+  },
+  {
+    "number": 30,
+    "id": "saiyan-030-fall-7-times-get-up-8-times",
+    "title": "Fall 7 times, get up 8 times.",
+    "titleBox": [
+      24,
+      23,
+      266,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "8 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/30-Fall-7-Times-Get-Up-8-Times..jpg",
+    "rules": [
+      {
+        "text": "The first successful physical",
+        "box": [
+          81,
+          345,
+          284,
+          19
+        ]
+      },
+      {
+        "text": "attack on you is stopped.",
+        "box": [
+          86,
+          369,
+          258,
+          17
+        ]
+      },
+      {
+        "text": "Discard this card from the",
+        "box": [
+          92,
+          391,
+          262,
+          14
+        ]
+      },
+      {
+        "text": "game after use.",
+        "box": [
+          96,
+          416,
+          161,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Listen! This is my home and these",
+        "box": [
+          123,
+          486,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "are my friends so it doesn’t matter",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "what you say I am.",
+        "box": [
+          123,
+          512,
+          190,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 30,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        135,
+        1414,
+        978
+      ],
+      "asset": "tools/card-templates/v3/assets/813997641c56aab45d6cb3096773e913f139256f9113d372f0a9bc824fc6381f.png",
+      "dimensions": [
+        1414,
+        1113
+      ]
+    }
+  },
+  {
+    "number": 31,
+    "id": "saiyan-031-fortify-your-spirit",
+    "title": "Fortify Your Spirit",
+    "titleBox": [
+      24,
+      23,
+      190,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "5 of 18",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/31-Fortify-Your-Spirit.jpg",
+    "rules": [
+      {
+        "text": "The first successful energy",
+        "box": [
+          81,
+          345,
+          281,
+          19
+        ]
+      },
+      {
+        "text": "attack on you is stopped.",
+        "box": [
+          86,
+          370,
+          266,
+          17
+        ]
+      },
+      {
+        "text": "Discard this card from the",
+        "box": [
+          92,
+          391,
+          271,
+          15
+        ]
+      },
+      {
+        "text": "game after use.",
+        "box": [
+          96,
+          415,
+          166,
+          15
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "That guy’s a beast. He",
+        "box": [
+          123,
+          492,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "stunk.",
+        "box": [
+          123,
+          505,
+          203,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 31,
+      "source": "approved-illustration",
+      "crop": [
+        68,
+        17,
+        1496,
+        867
+      ],
+      "asset": "tools/card-templates/v3/assets/1a0d9c7cd978743537f8353dd027d7d898655faa62e8079d0fbe4560be919c3e.png",
+      "dimensions": [
+        1505,
+        1045
+      ]
+    }
+  },
+  {
+    "number": 32,
+    "id": "saiyan-032-the-untroubled-mind-is-focused",
+    "title": "The Untroubled Mind is Focused",
+    "titleBox": [
+      24,
+      23,
+      275,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "1 of 7",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/32-The-Untroubled-Mind-is-Focused.jpg",
+    "rules": [
+      {
+        "text": "Remove someone else’s",
+        "box": [
+          82,
+          346,
+          249,
+          15
+        ]
+      },
+      {
+        "text": "drill card or ally from the",
+        "box": [
+          87,
+          368,
+          253,
+          19
+        ]
+      },
+      {
+        "text": "game. Discard this card",
+        "box": [
+          92,
+          391,
+          243,
+          18
+        ]
+      },
+      {
+        "text": "from the game after",
+        "box": [
+          97,
+          413,
+          215,
+          19
+        ]
+      },
+      {
+        "text": "use.",
+        "box": [
+          118,
+          439,
+          42,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Krillin and I are ready to",
+        "box": [
+          124,
+          486,
+          174,
+          11
+        ]
+      },
+      {
+        "text": "put that space-pirate out",
+        "box": [
+          124,
+          499,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "of business!",
+        "box": [
+          124,
+          512,
+          190,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 32,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        35,
+        1462,
+        906
+      ],
+      "asset": "tools/card-templates/v3/assets/99fff15b5829a8cffc616778e065e099c7814e31aeebd7c527a88b898c81c08d.png",
+      "dimensions": [
+        1505,
+        1045
+      ]
+    }
+  },
+  {
+    "number": 33,
+    "id": "saiyan-033-its-the-little-things-that-matter",
+    "title": "It’s the Little Things That Matter",
+    "titleBox": [
+      24,
+      23,
+      274,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "6 of 18",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/33-Its-the-Little-Things-That-Matter.jpg",
+    "rules": [
+      {
+        "text": "Stop 1 successful energy or",
+        "box": [
+          82,
+          346,
+          285,
+          18
+        ]
+      },
+      {
+        "text": "physical life card draw from",
+        "box": [
+          87,
+          369,
+          284,
+          17
+        ]
+      },
+      {
+        "text": "happening. Discard this",
+        "box": [
+          92,
+          392,
+          240,
+          17
+        ]
+      },
+      {
+        "text": "card from the game",
+        "box": [
+          97,
+          414,
+          209,
+          18
+        ]
+      },
+      {
+        "text": "after use.",
+        "box": [
+          117,
+          439,
+          101,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "You can count on us!",
+        "box": [
+          152,
+          496,
+          174,
+          13
+        ]
+      }
+    ],
+    "art": {
+      "number": 33,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1414,
+        845
+      ],
+      "asset": "tools/card-templates/v3/assets/9e7bb4d395181b55af2f7ab941bc14fede937098913bbab67b22c66692e60fbd.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 34,
+    "id": "saiyan-034-straining-off-balancing-move",
+    "title": "Straining Off-Balancing Move",
+    "titleBox": [
+      24,
+      23,
+      274,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "9 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/34-Straining-Off-Balancing-Move.jpg",
+    "rules": [
+      {
+        "text": "Physical attack forcing the",
+        "box": [
+          81,
+          345,
+          278,
+          19
+        ]
+      },
+      {
+        "text": "defender to lose 1 life card",
+        "box": [
+          86,
+          368,
+          274,
+          16
+        ]
+      },
+      {
+        "text": "and the attacker 3 stages",
+        "box": [
+          91,
+          391,
+          274,
+          18
+        ]
+      },
+      {
+        "text": "of power. Limit 1 per",
+        "box": [
+          96,
+          413,
+          209,
+          18
+        ]
+      },
+      {
+        "text": "deck.",
+        "box": [
+          117,
+          436,
+          53,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Gohan?",
+        "box": [
+          194,
+          500,
+          132,
+          10
+        ]
+      }
+    ],
+    "art": {
+      "number": 34,
+      "source": "approved-illustration",
+      "crop": [
+        182,
+        145,
+        1407,
+        872
+      ],
+      "asset": "tools/card-templates/v3/assets/1299b68ab783e7f878169f898608b27bb382232b2e8ebd6bad49daaa8fc6b632.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 35,
+    "id": "saiyan-035-straining-penetrating-attack-move",
+    "title": "Straining, Penetrating Attack Move",
+    "titleBox": [
+      24,
+      23,
+      276,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "10 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/35-Straining-Penetrating-Attack-Move.jpg",
+    "rules": [
+      {
+        "text": "Physical attack forcing the",
+        "box": [
+          82,
+          346,
+          277,
+          19
+        ]
+      },
+      {
+        "text": "defender to lose 3 life",
+        "box": [
+          87,
+          368,
+          227,
+          15
+        ]
+      },
+      {
+        "text": "cards and the attacker 3",
+        "box": [
+          92,
+          392,
+          258,
+          14
+        ]
+      },
+      {
+        "text": "stages of power.",
+        "box": [
+          97,
+          415,
+          171,
+          16
+        ]
+      },
+      {
+        "text": "Limit 1 per deck.",
+        "box": [
+          118,
+          437,
+          165,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Alright then. I say we go",
+        "box": [
+          124,
+          492,
+          180,
+          11
+        ]
+      },
+      {
+        "text": "for it!",
+        "box": [
+          124,
+          505,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 35,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        118,
+        1414,
+        960
+      ],
+      "asset": "tools/card-templates/v3/assets/eeb317061b53bd22551fe8db41870a6a47164ee389285306e1a95f6f44daba32.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 36,
+    "id": "saiyan-036-straining-fake-left-move",
+    "title": "Straining Fake Left Move",
+    "titleBox": [
+      24,
+      23,
+      267,
+      15
+    ],
+    "color": "blue",
+    "type": "Energy Combat",
+    "powerSymbol": "burst",
+    "collector": "9 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/36-Straining-Fake-Left-Move.jpg",
+    "rules": [
+      {
+        "text": "Defensive move preventing",
+        "box": [
+          82,
+          346,
+          281,
+          19
+        ]
+      },
+      {
+        "text": "up to 3 energy life cards",
+        "box": [
+          87,
+          369,
+          253,
+          18
+        ]
+      },
+      {
+        "text": "from being discarded and",
+        "box": [
+          92,
+          391,
+          260,
+          18
+        ]
+      },
+      {
+        "text": "draining the user 4",
+        "box": [
+          97,
+          415,
+          195,
+          17
+        ]
+      },
+      {
+        "text": "stages.",
+        "box": [
+          117,
+          440,
+          75,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "What’s the matter with you two?",
+        "box": [
+          123,
+          486,
+          196,
+          11
+        ]
+      },
+      {
+        "text": "Even I thought that you would",
+        "box": [
+          121,
+          499,
+          205,
+          11
+        ]
+      },
+      {
+        "text": "make better sport of it than this!",
+        "box": [
+          123,
+          512,
+          196,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 36,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        67,
+        1414,
+        910
+      ],
+      "asset": "tools/card-templates/v3/assets/c846eb637877166ce1000a0235c657602976b1a1f35782d64be71d1bf0f92ba5.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 37,
+    "id": "saiyan-037-straining-tripping-move",
+    "title": "Straining Tripping Move",
+    "titleBox": [
+      24,
+      23,
+      245,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "11 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/37-Straining-Tipping-Move.jpg",
+    "rules": [
+      {
+        "text": "Physical attack forcing the",
+        "box": [
+          82,
+          346,
+          277,
+          18
+        ]
+      },
+      {
+        "text": "defender to lose 2 life",
+        "box": [
+          87,
+          369,
+          228,
+          15
+        ]
+      },
+      {
+        "text": "cards and the attacker 4",
+        "box": [
+          92,
+          392,
+          259,
+          14
+        ]
+      },
+      {
+        "text": "stages of power.",
+        "box": [
+          97,
+          416,
+          171,
+          16
+        ]
+      },
+      {
+        "text": "Limit 1 per deck.",
+        "box": [
+          118,
+          438,
+          165,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "I think your friend’s having",
+        "box": [
+          124,
+          492,
+          197,
+          11
+        ]
+      },
+      {
+        "text": "a nervous breakdown!",
+        "box": [
+          124,
+          505,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 37,
+      "source": "approved-illustration",
+      "crop": [
+        163,
+        139,
+        1536,
+        955
+      ],
+      "asset": "tools/card-templates/v3/assets/64130b1e47570b5086375fad23403fd03170da757989f7dc5f7839bed8262d83.png",
+      "dimensions": [
+        1536,
+        1151
+      ]
+    }
+  },
+  {
+    "number": 38,
+    "id": "saiyan-038-straining-arm-drag-move",
+    "title": "Straining Arm Drag Move",
+    "titleBox": [
+      24,
+      23,
+      267,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "12 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/38-Straining-Arm-Drag-Move.jpg",
+    "rules": [
+      {
+        "text": "Physical attack forcing the",
+        "box": [
+          82,
+          345,
+          275,
+          19
+        ]
+      },
+      {
+        "text": "defender to lose 1 life card",
+        "box": [
+          86,
+          369,
+          272,
+          16
+        ]
+      },
+      {
+        "text": "and the attack is over for",
+        "box": [
+          91,
+          393,
+          266,
+          14
+        ]
+      },
+      {
+        "text": "the attacker.",
+        "box": [
+          97,
+          415,
+          131,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "So you think this attack of",
+        "box": [
+          123,
+          486,
+          195,
+          11
+        ]
+      },
+      {
+        "text": "yours has enough power",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "to do some damage, huh?",
+        "box": [
+          123,
+          512,
+          191,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 38,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        126,
+        1414,
+        969
+      ],
+      "asset": "tools/card-templates/v3/assets/e11d41dd6d12ae9d01c65ef280a1db362fb3184ca31cb229e870199cc2d379c9.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 39,
+    "id": "saiyan-039-straining-ankle-smash-move",
+    "title": "Straining Ankle Smash Move",
+    "titleBox": [
+      24,
+      23,
+      274,
+      15
+    ],
+    "color": "blue",
+    "type": "Energy Combat",
+    "powerSymbol": "burst",
+    "collector": "6 of 23",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/39-Straining-Ankle-Smash-Move.jpg",
+    "rules": [
+      {
+        "text": "Play this card right after the attacker plays",
+        "box": [
+          81,
+          345,
+          286,
+          19
+        ]
+      },
+      {
+        "text": "a card and pays their energy costs. The",
+        "box": [
+          86,
+          369,
+          262,
+          18
+        ]
+      },
+      {
+        "text": "defender does 4 stages of power drain on",
+        "box": [
+          91,
+          392,
+          275,
+          16
+        ]
+      },
+      {
+        "text": "the attacker, no matter what he",
+        "box": [
+          97,
+          415,
+          213,
+          14
+        ]
+      },
+      {
+        "text": "is doing to the defender.",
+        "box": [
+          118,
+          437,
+          158,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "You’d have to last against",
+        "box": [
+          124,
+          488,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "him alone for five minutes.",
+        "box": [
+          123,
+          502,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "It’s up to you.",
+        "box": [
+          123,
+          516,
+          101,
+          10
+        ]
+      }
+    ],
+    "art": {
+      "number": 39,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        45,
+        1504,
+        939
+      ],
+      "asset": "tools/card-templates/v3/assets/5ba5add17493c6ef0c43be11b84b66d1e09c16475938fb4564a8b4bc80f19d1d.png",
+      "dimensions": [
+        1504,
+        1046
+      ]
+    }
+  },
+  {
+    "number": 40,
+    "id": "saiyan-040-straining-energy-defense-move",
+    "title": "Straining Energy Defense Move",
+    "titleBox": [
+      24,
+      23,
+      275,
+      15
+    ],
+    "color": "blue",
+    "type": "Energy Combat",
+    "powerSymbol": "burst",
+    "collector": "10 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/40-Straining-Energy-Defense-Move.jpg",
+    "rules": [
+      {
+        "text": "Stops an energy attack, but",
+        "box": [
+          82,
+          345,
+          286,
+          19
+        ]
+      },
+      {
+        "text": "you have to discard another",
+        "box": [
+          87,
+          370,
+          284,
+          16
+        ]
+      },
+      {
+        "text": "card to use this one.",
+        "box": [
+          92,
+          393,
+          209,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Huh?...Rrrh! He’s persistent!",
+        "box": [
+          124,
+          500,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 40,
+      "source": "approved-illustration",
+      "crop": [
+        35,
+        35,
+        1496,
+        906
+      ],
+      "asset": "tools/card-templates/v3/assets/22238dc6b61b7cf191fed47beeebbdaba9e6f509300d6e27c0bc452d7b3a986f.png",
+      "dimensions": [
+        1505,
+        1045
+      ]
+    }
+  },
+  {
+    "number": 41,
+    "id": "saiyan-041-straining-head-lock-move",
+    "title": "Straining Head Lock Move",
+    "titleBox": [
+      24,
+      23,
+      274,
+      15
+    ],
+    "color": "blue",
+    "type": "Physical Combat",
+    "powerSymbol": "burst",
+    "collector": "11 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/41-Straining-Head-Lock-Move.jpg",
+    "rules": [
+      {
+        "text": "Stops a physical attack,",
+        "box": [
+          81,
+          346,
+          247,
+          19
+        ]
+      },
+      {
+        "text": "but you have to discard",
+        "box": [
+          86,
+          371,
+          246,
+          16
+        ]
+      },
+      {
+        "text": "another card to use",
+        "box": [
+          91,
+          393,
+          204,
+          14
+        ]
+      },
+      {
+        "text": "this one.",
+        "box": [
+          96,
+          417,
+          88,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Brother! Let me show you",
+        "box": [
+          122,
+          492,
+          204,
+          11
+        ]
+      },
+      {
+        "text": "how it’s done!",
+        "box": [
+          122,
+          505,
+          203,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 41,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        84,
+        1414,
+        927
+      ],
+      "asset": "tools/card-templates/v3/assets/964b1cc812781502f4ecf74b49eb3a499e4f6ade01c3ae8b8be86b27e81879bb.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 42,
+    "id": "saiyan-042-straining-rolling-escape-move",
+    "title": "Straining Rolling Escape Move",
+    "titleBox": [
+      24,
+      23,
+      265,
+      15
+    ],
+    "color": "blue",
+    "type": "Energy Combat",
+    "powerSymbol": "burst",
+    "collector": "12 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/42-Straining-Rolling-Escape-Move.jpg",
+    "rules": [
+      {
+        "text": "Stops an energy attack,",
+        "box": [
+          82,
+          346,
+          249,
+          19
+        ]
+      },
+      {
+        "text": "but the user cannot make",
+        "box": [
+          87,
+          370,
+          272,
+          14
+        ]
+      },
+      {
+        "text": "any attacks for the rest of",
+        "box": [
+          92,
+          392,
+          279,
+          16
+        ]
+      },
+      {
+        "text": "this combat.",
+        "box": [
+          97,
+          415,
+          129,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Impossible! His power",
+        "box": [
+          124,
+          492,
+          202,
+          11
+        ]
+      },
+      {
+        "text": "level’s sky rocketing!",
+        "box": [
+          124,
+          505,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 42,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1415,
+        846
+      ],
+      "asset": "tools/card-templates/v3/assets/54f5e25738b0d8ffcc69f2fbd0673f0c8659c8683ecd33301d8189c921b4b226.png",
+      "dimensions": [
+        1415,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 43,
+    "id": "saiyan-043-senzu-bean",
+    "title": "Senzu Bean",
+    "titleBox": [
+      24,
+      23,
+      124,
+      15
+    ],
+    "color": "blue",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "13 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/43-Senzu-Bean.jpg",
+    "rules": [
+      {
+        "text": "This card is played and then is",
+        "box": [
+          81,
+          345,
+          267,
+          19
+        ]
+      },
+      {
+        "text": "taken out of the game. It",
+        "box": [
+          87,
+          369,
+          226,
+          15
+        ]
+      },
+      {
+        "text": "moves the power stage of the",
+        "box": [
+          91,
+          393,
+          269,
+          16
+        ]
+      },
+      {
+        "text": "main personality to the",
+        "box": [
+          97,
+          416,
+          205,
+          15
+        ]
+      },
+      {
+        "text": "highest rating.",
+        "box": [
+          117,
+          438,
+          125,
+          16
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Eating that was great. I feel",
+        "box": [
+          123,
+          492,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "fine now.",
+        "box": [
+          123,
+          505,
+          203,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 43,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        84,
+        1415,
+        927
+      ],
+      "asset": "tools/card-templates/v3/assets/6207dfc67601f46c782bb6d7acef1dd4e108c6cdf9937cbc5132595696a50c31.png",
+      "dimensions": [
+        1415,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 44,
+    "id": "saiyan-044-goku-body-throw",
+    "title": "Goku® Body Throw!",
+    "titleBox": [
+      24,
+      23,
+      193,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "14 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/44-Goku-Body-Throw.jpg",
+    "rules": [
+      {
+        "text": "Physical attack causing 1",
+        "box": [
+          82,
+          345,
+          251,
+          19
+        ]
+      },
+      {
+        "text": "life card in damage, no",
+        "box": [
+          87,
+          368,
+          232,
+          18
+        ]
+      },
+      {
+        "text": "matter what Goku’s power",
+        "box": [
+          92,
+          391,
+          268,
+          14
+        ]
+      },
+      {
+        "text": "level is.",
+        "box": [
+          97,
+          415,
+          73,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "We can’t give in! This is",
+        "box": [
+          123,
+          494,
+          203,
+          12
+        ]
+      },
+      {
+        "text": "our only chance!",
+        "box": [
+          123,
+          509,
+          203,
+          9
+        ]
+      }
+    ],
+    "art": {
+      "number": 44,
+      "source": "approved-illustration",
+      "crop": [
+        44,
+        107,
+        1536,
+        996
+      ],
+      "asset": "tools/card-templates/v3/assets/e9c5e793ad6a35addd83b42fcbf8c465edd66e639d3fd8af563805f1483a5084.png",
+      "dimensions": [
+        1536,
+        1147
+      ]
+    }
+  },
+  {
+    "number": 45,
+    "id": "saiyan-045-saiyan-city-destruction",
+    "title": "Saiyan City Destruction",
+    "titleBox": [
+      24,
+      23,
+      245,
+      15
+    ],
+    "color": "green",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "1 of 1",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/45-Saiyan-City-Destruction.jpg",
+    "rules": [
+      {
+        "text": "One villain opts to destroy a city instead",
+        "box": [
+          81,
+          345,
+          274,
+          19
+        ]
+      },
+      {
+        "text": "of combat on his next turn and places",
+        "box": [
+          86,
+          368,
+          260,
+          15
+        ]
+      },
+      {
+        "text": "the top 2 cards of the discard pile at the",
+        "box": [
+          91,
+          391,
+          278,
+          15
+        ]
+      },
+      {
+        "text": "bottom of the life deck. Discard",
+        "box": [
+          96,
+          413,
+          215,
+          15
+        ]
+      },
+      {
+        "text": "from the game after use.",
+        "box": [
+          117,
+          436,
+          172,
+          15
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "You are trespassing on",
+        "box": [
+          124,
+          486,
+          201,
+          11
+        ]
+      },
+      {
+        "text": "Arlian territory. Surrender",
+        "box": [
+          123,
+          499,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "at once!",
+        "box": [
+          123,
+          512,
+          188,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 45,
+      "source": "approved-illustration",
+      "crop": [
+        94,
+        94,
+        1414,
+        877
+      ],
+      "asset": "tools/card-templates/v3/assets/f3ccf3555bc7caf152a25bac209399d67ace737a64b725a1aaf6842dacf04af0.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 46,
+    "id": "saiyan-046-goku-anger-attack",
+    "title": "Goku® Anger Attack",
+    "titleBox": [
+      24,
+      23,
+      208,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "attack",
+    "collector": "15 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/46-Goku-Anger-Attack.jpg",
+    "rules": [
+      {
+        "text": "This physical attack does",
+        "box": [
+          81,
+          345,
+          261,
+          19
+        ]
+      },
+      {
+        "text": "double the normal damage",
+        "box": [
+          87,
+          369,
+          277,
+          18
+        ]
+      },
+      {
+        "text": "if successful.",
+        "box": [
+          92,
+          391,
+          134,
+          15
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Kami, ahhhh...Me, ahhhh!!!!",
+        "box": [
+          128,
+          500,
+          198,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 46,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        105,
+        1461,
+        976
+      ],
+      "asset": "tools/card-templates/v3/assets/f06f3db68af7af7af1d52b70a9ae015dc44d7750a236e9329744cfd9126bfbf1.png",
+      "dimensions": [
+        1504,
+        1046
+      ]
+    }
+  },
+  {
+    "number": 47,
+    "id": "saiyan-047-raditz-total-defense",
+    "title": "Raditz™ Total Defense",
+    "titleBox": [
+      24,
+      23,
+      228,
+      15
+    ],
+    "color": "green",
+    "type": "Physical Combat",
+    "powerSymbol": "burst",
+    "collector": "13 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/47-Raditz-Total-Defense.jpg",
+    "rules": [
+      {
+        "text": "Stops any physical attack,",
+        "box": [
+          81,
+          345,
+          274,
+          19
+        ]
+      },
+      {
+        "text": "but costs 1 power stage to",
+        "box": [
+          87,
+          369,
+          276,
+          18
+        ]
+      },
+      {
+        "text": "perform.",
+        "box": [
+          92,
+          391,
+          86,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "What’s the matter with",
+        "box": [
+          123,
+          492,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "you two?",
+        "box": [
+          123,
+          505,
+          70,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 47,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        101,
+        1415,
+        944
+      ],
+      "asset": "tools/card-templates/v3/assets/2438e33845d85abfe3b0aac436f1dfda725962ccb7f4428986b4b182d7740d10.png",
+      "dimensions": [
+        1415,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 48,
+    "id": "saiyan-048-gokus-touch",
+    "title": "Goku’s® Touch",
+    "titleBox": [
+      24,
+      23,
+      141,
+      15
+    ],
+    "color": "green",
+    "type": "Non-Combat",
+    "powerSymbol": "passive",
+    "collector": "16 of 38",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/48-Gokus-Touch-Goku.jpg",
+    "rules": [
+      {
+        "text": "After a successful physical",
+        "box": [
+          81,
+          346,
+          276,
+          18
+        ]
+      },
+      {
+        "text": "attack, take a foe’s Dragon",
+        "box": [
+          86,
+          369,
+          281,
+          18
+        ]
+      },
+      {
+        "text": "Ball. Discard this card",
+        "box": [
+          92,
+          391,
+          218,
+          15
+        ]
+      },
+      {
+        "text": "after use.",
+        "box": [
+          97,
+          417,
+          99,
+          13
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "He’ll wish he’d never seen the",
+        "box": [
+          123,
+          492,
+          203,
+          11
+        ]
+      },
+      {
+        "text": "power of the triple strike!",
+        "box": [
+          123,
+          505,
+          202,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 48,
+      "source": "approved-illustration",
+      "crop": [
+        18,
+        27,
+        1505,
+        912
+      ],
+      "asset": "tools/card-templates/v3/assets/f054e19e80c90d0cc88f3db4050d7863026407daaee0d447da03003c08e2031d.png",
+      "dimensions": [
+        1505,
+        1045
+      ]
+    }
+  },
+  {
+    "number": 49,
+    "id": "saiyan-049-orange-wrist-flex-takedown",
+    "title": "Orange Wrist Flex Takedown",
+    "titleBox": [
+      24,
+      23,
+      252,
+      15
+    ],
+    "color": "orange",
+    "type": "Physical Combat",
+    "powerSymbol": "burst",
+    "collector": "2 of 7",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/49-Orange-Wrist-Flex-Takedown.jpg",
+    "rules": [
+      {
+        "text": "Stops the foes’ physical",
+        "box": [
+          81,
+          346,
+          248,
+          19
+        ]
+      },
+      {
+        "text": "attack played this round.",
+        "box": [
+          86,
+          369,
+          258,
+          18
+        ]
+      },
+      {
+        "text": "Raise card user’s anger",
+        "box": [
+          92,
+          391,
+          240,
+          19
+        ]
+      },
+      {
+        "text": "level 1.",
+        "box": [
+          97,
+          414,
+          65,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Breaking up ...is hard to do.",
+        "box": [
+          123,
+          501,
+          203,
+          13
+        ]
+      }
+    ],
+    "art": {
+      "number": 49,
+      "source": "approved-illustration",
+      "crop": [
+        0,
+        0,
+        1414,
+        845
+      ],
+      "asset": "tools/card-templates/v3/assets/4082cf0ce64a4659852507601a64fe648da00184ae43c86378a16e574e535383.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  },
+  {
+    "number": 50,
+    "id": "saiyan-050-orange-shoulder-throw",
+    "title": "Orange Shoulder Throw",
+    "titleBox": [
+      24,
+      23,
+      231,
+      15
+    ],
+    "color": "orange",
+    "type": "Physical Combat",
+    "powerSymbol": "burst",
+    "collector": "14 of 44",
+    "reference": "https://retrodbzccg.com/wp-content/uploads/2012/02/50-Orange-Shoulder-Throw.jpg",
+    "rules": [
+      {
+        "text": "Stops an opponent’s physical",
+        "box": [
+          82,
+          346,
+          286,
+          19
+        ]
+      },
+      {
+        "text": "attack this round. Raise card",
+        "box": [
+          87,
+          369,
+          284,
+          15
+        ]
+      },
+      {
+        "text": "user’s anger level 1.",
+        "box": [
+          92,
+          392,
+          188,
+          14
+        ]
+      }
+    ],
+    "flavor": [
+      {
+        "text": "Allow me to introduce myself.",
+        "box": [
+          121,
+          492,
+          205,
+          11
+        ]
+      },
+      {
+        "text": "I’m Raditz, your big brother!",
+        "box": [
+          121,
+          505,
+          205,
+          11
+        ]
+      }
+    ],
+    "art": {
+      "number": 50,
+      "source": "approved-illustration",
+      "crop": [
+        47,
+        110,
+        1367,
+        893
+      ],
+      "asset": "tools/card-templates/v3/assets/f3d538eaeacb7013d8ba9916beff8d391a9c3af7e75710a4b47f1ce1c7d49fe2.png",
+      "dimensions": [
+        1414,
+        1112
+      ]
+    }
+  }
+]

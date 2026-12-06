@@ -29,6 +29,7 @@ export function authSchema(db){
   db.prepare(`CREATE TABLE IF NOT EXISTS auth_settings(key TEXT PRIMARY KEY,value TEXT NOT NULL)`),
   db.prepare(`CREATE TABLE IF NOT EXISTS account_preferences(user_id TEXT PRIMARY KEY,display_name TEXT NOT NULL,updated_at TEXT NOT NULL)`),
   db.prepare(`CREATE TABLE IF NOT EXISTS account_card_preferences(user_id TEXT PRIMARY KEY REFERENCES auth_accounts(id),finish TEXT NOT NULL CHECK(finish IN ('foil','regular')),updated_at TEXT NOT NULL)`),
+  db.prepare(`CREATE TABLE IF NOT EXISTS account_card_views(user_id TEXT PRIMARY KEY REFERENCES auth_accounts(id),design TEXT NOT NULL CHECK(design IN ('v3','classic')))`),
   db.prepare(`CREATE TABLE IF NOT EXISTS account_avatars(user_id TEXT PRIMARY KEY,id TEXT,url TEXT NOT NULL DEFAULT '',image TEXT NOT NULL DEFAULT '',updated_at TEXT NOT NULL)`)
  ]);
 }
@@ -56,7 +57,8 @@ export async function authRequest(request,env){
    }
    if(action!=='session')throw new IssueError('Not found.',404);
    const user=await readSession(request,env),member=await selfMember(db,user);
-   return reply({user:user?{id:user.id,username:user.username,displayName:user.display_name||user.username,avatarUrl:user.avatar_url||'',isAdmin:user.role==='admin',memberId:member?.id||null,about:member?.about||''}:null});
+   const cardView=user?db.prepare('SELECT design FROM account_card_views WHERE user_id=?').bind(user.id).first()?.design:null;
+   return reply({user:user?{id:user.id,cardView:cardView||'v3',username:user.username,displayName:user.display_name||user.username,avatarUrl:user.avatar_url||'',isAdmin:user.role==='admin',memberId:member?.id||null,about:member?.about||''}:null});
   }
   if(request.method!=='POST')throw new IssueError('Method not allowed.',405);
   if(!assertSameOrigin(request))throw new IssueError('Invalid request origin.',403);
@@ -110,6 +112,12 @@ export async function authRequest(request,env){
    if(!['foil','regular'].includes(body.finish))throw new IssueError('Choose Foil or Regular.');
    db.prepare('INSERT INTO account_card_preferences(user_id,finish,updated_at) VALUES(?,?,?) ON CONFLICT(user_id) DO UPDATE SET finish=excluded.finish,updated_at=excluded.updated_at').bind(user.id,body.finish,new Date().toISOString()).run();
    return reply({userId:user.id,finish:body.finish});
+  }
+  if(action==='card-view'){
+   if(body.userId!==user.id)throw new IssueError('Your account changed. Reload the page and try again.',409);
+   if(!['classic','v3'].includes(body.cardView))throw new IssueError('Choose V3 or Classic Score.');
+   db.prepare('INSERT INTO account_card_views(user_id,design) VALUES(?,?) ON CONFLICT(user_id) DO UPDATE SET design=excluded.design').bind(user.id,body.cardView).run();
+   return reply({userId:user.id,cardView:body.cardView});
   }
   if(action==='profile'){
    const displayName=textField(body.displayName,'Display name',3,40),about=textField(body.about??'','About me',0,1000),avatar=textField(body.avatarUrl??'','Avatar URL',0,2048);

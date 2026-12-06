@@ -160,3 +160,11 @@ body .account-page .account-card .avatar-crop-zoom{display:grid;grid-template-co
 .avatar-crop-zoom output{font-weight:400;font-variant-numeric:tabular-nums;color:#c9cbd0}
 body .account-page .account-card .avatar-crop-zoom input{grid-column:1/-1;min-height:32px;padding:0;accent-color:#c14954;cursor:pointer}
 @media(max-width:420px){body .account-page .account-avatar-form{grid-template-columns:1fr}.avatar-crop-frame{max-width:none}}
+
+body .account-page .card-view-choices{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0}
+body .account-page .card-view-choices label{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;cursor:pointer;background:var(--panel,#231d20);border:1px solid #786b70;border-radius:6px}
+body .account-page .card-view-choices label:has(input:checked){border:2px solid #e1525a;padding:7px 15px 7px 9px}
+body .account-page .card-view-choices input[type=radio]{width:18px;height:18px;min-height:18px;accent-color:#c3303a}
+.card-view-choices img{border-radius:3px;object-fit:contain}
+#card-view-help{margin:-4px 0 14px}
+#card-view .account-status:empty{display:none}

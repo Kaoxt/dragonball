@@ -641,3 +641,20 @@ test('GT Backer survives account and public saves; forged fields and invalid sel
  payload.version=1;gt.deck.backer.id='unknown';assert.equal((await call(payload)).status,400);assert.equal((await call()).data.version,1);
  gt.deck.backer=null;assert.equal((await call(payload)).status,200); // Incomplete drafts remain editable.
 });
+
+test('card view is saved across sessions, scoped to the account, and independent of finish',async()=>{
+ const f=await fixture();await f.register('alice');await f.register('bob');
+ const session=async who=>(await f.auth(who,'session')).data.user;
+ const alice=await session('alice');assert.equal(alice.cardView,'v3');
+ assert.equal((await f.auth('alice','card-view',{userId:alice.id,cardView:'classic'})).status,200);
+ await f.auth('tablet','login',{username:'alice',password:'My private password 123!'});
+ assert.equal((await session('tablet')).cardView,'classic');
+ assert.equal((await session('bob')).cardView,'v3');
+ assert.equal((await f.auth('alice','card-finish')).data.finish,'foil');
+ assert.equal((await f.auth('bob','card-view',{userId:alice.id,cardView:'classic'})).status,409);
+ assert.equal((await f.auth('guest','card-view',{userId:alice.id,cardView:'classic'})).status,401);
+ assert.equal((await f.auth('alice','card-view',{userId:alice.id,cardView:'other'})).status,400);
+ assert.equal((await f.auth('alice','card-view',{userId:alice.id,cardView:'v3'},'https://other.test')).status,403);
+ await f.auth('tablet','card-view',{userId:alice.id,cardView:'v3'});
+ assert.equal((await session('alice')).cardView,'v3');
+});

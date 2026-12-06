@@ -63,3 +63,22 @@ test('offline loading never writes a choice to an unknown account', async () => 
   await p.preference.load();await p.preference.choose('regular');
   assert.equal(calls,1);assert.equal(p.state().finish,'regular');assert.match(p.state().error,/this visit/);
 });
+
+test('Classic Score maps both image sizes for each released card and restores canonical revisions',async()=>{
+ const {cardViewImage}=await import('../public/cards/card-view.js');
+ const {catalog}=await import('../public/cards/catalog.js');
+ const origin='https://dragonball.test';
+ const supported=catalog.filter(c=>c.set==='Saiyan Saga'&&(+c.number>=1&&+c.number<=50||+c.number===158));
+ assert.equal(supported.length,51);
+ for(const card of supported)for(const path of [card.image,card.downloadImage]){
+  const classic=cardViewImage(path,'classic',origin);
+  assert.equal(classic,path.split('?')[0].replace('/assets/cards/','/assets/cards/classic/'));
+  assert.equal(cardViewImage(classic,'v3',origin),path);
+  const legacy=path.replace('.webp','.jpg');
+  assert.equal(cardViewImage(legacy,'classic',origin),classic);
+  assert.equal(cardViewImage(legacy,'v3',origin),path);
+  assert.equal(cardViewImage('https://example.org'+path,'classic',origin),'https://example.org'+path);
+ }
+ for(const card of catalog.filter(c=>!supported.includes(c)))assert.equal(cardViewImage(card.image,'classic',origin),card.image);
+ for(const path of ['', '/assets/dragon-ball-online-card-back.webp','/api/gt-backer?id=x'])assert.equal(cardViewImage(path,'classic',origin),path);
+});

@@ -1,3 +1,4 @@
+import {cardViewImage} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {cardTypeLabel} from '../cards/card-types.js';
 import {personalityStackError} from '../cards/personality-identity.js';
@@ -64,7 +65,7 @@ function coverArt(container, d){
   const styleImage=masteryCoverImage(card);
   const img=node('img');
   if(styleImage)img.className='mastery-style-cover';
-  img.src=styleImage||card.image;img.alt='';img.loading='lazy';img.decoding='async';container.append(img);
+  img.src=styleImage||cardViewImage(card.image);img.alt='';img.loading='lazy';img.decoding='async';container.append(img);
  }
  else container.append(node('span','Choose an image','cover-placeholder'));
 }
@@ -118,7 +119,7 @@ function changed(){
  save();renderDeck();renderCounts();
 }
 function add(c){try{addCard(deck,c,$('destination').value);changed();message(`Added ${c.name}`);$('preview-status').textContent=`Added ${c.name}`;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
-function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=shown.image;$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');$('preview-rules').textContent=shown.rules||'';$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
+function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');$('preview-rules').textContent=shown.rules||'';$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
 function updatePreviewEligibility(){
  const error=deckAdditionError(previewCard,$('destination').value,deck.tokui);
  $('preview-add').disabled=Boolean(error);
@@ -155,7 +156,7 @@ function browse(){
  $('results').textContent=`${cards.length} card${cards.length===1?'':'s'}`;$('empty-results').hidden=cards.length>0;$('more-cards').hidden=cards.length<=visible;
  $('card-grid').replaceChildren(...cards.slice(0,visible).map(c=>{
   const article=node('article',undefined,'browse-card'),art=button('',`Preview ${c.name}, ${c.set} #${c.number}`,()=>openPreview(c),'card-art');
-  const img=node('img');img.src=c.image;img.alt=c.name;img.loading='lazy';img.width=1070;img.height=1470;art.append(img);
+  const img=node('img');img.src=cardViewImage(c.image);img.alt=c.name;img.loading='lazy';img.width=1070;img.height=1470;art.append(img);
   const addButton=button('+ Add',`Add ${c.name}, ${c.set} #${c.number}`,()=>add(c),'add-card');addButton.dataset.id=c.id;
   const removeButton=button('− Remove',`Remove one ${c.name}, ${c.set} #${c.number}`,()=>removeFromBrowser(c),'remove-card');removeButton.dataset.id=c.id;
   const actions=node('div',undefined,'browse-card-actions');actions.append(removeButton,addButton);
@@ -166,7 +167,7 @@ function remove(zone,c,index){if(zone==='personalities')deck.personalities[index
 function row(c,zone,index){
  const card=catalogById.get(c.id)||c;
  const el=node('div',undefined,'deck-row');const title=button('',`Preview ${c.name}`,()=>openPreview(card),'row-name');
- if(card.image){const img=node('img',undefined,'row-thumbnail');img.src=card.image;img.alt='';img.loading='lazy';img.decoding='async';img.width=32;img.height=44;title.append(img);}
+ if(card.image){const img=node('img',undefined,'row-thumbnail');img.src=cardViewImage(card.image);img.alt='';img.loading='lazy';img.decoding='async';img.width=32;img.height=44;title.append(img);}
  const copy=node('span',undefined,'row-copy');copy.append(node('span',c.name,'row-title'));
  if(card.number)copy.append(node('span',`#${card.number}${card.set?' · '+card.set:''}`,'row-meta'));title.append(copy);el.append(title);
  const controls=node('div',undefined,'quantity');

@@ -1,0 +1,952 @@
+[
+  {
+    "number": 1,
+    "id": "saiyan-001-orange-standing-fist-punch",
+    "title": "Orange Standing Fist Punch",
+    "display": {
+      "sha256": "5f931dd8ddcade86aef59cbe8d95184aaba0303ad6570f18b03eac4ef42a51ea",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "57a6d46160787724feca8e2b8892ab0bbb835721e38dd403429fbdfc0e92b54f",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 2,
+    "id": "saiyan-002-orange-one-knuckle-punch",
+    "title": "Orange One Knuckle Punch",
+    "display": {
+      "sha256": "f58cae3ba7a8fdd38dd896cb444ea4049adc3bc11ae6505d7e950e6405e58457",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "46708ffd98d53aa298428a147517d1da888351127fd03c97cb07c7867ee0764c",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 3,
+    "id": "saiyan-003-orange-two-knuckle-punch",
+    "title": "Orange Two Knuckle Punch",
+    "display": {
+      "sha256": "70d834b41f881ca14fb96d87528c0fbb8363c7afa03605a55ea1454652fdeaab",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "8d654b4da6c67ebe0af1107df3ef61d23758cc10ae102de2454ef2a3ca3df41c",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 4,
+    "id": "saiyan-004-orange-leg-sweep",
+    "title": "Orange Leg Sweep",
+    "display": {
+      "sha256": "3e961121c87568ba1d5afc8b03487f7927b794b440633b415d248581c2a24526",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "b179158e5370bf9444f2ab1440fe75f9d7a23824f2e381f761b60869aa932e46",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 5,
+    "id": "saiyan-005-orange-arm-bar",
+    "title": "Orange Arm Bar",
+    "display": {
+      "sha256": "cfd860c6b33a71f238f2c2c5e9ac7acc0ba4027f7cd3526ce31d518295bc7696",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "b03730bf34308219691cc06db4b9438b8e1547fa9794392df5d7280e17bfb9e0",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 6,
+    "id": "saiyan-006-red-lunge-punch",
+    "title": "Red Lunge Punch",
+    "display": {
+      "sha256": "4a49e6ceda6d6559ccec1da2698512bd78f1474a791a075366e59d810472df55",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "a96f01ed695b932f685788d7d9a14673b7a2730c745ff09509a1a23e6ab1e19b",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 7,
+    "id": "saiyan-007-red-reverse-punch",
+    "title": "Red Reverse Punch",
+    "display": {
+      "sha256": "dea6000a4e978440f2bf43f3949f9ef133131fab47d9a4cb698003b2e8c1f192",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "03d86b57c1a90d7b6936aab22a986909c52d1e7692af42343a76cc91a2783079",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 8,
+    "id": "saiyan-008-red-knife-hand",
+    "title": "Red Knife Hand",
+    "display": {
+      "sha256": "7cd9d23779c4eabdf3e416e0dd35e86e953e251288ec3c642d6e2636a5ebe8d2",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "d054b9453648acb32f88e5893ef82702d0b2ad5f0a03aa078ac82de69b5819d4",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 9,
+    "id": "saiyan-009-red-palm-heel-strike",
+    "title": "Red Palm Heel Strike",
+    "display": {
+      "sha256": "84c83f1581610d37f68265d82cec72900302d93b348a4c56a8826ac0698c1744",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "b41e90541727e91dfdb840aa861966fad3f846743a98f156d5dd659fa23a4c06",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 10,
+    "id": "saiyan-010-red-elbow-strike",
+    "title": "Red Elbow Strike",
+    "display": {
+      "sha256": "5902ee47eb4f5f1f61fce0ec391137d0029ead6730db4dce807fc85208309566",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "48a94de967a6b86fad5bc018c741353331e9ac8b2d42c6b50a54083a02cfa09a",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 11,
+    "id": "saiyan-011-blue-forward-foot-sweep",
+    "title": "Blue Forward Foot Sweep",
+    "display": {
+      "sha256": "cc79986365c2f60fb3fb8cb5b06787b29897b43f9aaaa7f08d11f581d3d5bf21",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "8c558af46d73396e984956637bdb761e71bfe0595de6abd39b5398c9e41ddd47",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 12,
+    "id": "saiyan-012-blue-hip-spring-throw",
+    "title": "Blue Hip Spring Throw",
+    "display": {
+      "sha256": "79b63fa96bad6b2430c2555bd815c9a603f150a1f54c963355b192da00bc0e26",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "52ca648d35e3874753d13cc3f9f92067129878306268b7375d05e6d39e4a0533",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 13,
+    "id": "saiyan-013-blue-round-throw",
+    "title": "Blue Round Throw",
+    "display": {
+      "sha256": "8aa920a73fad849b947ce82224cc78d4bd51f7fdea035ed0f85b9ce060d8ff21",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "84ea11ea261761e5cb9150556c800f53d3478b3e109b9405b0fd748a629dff03",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 14,
+    "id": "saiyan-014-blue-shoulder-wheel",
+    "title": "Blue Shoulder Wheel",
+    "display": {
+      "sha256": "f29a3edfe9aefccaf36077a55eae3ea301ab945d37fbf0939ac9d0fe12c0e9d6",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "6d0f70c8608d3318340155bfadc1a1a3ac68b7df497a247a75eeaf3e8af02adf",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 15,
+    "id": "saiyan-015-earth-dragon-ball-1",
+    "title": "Earth Dragon Ball® 1",
+    "display": {
+      "sha256": "1540050a6deced5f3666deceb76751b62aec537aa3a158c19dd1c23a05c813b7",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "21d64348d87ce05d33a20d5fc056be4e940f1a0bbf9ced04ca471b4003445beb",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 16,
+    "id": "saiyan-016-earth-dragon-ball-2",
+    "title": "Earth Dragon Ball® 2",
+    "display": {
+      "sha256": "e6de469c6ee140dd4477979a66e302cf4dee0d06249e138be24c6fd953ae4999",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "91deca474d53ead468b4a6c899cf51d26f58fd0e15e99e676a5026caa665b6e1",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 17,
+    "id": "saiyan-017-hidden-power-level",
+    "title": "Hidden Power Level",
+    "display": {
+      "sha256": "dda49f417975ce90d9eac3671785a412f0c465c80b95f3046ba600c1b647ba09",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "19a71bb0fb7982c7091150d790c6074a11483b246ee541777a95db76ce7f41ac",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 18,
+    "id": "saiyan-018-saiyan-arm-throw",
+    "title": "Saiyan Arm Throw",
+    "display": {
+      "sha256": "2aa869b0be7e10ca5dc3cdacb42644fb7230619bb145868a3d742eefb2df7ad8",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "6873e13a761e2716ed1aafeb9af4a6b76364e2e13bc4df128a28d37bc50d780f",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 19,
+    "id": "saiyan-019-saiyan-full-spin-kick",
+    "title": "Saiyan Full Spin Kick",
+    "display": {
+      "sha256": "609da20a6c30d54029ea3026c365831966265320dd722f99d5bca4e543722f29",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "e8c0cf324d13a4c2c82425f2d42b49bb8375389c38a7ad3f21a029d0eea67237",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 20,
+    "id": "saiyan-020-saiyan-pressure-punch",
+    "title": "Saiyan Pressure Punch",
+    "display": {
+      "sha256": "9e6fa5fe5452b68b71337f7e31e212fa771c7cd47de1439e3510ceb6e0b4f894",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "985cc0a357e67fa45507b74c9a1e05a314b3240d23d8a75b538f194faa024833",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 21,
+    "id": "saiyan-021-saiyan-neck-hold",
+    "title": "Saiyan Neck Hold",
+    "display": {
+      "sha256": "950ec2d5a0e18845919fdc7249334e5fc36ef1315ca155be7e2c290a5b9f9cda",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "12b113729c1ddb3bc25f0828e3aa71362262e0a50b497920a6a7d9d0eb150bfe",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 22,
+    "id": "saiyan-022-power-up",
+    "title": "Power Up!",
+    "display": {
+      "sha256": "9d16c9a7889b49cb444cd5fc4aa8f378ee2cc23b60382458db4eb893ae567fcf",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "08312fce8fc1ce21c7947e9e81b55bdcf020b89f1097ad0bed9a1a8cc88155f5",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 23,
+    "id": "saiyan-023-burning-rage",
+    "title": "Burning Rage!",
+    "display": {
+      "sha256": "aaf7c84f283a310c1446bb16e541ee093fd9f0d56b22c112f1c5f7be504e2729",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "698610b82c9bb4bb9d0cabdbde07b0545435e82aa625b86492b527fb5cbf0fbf",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 24,
+    "id": "saiyan-024-gokus-surprise-attack",
+    "title": "Goku’s® Surprise Attack",
+    "display": {
+      "sha256": "409935d857e6540af5537bbc042de3e798e03075b0ea6f4466261896ffe0f826",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "704b85f800fa44df5cbda96db632e5ff7030ca09e08db0c2493a2b00329a4306",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 25,
+    "id": "saiyan-025-gokus-physical-attack",
+    "title": "Goku’s® Physical Attack",
+    "display": {
+      "sha256": "f1aa433aaf62f3d536118b44557316652f3d46a23ddb6b4acfa74ff925ecbb02",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "7549f2621dd8822235553cc47d967ad9ee9ea2cda2d96e2ded10e42fe1466488",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 26,
+    "id": "saiyan-026-gohans-physical-attack",
+    "title": "Gohan’s® Physical Attack",
+    "display": {
+      "sha256": "913ed08730cc088502d972a5e67e612521dbad1f71b17928f3433488afcb634b",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "77562005132c23a2d73a2fdb3677137a309731a4bd736ddfeb87cd0ba433a317",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 27,
+    "id": "saiyan-027-tiens-physical-attack",
+    "title": "Tien’s™ Physical Attack",
+    "display": {
+      "sha256": "ac7e4692a2c68d9dfbb4985802d42e6c602b0fb9fc902568e7cb9a0eeb5cb070",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "ff9abcc531de7174a0fb8c46bcc5448dc295824da2a4755c770424eaf589baa5",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 28,
+    "id": "saiyan-028-vegetas-physical-stance",
+    "title": "Vegeta’s® Physical Stance",
+    "display": {
+      "sha256": "fb552ea2205641c4f8c986b3df118c750469aa1af16f2d0a2e5a6b6a70ea6d79",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "9fce13a73439df55c0254b90b715e56b50f373b4ea39e44df4d21e91bef6813f",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 29,
+    "id": "saiyan-029-yajirobes-physical-attack",
+    "title": "Yajirobe’s™ Physical Attack",
+    "display": {
+      "sha256": "fd97fbedae1015f0cb351b7d4a2bc7aa61aa6dcdc6e9fb62b9bb8c757d2ea757",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "d102782ad130a2b760c035b0fc03c390bc8774d759a3a059fd7bde6eaefa5b9e",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 30,
+    "id": "saiyan-030-fall-7-times-get-up-8-times",
+    "title": "Fall 7 times, get up 8 times.",
+    "display": {
+      "sha256": "f03a60bacf813ed5b82f59214a033f94302097be2782ac732218cfc2640fe1f0",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "f7cef9a3dd559cbed1a70d5bbe713269141bb4af10f4925edd110f1c266af81c",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 31,
+    "id": "saiyan-031-fortify-your-spirit",
+    "title": "Fortify Your Spirit",
+    "display": {
+      "sha256": "e533ee39aec9268a80dff910611530f9699b53f9dea824eb1e9180dc65f28563",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "2eac08b23e47a5759bc4e96b911bf9b78886bc274c8f183533dbf8ffda0c3fa3",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 32,
+    "id": "saiyan-032-the-untroubled-mind-is-focused",
+    "title": "The Untroubled Mind is Focused",
+    "display": {
+      "sha256": "f607cb6c20ba0cc2e598311585517d3b98cad33ed1a2f048400a5a3505f59573",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "9ac3fa245dde0242d37adb69acbcee9434528b895a271ca469181bc230c2bdb4",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 33,
+    "id": "saiyan-033-its-the-little-things-that-matter",
+    "title": "It’s the Little Things That Matter",
+    "display": {
+      "sha256": "f3f206dd0366970d9bf95d3ad994e271aa798603aaeb7188c941ea44d82dc2db",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "a1c51cb41e73df3a86c1efd9f7ed5ed5aa72b8041f05cc69120a0c4b38803180",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 34,
+    "id": "saiyan-034-straining-off-balancing-move",
+    "title": "Straining Off-Balancing Move",
+    "display": {
+      "sha256": "e0248f17b48263189b78c2e6b6945dd12bc6bf12b7a48dab51fddae57637a943",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "40f5740e55375299fb9cda559d3ec170bb019984d3b24213ea5ec8c4bb3571e8",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 35,
+    "id": "saiyan-035-straining-penetrating-attack-move",
+    "title": "Straining, Penetrating Attack Move",
+    "display": {
+      "sha256": "5ca013332113c0ef7cd1e9ad25b85288461c2115e939d87c54500bb85bfa9cdd",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "5d7858b4c5873ed100fbde8fc77df94384887d364604b03c499ee63bf5568b93",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 36,
+    "id": "saiyan-036-straining-fake-left-move",
+    "title": "Straining Fake Left Move",
+    "display": {
+      "sha256": "2129471b30fae8d5d7c6328438a7e78c4d6a240c1190564218ca38e8686f6a7d",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "810d30ae73eb0c82183256a4a8bc089c1c95449611ab23e53f3bb9b195448297",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 37,
+    "id": "saiyan-037-straining-tripping-move",
+    "title": "Straining Tripping Move",
+    "display": {
+      "sha256": "affe4503e069ed36fd3c9181f528ac148ad9d0ab6ef8c207c9605f4d7c6036d4",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "c87e9c227883968a7dea1764c33a2d95bb1363fd729ac116d530a28a4a72ca92",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 38,
+    "id": "saiyan-038-straining-arm-drag-move",
+    "title": "Straining Arm Drag Move",
+    "display": {
+      "sha256": "950fb74f445887ee029709cb0883c96e2f7a6f23ab8ec24443969d41ade59d19",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "b9da0f85f22597bcbc8baebf64dad4eaa6df8235d6c948becffc1cdce8f050cc",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 39,
+    "id": "saiyan-039-straining-ankle-smash-move",
+    "title": "Straining Ankle Smash Move",
+    "display": {
+      "sha256": "49b048be4b7c494e4cd6b8b893265137059958938b19556f63f0d81c5c7b835a",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "1cee8e97c18ad27fd875d9e6389a507d3c3d47b7eadf20e8634a0d3b3bb15876",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 40,
+    "id": "saiyan-040-straining-energy-defense-move",
+    "title": "Straining Energy Defense Move",
+    "display": {
+      "sha256": "e69a87f6f4778d234d309a7905e539f92292688faebdaf50696f917cfdc90d98",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "2a7d73fa39b0acb5824aa4319b053b6e832e2a93d2469e8e3d071df18a4ccdeb",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 41,
+    "id": "saiyan-041-straining-head-lock-move",
+    "title": "Straining Head Lock Move",
+    "display": {
+      "sha256": "e77031f0ee5a6ab6982ccc186a114c54b8bcfda325428ea286eb041f98584394",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "b23feaa8a73ff28bddf662f4a76d4a5f53987f8fa0692ab594c711f02f6f2246",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 42,
+    "id": "saiyan-042-straining-rolling-escape-move",
+    "title": "Straining Rolling Escape Move",
+    "display": {
+      "sha256": "850122033f9c43127808e1ab28f0872e49d46744319717d0416a182e053f7290",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "0777af9882f6ad0857ebd19c771a95a4434836eb96c832d8c12102e53d8046a4",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 43,
+    "id": "saiyan-043-senzu-bean",
+    "title": "Senzu Bean",
+    "display": {
+      "sha256": "bd903bad7c89fa44e600045a63bf644caa8258415250457f1d2c6e7885e4dfa6",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "a4b9c98f41d39edf533bbbf2e84e663b126b520c32e9dc07e1f58864df5ddd2a",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 44,
+    "id": "saiyan-044-goku-body-throw",
+    "title": "Goku® Body Throw!",
+    "display": {
+      "sha256": "e98529fd952591f4aac50e063f15b61f5e2e66efb6c381cc72eb020601492507",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "e9b86d1a532e64bca3c4f1685fcfb88da4e15f12dc0d99cc451d56dc4ca950f0",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 45,
+    "id": "saiyan-045-saiyan-city-destruction",
+    "title": "Saiyan City Destruction",
+    "display": {
+      "sha256": "266fd50243728ec3f41cc4187f87bfeff2b8a5ed99cf43be7d8ef661b35f9ae2",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "609993bb17ed33b775ed2bc79ad8e0453d9b0e0575da10b789755af0d44e06d4",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 46,
+    "id": "saiyan-046-goku-anger-attack",
+    "title": "Goku® Anger Attack",
+    "display": {
+      "sha256": "e5b2d7c30ea16207c9b25dffec7873ce5d83dc3389aa574c92d5fad2662f9712",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "3afc9655ff2329aa29b4a18ff51f5d8fda4fce5cdd36e009a099a7503f872405",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 47,
+    "id": "saiyan-047-raditz-total-defense",
+    "title": "Raditz™ Total Defense",
+    "display": {
+      "sha256": "a77bb22d7808c9ad282312b6c1030edf3c221d7e754db7c2eaf72698c2f594cb",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "590d5ca65fad293cf4ce956d73d58d505b8a60d95ab2d6a0a949562d6b63de09",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 48,
+    "id": "saiyan-048-gokus-touch",
+    "title": "Goku’s® Touch",
+    "display": {
+      "sha256": "610fd5cf8423212c3542be58d8db9b5256026202525de97d9a334e0477a8fb30",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "40ddbef365a99a93cffbee9a356efb6cd8c9d08876244ef1d9cc0b3f7176412e",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 49,
+    "id": "saiyan-049-orange-wrist-flex-takedown",
+    "title": "Orange Wrist Flex Takedown",
+    "display": {
+      "sha256": "ff59f330ec11cab5e15378d0e3861148d7cd9af0564077606749fcd9a482b937",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "3d02ac973fdf26d9682a29ad55a995e75c30758b6051777dce2ee1a2c53f93ee",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  },
+  {
+    "number": 50,
+    "id": "saiyan-050-orange-shoulder-throw",
+    "title": "Orange Shoulder Throw",
+    "display": {
+      "sha256": "8f0b4f9f5cd7bbd37c1a8af0e8c1bf486381a544b51c7c104cfb645eab9ed9b3",
+      "size": [
+        1060,
+        1484
+      ]
+    },
+    "download": {
+      "sha256": "7b2604b4cb02a929140a5bd8ec53dd6a5846cf3ff4bea79bf17c9064a2419d2d",
+      "size": [
+        2120,
+        2968
+      ]
+    }
+  }
+]
