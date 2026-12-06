@@ -1,3 +1,5 @@
+import { animateMasteryEffect, syncMasteryEffect, resetMasteryEffects } from './arena-mastery-effects.js?v=20261206-mastery-effects';
+
 // Present only confirmed actions. A fresh connection or a practice seat change
 // starts at the current version and never replays a previous private draw.
 const back = '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1';
@@ -47,6 +49,7 @@ function clearDraw(state) {
 }
 function clearEffects() {
   for (const state of draws) clearDraw(state);
+  resetMasteryEffects();
   hideNotice();
 }
 export function resetTableEffects() {
@@ -189,7 +192,7 @@ function flyCard(state, job) {
   }, arrivalDuration);
 }
 
-export function animateTableEffect(game, seat, sound) {
+export function animateTableEffect(game, seat, sound, cardImage) {
   const event = game.lastTableEffect;
   if (viewingSeat !== seat || lastVersion < 0 || game.version < lastVersion) {
     resetTableEffects(); viewingSeat = seat; lastVersion = game.version; return;
@@ -198,6 +201,7 @@ export function animateTableEffect(game, seat, sound) {
   lastVersion = Math.max(lastVersion, game.version);
   if (document.hidden || game.status !== 'playing' || !event) { clearEffects(); return; }
   syncHand();
+  syncMasteryEffect(game);
   if (!fresh) return;
   const owner = event.owner, player = game.players[owner], mine = seat === owner;
   if (!player) return;
@@ -210,6 +214,7 @@ export function animateTableEffect(game, seat, sound) {
   }
   if (event.type === 'mastery' && player.mastery) {
     showNotice(actor + ' used', player.mastery.name, event.detail, player.mastery.image);
+    animateMasteryEffect(event, player, cardImage);
     const card = document.querySelector(`[data-card="${CSS.escape(owner + ':mastery:' + player.mastery.uid)}"]`);
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       card?.animate?.([{filter:'brightness(1)'},{filter:'brightness(1.45)',offset:.4},{filter:'brightness(1)'}],

@@ -367,6 +367,19 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 #arena-effect-title {font-size:15px; line-height:1.3}
 #arena-effect-detail:not(:empty) {margin-top:3px}
 
+/* Mastery costs travel between public piles; anger is announced at its counter. */
+#arena-mastery-layer {position:fixed; inset:0; z-index:1105; width:100%; height:100%; max-width:none; max-height:none; margin:0; padding:0; border:0; overflow:hidden; background:transparent; pointer-events:none}
+#arena-mastery-layer::backdrop {background:transparent; pointer-events:none}
+#arena-mastery-layer[hidden] {display:none}
+.arena-mastery-arriving {visibility:hidden}
+.arena-banish-card {position:absolute; left:0; top:0; aspect-ratio:5/7; will-change:transform,opacity}
+.arena-banish-card img {display:block; width:100%; height:100%; border-radius:5%; object-fit:contain; box-shadow:0 2px 14px #ed693a80}
+.arena-banish-card span {position:absolute; left:50%; bottom:-20px; transform:translateX(-50%); padding:2px 6px; border-radius:4px; background:#3a1019; color:#fff1df; font:700 11px/1.3 system-ui,sans-serif; white-space:nowrap}
+.arena-anger-gain {position:absolute; top:0; left:0; min-width:104px; padding:7px 12px; border:1px solid #ffb276; border-radius:8px; background:#46131a; color:#fff2df; box-shadow:0 3px 16px #0008; text-align:center; white-space:nowrap; will-change:transform,opacity}
+.arena-anger-gain strong {display:block; font:800 16px/1.2 system-ui,sans-serif}
+.arena-anger-gain span {display:block; margin-top:3px; color:#ffd0a9; font:600 12px/1.2 system-ui,sans-serif}
+.arena-anger-raised strong {color:#ffd3a2; text-shadow:0 0 12px #ef6939b3}
+
 /* A public combat cut-in uses the card's own art and the Arena's brush lettering. */
 @font-face {font-family: 'Arena Brush'; src: url('/assets/fonts/edo-sz.woff2') format('woff2'); font-display: swap}
 .arena-play-reveal[data-combat] {
