@@ -78716,6 +78716,7 @@ export const catalog = [
     "level": 1,
     "pur": 2,
     "personalityName": "Baby",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Baby",
@@ -78908,6 +78909,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "Baby",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Baby",
@@ -79099,6 +79101,7 @@ export const catalog = [
     "level": 3,
     "pur": 5,
     "personalityName": "Baby",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Baby",
@@ -79291,6 +79294,7 @@ export const catalog = [
     "level": 1,
     "pur": 3,
     "personalityName": "Baby Vegeta",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Baby Vegeta",
@@ -79482,6 +79486,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "Baby Vegeta",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Baby Vegeta",
@@ -79671,6 +79676,7 @@ export const catalog = [
     "level": 3,
     "pur": 6,
     "personalityName": "Baby Vegeta",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Baby Vegeta",
@@ -79859,6 +79865,7 @@ export const catalog = [
     "level": 1,
     "pur": 2,
     "personalityName": "Dr. Myuu",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Dr. Myuu",
@@ -80044,6 +80051,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "Dr. Myuu",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Dr. Myuu",
@@ -80233,6 +80241,7 @@ export const catalog = [
     "level": 3,
     "pur": 5,
     "personalityName": "Dr. Myuu",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Dr. Myuu",
@@ -80421,6 +80430,7 @@ export const catalog = [
     "level": 1,
     "pur": 3,
     "personalityName": "General Rilldo",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "General Rilldo",
@@ -80613,6 +80623,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "General Rilldo",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "General Rilldo",
@@ -80804,6 +80815,7 @@ export const catalog = [
     "level": 3,
     "pur": 5,
     "personalityName": "General Rilldo",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "General Rilldo",
@@ -80989,6 +81001,7 @@ export const catalog = [
     "level": 1,
     "pur": 3,
     "personalityName": "Goku",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Goku",
@@ -81174,6 +81187,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "Goku",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Goku",
@@ -81363,6 +81377,7 @@ export const catalog = [
     "level": 3,
     "pur": 5,
     "personalityName": "Goku",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Goku",
@@ -81558,6 +81573,7 @@ export const catalog = [
     "level": 1,
     "pur": 3,
     "personalityName": "Pan",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Pan",
@@ -81749,6 +81765,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "Pan",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Pan",
@@ -81934,6 +81951,7 @@ export const catalog = [
     "level": 3,
     "pur": 6,
     "personalityName": "Pan",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Pan",
@@ -82119,6 +82137,7 @@ export const catalog = [
     "level": 1,
     "pur": 2,
     "personalityName": "Trunks",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Trunks",
@@ -82311,6 +82330,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "Trunks",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Trunks",
@@ -82502,6 +82522,7 @@ export const catalog = [
     "level": 3,
     "pur": 5,
     "personalityName": "Trunks",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Trunks",
@@ -82687,6 +82708,7 @@ export const catalog = [
     "level": 1,
     "pur": 3,
     "personalityName": "Uub",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Uub",
@@ -82872,6 +82894,7 @@ export const catalog = [
     "level": 2,
     "pur": null,
     "personalityName": "Uub",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Uub",
@@ -83061,6 +83084,7 @@ export const catalog = [
     "level": 3,
     "pur": 6,
     "personalityName": "Uub",
+    "foilProfile": "brushed-v3",
     "gtHiTech": {
       "verified": true,
       "character": "Uub",

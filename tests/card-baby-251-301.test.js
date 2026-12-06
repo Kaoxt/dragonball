@@ -3,6 +3,8 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {catalog} from '../public/cards/catalog.js';
+import {finishForImage, isHiTech, isUltraRare, usesBrushedFoil} from '../public/card-surface.js';
+import {ultraRareMask} from '../public/ultra-rare-profiles.js';
 import {cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import {finishDownload} from '../public/cards/finish-download.js';
@@ -17,7 +19,8 @@ import {catalog as previousCatalog, codeCardIds as previousIds} from './helpers/
 const source = 'tools/card-templates/v3/baby-251-301/';
 const readJSON = path => JSON.parse(readFileSync(source + path));
 const sha256 = data => createHash('sha256').update(data).digest('hex');
-const additions = readJSON('site/catalog-additions.json');
+const additions = readJSON('site/catalog-additions.json').map(card =>
+  card.gtHiTech ? {...card, foilProfile: 'brushed-v3'} : card);
 const byNumber = new Map(additions.map(card => [card.number, card]));
 const backerAudit = readJSON('audit/gt-backers.json');
 const checksums = readJSON('site/asset-checksums.json');
@@ -91,6 +94,30 @@ test('each GT Hi-Tech resolves only its reviewed Backers and inherits precisely 
     }
   }
   assert.equal(combinations, 69);
+});
+
+test('the GT viewer uses the exact brushed material supplied for all 27 foil cards', () => {
+  const material = readJSON('native/foil/material.json');
+  for (const part of material.sources) {
+    const published = part.source_path ?? 'public/' + part.file;
+    assert.equal(sha256(readFileSync(published)), part.sha256, published);
+    assert.equal(sha256(readFileSync(source + 'native/foil/' + part.file)), part.sha256, part.file);
+  }
+  const mask = material.sources.find(part => part.file.endsWith('.svg')).source_path.slice('public'.length);
+  const gtCards = catalog.filter(card => card.set === 'Baby Saga' && Number(card.number) >= 251);
+  for (const card of gtCards) {
+    const surface = finishForImage(card.image);
+    assert.equal(usesBrushedFoil(surface), Boolean(card.foilImage), card.id);
+    if (surface) assert.equal(ultraRareMask(surface), mask, card.id);
+    if (card.gtHiTech) {
+      assert.ok(isHiTech(surface));
+      assert.equal(isUltraRare(surface), false);
+      const audit = backerAudit.individual_cards.find(row => row.number === card.number);
+      const composite = gtBackers.imageURL(card, audit.selected_backer);
+      assert.ok(usesBrushedFoil(finishForImage(composite)));
+    }
+  }
+  assert.equal(gtCards.filter(card => usesBrushedFoil(finishForImage(card.image))).length, 27);
 });
 
 test('all 16 three-level stacks keep their stage charts and selected Backer through deck codes and Arena', async () => {

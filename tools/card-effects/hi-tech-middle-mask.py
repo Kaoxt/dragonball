@@ -1,7 +1,7 @@
 """Match Hi-Tech middle-bar/PUR foil exclusions to the current native paint.
 
 Keep the existing title, stages, rules, footer and subject attenuation intact.
---check verifies every catalog Hi-Tech and all three shared viewer masks.
+--check verifies every Hi-Tech using these three shared viewer masks.
 """
 from copy import deepcopy
 from importlib import import_module

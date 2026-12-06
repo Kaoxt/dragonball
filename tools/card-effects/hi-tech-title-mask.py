@@ -1,7 +1,7 @@
 """Rebuild Hi-Tech title exclusions from the current native V3 brush geometry.
 
 Only the title/LEVEL exclusion changes. Other panel and subject masks are
-retained. --check verifies every catalog Hi-Tech before checking the outputs.
+retained. --check verifies every Hi-Tech that uses the shared masks.
 """
 from copy import deepcopy
 from pathlib import Path
@@ -32,8 +32,8 @@ def native_roots():
     cards = json.loads(subprocess.check_output([
         'node', '--input-type=module', '-e',
         "import {catalog} from './public/cards/catalog.js';"
-        "console.log(JSON.stringify(catalog.filter(c=>"
-        "/hi[\\s-]?tech/i.test(c.rarity||'')||/(?:^|-)ht(?:-|$)/i.test(c.id||''))))"
+        "import {isHiTech, usesBrushedFoil} from './public/card-surface.js';"
+        "console.log(JSON.stringify(catalog.filter(c => isHiTech(c) && !usesBrushedFoil(c))))"
     ], cwd=ROOT, text=True))
     templates = ROOT / 'tools/card-templates/v3'
     paths = [*templates.glob('*/*.svg'), *templates.glob('*/native/masters/*.svg')]

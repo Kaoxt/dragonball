@@ -7,9 +7,16 @@
     "before_encoding": "gzip"
   },
   {
+    "path": "public/card-surface.js",
+    "before_sha256": "91c8090a864ddb4c4f67e5531efee2dc98412c170c5c8e4e4be86036187eb59b",
+    "after_sha256": "5000c0099599bc0a7c8ffdcdeb89ad2e037686c12c0cc4275eb6fc3548c5bedf",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/public/card-surface.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
     "path": "public/cards/catalog.js",
     "before_sha256": "f60adc5cbb02342159e8a3f71a7b8361a9e4bb867b54b01fc27efb3c731f4ac8",
-    "after_sha256": "c109eb7256b336ae124b7aa3319ab47fddf945a0982050fb2b40e5eb52c0eba9",
+    "after_sha256": "106471e05a11810590daca7d1790cbcd1dd28f95f4307df4130b929f04238e30",
     "before_file": "tools/card-corrections/v3-baby-251-301/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip"
   },
@@ -60,6 +67,20 @@
     "before_sha256": "18738c3d7aa14adcd9687c8bb8e485a82f4132b9055d65bb65f050baab118d3e",
     "after_sha256": "a7bb836a200a15f27c3885a4745573f3ab6fd8b8548ae542da06612ad180c11b",
     "before_file": "tools/card-corrections/v3-baby-251-301/before/tests/helpers/pre-baby-201-250.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/card-effects/hi-tech-middle-mask.py",
+    "before_sha256": "95d043bc6927221410e0eedee6cd82e7b8f655765e7163e7ea85fa20834300d4",
+    "after_sha256": "d896124ee48b6a528e1efdd57a24ab1a85581bb70a7f1c8b4e10b33458d981a0",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/tools/card-effects/hi-tech-middle-mask.py.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/card-effects/hi-tech-title-mask.py",
+    "before_sha256": "bf44856ac737bcb3f25dd8d5ccda2189b2eca0805657014df5d9961afb3c593d",
+    "after_sha256": "dffc58bac99a9c6c84c923f1ea1eec2d717b37d5769ddcacb465515390645f66",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/tools/card-effects/hi-tech-title-mask.py.gz",
     "before_encoding": "gzip"
   },
   {
