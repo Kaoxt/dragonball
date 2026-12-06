@@ -20,6 +20,30 @@ body.arena-table-page .lobby-panel {
 .arena-table-page .feature-row {color: #d6d6dc}
 .arena-table-page .feature-row b {color: #aaaab2}
 
+.arena-lobby-tools, .arena-table-page #turn-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.arena-table-page #turn-bar {flex: 1; min-width: 0}
+.arena-table-page #turn-bar > div {min-width: 0; overflow-wrap: anywhere}
+.arena-table-page .arena-fullscreen-toggle {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px; flex: none;
+  min-height: 44px; padding: 8px 12px; font-size: .875rem; white-space: nowrap;
+}
+.arena-fullscreen-toggle::before {
+  --screen-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5'/%3E%3C/svg%3E");
+  content: ""; width: 16px; height: 16px; background: currentColor;
+  -webkit-mask: var(--screen-icon) center / contain no-repeat;
+  mask: var(--screen-icon) center / contain no-repeat;
+}
+.arena-expanded .arena-fullscreen-toggle::before {
+  --screen-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8h5V3m13 5h-5V3M3 16h5v5m13-5h-5v5'/%3E%3C/svg%3E");
+}
+html.arena-expanded body.arena-table-page > :is(.site-header, .site-footer) {display: none}
+html.arena-expanded body.arena-table-page.at-table main {
+  max-width: none; padding-top: max(8px, env(safe-area-inset-top));
+  padding-left: max(8px, env(safe-area-inset-left)); padding-right: max(8px, env(safe-area-inset-right));
+}
+
 /* Quiet surfaces frame each player, with a compact shared status row. */
 .arena-table-page .workspace {gap: 20px; align-items: start}
 body.arena-table-page :is(.turn-bar, .setup-bar, .practice-notice, .hand-panel, .player-field, .side-panel, .table-management) {
@@ -252,7 +276,10 @@ body.arena-table-page #card-zoom {
 @media (max-width: 700px) {
   .arena-table-page main {padding: 22px 4% 30px}
   .arena-table-page .lobby-panel {padding: 22px}
-  .arena-table-page .turn-bar {padding: 15px; flex-wrap: wrap; gap: 12px}
+  body.arena-table-page .turn-bar {display: grid; grid-template-columns: minmax(0, 1fr) auto; padding: 15px; gap: 8px 12px}
+  .arena-table-page #turn-bar {display: contents}
+  .arena-table-page .turn-bar > .arena-fullscreen-toggle {grid-area: 1 / 2}
+  .arena-table-page #turn-bar > :nth-child(2) {grid-column: 1 / -1; justify-self: start}
   .arena-table-page .turn-bar h2 {font-size: 19px}
   .arena-table-page .practice-notice {padding: 8px 15px}
   .arena-table-page .setup-bar {padding: 12px 15px; gap: 10px}
