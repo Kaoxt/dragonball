@@ -2,11 +2,10 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {catalog} from '../public/cards/catalog.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+import {catalog, codeCardIds, beforeBabyAdditionalFile} from './helpers/pre-baby-additional-promos.js';
 import {catalog as previous, codeCardIds as previousIDs, beforeBabyExtrasFile} from './helpers/pre-baby-playable-extras.js';
 import {cardPath, catalogRoute, browserSets, cardInSet, promoCategory, PROMOTIONAL_SET} from '../public/cards/card-links.js';
-import {createBackerSystem, gtBackers} from '../public/cards/gt-backers.js';
+import {createBackerSystem} from '../public/cards/gt-backers.js';
 import {renderGTComposite, gtCompositeRequest} from '../src/gt-composite.js';
 import {addCard, createDeck, snapshot, selectBacker, exportDeck, deckSize} from '../public/decks/store.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
@@ -14,6 +13,7 @@ import {parseDeck} from '../public/game.js';
 import {powerChart} from '../public/personality-power.js';
 import {gtFixture} from './support/gt-backer-fixture.js';
 import {isHiTech, isUltraRare} from '../public/card-surface.js';
+const gtBackers=createBackerSystem(catalog);
 const root='tools/card-templates/v3/baby-playable-extras/';
 const evidence='tools/card-corrections/v3-baby-playable-extras/';
 const json=p=>JSON.parse(readFileSync(p));
@@ -70,7 +70,7 @@ test('all seven fixed Personality charts preserve their own native level, PUR an
   tags.forEach((tag,i)=>{assert.ok(tag.includes('id="power-stage-value-'+i+'"'));assert.ok(tag.includes('aria-label="'+s.stages[i].toLocaleString('en-US')+'"'));});
   assert.match(svg,new RegExp('id="v3-level-number"[^>]*aria-label="'+c.level+'"'));assert.match(svg,new RegExp('id="concept-pur-number"[^>]*aria-label="'+c.pur+'"'));stages+=tags.length;
  }
- assert.equal(stages,83);assert.equal(hash(readFileSync('public/personality-power.js')),release.personalityPowerAfterSha256);
+ assert.equal(stages,83);assert.equal(hash(beforeBabyAdditionalFile('public/personality-power.js')),release.personalityPowerAfterSha256);
 });
 
 test('the five-level Broly stack survives deck codes and Arena with the unusual printed card order',async()=>{

@@ -1,0 +1,88 @@
+{
+  "id": "baby-op8-red-neck-breaker",
+  "number": "OP8",
+  "svg_sha256": "c49302194b9b4d3f25cdd6bda1ab0f8cec37b2d7610da34ea999e88d4f0ea0bf",
+  "art_sha256": "d72c24aa02908acde809d01ca0acb602857ccba179f5e9712f47916abb0b3f83",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 stages. Discard 2 of your Red Setups",
+      "baseline": 1108.3,
+      "width": 846.181,
+      "icon_inline": false
+    },
+    {
+      "text": "or Drills in play to search your Life Deck for a Red",
+      "baseline": 1167.3,
+      "width": 877.6389999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attack and put it in your hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 845.4950000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4383571bdf015b297fb9d04d05df2e9dceb53bac12b07c4fe5c4f7b517f00df3",
+      "sha256": "d227cbf15911dcc3045d5d747a719f800c5a3f61245dd44c1059e577beddb9ec",
+      "bytes": 1663830,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fb5cbee1beb37fa5f90d0eed0935b6a213146898a035221f878bc779df9a70e3",
+      "sha256": "0034ed19333a7bfed5241dd854c2061f4d253a2f31d1d9d282d44303112d64e1",
+      "bytes": 5401758,
+      "native_png_pixel_match": true
+    }
+  }
+}

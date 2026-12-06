@@ -1,0 +1,82 @@
+{
+  "id": "baby-op2-blue-dusting-drill",
+  "number": "OP2",
+  "svg_sha256": "276aaa5fc5da2692542f7934116bbe49773015e02020d6ffa4e802abddca3091",
+  "art_sha256": "3028f944a60b25862e75ff7b9b1beaf83b5121fdf00b9d8748530c6bb1ea4c3b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When your opponent",
+      "baseline": 1049.3,
+      "width": 666.9167500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "captures one of your Dragon",
+      "baseline": 1108.3,
+      "width": 505.43500000000006,
+      "icon_inline": false
+    },
+    {
+      "text": "Balls, they cannot use its power.",
+      "baseline": 1167.3,
+      "width": 576.4360000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      431.408,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      497.982,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      431.408,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "93f1c642460a0527805c45c6d2e0eca26ef130c86dadc3a3747ff240183469e0",
+      "sha256": "d29aef6bb9ea5c61ab9a5061b8f14955300bf4ff71d6fb6961e3115d9c2061a8",
+      "bytes": 1760104,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "977a0e07053c428d1f465ceb02618ae144057892f3a51e850ac08d029e3c0780",
+      "sha256": "0e5681ff94f36fc7df2386b8c318dca60171f4c220c7175dcbbb061723a6e64e",
+      "bytes": 5844854,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "baby-v2-orange-analyzing-drill",
+  "number": "V2",
+  "svg_sha256": "2fe0bd2a80c9746f2b47d8aa2522738493c1808616f61ea795092c9f8404dfe2",
+  "art_sha256": "e775f594f335a88f7868d448b9f34ddea754861de0c8e018a1388b61a9997076",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Once per",
+      "baseline": 1049.3,
+      "width": 545.566,
+      "icon_inline": false
+    },
+    {
+      "text": "turn during your Attack Phase, you",
+      "baseline": 1108.3,
+      "width": 616.9100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "may look at your opponent's hand.",
+      "baseline": 1167.3,
+      "width": 610.0500000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f56ced8c9e6573f47372d0921137c4b92cc586f8f0c5d9a34488cc56f60b3d9a",
+      "sha256": "b97ff4c5fa0ff6b9ebccc184b9a3efdec05efd3e652f49b4dfc0004a2f91cedf",
+      "bytes": 1825536,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e077c40f1253e0ee66c03a3bc32cb5fd27204c98a95cbe10a579f2182bfa0743",
+      "sha256": "20166afd2379daebfb5db0644473aa06160f6b7a954bb39c796e6ff01c1f3b6f",
+      "bytes": 5996558,
+      "native_png_pixel_match": true
+    }
+  }
+}

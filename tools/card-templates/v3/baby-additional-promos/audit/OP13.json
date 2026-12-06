@@ -1,0 +1,66 @@
+{
+  "id": "baby-op13-run-like-a-madman",
+  "number": "OP13",
+  "svg_sha256": "2004c73d14477abfabf745fa122ac9c628d18564c68058ace5309764130afce8",
+  "art_sha256": "c1b1418b7b25e731db072a7d868b23f08e5cd8c9948632cb436018490d72262a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless your MP is Hercule.",
+      "baseline": 1049.3,
+      "width": 750.582,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance 2. POWER: End Combat. If Hercule used",
+      "baseline": 1108.3,
+      "width": 886.2139999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "this, search your Life Deck for an Ally and play it",
+      "baseline": 1167.3,
+      "width": 859.607,
+      "icon_inline": false
+    },
+    {
+      "text": "5 stages above 0, then shuffle 5 cards from your",
+      "baseline": 1226.3,
+      "width": 861.861,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 873.327,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3bbaacd283933efd8ecb2f49b550cdb7b1543236a456bc65b23bba2ab6b56f59",
+      "sha256": "0b3835c9503e88858b13d9abe0769c75b6f32dc6da3bf6a95516520ced1c1407",
+      "bytes": 1633956,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "791e755502b081b33ac596d737bc29b827278b0a552b06f7012d8c55904e9d39",
+      "sha256": "fffc0bead70a9cfafb4cbcb474b0396c7a7f06308f4de8dc957829e1ad67533a",
+      "bytes": 5402524,
+      "native_png_pixel_match": true
+    }
+  }
+}

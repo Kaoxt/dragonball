@@ -1,0 +1,82 @@
+{
+  "id": "baby-op10-valese",
+  "number": "OP10",
+  "svg_sha256": "bc44ab411131e8ca283f31a417acb691f4f1d97bb3662e99ff914d1fc0207e2b",
+  "art_sha256": "5edf406e58e5dc6677eed02005bc6688232bb9185d3dace4beb8557f9d336c9f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If an effect discards or banishes any",
+      "baseline": 1049.3,
+      "width": 717.14675,
+      "icon_inline": true
+    },
+    {
+      "text": "of your Allies, Valese must leave play first.",
+      "baseline": 1108.3,
+      "width": 757.6379999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "If you have Goten in play, only Valese leaves play.",
+      "baseline": 1167.3,
+      "width": 880.187,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      171.257,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      239.006,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      171.257,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4ee8273cee3db53b646e68fbd44dc7bdb25da611e64df33a418285ac92b04c3d",
+      "sha256": "a95bed6e9646f8086fa59833f3d9c078ce8ac621bcb1877690c2a7657b798e10",
+      "bytes": 1543396,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "79c71720b004bdca02eb00e8d8ebf04eb28440f78d7009e4516acf710f4db9e9",
+      "sha256": "38eaa9227bc98ad544480fb4369ed54401b3885aa61ed9d4293bab6d6f258059",
+      "bytes": 5033296,
+      "native_png_pixel_match": true
+    }
+  }
+}

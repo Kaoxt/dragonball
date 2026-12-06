@@ -1,0 +1,94 @@
+{
+  "id": "baby-op11-saiyan-side-crash",
+  "number": "OP11",
+  "svg_sha256": "2169d157f95b53bcce183062d3de8c580dc45f53f365a88ca7f6eeb806b7a50c",
+  "art_sha256": "f71d4d41ee24ded6882a1f8292d6376ab3ff4509dad7da5dc27f988958218977",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. If your opponent has yet",
+      "baseline": 1108.3,
+      "width": 846.3770000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "to use a card in their Attack Phase this Combat,",
+      "baseline": 1167.3,
+      "width": 845.152,
+      "icon_inline": false
+    },
+    {
+      "text": "the first 3 life cards of damage from each of your",
+      "baseline": 1226.3,
+      "width": 876.316,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks have -1 Endurance for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 883.9599999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7e4ca27668c6286d607479aaa3e2bc1877cd46cc0c9c3a0287b5eba7462db095",
+      "sha256": "382cb79b79ae688ea62f4e493942ad448999f60364b3273ca36296e7ed168b2c",
+      "bytes": 1707968,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "af52bd2be7310b5a7d253b65d8cd995bc644d030b023562c8df7cfbccd655f4f",
+      "sha256": "83dd8f73243e152b5540af2557f7cc41f31eb6d530c15b047fa4d1912825257e",
+      "bytes": 5666498,
+      "native_png_pixel_match": true
+    }
+  }
+}

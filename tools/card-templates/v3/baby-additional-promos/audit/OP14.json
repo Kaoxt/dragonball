@@ -1,0 +1,82 @@
+{
+  "id": "baby-op14-goten-s-side-block",
+  "number": "OP14",
+  "svg_sha256": "8774ab3015a0ec37e6d74f7bbdbffc0ab13c4abe4b55f66bed2ccbce93a76101",
+  "art_sha256": "c990d5c6fb2ea873feceed7ad1e006d158f85a7e62f53cf808ef6d32e87cc1c6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Stops an attack.",
+      "baseline": 1049.3,
+      "width": 583.2189473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Your opponent banishes the bottom 3 cards",
+      "baseline": 1108.3,
+      "width": 774.6410000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of their discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 669.8789999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.857,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.548,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      481.857,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0725d39fa8bc41a09279e7bb7cc8738d8d8e003174bea7b5e6e27779ab3119ff",
+      "sha256": "440707a62a3ce7cae96bdef83467f0b7c04a6afbf20e985eaacdd1c3860c55cb",
+      "bytes": 1534618,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "58ef1edc092c79ce7f597f20bd8213a0993945f82844627ed47af4ad4d6f9dc3",
+      "sha256": "eca46b20a8746528ed8b95f8a07a7e71adffcb17435094d9288673643637c096",
+      "bytes": 5036406,
+      "native_png_pixel_match": true
+    }
+  }
+}

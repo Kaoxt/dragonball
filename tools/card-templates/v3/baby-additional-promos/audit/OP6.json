@@ -1,0 +1,48 @@
+{
+  "id": "baby-op6-going-super-saiyan",
+  "number": "OP6",
+  "svg_sha256": "20bd189515b28ef744b2aafd22df1dd7f64d787ab1babbc8f01cd90b0124d868",
+  "art_sha256": "b7d15b636a8598d48a4a1498ec458d8ce8df281b78f2588b19bf6029eb4709fc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Banish 9 cards from",
+      "baseline": 1049.3,
+      "width": 745.388,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile to advance your MP 1 level.",
+      "baseline": 1108.3,
+      "width": 782.9219999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d01e34b224cde31f7839687b86eb49a2b0abc714ab044ece7e5735c8dc9891a1",
+      "sha256": "07be9d65a94da295681feac3a578cf53aa4f52003e2793c3dad88f022a4e9d3b",
+      "bytes": 1635114,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "56f77aad442d28cfd1ac503772a58000a4c9727265f8626eb84268f2ac5a7857",
+      "sha256": "dc8701743c422f47f988c1b72f4d0aa291d86e96af189ada7457abeb643a1c25",
+      "bytes": 5333982,
+      "native_png_pixel_match": true
+    }
+  }
+}

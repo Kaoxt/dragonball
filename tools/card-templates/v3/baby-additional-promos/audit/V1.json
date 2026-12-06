@@ -1,0 +1,60 @@
+{
+  "id": "baby-v1-black-control",
+  "number": "V1",
+  "svg_sha256": "c1d26471ad483a3c5bec83bc4cdead607b218ff592891aa257fc1c975cd79b9d",
+  "art_sha256": "2f07f4abc498598999f8d313d1b7bf9fb76cf00ffbd65293b281eb8c855111c2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Choose an opposing",
+      "baseline": 1049.3,
+      "width": 743.3790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ally in play. You control it until the end of",
+      "baseline": 1108.3,
+      "width": 727.8950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat. It may take control of Combat for",
+      "baseline": 1167.3,
+      "width": 746.221,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP at any power stage of your MP.",
+      "baseline": 1226.3,
+      "width": 695.9469999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fd84a0879fea00d04a70d1c0d149cf0f41bf2daf4b1255c9896adceba366ea3e",
+      "sha256": "19eb45b9df5cf4cdac79bfdd5200d0395ff2ee2778cd4b128a036cf3881f4636",
+      "bytes": 1583464,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "32e85a1861334a8f3564c5cf82c75b8afce4469f22ef559ce1fbc4bc0ab6f0ff",
+      "sha256": "7e779110b22ca0d7c6aefe2a0306f5709939b71470be29f1de7630bce4164ea1",
+      "bytes": 5293554,
+      "native_png_pixel_match": true
+    }
+  }
+}

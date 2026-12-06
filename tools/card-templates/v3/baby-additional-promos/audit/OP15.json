@@ -1,0 +1,82 @@
+{
+  "id": "baby-op15-goten-s-straight-beam",
+  "number": "OP15",
+  "svg_sha256": "90f471cd692bcd83eb51fd49a92825129b4e8176a259206153140f0859700871",
+  "art_sha256": "917aa02820b1313d398eafad1db33565df353bb70daf4de7b83638c8c8bdc3c0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 6 life cards.",
+      "baseline": 1108.3,
+      "width": 690.1650000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower 4. Discard up to 2 Drills in play.",
+      "baseline": 1167.3,
+      "width": 723.681,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7e4d6149d7ded17dd46f677abd5329ac8e09a1f8bfa4ea77562a249b231a36da",
+      "sha256": "9d2bd84926c80384b2b0b92e31fc9b34dba448b392b77fd15ed6e31062711ba1",
+      "bytes": 1701704,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "77204cd5beb8c22624ea0bd43234d7a1406d7862304197a0e42597d2524da7e8",
+      "sha256": "4677ed7852a4a999cf2298e7f7632a29cbd671797ac346d27a1d45547c5ab884",
+      "bytes": 5683228,
+      "native_png_pixel_match": true
+    }
+  }
+}

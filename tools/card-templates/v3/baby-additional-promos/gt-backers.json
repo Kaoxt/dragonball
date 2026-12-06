@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "set": "baby-saga",
+  "backers": [
+    {
+      "id": "baby-op1-dr-myuu-s-agony",
+      "number": "OP1",
+      "name": "Dr. Myuu's Agony",
+      "pur": 2,
+      "stages": [
+        2999999,
+        2999998,
+        2999997,
+        2999996,
+        2999995,
+        2999994
+      ],
+      "characters": [
+        "Dr. Myuu"
+      ],
+      "style_restriction": "",
+      "power": "POWER: Discard the top card of your Life Deck. If it is a Setup, your opponent discards the top 4 cards of their Life Deck.",
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "source_card_id": "baby-op1-dr-myuu-s-agony",
+      "endurance": 2,
+      "native_path": "native/backers/baby-op1-dr-myuu-s-agony.json",
+      "native_sha256": "e008db127c3bc38d9aeac95c461a2f934813419ec63fac050e957fdcbe6791b9"
+    }
+  ]
+}

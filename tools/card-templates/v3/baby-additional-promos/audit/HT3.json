@@ -1,0 +1,43 @@
+{
+  "id": "baby-ht3-super-android-17",
+  "number": "HT3",
+  "svg_sha256": "a1a8a4feb678a6cbbec7830870c207a6bb14131ded1a87a9e38a30a75915fcb8",
+  "art_sha256": "24df659c574244ebb3b2e370c7df50084907ed0121c96080aae13e23e4972311",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 0
+  },
+  "rule_scale": 1,
+  "rules": [],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0ae422440ce1766c0656f9af91fbb9893c5601bbc90e631780789e06040dbce4",
+      "sha256": "c27e5d0715ff4688b98f7f8e9bcfd45e8d7980846b13745031aac9da3bc6f914",
+      "bytes": 1461484,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5389c71ef315c536faee57a6dbaefb54b480524abf7a932f6eb28a8ec7334744",
+      "sha256": "c563cdb17c3d802c90fd315f27400b6ab65057cf59eb23ace9350eacf4e2bc9b",
+      "bytes": 4482024,
+      "native_png_pixel_match": true
+    },
+    "black_style_example": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e60cbcb39d3d8f87bfb07ce9eb0c97a7deccd1358f37a68d9de302de366abd3e",
+      "sha256": "1d038baae3aa18d2aa23232af42e461adc4b7453e01a86c4982759153f1b6f2b",
+      "bytes": 1469540,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../public/cards/catalog.js';
-import {isHiTech,isUltraRare,finishForImage,cardGeometry} from '../public/card-surface.js';
+import {isHiTech,isUltraRare,usesBrushedFoil,finishForImage,cardGeometry} from '../public/card-surface.js';
 import {ultraRareMask} from '../public/ultra-rare-profiles.js';
 import {existsSync, readFileSync} from 'node:fs';
 
@@ -17,7 +17,7 @@ test('all current Hi-Tech cards are recognized from metadata or the legacy HT id
   }
 });
 test('standard art, private backs, and external custom art never acquire a rarity finish', () => {
-  for(const c of catalog.filter(c=>!isHiTech(c)&&!isUltraRare(c)))assert.equal(finishForImage(c.image),null,c.id);
+  for(const c of catalog.filter(c=>!isHiTech(c)&&!usesBrushedFoil(c)))assert.equal(finishForImage(c.image),null,c.id);
   for(const src of ['',null,'/assets/dragon-ball-online-card-back.webp?v=burnt-red-1','https://example.com/assets/cards/trunks-195-vegeta.webp','javascript:alert(1)','data:image/svg+xml,test'])assert.equal(finishForImage(src),null);
   assert.equal(finishForImage('https://dragonballocg.com/assets/cards/trunks-195-vegeta.webp')?.id,'trunks-195-vegeta');
 });

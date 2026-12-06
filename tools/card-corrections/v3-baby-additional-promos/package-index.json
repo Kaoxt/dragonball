@@ -1,0 +1,1439 @@
+{
+  "originalZIPsha256": "bc0a6d121bbd58072b6263364e10bbee1c6a623e5aa2b7b31c11fe45e4cddd8b",
+  "members": [
+    {
+      "name": "Baby-Saga-Additional-Promos/README.md",
+      "bytes": 4445,
+      "sha256": "23115897ffacbbe5f96b77a6660d7c7dcb57a542094c0b2bfbe810bbf6dc8916",
+      "retained": "tools/card-templates/v3/baby-additional-promos/README.md"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/F1.json",
+      "bytes": 1723,
+      "sha256": "c28f78e5cf7fe6bd764fbeefd9c9080dc0d28f16ecf2cfd944fa04577801bb2a",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/F1.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/HT1.json",
+      "bytes": 1465,
+      "sha256": "78160713c955a87bef7131e524462c02c0298d69ec484e5d87c79063dc065f8c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/HT1.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/HT2.json",
+      "bytes": 1470,
+      "sha256": "8511dd198f10558f019bdf68df0d6068a99263d412428c52662dc750e5da46b1",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/HT2.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/HT3.json",
+      "bytes": 1462,
+      "sha256": "da890ef86e704441b9dcad3a9d5753749da71e5757ba7ec97467804e90cf6562",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/HT3.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP1.json",
+      "bytes": 1620,
+      "sha256": "ae8ca51e15cfa4e9b82ef4182a2690fac54aed8f5b87ab940e4fa6e4b01ef480",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP1.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP10.json",
+      "bytes": 2210,
+      "sha256": "d812ff1e8941af9c1a7727103eef391562305d9f96a8fc2efe3b62a299d3ba9b",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP10.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP11.json",
+      "bytes": 2551,
+      "sha256": "fb8d1d2e3def6c74a198600d89d37591549752e525cbab3216e5fc51f03114fa",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP11.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP12.json",
+      "bytes": 1775,
+      "sha256": "f0616b8870fffdc63a4ee15b33dd8b8e7709975ee717938188d36ac537c02e36",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP12.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP13.json",
+      "bytes": 1936,
+      "sha256": "fd3c77f288d07af52ce31d7ddc8d5f6990a7a04f22bf3d5c2eba21f31c8a7bb4",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP13.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP14.json",
+      "bytes": 2205,
+      "sha256": "190934eac6a9e19cf4a1e0040e985c9327bd5a9af65111c579b53a9a04f7603c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP14.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP15.json",
+      "bytes": 2172,
+      "sha256": "e9a9402d8d04dd08c84801ed8cd6fc5ecde93e67af90ecb0ff37d16925dda0a6",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP15.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP16.json",
+      "bytes": 2179,
+      "sha256": "87ea20f44d03c95250ab667239fc8a7b8ecb4165a36b56c38d85898bf620815c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP16.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP2.json",
+      "bytes": 2199,
+      "sha256": "c6b9339676aeae0be593b5630c25334f59e6a32702ead65b8eac0abca52d26eb",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP2.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP3.json",
+      "bytes": 1460,
+      "sha256": "2c7a16f5f2c5466192fbfb130aae354cbb12070715ab03dd845fc7cec5ac976a",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP3.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP4.json",
+      "bytes": 1305,
+      "sha256": "2990fe6a1446627f7c1f9ed28a8850f2c1078ffa86813181747764adce156e46",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP4.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP5.json",
+      "bytes": 2018,
+      "sha256": "ea46225e53913d2f24a1f439debc4193065db339b27495b913e924c4165900bc",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP5.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP6.json",
+      "bytes": 1455,
+      "sha256": "f9231b61d150aef6884e6aa204a41b8bdbb73ee069d9e21d5105fdd483475f25",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP6.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP7.json",
+      "bytes": 2028,
+      "sha256": "f906e27bbf9ffa39fb6438c619453ee8d9a3656fe61a4bfccf559948ee3a66c1",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP7.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP8.json",
+      "bytes": 2394,
+      "sha256": "7aae327b36a368454b3221d2b5c36ce4f47611f7bd1c7b75d1a5438e5d42b19d",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP8.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/OP9.json",
+      "bytes": 2180,
+      "sha256": "68742d57f6b530102d0536532eb67d8266df838a520f964235b285cf39685d96",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/OP9.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/V1.json",
+      "bytes": 1762,
+      "sha256": "f52ae131bfb4807ed126b06dd3efc8df28db5d0cba23b9ddbbd3a9d694140c53",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/V1.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/V2.json",
+      "bytes": 1586,
+      "sha256": "8e19a8fe0efdba34f788981d5970d5dc2dfa0e311b099a535f176b102f9f8d36",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/V2.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/F1.json",
+      "bytes": 278,
+      "sha256": "e2388ec6d498b100b65ede66d9a8fa0d621c554048a314f6e728ec8bc765868c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/F1.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/HT1.json",
+      "bytes": 278,
+      "sha256": "b20924700d4accff907a3f4a72945387ea63c85c9cc0053c2508bdeae1b33871",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/HT1.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/HT2.json",
+      "bytes": 278,
+      "sha256": "04b5462ec7027a9ddf7d58d64ad04eb6e5045ab6e948ed3164a7db416b83a6e9",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/HT2.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/HT3.json",
+      "bytes": 278,
+      "sha256": "aeddc8ed817fdbc9d9b287a58c21810d7be1f3fc93831e7ae7e125e77206f057",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/HT3.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP11.json",
+      "bytes": 278,
+      "sha256": "04d6cedefd7c9b70cf243191fc22d2587e23deac68a2c25374c14093623ad4f0",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP11.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP12.json",
+      "bytes": 278,
+      "sha256": "d643d5fd57a2586d97eb3f2a576436359a890296f332c742aa9a3dd504b07dc4",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP12.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP13.json",
+      "bytes": 278,
+      "sha256": "be21b00390213148094627fe6e2461f4444ba788f1421200d4eb6f349c77a501",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP13.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP14.json",
+      "bytes": 278,
+      "sha256": "28af722ea2acecc2aaf9af5fc55c93ebda59c68d7fe2425043fa000412fec3d7",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP14.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP15.json",
+      "bytes": 278,
+      "sha256": "ae7bb474c98053c4d49359dfd632354f89a9455f918b9f8afee557c6e82fdfa6",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP15.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP16.json",
+      "bytes": 278,
+      "sha256": "97870e03ba034f505653f604b060f02ca629c62d7704ba08a12a0a5a367477e9",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP16.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP2.json",
+      "bytes": 278,
+      "sha256": "04739e35006d3a12621a5eb8934c65769127cf0d5ed8fcb1c7b07f94a1e60633",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP2.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP3.json",
+      "bytes": 278,
+      "sha256": "32e249af56991c3dd64f4977544be940180243a7a8b2cca283affa30ddeea12a",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP3.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP5.json",
+      "bytes": 278,
+      "sha256": "44ca8f9995d71266b9f95e0531394cf3d7d568b460dc52f9cfa039d216aa054a",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP5.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP6.json",
+      "bytes": 278,
+      "sha256": "a2c5146e60f4b7a6f3bbac90c399416d24ce599f780da5a03d68c0140b2077b3",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP6.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP8.json",
+      "bytes": 278,
+      "sha256": "0d195cce74fe8aabe230937bb376258e4544496adfbac2ca343c569f5b0647f9",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP8.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/foil/OP9.json",
+      "bytes": 278,
+      "sha256": "62858663add12441b4a3ec56d7616d21be57dd87310b85fa5b74715cd6410b25",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/foil/OP9.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/audit/release.json",
+      "bytes": 3478,
+      "sha256": "28eb728d4724a98a76f6a6acf8918ad16694c74458c97c751a50a9bc669c14d3",
+      "retained": "tools/card-templates/v3/baby-additional-promos/audit/release.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/backed-examples/baby-ht1-goku-the-victorious-black-clash.webp",
+      "bytes": 1517974,
+      "sha256": "a16a7e94323826611b0d5cc8b6651b1512622bcc7650c285f87de07bf6cd0a9f",
+      "retained": "tools/card-templates/v3/baby-additional-promos/backed-examples/baby-ht1-goku-the-victorious-black-clash.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/backed-examples/baby-ht2-baby-vegeta-the-maniacal-black-clash.webp",
+      "bytes": 1501270,
+      "sha256": "f7f5db4410bccefedd8de29f5df88e11faa9459a4c0043ddd0ec2a22a5bd57d5",
+      "retained": "tools/card-templates/v3/baby-additional-promos/backed-examples/baby-ht2-baby-vegeta-the-maniacal-black-clash.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/backed-examples/baby-ht3-super-android-17-black-clash.webp",
+      "bytes": 1469540,
+      "sha256": "1d038baae3aa18d2aa23232af42e461adc4b7453e01a86c4982759153f1b6f2b",
+      "retained": "tools/card-templates/v3/baby-additional-promos/backed-examples/baby-ht3-super-android-17-black-clash.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/cards.json",
+      "bytes": 44719,
+      "sha256": "1caa1b41cdc17d4245fc6384aca8dd7cee61bace75806790a2be8fef4767b416",
+      "retained": "tools/card-templates/v3/baby-additional-promos/cards.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-f1-broly.webp",
+      "bytes": 1506474,
+      "sha256": "c1634907a030c954e0f34a83f5f37f0994b506609030a046388c12724e832204",
+      "retained": "public/assets/cards/baby-f1-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-ht1-goku-the-victorious.webp",
+      "bytes": 1512120,
+      "sha256": "31b9f35da3e50575f9ac89ec563b369f0413a0dd8036705d648e402ebc68b79d",
+      "retained": "public/assets/cards/baby-ht1-goku-the-victorious.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-ht2-baby-vegeta-the-maniacal.webp",
+      "bytes": 1504090,
+      "sha256": "fb9d51cd90d16f8e29b78ed622d00eb6a78ad4a527ea624210ffc4fe3dfbf966",
+      "retained": "public/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-ht3-super-android-17.webp",
+      "bytes": 1461484,
+      "sha256": "c27e5d0715ff4688b98f7f8e9bcfd45e8d7980846b13745031aac9da3bc6f914",
+      "retained": "public/assets/cards/baby-ht3-super-android-17.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op1-dr-myuu-s-agony.webp",
+      "bytes": 1478746,
+      "sha256": "80e342245dfe1a61e57321e32406b9c62298427e1b161b868acfdb141195f41e",
+      "retained": "public/assets/cards/baby-op1-dr-myuu-s-agony.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op10-valese.webp",
+      "bytes": 1543396,
+      "sha256": "a95bed6e9646f8086fa59833f3d9c078ce8ac621bcb1877690c2a7657b798e10",
+      "retained": "public/assets/cards/baby-op10-valese.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op11-saiyan-side-crash.webp",
+      "bytes": 1707968,
+      "sha256": "382cb79b79ae688ea62f4e493942ad448999f60364b3273ca36296e7ed168b2c",
+      "retained": "public/assets/cards/baby-op11-saiyan-side-crash.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op12-majin-buu-s-gift.webp",
+      "bytes": 1608648,
+      "sha256": "042e14f49f9db9fe6c6dbcdfe5e1c580a95922d36f5900b236e2e5e8a3a65f1d",
+      "retained": "public/assets/cards/baby-op12-majin-buu-s-gift.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op13-run-like-a-madman.webp",
+      "bytes": 1633956,
+      "sha256": "0b3835c9503e88858b13d9abe0769c75b6f32dc6da3bf6a95516520ced1c1407",
+      "retained": "public/assets/cards/baby-op13-run-like-a-madman.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op14-goten-s-side-block.webp",
+      "bytes": 1534618,
+      "sha256": "440707a62a3ce7cae96bdef83467f0b7c04a6afbf20e985eaacdd1c3860c55cb",
+      "retained": "public/assets/cards/baby-op14-goten-s-side-block.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op15-goten-s-straight-beam.webp",
+      "bytes": 1701704,
+      "sha256": "9d2bd84926c80384b2b0b92e31fc9b34dba448b392b77fd15ed6e31062711ba1",
+      "retained": "public/assets/cards/baby-op15-goten-s-straight-beam.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op16-triple-whammy.webp",
+      "bytes": 1698544,
+      "sha256": "3e09fecfe5925efd6cf8cdf045021e181b74585a2cb3df516395d0693677b99f",
+      "retained": "public/assets/cards/baby-op16-triple-whammy.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op2-blue-dusting-drill.webp",
+      "bytes": 1760104,
+      "sha256": "d29aef6bb9ea5c61ab9a5061b8f14955300bf4ff71d6fb6961e3115d9c2061a8",
+      "retained": "public/assets/cards/baby-op2-blue-dusting-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op3-circle-of-power.webp",
+      "bytes": 1679564,
+      "sha256": "f94225f36ccc2fc97a54dd7978ff8ee8550a44589ea4292734cd6166e29caf8f",
+      "retained": "public/assets/cards/baby-op3-circle-of-power.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op4-pure-annihilation.webp",
+      "bytes": 1527734,
+      "sha256": "6b1ba58be70b19772da477c7d9174986dc391baf7a423c32f32e15a8a1b878a0",
+      "retained": "public/assets/cards/baby-op4-pure-annihilation.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op5-orange-two-palm-woo.webp",
+      "bytes": 1672510,
+      "sha256": "7b2c5c4b20dfe5fbca9350cbf1d07547abe279d0dee9f15b022c213e30c104ee",
+      "retained": "public/assets/cards/baby-op5-orange-two-palm-woo.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op6-going-super-saiyan.webp",
+      "bytes": 1635114,
+      "sha256": "07be9d65a94da295681feac3a578cf53aa4f52003e2793c3dad88f022a4e9d3b",
+      "retained": "public/assets/cards/baby-op6-going-super-saiyan.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op7-teamwork-drill.webp",
+      "bytes": 1575996,
+      "sha256": "b1cbf77b0e96bbbbdf83496853f37b20939dee27d463b5391ba766b7cd1bddbe",
+      "retained": "public/assets/cards/baby-op7-teamwork-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op8-red-neck-breaker.webp",
+      "bytes": 1663830,
+      "sha256": "d227cbf15911dcc3045d5d747a719f800c5a3f61245dd44c1059e577beddb9ec",
+      "retained": "public/assets/cards/baby-op8-red-neck-breaker.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-op9-solar-flare.webp",
+      "bytes": 1548172,
+      "sha256": "7f223dc26712dd3d82793ff5800a3f986237190e12102534ccbf3bb5fa3dd2e7",
+      "retained": "public/assets/cards/baby-op9-solar-flare.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-v1-black-control.webp",
+      "bytes": 1583464,
+      "sha256": "19eb45b9df5cf4cdac79bfdd5200d0395ff2ee2778cd4b128a036cf3881f4636",
+      "retained": "public/assets/cards/baby-v1-black-control.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/display/baby-v2-orange-analyzing-drill.webp",
+      "bytes": 1825536,
+      "sha256": "b97ff4c5fa0ff6b9ebccc184b9a3efdec05efd3e652f49b4dfc0004a2f91cedf",
+      "retained": "public/assets/cards/baby-v2-orange-analyzing-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-f1-broly.webp",
+      "bytes": 4594528,
+      "sha256": "8786699d03146a6e36709c86a6600b551527cf2553bd277e2a827ba0b446ea48",
+      "retained": "public/assets/cards/downloads/baby-f1-broly.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-ht1-goku-the-victorious.webp",
+      "bytes": 4732884,
+      "sha256": "d0d3a6b1a853f41e9b6325d3d7c2a1e2d30ae0a96f4ea55cbf17322aa3f1c0e4",
+      "retained": "public/assets/cards/downloads/baby-ht1-goku-the-victorious.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-ht2-baby-vegeta-the-maniacal.webp",
+      "bytes": 4666408,
+      "sha256": "52d61c25ed9036cdc3eb98f4fe0c9208897f2cc4db5b7f5771a4b6d2c9d35f89",
+      "retained": "public/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-ht3-super-android-17.webp",
+      "bytes": 4482024,
+      "sha256": "c563cdb17c3d802c90fd315f27400b6ab65057cf59eb23ace9350eacf4e2bc9b",
+      "retained": "public/assets/cards/downloads/baby-ht3-super-android-17.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op1-dr-myuu-s-agony.webp",
+      "bytes": 4928182,
+      "sha256": "14183467d52c19d3461ab2cd039b86027e5e2e52e5cb263f199db6e8999a60b7",
+      "retained": "public/assets/cards/downloads/baby-op1-dr-myuu-s-agony.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op10-valese.webp",
+      "bytes": 5033296,
+      "sha256": "38eaa9227bc98ad544480fb4369ed54401b3885aa61ed9d4293bab6d6f258059",
+      "retained": "public/assets/cards/downloads/baby-op10-valese.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op11-saiyan-side-crash.webp",
+      "bytes": 5666498,
+      "sha256": "83dd8f73243e152b5540af2557f7cc41f31eb6d530c15b047fa4d1912825257e",
+      "retained": "public/assets/cards/downloads/baby-op11-saiyan-side-crash.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op12-majin-buu-s-gift.webp",
+      "bytes": 5342642,
+      "sha256": "0d3bf50a8272d6bddb9a44ee973de91a0d25d686ad79eefdb61b301eb07c1d3c",
+      "retained": "public/assets/cards/downloads/baby-op12-majin-buu-s-gift.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op13-run-like-a-madman.webp",
+      "bytes": 5402524,
+      "sha256": "fffc0bead70a9cfafb4cbcb474b0396c7a7f06308f4de8dc957829e1ad67533a",
+      "retained": "public/assets/cards/downloads/baby-op13-run-like-a-madman.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op14-goten-s-side-block.webp",
+      "bytes": 5036406,
+      "sha256": "eca46b20a8746528ed8b95f8a07a7e71adffcb17435094d9288673643637c096",
+      "retained": "public/assets/cards/downloads/baby-op14-goten-s-side-block.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op15-goten-s-straight-beam.webp",
+      "bytes": 5683228,
+      "sha256": "4677ed7852a4a999cf2298e7f7632a29cbd671797ac346d27a1d45547c5ab884",
+      "retained": "public/assets/cards/downloads/baby-op15-goten-s-straight-beam.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op16-triple-whammy.webp",
+      "bytes": 5681696,
+      "sha256": "53473110995e62fc87eb6915e24b166b1691c480cdf646449f6b7821b34eafd9",
+      "retained": "public/assets/cards/downloads/baby-op16-triple-whammy.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op2-blue-dusting-drill.webp",
+      "bytes": 5844854,
+      "sha256": "0e5681ff94f36fc7df2386b8c318dca60171f4c220c7175dcbbb061723a6e64e",
+      "retained": "public/assets/cards/downloads/baby-op2-blue-dusting-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op3-circle-of-power.webp",
+      "bytes": 5572610,
+      "sha256": "2ece6c36119bcddb0bf5a11efbdec75d4a3d53d779c4d66725ab1cc1f1766eb1",
+      "retained": "public/assets/cards/downloads/baby-op3-circle-of-power.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op4-pure-annihilation.webp",
+      "bytes": 5115612,
+      "sha256": "a9e3d2068ca5c8ba69ffe4ff963d6ca3d1c57b37cd62bf3df2e760137dc8ab3d",
+      "retained": "public/assets/cards/downloads/baby-op4-pure-annihilation.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op5-orange-two-palm-woo.webp",
+      "bytes": 5267360,
+      "sha256": "0f8d96f684753f3414992c042f3a9c619424bb48302e879d5546bcc59f5a744d",
+      "retained": "public/assets/cards/downloads/baby-op5-orange-two-palm-woo.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op6-going-super-saiyan.webp",
+      "bytes": 5333982,
+      "sha256": "dc8701743c422f47f988c1b72f4d0aa291d86e96af189ada7457abeb643a1c25",
+      "retained": "public/assets/cards/downloads/baby-op6-going-super-saiyan.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op7-teamwork-drill.webp",
+      "bytes": 5312690,
+      "sha256": "b5c83cb09b991d6e0386c19f3b3bc8326b4b40be27d591c1dd22633f894b5a13",
+      "retained": "public/assets/cards/downloads/baby-op7-teamwork-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op8-red-neck-breaker.webp",
+      "bytes": 5401758,
+      "sha256": "0034ed19333a7bfed5241dd854c2061f4d253a2f31d1d9d282d44303112d64e1",
+      "retained": "public/assets/cards/downloads/baby-op8-red-neck-breaker.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-op9-solar-flare.webp",
+      "bytes": 5261310,
+      "sha256": "8f88870b5f9a01542e30d6f01810cf7f8ab5249c7c793f1fe3705ece337b958a",
+      "retained": "public/assets/cards/downloads/baby-op9-solar-flare.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-v1-black-control.webp",
+      "bytes": 5293554,
+      "sha256": "7e779110b22ca0d7c6aefe2a0306f5709939b71470be29f1de7630bce4164ea1",
+      "retained": "public/assets/cards/downloads/baby-v1-black-control.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/downloads/baby-v2-orange-analyzing-drill.webp",
+      "bytes": 5996558,
+      "sha256": "20166afd2379daebfb5db0644473aa06160f6b7a954bb39c796e6ff01c1f3b6f",
+      "retained": "public/assets/cards/downloads/baby-v2-orange-analyzing-drill.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-f1-broly-foil.webp",
+      "bytes": 1796938,
+      "sha256": "e9d994bb30fd8d14e875cd8e23d1a291539c89f6ccc48e5cf94baf30ec729a43",
+      "retained": "public/assets/cards/foil/baby-f1-broly-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-ht1-goku-the-victorious-foil.webp",
+      "bytes": 1764510,
+      "sha256": "aa5e3c5e019160d6b01bac8671a1d0e21f7b377a1e7bcaaac9a88a6d60443670",
+      "retained": "public/assets/cards/foil/baby-ht1-goku-the-victorious-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+      "bytes": 1771398,
+      "sha256": "1b6fa9b818601b2f5e162a37e571883e8ebe32a387bc00992fe90ed0a78f3145",
+      "retained": "public/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-ht3-super-android-17-foil.webp",
+      "bytes": 1739914,
+      "sha256": "7b37058cc16c1f5c99c8841714272f06a4e3837679b4042a0010f23793cb9be3",
+      "retained": "public/assets/cards/foil/baby-ht3-super-android-17-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op11-saiyan-side-crash-foil.webp",
+      "bytes": 1889022,
+      "sha256": "cf35201377b9a29e151cab43dc7075f9e47db194ab8cb7e0b42f0c27e3cd7d41",
+      "retained": "public/assets/cards/foil/baby-op11-saiyan-side-crash-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op12-majin-buu-s-gift-foil.webp",
+      "bytes": 1787022,
+      "sha256": "afa64f08db68c565010a255c4ee0c978b69282c74d0dba154a988620105246a7",
+      "retained": "public/assets/cards/foil/baby-op12-majin-buu-s-gift-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op13-run-like-a-madman-foil.webp",
+      "bytes": 1821230,
+      "sha256": "369ed03e87b8ee8dbf1a59827c4de9ad04de1d2a3ebd212368dbde8e01fe5da3",
+      "retained": "public/assets/cards/foil/baby-op13-run-like-a-madman-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op14-goten-s-side-block-foil.webp",
+      "bytes": 1735420,
+      "sha256": "ed2a589914c2151f3a4d165a9342b39365703971d4dc8d5b5671f2dc43f38c7e",
+      "retained": "public/assets/cards/foil/baby-op14-goten-s-side-block-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op15-goten-s-straight-beam-foil.webp",
+      "bytes": 1893514,
+      "sha256": "af6485571ba744a49d2e008537aaee2dc560bec25ddd7963c4796344873b6d75",
+      "retained": "public/assets/cards/foil/baby-op15-goten-s-straight-beam-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op16-triple-whammy-foil.webp",
+      "bytes": 1898590,
+      "sha256": "5ab6004775bddff5f93351b76d7999beaa827fc3956ea25794e3cf1b7dd37ea0",
+      "retained": "public/assets/cards/foil/baby-op16-triple-whammy-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op2-blue-dusting-drill-foil.webp",
+      "bytes": 1942922,
+      "sha256": "e7ac6bb3414a8e3bae73cca3c038ee5bf553284a0aec993a37c0067e5b4021f9",
+      "retained": "public/assets/cards/foil/baby-op2-blue-dusting-drill-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op3-circle-of-power-foil.webp",
+      "bytes": 1872270,
+      "sha256": "97799749363bb8de496833a1aeeb97d9798066e8bb6ba99e05a71a10b9b54aaa",
+      "retained": "public/assets/cards/foil/baby-op3-circle-of-power-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op5-orange-two-palm-woo-foil.webp",
+      "bytes": 1870204,
+      "sha256": "8ae8493a695348bcf47b9536fe2f50b5bbf8f30a9443c5a4595fd8a6742a8810",
+      "retained": "public/assets/cards/foil/baby-op5-orange-two-palm-woo-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op6-going-super-saiyan-foil.webp",
+      "bytes": 1813568,
+      "sha256": "b4abf4dc2d7b15c377a011b2f0175ab207201249b27909ca026d549828e48a59",
+      "retained": "public/assets/cards/foil/baby-op6-going-super-saiyan-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op8-red-neck-breaker-foil.webp",
+      "bytes": 1851824,
+      "sha256": "749a18d25a0c11e043887a63bc087b662170683c7a1aa9eb96f3ad56872729fd",
+      "retained": "public/assets/cards/foil/baby-op8-red-neck-breaker-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/display/baby-op9-solar-flare-foil.webp",
+      "bytes": 1745598,
+      "sha256": "9723dd0c01238cdaee3f994a9d7816dbb5a495746897d15a39259a9ca0399680",
+      "retained": "public/assets/cards/foil/baby-op9-solar-flare-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-f1-broly-foil.webp",
+      "bytes": 5672034,
+      "sha256": "ccf6892e0bc76d55ac5812c764ba3f74129f6b5a51211ae2ec6cbffaceca7d0b",
+      "retained": "public/assets/cards/downloads/foil/baby-f1-broly-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-ht1-goku-the-victorious-foil.webp",
+      "bytes": 5715056,
+      "sha256": "0ca4f776bfff2defb0d37c51c2af8f2709ec0b08a773d15eaa849fbf5d93b72d",
+      "retained": "public/assets/cards/downloads/foil/baby-ht1-goku-the-victorious-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+      "bytes": 5696892,
+      "sha256": "b10eb9e8607c6414f588c005c41ec578ac75c6a2c8b5388771176d697ef4b631",
+      "retained": "public/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-ht3-super-android-17-foil.webp",
+      "bytes": 5533514,
+      "sha256": "355b278cae4ced542a23d6be3a9beabf5d25e5605deb61d47b37f3192e98058f",
+      "retained": "public/assets/cards/downloads/foil/baby-ht3-super-android-17-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op11-saiyan-side-crash-foil.webp",
+      "bytes": 6209564,
+      "sha256": "f27d3abe9347348f5db101cc59a5fadc544664b8eacfd82b8af9fe5d73bed8f1",
+      "retained": "public/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op12-majin-buu-s-gift-foil.webp",
+      "bytes": 5889372,
+      "sha256": "79517e4527440361fba67ce453c728716d35d17ba83016b74617446cebfd2fc1",
+      "retained": "public/assets/cards/downloads/foil/baby-op12-majin-buu-s-gift-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op13-run-like-a-madman-foil.webp",
+      "bytes": 5961192,
+      "sha256": "27d46341c91723f9c135159ada455eafa41b3d7c0935c6e2e11fe54d3c06ad61",
+      "retained": "public/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op14-goten-s-side-block-foil.webp",
+      "bytes": 5604112,
+      "sha256": "cad16a7beae94d8a257bd420b0cd2d14d4ea362c47557762fb2996810909bcd5",
+      "retained": "public/assets/cards/downloads/foil/baby-op14-goten-s-side-block-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op15-goten-s-straight-beam-foil.webp",
+      "bytes": 6237984,
+      "sha256": "3a8fd8ae65b2e0dc620a8e9f5204ad9c55f15dd8bf6db58b4d0983ef1e636de9",
+      "retained": "public/assets/cards/downloads/foil/baby-op15-goten-s-straight-beam-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op16-triple-whammy-foil.webp",
+      "bytes": 6316626,
+      "sha256": "1d434a42771e47eb8b58a571d8bf86598cdc08fd78737838a42d8cf02c5e80c2",
+      "retained": "public/assets/cards/downloads/foil/baby-op16-triple-whammy-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op2-blue-dusting-drill-foil.webp",
+      "bytes": 6342680,
+      "sha256": "09934d6b83b610c92694f37a27409ca2f209309caacf0ae079bacf952cd3447a",
+      "retained": "public/assets/cards/downloads/foil/baby-op2-blue-dusting-drill-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op3-circle-of-power-foil.webp",
+      "bytes": 6194766,
+      "sha256": "10026c1220fbffb89696e620a4eca875f59b2b9dca0cc436d1c4a7504e73f7f6",
+      "retained": "public/assets/cards/downloads/foil/baby-op3-circle-of-power-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op5-orange-two-palm-woo-foil.webp",
+      "bytes": 5786764,
+      "sha256": "42f1cb82d53d440e3b1e62e69fb17f13d7c731659a06b155facde0711e98e9b4",
+      "retained": "public/assets/cards/downloads/foil/baby-op5-orange-two-palm-woo-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op6-going-super-saiyan-foil.webp",
+      "bytes": 5849962,
+      "sha256": "5a1cb7bbe2fd554ac66ed1870d986b2ac192b0a0fdbc94de0619a34fe3322eb9",
+      "retained": "public/assets/cards/downloads/foil/baby-op6-going-super-saiyan-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op8-red-neck-breaker-foil.webp",
+      "bytes": 5953956,
+      "sha256": "44cde512ac17aab5788000f6a81e29efbc9eb695c8a6b7ffa0f6d7d702fc1833",
+      "retained": "public/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/foil/downloads/baby-op9-solar-flare-foil.webp",
+      "bytes": 5799680,
+      "sha256": "3b1caff1a59107213a52647f0daffa8d9b877a5e5f7784fd2ad6ffee4da9bcc7",
+      "retained": "public/assets/cards/downloads/foil/baby-op9-solar-flare-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/gt-backers.json",
+      "bytes": 846,
+      "sha256": "83f0f50d86d49821a3e115150eb58f9712bf0666120541a5e08054df49e95943",
+      "retained": "tools/card-templates/v3/baby-additional-promos/gt-backers.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/manifest.json",
+      "bytes": 41418,
+      "sha256": "3a1fdf115e0feef539ad9f6fccc78878243bc2bff565e538ca49dcd5a5511628",
+      "retained": "tools/card-templates/v3/baby-additional-promos/manifest.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+      "bytes": 1227451,
+      "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+      "bytes": 2986672,
+      "sha256": "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "bytes": 3144450,
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/Baby-Saga-Set-Emblem.png",
+      "bytes": 1117981,
+      "sha256": "ed28af5bcdf4edb4ce44d4d18b6850ba9ab728684b6bfacdd488e8a222c2b342",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/Baby-Saga-Set-Emblem.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "bytes": 98108,
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/F1.png",
+      "bytes": 1930519,
+      "sha256": "aeee69fcdbd16a699cdf2aee0b4446fbe4befbe0ff8f8642ff3ff45c52931e67",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/F1.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/HT1.png",
+      "bytes": 1675575,
+      "sha256": "676e8374e4d03eb3ec71e38a1feb17c16ba1e82663687b33b63cb3c5249069fd",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/HT1.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/HT2.png",
+      "bytes": 2114021,
+      "sha256": "ced0db11aa1d0ef2c376f4451ab4810b5d15cf049289bedbcc085e4913210820",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/HT2.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/HT3.png",
+      "bytes": 1416626,
+      "sha256": "24df659c574244ebb3b2e370c7df50084907ed0121c96080aae13e23e4972311",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/HT3.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP1.png",
+      "bytes": 3493591,
+      "sha256": "2a2b10796463c9106b67465053608d11e77417bc1eddd071ead8c8b781fa844c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP1.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP10.png",
+      "bytes": 3415865,
+      "sha256": "5edf406e58e5dc6677eed02005bc6688232bb9185d3dace4beb8557f9d336c9f",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP10.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP11.png",
+      "bytes": 4451233,
+      "sha256": "f71d4d41ee24ded6882a1f8292d6376ab3ff4509dad7da5dc27f988958218977",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP11.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP12.png",
+      "bytes": 3925451,
+      "sha256": "77de1108a11202bb0217fb7347e9f1eea4fd470e7878507c14bf03db66937b2a",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP12.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP13.png",
+      "bytes": 3974391,
+      "sha256": "c1b1418b7b25e731db072a7d868b23f08e5cd8c9948632cb436018490d72262a",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP13.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP14.png",
+      "bytes": 3591760,
+      "sha256": "c990d5c6fb2ea873feceed7ad1e006d158f85a7e62f53cf808ef6d32e87cc1c6",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP14.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP15.png",
+      "bytes": 4277986,
+      "sha256": "917aa02820b1313d398eafad1db33565df353bb70daf4de7b83638c8c8bdc3c0",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP15.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP16.png",
+      "bytes": 4439391,
+      "sha256": "4f72117c6ff7086cb3d347afb60ea2cb8f48700ef41b8df1fcbf118bcd9a7125",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP16.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP2.png",
+      "bytes": 4366262,
+      "sha256": "3028f944a60b25862e75ff7b9b1beaf83b5121fdf00b9d8748530c6bb1ea4c3b",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP2.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP3.png",
+      "bytes": 4228979,
+      "sha256": "ce410fabd7849874e9caf8d3d02ebc12ce0c0a1c36a0b8560b53c4b23e7c9d6d",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP3.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP4.png",
+      "bytes": 3685715,
+      "sha256": "035365b69c45cd443b79cd99d4f47c03bdf906c2e2497d6ed849d4cc146be6f6",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP4.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP5.png",
+      "bytes": 3690310,
+      "sha256": "89f96875a7d6b2c77dc6a392f635a6a7d967062d8b247ca0c838e471a00e2342",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP5.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP6.png",
+      "bytes": 3732562,
+      "sha256": "b7d15b636a8598d48a4a1498ec458d8ce8df281b78f2588b19bf6029eb4709fc",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP6.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP7.png",
+      "bytes": 3808159,
+      "sha256": "93f89a632a56b985793e4d50c5b9b1510ac52982dbed0f4c4828b9e407fbad5d",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP7.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP8.png",
+      "bytes": 3902135,
+      "sha256": "d72c24aa02908acde809d01ca0acb602857ccba179f5e9712f47916abb0b3f83",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP8.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/OP9.png",
+      "bytes": 3797817,
+      "sha256": "bd69533cbfebdd3db65c6070d32baff0abb744195e0475060d5149ad1ac7255b",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP9.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/V1.png",
+      "bytes": 3973085,
+      "sha256": "2f07f4abc498598999f8d313d1b7bf9fb76cf00ffbd65293b281eb8c855111c2",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/V1.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/V2.png",
+      "bytes": 4381162,
+      "sha256": "e775f594f335a88f7868d448b9f34ddea754861de0c8e018a1388b61a9997076",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/V2.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/art/shared-hi-tech-paint.png",
+      "bytes": 1102332,
+      "sha256": "c25a7c806b554326b486f8d93673931f44695466fdbf68271fe5c37f4e2a0c35",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/art/shared-hi-tech-paint.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "bytes": 2701711,
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/emblem-approval.json",
+      "bytes": 1185,
+      "sha256": "508137196d60f2500f67cc46b5cde8a9383f09c54549c51ab9cffbe57fde5225",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/emblem-approval.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "bytes": 2199819,
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/power-icons/constant-power.svg",
+      "bytes": 1385,
+      "sha256": "58db2f79c4f6b67e23fb5239f798acd4c85a5bdce192e0b81e71162b01feddc8",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/power-icons/constant-power.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/ally.svg",
+      "bytes": 974,
+      "sha256": "7197547e22eb1e8e880ac7d7167f125a81293d5b640c9d0c428857ccf8e80218",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/ally.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/battleground.svg",
+      "bytes": 4985,
+      "sha256": "ca73ca32bf6cb932c68e30883202618b2b3ea03f2866e6d44367b22e74ccdc6c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/battleground.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/dragon-ball.svg",
+      "bytes": 4451,
+      "sha256": "1e7073d8734f4bdd20b15f9e090efedcce00bb6d44cb4113269da3559ec9b7bb",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/dragon-ball.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/drill.svg",
+      "bytes": 1768,
+      "sha256": "d708db14da1b352383e64c21d98c3241ec9efe3c94608fadc3a466063990545c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/drill.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/energy-combat.svg",
+      "bytes": 5075,
+      "sha256": "53be7ccbaafa23fe3921c1725457ef2fe05ab6cfc82347dfdd3cd4786a182f32",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/energy-combat.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/event.svg",
+      "bytes": 1097,
+      "sha256": "df97b103156ca515c05752ad5c90bc46ce234b015640015dc6136ee988027953",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/event.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/hero-personality.svg",
+      "bytes": 5856,
+      "sha256": "5e09669c4898c705b550d1b12f782d6fa853cb2ab78dc8f4ac2d9c7f85fe44b6",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/hero-personality.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/hero.svg",
+      "bytes": 2154,
+      "sha256": "0af7e5abc86dfdb36a7ccc27a9b755fa10e84b7b3eee665d863926d9f721b9f3",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/hero.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/location.svg",
+      "bytes": 3685,
+      "sha256": "e15711bf1bd57d15134a7feabd659810a3af8bbd7525c547c2e8b94bc90de78f",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/location.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/mastery.svg",
+      "bytes": 2741,
+      "sha256": "75bf32fc0299e5b0a8a7d8af2b8e673898c993b440a2732a6dce86185738c6d3",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/mastery.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/physical-combat.svg",
+      "bytes": 6174,
+      "sha256": "7e8d83ee2ceb7baf14aea9621db2a035b7526c4cb031eccd964e815bbf2c4f35",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/physical-combat.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/sensei.svg",
+      "bytes": 3171,
+      "sha256": "ca36d6f404a8d6f5940bc848de85baffa029473b90dcb9bbccd6d7c8de88d66f",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/sensei.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/setup.svg",
+      "bytes": 2779,
+      "sha256": "23a6e9ab060f491588a14a61b1e5de1487959e6db95c874f96ecec9db5a8b1ea",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/setup.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/villain-personality.svg",
+      "bytes": 4902,
+      "sha256": "4dfb71c535a0149a4c25a6220edb66f1d1a73a84c5c1d34ac9dd957066b7f14f",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/villain-personality.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/categories/villain.svg",
+      "bytes": 1199,
+      "sha256": "a4e1b160f23a0a795606aadefbd23bab928d3c94eb1ce7351eba1ce1e45a18b9",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/categories/villain.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/assets/text/personality-levels.json",
+      "bytes": 4511,
+      "sha256": "0f92966d2b4bce8ad208e28e5f515d0e39e25b1e843fba7c9356d99ea7fb1222",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/assets/text/personality-levels.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/backers/baby-op1-dr-myuu-s-agony.json",
+      "bytes": 133237,
+      "sha256": "e008db127c3bc38d9aeac95c461a2f934813419ec63fac050e957fdcbe6791b9",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/backers/baby-op1-dr-myuu-s-agony.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/backers/baby-pre4-black-clash.json",
+      "bytes": 143376,
+      "sha256": "0b9bc3ab48fe8a87b3a85e71c9cfd969e8bf75d2747588e6047ba8c0c718b1fd",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/backers/baby-pre4-black-clash.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/build_backers.py",
+      "bytes": 2908,
+      "sha256": "6ab94120c464aa4d8c3dd5756c67720a5f24e3b479cf6095a286a30c543f8dc4",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/build_backers.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/build_cards.py",
+      "bytes": 12599,
+      "sha256": "16e037cc8c03e98187f1729e1650214259e5f8757b8a75a063ca93d9bd4673bb",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/build_cards.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Black.svg",
+      "bytes": 59042,
+      "sha256": "11bb82e1ed9cb5a5d997d5efb290fb71d97ad48b6fb77f24aaa51288e4fd1c37",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Black.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Blue.svg",
+      "bytes": 55973,
+      "sha256": "ef50fcb7c34226ffd1ac3c187c97f709c55b8e1333e2a7e37e304f94da773e75",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Blue.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Freestyle-Backer.svg",
+      "bytes": 96904,
+      "sha256": "a6390e3fe99fbf91d3ab6e3a2d2810dce8d6a12936625b3d75579aed46cf0ed7",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Freestyle-Backer.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Freestyle.svg",
+      "bytes": 56096,
+      "sha256": "43d9cee3403d7daf48b93d0ea4d2a0d9d77a1fbd7967244db589bd129fab4876",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Freestyle.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Hero-Hi-Tech.svg",
+      "bytes": 216023,
+      "sha256": "1217f8b729341ddf9333f05965e2b5d195be19835920d31af3a693a5005a1ce2",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Hero-Hi-Tech.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Hero.svg",
+      "bytes": 89361,
+      "sha256": "b0f0d551fda3dede609a3e15e6978a37728d92b05530374081849a5faf9aeb0c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Hero.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Orange.svg",
+      "bytes": 60637,
+      "sha256": "5191e1a8f3bd9d5b0fac7e8a8a86384dc6fe38a35931d6ba8852f805e2437c24",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Orange.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Red.svg",
+      "bytes": 129898,
+      "sha256": "71bfdc78c45481400eea919f94bc03d732795c5ca3e4f5852deb9cfe602da7f5",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Red.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Saiyan.svg",
+      "bytes": 57744,
+      "sha256": "999c0fa6ee08a618fe27b685dfe0f4bd59c33c3b362a44d3f59d0d63f1180741",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Saiyan.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Villain-Hi-Tech.svg",
+      "bytes": 279295,
+      "sha256": "54f2d90d185f508d3506b04ac13b5a9d250da5e9adcd6db3801a0230e9f2ecfc",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Villain-Hi-Tech.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/donors/Villain.svg",
+      "bytes": 90863,
+      "sha256": "5b111bf5b4d78c05c4b6ad553425e40a04cc15a3902b0062bf09da6cb10f7a8d",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/donors/Villain.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/editor_layers.py",
+      "bytes": 1327,
+      "sha256": "9f06458613bcd8bc8f79addec3afe42f3c6c8d531006d154d271e8ee4c67ff07",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/editor_layers.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/foil/brushed-foil.webp",
+      "bytes": 863096,
+      "sha256": "b2138264655e727916fc2ce4c75ee7a6c697820616b5d721240f1686e3878380",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/foil/brushed-foil.webp"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/foil/generic-v3.svg",
+      "bytes": 289,
+      "sha256": "c921f132449276584cc7bd87fba0bef488af770c5422ace2ac97fe5a6b7ab3a1",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/foil/generic-v3.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/foil/material.json",
+      "bytes": 901,
+      "sha256": "e1d86144612469a1a0a1fd728e73c1b79c29a28a29967f21ec5836f4085ab4df",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/foil/material.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/foil/ultra-rare-foil.js",
+      "bytes": 6525,
+      "sha256": "d243eb60f18ac6f90173c9b2dbd52434b601c31ab8d87646c15032b2fa1fa10c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/foil/ultra-rare-foil.js"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/foil_material.py",
+      "bytes": 3668,
+      "sha256": "3e2f335645ba43d9f214c643a46e1013751490a069b5a38717506564bef16a6b",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/foil_material.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/fonts/BarlowCondensed-Bold.ttf",
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/fonts/BarlowCondensed-Bold.ttf"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/fonts/BarlowCondensed-OFL.txt",
+      "bytes": 4378,
+      "sha256": "f15bcb147f45ca7edb47109f4a887a3eecd09d29fc251f3fbb2d748b32abdaa2",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/fonts/BarlowCondensed-OFL.txt"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/fonts/Michroma-OFL.txt",
+      "bytes": 4396,
+      "sha256": "794cd6af4f25094b76d08f6324ced0f2e860742771c261dfe6612f5f95d73dbd",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/fonts/Michroma-OFL.txt"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/fonts/Michroma-Regular.ttf",
+      "bytes": 64344,
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/fonts/Michroma-Regular.ttf"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/fonts/Teko-OFL.txt",
+      "bytes": 4384,
+      "sha256": "87373a80b1915a60ddb8386983b57c403c210c3bfa29742eeccf88f9cd27b5ea",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/fonts/Teko-OFL.txt"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/fonts/Teko-SemiBold.ttf",
+      "bytes": 173812,
+      "sha256": "c6e312589232623060ab3d55b86d2b2978c5f5af958e96781acaf0f7043bc9b3",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/fonts/Teko-SemiBold.ttf"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/hi_tech.py",
+      "bytes": 6697,
+      "sha256": "84250fb523a4ee4d5726d2cd2c50a7ba83121517a5e0311339b82d1c389bde67",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/hi_tech.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-f1-broly.svg",
+      "bytes": 281763,
+      "sha256": "a1ab7ba5ba8134d7e662eae1bc4397ce14ee980a425ac670d4f008b9a7e23eec",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-f1-broly.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-ht1-goku-the-victorious.svg",
+      "bytes": 119514,
+      "sha256": "6c404e54df46662cfc72a1104bf11b34d546b3359af5e9d5a5595b226fa0b4ad",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-ht1-goku-the-victorious.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-ht2-baby-vegeta-the-maniacal.svg",
+      "bytes": 121037,
+      "sha256": "2533bcc9e1951f66e5c22efcb6dfb72d0970851d8ff2acccaf1db2ee54653f09",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-ht2-baby-vegeta-the-maniacal.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-ht3-super-android-17.svg",
+      "bytes": 115167,
+      "sha256": "a1a8a4feb678a6cbbec7830870c207a6bb14131ded1a87a9e38a30a75915fcb8",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-ht3-super-android-17.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op1-dr-myuu-s-agony.svg",
+      "bytes": 227633,
+      "sha256": "e515e7b452e1601b566e9dcfd68c13ec930b14019bb950b8fa918ea0e2c8c91c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op1-dr-myuu-s-agony.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op10-valese.svg",
+      "bytes": 215617,
+      "sha256": "bc44ab411131e8ca283f31a417acb691f4f1d97bb3662e99ff914d1fc0207e2b",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op10-valese.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op11-saiyan-side-crash.svg",
+      "bytes": 281726,
+      "sha256": "2169d157f95b53bcce183062d3de8c580dc45f53f365a88ca7f6eeb806b7a50c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op11-saiyan-side-crash.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op12-majin-buu-s-gift.svg",
+      "bytes": 212030,
+      "sha256": "0549d2dabd01d186c23050b2031cbb44985845ed27e42bfd75be8894d216f9bd",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op12-majin-buu-s-gift.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op13-run-like-a-madman.svg",
+      "bytes": 284195,
+      "sha256": "2004c73d14477abfabf745fa122ac9c628d18564c68058ace5309764130afce8",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op13-run-like-a-madman.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op14-goten-s-side-block.svg",
+      "bytes": 165987,
+      "sha256": "8774ab3015a0ec37e6d74f7bbdbffc0ab13c4abe4b55f66bed2ccbce93a76101",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op14-goten-s-side-block.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op15-goten-s-straight-beam.svg",
+      "bytes": 163368,
+      "sha256": "90f471cd692bcd83eb51fd49a92825129b4e8176a259206153140f0859700871",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op15-goten-s-straight-beam.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op16-triple-whammy.svg",
+      "bytes": 180650,
+      "sha256": "19e947b7d501c0a47a4d55c91f9e879897edff899e11990ddd82b60dba0cdbd2",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op16-triple-whammy.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op2-blue-dusting-drill.svg",
+      "bytes": 146005,
+      "sha256": "276aaa5fc5da2692542f7934116bbe49773015e02020d6ffa4e802abddca3091",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op2-blue-dusting-drill.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op3-circle-of-power.svg",
+      "bytes": 123529,
+      "sha256": "29332feb2e1bf5ef2f98d42551d0db51e93fdc9c954b882f36c7eaed4b0c09d8",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op3-circle-of-power.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op4-pure-annihilation.svg",
+      "bytes": 91532,
+      "sha256": "25f2ec5397da9163e5d1210200d6021f5a6c50c9b726bc0fdb8c742a17999d2f",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op4-pure-annihilation.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op5-orange-two-palm-woo.svg",
+      "bytes": 138494,
+      "sha256": "b7690a659b7bcde19c32e01de013f8600d4072cead0edb795f44548ad9dbb67c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op5-orange-two-palm-woo.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op6-going-super-saiyan.svg",
+      "bytes": 133592,
+      "sha256": "20bd189515b28ef744b2aafd22df1dd7f64d787ab1babbc8f01cd90b0124d868",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op6-going-super-saiyan.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op7-teamwork-drill.svg",
+      "bytes": 96979,
+      "sha256": "45ef74966cddb42707ced1d12713d00b430035210c6c4f8315d1ed4db46c14bc",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op7-teamwork-drill.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op8-red-neck-breaker.svg",
+      "bytes": 300366,
+      "sha256": "c49302194b9b4d3f25cdd6bda1ab0f8cec37b2d7610da34ea999e88d4f0ea0bf",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op8-red-neck-breaker.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-op9-solar-flare.svg",
+      "bytes": 167068,
+      "sha256": "18e686027b17d9101cbc2cd71926260931fbecc02ecd4eb66c8fec9c2e543793",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op9-solar-flare.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-v1-black-control.svg",
+      "bytes": 202072,
+      "sha256": "c1d26471ad483a3c5bec83bc4cdead607b218ff592891aa257fc1c975cd79b9d",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-v1-black-control.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/masters/baby-v2-orange-analyzing-drill.svg",
+      "bytes": 148875,
+      "sha256": "2fe0bd2a80c9746f2b47d8aa2522738493c1808616f61ea795092c9f8404dfe2",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-v2-orange-analyzing-drill.svg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/native_helpers.py",
+      "bytes": 6129,
+      "sha256": "340e2b4186242c7b8423539d3821c94efc0b2da131755e5855ab2873a4fda582",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/native_helpers.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/align_power_icon.py",
+      "bytes": 7385,
+      "sha256": "f81dae1265a6ac2baf0a0819b092aae5d7aa039801da4f6c646a1c51553a0744",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/align_power_icon.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/dragon_ball_v3.py",
+      "bytes": 3036,
+      "sha256": "cc70c7428c4d900272adceeb9db36188ec749a7d2697b13912415956f3492816",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/dragon_ball_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/extract-components.py",
+      "bytes": 4301,
+      "sha256": "ac5b3e7e10de9d9f51f8f16ffa593354fdf219c9c0acbea8ca4813f8c1af3ea9",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/extract-components.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/footer_spacing.py",
+      "bytes": 3444,
+      "sha256": "ce94cf7af8fe4be60f87cb4b1d9f1ec43825dbcfb1dbf3f8a8d90ba745a03d36",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/footer_spacing.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/middle_label_v3.py",
+      "bytes": 2832,
+      "sha256": "4b379235bd1bd6b16ed565dba76c1cf03aba13593916630fa61827da4d18fcae",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/middle_label_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/personality_corners_v3.py",
+      "bytes": 1734,
+      "sha256": "117dcebe388e1f5bbc591b3adef6d32e1c63dce4df04855527a3806cac4b80dc",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/personality_corners_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/personality_levels.py",
+      "bytes": 1188,
+      "sha256": "5f91e8e4ca862e03187b12247430013ea752b0112bffe76772c2d1b68235be16",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/personality_levels.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/personality_middle_v3.py",
+      "bytes": 3460,
+      "sha256": "472cc4dcb3fb722f2f254fb95c8bdf6dd37d2b17ad6921041f495c560828b471",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/personality_middle_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/power_icons.py",
+      "bytes": 3039,
+      "sha256": "030feb6b0e3ee9a225a9cc60ebeb8bfc12eebc37f217f5b3eac262e982b24df6",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/power_icons.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/star_layout.py",
+      "bytes": 2505,
+      "sha256": "34eb69a7ecea30c5dae8f38b61659bfc79e9fa2a6834e12af62104edb388d14c",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/star_layout.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/text_layout_v3.py",
+      "bytes": 3171,
+      "sha256": "3e159589361c9f6f4080691820373363bc3cfa81a3c7f56cb84e6db0bed458df",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/text_layout_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/text_v3.py",
+      "bytes": 1837,
+      "sha256": "ecbb0354be817e46a578807dc5c3fd3838815848669d213bf32994a42c4a03a0",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/text_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/title_fit_v3.py",
+      "bytes": 2870,
+      "sha256": "fd1c1629562ad87a7d35a97390a4a3842a8a81433b6a810315188b3f968b7d34",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/title_fit_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/native/scripts/title_width_v3.py",
+      "bytes": 3785,
+      "sha256": "c063d91931bce7d9ce214dfda1aa0d9dc915289805ec6f59b1841a34a59dff3f",
+      "retained": "tools/card-templates/v3/baby-additional-promos/native/scripts/title_width_v3.py"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/references/rules-review.json",
+      "bytes": 780,
+      "sha256": "f191ad6b785f16a2a89fbdfcba29f5b1fa6b5c25df7cc4c8d84b43e1d11d0f60",
+      "retained": "tools/card-templates/v3/baby-additional-promos/references/rules-review.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/review/Baby-Saga-Additional-Promos-Preview.jpg",
+      "bytes": 2657737,
+      "sha256": "a8759fa222ad8c088781d64aaa6ef24e75747054573609b59bfd626a6d90dc00",
+      "retained": "tools/card-templates/v3/baby-additional-promos/review/Baby-Saga-Additional-Promos-Preview.jpg"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/site/catalog-additions.json",
+      "bytes": 180302,
+      "sha256": "0e56e216494b85987645c4a7381de5edb526ce3502241f4f3a5904cf61352f64",
+      "retained": "tools/card-templates/v3/baby-additional-promos/site/catalog-additions.json"
+    },
+    {
+      "name": "Baby-Saga-Additional-Promos/site/prepare_assets.py",
+      "bytes": 6565,
+      "sha256": "4fba00356126b8b39c8469d4d9ea10451acf3a85701f16c74b7304eb7d3cda95",
+      "retained": "tools/card-templates/v3/baby-additional-promos/site/prepare_assets.py"
+    }
+  ]
+}

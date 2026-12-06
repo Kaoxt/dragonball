@@ -1,0 +1,76 @@
+{
+  "id": "baby-op5-orange-two-palm-woo",
+  "number": "OP5",
+  "svg_sha256": "b7690a659b7bcde19c32e01de013f8600d4072cead0edb795f44548ad9dbb67c",
+  "art_sha256": "89f96875a7d6b2c77dc6a392f635a6a7d967062d8b247ca0c838e471a00e2342",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Remain 1.",
+      "baseline": 1108.3,
+      "width": 566.048,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fd70088fea8dd9b7c093c7274bdf6684bb440891243a875421fed98bba5694f5",
+      "sha256": "7b2c5c4b20dfe5fbca9350cbf1d07547abe279d0dee9f15b022c213e30c104ee",
+      "bytes": 1672510,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c5ab40403dc803738dff4d34369a42365d39c4bcbcef6c5ecc458f0a9b8c4225",
+      "sha256": "0f8d96f684753f3414992c042f3a9c619424bb48302e879d5546bcc59f5a744d",
+      "bytes": 5267360,
+      "native_png_pixel_match": true
+    }
+  }
+}

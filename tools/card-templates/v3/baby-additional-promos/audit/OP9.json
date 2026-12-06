@@ -1,0 +1,82 @@
+{
+  "id": "baby-op9-solar-flare",
+  "number": "OP9",
+  "svg_sha256": "18e686027b17d9101cbc2cd71926260931fbecc02ecd4eb66c8fec9c2e543793",
+  "art_sha256": "bd69533cbfebdd3db65c6070d32baff0abb744195e0475060d5149ad1ac7255b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. HIT: Search",
+      "baseline": 1108.3,
+      "width": 589.6170000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for a Drill and play it.",
+      "baseline": 1167.3,
+      "width": 634.7460000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b0330c9aa6dc7e28518d4628a3b40ef706dec5b7a457c80e9c5d18acce6c698e",
+      "sha256": "7f223dc26712dd3d82793ff5800a3f986237190e12102534ccbf3bb5fa3dd2e7",
+      "bytes": 1548172,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "adfa71a7d0da3473ee3d2607a1a3cf5bbdb185d1739f0f891ff8585f36af8405",
+      "sha256": "8f88870b5f9a01542e30d6f01810cf7f8ab5249c7c793f1fe3705ece337b958a",
+      "bytes": 5261310,
+      "native_png_pixel_match": true
+    }
+  }
+}

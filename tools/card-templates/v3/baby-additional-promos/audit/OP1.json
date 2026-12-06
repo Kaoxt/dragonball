@@ -1,0 +1,54 @@
+{
+  "id": "baby-op1-dr-myuu-s-agony",
+  "number": "OP1",
+  "svg_sha256": "e515e7b452e1601b566e9dcfd68c13ec930b14019bb950b8fa918ea0e2c8c91c",
+  "art_sha256": "2a2b10796463c9106b67465053608d11e77417bc1eddd071ead8c8b781fa844c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Discard the top card of",
+      "baseline": 1049.3,
+      "width": 795.5640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck. If it is a Setup, your opponent",
+      "baseline": 1108.3,
+      "width": 796.838,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 4 cards of their Life Deck.",
+      "baseline": 1167.3,
+      "width": 759.0590000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "04fe358f4032c546c0f20fc919fb9f4d3aa527e260fe0936c24149bd8999676c",
+      "sha256": "80e342245dfe1a61e57321e32406b9c62298427e1b161b868acfdb141195f41e",
+      "bytes": 1478746,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c9d3058a978e5dce6397b6e04e263bd7450695e3277a5c4b4e48a1ae1d9a786f",
+      "sha256": "14183467d52c19d3461ab2cd039b86027e5e2e52e5cb263f199db6e8999a60b7",
+      "bytes": 4928182,
+      "native_png_pixel_match": true
+    }
+  }
+}

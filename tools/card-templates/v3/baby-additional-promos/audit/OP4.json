@@ -1,0 +1,42 @@
+{
+  "id": "baby-op4-pure-annihilation",
+  "number": "OP4",
+  "svg_sha256": "25f2ec5397da9163e5d1210200d6021f5a6c50c9b726bc0fdb8c742a17999d2f",
+  "art_sha256": "035365b69c45cd443b79cd99d4f47c03bdf906c2e2497d6ed849d4cc146be6f6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Banish an Ally in play.",
+      "baseline": 1049.3,
+      "width": 774.5919999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0dbca1b3cf4c01820f3c1f1a18fef2bcee0a88ce6f8358f6b465ab6987e28215",
+      "sha256": "6b1ba58be70b19772da477c7d9174986dc391baf7a423c32f32e15a8a1b878a0",
+      "bytes": 1527734,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3de42d44b92b30e7e166756509d93e646a53bd3c0743a66dc5fe8664495ec9e9",
+      "sha256": "a9e3d2068ca5c8ba69ffe4ff963d6ca3d1c57b37cd62bf3df2e760137dc8ab3d",
+      "bytes": 5115612,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "baby-op7-teamwork-drill",
+  "number": "OP7",
+  "svg_sha256": "45ef74966cddb42707ced1d12713d00b430035210c6c4f8315d1ed4db46c14bc",
+  "art_sha256": "93f89a632a56b985793e4d50c5b9b1510ac52982dbed0f4c4828b9e407fbad5d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Each of",
+      "baseline": 1049.3,
+      "width": 441.66375000000005,
+      "icon_inline": true
+    },
+    {
+      "text": "your Allies gains +2 PUR.",
+      "baseline": 1108.3,
+      "width": 435.2180000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      551.63,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      619.379,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      551.63,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ed490e6f12c8a4417bddbfbb4eb3c61bbf27f2f63f75e059bcfed83b8f52438e",
+      "sha256": "b1cbf77b0e96bbbbdf83496853f37b20939dee27d463b5391ba766b7cd1bddbe",
+      "bytes": 1575996,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "64bebce41f3f93646f7431b72a6dbdae33e373df21fc0ea9ef211dcca69fa24d",
+      "sha256": "b5c83cb09b991d6e0386c19f3b3bc8326b4b40be27d591c1dd22633f894b5a13",
+      "bytes": 5312690,
+      "native_png_pixel_match": true
+    }
+  }
+}

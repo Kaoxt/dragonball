@@ -14,7 +14,7 @@ export function isUltraRare(card) {
 export function usesBrushedFoil(card) {
   return isUltraRare(card) || card?.foilProfile === 'brushed-v3';
 }
-const finishImages = new Map(catalog.filter(card => isHiTech(card) || isUltraRare(card)).flatMap(card => [card.image, card.downloadImage].filter(Boolean).map(source => [source.split('?')[0], card])));
+const finishImages = new Map(catalog.filter(card => isHiTech(card) || usesBrushedFoil(card)).flatMap(card => [card.image, card.downloadImage].filter(Boolean).map(source => [source.split('?')[0], card])));
 export function finishForImage(source, origin = 'https://dragonballocg.com') {
   if (!source) return null;
   try {

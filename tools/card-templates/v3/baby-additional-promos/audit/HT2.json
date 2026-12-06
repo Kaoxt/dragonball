@@ -1,0 +1,43 @@
+{
+  "id": "baby-ht2-baby-vegeta-the-maniacal",
+  "number": "HT2",
+  "svg_sha256": "2533bcc9e1951f66e5c22efcb6dfb72d0970851d8ff2acccaf1db2ee54653f09",
+  "art_sha256": "ced0db11aa1d0ef2c376f4451ab4810b5d15cf049289bedbcc085e4913210820",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 0
+  },
+  "rule_scale": 1,
+  "rules": [],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7f686843b57bd63f68fd3ff24a4419ee67faa2271b9d9fd64e9473a16f19fb42",
+      "sha256": "fb9d51cd90d16f8e29b78ed622d00eb6a78ad4a527ea624210ffc4fe3dfbf966",
+      "bytes": 1504090,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e99790bd9c7c155ff208449571f8361d16183c59f462fc670b7a85478873ad33",
+      "sha256": "52d61c25ed9036cdc3eb98f4fe0c9208897f2cc4db5b7f5771a4b6d2c9d35f89",
+      "bytes": 4666408,
+      "native_png_pixel_match": true
+    },
+    "black_style_example": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d84e5a030ae9e6dc20b50b2318937385a9ffa776a309765957fa498259dd56d0",
+      "sha256": "f7f5db4410bccefedd8de29f5df88e11faa9459a4c0043ddd0ec2a22a5bd57d5",
+      "bytes": 1501270,
+      "native_png_pixel_match": true
+    }
+  }
+}

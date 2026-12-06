@@ -1,0 +1,165 @@
+{
+  "cards": [
+    {
+      "code": "OP1",
+      "title": "Dr. Myuu's Agony",
+      "native_rules_rows": 3,
+      "power_stages": 0,
+      "foil": false
+    },
+    {
+      "code": "OP2",
+      "title": "Blue Dusting Drill",
+      "native_rules_rows": 3,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP3",
+      "title": "Circle of Power",
+      "native_rules_rows": 2,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP4",
+      "title": "Pure Annihilation",
+      "native_rules_rows": 1,
+      "power_stages": 0,
+      "foil": false
+    },
+    {
+      "code": "OP5",
+      "title": "Orange Two Palm Woo",
+      "native_rules_rows": 2,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP6",
+      "title": "Going Super Saiyan",
+      "native_rules_rows": 2,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP7",
+      "title": "Teamwork Drill",
+      "native_rules_rows": 2,
+      "power_stages": 0,
+      "foil": false
+    },
+    {
+      "code": "OP8",
+      "title": "Red Neck Breaker",
+      "native_rules_rows": 4,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP9",
+      "title": "Solar Flare",
+      "native_rules_rows": 3,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP10",
+      "title": "Valese",
+      "native_rules_rows": 3,
+      "power_stages": 17,
+      "foil": false
+    },
+    {
+      "code": "OP11",
+      "title": "Saiyan Side Crash",
+      "native_rules_rows": 5,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP12",
+      "title": "Majin Buu's Gift",
+      "native_rules_rows": 4,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP13",
+      "title": "Run Like a Madman",
+      "native_rules_rows": 5,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP14",
+      "title": "Goten's Side Block",
+      "native_rules_rows": 3,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP15",
+      "title": "Goten's Straight Beam",
+      "native_rules_rows": 3,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "OP16",
+      "title": "Triple Whammy",
+      "native_rules_rows": 3,
+      "power_stages": 0,
+      "foil": true
+    },
+    {
+      "code": "HT1",
+      "title": "Goku, the Victorious",
+      "native_rules_rows": 0,
+      "power_stages": 17,
+      "foil": true
+    },
+    {
+      "code": "HT2",
+      "title": "Baby Vegeta, the Maniacal",
+      "native_rules_rows": 0,
+      "power_stages": 17,
+      "foil": true
+    },
+    {
+      "code": "HT3",
+      "title": "Super Android 17",
+      "native_rules_rows": 0,
+      "power_stages": 17,
+      "foil": true
+    },
+    {
+      "code": "V1",
+      "title": "Black Control",
+      "native_rules_rows": 4,
+      "power_stages": 0,
+      "foil": false
+    },
+    {
+      "code": "V2",
+      "title": "Orange Analyzing Drill",
+      "native_rules_rows": 3,
+      "power_stages": 0,
+      "foil": false
+    },
+    {
+      "code": "F1",
+      "title": "Broly",
+      "native_rules_rows": 4,
+      "power_stages": 17,
+      "foil": true
+    }
+  ],
+  "regular_fronts": 44,
+  "foil_fronts": 32,
+  "backed_examples": 3,
+  "staged_catalog_records": 22,
+  "staged_webp_files": 76,
+  "all_stage_and_power_examples_match_outside_inherited_regions": true,
+  "applied_rules_document": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488"
+}

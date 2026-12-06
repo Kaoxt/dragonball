@@ -1,0 +1,60 @@
+{
+  "id": "baby-f1-broly",
+  "number": "F1",
+  "svg_sha256": "a1ab7ba5ba8134d7e662eae1bc4397ce14ee980a425ac670d4f008b9a7e23eec",
+  "art_sha256": "aeee69fcdbd16a699cdf2aee0b4446fbe4befbe0ff8f8642ff3ff45c52931e67",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When entering Combat, search your",
+      "baseline": 1049.3,
+      "width": 635.481,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Physical Combat card and",
+      "baseline": 1108.3,
+      "width": 729.561,
+      "icon_inline": false
+    },
+    {
+      "text": "put it in your hand. If you then have at least",
+      "baseline": 1167.3,
+      "width": 772.387,
+      "icon_inline": false
+    },
+    {
+      "text": "6 cards in hand, advance your MP 1 level.",
+      "baseline": 1226.3,
+      "width": 722.015,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cc99f3103cd475265f8d0a95417a9f19a1db9f74b2c666a2556aa22394012a27",
+      "sha256": "c1634907a030c954e0f34a83f5f37f0994b506609030a046388c12724e832204",
+      "bytes": 1506474,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6d7f884e32a4b31089826cac049e4106ef8801c39543e09dfe5da023d8572a7a",
+      "sha256": "8786699d03146a6e36709c86a6600b551527cf2553bd277e2a827ba0b446ea48",
+      "bytes": 4594528,
+      "native_png_pixel_match": true
+    }
+  }
+}

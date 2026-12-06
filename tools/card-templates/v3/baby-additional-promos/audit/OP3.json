@@ -1,0 +1,48 @@
+{
+  "id": "baby-op3-circle-of-power",
+  "number": "OP3",
+  "svg_sha256": "29332feb2e1bf5ef2f98d42551d0db51e93fdc9c954b882f36c7eaed4b0c09d8",
+  "art_sha256": "ce410fabd7849874e9caf8d3d02ebc12ce0c0a1c36a0b8560b53c4b23e7c9d6d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: If you have at least",
+      "baseline": 1049.3,
+      "width": 728.7280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "4 Allies in play, advance your MP 1 level.",
+      "baseline": 1108.3,
+      "width": 706.8739999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "616c064e98deadf8006e1c13b5982d7c651ee6041651a18e5802411b330b0de1",
+      "sha256": "f94225f36ccc2fc97a54dd7978ff8ee8550a44589ea4292734cd6166e29caf8f",
+      "bytes": 1679564,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fc6a6d875d7064d0c19fd10fd935a62c1e6a5c7ebdfbfa1ae148a0626e83951c",
+      "sha256": "2ece6c36119bcddb0bf5a11efbdec75d4a3d53d779c4d66725ab1cc1f1766eb1",
+      "bytes": 5572610,
+      "native_png_pixel_match": true
+    }
+  }
+}

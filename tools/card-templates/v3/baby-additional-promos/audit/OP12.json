@@ -1,0 +1,60 @@
+{
+  "id": "baby-op12-majin-buu-s-gift",
+  "number": "OP12",
+  "svg_sha256": "0549d2dabd01d186c23050b2031cbb44985845ed27e42bfd75be8894d216f9bd",
+  "art_sha256": "77de1108a11202bb0217fb7347e9f1eea4fd470e7878507c14bf03db66937b2a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Attach this card to one",
+      "baseline": 1049.3,
+      "width": 793.9470000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Drills other than Orange Focusing Drill.",
+      "baseline": 1108.3,
+      "width": 817.614,
+      "icon_inline": false
+    },
+    {
+      "text": "When your MP gains or loses a level,",
+      "baseline": 1167.3,
+      "width": 641.5570000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard this card in place of that Drill.",
+      "baseline": 1226.3,
+      "width": 669.1930000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "60c0d306dc9c297fabc2a31f06bfc5bb485c1ad2ee38169d52f43f3c26849b8b",
+      "sha256": "042e14f49f9db9fe6c6dbcdfe5e1c580a95922d36f5900b236e2e5e8a3a65f1d",
+      "bytes": 1608648,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "797575e212231be133fa54df774624278b6670e0925faa208be7e8a1f6529f4f",
+      "sha256": "0d3bf50a8272d6bddb9a44ee973de91a0d25d686ad79eefdb61b301eb07c1d3c",
+      "bytes": 5342642,
+      "native_png_pixel_match": true
+    }
+  }
+}

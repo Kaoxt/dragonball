@@ -1,0 +1,43 @@
+{
+  "id": "baby-ht1-goku-the-victorious",
+  "number": "HT1",
+  "svg_sha256": "6c404e54df46662cfc72a1104bf11b34d546b3359af5e9d5a5595b226fa0b4ad",
+  "art_sha256": "676e8374e4d03eb3ec71e38a1feb17c16ba1e82663687b33b63cb3c5249069fd",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 0
+  },
+  "rule_scale": 1,
+  "rules": [],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a9831dab6e425b57e19cbd13fb5caa9a420b6277466fa0b8d169df0898228902",
+      "sha256": "31b9f35da3e50575f9ac89ec563b369f0413a0dd8036705d648e402ebc68b79d",
+      "bytes": 1512120,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f702da57297370f0b0265c05cabc69740b969f29c3651bb2ef0581c6c4f59992",
+      "sha256": "d0d3a6b1a853f41e9b6325d3d7c2a1e2d30ae0a96f4ea55cbf17322aa3f1c0e4",
+      "bytes": 4732884,
+      "native_png_pixel_match": true
+    },
+    "black_style_example": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a7ffe89727488a54b01c880599bdb9f75a1604f55441b93029d6256dfe9d2fd8",
+      "sha256": "a16a7e94323826611b0d5cc8b6651b1512622bcc7650c285f87de07bf6cd0a9f",
+      "bytes": 1517974,
+      "native_png_pixel_match": true
+    }
+  }
+}

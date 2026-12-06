@@ -1,0 +1,82 @@
+{
+  "id": "baby-op16-triple-whammy",
+  "number": "OP16",
+  "svg_sha256": "19e947b7d501c0a47a4d55c91f9e879897edff899e11990ddd82b60dba0cdbd2",
+  "art_sha256": "4f72117c6ff7086cb3d347afb60ea2cb8f48700ef41b8df1fcbf118bcd9a7125",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Remain 2.",
+      "baseline": 1108.3,
+      "width": 573.594,
+      "icon_inline": false
+    },
+    {
+      "text": "Each Personality can use this card only once.",
+      "baseline": 1167.3,
+      "width": 804.6780000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.668,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "eddcf551eeddd3fa86c92bed699d264d8747259ba3eb8ee31b136671e772484c",
+      "sha256": "3e09fecfe5925efd6cf8cdf045021e181b74585a2cb3df516395d0693677b99f",
+      "bytes": 1698544,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "56342b08d8ce4c0b56950191306f06ca183500703bde8c588a90e8d9dba5e375",
+      "sha256": "53473110995e62fc87eb6915e24b166b1691c480cdf646449f6b7821b34eafd9",
+      "bytes": 5681696,
+      "native_png_pixel_match": true
+    }
+  }
+}
