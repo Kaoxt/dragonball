@@ -1,0 +1,113 @@
+{
+  "id": "super-17-138-red-ring-out",
+  "number": "138",
+  "svg_sha256": "df5810ec3e7f8f91fdae8366bb618fede32eaf6ddceaccd180ede984e041d619",
+  "art_sha256": "839e1ad6764c63aa1b87ce8a02a87216dccb22033baa1b40dfef752c0ca88302",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 stages. The opposing MP has",
+      "baseline": 1108.3,
+      "width": 713.6850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "-3 PUR until the end of your next turn.",
+      "baseline": 1167.3,
+      "width": 667.282,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1c73d1015b6fe7d9c8093b9f234eaf4705f5c7793249448796c80079c3fe7551",
+      "sha256": "e89250e10f0c350e29f122e15bc716bca2e8c00585bffcb12e377ef3254c6e33",
+      "bytes": 1741928,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "83bea2a5978a306fa146f68088a3bfdb772ef910ab5a85bfd1d6e624fc1ffa12",
+      "sha256": "fe3417f8576a12d3e83e12b3f7e62324187649671ed6120753e35558eace57e2",
+      "bytes": 5516294,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

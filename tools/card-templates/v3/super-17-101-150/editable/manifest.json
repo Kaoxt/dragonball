@@ -1,0 +1,1137 @@
+{
+  "release": "Super-17-Saga-101-150-Editable-Sources",
+  "unique_numbers": 50,
+  "illustrated_fronts": 50,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2336,
+      "sha256": "8a31428fdddec77c3f5b0814a32a6a8ecbba3f3d8ca08d33b45fb643df1e75fd"
+    },
+    {
+      "path": "audit/101.json",
+      "bytes": 2936,
+      "sha256": "15a9ea01b2dd84416caccb3d5e3eb903fc8f882f44df7c0648b2866a6240d664"
+    },
+    {
+      "path": "audit/102.json",
+      "bytes": 2750,
+      "sha256": "1992553ba21bf810f5a6a18fd457b2a0ff343621fd823da0eff1555e98cda783"
+    },
+    {
+      "path": "audit/103.json",
+      "bytes": 2024,
+      "sha256": "a350375221844d5dd1a4e4bd680c514f8ac8f13726f24e7eb20a540aa8107e3d"
+    },
+    {
+      "path": "audit/104.json",
+      "bytes": 3090,
+      "sha256": "424e4d0e7e4fc48bd2a8d1e11ddc6abe039441a711932f700bffce017586a215"
+    },
+    {
+      "path": "audit/105.json",
+      "bytes": 3108,
+      "sha256": "98b26881dfed4f6cd5471d3d2c9fbccb3cfe96050c200817fee25002b900166b"
+    },
+    {
+      "path": "audit/106.json",
+      "bytes": 2770,
+      "sha256": "cddd3c6c0461a3e0943aa3938f5c4458be3f522e32fc84f65db85d8e05045418"
+    },
+    {
+      "path": "audit/107.json",
+      "bytes": 2495,
+      "sha256": "a6067812c5a82c840bde83cc89a8d0768b648b0ec5242f086023648226d5f381"
+    },
+    {
+      "path": "audit/108.json",
+      "bytes": 2490,
+      "sha256": "6dc66e1985cb1e86d2b9b656e6fdd59b278d3f6ef63a4c6a1d150ae39c05883d"
+    },
+    {
+      "path": "audit/109.json",
+      "bytes": 2346,
+      "sha256": "9d01df4ebe403ed7de1e3397c7eada991c1f1551a4ff821ebb023ec2ac0dd39a"
+    },
+    {
+      "path": "audit/110.json",
+      "bytes": 2198,
+      "sha256": "be91108457e9bc50c0552c70af0e0c3b5949b22ea8018345631b8aecf45df4c1"
+    },
+    {
+      "path": "audit/111.json",
+      "bytes": 2343,
+      "sha256": "4f32eb6aef2ff7b0c58c6306119117476322324af8950e2bf37741b53b44ed9c"
+    },
+    {
+      "path": "audit/112.json",
+      "bytes": 2030,
+      "sha256": "27c5a63ebf281b1aff8dbbdbe56aec036cb55592a57b49105aa4b8f1bac583c1"
+    },
+    {
+      "path": "audit/113.json",
+      "bytes": 2529,
+      "sha256": "23e3a8ae93ab8c91a6d9d9c549c4813d8945bc4e2c921a7cd0ded86526f09749"
+    },
+    {
+      "path": "audit/114.json",
+      "bytes": 2463,
+      "sha256": "c44f6c050f821797fd8da1f0ae4d5b078037c76e7bca1b64de652fb521d9ea67"
+    },
+    {
+      "path": "audit/115.json",
+      "bytes": 2652,
+      "sha256": "d084c0127b0fc1fb93fca54ef65770e1c84be32da475332279f3846d03b4f37f"
+    },
+    {
+      "path": "audit/116.json",
+      "bytes": 1989,
+      "sha256": "e182d7e3fa5f0515c564dd56ea97fb2155d6874aa734f1109e7dc9137e74ce8d"
+    },
+    {
+      "path": "audit/117.json",
+      "bytes": 2154,
+      "sha256": "1699fa15d94cca53aab4044d81eb24692289e573b554d305344610e9f0a2ff58"
+    },
+    {
+      "path": "audit/118.json",
+      "bytes": 2637,
+      "sha256": "82afdb980b36d8aab604f6fb7bd89d72340389687197761f542a0b532fd6edb2"
+    },
+    {
+      "path": "audit/119.json",
+      "bytes": 3123,
+      "sha256": "681b70f3bde587eebcdf00b1fb93bbef0017b669815f4709c6215188b472e9ce"
+    },
+    {
+      "path": "audit/120.json",
+      "bytes": 2315,
+      "sha256": "5ba0d5b5077d11ff44f0a52a3ff7f862e04880aeaf56a3a87fe6fb93f11e8637"
+    },
+    {
+      "path": "audit/121.json",
+      "bytes": 2468,
+      "sha256": "d06b1c1aed9db870794704a2c8a610757a8eb49512ccbcf181ee25f044ec6241"
+    },
+    {
+      "path": "audit/122.json",
+      "bytes": 2497,
+      "sha256": "8f1bc091ff7f41fdf80804b5b597455076ba14d6c9ab290fc435375d2d10208f"
+    },
+    {
+      "path": "audit/123.json",
+      "bytes": 3077,
+      "sha256": "f779de2d90e058c810bbfc228b3f8f4094b3f7bcfe88e56d040b3d98668cd7e4"
+    },
+    {
+      "path": "audit/124.json",
+      "bytes": 2318,
+      "sha256": "c59178faf17822f056f35eae193c99f23db8d2b961c27c8d2d1f26259268e67f"
+    },
+    {
+      "path": "audit/125.json",
+      "bytes": 2025,
+      "sha256": "f17681b20d92d01bda5d7345c7964e2de71b55623757e5525fd96433c302bea6"
+    },
+    {
+      "path": "audit/126.json",
+      "bytes": 2931,
+      "sha256": "b1135b91156410a91c0c4a52e8e1b9eef6adb7c459f88ce1f670514d0ffb6834"
+    },
+    {
+      "path": "audit/127.json",
+      "bytes": 3120,
+      "sha256": "1505141b9ed056255eb8105b68245fa6cbc02324b306eb680af78a8864d171c4"
+    },
+    {
+      "path": "audit/128.json",
+      "bytes": 2327,
+      "sha256": "73fe189682ca5bc37ad30196d5b05f0bd89439faa0d8894946458eefd64a65ff"
+    },
+    {
+      "path": "audit/129.json",
+      "bytes": 2184,
+      "sha256": "9a9b54965301e911d637042f15486a1f8c56fc68a87e5f82026dfada7e1fdd7e"
+    },
+    {
+      "path": "audit/130.json",
+      "bytes": 2924,
+      "sha256": "0d3525ddd3e0929365d8087b9e7ebede8f1b97d7cb22d350f43674a99d8f3a09"
+    },
+    {
+      "path": "audit/131.json",
+      "bytes": 2024,
+      "sha256": "53da295031e60c6d85ca0c9719937100ddc077a1a553fc9eba6f344959979ceb"
+    },
+    {
+      "path": "audit/132.json",
+      "bytes": 1889,
+      "sha256": "b3e278617109c3460bf2db0cfe2a6e98de5046b95ae61251f57aad6c918859af"
+    },
+    {
+      "path": "audit/133.json",
+      "bytes": 2932,
+      "sha256": "d8b4231a12c745f01a1a4ae290b71edac86a54ce9f16eb8d3cfad20f58251c7b"
+    },
+    {
+      "path": "audit/134.json",
+      "bytes": 2760,
+      "sha256": "c4a525638f26f094e792395b7b4ad93df10058a209b857be9bee2f8be96d145d"
+    },
+    {
+      "path": "audit/135.json",
+      "bytes": 3096,
+      "sha256": "00dbf3141e8c7152a6b5b3172a477bdc48a8a7a35289750ab4f0cc601d378063"
+    },
+    {
+      "path": "audit/136.json",
+      "bytes": 2917,
+      "sha256": "3a341046044b833006076d907a369afd602f64fbf87df5dde01154ae1df7956d"
+    },
+    {
+      "path": "audit/137.json",
+      "bytes": 2165,
+      "sha256": "f9e996da9b2b076a347372360c0db83f4d421170526a887f6328e3856116fd5f"
+    },
+    {
+      "path": "audit/138.json",
+      "bytes": 2775,
+      "sha256": "ee0da1644f06c19aa4b5f7eb02b4f81b68edc19dd4b9af057b1731d023a82484"
+    },
+    {
+      "path": "audit/139.json",
+      "bytes": 2307,
+      "sha256": "d3b810f7bc9e04801ec3c5f7af094ff2415cd6a4037884ca160ade82e88da3e0"
+    },
+    {
+      "path": "audit/140.json",
+      "bytes": 2746,
+      "sha256": "5273bcfa021ea7d704b3b46377a8682411fb906e95729e7b91cf03f3e2dc45d5"
+    },
+    {
+      "path": "audit/141.json",
+      "bytes": 3120,
+      "sha256": "b6768199246bb9546d965fe02f55934a83a17e9bc1cf07ff076933084a2ff6b6"
+    },
+    {
+      "path": "audit/142.json",
+      "bytes": 2009,
+      "sha256": "950ef4f3bef787143185a1bfd96b52823d1e4fa7e53a187bef572596a49c8a32"
+    },
+    {
+      "path": "audit/143.json",
+      "bytes": 2945,
+      "sha256": "67e38406bad3d6126110838e3fa3b9abecb579b53c92110fc6433232cb662d0c"
+    },
+    {
+      "path": "audit/144.json",
+      "bytes": 3129,
+      "sha256": "c2b8316278a01ba28344f2ae794b36af411f500a5b2958d383c670a732933351"
+    },
+    {
+      "path": "audit/145.json",
+      "bytes": 3117,
+      "sha256": "286ec3556473dd7b13aadd61ea2dcb1fd03f84bbd0a79e6e2dd0c8ef04ada575"
+    },
+    {
+      "path": "audit/146.json",
+      "bytes": 3104,
+      "sha256": "012b3c98619d515d3bfd9019cdabcbc592058f0492921a4f8eb5ea18a65ea831"
+    },
+    {
+      "path": "audit/147.json",
+      "bytes": 3073,
+      "sha256": "ebd0487d6053af91b3122731585fcb9c684d9daa10871649c1ca072a89ca0f81"
+    },
+    {
+      "path": "audit/148.json",
+      "bytes": 2776,
+      "sha256": "9efb6debc3e63840ed942f7967c427956ca558f5859de6db0dd40ded84b9da66"
+    },
+    {
+      "path": "audit/149.json",
+      "bytes": 2926,
+      "sha256": "8686a46139f4a78f73e208f1ecd0bcbb196157097dc6acf9c9d7310c8751843a"
+    },
+    {
+      "path": "audit/150.json",
+      "bytes": 3089,
+      "sha256": "6de8b0bfd6907c52549388fe2e950615b6cd6e62dd650e3bf047c5a3c74aa070"
+    },
+    {
+      "path": "audit/release.json",
+      "bytes": 14022,
+      "sha256": "9fd31fa5a37c51da8652108045eb926c67dde468cf993adbb9786b744ce75138"
+    },
+    {
+      "path": "cards.json",
+      "bytes": 73278,
+      "sha256": "3251a0105e295bb02192593d68c3f97354b5c66dccf8c08049fe93fc9e7a357d"
+    },
+    {
+      "path": "checklist.csv",
+      "bytes": 13593,
+      "sha256": "d7ffdcbcb421d7dd831ccb278b407da9fafd205303de480a511c6e43ec485c35"
+    },
+    {
+      "path": "gt-backers.json",
+      "bytes": 5715,
+      "sha256": "0c338b9d3dff2bae433421eaed126393a7195e54883105909c06d7915e2c8dfc"
+    },
+    {
+      "path": "native/artwork-briefs.json",
+      "bytes": 20707,
+      "sha256": "bd0cfdf4ed331cd8581b3d05d5db05980f26961452e7a28ca9f544d74fc5d1a0"
+    },
+    {
+      "path": "native/assets/2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+      "bytes": 1227451,
+      "sha256": "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9"
+    },
+    {
+      "path": "native/assets/286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+      "bytes": 2986672,
+      "sha256": "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed"
+    },
+    {
+      "path": "native/assets/7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+      "bytes": 3144450,
+      "sha256": "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099"
+    },
+    {
+      "path": "native/assets/Super-17-Saga-Emblem.svg",
+      "bytes": 2260,
+      "sha256": "22526b3d371bf2da9d4f8c71b2d646bea6a5cd04c9c60e8cc0aac31145ba9278"
+    },
+    {
+      "path": "native/assets/a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+      "bytes": 98108,
+      "sha256": "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7"
+    },
+    {
+      "path": "native/assets/art/101.png",
+      "bytes": 3582523,
+      "sha256": "1233b7664a0a726621f89140e0be16d4b96f806eea3d1011a4fbdb98f5e8b28b"
+    },
+    {
+      "path": "native/assets/art/102.png",
+      "bytes": 4130069,
+      "sha256": "4678ff5fc7db70becf84d7552476a7696ec4615119406e4d91f4e42a2feb541b"
+    },
+    {
+      "path": "native/assets/art/103.png",
+      "bytes": 3762975,
+      "sha256": "a32d004d49022c80706d631585103245c3b20dcaa7b2b7395bd7559ce89483d4"
+    },
+    {
+      "path": "native/assets/art/104.png",
+      "bytes": 4068365,
+      "sha256": "50890c1edcfbbb94867323fb5920efec67400539f74b8e2acc0bf479549bc52c"
+    },
+    {
+      "path": "native/assets/art/105.png",
+      "bytes": 3998536,
+      "sha256": "e8c0a05dab886df981d7b28dbd6a78805929046831ad1eca6108f043c94804c5"
+    },
+    {
+      "path": "native/assets/art/106.png",
+      "bytes": 3683023,
+      "sha256": "5ef12dc23db452f02fe5b4a889c1a6e7aa308d210179a89313ede9b659dfad89"
+    },
+    {
+      "path": "native/assets/art/107.png",
+      "bytes": 4094502,
+      "sha256": "e9b76cc85bb568b08a76cd18196d2ad0be2bd12da0c08aa89f30cfc23252b5e6"
+    },
+    {
+      "path": "native/assets/art/108.png",
+      "bytes": 3701712,
+      "sha256": "829fcdfbea77380cc1d5422c1737ee522e37e8e0b0fe32016a72fbc1b2c97528"
+    },
+    {
+      "path": "native/assets/art/109.png",
+      "bytes": 3708671,
+      "sha256": "c03ceeddaf3ee23575e0f04627ae3b18656933213e45bfc360e0e6403ae8de8c"
+    },
+    {
+      "path": "native/assets/art/110.png",
+      "bytes": 4235136,
+      "sha256": "dae01425b100e9b6d5a57ef6a6b96e796dd3e6e56dfee81e1c28dc85f3e1e31b"
+    },
+    {
+      "path": "native/assets/art/111.png",
+      "bytes": 4280081,
+      "sha256": "e9a32338856d2c4e1abf8584c3e7b3db9cae0a2a7acebb7bf864529e6198316c"
+    },
+    {
+      "path": "native/assets/art/112.png",
+      "bytes": 3688172,
+      "sha256": "77679b3d486dd2a2f2cbb85621e031486e7dc95307f976c66c9d11c3a2b97fb7"
+    },
+    {
+      "path": "native/assets/art/113.png",
+      "bytes": 3838594,
+      "sha256": "25e958d61b69741d571cf8df841dd5df55f70fb4e27c35d3f4e658ef02d94f2f"
+    },
+    {
+      "path": "native/assets/art/114.png",
+      "bytes": 4256257,
+      "sha256": "002c70f3cc8a9d0d72704cdb7bf04bcf37bd7eb16b637953144f4760291fd91e"
+    },
+    {
+      "path": "native/assets/art/115.png",
+      "bytes": 4008209,
+      "sha256": "a8db407450e86d352e1e46ff68c46d1241be54d95c9dc1dae1a1ee2f8cfcf2d3"
+    },
+    {
+      "path": "native/assets/art/116.png",
+      "bytes": 3987522,
+      "sha256": "b648c2838435d2680cb6f6fcb9f9f6b4b809653b2f65fc20977099ebcd17207b"
+    },
+    {
+      "path": "native/assets/art/117.png",
+      "bytes": 3912354,
+      "sha256": "575c377edc99c041ae984935da69d2c1c3d2ce166548bc5ecd64d6fdb28117c1"
+    },
+    {
+      "path": "native/assets/art/118.png",
+      "bytes": 3688063,
+      "sha256": "519f830b5e4c9cacb227c75332bc68997143bc8e6dbbd803c66a9eba1196bb9d"
+    },
+    {
+      "path": "native/assets/art/119.png",
+      "bytes": 4541440,
+      "sha256": "ca18617b1a7c27ae752f52413258d2943c582f43fe73c4082ecf7e55dc6002d1"
+    },
+    {
+      "path": "native/assets/art/120.png",
+      "bytes": 4769653,
+      "sha256": "e3e02ba005033c37c6d88fb8d081d05cc0ffbf660423cca16d9908d94cec966b"
+    },
+    {
+      "path": "native/assets/art/121.png",
+      "bytes": 3818540,
+      "sha256": "d01bd2ac1b35474a87b25e9aeffa795ccdd7a21e7e3ec776f92d553ca116c97c"
+    },
+    {
+      "path": "native/assets/art/122.png",
+      "bytes": 3932253,
+      "sha256": "a27a52458753e45ac507c422f07a06aa35fafc7053fc9a77b2561178402a1237"
+    },
+    {
+      "path": "native/assets/art/123.png",
+      "bytes": 3691005,
+      "sha256": "f0f1ce94e0a6cf29cf3f57cf1eaefe85426243a23500f5d66b50a3175ab780b9"
+    },
+    {
+      "path": "native/assets/art/124.png",
+      "bytes": 4416013,
+      "sha256": "48184788e45577c2b9fbe0a0fc576889f82f07c624b1d78443a62e882e939a2b"
+    },
+    {
+      "path": "native/assets/art/125.png",
+      "bytes": 4265279,
+      "sha256": "b37e6df5e521f0247d13642931f506093bf6d7499d7eb1ea0d2e8197410e87d9"
+    },
+    {
+      "path": "native/assets/art/126.png",
+      "bytes": 4263966,
+      "sha256": "f7be2f68f046bc748d7ee772819550e3102dfaf3318e72b8cb4438771f01763c"
+    },
+    {
+      "path": "native/assets/art/127.png",
+      "bytes": 4125013,
+      "sha256": "5b3cc69cc09b43e7f3fcd393f3c455e881bfc054e8ce8a534e6919a83c4cbc6c"
+    },
+    {
+      "path": "native/assets/art/128.png",
+      "bytes": 4385634,
+      "sha256": "a5d6992c8eabdb115db73ac2abd27cde217b32cc786d604b5e2bed113fac54f4"
+    },
+    {
+      "path": "native/assets/art/129.png",
+      "bytes": 3915854,
+      "sha256": "f291328a8ecc2aea86c87d86bcac9392aac16b3cb368d95195979b8514e07b31"
+    },
+    {
+      "path": "native/assets/art/130.png",
+      "bytes": 3908808,
+      "sha256": "a5a101c4f0f4ecb3029ccb1753a34b0334260fa4f39e967b729bc31b27352f81"
+    },
+    {
+      "path": "native/assets/art/131.png",
+      "bytes": 3890445,
+      "sha256": "a1178152a318da12fbce0a434d027acf99e919294ea0d8c275fce8933e508485"
+    },
+    {
+      "path": "native/assets/art/132.png",
+      "bytes": 3702558,
+      "sha256": "78cab339c76c138b5f61a89da474f741ae5acd64d9456fd6def42a9c39ff2367"
+    },
+    {
+      "path": "native/assets/art/133.png",
+      "bytes": 3727480,
+      "sha256": "f2a4cc6e86c58314a5ad5548d64793f74b77e4db9a9cb827eed36615d1452d8e"
+    },
+    {
+      "path": "native/assets/art/134.png",
+      "bytes": 3921888,
+      "sha256": "22564fdd195ba0a274ccada21de2cbf6070d7cc902da82ecc9711e4e9560b6a1"
+    },
+    {
+      "path": "native/assets/art/135.png",
+      "bytes": 3637456,
+      "sha256": "5e359b1d7c94f12d9d68d2b7348931c05cbb8964d138366dcf49756b901ac240"
+    },
+    {
+      "path": "native/assets/art/136.png",
+      "bytes": 3852244,
+      "sha256": "04501004c75e48094aa8518fd9156e9ac2a4499420a7f283bcd29621003c31a0"
+    },
+    {
+      "path": "native/assets/art/137.png",
+      "bytes": 3457006,
+      "sha256": "3a7ee7df118161cee923331ea139f297519808b0cc4aa8f5e6c0c3155cf07bc2"
+    },
+    {
+      "path": "native/assets/art/138.png",
+      "bytes": 4154240,
+      "sha256": "839e1ad6764c63aa1b87ce8a02a87216dccb22033baa1b40dfef752c0ca88302"
+    },
+    {
+      "path": "native/assets/art/139.png",
+      "bytes": 4079460,
+      "sha256": "a698fc3d2518019582a8bff41b822021f1539f448f33c9239437d0172a64ce47"
+    },
+    {
+      "path": "native/assets/art/140.png",
+      "bytes": 3999323,
+      "sha256": "192a518ffee45964cbc509fc203006d7f48dcdd6b4b8a059b9700b405db34d2c"
+    },
+    {
+      "path": "native/assets/art/141.png",
+      "bytes": 3937434,
+      "sha256": "cb0bdaf5141baa687b6192ed70ffb958321e156b6d6ca6498552dc65b3795f64"
+    },
+    {
+      "path": "native/assets/art/142.png",
+      "bytes": 3838533,
+      "sha256": "fe888f1d7d2ad937a4f7491ae0703d8111b56e9b4bc3d564291e7823531bf0f2"
+    },
+    {
+      "path": "native/assets/art/143.png",
+      "bytes": 3752197,
+      "sha256": "7ae3e6e39adec2e16d43755deff5359d2ee5c20ff9a6f4c6610a4f18c1a9519d"
+    },
+    {
+      "path": "native/assets/art/144.png",
+      "bytes": 3955069,
+      "sha256": "de212347967990e13b0085aa5e5a270767e7463ed27943352f1202c3c52fe540"
+    },
+    {
+      "path": "native/assets/art/145.png",
+      "bytes": 4276825,
+      "sha256": "9fa12a1fa0cd935d04ae93bb34ab46f901d169b8d7726ad2d94baf11d964254f"
+    },
+    {
+      "path": "native/assets/art/146.png",
+      "bytes": 3599095,
+      "sha256": "7f37bf4ad736b99466d773950b679174d06203c2b27007659dbdc739c99e81dc"
+    },
+    {
+      "path": "native/assets/art/147.png",
+      "bytes": 3471298,
+      "sha256": "754eaa9e8899250bd73549c55dc15304001300d7f887ae5502fb1bf80dc11b0b"
+    },
+    {
+      "path": "native/assets/art/148.png",
+      "bytes": 3825767,
+      "sha256": "c02f350fd22d749b347c59afb2bfea7391d3ca6c19184dc90a3a2f322e7b8472"
+    },
+    {
+      "path": "native/assets/art/149.png",
+      "bytes": 4216150,
+      "sha256": "740e528b51330a4d4b2b1e2afcb479c4d56d68d8b229f51bef9fbb7b1cea7c16"
+    },
+    {
+      "path": "native/assets/art/150.png",
+      "bytes": 4110654,
+      "sha256": "587c2d9a159b9f9aeb6076ed9ef8c2e9b6164d589622de870e2d982e9948ad66"
+    },
+    {
+      "path": "native/assets/d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+      "bytes": 2701711,
+      "sha256": "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb"
+    },
+    {
+      "path": "native/assets/f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+      "bytes": 2199819,
+      "sha256": "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245"
+    },
+    {
+      "path": "native/assets/power-icons/constant-power.svg",
+      "bytes": 1385,
+      "sha256": "58db2f79c4f6b67e23fb5239f798acd4c85a5bdce192e0b81e71162b01feddc8"
+    },
+    {
+      "path": "native/assets/text/categories/ally.svg",
+      "bytes": 974,
+      "sha256": "7197547e22eb1e8e880ac7d7167f125a81293d5b640c9d0c428857ccf8e80218"
+    },
+    {
+      "path": "native/assets/text/categories/battleground.svg",
+      "bytes": 4985,
+      "sha256": "ca73ca32bf6cb932c68e30883202618b2b3ea03f2866e6d44367b22e74ccdc6c"
+    },
+    {
+      "path": "native/assets/text/categories/dragon-ball.svg",
+      "bytes": 4451,
+      "sha256": "1e7073d8734f4bdd20b15f9e090efedcce00bb6d44cb4113269da3559ec9b7bb"
+    },
+    {
+      "path": "native/assets/text/categories/drill.svg",
+      "bytes": 1768,
+      "sha256": "d708db14da1b352383e64c21d98c3241ec9efe3c94608fadc3a466063990545c"
+    },
+    {
+      "path": "native/assets/text/categories/energy-combat.svg",
+      "bytes": 5075,
+      "sha256": "53be7ccbaafa23fe3921c1725457ef2fe05ab6cfc82347dfdd3cd4786a182f32"
+    },
+    {
+      "path": "native/assets/text/categories/event.svg",
+      "bytes": 1097,
+      "sha256": "df97b103156ca515c05752ad5c90bc46ce234b015640015dc6136ee988027953"
+    },
+    {
+      "path": "native/assets/text/categories/hero-personality.svg",
+      "bytes": 5856,
+      "sha256": "5e09669c4898c705b550d1b12f782d6fa853cb2ab78dc8f4ac2d9c7f85fe44b6"
+    },
+    {
+      "path": "native/assets/text/categories/hero.svg",
+      "bytes": 2154,
+      "sha256": "0af7e5abc86dfdb36a7ccc27a9b755fa10e84b7b3eee665d863926d9f721b9f3"
+    },
+    {
+      "path": "native/assets/text/categories/location.svg",
+      "bytes": 3685,
+      "sha256": "e15711bf1bd57d15134a7feabd659810a3af8bbd7525c547c2e8b94bc90de78f"
+    },
+    {
+      "path": "native/assets/text/categories/manifest.json",
+      "bytes": 5520,
+      "sha256": "6cdd9e17946ff46bcd44c72be75e291f2e1ce3b4e6667f7e5fee39ab5b1dd76a"
+    },
+    {
+      "path": "native/assets/text/categories/mastery.svg",
+      "bytes": 2741,
+      "sha256": "75bf32fc0299e5b0a8a7d8af2b8e673898c993b440a2732a6dce86185738c6d3"
+    },
+    {
+      "path": "native/assets/text/categories/physical-combat.svg",
+      "bytes": 6174,
+      "sha256": "7e8d83ee2ceb7baf14aea9621db2a035b7526c4cb031eccd964e815bbf2c4f35"
+    },
+    {
+      "path": "native/assets/text/categories/sensei.svg",
+      "bytes": 3171,
+      "sha256": "ca36d6f404a8d6f5940bc848de85baffa029473b90dcb9bbccd6d7c8de88d66f"
+    },
+    {
+      "path": "native/assets/text/categories/setup.svg",
+      "bytes": 2779,
+      "sha256": "23a6e9ab060f491588a14a61b1e5de1487959e6db95c874f96ecec9db5a8b1ea"
+    },
+    {
+      "path": "native/assets/text/categories/villain-personality.svg",
+      "bytes": 4902,
+      "sha256": "4dfb71c535a0149a4c25a6220edb66f1d1a73a84c5c1d34ac9dd957066b7f14f"
+    },
+    {
+      "path": "native/assets/text/categories/villain.svg",
+      "bytes": 1199,
+      "sha256": "a4e1b160f23a0a795606aadefbd23bab928d3c94eb1ce7351eba1ce1e45a18b9"
+    },
+    {
+      "path": "native/assets/text/personality-levels.json",
+      "bytes": 4511,
+      "sha256": "0f92966d2b4bce8ad208e28e5f515d0e39e25b1e843fba7c9356d99ea7fb1222"
+    },
+    {
+      "path": "native/assets/text/personality-pur-6.svg",
+      "bytes": 1246,
+      "sha256": "19b026633eaf3148e20316b672b63584b200a275d1527dfd5e56d7555f585cb2"
+    },
+    {
+      "path": "native/backers/super-17-118-blue-soul-alignment.json",
+      "bytes": 77893,
+      "sha256": "459782e15ee0d95b831e6b7631f86800c2c788135fa534de07ef7fdbc9cece3e"
+    },
+    {
+      "path": "native/backers/super-17-125-orange-amazing-rescue.json",
+      "bytes": 74548,
+      "sha256": "5d56dce4dafdded6747ceb78b5f3c7e698a093922f3eb2a357d4bf53d07f2ab0"
+    },
+    {
+      "path": "native/backers/super-17-134-red-disc-toss.json",
+      "bytes": 130354,
+      "sha256": "0ccbc6400e0794ee4954e41a22072a5eef135a5b3b5c4cc8dee931c736264935"
+    },
+    {
+      "path": "native/backers/super-17-135-red-gatling-gun.json",
+      "bytes": 188394,
+      "sha256": "f2ad2ee5df5e066362c1910313a7d139e9352a34ede0f2428d87ed4e860c5972"
+    },
+    {
+      "path": "native/backers/super-17-140-saiyan-soul-explosion.json",
+      "bytes": 115894,
+      "sha256": "e7d9f10b362ce78c22b2bb2b305da65009b7d1114b3b51e645680871da695f29"
+    },
+    {
+      "path": "native/backers/super-17-141-saiyan-spear.json",
+      "bytes": 179740,
+      "sha256": "9ca4f0d6d595c043cd437d397feeb1d54e43a97dbb9985a5bb3fddd447d48f9b"
+    },
+    {
+      "path": "native/backers/super-17-149-super-android-17s-bear-crash.json",
+      "bytes": 119031,
+      "sha256": "7338adb26a2e85f0f551561e1ac4c026e562d964b4ee604b9caf994d3cf031dd"
+    },
+    {
+      "path": "native/build_backers.py",
+      "bytes": 3218,
+      "sha256": "05c606ebe30a5fd11c11cd9da14279f5b7c1b18f5e7fcbaa1d97912196f37337"
+    },
+    {
+      "path": "native/build_cards.py",
+      "bytes": 10986,
+      "sha256": "e440918f854b07312aa18b1679d7cf594cedca6a38b5f3ccd6bb2658b74920aa"
+    },
+    {
+      "path": "native/build_catalog.py",
+      "bytes": 5131,
+      "sha256": "7e82ebc071850e57350655b8abe9b11530c3fcaee97525cc7ef6d9c0120b56f1"
+    },
+    {
+      "path": "native/donors/Black.svg",
+      "bytes": 58833,
+      "sha256": "266dee20df97d919e041cf34a9f64b8fe9a10a2e114ce362b161e7e0b519bbad"
+    },
+    {
+      "path": "native/donors/Blue.svg",
+      "bytes": 55779,
+      "sha256": "3813bc52e438274125ed78c9938784fffc179eef5e7d21a9ff864df26e6edf4a"
+    },
+    {
+      "path": "native/donors/Freestyle-Backer.svg",
+      "bytes": 96661,
+      "sha256": "38bf87e7bf0d1c3dddfda86f36c3bd22a49e2b7732f7067a5246ee9cf072f257"
+    },
+    {
+      "path": "native/donors/Freestyle.svg",
+      "bytes": 55858,
+      "sha256": "5a5e8deec03ad75ffec27119e9d6fc50d4033ee6be757f49dd11e8893131208b"
+    },
+    {
+      "path": "native/donors/Hero.svg",
+      "bytes": 89301,
+      "sha256": "fa89bf0d467e9962e94c4290f12540811440d293add0d8e088cb5ffc1078a3a9"
+    },
+    {
+      "path": "native/donors/Orange.svg",
+      "bytes": 60385,
+      "sha256": "a8fb34df74eabfe2da232468118ed97c09112f0e5487822c98114da27928b36b"
+    },
+    {
+      "path": "native/donors/Red.svg",
+      "bytes": 129653,
+      "sha256": "1d29b3cc6bb13f57d3d495a5febf41dee53c918356b2f243a589734bf6ea6503"
+    },
+    {
+      "path": "native/donors/Saiyan.svg",
+      "bytes": 57513,
+      "sha256": "71a73fed93da72bef8d0e77c2c19a34f080aab1f6cf2defd797553374734e8ed"
+    },
+    {
+      "path": "native/donors/Villain.svg",
+      "bytes": 90744,
+      "sha256": "77312eea7849f7a540d119c444892d9f45934099d9a35044d615708336aa883a"
+    },
+    {
+      "path": "native/editor_layers.py",
+      "bytes": 1331,
+      "sha256": "aecdda186ff3335c82331437d1570760bf01ee4608d94c045379a9c905827a98"
+    },
+    {
+      "path": "native/fonts/BarlowCondensed-Bold.ttf",
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+    },
+    {
+      "path": "native/fonts/BarlowCondensed-OFL.txt",
+      "bytes": 4378,
+      "sha256": "f15bcb147f45ca7edb47109f4a887a3eecd09d29fc251f3fbb2d748b32abdaa2"
+    },
+    {
+      "path": "native/fonts/Michroma-OFL.txt",
+      "bytes": 4396,
+      "sha256": "794cd6af4f25094b76d08f6324ced0f2e860742771c261dfe6612f5f95d73dbd"
+    },
+    {
+      "path": "native/fonts/Michroma-Regular.ttf",
+      "bytes": 64344,
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87"
+    },
+    {
+      "path": "native/fonts/Teko-OFL.txt",
+      "bytes": 4384,
+      "sha256": "87373a80b1915a60ddb8386983b57c403c210c3bfa29742eeccf88f9cd27b5ea"
+    },
+    {
+      "path": "native/fonts/Teko-SemiBold.ttf",
+      "bytes": 173812,
+      "sha256": "c6e312589232623060ab3d55b86d2b2978c5f5af958e96781acaf0f7043bc9b3"
+    },
+    {
+      "path": "native/masters/super-17-101-vegeta-combat-ready.svg",
+      "bytes": 300592,
+      "sha256": "94ee09c4e5da75f8a5a37bb2fc7f72518a4384c2db373aa1b250a171360f7da9"
+    },
+    {
+      "path": "native/masters/super-17-102-vegeta-saiyan-enraged.svg",
+      "bytes": 257250,
+      "sha256": "9d393ef059dd5ed5a3b0e16556a5fa0560b49bc8b2d74529e92789b2d6bb7b96"
+    },
+    {
+      "path": "native/masters/super-17-103-videl-super-hero.svg",
+      "bytes": 213973,
+      "sha256": "1a8f3bb166320c4c4a13adfd6bea98048466cf5a7e709799b3019a65a1cb1b5e"
+    },
+    {
+      "path": "native/masters/super-17-104-villainous-carnage.svg",
+      "bytes": 285925,
+      "sha256": "65533c9185e21336f20b26722e0b66ebf5bf6a0f4161463b3e9719463b985c0f"
+    },
+    {
+      "path": "native/masters/super-17-105-android-rocket-crush.svg",
+      "bytes": 267870,
+      "sha256": "94cb820611e1f21ecfd653995e93550a93ef254d374e1419bb2318ca62a6026d"
+    },
+    {
+      "path": "native/masters/super-17-106-black-fallback.svg",
+      "bytes": 171775,
+      "sha256": "0bc603b621f9202735793ce2d94e26bbef4bb3392bba5caf6d07008065e9ef2c"
+    },
+    {
+      "path": "native/masters/super-17-107-black-good-bye.svg",
+      "bytes": 264703,
+      "sha256": "d2936c57027f0ec549a5a1f6deff0181e8c25c79b6f60126215682778012e649"
+    },
+    {
+      "path": "native/masters/super-17-108-black-gripe.svg",
+      "bytes": 264095,
+      "sha256": "2e909398a2be7c62823ff78e034a121238e2c2f7301676545e157001e30e514c"
+    },
+    {
+      "path": "native/masters/super-17-109-black-hidden-drill.svg",
+      "bytes": 222296,
+      "sha256": "40b9f5281706b9000001f3fa8fc279cb0c2d87c12c418e13fe9d996b55b5fbef"
+    },
+    {
+      "path": "native/masters/super-17-110-black-morbid-cuisine-drill.svg",
+      "bytes": 184394,
+      "sha256": "25cccf87ae81fbe58b8d72034309e0dedb7e93bfed855250fd4ac5598ada9371"
+    },
+    {
+      "path": "native/masters/super-17-111-black-tickle-drill.svg",
+      "bytes": 215033,
+      "sha256": "c1910201047138797d129d493999f3d261caf0914f07d79cd3fcea1f7816db35"
+    },
+    {
+      "path": "native/masters/super-17-112-blue-android-18s-grieving.svg",
+      "bytes": 138693,
+      "sha256": "fa86ee2fa53d058d0b0265c271d328a7641539bb20de1be3f0c126c4a1d5b935"
+    },
+    {
+      "path": "native/masters/super-17-113-blue-defensive-posture.svg",
+      "bytes": 288823,
+      "sha256": "4acd82c4056eb24e14c12ef6a57526618daf4091767ee22d03ee855d1b875f75"
+    },
+    {
+      "path": "native/masters/super-17-114-blue-restriction.svg",
+      "bytes": 251461,
+      "sha256": "b8115d7868f6f28a1f82bf08251b99dca12411ec6ef62ff5573528626509850b"
+    },
+    {
+      "path": "native/masters/super-17-115-blue-safeguard.svg",
+      "bytes": 151073,
+      "sha256": "99079057c3f7ac721fdb5b039647aceb5a1a6d466cbad6e972a32aa3625a1d6b"
+    },
+    {
+      "path": "native/masters/super-17-116-blue-scattershot-drill.svg",
+      "bytes": 110901,
+      "sha256": "6c766753bce6d113bfd378836083f3a72cf82dac9b6dfcc8f9d8d10865f17ae1"
+    },
+    {
+      "path": "native/masters/super-17-117-blue-searching.svg",
+      "bytes": 151880,
+      "sha256": "1eb9810d99b49639c93171c8ef602612cb23378f28f1699f05a2da254cb4c73e"
+    },
+    {
+      "path": "native/masters/super-17-118-blue-soul-alignment.svg",
+      "bytes": 165378,
+      "sha256": "c61dcb5f3202640f46e38702984ce9dca95c68065fd8202a964aa5e68dc0585c"
+    },
+    {
+      "path": "native/masters/super-17-119-chi-chis-broom-bustle.svg",
+      "bytes": 265761,
+      "sha256": "8faab4f8505f2c25701a53017560760132562a409154d6149a869d9a2f629ef2"
+    },
+    {
+      "path": "native/masters/super-17-120-city-rampage.svg",
+      "bytes": 230638,
+      "sha256": "a147ffdb44e09b582b2a36bf842b0bd29c3cdce9db62ee2164998c8c7937b9a5"
+    },
+    {
+      "path": "native/masters/super-17-121-final-breath.svg",
+      "bytes": 239925,
+      "sha256": "5b7a1b868438a06bea57cc07416e14dfacc70fac62b6b2632ebcb5f52f355e56"
+    },
+    {
+      "path": "native/masters/super-17-122-flight-drill.svg",
+      "bytes": 262156,
+      "sha256": "51e99e57d49cf0305a7727926d9bc5bd0939fb544e15eb3763d6d39dcd20538e"
+    },
+    {
+      "path": "native/masters/super-17-123-gokus-sacrificial-restraint.svg",
+      "bytes": 239279,
+      "sha256": "66b5ef9443a7b5b1aa73c9b60e219f1102e4bbebe6795c088376d4a88f49b2c0"
+    },
+    {
+      "path": "native/masters/super-17-124-massive-destruction.svg",
+      "bytes": 203253,
+      "sha256": "798e65a7e9f09dd4d6a2498bfdffbbe372e6f20eb8911dde512305447a913d14"
+    },
+    {
+      "path": "native/masters/super-17-125-orange-amazing-rescue.svg",
+      "bytes": 164289,
+      "sha256": "3ac787a81bda6687b34386a12d244fd504df1e9f99fd81b657422a3eaa50a85b"
+    },
+    {
+      "path": "native/masters/super-17-126-orange-android-17s-electric-shot.svg",
+      "bytes": 232179,
+      "sha256": "bd91fed214c363b735200adcd3ae1e64fd5997b31785989c2c1cfff406911f4e"
+    },
+    {
+      "path": "native/masters/super-17-127-orange-android-17s-personal-touch.svg",
+      "bytes": 304616,
+      "sha256": "06d81961b0f180b7a7d2b9d8e4a58c68a6b06dfbfdb4f85eecca91e8f79e1184"
+    },
+    {
+      "path": "native/masters/super-17-128-orange-conference-drill.svg",
+      "bytes": 212132,
+      "sha256": "18e9774789193cdf4f1f2c82c7a0e645d77bdb4a4d32cfc5870882786b580675"
+    },
+    {
+      "path": "native/masters/super-17-129-orange-dual-aura-drill.svg",
+      "bytes": 180208,
+      "sha256": "0dadca52e520f40589108a4426051dec021a7a99c8e956177495d86a9c8fe366"
+    },
+    {
+      "path": "native/masters/super-17-130-orange-juke.svg",
+      "bytes": 225620,
+      "sha256": "621ddc44f72b8877b52a329983fea47a98a71d5959ad77fd992139cab2b3af4b"
+    },
+    {
+      "path": "native/masters/super-17-131-orange-power-transmission-drill.svg",
+      "bytes": 133685,
+      "sha256": "e0d5185f1c02be5acc29b9d6103a41a491ec9ea1bafc21f57ac02dba8c9d4a01"
+    },
+    {
+      "path": "native/masters/super-17-132-piccolos-destruction-drill.svg",
+      "bytes": 104033,
+      "sha256": "a35fc039dfb1c51dc7b622354087aa8f4618bb3fd75a43e118a2c8aca333bd04"
+    },
+    {
+      "path": "native/masters/super-17-133-red-cells-tail-trap.svg",
+      "bytes": 265112,
+      "sha256": "1aeb2d92d1dbed65b8cb0984a75c96156116494aca29e1af2fda0987a4b30976"
+    },
+    {
+      "path": "native/masters/super-17-134-red-disc-toss.svg",
+      "bytes": 305515,
+      "sha256": "c427244d501924b7b3067e29fba4c88e31b944c3a20d83dc514926a8227229a7"
+    },
+    {
+      "path": "native/masters/super-17-135-red-gatling-gun.svg",
+      "bytes": 374652,
+      "sha256": "35bf59f1274829305e859c4028e771d540c6bfcade8329aca626962c279dd59d"
+    },
+    {
+      "path": "native/masters/super-17-136-red-illusion.svg",
+      "bytes": 293030,
+      "sha256": "db130c9ef967da5b72591644520360d0193e3bf144a54b114d6130d4ed6931d4"
+    },
+    {
+      "path": "native/masters/super-17-137-red-old-friends.svg",
+      "bytes": 235781,
+      "sha256": "a08f306a45a233fffc66b41bb446ba4dd59df0aa91edd55a1ea359433fb8590d"
+    },
+    {
+      "path": "native/masters/super-17-138-red-ring-out.svg",
+      "bytes": 235815,
+      "sha256": "df5810ec3e7f8f91fdae8366bb618fede32eaf6ddceaccd180ede984e041d619"
+    },
+    {
+      "path": "native/masters/super-17-139-saiyan-excitement.svg",
+      "bytes": 214607,
+      "sha256": "09b2941371fedc94019d72cc0ca4d88d78cb87c431401b7b645b421d503497bd"
+    },
+    {
+      "path": "native/masters/super-17-140-saiyan-soul-explosion.svg",
+      "bytes": 220632,
+      "sha256": "2ec1d93eda83745936489dead7ebf7e2e5c3d22760f12a71ce5e4c8e14778149"
+    },
+    {
+      "path": "native/masters/super-17-141-saiyan-spear.svg",
+      "bytes": 297967,
+      "sha256": "cac7929cf13091941753b4b421e50f703ca921e917712d90d2032242191e6856"
+    },
+    {
+      "path": "native/masters/super-17-142-saiyan-squeeze.svg",
+      "bytes": 126351,
+      "sha256": "5ea712b4b2623553528999334cfd6e1a867f8efb04ea0a766aa16468660a5a09"
+    },
+    {
+      "path": "native/masters/super-17-143-saiyan-vegetas-anger-release.svg",
+      "bytes": 217281,
+      "sha256": "4fd17573a384f9ea75af0d52c1463fa9a0369575949a77f03e9eb347360317a8"
+    },
+    {
+      "path": "native/masters/super-17-144-saiyan-vegetas-combination-jab.svg",
+      "bytes": 287849,
+      "sha256": "c6fd7ef28117c130d1e0e2777e59e1bcb3cfbe5fdabb242de9ab1bb1f8244c08"
+    },
+    {
+      "path": "native/masters/super-17-145-saiyan-vegetas-spinning-strike.svg",
+      "bytes": 256843,
+      "sha256": "88071c3ab8a77ce5d3e3183e711ccd687875a0c41558bd932d45417fc916fe76"
+    },
+    {
+      "path": "native/masters/super-17-146-super-android-17-the-completed.svg",
+      "bytes": 322253,
+      "sha256": "d43cd92026f40c6c6927a54b533c125194e0e8d8216d076788fd9d2ad9c8b6cb"
+    },
+    {
+      "path": "native/masters/super-17-147-super-android-17s-absorption.svg",
+      "bytes": 253490,
+      "sha256": "cf08cddac0d7810618d9dee7fded4a0eb05b123677ee65df8ad4aacc9302d961"
+    },
+    {
+      "path": "native/masters/super-17-148-super-android-17s-aerial-defense.svg",
+      "bytes": 180158,
+      "sha256": "ed7dd348c0e562831e63cdf524a4bc2ef1e3e687104f3d4395306051fc8a79e6"
+    },
+    {
+      "path": "native/masters/super-17-149-super-android-17s-bear-crash.svg",
+      "bytes": 223135,
+      "sha256": "91d8c884d1f6d9c753666f25e3c7b2ec013270fe6bd41079ab45674bdc7be24c"
+    },
+    {
+      "path": "native/masters/super-17-150-zarbons-devastation.svg",
+      "bytes": 275436,
+      "sha256": "3610c8a521b23f3e76ffae70555d5f5cc35537e120731cfec62e7644262a3647"
+    },
+    {
+      "path": "native/native_helpers.py",
+      "bytes": 6129,
+      "sha256": "340e2b4186242c7b8423539d3821c94efc0b2da131755e5855ab2873a4fda582"
+    },
+    {
+      "path": "native/production_details.py",
+      "bytes": 2039,
+      "sha256": "b94fea2de6800e88ee2365ab38c3db51d5cff5472a8d04ccad9d2607913abf1b"
+    },
+    {
+      "path": "native/scripts/align_power_icon.py",
+      "bytes": 7385,
+      "sha256": "f81dae1265a6ac2baf0a0819b092aae5d7aa039801da4f6c646a1c51553a0744"
+    },
+    {
+      "path": "native/scripts/dragon_ball_v3.py",
+      "bytes": 3036,
+      "sha256": "cc70c7428c4d900272adceeb9db36188ec749a7d2697b13912415956f3492816"
+    },
+    {
+      "path": "native/scripts/extract-components.py",
+      "bytes": 4824,
+      "sha256": "6519a5a910e3215de2e66c93e6bea1c71ca0955a4a94b5c74ca64cf0cdb900ea"
+    },
+    {
+      "path": "native/scripts/footer_spacing.py",
+      "bytes": 3444,
+      "sha256": "ce94cf7af8fe4be60f87cb4b1d9f1ec43825dbcfb1dbf3f8a8d90ba745a03d36"
+    },
+    {
+      "path": "native/scripts/middle_label_v3.py",
+      "bytes": 2832,
+      "sha256": "4b379235bd1bd6b16ed565dba76c1cf03aba13593916630fa61827da4d18fcae"
+    },
+    {
+      "path": "native/scripts/personality_corners_v3.py",
+      "bytes": 1734,
+      "sha256": "117dcebe388e1f5bbc591b3adef6d32e1c63dce4df04855527a3806cac4b80dc"
+    },
+    {
+      "path": "native/scripts/personality_levels.py",
+      "bytes": 1188,
+      "sha256": "5f91e8e4ca862e03187b12247430013ea752b0112bffe76772c2d1b68235be16"
+    },
+    {
+      "path": "native/scripts/personality_middle_v3.py",
+      "bytes": 3460,
+      "sha256": "472cc4dcb3fb722f2f254fb95c8bdf6dd37d2b17ad6921041f495c560828b471"
+    },
+    {
+      "path": "native/scripts/power_icons.py",
+      "bytes": 3039,
+      "sha256": "030feb6b0e3ee9a225a9cc60ebeb8bfc12eebc37f217f5b3eac262e982b24df6"
+    },
+    {
+      "path": "native/scripts/star_layout.py",
+      "bytes": 2505,
+      "sha256": "34eb69a7ecea30c5dae8f38b61659bfc79e9fa2a6834e12af62104edb388d14c"
+    },
+    {
+      "path": "native/scripts/text_layout_v3.py",
+      "bytes": 3640,
+      "sha256": "b458d9b377318f77cb9364b9af9a048d52013ea2a04c7868a2761ebeda1db8a4"
+    },
+    {
+      "path": "native/scripts/text_v3.py",
+      "bytes": 1837,
+      "sha256": "ecbb0354be817e46a578807dc5c3fd3838815848669d213bf32994a42c4a03a0"
+    },
+    {
+      "path": "native/scripts/title_fit_v3.py",
+      "bytes": 2870,
+      "sha256": "fd1c1629562ad87a7d35a97390a4a3842a8a81433b6a810315188b3f968b7d34"
+    },
+    {
+      "path": "native/scripts/title_width_v3.py",
+      "bytes": 3785,
+      "sha256": "c063d91931bce7d9ce214dfda1aa0d9dc915289805ec6f59b1841a34a59dff3f"
+    },
+    {
+      "path": "rules-review.json",
+      "bytes": 1394,
+      "sha256": "32b856ac1a7445a9fec8a20b2c2804205c2126cfec6df458cd65b88b609cd7bc"
+    },
+    {
+      "path": "site/stage_assets.py",
+      "bytes": 1294,
+      "sha256": "efdcfc18a70c428a24b03b11718030410993307d72af36c5e3ef231135977aa0"
+    }
+  ]
+}

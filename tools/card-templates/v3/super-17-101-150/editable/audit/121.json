@@ -1,0 +1,97 @@
+{
+  "id": "super-17-121-final-breath",
+  "number": "121",
+  "svg_sha256": "5b7a1b868438a06bea57cc07416e14dfacc70fac62b6b2632ebcb5f52f355e56",
+  "art_sha256": "d01bd2ac1b35474a87b25e9aeffa795ccdd7a21e7e3ec776f92d553ca116c97c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 531.601,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Use when you would lose the game.",
+      "baseline": 1108.3,
+      "width": 776.307,
+      "icon_inline": false
+    },
+    {
+      "text": "Delay your opponent\u2019s victory until the",
+      "baseline": 1167.3,
+      "width": 685.1669999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "start of your next turn, then check the",
+      "baseline": 1226.3,
+      "width": 679.5320000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "victory conditions again. Banish after use.",
+      "baseline": 1285.3,
+      "width": 751.807,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d6185bdbc6a5adbd8cad9b9a7bf46218adcdfb6693124e9672b24da8d5a5ad4d",
+      "sha256": "b4da04c3af97d829569b58d46d7e50bab2302c95c5f23af6ac109c5d22dd90cc",
+      "bytes": 1547332,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0ef7e4a2e67b02c8cc00d5f749e6fe2c7638c3c99f111c35aa86ce5db25331d0",
+      "sha256": "d49a45e593690042828e22d343b1f18762882730b24878f5b90248c70529c5f0",
+      "bytes": 5182168,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

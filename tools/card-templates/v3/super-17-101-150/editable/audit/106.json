@@ -1,0 +1,113 @@
+{
+  "id": "super-17-106-black-fallback",
+  "number": "106",
+  "svg_sha256": "0bc603b621f9202735793ce2d94e26bbef4bb3392bba5caf6d07008065e9ef2c",
+  "art_sha256": "5ef12dc23db452f02fe5b4a889c1a6e7aa308d210179a89313ede9b659dfad89",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any",
+      "baseline": 1049.3,
+      "width": 656.2289473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "attack. Banish the top 4 cards of your",
+      "baseline": 1108.3,
+      "width": 671.153,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent\u2019s discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 735.7349999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      633.401,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      684.093,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      633.401,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ab4a496ac41b48d578df84b0c46b12ef4a8b73915201eaf1670baffa9a1ce474",
+      "sha256": "a708b90bc4bebdb6d99fe0c4d7e23a4a289842707fb5a285eb7e975dd66477f3",
+      "bytes": 1565156,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e561b208605c97f7bd05c6153965b55ba299cb9c2cb317c6734644b1bd9670c1",
+      "sha256": "7f0d9a2794a0d28f2338cc318418f4faad9bf6c3c0c4ee2c2ecf05d2716b5b8b",
+      "bytes": 5154406,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

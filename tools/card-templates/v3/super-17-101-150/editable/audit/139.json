@@ -1,0 +1,91 @@
+{
+  "id": "super-17-139-saiyan-excitement",
+  "number": "139",
+  "svg_sha256": "09b2941371fedc94019d72cc0ca4d88d78cb87c431401b7b645b421d503497bd",
+  "art_sha256": "a698fc3d2518019582a8bff41b822021f1539f448f33c9239437d0172a64ce47",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 2. POWER: Use",
+      "baseline": 1049.3,
+      "width": 753.228,
+      "icon_inline": false
+    },
+    {
+      "text": "when entering Combat as the Defender.",
+      "baseline": 1108.3,
+      "width": 700.7,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent skips their first Attack",
+      "baseline": 1167.3,
+      "width": 670.4180000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Phase this turn. Banish after use.",
+      "baseline": 1226.3,
+      "width": 590.989,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b16152516984471e815a164618aea08ec92e08f0f977a35c28e4fa336b846085",
+      "sha256": "6d5dc0b3b2615ad2cfcd7efc337f57107630e960ff4cdc2e927d2031d935492c",
+      "bytes": 1634844,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2802977f2ab06d7e220fe6e7d39fc946b34c8500d1b64e02301ff97f7fc141d7",
+      "sha256": "e22509f7193e3d1b1d97fd252b03591d44d3195b107b286b85833fa900d6d4b7",
+      "bytes": 5452204,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

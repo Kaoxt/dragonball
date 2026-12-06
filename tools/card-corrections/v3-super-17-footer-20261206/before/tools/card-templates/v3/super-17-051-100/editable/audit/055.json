@@ -1,0 +1,94 @@
+{
+  "id": "super-17-055-android-17-the-redesigned",
+  "number": "55",
+  "svg_sha256": "84fe1832b37ad89a2a1aea0698b2f10fbbe1f8a02f7b007c711fa86b3e34f3bf",
+  "art_sha256": "bed46ae8b2c8bc4a779c2a1730ed7b7a340e0a717de01c8bdcd1d36ab47dbf4b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. Banish 3 cards",
+      "baseline": 1108.3,
+      "width": 660.128,
+      "icon_inline": false
+    },
+    {
+      "text": "from your opponent\u2019s discard pile.",
+      "baseline": 1167.3,
+      "width": 609.364,
+      "icon_inline": false
+    },
+    {
+      "text": "If stopped, search your Life Deck for an",
+      "baseline": 1226.3,
+      "width": 702.0230000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Android 17 Named card and put it in your hand.",
+      "baseline": 1285.3,
+      "width": 823.396,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d65f9173382b0b08efee21f9123aa3e96fe1ca2908f0324339e661af9df0cc9f",
+      "sha256": "b8c5970ddc1a84f65cc1dbaee2328e6dd04fe38d122c44a04648214544cc1f00",
+      "bytes": 1610172,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "72539efa715bfffc16dbe9d2358c47be5ab3d7f8f4355edcf2910bb92798f96b",
+      "sha256": "e2d2f49c3a40ed50c9738bdfcaedb6c37c00db9806d56d0417e0fd157d553808",
+      "bytes": 5265748,
+      "native_png_pixel_match": true
+    }
+  }
+}

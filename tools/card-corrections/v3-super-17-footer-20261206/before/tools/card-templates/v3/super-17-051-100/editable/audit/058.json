@@ -1,0 +1,94 @@
+{
+  "id": "super-17-058-android-20-android-leader",
+  "number": "58",
+  "svg_sha256": "f35ff2bf70629ba2db9d51799faf9f97fd5d753f0e9a9df66d7ccfe05388b95e",
+  "art_sha256": "1136a6e527b7296d3754241cf1967683ca602633b366638b89dc69a477bcb062",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your Allies with \u201cAndroid\u201d or \u201c17\u201d in their title",
+      "baseline": 1049.3,
+      "width": 865.3717499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "may take control of Combat even when your MP",
+      "baseline": 1108.3,
+      "width": 843.0449999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "is 2 or more stages above 0. Twice per Combat,",
+      "baseline": 1167.3,
+      "width": 841.967,
+      "icon_inline": false
+    },
+    {
+      "text": "when you use a Setup in your Attack Phase,",
+      "baseline": 1226.3,
+      "width": 772.926,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent skips their next Attack Phase.",
+      "baseline": 1285.3,
+      "width": 800.1210000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      97.4756,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      164.245,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      97.4756,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3664e1e9adfdc0f86ac1b8b3b193a6cdf107b03453ec40b06e8077ea317ad5fd",
+      "sha256": "9fb4a184bd9b0698a06b0a24d27cc147995c7ce1473bf381fcd9c7fccef0225e",
+      "bytes": 1570022,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "596a6ef883171e72329814b563b04270643d4168a49cb1af81aad8f2a3c385d6",
+      "sha256": "8885d6b7f8c46ae743565ca990c499eee1da91c30d0152174891af6fdd122e39",
+      "bytes": 5181964,
+      "native_png_pixel_match": true
+    }
+  }
+}

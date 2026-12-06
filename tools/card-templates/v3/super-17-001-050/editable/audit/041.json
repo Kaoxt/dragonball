@@ -1,7 +1,7 @@
 {
   "id": "super-17-041-red-special-beam-cannon",
   "number": "41",
-  "svg_sha256": "0a050d27d4286cb0610df1a7e1ce56253dd6fda4b0e3f3fd20be319c5306d674",
+  "svg_sha256": "f1daba54526012a92830969a5d122d9ed690304b0be0abfa4b174cf43e8660d6",
   "art_sha256": "34e2858ace14108024031295eb8457949d95d42891548951b062cd17067e0fdc",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "de6a0b3d300a0b581b03373a0a27649cab11086b785b04f04b6cc195af7ae0fa",
-      "sha256": "851679982162901be8715bcd09c6ca690a21528e372a457c2cbc4bc4e3837bd7",
-      "bytes": 1671494,
+      "decoded_rgb_sha256": "b33b114c79238dc0e6b3e9a754e07d54837cbb8eeadee023c6dc2406f0c13202",
+      "sha256": "7620eccf676b44f6d7afb7a33a329ee103f0195d6804439edc11e5a8abb4a268",
+      "bytes": 1670964,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "66a52da7e864f9ec3d5727255cff68cf5f192c9d449fff71f2cb3dc2876860a7",
-      "sha256": "23d847198b1a8f82ffef7c3160e2870be32ad4369a0a89bf2a563e7fca842c72",
-      "bytes": 5276480,
+      "decoded_rgb_sha256": "289601d7845b2e84efb552c9d06090289c358f38667af18f7a9e4f4b7d36b063",
+      "sha256": "1b9ca982911f58b02d1f15b474b71976d99a2aea5013293885b8419144a5d465",
+      "bytes": 5273530,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

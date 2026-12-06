@@ -1,0 +1,82 @@
+{
+  "id": "super-17-056-android-18-the-vengeful",
+  "number": "56",
+  "svg_sha256": "bcd2c5727359de4a07383547724c6fd02af06fa58821194e234529a62728287b",
+  "art_sha256": "28c1d663ae60aef517719bef153b6e773ddcc493bf14277f7aac6cc13a5cf30e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your opponent cannot discard your Android",
+      "baseline": 1049.3,
+      "width": 837.8337499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "18 Named cards in play. Attacks from your",
+      "baseline": 1108.3,
+      "width": 749.504,
+      "icon_inline": false
+    },
+    {
+      "text": "Android 18 Named cards deal +7 life cards.",
+      "baseline": 1167.3,
+      "width": 751.268,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      111.514,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      178.284,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      111.514,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "39e8ebac0dc904fa82251174f41eac77cd1199e56e53afc0d7db58902115c59c",
+      "sha256": "6f29e6b459d767f1bbfc7f86da773bde260d41433562f1d6736e58256bb96303",
+      "bytes": 1626450,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "39e02afb9e8fc3dca74844164f43382a383d0d3b0985006e1378248053bbc3cf",
+      "sha256": "aa7516c72a633b9ae175c2f3355938dd1123ff118649834bd76fa2c3b8c5fb8b",
+      "bytes": 5387150,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "super-17-132-piccolos-destruction-drill",
+  "number": "132",
+  "svg_sha256": "a35fc039dfb1c51dc7b622354087aa8f4618bb3fd75a43e118a2c8aca333bd04",
+  "art_sha256": "78cab339c76c138b5f61a89da474f741ae5acd64d9456fd6def42a9c39ff2367",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Your attacks deal +2 life cards.",
+      "baseline": 1049.3,
+      "width": 788.1649999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1441b2e063c618e57f90f237dffecf098992dc0bf8984b2a1abb6a307d89d055",
+      "sha256": "af3a0a28cd74881abf56b38ace6a6cdc6b266f8d3b8a02356498f50a494d1ad8",
+      "bytes": 1517882,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3c49c08f0998330f3f770be90ec7699cd66dc6d00c5bb69601560b75328a6181",
+      "sha256": "fd31f9788499da1636b52eda252283f149396c6aefe17ec54c185455ec9dc93c",
+      "bytes": 5141392,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "super-17-016-blue-arm-breaker",
   "number": "16",
-  "svg_sha256": "034594556ea42a7cb6488311e4daf049b1b1a67c7fb63ee2f144bc9ca9a69aac",
+  "svg_sha256": "c17c1e74cd1d0a162d49f22de2df3c110714f12c8e80eb4164fddc9984ad1184",
   "art_sha256": "57ec51ee537bcb27ae47ca94f627593a18cfa5817b92aca7d74ed6e5a77f3dd5",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "347c74d641db212c5d26b65ebd2a0cc6cb28adfd50b83af06e923a70cc1231a8",
-      "sha256": "956eddac635ed17ab06d59dfb95de7eb85b5d265fe007668218be66d8901a1dc",
-      "bytes": 1596568,
+      "decoded_rgb_sha256": "f5abd85285c4b75240610ff6197607b824cd7699bee7c8b133854ba05ea817da",
+      "sha256": "8ce8bdc92ea80c44e66a25503174522cdb1a307fac694014deb1c8744e4e8c56",
+      "bytes": 1597204,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "c9d516066f89cb9168c0445c7dac664dc5229bed6696bab1166d43bcd8aaf983",
-      "sha256": "5316e6416f091db871be3b7c654ad854ffdf96f0d3b04f5b7eaaeddd5deabd87",
-      "bytes": 5349458,
+      "decoded_rgb_sha256": "63872360bbbcede9487c90a10ce964b40dc8be0dbccd3960cc1efbf3e829d537",
+      "sha256": "16ccd9ac3641835a535aff305a2f5759cc4bffa159a5c421287dc8104a16d3a4",
+      "bytes": 5345952,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

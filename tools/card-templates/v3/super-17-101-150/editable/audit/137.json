@@ -1,0 +1,85 @@
+{
+  "id": "super-17-137-red-old-friends",
+  "number": "137",
+  "svg_sha256": "a08f306a45a233fffc66b41bb446ba4dd59df0aa91edd55a1ea359433fb8590d",
+  "art_sha256": "3a7ee7df118161cee923331ea139f297519808b0cc4aa8f5e6c0c3155cf07bc2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: You may shuffle",
+      "baseline": 1049.3,
+      "width": 675.71,
+      "icon_inline": false
+    },
+    {
+      "text": "3 Allies you control into their owners\u2019",
+      "baseline": 1108.3,
+      "width": 660.6179999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Decks to advance your MP 1 level.",
+      "baseline": 1167.3,
+      "width": 670.859,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "af82dc12b7aab28108a3a24902076a758221f9db58b2db74c217d6a937a98ca7",
+      "sha256": "f65a4fc7ab1f72b7abdce5a6b1e712428ebfd55223902df75fd15c7ad1864daa",
+      "bytes": 1555682,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0df0ddcb30c128fd192de2f041e54954e4a5da22585a7f8e774361d707b97aff",
+      "sha256": "1f414803aa9c7a8f2ecbe9474a361f53c4c3531c6b7feef8e96a0aaa17ca6ce5",
+      "bytes": 4984582,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

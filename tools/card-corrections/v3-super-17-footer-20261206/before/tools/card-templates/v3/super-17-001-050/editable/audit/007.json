@@ -1,0 +1,48 @@
+{
+  "id": "super-17-007-black-domination",
+  "number": "7",
+  "svg_sha256": "d7397280c64227628d1f9533f467ac559f6539ef517b2e97f1ca335fd1b04933",
+  "art_sha256": "ed498b1db097484a7686691cc214466e21f680582fb87382fcc8b9e0bd422403",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Your opponent",
+      "baseline": 1049.3,
+      "width": 647.9760000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards a random card from their hand.",
+      "baseline": 1108.3,
+      "width": 719.075,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a172bf1aec9f5c49ac8ac30f0e4be42c7db73ecb13770af7fab3ba506e19b769",
+      "sha256": "f2d64128227e6c0a6b5f7a055a44de092fe6f1713728a2dc08624fab2f32d2a3",
+      "bytes": 1467876,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f5a440e2023ed1aa72fe3b3038ce9213148896867d61cab59bdbd2213578cc31",
+      "sha256": "e321c6373118b265d7cb6e19c8cf427d3716c23a019670c9f440ca7f4ece47b8",
+      "bytes": 5011622,
+      "native_png_pixel_match": true
+    }
+  }
+}

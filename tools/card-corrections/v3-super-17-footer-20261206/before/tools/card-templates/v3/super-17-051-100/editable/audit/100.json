@@ -1,0 +1,82 @@
+{
+  "id": "super-17-100-trunks-battle-worn",
+  "number": "100",
+  "svg_sha256": "63dc53119fdb645bee29ac6a615fa18b39529e66fa204b881c8894b23e5dc20a",
+  "art_sha256": "223f7435aa672ee77e5c8fc130a7a6c71d5f833e69704fa7f2c3d95e9b535f00",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 471.6019473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, your opponent\u2019s",
+      "baseline": 1108.3,
+      "width": 704.375,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attacks cost +3 stages.",
+      "baseline": 1167.3,
+      "width": 548.3100000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      294.483,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      345.175,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      294.483,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "104ca3def433e7e036271dd5b5673084aea699ee15b01c12edd4e3b67c676075",
+      "sha256": "172aefa94ad02a31ba112073c481577f2574d76e58217d9a12e941396e4ff7e4",
+      "bytes": 1621588,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "82bf5870f4b6383e73a84b939c5ac3bee7ea5dfd254386e6fdddbaa326b937d1",
+      "sha256": "f39887739821784d08bd76b4f67fe30aa7408390b304c3697262729e934a2ffe",
+      "bytes": 5348256,
+      "native_png_pixel_match": true
+    }
+  }
+}

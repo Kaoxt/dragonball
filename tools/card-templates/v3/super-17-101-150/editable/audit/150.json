@@ -1,0 +1,125 @@
+{
+  "id": "super-17-150-zarbons-devastation",
+  "number": "150",
+  "svg_sha256": "3610c8a521b23f3e76ffae70555d5f5cc35537e120731cfec62e7644262a3647",
+  "art_sha256": "587c2d9a159b9f9aeb6076ed9ef8c2e9b6164d589622de870e2d982e9948ad66",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. If used by Zarbon or",
+      "baseline": 1108.3,
+      "width": 768.026,
+      "icon_inline": false
+    },
+    {
+      "text": "Dodoria, this attack is unstoppable and its",
+      "baseline": 1167.3,
+      "width": 749.357,
+      "icon_inline": false
+    },
+    {
+      "text": "damage cannot be prevented. HIT: Your opponent",
+      "baseline": 1226.3,
+      "width": 879.06,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot use their Mastery for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 853.874,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0d4628c7f4849e2a619e14018ecad84d1d79e676a3981a6ffe912876ccb7f322",
+      "sha256": "222da7c630e45d54a799466bac5f3c0022d7bc5866afc9b6c19364cd2d9d9855",
+      "bytes": 1641710,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "92e2d8d59982a8f66e565c8b04f66601b269dc48da58e81f87012f94106b8c4d",
+      "sha256": "d74ed0c6288c708020d7a30ab06979a29bc4a9da47a10625919c2923a17026e0",
+      "bytes": 5418614,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

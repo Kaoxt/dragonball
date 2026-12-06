@@ -1,0 +1,367 @@
+{
+  "set": "Super 17 Saga",
+  "card_numbers": [
+    101,
+    150
+  ],
+  "unique_cards": 50,
+  "card_fronts": 50,
+  "main_personalities": 4,
+  "alternate_portrait_numbers": [],
+  "gt_backer_numbers": [
+    118,
+    125,
+    134,
+    135,
+    140,
+    141,
+    149
+  ],
+  "backers_tested_with_project_resolver": true,
+  "named_backer_test": "Super Android 17 character fixture plus Android 17 and Goku negative controls.",
+  "full_size_webp_dimensions": [
+    2120,
+    2968
+  ],
+  "display_webp_dimensions": [
+    1060,
+    1484
+  ],
+  "illustration_dimensions": [
+    2066,
+    1412
+  ],
+  "lossless_export_pixels_verified": 100,
+  "cards": [
+    {
+      "code": "101",
+      "title": "Vegeta, Combat Ready",
+      "image_sha256": "1451647251a2af902eadde29f7a12a638d810368e7d76023c164fb0a42950dd4",
+      "download_sha256": "7af8ca696e4e8052f48d419c2eb973f54bdfb32a037c9a1136b9af2c844c998a"
+    },
+    {
+      "code": "102",
+      "title": "Vegeta, Saiyan Enraged",
+      "image_sha256": "72b1fe670c3811f35d17bb09e41fdd9e59c143d664e6530794137c9829620bef",
+      "download_sha256": "ee5960239e438af9a020b9eca187fe4ec16286c40b941f0e7e0d28b81658e83d"
+    },
+    {
+      "code": "103",
+      "title": "Videl, Super Hero",
+      "image_sha256": "a8c1fd7aeb781bfc4f5472804439eb6800015c53c645f998e36f0dcf66ecf974",
+      "download_sha256": "a2bd8105dbed9ddb2adb5734d644ed412bb473385c8e7443aed9767803b77c38"
+    },
+    {
+      "code": "104",
+      "title": "Villainous Carnage",
+      "image_sha256": "27fb88362fb87387e94abf349d0efbf938e3cdccda210035d74d9556555542aa",
+      "download_sha256": "c4a37aab58214f3e3edd5d74d60368cef6101e9c1ce8e4dde951872e5ae8164e"
+    },
+    {
+      "code": "105",
+      "title": "Android Rocket Crush",
+      "image_sha256": "8e0e7929d0b4e6b3f366fdebfd494429d8ce3cf58fd257cd8afeb113d9fbb0db",
+      "download_sha256": "be85dcba13800bdc27e79a88d075d651ce4daa2f907d351f773c67a90c18f557"
+    },
+    {
+      "code": "106",
+      "title": "Black Fallback",
+      "image_sha256": "a708b90bc4bebdb6d99fe0c4d7e23a4a289842707fb5a285eb7e975dd66477f3",
+      "download_sha256": "7f0d9a2794a0d28f2338cc318418f4faad9bf6c3c0c4ee2c2ecf05d2716b5b8b"
+    },
+    {
+      "code": "107",
+      "title": "Black Good-Bye",
+      "image_sha256": "c3e315f536536401a982d363dbb66eeb09a86b591386cbc9e600a2b96281a18d",
+      "download_sha256": "8c78838826209fab392226e5f4befba7d4693736498f3f7d0460cc5fb4e73e8b"
+    },
+    {
+      "code": "108",
+      "title": "Black Gripe",
+      "image_sha256": "28030f66d3095ad6af0a64ef086d2a9886198afa83661a522af1cfe970ac5097",
+      "download_sha256": "2773b75188dbb7aead537ca10b4c187d3bd51e174e3c286c59992b87dc098a4d"
+    },
+    {
+      "code": "109",
+      "title": "Black Hidden Drill",
+      "image_sha256": "7e747db93e22c6f18af016524bb70b74c12b62290e0c01240f5276198ede80d5",
+      "download_sha256": "8e19d3c6b2c5a37ce9ba7993d04168260c6fbb5c1b2729f5e0bd623679eaa244"
+    },
+    {
+      "code": "110",
+      "title": "Black Morbid Cuisine Drill",
+      "image_sha256": "bedbe2d929a19570228b3969265177293366338224724adebc8cc49bfcce8afe",
+      "download_sha256": "194fae66269a11adc64a3cb67531a75d4a660d598d446997cb0797f63c29ec5d"
+    },
+    {
+      "code": "111",
+      "title": "Black Tickle Drill",
+      "image_sha256": "c20ad0a98d4d48459dfacb5cf6985c00e7d5d20802d67bf1b9094b901ee69063",
+      "download_sha256": "07b341c96eab3f6c3578f28f60e9c610a039b2b74dfcb8cc4ea0b9948a468ad2"
+    },
+    {
+      "code": "112",
+      "title": "Blue Android 18's Grieving",
+      "image_sha256": "706291a57c97dffd04f6930705c1dbbc2967e7cba6f96884459d633080376f17",
+      "download_sha256": "3780a41d2cb056f41d333aed228b87d6663912a42fc17ec4fce6cfc19fe0e786"
+    },
+    {
+      "code": "113",
+      "title": "Blue Defensive Posture",
+      "image_sha256": "c604e7298beecba52b6e8e71bf003b6b669e5bd9736e04b861e54939379bcc7b",
+      "download_sha256": "d57120b286d50bcace765123281b44a972ba9a3db003c853ad9cd11cc56c2d6d"
+    },
+    {
+      "code": "114",
+      "title": "Blue Restriction",
+      "image_sha256": "07845b4d53f64d1e02f8bc0a2e455a2e69e0f9feac14f1d416d3243e6437a07d",
+      "download_sha256": "7b222328e9509789231d1b4e1c29507602684f142b97498eb89e8b3b97b4be87"
+    },
+    {
+      "code": "115",
+      "title": "Blue Safeguard",
+      "image_sha256": "7317fc28409c803493ade1a29e95bcee035fb6254f347f319ec76fe8abd135fe",
+      "download_sha256": "b40f363628606cef19da5ccbd060af99fcd3fc4457ab7f644c656aae25b6ff20"
+    },
+    {
+      "code": "116",
+      "title": "Blue Scattershot Drill",
+      "image_sha256": "d25c9c5798b4782e1025ec9da5f25d20d8178296dc79dc24d19700dc2e9e8608",
+      "download_sha256": "a9324b1473a95bf5a4bdd524c7faa68a5c21b92d1a26404d2c4802d737bfad77"
+    },
+    {
+      "code": "117",
+      "title": "Blue Searching",
+      "image_sha256": "e37a60a9aa9d72b578f6a7884c32ad2ef63307fc24df99e98bb61961bc78482f",
+      "download_sha256": "5f6c2f7663f742b1dd963b30588bb54a20579e5e16fcf0e332b449492d961aba"
+    },
+    {
+      "code": "118",
+      "title": "Blue Soul Alignment",
+      "image_sha256": "dc7f4baf16db0dd2fcb413c815c459fd16362876476c4930ba6f411b55eae41a",
+      "download_sha256": "10b30466f21afff5142a75f4fa157930a4bac9cd8df4754ac9c7c5681662131d"
+    },
+    {
+      "code": "119",
+      "title": "Chi-Chi's Broom Bustle",
+      "image_sha256": "50ecdd7ba18ac4c94074ef654fc19319c878137201c2a1e2f6923a04a2d70987",
+      "download_sha256": "6ec282ecb36cc534d7aee461e0306367862c7045f017311d1660176a0c847aff"
+    },
+    {
+      "code": "120",
+      "title": "City Rampage",
+      "image_sha256": "ab71c5893937db3fd6c9b8f29098c8fb1af0b6f42215de45881bc9b0fd4c0727",
+      "download_sha256": "a8d971554ac0bb30cb69d38e639f06256d1326922ff4bd877ac1580e9a1515ad"
+    },
+    {
+      "code": "121",
+      "title": "Final Breath",
+      "image_sha256": "b4da04c3af97d829569b58d46d7e50bab2302c95c5f23af6ac109c5d22dd90cc",
+      "download_sha256": "d49a45e593690042828e22d343b1f18762882730b24878f5b90248c70529c5f0"
+    },
+    {
+      "code": "122",
+      "title": "Flight Drill",
+      "image_sha256": "bb581ae63fb0a579f4c3cd61867c5c55ac29766a8e3fcc01c71571c7da59352a",
+      "download_sha256": "788bf1ca80c7a84cfcca17bc6abc8f84740246c8b5d2a4d1b8df4ec76f2770f3"
+    },
+    {
+      "code": "123",
+      "title": "Goku's Sacrificial Restraint",
+      "image_sha256": "1e06f0da6e81f81abe5e98299d25ec4b45e6b3a889c6b1a596e7ffd6d1e37e1b",
+      "download_sha256": "076c94eb15469b8fda746096cd73ae7ba55943c27d4b80efa42087f207c70b60"
+    },
+    {
+      "code": "124",
+      "title": "Massive Destruction",
+      "image_sha256": "167083ed92dcb39b84faffd923b4841228b8774dda44d9c2b3d723485810d811",
+      "download_sha256": "f569179b416d2d1751a7addd81a0ee1da0ac83277c576591dfe10ed4a67b2b7c"
+    },
+    {
+      "code": "125",
+      "title": "Orange Amazing Rescue",
+      "image_sha256": "7dfc18468a91fa9f0fa44af093a0e62f9c91f3c5043e55c3946eb25401d95315",
+      "download_sha256": "5cc4f262f3176c4977894979ab6cbc06c55547d2cfb4efcbb41bef04518ce393"
+    },
+    {
+      "code": "126",
+      "title": "Orange Android 17's Electric Shot",
+      "image_sha256": "860399e66d39ae5ce86053432a4968367d0215269d9bc92e093173b21286c075",
+      "download_sha256": "df0f5d3329fcf7f484a8a350c11f35240ff4eaa726905636e1103a0b09b1759a"
+    },
+    {
+      "code": "127",
+      "title": "Orange Android 17's Personal Touch",
+      "image_sha256": "c59cfa45a01be9abf9bd36d5fc42dc3a465b961db06adf5e5cc9dbc2e240531c",
+      "download_sha256": "ff89e2bf08426bdfb8a440113534eda5b82f2c7cd9e9a52b27eb7764b98d3a5c"
+    },
+    {
+      "code": "128",
+      "title": "Orange Conference Drill",
+      "image_sha256": "f50993d37effe2c7783520763d0da250981007543b351f54cfd9730cf56e5528",
+      "download_sha256": "c438b2c660fdd42cc211e4df599029263577dfa1ad5c1199cf6c9d8d1b6b868f"
+    },
+    {
+      "code": "129",
+      "title": "Orange Dual Aura Drill",
+      "image_sha256": "e756a51c5cde9163402a5a2388f12052c1309cb1f1d2bdab7954c41cd57c5f47",
+      "download_sha256": "95950dd7a9172d7ad557f5c50502843e3d50eaa0ccaa3023d75edb2d9e421653"
+    },
+    {
+      "code": "130",
+      "title": "Orange Juke",
+      "image_sha256": "8e93e7f2130ef4868450e540dd7eca3997951ddbc0bed95a0ccfa509ab0e0f74",
+      "download_sha256": "614d01010d45c8a2d44319f6cd1a340cb1a7e87690b761750637da0ecb6e70e8"
+    },
+    {
+      "code": "131",
+      "title": "Orange Power Transmission Drill",
+      "image_sha256": "01f2893793b47ec93dcfc827c42bae88a996a90e5d830d74eb3beb37ddad481d",
+      "download_sha256": "68e413820b2c5305768b98344308b33b7662e9b59a50f7b7daf02c9a668a6e9b"
+    },
+    {
+      "code": "132",
+      "title": "Piccolo's Destruction Drill",
+      "image_sha256": "af3a0a28cd74881abf56b38ace6a6cdc6b266f8d3b8a02356498f50a494d1ad8",
+      "download_sha256": "fd31f9788499da1636b52eda252283f149396c6aefe17ec54c185455ec9dc93c"
+    },
+    {
+      "code": "133",
+      "title": "Red Cell's Tail Trap",
+      "image_sha256": "6cfce369a0625cc5b068f43ab657bde68dc1308a074ef69ae2454838ab8d943f",
+      "download_sha256": "f7fdb798b8925176aa7790fa21d81fae9db7505a3f48f51d6790c86510df6b46"
+    },
+    {
+      "code": "134",
+      "title": "Red Disc Toss",
+      "image_sha256": "8b11e7047015e9f74264636ce2a23b90b7c1ab65b418c7555936db90b878b935",
+      "download_sha256": "8512a6eb03bf07d4780e4eb58fbe3cd0f995912a6e9c42d00e77e81475647d08"
+    },
+    {
+      "code": "135",
+      "title": "Red Gatling Gun",
+      "image_sha256": "f46ba556d40cb1f9e6f525cd86f1f7f2e0786524e5eacebeb230a6acf182193f",
+      "download_sha256": "7a2b613d8b88e557acca6f70156702347157cc14e7108d8f9e44ebb7e5bd9952"
+    },
+    {
+      "code": "136",
+      "title": "Red Illusion",
+      "image_sha256": "69a043a8e486647f3e0c8c7ee04f4a5b725744177c7341ef6be6494958f50660",
+      "download_sha256": "8f56cd42d8773fbc65f76e317e152cfb36979894f8c4dfd4bea76f51cf2b134a"
+    },
+    {
+      "code": "137",
+      "title": "Red Old Friends",
+      "image_sha256": "f65a4fc7ab1f72b7abdce5a6b1e712428ebfd55223902df75fd15c7ad1864daa",
+      "download_sha256": "1f414803aa9c7a8f2ecbe9474a361f53c4c3531c6b7feef8e96a0aaa17ca6ce5"
+    },
+    {
+      "code": "138",
+      "title": "Red Ring-Out",
+      "image_sha256": "e89250e10f0c350e29f122e15bc716bca2e8c00585bffcb12e377ef3254c6e33",
+      "download_sha256": "fe3417f8576a12d3e83e12b3f7e62324187649671ed6120753e35558eace57e2"
+    },
+    {
+      "code": "139",
+      "title": "Saiyan Excitement",
+      "image_sha256": "6d5dc0b3b2615ad2cfcd7efc337f57107630e960ff4cdc2e927d2031d935492c",
+      "download_sha256": "e22509f7193e3d1b1d97fd252b03591d44d3195b107b286b85833fa900d6d4b7"
+    },
+    {
+      "code": "140",
+      "title": "Saiyan Soul Explosion",
+      "image_sha256": "9f23e2817a413674adc1d43ba22f4c331a45df3d8f89f23d85fbdf25cc640343",
+      "download_sha256": "0fb917d02fb30a19b026aff888ea0e6f5b98ea14c67185b2d28a7966d9a41c51"
+    },
+    {
+      "code": "141",
+      "title": "Saiyan Spear",
+      "image_sha256": "8a36137865c6951553ce34bedc49d302f265523fa51e54ecbe5796ec413118e5",
+      "download_sha256": "599406e0c9c7f1df331825cab3ff732f9aa89cb2b0a8b67b8ccd82a6dea315d5"
+    },
+    {
+      "code": "142",
+      "title": "Saiyan Squeeze",
+      "image_sha256": "93ec75aafb444bdf9a84a56297fe65b3dfa0415115d9108a3072032d86a9916c",
+      "download_sha256": "d5f7d812ca1da4c6eaa656efc8c03eea64650e99f68978aba69fd58642f6ff3a"
+    },
+    {
+      "code": "143",
+      "title": "Saiyan Vegeta's Anger Release",
+      "image_sha256": "b054995bb598ca41e55e3498172957ff6cae6af0adda1518df09c70fb54d5287",
+      "download_sha256": "ee7c0652767d1d30fbb1f67fbdf4c8773b2252d1bf0ea0f764a0cd34cc05d231"
+    },
+    {
+      "code": "144",
+      "title": "Saiyan Vegeta's Combination Jab",
+      "image_sha256": "84115729cf561ff8ea985ba1bad8c551bcaa8fbce5a3d777a05f03b1a744a585",
+      "download_sha256": "cabdedd24a25029007b796c6d766f9a55eeb57f835ced2afe3f15c8eda36e45c"
+    },
+    {
+      "code": "145",
+      "title": "Saiyan Vegeta's Spinning Strike",
+      "image_sha256": "a54ee52f12e9d4d2f59d3b78f6f4245b4c34321eb490f8b50fb71c9281d851ae",
+      "download_sha256": "9ab3ccaea40dda1ab3902a90c7fbaa7c2834b094c921fadf5f36e74b050213e1"
+    },
+    {
+      "code": "146",
+      "title": "Super Android 17, the Completed",
+      "image_sha256": "59f2562f635fda65ab2083e8d7e5d6f38bfa1646f050c88e5aee33cb67dea44e",
+      "download_sha256": "509fe3586aa254a5aa2f7c11df52acf9a0a0bbb935e7b1354a84906c11c69638"
+    },
+    {
+      "code": "147",
+      "title": "Super Android 17's Absorption",
+      "image_sha256": "90559c0d8a6bdf289897394e125ae1d6f4dfaa3c203aa855284606aef81b2ca8",
+      "download_sha256": "44b564f0ce274c6b84e2d4a16cb06940609a9182d419967b9d81a782207308fb"
+    },
+    {
+      "code": "148",
+      "title": "Super Android 17's Aerial Defense",
+      "image_sha256": "2be3a3fd99b2f13c3e5925ad893604d04c2ddb74995d397f29a8925856bb916a",
+      "download_sha256": "5b6567d49751c21d7a19fe592f8c7c9ce1de347488d03130457a4a72ee176c90"
+    },
+    {
+      "code": "149",
+      "title": "Super Android 17's Bear Crash",
+      "image_sha256": "d7bbc6b9ac1cc23ff59171c3a350ab4de416e90e24963cea327047130bffed33",
+      "download_sha256": "41e80c81701d9aaa0e0287c9b2f9fec8d48cd31c694dfa1aa0a6d31704fec61e"
+    },
+    {
+      "code": "150",
+      "title": "Zarbon's Devastation",
+      "image_sha256": "222da7c630e45d54a799466bac5f3c0022d7bc5866afc9b6c19364cd2d9d9855",
+      "download_sha256": "d74ed0c6288c708020d7a30ab06979a29bc4a9da47a10625919c2923a17026e0"
+    }
+  ],
+  "footer_emblem": {
+    "center_native": [
+      211.75,
+      1409.5
+    ],
+    "old_size_native": [
+      94.4,
+      91.2
+    ],
+    "current_size_native": [
+      75.52,
+      72.96
+    ],
+    "relative_linear_scale": 0.8,
+    "svg_transform": "translate(170.79 1368.54) scale(.64)",
+    "fronts_verified": 50,
+    "lossless_exports_compared": 100,
+    "pixels_changed_outside_emblem": 0,
+    "set_examples": {
+      "Baby Saga #1": {
+        "height_px": 74
+      },
+      "Kid Buu Saga #4": {
+        "height_px": 82
+      },
+      "Fusion Saga #1": {
+        "height_px": 67
+      }
+    }
+  }
+}

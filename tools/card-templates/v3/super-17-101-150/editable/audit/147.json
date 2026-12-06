@@ -1,0 +1,125 @@
+{
+  "id": "super-17-147-super-android-17s-absorption",
+  "number": "147",
+  "svg_sha256": "cf08cddac0d7810618d9dee7fded4a0eb05b123677ee65df8ad4aacc9302d961",
+  "art_sha256": "754eaa9e8899250bd73549c55dc15304001300d7f887ae5502fb1bf80dc11b0b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless Super Android",
+      "baseline": 1049.3,
+      "width": 664.048,
+      "icon_inline": false
+    },
+    {
+      "text": "17 is your MP. Endurance 0. Starburst.",
+      "baseline": 1108.3,
+      "width": 665.469,
+      "icon_inline": false
+    },
+    {
+      "text": "Stops an energy attack. Remain 100.",
+      "baseline": 1167.3,
+      "width": 692.444947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "While this card is in play, double the base",
+      "baseline": 1226.3,
+      "width": 734.461,
+      "icon_inline": false
+    },
+    {
+      "text": "damage of attacks performed against you.",
+      "baseline": 1285.3,
+      "width": 757.6870000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      184.062,
+      1133.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      234.753,
+      1132.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      184.062,
+      1133.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "16d03e3f5e79f6247b54b131b07680e7fb80153086dd53ba94049d65dc7c7e07",
+      "sha256": "90559c0d8a6bdf289897394e125ae1d6f4dfaa3c203aa855284606aef81b2ca8",
+      "bytes": 1480808,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b747f5b1eb6d1b3be4a1afcde2a0f7b4b1f2efc19225b964a63a861307f27706",
+      "sha256": "44b564f0ce274c6b84e2d4a16cb06940609a9182d419967b9d81a782207308fb",
+      "bytes": 4878736,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

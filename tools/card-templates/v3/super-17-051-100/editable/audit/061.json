@@ -1,7 +1,7 @@
 {
   "id": "super-17-061-blue-agile-evasion",
   "number": "61",
-  "svg_sha256": "6c0f62d1af4f1449e33835410aba630d8929486598766c254b24f97b6371ca31",
+  "svg_sha256": "532384ad645d0052859f86fbdbac6b2e95dd78e697319ce13c295daaab69ce6f",
   "art_sha256": "f90ef758c87768d80bddf64b8b0ee7634aeb034fe776ecda45a10239efd84db5",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "f041c45fc73e8d0f3f0eca9d1ace219e594f92a7cd5be3273a18a30cde1feeb1",
-      "sha256": "b2c70b1d661cdd23df5e8f0aa4b7dafeadff7baa38d8d3835468fb32e6e25ec4",
-      "bytes": 1607862,
+      "decoded_rgb_sha256": "e76ee5137826950d013c620d239197ffc598b5bb64f94ed9e11170a05ac1976e",
+      "sha256": "c31cdb21a254f4e0587409be3dad384dc895b5078452756ee5e88ed7be9a132e",
+      "bytes": 1607880,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "c09f430388e00ee0f726bf7b50f765f1f102c6bec9ca37f955cfad1f2b83795d",
-      "sha256": "e364cab885c9e3df45a82330213c261126099ce609a2866ad8d099aceaee6edb",
-      "bytes": 5308812,
+      "decoded_rgb_sha256": "7f6e8fa1917cfd687b358d568affe3917e994da9bddb95666d25be298a75f619",
+      "sha256": "af1fd74cb86b668a3206d8eca776f5d2598872012aafa6b69cd5d2eb07f4464b",
+      "bytes": 5307028,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

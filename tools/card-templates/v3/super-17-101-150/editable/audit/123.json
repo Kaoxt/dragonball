@@ -1,0 +1,125 @@
+{
+  "id": "super-17-123-gokus-sacrificial-restraint",
+  "number": "123",
+  "svg_sha256": "66b5ef9443a7b5b1aa73c9b60e219f1102e4bbebe6795c088376d4a88f49b2c0",
+  "art_sha256": "f0f1ce94e0a6cf29cf3f57cf1eaefe85426243a23500f5d66b50a3175ab780b9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. HIT: You may",
+      "baseline": 1108.3,
+      "width": 647.633,
+      "icon_inline": false
+    },
+    {
+      "text": "discard up to 6 cards from the top of",
+      "baseline": 1167.3,
+      "width": 651.1120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck. Your opponent discards",
+      "baseline": 1226.3,
+      "width": 698.642,
+      "icon_inline": false
+    },
+    {
+      "text": "the same number from the top of theirs.",
+      "baseline": 1285.3,
+      "width": 710.647,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "80695318647bbf97fa0a3e87af3560138ae5a20724a459d2ef6a9224bacd7ca8",
+      "sha256": "1e06f0da6e81f81abe5e98299d25ec4b45e6b3a889c6b1a596e7ffd6d1e37e1b",
+      "bytes": 1554458,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b0bab2e06e7de04faf14cdef889fbffd8efa32bc85b06ba9f1ccc5e4eb1135a9",
+      "sha256": "076c94eb15469b8fda746096cd73ae7ba55943c27d4b80efa42087f207c70b60",
+      "bytes": 5049830,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

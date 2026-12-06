@@ -1,0 +1,60 @@
+{
+  "id": "super-17-050-saiyan-summoning",
+  "number": "50",
+  "svg_sha256": "10f02cdfef04a7dd4469b1d9a3ecdbbaf6941dcd2e5a2dc67fb151d9d1afb608",
+  "art_sha256": "9e9078bc2647f6057a0b9bf5c55d583166cddeae0c089ca473bf4216f6821b9c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: During one of your",
+      "baseline": 1049.3,
+      "width": 707.413,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phases this Combat, you may",
+      "baseline": 1108.3,
+      "width": 647.29,
+      "icon_inline": false
+    },
+    {
+      "text": "Ascend as if it were your Power Up Step.",
+      "baseline": 1167.3,
+      "width": 717.115,
+      "icon_inline": false
+    },
+    {
+      "text": "When you do, capture a Dragon Ball.",
+      "baseline": 1226.3,
+      "width": 638.666,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "46b24030541a5fc51278185eac950fdab390d7e72887dc07b4f08f1168663766",
+      "sha256": "ac211a8963bdb35d97bdbb0d338beb0031d29cc7c9ca4facaad770d13878228f",
+      "bytes": 1655134,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5ad212b72c52faef2dc415af50e240f3cc457304414365656eb6b63690ebb5be",
+      "sha256": "2b324753b91f0c7578c352061d8eb12bdc555574083768caa5ff45a059edbb33",
+      "bytes": 5408896,
+      "native_png_pixel_match": true
+    }
+  }
+}

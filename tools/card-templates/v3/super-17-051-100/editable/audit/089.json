@@ -1,7 +1,7 @@
 {
   "id": "super-17-089-piccolo-synced",
   "number": "89",
-  "svg_sha256": "c9e358b0075e2e330abf55614582f934aabff822dccc6f7006fbbd6202199ff0",
+  "svg_sha256": "9c21a12dba3df8b8dfd7d475993d428f029f8175d7627d14f8a4337e721126bc",
   "art_sha256": "2c1a0fc8c2f5c75868e5768e6360e6db308f86021d4f57c4180175d6cba1952e",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "654a26d322b3b2d4b418f6fd8d12a58aad93b7db2745a6720e125fe7bbb42fde",
-      "sha256": "81c2f54d34b84f7ea345d07c596063b86e15956db7bee242ea30ae3318f3230e",
-      "bytes": 1769338,
+      "decoded_rgb_sha256": "8f99e32ab00dfbbe1ee02764b901adc65f439128083596656d45a863796e80e6",
+      "sha256": "3c73c0d2a05fa827ccc806bab4bff8b4cfdd48f25ba81ec2195d366c9bb2e0f8",
+      "bytes": 1768414,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "7ff7d807767d911c3f9ed6fde2c48c86c12ad3fbd9c8acc1e7f84e3da729fa10",
-      "sha256": "3cf8a77738d5577b2d0b61e3038ebc1b633522e489ded24382132565cb8534c8",
-      "bytes": 5757096,
+      "decoded_rgb_sha256": "bb521b68d6bd3cde49a558dfc551b35dbe6c26435dbb78477dbd3d7bb52f760c",
+      "sha256": "99853818f1512fe8273c50b4505f5e1df9b4b9433196d0a5436547db9e06542d",
+      "bytes": 5755250,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

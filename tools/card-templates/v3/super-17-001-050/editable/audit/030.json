@@ -1,7 +1,7 @@
 {
   "id": "super-17-030-orange-instant-transmission",
   "number": "30",
-  "svg_sha256": "d7d40d6d832b46b3bf24ef7a6c9bcf94d8f79509090adfb7d0469b24961fbe7e",
+  "svg_sha256": "28437693910acda63fdf6f7fbcc16a9a0b8056eb8cbf3db162a4008702d876e5",
   "art_sha256": "01af656edef8550259b3fc9b52955e45345a30d33c408071e13e088a8d5e356e",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -31,18 +31,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "23a182bcc680dd1a5089ee04103f3e30e04eaf4c39c41f18531dfce887316428",
-      "sha256": "7e650beaef4724ff31ba6fd5cf8d5977119e67034906e9a8dc9685b874d54e8e",
-      "bytes": 1703054,
+      "decoded_rgb_sha256": "1504a042209a491bd40709d055810ddb66c3a9c1482023f57c2b2fa9ebb75189",
+      "sha256": "0a8219a400a303a5df32583083e5296c9c084075ba1c0ac3f2b3270cd6ccdd65",
+      "bytes": 1701020,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "eb33dcf78a437a8a671717bd1ebd03710f9373e61d1b40fcd3cab4f76fbf94a3",
-      "sha256": "2718dc953c625c679bbb3535d7611269d8605697214fee34d9b89c3d4332380c",
-      "bytes": 5579242,
+      "decoded_rgb_sha256": "dd0095d313b2da7cfe9a32554bb6315cba531edd583731dbfd042c5f9ec1879c",
+      "sha256": "adc2bd225c20c81e81a62f680931bc11f45cf16c34907c103d945e667a6f6db8",
+      "bytes": 5577652,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

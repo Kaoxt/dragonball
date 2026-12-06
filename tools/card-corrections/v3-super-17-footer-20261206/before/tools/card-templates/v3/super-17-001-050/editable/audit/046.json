@@ -1,0 +1,94 @@
+{
+  "id": "super-17-046-saiyan-finisher",
+  "number": "46",
+  "svg_sha256": "44e2de0c695e5b7ddfbab99597733eb05a4646c46bb690dcbd27e4ba31bdfe16",
+  "art_sha256": "f820bf247748c5197bec6e0b55fac4b71a81af3cdf37a67a2365a1b0d59cec89",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Empower 3. If your",
+      "baseline": 1108.3,
+      "width": 747.4949999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's MP is a Villain and your opponent",
+      "baseline": 1167.3,
+      "width": 788.165,
+      "icon_inline": false
+    },
+    {
+      "text": "has not used a card during an Attack Phase",
+      "baseline": 1226.3,
+      "width": 771.0150000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "this Combat, triple this attack's base damage.",
+      "baseline": 1285.3,
+      "width": 814.8210000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e142e1635ee84fbbb070108536e21464ecbcd9764da1a75a130c9f94d44ca0b8",
+      "sha256": "3d24ae189ab9032f8eea1a0df01e60f87f40cab325f87866a64b6bf9e64c78c0",
+      "bytes": 1504990,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3cc9011bce2c628b8d26826c21d413a104345ad9f7e89a1f86f1d64feffbd7b6",
+      "sha256": "ae87a7cb51064d569ecb492d7436f0bdb87f7103ad957c877a400d0868e28daf",
+      "bytes": 4978154,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "super-17-054-android-17-empowered",
   "number": "54",
-  "svg_sha256": "65061ca4a14b37a490396363efbd921d2d8b3e54581c992e9c31af5338abd28b",
+  "svg_sha256": "998a5ed04077b6debc9c739fc4450ade70186c156b3f64f3dc68a8438e4d71d4",
   "art_sha256": "d5b274a4881a3bde373362acc4b888bab10508a4c0e2417ce488bb1f4ca88cb9",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "853e5814034269444861d920ea1f5894b58e9aaef31a49108ac64d07d182ca83",
-      "sha256": "491c3c74981569c43faa006168b67540ec0430fb3d0b8b8bc3eb728e93e85ceb",
-      "bytes": 1548536,
+      "decoded_rgb_sha256": "9401d6fe9a40a637ba215cd9eaee575ccefe553d4ff34ec2c7c00c53015f1ce7",
+      "sha256": "9aebbd0ddd0fd94497edce23dfe03d8b15b1e0509e4ebc779bd24bfb54b12e15",
+      "bytes": 1548122,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "fd28cf2eb956c7d92d24255c46dddad76769cb0caf5dbc84eb88d564c9628b38",
-      "sha256": "e972afee3530398bac8c6638e7d285da8e4ea4a955c8c321fb344b9953b47aca",
-      "bytes": 5040902,
+      "decoded_rgb_sha256": "021c8303b90bb6eba9adadef31f567851932f4f1118799cecdbf3464ae90b47d",
+      "sha256": "12e3aa9e7aca3d0df762daada3638317ee16e117dc3aa0b30299f62c79a5f07f",
+      "bytes": 5037988,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

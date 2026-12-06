@@ -1,7 +1,7 @@
 {
   "id": "super-17-057-android-18-the-wife",
   "number": "57",
-  "svg_sha256": "3eb643182ee2a891ad120f879356f348bbb0220ccbf8c9ee510d6871a6cbe9c9",
+  "svg_sha256": "98ea0539db323650d337d37379b7c664c7ed076d990995a706e34eeb44afd05c",
   "art_sha256": "b6d083f6b940686efe547265a12f75d8490d4c4dc3e395d72c5a2bf5edf19bf5",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "dd8d49fb68cf2b1bb23b13ff5c0d8d5af457a561aa66720cfc6362f39f4dbaba",
-      "sha256": "e059dc91869458f806435f9f52043323fdfc84c2e29762c95baca29915bf5a92",
-      "bytes": 1658598,
+      "decoded_rgb_sha256": "cfbcd5fb0d7c7ed658d9dab641f38bb4603d46e8870985eb6d7fe0d9ebc5e8e9",
+      "sha256": "e156255dbbc2fcf913f7131272d4136f33c80bc6fbd96114725d0d22b0f1fa3e",
+      "bytes": 1657652,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "620cbd6c7130791125f491da0ce4fbae95d803fc50b5545b7147f3ca9c6fb14d",
-      "sha256": "ef27940a98ec0cdf0a04375c569c60a1ef13cd80fbdb5d182e4f74f1f230e51d",
-      "bytes": 5432856,
+      "decoded_rgb_sha256": "9aaba8ae7886799559d48d1ad846636e6abb128de10455bec971147e8ae093d1",
+      "sha256": "e4f6767b602bb159e71e76294580ba2d9a318b3fe4c5fb24030c9c3cba3a04c6",
+      "bytes": 5430314,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

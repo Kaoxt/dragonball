@@ -1,0 +1,94 @@
+{
+  "id": "super-17-041-red-special-beam-cannon",
+  "number": "41",
+  "svg_sha256": "0a050d27d4286cb0610df1a7e1ce56253dd6fda4b0e3f3fd20be319c5306d674",
+  "art_sha256": "34e2858ace14108024031295eb8457949d95d42891548951b062cd17067e0fdc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 815.5835093221049,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Empower 4. If you control",
+      "baseline": 1108.3,
+      "width": 813.5097599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "at least 3 Dragon Balls or have 3 cards in hand,",
+      "baseline": 1167.3,
+      "width": 798.69216,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for a card with \u201cRed Cell's\u201d",
+      "baseline": 1226.3,
+      "width": 837.0297599999998,
+      "icon_inline": false
+    },
+    {
+      "text": "in its title and put it in your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 862.33728,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      347.966,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      400.377,
+      1015.69,
+      17.2637,
+      32.928
+    ],
+    "new_visible_bounds": [
+      347.966,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "de6a0b3d300a0b581b03373a0a27649cab11086b785b04f04b6cc195af7ae0fa",
+      "sha256": "851679982162901be8715bcd09c6ca690a21528e372a457c2cbc4bc4e3837bd7",
+      "bytes": 1671494,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "66a52da7e864f9ec3d5727255cff68cf5f192c9d449fff71f2cb3dc2876860a7",
+      "sha256": "23d847198b1a8f82ffef7c3160e2870be32ad4369a0a89bf2a563e7fca842c72",
+      "bytes": 5276480,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "super-17-034-red-cells-rush-down",
+  "number": "34",
+  "svg_sha256": "a33972e1900d50236000514242463bdbc60b22fcdb26f7b36cd1df14ffcbee2c",
+  "art_sha256": "4ec245615005fd8f1b4f90a300105243fa4c21b34c6a967b4629d1fccdcb8413",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 stages. The next time this turn",
+      "baseline": 1108.3,
+      "width": 747.74,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball would be discarded from",
+      "baseline": 1167.3,
+      "width": 682.962,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck, you may play it instead.",
+      "baseline": 1226.3,
+      "width": 697.3679999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f224c7e7d59f5b6abe6bc5ae97d556a9c8a60ab82bb60986249769e791aa5c93",
+      "sha256": "1f62dcb3089cfb17370f92d5af42824929a226aa9915e9251cfa68c1e20e3426",
+      "bytes": 1603496,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9dbfbdcd2cdcae19f143a0ddb6c686f92236e443810519a52cee02f63154716c",
+      "sha256": "fd9d9b6a747f8bcba6e62acca464075a5d0a4dcc522c4ba1d4dcd2d594bc68a7",
+      "bytes": 5102234,
+      "native_png_pixel_match": true
+    }
+  }
+}

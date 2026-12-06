@@ -1,7 +1,7 @@
 {
   "id": "super-17-026-mass-travel",
   "number": "26",
-  "svg_sha256": "17f63c6e339f70f486c10591d860252454cbf782b347d8511440d68344ed6538",
+  "svg_sha256": "dea024a04543a66d16b59e4f9ca78c86031e6ff9b5259777765cb5256d2528d6",
   "art_sha256": "451ca024372723bed70c5533a42856808d766d106b69f974960aee31b0e1f6e8",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -49,18 +49,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "317bdb1406241a97b40db017c87b8cb81fabfd23229890e1447bcf0907085301",
-      "sha256": "5fb9814661412ed6f17a94bc64a0493906c584872a4787120536a7e05845ef0e",
-      "bytes": 1853474,
+      "decoded_rgb_sha256": "9630fb73a16442a762e4dabd856c1d216f082ffe091d6fb99b0334b71c43c4eb",
+      "sha256": "9371da68b6e160e176cdeb7501bab4cc88c429ce20d1fcd94d3cb2737b7eba08",
+      "bytes": 1852468,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "c0c0328a81c612c6f8b586d4c1a94165090b4de7cc3ebda49980072286ff1bb2",
-      "sha256": "67e162d13548955bce37ffb309374f8823d44f14ee6f5a60e28c98c171b97074",
-      "bytes": 6198612,
+      "decoded_rgb_sha256": "236d04ffa3f998fc5e77a60e02740d0a77f53cc37a99789073304bdab01b69c6",
+      "sha256": "bc768ef92388f87fcff0ae8ec22c7d4e43bc913fd424272a357fdd216fb15f79",
+      "bytes": 6197236,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

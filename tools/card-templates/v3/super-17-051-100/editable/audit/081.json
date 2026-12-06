@@ -1,7 +1,7 @@
 {
   "id": "super-17-081-orange-blinding-drill",
   "number": "81",
-  "svg_sha256": "53350c64957ff825c3f43d8e59009f0eae0de996e202a3fdc01a291c470aab38",
+  "svg_sha256": "488a332f86d19faa13ba48bfba3ca183b68ad8307ccfcdffac458e21b182b91a",
   "art_sha256": "81e09e9885a4c8963cd8789e328146a6803904807a7b8e5f5e200fabdc79a338",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -37,18 +37,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "5e41a2e1277ac137806741a64df8828351099dff7202bee7f669d82053df6b52",
-      "sha256": "b01b43ef0199d2f16228d534ab8adbfb204d3e6aff19a8a4eee1180ac26ca09a",
-      "bytes": 1553722,
+      "decoded_rgb_sha256": "b11c1080785539a0b9abdcae065a3c9aa275c63b54fff49b3946cf749e35af8c",
+      "sha256": "970da4d61b1f94f0018b159b4dcd9162b80ee28bae92ca2a0446675e5c3890f2",
+      "bytes": 1551922,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "361337ff99404343f2645950669a3a01f70d44a8463c5f7eaf8fa9d35fce0870",
-      "sha256": "5b40e261a173e3d6c3fbde30fcc2d39366b4eb2093ee3e39f7f0efeb9cb95e49",
-      "bytes": 5129266,
+      "decoded_rgb_sha256": "2ae03ed6a2810a207a6b3bd708e88d56c8032893f5222aa77c381a28f07fac17",
+      "sha256": "4851dbbf18a0e2fb43f794017a42de1667fd7d622f657207047d01462ab5b738",
+      "bytes": 5127836,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

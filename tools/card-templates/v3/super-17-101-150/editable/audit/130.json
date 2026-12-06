@@ -1,0 +1,119 @@
+{
+  "id": "super-17-130-orange-juke",
+  "number": "130",
+  "svg_sha256": "621ddc44f72b8877b52a329983fea47a98a71d5959ad77fd992139cab2b3af4b",
+  "art_sha256": "a5a101c4f0f4ecb3029ccb1753a34b0334260fa4f39e967b729bc31b27352f81",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 791.6159473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Remain 3. For the rest of Combat, a Personality",
+      "baseline": 1108.3,
+      "width": 835.499,
+      "icon_inline": false
+    },
+    {
+      "text": "that has used this card may use it again",
+      "baseline": 1167.3,
+      "width": 709.8140000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "only if you have 4 Orange Drills in play.",
+      "baseline": 1226.3,
+      "width": 687.47,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.328,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.02,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.328,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2d4286e14657afd653f3efced6caa99f5e93d8dcbad6b3f5e5cb3bace446ff70",
+      "sha256": "8e93e7f2130ef4868450e540dd7eca3997951ddbc0bed95a0ccfa509ab0e0f74",
+      "bytes": 1588240,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0119629ae2305db225e5a11da5c0a234cd0f7cceb4305152caaeebf04e3f7fe5",
+      "sha256": "614d01010d45c8a2d44319f6cd1a340cb1a7e87690b761750637da0ecb6e70e8",
+      "bytes": 5241242,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

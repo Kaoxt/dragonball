@@ -1,0 +1,113 @@
+{
+  "id": "super-17-102-vegeta-saiyan-enraged",
+  "number": "102",
+  "svg_sha256": "9d393ef059dd5ed5a3b0e16556a5fa0560b49bc8b2d74529e92789b2d6bb7b96",
+  "art_sha256": "4678ff5fc7db70becf84d7552476a7696ec4615119406e4d91f4e42a2feb541b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. Search your Life Deck for",
+      "baseline": 1108.3,
+      "width": 849.709,
+      "icon_inline": false
+    },
+    {
+      "text": "a Vegeta Named card and put it in your hand.",
+      "baseline": 1167.3,
+      "width": 798.357,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "581c512a7dd828f07195d593726d8ab8103896ae672d7243b06f03e526ba3dbf",
+      "sha256": "72b1fe670c3811f35d17bb09e41fdd9e59c143d664e6530794137c9829620bef",
+      "bytes": 1648234,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cede49f26fb1025333f95581b7b0badefb5fcd962b75ed2ca4164d948a3957d8",
+      "sha256": "ee5960239e438af9a020b9eca187fe4ec16286c40b941f0e7e0d28b81658e83d",
+      "bytes": 5465122,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

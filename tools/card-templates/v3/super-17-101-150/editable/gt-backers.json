@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "set": "super-17-saga",
+  "backers": [
+    {
+      "id": "super-17-118-blue-soul-alignment",
+      "number": "118",
+      "name": "Blue Soul Alignment",
+      "pur": 4,
+      "stages": [
+        6000000,
+        5900000,
+        5800000,
+        5700000,
+        5600000,
+        5500000
+      ],
+      "style_restriction": "Blue",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Your MP gains +1 PUR for each Blue Setup you have in play.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-118-blue-soul-alignment",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-118-blue-soul-alignment.json",
+      "native_sha256": "459782e15ee0d95b831e6b7631f86800c2c788135fa534de07ef7fdbc9cece3e"
+    },
+    {
+      "id": "super-17-125-orange-amazing-rescue",
+      "number": "125",
+      "name": "Orange Amazing Rescue",
+      "pur": 1,
+      "stages": [
+        10000000,
+        9000000,
+        8000000,
+        7000000,
+        6000000,
+        5000000
+      ],
+      "style_restriction": "Orange",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "POWER: Play an Ally of any level from your discard pile.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-125-orange-amazing-rescue",
+      "endurance": 2,
+      "native_path": "native/backers/super-17-125-orange-amazing-rescue.json",
+      "native_sha256": "5d56dce4dafdded6747ceb78b5f3c7e698a093922f3eb2a357d4bf53d07f2ab0"
+    },
+    {
+      "id": "super-17-134-red-disc-toss",
+      "number": "134",
+      "name": "Red Disc Toss",
+      "pur": 6,
+      "stages": [
+        4900000,
+        4600000,
+        4300000,
+        4000000,
+        3700000,
+        3400000
+      ],
+      "style_restriction": "Red",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 4 stages. DAMAGE: 9 life cards. HIT: Skip hand discards during this turn\u2019s Rejuvenation Step.",
+      "cost_stages": 4,
+      "source_card_id": "super-17-134-red-disc-toss",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-134-red-disc-toss.json",
+      "native_sha256": "0ccbc6400e0794ee4954e41a22072a5eef135a5b3b5c4cc8dee931c736264935"
+    },
+    {
+      "id": "super-17-135-red-gatling-gun",
+      "number": "135",
+      "name": "Red Gatling Gun",
+      "pur": 4,
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000
+      ],
+      "style_restriction": "Red",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: 10 stages. Discard any number of cards from your hand. Add their Endurance values. This attack also deals that many life cards, to a maximum of 15 life cards added.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-135-red-gatling-gun",
+      "endurance": 2,
+      "native_path": "native/backers/super-17-135-red-gatling-gun.json",
+      "native_sha256": "f2ad2ee5df5e066362c1910313a7d139e9352a34ede0f2428d87ed4e860c5972"
+    },
+    {
+      "id": "super-17-140-saiyan-soul-explosion",
+      "number": "140",
+      "name": "Saiyan Soul Explosion",
+      "pur": 6,
+      "stages": [
+        5600000,
+        5000000,
+        4400000,
+        3800000,
+        3200000,
+        2600000
+      ],
+      "style_restriction": "Saiyan",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 3 stages. DAMAGE: 7 life cards. Your opponent skips their next Attack Phase.",
+      "cost_stages": 3,
+      "source_card_id": "super-17-140-saiyan-soul-explosion",
+      "endurance": 2,
+      "native_path": "native/backers/super-17-140-saiyan-soul-explosion.json",
+      "native_sha256": "e7d9f10b362ce78c22b2bb2b305da65009b7d1114b3b51e645680871da695f29"
+    },
+    {
+      "id": "super-17-141-saiyan-spear",
+      "number": "141",
+      "name": "Saiyan Spear",
+      "pur": 3,
+      "stages": [
+        3200000,
+        3100000,
+        3000000,
+        2900000,
+        2800000,
+        2700000
+      ],
+      "style_restriction": "Saiyan",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +6 stages. Let X be your MP\u2019s level when you use this card. Until the end of your next turn, when your MP advances a level, search your Life Deck for X Drills and play them.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-141-saiyan-spear",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-141-saiyan-spear.json",
+      "native_sha256": "9ca4f0d6d595c043cd437d397feeb1d54e43a97dbb9985a5bb3fddd447d48f9b"
+    },
+    {
+      "id": "super-17-149-super-android-17s-bear-crash",
+      "number": "149",
+      "name": "Super Android 17's Bear Crash",
+      "pur": 1,
+      "stages": [
+        5400000,
+        5300000,
+        5200000,
+        5100000,
+        5000000,
+        4900000
+      ],
+      "style_restriction": "",
+      "characters": [
+        "Super Android 17"
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +5 stages. Stop the next energy attack your opponent performs this Combat.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-149-super-android-17s-bear-crash",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-149-super-android-17s-bear-crash.json",
+      "native_sha256": "7338adb26a2e85f0f551561e1ac4c026e562d964b4ee604b9caf994d3cf031dd"
+    }
+  ]
+}

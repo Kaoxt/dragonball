@@ -1,7 +1,7 @@
 {
   "id": "super-17-077-gokus-realization",
   "number": "77",
-  "svg_sha256": "ab3f0eb439f3771df4a78da9bdc4569eab77ec81fb9333ef394407ffee78a016",
+  "svg_sha256": "adcaf98f37ea7dea3060a33c89fbdb9ee285a295fe5ffafc2ba42c37614452f2",
   "art_sha256": "ef70ff59d3ded3840efee37e6ec87cff2a7d68a0ad9036d5beea897e61fe8cc6",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -49,18 +49,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "8877c9e91dd93a16c5157c92c2ebdd7e37d36fc235607bbf0c0b4abc212aba05",
-      "sha256": "c0d1b1d0a6139482681b53dc41bbc22053b4ced8da4764dd96e36b80e6441c77",
-      "bytes": 1425638,
+      "decoded_rgb_sha256": "6b3ef29061a9676482621015c14d840ddc1f7cfa8b3291a2ab9faeb008f67374",
+      "sha256": "32f5af9172efdc865ad085877c23ab7ce553a3971bc26462d7c826aef3cf9d64",
+      "bytes": 1424248,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "271d91b2078ab4f4b815669e70c0c67846255c40fafe969f60b46fa2f2e97e45",
-      "sha256": "a8904ba1fe981a92ac422d19494965def92db186e5ec49bec0f2e9120d9e4133",
-      "bytes": 4767786,
+      "decoded_rgb_sha256": "681d4e0bf05599907d74b32b69f976608e4dd1bc5ecf1943b133e22d0f5352ad",
+      "sha256": "85b758f5314df8dc8271e5642aecf2a3f8347ddd7e7a6ad437eb4f45351bddb4",
+      "bytes": 4765066,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

@@ -1,0 +1,82 @@
+{
+  "id": "super-17-064-blue-forearm-stoppage",
+  "number": "64",
+  "svg_sha256": "5ce63d90a10c49114061e43984b1fe2b3cedbd66f5fea02664fb96714e7c2f66",
+  "art_sha256": "bee2531ddfe59d3cb05ac5d16651d53358465da6fa3cfbcbba8e2e90e678cf1a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Prevent all stage",
+      "baseline": 1049.3,
+      "width": 773.9759473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "damage from a physical attack. For the rest of",
+      "baseline": 1108.3,
+      "width": 825.9440000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your energy attacks deal +4 life cards.",
+      "baseline": 1167.3,
+      "width": 842.31,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      566.578,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      618.053,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      566.578,
+      1014.97,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f59f3464094083e913413bf03adcd37c3477b556f5191505e73dfeab0a2a35b9",
+      "sha256": "ec366c5020b9d650738234fbc45c8534d20fe052df78415a7a934ba3e3d39520",
+      "bytes": 1564012,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a691e223b23ff32737edeb4ee679f589de3a24d08de0ab8d132795ea9a31bb0f",
+      "sha256": "51d259730c2b02e0b22b20f8cd3b44ddf6bda853d78ab377c734268b24a7b3f6",
+      "bytes": 5272334,
+      "native_png_pixel_match": true
+    }
+  }
+}

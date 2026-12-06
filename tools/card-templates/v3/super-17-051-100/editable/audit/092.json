@@ -1,7 +1,7 @@
 {
   "id": "super-17-092-red-essence-eruption-drill",
   "number": "92",
-  "svg_sha256": "3e66b84391362c458216150c2d758454363dba7ed05c2f820dc38c8c9cb04855",
+  "svg_sha256": "1fc6a617dcb4fc5170a590aaa47a5f8a0b7a82d720740ebfa072de6b64aaafcc",
   "art_sha256": "37fe07ad8e09de9a78f98c81e71dfb12dc35c8dcca24100ad5f790e042aef15a",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -37,18 +37,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "aee8ae9eea255544ceba469738357a67c738da0a98ab010a2d3237d5697f6349",
-      "sha256": "afa99ee0c307f78ed207da78c74bcc4ef11451440ffe7bdc6983a69b57b781ce",
-      "bytes": 1651214,
+      "decoded_rgb_sha256": "65b408f901dcdecee3212894d08bfcd90f3a9d86fa60086781f18bfe1109e5e1",
+      "sha256": "0e66012b98f2e190ba56ca05324a1ea9b428aeeab7491adecb3ba0c19ed655b1",
+      "bytes": 1650982,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "da880573dceb1192ef9953c696da19764a6bd000ad6839ed0c47fb3db9b0a69f",
-      "sha256": "8734de0d9c9fa3738e50ee31f7e2cdfbfd96d8865a923c029574086f023969f0",
-      "bytes": 5366028,
+      "decoded_rgb_sha256": "b48eb9e0b836b72040b413d8c7d9ce3e23a034bc96df42a861cfa2c9eb1bdc89",
+      "sha256": "f496add7fce6f1baa450b9e2566b4ba31ec92319461f97dac3916cdbbc833265",
+      "bytes": 5363706,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

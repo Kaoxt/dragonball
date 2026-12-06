@@ -1,7 +1,7 @@
 {
   "id": "super-17-021-death-of-a-soul-mate",
   "number": "21",
-  "svg_sha256": "8f3673ed2d2d0be3a971489ead0d8ed41a065dc97aa63795b222249dbb9b8fce",
+  "svg_sha256": "0f980c802bbeb59a03b7d4ddd54b14054a57a9cc48b257ba8aaa7dfd0bc56510",
   "art_sha256": "4e5a14c3595a8bb7674cc5690813a7b35ab7d167341dc7760e202ff880332c3c",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -37,18 +37,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "4a41514a0792c24dfd4faea4cdc0ea6167c1ee286c77bbd414fbf9fd91daa9b5",
-      "sha256": "6b9ca3592a21111f6dc9cee503a63bf202884ae54a1e4f4aab031a165725660c",
-      "bytes": 1595082,
+      "decoded_rgb_sha256": "2ee4113344baf17c2c7fc2aa6c57a7af92da435805d0912ed22e9ce419dc4695",
+      "sha256": "334dd30c3fb391fb99ecdc85d5efc353b858d952c344ab2fe3fb06cea8b7d73b",
+      "bytes": 1594176,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "30645038f1148ca77c3c99b32378058ce686548e26f4122dc714e34aefc5be5d",
-      "sha256": "27a90ac8023de96b6761846ceed398d2655e8d2de1d77ec8d17d1cba44e5ea1f",
-      "bytes": 5392834,
+      "decoded_rgb_sha256": "2e38318fae611ea5641af3a9b312fdd93227973b67049f2c9bff27121501f69e",
+      "sha256": "81febb6c9f2715909aad72dace0509fb1de57871b85efd490fd8ee88036533d9",
+      "bytes": 5389140,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

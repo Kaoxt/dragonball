@@ -1,7 +1,7 @@
 {
   "id": "super-17-054-android-17-empowered-black-shirt",
   "number": "54",
-  "svg_sha256": "fdc8769efc4af1be8d72ceac8f7420614ab6f0a1b89124cec664432b1b36c15a",
+  "svg_sha256": "050e385da293b33db5dbaec244ad1e8461698a3cf12739a5c0ccb0694c5f92f3",
   "art_sha256": "d4eb006a911073e3db5a7e1dc0e2d20028e41903684f2343402ba9265be2783f",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "0933cb05a5a4ba50263449c3a3c2c9bd79bbf1921d8ebfde58e0c829b49d2391",
-      "sha256": "555dc63da25f445ac0cd374dfb82e2fc7ef8a04b31c68dd5d12e09d84f7f079c",
-      "bytes": 1687944,
+      "decoded_rgb_sha256": "44b53562471702c95ecdd9d83e766aacb43399dff1c9df33efa2c2c1c66c8a81",
+      "sha256": "fe7d511bf5d1e73037e3938482f6d9ee0b8e20c09cd01e40c56f6175b532767c",
+      "bytes": 1686736,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "c0e9773540f775f853017ec32c176d971c7d085b8fa776a3d6a40f6142186c0b",
-      "sha256": "9e31269cd5e73d38a0bbe286b5c40da17565989635a1082f090f061f74af47a5",
-      "bytes": 5450464,
+      "decoded_rgb_sha256": "964914ca34837c1182bc9945b6afbae76a245b1fd3cda3e45d9397877ed860d3",
+      "sha256": "10ef083d18945e03907a75d2878b65258f34d6d0763091972a4f8eb7118ceb70",
+      "bytes": 5447714,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "super-17-056-android-18-the-vengeful",
   "number": "56",
-  "svg_sha256": "bcd2c5727359de4a07383547724c6fd02af06fa58821194e234529a62728287b",
+  "svg_sha256": "69f27f9e32bb09455dd23be11a3070340c169b629dd6340c4a0d774709298b44",
   "art_sha256": "28c1d663ae60aef517719bef153b6e773ddcc493bf14277f7aac6cc13a5cf30e",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -65,18 +65,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "39e8ebac0dc904fa82251174f41eac77cd1199e56e53afc0d7db58902115c59c",
-      "sha256": "6f29e6b459d767f1bbfc7f86da773bde260d41433562f1d6736e58256bb96303",
-      "bytes": 1626450,
+      "decoded_rgb_sha256": "dfc3a7cd165cc0ac47efc105a4e6b1d8c92676ae7e6330778ab6e9ac7c368c68",
+      "sha256": "73c8169083664c0a6a2a82f5ec227cbde27b1f5a3ba8b68c9cae9e17ad27c664",
+      "bytes": 1626622,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "39e02afb9e8fc3dca74844164f43382a383d0d3b0985006e1378248053bbc3cf",
-      "sha256": "aa7516c72a633b9ae175c2f3355938dd1123ff118649834bd76fa2c3b8c5fb8b",
-      "bytes": 5387150,
+      "decoded_rgb_sha256": "31c8d16c157e0602d9a1a68caba17651affdb3a6c7c856ca7711a82ff8c5bc28",
+      "sha256": "1a2931bbd36ac87a45b05b23f4ef6be69f79477a12c0cef35f0c96c14249c0e2",
+      "bytes": 5384498,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

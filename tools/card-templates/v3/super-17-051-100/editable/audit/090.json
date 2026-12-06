@@ -1,7 +1,7 @@
 {
   "id": "super-17-090-red-cells-evil-plans",
   "number": "90",
-  "svg_sha256": "b3c1c3e2c2030ba302c96c2ec1d67056fb6ba97ffd5dbcb19d0058e4779e0bad",
+  "svg_sha256": "ffec426b7b8c69cc787d22a67ce4abf584e45032a2a1c04bcc1780b35a81f93d",
   "art_sha256": "9cc2923d597256632b843f93b6ad98f9f2e9780a0e73ce8e6049eab8ad203f64",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -49,18 +49,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "153cdc57b9783a01004f9b44f79e1f84fdabbc860f57ca7be980889e4cdca461",
-      "sha256": "ad40635750fbf6b08dc191b89ab2602d0b80971b38d895192322082bdf8d85a7",
-      "bytes": 1727248,
+      "decoded_rgb_sha256": "0ad6e352c6ad1a56d5f0a0b7b684e7f66801d93c293a4e26e28d8407d82ecec9",
+      "sha256": "f7ff177abbf1a7fe06f40e82a39ea4d60e76fddb604ba8a9b7d0fe22b82334db",
+      "bytes": 1727160,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "e966b993846fda30f8066762e330d17486bb4934700e27b9776ea7e3410191da",
-      "sha256": "a2c616a80ed55cce57badaf17b818408e9955f98873c58dd6a015242e8c3ba14",
-      "bytes": 5380812,
+      "decoded_rgb_sha256": "85a742b41e907e1a325c45c0d0231cfc8b0a097f1fb230681bd8d23f848c1082",
+      "sha256": "24fad97b489593eb8d2749562c0ff50332b20979c040bbfe97b7bd54c0998610",
+      "bytes": 5378952,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

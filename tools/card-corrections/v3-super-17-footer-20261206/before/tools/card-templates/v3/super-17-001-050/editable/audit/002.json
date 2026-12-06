@@ -1,0 +1,88 @@
+{
+  "id": "super-17-002-android-18",
+  "number": "2",
+  "svg_sha256": "bb59d6047a80250f14b86b7c22f9e0361148161a701327da9f04b80413914012",
+  "art_sha256": "f0fa9e6a14bf953f7955171013525d9b02aaa0fb3781bbe153d9aeeb366151fc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. For the rest of",
+      "baseline": 1108.3,
+      "width": 637.6370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your opponent cannot discard",
+      "baseline": 1167.3,
+      "width": 688.107,
+      "icon_inline": false
+    },
+    {
+      "text": "your Android 18 Named cards in play.",
+      "baseline": 1226.3,
+      "width": 654.444,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9faa983cbd8a9a73d66cc22caef3aa3468c0dd0ee7da70cc15ddbd3df5812c97",
+      "sha256": "5472b93692c5ca95d7f23d69c0597d64e45a27728ac719156d3e4ad2ae3bd7fe",
+      "bytes": 1656968,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e858f29afda05499468691903e9d4d2788519e12565b07d7c4351973fe45c350",
+      "sha256": "6e3f13379e6c249231b9fe8474467266e6b68b9464fc0cae89fda9502a8c6c57",
+      "bytes": 5464132,
+      "native_png_pixel_match": true
+    }
+  }
+}

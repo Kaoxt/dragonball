@@ -1,7 +1,7 @@
 {
   "id": "super-17-022-dinner-date",
   "number": "22",
-  "svg_sha256": "21754fc6b0d04f71b961688158d352e102d4909aeb7adf4e47e559e6e1f98651",
+  "svg_sha256": "e28d7a1075074199d54554e5c8b49cc8dc2712b2d83a14cddd533e9bce2cbe94",
   "art_sha256": "3154c02797e30e54a2499487dfb89691c9eabef6e58ee04f809e51d0aff15da8",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -49,18 +49,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "c4f7165665da5098f2ba2978ffc0f35a124b764a89343cc0675b1451ad74b2f3",
-      "sha256": "8f723687552406e2069172be726426acecd92ab6b1fbdeef194839a300da4656",
-      "bytes": 1618996,
+      "decoded_rgb_sha256": "3a28db0a206b35f97ab526e6145ffcb01c9d11b9f766d7cda3d4c524c444fbca",
+      "sha256": "34df50ede0bfc6203634e4727e8cd36d91c1a9f2615c3c320133348690f6484c",
+      "bytes": 1618832,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "abc6375c4f559e7387bae3506f185b1e8a7e262bd87ab17911fa75ff43c6727a",
-      "sha256": "4eaa41c03d5e477238c10efb4da1fc0416f3ea2c517a3c7cbbeae7e044af3ab5",
-      "bytes": 5332406,
+      "decoded_rgb_sha256": "bfb241ded797f15e70439278fd303b6b213a9c000440fb289c231332ed1cfab8",
+      "sha256": "8638ded9c6ec0e31d1b2054e1f05a62e8622884de8a882641b2f2af17c193406",
+      "bytes": 5329942,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

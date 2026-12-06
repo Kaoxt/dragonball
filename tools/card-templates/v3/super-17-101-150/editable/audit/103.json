@@ -1,0 +1,79 @@
+{
+  "id": "super-17-103-videl-super-hero",
+  "number": "103",
+  "svg_sha256": "1a8f3bb166320c4c4a13adfd6bea98048466cf5a7e709799b3019a65a1cb1b5e",
+  "art_sha256": "a32d004d49022c80706d631585103245c3b20dcaa7b2b7395bd7559ce89483d4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: If you have Gohan in play, your opponent",
+      "baseline": 1049.3,
+      "width": 867.545,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 5 cards of their Life Deck.",
+      "baseline": 1108.3,
+      "width": 756.854,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bbaa4be65f4c98d5ba30bc83e0cad94cc55e29472f7a6eb92b407b99408b85c5",
+      "sha256": "a8c1fd7aeb781bfc4f5472804439eb6800015c53c645f998e36f0dcf66ecf974",
+      "bytes": 1596606,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "76492da145b5b868608da575dddb88ac7b77efd25f9e2da1a71fcb15083600d2",
+      "sha256": "a2bd8105dbed9ddb2adb5734d644ed412bb473385c8e7443aed9767803b77c38",
+      "bytes": 5278128,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "super-17-036-red-cracked-balls",
   "number": "36",
-  "svg_sha256": "8100a3356f4a6c43e3150a1ac1553f26e4569644695e4710d3a7cebf93695587",
+  "svg_sha256": "c8e6dded3347371336f04766e690da35530a8fdf5a721b37003f008726010cc9",
   "art_sha256": "a06945f8916282816bd4c4ea4a03860754aac91b3b526b8a9b12a66619e5feb7",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -37,18 +37,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "a23ee6a1378a3a7545bc050fe8e8fcebc48ffb0ba640c33293b49d9eac12d739",
-      "sha256": "f45f4423108f7a5978178088a770fa1167276c8a7e02ab24c414d331c621c661",
-      "bytes": 1703320,
+      "decoded_rgb_sha256": "5740ef3ca243da7ab873058d1267ab352241a465e849453d67558211cbf119ff",
+      "sha256": "403df83525ccb0b7ddf5183d6127168070532311ddb457c4829e30bfc8f2c1a5",
+      "bytes": 1703194,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "2055968d26b4a483190504e95ab6651af3b14f53d256cac017bc84b4864118c8",
-      "sha256": "8c4e58e8826658bb9acbdacda515764ffa5ac125ec550f2da403e35231b2a5ed",
-      "bytes": 5439196,
+      "decoded_rgb_sha256": "c99df73b130ef8eb563948a3f7a18b13c8e4445942378e5f44cd844e2ce222af",
+      "sha256": "0bf3169d6881aba08d98d09bcc3d312bef0ee3ae2a27b680f034f552defbc3b7",
+      "bytes": 5436606,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

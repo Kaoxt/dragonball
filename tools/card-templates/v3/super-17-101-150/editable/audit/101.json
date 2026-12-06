@@ -1,0 +1,119 @@
+{
+  "id": "super-17-101-vegeta-combat-ready",
+  "number": "101",
+  "svg_sha256": "94ee09c4e5da75f8a5a37bb2fc7f72518a4384c2db373aa1b250a171360f7da9",
+  "art_sha256": "1233b7664a0a726621f89140e0be16d4b96f806eea3d1011a4fbdb98f5e8b28b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, when you attack with a",
+      "baseline": 1049.3,
+      "width": 800.59375,
+      "icon_inline": true
+    },
+    {
+      "text": "Vegeta Named card, you may discard a card",
+      "baseline": 1108.3,
+      "width": 783.51,
+      "icon_inline": false
+    },
+    {
+      "text": "from your hand or one of your Setups or Drills",
+      "baseline": 1167.3,
+      "width": 809.48,
+      "icon_inline": false
+    },
+    {
+      "text": "in play to double that attack\u2019s base damage.",
+      "baseline": 1226.3,
+      "width": 785.568,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      129.963,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      197.222,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      129.963,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b6259b7493261435d11f5b51732778248a16afdbea85a23f3c6168aeec5613f7",
+      "sha256": "1451647251a2af902eadde29f7a12a638d810368e7d76023c164fb0a42950dd4",
+      "bytes": 1541460,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "452220e3505d848ff27a67d38bb821775570b99a77cbb849d4fff55649a3c97f",
+      "sha256": "7af8ca696e4e8052f48d419c2eb973f54bdfb32a037c9a1136b9af2c844c998a",
+      "bytes": 5038074,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

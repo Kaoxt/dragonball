@@ -1,7 +1,7 @@
 {
   "id": "super-17-066-bulla-the-interested",
   "number": "66",
-  "svg_sha256": "c7a9e78f72244bee8ff6becc9aa67d2e23603974f160a335c5810ba930139b7e",
+  "svg_sha256": "ac67a303b9d2dd0cf549b483b5e684c737b4b0fed95b047b863deca9537a3837",
   "art_sha256": "1cb48aa53ed5bd128d205454149d059cef0c6c92b0acc9ba2c5ab2c0c59d451a",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -31,18 +31,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "b314d236c03540cb07906089c7464105fa31d2f8a500cf9bf74e4ea4f95e81d7",
-      "sha256": "1131a3574379b22889aabd3e2e3f0b9ba02e4a06cb8bdd9b8e3671e1041b1f87",
-      "bytes": 1605998,
+      "decoded_rgb_sha256": "f094f5609b3c0b951e7ec1c631e1079889371b81f434122e03aa6c2300ae297d",
+      "sha256": "1aa632114d3a8def70ba7a9957763e98b31c7bb4db9860cd0921de7cab61eb99",
+      "bytes": 1606118,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "03e367f15a3571f1480fc2ea3ebfd25f5bc5778b42f122f4ab3e772619ad2037",
-      "sha256": "2045251513e9d4c750ae0452749cc0822c572ab135b29aee123d34d7bdbc6be8",
-      "bytes": 5318958,
+      "decoded_rgb_sha256": "405c2b81cb49960a0a3d30de29d8c9f53ac47f38ebe314037fc1e9733bef330e",
+      "sha256": "90ac23ed2bab9372fa16dcee76723bb0686f2bdc3e1cc523246038815f87d798",
+      "bytes": 5316520,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

@@ -1,0 +1,85 @@
+{
+  "id": "super-17-129-orange-dual-aura-drill",
+  "number": "129",
+  "svg_sha256": "0dadca52e520f40589108a4426051dec021a7a99c8e956177495d86a9c8fe366",
+  "art_sha256": "f291328a8ecc2aea86c87d86bcac9392aac16b3cb368d95195979b8514e07b31",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. At the end of your Rejuvenation",
+      "baseline": 1049.3,
+      "width": 791.693,
+      "icon_inline": false
+    },
+    {
+      "text": "Step, if your hand is empty, you may",
+      "baseline": 1108.3,
+      "width": 643.8109999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "immediately play a Drill from your discard pile.",
+      "baseline": 1167.3,
+      "width": 828.982,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bd85aa355f45af00f961495288cd34bb62a115f7c7df75a4ebe928e592091ce0",
+      "sha256": "e756a51c5cde9163402a5a2388f12052c1309cb1f1d2bdab7954c41cd57c5f47",
+      "bytes": 1631576,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "060ec7dacfa6bf67a19ebebdeaeecbcee785c030e87fd913e9feab9cd0d5f24e",
+      "sha256": "95950dd7a9172d7ad557f5c50502843e3d50eaa0ccaa3023d75edb2d9e421653",
+      "bytes": 5288714,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "super-17-072-frieza-resurrected",
   "number": "72",
-  "svg_sha256": "471f0007d010ce9c707e2a1123a234d491cb289628c75f6b87dba710da1c84ee",
+  "svg_sha256": "4f79209349c82d1101415589f26026f42a0d376af53ef410bfef0301cdad7da2",
   "art_sha256": "3e3ed2210e404d83109c34b2c672783295d20c362218550e47bcfe6e7c565934",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "c942f2b6cb117e56a5b8305c00eea3bb957c49751193ceadf4c20593e144ae12",
-      "sha256": "9444367fc292445249720da117ed06d66c70bb4a214e9bf1f308c108a37ce057",
-      "bytes": 1544308,
+      "decoded_rgb_sha256": "3eb5be2fa3a28ea595f965819dd3bc5f5aeffc565d1542514beb7c4a0cc36132",
+      "sha256": "0f5a5c08cd9854e25a7147cb3292382c6f95f58be4d551965a25ed7a670c90c5",
+      "bytes": 1544206,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "b34f2493edd6f8024bd10d0ce2a5ce1b0bf5817edc9682973d31ec5e10b626a0",
-      "sha256": "21598a7adb1377f15cc5c57b45d9207db19f96c7b7f52499c5591f61539ba467",
-      "bytes": 5136602,
+      "decoded_rgb_sha256": "0270aab9533462a0a79d0b8c43e6c1ac19ac3c4aeb733f80da777bb20e4b2c75",
+      "sha256": "509c2608e3df34c4c22b9b1c29b573387b2e1ebba0db66a79b99d2de2002a61b",
+      "bytes": 5134276,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

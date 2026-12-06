@@ -1,0 +1,125 @@
+{
+  "id": "super-17-119-chi-chis-broom-bustle",
+  "number": "119",
+  "svg_sha256": "8faab4f8505f2c25701a53017560760132562a409154d6149a869d9a2f629ef2",
+  "art_sha256": "ca18617b1a7c27ae752f52413258d2943c582f43fe73c4082ecf7e55dc6002d1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Heroes only. Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 811.6401555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 7 stages. Against a Villain, this",
+      "baseline": 1108.3,
+      "width": 707.4130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack gains Remain 1 and deals +5 life cards.",
+      "baseline": 1167.3,
+      "width": 808.9409999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "If Chi-Chi uses it, shuffle it into your",
+      "baseline": 1226.3,
+      "width": 638.9110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck after its final use of Remain.",
+      "baseline": 1285.3,
+      "width": 679.238,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 22,
+    "previous_visible_bounds": [
+      596.672,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      651.218,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      596.672,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3c5d395413277fa26bb8674921eecfd35d4da44ff624c10b6a7943248e5e3a26",
+      "sha256": "50ecdd7ba18ac4c94074ef654fc19319c878137201c2a1e2f6923a04a2d70987",
+      "bytes": 1757100,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "90fcc2b1b96f8bccec58ece3e0c7b87d7fb4394dd6c7b455bd8d9897396400dd",
+      "sha256": "6ec282ecb36cc534d7aee461e0306367862c7045f017311d1660176a0c847aff",
+      "bytes": 5675212,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

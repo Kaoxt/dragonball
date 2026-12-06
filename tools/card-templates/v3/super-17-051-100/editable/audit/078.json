@@ -1,7 +1,7 @@
 {
   "id": "super-17-078-goten-super-saiyan",
   "number": "78",
-  "svg_sha256": "6fbfb51407737edbc7179a357f87a362b9256e91f1898f134eadd8f5075a0745",
+  "svg_sha256": "21a8847cb6c144d0d1eb550f07f1b69c73966b9a118669c59e0c98b114aabf6c",
   "art_sha256": "7d0122001419934ad96a76c7e6bb885951d30dbcd13f75ce43e83770d502cab0",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -65,18 +65,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "3a66f81a815630d88285011f5d39568ded75e0ba91976399a06e61f5be991459",
-      "sha256": "10bf973d475f4534bd6931874a6557a30a39dcc773871dfedffa1d1e5ec9a057",
-      "bytes": 1650560,
+      "decoded_rgb_sha256": "5107be2bcff06e9cbb98ff43f55858fe6d7e948b2689131239c2fefc11f9f570",
+      "sha256": "0b4347c0716217b64db76585cb8d84af6f52ae48dab4c2c873ffe16db4747f21",
+      "bytes": 1650414,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "b259a94d473d033cdc501a719c0da3d8e4ccac86ebbae9e1ed263239b34c7f39",
-      "sha256": "62270124e0a6d6c2a00b8e111033eb34d39619091d2cdd94dfd634b50d1c8ea7",
-      "bytes": 5437062,
+      "decoded_rgb_sha256": "2c56bf4e548e143f861433c527b0dbbf22d38a7a46c690846b56247a70d548b1",
+      "sha256": "9be03fd2ea06907973bb1ae5300396c757b14e32badbbfb4c75dabb5f38bfeab",
+      "bytes": 5434924,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

@@ -1,0 +1,119 @@
+{
+  "id": "super-17-126-orange-android-17s-electric-shot",
+  "number": "126",
+  "svg_sha256": "bd91fed214c363b735200adcd3ae1e64fd5997b31785989c2c1cfff406911f4e",
+  "art_sha256": "f7be2f68f046bc748d7ee772819550e3102dfaf3318e72b8cb4438771f01763c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Empower 3.",
+      "baseline": 1108.3,
+      "width": 606.914,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Search your Life Deck for 2 different",
+      "baseline": 1167.3,
+      "width": 729.6100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Orange Drills and play them. Banish after use.",
+      "baseline": 1226.3,
+      "width": 808.7940000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3616a9df8239e9becd240d221f6dcf595f8380fe0288764bf769394e01e1987a",
+      "sha256": "860399e66d39ae5ce86053432a4968367d0215269d9bc92e093173b21286c075",
+      "bytes": 1691140,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1f74624abcf4dccfdcaa7d1fc1eb099d0865325899307015cec422877b51e4d2",
+      "sha256": "df0f5d3329fcf7f484a8a350c11f35240ff4eaa726905636e1103a0b09b1759a",
+      "bytes": 5558674,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

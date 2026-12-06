@@ -1,7 +1,7 @@
 {
   "id": "super-17-100-trunks-battle-worn",
   "number": "100",
-  "svg_sha256": "63dc53119fdb645bee29ac6a615fa18b39529e66fa204b881c8894b23e5dc20a",
+  "svg_sha256": "c5affa061f3b8d4eab6ca5aa91928674f78584e5c19b2062a90fadaadba99058",
   "art_sha256": "223f7435aa672ee77e5c8fc130a7a6c71d5f833e69704fa7f2c3d95e9b535f00",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -65,18 +65,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "104ca3def433e7e036271dd5b5673084aea699ee15b01c12edd4e3b67c676075",
-      "sha256": "172aefa94ad02a31ba112073c481577f2574d76e58217d9a12e941396e4ff7e4",
-      "bytes": 1621588,
+      "decoded_rgb_sha256": "f086665ad486676deb85e55f3ed3fdb15f7874d6b0f456266da7d051dfccd313",
+      "sha256": "a5577b160595dba77b14727e46b41da01f3b23cd4755b7785efb0ca6f6e19b8b",
+      "bytes": 1621038,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "82bf5870f4b6383e73a84b939c5ac3bee7ea5dfd254386e6fdddbaa326b937d1",
-      "sha256": "f39887739821784d08bd76b4f67fe30aa7408390b304c3697262729e934a2ffe",
-      "bytes": 5348256,
+      "decoded_rgb_sha256": "2472715ba34ba604555a6a33ac8c0262d948c6363ecef15e24eff7261c841329",
+      "sha256": "aad7938b4afa5403c5e99b944df0a531e4f9de43ddd26ad5d6c049fd86c7024a",
+      "bytes": 5345892,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

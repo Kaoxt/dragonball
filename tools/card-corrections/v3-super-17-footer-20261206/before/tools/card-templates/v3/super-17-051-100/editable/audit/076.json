@@ -1,0 +1,60 @@
+{
+  "id": "super-17-076-traffic-jam",
+  "number": "76",
+  "svg_sha256": "68eb29dfaf09356f931bf447f21d46696e57d7d0fec0edab8dddf8982f4996ee",
+  "art_sha256": "dff28289799e4b1da328dbe497c145e42ca05f013e8e250ac77c3f00750dd3d0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of the turn,",
+      "baseline": 1049.3,
+      "width": 804.0409999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent cannot redirect damage, play",
+      "baseline": 1108.3,
+      "width": 787.8709999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies, have their Allies take control of Combat,",
+      "baseline": 1167.3,
+      "width": 830.648,
+      "icon_inline": false
+    },
+    {
+      "text": "or use their Allies\u2019 Powers or Constant Powers.",
+      "baseline": 1226.3,
+      "width": 830.354,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9c36e1568b3d2fd506b0a2e47da03417490214ee0b03e75afe578e40dfec55e0",
+      "sha256": "6bb23124d93d42dc334eeed451ca8d47eb321944f0089e6ccd1964ea4ec750c8",
+      "bytes": 1683664,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f5343e4870297634be7da1fd35df825962f4c99f6c985028b177c432277359be",
+      "sha256": "f636212048317e159067aac9947ab8c2afe28540457527c560c55cee7838a9ca",
+      "bytes": 5647512,
+      "native_png_pixel_match": true
+    }
+  }
+}

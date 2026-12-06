@@ -1,0 +1,94 @@
+{
+  "id": "super-17-025-hercules-crescent-punch",
+  "number": "25",
+  "svg_sha256": "85c17c3a408016b1beb01348a20be5a6c268ad13428874403371d4e437715249",
+  "art_sha256": "bf985df754743fce11d50a6bebaf6846387a59cd494691b273104317d921a15f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack. DAMAGE: 10 stages.",
+      "baseline": 1049.3,
+      "width": 858.3721031003505,
+      "icon_inline": true
+    },
+    {
+      "text": "If an opponent's card effect discards this from",
+      "baseline": 1108.3,
+      "width": 761.44628,
+      "icon_inline": false
+    },
+    {
+      "text": "your hand, draw 2 cards. Until your next turn,",
+      "baseline": 1167.3,
+      "width": 739.13168,
+      "icon_inline": false
+    },
+    {
+      "text": "non-damage card effects cannot discard or banish",
+      "baseline": 1226.3,
+      "width": 830.55392,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your hand, discard pile, or Life Deck.",
+      "baseline": 1285.3,
+      "width": 786.33044,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      324.086,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      374.269,
+      1016.33,
+      18.1222,
+      31.6011
+    ],
+    "new_visible_bounds": [
+      324.086,
+      1016.35,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": -0.017449999999826105,
+    "center_error": -0.0025500000001557055,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ddf8171af85154e9a3c35f46e5950864d9441a623ed8d388135a44994ae728c5",
+      "sha256": "d7e0525e738e356cdbb473a46d65b3a321c5c80079a07d34eb4b6ba435d86d53",
+      "bytes": 1434634,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d09d843f34e9d0198c3680b24a6f9b05926f76d3bb31b03e894489e5cfb9f027",
+      "sha256": "9dac9e8e27d6949e7b929d232217077cd568b508496cb3f398863a26d2cca083",
+      "bytes": 4717588,
+      "native_png_pixel_match": true
+    }
+  }
+}

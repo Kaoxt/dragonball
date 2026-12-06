@@ -1,0 +1,88 @@
+{
+  "id": "super-17-018-blue-descent",
+  "number": "18",
+  "svg_sha256": "e1087fe71d372d929e18b5327efbd85b2042f2512bc323f2e24a576f1f015d86",
+  "art_sha256": "534018b1950993c99bcf7a3f60e8144e2b7aebb479a9805fe49a717f9b63f51f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Empower 3.",
+      "baseline": 1108.3,
+      "width": 621.8589999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: For the rest of Combat, cards with",
+      "baseline": 1167.3,
+      "width": 687.078,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance in your Life Deck gain +2 Endurance.",
+      "baseline": 1226.3,
+      "width": 845.5440000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "71f823149d1210052f5280aae9ec76a81d5cee77051ccf0a8393458cc79a40a2",
+      "sha256": "79486ad1b39d64451ce6ea7717624841ea07121b8dda1b7200fa3aadb720b571",
+      "bytes": 1545908,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e2b296a83276f0e496ed55cc2d3bc8ab6b6662e54f2f6777017541358d4a8ebe",
+      "sha256": "8d67abe947aa1e4c29913ccc750fbab8f43a80efa18c41f4ca2013f546f0842f",
+      "bytes": 5147950,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "super-17-087-pan-juvenile-saiyan",
   "number": "87",
-  "svg_sha256": "8913ca9887e2744e10ba89abbd118a5502ee418aeb031d094a58c6db8334d809",
+  "svg_sha256": "533ca894971299f54ec2443df52db73d43b40f8f24e0b960a5b2b1a988b8740c",
   "art_sha256": "e85c9f878b8893525a0d1d487191798d201b790de960f1f664979aebb2c30f8e",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -71,18 +71,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "724b5fc8977693796c8204ad215dd051faf01f4e50826c890a8211536a89223b",
-      "sha256": "802c96166d4090b83c2e78cddb5c5dbf211afc6cd35cdbc8aa9957053c1aeb5d",
-      "bytes": 1640462,
+      "decoded_rgb_sha256": "666bfb2202d43737a0239a818e8680a3638b31d5fab4c2b26e8d32dfc9a5d0b0",
+      "sha256": "9baf0d2701e5a248e475f7b04b521f91262e0b39aa200494a9075faa8dec1980",
+      "bytes": 1638986,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "98c6b6b787d08a71576d8a8f1bf256d2aea4bcb750865ea53bb42191535f43fd",
-      "sha256": "c016e8c3219a3c39242bef3238f0a28154be5eaf4f44c048d8e902b91f58b9ce",
-      "bytes": 5369768,
+      "decoded_rgb_sha256": "7a8f76ce6ffe718520a5cfcffe7c1131ad8ce2ce659d20c88417c89bd889ebe9",
+      "sha256": "63b510f37a2402a2b41c3acfda15a0d1d226017846ce073f758382d048c3f760",
+      "bytes": 5366296,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

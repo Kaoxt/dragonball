@@ -1,0 +1,113 @@
+{
+  "id": "super-17-134-red-disc-toss",
+  "number": "134",
+  "svg_sha256": "c427244d501924b7b3067e29fba4c88e31b944c3a20d83dc514926a8227229a7",
+  "art_sha256": "22564fdd195ba0a274ccada21de2cbf6070d7cc902da82ecc9711e4e9560b6a1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. HIT: Skip hand discards",
+      "baseline": 1108.3,
+      "width": 802.816,
+      "icon_inline": false
+    },
+    {
+      "text": "during this turn\u2019s Rejuvenation Step.",
+      "baseline": 1167.3,
+      "width": 645.7220000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7cf9cb23f794616c2f36ccd1d02fcdb100a1e20c91c550a3b4d51568491ba895",
+      "sha256": "8b11e7047015e9f74264636ce2a23b90b7c1ab65b418c7555936db90b878b935",
+      "bytes": 1629990,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "066ba81978191e1ee7e03b52ab1ea3ddda98c21df92018fa0620cf094fc7a780",
+      "sha256": "8512a6eb03bf07d4780e4eb58fbe3cd0f995912a6e9c42d00e77e81475647d08",
+      "bytes": 5304990,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

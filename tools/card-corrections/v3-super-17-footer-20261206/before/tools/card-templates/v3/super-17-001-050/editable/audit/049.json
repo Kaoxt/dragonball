@@ -1,0 +1,94 @@
+{
+  "id": "super-17-049-saiyan-running-burst",
+  "number": "49",
+  "svg_sha256": "90cf46647f8ab7b40fc7e3b65e18df475be87c4ef670d06305f143606a190d40",
+  "art_sha256": "deb045ff94f3ada63661650a1f8069faf11e1fa123879bfe3f737001debf7692",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 12 stages.",
+      "baseline": 1108.3,
+      "width": 627.4541555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 20 life cards. This costs 2",
+      "baseline": 1167.3,
+      "width": 621.32,
+      "icon_inline": false
+    },
+    {
+      "text": "fewer stages for each level above",
+      "baseline": 1226.3,
+      "width": 602.8470000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "1 of the Personality performing it.",
+      "baseline": 1285.3,
+      "width": 592.8510000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      216.557,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      271.152,
+      1074.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      216.557,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5873131a7faf389dd8c3ed66f6ce2ccdb31c42ca9f686a6fede7aa0654b743c1",
+      "sha256": "24adabcd9c2a52802d3f65b35a7cc7297fc60ecd67cb46328588754b63f43648",
+      "bytes": 1758398,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "507f8bc029f1df0ec4bddc1cab63c27e18b94f35b6246a6941827556fd7892eb",
+      "sha256": "55054ef238d4e44a1729cf02b3645e2dc056faf15922b0c4a06da895899a34c2",
+      "bytes": 5652198,
+      "native_png_pixel_match": true
+    }
+  }
+}

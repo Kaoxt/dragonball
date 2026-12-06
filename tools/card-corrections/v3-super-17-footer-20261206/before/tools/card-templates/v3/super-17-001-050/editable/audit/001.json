@@ -1,0 +1,94 @@
+{
+  "id": "super-17-001-android-17",
+  "number": "1",
+  "svg_sha256": "7db01b60af0ba7b3d1c166c8b650a461e2b1393dadf1c57c95b0954e6f29d084",
+  "art_sha256": "1d90d05ecd5bef4091c8454d303983a1cb06ef43473fcc3ed680484a41e8e436",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 588.9025493221051,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards. Your opponent cannot use",
+      "baseline": 1108.3,
+      "width": 815.8617600000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance on the first 2 life cards of damage from",
+      "baseline": 1167.3,
+      "width": 860.8319999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "this attack. For the rest of Combat, your attacks",
+      "baseline": 1226.3,
+      "width": 822.8236800000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from Android 17 Named cards deal +2 life cards.",
+      "baseline": 1285.3,
+      "width": 812.3337599999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      235.801,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      288.213,
+      1015.69,
+      17.2637,
+      32.928
+    ],
+    "new_visible_bounds": [
+      235.801,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "113469b4d7d642d49240dc00339ba86403bc18eac2e5ed90f1404f8ef5e1f582",
+      "sha256": "8c4f22c60429dbc0daf45d520bd501a758b687be5426c38853c436ba8965fae0",
+      "bytes": 1454736,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "47e50cf51934b5db402575f12eee98332f52d86a6aa6d632def2468b694f8726",
+      "sha256": "6675a96d2f894070a9187506370b7ad8294bf833f6d509bb8982e6264af40bde",
+      "bytes": 4765550,
+      "native_png_pixel_match": true
+    }
+  }
+}

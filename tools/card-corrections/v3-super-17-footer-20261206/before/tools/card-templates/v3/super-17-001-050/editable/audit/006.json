@@ -1,0 +1,88 @@
+{
+  "id": "super-17-006-black-deadly-crush",
+  "number": "6",
+  "svg_sha256": "ea6a55f069c9ff32f2b9f7292e679d851efbdc5ab79779dbdfb86381bc8c19e7",
+  "art_sha256": "161ae6a6089f92afc7478cd6b1d9e0999d3f412e60d1e69d6c41aa3f0177e0a7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. HIT: Your opponent",
+      "baseline": 1108.3,
+      "width": 754.306,
+      "icon_inline": false
+    },
+    {
+      "text": "discards X cards from their hand.",
+      "baseline": 1167.3,
+      "width": 594.7130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "X is your MP's level minus 2, to a minimum of 1.",
+      "baseline": 1226.3,
+      "width": 827.8549999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "55c3621bde110c6fcc2a6a2cc7910431c90b0cd799b824697847d92828f52b7b",
+      "sha256": "80315ac2c4b97b2f9e14ad6ce998efd469b16da7833d6dadabd401ace2a55cab",
+      "bytes": 1602186,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fde6ac042421299b1faea22a42262c85fb81a51b8cf88dc491697c373aefdf34",
+      "sha256": "62e345b78fe241e47357ad243a9bbfa17e83bee9a4ed0c9aaf37f9d1c90dc787",
+      "bytes": 5368990,
+      "native_png_pixel_match": true
+    }
+  }
+}

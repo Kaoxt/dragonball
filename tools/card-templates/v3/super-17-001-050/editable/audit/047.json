@@ -1,7 +1,7 @@
 {
   "id": "super-17-047-saiyan-flying-reflection",
   "number": "47",
-  "svg_sha256": "c4812762cb567caad90d76e7e4b89beb0b563e2511a345f9d8cccbd11147292d",
+  "svg_sha256": "7223f4c43df66f1242f0fd19cf0569a010d9e52e71661df20e4dbf2373373f3f",
   "art_sha256": "efb413acc2cef290264452c701071f0dede46a2c899a82b00b46505d76a6e2c6",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -71,18 +71,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "6195d520c9c0c93d22896489661e2cd5838c7c813e9d88a3228e67e1192a7d9f",
-      "sha256": "4c953edccf2c0a8217fd51184dacff9b0b7b97f60d79ad6efd11663da682590e",
-      "bytes": 1616974,
+      "decoded_rgb_sha256": "63aef5ab8228b3d34dbd893a118dce0aeda1118fecac8e636648a2ad82baf6c8",
+      "sha256": "44c9ecb4673e647379a994c2fa7e381e3093cbf17e1cacee6dd2dbb9ae182cf4",
+      "bytes": 1616762,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "d55c4ffe1b05c11b6f6483c69464dc252c10d72cf54a31fb15cbd0b16eab71d8",
-      "sha256": "b283142fe3c6aa8de5bd7aa28ffd8018f92b9fea0e397c1b2e664a9fcaa1558b",
-      "bytes": 5304800,
+      "decoded_rgb_sha256": "cf808a58f7b52be00d963f381f7bec1009d8c6286a11c1a0369970250beebb63",
+      "sha256": "a7dc2e44a7cdc33db8a3a5d9e0c9943965266785e097edc0f400993f4806158b",
+      "bytes": 5301820,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

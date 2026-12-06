@@ -1,0 +1,60 @@
+{
+  "id": "super-17-005-black-command",
+  "number": "5",
+  "svg_sha256": "1832cd75c5676573c626643221dd5bd03262bfeaeefa7367734a92d5aebf77eb",
+  "art_sha256": "2461c37725d19d3fe4d7097fd87ccc4f2cb63ec69a39551bc7efac8b8b0ed3fb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Banish the bottom",
+      "baseline": 1049.3,
+      "width": 704.767,
+      "icon_inline": false
+    },
+    {
+      "text": "5 cards of your opponent's discard pile.",
+      "baseline": 1108.3,
+      "width": 701.6310000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you banished fewer than 5, banish the",
+      "baseline": 1167.3,
+      "width": 711.2349999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "difference from the bottom of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 809.7740000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4c13a3b37904d3ff7f40cdf0a0442ff1378e0d3064f0fcfc17c8fee8ddd5573d",
+      "sha256": "7a939f1ee93902f15747e1f932b7f29df8e71cce5bbb7522594220265dae4ff8",
+      "bytes": 1563574,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7e31f735f795ebf5aa0156a4995344d90d4abc4914fae3a2d567c6d097555fc6",
+      "sha256": "e9f709edb30cfa5460c03a18ba6d6e8ca78bb5359a7581e2ee093ed7c4a2fa80",
+      "bytes": 5276526,
+      "native_png_pixel_match": true
+    }
+  }
+}

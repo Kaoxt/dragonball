@@ -26,3 +26,5 @@ python3 native/build_catalog.py
 ```
 
 The builder writes lossless WebP files to `display/` and `downloads/`. To rebuild a single card, specify the code, for example `python3 native/build_cards.py 095`. To stage a fully rebuilt batch, run `python3 site/stage_assets.py --output /path/to/staging`.
+
+The Super 17 Saga shield uses the December 6 footer size. On a 1060 × 1484 front its visible outline is 75.52 × 72.96 units, centered at (211.75, 1409.5). The full-resolution front doubles these dimensions.

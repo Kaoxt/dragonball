@@ -1,0 +1,97 @@
+{
+  "id": "super-17-113-blue-defensive-posture",
+  "number": "113",
+  "svg_sha256": "4acd82c4056eb24e14c12ef6a57526618daf4091767ee22d03ee855d1b875f75",
+  "art_sha256": "25e958d61b69741d571cf8df841dd5df55f70fb4e27c35d3f4e658ef02d94f2f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 766.2345599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "prevent 8 stages and 8 life cards of damage",
+      "baseline": 1108.3,
+      "width": 749.15904,
+      "icon_inline": false
+    },
+    {
+      "text": "from each opposing attack. When you prevent all",
+      "baseline": 1167.3,
+      "width": 837.0297599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from an attack this Combat, you may play",
+      "baseline": 1226.3,
+      "width": 856.2691199999999,
+      "icon_inline": false
+    },
+    {
+      "text": "a Setup or Drill from your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 830.35008,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fef27b8428e00755d7c3055a52a91a21dfb0e4d457b8ea0f38159e4ac7c7b9c8",
+      "sha256": "c604e7298beecba52b6e8e71bf003b6b669e5bd9736e04b861e54939379bcc7b",
+      "bytes": 1620254,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1e7f5d3409b7bc3addb39baec3cb51dfdc8cdb651bc74e0fab414d9a54b182b9",
+      "sha256": "d57120b286d50bcace765123281b44a972ba9a3db003c853ad9cd11cc56c2d6d",
+      "bytes": 5283222,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

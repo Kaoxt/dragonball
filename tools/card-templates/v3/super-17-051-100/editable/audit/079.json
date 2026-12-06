@@ -1,7 +1,7 @@
 {
   "id": "super-17-079-majuub-papayaman",
   "number": "79",
-  "svg_sha256": "284dc0d7ffa55be4e25062121b15e485ac22ec716071aec9a655016f0aa4ca95",
+  "svg_sha256": "3b578cd366fd3fafdaae263c31ae6ff89bf62567024fcfb6fdbbe89816ef7739",
   "art_sha256": "46ca2e373a7ee8939a1dcd4118878c90882ef2b25de6cf879e921abab872dbd4",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -65,18 +65,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "0896e7b6532ce79e41721c69afb39a26f7a19108cc8d9f0abab2939c4be05126",
-      "sha256": "4379ec71d741aad78d602e52f2ad4f4d6091008767cfa939a2fb972d99a0032f",
-      "bytes": 1582422,
+      "decoded_rgb_sha256": "ad2cbfccd56b829435f9853d7a3c29a1e4650e86ee5884c9413bc6887c2c7e9d",
+      "sha256": "741c802b665c00cb5543786405fd73c5fe6a011a49758e3cd9ae5a69b195643e",
+      "bytes": 1581780,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "a6b4210123dfb544fb3c591c6cefbf266e334a5a4af4371d5a340834a46c59f1",
-      "sha256": "d077364a4a165651291256b0551e27eeb25402cfb995544ff7c41320cca1ccc8",
-      "bytes": 5193954,
+      "decoded_rgb_sha256": "f6723c14d154f6975396f5e21c0c6f351f597ebb8b3ef6fdb370d0c1eb6ccbf5",
+      "sha256": "fb758ccb166b1488f2be439fbc6a4208059ab3ab38378a05e317e2d4da317927",
+      "bytes": 5191194,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

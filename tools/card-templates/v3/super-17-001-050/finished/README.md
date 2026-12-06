@@ -18,3 +18,5 @@ To stage the images and both indexes for a site import, extract this ZIP, open i
 Orange Power Transfer #31 includes “Banish after use.” Saiyan Summoning #50 uses the corrected Ascend timing. The ruling for Hercule’s Crescent Punch is linked to #25 by its printed title. The rules document labels that entry #100.
 
 Black Domination #7, Black Vengeful Impact #14, Blue Charged Outburst #17, and Blue Descent #18 each carry six editable backer stages, a PUR, and a transferable power in their catalog records. The separately supplied source ZIP contains the layered masters and individual illustrations.
+
+The Super 17 Saga shield uses the December 6 footer size. On a 1060 × 1484 front its visible outline is 75.52 × 72.96 units, centered at (211.75, 1409.5). The full-resolution front doubles these dimensions.

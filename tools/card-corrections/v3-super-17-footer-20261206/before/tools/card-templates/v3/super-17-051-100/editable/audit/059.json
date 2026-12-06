@@ -1,0 +1,94 @@
+{
+  "id": "super-17-059-android-20-the-genius",
+  "number": "59",
+  "svg_sha256": "fba7d8231da72cf78fc25243659b930c411e675c4c90f0d6b4046d7e6034edfe",
+  "art_sha256": "64d01775cd1714a2de71ecbfcda7b056563a0a5677a7741aeaf821d7bca619fd",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, you may search your",
+      "baseline": 1049.3,
+      "width": 759.5807500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "Life Deck for an Ally with \u201cAndroid\u201d or \u201c17\u201d in",
+      "baseline": 1108.3,
+      "width": 791.791,
+      "icon_inline": false
+    },
+    {
+      "text": "its title and play it. Once per Combat, when",
+      "baseline": 1167.3,
+      "width": 758.52,
+      "icon_inline": false
+    },
+    {
+      "text": "you use a Setup in your Attack Phase, your",
+      "baseline": 1226.3,
+      "width": 757.8829999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent skips their next Attack Phase.",
+      "baseline": 1285.3,
+      "width": 710.1569999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      149.896,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      217.156,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      149.896,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "05c1acfc364d2b211a5d4d6f1acbc38e60b4e5dfff79a4ec04d031198b64369f",
+      "sha256": "b0562c3b5665391cedf5ba8ce6851bb9ef05682800b84970ca984bdfd08d8202",
+      "bytes": 1546462,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "33fa7307a1fc4810202d54d1a1bd2d82956cbf77d75b2e044fe7b122b8db3c73",
+      "sha256": "1140ced8653e660fd25d117526bd9af5839f8cad6fb0c5a82f2846e23fde20a7",
+      "bytes": 5134182,
+      "native_png_pixel_match": true
+    }
+  }
+}

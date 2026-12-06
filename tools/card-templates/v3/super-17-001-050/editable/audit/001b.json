@@ -1,7 +1,7 @@
 {
   "id": "super-17-001-android-17-black-shirt",
   "number": "1",
-  "svg_sha256": "bb0e0d44b0cc9e3bcc0fdf920c6856cbd41bef7fcdcf3463ce0a0d9cccb8a085",
+  "svg_sha256": "e3f9aa2cf1351b1d02dff7b826361208b8084de16e3403c02d66a8eeefabfd09",
   "art_sha256": "de5e8d32afb639a6de07da2dcca69c7a3ca53928cf14cd73bd320134f03d2631",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "7724faaf26c5a223f340e1cc3103a7f24f4f0e02e0ee4fd1bba0cd2e5fcc377d",
-      "sha256": "9b10d9890706e887450243bed112b81336f55c92050c2a283aa23f60e65a04d2",
-      "bytes": 1395676,
+      "decoded_rgb_sha256": "2a6e75b248070a26719769645dc646fd6d10d19498696cbc057a8b7d2ab0259e",
+      "sha256": "ec7f7f41f3aecbb45c88556cd0a3946f5b4c18660b69cb5a849088a5a8e09678",
+      "bytes": 1395474,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "f1d1277e01105cda0ed73b994b1ca534aad3a24cfa1bcb3c7eac5ba0f06f2b19",
-      "sha256": "62fbb3da5306aa805483dcb4f631d4f377198c26ab7925ce13e1ceaf418f346f",
-      "bytes": 4447004,
+      "decoded_rgb_sha256": "2ef3868aa6decb5734a904d2c48d1d4418ad3c5aae06c258dc256e090c209280",
+      "sha256": "3d638c33229613df56f8d84b619d9d731b6017372b5295b96e1059f325a636a8",
+      "bytes": 4444936,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

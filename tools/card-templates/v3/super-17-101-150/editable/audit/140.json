@@ -1,0 +1,113 @@
+{
+  "id": "super-17-140-saiyan-soul-explosion",
+  "number": "140",
+  "svg_sha256": "2ec1d93eda83745936489dead7ebf7e2e5c3d22760f12a71ce5e4c8e14778149",
+  "art_sha256": "192a518ffee45964cbc509fc203006d7f48dcdd6b4b8a059b9700b405db34d2c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 7 life cards.",
+      "baseline": 1108.3,
+      "width": 686.196,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent skips their next Attack Phase.",
+      "baseline": 1167.3,
+      "width": 802.6200000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fb6b893ce7d5d18803e695fd9329e67c51328196c90af763db6dc3f5a3d3622e",
+      "sha256": "9f23e2817a413674adc1d43ba22f4c331a45df3d8f89f23d85fbdf25cc640343",
+      "bytes": 1615298,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "121793cb39f7e26095746e0e42dfa704f64f516c23745fd7c2d313c65ebba73b",
+      "sha256": "0fb917d02fb30a19b026aff888ea0e6f5b98ea14c67185b2d28a7966d9a41c51",
+      "bytes": 5411006,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

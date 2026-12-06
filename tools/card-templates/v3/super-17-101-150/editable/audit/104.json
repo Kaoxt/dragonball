@@ -1,0 +1,125 @@
+{
+  "id": "super-17-104-villainous-carnage",
+  "number": "104",
+  "svg_sha256": "65533c9185e21336f20b26722e0b66ebf5bf6a0f4161463b3e9719463b985c0f",
+  "art_sha256": "50890c1edcfbbb94867323fb5920efec67400539f74b8e2acc0bf479549bc52c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Villains only. Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 771.5091555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 10 life cards. Empower",
+      "baseline": 1108.3,
+      "width": 879.942,
+      "icon_inline": false
+    },
+    {
+      "text": "5. Your opponent\u2019s Personality powers cannot",
+      "baseline": 1167.3,
+      "width": 815.654,
+      "icon_inline": false
+    },
+    {
+      "text": "affect this attack. If used by Android 19 or Majin",
+      "baseline": 1226.3,
+      "width": 845.4459999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Pui Pui, banish 2 opposing Setups or Drills in play.",
+      "baseline": 1285.3,
+      "width": 878.766,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 24,
+    "previous_visible_bounds": [
+      614.532,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      669.128,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      614.532,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "55b514f8d67a0c734012a331753078723a29cbe7fd9a77cfc81d9636e01e1184",
+      "sha256": "27fb88362fb87387e94abf349d0efbf938e3cdccda210035d74d9556555542aa",
+      "bytes": 1644454,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8d00965c90d20093b92f56f2ee7ab96e4f1a4bc9ec3c77c3ffc305ccc8aac26c",
+      "sha256": "c4a37aab58214f3e3edd5d74d60368cef6101e9c1ce8e4dde951872e5ae8164e",
+      "bytes": 5384754,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

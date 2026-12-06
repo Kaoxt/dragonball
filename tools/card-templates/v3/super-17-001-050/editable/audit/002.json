@@ -1,7 +1,7 @@
 {
   "id": "super-17-002-android-18",
   "number": "2",
-  "svg_sha256": "bb59d6047a80250f14b86b7c22f9e0361148161a701327da9f04b80413914012",
+  "svg_sha256": "4f85360a14884f4004ef5a08c69d15f8ad34dd8f260fb3512c1f8369ae709c28",
   "art_sha256": "f0fa9e6a14bf953f7955171013525d9b02aaa0fb3781bbe153d9aeeb366151fc",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -71,18 +71,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "9faa983cbd8a9a73d66cc22caef3aa3468c0dd0ee7da70cc15ddbd3df5812c97",
-      "sha256": "5472b93692c5ca95d7f23d69c0597d64e45a27728ac719156d3e4ad2ae3bd7fe",
-      "bytes": 1656968,
+      "decoded_rgb_sha256": "97ce44ccf33870e372d8e1d681fa834f83f7b2d89fd93469e4fc836e85a12dbf",
+      "sha256": "22e151afc1d88069fab6b9f8d7591c307175d45929a658e8e17eec9d98562e76",
+      "bytes": 1657276,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "e858f29afda05499468691903e9d4d2788519e12565b07d7c4351973fe45c350",
-      "sha256": "6e3f13379e6c249231b9fe8474467266e6b68b9464fc0cae89fda9502a8c6c57",
-      "bytes": 5464132,
+      "decoded_rgb_sha256": "e064ddb2c609e326e24a910d983d08a07570425b616267228babc80b4df7007b",
+      "sha256": "327494708c4aa9be23561519494c189abefc054a275bf53b8bfb2aea3142e1b0",
+      "bytes": 5460730,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

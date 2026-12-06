@@ -1,0 +1,91 @@
+{
+  "id": "super-17-109-black-hidden-drill",
+  "number": "109",
+  "svg_sha256": "40b9f5281706b9000001f3fa8fc279cb0c2d87c12c418e13fe9d996b55b5fbef",
+  "art_sha256": "c03ceeddaf3ee23575e0f04627ae3b18656933213e45bfc360e0e6403ae8de8c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Your opponent cannot capture",
+      "baseline": 1049.3,
+      "width": 773.8080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Dragon Balls if, earlier this turn, you",
+      "baseline": 1108.3,
+      "width": 729.1689999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discarded or banished a card from their",
+      "baseline": 1167.3,
+      "width": 706.58,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck with an effect other than damage.",
+      "baseline": 1226.3,
+      "width": 779.7370000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6451cd7c6ffacc69ed7df71febf11cd1535eea2e117ef8c1d8a622dafb0ac392",
+      "sha256": "7e747db93e22c6f18af016524bb70b74c12b62290e0c01240f5276198ede80d5",
+      "bytes": 1600706,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2f01787022dc10d9871900eba1bd90ab24263104d09da84f6e771d0b5d0e9f92",
+      "sha256": "8e19d3c6b2c5a37ce9ba7993d04168260c6fbb5c1b2729f5e0bd623679eaa244",
+      "bytes": 5259978,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

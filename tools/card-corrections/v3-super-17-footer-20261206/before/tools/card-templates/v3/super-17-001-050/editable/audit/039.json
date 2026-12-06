@@ -1,0 +1,54 @@
+{
+  "id": "super-17-039-red-invasion",
+  "number": "39",
+  "svg_sha256": "586246972c33cd12e367c78577e8635edbdc2d9e4fa5bb3e902d3558dad6561b",
+  "art_sha256": "51bf1e27c69d713ac0a0f19c2e8f6afc2a41efdcafac9f3c23ae1806f66dec5b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Capture a Dragon Ball.",
+      "baseline": 1049.3,
+      "width": 783.3140000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If used by the Ginyu Force, capture all",
+      "baseline": 1108.3,
+      "width": 669.879,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Balls your opponent controls.",
+      "baseline": 1167.3,
+      "width": 655.767,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4f47d64dccb2df6a4844f1024a896275540b37a96113babacd23efe68244601d",
+      "sha256": "b7920f2ceff4ef6383f6fd0c23637a94ef6c970a6428e93977ca7cd10292b60c",
+      "bytes": 1790988,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1108df04621258b809acc3bfb0757e2ac4defd45a01f98dca533f292659e8a0b",
+      "sha256": "17ee5815a304df0738cf36cd09dddd3a38e27f6475aadd17ecec5fb7e2dc4e90",
+      "bytes": 5797140,
+      "native_png_pixel_match": true
+    }
+  }
+}

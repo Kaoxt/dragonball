@@ -19,7 +19,7 @@ def set_identity(root):
     for gradient in source.find('{'+S+'}defs'):
         defs.append(deepcopy(gradient))
     art=deepcopy(get(source,'super17-shield-design'))
-    art.set('transform','translate(160.55 1358.3) scale(.8)')
+    art.set('transform','translate(170.79 1368.54) scale(.64)')
     shell.append(art)
 
 def card_title(name,personality=False):

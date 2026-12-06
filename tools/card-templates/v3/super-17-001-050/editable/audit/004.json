@@ -1,7 +1,7 @@
 {
   "id": "super-17-004-badge-of-rescuers",
   "number": "4",
-  "svg_sha256": "f958a14b1af003c15e9407b15193bfefa4f78b31796f843fa3d3c1a0e3051e3d",
+  "svg_sha256": "871e9979847cafe1e799ca945b3f3db3f84d659c8f1cb108ba50da515f0ceca8",
   "art_sha256": "6d7d754f15e3e7c7920afdcca1ca9d24a6b9046be257235f04f1014d364e5975",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -49,18 +49,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "1a3c8b195ab681f95751a97de89c0023c70a4f3ab490e621b7f3b8ce79e58cee",
-      "sha256": "d15f1fe9064ea555843cbbbdbfd075a7ac0d423402652853c8741e3451100914",
-      "bytes": 1628530,
+      "decoded_rgb_sha256": "728a4c3f0b45602bfb0139e9a34fd4e880500b8195218de906a717f8aaddf64a",
+      "sha256": "d47dcbf1593303cc8c5f4c41ef69a1d635a8727409c821a0325379da4b0b8c34",
+      "bytes": 1628478,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "ab403985e3e4af4e7c886634666691cbb9c3509f2abde15feb14c5fba5e1d272",
-      "sha256": "4666f625422a0395b72bce512d5cf1992f1a4a01b9c545a7fef668db036482d2",
-      "bytes": 5439176,
+      "decoded_rgb_sha256": "8aff91f85c87a562c577735dbb283d6479acc6ece48aae4f5e86d6f71a62c5b5",
+      "sha256": "7aef7aab0460b95f3ca6304fbfc4d20ae3ecc7f3837aaad499bce0fe0daca8b9",
+      "bytes": 5439078,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

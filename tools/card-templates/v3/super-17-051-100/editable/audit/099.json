@@ -1,7 +1,7 @@
 {
   "id": "super-17-099-super-android-17s-overwhelming-assault",
   "number": "99",
-  "svg_sha256": "9c8e78741c3485480d4d0a1159d702f90d5ea00e1a9612d5e1bf90e1a111bd9c",
+  "svg_sha256": "9dd228dbce0e5c3cc085004d2eb6123d39e744c0c31958a72704de3df845b314",
   "art_sha256": "eb266a2dacd7e7d2a1ef7aac6be93cfe2bfa196e01644f165caf0bfb628594d9",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -71,18 +71,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "0a498882b3673801f48b9ed577464a601288511468d67493d0d8095eb1f7cb56",
-      "sha256": "1bb8c0002bd29232d302219313b3acddfb9a2988fc6547023b88885930919595",
-      "bytes": 1690410,
+      "decoded_rgb_sha256": "0addbf911393da1efe8b61034c4b0878558f82365fdfbd295f01a3b08e7b2512",
+      "sha256": "02969df0ae0e4439dc494a1ff5cadd907013c04434ca32852ce615b3cd63373f",
+      "bytes": 1688798,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "5ff6ae7649145f7cca2699f1d94058414af8528c914c60b7453d107499c335f3",
-      "sha256": "653a92216fe6ee07829c0586a97d80872dc32d6387227d503b2d960875e6baaa",
-      "bytes": 5611996,
+      "decoded_rgb_sha256": "9bd4a7705f615bf8b68f1dd321df3b293d638d0d3e724454a0d236d03b23fc9f",
+      "sha256": "b7d66455ecbb9daf7011b33a2536063f371ebe0b0b58f04321379cb6497f2c0c",
+      "bytes": 5610408,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

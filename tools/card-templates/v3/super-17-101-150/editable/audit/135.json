@@ -1,0 +1,125 @@
+{
+  "id": "super-17-135-red-gatling-gun",
+  "number": "135",
+  "svg_sha256": "35bf59f1274829305e859c4028e771d540c6bfcade8329aca626962c279dd59d",
+  "art_sha256": "5e359b1d7c94f12d9d68d2b7348931c05cbb8964d138366dcf49756b901ac240",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 stages. Discard any number of cards",
+      "baseline": 1108.3,
+      "width": 863.037,
+      "icon_inline": false
+    },
+    {
+      "text": "from your hand. Add their Endurance values.",
+      "baseline": 1167.3,
+      "width": 791.1050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack also deals that many life cards,",
+      "baseline": 1226.3,
+      "width": 767.3399999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "to a maximum of 15 life cards added.",
+      "baseline": 1285.3,
+      "width": 650.769,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7aff5b48bf9cf98bab4ce4c771c991a8f68dbfeb710b0ede529df214c2a383a3",
+      "sha256": "f46ba556d40cb1f9e6f525cd86f1f7f2e0786524e5eacebeb230a6acf182193f",
+      "bytes": 1570364,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fb4b1348c45d9bc9111d8beca6564a81b36d0eae2d6217d18f8dc4692c9ed4e6",
+      "sha256": "7a2b613d8b88e557acca6f70156702347157cc14e7108d8f9e44ebb7e5bd9952",
+      "bytes": 5029016,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

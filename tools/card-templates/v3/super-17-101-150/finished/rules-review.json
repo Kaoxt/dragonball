@@ -1,0 +1,20 @@
+{
+  "document": "Expanded CRD.odt.txt",
+  "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+  "printed_checklist": "https://www.tcdb.com/Checklist.cfm/sid/256260/2004-Score-Dragon-Ball-GT-Super-17-Saga",
+  "scan_index": "https://www.dbzcollection.fr/catalogue/serie.php?id=380",
+  "card_notes": {
+    "122": "When an effect checks a card’s Empower, add every instance on that card. Flight Drill gives +15 life cards if the shuffled card is CHARGE!.",
+    "139": "The Expanded CRD adds a one-copy deck limit and lists this card as Restricted.",
+    "146": "The Super Android 17 level 1 ruling also governs use of the lower-level powers. They cannot be chained through this ability or through level advancement during Combat."
+  },
+  "terminology": "Setup and Drill are the two printed Non-Combat families. AT is the project’s term for PAT. A circle value indicates stages and a square value indicates life cards.",
+  "backer_sections": "Six Backers require their matching Tokui-Waza. The Freestyle Named Backer #149 requires Super Android 17. Printed Endurance belongs to the played card. Each Backer supplies six stage values in printed order.",
+  "conditional_deck_limits": {
+    "147": {
+      "limit": 1,
+      "unlessMainPersonality": "Super Android 17"
+    }
+  },
+  "print_variants": "One illustrated front per number in the source index for this range."
+}

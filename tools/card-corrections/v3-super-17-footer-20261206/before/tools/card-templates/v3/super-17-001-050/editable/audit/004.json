@@ -1,0 +1,66 @@
+{
+  "id": "super-17-004-badge-of-rescuers",
+  "number": "4",
+  "svg_sha256": "f958a14b1af003c15e9407b15193bfefa4f78b31796f843fa3d3c1a0e3051e3d",
+  "art_sha256": "6d7d754f15e3e7c7920afdcca1ca9d24a6b9046be257235f04f1014d364e5975",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: Discard 2 of your Setups",
+      "baseline": 1049.3,
+      "width": 822.3179999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "or Drills in play. For each Ally you have in play,",
+      "baseline": 1108.3,
+      "width": 822.367,
+      "icon_inline": false
+    },
+    {
+      "text": "you may play 2 Allies from your discard pile.",
+      "baseline": 1167.3,
+      "width": 785.078,
+      "icon_inline": false
+    },
+    {
+      "text": "They may be higher level than your MP",
+      "baseline": 1226.3,
+      "width": 682.031,
+      "icon_inline": false
+    },
+    {
+      "text": "and may skip levels when overlaying.",
+      "baseline": 1285.3,
+      "width": 663.3130000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1a3c8b195ab681f95751a97de89c0023c70a4f3ab490e621b7f3b8ce79e58cee",
+      "sha256": "d15f1fe9064ea555843cbbbdbfd075a7ac0d423402652853c8741e3451100914",
+      "bytes": 1628530,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ab403985e3e4af4e7c886634666691cbb9c3509f2abde15feb14c5fba5e1d272",
+      "sha256": "4666f625422a0395b72bce512d5cf1992f1a4a01b9c545a7fef668db036482d2",
+      "bytes": 5439176,
+      "native_png_pixel_match": true
+    }
+  }
+}

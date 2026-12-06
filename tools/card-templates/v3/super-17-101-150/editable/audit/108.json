@@ -1,0 +1,97 @@
+{
+  "id": "super-17-108-black-gripe",
+  "number": "108",
+  "svg_sha256": "2e909398a2be7c62823ff78e034a121238e2c2f7301676545e157001e30e514c",
+  "art_sha256": "829fcdfbea77380cc1d5422c1737ee522e37e8e0b0fe32016a72fbc1b2c97528",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Gain 5 stages.",
+      "baseline": 1049.3,
+      "width": 638.47,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, when a Black card",
+      "baseline": 1108.3,
+      "width": 744.0160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you use discards or banishes cards from",
+      "baseline": 1167.3,
+      "width": 723.9259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent\u2019s hand, they discard the top 2",
+      "baseline": 1226.3,
+      "width": 791.2519999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of their Life Deck and you gain 2 stages.",
+      "baseline": 1285.3,
+      "width": 822.906,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "03ae1f43aa2cfd87fe3e952bce25115b43097fe3fb14037f45db5a250bde624a",
+      "sha256": "28030f66d3095ad6af0a64ef086d2a9886198afa83661a522af1cfe970ac5097",
+      "bytes": 1545632,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d804d4ec14e662afe3d4a4151565fa21e6e03fb094c72e067952d6676564bec5",
+      "sha256": "2773b75188dbb7aead537ca10b4c187d3bd51e174e3c286c59992b87dc098a4d",
+      "bytes": 5098008,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

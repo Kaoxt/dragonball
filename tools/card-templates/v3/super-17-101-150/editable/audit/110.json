@@ -1,0 +1,85 @@
+{
+  "id": "super-17-110-black-morbid-cuisine-drill",
+  "number": "110",
+  "svg_sha256": "25cccf87ae81fbe58b8d72034309e0dedb7e93bfed855250fd4ac5598ada9371",
+  "art_sha256": "dae01425b100e9b6d5a57ef6a6b96e796dd3e6e56dfee81e1c28dc85f3e1e31b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. At the end of each player\u2019s",
+      "baseline": 1049.3,
+      "width": 714.8610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "turn, that player discards cards from the top",
+      "baseline": 1108.3,
+      "width": 792.477,
+      "icon_inline": false
+    },
+    {
+      "text": "of their Life Deck equal to their MP\u2019s PUR.",
+      "baseline": 1167.3,
+      "width": 730.982,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5ceaa1647a6210cc3aef929cfe36213fa7af5fe697acfd1506a75b0b22035062",
+      "sha256": "bedbe2d929a19570228b3969265177293366338224724adebc8cc49bfcce8afe",
+      "bytes": 1648366,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "748ee29b7e3104142b1b0a9f638d4482866d8070007eec7b04c8e8ace5fadb40",
+      "sha256": "194fae66269a11adc64a3cb67531a75d4a660d598d446997cb0797f63c29ec5d",
+      "bytes": 5489022,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

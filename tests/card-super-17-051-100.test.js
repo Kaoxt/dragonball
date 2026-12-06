@@ -1,9 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readPrevious as readFileSync} from './helpers/pre-super-17-footer.js';
 import {createHash} from 'node:crypto';
-import {catalog} from '../public/cards/catalog.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+import {catalog, codeCardIds} from './helpers/pre-super-17-footer.js';
 import {catalog as previous, codeCardIds as previousIDs, beforeSuper17051100File} from './helpers/pre-super-17-051-100.js';
 import {cardPath, catalogRoute, browserSets, cardInSet, PROMOTIONAL_SET} from '../public/cards/card-links.js';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';

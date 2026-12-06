@@ -1,0 +1,125 @@
+{
+  "id": "super-17-146-super-android-17-the-completed",
+  "number": "146",
+  "svg_sha256": "d43cd92026f40c6c6927a54b533c125194e0e8d8216d076788fd9d2ad9c8b6cb",
+  "art_sha256": "7f37bf4ad736b99466d773950b679174d06203c2b27007659dbdc739c99e81dc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Super Android 17 is a separate Personality",
+      "baseline": 1049.3,
+      "width": 745.9759999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from Android 17. If this is your MP,",
+      "baseline": 1108.3,
+      "width": 667.7987499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "you may use its lower-level Powers and",
+      "baseline": 1167.3,
+      "width": 704.8160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Constant Powers. Your energy attacks",
+      "baseline": 1226.3,
+      "width": 681.982,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +1 life card for each card in your hand.",
+      "baseline": 1285.3,
+      "width": 767.095,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 14,
+    "previous_visible_bounds": [
+      494.973,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      562.722,
+      1074.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      494.973,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1b4ac468f8d54166693b597e9c13426955d865126d924b7983b0482d5bd71c72",
+      "sha256": "59f2562f635fda65ab2083e8d7e5d6f38bfa1646f050c88e5aee33cb67dea44e",
+      "bytes": 1555540,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "28ee51c8210a63b53cb4a332f3486cfaa167fdce414fd15f66e9ac6ddcb2e776",
+      "sha256": "509fe3586aa254a5aa2f7c11df52acf9a0a0bbb935e7b1354a84906c11c69638",
+      "bytes": 5092098,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

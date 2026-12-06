@@ -1,0 +1,557 @@
+{
+  "release": "Super-17-Saga-001-050",
+  "unique_numbers": 50,
+  "illustrated_fronts": 51,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1826,
+      "sha256": "2f99c8c914b2a40f29dbe1b9e26e284f1da471d4d68631895d0f1186b7cc92db"
+    },
+    {
+      "path": "audit/release.json",
+      "bytes": 13346,
+      "sha256": "875852e64d0e7571fc5a24dab681fbc849863376b667c4b6f2023fcbeb61055b"
+    },
+    {
+      "path": "checklist.csv",
+      "bytes": 14442,
+      "sha256": "2a76a52e42be2416c1a4b168a4bc4efa7606ca7433ffea0278e29dddafe7c6c8"
+    },
+    {
+      "path": "display/super-17-001-android-17-black-shirt.webp",
+      "bytes": 1395676,
+      "sha256": "9b10d9890706e887450243bed112b81336f55c92050c2a283aa23f60e65a04d2"
+    },
+    {
+      "path": "display/super-17-001-android-17.webp",
+      "bytes": 1454736,
+      "sha256": "8c4f22c60429dbc0daf45d520bd501a758b687be5426c38853c436ba8965fae0"
+    },
+    {
+      "path": "display/super-17-002-android-18.webp",
+      "bytes": 1656968,
+      "sha256": "5472b93692c5ca95d7f23d69c0597d64e45a27728ac719156d3e4ad2ae3bd7fe"
+    },
+    {
+      "path": "display/super-17-003-android-20.webp",
+      "bytes": 1522802,
+      "sha256": "b0a4ba38de806b8ef83db03c0be6a74887a83114acaeb6570d26edfb8454ad6c"
+    },
+    {
+      "path": "display/super-17-004-badge-of-rescuers.webp",
+      "bytes": 1628530,
+      "sha256": "d15f1fe9064ea555843cbbbdbfd075a7ac0d423402652853c8741e3451100914"
+    },
+    {
+      "path": "display/super-17-005-black-command.webp",
+      "bytes": 1563574,
+      "sha256": "7a939f1ee93902f15747e1f932b7f29df8e71cce5bbb7522594220265dae4ff8"
+    },
+    {
+      "path": "display/super-17-006-black-deadly-crush.webp",
+      "bytes": 1602186,
+      "sha256": "80315ac2c4b97b2f9e14ad6ce998efd469b16da7833d6dadabd401ace2a55cab"
+    },
+    {
+      "path": "display/super-17-007-black-domination.webp",
+      "bytes": 1467876,
+      "sha256": "f2d64128227e6c0a6b5f7a055a44de092fe6f1713728a2dc08624fab2f32d2a3"
+    },
+    {
+      "path": "display/super-17-008-black-friezas-destructo-disk.webp",
+      "bytes": 1490392,
+      "sha256": "eff1a688ae93363202c7a9cd54026091ef47cd53ff19a7d01770390a2aebfe07"
+    },
+    {
+      "path": "display/super-17-009-black-friezas-fierce-detonation.webp",
+      "bytes": 1421122,
+      "sha256": "41dbadf57a1f1ba7f34100a5040d8509d3822d3a759b49aa8da3e2e4e24f6aea"
+    },
+    {
+      "path": "display/super-17-010-black-friezas-left-chop.webp",
+      "bytes": 1499006,
+      "sha256": "087d7c07a67294a68697356110516cc9aab9e29f3a9b1f844caf38fff3cd8fe5"
+    },
+    {
+      "path": "display/super-17-011-black-guard.webp",
+      "bytes": 1457260,
+      "sha256": "88dfd20de6c7d9e64d3467d46928d653a00128e4ee124548da8f45c3e533ab7d"
+    },
+    {
+      "path": "display/super-17-012-black-ki-surge.webp",
+      "bytes": 1545042,
+      "sha256": "7ac375fd4ccf296b73968b0af0af003c1ed971a01b8290f3c072784db8abe7c6"
+    },
+    {
+      "path": "display/super-17-013-black-shattering-knee.webp",
+      "bytes": 1748006,
+      "sha256": "583d65a12cb0077d3c8c78660b6012600660687a854a8f9f880c745c1997e659"
+    },
+    {
+      "path": "display/super-17-014-black-vengeful-impact.webp",
+      "bytes": 1508600,
+      "sha256": "b749d7d8d59d4d768fa66654a5567224d4dcc2146330de9c451479d6946b5875"
+    },
+    {
+      "path": "display/super-17-015-blue-announcement.webp",
+      "bytes": 1547884,
+      "sha256": "661dd126a422b8efab4a1d502aaffc9c8f77c5943c12522f73cc70357af9f4cc"
+    },
+    {
+      "path": "display/super-17-016-blue-arm-breaker.webp",
+      "bytes": 1596568,
+      "sha256": "956eddac635ed17ab06d59dfb95de7eb85b5d265fe007668218be66d8901a1dc"
+    },
+    {
+      "path": "display/super-17-017-blue-charged-outburst.webp",
+      "bytes": 1564884,
+      "sha256": "d562057ec9487c43a36462d09afc65201640e96bf801ea4ab35a8533f412cd0c"
+    },
+    {
+      "path": "display/super-17-018-blue-descent.webp",
+      "bytes": 1545908,
+      "sha256": "79486ad1b39d64451ce6ea7717624841ea07121b8dda1b7200fa3aadb720b571"
+    },
+    {
+      "path": "display/super-17-019-blue-steady-barrage.webp",
+      "bytes": 1552634,
+      "sha256": "e6a5c8b884f5f17f8f6ffa2a9a469ae9f84aa78fa7c065116925fdb37d462296"
+    },
+    {
+      "path": "display/super-17-020-cell.webp",
+      "bytes": 1481874,
+      "sha256": "58b247d06835b8f1d1f2b32a0ea1225eacc7f8034e6343a6975e8efdaa0242bc"
+    },
+    {
+      "path": "display/super-17-021-death-of-a-soul-mate.webp",
+      "bytes": 1595082,
+      "sha256": "6b9ca3592a21111f6dc9cee503a63bf202884ae54a1e4f4aab031a165725660c"
+    },
+    {
+      "path": "display/super-17-022-dinner-date.webp",
+      "bytes": 1618996,
+      "sha256": "8f723687552406e2069172be726426acecd92ab6b1fbdeef194839a300da4656"
+    },
+    {
+      "path": "display/super-17-023-double-strike.webp",
+      "bytes": 1574000,
+      "sha256": "3d344653cd39eefcb9a04cff3943d5741fad9fb242745d329031a175ec0868d0"
+    },
+    {
+      "path": "display/super-17-024-frieza.webp",
+      "bytes": 1382586,
+      "sha256": "5bc1b29d3cc4e37e9d8725f8766dec828f0fed291ad44aeda7d78ddc92b840a2"
+    },
+    {
+      "path": "display/super-17-025-hercules-crescent-punch.webp",
+      "bytes": 1434634,
+      "sha256": "d7e0525e738e356cdbb473a46d65b3a321c5c80079a07d34eb4b6ba435d86d53"
+    },
+    {
+      "path": "display/super-17-026-mass-travel.webp",
+      "bytes": 1853474,
+      "sha256": "5fb9814661412ed6f17a94bc64a0493906c584872a4787120536a7e05845ef0e"
+    },
+    {
+      "path": "display/super-17-027-nightmares.webp",
+      "bytes": 1584276,
+      "sha256": "d73010dfaa82d391ee2a159833e2445c5aa204741d294e9c1fdddd4229b23720"
+    },
+    {
+      "path": "display/super-17-028-orange-android-17s-palm-blast.webp",
+      "bytes": 1642462,
+      "sha256": "439749ad84a077d468ec34a70ed16c640d4c3f1c836fa4275e73425ffc851e49"
+    },
+    {
+      "path": "display/super-17-029-orange-coalition.webp",
+      "bytes": 1613846,
+      "sha256": "efdc6470e728bbe70e71af81f93a3e57a66a168cbdd4e3f086b541fa5c6ea88e"
+    },
+    {
+      "path": "display/super-17-030-orange-instant-transmission.webp",
+      "bytes": 1703054,
+      "sha256": "7e650beaef4724ff31ba6fd5cf8d5977119e67034906e9a8dc9685b874d54e8e"
+    },
+    {
+      "path": "display/super-17-031-orange-power-transfer.webp",
+      "bytes": 1592008,
+      "sha256": "c5db3afafef89edb337380f2a937aae7b93868658d34f80cc8f4cdf093444ba0"
+    },
+    {
+      "path": "display/super-17-032-orange-wish.webp",
+      "bytes": 1605090,
+      "sha256": "de88227ed51568625165db7f795b371918b33a7ddbb9538643549cb12a3f02f1"
+    },
+    {
+      "path": "display/super-17-033-piccolo.webp",
+      "bytes": 1541660,
+      "sha256": "7207dbebf95eb7dfa9e44c0b119f569b173a0d81a79be2a8371e242c98f55da6"
+    },
+    {
+      "path": "display/super-17-034-red-cells-rush-down.webp",
+      "bytes": 1603496,
+      "sha256": "1f62dcb3089cfb17370f92d5af42824929a226aa9915e9251cfa68c1e20e3426"
+    },
+    {
+      "path": "display/super-17-035-red-cells-sneaky-attack.webp",
+      "bytes": 1658912,
+      "sha256": "026c4a80266f4b4f32cc753b978c97d30f3f46d165af2b4d0dfc11a8775fbebe"
+    },
+    {
+      "path": "display/super-17-036-red-cracked-balls.webp",
+      "bytes": 1703320,
+      "sha256": "f45f4423108f7a5978178088a770fa1167276c8a7e02ab24c414d331c621c661"
+    },
+    {
+      "path": "display/super-17-037-red-face-snap.webp",
+      "bytes": 1614420,
+      "sha256": "bc83f27a6f1ba603677c392932229cd7df66eb016f4992eaae46b76ece92d4aa"
+    },
+    {
+      "path": "display/super-17-038-red-holdup.webp",
+      "bytes": 1597232,
+      "sha256": "85e6d707cd2bd4e8ba6ef21ecf2201055619d51960c62ec1c13199a35959adc8"
+    },
+    {
+      "path": "display/super-17-039-red-invasion.webp",
+      "bytes": 1790988,
+      "sha256": "b7920f2ceff4ef6383f6fd0c23637a94ef6c970a6428e93977ca7cd10292b60c"
+    },
+    {
+      "path": "display/super-17-040-red-remorse.webp",
+      "bytes": 1695584,
+      "sha256": "8c3501398c7da4674f567c2e34ea2e7784fa49046fc61ed7541169efc7fd8a96"
+    },
+    {
+      "path": "display/super-17-041-red-special-beam-cannon.webp",
+      "bytes": 1671494,
+      "sha256": "851679982162901be8715bcd09c6ca690a21528e372a457c2cbc4bc4e3837bd7"
+    },
+    {
+      "path": "display/super-17-042-resignation.webp",
+      "bytes": 1580066,
+      "sha256": "8e67f70ec20d9996737bcb5902f0b8afedf4fdb1c3d434ec2363d487ba66f121"
+    },
+    {
+      "path": "display/super-17-043-saiyan-brawn.webp",
+      "bytes": 1683032,
+      "sha256": "e5c2b2f9d5b439417b98b35a4a20223b8a8ea6853696feefb2babac8d2d9fe99"
+    },
+    {
+      "path": "display/super-17-044-saiyan-energy-palm.webp",
+      "bytes": 1561204,
+      "sha256": "4012b1cd36385825054684fc1cf84616e649909d756840d58b07ca3d09de4433"
+    },
+    {
+      "path": "display/super-17-045-saiyan-energy-rush.webp",
+      "bytes": 1710296,
+      "sha256": "9bb925b8dcdd5bad8e508a0b1f335d71a2b293bf794b6422fd2d151f90ef1172"
+    },
+    {
+      "path": "display/super-17-046-saiyan-finisher.webp",
+      "bytes": 1504990,
+      "sha256": "3d24ae189ab9032f8eea1a0df01e60f87f40cab325f87866a64b6bf9e64c78c0"
+    },
+    {
+      "path": "display/super-17-047-saiyan-flying-reflection.webp",
+      "bytes": 1616974,
+      "sha256": "4c953edccf2c0a8217fd51184dacff9b0b7b97f60d79ad6efd11663da682590e"
+    },
+    {
+      "path": "display/super-17-048-saiyan-leverage.webp",
+      "bytes": 1617660,
+      "sha256": "a5cfb7eb64c771b0a477fab3b45586b2021b729f9a9365a5a43d7354bb652473"
+    },
+    {
+      "path": "display/super-17-049-saiyan-running-burst.webp",
+      "bytes": 1758398,
+      "sha256": "24adabcd9c2a52802d3f65b35a7cc7297fc60ecd67cb46328588754b63f43648"
+    },
+    {
+      "path": "display/super-17-050-saiyan-summoning.webp",
+      "bytes": 1655134,
+      "sha256": "ac211a8963bdb35d97bdbb0d338beb0031d29cc7c9ca4facaad770d13878228f"
+    },
+    {
+      "path": "downloads/super-17-001-android-17-black-shirt.webp",
+      "bytes": 4447004,
+      "sha256": "62fbb3da5306aa805483dcb4f631d4f377198c26ab7925ce13e1ceaf418f346f"
+    },
+    {
+      "path": "downloads/super-17-001-android-17.webp",
+      "bytes": 4765550,
+      "sha256": "6675a96d2f894070a9187506370b7ad8294bf833f6d509bb8982e6264af40bde"
+    },
+    {
+      "path": "downloads/super-17-002-android-18.webp",
+      "bytes": 5464132,
+      "sha256": "6e3f13379e6c249231b9fe8474467266e6b68b9464fc0cae89fda9502a8c6c57"
+    },
+    {
+      "path": "downloads/super-17-003-android-20.webp",
+      "bytes": 5023558,
+      "sha256": "5c022d456079605d1fb1acdaf068855c778a473cab0d85e0990b25ece67e966e"
+    },
+    {
+      "path": "downloads/super-17-004-badge-of-rescuers.webp",
+      "bytes": 5439176,
+      "sha256": "4666f625422a0395b72bce512d5cf1992f1a4a01b9c545a7fef668db036482d2"
+    },
+    {
+      "path": "downloads/super-17-005-black-command.webp",
+      "bytes": 5276526,
+      "sha256": "e9f709edb30cfa5460c03a18ba6d6e8ca78bb5359a7581e2ee093ed7c4a2fa80"
+    },
+    {
+      "path": "downloads/super-17-006-black-deadly-crush.webp",
+      "bytes": 5368990,
+      "sha256": "62e345b78fe241e47357ad243a9bbfa17e83bee9a4ed0c9aaf37f9d1c90dc787"
+    },
+    {
+      "path": "downloads/super-17-007-black-domination.webp",
+      "bytes": 5011622,
+      "sha256": "e321c6373118b265d7cb6e19c8cf427d3716c23a019670c9f440ca7f4ece47b8"
+    },
+    {
+      "path": "downloads/super-17-008-black-friezas-destructo-disk.webp",
+      "bytes": 5041956,
+      "sha256": "9326a00324aceb3bdafcebd47bd564699aebf4edb3e5e3403c304154f78698f7"
+    },
+    {
+      "path": "downloads/super-17-009-black-friezas-fierce-detonation.webp",
+      "bytes": 4698344,
+      "sha256": "d7068d6a5fa56114b8e3f319bf1663a880facfd7033d9628d0d7ce252fee8850"
+    },
+    {
+      "path": "downloads/super-17-010-black-friezas-left-chop.webp",
+      "bytes": 4963686,
+      "sha256": "155a2d854eeec4787f69486eeadb762c2d8d43a2f602b50ed6d5cc5b78007b2a"
+    },
+    {
+      "path": "downloads/super-17-011-black-guard.webp",
+      "bytes": 4830570,
+      "sha256": "93e7c4f1edad51248da3bbc45c4618075802ee5be8576419906ff4c6257a8289"
+    },
+    {
+      "path": "downloads/super-17-012-black-ki-surge.webp",
+      "bytes": 5043906,
+      "sha256": "343f03c16130a110112fd5fc0c13b1f8db3f294ca703341db0246c4846119d19"
+    },
+    {
+      "path": "downloads/super-17-013-black-shattering-knee.webp",
+      "bytes": 5677844,
+      "sha256": "63e72428c25f80b7a3e6217826549edc03f398c4296d8f8a87544bf14b268fe9"
+    },
+    {
+      "path": "downloads/super-17-014-black-vengeful-impact.webp",
+      "bytes": 5065076,
+      "sha256": "7de26614cd4bf4a9d5db01cacc0e0adaf1c85c79a0b77dc9235415acd87abace"
+    },
+    {
+      "path": "downloads/super-17-015-blue-announcement.webp",
+      "bytes": 5123028,
+      "sha256": "7511d7a25e55fdc36a1f1aea99bbfd21b0fb32bcdd52e1fa17f6846fa38bf7c4"
+    },
+    {
+      "path": "downloads/super-17-016-blue-arm-breaker.webp",
+      "bytes": 5349458,
+      "sha256": "5316e6416f091db871be3b7c654ad854ffdf96f0d3b04f5b7eaaeddd5deabd87"
+    },
+    {
+      "path": "downloads/super-17-017-blue-charged-outburst.webp",
+      "bytes": 5132272,
+      "sha256": "a229dbe391cc4876eae61614a26f5cfc73b6f1ad3cffc565c7ff6a8804cfb313"
+    },
+    {
+      "path": "downloads/super-17-018-blue-descent.webp",
+      "bytes": 5147950,
+      "sha256": "8d67abe947aa1e4c29913ccc750fbab8f43a80efa18c41f4ca2013f546f0842f"
+    },
+    {
+      "path": "downloads/super-17-019-blue-steady-barrage.webp",
+      "bytes": 5078316,
+      "sha256": "721e26f7bc29bf926953a7c35c9fb718488d66997cb4b23dedcd6834e5f9250d"
+    },
+    {
+      "path": "downloads/super-17-020-cell.webp",
+      "bytes": 4821250,
+      "sha256": "4ac98393de7ec52f220ea2587c546cf416b944dd79d0623989d93a4e51d49ff4"
+    },
+    {
+      "path": "downloads/super-17-021-death-of-a-soul-mate.webp",
+      "bytes": 5392834,
+      "sha256": "27a90ac8023de96b6761846ceed398d2655e8d2de1d77ec8d17d1cba44e5ea1f"
+    },
+    {
+      "path": "downloads/super-17-022-dinner-date.webp",
+      "bytes": 5332406,
+      "sha256": "4eaa41c03d5e477238c10efb4da1fc0416f3ea2c517a3c7cbbeae7e044af3ab5"
+    },
+    {
+      "path": "downloads/super-17-023-double-strike.webp",
+      "bytes": 5304840,
+      "sha256": "70f2f539a7ca87419f1d7b68e162b01d0aabe0bf12cc74171daa4b80b684169b"
+    },
+    {
+      "path": "downloads/super-17-024-frieza.webp",
+      "bytes": 4598084,
+      "sha256": "94da012a857bbd7961b1ea6a2dfd38bd1d526920ea38d897f3f50768d491e247"
+    },
+    {
+      "path": "downloads/super-17-025-hercules-crescent-punch.webp",
+      "bytes": 4717588,
+      "sha256": "9dac9e8e27d6949e7b929d232217077cd568b508496cb3f398863a26d2cca083"
+    },
+    {
+      "path": "downloads/super-17-026-mass-travel.webp",
+      "bytes": 6198612,
+      "sha256": "67e162d13548955bce37ffb309374f8823d44f14ee6f5a60e28c98c171b97074"
+    },
+    {
+      "path": "downloads/super-17-027-nightmares.webp",
+      "bytes": 5111428,
+      "sha256": "f07eb65c6ef31b1c245ec2f4054da22bf217bbeb8d52ea165197e1d3707954e1"
+    },
+    {
+      "path": "downloads/super-17-028-orange-android-17s-palm-blast.webp",
+      "bytes": 5286050,
+      "sha256": "3a3b84b0c2c5cc65b9f970635c5545eea288c10ce7d3b57119ef4354b4924515"
+    },
+    {
+      "path": "downloads/super-17-029-orange-coalition.webp",
+      "bytes": 5231698,
+      "sha256": "a315401856bb54c1d82dd3c37fda4751176b03ebffacb716c6d9a5e0edc3b43f"
+    },
+    {
+      "path": "downloads/super-17-030-orange-instant-transmission.webp",
+      "bytes": 5579242,
+      "sha256": "2718dc953c625c679bbb3535d7611269d8605697214fee34d9b89c3d4332380c"
+    },
+    {
+      "path": "downloads/super-17-031-orange-power-transfer.webp",
+      "bytes": 5256172,
+      "sha256": "4e93370d09c61cb6e0b558d4e12b3094e8379e2236359beb7185134332c34705"
+    },
+    {
+      "path": "downloads/super-17-032-orange-wish.webp",
+      "bytes": 5341540,
+      "sha256": "580d1d5f2b5d859cf8680dd6c81e4e3f7899aa34a8ff65c3bfffa6dca3dc0e3f"
+    },
+    {
+      "path": "downloads/super-17-033-piccolo.webp",
+      "bytes": 5071766,
+      "sha256": "2bb4b1a7af113aa061f98da61dc6d2e4641556034ff5971879a61fcdd278b239"
+    },
+    {
+      "path": "downloads/super-17-034-red-cells-rush-down.webp",
+      "bytes": 5102234,
+      "sha256": "fd9d9b6a747f8bcba6e62acca464075a5d0a4dcc522c4ba1d4dcd2d594bc68a7"
+    },
+    {
+      "path": "downloads/super-17-035-red-cells-sneaky-attack.webp",
+      "bytes": 5318630,
+      "sha256": "12d6392690012c34948f2c39294b4fd601d0c12221a20944ece55f5d771b02ed"
+    },
+    {
+      "path": "downloads/super-17-036-red-cracked-balls.webp",
+      "bytes": 5439196,
+      "sha256": "8c4e58e8826658bb9acbdacda515764ffa5ac125ec550f2da403e35231b2a5ed"
+    },
+    {
+      "path": "downloads/super-17-037-red-face-snap.webp",
+      "bytes": 5150986,
+      "sha256": "5696f839cb285923133ad9ec63c8cc09be4a0baab5f116c51e90f4225eb049cd"
+    },
+    {
+      "path": "downloads/super-17-038-red-holdup.webp",
+      "bytes": 5002322,
+      "sha256": "73ba5415f351b320e1e323ff6154b4e7ea1c101a24764935981853f4af35d5c8"
+    },
+    {
+      "path": "downloads/super-17-039-red-invasion.webp",
+      "bytes": 5797140,
+      "sha256": "17ee5815a304df0738cf36cd09dddd3a38e27f6475aadd17ecec5fb7e2dc4e90"
+    },
+    {
+      "path": "downloads/super-17-040-red-remorse.webp",
+      "bytes": 5447570,
+      "sha256": "794e9e71310bc55fd62fe3068e7d3f002cd60919c46a879d23407065dba4d131"
+    },
+    {
+      "path": "downloads/super-17-041-red-special-beam-cannon.webp",
+      "bytes": 5276480,
+      "sha256": "23d847198b1a8f82ffef7c3160e2870be32ad4369a0a89bf2a563e7fca842c72"
+    },
+    {
+      "path": "downloads/super-17-042-resignation.webp",
+      "bytes": 5362046,
+      "sha256": "10c715fcc684bcb4263e68b97d60e738518b642521c32e25d5b22443a6c5d762"
+    },
+    {
+      "path": "downloads/super-17-043-saiyan-brawn.webp",
+      "bytes": 5446684,
+      "sha256": "e19f8f68bd3b67d3a43c768077495bc1952564996274244854318571ed4c2229"
+    },
+    {
+      "path": "downloads/super-17-044-saiyan-energy-palm.webp",
+      "bytes": 5169494,
+      "sha256": "22af714a1bc1f0eb31dbf12f80e6f5d01fe78333821bd5092d4117210744fc93"
+    },
+    {
+      "path": "downloads/super-17-045-saiyan-energy-rush.webp",
+      "bytes": 5563806,
+      "sha256": "3abbe7b303e7008de587165549ce1e59da8d1fb1e5ea114c97c3648c60fe176e"
+    },
+    {
+      "path": "downloads/super-17-046-saiyan-finisher.webp",
+      "bytes": 4978154,
+      "sha256": "ae87a7cb51064d569ecb492d7436f0bdb87f7103ad957c877a400d0868e28daf"
+    },
+    {
+      "path": "downloads/super-17-047-saiyan-flying-reflection.webp",
+      "bytes": 5304800,
+      "sha256": "b283142fe3c6aa8de5bd7aa28ffd8018f92b9fea0e397c1b2e664a9fcaa1558b"
+    },
+    {
+      "path": "downloads/super-17-048-saiyan-leverage.webp",
+      "bytes": 5276572,
+      "sha256": "8db74c99e8b2bb47c34ecaa1b3ec64e15e58b603f95b7d70eebaf3e415ad282d"
+    },
+    {
+      "path": "downloads/super-17-049-saiyan-running-burst.webp",
+      "bytes": 5652198,
+      "sha256": "55054ef238d4e44a1729cf02b3645e2dc056faf15922b0c4a06da895899a34c2"
+    },
+    {
+      "path": "downloads/super-17-050-saiyan-summoning.webp",
+      "bytes": 5408896,
+      "sha256": "2b324753b91f0c7578c352061d8eb12bdc555574083768caa5ff45a059edbb33"
+    },
+    {
+      "path": "rules-review.json",
+      "bytes": 1042,
+      "sha256": "08106d3eb65fe82340b5adc612385d02c6623e53d6102a3a198e1281df403eb0"
+    },
+    {
+      "path": "site/artwork-variants.json",
+      "bytes": 1017,
+      "sha256": "c14233397979d4d268e47f30acffcb6e01906c2c0d42100d0e8d2a9768bcb178"
+    },
+    {
+      "path": "site/asset-files.json",
+      "bytes": 23135,
+      "sha256": "771b47e172bfde9fdf8a94924d4ff279cb423dc745c4ce55a941a2f720ae056a"
+    },
+    {
+      "path": "site/catalog-additions.json",
+      "bytes": 658446,
+      "sha256": "3118a839e89c6126ec3524c3d8215f9df65eaf984a2492bc387cb3699a0ef9dc"
+    },
+    {
+      "path": "site/stage_assets.py",
+      "bytes": 1294,
+      "sha256": "efdcfc18a70c428a24b03b11718030410993307d72af36c5e3ef231135977aa0"
+    }
+  ]
+}

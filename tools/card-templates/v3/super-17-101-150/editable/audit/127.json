@@ -1,0 +1,125 @@
+{
+  "id": "super-17-127-orange-android-17s-personal-touch",
+  "number": "127",
+  "svg_sha256": "06d81961b0f180b7a7d2b9d8e4a58c68a6b06dfbfdb4f85eecca91e8f79e1184",
+  "art_sha256": "5b3cc69cc09b43e7f3fcd393f3c455e881bfc054e8ce8a534e6919a83c4cbc6c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 817.7003093221049,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. You may pay any number",
+      "baseline": 1108.3,
+      "width": 812.1456,
+      "icon_inline": false
+    },
+    {
+      "text": "of stages. For each stage paid, the opposing MP",
+      "baseline": 1167.3,
+      "width": 810.5932799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "immediately loses 1 stage, to a minimum of 0, and",
+      "baseline": 1226.3,
+      "width": 845.96736,
+      "icon_inline": false
+    },
+    {
+      "text": "this Personality gains 1 stage at the end of Combat.",
+      "baseline": 1285.3,
+      "width": 871.32192,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      346.907,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      399.319,
+      1015.69,
+      17.2637,
+      32.928
+    ],
+    "new_visible_bounds": [
+      346.907,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c6c265dc28713650fa1300f92490379fa51875205b645f24476aa7f993a2a030",
+      "sha256": "c59cfa45a01be9abf9bd36d5fc42dc3a465b961db06adf5e5cc9dbc2e240531c",
+      "bytes": 1713758,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c8291946379ed5403469df7a54debb51cf2c976f730a139f7c1b46b244362a57",
+      "sha256": "ff89e2bf08426bdfb8a440113534eda5b82f2c7cd9e9a52b27eb7764b98d3a5c",
+      "bytes": 5515272,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

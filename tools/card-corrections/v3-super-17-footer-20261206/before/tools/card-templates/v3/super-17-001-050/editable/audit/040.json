@@ -1,0 +1,54 @@
+{
+  "id": "super-17-040-red-remorse",
+  "number": "40",
+  "svg_sha256": "8ca70499ca2e010b3fc35ec26eed759ded754b2c1f3adf8fd8c1b82a19e74233",
+  "art_sha256": "d477fc38e711886591f020419f6e527ace6f780a47a1ebdfa13b867ff379a828",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For each Dragon",
+      "baseline": 1049.3,
+      "width": 679.9730000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball you control, you may discard",
+      "baseline": 1108.3,
+      "width": 589.3230000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "an opposing Setup or Drill in play.",
+      "baseline": 1167.3,
+      "width": 591.7240000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4f5dc9454c731057bc5e2ff5c74951c468b64034c2bfbfd7198d7721ff080086",
+      "sha256": "8c3501398c7da4674f567c2e34ea2e7784fa49046fc61ed7541169efc7fd8a96",
+      "bytes": 1695584,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "69ef4c70b8dc722c0daf47d76b825f5ad3e7c946773c5963ae3cda9ece9dad56",
+      "sha256": "794e9e71310bc55fd62fe3068e7d3f002cd60919c46a879d23407065dba4d131",
+      "bytes": 5447570,
+      "native_png_pixel_match": true
+    }
+  }
+}

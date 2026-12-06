@@ -1,0 +1,54 @@
+{
+  "id": "super-17-045-saiyan-energy-rush",
+  "number": "45",
+  "svg_sha256": "29a7c4619d9c8d419c393fe94456d08a53686fb58e4779084a323200d4819e23",
+  "art_sha256": "2555cd303164393f5bd6f42264d2e3875877c42446e6c207e08267379fd96c5c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Raise your",
+      "baseline": 1049.3,
+      "width": 576.0440000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "MP to their highest power stage.",
+      "baseline": 1108.3,
+      "width": 571.732,
+      "icon_inline": false
+    },
+    {
+      "text": "You may discard an opposing Ally in play.",
+      "baseline": 1167.3,
+      "width": 733.1379999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0ccaa552c70b711a2a7f873a563685fa8e8ae21d5433ed5b37ad6c1f7c275adc",
+      "sha256": "9bb925b8dcdd5bad8e508a0b1f335d71a2b293bf794b6422fd2d151f90ef1172",
+      "bytes": 1710296,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d2d9dc60806d62973a7c89bc0fb1951f0912f59880f1968883f688f234767f22",
+      "sha256": "3abbe7b303e7008de587165549ce1e59da8d1fb1e5ea114c97c3648c60fe176e",
+      "bytes": 5563806,
+      "native_png_pixel_match": true
+    }
+  }
+}

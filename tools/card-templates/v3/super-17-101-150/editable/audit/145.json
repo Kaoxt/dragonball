@@ -1,0 +1,125 @@
+{
+  "id": "super-17-145-saiyan-vegetas-spinning-strike",
+  "number": "145",
+  "svg_sha256": "88071c3ab8a77ce5d3e3183e711ccd687875a0c41558bd932d45417fc916fe76",
+  "art_sha256": "9fa12a1fa0cd935d04ae93bb34ab46f901d169b8d7726ad2d94baf11d964254f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT \u00d72 stages. Raise your MP to their",
+      "baseline": 1108.3,
+      "width": 798.651,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. HIT: If your MP is level 3 or",
+      "baseline": 1167.3,
+      "width": 731.6189999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "higher, all opposing cards with Endurance",
+      "baseline": 1226.3,
+      "width": 743.9670000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "have -2 Endurance for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 746.025,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cb2f9dba94ec7d4aaf45e51f0ce8c64d0e3d3da9efe5907b870e6bafc665950d",
+      "sha256": "a54ee52f12e9d4d2f59d3b78f6f4245b4c34321eb490f8b50fb71c9281d851ae",
+      "bytes": 1725040,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ad94dc7e7e67c1b1e988b75cd8c7489214c890d7aacd0b178b54f171bc1858de",
+      "sha256": "9ab3ccaea40dda1ab3902a90c7fbaa7c2834b094c921fadf5f36e74b050213e1",
+      "bytes": 5592238,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

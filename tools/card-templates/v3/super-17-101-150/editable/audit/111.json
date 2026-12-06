@@ -1,0 +1,91 @@
+{
+  "id": "super-17-111-black-tickle-drill",
+  "number": "111",
+  "svg_sha256": "c1910201047138797d129d493999f3d261caf0914f07d79cd3fcea1f7816db35",
+  "art_sha256": "e9a32338856d2c4e1abf8584c3e7b3db9cae0a2a7acebb7bf864529e6198316c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When another Black card",
+      "baseline": 1049.3,
+      "width": 680.1200000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you use discards or banishes cards from",
+      "baseline": 1108.3,
+      "width": 723.9259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent\u2019s Life Deck, they discard 1",
+      "baseline": 1167.3,
+      "width": 726.572,
+      "icon_inline": false
+    },
+    {
+      "text": "additional card from the top of that deck.",
+      "baseline": 1226.3,
+      "width": 732.7460000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f33c665f098bd6fe711a5886a588c0dda54567ac7c309fa454be460eefce1ce5",
+      "sha256": "c20ad0a98d4d48459dfacb5cf6985c00e7d5d20802d67bf1b9094b901ee69063",
+      "bytes": 1696102,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cf547b6b594949a4df722c16437ad1159543e2c12c9304fbee67470d89135860",
+      "sha256": "07b341c96eab3f6c3578f28f60e9c610a039b2b74dfcb8cc4ea0b9948a468ad2",
+      "bytes": 5566112,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

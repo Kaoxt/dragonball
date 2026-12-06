@@ -1,0 +1,54 @@
+{
+  "id": "super-17-080-maron",
+  "number": "80",
+  "svg_sha256": "5d45f966c8be6ddae1101d3c85140e2d6d46b67d889798977eb487039a772bf5",
+  "art_sha256": "c59578a7be6da27b0e2a84f83715463dfdf89eaa80a0ad7c6b72d4a33ffff363",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: If you have Android 18 or Krillin in play,",
+      "baseline": 1049.3,
+      "width": 834.519,
+      "icon_inline": false
+    },
+    {
+      "text": "you may search your Life Deck for an Android",
+      "baseline": 1108.3,
+      "width": 809.7739999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "18 or Krillin Named card and put it in your hand.",
+      "baseline": 1167.3,
+      "width": 838.733,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4e6bf818798f2083c6365231e7a290b48e05c226453f5b3f8f396a25c9e1afbd",
+      "sha256": "22d40c0151314d441c6a15db28fba8fc6cfd9db6e974d49b8efeb2c1d24d4191",
+      "bytes": 1722130,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0bfef2f95687d030bf6c54e195e3351bdbf6cfa4bfe65b459f18d27406648839",
+      "sha256": "7e358174acf2d9bfd2d8ea77489762b8a17d8ce9dcc8f943b6ad8e455e9e76ff",
+      "bytes": 5607662,
+      "native_png_pixel_match": true
+    }
+  }
+}

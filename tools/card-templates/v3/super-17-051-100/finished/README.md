@@ -24,3 +24,5 @@ python3 site/stage_assets.py --output /path/to/staging
 ```
 
 The staging directory will contain both image sizes and the two catalog indexes. Merge the numbered entries and artwork variants with the earlier release using their card IDs.
+
+The Super 17 Saga shield uses the December 6 footer size. On a 1060 × 1484 front its visible outline is 75.52 × 72.96 units, centered at (211.75, 1409.5). The full-resolution front doubles these dimensions.

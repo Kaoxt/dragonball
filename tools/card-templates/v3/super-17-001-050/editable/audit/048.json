@@ -1,7 +1,7 @@
 {
   "id": "super-17-048-saiyan-leverage",
   "number": "48",
-  "svg_sha256": "82ec256257a65311b18ce1bc91925fe01d123b29facab3284fa6216afcd7c46f",
+  "svg_sha256": "ce099dc31632e123894a5c49f39ff60367587a33e4b08b7f922e83cee0dbebe5",
   "art_sha256": "3ad5b5c0fa4de94c8c31a8243d4437ce0eb5b2f870a7ac3d15c73cb71b6a68e6",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "d89b1064e726c33ba29431bac620a3b684d171613298a5a37d2f45f6aa136829",
-      "sha256": "a5cfb7eb64c771b0a477fab3b45586b2021b729f9a9365a5a43d7354bb652473",
-      "bytes": 1617660,
+      "decoded_rgb_sha256": "b2e49db05a2d01ce75ba0bcfad1fb66c19255f01f7007dd954e8a46ce0a75c4e",
+      "sha256": "81be2f629c442147eda673c4ffcdf20efddf018409d60a8f5c989e01ee172aba",
+      "bytes": 1616710,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "e05b25a4dcbc74df9764c02cfbb9e61c0b3258ba212d33e893d3f9f69e1eab02",
-      "sha256": "8db74c99e8b2bb47c34ecaa1b3ec64e15e58b603f95b7d70eebaf3e415ad282d",
-      "bytes": 5276572,
+      "decoded_rgb_sha256": "7225f6c54423b53ac3f931e180cfcba4b1a5fefb8ea6355e703868a2739f0821",
+      "sha256": "773e899f8829cabf538bc50229115954ad5cf5f88aaf1f65b96b988c8edc7b5d",
+      "bytes": 5273182,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

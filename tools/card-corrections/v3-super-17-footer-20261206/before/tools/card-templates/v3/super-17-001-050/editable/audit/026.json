@@ -1,0 +1,66 @@
+{
+  "id": "super-17-026-mass-travel",
+  "number": "26",
+  "svg_sha256": "17f63c6e339f70f486c10591d860252454cbf782b347d8511440d68344ed6538",
+  "art_sha256": "451ca024372723bed70c5533a42856808d766d106b69f974960aee31b0e1f6e8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.88,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Discard 2 cards from your hand.",
+      "baseline": 1049.3,
+      "width": 844.03088,
+      "icon_inline": false
+    },
+    {
+      "text": "For each Saiyan Heritage Ally you have in play that has",
+      "baseline": 1108.3,
+      "width": 854.6383999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "not taken control of Combat this turn, you may search",
+      "baseline": 1167.3,
+      "width": 844.5052,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for a level 1 Ally and play it. Your Saiyan",
+      "baseline": 1226.3,
+      "width": 852.13744,
+      "icon_inline": false
+    },
+    {
+      "text": "Heritage Allies cannot take control of Combat this turn.",
+      "baseline": 1285.3,
+      "width": 860.7614399999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "317bdb1406241a97b40db017c87b8cb81fabfd23229890e1447bcf0907085301",
+      "sha256": "5fb9814661412ed6f17a94bc64a0493906c584872a4787120536a7e05845ef0e",
+      "bytes": 1853474,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c0c0328a81c612c6f8b586d4c1a94165090b4de7cc3ebda49980072286ff1bb2",
+      "sha256": "67e162d13548955bce37ffb309374f8823d44f14ee6f5a60e28c98c171b97074",
+      "bytes": 6198612,
+      "native_png_pixel_match": true
+    }
+  }
+}

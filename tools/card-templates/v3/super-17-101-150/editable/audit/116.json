@@ -1,0 +1,79 @@
+{
+  "id": "super-17-116-blue-scattershot-drill",
+  "number": "116",
+  "svg_sha256": "6c766753bce6d113bfd378836083f3a72cf82dac9b6dfcc8f9d8d10865f17ae1",
+  "art_sha256": "b648c2838435d2680cb6f6fcb9f9f6b4b809653b2f65fc20977099ebcd17207b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Your energy attacks",
+      "baseline": 1049.3,
+      "width": 594.566,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +4 life cards.",
+      "baseline": 1108.3,
+      "width": 318.696,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "32522af4c38e990f28aee87d57ca383521914c38c877a6250b83cc3a5c4c7181",
+      "sha256": "d25c9c5798b4782e1025ec9da5f25d20d8178296dc79dc24d19700dc2e9e8608",
+      "bytes": 1638762,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9bf76438e493cb7a3ccb0f78db5267f5befe5821f53e0094f23aa80711050011",
+      "sha256": "a9324b1473a95bf5a4bdd524c7faa68a5c21b92d1a26404d2c4802d737bfad77",
+      "bytes": 5433850,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

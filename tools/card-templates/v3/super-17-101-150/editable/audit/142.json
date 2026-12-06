@@ -1,0 +1,79 @@
+{
+  "id": "super-17-142-saiyan-squeeze",
+  "number": "142",
+  "svg_sha256": "5ea712b4b2623553528999334cfd6e1a867f8efb04ea0a766aa16468660a5a09",
+  "art_sha256": "fe888f1d7d2ad937a4f7491ae0703d8111b56e9b4bc3d564291e7823531bf0f2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: The opposing",
+      "baseline": 1049.3,
+      "width": 626.5140000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "MP loses 6 stages, to a minimum of 0.",
+      "baseline": 1108.3,
+      "width": 664.685,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "163a06efeb7102f458aa7b8725e059230057582380f010cbbe8d95737b8f1f1d",
+      "sha256": "93ec75aafb444bdf9a84a56297fe65b3dfa0415115d9108a3072032d86a9916c",
+      "bytes": 1597574,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7ed2a0877a8bb4b801cab9dbe76e8ed33653ac1eabd2dff043e2ccf4b7a5503d",
+      "sha256": "d5f7d812ca1da4c6eaa656efc8c03eea64650e99f68978aba69fd58642f6ff3a",
+      "bytes": 5203770,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

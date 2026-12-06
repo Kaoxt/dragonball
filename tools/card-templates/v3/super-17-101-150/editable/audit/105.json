@@ -1,0 +1,125 @@
+{
+  "id": "super-17-105-android-rocket-crush",
+  "number": "105",
+  "svg_sha256": "94cb820611e1f21ecfd653995e93550a93ef254d374e1419bb2318ca62a6026d",
+  "art_sha256": "e8c0a05dab886df981d7b28dbd6a78805929046831ad1eca6108f043c94804c5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 822.9549999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "each of your opponent\u2019s damage-prevention",
+      "baseline": 1167.3,
+      "width": 788.214,
+      "icon_inline": false
+    },
+    {
+      "text": "effects other than Endurance prevents 5 fewer",
+      "baseline": 1226.3,
+      "width": 833.784,
+      "icon_inline": false
+    },
+    {
+      "text": "stages and 5 fewer life cards of damage.",
+      "baseline": 1285.3,
+      "width": 725.0529999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cb162a9986a8b8fcfdb926968cee41033eae99c8b14381671e2f72f50425b9ed",
+      "sha256": "8e0e7929d0b4e6b3f366fdebfd494429d8ce3cf58fd257cd8afeb113d9fbb0db",
+      "bytes": 1582470,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3f5de190ab4113cdc8f68a5989fd888a46c603997955a017550105f807d7c574",
+      "sha256": "be85dcba13800bdc27e79a88d075d651ce4daa2f907d351f773c67a90c18f557",
+      "bytes": 5268208,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

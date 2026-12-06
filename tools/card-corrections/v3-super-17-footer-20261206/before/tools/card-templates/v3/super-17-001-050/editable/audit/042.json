@@ -1,0 +1,48 @@
+{
+  "id": "super-17-042-resignation",
+  "number": "42",
+  "svg_sha256": "b5fe5f9bea895280c0582f9a68bb9f1952b2be476f2c5f73ce6871e75ff03c6f",
+  "art_sha256": "65f8fcba76f3d6b8b05668bad0beaffe4eb8ac786a456a934a759e919dafe328",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Banish the top",
+      "baseline": 1049.3,
+      "width": 635.922,
+      "icon_inline": false
+    },
+    {
+      "text": "card of your opponent's Life Deck.",
+      "baseline": 1108.3,
+      "width": 607.8450000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1bcba1b91e7328bfeec30f8abc3f7b4f1647e59d5df59ea7ee1b774f1e5a93b3",
+      "sha256": "8e67f70ec20d9996737bcb5902f0b8afedf4fdb1c3d434ec2363d487ba66f121",
+      "bytes": 1580066,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fea6a22199d8d05e15acba95491efb4e1da3df0bc489394282cc84f17aa59068",
+      "sha256": "10c715fcc684bcb4263e68b97d60e738518b642521c32e25d5b22443a6c5d762",
+      "bytes": 5362046,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "super-17-117-blue-searching",
+  "number": "117",
+  "svg_sha256": "1eb9810d99b49639c93171c8ef602612cb23378f28f1699f05a2da254cb4c73e",
+  "art_sha256": "575c377edc99c041ae984935da69d2c1c3d2ce166548bc5ecd64d6fdb28117c1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard",
+      "baseline": 1049.3,
+      "width": 516.3620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the top card of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 537.873,
+      "icon_inline": false
+    },
+    {
+      "text": "If it is a Setup, Drill or Dragon Ball, play it.",
+      "baseline": 1167.3,
+      "width": 733.775,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7f7de3d687a7f9cd268311d7815e4878e28934e099ce43d92bf2be1f46493916",
+      "sha256": "e37a60a9aa9d72b578f6a7884c32ad2ef63307fc24df99e98bb61961bc78482f",
+      "bytes": 1668626,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ba555fd6857df76458167aed8f3567ecb36de0cbbe5760f5cb730d8acc9f3cc5",
+      "sha256": "5f6c2f7663f742b1dd963b30588bb54a20579e5e16fcf0e332b449492d961aba",
+      "bytes": 5365228,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

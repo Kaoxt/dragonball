@@ -1,7 +1,7 @@
 {
   "id": "super-17-059-android-20-the-genius",
   "number": "59",
-  "svg_sha256": "fba7d8231da72cf78fc25243659b930c411e675c4c90f0d6b4046d7e6034edfe",
+  "svg_sha256": "7822e25c00caef2855e75b037633d7f8b44f1437fc0a82a0160deb8eda7c0440",
   "art_sha256": "64d01775cd1714a2de71ecbfcda7b056563a0a5677a7741aeaf821d7bca619fd",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "05c1acfc364d2b211a5d4d6f1acbc38e60b4e5dfff79a4ec04d031198b64369f",
-      "sha256": "b0562c3b5665391cedf5ba8ce6851bb9ef05682800b84970ca984bdfd08d8202",
-      "bytes": 1546462,
+      "decoded_rgb_sha256": "10604d0eedb48b8d6c0071ceb8299cb096205173c091821a189e766cab343c2c",
+      "sha256": "cd3bb541bcfc175f942b4cc614d09034988af20598de20fc46ae927f2538c032",
+      "bytes": 1545684,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "33fa7307a1fc4810202d54d1a1bd2d82956cbf77d75b2e044fe7b122b8db3c73",
-      "sha256": "1140ced8653e660fd25d117526bd9af5839f8cad6fb0c5a82f2846e23fde20a7",
-      "bytes": 5134182,
+      "decoded_rgb_sha256": "5b525d2bb7f8b474b7f22e91c25cdd322556c9432ff5d567e1b3939cb94c0c7b",
+      "sha256": "a62eb710515998521401c002850808e7170f18092ec0b939ea17b5a0f29e213a",
+      "bytes": 5129832,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

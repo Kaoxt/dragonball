@@ -1,7 +1,7 @@
 {
   "id": "super-17-050-saiyan-summoning",
   "number": "50",
-  "svg_sha256": "10f02cdfef04a7dd4469b1d9a3ecdbbaf6941dcd2e5a2dc67fb151d9d1afb608",
+  "svg_sha256": "82b5acb38991565e73fbb79f223b5acfa94b47a076649c340d71a8352ad1d5ba",
   "art_sha256": "9e9078bc2647f6057a0b9bf5c55d583166cddeae0c089ca473bf4216f6821b9c",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -43,18 +43,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "46b24030541a5fc51278185eac950fdab390d7e72887dc07b4f08f1168663766",
-      "sha256": "ac211a8963bdb35d97bdbb0d338beb0031d29cc7c9ca4facaad770d13878228f",
-      "bytes": 1655134,
+      "decoded_rgb_sha256": "fa9bc11cc77af4bf40da53d3cda78e91b281a71cbba7bb9a0124875ad080ad47",
+      "sha256": "93c3ae23a5f661cbe51befee7e2592b68c3d211d0319d9db0fc71f55da492f68",
+      "bytes": 1654712,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "5ad212b72c52faef2dc415af50e240f3cc457304414365656eb6b63690ebb5be",
-      "sha256": "2b324753b91f0c7578c352061d8eb12bdc555574083768caa5ff45a059edbb33",
-      "bytes": 5408896,
+      "decoded_rgb_sha256": "f5290c17aa369c73469dcbbd23c63efe71870a651c11b9b2c0f152326dd59a4e",
+      "sha256": "3464a954bf330073016273be8f0f702d44958b6922bfaf0d1a15dabac1fdbb4e",
+      "bytes": 5406578,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

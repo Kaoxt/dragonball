@@ -1,0 +1,48 @@
+{
+  "id": "super-17-093-saiyan-electric-aura-drill",
+  "number": "93",
+  "svg_sha256": "1a60bb4c8bad5ffe8b0ed481f911264edd33c7047aa9288d2c6afeb2d2b1c6e6",
+  "art_sha256": "0715b978b16f54e58791bfe501e835288a5bc9be1464f399b6d4da551f7e7e34",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. When you Ascend, you may",
+      "baseline": 1049.3,
+      "width": 724.171,
+      "icon_inline": false
+    },
+    {
+      "text": "banish 4 fewer cards from your discard pile.",
+      "baseline": 1108.3,
+      "width": 789.047,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7bea1a654ee0d21d93d1cd3a0309036e162e7b47b9fa8ebd5199c05f92bd4ea7",
+      "sha256": "eae2eabf7719b6f1c4fa8fb55a3434a3e4fbe95d8f5c072ce62fdf55c9480b64",
+      "bytes": 1691798,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9fdfe2bc9d66f20c0cbcde57c97b3b2da3bb27ad295272ec2a65c35895ba9528",
+      "sha256": "0338834edce7c860238dfe9c0b1e45f44572a20cfc61342af6bf3163c26bdf5b",
+      "bytes": 5541364,
+      "native_png_pixel_match": true
+    }
+  }
+}

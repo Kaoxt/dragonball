@@ -1,7 +1,7 @@
 {
   "id": "super-17-055-android-17-the-redesigned",
   "number": "55",
-  "svg_sha256": "84fe1832b37ad89a2a1aea0698b2f10fbbe1f8a02f7b007c711fa86b3e34f3bf",
+  "svg_sha256": "85085af83bb5284f7138f6c951d632d7f3dafabbaaf7ec16a694f3a9fb7c9c76",
   "art_sha256": "bed46ae8b2c8bc4a779c2a1730ed7b7a340e0a717de01c8bdcd1d36ab47dbf4b",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "d65f9173382b0b08efee21f9123aa3e96fe1ca2908f0324339e661af9df0cc9f",
-      "sha256": "b8c5970ddc1a84f65cc1dbaee2328e6dd04fe38d122c44a04648214544cc1f00",
-      "bytes": 1610172,
+      "decoded_rgb_sha256": "aedf947f1f84bcb1f7d49de90739e24723958a6d4c45c07cd78fb9f10f72ac1b",
+      "sha256": "7d167b4142999831f4bb370e5480a738035d4f44f0d3a1cc18fbf322ae0561d9",
+      "bytes": 1610082,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "72539efa715bfffc16dbe9d2358c47be5ab3d7f8f4355edcf2910bb92798f96b",
-      "sha256": "e2d2f49c3a40ed50c9738bdfcaedb6c37c00db9806d56d0417e0fd157d553808",
-      "bytes": 5265748,
+      "decoded_rgb_sha256": "c96006a9e9c8fef9818caebc9f2413e7616669ea220abb6f2635c8471d5a8195",
+      "sha256": "6757bd58880c96dfa305826526df13347d8fb477afca675e540a701c8ed07954",
+      "bytes": 5266352,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

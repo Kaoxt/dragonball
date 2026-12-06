@@ -1,0 +1,91 @@
+{
+  "id": "super-17-120-city-rampage",
+  "number": "120",
+  "svg_sha256": "a147ffdb44e09b582b2a36bf842b0bd29c3cdce9db62ee2164998c8c7937b9a5",
+  "art_sha256": "e3e02ba005033c37c6d88fb8d081d05cc0ffbf660423cca16d9908d94cec966b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Pay 2 stages.",
+      "baseline": 1049.3,
+      "width": 626.416,
+      "icon_inline": false
+    },
+    {
+      "text": "Discard a Drill in play. If Saibaimen uses this",
+      "baseline": 1108.3,
+      "width": 785.715,
+      "icon_inline": false
+    },
+    {
+      "text": "card, attacks your Saibaimen perform deal +10",
+      "baseline": 1167.3,
+      "width": 828.1,
+      "icon_inline": false
+    },
+    {
+      "text": "stages for the rest of Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 843.731,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "57d67240c31f7a9e6d46febd6b109ad3d6ec49927fec489e37dbe308f8f83a3d",
+      "sha256": "ab71c5893937db3fd6c9b8f29098c8fb1af0b6f42215de45881bc9b0fd4c0727",
+      "bytes": 1754806,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c9586974285dddd71787ad724d096a65b20fac9ace73078c73e2831b6c3a3bd4",
+      "sha256": "a8d971554ac0bb30cb69d38e639f06256d1326922ff4bd877ac1580e9a1515ad",
+      "bytes": 5843048,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

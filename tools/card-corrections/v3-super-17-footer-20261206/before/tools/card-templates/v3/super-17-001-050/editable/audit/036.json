@@ -1,0 +1,54 @@
+{
+  "id": "super-17-036-red-cracked-balls",
+  "number": "36",
+  "svg_sha256": "8100a3356f4a6c43e3150a1ac1553f26e4569644695e4710d3a7cebf93695587",
+  "art_sha256": "a06945f8916282816bd4c4ea4a03860754aac91b3b526b8a9b12a66619e5feb7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: If the number of Dragon",
+      "baseline": 1049.3,
+      "width": 810.6070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Balls you control equals or exceeds the",
+      "baseline": 1108.3,
+      "width": 696.9270000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opposing MP's PUR, advance your MP one level.",
+      "baseline": 1167.3,
+      "width": 829.7169999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a23ee6a1378a3a7545bc050fe8e8fcebc48ffb0ba640c33293b49d9eac12d739",
+      "sha256": "f45f4423108f7a5978178088a770fa1167276c8a7e02ab24c414d331c621c661",
+      "bytes": 1703320,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2055968d26b4a483190504e95ab6651af3b14f53d256cac017bc84b4864118c8",
+      "sha256": "8c4e58e8826658bb9acbdacda515764ffa5ac125ec550f2da403e35231b2a5ed",
+      "bytes": 5439196,
+      "native_png_pixel_match": true
+    }
+  }
+}

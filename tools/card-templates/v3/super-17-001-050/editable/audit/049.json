@@ -1,7 +1,7 @@
 {
   "id": "super-17-049-saiyan-running-burst",
   "number": "49",
-  "svg_sha256": "90cf46647f8ab7b40fc7e3b65e18df475be87c4ef670d06305f143606a190d40",
+  "svg_sha256": "0a6d97c218a28ebbf5a5738588b35fa4f0222609ef47ad82f6996da3bcbc5554",
   "art_sha256": "deb045ff94f3ada63661650a1f8069faf11e1fa123879bfe3f737001debf7692",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "5873131a7faf389dd8c3ed66f6ce2ccdb31c42ca9f686a6fede7aa0654b743c1",
-      "sha256": "24adabcd9c2a52802d3f65b35a7cc7297fc60ecd67cb46328588754b63f43648",
-      "bytes": 1758398,
+      "decoded_rgb_sha256": "435297405f52a3acbc94d2a7f956b9349507383bec46be9606ae48bad8ee54ba",
+      "sha256": "3b0237ad47afd69716c46783204fc110816f6b296599375d57af9cc35301be98",
+      "bytes": 1757784,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "507f8bc029f1df0ec4bddc1cab63c27e18b94f35b6246a6941827556fd7892eb",
-      "sha256": "55054ef238d4e44a1729cf02b3645e2dc056faf15922b0c4a06da895899a34c2",
-      "bytes": 5652198,
+      "decoded_rgb_sha256": "a1b0f88e7ce283f80c8c2c776638cdfdcc15fac2a78671e3d6bea67b0017af08",
+      "sha256": "8f1badf5c47b8c09097e3915fe76259445c4da4e4f3482c6d81f5d6b90101f0c",
+      "bytes": 5650716,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

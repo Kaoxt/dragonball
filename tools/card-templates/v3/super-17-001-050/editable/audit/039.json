@@ -1,7 +1,7 @@
 {
   "id": "super-17-039-red-invasion",
   "number": "39",
-  "svg_sha256": "586246972c33cd12e367c78577e8635edbdc2d9e4fa5bb3e902d3558dad6561b",
+  "svg_sha256": "08fd8d083364644586e67852badb2f955efcfa267f318a2d7b4506519e1590f9",
   "art_sha256": "51bf1e27c69d713ac0a0f19c2e8f6afc2a41efdcafac9f3c23ae1806f66dec5b",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -37,18 +37,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "4f47d64dccb2df6a4844f1024a896275540b37a96113babacd23efe68244601d",
-      "sha256": "b7920f2ceff4ef6383f6fd0c23637a94ef6c970a6428e93977ca7cd10292b60c",
-      "bytes": 1790988,
+      "decoded_rgb_sha256": "1b346ac3ba92a5ff6107822f66010bd9e5433467aabc314f5349c610a920020e",
+      "sha256": "24fd45e56a2661569761ba9df3888df9cb8107683dd88b84aff9968be9899ae2",
+      "bytes": 1790612,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "1108df04621258b809acc3bfb0757e2ac4defd45a01f98dca533f292659e8a0b",
-      "sha256": "17ee5815a304df0738cf36cd09dddd3a38e27f6475aadd17ecec5fb7e2dc4e90",
-      "bytes": 5797140,
+      "decoded_rgb_sha256": "859fe14261d9cbbf6f0a89ccd90dce05a4f56ba349df8b730ec12b4501ba1487",
+      "sha256": "8f46edbcc665d06ee03d352a3b625de67f974142b59eca53e9fbe844c2c24ad7",
+      "bytes": 5793824,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

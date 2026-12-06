@@ -1,0 +1,125 @@
+{
+  "id": "super-17-144-saiyan-vegetas-combination-jab",
+  "number": "144",
+  "svg_sha256": "c6fd7ef28117c130d1e0e2777e59e1bcb3cfbe5fdabb242de9ab1bb1f8244c08",
+  "art_sha256": "de212347967990e13b0085aa5e5a270767e7463ed27943352f1202c3c52fe540",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 2.",
+      "baseline": 1049.3,
+      "width": 615.783,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages. If",
+      "baseline": 1108.3,
+      "width": 788.370155543859,
+      "icon_inline": true
+    },
+    {
+      "text": "your opponent has not used a card during any of",
+      "baseline": 1167.3,
+      "width": 859.2639999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "their Attack Phases this Combat, double the base",
+      "baseline": 1226.3,
+      "width": 872.5919999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "damage of your next physical attack this Combat.",
+      "baseline": 1285.3,
+      "width": 883.372,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      135.829,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      190.376,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      135.829,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "36c3e228592027ccd6f72fe69b501245bc5bb2c282145c83fbbe7c2c2030c172",
+      "sha256": "84115729cf561ff8ea985ba1bad8c551bcaa8fbce5a3d777a05f03b1a744a585",
+      "bytes": 1603960,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c3b239ad45bed8d8d98dd134c73f8c289971adbba03153d7d5da42cde4e0a031",
+      "sha256": "cabdedd24a25029007b796c6d766f9a55eeb57f835ced2afe3f15c8eda36e45c",
+      "bytes": 5284374,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

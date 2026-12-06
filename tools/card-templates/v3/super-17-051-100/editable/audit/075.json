@@ -1,7 +1,7 @@
 {
   "id": "super-17-075-goku-the-heroic-fighter",
   "number": "75",
-  "svg_sha256": "1e1b5a2b58e17615736d132b208ef8a182a62e6242f3e5899300d19ceef290e7",
+  "svg_sha256": "102272da46245ebdbb711f7aa1b23055ecdc4cb7b954e4b5588cbaba945cdc91",
   "art_sha256": "93f374010abccca7bc19acfe17b886f13fcbfd9879be76d0edc8607d41fb3e81",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -65,18 +65,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "bb7b00d7bd425dbb3a8b4f08840e2218b0a9e8c1ffa87b33740590a4684e2279",
-      "sha256": "b29a22ae876d9b00c95902be65124ce9ed49ce7143484628cf398e7081e06e4a",
-      "bytes": 1605762,
+      "decoded_rgb_sha256": "ef1d66f77ace5831780733adc3daf038023d661f8bd1ac40832132fafb811783",
+      "sha256": "b9971d8dbd47c566f512b50e296e1b0eb1cb2d77e764f800620799b0e555110f",
+      "bytes": 1605188,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "5b37d23a1b1d44e87ee5e094d350a98b35cadb622982b55bad4b7480fc69535a",
-      "sha256": "72222a2adf98a774894e5a7c3f5cf01d518c11cbc8e4f34550ee10b09296f23a",
-      "bytes": 5300250,
+      "decoded_rgb_sha256": "f80ac6d367c0cc6c595d21091eb4823df94d653ebae91923baa995221b5e391f",
+      "sha256": "65e349891cc77bd255ff9694d839f24fe7154225dd9e0a2eaddb7abbf2b48bf9",
+      "bytes": 5297024,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

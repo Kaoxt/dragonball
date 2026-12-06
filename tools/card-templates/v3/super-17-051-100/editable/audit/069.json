@@ -1,7 +1,7 @@
 {
   "id": "super-17-069-cell-resident-of-hfil",
   "number": "69",
-  "svg_sha256": "02ba5b905d24f871b70ed6197df0be76d0fab4fba060b8dee7f4335dd32d63e4",
+  "svg_sha256": "47d68e90fd9e730bb37159be5098a38f7bb15879fa40a4d741c29660f8c68d4b",
   "art_sha256": "26fc83d1df1a7c2c48939f59e288a4d4a9e53a291bfddacb0ff549c7ec601dc3",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "17e06901e5f95ab74863b5b276d3fa3481cf10cdfb08fbf90d89bb35f97b8641",
-      "sha256": "4f6db2898218754429131ff540fe15ffb7ce086dae7cd4011bffc80512244695",
-      "bytes": 1514098,
+      "decoded_rgb_sha256": "97d03f091ac75b109243eb5eafb720a774d9355810ed4e3de6e5a8273ca67d14",
+      "sha256": "dbe90241f213fb74f11a323eb19b5b63c73b27d4dc76e61611c4fc9c4f16bf7c",
+      "bytes": 1512474,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "9861f938d6116459cd518428e0925fd93ad2cfd088dd3640950e467b191d5538",
-      "sha256": "69378a748b4da7eba30b642c4e568dcd87d724e20fe4c9a15ea6080cbb3d01a5",
-      "bytes": 4892718,
+      "decoded_rgb_sha256": "6b462792b1850d827e5cff27df6a40c93c4a9811810f27afddc7317bbb6dd99d",
+      "sha256": "2488cdf6d11553741f51da849f8bbd0bbf71be4fb0648db3cc798f455df679a1",
+      "bytes": 4890408,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "super-17-055-android-17-the-redesigned-black-shirt",
   "number": "55",
-  "svg_sha256": "138cfe8ac9b917fc6518329c816d304b6417943dac888f6a23bbe3cd3b3302f1",
+  "svg_sha256": "0a298fe9d74d282c42ee9da671992de2f9f161077b4ecf162711cbba94844b6b",
   "art_sha256": "a12bc2df9fd97255de7911a8a1b6ece3d1df6c28bf3103bb0af8a75734c1257a",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "5312e26d92a5118fbb5ce882c32a8e3d44abf10f2c086b1e4e025b4de501d411",
-      "sha256": "644c3762a1263b73970b0360d409d23644651f21dd51c138088d4c0f394ac384",
-      "bytes": 1590520,
+      "decoded_rgb_sha256": "e002e2d4a2f67110822d156cc645735239fc131559a19e4df3b81f3a6f1956ff",
+      "sha256": "37e8a382e64f1bfc4874f71531065bc778155f12321a66b6a9b1c5ae823f6d70",
+      "bytes": 1589816,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "e4b00b1e6cd29b71891d229c9b61489e7103459c188db464a7780787559dc433",
-      "sha256": "4a39bb072b0669843f453ad14ba738399047a811783234a401f00238d14cfde0",
-      "bytes": 5151876,
+      "decoded_rgb_sha256": "f5020daa42dd2e9159a07d0e6050b3f291262f48cdcd6dc310b048e4e4feaa70",
+      "sha256": "e02c750f0133906adac2ecbfc917146fadb45ac7171037c26c5ce660929904f6",
+      "bytes": 5144986,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "super-17-095-super-android-17",
   "number": "95",
-  "svg_sha256": "ff3ffc25dc958a05e99c807f392e394f988677f91deeda974435fd5623ac6349",
+  "svg_sha256": "43c56e5707e606a07a7dec95b4e4e1dad0a1e0e636353cf060a2ea6623b8e7cf",
   "art_sha256": "b8cefaed6ceac847948578451061c41521abbe38e036f54d53d7f7d638fe79d7",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "abb8dc0d44b4ad44e89f77239f5e99e0ce5ccc16e6ee4420c007bba68a0df054",
-      "sha256": "b82a80da7e0b144285467146c6163739a9e705483c722c683a94226158d213b1",
-      "bytes": 1495618,
+      "decoded_rgb_sha256": "78b74a249ca02945b3e492582a89102a54c8d5b705555fafb1e0e9a0ca339723",
+      "sha256": "45c03fd18ed47a986617a3bd3e6538ababd231d6cbdab4300c8ec5bc76411d04",
+      "bytes": 1494852,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "9f748b829752e637960724654937ee8f8605f54689995a7743e30d19b9590b96",
-      "sha256": "406fbea3179a064310b76fe5b16acda2e1293b93edc49f61ed2a1627d2020455",
-      "bytes": 4884028,
+      "decoded_rgb_sha256": "1e10de08625be1828a8cbb3036117b2eb0ccc956f39e12d2445323f8bdf290a7",
+      "sha256": "134fe81dba7f49437ebf85a9bedbea6a178e9326c5a17a8776ea368ae108263c",
+      "bytes": 4880276,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

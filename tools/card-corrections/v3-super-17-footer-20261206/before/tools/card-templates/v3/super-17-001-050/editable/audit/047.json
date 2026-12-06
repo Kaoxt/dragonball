@@ -1,0 +1,88 @@
+{
+  "id": "super-17-047-saiyan-flying-reflection",
+  "number": "47",
+  "svg_sha256": "c4812762cb567caad90d76e7e4b89beb0b563e2511a345f9d8cccbd11147292d",
+  "art_sha256": "efb413acc2cef290264452c701071f0dede46a2c899a82b00b46505d76a6e2c6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 627.2209473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. For the rest of Combat, whenever",
+      "baseline": 1108.3,
+      "width": 862.4000000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent skips an Attack Phase, they",
+      "baseline": 1167.3,
+      "width": 758.373,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the top 2 cards of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 736.617,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      690.818,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6195d520c9c0c93d22896489661e2cd5838c7c813e9d88a3228e67e1192a7d9f",
+      "sha256": "4c953edccf2c0a8217fd51184dacff9b0b7b97f60d79ad6efd11663da682590e",
+      "bytes": 1616974,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d55c4ffe1b05c11b6f6483c69464dc252c10d72cf54a31fb15cbd0b16eab71d8",
+      "sha256": "b283142fe3c6aa8de5bd7aa28ffd8018f92b9fea0e397c1b2e664a9fcaa1558b",
+      "bytes": 5304800,
+      "native_png_pixel_match": true
+    }
+  }
+}

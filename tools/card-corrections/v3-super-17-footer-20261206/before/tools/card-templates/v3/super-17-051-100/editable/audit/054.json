@@ -1,0 +1,94 @@
+{
+  "id": "super-17-054-android-17-empowered",
+  "number": "54",
+  "svg_sha256": "65061ca4a14b37a490396363efbd921d2d8b3e54581c992e9c31af5338abd28b",
+  "art_sha256": "d5b274a4881a3bde373362acc4b888bab10508a4c0e2417ce488bb1f4ca88cb9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When entering Combat, search your Life Deck",
+      "baseline": 1049.3,
+      "width": 876.20075,
+      "icon_inline": true
+    },
+    {
+      "text": "for an Android 17 Named card and put it in",
+      "baseline": 1108.3,
+      "width": 740.733,
+      "icon_inline": false
+    },
+    {
+      "text": "your hand. When you use another Android 17",
+      "baseline": 1167.3,
+      "width": 783.9019999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Named card, shuffle an Android 17 Named card",
+      "baseline": 1226.3,
+      "width": 826.9240000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 746.9559999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      91.8896,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      158.463,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      91.8896,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "853e5814034269444861d920ea1f5894b58e9aaef31a49108ac64d07d182ca83",
+      "sha256": "491c3c74981569c43faa006168b67540ec0430fb3d0b8b8bc3eb728e93e85ceb",
+      "bytes": 1548536,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fd28cf2eb956c7d92d24255c46dddad76769cb0caf5dbc84eb88d564c9628b38",
+      "sha256": "e972afee3530398bac8c6638e7d285da8e4ea4a955c8c321fb344b9953b47aca",
+      "bytes": 5040902,
+      "native_png_pixel_match": true
+    }
+  }
+}

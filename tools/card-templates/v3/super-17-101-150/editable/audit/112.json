@@ -1,0 +1,79 @@
+{
+  "id": "super-17-112-blue-android-18s-grieving",
+  "number": "112",
+  "svg_sha256": "fa86ee2fa53d058d0b0265c271d328a7641539bb20de1be3f0c126c4a1d5b935",
+  "art_sha256": "77679b3d486dd2a2f2cbb85621e031486e7dc95307f976c66c9d11c3a2b97fb7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Your Blue attacks",
+      "baseline": 1049.3,
+      "width": 695.8000000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +4 life cards for the rest of Combat.",
+      "baseline": 1108.3,
+      "width": 720.692,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a860b2d35390d8a3cb15c9d6fe4bafb70925599953d5c87ef20ad7128d318250",
+      "sha256": "706291a57c97dffd04f6930705c1dbbc2967e7cba6f96884459d633080376f17",
+      "bytes": 1523588,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "237b19f470902f392e5eaf975eb63e61ea0c42b2dfa7e55de2f3122670671c0c",
+      "sha256": "3780a41d2cb056f41d333aed228b87d6663912a42fc17ec4fce6cfc19fe0e786",
+      "bytes": 5055242,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

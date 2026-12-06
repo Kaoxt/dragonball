@@ -1,7 +1,7 @@
 {
   "id": "super-17-076-traffic-jam",
   "number": "76",
-  "svg_sha256": "68eb29dfaf09356f931bf447f21d46696e57d7d0fec0edab8dddf8982f4996ee",
+  "svg_sha256": "ad606bc04998a3542a2be3e8f3f8530274a738bc25e4aaa46b78f3b4d387c590",
   "art_sha256": "dff28289799e4b1da328dbe497c145e42ca05f013e8e250ac77c3f00750dd3d0",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -43,18 +43,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "9c36e1568b3d2fd506b0a2e47da03417490214ee0b03e75afe578e40dfec55e0",
-      "sha256": "6bb23124d93d42dc334eeed451ca8d47eb321944f0089e6ccd1964ea4ec750c8",
-      "bytes": 1683664,
+      "decoded_rgb_sha256": "efa87313ade9b5025ee352e7751f420456d2875067f34394cf19758956de7756",
+      "sha256": "757a0af353aee342c016c875d3bc575b06abb3d95630da8a2b7ab9309665e058",
+      "bytes": 1682674,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "f5343e4870297634be7da1fd35df825962f4c99f6c985028b177c432277359be",
-      "sha256": "f636212048317e159067aac9947ab8c2afe28540457527c560c55cee7838a9ca",
-      "bytes": 5647512,
+      "decoded_rgb_sha256": "1bbab3b6da03306656a390fef794150cda0d8fb42182e1b0461b7b728be49550",
+      "sha256": "d6d57253b84c7d03a190e46fcdec50001e3b9ffcf5cc66c982b9aee0f819bf2d",
+      "bytes": 5647586,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

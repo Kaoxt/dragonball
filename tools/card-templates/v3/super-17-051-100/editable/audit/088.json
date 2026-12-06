@@ -1,7 +1,7 @@
 {
   "id": "super-17-088-piccolo-earths-guardian",
   "number": "88",
-  "svg_sha256": "52fe3b62eab840eb3c9514e5607056bfb61a6c2e68630c72a2cabc827e93129f",
+  "svg_sha256": "551e811180b480763c268befd2d13981a68bac096012dafd8fab26a461e00956",
   "art_sha256": "39576cb7e0b528bc19966235e72cb6b527c8bf771e47d5c033090ee1e7fc26c5",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -65,18 +65,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "f7d1d104f75c546b11d0faa94900a4ea21c547d8bdad0f724ce58caefa72637c",
-      "sha256": "176522e125a2181e4bf0bc1c150722409cfa921afe182c3a0edc772c769d8183",
-      "bytes": 1593250,
+      "decoded_rgb_sha256": "296d3dfba42e7a72a760f1c0581956e18e43b09c414526ae7d40c807a8342e72",
+      "sha256": "623734aaf6e4ae09a9bfcb84afeb558dc976e1a2761b2c0af3c4ef7092cf971c",
+      "bytes": 1592258,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "c914c149917ace02cf38dc3dd3cba0ce188d0652e602e6fc0fff0cdaa420b348",
-      "sha256": "67a1b0c57d17cd31698babe7b53ba5c1d96a95eb05f6cd5c77d0e1178e09635f",
-      "bytes": 5290858,
+      "decoded_rgb_sha256": "b829850b605db6ebce01d70fecd7cbf6d2623a8a07ab71e4af55f5d848a330b2",
+      "sha256": "40c415feb47f5bf48258623c268fe4421dc176718375f8cc70d8773955114f11",
+      "bytes": 5286860,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

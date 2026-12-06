@@ -1,7 +1,7 @@
 {
   "id": "super-17-085-orange-risky-attack",
   "number": "85",
-  "svg_sha256": "667aa2e844ae70294d689a94291023c83419fe6af7d7e85d15f3df7be5e8ab3a",
+  "svg_sha256": "4318591897a3e54de4e229b968670c84f3a28a5a533c1296330435b0f5f9372e",
   "art_sha256": "5074417f892289344a690a19f3a91b4b9fbe5a9f959c3cd194ba51a4d4a85e42",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -71,18 +71,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "921e8cc7c4ef27bbae95400b683e8a60c22ee591e5b89d4508ea13972c4103d2",
-      "sha256": "93e8069da601957923a888c904b22806b6090295c55280af47cbaef6d9eb22be",
-      "bytes": 1649280,
+      "decoded_rgb_sha256": "311ae535b73e4998e765da60e8a2de66e8c00fd2410b8bac6176e1fd9367b8a6",
+      "sha256": "e8b5bfd749088541cf380eb79a947436d102bdbf58286f731e468861de7a2978",
+      "bytes": 1649044,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "3b2a8d10ac80f53a8dcd23922f0ead7d2534514823c03048bf5eca92c7d2222e",
-      "sha256": "d2ae13da215bc0b0d058357db0c2804f406f824c97453629c7e9c64056010a0e",
-      "bytes": 5539712,
+      "decoded_rgb_sha256": "06fa638706654fdf8347d4c7a03730f5b29d628881685bd65a31ba0ea18684c4",
+      "sha256": "7af3ce725b3828d3d247359099670d09a64b2fac47d5d4061f7c2f7a1bacbeec",
+      "bytes": 5537324,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

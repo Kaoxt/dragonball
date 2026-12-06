@@ -1,7 +1,7 @@
 {
   "id": "super-17-097-super-android-17-the-wicked",
   "number": "97",
-  "svg_sha256": "c97f4e4eee7a416994f6464f80eb411446fc56a79da3af9cc67c90e64751e9fa",
+  "svg_sha256": "ae7791b7d61f155ba591f8e080a4f88fb3cbc45123f324ffef578ab3d126ef79",
   "art_sha256": "137fe494e3f009e277e4c10c9ad5ee851fff603b5497972488101594311bedae",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -71,18 +71,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "237a8e888bb09f5434b75fd17a2d51d8fbbe020d1ea0be4f8fc7a932f5979b98",
-      "sha256": "4b02320fa7629168c6c704244f48f90f02d30d49e6ff138eefdc71348ab81352",
-      "bytes": 1629834,
+      "decoded_rgb_sha256": "060e0460cd9c6e2e9dd60ea98eea542ce18cc771f7ea4de47db34cfcb553a25c",
+      "sha256": "4ead75f2ac8d1e3f7b4dbea494d0fcbd8b8b93ba7e7d1c89aac0dcaf7848c4d8",
+      "bytes": 1628750,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "904a725416c9b1bd275870f94e2f85bdf623688864abac31761ba9124254a411",
-      "sha256": "daba30ab4723f6b7428ebb2c9352e73f6169c1eaec508f5c0b5a91eb1bcb8ebe",
-      "bytes": 5379172,
+      "decoded_rgb_sha256": "c92b58c8c2c485035ab4f40500658e17d196530b75af471d27e0c85f4b07892f",
+      "sha256": "ee8d2817a7cc217f78c0f7d0d773e4cd2f4fe01c140ff60e0e68ddd7a69f9701",
+      "bytes": 5376534,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

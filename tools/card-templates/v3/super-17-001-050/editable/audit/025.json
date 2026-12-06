@@ -1,7 +1,7 @@
 {
   "id": "super-17-025-hercules-crescent-punch",
   "number": "25",
-  "svg_sha256": "85c17c3a408016b1beb01348a20be5a6c268ad13428874403371d4e437715249",
+  "svg_sha256": "75ba1fe69787b1df2594d47f6d4f31db74a167b4a34ad542ada7728ad71ab2ae",
   "art_sha256": "bf985df754743fce11d50a6bebaf6846387a59cd494691b273104317d921a15f",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "ddf8171af85154e9a3c35f46e5950864d9441a623ed8d388135a44994ae728c5",
-      "sha256": "d7e0525e738e356cdbb473a46d65b3a321c5c80079a07d34eb4b6ba435d86d53",
-      "bytes": 1434634,
+      "decoded_rgb_sha256": "c0684c2c0940c307c22608901fa65729a6e98d6b3525d6051cc16925ef0c56cd",
+      "sha256": "14ad12cab80f7e225211d2e5080172e73a2d91d835b2422b168353dfe8f13ffa",
+      "bytes": 1432512,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "d09d843f34e9d0198c3680b24a6f9b05926f76d3bb31b03e894489e5cfb9f027",
-      "sha256": "9dac9e8e27d6949e7b929d232217077cd568b508496cb3f398863a26d2cca083",
-      "bytes": 4717588,
+      "decoded_rgb_sha256": "0fb2e53cb619012b056af0b9706525e7685c3491d191163a816b5d30370b0086",
+      "sha256": "f8d34f3a4f228b9496b07243dd4997346f47ee03a5176426be5c557ed5ac0511",
+      "bytes": 4713628,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

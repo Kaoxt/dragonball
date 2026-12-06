@@ -27,3 +27,5 @@ python3 native/build_catalog.py
 The builder writes both image sizes to `display/` and `downloads/`. To rebuild a single front, pass its three-digit source code, for example `python3 native/build_cards.py 031`. The second Android 17 portrait uses `001b`. To change wording, update `cards.json` and rebuild that front. To revise an illustration, replace its plate in `native/assets/art/` and rebuild. The two Dragon Ball art compositions use a clean paint layer and a separate native star layer defined in `native/production_details.py`.
 
 For a site import after rebuilding, run `python3 site/stage_assets.py --output /path/to/staging`. The separate finished-card ZIP already contains both rendered sizes and the import records.
+
+The Super 17 Saga shield uses the December 6 footer size. On a 1060 × 1484 front its visible outline is 75.52 × 72.96 units, centered at (211.75, 1409.5). The full-resolution front doubles these dimensions.

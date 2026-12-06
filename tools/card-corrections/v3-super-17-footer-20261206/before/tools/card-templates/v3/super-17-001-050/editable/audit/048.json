@@ -1,0 +1,94 @@
+{
+  "id": "super-17-048-saiyan-leverage",
+  "number": "48",
+  "svg_sha256": "82ec256257a65311b18ce1bc91925fe01d123b29facab3284fa6216afcd7c46f",
+  "art_sha256": "3ad5b5c0fa4de94c8c31a8243d4437ce0eb5b2f870a7ac3d15c73cb71b6a68e6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 605.3179473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. If you performed a successful",
+      "baseline": 1108.3,
+      "width": 826.7770000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Heritage only attack during your",
+      "baseline": 1167.3,
+      "width": 702.415,
+      "icon_inline": false
+    },
+    {
+      "text": "previous Attack Phase, search your Life Deck",
+      "baseline": 1226.3,
+      "width": 807.6669999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "for Saiyan Gut Hammer and put it in your hand.",
+      "baseline": 1285.3,
+      "width": 826.826,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      651.005,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      701.696,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      651.005,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d89b1064e726c33ba29431bac620a3b684d171613298a5a37d2f45f6aa136829",
+      "sha256": "a5cfb7eb64c771b0a477fab3b45586b2021b729f9a9365a5a43d7354bb652473",
+      "bytes": 1617660,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e05b25a4dcbc74df9764c02cfbb9e61c0b3258ba212d33e893d3f9f69e1eab02",
+      "sha256": "8db74c99e8b2bb47c34ecaa1b3ec64e15e58b603f95b7d70eebaf3e415ad282d",
+      "bytes": 5276572,
+      "native_png_pixel_match": true
+    }
+  }
+}

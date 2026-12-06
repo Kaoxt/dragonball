@@ -1,0 +1,97 @@
+{
+  "id": "super-17-107-black-good-bye",
+  "number": "107",
+  "svg_sha256": "d2936c57027f0ec549a5a1f6deff0181e8c25c79b6f60126215682778012e649",
+  "art_sha256": "e9b76cc85bb568b08a76cd18196d2ad0be2bd12da0c08aa89f30cfc23252b5e6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Look at the bottom 6",
+      "baseline": 1049.3,
+      "width": 748.6219999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your Life Deck. Set aside up to 3",
+      "baseline": 1108.3,
+      "width": 726.523,
+      "icon_inline": false
+    },
+    {
+      "text": "of them. Shuffle your Life Deck, then place",
+      "baseline": 1167.3,
+      "width": 754.894,
+      "icon_inline": false
+    },
+    {
+      "text": "the set-aside cards on top in any order.",
+      "baseline": 1226.3,
+      "width": 701.1410000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent discards a card from their hand.",
+      "baseline": 1285.3,
+      "width": 842.0160000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "eb852efb4d47299a9a444d71855f4c3d405da072cb3e4abd713bd13428fbd069",
+      "sha256": "c3e315f536536401a982d363dbb66eeb09a86b591386cbc9e600a2b96281a18d",
+      "bytes": 1611548,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b3bb9ff17700493b3381f23fd8189cd92c8ed1a8f365c488e8b73e9c92482ac2",
+      "sha256": "8c78838826209fab392226e5f4befba7d4693736498f3f7d0460cc5fb4e73e8b",
+      "bytes": 5301336,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

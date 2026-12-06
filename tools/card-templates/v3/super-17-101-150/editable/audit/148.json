@@ -1,0 +1,113 @@
+{
+  "id": "super-17-148-super-android-17s-aerial-defense",
+  "number": "148",
+  "svg_sha256": "ed7dd348c0e562831e63cdf524a4bc2ef1e3e687104f3d4395306051fc8a79e6",
+  "art_sha256": "c02f350fd22d749b347c59afb2bfea7391d3ca6c19184dc90a3a2f322e7b8472",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 634.7669473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. Your next attack this",
+      "baseline": 1108.3,
+      "width": 642.537,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat deals +6 life cards. Gain 3 stages.",
+      "baseline": 1167.3,
+      "width": 740.4390000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      643.9,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      694.591,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      643.9,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "74e25de98384c11a086ffc0ff7ae7a24360edcec6139e6564403d6f78f89a2e5",
+      "sha256": "2be3a3fd99b2f13c3e5925ad893604d04c2ddb74995d397f29a8925856bb916a",
+      "bytes": 1647376,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ae9990c7ca072ce980db1072d7d68bb0f6f7c9d0a76674f0fd50489ef5e425e1",
+      "sha256": "5b6567d49751c21d7a19fe592f8c7c9ce1de347488d03130457a4a72ee176c90",
+      "bytes": 5410594,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

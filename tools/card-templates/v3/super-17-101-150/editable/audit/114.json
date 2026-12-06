@@ -1,0 +1,97 @@
+{
+  "id": "super-17-114-blue-restriction",
+  "number": "114",
+  "svg_sha256": "b8115d7868f6f28a1f82bf08251b99dca12411ec6ef62ff5573528626509850b",
+  "art_sha256": "002c70f3cc8a9d0d72704cdb7bf04bcf37bd7eb16b637953144f4760291fd91e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 642.635,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, prevent 8 stages and 8 life cards",
+      "baseline": 1108.3,
+      "width": 738.4789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from each opposing attack.",
+      "baseline": 1167.3,
+      "width": 686.49,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent cannot capture your",
+      "baseline": 1226.3,
+      "width": 629.993,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Balls this Combat. Banish after use.",
+      "baseline": 1285.3,
+      "width": 765.9190000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3df7247d0006115ce0e983a10cee6a9abd044fcbbe012654800cd3b927c84fdb",
+      "sha256": "07845b4d53f64d1e02f8bc0a2e455a2e69e0f9feac14f1d416d3243e6437a07d",
+      "bytes": 1703698,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ec6a09eea1a3c98a47e27802f51fcdd031e53e7e15aa8d9e04735d721ced1227",
+      "sha256": "7b222328e9509789231d1b4e1c29507602684f142b97498eb89e8b3b97b4be87",
+      "bytes": 5522378,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

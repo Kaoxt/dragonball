@@ -185,6 +185,9 @@ def build(card):
     for det,target in [('saga-emblem',(211.75,1409.5)),('card-category',(529.5,908.5))]:
         x,y,w,h=b[det];assert abs(x+w/2-target[0])<.03 and abs(y+h/2-target[1])<.03
     assert ' '.join(r['text'] for r in report)==card['modern_rules']
+    # Match the measured Super 17 footer artwork at the 1060-unit master size.
+    shield_width,shield_height=b['saga-emblem'][2:]
+    assert abs(shield_width-75.52)<.01 and abs(shield_height-72.96)<.01
     if personal or card.get('backer'):
         src=card if personal else card['backer']
         assert get(root,'concept-pur-number').get('aria-label')==str(src['pur'])

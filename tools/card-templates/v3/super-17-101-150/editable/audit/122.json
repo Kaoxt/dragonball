@@ -1,0 +1,97 @@
+{
+  "id": "super-17-122-flight-drill",
+  "number": "122",
+  "svg_sha256": "51e99e57d49cf0305a7727926d9bc5bd0939fb544e15eb3763d6d39dcd20538e",
+  "art_sha256": "a27a52458753e45ac507c422f07a06aa35fafc7053fc9a77b2561178402a1237",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Your MP gains +2 PUR. When",
+      "baseline": 1049.3,
+      "width": 741.027,
+      "icon_inline": false
+    },
+    {
+      "text": "entering Combat, you may shuffle a card with",
+      "baseline": 1108.3,
+      "width": 807.6670000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower from your hand into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 802.0319999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your attacks then deal extra life cards equal",
+      "baseline": 1226.3,
+      "width": 791.742,
+      "icon_inline": false
+    },
+    {
+      "text": "to its total Empower for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 771.1129999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "10ecdec041825f3f7d6beac5d396f75e95928a24410835b25dd05b6ac559fec7",
+      "sha256": "bb581ae63fb0a579f4c3cd61867c5c55ac29766a8e3fcc01c71571c7da59352a",
+      "bytes": 1609822,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "faeb5467f251ce4c5a3d8753e139778b044df1ab3deb8d4bc313e02b4771b43a",
+      "sha256": "788bf1ca80c7a84cfcca17bc6abc8f84740246c8b5d2a4d1b8df4ec76f2770f3",
+      "bytes": 5319216,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

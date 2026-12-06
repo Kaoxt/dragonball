@@ -1,0 +1,107 @@
+{
+  "id": "super-17-115-blue-safeguard",
+  "number": "115",
+  "svg_sha256": "99079057c3f7ac721fdb5b039647aceb5a1a6d466cbad6e972a32aa3625a1d6b",
+  "art_sha256": "a8db407450e86d352e1e46ff68c46d1241be54d95c9dc1dae1a1ee2f8cfcf2d3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Prevent 8 stages or",
+      "baseline": 1049.3,
+      "width": 829.0029473684209,
+      "icon_inline": true
+    },
+    {
+      "text": "8 life cards of damage from an attack. Remain 1.",
+      "baseline": 1108.3,
+      "width": 857.7449999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      546.87,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      598.346,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      546.87,
+      1014.97,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "eadb2fdc49c2e31ac01d5fcd29c66746ed47a00036fa2f1dde995220984477f3",
+      "sha256": "7317fc28409c803493ade1a29e95bcee035fb6254f347f319ec76fe8abd135fe",
+      "bytes": 1615188,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f313b576b82171c0c005d8f8724a35111cca1f5a4096cbea32877f96882dfd52",
+      "sha256": "b40f363628606cef19da5ccbd060af99fcd3fc4457ab7f644c656aae25b6ff20",
+      "bytes": 5346600,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

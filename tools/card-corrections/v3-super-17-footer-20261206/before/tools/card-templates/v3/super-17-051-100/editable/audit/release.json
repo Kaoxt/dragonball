@@ -1,0 +1,352 @@
+{
+  "set": "Super 17 Saga",
+  "card_numbers": [
+    51,
+    100
+  ],
+  "unique_cards": 50,
+  "card_fronts": 52,
+  "main_personalities": 27,
+  "alternate_portrait_numbers": [
+    54,
+    55
+  ],
+  "gt_backer_numbers": [
+    60,
+    83,
+    85,
+    92,
+    93,
+    98,
+    99
+  ],
+  "backers_tested_with_project_resolver": true,
+  "named_backer_test": "Super Android 17 character fixture plus Android 17 and Goku negative controls.",
+  "full_size_webp_dimensions": [
+    2120,
+    2968
+  ],
+  "display_webp_dimensions": [
+    1060,
+    1484
+  ],
+  "illustration_dimensions": [
+    2066,
+    1412
+  ],
+  "lossless_export_pixels_verified": 104,
+  "cards": [
+    {
+      "code": "051",
+      "title": "Shocked",
+      "image_sha256": "b3b5ae58c665194de976e753d47ade8b406a62fe24cc4b978b9ada13009a8cfc",
+      "download_sha256": "1633825cf91d2d76f28370db1406b0b9b5d900a1462380f4d6a997f380e19f9f"
+    },
+    {
+      "code": "052",
+      "title": "Vegeta, the Saiyan",
+      "image_sha256": "6dccc58f858f5c27498fc79cae529b8820e4e60de0abd728d9aab33e39c0918b",
+      "download_sha256": "492d5c704d119e78168737527d29bc463e9037c453ff24192076e53d4a70ea51"
+    },
+    {
+      "code": "053",
+      "title": "Aerial Elusion",
+      "image_sha256": "832ae7f802a6c3ecf48775fbaf42decdb57c32e313a2ea1f4b62bda7ce44bb9b",
+      "download_sha256": "a85c0103c0690d881b29c6644e079b8a8593066a232c18c6d0efb7ac5e2c3a53"
+    },
+    {
+      "code": "054",
+      "title": "Android 17, Empowered",
+      "image_sha256": "491c3c74981569c43faa006168b67540ec0430fb3d0b8b8bc3eb728e93e85ceb",
+      "download_sha256": "e972afee3530398bac8c6638e7d285da8e4ea4a955c8c321fb344b9953b47aca"
+    },
+    {
+      "code": "054b",
+      "title": "Android 17, Empowered",
+      "image_sha256": "555dc63da25f445ac0cd374dfb82e2fc7ef8a04b31c68dd5d12e09d84f7f079c",
+      "download_sha256": "9e31269cd5e73d38a0bbe286b5c40da17565989635a1082f090f061f74af47a5"
+    },
+    {
+      "code": "055",
+      "title": "Android 17, the Redesigned",
+      "image_sha256": "b8c5970ddc1a84f65cc1dbaee2328e6dd04fe38d122c44a04648214544cc1f00",
+      "download_sha256": "e2d2f49c3a40ed50c9738bdfcaedb6c37c00db9806d56d0417e0fd157d553808"
+    },
+    {
+      "code": "055b",
+      "title": "Android 17, the Redesigned",
+      "image_sha256": "644c3762a1263b73970b0360d409d23644651f21dd51c138088d4c0f394ac384",
+      "download_sha256": "4a39bb072b0669843f453ad14ba738399047a811783234a401f00238d14cfde0"
+    },
+    {
+      "code": "056",
+      "title": "Android 18, the Vengeful",
+      "image_sha256": "6f29e6b459d767f1bbfc7f86da773bde260d41433562f1d6736e58256bb96303",
+      "download_sha256": "aa7516c72a633b9ae175c2f3355938dd1123ff118649834bd76fa2c3b8c5fb8b"
+    },
+    {
+      "code": "057",
+      "title": "Android 18, the Wife",
+      "image_sha256": "e059dc91869458f806435f9f52043323fdfc84c2e29762c95baca29915bf5a92",
+      "download_sha256": "ef27940a98ec0cdf0a04375c569c60a1ef13cd80fbdb5d182e4f74f1f230e51d"
+    },
+    {
+      "code": "058",
+      "title": "Android 20, Android Leader",
+      "image_sha256": "9fb4a184bd9b0698a06b0a24d27cc147995c7ce1473bf381fcd9c7fccef0225e",
+      "download_sha256": "8885d6b7f8c46ae743565ca990c499eee1da91c30d0152174891af6fdd122e39"
+    },
+    {
+      "code": "059",
+      "title": "Android 20, the Genius",
+      "image_sha256": "b0562c3b5665391cedf5ba8ce6851bb9ef05682800b84970ca984bdfd08d8202",
+      "download_sha256": "1140ced8653e660fd25d117526bd9af5839f8cad6fb0c5a82f2846e23fde20a7"
+    },
+    {
+      "code": "060",
+      "title": "Black Flinch",
+      "image_sha256": "7c8bc40496a75fb06f9ee051f51417712885a3f4e4709cb68c9cac77173cc227",
+      "download_sha256": "e8cda56e47e5b1e8f10d4e0009fadad60f3d1f4bb8095e8b68be4be9f01148e4"
+    },
+    {
+      "code": "061",
+      "title": "Blue Agile Evasion",
+      "image_sha256": "b2c70b1d661cdd23df5e8f0aa4b7dafeadff7baa38d8d3835468fb32e6e25ec4",
+      "download_sha256": "e364cab885c9e3df45a82330213c261126099ce609a2866ad8d099aceaee6edb"
+    },
+    {
+      "code": "062",
+      "title": "Blue Android 18's Abuse",
+      "image_sha256": "3410b6018aabd878f5bc78fe808fcdaa469f24315ecadfa150de67e8c4709037",
+      "download_sha256": "d7b83a110071dca394a28f72f8abd32e7677c0b22a067f382761dc44af2eb1d1"
+    },
+    {
+      "code": "063",
+      "title": "Blue Android 18's Last Stand",
+      "image_sha256": "4b01fc4cf98afe1807550858159e82625c4004b88f6d92fad5bac151baf47e4e",
+      "download_sha256": "0d50246c615221adc40d9fd39fdf9e909127c5cfaa1d0f3d2726554752ad3e8c"
+    },
+    {
+      "code": "064",
+      "title": "Blue Forearm Stoppage",
+      "image_sha256": "ec366c5020b9d650738234fbc45c8534d20fe052df78415a7a934ba3e3d39520",
+      "download_sha256": "51d259730c2b02e0b22b20f8cd3b44ddf6bda853d78ab377c734268b24a7b3f6"
+    },
+    {
+      "code": "065",
+      "title": "Blue Imprisonment Drill",
+      "image_sha256": "64a6888dcee5ea6da4dfb60961238eae4af37ab3ee2b56dd098a818eae18df28",
+      "download_sha256": "e51479cc3504cd55d924c7829962751eb7003134e71a09c13965410fe676faa9"
+    },
+    {
+      "code": "066",
+      "title": "Bulla, the Interested",
+      "image_sha256": "1131a3574379b22889aabd3e2e3f0b9ba02e4a06cb8bdd9b8e3671e1041b1f87",
+      "download_sha256": "2045251513e9d4c750ae0452749cc0822c572ab135b29aee123d34d7bdbc6be8"
+    },
+    {
+      "code": "067",
+      "title": "Bulma, the Scientist",
+      "image_sha256": "74cd1bc2a523e49d2ad6498c2caa254b649d5e9871a41abaca05031634913f13",
+      "download_sha256": "a62d09ffa3b465f7d7262b2a6fe2be46ae00d8911e1ba22a21d00e252a6121bb"
+    },
+    {
+      "code": "068",
+      "title": "Cell, Overloaded",
+      "image_sha256": "39791c518154342134225964deadbb3a074059976857362a8cc570bda0ee2663",
+      "download_sha256": "e1969d95d50e7fe7f0d8dc235b396f18a9c7794ec23aef4716941342b8d7daa2"
+    },
+    {
+      "code": "069",
+      "title": "Cell, Resident of HFIL",
+      "image_sha256": "4f6db2898218754429131ff540fe15ffb7ce086dae7cd4011bffc80512244695",
+      "download_sha256": "69378a748b4da7eba30b642c4e568dcd87d724e20fe4c9a15ea6080cbb3d01a5"
+    },
+    {
+      "code": "070",
+      "title": "Chi-Chi, the Defender",
+      "image_sha256": "b0c427d3cfca21d6512b64e54b48f6d95873b2d791e2a4b47218f056db169221",
+      "download_sha256": "ea2c1ce912af1f3188e7707257029355056e19cf63b0bae2dfc35f21ba6feca1"
+    },
+    {
+      "code": "071",
+      "title": "Dende, Guardian",
+      "image_sha256": "4d499abd4e1ad4f5e649a920fe3fbf2b3ee06ca0e7b330cca3ebf09d5a2ceffd",
+      "download_sha256": "bb85271a27b1f1bb283ff4af59cffd73838f4c710dca3a309c18d5d8737f8573"
+    },
+    {
+      "code": "072",
+      "title": "Frieza, Resurrected",
+      "image_sha256": "9444367fc292445249720da117ed06d66c70bb4a214e9bf1f308c108a37ce057",
+      "download_sha256": "21598a7adb1377f15cc5c57b45d9207db19f96c7b7f52499c5591f61539ba467"
+    },
+    {
+      "code": "073",
+      "title": "Frieza, the Maniacal",
+      "image_sha256": "2e1b1955a60afccd215cd94e3b2cdcc00909c42822a894d6c4ef74859e3bfc19",
+      "download_sha256": "ca5bc5b10fa4089bb892737cbc8d4948a3f70669ae2f0f013c294deafaf22721"
+    },
+    {
+      "code": "074",
+      "title": "General Rilldo, the Assaulter",
+      "image_sha256": "94c8c8f755e5d6967bc154fc256a3032d6559d0372cce7c951815b9508f18860",
+      "download_sha256": "b32d6560c59a3b0ebbb2baf5201730e4d2b22164f9ad0f35eec1bacd612d6964"
+    },
+    {
+      "code": "075",
+      "title": "Goku, the Heroic Fighter",
+      "image_sha256": "b29a22ae876d9b00c95902be65124ce9ed49ce7143484628cf398e7081e06e4a",
+      "download_sha256": "72222a2adf98a774894e5a7c3f5cf01d518c11cbc8e4f34550ee10b09296f23a"
+    },
+    {
+      "code": "076",
+      "title": "Traffic Jam",
+      "image_sha256": "6bb23124d93d42dc334eeed451ca8d47eb321944f0089e6ccd1964ea4ec750c8",
+      "download_sha256": "f636212048317e159067aac9947ab8c2afe28540457527c560c55cee7838a9ca"
+    },
+    {
+      "code": "077",
+      "title": "Goku's Realization",
+      "image_sha256": "c0d1b1d0a6139482681b53dc41bbc22053b4ced8da4764dd96e36b80e6441c77",
+      "download_sha256": "a8904ba1fe981a92ac422d19494965def92db186e5ec49bec0f2e9120d9e4133"
+    },
+    {
+      "code": "078",
+      "title": "Goten, Super Saiyan",
+      "image_sha256": "10bf973d475f4534bd6931874a6557a30a39dcc773871dfedffa1d1e5ec9a057",
+      "download_sha256": "62270124e0a6d6c2a00b8e111033eb34d39619091d2cdd94dfd634b50d1c8ea7"
+    },
+    {
+      "code": "079",
+      "title": "Majuub, Papayaman",
+      "image_sha256": "4379ec71d741aad78d602e52f2ad4f4d6091008767cfa939a2fb972d99a0032f",
+      "download_sha256": "d077364a4a165651291256b0551e27eeb25402cfb995544ff7c41320cca1ccc8"
+    },
+    {
+      "code": "080",
+      "title": "Maron",
+      "image_sha256": "22d40c0151314d441c6a15db28fba8fc6cfd9db6e974d49b8efeb2c1d24d4191",
+      "download_sha256": "7e358174acf2d9bfd2d8ea77489762b8a17d8ce9dcc8f943b6ad8e455e9e76ff"
+    },
+    {
+      "code": "081",
+      "title": "Orange Blinding Drill",
+      "image_sha256": "b01b43ef0199d2f16228d534ab8adbfb204d3e6aff19a8a4eee1180ac26ca09a",
+      "download_sha256": "5b40e261a173e3d6c3fbde30fcc2d39366b4eb2093ee3e39f7f0efeb9cb95e49"
+    },
+    {
+      "code": "082",
+      "title": "Orange Infernal Efflux",
+      "image_sha256": "96af3347a5b367c6a96a58d02d1c37478397c701d9eae89d70dafb487e3d2e29",
+      "download_sha256": "081addfadbb4cdbbf17e9d7c96ff6064a41bb53bad9f44463fb7ba18710a4148"
+    },
+    {
+      "code": "083",
+      "title": "Orange Lifting Barrage",
+      "image_sha256": "ca3e0b4b8dd872da23442f3e150f9a9d9df5015c5f447392daf4d2d7b4842506",
+      "download_sha256": "a477375d457d810334d49f7e466750e58fdada74888008afaa7141e0180dfac0"
+    },
+    {
+      "code": "084",
+      "title": "Orange Proximity Drill",
+      "image_sha256": "d94bcd5ca80610f206ab4217be9720b0a78a45e47e96556d4cde257356140adf",
+      "download_sha256": "87de42dffdf157d73b950d0aa028d13ba0d6a8b10e54b3493821fed0217e15e5"
+    },
+    {
+      "code": "085",
+      "title": "Orange Risky Attack",
+      "image_sha256": "93e8069da601957923a888c904b22806b6090295c55280af47cbaef6d9eb22be",
+      "download_sha256": "d2ae13da215bc0b0d058357db0c2804f406f824c97453629c7e9c64056010a0e"
+    },
+    {
+      "code": "086",
+      "title": "Outrage Drill",
+      "image_sha256": "078d1f3d3aae16492c0e97ec4dcf952adb4bf4d60acd6526d32b176fb4158047",
+      "download_sha256": "fd62e153541f653d0cdee04f7dc411e3b4b11d7be2326854ca4e02cdfee1203a"
+    },
+    {
+      "code": "087",
+      "title": "Pan, Juvenile Saiyan",
+      "image_sha256": "802c96166d4090b83c2e78cddb5c5dbf211afc6cd35cdbc8aa9957053c1aeb5d",
+      "download_sha256": "c016e8c3219a3c39242bef3238f0a28154be5eaf4f44c048d8e902b91f58b9ce"
+    },
+    {
+      "code": "088",
+      "title": "Piccolo, Earth's Guardian",
+      "image_sha256": "176522e125a2181e4bf0bc1c150722409cfa921afe182c3a0edc772c769d8183",
+      "download_sha256": "67a1b0c57d17cd31698babe7b53ba5c1d96a95eb05f6cd5c77d0e1178e09635f"
+    },
+    {
+      "code": "089",
+      "title": "Piccolo, Synced",
+      "image_sha256": "81c2f54d34b84f7ea345d07c596063b86e15956db7bee242ea30ae3318f3230e",
+      "download_sha256": "3cf8a77738d5577b2d0b61e3038ebc1b633522e489ded24382132565cb8534c8"
+    },
+    {
+      "code": "090",
+      "title": "Red Cell's Evil Plans",
+      "image_sha256": "ad40635750fbf6b08dc191b89ab2602d0b80971b38d895192322082bdf8d85a7",
+      "download_sha256": "a2c616a80ed55cce57badaf17b818408e9955f98873c58dd6a015242e8c3ba14"
+    },
+    {
+      "code": "091",
+      "title": "Red Colossal Drill",
+      "image_sha256": "c78ee5c39961e864a74d0d2605b4f115633130992bf5a522a28890835ce07c8c",
+      "download_sha256": "a7adef9ea348d70b3606a2c91b4bcd63285b3310a945dc8e59d561eb2ff60638"
+    },
+    {
+      "code": "092",
+      "title": "Red Essence Eruption Drill",
+      "image_sha256": "afa99ee0c307f78ed207da78c74bcc4ef11451440ffe7bdc6983a69b57b781ce",
+      "download_sha256": "8734de0d9c9fa3738e50ee31f7e2cdfbfd96d8865a923c029574086f023969f0"
+    },
+    {
+      "code": "093",
+      "title": "Saiyan Electric Aura Drill",
+      "image_sha256": "eae2eabf7719b6f1c4fa8fb55a3434a3e4fbe95d8f5c072ce62fdf55c9480b64",
+      "download_sha256": "0338834edce7c860238dfe9c0b1e45f44572a20cfc61342af6bf3163c26bdf5b"
+    },
+    {
+      "code": "094",
+      "title": "Saiyan Gut Hammer",
+      "image_sha256": "941dddce35a9e24650e3d3fe239e09df26bc084cdcecaff3b9e2243f04853124",
+      "download_sha256": "397db03b4f0865d6b2a455a61b3cc668158a6e1b3d2cc16119be175d3af97700"
+    },
+    {
+      "code": "095",
+      "title": "Super Android 17",
+      "image_sha256": "b82a80da7e0b144285467146c6163739a9e705483c722c683a94226158d213b1",
+      "download_sha256": "406fbea3179a064310b76fe5b16acda2e1293b93edc49f61ed2a1627d2020455"
+    },
+    {
+      "code": "096",
+      "title": "Super Android 17, the Mighty",
+      "image_sha256": "c4b83b62845b99517ade05953c0486a839f74f60838ab798303ec930ed7aa87a",
+      "download_sha256": "6f16ac082ccae00fa81d124708568cfcde5239502c91291103bbfe7be1ddb02d"
+    },
+    {
+      "code": "097",
+      "title": "Super Android 17, the Wicked",
+      "image_sha256": "4b02320fa7629168c6c704244f48f90f02d30d49e6ff138eefdc71348ab81352",
+      "download_sha256": "daba30ab4723f6b7428ebb2c9352e73f6169c1eaec508f5c0b5a91eb1bcb8ebe"
+    },
+    {
+      "code": "098",
+      "title": "Super Android 17's Dark Ki",
+      "image_sha256": "a46ddee2c96ddc51e09898fef2a1f9ae2c4901c180e7e845e06b450d079a055f",
+      "download_sha256": "78a771fa9dc67d720cae43753366de23d4170f5d31d22d38ea0c6353a6988508"
+    },
+    {
+      "code": "099",
+      "title": "Super Android 17's Overwhelming Assault",
+      "image_sha256": "1bb8c0002bd29232d302219313b3acddfb9a2988fc6547023b88885930919595",
+      "download_sha256": "653a92216fe6ee07829c0586a97d80872dc32d6387227d503b2d960875e6baaa"
+    },
+    {
+      "code": "100",
+      "title": "Trunks, Battle Worn",
+      "image_sha256": "172aefa94ad02a31ba112073c481577f2574d76e58217d9a12e941396e4ff7e4",
+      "download_sha256": "f39887739821784d08bd76b4f67fe30aa7408390b304c3697262729e934a2ffe"
+    }
+  ]
+}

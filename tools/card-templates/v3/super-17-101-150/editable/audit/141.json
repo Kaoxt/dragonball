@@ -1,0 +1,125 @@
+{
+  "id": "super-17-141-saiyan-spear",
+  "number": "141",
+  "svg_sha256": "cac7929cf13091941753b4b421e50f703ca921e917712d90d2032242191e6856",
+  "art_sha256": "cb0bdaf5141baa687b6192ed70ffb958321e156b6d6ca6498552dc65b3795f64",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. Let X be your MP\u2019s level",
+      "baseline": 1108.3,
+      "width": 830.1089999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "when you use this card. Until the end of your",
+      "baseline": 1167.3,
+      "width": 789.5859999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "next turn, when your MP advances a level,",
+      "baseline": 1226.3,
+      "width": 745.2900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for X Drills and play them.",
+      "baseline": 1285.3,
+      "width": 854.217,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1e5e798dc86fa03b309e050718fb4ca2a0017a6c3f800ef67829a74530de4d5e",
+      "sha256": "8a36137865c6951553ce34bedc49d302f265523fa51e54ecbe5796ec413118e5",
+      "bytes": 1565888,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2bfb4a2b9d2ad9f1ad8fda180f00207fc226cf82df1d835932221e984a4c1381",
+      "sha256": "599406e0c9c7f1df331825cab3ff732f9aa89cb2b0a8b67b8ccd82a6dea315d5",
+      "bytes": 5151210,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

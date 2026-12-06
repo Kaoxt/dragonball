@@ -1,0 +1,66 @@
+{
+  "id": "super-17-082-orange-infernal-efflux",
+  "number": "82",
+  "svg_sha256": "eec8cca940c405c67600639ffdb183a42a1c9e789a65a6b7a9a2242fe662e7d3",
+  "art_sha256": "6854e9d212cbc701dc0baf3548bb314ccb0d848c6a1fa7972b8430475dbac64c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: If you have at least 4 Allies",
+      "baseline": 1049.3,
+      "width": 860.881,
+      "icon_inline": false
+    },
+    {
+      "text": "or Orange Drills in play, search your Life Deck",
+      "baseline": 1108.3,
+      "width": 808.206,
+      "icon_inline": false
+    },
+    {
+      "text": "for a card with \u201cOrange Android 17\u2019s\u201d in its title",
+      "baseline": 1167.3,
+      "width": 829.5209999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "and put it in your hand. Your Setups, Drills and",
+      "baseline": 1226.3,
+      "width": 818.643,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies cannot be discarded for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 881.4119999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d9144079300d97d1ea8b9431165ad0033bedfb3f44b68189af393dd5c18b2779",
+      "sha256": "96af3347a5b367c6a96a58d02d1c37478397c701d9eae89d70dafb487e3d2e29",
+      "bytes": 1704664,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "89a111f0b6aa56cb4da1b2037bb7b5ebeba984cd9e24a65212ea3122e3abc2b0",
+      "sha256": "081addfadbb4cdbbf17e9d7c96ff6064a41bb53bad9f44463fb7ba18710a4148",
+      "bytes": 5596952,
+      "native_png_pixel_match": true
+    }
+  }
+}

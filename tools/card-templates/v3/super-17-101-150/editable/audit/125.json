@@ -1,0 +1,79 @@
+{
+  "id": "super-17-125-orange-amazing-rescue",
+  "number": "125",
+  "svg_sha256": "3ac787a81bda6687b34386a12d244fd504df1e9f99fd81b657422a3eaa50a85b",
+  "art_sha256": "b37e6df5e521f0247d13642931f506093bf6d7499d7eb1ea0d2e8197410e87d9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Play an Ally",
+      "baseline": 1049.3,
+      "width": 592.6550000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of any level from your discard pile.",
+      "baseline": 1108.3,
+      "width": 618.2330000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ba438ba7ea5d58d29e9b3a16cd08f4e3b1f8b2080ce6ab9d56cae7e1836c0b2c",
+      "sha256": "7dfc18468a91fa9f0fa44af093a0e62f9c91f3c5043e55c3946eb25401d95315",
+      "bytes": 1656874,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "662dcb85914cf0c1ea07b8fd567a2d374fa0d9da1b64d956bc975eed0ac144b6",
+      "sha256": "5cc4f262f3176c4977894979ab6cbc06c55547d2cfb4efcbb41bef04518ce393",
+      "bytes": 5500168,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "super-17-074-general-rilldo-the-assaulter",
+  "number": "74",
+  "svg_sha256": "f524c23bac9c7c439b420b9d0d509e5f88a81390826a4c9e43fabc32db38064e",
+  "art_sha256": "ce6479e0140bdf5e602cd0e878b947cec95fefbcffaf28859bcbdc70b19bda5b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, when your energy attack",
+      "baseline": 1049.3,
+      "width": 830.7287500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "deals at least 5 life cards of damage, you",
+      "baseline": 1108.3,
+      "width": 729.7570000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "may search your Life Deck for a Setup",
+      "baseline": 1167.3,
+      "width": 677.6210000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "and play it when HIT effects resolve.",
+      "baseline": 1226.3,
+      "width": 647.6820000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      114.626,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      181.885,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      114.626,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "24f907916969afd3195c88cb6f462b6a8f64445feae21eeb05c4e1baaa87814d",
+      "sha256": "94c8c8f755e5d6967bc154fc256a3032d6559d0372cce7c951815b9508f18860",
+      "bytes": 1628458,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8ef388a55bf164feb230d9de093d9f24808f77988c424a2c8c23f60c3c76b0de",
+      "sha256": "b32d6560c59a3b0ebbb2baf5201730e4d2b22164f9ad0f35eec1bacd612d6964",
+      "bytes": 5373372,
+      "native_png_pixel_match": true
+    }
+  }
+}

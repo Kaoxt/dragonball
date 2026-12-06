@@ -1,7 +1,7 @@
 {
   "id": "super-17-009-black-friezas-fierce-detonation",
   "number": "9",
-  "svg_sha256": "6e786eb77339efbe494b1f84185f5534097a7b6f3c7309fa916a4adeb71c8fea",
+  "svg_sha256": "5d941a6a40e1f8c3c7f548ff7721040ea748ff00b084858c93518e9103b9ef13",
   "art_sha256": "fd9f6d04241675ed6b8aa06a8027941c438644ebd4bb07978b2fd85136a607cd",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -77,18 +77,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "358abe6026748e3fddfd179f7177569650bcbeb651ac94cf321bd4b904200891",
-      "sha256": "41dbadf57a1f1ba7f34100a5040d8509d3822d3a759b49aa8da3e2e4e24f6aea",
-      "bytes": 1421122,
+      "decoded_rgb_sha256": "ad2aaa3aedfd69fb730d586983813f012e90721039916b4f51c70bdc810227cf",
+      "sha256": "88f298d23fd361b409ec2d7b146aec3a334607a58ba38dbca0d61c5b65cf141d",
+      "bytes": 1418986,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "f1be63ed5d37a888069595c950e8a62ec0626e8b35e409122417facf5bbef451",
-      "sha256": "d7068d6a5fa56114b8e3f319bf1663a880facfd7033d9628d0d7ce252fee8850",
-      "bytes": 4698344,
+      "decoded_rgb_sha256": "7762ede305e695363f3c7002bd6e23a005ae99337c18f61a42ae2d77d7d67577",
+      "sha256": "0b0a950fc4caae9ab356fe724075cf9e868036ecc098522f421bdbaa7678eedc",
+      "bytes": 4695818,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

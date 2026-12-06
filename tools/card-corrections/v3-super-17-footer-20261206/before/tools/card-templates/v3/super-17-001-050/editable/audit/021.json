@@ -1,0 +1,54 @@
+{
+  "id": "super-17-021-death-of-a-soul-mate",
+  "number": "21",
+  "svg_sha256": "8f3673ed2d2d0be3a971489ead0d8ed41a065dc97aa63795b222249dbb9b8fce",
+  "art_sha256": "4e5a14c3595a8bb7674cc5690813a7b35ab7d167341dc7760e202ff880332c3c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Pay 2 stages. You may",
+      "baseline": 1049.3,
+      "width": 787.7239999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for any Allies you can",
+      "baseline": 1108.3,
+      "width": 778.855,
+      "icon_inline": false
+    },
+    {
+      "text": "legally play as overlays and overlay them.",
+      "baseline": 1167.3,
+      "width": 745.3389999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4a41514a0792c24dfd4faea4cdc0ea6167c1ee286c77bbd414fbf9fd91daa9b5",
+      "sha256": "6b9ca3592a21111f6dc9cee503a63bf202884ae54a1e4f4aab031a165725660c",
+      "bytes": 1595082,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "30645038f1148ca77c3c99b32378058ce686548e26f4122dc714e34aefc5be5d",
+      "sha256": "27a90ac8023de96b6761846ceed398d2655e8d2de1d77ec8d17d1cba44e5ea1f",
+      "bytes": 5392834,
+      "native_png_pixel_match": true
+    }
+  }
+}

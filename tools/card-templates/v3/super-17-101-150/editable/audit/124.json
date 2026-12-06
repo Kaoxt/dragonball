@@ -1,0 +1,91 @@
+{
+  "id": "super-17-124-massive-destruction",
+  "number": "124",
+  "svg_sha256": "798e65a7e9f09dd4d6a2498bfdffbbe372e6f20eb8911dde512305447a913d14",
+  "art_sha256": "48184788e45577c2b9fbe0a0fc576889f82f07c624b1d78443a62e882e939a2b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Pay 2 stages.",
+      "baseline": 1049.3,
+      "width": 626.416,
+      "icon_inline": false
+    },
+    {
+      "text": "Discard a Setup in play. If Nappa uses",
+      "baseline": 1108.3,
+      "width": 667.3800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "this card, banish up to 3 opposing",
+      "baseline": 1167.3,
+      "width": 598.1920000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups or Allies in play. Banish after use.",
+      "baseline": 1226.3,
+      "width": 724.22,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "97a97f4e25fa868dd54287006e9f777c4631f852c9845ae3c8dc66c15a29e46a",
+      "sha256": "167083ed92dcb39b84faffd923b4841228b8774dda44d9c2b3d723485810d811",
+      "bytes": 1730048,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "51d3c4d87086ca0e227dbd17c21c9441567538973d88b8b3e91834c0be56de81",
+      "sha256": "f569179b416d2d1751a7addd81a0ee1da0ac83277c576591dfe10ed4a67b2b7c",
+      "bytes": 5691564,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

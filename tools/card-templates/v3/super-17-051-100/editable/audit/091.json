@@ -1,7 +1,7 @@
 {
   "id": "super-17-091-red-colossal-drill",
   "number": "91",
-  "svg_sha256": "e7421d8e66e6f7901808cd298e4fe6fd4ce7a3ce68e1eb8b5768a68b23104d58",
+  "svg_sha256": "f128ae18025303789228481738afa45c9191579bafe0856c26016878c5a5bfa6",
   "art_sha256": "53234f6114b21f43032fe63e6c2ca04cced6d8516be44bdabe03b3cc23a25aa7",
   "v3": {
     "revision": "2026-11-01-fixed-native-text-components",
@@ -31,18 +31,49 @@
     "image": {
       "width": 1060,
       "height": 1484,
-      "decoded_rgb_sha256": "624bb8dcd9f105808deb1af93eab7c4f7e0075d89795b9effc029736cbb925d2",
-      "sha256": "c78ee5c39961e864a74d0d2605b4f115633130992bf5a522a28890835ce07c8c",
-      "bytes": 1630114,
+      "decoded_rgb_sha256": "8ca94619328cfa242c44b8163e6b0edfc85b3553d86e683b89c335eaa04e337b",
+      "sha256": "99adbd6b5803419e0f75841484b3a324647c80ebf16ab856468c9f63ec75562a",
+      "bytes": 1629284,
       "native_png_pixel_match": true
     },
     "download": {
       "width": 2120,
       "height": 2968,
-      "decoded_rgb_sha256": "782e915a0d8b5dc112e93bbf8f1e1ad769ce097679d88c9d39165816ea6ca615",
-      "sha256": "a7adef9ea348d70b3606a2c91b4bcd63285b3310a945dc8e59d561eb2ff60638",
-      "bytes": 5406800,
+      "decoded_rgb_sha256": "5acdafc6191811fd32e02922775ec80790423b33f1164282a276c8cc9a6d7243",
+      "sha256": "381ae2f7cf16827175c997270d77ab5af4efcbb3f3f8d9f98bbce1c57013d580",
+      "bytes": 5404092,
       "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
     }
   }
 }

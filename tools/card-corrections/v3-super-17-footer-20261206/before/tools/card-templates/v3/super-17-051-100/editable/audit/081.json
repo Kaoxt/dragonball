@@ -1,0 +1,54 @@
+{
+  "id": "super-17-081-orange-blinding-drill",
+  "number": "81",
+  "svg_sha256": "53350c64957ff825c3f43d8e59009f0eae0de996e202a3fdc01a291c470aab38",
+  "art_sha256": "81e09e9885a4c8963cd8789e328146a6803904807a7b8e5f5e200fabdc79a338",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. After your opponent takes damage",
+      "baseline": 1049.3,
+      "width": 850.738,
+      "icon_inline": false
+    },
+    {
+      "text": "from your first successful energy attack each",
+      "baseline": 1108.3,
+      "width": 817.6630000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, they discard one of their Setups in play.",
+      "baseline": 1167.3,
+      "width": 860.979,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5e41a2e1277ac137806741a64df8828351099dff7202bee7f669d82053df6b52",
+      "sha256": "b01b43ef0199d2f16228d534ab8adbfb204d3e6aff19a8a4eee1180ac26ca09a",
+      "bytes": 1553722,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "361337ff99404343f2645950669a3a01f70d44a8463c5f7eaf8fa9d35fce0870",
+      "sha256": "5b40e261a173e3d6c3fbde30fcc2d39366b4eb2093ee3e39f7f0efeb9cb95e49",
+      "bytes": 5129266,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "super-17-149-super-android-17s-bear-crash",
+  "number": "149",
+  "svg_sha256": "91d8c884d1f6d9c753666f25e3c7b2ec013270fe6bd41079ab45674bdc7be24c",
+  "art_sha256": "740e528b51330a4d4b2b1e2afcb479c4d56d68d8b229f51bef9fbb7b1cea7c16",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages.",
+      "baseline": 1108.3,
+      "width": 404.54400000000004,
+      "icon_inline": false
+    },
+    {
+      "text": "Stop the next energy attack your",
+      "baseline": 1167.3,
+      "width": 583.6880000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent performs this Combat.",
+      "baseline": 1226.3,
+      "width": 574.0350000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7f1616f25626bc32e59728cd2df40b4cb49e4e4fa6e22cefce65c50cc9afb29b",
+      "sha256": "d7bbc6b9ac1cc23ff59171c3a350ab4de416e90e24963cea327047130bffed33",
+      "bytes": 1596532,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d57c0a5ff32b69df028925347cd7102f6f17346066f1d9889cf9b284c1858d65",
+      "sha256": "41e80c81701d9aaa0e0287c9b2f9fec8d48cd31c694dfa1aa0a6d31704fec61e",
+      "bytes": 5309440,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7165,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28128,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

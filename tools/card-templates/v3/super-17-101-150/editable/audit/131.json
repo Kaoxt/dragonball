@@ -1,0 +1,79 @@
+{
+  "id": "super-17-131-orange-power-transmission-drill",
+  "number": "131",
+  "svg_sha256": "e0d5185f1c02be5acc29b9d6103a41a491ec9ea1bafc21f57ac02dba8c9d4a01",
+  "art_sha256": "a1178152a318da12fbce0a434d027acf99e919294ea0d8c275fce8933e508485",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Your MP gains +1 PUR for",
+      "baseline": 1049.3,
+      "width": 675.759,
+      "icon_inline": false
+    },
+    {
+      "text": "each of your other Orange Drills in play.",
+      "baseline": 1108.3,
+      "width": 701.19,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4c8f5b3c54a357b659e2b3e519bb49422b453e78e8bc88f26abbfaed9fade35c",
+      "sha256": "01f2893793b47ec93dcfc827c42bae88a996a90e5d830d74eb3beb37ddad481d",
+      "bytes": 1594874,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f7124a189217b6edeff0835fa52f4c0b6b1ee217d23b7c1cf9bf5804c9dcb9e1",
+      "sha256": "68e413820b2c5305768b98344308b33b7662e9b59a50f7b7daf02c9a668a6e9b",
+      "bytes": 5262672,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "super-17-128-orange-conference-drill",
+  "number": "128",
+  "svg_sha256": "18e9774789193cdf4f1f2c82c7a0e645d77bdb4a4d32cfc5870882786b580675",
+  "art_sha256": "a5d6992c8eabdb115db73ac2abd27cde217b32cc786d604b5e2bed113fac54f4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Once per turn during your",
+      "baseline": 1049.3,
+      "width": 695.261,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phase, you may discard one of your",
+      "baseline": 1108.3,
+      "width": 759.108,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies in play to search your Life Deck for",
+      "baseline": 1167.3,
+      "width": 728.385,
+      "icon_inline": false
+    },
+    {
+      "text": "an Ally and play it at 3 stages above 0.",
+      "baseline": 1226.3,
+      "width": 680.2180000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8c9aef677b0d3b1124074a18805b2008e2f4292042737bd4087617b92593e9ff",
+      "sha256": "f50993d37effe2c7783520763d0da250981007543b351f54cfd9730cf56e5528",
+      "bytes": 1690890,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7f94fd3e3b6e7445574a2126b2bddff97c020109bfacec6df5c0a480368fac1e",
+      "sha256": "c438b2c660fdd42cc211e4df599029263577dfa1ad5c1199cf6c9d8d1b6b868f",
+      "bytes": 5598308,
+      "native_png_pixel_match": true
+    }
+  },
+  "footer_emblem": {
+    "width": 75.52,
+    "height": 72.96,
+    "center": [
+      211.75,
+      1409.5
+    ],
+    "scale_from_initial": 0.8,
+    "pixel_comparison": {
+      "image": {
+        "bounds": [
+          164,
+          1363,
+          259,
+          1456
+        ],
+        "changed_pixels": 7164,
+        "changed_pixels_outside_emblem": 0
+      },
+      "download": {
+        "bounds": [
+          329,
+          2727,
+          518,
+          2911
+        ],
+        "changed_pixels": 28125,
+        "changed_pixels_outside_emblem": 0
+      }
+    }
+  }
+}
