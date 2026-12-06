@@ -18,7 +18,7 @@ export function cardPlayPlan(card) {
   const remains=/\bRemain:? \d+/i.test(rules);
   const stays = /(?:this (?:card|attack)|this|it) (?:stays|remains) in play|keep in play|(?:^|[.!?]\s*)Remains in play|\battach (?:this|to)\b/i.test(rules);
   const conditional = /banish after use/i.test(rules) && afterUse !== 'removed';
-  const returns = /(?:shuffle|return|place|put) (?:this(?: card)?|it)\b[^.!?]*\b(?:hand|life deck)\b|\b(?:shuffled|returned|placed) (?:into|in|to|on|at)\b[^.!?]*\b(?:hand|life deck)\b[^.!?]*after use\b/i.test(rules);
+  const returns = /(?:shuffle|return|place|put) this(?: card)?\b[^.!?]*\b(?:hand|life deck)\b|(?:shuffle|return|place|put) it\b[^.!?]*\b(?:hand|life deck)\b[^.!?]*after use\b|\b(?:shuffled|returned|placed) (?:into|in|to|on|at)\b[^.!?]*\b(?:hand|life deck)\b[^.!?]*after use\b/i.test(rules);
   if (persistent[current.type]) return {to:persistent[current.type], afterUse, resolve:!stays && !conditional && !returns, label:'Put into play'};
   if (!['Physical Combat','Energy Combat','Event','Combat'].includes(current.type)) return null;
   return {resolve:!conditional && !returns, to:stays || remains || conditional || returns ? 'combat' : afterUse, afterUse, label:'Play card',
@@ -86,6 +86,7 @@ export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {
   const prerequisite = stop ? rules.slice(0, stop.index + stop[0].length).replace(/(?:Sensei Deck only|Limit [^.]+)\./gi,'') : '';
   const conditional = /\b(?:only|to use|to stop|instead)\b/i.test(prerequisite) ||
     (attack.unstoppable && /if [^.!?]*can stop unstoppable/i.test(rules));
+  if(/\b(?:instead|or)\b[\s\S]*?(?:pay|lose|discard|banish)/i.test(prerequisite))return {outcome:'manual',label:'Choose the printed defensive mode',rules,conditional:true};
   let outcome = 'blocked';
   if ((attack.focused && generic && !ignoresFocused) || (attack.unstoppable && !ignoresUnstoppable)) outcome = 'effect';
   else if (!stop || attack.restricted) outcome = 'manual';

@@ -1036,7 +1036,7 @@ function printedCost(c) {
   const d = data(c);
   if (d.printedCost !== null && d.printedCost !== undefined && Number.isFinite(Number(d.printedCost)))
   return Math.max(0, Number(d.printedCost));
-  const m = cardRules(c).match(/(?:costing|costs?|pay) (\d+) (?:power )?stages?/i);
+  const m = cardRules(c).match(/(?:physical|energy) attack costing (\d+) (?:power )?stages?/i);
   return m ? Number(m[1]) : 0;
 }
 export function prepareAttackPowers(g, seat, attack, c) {
