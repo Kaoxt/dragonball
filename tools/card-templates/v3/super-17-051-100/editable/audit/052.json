@@ -1,0 +1,88 @@
+{
+  "id": "super-17-052-vegeta-the-saiyan",
+  "number": "52",
+  "svg_sha256": "fd1c353826033d068b4639f77ffa3f7bd21a4501e77be821d26b15bd596aa90e",
+  "art_sha256": "be3b0579f413e477cf4a0da3e1b316008eaa3b220f4a827d4905d22de97e86bc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, your attacks",
+      "baseline": 1108.3,
+      "width": 644.0070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +2 life cards. Attacks from your Vegeta",
+      "baseline": 1167.3,
+      "width": 782.824,
+      "icon_inline": false
+    },
+    {
+      "text": "Named cards deal +4 life cards instead.",
+      "baseline": 1226.3,
+      "width": 704.473,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ab26d5c46dd31aa00ec6c26c345ea8efa3f8b877b5cfe0993fb9970dec22297c",
+      "sha256": "6dccc58f858f5c27498fc79cae529b8820e4e60de0abd728d9aab33e39c0918b",
+      "bytes": 1569512,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2c0272fe349c04979f49058c8dbfc7d8cb3c2eb283cc9a85b1c38431df0645e4",
+      "sha256": "492d5c704d119e78168737527d29bc463e9037c453ff24192076e53d4a70ea51",
+      "bytes": 5170850,
+      "native_png_pixel_match": true
+    }
+  }
+}

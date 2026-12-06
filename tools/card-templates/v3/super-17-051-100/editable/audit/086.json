@@ -1,0 +1,48 @@
+{
+  "id": "super-17-086-outrage-drill",
+  "number": "86",
+  "svg_sha256": "dbc0f2abb4bce806cc9c52f496e7ecc0b79e0610be3125448051489407530d44",
+  "art_sha256": "8d667f3ce6c0956860ebdf9f598de2e57ae6daa6d67b48dab564928c67f5fa23",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Your physical attacks",
+      "baseline": 1049.3,
+      "width": 620.585,
+      "icon_inline": false
+    },
+    {
+      "text": "against a Villain deal +4 stages.",
+      "baseline": 1108.3,
+      "width": 563.6960000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ac058e4c2b509ebb4622e986d83e2789b76d57ff6819022257c2f0f863f4cdc6",
+      "sha256": "078d1f3d3aae16492c0e97ec4dcf952adb4bf4d60acd6526d32b176fb4158047",
+      "bytes": 1506098,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2f23b0a390e43dcbb617a088eb127999e7cbe98913f6a7a7bc7e557044a6e63b",
+      "sha256": "fd62e153541f653d0cdee04f7dc411e3b4b11d7be2326854ca4e02cdfee1203a",
+      "bytes": 5097210,
+      "native_png_pixel_match": true
+    }
+  }
+}

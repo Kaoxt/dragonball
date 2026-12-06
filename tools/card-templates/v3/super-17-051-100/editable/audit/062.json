@@ -1,0 +1,54 @@
+{
+  "id": "super-17-062-blue-android-18s-abuse",
+  "number": "62",
+  "svg_sha256": "a65b8ff6d3d87c1375708b31e67f02f906046d0d63e4b69efd99462beb017bb4",
+  "art_sha256": "c6baebd92560843b33799649e5bdbdf9847f4ab5e31737b5648597c4b0448c68",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Search your",
+      "baseline": 1049.3,
+      "width": 603.582,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for 2 Starburst cards and put",
+      "baseline": 1108.3,
+      "width": 690.1650000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "them in your hand. Banish after use.",
+      "baseline": 1167.3,
+      "width": 642.537,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6ed4f85218ef05c7f19fcddcc958a0924b1d3acf87bbc075517f59f02639d9cd",
+      "sha256": "3410b6018aabd878f5bc78fe808fcdaa469f24315ecadfa150de67e8c4709037",
+      "bytes": 1842026,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7c5f193ed253ddc4fd39a5408a9c40739dcdbf6eb9033953e779e147c8021208",
+      "sha256": "d7b83a110071dca394a28f72f8abd32e7677c0b22a067f382761dc44af2eb1d1",
+      "bytes": 6023714,
+      "native_png_pixel_match": true
+    }
+  }
+}

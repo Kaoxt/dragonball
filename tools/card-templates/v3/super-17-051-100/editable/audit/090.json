@@ -1,0 +1,66 @@
+{
+  "id": "super-17-090-red-cells-evil-plans",
+  "number": "90",
+  "svg_sha256": "b3c1c3e2c2030ba302c96c2ec1d67056fb6ba97ffd5dbcb19d0058e4779e0bad",
+  "art_sha256": "9cc2923d597256632b843f93b6ad98f9f2e9780a0e73ce8e6049eab8ad203f64",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: If you declared a Tokui-Waza,",
+      "baseline": 1049.3,
+      "width": 836.8651200000002,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for a Dragon Ball and play it.",
+      "baseline": 1108.3,
+      "width": 826.13608,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, each opposing Personality",
+      "baseline": 1167.3,
+      "width": 816.5791200000001,
+      "icon_inline": false
+    },
+    {
+      "text": "has -1 PUR per Dragon Ball you control. Use Red",
+      "baseline": 1226.3,
+      "width": 768.8844799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Cell\u2019s Evil Plans only once per turn. Banish after use.",
+      "baseline": 1285.3,
+      "width": 855.30284,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "153cdc57b9783a01004f9b44f79e1f84fdabbc860f57ca7be980889e4cdca461",
+      "sha256": "ad40635750fbf6b08dc191b89ab2602d0b80971b38d895192322082bdf8d85a7",
+      "bytes": 1727248,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e966b993846fda30f8066762e330d17486bb4934700e27b9776ea7e3410191da",
+      "sha256": "a2c616a80ed55cce57badaf17b818408e9955f98873c58dd6a015242e8c3ba14",
+      "bytes": 5380812,
+      "native_png_pixel_match": true
+    }
+  }
+}

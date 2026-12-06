@@ -1,0 +1,76 @@
+{
+  "id": "super-17-098-super-android-17s-dark-ki",
+  "number": "98",
+  "svg_sha256": "c67dee79edb4ea3f64a8ea9d3735c164591de2c0c295d2277b589fc57a830500",
+  "art_sha256": "afa9a34e8214a2833eaa73e811f51c92923d8b4c92c9f7530b95f54ebf6d92e4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1001555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 703.9830000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.884,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fd51084b986be380ee2eab46f1b6f946df69b95c33f72334a933db71f530c599",
+      "sha256": "a46ddee2c96ddc51e09898fef2a1f9ae2c4901c180e7e845e06b450d079a055f",
+      "bytes": 1507962,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "866ddee37e46709429fd3fd806262c25b918379ffcee067eb61876a3db589a57",
+      "sha256": "78a771fa9dc67d720cae43753366de23d4170f5d31d22d38ea0c6353a6988508",
+      "bytes": 5070748,
+      "native_png_pixel_match": true
+    }
+  }
+}

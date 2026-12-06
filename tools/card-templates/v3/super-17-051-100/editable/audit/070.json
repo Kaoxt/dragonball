@@ -1,0 +1,88 @@
+{
+  "id": "super-17-070-chi-chi-the-defender",
+  "number": "70",
+  "svg_sha256": "fff124038cf4a4d9e68fdb81e122645ded278cd009693d3569267400b04e13bf",
+  "art_sha256": "b1d7ff9ab4881ac1d5479cbd5278db045daee0b35a8fb8751496e02415b2a5d0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Chi-Chi may use this power without taking",
+      "baseline": 1049.3,
+      "width": 749.945,
+      "icon_inline": false
+    },
+    {
+      "text": "control of Combat. When entering",
+      "baseline": 1108.3,
+      "width": 664.3687500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "Combat, if you have Gohan or Goten in play,",
+      "baseline": 1167.3,
+      "width": 767.781,
+      "icon_inline": false
+    },
+    {
+      "text": "draw the bottom card of your discard pile.",
+      "baseline": 1226.3,
+      "width": 748.377,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 16,
+    "previous_visible_bounds": [
+      538.4,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      604.973,
+      1074.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      538.4,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8e4dfd80533fb7f136b7cf1e03643bb63898c55a136c7899938172e7a7ed3237",
+      "sha256": "b0c427d3cfca21d6512b64e54b48f6d95873b2d791e2a4b47218f056db169221",
+      "bytes": 1680012,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fca7da3b83425b5b780abb39eeffa8b990b31e636e6128fb21e47cd0fca30ae3",
+      "sha256": "ea2c1ce912af1f3188e7707257029355056e19cf63b0bae2dfc35f21ba6feca1",
+      "bytes": 5440552,
+      "native_png_pixel_match": true
+    }
+  }
+}

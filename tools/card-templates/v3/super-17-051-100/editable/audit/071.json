@@ -1,0 +1,48 @@
+{
+  "id": "super-17-071-dende-guardian",
+  "number": "71",
+  "svg_sha256": "a6af7f0e597967dadf2599b5e3e3771e4ec4fec7da041148c87a760c4d1c2e9d",
+  "art_sha256": "f1ea76e3fde35ad53e2387b19a28234e234a4b99cac81e22cce7d196dd6c08d7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Move the bottom 4 cards of your",
+      "baseline": 1049.3,
+      "width": 722.946,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile to the bottom of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 779.2469999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f3db6225a21fa2cc24d39035839ea8fb371bb530d9df90aee9de85485a513dd8",
+      "sha256": "4d499abd4e1ad4f5e649a920fe3fbf2b3ee06ca0e7b330cca3ebf09d5a2ceffd",
+      "bytes": 1588990,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bcc9855520fee2de26014c8820165e4cd3e22874a0d82229e6179e053ca8cb50",
+      "sha256": "bb85271a27b1f1bb283ff4af59cffd73838f4c710dca3a309c18d5d8737f8573",
+      "bytes": 5306590,
+      "native_png_pixel_match": true
+    }
+  }
+}

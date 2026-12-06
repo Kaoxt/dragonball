@@ -1,0 +1,66 @@
+{
+  "id": "super-17-077-gokus-realization",
+  "number": "77",
+  "svg_sha256": "ab3f0eb439f3771df4a78da9bdc4569eab77ec81fb9333ef394407ffee78a016",
+  "art_sha256": "ef70ff59d3ded3840efee37e6ec87cff2a7d68a0ad9036d5beea897e61fe8cc6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: When entering",
+      "baseline": 1049.3,
+      "width": 646.604,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat as the Defender, you may draw",
+      "baseline": 1108.3,
+      "width": 695.2120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "3 of the bottom 5 cards of your discard",
+      "baseline": 1167.3,
+      "width": 692.7130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile instead of rearranging the top 6 cards",
+      "baseline": 1226.3,
+      "width": 749.6510000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck and drawing 3 cards.",
+      "baseline": 1285.3,
+      "width": 683.207,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8877c9e91dd93a16c5157c92c2ebdd7e37d36fc235607bbf0c0b4abc212aba05",
+      "sha256": "c0d1b1d0a6139482681b53dc41bbc22053b4ced8da4764dd96e36b80e6441c77",
+      "bytes": 1425638,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "271d91b2078ab4f4b815669e70c0c67846255c40fafe969f60b46fa2f2e97e45",
+      "sha256": "a8904ba1fe981a92ac422d19494965def92db186e5ec49bec0f2e9120d9e4133",
+      "bytes": 4767786,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "set": "super-17-saga",
+  "backers": [
+    {
+      "id": "super-17-060-black-flinch",
+      "number": "60",
+      "name": "Black Flinch",
+      "pur": 4,
+      "stages": [
+        3050000,
+        2990000,
+        2930000,
+        2870000,
+        2810000,
+        2750000
+      ],
+      "style_restriction": "Black",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "POWER: For each Dragon Ball you control, your opponent discards the top card of their Life Deck. They cannot perform an attack in their next Attack Phase.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-060-black-flinch",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-060-black-flinch.json",
+      "native_sha256": "e9bb514eb0cbdef80da527380e672786c0468dd6168f746649192cffeb8886a0"
+    },
+    {
+      "id": "super-17-083-orange-lifting-barrage",
+      "number": "83",
+      "name": "Orange Lifting Barrage",
+      "pur": 7,
+      "stages": [
+        3200000,
+        3000000,
+        2800000,
+        2600000,
+        2400000,
+        2200000
+      ],
+      "style_restriction": "Orange",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, when your opponent uses a card with Remain, that card loses its Remain and the next Combat card you use this Combat gains that Remain.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-083-orange-lifting-barrage",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-083-orange-lifting-barrage.json",
+      "native_sha256": "e27af00a48fd59804ae816570d92ae59724f322cb8606ff20dc2aed9bab1a25c"
+    },
+    {
+      "id": "super-17-085-orange-risky-attack",
+      "number": "85",
+      "name": "Orange Risky Attack",
+      "pur": 4,
+      "stages": [
+        6120000,
+        5900000,
+        5680000,
+        5460000,
+        5240000,
+        5120000
+      ],
+      "style_restriction": "Orange",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 3 stages. DAMAGE: 9 life cards. Empower 3. HIT: You may play a Drill from your discard pile and gain 3 stages.",
+      "cost_stages": 3,
+      "source_card_id": "super-17-085-orange-risky-attack",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-085-orange-risky-attack.json",
+      "native_sha256": "bbea9e9cb26371c2afd95cb6b7295e34c762e63f8afffc418de696f7b17bbbaa"
+    },
+    {
+      "id": "super-17-092-red-essence-eruption-drill",
+      "number": "92",
+      "name": "Red Essence Eruption Drill",
+      "pur": 2,
+      "stages": [
+        4500000,
+        4450000,
+        4400000,
+        4350000,
+        4300000,
+        4250000
+      ],
+      "style_restriction": "Red",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "While your MP\u2019s PUR is greater than the opposing MP\u2019s PUR, your Dragon Balls cannot be captured through damage.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-092-red-essence-eruption-drill",
+      "endurance": 1,
+      "native_path": "native/backers/super-17-092-red-essence-eruption-drill.json",
+      "native_sha256": "b1672588a86d9304183b408b53d7e2971809da5b7530e9d21b51b73966293107"
+    },
+    {
+      "id": "super-17-093-saiyan-electric-aura-drill",
+      "number": "93",
+      "name": "Saiyan Electric Aura Drill",
+      "pur": 2,
+      "stages": [
+        8500000,
+        8000000,
+        7500000,
+        7000000,
+        6500000,
+        6000000
+      ],
+      "style_restriction": "Saiyan",
+      "characters": [],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "When you Ascend, you may banish 4 fewer cards from your discard pile.",
+      "cost_stages": 0,
+      "source_card_id": "super-17-093-saiyan-electric-aura-drill",
+      "endurance": 2,
+      "native_path": "native/backers/super-17-093-saiyan-electric-aura-drill.json",
+      "native_sha256": "5001292b3a550d2b4d9a90c7e8c1346bb16e17b682d5fafbe7728d53482a4989"
+    },
+    {
+      "id": "super-17-098-super-android-17s-dark-ki",
+      "number": "98",
+      "name": "Super Android 17's Dark Ki",
+      "pur": 6,
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000
+      ],
+      "style_restriction": "",
+      "characters": [
+        "Super Android 17"
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 4 stages. DAMAGE: 12 life cards.",
+      "cost_stages": 4,
+      "source_card_id": "super-17-098-super-android-17s-dark-ki",
+      "endurance": 3,
+      "native_path": "native/backers/super-17-098-super-android-17s-dark-ki.json",
+      "native_sha256": "36c854f062045a93a468bfaa3f28fff16e91846666300ee38036a54a7c1c38e8"
+    },
+    {
+      "id": "super-17-099-super-android-17s-overwhelming-assault",
+      "number": "99",
+      "name": "Super Android 17's Overwhelming Assault",
+      "pur": 4,
+      "stages": [
+        10000000,
+        9500000,
+        9000000,
+        8500000,
+        8000000,
+        7500000
+      ],
+      "style_restriction": "",
+      "characters": [
+        "Super Android 17"
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "Energy attack costing 4 stages. DAMAGE: 7 life cards. Empower 4. For the rest of Combat, when you use Empower on an attack, keep the text that follows its Empower.",
+      "cost_stages": 4,
+      "source_card_id": "super-17-099-super-android-17s-overwhelming-assault",
+      "endurance": 2,
+      "native_path": "native/backers/super-17-099-super-android-17s-overwhelming-assault.json",
+      "native_sha256": "2f2ef3f951866879a7ec7ecffc38a32d2f1720e1edfbdfcc8d8ced12c9570d37"
+    }
+  ]
+}

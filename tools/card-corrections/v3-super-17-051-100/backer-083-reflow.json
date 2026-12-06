@@ -1,0 +1,51 @@
+{
+  "card": "super-17-083-orange-lifting-barrage",
+  "reason": "Supplied five-line power is 281.913 native units high; inherited power slots are 279. Reflow the final descender-bearing word to line four.",
+  "fontSize": 49,
+  "linePitch": 59,
+  "scale": 1,
+  "rules": "Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, when your opponent uses a card with Remain, that card loses its Remain and the next Combat card you use this Combat gains that Remain.",
+  "lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages. For",
+      "baseline": 1049.3,
+      "width": 822.8661555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "the rest of Combat, when your opponent uses a",
+      "baseline": 1108.3,
+      "width": 837.116,
+      "icon_inline": false
+    },
+    {
+      "text": "card with Remain, that card loses its Remain and",
+      "baseline": 1167.3,
+      "width": 867.937,
+      "icon_inline": false
+    },
+    {
+      "text": "the next Combat card you use this Combat gains",
+      "baseline": 1226.3,
+      "width": 857.647,
+      "icon_inline": false
+    },
+    {
+      "text": "that Remain.",
+      "baseline": 1285.3,
+      "width": 225.00799999999998,
+      "icon_inline": false
+    }
+  ],
+  "bounds": [
+    97.222,
+    1013.53,
+    864.556,
+    272.16200000000003
+  ],
+  "originalNativeSha256": "e27af00a48fd59804ae816570d92ae59724f322cb8606ff20dc2aed9bab1a25c",
+  "componentSha256": "7b5b726654ea06c780165fe2a32289580b89764359a2f5ca0d2897236c4ffeeb",
+  "translatedPaths": 164,
+  "allPathShapesPreserved": true,
+  "maxCoordinateRoundingError": 1.1368683772161603e-13
+}

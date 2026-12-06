@@ -1,0 +1,66 @@
+{
+  "id": "super-17-051-shocked",
+  "number": "51",
+  "svg_sha256": "6516e45f38cb669a100b21d7aaf31900cd2ee4a298be9bfd2f58aba2c1014dcc",
+  "art_sha256": "09acc52a27febc64e64ecc4d24005efa49f650eafeace9fdb4c631c394ce84ba",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Banish any opposing",
+      "baseline": 1049.3,
+      "width": 754.2080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cards still in play because of Remain.",
+      "baseline": 1108.3,
+      "width": 661.7940000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent cannot use Remain until",
+      "baseline": 1167.3,
+      "width": 695.6530000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the end of their next turn. Their cards",
+      "baseline": 1226.3,
+      "width": 669.291,
+      "icon_inline": false
+    },
+    {
+      "text": "with Remain are still banished after use.",
+      "baseline": 1285.3,
+      "width": 716.3799999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f51da95cc7a8b6d7fb9f2dee8dd50410c883e7363427942923c5f397bdd53175",
+      "sha256": "b3b5ae58c665194de976e753d47ade8b406a62fe24cc4b978b9ada13009a8cfc",
+      "bytes": 1631846,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a8dd7af6a0fa6a4dbc397344f16d3c2e4ffe45430907ccb70b1a0737f36aa75a",
+      "sha256": "1633825cf91d2d76f28370db1406b0b9b5d900a1462380f4d6a997f380e19f9f",
+      "bytes": 5332448,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "super-17-089-piccolo-synced",
+  "number": "89",
+  "svg_sha256": "c9e358b0075e2e330abf55614582f934aabff822dccc6f7006fbbd6202199ff0",
+  "art_sha256": "2c1a0fc8c2f5c75868e5768e6360e6db308f86021d4f57c4180175d6cba1952e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your opponent plays with their hand face up.",
+      "baseline": 1049.3,
+      "width": 860.86375,
+      "icon_inline": true
+    },
+    {
+      "text": "When they play or capture a Dragon Ball, you may",
+      "baseline": 1108.3,
+      "width": 879.893,
+      "icon_inline": false
+    },
+    {
+      "text": "use its power after their opportunity to use it.",
+      "baseline": 1167.3,
+      "width": 812.1750000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your attacks gain \u201cHIT: Cards in your Life Deck",
+      "baseline": 1226.3,
+      "width": 832.069,
+      "icon_inline": false
+    },
+    {
+      "text": "gain +2 Endurance for the rest of Combat.\u201d",
+      "baseline": 1285.3,
+      "width": 758.128,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      99.8521,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      166.622,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      99.8521,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "654a26d322b3b2d4b418f6fd8d12a58aad93b7db2745a6720e125fe7bbb42fde",
+      "sha256": "81c2f54d34b84f7ea345d07c596063b86e15956db7bee242ea30ae3318f3230e",
+      "bytes": 1769338,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7ff7d807767d911c3f9ed6fde2c48c86c12ad3fbd9c8acc1e7f84e3da729fa10",
+      "sha256": "3cf8a77738d5577b2d0b61e3038ebc1b633522e489ded24382132565cb8534c8",
+      "bytes": 5757096,
+      "native_png_pixel_match": true
+    }
+  }
+}

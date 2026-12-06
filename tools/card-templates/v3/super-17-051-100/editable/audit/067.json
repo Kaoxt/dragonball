@@ -1,0 +1,48 @@
+{
+  "id": "super-17-067-bulma-the-scientist",
+  "number": "67",
+  "svg_sha256": "07b7208620c53cb701ab339937825d1a2a66ac23da533b3e1931f00f190270d1",
+  "art_sha256": "6d3128c9dd75a71ea1a02378a7dbaf16922b83b774c64b98c63e32830c6370de",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: If you have Bulla and Vegeta in play,",
+      "baseline": 1049.3,
+      "width": 787.7239999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard one of your opponent\u2019s Setups in play.",
+      "baseline": 1108.3,
+      "width": 819.28,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0d18a0268943ba8dc9625e76f24f04395a7458495175ff95955e312f3e619db1",
+      "sha256": "74cd1bc2a523e49d2ad6498c2caa254b649d5e9871a41abaca05031634913f13",
+      "bytes": 1661962,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d7bd4abd3bf9b23ef42d7fa768b88079fc733af672ac64b28b7c3b095aa77224",
+      "sha256": "a62d09ffa3b465f7d7262b2a6fe2be46ae00d8911e1ba22a21d00e252a6121bb",
+      "bytes": 5456734,
+      "native_png_pixel_match": true
+    }
+  }
+}

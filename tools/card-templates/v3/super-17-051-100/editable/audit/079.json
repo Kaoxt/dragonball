@@ -1,0 +1,82 @@
+{
+  "id": "super-17-079-majuub-papayaman",
+  "number": "79",
+  "svg_sha256": "284dc0d7ffa55be4e25062121b15e485ac22ec716071aec9a655016f0aa4ca95",
+  "art_sha256": "46ca2e373a7ee8939a1dcd4118878c90882ef2b25de6cf879e921abab872dbd4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your attacks deal +5 stages if you",
+      "baseline": 1049.3,
+      "width": 670.0577499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "performed an attack of a different type in",
+      "baseline": 1108.3,
+      "width": 740.9780000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your previous Attack Phase this Combat.",
+      "baseline": 1167.3,
+      "width": 722.946,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      195.402,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      262.172,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      195.402,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0896e7b6532ce79e41721c69afb39a26f7a19108cc8d9f0abab2939c4be05126",
+      "sha256": "4379ec71d741aad78d602e52f2ad4f4d6091008767cfa939a2fb972d99a0032f",
+      "bytes": 1582422,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a6b4210123dfb544fb3c591c6cefbf266e334a5a4af4371d5a340834a46c59f1",
+      "sha256": "d077364a4a165651291256b0551e27eeb25402cfb995544ff7c41320cca1ccc8",
+      "bytes": 5193954,
+      "native_png_pixel_match": true
+    }
+  }
+}

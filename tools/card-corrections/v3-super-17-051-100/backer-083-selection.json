@@ -1,0 +1,57 @@
+{
+  "power": {
+    "text": "Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, when your opponent uses a card with Remain, that card loses its Remain and the next Combat card you use this Combat gains that Remain.",
+    "ids": [
+      "rules-line-1",
+      "rules-line-2",
+      "rules-line-3",
+      "rules-line-4",
+      "rules-line-5",
+      "power-icon"
+    ]
+  },
+  "pur": {
+    "text": "7",
+    "ids": [
+      "concept-pur-number"
+    ]
+  },
+  "stages": [
+    {
+      "text": "3,200,000",
+      "ids": [
+        "backer-stage-value-0"
+      ]
+    },
+    {
+      "text": "3,000,000",
+      "ids": [
+        "backer-stage-value-1"
+      ]
+    },
+    {
+      "text": "2,800,000",
+      "ids": [
+        "backer-stage-value-2"
+      ]
+    },
+    {
+      "text": "2,600,000",
+      "ids": [
+        "backer-stage-value-3"
+      ]
+    },
+    {
+      "text": "2,400,000",
+      "ids": [
+        "backer-stage-value-4"
+      ]
+    },
+    {
+      "text": "2,200,000",
+      "ids": [
+        "backer-stage-value-5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "super-17-066-bulla-the-interested",
+  "number": "66",
+  "svg_sha256": "c7a9e78f72244bee8ff6becc9aa67d2e23603974f160a335c5810ba930139b7e",
+  "art_sha256": "1cb48aa53ed5bd128d205454149d059cef0c6c92b0acc9ba2c5ab2c0c59d451a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: If you have Bulma and Vegeta in play,",
+      "baseline": 1049.3,
+      "width": 810.558,
+      "icon_inline": false
+    },
+    {
+      "text": "discard one of your opponent\u2019s Drills in play.",
+      "baseline": 1108.3,
+      "width": 788.459,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b314d236c03540cb07906089c7464105fa31d2f8a500cf9bf74e4ea4f95e81d7",
+      "sha256": "1131a3574379b22889aabd3e2e3f0b9ba02e4a06cb8bdd9b8e3671e1041b1f87",
+      "bytes": 1605998,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "03e367f15a3571f1480fc2ea3ebfd25f5bc5778b42f122f4ab3e772619ad2037",
+      "sha256": "2045251513e9d4c750ae0452749cc0822c572ab135b29aee123d34d7bdbc6be8",
+      "bytes": 5318958,
+      "native_png_pixel_match": true
+    }
+  }
+}

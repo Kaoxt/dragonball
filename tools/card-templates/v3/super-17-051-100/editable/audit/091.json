@@ -1,0 +1,48 @@
+{
+  "id": "super-17-091-red-colossal-drill",
+  "number": "91",
+  "svg_sha256": "e7421d8e66e6f7901808cd298e4fe6fd4ce7a3ce68e1eb8b5768a68b23104d58",
+  "art_sha256": "53234f6114b21f43032fe63e6c2ca04cced6d8516be44bdabe03b3cc23a25aa7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Your Red Style",
+      "baseline": 1049.3,
+      "width": 498.1830000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks deal +3 life cards.",
+      "baseline": 1108.3,
+      "width": 461.82500000000005,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "624bb8dcd9f105808deb1af93eab7c4f7e0075d89795b9effc029736cbb925d2",
+      "sha256": "c78ee5c39961e864a74d0d2605b4f115633130992bf5a522a28890835ce07c8c",
+      "bytes": 1630114,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "782e915a0d8b5dc112e93bbf8f1e1ad769ce097679d88c9d39165816ea6ca615",
+      "sha256": "a7adef9ea348d70b3606a2c91b4bcd63285b3310a945dc8e59d561eb2ff60638",
+      "bytes": 5406800,
+      "native_png_pixel_match": true
+    }
+  }
+}
