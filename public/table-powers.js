@@ -367,7 +367,8 @@ export function powerPlan(g, seat, zone = 'mastery') {
   if (!c || !entry) return null;
   const actions = entry.actions.map(a => {
     let reason = '';
-    const u = used(p, a.key);
+    // Preserve the once-per-Combat marker in rooms saved before the shared resolver.
+    const u = used(p, a.key) || (a.key === 'red-trunks' && c.usedCombatTurn === g.turnNumber ? {combat:g.combatId??g.turnNumber}:null);
     if (g.status !== 'playing') reason = 'Available after setup.';
     else if (zone === 'mastery' && !activeMastery(g, seat)) reason =
       'North Kai Sensei disables this Mastery for the rest of the turn.';

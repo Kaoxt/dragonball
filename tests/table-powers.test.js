@@ -998,3 +998,5 @@ test('Trunks Orange does not give a non-Orange Ally its MP-only bonus',()=>{
  const g=game();mastery(g,'trunks-146-orange-style-mastery');
  assert.equal(tableDamageModifiers(g,{owner:0,cardId:energy,from:'allies',type:'energy'}).life,0);
 });
+
+test('legacy saved Red activations keep their once-per-Combat limit',()=>{const g=game();const m=mastery(g,'trunks-144-red-style-mastery');m.usedCombatTurn=g.turnNumber;m.lastPowerVersion=12;g.players[0].zones.discard=[card(red)];assert.throws(()=>use(g),/Already used this Combat/);g.turnNumber++;use(g);assert.equal(g.players[0].anger,2);});
