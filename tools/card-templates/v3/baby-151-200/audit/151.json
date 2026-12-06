@@ -1,0 +1,65 @@
+{
+  "id": "baby-151-red-anticipation",
+  "number": 151,
+  "source_scan_sha256": "7a5b16a628b0fd275b07558bdf579fb6d9a0ab9016ed9d8d918ed41f21dd367c",
+  "svg_sha256": "0023f309caaf7788ac42729c4886d2ee66d0bcff4ce3b24bf6099b4bc80b604d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. POWER: Search your Life Deck",
+      "baseline": 1049.3,
+      "width": 777.9730000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for up to 3 Red Style cards and discard them.",
+      "baseline": 1108.3,
+      "width": 797.671,
+      "icon_inline": false
+    },
+    {
+      "text": "Look at and rearrange either the top 6 or the",
+      "baseline": 1167.3,
+      "width": 791.154,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom 6 cards of your Life Deck or discard pile.",
+      "baseline": 1226.3,
+      "width": 855.687,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e50fff0bcb79c1428aa037a8c7d932e5774970d4074b5a7f0faf9aa03fa502f5",
+      "sha256": "a94faa92849b2f912098466b40460bb71a85611f85b92bcc542a30c8be3cb041",
+      "bytes": 1549178,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "df4ad21253dc400e9b46876f74044815771f0c53ea34dc134e710dabbbe35601",
+      "sha256": "0512f9f4672965fa9e02445b8c8f4f07be70436f4d6c9476eb780b1a88537671",
+      "bytes": 4916002,
+      "native_png_pixel_match": true
+    }
+  }
+}

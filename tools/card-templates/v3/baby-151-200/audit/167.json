@@ -1,0 +1,81 @@
+{
+  "id": "baby-167-saiyan-strength-drill",
+  "number": 167,
+  "source_scan_sha256": "5d75a73367aa0d21d7ab904600e30bac283b5560eb581c568f5f34b0c1223be7",
+  "svg_sha256": "459629a7cedb7c2758bd2ba8375264c34c346e97e1e001a05004a07ba89ff1cf",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Your attacks with the \"Saiyan",
+      "baseline": 1049.3,
+      "width": 836.8977500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "Heritage only\" restriction deal +3 stages.",
+      "baseline": 1108.3,
+      "width": 727.65,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      354.331,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      421.101,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      354.331,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "74e4bd852a43cea1c03385f86c892b94e048edab30e55e0b27527729a86cd655",
+      "sha256": "d62d4e12b539c3cb4d7b3a8f627d2b630873b4decde8e26d58c6096560d4bebf",
+      "bytes": 1535732,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6e4705aff44c5df70ce803fddae441461d89f9556eacf1b7e0b8c5a5089b791f",
+      "sha256": "9665afabf802f24cd11a592a9cd57c8261e9db755c9e5d0a9ee192428a2076c8",
+      "bytes": 4938412,
+      "native_png_pixel_match": true
+    }
+  }
+}

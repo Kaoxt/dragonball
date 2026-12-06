@@ -1,0 +1,105 @@
+{
+  "id": "baby-174-vegeta",
+  "number": 174,
+  "source_scan_sha256": "ab2eae81bed433fa33d2617e2479f16a353b72e323c8171eb607fb3cd31893ca",
+  "svg_sha256": "fcf908e5ac6c264be2086d1b9bd8c28c237a930d189c99cf8ad24cb7f756a00c",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "You may use this power to",
+      "baseline": 1108.3,
+      "width": 468.783,
+      "icon_inline": false
+    },
+    {
+      "text": "stop a physical attack instead.",
+      "baseline": 1167.3,
+      "width": 546.4970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 3,
+  "stages": [
+    3000000,
+    2970000,
+    2940000,
+    2910000,
+    2880000,
+    2850000,
+    2820000,
+    2790000,
+    2760000,
+    2730000,
+    2700000,
+    2670000,
+    2640000,
+    2610000,
+    2580000,
+    2550000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "195a281d0d488f600258a29ae7cffe30432e606915864159a693aee4b0da38b6",
+      "sha256": "2337d0a70b79d72bd077c45906879abc591d0ccb10d9de5c8e4077925f80983a",
+      "bytes": 1355370,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "11b876521d39eb9ac60319689d29aadc9a611f1bd13df2244e8341e6d6da0da3",
+      "sha256": "f4683e0db1ad4f04f6a0e25e4b123fd95a2432d9c44871f655a5ac903097b416",
+      "bytes": 4250708,
+      "native_png_pixel_match": true
+    }
+  }
+}

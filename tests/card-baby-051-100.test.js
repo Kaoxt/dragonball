@@ -205,7 +205,7 @@ test('all 366 supplied files and 50 original scans retain the package hashes', (
 test('card 100 keeps its supplied wording and a source-backed unresolved-reference record', () => {
   const card=imported.find(card=>card.number==='100');
   const previous=JSON.parse(beforeBaby051100File('docs/card-type-audit-2026-10-25.json'));
-  const current=JSON.parse(readFileSync('docs/card-type-audit-2026-10-25.json'));
+  const current=JSON.parse(beforeBaby101150File('docs/card-type-audit-2026-10-25.json'));
   assert.deepEqual(current.unresolved_references.slice(0,-1),previous.unresolved_references);
   const review=current.unresolved_references.at(-1);
   assert.equal(review.id,card.id);assert.equal(review.rules,card.rules);

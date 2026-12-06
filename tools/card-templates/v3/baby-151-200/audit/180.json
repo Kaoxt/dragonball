@@ -1,0 +1,65 @@
+{
+  "id": "baby-180-black-geezer-patrol",
+  "number": 180,
+  "source_scan_sha256": "385ba5749762eca0a4096309b524db37f20e01cdfceba44304a553e45e191120",
+  "svg_sha256": "b83b51216d17520665c0e4a97f3a077fe9c5edb3731d720a701a658e5767e5c7",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. POWER: If you declared",
+      "baseline": 1049.3,
+      "width": 654.9340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza, search your opponent's",
+      "baseline": 1108.3,
+      "width": 680.365,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for 2 non-Dragon Ball cards",
+      "baseline": 1167.3,
+      "width": 662.1860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and banish them. Banish after use.",
+      "baseline": 1226.3,
+      "width": 616.4200000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e8088c449c2f52d28ca94ba434e6409604f89fb29eeae254aea18da75aa863bd",
+      "sha256": "d44dc1c4fd4d62b1ac8679a1784e3164d052bb695571d54180a9f585b81208a3",
+      "bytes": 1643414,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4213c3ede243772d2aa1479f28c8e5fc47399412142d2b31d48315fd67009a1f",
+      "sha256": "41f2d0780181d4282b069dd602d475ce5bbd6542b1996b0b4b1df0db4d1c77c9",
+      "bytes": 5469928,
+      "native_png_pixel_match": true
+    }
+  }
+}

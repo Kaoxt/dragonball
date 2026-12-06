@@ -1,0 +1,71 @@
+{
+  "id": "baby-184-black-star-dragon-ball-5",
+  "number": 184,
+  "source_scan_sha256": "6970f7f7866a6b45fd534d7e71f1438935de139af66eec29796e8a61dba16706",
+  "svg_sha256": "7d97c788e50518d5278e787c346757b2c4794d55f12c3f0fe2a5c22f4d3b0505",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Your opponent discards 2 cards from",
+      "baseline": 1049.3,
+      "width": 807.226,
+      "icon_inline": false
+    },
+    {
+      "text": "their hand. Choose a card subtype. For Combat",
+      "baseline": 1108.3,
+      "width": 829.962,
+      "icon_inline": false
+    },
+    {
+      "text": "or Non-Combat, choose Physical Combat,",
+      "baseline": 1167.3,
+      "width": 730.884,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy Combat, Event, Setup, or Drill. Banish all",
+      "baseline": 1226.3,
+      "width": 840.3499999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of that subtype from their discard pile.",
+      "baseline": 1285.3,
+      "width": 798.4060000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": 5,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3b2a8ca5740ec4f42debfa1469df5193aec80ef791a0836b6599c15ac583d64f",
+      "sha256": "8a8eae6c8a807115c38adf80f43838c272c81870990437f6cfc19eb5fa6568fb",
+      "bytes": 1913368,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "66fbe2259e2e17ce5ee720dbcbdff35b7c1eaedc571442a92aa19774ff3d9328",
+      "sha256": "29b4d441ef823ebca5d5aaab034100784ebd1a975e495291360ef234c69b535b",
+      "bytes": 5439152,
+      "native_png_pixel_match": true
+    }
+  }
+}

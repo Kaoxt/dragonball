@@ -1,0 +1,87 @@
+{
+  "id": "baby-164-saiyan-planet-explosion",
+  "number": 164,
+  "source_scan_sha256": "6d486c8117615e615ccba0d3cf4846a29ec7ad1b172d77ff27859e3d147cada9",
+  "svg_sha256": "0c5381dde3de38b33aab7534c98f13cecc735b0495873dec0f49c923653fe995",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Saiyan Heritage only. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 616.518,
+      "icon_inline": false
+    },
+    {
+      "text": "Stops an energy attack. Stop all",
+      "baseline": 1108.3,
+      "width": 613.1629473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attacks performed this Combat.",
+      "baseline": 1167.3,
+      "width": 698.6910000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.752,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      274.443,
+      1073.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      223.752,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fc1f86b1b2cc1c95e937cec603c5ed049a64fa4b582124a71f223cf1f3b65fe1",
+      "sha256": "3de188273743df7c6c8aa8b15194be9fa53d91af7d3259c0b966c2a67d5d58e1",
+      "bytes": 1348976,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a9c5b84951aa281682b57b83675a084236a79547cf1af18f53b2774968af33f1",
+      "sha256": "4b0d56d0d2ae8d987e186bc42bd56bb21bee728555563f3f306be9826c4a20d0",
+      "bytes": 4290546,
+      "native_png_pixel_match": true
+    }
+  }
+}

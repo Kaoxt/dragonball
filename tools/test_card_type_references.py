@@ -76,7 +76,7 @@ class CardTypeReferences(unittest.TestCase):
         text = (ROOT / 'public/cards/catalog.js').read_text()
         cards = json.loads(text.split('=', 1)[1].strip().removesuffix(';'))
         audit = json.loads((ROOT / 'docs/card-type-audit-2026-10-25.json').read_text())
-        exceptions = {item['id']: item for item in audit['unresolved_references']}
+        exceptions = {item['id']: item for item in [*audit['unresolved_references'], *audit.get('reviewed_references', [])]}
         image_reviews = {item['id']: item['image'] for item in audit['missing_rules_image_reviewed']}
         # Elder Kai Sensei has a printed deck capacity and an intentionally blank power panel.
         sensei_audit = json.loads((ROOT / 'tools/card-templates/v3/majin-buu-101-150/audit/138.json').read_text())
@@ -186,7 +186,7 @@ class CardTypeReferences(unittest.TestCase):
                 if findings:
                     self.assertIn(card['id'], exceptions, 'Resolve new legacy references before publishing.')
                     self.assertEqual(card['rules'], exceptions[card['id']]['rules'],
-                        'Changed ambiguous powers require a fresh semantic review.')
+                        'Changed reviewed powers require a fresh semantic review.')
         self.assertTrue(set(exceptions).issubset({c['id'] for c in cards}))
 
 

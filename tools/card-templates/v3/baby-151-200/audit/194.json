@@ -1,0 +1,99 @@
+{
+  "id": "baby-194-blue-might-drill",
+  "number": 194,
+  "source_scan_sha256": "0ac1dd81c7926dbd6d2749caa263b46fb1dbfdfd86d237b41cddd1d80e379aea",
+  "svg_sha256": "a492a40d5543ca7a29e5a0c53d660f1436c23781e839771bf56ef36dd50dd927",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Your Blue Style cards that",
+      "baseline": 1049.3,
+      "width": 761.58475,
+      "icon_inline": true
+    },
+    {
+      "text": "prevent damage prevent 1 extra stage and",
+      "baseline": 1108.3,
+      "width": 750.141,
+      "icon_inline": false
+    },
+    {
+      "text": "1 extra life card. Your opponent's attacks",
+      "baseline": 1167.3,
+      "width": 729.7570000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "must deal at least 1 stage or 1 life card",
+      "baseline": 1226.3,
+      "width": 679.287,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage for their HIT effects to apply.",
+      "baseline": 1285.3,
+      "width": 711.627,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      384.074,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      450.844,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      384.074,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d11e4d88392fe9feab77f5dbd2ce0c9bc06111ccd7085575ed012e0f12a14628",
+      "sha256": "3a5923164024e9462080adcaf4a2d313ea2797f33725cf74dc0a68cec0d7c2c0",
+      "bytes": 1365980,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1e53bf2edc78a7aa18beff9ac3499f86ecaf67304745d0e6bf311b77f80c74cb",
+      "sha256": "5edb17e4745f70cbf2c31324becb43daa4bbb6c52632b146bb6ce073909531aa",
+      "bytes": 4372606,
+      "native_png_pixel_match": true
+    }
+  }
+}

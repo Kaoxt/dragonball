@@ -1,0 +1,73 @@
+{
+  "id": "baby-173-trunks-searching",
+  "number": 173,
+  "source_scan_sha256": "882c789e6920c90613d9531a14041ee6cf9b45daf7d09b4b91c5bf24f0a0ecfa",
+  "svg_sha256": "166c85ebc3b7a84e35c2b03508b7428ce36ff486801c40df522318793af465f6",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Search your opponent's",
+      "baseline": 1049.3,
+      "width": 800.268,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Combat card and discard it.",
+      "baseline": 1108.3,
+      "width": 759.108,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": {
+    "character": "Trunks",
+    "style_restriction": null,
+    "pur": 4,
+    "stages": [
+      4700000,
+      4680000,
+      4660000,
+      4640000,
+      4620000,
+      4600000
+    ],
+    "stage_mapping": "top_six_positional",
+    "verified": true,
+    "power": "POWER: Search your opponent's Life Deck for a Combat card and discard it.",
+    "cost_stages": null,
+    "attack": null,
+    "endurance": 1,
+    "source_card_id": "baby-173-trunks-searching",
+    "source_scan": "originals/173.jpg"
+  },
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7e47572e88e83fadc4415d7e69fa62ea6e0a09c40a11ce52f687677da9714024",
+      "sha256": "b73cb276a9614e16a9167a1915426d5375db9b0172a46481adbe12bee1412819",
+      "bytes": 1376238,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e0b2ea3ec05e5a0fdcbacdf5543ca5da368f98f2ec1fa205200a3fb6e65ceafa",
+      "sha256": "717f543d5021641a11755c6f22e3c8dcadca294b6f7209896837fce000dee3c5",
+      "bytes": 4575732,
+      "native_png_pixel_match": true
+    }
+  }
+}

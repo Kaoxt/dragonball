@@ -1,0 +1,77 @@
+{
+  "id": "baby-176-baby",
+  "number": 176,
+  "source_scan_sha256": "d6703caef95d27e33dea431580c709bc47a303fe9319f0f18fc31e9e0a3d0248",
+  "svg_sha256": "bf215ef8f4e946d9d127e2f4afdfdafa93df7f3b2809b9cff42f371c07f112a1",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Gain control of all Allies in play.",
+      "baseline": 1049.3,
+      "width": 703.885,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent banishes 1 card from",
+      "baseline": 1108.3,
+      "width": 638.176,
+      "icon_inline": false
+    },
+    {
+      "text": "their Life Deck for each Ally in play.",
+      "baseline": 1167.3,
+      "width": 629.9440000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 4,
+  "pur": 6,
+  "stages": [
+    3300000,
+    3200000,
+    3100000,
+    2950000,
+    2800000,
+    2650000,
+    2500000,
+    2350000,
+    2200000,
+    2050000,
+    1900000,
+    1750000,
+    1600000,
+    1400000,
+    1200000,
+    1000000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ae9bf812985f03d5af10d2c850d25d055d4ed12730ff7f7786d87edd8191795c",
+      "sha256": "a7d86e742039a6a8503543f70922aa4fa88e7b7586d143bb7d6cb5e183bca881",
+      "bytes": 1405850,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c25dc3058abfa46c7e5993152774e3dc918c61f4d9649efe2288a59bbec941bf",
+      "sha256": "3f0abf28aa36faa4e5261b187b8b3d02e631403a9ca05b3f9b86a5e85131355d",
+      "bytes": 4693318,
+      "native_png_pixel_match": true
+    }
+  }
+}

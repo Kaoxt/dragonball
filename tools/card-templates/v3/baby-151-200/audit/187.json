@@ -1,0 +1,99 @@
+{
+  "id": "baby-187-black-science-mastery",
+  "number": 187,
+  "source_scan_sha256": "02d05cf9c3a49a92d62abfd71b6e806995c2b307419433e5ddf03dc03ac7d2e1",
+  "svg_sha256": "7a630b041d7032d57a64a2f946e8643b71abe20091a8fd0ea9dfa71ab0a416c1",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Banish all non-Dragon Ball cards",
+      "baseline": 1049.3,
+      "width": 641.00075,
+      "icon_inline": true
+    },
+    {
+      "text": "your Black Style cards discard from your",
+      "baseline": 1108.3,
+      "width": 725.592,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck. At the end of your turn,",
+      "baseline": 1167.3,
+      "width": 801.199,
+      "icon_inline": false
+    },
+    {
+      "text": "if you banished at least 5 cards from their",
+      "baseline": 1226.3,
+      "width": 745.437,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck this turn, capture a Dragon Ball.",
+      "baseline": 1285.3,
+      "width": 738.3320000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "B",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      209.416,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      277.166,
+      1015.0,
+      19.698,
+      34.3
+    ],
+    "new_visible_bounds": [
+      209.416,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cfbd06ab2dffd8c340b1db3907b6cddeba100c04f1d6eb41b1722110d8ac191e",
+      "sha256": "f36e193b043c03a4bff8f822f5060fa9218b70082b039b3b142a9ec993bb5459",
+      "bytes": 1333686,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e91353b0085b21f09961cb16c646ee834cc1c843eec09f720c3c5ea81a494f3c",
+      "sha256": "a9a308ecca04c0d1991635087ace9993033bac0161e40ed4888d00ecbda97f1c",
+      "bytes": 4014524,
+      "native_png_pixel_match": true
+    }
+  }
+}

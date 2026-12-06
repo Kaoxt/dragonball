@@ -1,0 +1,99 @@
+{
+  "id": "baby-188-black-energetic-mastery",
+  "number": 188,
+  "source_scan_sha256": "8d21bf1345a2c30d64dfe87a5d71da3f8e6775461123f4bc5c8310d378973c73",
+  "svg_sha256": "a453f2c39133755fdf8b3b94d4e2e07d59c7ec320aeb401776e3a9f9bc7b80f9",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "At the start of your Rejuvenation Step,",
+      "baseline": 1049.3,
+      "width": 744.34175,
+      "icon_inline": true
+    },
+    {
+      "text": "your opponent discards 1 card from their hand.",
+      "baseline": 1108.3,
+      "width": 831.579,
+      "icon_inline": false
+    },
+    {
+      "text": "When 1 of your other Black Style cards",
+      "baseline": 1167.3,
+      "width": 680.6590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards or banishes the last card in their",
+      "baseline": 1226.3,
+      "width": 741.419,
+      "icon_inline": false
+    },
+    {
+      "text": "hand or discard pile, advance your MP 1 level.",
+      "baseline": 1285.3,
+      "width": 802.179,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      158.149,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      224.401,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      158.149,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fef92ccae67acf37a242778aefac3be8ae6a137a0814ddbf5625813cc3a6310d",
+      "sha256": "a329e68c25462dcd9d8fd39ce784d777c8590f1d90acafefeb448b4d4680a473",
+      "bytes": 1439570,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "62e579c72a10b9bde77fe7ef07935dd046bc0a12c67dc0093e5d5cea0c45fdca",
+      "sha256": "6f2d50d872c0026771f994d1991e8d1c4abe78c25913b6719d854d7fb752f7cc",
+      "bytes": 4406228,
+      "native_png_pixel_match": true
+    }
+  }
+}

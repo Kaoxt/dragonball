@@ -1,0 +1,65 @@
+{
+  "id": "baby-152-red-dice-chucker",
+  "number": 152,
+  "source_scan_sha256": "fb14c611c902d2b1388049861f13ab80738cda9d25c7470601bfa125ffb69342",
+  "svg_sha256": "2b8b363b913f26f7b39ad763088c848c2a8d01ec12e489adc777c215182b38d3",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 797.4259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's card effects prevent 4",
+      "baseline": 1108.3,
+      "width": 694.575,
+      "icon_inline": false
+    },
+    {
+      "text": "fewer life cards and 4 fewer stages of",
+      "baseline": 1167.3,
+      "width": 678.013,
+      "icon_inline": false
+    },
+    {
+      "text": "damage. This does not affect Endurance.",
+      "baseline": 1226.3,
+      "width": 728.287,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fa32abf318455431dc0abc3dba7b0ede8d207225594cf1caba5b3a03ee7091c2",
+      "sha256": "12165b1eabc038953821f705f5a9f8e2d33e88e5fe7849aed618fc73cc030482",
+      "bytes": 1394888,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "89c6abc46d90d9a6f54bffe8fc012bee2c6b5144af7936b62e68ca97a77c4e5e",
+      "sha256": "05ab50f1e82901b7405615874e57cd99f70da206b629a8484e6635f5fc52c3a5",
+      "bytes": 4285316,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "set": "baby-saga",
+  "backers": [
+    {
+      "id": "baby-173-trunks-searching",
+      "number": 173,
+      "name": "Trunks Searching",
+      "character": "Trunks",
+      "style_restriction": null,
+      "pur": 4,
+      "stages": [
+        4700000,
+        4680000,
+        4660000,
+        4640000,
+        4620000,
+        4600000
+      ],
+      "stage_mapping": "top_six_positional",
+      "verified": true,
+      "power": "POWER: Search your opponent's Life Deck for a Combat card and discard it.",
+      "cost_stages": null,
+      "attack": null,
+      "endurance": 1,
+      "source_card_id": "baby-173-trunks-searching",
+      "source_scan": "originals/173.jpg",
+      "native_path": "native/backers/baby-173-trunks-searching.json",
+      "native_sha256": "1ea21921b434d89b1a7a773e13ad76cc3797a492406c430b45551ebc2ec6d5d5"
+    }
+  ]
+}

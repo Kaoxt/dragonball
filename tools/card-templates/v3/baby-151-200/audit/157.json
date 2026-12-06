@@ -1,0 +1,87 @@
+{
+  "id": "baby-157-red-torso-pound",
+  "number": 157,
+  "source_scan_sha256": "1634232b9bf4449068a0db55f5d9c1039a70b7b5d79bebb1bde95e714b7a48e1",
+  "svg_sha256": "242c2ede0d83587033bb8e0dcc65bd5ba4c1b07795c13703efd80b8485a9e200",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 stages. If at least 3 Dragon Balls",
+      "baseline": 1108.3,
+      "width": 774.886,
+      "icon_inline": false
+    },
+    {
+      "text": "are in play, discard up to 2 Allies in play.",
+      "baseline": 1167.3,
+      "width": 714.518,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "266fa4a2505a1d374a7803ec038c59085e01751fef61dc8de1e14b641a69047c",
+      "sha256": "4f88e8e5fe7031c14bf8950ce0ffd2beb13ae8851d20d72a3ac642935dea7768",
+      "bytes": 1457810,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1e3350a92a1a1fc71f542d7aec9ed364fd856f282835aaee43ab76db034ad2e8",
+      "sha256": "8274b282d36e3f3b723c2ddf727cde6679d33535be420d7ce01d764079fbf756",
+      "bytes": 4529494,
+      "native_png_pixel_match": true
+    }
+  }
+}

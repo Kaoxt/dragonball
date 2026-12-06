@@ -1,0 +1,59 @@
+{
+  "id": "baby-191-blue-ball-gathering",
+  "number": 191,
+  "source_scan_sha256": "af70d05cfa36d468e6c9199253c364c55f1971c720d9a189b7ca677ff55e8dd2",
+  "svg_sha256": "92d1c9f9ad3e02348dacbb0ebf575a242209baf88dbb8348f94058e26470add3",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 1 per deck. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 531.601,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Search your Life Deck for a",
+      "baseline": 1108.3,
+      "width": 630.238,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball and play it. Banish after use.",
+      "baseline": 1167.3,
+      "width": 718.3890000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7eec270b67caf867232a36d9fedf1706ffae422db26c6937e4ccec9073c931fa",
+      "sha256": "c7841e387917283972aad0778721cea4561c0222af32ced7250e9863efc66849",
+      "bytes": 1364546,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c2b0a97031d50d116f443c436657ca89554465602d9139d6bf419511dd0ceacd",
+      "sha256": "4d940512028e261103c6fd39bda520a936fe5813a03e0ca5c26f5fe17b6b97b6",
+      "bytes": 4380866,
+      "native_png_pixel_match": true
+    }
+  }
+}

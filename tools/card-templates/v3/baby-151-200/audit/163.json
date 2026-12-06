@@ -1,0 +1,99 @@
+{
+  "id": "baby-163-saiyan-exertive-attack",
+  "number": 163,
+  "source_scan_sha256": "7e6cd8ec2589dc070127f5d0613c63e0a5a99168eb9410430ee0793b02ebe195",
+  "svg_sha256": "84e966af189e3b44d4d28a68102f6e4213990e8ac37ba3b033f59a54b8de183d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 8 life cards.",
+      "baseline": 1108.3,
+      "width": 690.1650000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower 4. If you performed a successful",
+      "baseline": 1167.3,
+      "width": 751.5620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack during your previous Attack",
+      "baseline": 1226.3,
+      "width": 620.9770000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Phase, discard up to 2 Drills in play.",
+      "baseline": 1285.3,
+      "width": 630.7280000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6ec70585ae919fad04f937f7dc46380807addfc2f07524fac4866003b582d4b5",
+      "sha256": "68bbe90aef8187fdeb6f532b2bc15f97ae58b8e70e0e42bfc195f9fc902d08f1",
+      "bytes": 1363148,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ebfa1a82e076629c639bd80c639167a8b3c5120c46a170b5a4445f1a771291cb",
+      "sha256": "ab069f858d13feb3320d08a72b911274568e2c4448c07d839dd7ed81f49f0836",
+      "bytes": 4432260,
+      "native_png_pixel_match": true
+    }
+  }
+}

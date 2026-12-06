@@ -1,0 +1,81 @@
+{
+  "id": "baby-198-blue-trap-drill",
+  "number": 198,
+  "source_scan_sha256": "a7b9178dd953310cc13feaa0b3b81940872ec3085597af6ab597bc80edf20dda",
+  "svg_sha256": "58ba526b20848b6139f47fdeebe425c8e25e5a11388285fb04e59f7639a574ca",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Each player may play",
+      "baseline": 1049.3,
+      "width": 679.9017499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "at most 1 Setup and at most 1 Drill per turn.",
+      "baseline": 1108.3,
+      "width": 757.6870000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      424.78,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      492.53,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      424.78,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5ba6d39877e8f9fba509d7d68c134e5e26b08d53e9b872a1d8e2569944d6b633",
+      "sha256": "bfa26851946ec615a893aa68db7fad6426850aa9011fe87ddb7782058e9417a1",
+      "bytes": 1519786,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7512f917d65352a9413f9527513cbf16766c514dafffdf65c7fe82e0ddb2057f",
+      "sha256": "0b97b5774a9fd351f4898880ea25b65605f166c434b898ab2b9da619ba3bf981",
+      "bytes": 5063108,
+      "native_png_pixel_match": true
+    }
+  }
+}

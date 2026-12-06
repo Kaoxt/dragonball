@@ -1,0 +1,81 @@
+{
+  "id": "baby-161-saiyan-charged-kamehameha",
+  "number": 161,
+  "source_scan_sha256": "47103b4f6f78ff5a70c476ecc18c5c2c79b6ff0048b71453afe466d779ad4d4f",
+  "svg_sha256": "7a3e47295572dde09671c3028dc20ca541a2c3a5dadc47e95e52f3836e514a4e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 17 life cards.",
+      "baseline": 1108.3,
+      "width": 700.259,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fdc062578f4236dd12591dcf3c3468d16723d552a48103c4f8bab94104dc8cb7",
+      "sha256": "8dfd230ef3a625e949d41b1fcc98b777ed699942d68acdeb62ec025f9ae63b0a",
+      "bytes": 1468320,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6e43fe055738406217cdcfd25f12ebe0be8291d0d3be66623e401f3695024beb",
+      "sha256": "0fe87fa3d54d7e1b086d1d045cda47c20c079b7b9545cefb91634b2ebf3ec63c",
+      "bytes": 4840586,
+      "native_png_pixel_match": true
+    }
+  }
+}

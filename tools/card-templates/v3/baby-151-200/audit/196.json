@@ -1,0 +1,99 @@
+{
+  "id": "baby-196-blue-summoning-mastery",
+  "number": 196,
+  "source_scan_sha256": "67d21499acceedb8b6767f2b77a284367068dbfeb76228e51c3ff7a9ffc0b1f6",
+  "svg_sha256": "4c00890b274531fcfe8eae0191d84df96af1ffc0b35e509c4a0bd3021918e1ec",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Once per Combat, you may discard",
+      "baseline": 1049.3,
+      "width": 664.4659473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "2 Blue Style cards from your hand as",
+      "baseline": 1108.3,
+      "width": 650.8180000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a defense to stop any attack. Your",
+      "baseline": 1167.3,
+      "width": 610.7850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent must deal 2 additional life cards",
+      "baseline": 1226.3,
+      "width": 746.3679999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage to capture a Dragon Ball.",
+      "baseline": 1285.3,
+      "width": 635.383,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      198.198,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      249.233,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      198.198,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e2736c7295a6d2ba81f72dae0661f7fe371c74ce95193027d4308db8994c057d",
+      "sha256": "6ca833f3b402b6cb9af825127b2dd61ac3a10e0503639a2f12e2edb64cae103b",
+      "bytes": 1540304,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "303baeac8bfb197c87ddca9fb8263d02a9139860fe5f6745d5b21d6795aefe0f",
+      "sha256": "6f5a19e7565c8d13418efd8da1a5fd21af806a1d2a7b1986334849fa4d687c48",
+      "bytes": 4934542,
+      "native_png_pixel_match": true
+    }
+  }
+}

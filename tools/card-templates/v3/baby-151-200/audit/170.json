@@ -1,0 +1,99 @@
+{
+  "id": "baby-170-sigma-force",
+  "number": 170,
+  "source_scan_sha256": "54139821a744bfc83d373f2efcedce35787d462e48b4ec90a648d767bcca9633",
+  "svg_sha256": "2ee998a6496804edb8031126213d550905b461005c76f4ee6feb01a245e76908",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack.",
+      "baseline": 1049.3,
+      "width": 338.35415554385935,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Draw 1 card.",
+      "baseline": 1108.3,
+      "width": 630.6790000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      361.107,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      415.653,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      361.107,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 2,
+  "stages": [
+    1200000,
+    1125000,
+    1050000,
+    975000,
+    900000,
+    825000,
+    750000,
+    675000,
+    600000,
+    525000,
+    450000,
+    375000,
+    300000,
+    225000,
+    150000,
+    75000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "47e2df6a8a9e818fe9f5bd83bcf8ad3434793732c18b756370853d89f3b623e5",
+      "sha256": "d5c176632635dedd4cc5521a9b0edc88fc87781e0892398d4d0eb623e0190dc7",
+      "bytes": 1524686,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "330b60145a8e580fc2b6aae39f9a8bbcb644c5081fbd6bdc0f87af1a9835f8d0",
+      "sha256": "e02fa8946ed28e93fc09289514087c5648d27e64e9b66fbe6f41e87f8177e260",
+      "bytes": 4944196,
+      "native_png_pixel_match": true
+    }
+  }
+}

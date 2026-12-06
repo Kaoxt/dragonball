@@ -1,0 +1,77 @@
+{
+  "id": "baby-169-shusugoro",
+  "number": 169,
+  "source_scan_sha256": "c4ec3e42440e00d0020053097cb2987810598dec330b775d62f6ee332a16893d",
+  "svg_sha256": "a56b0a35fb2425ac5bc1c01b94f12bb6fb2cbddf10c3dc3c8f7978569350ba5d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: When you use a card effect to discard",
+      "baseline": 1049.3,
+      "width": 822.367,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your opponent's Life Deck, increase",
+      "baseline": 1108.3,
+      "width": 840.7420000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "that amount by 2 for the rest of Combat.",
+      "baseline": 1167.3,
+      "width": 713.244,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    1600,
+    1500,
+    1400,
+    1300,
+    1200,
+    1100,
+    1000,
+    900,
+    800,
+    700,
+    600,
+    500,
+    400,
+    300,
+    200,
+    100,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7af14078d6928ed537c7a737c1c053160a304e3f4135132d94e3077e09c3b4ce",
+      "sha256": "c9bafa6db80b3165e09f50986b8e8b246d20c7f036100473e21d0a522a82264b",
+      "bytes": 1370136,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1debf0f28a162d3512b915a1d8191a58eae56fb9b4a37a33a02aca675406c353",
+      "sha256": "4f214c0a62d17199e1efe65a49bff1e39639ca5c08275c9d40f18c3cf08d3a0a",
+      "bytes": 4396784,
+      "native_png_pixel_match": true
+    }
+  }
+}

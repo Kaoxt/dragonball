@@ -1,0 +1,2647 @@
+[
+  {
+    "id": "baby-151-red-anticipation",
+    "name": "Red Anticipation",
+    "number": "151",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Event",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 2. POWER: Search your Life Deck for up to 3 Red Style cards and discard them. Look at and rearrange either the top 6 or the bottom 6 cards of your Life Deck or discard pile.",
+    "endurance": 2,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/151-red-anticipation-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-151_Red_Anticipation.jpg?v=1781351750",
+    "sourceNumber": "151",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-151-red-anticipation.webp?v=a94faa92849b",
+    "downloadImage": "/assets/cards/downloads/baby-151-red-anticipation.webp?v=0512f9f46729"
+  },
+  {
+    "id": "baby-152-red-dice-chucker",
+    "name": "Red Dice Chucker",
+    "number": "152",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 2. POWER: For the rest of Combat, your opponent's card effects prevent 4 fewer life cards and 4 fewer stages of damage. This does not affect Endurance.",
+    "endurance": 2,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/152-red-dice-chucker-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-152_Red_Dice_Chucker.jpg?v=1781351750",
+    "sourceNumber": "152",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-152-red-dice-chucker.webp?v=12165b1eabc0",
+    "downloadImage": "/assets/cards/downloads/baby-152-red-dice-chucker.webp?v=05ab50f1e829"
+  },
+  {
+    "id": "baby-153-red-double-guard",
+    "name": "Red Double Guard",
+    "number": "153",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Physical Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 0. Stops a physical attack. Remain X. X is the number of Dragon Balls you control.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/153-red-double-guard-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-153_Red_Double_Guard.jpg?v=1781351750",
+    "sourceNumber": "153",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-153-red-double-guard.webp?v=92b031c76a4e",
+    "downloadImage": "/assets/cards/downloads/baby-153-red-double-guard.webp?v=b719c11d1f1d"
+  },
+  {
+    "id": "baby-154-red-hasty-release",
+    "name": "Red Hasty Release",
+    "number": "154",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards. Empower 4. If at least 3 Dragon Balls are in play, discard up to 2 Setups in play.",
+    "endurance": 1,
+    "printedCost": 3,
+    "source": "https://dbzoutpost.com/products/154-red-hasty-release-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-154_Red_Hasty_Release.jpg?v=1781351750",
+    "sourceNumber": "154",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-154-red-hasty-release.webp?v=514299b3736d",
+    "downloadImage": "/assets/cards/downloads/baby-154-red-hasty-release.webp?v=e69f8417209d",
+    "attackPanel": {
+      "life_cards": 8,
+      "stages": null
+    }
+  },
+  {
+    "id": "baby-155-red-scissors",
+    "name": "Red Scissors",
+    "number": "155",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 1. POWER: Discard a Drill in play.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/155-red-scissors-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-155_Red_Scissors.jpg?v=1781351750",
+    "sourceNumber": "155",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-155-red-scissors.webp?v=e5821e6bbf2e",
+    "downloadImage": "/assets/cards/downloads/baby-155-red-scissors.webp?v=df0d1a6c8947"
+  },
+  {
+    "id": "baby-156-red-snappy-reflexes",
+    "name": "Red Snappy Reflexes",
+    "number": "156",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Event",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 0. Stops any attack. If your opponent has at least 3 Dragon Balls in play, capture a Dragon Ball. Banish after use.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/156-red-snappy-reflexes-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-156_Red_Snappy_Reflexes.jpg?v=1781351751",
+    "sourceNumber": "156",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-156-red-snappy-reflexes.webp?v=6b57f0614411",
+    "downloadImage": "/assets/cards/downloads/baby-156-red-snappy-reflexes.webp?v=acb21ec2014c"
+  },
+  {
+    "id": "baby-157-red-torso-pound",
+    "name": "Red Torso Pound",
+    "number": "157",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Physical Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 11 stages. If at least 3 Dragon Balls are in play, discard up to 2 Allies in play.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/157-red-torso-pound-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-157_Red_Torso_Pound.jpg?v=1781351750",
+    "sourceNumber": "157",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-157-red-torso-pound.webp?v=4f88e8e5fe70",
+    "downloadImage": "/assets/cards/downloads/baby-157-red-torso-pound.webp?v=8274b282d36e",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "fixed",
+        "value": 11
+      }
+    }
+  },
+  {
+    "id": "baby-158-red-traverse-punch",
+    "name": "Red Traverse Punch",
+    "number": "158",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Physical Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 2. Physical attack. DAMAGE: 8 stages. If your discard pile contains only Red Style cards, discard up to 2 Drills in play.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/158-red-traverse-punch-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-158_Red_Traverse_Punch.jpg?v=1781351750",
+    "sourceNumber": "158",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-158-red-traverse-punch.webp?v=46e3afcfdd0d",
+    "downloadImage": "/assets/cards/downloads/baby-158-red-traverse-punch.webp?v=e1477014723b",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "fixed",
+        "value": 8
+      }
+    }
+  },
+  {
+    "id": "baby-159-road-rage",
+    "name": "Road Rage",
+    "number": "159",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 1. POWER: Search your opponent's Life Deck for a non-Dragon Ball card and discard it. Banish after use.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/159-road-rage-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-159_Road_Rage.jpg?v=1781351750",
+    "sourceNumber": "159",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-159-road-rage.webp?v=282afd0f1358",
+    "downloadImage": "/assets/cards/downloads/baby-159-road-rage.webp?v=27b6fb979ab4"
+  },
+  {
+    "id": "baby-160-saiyan-agile-swerve",
+    "name": "Saiyan Agile Swerve",
+    "number": "160",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Event",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 0. Stops any attack. You may keep 1 extra card in your hand during this turn's Rejuvenation Step. Banish after use.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/160-saiyan-agile-swerve-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-160_Saiyan_Agile_Swerve.jpg?v=1781351750",
+    "sourceNumber": "160",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-160-saiyan-agile-swerve.webp?v=4c7cd1fd9ffe",
+    "downloadImage": "/assets/cards/downloads/baby-160-saiyan-agile-swerve.webp?v=56562b0fcf77"
+  },
+  {
+    "id": "baby-161-saiyan-charged-kamehameha",
+    "name": "Saiyan Charged Kamehameha",
+    "number": "161",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 2. Energy attack costing 5 stages. DAMAGE: 17 life cards.",
+    "endurance": 2,
+    "printedCost": 5,
+    "source": "https://dbzoutpost.com/products/161-saiyan-charged-kamehameha-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-161_Saiyan_Charged_Kamehameha.jpg?v=1781351750",
+    "sourceNumber": "161",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-161-saiyan-charged-kamehameha.webp?v=8dfd230ef3a6",
+    "downloadImage": "/assets/cards/downloads/baby-161-saiyan-charged-kamehameha.webp?v=0fe87fa3d54d",
+    "attackPanel": {
+      "life_cards": 17,
+      "stages": null
+    }
+  },
+  {
+    "id": "baby-162-saiyan-destiny",
+    "name": "Saiyan Destiny",
+    "number": "162",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Physical Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 0. Physical attack. DAMAGE: AT +3 stages. Remain 1.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/162-saiyan-destiny-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-162_Saiyan_Destiny.jpg?v=1781351750",
+    "sourceNumber": "162",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-162-saiyan-destiny.webp?v=90c80a1b1dcb",
+    "downloadImage": "/assets/cards/downloads/baby-162-saiyan-destiny.webp?v=f98ae090b5a5",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 3
+      }
+    }
+  },
+  {
+    "id": "baby-163-saiyan-exertive-attack",
+    "name": "Saiyan Exertive Attack",
+    "number": "163",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 8 life cards. Empower 4. If you performed a successful attack during your previous Attack Phase, discard up to 2 Drills in play.",
+    "endurance": 1,
+    "printedCost": 4,
+    "source": "https://dbzoutpost.com/products/163-saiyan-exertive-attack-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-163_Saiyan_Exertive_Attack.jpg?v=1781351750",
+    "sourceNumber": "163",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-163-saiyan-exertive-attack.webp?v=68bbe90aef81",
+    "downloadImage": "/assets/cards/downloads/baby-163-saiyan-exertive-attack.webp?v=ab069f858d13",
+    "attackPanel": {
+      "life_cards": 8,
+      "stages": null
+    }
+  },
+  {
+    "id": "baby-164-saiyan-planet-explosion",
+    "name": "Saiyan Planet Explosion",
+    "number": "164",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Saiyan Heritage only. Endurance 0. Stops an energy attack. Stop all energy attacks performed this Combat.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/164-saiyan-planet-explosion-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-164_Saiyan_Planet_Explosion.jpg?v=1781351750",
+    "sourceNumber": "164",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-164-saiyan-planet-explosion.webp?v=3de188273743",
+    "downloadImage": "/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp?v=4b0d56d0d2ae",
+    "restriction": "Saiyan Heritage only."
+  },
+  {
+    "id": "baby-165-saiyan-power-deflection",
+    "name": "Saiyan Power Deflection",
+    "number": "165",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 2. Stops an energy attack. During your next Power Up Step, you may banish 3 fewer cards from your discard pile to Ascend.",
+    "endurance": 2,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/165-saiyan-power-deflection-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-165_Saiyan_Power_Deflection.jpg?v=1781351750",
+    "sourceNumber": "165",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        {
+          "lines": [
+            3643,
+            3644
+          ],
+          "effect": "The entry names Saiyan Power Deflection, but misprints its card number as 185. The physical card is 165. Apply the reduced cost during the next Power Up Step specifically when Ascending."
+        }
+      ]
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-165-saiyan-power-deflection.webp?v=ae4ca4427abe",
+    "downloadImage": "/assets/cards/downloads/baby-165-saiyan-power-deflection.webp?v=01700c108740"
+  },
+  {
+    "id": "baby-166-saiyan-spirit-shock",
+    "name": "Saiyan Spirit Shock",
+    "number": "166",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Energy Combat",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Saiyan Heritage only. Endurance 2. Energy attack costing 4 stages. DAMAGE: 8 life cards. Empower 4. HIT: If you attacked during your previous Attack Phase, discard up to X Allies in play. X is your MP's level.",
+    "endurance": 2,
+    "printedCost": 4,
+    "source": "https://dbzoutpost.com/products/166-saiyan-spirit-shock-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-166_Saiyan_Spirit_Shock.jpg?v=1781351750",
+    "sourceNumber": "166",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-166-saiyan-spirit-shock.webp?v=0e0c82bdd404",
+    "downloadImage": "/assets/cards/downloads/baby-166-saiyan-spirit-shock.webp?v=847f637a6fac",
+    "restriction": "Saiyan Heritage only.",
+    "attackPanel": {
+      "life_cards": 8,
+      "stages": null
+    }
+  },
+  {
+    "id": "baby-167-saiyan-strength-drill",
+    "name": "Saiyan Strength Drill",
+    "number": "167",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Drill",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 2. Your attacks with the \"Saiyan Heritage only\" restriction deal +3 stages.",
+    "endurance": 2,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/167-saiyan-strength-drill-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-167_Saiyan_Strength_Drill.jpg?v=1781351750",
+    "sourceNumber": "167",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-167-saiyan-strength-drill.webp?v=d62d4e12b539",
+    "downloadImage": "/assets/cards/downloads/baby-167-saiyan-strength-drill.webp?v=9665afabf802"
+  },
+  {
+    "id": "baby-168-shu",
+    "name": "Shu",
+    "number": "168",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "POWER: Your opponent discards the top 4 cards of their Life Deck.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/168-shu-lv-1-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-168_Shu_Lv._1.jpg?v=1781351750",
+    "sourceNumber": "168",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-168-shu.webp?v=4adc06d475ac",
+    "downloadImage": "/assets/cards/downloads/baby-168-shu.webp?v=9abef85ac9da",
+    "alignment": "Villain",
+    "level": 1,
+    "pur": 2,
+    "powerStages": [
+      160,
+      150,
+      140,
+      130,
+      120,
+      110,
+      100,
+      90,
+      80,
+      70,
+      60,
+      50,
+      40,
+      30,
+      20,
+      10,
+      0
+    ],
+    "powerLevels": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160
+    ]
+  },
+  {
+    "id": "baby-169-shusugoro",
+    "name": "Shusugoro",
+    "number": "169",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "POWER: When you use a card effect to discard cards from your opponent's Life Deck, increase that amount by 2 for the rest of Combat.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/169-shusugoro-lv-1-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-169_Shusugoro_Lv._1.jpg?v=1781351750",
+    "sourceNumber": "169",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-169-shusugoro.webp?v=c9bafa6db80b",
+    "downloadImage": "/assets/cards/downloads/baby-169-shusugoro.webp?v=4f214c0a62d1",
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 1,
+    "powerStages": [
+      1600,
+      1500,
+      1400,
+      1300,
+      1200,
+      1100,
+      1000,
+      900,
+      800,
+      700,
+      600,
+      500,
+      400,
+      300,
+      200,
+      100,
+      0
+    ],
+    "powerLevels": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600
+    ]
+  },
+  {
+    "id": "baby-170-sigma-force",
+    "name": "Sigma Force",
+    "number": "170",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT +5 stages. Draw 1 card.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/170-sigma-force-lv-1-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-170_Sigma_Force_Lv._1.jpg?v=1781351751",
+    "sourceNumber": "170",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-170-sigma-force.webp?v=d5c176632635",
+    "downloadImage": "/assets/cards/downloads/baby-170-sigma-force.webp?v=e02fa8946ed2",
+    "alignment": "Villain",
+    "level": 1,
+    "pur": 2,
+    "powerStages": [
+      1200000,
+      1125000,
+      1050000,
+      975000,
+      900000,
+      825000,
+      750000,
+      675000,
+      600000,
+      525000,
+      450000,
+      375000,
+      300000,
+      225000,
+      150000,
+      75000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      75000,
+      150000,
+      225000,
+      300000,
+      375000,
+      450000,
+      525000,
+      600000,
+      675000,
+      750000,
+      825000,
+      900000,
+      975000,
+      1050000,
+      1125000,
+      1200000
+    ],
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 5
+      }
+    }
+  },
+  {
+    "id": "baby-171-sugoro",
+    "name": "Sugoro",
+    "number": "171",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "POWER: Banish 4 cards from your opponent's discard pile.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/171-sugoro-lv-1-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-171_Sugoro_Lv._1.jpg?v=1781351750",
+    "sourceNumber": "171",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-171-sugoro.webp?v=fdb785bc5fc4",
+    "downloadImage": "/assets/cards/downloads/baby-171-sugoro.webp?v=0a4abfe71b69",
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 1,
+    "powerStages": [
+      1600,
+      1500,
+      1400,
+      1300,
+      1200,
+      1100,
+      1000,
+      900,
+      800,
+      700,
+      600,
+      500,
+      400,
+      300,
+      200,
+      100,
+      0
+    ],
+    "powerLevels": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600
+    ]
+  },
+  {
+    "id": "baby-172-sugoro-shapeshifter",
+    "name": "Sugoro, Shapeshifter",
+    "number": "172",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "GT Focused Format only. POWER: Banish this Personality to search your Life Deck for a Setup or Drill and play it.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/172-sugoro-shapeshifter-lv-2-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-172_Sugoro_Shapeshifter_Lv._2.jpg?v=1781351750",
+    "sourceNumber": "172",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        {
+          "lines": [
+            3807,
+            3808
+          ],
+          "effect": "GT – Focused Format only."
+        }
+      ]
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-172-sugoro-shapeshifter.webp?v=9dd56740524e",
+    "downloadImage": "/assets/cards/downloads/baby-172-sugoro-shapeshifter.webp?v=7b40cf82a3a6",
+    "alignment": "Hero",
+    "level": 2,
+    "pur": 3,
+    "powerStages": [
+      3200,
+      3000,
+      2800,
+      2600,
+      2400,
+      2200,
+      2000,
+      1800,
+      1600,
+      1400,
+      1200,
+      1000,
+      800,
+      600,
+      400,
+      200,
+      0
+    ],
+    "powerLevels": [
+      0,
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1200,
+      1400,
+      1600,
+      1800,
+      2000,
+      2200,
+      2400,
+      2600,
+      2800,
+      3000,
+      3200
+    ],
+    "restriction": "GT Focused Format only."
+  },
+  {
+    "id": "baby-173-trunks-searching",
+    "name": "Trunks Searching",
+    "number": "173",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Endurance 1. POWER: Search your opponent's Life Deck for a Combat card and discard it.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/173-trunks-searching-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-173_Trunks_Searching.jpg?v=1781351750",
+    "sourceNumber": "173",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-173-trunks-searching.webp?v=b73cb276a961",
+    "downloadImage": "/assets/cards/downloads/baby-173-trunks-searching.webp?v=717f543d5021",
+    "gtBacker": {
+      "verified": true,
+      "characters": [
+        "Trunks"
+      ],
+      "style": "",
+      "pur": 4,
+      "stages": [
+        4700000,
+        4680000,
+        4660000,
+        4640000,
+        4620000,
+        4600000
+      ],
+      "power": {
+        "rules": "POWER: Search your opponent's Life Deck for a Combat card and discard it."
+      },
+      "originalEndurance": 1,
+      "native": {
+        "pur": {
+          "text": "4",
+          "bounds": [
+            88.91,
+            878.29,
+            42.18000000000001,
+            60.42000000000007
+          ],
+          "paths": [
+            {
+              "d": "M92.9 927.405V917.335H131.09V927.405H92.9ZM88.91 927.405V915.625L109.525 878.29H123.205L95.37 927.405H88.91ZM112.185 905.46H125.01V938.71H112.185V905.46Z",
+              "fill": "#f4f4f2",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "text": "4,700,000",
+            "bounds": [
+              859.108,
+              160.008909,
+              171.89200000000005,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M861.166 185.341909V180.147909H880.864V185.341909H861.166ZM859.108 185.341909V179.265909L869.741 160.008909H876.797L862.44 185.341909H859.108ZM871.113 174.022909H877.728V191.172909H871.113V174.022909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M882.677 183.920909H889.782V187.840909L884.882 198.277909H882.677V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M907.912 160.008909V165.496909H892.036V160.008909H907.912ZM909.578 160.008909V163.928909L900.562 191.172909H893.31L904.041 160.008909H909.578Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 165.447909V185.733909Q930.305 188.281909 928.884 189.727409Q927.463 191.172909 924.131 191.172909H918.055Q914.723 191.172909 913.2775 189.727409Q911.832 188.281909 911.832 185.733909V165.447909Q911.832 162.899909 913.2775 161.454409Q914.723 160.008909 918.055 160.008909H924.131Q927.463 160.008909 928.884 161.454409Q930.305 162.899909 930.305 165.447909ZM923.298 184.802909V166.378909Q923.298 165.692909 923.004 165.423409Q922.71 165.153909 921.975 165.153909H920.162Q919.427 165.153909 919.133 165.423409Q918.839 165.692909 918.839 166.378909V184.802909Q918.839 185.439909 919.133 185.733909Q919.427 186.027909 920.162 186.027909H921.975Q922.71 186.027909 923.004 185.733909Q923.298 185.439909 923.298 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 165.447909V185.733909Q952.796 188.281909 951.375 189.727409Q949.954 191.172909 946.622 191.172909H940.546Q937.214 191.172909 935.7685 189.727409Q934.323 188.281909 934.323 185.733909V165.447909Q934.323 162.899909 935.7685 161.454409Q937.214 160.008909 940.546 160.008909H946.622Q949.954 160.008909 951.375 161.454409Q952.796 162.899909 952.796 165.447909ZM945.789 184.802909V166.378909Q945.789 165.692909 945.495 165.423409Q945.201 165.153909 944.466 165.153909H942.653Q941.918 165.153909 941.624 165.423409Q941.33 165.692909 941.33 166.378909V184.802909Q941.33 185.439909 941.624 185.733909Q941.918 186.027909 942.653 186.027909H944.466Q945.201 186.027909 945.495 185.733909Q945.789 185.439909 945.789 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 183.920909H963.723V187.840909L958.823 198.277909H956.618V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 165.447909V185.733909Q986.018 188.281909 984.597 189.727409Q983.176 191.172909 979.844 191.172909H973.768Q970.436 191.172909 968.9905 189.727409Q967.545 188.281909 967.545 185.733909V165.447909Q967.545 162.899909 968.9905 161.454409Q970.436 160.008909 973.768 160.008909H979.844Q983.176 160.008909 984.597 161.454409Q986.018 162.899909 986.018 165.447909ZM979.011 184.802909V166.378909Q979.011 165.692909 978.717 165.423409Q978.423 165.153909 977.688 165.153909H975.875Q975.14 165.153909 974.846 165.423409Q974.552 165.692909 974.552 166.378909V184.802909Q974.552 185.439909 974.846 185.733909Q975.14 186.027909 975.875 186.027909H977.688Q978.423 186.027909 978.717 185.733909Q979.011 185.439909 979.011 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 165.447909V185.733909Q1008.509 188.281909 1007.088 189.727409Q1005.667 191.172909 1002.335 191.172909H996.259Q992.927 191.172909 991.4815 189.727409Q990.036 188.281909 990.036 185.733909V165.447909Q990.036 162.899909 991.4815 161.454409Q992.927 160.008909 996.259 160.008909H1002.335Q1005.667 160.008909 1007.088 161.454409Q1008.509 162.899909 1008.509 165.447909ZM1001.502 184.802909V166.378909Q1001.502 165.692909 1001.208 165.423409Q1000.914 165.153909 1000.179 165.153909H998.366Q997.631 165.153909 997.337 165.423409Q997.043 165.692909 997.043 166.378909V184.802909Q997.043 185.439909 997.337 185.733909Q997.631 186.027909 998.366 186.027909H1000.179Q1000.914 186.027909 1001.208 185.733909Q1001.502 185.439909 1001.502 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 165.447909V185.733909Q1031 188.281909 1029.579 189.727409Q1028.158 191.172909 1024.826 191.172909H1018.75Q1015.418 191.172909 1013.9725 189.727409Q1012.527 188.281909 1012.527 185.733909V165.447909Q1012.527 162.899909 1013.9725 161.454409Q1015.418 160.008909 1018.75 160.008909H1024.826Q1028.158 160.008909 1029.579 161.454409Q1031 162.899909 1031 165.447909ZM1023.993 184.802909V166.378909Q1023.993 165.692909 1023.699 165.423409Q1023.405 165.153909 1022.67 165.153909H1020.857Q1020.122 165.153909 1019.828 165.423409Q1019.534 165.692909 1019.534 166.378909V184.802909Q1019.534 185.439909 1019.828 185.733909Q1020.122 186.027909 1020.857 186.027909H1022.67Q1023.405 186.027909 1023.699 185.733909Q1023.993 185.439909 1023.993 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,680,000",
+            "bounds": [
+              855.286,
+              224.690727,
+              175.71400000000006,
+              38.26899999999998
+            ],
+            "paths": [
+              {
+                "d": "M857.344 250.023727V244.829727H877.042V250.023727H857.344ZM855.286 250.023727V243.947727L865.919 224.690727H872.975L858.618 250.023727H855.286ZM867.291 238.704727H873.906V255.854727H867.291V238.704727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M878.855 248.602727H885.96V252.522727L881.06 262.959727H878.855V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M901.346 249.484727V243.653727Q901.346 242.967727 901.0765 242.698227Q900.807 242.428727 900.023 242.428727H894.78V237.479727H901.983Q905.315 237.479727 906.7605 238.925227Q908.206 240.370727 908.206 242.869727V250.415727Q908.206 252.963727 906.7605 254.409227Q905.315 255.854727 901.983 255.854727H898.749V250.709727H900.023Q900.807 250.709727 901.0765 250.415727Q901.346 250.121727 901.346 249.484727ZM896.642 231.060727V249.484727Q896.642 250.121727 896.936 250.415727Q897.23 250.709727 897.916 250.709727H899.19V255.854727H896.005Q892.673 255.854727 891.2275 254.409227Q889.782 252.963727 889.782 250.415727V230.129727Q889.782 227.581727 891.2275 226.136227Q892.673 224.690727 896.005 224.690727H899.19V229.835727H897.916Q897.23 229.835727 896.936 230.105227Q896.642 230.374727 896.642 231.060727ZM901.003 234.294727V231.060727Q901.003 230.374727 900.7335 230.105227Q900.464 229.835727 899.68 229.835727H898.504V224.690727H901.64Q904.972 224.690727 906.4175 226.136227Q907.863 227.581727 907.863 230.129727V234.294727H901.003Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M918.594 243.555727V249.533727Q918.594 250.219727 918.888 250.489227Q919.182 250.758727 919.917 250.758727H921.436V255.854727H918.055Q914.723 255.854727 913.2775 254.409227Q911.832 252.963727 911.832 250.415727V244.290727Q911.832 242.673727 912.322 241.595727Q912.812 240.517727 913.988 240.027727Q912.812 239.488727 912.322 238.312727Q911.832 237.136727 911.832 235.470727V230.129727Q911.832 227.581727 913.2775 226.136227Q914.723 224.690727 918.055 224.690727H921.338V229.786727H919.917Q919.182 229.786727 918.888 230.056227Q918.594 230.325727 918.594 231.011727V236.646727Q918.594 237.283727 918.888 237.553227Q919.182 237.822727 919.917 237.822727H921.289V242.330727H919.917Q919.182 242.330727 918.888 242.600227Q918.594 242.869727 918.594 243.555727ZM923.641 236.646727V231.011727Q923.641 230.325727 923.347 230.056227Q923.053 229.786727 922.318 229.786727H921.093V224.690727H924.18Q927.512 224.690727 928.933 226.136227Q930.354 227.581727 930.354 230.129727V235.470727Q930.354 237.136727 929.8885 238.312727Q929.423 239.488727 928.198 240.027727Q929.423 240.517727 929.8885 241.595727Q930.354 242.673727 930.354 244.290727V250.415727Q930.354 252.963727 928.933 254.409227Q927.512 255.854727 924.18 255.854727H921.093V250.758727H922.318Q923.053 250.758727 923.347 250.489227Q923.641 250.219727 923.641 249.533727V243.555727Q923.641 242.869727 923.347 242.600227Q923.053 242.330727 922.318 242.330727H920.897V237.822727H922.318Q923.053 237.822727 923.347 237.553227Q923.641 237.283727 923.641 236.646727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 230.129727V250.415727Q952.796 252.963727 951.375 254.409227Q949.954 255.854727 946.622 255.854727H940.546Q937.214 255.854727 935.7685 254.409227Q934.323 252.963727 934.323 250.415727V230.129727Q934.323 227.581727 935.7685 226.136227Q937.214 224.690727 940.546 224.690727H946.622Q949.954 224.690727 951.375 226.136227Q952.796 227.581727 952.796 230.129727ZM945.789 249.484727V231.060727Q945.789 230.374727 945.495 230.105227Q945.201 229.835727 944.466 229.835727H942.653Q941.918 229.835727 941.624 230.105227Q941.33 230.374727 941.33 231.060727V249.484727Q941.33 250.121727 941.624 250.415727Q941.918 250.709727 942.653 250.709727H944.466Q945.201 250.709727 945.495 250.415727Q945.789 250.121727 945.789 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 248.602727H963.723V252.522727L958.823 262.959727H956.618V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 230.129727V250.415727Q986.018 252.963727 984.597 254.409227Q983.176 255.854727 979.844 255.854727H973.768Q970.436 255.854727 968.9905 254.409227Q967.545 252.963727 967.545 250.415727V230.129727Q967.545 227.581727 968.9905 226.136227Q970.436 224.690727 973.768 224.690727H979.844Q983.176 224.690727 984.597 226.136227Q986.018 227.581727 986.018 230.129727ZM979.011 249.484727V231.060727Q979.011 230.374727 978.717 230.105227Q978.423 229.835727 977.688 229.835727H975.875Q975.14 229.835727 974.846 230.105227Q974.552 230.374727 974.552 231.060727V249.484727Q974.552 250.121727 974.846 250.415727Q975.14 250.709727 975.875 250.709727H977.688Q978.423 250.709727 978.717 250.415727Q979.011 250.121727 979.011 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 230.129727V250.415727Q1008.509 252.963727 1007.088 254.409227Q1005.667 255.854727 1002.335 255.854727H996.259Q992.927 255.854727 991.4815 254.409227Q990.036 252.963727 990.036 250.415727V230.129727Q990.036 227.581727 991.4815 226.136227Q992.927 224.690727 996.259 224.690727H1002.335Q1005.667 224.690727 1007.088 226.136227Q1008.509 227.581727 1008.509 230.129727ZM1001.502 249.484727V231.060727Q1001.502 230.374727 1001.208 230.105227Q1000.914 229.835727 1000.179 229.835727H998.366Q997.631 229.835727 997.337 230.105227Q997.043 230.374727 997.043 231.060727V249.484727Q997.043 250.121727 997.337 250.415727Q997.631 250.709727 998.366 250.709727H1000.179Q1000.914 250.709727 1001.208 250.415727Q1001.502 250.121727 1001.502 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 230.129727V250.415727Q1031 252.963727 1029.579 254.409227Q1028.158 255.854727 1024.826 255.854727H1018.75Q1015.418 255.854727 1013.9725 254.409227Q1012.527 252.963727 1012.527 250.415727V230.129727Q1012.527 227.581727 1013.9725 226.136227Q1015.418 224.690727 1018.75 224.690727H1024.826Q1028.158 224.690727 1029.579 226.136227Q1031 227.581727 1031 230.129727ZM1023.993 249.484727V231.060727Q1023.993 230.374727 1023.699 230.105227Q1023.405 229.835727 1022.67 229.835727H1020.857Q1020.122 229.835727 1019.828 230.105227Q1019.534 230.374727 1019.534 231.060727V249.484727Q1019.534 250.121727 1019.828 250.415727Q1020.122 250.709727 1020.857 250.709727H1022.67Q1023.405 250.709727 1023.699 250.415727Q1023.993 250.121727 1023.993 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,660,000",
+            "bounds": [
+              855.531,
+              289.372545,
+              175.46900000000005,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M857.589 314.705545V309.511545H877.287V314.705545H857.589ZM855.531 314.705545V308.629545L866.164 289.372545H873.22L858.863 314.705545H855.531ZM867.536 303.386545H874.151V320.536545H867.536V303.386545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.1 313.284545H886.205V317.204545L881.305 327.641545H879.1V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M901.591 314.166545V308.335545Q901.591 307.649545 901.3215 307.380045Q901.052 307.110545 900.268 307.110545H895.025V302.161545H902.228Q905.56 302.161545 907.0055 303.607045Q908.451 305.052545 908.451 307.551545V315.097545Q908.451 317.645545 907.0055 319.091045Q905.56 320.536545 902.228 320.536545H898.994V315.391545H900.268Q901.052 315.391545 901.3215 315.097545Q901.591 314.803545 901.591 314.166545ZM896.887 295.742545V314.166545Q896.887 314.803545 897.181 315.097545Q897.475 315.391545 898.161 315.391545H899.435V320.536545H896.25Q892.918 320.536545 891.4725 319.091045Q890.027 317.645545 890.027 315.097545V294.811545Q890.027 292.263545 891.4725 290.818045Q892.918 289.372545 896.25 289.372545H899.435V294.517545H898.161Q897.475 294.517545 897.181 294.787045Q896.887 295.056545 896.887 295.742545ZM901.248 298.976545V295.742545Q901.248 295.056545 900.9785 294.787045Q900.709 294.517545 899.925 294.517545H898.749V289.372545H901.885Q905.217 289.372545 906.6625 290.818045Q908.108 292.263545 908.108 294.811545V298.976545H901.248Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M923.739 314.166545V308.335545Q923.739 307.649545 923.4695 307.380045Q923.2 307.110545 922.416 307.110545H917.173V302.161545H924.376Q927.708 302.161545 929.1535 303.607045Q930.599 305.052545 930.599 307.551545V315.097545Q930.599 317.645545 929.1535 319.091045Q927.708 320.536545 924.376 320.536545H921.142V315.391545H922.416Q923.2 315.391545 923.4695 315.097545Q923.739 314.803545 923.739 314.166545ZM919.035 295.742545V314.166545Q919.035 314.803545 919.329 315.097545Q919.623 315.391545 920.309 315.391545H921.583V320.536545H918.398Q915.066 320.536545 913.6205 319.091045Q912.175 317.645545 912.175 315.097545V294.811545Q912.175 292.263545 913.6205 290.818045Q915.066 289.372545 918.398 289.372545H921.583V294.517545H920.309Q919.623 294.517545 919.329 294.787045Q919.035 295.056545 919.035 295.742545ZM923.396 298.976545V295.742545Q923.396 295.056545 923.1265 294.787045Q922.857 294.517545 922.073 294.517545H920.897V289.372545H924.033Q927.365 289.372545 928.8105 290.818045Q930.256 292.263545 930.256 294.811545V298.976545H923.396Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 294.811545V315.097545Q952.796 317.645545 951.375 319.091045Q949.954 320.536545 946.622 320.536545H940.546Q937.214 320.536545 935.7685 319.091045Q934.323 317.645545 934.323 315.097545V294.811545Q934.323 292.263545 935.7685 290.818045Q937.214 289.372545 940.546 289.372545H946.622Q949.954 289.372545 951.375 290.818045Q952.796 292.263545 952.796 294.811545ZM945.789 314.166545V295.742545Q945.789 295.056545 945.495 294.787045Q945.201 294.517545 944.466 294.517545H942.653Q941.918 294.517545 941.624 294.787045Q941.33 295.056545 941.33 295.742545V314.166545Q941.33 314.803545 941.624 315.097545Q941.918 315.391545 942.653 315.391545H944.466Q945.201 315.391545 945.495 315.097545Q945.789 314.803545 945.789 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 313.284545H963.723V317.204545L958.823 327.641545H956.618V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 294.811545V315.097545Q986.018 317.645545 984.597 319.091045Q983.176 320.536545 979.844 320.536545H973.768Q970.436 320.536545 968.9905 319.091045Q967.545 317.645545 967.545 315.097545V294.811545Q967.545 292.263545 968.9905 290.818045Q970.436 289.372545 973.768 289.372545H979.844Q983.176 289.372545 984.597 290.818045Q986.018 292.263545 986.018 294.811545ZM979.011 314.166545V295.742545Q979.011 295.056545 978.717 294.787045Q978.423 294.517545 977.688 294.517545H975.875Q975.14 294.517545 974.846 294.787045Q974.552 295.056545 974.552 295.742545V314.166545Q974.552 314.803545 974.846 315.097545Q975.14 315.391545 975.875 315.391545H977.688Q978.423 315.391545 978.717 315.097545Q979.011 314.803545 979.011 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 294.811545V315.097545Q1008.509 317.645545 1007.088 319.091045Q1005.667 320.536545 1002.335 320.536545H996.259Q992.927 320.536545 991.4815 319.091045Q990.036 317.645545 990.036 315.097545V294.811545Q990.036 292.263545 991.4815 290.818045Q992.927 289.372545 996.259 289.372545H1002.335Q1005.667 289.372545 1007.088 290.818045Q1008.509 292.263545 1008.509 294.811545ZM1001.502 314.166545V295.742545Q1001.502 295.056545 1001.208 294.787045Q1000.914 294.517545 1000.179 294.517545H998.366Q997.631 294.517545 997.337 294.787045Q997.043 295.056545 997.043 295.742545V314.166545Q997.043 314.803545 997.337 315.097545Q997.631 315.391545 998.366 315.391545H1000.179Q1000.914 315.391545 1001.208 315.097545Q1001.502 314.803545 1001.502 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 294.811545V315.097545Q1031 317.645545 1029.579 319.091045Q1028.158 320.536545 1024.826 320.536545H1018.75Q1015.418 320.536545 1013.9725 319.091045Q1012.527 317.645545 1012.527 315.097545V294.811545Q1012.527 292.263545 1013.9725 290.818045Q1015.418 289.372545 1018.75 289.372545H1024.826Q1028.158 289.372545 1029.579 290.818045Q1031 292.263545 1031 294.811545ZM1023.993 314.166545V295.742545Q1023.993 295.056545 1023.699 294.787045Q1023.405 294.517545 1022.67 294.517545H1020.857Q1020.122 294.517545 1019.828 294.787045Q1019.534 295.056545 1019.534 295.742545V314.166545Q1019.534 314.803545 1019.828 315.097545Q1020.122 315.391545 1020.857 315.391545H1022.67Q1023.405 315.391545 1023.699 315.097545Q1023.993 314.803545 1023.993 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,640,000",
+            "bounds": [
+              855.482,
+              354.054364,
+              175.51800000000003,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M857.54 379.387364V374.193364H877.238V379.387364H857.54ZM855.482 379.387364V373.311364L866.115 354.054364H873.171L858.814 379.387364H855.482ZM867.487 368.068364H874.102V385.218364H867.487V368.068364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.051 377.966364H886.156V381.886364L881.256 392.323364H879.051V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M901.542 378.848364V373.017364Q901.542 372.331364 901.2725 372.061864Q901.003 371.792364 900.219 371.792364H894.976V366.843364H902.179Q905.511 366.843364 906.9565 368.288864Q908.402 369.734364 908.402 372.233364V379.779364Q908.402 382.327364 906.9565 383.772864Q905.511 385.218364 902.179 385.218364H898.945V380.073364H900.219Q901.003 380.073364 901.2725 379.779364Q901.542 379.485364 901.542 378.848364ZM896.838 360.424364V378.848364Q896.838 379.485364 897.132 379.779364Q897.426 380.073364 898.112 380.073364H899.386V385.218364H896.201Q892.869 385.218364 891.4235 383.772864Q889.978 382.327364 889.978 379.779364V359.493364Q889.978 356.945364 891.4235 355.499864Q892.869 354.054364 896.201 354.054364H899.386V359.199364H898.112Q897.426 359.199364 897.132 359.468864Q896.838 359.738364 896.838 360.424364ZM901.199 363.658364V360.424364Q901.199 359.738364 900.9295 359.468864Q900.66 359.199364 899.876 359.199364H898.7V354.054364H901.836Q905.168 354.054364 906.6135 355.499864Q908.059 356.945364 908.059 359.493364V363.658364H901.199Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M912.616 379.387364V374.193364H932.314V379.387364H912.616ZM910.558 379.387364V373.311364L921.191 354.054364H928.247L913.89 379.387364H910.558ZM922.563 368.068364H929.178V385.218364H922.563V368.068364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 359.493364V379.779364Q952.796 382.327364 951.375 383.772864Q949.954 385.218364 946.622 385.218364H940.546Q937.214 385.218364 935.7685 383.772864Q934.323 382.327364 934.323 379.779364V359.493364Q934.323 356.945364 935.7685 355.499864Q937.214 354.054364 940.546 354.054364H946.622Q949.954 354.054364 951.375 355.499864Q952.796 356.945364 952.796 359.493364ZM945.789 378.848364V360.424364Q945.789 359.738364 945.495 359.468864Q945.201 359.199364 944.466 359.199364H942.653Q941.918 359.199364 941.624 359.468864Q941.33 359.738364 941.33 360.424364V378.848364Q941.33 379.485364 941.624 379.779364Q941.918 380.073364 942.653 380.073364H944.466Q945.201 380.073364 945.495 379.779364Q945.789 379.485364 945.789 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 377.966364H963.723V381.886364L958.823 392.323364H956.618V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 359.493364V379.779364Q986.018 382.327364 984.597 383.772864Q983.176 385.218364 979.844 385.218364H973.768Q970.436 385.218364 968.9905 383.772864Q967.545 382.327364 967.545 379.779364V359.493364Q967.545 356.945364 968.9905 355.499864Q970.436 354.054364 973.768 354.054364H979.844Q983.176 354.054364 984.597 355.499864Q986.018 356.945364 986.018 359.493364ZM979.011 378.848364V360.424364Q979.011 359.738364 978.717 359.468864Q978.423 359.199364 977.688 359.199364H975.875Q975.14 359.199364 974.846 359.468864Q974.552 359.738364 974.552 360.424364V378.848364Q974.552 379.485364 974.846 379.779364Q975.14 380.073364 975.875 380.073364H977.688Q978.423 380.073364 978.717 379.779364Q979.011 379.485364 979.011 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 359.493364V379.779364Q1008.509 382.327364 1007.088 383.772864Q1005.667 385.218364 1002.335 385.218364H996.259Q992.927 385.218364 991.4815 383.772864Q990.036 382.327364 990.036 379.779364V359.493364Q990.036 356.945364 991.4815 355.499864Q992.927 354.054364 996.259 354.054364H1002.335Q1005.667 354.054364 1007.088 355.499864Q1008.509 356.945364 1008.509 359.493364ZM1001.502 378.848364V360.424364Q1001.502 359.738364 1001.208 359.468864Q1000.914 359.199364 1000.179 359.199364H998.366Q997.631 359.199364 997.337 359.468864Q997.043 359.738364 997.043 360.424364V378.848364Q997.043 379.485364 997.337 379.779364Q997.631 380.073364 998.366 380.073364H1000.179Q1000.914 380.073364 1001.208 379.779364Q1001.502 379.485364 1001.502 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 359.493364V379.779364Q1031 382.327364 1029.579 383.772864Q1028.158 385.218364 1024.826 385.218364H1018.75Q1015.418 385.218364 1013.9725 383.772864Q1012.527 382.327364 1012.527 379.779364V359.493364Q1012.527 356.945364 1013.9725 355.499864Q1015.418 354.054364 1018.75 354.054364H1024.826Q1028.158 354.054364 1029.579 355.499864Q1031 356.945364 1031 359.493364ZM1023.993 378.848364V360.424364Q1023.993 359.738364 1023.699 359.468864Q1023.405 359.199364 1022.67 359.199364H1020.857Q1020.122 359.199364 1019.828 359.468864Q1019.534 359.738364 1019.534 360.424364V378.848364Q1019.534 379.485364 1019.828 379.779364Q1020.122 380.073364 1020.857 380.073364H1022.67Q1023.405 380.073364 1023.699 379.779364Q1023.993 379.485364 1023.993 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,620,000",
+            "bounds": [
+              857.344,
+              418.736182,
+              173.65599999999995,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M859.402 444.069182V438.875182H879.1V444.069182H859.402ZM857.344 444.069182V437.993182L867.977 418.736182H875.033L860.676 444.069182H857.344ZM869.349 432.750182H875.964V449.900182H869.349V432.750182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M880.913 442.648182H888.018V446.568182L883.118 457.005182H880.913V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M903.404 443.530182V437.699182Q903.404 437.013182 903.1345 436.743682Q902.865 436.474182 902.081 436.474182H896.838V431.525182H904.041Q907.373 431.525182 908.8185 432.970682Q910.264 434.416182 910.264 436.915182V444.461182Q910.264 447.009182 908.8185 448.454682Q907.373 449.900182 904.041 449.900182H900.807V444.755182H902.081Q902.865 444.755182 903.1345 444.461182Q903.404 444.167182 903.404 443.530182ZM898.7 425.106182V443.530182Q898.7 444.167182 898.994 444.461182Q899.288 444.755182 899.974 444.755182H901.248V449.900182H898.063Q894.731 449.900182 893.2855 448.454682Q891.84 447.009182 891.84 444.461182V424.175182Q891.84 421.627182 893.2855 420.181682Q894.731 418.736182 898.063 418.736182H901.248V423.881182H899.974Q899.288 423.881182 898.994 424.150682Q898.7 424.420182 898.7 425.106182ZM903.061 428.340182V425.106182Q903.061 424.420182 902.7915 424.150682Q902.522 423.881182 901.738 423.881182H900.562V418.736182H903.698Q907.03 418.736182 908.4755 420.181682Q909.921 421.627182 909.921 424.175182V428.340182H903.061Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M920.162 425.106182V429.222182H913.155V424.175182Q913.155 421.627182 914.576 420.181682Q915.997 418.736182 919.329 418.736182H924.621Q927.953 418.736182 929.423 420.181682Q930.893 421.627182 930.893 424.175182V428.095182Q930.893 430.447182 930.207 432.113182Q929.521 433.779182 928.1 435.592182L921.828 444.755182H930.991V449.900182H913.302V445.147182L921.926 433.583182Q923.151 432.015182 923.5675 430.839182Q923.984 429.663182 923.984 428.046182V425.106182Q923.984 424.420182 923.69 424.150682Q923.396 423.881182 922.661 423.881182H921.436Q920.75 423.881182 920.456 424.150682Q920.162 424.420182 920.162 425.106182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 424.175182V444.461182Q952.796 447.009182 951.375 448.454682Q949.954 449.900182 946.622 449.900182H940.546Q937.214 449.900182 935.7685 448.454682Q934.323 447.009182 934.323 444.461182V424.175182Q934.323 421.627182 935.7685 420.181682Q937.214 418.736182 940.546 418.736182H946.622Q949.954 418.736182 951.375 420.181682Q952.796 421.627182 952.796 424.175182ZM945.789 443.530182V425.106182Q945.789 424.420182 945.495 424.150682Q945.201 423.881182 944.466 423.881182H942.653Q941.918 423.881182 941.624 424.150682Q941.33 424.420182 941.33 425.106182V443.530182Q941.33 444.167182 941.624 444.461182Q941.918 444.755182 942.653 444.755182H944.466Q945.201 444.755182 945.495 444.461182Q945.789 444.167182 945.789 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 442.648182H963.723V446.568182L958.823 457.005182H956.618V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 424.175182V444.461182Q986.018 447.009182 984.597 448.454682Q983.176 449.900182 979.844 449.900182H973.768Q970.436 449.900182 968.9905 448.454682Q967.545 447.009182 967.545 444.461182V424.175182Q967.545 421.627182 968.9905 420.181682Q970.436 418.736182 973.768 418.736182H979.844Q983.176 418.736182 984.597 420.181682Q986.018 421.627182 986.018 424.175182ZM979.011 443.530182V425.106182Q979.011 424.420182 978.717 424.150682Q978.423 423.881182 977.688 423.881182H975.875Q975.14 423.881182 974.846 424.150682Q974.552 424.420182 974.552 425.106182V443.530182Q974.552 444.167182 974.846 444.461182Q975.14 444.755182 975.875 444.755182H977.688Q978.423 444.755182 978.717 444.461182Q979.011 444.167182 979.011 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 424.175182V444.461182Q1008.509 447.009182 1007.088 448.454682Q1005.667 449.900182 1002.335 449.900182H996.259Q992.927 449.900182 991.4815 448.454682Q990.036 447.009182 990.036 444.461182V424.175182Q990.036 421.627182 991.4815 420.181682Q992.927 418.736182 996.259 418.736182H1002.335Q1005.667 418.736182 1007.088 420.181682Q1008.509 421.627182 1008.509 424.175182ZM1001.502 443.530182V425.106182Q1001.502 424.420182 1001.208 424.150682Q1000.914 423.881182 1000.179 423.881182H998.366Q997.631 423.881182 997.337 424.150682Q997.043 424.420182 997.043 425.106182V443.530182Q997.043 444.167182 997.337 444.461182Q997.631 444.755182 998.366 444.755182H1000.179Q1000.914 444.755182 1001.208 444.461182Q1001.502 444.167182 1001.502 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 424.175182V444.461182Q1031 447.009182 1029.579 448.454682Q1028.158 449.900182 1024.826 449.900182H1018.75Q1015.418 449.900182 1013.9725 448.454682Q1012.527 447.009182 1012.527 444.461182V424.175182Q1012.527 421.627182 1013.9725 420.181682Q1015.418 418.736182 1018.75 418.736182H1024.826Q1028.158 418.736182 1029.579 420.181682Q1031 421.627182 1031 424.175182ZM1023.993 443.530182V425.106182Q1023.993 424.420182 1023.699 424.150682Q1023.405 423.881182 1022.67 423.881182H1020.857Q1020.122 423.881182 1019.828 424.150682Q1019.534 424.420182 1019.534 425.106182V443.530182Q1019.534 444.167182 1019.828 444.461182Q1020.122 444.755182 1020.857 444.755182H1022.67Q1023.405 444.755182 1023.699 444.461182Q1023.993 444.167182 1023.993 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,600,000",
+            "bounds": [
+              855.188,
+              483.418,
+              175.812,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M857.246 508.751V503.557H876.944V508.751H857.246ZM855.188 508.751V502.675L865.821 483.418H872.877L858.52 508.751H855.188ZM867.193 497.432H873.808V514.582H867.193V497.432Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M878.757 507.33H885.862V511.25L880.962 521.687H878.757V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M901.248 508.212V502.381Q901.248 501.695 900.9785 501.4255Q900.709 501.156 899.925 501.156H894.682V496.207H901.885Q905.217 496.207 906.6625 497.6525Q908.108 499.098 908.108 501.597V509.143Q908.108 511.691 906.6625 513.1365Q905.217 514.582 901.885 514.582H898.651V509.437H899.925Q900.709 509.437 900.9785 509.143Q901.248 508.849 901.248 508.212ZM896.544 489.788V508.212Q896.544 508.849 896.838 509.143Q897.132 509.437 897.818 509.437H899.092V514.582H895.907Q892.575 514.582 891.1295 513.1365Q889.684 511.691 889.684 509.143V488.857Q889.684 486.309 891.1295 484.8635Q892.575 483.418 895.907 483.418H899.092V488.563H897.818Q897.132 488.563 896.838 488.8325Q896.544 489.102 896.544 489.788ZM900.905 493.022V489.788Q900.905 489.102 900.6355 488.8325Q900.366 488.563 899.582 488.563H898.406V483.418H901.542Q904.874 483.418 906.3195 484.8635Q907.765 486.309 907.765 488.857V493.022H900.905Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 488.857V509.143Q930.305 511.691 928.884 513.1365Q927.463 514.582 924.131 514.582H918.055Q914.723 514.582 913.2775 513.1365Q911.832 511.691 911.832 509.143V488.857Q911.832 486.309 913.2775 484.8635Q914.723 483.418 918.055 483.418H924.131Q927.463 483.418 928.884 484.8635Q930.305 486.309 930.305 488.857ZM923.298 508.212V489.788Q923.298 489.102 923.004 488.8325Q922.71 488.563 921.975 488.563H920.162Q919.427 488.563 919.133 488.8325Q918.839 489.102 918.839 489.788V508.212Q918.839 508.849 919.133 509.143Q919.427 509.437 920.162 509.437H921.975Q922.71 509.437 923.004 509.143Q923.298 508.849 923.298 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 488.857V509.143Q952.796 511.691 951.375 513.1365Q949.954 514.582 946.622 514.582H940.546Q937.214 514.582 935.7685 513.1365Q934.323 511.691 934.323 509.143V488.857Q934.323 486.309 935.7685 484.8635Q937.214 483.418 940.546 483.418H946.622Q949.954 483.418 951.375 484.8635Q952.796 486.309 952.796 488.857ZM945.789 508.212V489.788Q945.789 489.102 945.495 488.8325Q945.201 488.563 944.466 488.563H942.653Q941.918 488.563 941.624 488.8325Q941.33 489.102 941.33 489.788V508.212Q941.33 508.849 941.624 509.143Q941.918 509.437 942.653 509.437H944.466Q945.201 509.437 945.495 509.143Q945.789 508.849 945.789 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 507.33H963.723V511.25L958.823 521.687H956.618V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 488.857V509.143Q986.018 511.691 984.597 513.1365Q983.176 514.582 979.844 514.582H973.768Q970.436 514.582 968.9905 513.1365Q967.545 511.691 967.545 509.143V488.857Q967.545 486.309 968.9905 484.8635Q970.436 483.418 973.768 483.418H979.844Q983.176 483.418 984.597 484.8635Q986.018 486.309 986.018 488.857ZM979.011 508.212V489.788Q979.011 489.102 978.717 488.8325Q978.423 488.563 977.688 488.563H975.875Q975.14 488.563 974.846 488.8325Q974.552 489.102 974.552 489.788V508.212Q974.552 508.849 974.846 509.143Q975.14 509.437 975.875 509.437H977.688Q978.423 509.437 978.717 509.143Q979.011 508.849 979.011 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 488.857V509.143Q1008.509 511.691 1007.088 513.1365Q1005.667 514.582 1002.335 514.582H996.259Q992.927 514.582 991.4815 513.1365Q990.036 511.691 990.036 509.143V488.857Q990.036 486.309 991.4815 484.8635Q992.927 483.418 996.259 483.418H1002.335Q1005.667 483.418 1007.088 484.8635Q1008.509 486.309 1008.509 488.857ZM1001.502 508.212V489.788Q1001.502 489.102 1001.208 488.8325Q1000.914 488.563 1000.179 488.563H998.366Q997.631 488.563 997.337 488.8325Q997.043 489.102 997.043 489.788V508.212Q997.043 508.849 997.337 509.143Q997.631 509.437 998.366 509.437H1000.179Q1000.914 509.437 1001.208 509.143Q1001.502 508.849 1001.502 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 488.857V509.143Q1031 511.691 1029.579 513.1365Q1028.158 514.582 1024.826 514.582H1018.75Q1015.418 514.582 1013.9725 513.1365Q1012.527 511.691 1012.527 509.143V488.857Q1012.527 486.309 1013.9725 484.8635Q1015.418 483.418 1018.75 483.418H1024.826Q1028.158 483.418 1029.579 484.8635Q1031 486.309 1031 488.857ZM1023.993 508.212V489.788Q1023.993 489.102 1023.699 488.8325Q1023.405 488.563 1022.67 488.563H1020.857Q1020.122 488.563 1019.828 488.8325Q1019.534 489.102 1019.534 489.788V508.212Q1019.534 508.849 1019.828 509.143Q1020.122 509.437 1020.857 509.437H1022.67Q1023.405 509.437 1023.699 509.143Q1023.993 508.849 1023.993 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          }
+        ],
+        "power": {
+          "text": "POWER: Search your opponent's Life Deck for a Combat card and discard it.",
+          "bounds": [
+            160.236,
+            1013.53,
+            738.528,
+            95.16200000000003
+          ],
+          "paths": [
+            {
+              "d": "M179.934 1025.388Q179.934 1029.945 177.484 1032.689Q175.034 1035.433 171.065 1035.433H167.39Q167.145 1035.433 167.145 1035.678V1048.712Q167.145 1048.957 166.9735 1049.1285Q166.802 1049.3 166.557 1049.3H160.824Q160.579 1049.3 160.4075 1049.1285Q160.236 1048.957 160.236 1048.712V1015.539Q160.236 1015.294 160.4075 1015.1225Q160.579 1014.951 160.824 1014.951H170.722Q173.417 1014.951 175.524 1016.274Q177.631 1017.597 178.7825 1019.9735Q179.934 1022.35 179.934 1025.388ZM173.025 1025.535Q173.025 1023.379 172.0695 1022.154Q171.114 1020.929 169.546 1020.929H167.39Q167.145 1020.929 167.145 1021.174V1029.798Q167.145 1030.043 167.39 1030.043H169.546Q171.114 1030.043 172.0695 1028.8425Q173.025 1027.642 173.025 1025.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M182.58 1039.99V1024.31Q182.58 1019.9 185.275 1017.254Q187.97 1014.608 192.478 1014.608Q196.986 1014.608 199.7055 1017.254Q202.425 1019.9 202.425 1024.31V1039.99Q202.425 1044.4 199.7055 1047.046Q196.986 1049.692 192.478 1049.692Q187.97 1049.692 185.275 1047.046Q182.58 1044.4 182.58 1039.99ZM195.516 1040.284V1024.016Q195.516 1022.448 194.683 1021.4925Q193.85 1020.537 192.478 1020.537Q191.106 1020.537 190.2975 1021.4925Q189.489 1022.448 189.489 1024.016V1040.284Q189.489 1041.852 190.2975 1042.8075Q191.106 1043.763 192.478 1043.763Q193.85 1043.763 194.683 1042.8075Q195.516 1041.852 195.516 1040.284Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M211.735 1048.761 205.12 1015.637 205.071 1015.441Q205.071 1015 205.61 1015H211.588Q212.176 1015 212.225 1015.539L215.018 1033.179Q215.067 1033.375 215.165 1033.375Q215.263 1033.375 215.312 1033.179L217.958 1015.539Q218.007 1015 218.595 1015H223.544Q224.132 1015 224.181 1015.539L227.072 1033.179Q227.121 1033.375 227.219 1033.375Q227.317 1033.375 227.366 1033.179L229.865 1015.539Q229.914 1015 230.502 1015H236.284Q236.921 1015 236.823 1015.637L230.6 1048.761Q230.551 1049.3 229.963 1049.3H224.671Q224.083 1049.3 224.034 1048.761L221.143 1030.631Q221.094 1030.435 220.996 1030.435Q220.898 1030.435 220.849 1030.631L218.252 1048.761Q218.203 1049.3 217.615 1049.3H212.372Q211.833 1049.3 211.735 1048.761Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M257.403 1020.929H247.162Q246.917 1020.929 246.917 1021.174V1028.916Q246.917 1029.161 247.162 1029.161H253.042Q253.287 1029.161 253.4585 1029.3325Q253.63 1029.504 253.63 1029.749V1034.502Q253.63 1034.747 253.4585 1034.9185Q253.287 1035.09 253.042 1035.09H247.162Q246.917 1035.09 246.917 1035.335V1043.126Q246.917 1043.371 247.162 1043.371H257.403Q257.648 1043.371 257.8195 1043.5425Q257.991 1043.714 257.991 1043.959V1048.712Q257.991 1048.957 257.8195 1049.1285Q257.648 1049.3 257.403 1049.3H240.596Q240.351 1049.3 240.1795 1049.1285Q240.008 1048.957 240.008 1048.712V1015.588Q240.008 1015.343 240.1795 1015.1715Q240.351 1015 240.596 1015H257.403Q257.648 1015 257.8195 1015.1715Q257.991 1015.343 257.991 1015.588V1020.341Q257.991 1020.586 257.8195 1020.7575Q257.648 1020.929 257.403 1020.929Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M274.308 1048.81 270.535 1035.286Q270.437 1035.09 270.29 1035.09H268.624Q268.379 1035.09 268.379 1035.335V1048.712Q268.379 1048.957 268.2075 1049.1285Q268.036 1049.3 267.791 1049.3H262.058Q261.813 1049.3 261.6415 1049.1285Q261.47 1048.957 261.47 1048.712V1015.588Q261.47 1015.343 261.6415 1015.1715Q261.813 1015 262.058 1015H271.956Q274.651 1015 276.758 1016.2985Q278.865 1017.597 280.0165 1019.949Q281.168 1022.301 281.168 1025.339Q281.168 1028.23 280.0655 1030.435Q278.963 1032.64 277.003 1033.865Q276.905 1033.914 276.856 1033.9875Q276.807 1034.061 276.856 1034.159L281.364 1048.614L281.413 1048.81Q281.413 1049.3 280.874 1049.3H274.994Q274.455 1049.3 274.308 1048.81ZM268.379 1021.174V1029.553Q268.379 1029.798 268.624 1029.798H270.829Q272.348 1029.798 273.3035 1028.5975Q274.259 1027.397 274.259 1025.388Q274.259 1023.33 273.3035 1022.1295Q272.348 1020.929 270.829 1020.929H268.624Q268.379 1020.929 268.379 1021.174Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M285.333 1029.308Q285.333 1027.593 286.411 1026.515Q287.489 1025.437 289.204 1025.437Q290.919 1025.437 291.997 1026.515Q293.075 1027.593 293.075 1029.308Q293.075 1030.974 291.9725 1032.0765Q290.87 1033.179 289.204 1033.179Q287.538 1033.179 286.4355 1032.0765Q285.333 1030.974 285.333 1029.308ZM285.333 1045.38Q285.333 1043.665 286.411 1042.587Q287.489 1041.509 289.204 1041.509Q290.919 1041.509 291.997 1042.587Q293.075 1043.665 293.075 1045.38Q293.075 1047.046 291.9725 1048.1485Q290.87 1049.251 289.204 1049.251Q287.538 1049.251 286.4355 1048.1485Q285.333 1047.046 285.333 1045.38Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M307.138 1040.725V1039.304Q307.138 1039.059 307.3095 1038.8875Q307.481 1038.716 307.726 1038.716H313.361Q313.606 1038.716 313.7775 1038.8875Q313.949 1039.059 313.949 1039.304V1040.382Q313.949 1041.901 314.733 1042.832Q315.517 1043.763 316.693 1043.763Q317.869 1043.763 318.653 1042.881Q319.437 1041.999 319.437 1040.578Q319.437 1039.108 318.457 1038.0545Q317.477 1037.001 314.635 1034.943Q312.185 1033.179 310.666 1031.807Q309.147 1030.435 308.069 1028.426Q306.991 1026.417 306.991 1023.771Q306.991 1019.606 309.588 1017.107Q312.185 1014.608 316.448 1014.608Q320.76 1014.608 323.3815 1017.205Q326.003 1019.802 326.003 1024.016V1025.192Q326.003 1025.437 325.8315 1025.6085Q325.66 1025.78 325.415 1025.78H319.78Q319.535 1025.78 319.3635 1025.6085Q319.192 1025.437 319.192 1025.192V1023.869Q319.192 1022.35 318.4325 1021.4435Q317.673 1020.537 316.448 1020.537Q315.272 1020.537 314.537 1021.3945Q313.802 1022.252 313.802 1023.771Q313.802 1025.241 314.733 1026.368Q315.664 1027.495 318.408 1029.504Q321.446 1031.758 322.9895 1033.1545Q324.533 1034.551 325.3905 1036.2415Q326.248 1037.932 326.248 1040.284Q326.248 1044.596 323.602 1047.144Q320.956 1049.692 316.644 1049.692Q313.802 1049.692 311.646 1048.565Q309.49 1047.438 308.314 1045.4045Q307.138 1043.371 307.138 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M346.877 1038.863H336.097Q335.852 1038.863 335.852 1039.108V1040.921Q335.852 1042.146 336.5135 1042.9545Q337.175 1043.763 338.204 1043.763Q339.135 1043.763 339.723 1043.1505Q340.311 1042.538 340.507 1041.607Q340.654 1041.117 341.144 1041.117L346.779 1041.411Q347.024 1041.411 347.1955 1041.5825Q347.367 1041.754 347.318 1042.048Q346.975 1045.821 344.6965 1047.7565Q342.418 1049.692 338.204 1049.692Q333.843 1049.692 331.393 1047.5115Q328.943 1045.331 328.943 1041.46V1031.954Q328.943 1028.23 331.4175 1025.976Q333.892 1023.722 338.204 1023.722Q342.516 1023.722 344.9905 1025.976Q347.465 1028.23 347.465 1031.954V1038.275Q347.465 1038.52 347.2935 1038.6915Q347.122 1038.863 346.877 1038.863ZM335.852 1032.444V1034.355Q335.852 1034.6 336.097 1034.6H340.311Q340.556 1034.6 340.556 1034.355V1032.444Q340.556 1031.219 339.8945 1030.435Q339.233 1029.651 338.204 1029.651Q337.175 1029.651 336.5135 1030.435Q335.852 1031.219 335.852 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M369.123 1031.905V1048.712Q369.123 1048.957 368.9515 1049.1285Q368.78 1049.3 368.535 1049.3H362.802Q362.557 1049.3 362.3855 1049.1285Q362.214 1048.957 362.214 1048.712V1047.634Q362.214 1047.487 362.116 1047.438Q362.018 1047.389 361.92 1047.536Q360.303 1049.594 356.922 1049.692Q354.08 1049.692 351.9975 1048.124Q349.915 1046.556 349.915 1042.146Q349.915 1037.589 352.4385 1035.874Q354.962 1034.159 359.715 1034.159H361.969Q362.214 1034.159 362.214 1033.914V1032.689Q362.214 1031.366 361.5035 1030.5085Q360.793 1029.651 359.715 1029.651Q358.882 1029.651 358.3185 1030.1655Q357.755 1030.68 357.608 1031.611Q357.559 1032.199 356.971 1032.199L351.091 1032.15Q350.503 1032.15 350.503 1031.562Q350.748 1027.985 353.296 1025.8535Q355.844 1023.722 359.764 1023.722Q363.929 1023.722 366.526 1025.976Q369.123 1028.23 369.123 1031.905ZM362.214 1041.558V1039.255Q362.214 1039.01 361.969 1039.01H359.96Q358.637 1039.01 357.8285 1039.7695Q357.02 1040.529 357.02 1041.852Q357.02 1043.077 357.6325 1043.714Q358.245 1044.351 359.274 1044.351Q360.401 1044.351 361.3075 1043.5915Q362.214 1042.832 362.214 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M385.832 1024.31Q386.224 1024.555 386.126 1025.045L385.195 1030.778Q385.146 1031.317 384.509 1031.17Q383.97 1030.974 383.186 1030.974Q382.451 1030.974 381.912 1031.17Q380.785 1031.366 380.099 1032.5175Q379.413 1033.669 379.413 1035.188V1048.663Q379.413 1048.908 379.2415 1049.0795Q379.07 1049.251 378.825 1049.251H373.092Q372.847 1049.251 372.6755 1049.0795Q372.504 1048.908 372.504 1048.663V1024.702Q372.504 1024.457 372.6755 1024.2855Q372.847 1024.114 373.092 1024.114H378.825Q379.07 1024.114 379.2415 1024.2855Q379.413 1024.457 379.413 1024.702V1026.613Q379.413 1026.809 379.4865 1026.8335Q379.56 1026.858 379.658 1026.711Q380.981 1023.82 383.774 1023.82Q385.097 1023.82 385.832 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M388.037 1041.46V1031.954Q388.037 1028.23 390.5115 1025.976Q392.986 1023.722 397.298 1023.722Q401.61 1023.722 404.0845 1025.927Q406.559 1028.132 406.559 1031.66V1032.542Q406.559 1032.787 406.3875 1032.9585Q406.216 1033.13 405.971 1033.13L400.238 1033.375Q399.65 1033.375 399.65 1032.787V1032.199Q399.65 1031.121 398.9885 1030.386Q398.327 1029.651 397.298 1029.651Q396.22 1029.651 395.583 1030.435Q394.946 1031.219 394.946 1032.493V1040.921Q394.946 1042.195 395.583 1042.979Q396.22 1043.763 397.298 1043.763Q398.327 1043.763 398.9885 1043.0035Q399.65 1042.244 399.65 1041.215V1040.578Q399.65 1040.333 399.8215 1040.1615Q399.993 1039.99 400.238 1039.99L405.971 1040.039Q406.216 1040.039 406.3875 1040.2105Q406.559 1040.382 406.559 1040.627V1041.754Q406.559 1045.38 404.0845 1047.536Q401.61 1049.692 397.298 1049.692Q392.986 1049.692 390.5115 1047.487Q388.037 1045.282 388.037 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M428.021 1032.101V1048.712Q428.021 1048.957 427.8495 1049.1285Q427.678 1049.3 427.433 1049.3H421.7Q421.455 1049.3 421.2835 1049.1285Q421.112 1048.957 421.112 1048.712V1032.64Q421.112 1031.219 420.5485 1030.435Q419.985 1029.651 418.907 1029.651Q417.78 1029.651 417.1675 1030.4595Q416.555 1031.268 416.555 1032.738V1048.712Q416.555 1048.957 416.3835 1049.1285Q416.212 1049.3 415.967 1049.3H410.234Q409.989 1049.3 409.8175 1049.1285Q409.646 1048.957 409.646 1048.712V1015.588Q409.646 1015.343 409.8175 1015.1715Q409.989 1015 410.234 1015H415.967Q416.212 1015 416.3835 1015.1715Q416.555 1015.343 416.555 1015.588V1025.633Q416.555 1025.78 416.6775 1025.78Q416.8 1025.78 416.996 1025.584Q418.564 1023.722 421.357 1023.722Q424.689 1023.722 426.355 1025.927Q428.021 1028.132 428.021 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M441.055 1058.463V1053.955Q441.055 1053.367 441.496 1053.367Q444.044 1053.318 445.122 1052.5585Q446.2 1051.799 446.347 1049.447L446.298 1049.153L440.124 1024.702V1024.506Q440.124 1024.065 440.663 1024.065H446.837Q447.425 1024.065 447.474 1024.604L449.728 1039.157Q449.777 1039.353 449.875 1039.353Q449.973 1039.353 450.022 1039.157L452.178 1024.604Q452.227 1024.065 452.815 1024.065L458.989 1024.163Q459.675 1024.163 459.528 1024.8L453.06 1050.231Q452.08 1053.808 450.9775 1055.5965Q449.875 1057.385 447.7435 1058.218Q445.612 1059.051 441.594 1059.051H441.349Q441.251 1059.051 441.153 1058.8795Q441.055 1058.708 441.055 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M461.733 1041.46V1031.954Q461.733 1028.23 464.232 1025.976Q466.731 1023.722 471.043 1023.722Q475.404 1023.722 477.903 1025.976Q480.402 1028.23 480.402 1031.954V1041.46Q480.402 1045.282 477.9275 1047.487Q475.453 1049.692 471.043 1049.692Q466.682 1049.692 464.2075 1047.487Q461.733 1045.282 461.733 1041.46ZM473.493 1040.921V1032.444Q473.493 1031.219 472.807 1030.435Q472.121 1029.651 471.043 1029.651Q469.965 1029.651 469.3035 1030.435Q468.642 1031.219 468.642 1032.444V1040.921Q468.642 1042.146 469.3035 1042.93Q469.965 1043.714 471.043 1043.714Q472.121 1043.714 472.807 1042.93Q473.493 1042.146 473.493 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M495.592 1024.114H501.325Q501.57 1024.114 501.7415 1024.2855Q501.913 1024.457 501.913 1024.702V1048.712Q501.913 1048.957 501.7415 1049.1285Q501.57 1049.3 501.325 1049.3H495.592Q495.347 1049.3 495.1755 1049.1285Q495.004 1048.957 495.004 1048.712V1047.879Q495.004 1047.732 494.906 1047.683Q494.808 1047.634 494.71 1047.781Q493.975 1048.81 492.8725 1049.2265Q491.77 1049.643 490.3 1049.643Q487.36 1049.643 485.449 1047.8545Q483.538 1046.066 483.538 1042.342V1024.702Q483.538 1024.457 483.7095 1024.2855Q483.881 1024.114 484.126 1024.114H489.859Q490.104 1024.114 490.2755 1024.2855Q490.447 1024.457 490.447 1024.702V1040.823Q490.447 1042.244 491.0105 1043.0035Q491.574 1043.763 492.652 1043.763Q493.73 1043.763 494.367 1042.93Q495.004 1042.097 495.004 1040.676V1024.702Q495.004 1024.457 495.1755 1024.2855Q495.347 1024.114 495.592 1024.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M518.965 1024.31Q519.357 1024.555 519.259 1025.045L518.328 1030.778Q518.279 1031.317 517.642 1031.17Q517.103 1030.974 516.319 1030.974Q515.584 1030.974 515.045 1031.17Q513.918 1031.366 513.232 1032.5175Q512.546 1033.669 512.546 1035.188V1048.663Q512.546 1048.908 512.3745 1049.0795Q512.203 1049.251 511.958 1049.251H506.225Q505.98 1049.251 505.8085 1049.0795Q505.637 1048.908 505.637 1048.663V1024.702Q505.637 1024.457 505.8085 1024.2855Q505.98 1024.114 506.225 1024.114H511.958Q512.203 1024.114 512.3745 1024.2855Q512.546 1024.457 512.546 1024.702V1026.613Q512.546 1026.809 512.6195 1026.8335Q512.693 1026.858 512.791 1026.711Q514.114 1023.82 516.907 1023.82Q518.23 1023.82 518.965 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M530.97 1041.46V1031.954Q530.97 1028.23 533.469 1025.976Q535.968 1023.722 540.28 1023.722Q544.641 1023.722 547.14 1025.976Q549.639 1028.23 549.639 1031.954V1041.46Q549.639 1045.282 547.1645 1047.487Q544.69 1049.692 540.28 1049.692Q535.919 1049.692 533.4445 1047.487Q530.97 1045.282 530.97 1041.46ZM542.73 1040.921V1032.444Q542.73 1031.219 542.044 1030.435Q541.358 1029.651 540.28 1029.651Q539.202 1029.651 538.5405 1030.435Q537.879 1031.219 537.879 1032.444V1040.921Q537.879 1042.146 538.5405 1042.93Q539.202 1043.714 540.28 1043.714Q541.358 1043.714 542.044 1042.93Q542.73 1042.146 542.73 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M571.591 1031.905V1041.46Q571.591 1045.429 569.827 1047.5605Q568.063 1049.692 564.731 1049.692Q563.653 1049.692 562.477 1049.2755Q561.301 1048.859 560.321 1047.781Q560.223 1047.634 560.125 1047.683Q560.027 1047.732 560.027 1047.879V1057.826Q560.027 1058.071 559.8555 1058.2425Q559.684 1058.414 559.439 1058.414H553.706Q553.461 1058.414 553.2895 1058.2425Q553.118 1058.071 553.118 1057.826V1024.702Q553.118 1024.457 553.2895 1024.2855Q553.461 1024.114 553.706 1024.114H559.439Q559.684 1024.114 559.8555 1024.2855Q560.027 1024.457 560.027 1024.702V1025.486Q560.027 1025.584 560.125 1025.584Q560.321 1025.584 560.517 1025.339Q562.183 1023.722 564.731 1023.722Q568.112 1023.722 569.8515 1025.9025Q571.591 1028.083 571.591 1031.905ZM562.33 1029.602Q561.301 1029.602 560.664 1030.386Q560.027 1031.17 560.027 1032.444V1040.921Q560.027 1042.195 560.664 1042.979Q561.301 1043.763 562.33 1043.763Q563.408 1043.763 564.045 1042.979Q564.682 1042.195 564.682 1040.921V1032.444Q564.682 1031.17 564.045 1030.386Q563.408 1029.602 562.33 1029.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M593.543 1031.905V1041.46Q593.543 1045.429 591.779 1047.5605Q590.015 1049.692 586.683 1049.692Q585.605 1049.692 584.429 1049.2755Q583.253 1048.859 582.273 1047.781Q582.175 1047.634 582.077 1047.683Q581.979 1047.732 581.979 1047.879V1057.826Q581.979 1058.071 581.8075 1058.2425Q581.636 1058.414 581.391 1058.414H575.658Q575.413 1058.414 575.2415 1058.2425Q575.07 1058.071 575.07 1057.826V1024.702Q575.07 1024.457 575.2415 1024.2855Q575.413 1024.114 575.658 1024.114H581.391Q581.636 1024.114 581.8075 1024.2855Q581.979 1024.457 581.979 1024.702V1025.486Q581.979 1025.584 582.077 1025.584Q582.273 1025.584 582.469 1025.339Q584.135 1023.722 586.683 1023.722Q590.064 1023.722 591.8035 1025.9025Q593.543 1028.083 593.543 1031.905ZM584.282 1029.602Q583.253 1029.602 582.616 1030.386Q581.979 1031.17 581.979 1032.444V1040.921Q581.979 1042.195 582.616 1042.979Q583.253 1043.763 584.282 1043.763Q585.36 1043.763 585.997 1042.979Q586.634 1042.195 586.634 1040.921V1032.444Q586.634 1031.17 585.997 1030.386Q585.36 1029.602 584.282 1029.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M596.532 1041.46V1031.954Q596.532 1028.23 599.031 1025.976Q601.53 1023.722 605.842 1023.722Q610.203 1023.722 612.702 1025.976Q615.201 1028.23 615.201 1031.954V1041.46Q615.201 1045.282 612.7265 1047.487Q610.252 1049.692 605.842 1049.692Q601.481 1049.692 599.0065 1047.487Q596.532 1045.282 596.532 1041.46ZM608.292 1040.921V1032.444Q608.292 1031.219 607.606 1030.435Q606.92 1029.651 605.842 1029.651Q604.764 1029.651 604.1025 1030.435Q603.441 1031.219 603.441 1032.444V1040.921Q603.441 1042.146 604.1025 1042.93Q604.764 1043.714 605.842 1043.714Q606.92 1043.714 607.606 1042.93Q608.292 1042.146 608.292 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M636.908 1032.101V1048.712Q636.908 1048.957 636.7365 1049.1285Q636.565 1049.3 636.32 1049.3H630.587Q630.342 1049.3 630.1705 1049.1285Q629.999 1048.957 629.999 1048.712V1032.64Q629.999 1031.219 629.4355 1030.435Q628.872 1029.651 627.794 1029.651Q626.667 1029.651 626.0545 1030.4595Q625.442 1031.268 625.442 1032.738V1048.712Q625.442 1048.957 625.2705 1049.1285Q625.099 1049.3 624.854 1049.3H619.121Q618.876 1049.3 618.7045 1049.1285Q618.533 1048.957 618.533 1048.712V1024.702Q618.533 1024.457 618.7045 1024.2855Q618.876 1024.114 619.121 1024.114H624.854Q625.099 1024.114 625.2705 1024.2855Q625.442 1024.457 625.442 1024.702V1025.633Q625.442 1025.78 625.5645 1025.78Q625.687 1025.78 625.883 1025.584Q627.451 1023.722 630.244 1023.722Q633.576 1023.722 635.242 1025.927Q636.908 1028.132 636.908 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M658.027 1038.863H647.247Q647.002 1038.863 647.002 1039.108V1040.921Q647.002 1042.146 647.6635 1042.9545Q648.325 1043.763 649.354 1043.763Q650.285 1043.763 650.873 1043.1505Q651.461 1042.538 651.657 1041.607Q651.804 1041.117 652.294 1041.117L657.929 1041.411Q658.174 1041.411 658.3455 1041.5825Q658.517 1041.754 658.468 1042.048Q658.125 1045.821 655.8465 1047.7565Q653.568 1049.692 649.354 1049.692Q644.993 1049.692 642.543 1047.5115Q640.093 1045.331 640.093 1041.46V1031.954Q640.093 1028.23 642.5675 1025.976Q645.042 1023.722 649.354 1023.722Q653.666 1023.722 656.1405 1025.976Q658.615 1028.23 658.615 1031.954V1038.275Q658.615 1038.52 658.4435 1038.6915Q658.272 1038.863 658.027 1038.863ZM647.002 1032.444V1034.355Q647.002 1034.6 647.247 1034.6H651.461Q651.706 1034.6 651.706 1034.355V1032.444Q651.706 1031.219 651.0445 1030.435Q650.383 1029.651 649.354 1029.651Q648.325 1029.651 647.6635 1030.435Q647.002 1031.219 647.002 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M680.175 1032.101V1048.712Q680.175 1048.957 680.0035 1049.1285Q679.832 1049.3 679.587 1049.3H673.854Q673.609 1049.3 673.4375 1049.1285Q673.266 1048.957 673.266 1048.712V1032.64Q673.266 1031.219 672.7025 1030.435Q672.139 1029.651 671.061 1029.651Q669.934 1029.651 669.3215 1030.4595Q668.709 1031.268 668.709 1032.738V1048.712Q668.709 1048.957 668.5375 1049.1285Q668.366 1049.3 668.121 1049.3H662.388Q662.143 1049.3 661.9715 1049.1285Q661.8 1048.957 661.8 1048.712V1024.702Q661.8 1024.457 661.9715 1024.2855Q662.143 1024.114 662.388 1024.114H668.121Q668.366 1024.114 668.5375 1024.2855Q668.709 1024.457 668.709 1024.702V1025.633Q668.709 1025.78 668.8315 1025.78Q668.954 1025.78 669.15 1025.584Q670.718 1023.722 673.511 1023.722Q676.843 1023.722 678.509 1025.927Q680.175 1028.132 680.175 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M694.581 1028.965H691.837Q691.592 1028.965 691.592 1029.21V1040.872Q691.592 1042.293 692.131 1042.832Q692.67 1043.371 693.748 1043.322H694.091Q694.336 1043.322 694.5075 1043.4935Q694.679 1043.665 694.679 1043.91V1048.712Q694.679 1048.957 694.5075 1049.1285Q694.336 1049.3 694.091 1049.3H692.131Q688.554 1049.3 686.741 1048.0995Q684.928 1046.899 684.928 1043.518V1029.21Q684.928 1028.965 684.683 1028.965H683.066Q682.821 1028.965 682.6495 1028.7935Q682.478 1028.622 682.478 1028.377V1024.702Q682.478 1024.457 682.6495 1024.2855Q682.821 1024.114 683.066 1024.114H684.683Q684.928 1024.114 684.928 1023.869V1018.43Q684.928 1018.185 685.0995 1018.0135Q685.271 1017.842 685.516 1017.842H691.004Q691.249 1017.842 691.4205 1018.0135Q691.592 1018.185 691.592 1018.43V1023.869Q691.592 1024.114 691.837 1024.114H694.581Q694.826 1024.114 694.9975 1024.2855Q695.169 1024.457 695.169 1024.702V1028.377Q695.169 1028.622 694.9975 1028.7935Q694.826 1028.965 694.581 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M697.423 1025.535 696.835 1015.637Q696.835 1015.049 697.374 1015.049H703.156Q703.793 1015.049 703.695 1015.637L703.009 1025.535Q702.96 1025.78 702.7885 1025.9515Q702.617 1026.123 702.372 1026.123H698.06Q697.815 1026.123 697.619 1025.9515Q697.423 1025.78 697.423 1025.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M705.606 1042.342V1041.999Q705.606 1041.754 705.7775 1041.5825Q705.949 1041.411 706.194 1041.411H711.584Q711.829 1041.411 712.0005 1041.5825Q712.172 1041.754 712.172 1041.999V1042.146Q712.172 1043.175 712.907 1043.8365Q713.642 1044.498 714.72 1044.498Q715.7 1044.498 716.2635 1043.9345Q716.827 1043.371 716.827 1042.489Q716.827 1041.411 715.896 1040.7985Q714.965 1040.186 713.8135 1039.7695Q712.662 1039.353 712.221 1039.206Q709.526 1038.226 707.6885 1036.4865Q705.851 1034.747 705.851 1031.464Q705.851 1027.887 708.203 1025.829Q710.555 1023.771 714.475 1023.771Q718.542 1023.771 720.9185 1025.927Q723.295 1028.083 723.295 1031.758Q723.295 1032.003 723.1235 1032.1745Q722.952 1032.346 722.707 1032.346H717.464Q717.219 1032.346 717.0475 1032.1745Q716.876 1032.003 716.876 1031.758V1031.366Q716.876 1030.386 716.2635 1029.7735Q715.651 1029.161 714.671 1029.161Q713.642 1029.161 713.054 1029.8225Q712.466 1030.484 712.466 1031.366Q712.466 1032.542 713.4705 1033.2035Q714.475 1033.865 716.533 1034.649Q718.64 1035.433 720.1345 1036.2415Q721.629 1037.05 722.707 1038.5445Q723.785 1040.039 723.785 1042.293Q723.785 1045.674 721.3105 1047.6585Q718.836 1049.643 714.72 1049.643Q710.555 1049.643 708.0805 1047.6585Q705.606 1045.674 705.606 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M736.574 1048.712V1015.588Q736.574 1015.343 736.7455 1015.1715Q736.917 1015 737.162 1015H742.895Q743.14 1015 743.3115 1015.1715Q743.483 1015.343 743.483 1015.588V1043.126Q743.483 1043.371 743.728 1043.371H754.018Q754.263 1043.371 754.4345 1043.5425Q754.606 1043.714 754.606 1043.959V1048.712Q754.606 1048.957 754.4345 1049.1285Q754.263 1049.3 754.018 1049.3H737.162Q736.917 1049.3 736.7455 1049.1285Q736.574 1048.957 736.574 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M756.762 1017.401Q756.762 1015.686 757.84 1014.608Q758.918 1013.53 760.633 1013.53Q762.348 1013.53 763.4015 1014.608Q764.455 1015.686 764.455 1017.401Q764.455 1019.067 763.377 1020.1695Q762.299 1021.272 760.633 1021.272Q758.967 1021.272 757.8645 1020.1695Q756.762 1019.067 756.762 1017.401ZM757.252 1048.712V1024.702Q757.252 1024.457 757.4235 1024.2855Q757.595 1024.114 757.84 1024.114H763.573Q763.818 1024.114 763.9895 1024.2855Q764.161 1024.457 764.161 1024.702V1048.712Q764.161 1048.957 763.9895 1049.1285Q763.818 1049.3 763.573 1049.3H757.84Q757.595 1049.3 757.4235 1049.1285Q757.252 1048.957 757.252 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M779.596 1024.702V1028.377Q779.596 1028.622 779.4245 1028.7935Q779.253 1028.965 779.008 1028.965H776.313Q776.068 1028.965 776.068 1029.21V1048.712Q776.068 1048.957 775.8965 1049.1285Q775.725 1049.3 775.48 1049.3H769.796Q769.551 1049.3 769.3795 1049.1285Q769.208 1048.957 769.208 1048.712V1029.21Q769.208 1028.965 768.963 1028.965H767.493Q767.248 1028.965 767.0765 1028.7935Q766.905 1028.622 766.905 1028.377V1024.702Q766.905 1024.457 767.0765 1024.2855Q767.248 1024.114 767.493 1024.114H768.963Q769.208 1024.114 769.208 1023.869V1022.546Q769.208 1018.136 771.4375 1016.4455Q773.667 1014.755 778.518 1014.853H778.714Q778.959 1014.853 779.1305 1015.0245Q779.302 1015.196 779.302 1015.441L779.253 1019.361Q779.253 1019.606 779.0815 1019.7775Q778.91 1019.949 778.665 1019.949H778.567Q776.068 1019.998 776.068 1022.987V1023.869Q776.068 1024.114 776.313 1024.114H779.008Q779.253 1024.114 779.4245 1024.2855Q779.596 1024.457 779.596 1024.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M800.078 1038.863H789.298Q789.053 1038.863 789.053 1039.108V1040.921Q789.053 1042.146 789.7145 1042.9545Q790.376 1043.763 791.405 1043.763Q792.336 1043.763 792.924 1043.1505Q793.512 1042.538 793.708 1041.607Q793.855 1041.117 794.345 1041.117L799.98 1041.411Q800.225 1041.411 800.3965 1041.5825Q800.568 1041.754 800.519 1042.048Q800.176 1045.821 797.8975 1047.7565Q795.619 1049.692 791.405 1049.692Q787.044 1049.692 784.594 1047.5115Q782.144 1045.331 782.144 1041.46V1031.954Q782.144 1028.23 784.6185 1025.976Q787.093 1023.722 791.405 1023.722Q795.717 1023.722 798.1915 1025.976Q800.666 1028.23 800.666 1031.954V1038.275Q800.666 1038.52 800.4945 1038.6915Q800.323 1038.863 800.078 1038.863ZM789.053 1032.444V1034.355Q789.053 1034.6 789.298 1034.6H793.512Q793.757 1034.6 793.757 1034.355V1032.444Q793.757 1031.219 793.0955 1030.435Q792.434 1029.651 791.405 1029.651Q790.376 1029.651 789.7145 1030.435Q789.053 1031.219 789.053 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M813.945 1048.712V1015.588Q813.945 1015.343 814.1165 1015.1715Q814.288 1015 814.533 1015H823.402Q827.861 1015 830.556 1017.597Q833.251 1020.194 833.251 1024.506V1039.794Q833.251 1044.106 830.556 1046.703Q827.861 1049.3 823.402 1049.3H814.533Q814.288 1049.3 814.1165 1049.1285Q813.945 1048.957 813.945 1048.712ZM821.099 1043.371 823.304 1043.322Q824.627 1043.273 825.46 1042.195Q826.293 1041.117 826.342 1039.353V1024.947Q826.342 1023.085 825.509 1022.007Q824.676 1020.929 823.255 1020.929H821.099Q820.854 1020.929 820.854 1021.174V1043.126Q820.854 1043.371 821.099 1043.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M854.566 1038.863H843.786Q843.541 1038.863 843.541 1039.108V1040.921Q843.541 1042.146 844.2025 1042.9545Q844.864 1043.763 845.893 1043.763Q846.824 1043.763 847.412 1043.1505Q848 1042.538 848.196 1041.607Q848.343 1041.117 848.833 1041.117L854.468 1041.411Q854.713 1041.411 854.8845 1041.5825Q855.056 1041.754 855.007 1042.048Q854.664 1045.821 852.3855 1047.7565Q850.107 1049.692 845.893 1049.692Q841.532 1049.692 839.082 1047.5115Q836.632 1045.331 836.632 1041.46V1031.954Q836.632 1028.23 839.1065 1025.976Q841.581 1023.722 845.893 1023.722Q850.205 1023.722 852.6795 1025.976Q855.154 1028.23 855.154 1031.954V1038.275Q855.154 1038.52 854.9825 1038.6915Q854.811 1038.863 854.566 1038.863ZM843.541 1032.444V1034.355Q843.541 1034.6 843.786 1034.6H848Q848.245 1034.6 848.245 1034.355V1032.444Q848.245 1031.219 847.5835 1030.435Q846.922 1029.651 845.893 1029.651Q844.864 1029.651 844.2025 1030.435Q843.541 1031.219 843.541 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M857.996 1041.46V1031.954Q857.996 1028.23 860.4705 1025.976Q862.945 1023.722 867.257 1023.722Q871.569 1023.722 874.0435 1025.927Q876.518 1028.132 876.518 1031.66V1032.542Q876.518 1032.787 876.3465 1032.9585Q876.175 1033.13 875.93 1033.13L870.197 1033.375Q869.609 1033.375 869.609 1032.787V1032.199Q869.609 1031.121 868.9475 1030.386Q868.286 1029.651 867.257 1029.651Q866.179 1029.651 865.542 1030.435Q864.905 1031.219 864.905 1032.493V1040.921Q864.905 1042.195 865.542 1042.979Q866.179 1043.763 867.257 1043.763Q868.286 1043.763 868.9475 1043.0035Q869.609 1042.244 869.609 1041.215V1040.578Q869.609 1040.333 869.7805 1040.1615Q869.952 1039.99 870.197 1039.99L875.93 1040.039Q876.175 1040.039 876.3465 1040.2105Q876.518 1040.382 876.518 1040.627V1041.754Q876.518 1045.38 874.0435 1047.536Q871.569 1049.692 867.257 1049.692Q862.945 1049.692 860.4705 1047.487Q857.996 1045.282 857.996 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M879.605 1048.712V1015.588Q879.605 1015.343 879.7765 1015.1715Q879.948 1015 880.193 1015H885.926Q886.171 1015 886.3425 1015.1715Q886.514 1015.343 886.514 1015.588V1031.807Q886.514 1032.003 886.612 1032.0275Q886.71 1032.052 886.808 1031.905L891.071 1024.506Q891.267 1024.114 891.806 1024.114H897.686Q898.029 1024.114 898.1515 1024.31Q898.274 1024.506 898.078 1024.8L892.786 1033.032Q892.688 1033.228 892.737 1033.375L898.715 1048.614Q898.764 1048.712 898.764 1048.859Q898.764 1049.3 898.225 1049.3H892.296Q891.806 1049.3 891.659 1048.81L888.523 1039.108Q888.474 1038.961 888.376 1038.9365Q888.278 1038.912 888.229 1039.059L886.612 1041.607Q886.514 1041.803 886.514 1041.901V1048.712Q886.514 1048.957 886.3425 1049.1285Q886.171 1049.3 885.926 1049.3H880.193Q879.948 1049.3 879.7765 1049.1285Q879.605 1048.957 879.605 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M251.425 1083.702V1087.377Q251.425 1087.622 251.2535 1087.7935Q251.082 1087.965 250.837 1087.965H248.142Q247.897 1087.965 247.897 1088.21V1107.712Q247.897 1107.957 247.7255 1108.1285Q247.554 1108.3 247.309 1108.3H241.625Q241.38 1108.3 241.2085 1108.1285Q241.037 1107.957 241.037 1107.712V1088.21Q241.037 1087.965 240.792 1087.965H239.322Q239.077 1087.965 238.9055 1087.7935Q238.734 1087.622 238.734 1087.377V1083.702Q238.734 1083.457 238.9055 1083.2855Q239.077 1083.114 239.322 1083.114H240.792Q241.037 1083.114 241.037 1082.869V1081.546Q241.037 1077.136 243.2665 1075.4455Q245.496 1073.755 250.347 1073.853H250.543Q250.788 1073.853 250.9595 1074.0245Q251.131 1074.196 251.131 1074.441L251.082 1078.361Q251.082 1078.606 250.9105 1078.7775Q250.739 1078.949 250.494 1078.949H250.396Q247.897 1078.998 247.897 1081.987V1082.869Q247.897 1083.114 248.142 1083.114H250.837Q251.082 1083.114 251.2535 1083.2855Q251.425 1083.457 251.425 1083.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M253.973 1100.46V1090.954Q253.973 1087.23 256.472 1084.976Q258.971 1082.722 263.283 1082.722Q267.644 1082.722 270.143 1084.976Q272.642 1087.23 272.642 1090.954V1100.46Q272.642 1104.282 270.1675 1106.487Q267.693 1108.692 263.283 1108.692Q258.922 1108.692 256.4475 1106.487Q253.973 1104.282 253.973 1100.46ZM265.733 1099.921V1091.444Q265.733 1090.219 265.047 1089.435Q264.361 1088.651 263.283 1088.651Q262.205 1088.651 261.5435 1089.435Q260.882 1090.219 260.882 1091.444V1099.921Q260.882 1101.146 261.5435 1101.93Q262.205 1102.714 263.283 1102.714Q264.361 1102.714 265.047 1101.93Q265.733 1101.146 265.733 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M289.302 1083.31Q289.694 1083.555 289.596 1084.045L288.665 1089.778Q288.616 1090.317 287.979 1090.17Q287.44 1089.974 286.656 1089.974Q285.921 1089.974 285.382 1090.17Q284.255 1090.366 283.569 1091.5175Q282.883 1092.669 282.883 1094.188V1107.663Q282.883 1107.908 282.7115 1108.0795Q282.54 1108.251 282.295 1108.251H276.562Q276.317 1108.251 276.1455 1108.0795Q275.974 1107.908 275.974 1107.663V1083.702Q275.974 1083.457 276.1455 1083.2855Q276.317 1083.114 276.562 1083.114H282.295Q282.54 1083.114 282.7115 1083.2855Q282.883 1083.457 282.883 1083.702V1085.613Q282.883 1085.809 282.9565 1085.8335Q283.03 1085.858 283.128 1085.711Q284.451 1082.82 287.244 1082.82Q288.567 1082.82 289.302 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M320.123 1090.905V1107.712Q320.123 1107.957 319.9515 1108.1285Q319.78 1108.3 319.535 1108.3H313.802Q313.557 1108.3 313.3855 1108.1285Q313.214 1107.957 313.214 1107.712V1106.634Q313.214 1106.487 313.116 1106.438Q313.018 1106.389 312.92 1106.536Q311.303 1108.594 307.922 1108.692Q305.08 1108.692 302.9975 1107.124Q300.915 1105.556 300.915 1101.146Q300.915 1096.589 303.4385 1094.874Q305.962 1093.159 310.715 1093.159H312.969Q313.214 1093.159 313.214 1092.914V1091.689Q313.214 1090.366 312.5035 1089.5085Q311.793 1088.651 310.715 1088.651Q309.882 1088.651 309.3185 1089.1655Q308.755 1089.68 308.608 1090.611Q308.559 1091.199 307.971 1091.199L302.091 1091.15Q301.503 1091.15 301.503 1090.562Q301.748 1086.985 304.296 1084.8535Q306.844 1082.722 310.764 1082.722Q314.929 1082.722 317.526 1084.976Q320.123 1087.23 320.123 1090.905ZM313.214 1100.558V1098.255Q313.214 1098.01 312.969 1098.01H310.96Q309.637 1098.01 308.8285 1098.7695Q308.02 1099.529 308.02 1100.852Q308.02 1102.077 308.6325 1102.714Q309.245 1103.351 310.274 1103.351Q311.401 1103.351 312.3075 1102.5915Q313.214 1101.832 313.214 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M333.108 1099.039V1083.163Q333.108 1078.802 335.7785 1076.205Q338.449 1073.608 342.859 1073.608Q347.318 1073.608 349.9885 1076.205Q352.659 1078.802 352.659 1083.163V1083.702Q352.659 1083.947 352.4875 1084.1185Q352.316 1084.29 352.071 1084.29L346.338 1084.535Q345.75 1084.535 345.75 1083.996V1082.722Q345.75 1081.301 344.966 1080.419Q344.182 1079.537 342.859 1079.537Q341.585 1079.537 340.801 1080.419Q340.017 1081.301 340.017 1082.722V1099.627Q340.017 1101.048 340.801 1101.9055Q341.585 1102.763 342.859 1102.763Q344.182 1102.763 344.966 1101.9055Q345.75 1101.048 345.75 1099.627V1098.304Q345.75 1098.059 345.9215 1097.8875Q346.093 1097.716 346.338 1097.716L352.071 1097.961Q352.316 1097.961 352.4875 1098.1325Q352.659 1098.304 352.659 1098.549V1099.039Q352.659 1103.449 349.964 1106.0705Q347.269 1108.692 342.859 1108.692Q338.449 1108.692 335.7785 1106.0705Q333.108 1103.449 333.108 1099.039Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M355.697 1100.46V1090.954Q355.697 1087.23 358.196 1084.976Q360.695 1082.722 365.007 1082.722Q369.368 1082.722 371.867 1084.976Q374.366 1087.23 374.366 1090.954V1100.46Q374.366 1104.282 371.8915 1106.487Q369.417 1108.692 365.007 1108.692Q360.646 1108.692 358.1715 1106.487Q355.697 1104.282 355.697 1100.46ZM367.457 1099.921V1091.444Q367.457 1090.219 366.771 1089.435Q366.085 1088.651 365.007 1088.651Q363.929 1088.651 363.2675 1089.435Q362.606 1090.219 362.606 1091.444V1099.921Q362.606 1101.146 363.2675 1101.93Q363.929 1102.714 365.007 1102.714Q366.085 1102.714 366.771 1101.93Q367.457 1101.146 367.457 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M407.245 1091.297V1107.712Q407.245 1107.957 407.0735 1108.1285Q406.902 1108.3 406.657 1108.3H400.924Q400.679 1108.3 400.5075 1108.1285Q400.336 1107.957 400.336 1107.712V1091.738Q400.336 1090.268 399.748 1089.4595Q399.16 1088.651 398.18 1088.651Q397.102 1088.651 396.4895 1089.4595Q395.877 1090.268 395.877 1091.738V1107.712Q395.877 1107.957 395.7055 1108.1285Q395.534 1108.3 395.289 1108.3H389.605Q389.36 1108.3 389.1885 1108.1285Q389.017 1107.957 389.017 1107.712V1091.738Q389.017 1090.268 388.429 1089.4595Q387.841 1088.651 386.861 1088.651Q385.783 1088.651 385.1705 1089.4595Q384.558 1090.268 384.558 1091.738V1107.712Q384.558 1107.957 384.3865 1108.1285Q384.215 1108.3 383.97 1108.3H378.237Q377.992 1108.3 377.8205 1108.1285Q377.649 1107.957 377.649 1107.712V1083.702Q377.649 1083.457 377.8205 1083.2855Q377.992 1083.114 378.237 1083.114H383.97Q384.215 1083.114 384.3865 1083.2855Q384.558 1083.457 384.558 1083.702V1084.339Q384.558 1084.486 384.656 1084.535Q384.754 1084.584 384.852 1084.486Q385.832 1083.506 387.008 1083.114Q388.184 1082.722 389.262 1082.722Q393.084 1082.722 394.75 1085.76L394.848 1085.809Q394.995 1085.809 395.191 1085.515Q396.22 1083.947 397.6655 1083.3345Q399.111 1082.722 400.581 1082.722Q403.913 1082.722 405.579 1084.976Q407.245 1087.23 407.245 1091.297Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M429.197 1090.954V1100.46Q429.197 1104.331 427.482 1106.5115Q425.767 1108.692 422.386 1108.692Q419.642 1108.692 417.976 1106.83Q417.878 1106.732 417.78 1106.7565Q417.682 1106.781 417.682 1106.928V1107.712Q417.682 1107.957 417.5105 1108.1285Q417.339 1108.3 417.094 1108.3H411.361Q411.116 1108.3 410.9445 1108.1285Q410.773 1107.957 410.773 1107.712V1074.588Q410.773 1074.343 410.9445 1074.1715Q411.116 1074 411.361 1074H417.094Q417.339 1074 417.5105 1074.1715Q417.682 1074.343 417.682 1074.588V1084.535Q417.682 1084.633 417.78 1084.633Q417.976 1084.633 418.172 1084.388Q419.838 1082.722 422.386 1082.722Q425.718 1082.722 427.4575 1084.8535Q429.197 1086.985 429.197 1090.954ZM419.985 1088.651Q419.103 1088.651 418.466 1089.239Q417.829 1089.827 417.682 1090.807V1100.607Q417.829 1101.587 418.466 1102.175Q419.103 1102.763 419.985 1102.763Q421.014 1102.763 421.651 1101.979Q422.288 1101.195 422.288 1099.97V1091.444Q422.288 1090.219 421.651 1089.435Q421.014 1088.651 419.985 1088.651Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M451.051 1090.905V1107.712Q451.051 1107.957 450.8795 1108.1285Q450.708 1108.3 450.463 1108.3H444.73Q444.485 1108.3 444.3135 1108.1285Q444.142 1107.957 444.142 1107.712V1106.634Q444.142 1106.487 444.044 1106.438Q443.946 1106.389 443.848 1106.536Q442.231 1108.594 438.85 1108.692Q436.008 1108.692 433.9255 1107.124Q431.843 1105.556 431.843 1101.146Q431.843 1096.589 434.3665 1094.874Q436.89 1093.159 441.643 1093.159H443.897Q444.142 1093.159 444.142 1092.914V1091.689Q444.142 1090.366 443.4315 1089.5085Q442.721 1088.651 441.643 1088.651Q440.81 1088.651 440.2465 1089.1655Q439.683 1089.68 439.536 1090.611Q439.487 1091.199 438.899 1091.199L433.019 1091.15Q432.431 1091.15 432.431 1090.562Q432.676 1086.985 435.224 1084.8535Q437.772 1082.722 441.692 1082.722Q445.857 1082.722 448.454 1084.976Q451.051 1087.23 451.051 1090.905ZM444.142 1100.558V1098.255Q444.142 1098.01 443.897 1098.01H441.888Q440.565 1098.01 439.7565 1098.7695Q438.948 1099.529 438.948 1100.852Q438.948 1102.077 439.5605 1102.714Q440.173 1103.351 441.202 1103.351Q442.329 1103.351 443.2355 1102.5915Q444.142 1101.832 444.142 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M465.31 1087.965H462.566Q462.321 1087.965 462.321 1088.21V1099.872Q462.321 1101.293 462.86 1101.832Q463.399 1102.371 464.477 1102.322H464.82Q465.065 1102.322 465.2365 1102.4935Q465.408 1102.665 465.408 1102.91V1107.712Q465.408 1107.957 465.2365 1108.1285Q465.065 1108.3 464.82 1108.3H462.86Q459.283 1108.3 457.47 1107.0995Q455.657 1105.899 455.657 1102.518V1088.21Q455.657 1087.965 455.412 1087.965H453.795Q453.55 1087.965 453.3785 1087.7935Q453.207 1087.622 453.207 1087.377V1083.702Q453.207 1083.457 453.3785 1083.2855Q453.55 1083.114 453.795 1083.114H455.412Q455.657 1083.114 455.657 1082.869V1077.43Q455.657 1077.185 455.8285 1077.0135Q456 1076.842 456.245 1076.842H461.733Q461.978 1076.842 462.1495 1077.0135Q462.321 1077.185 462.321 1077.43V1082.869Q462.321 1083.114 462.566 1083.114H465.31Q465.555 1083.114 465.7265 1083.2855Q465.898 1083.457 465.898 1083.702V1087.377Q465.898 1087.622 465.7265 1087.7935Q465.555 1087.965 465.31 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M478.148 1100.46V1090.954Q478.148 1087.23 480.6225 1084.976Q483.097 1082.722 487.409 1082.722Q491.721 1082.722 494.1955 1084.927Q496.67 1087.132 496.67 1090.66V1091.542Q496.67 1091.787 496.4985 1091.9585Q496.327 1092.13 496.082 1092.13L490.349 1092.375Q489.761 1092.375 489.761 1091.787V1091.199Q489.761 1090.121 489.0995 1089.386Q488.438 1088.651 487.409 1088.651Q486.331 1088.651 485.694 1089.435Q485.057 1090.219 485.057 1091.493V1099.921Q485.057 1101.195 485.694 1101.979Q486.331 1102.763 487.409 1102.763Q488.438 1102.763 489.0995 1102.0035Q489.761 1101.244 489.761 1100.215V1099.578Q489.761 1099.333 489.9325 1099.1615Q490.104 1098.99 490.349 1098.99L496.082 1099.039Q496.327 1099.039 496.4985 1099.2105Q496.67 1099.382 496.67 1099.627V1100.754Q496.67 1104.38 494.1955 1106.536Q491.721 1108.692 487.409 1108.692Q483.097 1108.692 480.6225 1106.487Q478.148 1104.282 478.148 1100.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M518.23 1090.905V1107.712Q518.23 1107.957 518.0585 1108.1285Q517.887 1108.3 517.642 1108.3H511.909Q511.664 1108.3 511.4925 1108.1285Q511.321 1107.957 511.321 1107.712V1106.634Q511.321 1106.487 511.223 1106.438Q511.125 1106.389 511.027 1106.536Q509.41 1108.594 506.029 1108.692Q503.187 1108.692 501.1045 1107.124Q499.022 1105.556 499.022 1101.146Q499.022 1096.589 501.5455 1094.874Q504.069 1093.159 508.822 1093.159H511.076Q511.321 1093.159 511.321 1092.914V1091.689Q511.321 1090.366 510.6105 1089.5085Q509.9 1088.651 508.822 1088.651Q507.989 1088.651 507.4255 1089.1655Q506.862 1089.68 506.715 1090.611Q506.666 1091.199 506.078 1091.199L500.198 1091.15Q499.61 1091.15 499.61 1090.562Q499.855 1086.985 502.403 1084.8535Q504.951 1082.722 508.871 1082.722Q513.036 1082.722 515.633 1084.976Q518.23 1087.23 518.23 1090.905ZM511.321 1100.558V1098.255Q511.321 1098.01 511.076 1098.01H509.067Q507.744 1098.01 506.9355 1098.7695Q506.127 1099.529 506.127 1100.852Q506.127 1102.077 506.7395 1102.714Q507.352 1103.351 508.381 1103.351Q509.508 1103.351 510.4145 1102.5915Q511.321 1101.832 511.321 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M534.939 1083.31Q535.331 1083.555 535.233 1084.045L534.302 1089.778Q534.253 1090.317 533.616 1090.17Q533.077 1089.974 532.293 1089.974Q531.558 1089.974 531.019 1090.17Q529.892 1090.366 529.206 1091.5175Q528.52 1092.669 528.52 1094.188V1107.663Q528.52 1107.908 528.3485 1108.0795Q528.177 1108.251 527.932 1108.251H522.199Q521.954 1108.251 521.7825 1108.0795Q521.611 1107.908 521.611 1107.663V1083.702Q521.611 1083.457 521.7825 1083.2855Q521.954 1083.114 522.199 1083.114H527.932Q528.177 1083.114 528.3485 1083.2855Q528.52 1083.457 528.52 1083.702V1085.613Q528.52 1085.809 528.5935 1085.8335Q528.667 1085.858 528.765 1085.711Q530.088 1082.82 532.881 1082.82Q534.204 1082.82 534.939 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M549.247 1074H554.98Q555.225 1074 555.3965 1074.1715Q555.568 1074.343 555.568 1074.588V1107.712Q555.568 1107.957 555.3965 1108.1285Q555.225 1108.3 554.98 1108.3H549.247Q549.002 1108.3 548.8305 1108.1285Q548.659 1107.957 548.659 1107.712V1106.928Q548.659 1106.781 548.561 1106.7565Q548.463 1106.732 548.365 1106.83Q546.699 1108.692 543.955 1108.692Q540.574 1108.692 538.859 1106.5115Q537.144 1104.331 537.144 1100.46V1090.954Q537.144 1086.985 538.8835 1084.8535Q540.623 1082.722 543.955 1082.722Q545.033 1082.722 546.209 1083.1385Q547.385 1083.555 548.365 1084.633Q548.463 1084.731 548.561 1084.7065Q548.659 1084.682 548.659 1084.535V1074.588Q548.659 1074.343 548.8305 1074.1715Q549.002 1074 549.247 1074ZM548.659 1100.607V1090.807Q548.512 1089.827 547.875 1089.239Q547.238 1088.651 546.356 1088.651Q545.327 1088.651 544.69 1089.435Q544.053 1090.219 544.053 1091.444V1099.97Q544.053 1101.195 544.69 1101.979Q545.327 1102.763 546.356 1102.763Q547.238 1102.763 547.875 1102.175Q548.512 1101.587 548.659 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M587.565 1090.905V1107.712Q587.565 1107.957 587.3935 1108.1285Q587.222 1108.3 586.977 1108.3H581.244Q580.999 1108.3 580.8275 1108.1285Q580.656 1107.957 580.656 1107.712V1106.634Q580.656 1106.487 580.558 1106.438Q580.46 1106.389 580.362 1106.536Q578.745 1108.594 575.364 1108.692Q572.522 1108.692 570.4395 1107.124Q568.357 1105.556 568.357 1101.146Q568.357 1096.589 570.8805 1094.874Q573.404 1093.159 578.157 1093.159H580.411Q580.656 1093.159 580.656 1092.914V1091.689Q580.656 1090.366 579.9455 1089.5085Q579.235 1088.651 578.157 1088.651Q577.324 1088.651 576.7605 1089.1655Q576.197 1089.68 576.05 1090.611Q576.001 1091.199 575.413 1091.199L569.533 1091.15Q568.945 1091.15 568.945 1090.562Q569.19 1086.985 571.738 1084.8535Q574.286 1082.722 578.206 1082.722Q582.371 1082.722 584.968 1084.976Q587.565 1087.23 587.565 1090.905ZM580.656 1100.558V1098.255Q580.656 1098.01 580.411 1098.01H578.402Q577.079 1098.01 576.2705 1098.7695Q575.462 1099.529 575.462 1100.852Q575.462 1102.077 576.0745 1102.714Q576.687 1103.351 577.716 1103.351Q578.843 1103.351 579.7495 1102.5915Q580.656 1101.832 580.656 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M609.321 1091.101V1107.712Q609.321 1107.957 609.1495 1108.1285Q608.978 1108.3 608.733 1108.3H603Q602.755 1108.3 602.5835 1108.1285Q602.412 1107.957 602.412 1107.712V1091.64Q602.412 1090.219 601.8485 1089.435Q601.285 1088.651 600.207 1088.651Q599.08 1088.651 598.4675 1089.4595Q597.855 1090.268 597.855 1091.738V1107.712Q597.855 1107.957 597.6835 1108.1285Q597.512 1108.3 597.267 1108.3H591.534Q591.289 1108.3 591.1175 1108.1285Q590.946 1107.957 590.946 1107.712V1083.702Q590.946 1083.457 591.1175 1083.2855Q591.289 1083.114 591.534 1083.114H597.267Q597.512 1083.114 597.6835 1083.2855Q597.855 1083.457 597.855 1083.702V1084.633Q597.855 1084.78 597.9775 1084.78Q598.1 1084.78 598.296 1084.584Q599.864 1082.722 602.657 1082.722Q605.989 1082.722 607.655 1084.927Q609.321 1087.132 609.321 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M624.609 1074H630.342Q630.587 1074 630.7585 1074.1715Q630.93 1074.343 630.93 1074.588V1107.712Q630.93 1107.957 630.7585 1108.1285Q630.587 1108.3 630.342 1108.3H624.609Q624.364 1108.3 624.1925 1108.1285Q624.021 1107.957 624.021 1107.712V1106.928Q624.021 1106.781 623.923 1106.7565Q623.825 1106.732 623.727 1106.83Q622.061 1108.692 619.317 1108.692Q615.936 1108.692 614.221 1106.5115Q612.506 1104.331 612.506 1100.46V1090.954Q612.506 1086.985 614.2455 1084.8535Q615.985 1082.722 619.317 1082.722Q620.395 1082.722 621.571 1083.1385Q622.747 1083.555 623.727 1084.633Q623.825 1084.731 623.923 1084.7065Q624.021 1084.682 624.021 1084.535V1074.588Q624.021 1074.343 624.1925 1074.1715Q624.364 1074 624.609 1074ZM624.021 1100.607V1090.807Q623.874 1089.827 623.237 1089.239Q622.6 1088.651 621.718 1088.651Q620.689 1088.651 620.052 1089.435Q619.415 1090.219 619.415 1091.444V1099.97Q619.415 1101.195 620.052 1101.979Q620.689 1102.763 621.718 1102.763Q622.6 1102.763 623.237 1102.175Q623.874 1101.587 624.021 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M656.214 1074H661.947Q662.192 1074 662.3635 1074.1715Q662.535 1074.343 662.535 1074.588V1107.712Q662.535 1107.957 662.3635 1108.1285Q662.192 1108.3 661.947 1108.3H656.214Q655.969 1108.3 655.7975 1108.1285Q655.626 1107.957 655.626 1107.712V1106.928Q655.626 1106.781 655.528 1106.7565Q655.43 1106.732 655.332 1106.83Q653.666 1108.692 650.922 1108.692Q647.541 1108.692 645.826 1106.5115Q644.111 1104.331 644.111 1100.46V1090.954Q644.111 1086.985 645.8505 1084.8535Q647.59 1082.722 650.922 1082.722Q652 1082.722 653.176 1083.1385Q654.352 1083.555 655.332 1084.633Q655.43 1084.731 655.528 1084.7065Q655.626 1084.682 655.626 1084.535V1074.588Q655.626 1074.343 655.7975 1074.1715Q655.969 1074 656.214 1074ZM655.626 1100.607V1090.807Q655.479 1089.827 654.842 1089.239Q654.205 1088.651 653.323 1088.651Q652.294 1088.651 651.657 1089.435Q651.02 1090.219 651.02 1091.444V1099.97Q651.02 1101.195 651.657 1101.979Q652.294 1102.763 653.323 1102.763Q654.205 1102.763 654.842 1102.175Q655.479 1101.587 655.626 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M665.867 1076.401Q665.867 1074.686 666.945 1073.608Q668.023 1072.53 669.738 1072.53Q671.453 1072.53 672.5065 1073.608Q673.56 1074.686 673.56 1076.401Q673.56 1078.067 672.482 1079.1695Q671.404 1080.272 669.738 1080.272Q668.072 1080.272 666.9695 1079.1695Q665.867 1078.067 665.867 1076.401ZM666.357 1107.712V1083.702Q666.357 1083.457 666.5285 1083.2855Q666.7 1083.114 666.945 1083.114H672.678Q672.923 1083.114 673.0945 1083.2855Q673.266 1083.457 673.266 1083.702V1107.712Q673.266 1107.957 673.0945 1108.1285Q672.923 1108.3 672.678 1108.3H666.945Q666.7 1108.3 666.5285 1108.1285Q666.357 1107.957 666.357 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M676.304 1101.342V1100.999Q676.304 1100.754 676.4755 1100.5825Q676.647 1100.411 676.892 1100.411H682.282Q682.527 1100.411 682.6985 1100.5825Q682.87 1100.754 682.87 1100.999V1101.146Q682.87 1102.175 683.605 1102.8365Q684.34 1103.498 685.418 1103.498Q686.398 1103.498 686.9615 1102.9345Q687.525 1102.371 687.525 1101.489Q687.525 1100.411 686.594 1099.7985Q685.663 1099.186 684.5115 1098.7695Q683.36 1098.353 682.919 1098.206Q680.224 1097.226 678.3865 1095.4865Q676.549 1093.747 676.549 1090.464Q676.549 1086.887 678.901 1084.829Q681.253 1082.771 685.173 1082.771Q689.24 1082.771 691.6165 1084.927Q693.993 1087.083 693.993 1090.758Q693.993 1091.003 693.8215 1091.1745Q693.65 1091.346 693.405 1091.346H688.162Q687.917 1091.346 687.7455 1091.1745Q687.574 1091.003 687.574 1090.758V1090.366Q687.574 1089.386 686.9615 1088.7735Q686.349 1088.161 685.369 1088.161Q684.34 1088.161 683.752 1088.8225Q683.164 1089.484 683.164 1090.366Q683.164 1091.542 684.1685 1092.2035Q685.173 1092.865 687.231 1093.649Q689.338 1094.433 690.8325 1095.2415Q692.327 1096.05 693.405 1097.5445Q694.483 1099.039 694.483 1101.293Q694.483 1104.674 692.0085 1106.6585Q689.534 1108.643 685.418 1108.643Q681.253 1108.643 678.7785 1106.6585Q676.304 1104.674 676.304 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M696.835 1100.46V1090.954Q696.835 1087.23 699.3095 1084.976Q701.784 1082.722 706.096 1082.722Q710.408 1082.722 712.8825 1084.927Q715.357 1087.132 715.357 1090.66V1091.542Q715.357 1091.787 715.1855 1091.9585Q715.014 1092.13 714.769 1092.13L709.036 1092.375Q708.448 1092.375 708.448 1091.787V1091.199Q708.448 1090.121 707.7865 1089.386Q707.125 1088.651 706.096 1088.651Q705.018 1088.651 704.381 1089.435Q703.744 1090.219 703.744 1091.493V1099.921Q703.744 1101.195 704.381 1101.979Q705.018 1102.763 706.096 1102.763Q707.125 1102.763 707.7865 1102.0035Q708.448 1101.244 708.448 1100.215V1099.578Q708.448 1099.333 708.6195 1099.1615Q708.791 1098.99 709.036 1098.99L714.769 1099.039Q715.014 1099.039 715.1855 1099.2105Q715.357 1099.382 715.357 1099.627V1100.754Q715.357 1104.38 712.8825 1106.536Q710.408 1108.692 706.096 1108.692Q701.784 1108.692 699.3095 1106.487Q696.835 1104.282 696.835 1100.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M736.917 1090.905V1107.712Q736.917 1107.957 736.7455 1108.1285Q736.574 1108.3 736.329 1108.3H730.596Q730.351 1108.3 730.1795 1108.1285Q730.008 1107.957 730.008 1107.712V1106.634Q730.008 1106.487 729.91 1106.438Q729.812 1106.389 729.714 1106.536Q728.097 1108.594 724.716 1108.692Q721.874 1108.692 719.7915 1107.124Q717.709 1105.556 717.709 1101.146Q717.709 1096.589 720.2325 1094.874Q722.756 1093.159 727.509 1093.159H729.763Q730.008 1093.159 730.008 1092.914V1091.689Q730.008 1090.366 729.2975 1089.5085Q728.587 1088.651 727.509 1088.651Q726.676 1088.651 726.1125 1089.1655Q725.549 1089.68 725.402 1090.611Q725.353 1091.199 724.765 1091.199L718.885 1091.15Q718.297 1091.15 718.297 1090.562Q718.542 1086.985 721.09 1084.8535Q723.638 1082.722 727.558 1082.722Q731.723 1082.722 734.32 1084.976Q736.917 1087.23 736.917 1090.905ZM730.008 1100.558V1098.255Q730.008 1098.01 729.763 1098.01H727.754Q726.431 1098.01 725.6225 1098.7695Q724.814 1099.529 724.814 1100.852Q724.814 1102.077 725.4265 1102.714Q726.039 1103.351 727.068 1103.351Q728.195 1103.351 729.1015 1102.5915Q730.008 1101.832 730.008 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M753.626 1083.31Q754.018 1083.555 753.92 1084.045L752.989 1089.778Q752.94 1090.317 752.303 1090.17Q751.764 1089.974 750.98 1089.974Q750.245 1089.974 749.706 1090.17Q748.579 1090.366 747.893 1091.5175Q747.207 1092.669 747.207 1094.188V1107.663Q747.207 1107.908 747.0355 1108.0795Q746.864 1108.251 746.619 1108.251H740.886Q740.641 1108.251 740.4695 1108.0795Q740.298 1107.908 740.298 1107.663V1083.702Q740.298 1083.457 740.4695 1083.2855Q740.641 1083.114 740.886 1083.114H746.619Q746.864 1083.114 747.0355 1083.2855Q747.207 1083.457 747.207 1083.702V1085.613Q747.207 1085.809 747.2805 1085.8335Q747.354 1085.858 747.452 1085.711Q748.775 1082.82 751.568 1082.82Q752.891 1082.82 753.626 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M767.934 1074H773.667Q773.912 1074 774.0835 1074.1715Q774.255 1074.343 774.255 1074.588V1107.712Q774.255 1107.957 774.0835 1108.1285Q773.912 1108.3 773.667 1108.3H767.934Q767.689 1108.3 767.5175 1108.1285Q767.346 1107.957 767.346 1107.712V1106.928Q767.346 1106.781 767.248 1106.7565Q767.15 1106.732 767.052 1106.83Q765.386 1108.692 762.642 1108.692Q759.261 1108.692 757.546 1106.5115Q755.831 1104.331 755.831 1100.46V1090.954Q755.831 1086.985 757.5705 1084.8535Q759.31 1082.722 762.642 1082.722Q763.72 1082.722 764.896 1083.1385Q766.072 1083.555 767.052 1084.633Q767.15 1084.731 767.248 1084.7065Q767.346 1084.682 767.346 1084.535V1074.588Q767.346 1074.343 767.5175 1074.1715Q767.689 1074 767.934 1074ZM767.346 1100.607V1090.807Q767.199 1089.827 766.562 1089.239Q765.925 1088.651 765.043 1088.651Q764.014 1088.651 763.377 1089.435Q762.74 1090.219 762.74 1091.444V1099.97Q762.74 1101.195 763.377 1101.979Q764.014 1102.763 765.043 1102.763Q765.925 1102.763 766.562 1102.175Q767.199 1101.587 767.346 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M787.387 1076.401Q787.387 1074.686 788.465 1073.608Q789.543 1072.53 791.258 1072.53Q792.973 1072.53 794.0265 1073.608Q795.08 1074.686 795.08 1076.401Q795.08 1078.067 794.002 1079.1695Q792.924 1080.272 791.258 1080.272Q789.592 1080.272 788.4895 1079.1695Q787.387 1078.067 787.387 1076.401ZM787.877 1107.712V1083.702Q787.877 1083.457 788.0485 1083.2855Q788.22 1083.114 788.465 1083.114H794.198Q794.443 1083.114 794.6145 1083.2855Q794.786 1083.457 794.786 1083.702V1107.712Q794.786 1107.957 794.6145 1108.1285Q794.443 1108.3 794.198 1108.3H788.465Q788.22 1108.3 788.0485 1108.1285Q787.877 1107.957 787.877 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M809.388 1087.965H806.644Q806.399 1087.965 806.399 1088.21V1099.872Q806.399 1101.293 806.938 1101.832Q807.477 1102.371 808.555 1102.322H808.898Q809.143 1102.322 809.3145 1102.4935Q809.486 1102.665 809.486 1102.91V1107.712Q809.486 1107.957 809.3145 1108.1285Q809.143 1108.3 808.898 1108.3H806.938Q803.361 1108.3 801.548 1107.0995Q799.735 1105.899 799.735 1102.518V1088.21Q799.735 1087.965 799.49 1087.965H797.873Q797.628 1087.965 797.4565 1087.7935Q797.285 1087.622 797.285 1087.377V1083.702Q797.285 1083.457 797.4565 1083.2855Q797.628 1083.114 797.873 1083.114H799.49Q799.735 1083.114 799.735 1082.869V1077.43Q799.735 1077.185 799.9065 1077.0135Q800.078 1076.842 800.323 1076.842H805.811Q806.056 1076.842 806.2275 1077.0135Q806.399 1077.185 806.399 1077.43V1082.869Q806.399 1083.114 806.644 1083.114H809.388Q809.633 1083.114 809.8045 1083.2855Q809.976 1083.457 809.976 1083.702V1087.377Q809.976 1087.622 809.8045 1087.7935Q809.633 1087.965 809.388 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M812.524 1104.625Q812.524 1102.91 813.602 1101.832Q814.68 1100.754 816.395 1100.754Q818.11 1100.754 819.188 1101.832Q820.266 1102.91 820.266 1104.625Q820.266 1106.291 819.1635 1107.3935Q818.061 1108.496 816.395 1108.496Q814.729 1108.496 813.6265 1107.3935Q812.524 1106.291 812.524 1104.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            }
+          ]
+        }
+      },
+      "revision": "d13e713c1d5129d0"
+    }
+  },
+  {
+    "id": "baby-174-vegeta",
+    "name": "Vegeta",
+    "number": "174",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: AT +5 stages. You may use this power to stop a physical attack instead.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/174-vegeta-lv-1-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-174_Vegeta_Lv._1.jpg?v=1781351750",
+    "sourceNumber": "174",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-174-vegeta.webp?v=2337d0a70b79",
+    "downloadImage": "/assets/cards/downloads/baby-174-vegeta.webp?v=f4683e0db1ad",
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 3,
+    "powerStages": [
+      3000000,
+      2970000,
+      2940000,
+      2910000,
+      2880000,
+      2850000,
+      2820000,
+      2790000,
+      2760000,
+      2730000,
+      2700000,
+      2670000,
+      2640000,
+      2610000,
+      2580000,
+      2550000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2550000,
+      2580000,
+      2610000,
+      2640000,
+      2670000,
+      2700000,
+      2730000,
+      2760000,
+      2790000,
+      2820000,
+      2850000,
+      2880000,
+      2910000,
+      2940000,
+      2970000,
+      3000000
+    ],
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 5
+      }
+    }
+  },
+  {
+    "id": "baby-175-videl",
+    "name": "Videl",
+    "number": "175",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "rules": "Physical attack. DAMAGE: 6 stages. Discard a Drill in play.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/175-videl-lv-1-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-175_Videl_Lv._1.jpg?v=1781351750",
+    "sourceNumber": "175",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-175-videl.webp?v=34bd9bfcd645",
+    "downloadImage": "/assets/cards/downloads/baby-175-videl.webp?v=baf38ae985dc",
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 2,
+    "powerStages": [
+      37000,
+      36000,
+      35000,
+      34000,
+      33000,
+      32000,
+      31000,
+      30000,
+      29000,
+      28000,
+      27000,
+      26000,
+      25000,
+      24000,
+      23000,
+      22000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      22000,
+      23000,
+      24000,
+      25000,
+      26000,
+      27000,
+      28000,
+      29000,
+      30000,
+      31000,
+      32000,
+      33000,
+      34000,
+      35000,
+      36000,
+      37000
+    ],
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "fixed",
+        "value": 6
+      }
+    }
+  },
+  {
+    "id": "baby-176-baby",
+    "name": "Baby",
+    "number": "176",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "POWER: Gain control of all Allies in play. Your opponent banishes 1 card from their Life Deck for each Ally in play.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/176-baby-lv-4-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-176_Baby_Lv._4.jpg?v=1781351750",
+    "sourceNumber": "176",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-176-baby.webp?v=a7d86e742039",
+    "downloadImage": "/assets/cards/downloads/baby-176-baby.webp?v=3f0abf28aa36",
+    "alignment": "Villain",
+    "level": 4,
+    "pur": 6,
+    "powerStages": [
+      3300000,
+      3200000,
+      3100000,
+      2950000,
+      2800000,
+      2650000,
+      2500000,
+      2350000,
+      2200000,
+      2050000,
+      1900000,
+      1750000,
+      1600000,
+      1400000,
+      1200000,
+      1000000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1000000,
+      1200000,
+      1400000,
+      1600000,
+      1750000,
+      1900000,
+      2050000,
+      2200000,
+      2350000,
+      2500000,
+      2650000,
+      2800000,
+      2950000,
+      3100000,
+      3200000,
+      3300000
+    ]
+  },
+  {
+    "id": "baby-177-baby-vegeta",
+    "name": "Baby Vegeta",
+    "number": "177",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Your attacks deal +5 stages.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/177-baby-vegeta-lv-4-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-177_Baby_Vegeta_Lv._4.jpg?v=1781351750",
+    "sourceNumber": "177",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-177-baby-vegeta.webp?v=576032d19ead",
+    "downloadImage": "/assets/cards/downloads/baby-177-baby-vegeta.webp?v=591839f2e353",
+    "alignment": "Villain",
+    "level": 4,
+    "pur": 6,
+    "powerStages": [
+      14400000,
+      14050000,
+      13700000,
+      13350000,
+      13000000,
+      12650000,
+      12300000,
+      11950000,
+      11600000,
+      11250000,
+      10900000,
+      10550000,
+      10200000,
+      9850000,
+      9500000,
+      9150000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      9150000,
+      9500000,
+      9850000,
+      10200000,
+      10550000,
+      10900000,
+      11250000,
+      11600000,
+      11950000,
+      12300000,
+      12650000,
+      13000000,
+      13350000,
+      13700000,
+      14050000,
+      14400000
+    ]
+  },
+  {
+    "id": "baby-178-black-concealed-weaponry-drill",
+    "name": "Black Concealed Weaponry Drill",
+    "number": "178",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. Your Black Style attacks deal +2 stages. After one of your Black Style attacks damages your opponent, banish the top 2 cards of their discard pile.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/178-black-concealed-weaponry-drill-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-178_Black_Concealed_Weaponry_Drill.jpg?v=1781351750",
+    "sourceNumber": "178",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-178-black-concealed-weaponry-drill.webp?v=111075a53b90",
+    "downloadImage": "/assets/cards/downloads/baby-178-black-concealed-weaponry-drill.webp?v=00a64670e74d"
+  },
+  {
+    "id": "baby-179-black-coolness-drill",
+    "name": "Black Coolness Drill",
+    "number": "179",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 0. You may keep 1 extra card in your hand during the Rejuvenation Step.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/179-black-coolness-drill-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-179_Black_Coolness_Drill.jpg?v=1781351750",
+    "sourceNumber": "179",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-179-black-coolness-drill.webp?v=c2f17ac4b46e",
+    "downloadImage": "/assets/cards/downloads/baby-179-black-coolness-drill.webp?v=c7c562dd3cfa"
+  },
+  {
+    "id": "baby-180-black-geezer-patrol",
+    "name": "Black Geezer Patrol",
+    "number": "180",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 0. POWER: If you declared a Tokui-Waza, search your opponent's Life Deck for 2 non-Dragon Ball cards and banish them. Banish after use.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/180-black-geezer-patrol-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-180_Black_Geezer_Patrol.jpg?v=1781351750",
+    "sourceNumber": "180",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-180-black-geezer-patrol.webp?v=d44dc1c4fd4d",
+    "downloadImage": "/assets/cards/downloads/baby-180-black-geezer-patrol.webp?v=41f2d0780181"
+  },
+  {
+    "id": "baby-181-black-interruption",
+    "name": "Black Interruption",
+    "number": "181",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 2. Physical attack. DAMAGE: AT +3 stages. You may use this card to stop an energy attack instead. Banish the top 3 cards of your opponent's discard pile.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/181-black-interruption-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-181_Black_Interruption.jpg?v=1781351750",
+    "sourceNumber": "181",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-181-black-interruption.webp?v=2c14b87f5b95",
+    "downloadImage": "/assets/cards/downloads/baby-181-black-interruption.webp?v=cae9fb6e4ca1",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 3
+      }
+    }
+  },
+  {
+    "id": "baby-182-black-leadership-drill",
+    "name": "Black Leadership Drill",
+    "number": "182",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. When you play a Setup or Drill, your opponent discards the top card of their Life Deck.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/182-black-leadership-drill-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-182_Black_Leadership_Drill.jpg?v=1781351750",
+    "sourceNumber": "182",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-182-black-leadership-drill.webp?v=9278d2e30b8f",
+    "downloadImage": "/assets/cards/downloads/baby-182-black-leadership-drill.webp?v=09afa158f759"
+  },
+  {
+    "id": "baby-183-black-leg-drop",
+    "name": "Black Leg Drop",
+    "number": "183",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 5 stages. Banish the bottom 2 cards of your opponent's discard pile. HIT: Look at their hand and put 1 card from it on top of their Life Deck.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/183-black-leg-drop-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-183_Black_Leg_Drop.jpg?v=1781351750",
+    "sourceNumber": "183",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-183-black-leg-drop.webp?v=c3533a39a6e6",
+    "downloadImage": "/assets/cards/downloads/baby-183-black-leg-drop.webp?v=101c2feb9c4d",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "fixed",
+        "value": 5
+      }
+    }
+  },
+  {
+    "id": "baby-184-black-star-dragon-ball-5",
+    "name": "Black Star Dragon Ball 5",
+    "number": "184",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Dragon Ball",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "POWER: Your opponent discards 2 cards from their hand. Choose a card subtype. For Combat or Non-Combat, choose Physical Combat, Energy Combat, Event, Setup, or Drill. Banish all cards of that subtype from their discard pile.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/184-black-star-dragon-ball-5-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-184_Black_Star_Dragon_Ball_5.jpg?v=1781351751",
+    "sourceNumber": "184",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        {
+          "lines": [
+            2247,
+            2248
+          ],
+          "effect": "If choosing a Combat or Non-Combat card, choose a subtype: Physical Combat, Energy Combat, Event, Setup or Drill."
+        }
+      ]
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-184-black-star-dragon-ball-5.webp?v=8a8eae6c8a80",
+    "downloadImage": "/assets/cards/downloads/baby-184-black-star-dragon-ball-5.webp?v=29b4d441ef82",
+    "dragonBallNumber": 5,
+    "dragonBallSet": "Black Star"
+  },
+  {
+    "id": "baby-185-black-star-dragon-ball-6",
+    "name": "Black Star Dragon Ball 6",
+    "number": "185",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Dragon Ball",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "POWER: Your opponent discards Setups and Drills from play until they have the same number of each in play as you. Draw 1 card.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/185-black-star-dragon-ball-6-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-185_Black_Star_Dragon_Ball_6.jpg?v=1781351750",
+    "sourceNumber": "185",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-185-black-star-dragon-ball-6.webp?v=be84260a9df4",
+    "downloadImage": "/assets/cards/downloads/baby-185-black-star-dragon-ball-6.webp?v=c9efe3655f4c",
+    "dragonBallNumber": 6,
+    "dragonBallSet": "Black Star"
+  },
+  {
+    "id": "baby-186-black-star-dragon-ball-7",
+    "name": "Black Star Dragon Ball 7",
+    "number": "186",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Dragon Ball",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "POWER: Use the power of any 1 other Dragon Ball in play.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/186-black-star-dragon-ball-7-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-186_Black_Star_Dragon_Ball_7.jpg?v=1781351750",
+    "sourceNumber": "186",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-186-black-star-dragon-ball-7.webp?v=78abb9fb497e",
+    "downloadImage": "/assets/cards/downloads/baby-186-black-star-dragon-ball-7.webp?v=b159c202a6a7",
+    "dragonBallNumber": 7,
+    "dragonBallSet": "Black Star"
+  },
+  {
+    "id": "baby-187-black-science-mastery",
+    "name": "Black Science Mastery",
+    "number": "187",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Mastery",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Banish all non-Dragon Ball cards your Black Style cards discard from your opponent's Life Deck. At the end of your turn, if you banished at least 5 cards from their Life Deck this turn, capture a Dragon Ball.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/187-black-science-mastery-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-187_Black_Science_Mastery.jpg?v=1781351750",
+    "sourceNumber": "187",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-187-black-science-mastery.webp?v=f36e193b043c",
+    "downloadImage": "/assets/cards/downloads/baby-187-black-science-mastery.webp?v=a9a308ecca04"
+  },
+  {
+    "id": "baby-188-black-energetic-mastery",
+    "name": "Black Energetic Mastery",
+    "number": "188",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Mastery",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "At the start of your Rejuvenation Step, your opponent discards 1 card from their hand. When 1 of your other Black Style cards discards or banishes the last card in their hand or discard pile, advance your MP 1 level.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/188-black-energetic-mastery-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-188_Black_Energetic_Mastery.jpg?v=1781351750",
+    "sourceNumber": "188",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-188-black-energetic-mastery.webp?v=a329e68c2546",
+    "downloadImage": "/assets/cards/downloads/baby-188-black-energetic-mastery.webp?v=6f2d50d872c0"
+  },
+  {
+    "id": "baby-189-black-throwdown",
+    "name": "Black Throwdown",
+    "number": "189",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +3 stages. Empower 3. HIT: Discard up to 2 Setups in play. Banish after use.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/189-black-throwdown-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-189_Black_Throwdown.jpg?v=1781351750",
+    "sourceNumber": "189",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-189-black-throwdown.webp?v=511f723b7c5f",
+    "downloadImage": "/assets/cards/downloads/baby-189-black-throwdown.webp?v=b1d4fe6dd3a9",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 3
+      }
+    }
+  },
+  {
+    "id": "baby-190-blue-ball-control-drill",
+    "name": "Blue Ball Control Drill",
+    "number": "190",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 0. At the beginning of your turn, if you control at least 4 Dragon Balls, discard 1 of your opponent's Setups or Drills in play.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/190-blue-ball-control-drill-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-190_Blue_Ball_Control_Drill.jpg?v=1781351750",
+    "sourceNumber": "190",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-190-blue-ball-control-drill.webp?v=75459990844c",
+    "downloadImage": "/assets/cards/downloads/baby-190-blue-ball-control-drill.webp?v=7dd18bbf2b68"
+  },
+  {
+    "id": "baby-191-blue-ball-gathering",
+    "name": "Blue Ball Gathering",
+    "number": "191",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Limit 1 per deck. Endurance 0. POWER: Search your Life Deck for a Dragon Ball and play it. Banish after use.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/191-blue-ball-gathering-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-191_Blue_Ball_Gathering.jpg?v=1781351750",
+    "sourceNumber": "191",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-191-blue-ball-gathering.webp?v=c7841e387917",
+    "downloadImage": "/assets/cards/downloads/baby-191-blue-ball-gathering.webp?v=4d940512028e",
+    "restriction": "Limit 1 per deck.",
+    "deckLimit": 1
+  },
+  {
+    "id": "baby-192-blue-clobber",
+    "name": "Blue Clobber",
+    "number": "192",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. HIT: Capture a Dragon Ball and banish this card.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://dbzoutpost.com/products/192-blue-clobber-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-192_Blue_Clobber.jpg?v=1781351750",
+    "sourceNumber": "192",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-192-blue-clobber.webp?v=1e5e710da869",
+    "downloadImage": "/assets/cards/downloads/baby-192-blue-clobber.webp?v=35b6ec861d9b",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 5
+      }
+    }
+  },
+  {
+    "id": "baby-193-blue-kamehameha",
+    "name": "Blue Kamehameha",
+    "number": "193",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 9 life cards. HIT: Capture a Dragon Ball and banish this card.",
+    "endurance": 1,
+    "printedCost": 5,
+    "source": "https://dbzoutpost.com/products/193-blue-kamehameha-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-193_Blue_Kamehameha.jpg?v=1781351750",
+    "sourceNumber": "193",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-193-blue-kamehameha.webp?v=8ea15340ebcd",
+    "downloadImage": "/assets/cards/downloads/baby-193-blue-kamehameha.webp?v=9d3ac860ecda",
+    "attackPanel": {
+      "life_cards": 9,
+      "stages": null
+    }
+  },
+  {
+    "id": "baby-194-blue-might-drill",
+    "name": "Blue Might Drill",
+    "number": "194",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. Your Blue Style cards that prevent damage prevent 1 extra stage and 1 extra life card. Your opponent's attacks must deal at least 1 stage or 1 life card of damage for their HIT effects to apply.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/194-blue-might-drill-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-194_Blue_Might_Drill.jpg?v=1781351750",
+    "sourceNumber": "194",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-194-blue-might-drill.webp?v=3a5923164024",
+    "downloadImage": "/assets/cards/downloads/baby-194-blue-might-drill.webp?v=5edb17e4745f"
+  },
+  {
+    "id": "baby-195-blue-slipup",
+    "name": "Blue Slipup",
+    "number": "195",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. POWER: Search your discard pile for a Blue Setup and set it aside. Play that Setup at the end of the turn. Banish after use.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/195-blue-slipup-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-195_Blue_Slipup.jpg?v=1781351750",
+    "sourceNumber": "195",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-195-blue-slipup.webp?v=e89f4ef36f3b",
+    "downloadImage": "/assets/cards/downloads/baby-195-blue-slipup.webp?v=730d947a4965"
+  },
+  {
+    "id": "baby-196-blue-summoning-mastery",
+    "name": "Blue Summoning Mastery",
+    "number": "196",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Mastery",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Once per Combat, you may discard 2 Blue Style cards from your hand as a defense to stop any attack. Your opponent must deal 2 additional life cards of damage to capture a Dragon Ball.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/196-blue-summoning-mastery-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-196_Blue_Summoning_Mastery.jpg?v=1781351750",
+    "sourceNumber": "196",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-196-blue-summoning-mastery.webp?v=6ca833f3b402",
+    "downloadImage": "/assets/cards/downloads/baby-196-blue-summoning-mastery.webp?v=6f5a19e7565c"
+  },
+  {
+    "id": "baby-197-blue-destruction-mastery",
+    "name": "Blue Destruction Mastery",
+    "number": "197",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Mastery",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "During your Attack Phase, you may discard 1 of your Blue Setups in play to discard 1 of your opponent's Setups or Drills in play. Your Blue energy attacks deal +4 life cards and cost 1 fewer stage, to a minimum of 0.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/197-blue-destruction-mastery-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-197_Blue_Destruction_Mastery.jpg?v=1781351750",
+    "sourceNumber": "197",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-197-blue-destruction-mastery.webp?v=36af2e8b54e6",
+    "downloadImage": "/assets/cards/downloads/baby-197-blue-destruction-mastery.webp?v=a1060d477aa3"
+  },
+  {
+    "id": "baby-198-blue-trap-drill",
+    "name": "Blue Trap Drill",
+    "number": "198",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Endurance 1. Each player may play at most 1 Setup and at most 1 Drill per turn.",
+    "endurance": 1,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/198-blue-trap-drill-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-198_Blue_Trap_Drill.jpg?v=1781351751",
+    "sourceNumber": "198",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-198-blue-trap-drill.webp?v=bfa26851946e",
+    "downloadImage": "/assets/cards/downloads/baby-198-blue-trap-drill.webp?v=0b97b5774a9f"
+  },
+  {
+    "id": "baby-199-champions-of-earth",
+    "name": "Champions of Earth",
+    "number": "199",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Limit 3 total per deck between this card and Confrontation. Heroes only. Endurance 0. POWER: Look at your opponent's hand and choose 1 card from it to put on the bottom of their Life Deck.",
+    "endurance": 0,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/199-champions-of-earth-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-199_Champions_of_Earth.jpg?v=1781351750",
+    "sourceNumber": "199",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        {
+          "lines": [
+            2055,
+            2057
+          ],
+          "effect": "Heroes can include at most three total copies of Confrontation and Champions of Earth."
+        }
+      ]
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-199-champions-of-earth.webp?v=1b95fa3de003",
+    "downloadImage": "/assets/cards/downloads/baby-199-champions-of-earth.webp?v=02b6c22ab8ef",
+    "restriction": "Limit 3 total per deck between this card and Confrontation. Heroes only.",
+    "deckCopyGroup": {
+      "cards": [
+        "Confrontation",
+        "Champions of Earth"
+      ],
+      "max_total": 3,
+      "alignment": "Hero"
+    }
+  },
+  {
+    "id": "baby-200-chi-chi-the-grandmother",
+    "name": "Chi-Chi, the Grandmother",
+    "number": "200",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "rules": "Stops a physical attack. If your MP is Goku, Gohan, or Goten, Chi-Chi may use this power without taking control of Combat.",
+    "endurance": null,
+    "printedCost": null,
+    "source": "https://dbzoutpost.com/products/200-chi-chi-the-grandmother-lv-1-unlimited",
+    "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-200_Chi-Chi_the_Grandmother_Lv._1.jpg?v=1781351783",
+    "sourceNumber": "200",
+    "crdReview": {
+      "source": "Expanded-CRD.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/baby-200-chi-chi-the-grandmother.webp?v=729e7e127663",
+    "downloadImage": "/assets/cards/downloads/baby-200-chi-chi-the-grandmother.webp?v=291ec09bfefb",
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 1,
+    "powerStages": [
+      1600,
+      1500,
+      1400,
+      1300,
+      1200,
+      1100,
+      1000,
+      900,
+      800,
+      700,
+      600,
+      500,
+      400,
+      300,
+      200,
+      100,
+      0
+    ],
+    "powerLevels": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600
+    ]
+  }
+]

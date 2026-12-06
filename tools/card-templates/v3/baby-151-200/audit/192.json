@@ -1,0 +1,87 @@
+{
+  "id": "baby-192-blue-clobber",
+  "number": 192,
+  "source_scan_sha256": "b48abaec530b4139f18933beb287becefc171254ef5fb0141411c66157bb38dc",
+  "svg_sha256": "7b37ccc51c95c7b6eb196f0e672dcc4c8b85391cd151c33887214d76984ee01c",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. HIT: Capture",
+      "baseline": 1108.3,
+      "width": 635.2850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball and banish this card.",
+      "baseline": 1167.3,
+      "width": 614.999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6a8b8bf5ccc6bafdd47c295d89b5792109ccca76fd77e51226d5872bebbe20a5",
+      "sha256": "1e5e710da869d67df81a39e0074013ebe0928dfa594784f812444c543113f569",
+      "bytes": 1418294,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2e4127f7d3a9e13848633d81dc8f109bd7f20ddb0ff998f4bb0ee7b05a17646c",
+      "sha256": "35b6ec861d9be11c9980b8e5901b459aeb53b1c052f75ec06b7af05b11651a40",
+      "bytes": 4615568,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "baby-172-sugoro-shapeshifter",
+  "number": 172,
+  "source_scan_sha256": "fd2a6d80d2011707deda758bf21802414120bbaf51126454b1f1d9d663a0478d",
+  "svg_sha256": "85ca80c09604b6a821d49570e27f5e4348b2c488aad4aa01b55549f21a2eed08",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "GT Focused Format only. POWER: Banish",
+      "baseline": 1049.3,
+      "width": 713.783,
+      "icon_inline": false
+    },
+    {
+      "text": "this Personality to search your",
+      "baseline": 1108.3,
+      "width": 546.3990000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Setup or Drill and play it.",
+      "baseline": 1167.3,
+      "width": 703.1500000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 2,
+  "pur": 3,
+  "stages": [
+    3200,
+    3000,
+    2800,
+    2600,
+    2400,
+    2200,
+    2000,
+    1800,
+    1600,
+    1400,
+    1200,
+    1000,
+    800,
+    600,
+    400,
+    200,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6ffc42df23aec6b9951ff3f8130d9e0d13d391f93a2b5fc49c5cc88f80b94759",
+      "sha256": "9dd56740524ee4ffdf1bb08f139d3679cbf106ae8226b414ffc2037d7bcbc4cb",
+      "bytes": 1405432,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0e22593f15927557b49042239d13e86c851ec8768282fe209404236e1f269eee",
+      "sha256": "7b40cf82a3a6ab6fa329fa4ee0ba3932ec14cfec52a5a8114263fb04df483c83",
+      "bytes": 4468118,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "baby-171-sugoro",
+  "number": 171,
+  "source_scan_sha256": "ca46de2d0858f2928d19e48227c3dcb133658f2454220c536274aaa730084ddc",
+  "svg_sha256": "d465d8d8800c62428e8a2def109a3298b7d40a941b920e82e82b76c01b31ff9a",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Banish 4 cards from",
+      "baseline": 1049.3,
+      "width": 506.4640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's discard pile.",
+      "baseline": 1108.3,
+      "width": 513.471,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    1600,
+    1500,
+    1400,
+    1300,
+    1200,
+    1100,
+    1000,
+    900,
+    800,
+    700,
+    600,
+    500,
+    400,
+    300,
+    200,
+    100,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5ebf6fcb39d46ed88874fbaff4c0fe7a9b2d770c41cbd530b6313834b1b56359",
+      "sha256": "fdb785bc5fc48a2403f50848ad4b56f9c21afc16ac9e83385ef48d8a8b14e1e3",
+      "bytes": 1187220,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "30df595b44d5eccfe3e637ca2bf302800a7a96c863be5df92dc5d2e10dab30d7",
+      "sha256": "0a4abfe71b69fc28562640e49a1d9b967c0fa651c70376d5367b9f4f73460ca9",
+      "bytes": 3817876,
+      "native_png_pixel_match": true
+    }
+  }
+}

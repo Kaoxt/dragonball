@@ -1,0 +1,99 @@
+{
+  "id": "baby-175-videl",
+  "number": 175,
+  "source_scan_sha256": "14cc4c7a2d7d00b4a8d55124f2a4fb5a91a29447f30a492931342eaaea720de7",
+  "svg_sha256": "5163954e1976cbde8ff65af792cdc9223a8a0926bdbc1116b509cf49766dfcc7",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Physical attack. DAMAGE: 6 stages.",
+      "baseline": 1049.3,
+      "width": 674.9351555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Discard a Drill in play.",
+      "baseline": 1108.3,
+      "width": 384.8460000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      192.816,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      247.363,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      192.816,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 2,
+  "stages": [
+    37000,
+    36000,
+    35000,
+    34000,
+    33000,
+    32000,
+    31000,
+    30000,
+    29000,
+    28000,
+    27000,
+    26000,
+    25000,
+    24000,
+    23000,
+    22000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "54dddc04168259b39dcb34e7fb12d2c50c8c65d319de9d2ccaac1a7262ce4f6b",
+      "sha256": "34bd9bfcd645f013e6d6112c81a2a1445d54a6cb260f7be5e1e16a696bf1e911",
+      "bytes": 1391654,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "def1b0090ceafc6a42fea9b9010c55b78b5522d1a2b47a9ca83f6b0239e170fe",
+      "sha256": "baf38ae985dc161cd1640290fe2331b7b680183135d5f87e52a4185de478d1f2",
+      "bytes": 4509474,
+      "native_png_pixel_match": true
+    }
+  }
+}

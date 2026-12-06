@@ -1,0 +1,59 @@
+{
+  "id": "baby-185-black-star-dragon-ball-6",
+  "number": 185,
+  "source_scan_sha256": "493af64051b99e2b71f124fc14c37f6d31ae848dce13d354ba3f5ad9ec1ac5de",
+  "svg_sha256": "eea053cc64f5a3ea2ffb7bef6442584ffd2c4a969471897bb66267ba4a12a878",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Your opponent discards Setups and",
+      "baseline": 1049.3,
+      "width": 776.748,
+      "icon_inline": false
+    },
+    {
+      "text": "Drills from play until they have the same",
+      "baseline": 1108.3,
+      "width": 716.9680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "number of each in play as you. Draw 1 card.",
+      "baseline": 1167.3,
+      "width": 768.173,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": 6,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8e4ec24ce4bf237443e5a06d03e4b1e53a383d7fdd49055b3834c91c79b5ccae",
+      "sha256": "be84260a9df4cee29a06d49ca2bdc7db81860d11ade67c65bbd0c550ebb1df9b",
+      "bytes": 1914048,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b0fba0a0577a7d389be85d22bf73bda01e82a6e22afc80e8a1d59b0d145570cc",
+      "sha256": "c9efe3655f4c11d653ef90bd3afa17235fdf97b7d9f941c4dea27997741c8120",
+      "bytes": 5487766,
+      "native_png_pixel_match": true
+    }
+  }
+}

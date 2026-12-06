@@ -1,0 +1,71 @@
+{
+  "id": "baby-168-shu",
+  "number": 168,
+  "source_scan_sha256": "d6ca8fa7c44529d98525e4a9f2e97cfc7eba46c33722226f110fb7ae525aedd8",
+  "svg_sha256": "edc675cfddec21e4fad0a009f778315d651c736bfa3372292413f34ec0b31e26",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Your opponent discards",
+      "baseline": 1049.3,
+      "width": 570.1640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 4 cards of their Life Deck.",
+      "baseline": 1108.3,
+      "width": 595.546,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 2,
+  "stages": [
+    160,
+    150,
+    140,
+    130,
+    120,
+    110,
+    100,
+    90,
+    80,
+    70,
+    60,
+    50,
+    40,
+    30,
+    20,
+    10,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "666821e58d88e3c091518e7c5159d01496435d2954636d0951f49958ba11864b",
+      "sha256": "4adc06d475ac059a2b4f174e858a5aacf506bdae25c6fbf8d0f29106ba9baf56",
+      "bytes": 1425592,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8fbd8ee27ba4b941eadc1b62f4cd9e8d087de62010cbc293206ccda0cd74cf57",
+      "sha256": "9abef85ac9da3c926d38df32863f11561c0e649e0c63ce2a42b9696bbf96b592",
+      "bytes": 4719418,
+      "native_png_pixel_match": true
+    }
+  }
+}

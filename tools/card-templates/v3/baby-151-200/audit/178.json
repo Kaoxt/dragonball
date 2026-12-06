@@ -1,0 +1,93 @@
+{
+  "id": "baby-178-black-concealed-weaponry-drill",
+  "number": 178,
+  "source_scan_sha256": "fa1fbc84cafd72645bc64131c1e83b84c9aaaa6218f913bda833544de15a0a61",
+  "svg_sha256": "99f8715638d56226be9b611d2b83f30a5474d36df7e5dc91974b6ef0cac7ffbe",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Your Black Style attacks",
+      "baseline": 1049.3,
+      "width": 736.05575,
+      "icon_inline": true
+    },
+    {
+      "text": "deal +2 stages. After one of your Black",
+      "baseline": 1108.3,
+      "width": 686.6370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Style attacks damages your opponent,",
+      "baseline": 1167.3,
+      "width": 682.1290000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "banish the top 2 cards of their discard pile.",
+      "baseline": 1226.3,
+      "width": 763.763,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      396.79,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      463.559,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      396.79,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fc8a9f49a70b5df452f78ea5d0dbc8c0080e526f574a371b5aa977857fc0514d",
+      "sha256": "111075a53b90ad53422402845b2d0ae963577a05149c9f8c7f4234f2ef4a32b5",
+      "bytes": 1361858,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a54e163f351cfeac41127fc5c81ec32d1d7464f27f36b849c43e5266d1857f52",
+      "sha256": "00a64670e74da06cd6b8799b9e5f569029ff7dc8a0bbd9ccc38477ba43a098a2",
+      "bytes": 4365722,
+      "native_png_pixel_match": true
+    }
+  }
+}

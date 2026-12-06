@@ -1,0 +1,93 @@
+{
+  "id": "baby-181-black-interruption",
+  "number": 181,
+  "source_scan_sha256": "a5c6465e6374aedaf89373ecff918c39fea58453f140f8252b4ac9f7b9b7e46c",
+  "svg_sha256": "20d5753c7222e4e2e5d452ef37493c746684015ccb209cf9664bc023e6a951df",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. You may use this card",
+      "baseline": 1108.3,
+      "width": 807.177,
+      "icon_inline": false
+    },
+    {
+      "text": "to stop an energy attack instead. Banish the",
+      "baseline": 1167.3,
+      "width": 784.8330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "top 3 cards of your opponent's discard pile.",
+      "baseline": 1226.3,
+      "width": 769.153,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dea3b97846c6f1c4d0433a3eef5faf3795be6273928683e3da7f552c364f903f",
+      "sha256": "2c14b87f5b95bb5b4a47b6d54f1a4cfda33a5fdf73a0051a29ddbbd6b86d4367",
+      "bytes": 1440388,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e37969209b1a97e9b7eafe9a1e05c09fa24969124905537899828f22ae05344e",
+      "sha256": "cae9fb6e4ca1cd6709123e59e76584e4ba8ef74d991e89844d25fc7f2c2bb13e",
+      "bytes": 4625634,
+      "native_png_pixel_match": true
+    }
+  }
+}

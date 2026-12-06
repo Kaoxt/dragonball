@@ -1,0 +1,65 @@
+{
+  "id": "baby-199-champions-of-earth",
+  "number": 199,
+  "source_scan_sha256": "a954ab3279432d50bd0070f06e1218f4d1cd7f56c20b5e4dee927a142f6e647f",
+  "svg_sha256": "2ac14a342c2b0feb3d5b2642ac16d919fe5263d94fda6c18250c287177d62b4f",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rules_lines": [
+    {
+      "text": "Limit 3 total per deck between this card and",
+      "baseline": 1049.3,
+      "width": 782.8729999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Confrontation. Heroes only. Endurance 0.",
+      "baseline": 1108.3,
+      "width": 727.0130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Look at your opponent's hand and choose 1",
+      "baseline": 1167.3,
+      "width": 908.754,
+      "icon_inline": false
+    },
+    {
+      "text": "card from it to put on the bottom of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 907.48,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "61b1af9a7194115af935e51d4f954428708880c3abb235836c9253983bfaae0a",
+      "sha256": "1b95fa3de0031680f1239568f85c54dd7ebf701791b98bd6636471d456721899",
+      "bytes": 1322746,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d7f63c626c487ad340f222f80549ed6c32ebf7b4348aed75e5a4add444287d6c",
+      "sha256": "02b6c22ab8ef2975b5c236bc396a8906f3fc65cf3dbaed7f8505bde245b54d2f",
+      "bytes": 4500222,
+      "native_png_pixel_match": true
+    }
+  }
+}

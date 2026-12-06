@@ -1,0 +1,99 @@
+{
+  "id": "baby-197-blue-destruction-mastery",
+  "number": 197,
+  "source_scan_sha256": "d1511d98c1c93c8bb521ca5cbd3af7c8180f61a9eb24a8948e2eada2a781d490",
+  "svg_sha256": "afa5476a19ed35a131ce6e8c1b3f319cf9d613182667b41f2a25be49191668a1",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "During your Attack Phase, you may discard",
+      "baseline": 1049.3,
+      "width": 829.0627499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "1 of your Blue Setups in play to discard 1",
+      "baseline": 1108.3,
+      "width": 707.2660000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of your opponent's Setups or Drills in play.",
+      "baseline": 1167.3,
+      "width": 748.083,
+      "icon_inline": false
+    },
+    {
+      "text": "Your Blue energy attacks deal +4 life cards",
+      "baseline": 1226.3,
+      "width": 764.694,
+      "icon_inline": false
+    },
+    {
+      "text": "and cost 1 fewer stage, to a minimum of 0.",
+      "baseline": 1285.3,
+      "width": 749.553,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "D",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      115.9,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      183.649,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      115.9,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "344454298ff6e73c7095016534b1c6f651b5338175b7610c4871d3e04ab8c27f",
+      "sha256": "36af2e8b54e6050c0052fc7eb865b8fa23d9547b9360df893886d7fb03685785",
+      "bytes": 1380416,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d6623ed134ef8a82597a7a9246b08b1e9fda004f492804c143cc2be13bd20ec3",
+      "sha256": "a1060d477aa3d07a5961d6b13c98c14c1e3d01819da1b85f025b21566b251f3a",
+      "bytes": 4201566,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "baby-156-red-snappy-reflexes",
+  "number": 156,
+  "source_scan_sha256": "960535613b65e4974d82c5b55754277b5eaa5c8fd3087514d10c2f51d63791c7",
+  "svg_sha256": "89ef41192f1dc6e54f4d5c845df7908ea1d359c8e5b0fb2128de6803bd7f9c48",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 603.9459473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "If your opponent has at least 3 Dragon Balls in",
+      "baseline": 1108.3,
+      "width": 814.625,
+      "icon_inline": false
+    },
+    {
+      "text": "play, capture a Dragon Ball. Banish after use.",
+      "baseline": 1167.3,
+      "width": 798.5040000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      471.493,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      522.185,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      471.493,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c4b051a4901e2c00fb869342144348a0205626758ecafa1e22b450706d95a29b",
+      "sha256": "6b57f0614411de7ea5c782d69a0447d0dfa90f0d543cfe134c65b54b6962ce8a",
+      "bytes": 1583646,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3e484fc4bbbd6e41c69db031a02b71a10a724653e7bbc172ccc9902eedb2e62b",
+      "sha256": "acb21ec2014c0cec503c2f4de8b5ca299d05338e331f211db5d2079f79f0d656",
+      "bytes": 5003142,
+      "native_png_pixel_match": true
+    }
+  }
+}

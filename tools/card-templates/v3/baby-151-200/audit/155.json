@@ -1,0 +1,47 @@
+{
+  "id": "baby-155-red-scissors",
+  "number": 155,
+  "source_scan_sha256": "7cd084899f6a8e7fef3ba1b8caecb4e6e075c40ac1c67a5377c1d222c2b27fc0",
+  "svg_sha256": "89e0d0a17eefd1f66965973338b4c03d6ca82d09c5f4aaabccd38400e0b4af89",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Discard a Drill in play.",
+      "baseline": 1049.3,
+      "width": 766.164,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "93a68fea9af58a3dbbe2817c26be61f28fee2d0d47d28dd0b0c55e149412b12d",
+      "sha256": "e5821e6bbf2e9e3ad5cd84fd1edee331ba657dd33ac9d52e0fee9b789dd2eb2a",
+      "bytes": 1635234,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4497ad894917bebd74f9e2642a40f8b2a211fa4f7c60672c3d0eca7616c2f408",
+      "sha256": "df0d1a6c89479c7ce6c206a011f6cf1f11d9f7b857528d3444ba824c9852f563",
+      "bytes": 5246368,
+      "native_png_pixel_match": true
+    }
+  }
+}

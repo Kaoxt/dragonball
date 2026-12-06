@@ -1,0 +1,99 @@
+{
+  "id": "baby-183-black-leg-drop",
+  "number": 183,
+  "source_scan_sha256": "e1a0f4a616acd8d509d32efb857382d2ecf63053fa83ff202119ff685a8bce3d",
+  "svg_sha256": "e781edfbf27532bd78294177ef5ec7e32794e96843a3688aa738dfe4d007264b",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 stages. Banish the bottom 2",
+      "baseline": 1108.3,
+      "width": 691.2429999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your opponent's discard pile.",
+      "baseline": 1167.3,
+      "width": 670.3200000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Look at their hand and put 1",
+      "baseline": 1226.3,
+      "width": 571.291,
+      "icon_inline": false
+    },
+    {
+      "text": "card from it on top of their Life Deck.",
+      "baseline": 1285.3,
+      "width": 657.6780000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "35c88e91dd89dfc86ad02cc171c2d05fbe1211b66c4ef05a71a5f0a109664248",
+      "sha256": "c3533a39a6e63a3fcdc735e3a5c45b40b595be97b6dd6d656304cf15d9b6e233",
+      "bytes": 1393630,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0cd0674954c6d035778745e231fc8c157be9fb90f2ec6fd7d45031b6ce5792e8",
+      "sha256": "101c2feb9c4d8922518135d960e3428a17af5a5770e352ca255b8c4870327e99",
+      "bytes": 4575668,
+      "native_png_pixel_match": true
+    }
+  }
+}

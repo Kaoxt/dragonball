@@ -1,0 +1,93 @@
+{
+  "id": "baby-177-baby-vegeta",
+  "number": 177,
+  "source_scan_sha256": "0724b3e22c089c9954cfc10c46a331f87e8d489ffb24a3bc84cbad2f493924dd",
+  "svg_sha256": "29c8e6de025244f886714519dd6c00c20f7365d7859952d72e45ad84414851fe",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rules_lines": [
+    {
+      "text": "Your attacks deal +5 stages.",
+      "baseline": 1049.3,
+      "width": 571.7637500000001,
+      "icon_inline": true
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      244.402,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      311.172,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      244.402,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 4,
+  "pur": 6,
+  "stages": [
+    14400000,
+    14050000,
+    13700000,
+    13350000,
+    13000000,
+    12650000,
+    12300000,
+    11950000,
+    11600000,
+    11250000,
+    10900000,
+    10550000,
+    10200000,
+    9850000,
+    9500000,
+    9150000,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a71fa03e3ae01b2320a70ef594675f12f645de589a3c857a1ffd2bc80e963604",
+      "sha256": "576032d19ead31f352065421a476e6a047f5b4b8d71bd1826fe5cb44208d6d23",
+      "bytes": 1468188,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b008c6f483e24206b95dde69bdbcb327981794af787c55049dd3bd7e84d3ff83",
+      "sha256": "591839f2e3536c4fa980dde7743fdcd8f5dca8883b45e5ab1c61b11d6030268f",
+      "bytes": 4783428,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "baby-159-road-rage",
+  "number": 159,
+  "source_scan_sha256": "56adba57d1ab457222224531a1cb74c412dd45c8bd074d3b5d94c88aa7f059c0",
+  "svg_sha256": "65d2ab4a1ca215332d7794cf4df526ed42187c83170673ad88a490234f31bb4e",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Search your",
+      "baseline": 1049.3,
+      "width": 595.301,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck for a non-Dragon",
+      "baseline": 1108.3,
+      "width": 681.5900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball card and discard it. Banish after use.",
+      "baseline": 1167.3,
+      "width": 731.7170000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8cb0a32756b15a97cf72e0bec1846735ba1fb98480829293932177e6e2c75126",
+      "sha256": "282afd0f1358ee74cd8f800eb34f1951ea1bdc1988e9a5ac19e7b20af8d94cf0",
+      "bytes": 1437620,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "862902aff9ac39b2af8aa8a2d87715138ab7095e1ab98f9ce479b99ef0ca547e",
+      "sha256": "27b6fb979ab436ac5792b26af484187efa56248c8fea2975f05018a5676965fa",
+      "bytes": 4756638,
+      "native_png_pixel_match": true
+    }
+  }
+}

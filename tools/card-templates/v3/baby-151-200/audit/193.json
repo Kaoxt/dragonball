@@ -1,0 +1,87 @@
+{
+  "id": "baby-193-blue-kamehameha",
+  "number": 193,
+  "source_scan_sha256": "972a7a52ea0b8e5358727af5134c96333f26e8064a73ff97c7c5e7703f8ac774",
+  "svg_sha256": "6a22c56c7a76987245def0f22eafe2722c5152eeb56061f7de73b2724a035f19",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 849.5661555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. HIT: Capture",
+      "baseline": 1108.3,
+      "width": 605.5420000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball and banish this card.",
+      "baseline": 1167.3,
+      "width": 614.999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      394.997,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b9b153c4d53e52e3e55b1b1b4a7c332178212a69c448ed9db347c471abc6796b",
+      "sha256": "8ea15340ebcdffcf0af365f6ec9602cc7b3fef22a2cc1f76e5395094da048d8c",
+      "bytes": 1341712,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a2fda5d09ebd6be37c308791aa3bcc0b73bb120c962ba27f6c0b3948b4f0b961",
+      "sha256": "9d3ac860ecda7818d24c18d6b7b5d14d4ee5b81079f3b8085d98abbe0797d1ce",
+      "bytes": 4328946,
+      "native_png_pixel_match": true
+    }
+  }
+}

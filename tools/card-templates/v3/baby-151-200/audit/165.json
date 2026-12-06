@@ -1,0 +1,87 @@
+{
+  "id": "baby-165-saiyan-power-deflection",
+  "number": 165,
+  "source_scan_sha256": "cc880a63dabb908ad7101ed939706fe3ea430054c872b32225841ce3d3708fd3",
+  "svg_sha256": "bb99146c02d343b5dda5e2e1e5bcdb7c7c690fbf61afca1bb821417de519fce6",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 2. Stops an energy attack.",
+      "baseline": 1049.3,
+      "width": 715.126947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "During your next Power Up Step, you may banish",
+      "baseline": 1108.3,
+      "width": 858.088,
+      "icon_inline": false
+    },
+    {
+      "text": "3 fewer cards from your discard pile to Ascend.",
+      "baseline": 1167.3,
+      "width": 844.172,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      415.168,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      465.859,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      415.168,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e617db2f949dff04060ce84279cd0138d4b8e0a81be7b934b602d94391ef6846",
+      "sha256": "ae4ca4427abe2c21fcded85cea649820e18d43a55d8da3f2e4cdfb783ae676ae",
+      "bytes": 1411330,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ce95c0d6e6c40e6f2b9da6e173e77d70ab6d6421fb54d4e617e01dcd4aef4851",
+      "sha256": "01700c1087402a0eb235c887c8297a86f5600b8b3b4e15ef36feebc112a7ae3c",
+      "bytes": 4690230,
+      "native_png_pixel_match": true
+    }
+  }
+}

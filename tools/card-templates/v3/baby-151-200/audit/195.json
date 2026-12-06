@@ -1,0 +1,59 @@
+{
+  "id": "baby-195-blue-slipup",
+  "number": 195,
+  "source_scan_sha256": "0a918322bd96d72492df18219db0648c5bdbec8208f0f4466b816505cb4923ed",
+  "svg_sha256": "008480430d0c8dfc40aeeca26ed832e54a578a61ed7f83d180b1503c97dd1ba9",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. POWER: Search your discard pile",
+      "baseline": 1049.3,
+      "width": 812.7139999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "for a Blue Setup and set it aside. Play that",
+      "baseline": 1108.3,
+      "width": 741.076,
+      "icon_inline": false
+    },
+    {
+      "text": "Setup at the end of the turn. Banish after use.",
+      "baseline": 1167.3,
+      "width": 808.7450000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "35102aa8b86f10203751c24d42c816bbd38fc2b62fa0beda1370a576cb2f6977",
+      "sha256": "e89f4ef36f3b91bf998f1b6139d0eaf7149bf33591a2ec365cf8defba319f3b9",
+      "bytes": 1400702,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "35751aa35276b642cc1d84fbf3eebcc7b6fa2a52ae8947fcecf7fdb043c92cfd",
+      "sha256": "730d947a496556025c78c4ff4f8ed5630d51ed97cb8df5f334a25e954d7e553e",
+      "bytes": 4494812,
+      "native_png_pixel_match": true
+    }
+  }
+}

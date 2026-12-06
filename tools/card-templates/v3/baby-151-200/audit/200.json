@@ -1,0 +1,105 @@
+{
+  "id": "baby-200-chi-chi-the-grandmother",
+  "number": 200,
+  "source_scan_sha256": "8f2a5aa8c265ff330578d29d525ebf6d280f60f7445b3aa811ac8a00f80b650f",
+  "svg_sha256": "9f8ce7600de3dd8efc125ea5e09bd2e2b869b402875ec0c14bd6dcfb8c697651",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Stops a physical attack. If your MP is",
+      "baseline": 1049.3,
+      "width": 701.509947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Goku, Gohan, or Goten, Chi-Chi may use this",
+      "baseline": 1108.3,
+      "width": 771.0149999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "power without taking control of Combat.",
+      "baseline": 1167.3,
+      "width": 716.429,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      179.162,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      229.853,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      179.162,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": 1,
+  "pur": 1,
+  "stages": [
+    1600,
+    1500,
+    1400,
+    1300,
+    1200,
+    1100,
+    1000,
+    900,
+    800,
+    700,
+    600,
+    500,
+    400,
+    300,
+    200,
+    100,
+    0
+  ],
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "94386ed68d67e66629b7efe4ec8b290903682ca07961e50d74df3fdbe78025ac",
+      "sha256": "729e7e1276637bd4b32e118962bb208897f699da2fd5f1a106377fa2b94446b6",
+      "bytes": 1402616,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f889377f015a34ade9d72ec1028bc0555e3aa11cdfaa5c3703bf8cf35634a6c5",
+      "sha256": "291ec09bfefbd48c27a7e77a07b78ce3c9f9fc3874cfff509b0db2b7c82a53e6",
+      "bytes": 4538124,
+      "native_png_pixel_match": true
+    }
+  }
+}

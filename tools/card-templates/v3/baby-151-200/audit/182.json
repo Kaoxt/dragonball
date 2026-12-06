@@ -1,0 +1,87 @@
+{
+  "id": "baby-182-black-leadership-drill",
+  "number": 182,
+  "source_scan_sha256": "53c926ca501ccc75743a7ae4fe251343a299b871117b9fac71fc87ea2a4e7340",
+  "svg_sha256": "96799bceb567be474dff7b2570f6895686e0aca5fd426fd455d7ff43583d22a6",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 1. When you play a",
+      "baseline": 1049.3,
+      "width": 590.81975,
+      "icon_inline": true
+    },
+    {
+      "text": "Setup or Drill, your opponent discards",
+      "baseline": 1108.3,
+      "width": 669.046,
+      "icon_inline": false
+    },
+    {
+      "text": "the top card of their Life Deck.",
+      "baseline": 1167.3,
+      "width": 541.8420000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      469.751,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      536.324,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      469.751,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "96ad1620b25b2ead873d5c9c6331be67249c5bc8741010c2def96b4699140f49",
+      "sha256": "9278d2e30b8fd48de5629630ade5b911364e3176d14bd68b20a35abb256e779c",
+      "bytes": 1450926,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a14dcdff67d6064881e2564587388fda8eb7a40ae8efb36f104ad2aaeb881602",
+      "sha256": "09afa158f75935f857ea044e7640a868122a15d496f39f61320cf6d5b61f90b1",
+      "bytes": 4811308,
+      "native_png_pixel_match": true
+    }
+  }
+}

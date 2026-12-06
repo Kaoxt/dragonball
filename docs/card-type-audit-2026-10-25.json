@@ -3599,6 +3599,13 @@
       "reason": "The supplied Baby Saga #100 scan says “choose a Combat card”; the supplied Expanded CRD contains no card-specific erratum resolving the choice. Preserve the exact supplied native wording and effect pending a card-specific ruling or explicit design decision; do not silently replace it with Event or widen the choice.",
       "source_scan": "tools/card-templates/v3/baby-051-100/originals/100.jpg",
       "source_crd": "tools/card-templates/v3/baby-051-100/Expanded-CRD.txt"
+    },
+    {
+      "id": "baby-173-trunks-searching",
+      "rules": "Endurance 1. POWER: Search your opponent's Life Deck for a Combat card and discard it.",
+      "reason": "The supplied Trunks Searching scan says “a Combat card”; no card-specific entry was found in the supplied Expanded CRD. Preserve the exact supplied power and native Backer component pending a card-specific ruling or explicit design decision; do not silently narrow it to Event or expand the choice.",
+      "source_scan": "tools/card-templates/v3/baby-151-200/originals/173.jpg",
+      "source_crd": "tools/card-templates/v3/baby-151-200/Expanded-CRD.txt"
     }
   ],
   "notes": [
@@ -3627,5 +3634,15 @@
     ],
     "rules_pixels_unchanged": true,
     "review": "tools/card-corrections/v3-saiyan-001-010-brighter/artwork-review.json"
-  }
+  },
+  "reviewed_references": [
+    {
+      "id": "baby-184-black-star-dragon-ball-5",
+      "rules": "POWER: Your opponent discards 2 cards from their hand. Choose a card subtype. For Combat or Non-Combat, choose Physical Combat, Energy Combat, Event, Setup, or Drill. Banish all cards of that subtype from their discard pile.",
+      "reason": "The printed Combat/Non-Combat family names introduce an explicit choice of one current subtype: Physical Combat, Energy Combat, Event, Setup, or Drill. Expanded CRD lines 2247–2248 require a subtype, so this supplied clarification has resolved scope and is retained byte-for-byte.",
+      "source_scan": "tools/card-templates/v3/baby-151-200/originals/184.jpg",
+      "source_crd": "tools/card-templates/v3/baby-151-200/Expanded-CRD.txt",
+      "status": "resolved-explicit-subtypes"
+    }
+  ]
 }

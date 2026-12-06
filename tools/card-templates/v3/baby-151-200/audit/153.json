@@ -1,0 +1,81 @@
+{
+  "id": "baby-153-red-double-guard",
+  "number": 153,
+  "source_scan_sha256": "e83cce63b4df6f9cd8da427ec1f8b68f7513b6f5c86c29a408747f406b2351e5",
+  "svg_sha256": "68bd15ce04303342f453916e91905999ec95e4fb8e449dfc949d50e6d7b0746d",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. Stops a physical attack. Remain",
+      "baseline": 1049.3,
+      "width": 861.7839473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "X. X is the number of Dragon Balls you control.",
+      "baseline": 1108.3,
+      "width": 820.1619999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      342.623,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.315,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      342.623,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 3,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "810ef8885282d2205f60c14c140bed679d8dae0ffafbf203a56776f5ac8f625b",
+      "sha256": "92b031c76a4e618fa813ebf6b532925ac00e3c2c34329eab726d46c00725d1f0",
+      "bytes": 1706536,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ced638e57909560ba7c0fdc236307dacee27e7248125c7fddf385df0ed183459",
+      "sha256": "b719c11d1f1d3e714f77e43bcab6586dd9a904549d636dd987123e9dbd77c7a6",
+      "bytes": 5428910,
+      "native_png_pixel_match": true
+    }
+  }
+}

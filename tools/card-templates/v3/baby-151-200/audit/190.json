@@ -1,0 +1,87 @@
+{
+  "id": "baby-190-blue-ball-control-drill",
+  "number": 190,
+  "source_scan_sha256": "db45c42e3493563b6d2558cbf0d29b90d5e4c48d413594bd7939245d284a87a4",
+  "svg_sha256": "a3a35eb09be32bf39c4f5ea6841ce2399797db47b0167669d7a431c9c89aa9aa",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rules_lines": [
+    {
+      "text": "Endurance 0. At the beginning of your turn,",
+      "baseline": 1049.3,
+      "width": 828.5187499999998,
+      "icon_inline": true
+    },
+    {
+      "text": "if you control at least 4 Dragon Balls, discard",
+      "baseline": 1108.3,
+      "width": 798.259,
+      "icon_inline": false
+    },
+    {
+      "text": "1 of your opponent's Setups or Drills in play.",
+      "baseline": 1167.3,
+      "width": 771.799,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      359.243,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      425.495,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      359.243,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": null,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7bec317ba6cc3d74620ea009e82b8c53d7c678308f9e6fe6f5f2db5f5b7e7e63",
+      "sha256": "75459990844cbf49ba7e69fc9d7bbf8b81dfe35cd268b1a50f3cea2c5f0865bb",
+      "bytes": 1376610,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8cdf5176e31a2351dfcb68cea322b0968547350935b1624899370b0ffa57b81d",
+      "sha256": "7dd18bbf2b685d99ebe1172a7d1a3c256fb8933f0fa63173394b2c06b0fe0852",
+      "bytes": 4438488,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "baby-186-black-star-dragon-ball-7",
+  "number": 186,
+  "source_scan_sha256": "6ec488df7d0ebbf9c04065923aec3890f89b2a2340151db8f2d81ab409191294",
+  "svg_sha256": "923dba3f44c602b2861e168ebf743ed66d50270155eaaed958e71ce990030378",
+  "native_outline_checks": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rules_lines": [
+    {
+      "text": "POWER: Use the power of any",
+      "baseline": 1049.3,
+      "width": 520.9190000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "1 other Dragon Ball in play.",
+      "baseline": 1108.3,
+      "width": 467.90100000000007,
+      "icon_inline": false
+    }
+  ],
+  "icon_alignment": null,
+  "footer_gap_and_group_idempotent": true,
+  "backer": null,
+  "level": null,
+  "pur": null,
+  "stages": null,
+  "dragon_ball_number": 7,
+  "rarity_stars": 5,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "50bdb108c202076fd87920509a35d0a0f3a6cdae05f094d89ba439d7cfc11ff8",
+      "sha256": "78abb9fb497eea2ef4d592bafa79715134ae1857052951d9914b4ae75deed8c4",
+      "bytes": 1914050,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3837209384f1fc8e3788608276153db506a181f006468bdb152df532182d1131",
+      "sha256": "b159c202a6a7b01623fa9ad561d30e4fa25754c372fc78e49bfc79a456bcdb37",
+      "bytes": 5517892,
+      "native_png_pixel_match": true
+    }
+  }
+}
