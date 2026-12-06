@@ -1,6 +1,6 @@
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
-import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261205-baby-directory';
+import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261205-baby-banner';
 import {setDirectoryHTML} from './set-directory.js?v=20261205-gt-covers';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
@@ -75,8 +75,12 @@ function renderCollectionBrand(){
   logo.hidden=!selected || selected.toLowerCase()!==key;
   if(!logo.hidden){logo.src=brand.image;logo.alt=brand.name;visibleBrands++;}
  }
+ const gtBanner=collections.find(set=>set.name===selected)?.gtBanner;
+ const gtLogo=$('collection-logo-gt');
+ gtLogo.hidden=!gtBanner;
+ if(gtBanner){gtLogo.src=gtBanner;gtLogo.alt=selected;}
  const title=$('collection-name');
- title.hidden=!selected || visibleBrands>0;
+ title.hidden=!selected || visibleBrands>0 || !!gtBanner;
  title.textContent=selected;
 }
 function render(){
