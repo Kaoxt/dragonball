@@ -2,17 +2,17 @@ import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck } from './practice-deck.js?v=20261127-catalog';
-import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=20261205-combat-response';
-import { setupCombatResponse } from './arena-combat.js?v=20261205-combat-response';
+import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=20261206-auto-damage';
+import { setupCombatResponse } from './arena-combat.js?v=20261206-auto-damage';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-combat-response';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261205-combat-response';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261206-auto-damage';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 import { setupArenaFullscreen } from './arena-fullscreen.js';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
-import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-combat-response';
+import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261206-auto-damage';
 import { setupArenaHand } from './arena-hand.js?v=20261206-touch-preview';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
@@ -159,9 +159,11 @@ function cardHTML(c, owner, zone, onMat = false) {
   const mine = owner === seat, key = `${owner}:${zone}:${c.uid}`, hidden = c.faceDown && !mine;
   const landscape = (onMat && zone === 'location') ||
     ((onMat || zone === 'hand') && !hidden && landscapeCardIds.has(c.id));
+  const defense = mine && zone === 'hand' && game?.pendingAttack?.owner !== seat ? defensePower(c, zone, game?.pendingAttack) : null;
+  const response = defense?.outcome === 'blocked' ? 'Block' : defense?.outcome === 'reduced' ? 'Reduce' : '';
   const orientation = landscape ? ` data-orientation="${onMat ? 'landscape' : 'sideways'}"` : '';
   const position = onMat && Number.isFinite(Number(c.position?.x)) && Number.isFinite(Number(c.position?.y)) ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
-  return `<button class="card ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name)}">${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
+  return `<button class="card ${response ? 'can-defend' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name + (response ? ' · Can ' + response.toLowerCase() + ' this attack' : ''))}">${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
 }
 function zoneHTML(p, owner, zone) {
   const data = p.zones[zone], hidden = !Array.isArray(data), count = hidden ? data.count : data.length;
@@ -625,3 +627,4 @@ $('card-zoom').addEventListener('close', () => {
   selected = null; $('inspect').innerHTML = ''; highlightSelectedCard();
 });
 restoreTable();
+

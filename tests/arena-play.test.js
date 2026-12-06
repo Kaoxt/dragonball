@@ -176,7 +176,7 @@ test('the defending seat chooses whether to block; no cards, stages or damage ar
  const single=reply(g,'card',{from:'hand',uid:block.uid});
  for (const [seat,action] of [[0,single],[1,{...single,uid:energy.uid}],[1,{...single,attackVersion:-1}],[0,{type:'phase'}],[1,{type:'damage'}],[1,{type:'play',uid:block.uid}]]) {
   assert.throws(()=>act(g,seat,action));
-  assert.deepEqual(g.pendingAttack,pending);assert.deepEqual(bob,before);
+  assert.deepEqual(view(g,1).pendingAttack,pending);assert.deepEqual(bob,before);
  }
  act(g,1,{type:'chat',text:'Thinking'});assert.deepEqual(bob,before);
  act(g,1,single);
@@ -187,7 +187,7 @@ test('the defending seat chooses whether to block; no cards, stages or damage ar
  assert.throws(()=>act(g,1,single));assert.equal(bob.zones.discard.length,1);
  act(g,1,{type:'undo'});assert.deepEqual(g.players[1],before);
  assert.ok(g.pendingAttack.version>pending.version);assert.throws(()=>act(g,1,single));
- act(g,1,reply(g,'take'));assert.deepEqual(g.players[1],before);
+ act(g,1,reply(g,'take'));assert.deepEqual(g.players[1],{...before,stages:before.stages-1,power:null});
  assert.equal(view(g,0).pendingAttack,null);assert.equal(view(g,0).lastTableEffect.choice,'take');
  assert.equal(g.players[1].zones.deck.length,before.zones.deck.length);
  act(g,1,{type:'damage'});assert.equal(g.players[1].zones.deck.length,before.zones.deck.length-1);
@@ -230,3 +230,4 @@ test('table powers use the active card, keep repeat-use attacks, and apply focus
  assert.equal(g.pendingAttack.damage,'4 stages');assert.equal(g.lastPlay.to,'mp');
  act(g,1,{type:'concede'});assert.equal(view(g,0).pendingAttack,null);
 });
+

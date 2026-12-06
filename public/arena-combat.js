@@ -1,4 +1,6 @@
-import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261205-combat-response';
+import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-auto-damage';
+
+import { damageLabel } from './attack-damage.js?v=20261206-auto-damage';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
@@ -9,7 +11,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     if (current && defending) send({type:'respond', attackVersion:current.version, choice, ...card});
   }
   function renderOptions() {
-    if (!current || !defending) return;
+    if (!current || !defending || current.resolution) return;
     const options = combatZones.flatMap(from => combatCardsIn(player, from).flatMap(card => {
       const defense = defensePower(card, from, current);
       return defense ? [{card, from, defense}] : [];
@@ -34,6 +36,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       const src = imageFor(card); if (src) image.src = src; else image.hidden = true;
       button.append(image, text);
       const attackVersion = current.version;
+      button.disabled = defense.outcome === 'manual';
       button.onclick = () => send({type:'respond', attackVersion, choice:'card', from, uid:card.uid});
       return button;
     });
@@ -41,7 +44,9 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     $('defense-empty').hidden = options.length > 0;
   }
   $('choose-defense').onclick = () => { if (current && defending) { renderOptions(); picker.showModal(); } };
-  $('take-hit').onclick = () => respond('take');
+  $('take-hit').onclick = () => respond(current?.damageEstimate?.reason ? 'manual' : 'take');
+  $('use-endurance').onclick = () => respond('endurance');
+  $('skip-endurance').onclick = () => respond('skipEndurance');
   $('defense-manual').onclick = () => respond('manual');
   $('defense-close').onclick = () => picker.close();
   $('combat-switch-seat').onclick = switchSeat;
@@ -59,7 +64,19 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     player = game.players[seat];
     const playerName = game.players[1-seat].name;
     const heading = defending ? playerName + ' attacked' : 'Waiting for ' + playerName;
-    const description = attack.label + (attack.damage ? ' · ' + attack.damage : '');
+    const estimate = attack.damageEstimate;
+    const description = attack.resolution
+      ? `${attack.endurance?.name} · Endurance ${attack.endurance?.value} · ${attack.resolution.remaining} life cards remaining`
+      : attack.label + (estimate && !estimate.reason ? ' · ' + damageLabel(estimate) : attack.damage ? ' · ' + attack.damage : '');
+    $('combat-response-detail').textContent = description;
+    $('combat-response-note').textContent = attack.resolution ? 'Banish this revealed card to prevent damage, or keep it in your discard pile.'
+      : estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : 'Choose a block or take the hit. Damage resolves automatically.');
+    $('choose-defense').hidden = !!attack.resolution;
+    $('take-hit').hidden = !!attack.resolution;
+    $('take-hit').textContent = estimate?.reason ? 'Resolve on the table' : 'Take the hit';
+    $('use-endurance').hidden = !attack.resolution;
+    $('skip-endurance').hidden = !attack.resolution;
+    $('use-endurance').textContent = `Use Endurance ${attack.endurance?.value || ''}`;
     if (newChoice) {
       $('combat-response-status').textContent = heading;
       $('combat-response-name').textContent = attack.name;
@@ -71,3 +88,4 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     if (picker.open) renderOptions();
   };
 }
+

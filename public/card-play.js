@@ -6,7 +6,7 @@ const byId = new Map(catalog.map(card => [card.id, card]));
 const persistent = {Setup:'noncombat', 'Non-Combat':'noncombat', Drill:'drills', 'Non-Combat Drill':'drills',
   'Dragon Ball':'dragonballs', Location:'location', Battleground:'location', 'Main Personality':'allies', Personality:'allies'};
 
-// Routing only: costs, damage, timing and conditional effects stay under player control.
+// Routing is separate from the authoritative attack damage resolver.
 // Use current catalog data, including for older saved decks, rather than trusting an imported type.
 export function cardPlayPlan(card) {
   const current = byId.get(card?.id);
@@ -50,21 +50,25 @@ export function attackPower(card, zone) {
   const unstoppable = /^unstoppable$/i.test(match[1] || '') || /(?:^|[.!?]\s*)This attack (?:is unstoppable|cannot be stopped(?: or prevented)?)(?=[.!?]|$)/i.test(rules);
   const label = [focused ? 'Focused' : unstoppable ? 'Unstoppable' : '', type, 'attack'].filter(Boolean).join(' ');
   return {type, focused, unstoppable, label:label[0].toUpperCase()+label.slice(1),
-    damage:rules.match(/\bDAMAGE:\s*([^.!?]+)/i)?.[1]?.trim() || '',
+    damage:rules.match(/\bDAMAGE:\s*(.*?)(?:\.(?=\s+[A-Z]|$)|$)/)?.[1]?.trim() || '',
     // Card-specific exceptions have to be checked at the table.
     restricted:!unstoppable && /\b(?:cannot|can't|may not) (?:stop|be stopped|use [^.!?]*to stop)|\bif\b[^.!?]*\b(?:focused|unstoppable)\b/i.test(rules)};
 }
 
 export function defensePower(card, zone, attack) {
   const rules = combatText(card, zone);
-  if (!rules || !attack) return null;
+  if (!rules || !attack || attack.resolution) return null;
+  // These reductions are always applied by the damage resolver. They do not
+  // spend a defense choice, including the Arena's automatic Saiyan Vegeta L1.
+  if (card.id === 'saiyan-173-vegeta') return null;
+  if (zone !== 'hand' && !/\bstops? (?:a |an |any |one |all )|\b(?:POWER:|as (?:a )?defen[cs]e|once per Combat|you may (?:prevent|reduce))\b/i.test(rules)) return null;
   // Read the immediate defense clause. "HIT: stop the next attack" is a later effect.
   const stop = rules.match(/(?:^|[.!?)]\s*|\bPOWER:\s*|\bas (?:a )?defen[cs]e[:,]\s*|\bto )(?:(?:or|also) )?stops? (?:a |an |any |one |all )((?:(?:non-focused|focused|physical|energy|or|and|attack or an?) )*)attacks?\b/i);
   if (card.id === 'cell-games-051-caught-in-the-act' && attack.from === 'allies') {
     const outcome = attack.focused || attack.unstoppable ? 'effect' : attack.restricted ? 'manual' : 'blocked';
     return {outcome, label:'Ally defense', rules};
   }
-  const prevent = rules.match(/(?:^|[.!?)]\s*|\bPOWER:\s*)(?:prevent|reduce) ([^.!?]*?\b(?:from|of) (?:a |an |any )?(?:(?:physical|energy|or|and) )*attack\b[^.!?]*)/i);
+  const prevent = rules.match(/(?:^|[.!?)]\s*|\bPOWER:\s*|\bas (?:a )?defen[cs]e to\s*)(?:prevent|reduce) ([^.!?]*?\b(?:from|of) (?:a |an |any )?(?:(?:physical|energy|or|and) )*attack\b[^.!?]*)/i);
   if (!stop && !prevent) return null;
   const clause = stop ? stop[1].toLowerCase() : prevent[1].toLowerCase();
   const physical = clause.includes('physical'), energy = clause.includes('energy');
@@ -82,6 +86,17 @@ export function defensePower(card, zone, attack) {
   let outcome = 'blocked';
   if ((attack.focused && generic && !ignoresFocused) || (attack.unstoppable && !ignoresUnstoppable)) outcome = 'effect';
   else if (!stop || attack.restricted || conditional) outcome = 'manual';
+  let reduction;
+  if (!stop && !attack.restricted && !/\b(?:if|may|choose|once|instead|discard|banish|pay)\b/i.test(rules)) {
+    const value = rules.match(/\b(?:by|to) (\d+) (stages?|life cards?)\b/i);
+    const preventValue = rules.match(/\bprevent (\d+) (stages?|life cards?) (?:of )?damage/i);
+    const match = value || preventValue;
+    if (match) {
+      reduction = {mode:value && /\bto /i.test(value[0])?'to':'by',value:Number(match[1]),unit:match[2].toLowerCase().startsWith('stage')?'stages':'life'};
+      outcome = 'reduced';
+    }
+  }
   const label = outcome === 'blocked' ? (attack.type === 'physical' ? 'Physical block' : 'Energy block') : 'Defensive power';
-  return {outcome, label, rules};
+  return {outcome, label, rules, ...(reduction ? {reduction} : {})};
 }
+

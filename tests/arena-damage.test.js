@@ -1,0 +1,136 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {catalog} from '../public/cards/catalog.js';
+import {newGame,addPlayer,act,view} from '../public/game.js';
+import {practiceDeck} from '../public/practice-deck.js';
+import {attackPower,defensePower} from '../public/card-play.js';
+import {attackTable,attackDamage} from '../public/attack-damage.js';
+const lookup=id=>{const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
+const copy=id=>({...lookup(id),uid:crypto.randomUUID(),faceDown:false});
+function table(vegeta=false) {
+ const g=newGame();addPlayer(g,'secret-a','Alice');addPlayer(g,'secret-b','Bob');
+ for(let i=0;i<2;i++)act(g,i,{type:'load',deck:practiceDeck(i===1&&vegeta)});
+ act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});g.phase='Combat';
+ for(const p of g.players)p.zones.deck=Array.from({length:30},()=>copy('saiyan-006-red-lunge-punch'));
+ return g;
+}
+function attack(g,id) {
+ const c=copy(id);g.players[0].zones.hand.push(c);
+ act(g,0,{type:'attack',from:'hand',uid:c.uid});return c;
+}
+const reply=(g,choice,extra={})=>({type:'respond',choice,attackVersion:g.pendingAttack.version,...extra});
+function defend(g,id) {
+ const c=copy(id);g.players[1].zones.hand.push(c);
+ act(g,1,reply(g,'card',{from:'hand',uid:c.uid}));return c;
+}
+
+test('Score AT uses rating bands, equal ratings, the I/A cap and Z special ratings',()=>{
+ assert.equal(attackTable(0,0),1);assert.equal(attackTable(1,0),2);
+ assert.equal(attackTable(349999,350000),0);assert.equal(attackTable(350000,349999),2);
+ assert.equal(attackTable(7300000,0),8);assert.equal(attackTable(7300000,1),8);
+ assert.equal(attackTable(6000000,7300000),0);assert.equal(attackTable('Z',0),2);
+ assert.equal(attackTable(null,1000),null);
+});
+test('Saiyan Vegeta L1 reduces an energy attack automatically without consuming a defense choice',()=>{
+ const g=table(true),p=g.players[1],mp=p.personalities[0];
+ attack(g,'frieza-005-red-energy-disk');
+ assert.equal(defensePower(mp,'mp',g.pendingAttack),null);
+ assert.equal(view(g,1).pendingAttack.damageEstimate.life,2);
+ assert.equal(p.zones.deck.length,30,'wait for the defender');
+ act(g,1,reply(g,'take'));
+ assert.equal(p.zones.deck.length,28);assert.equal(p.stages,5);
+ assert.equal(mp.lastCombatUse,undefined);assert.equal(g.lastDamage.life,2);
+ assert.match(g.log.at(-1).text,/Vegeta: reduced to 2 life cards/);
+ attack(g,'frieza-005-red-energy-disk');defend(g,'cell-001-blue-sliding-dodge');
+ assert.equal(p.zones.deck.length,28,'a complete block takes zero damage');
+ assert.equal(g.lastDamage.life,0);
+});
+test('Vegeta never increases a small energy attack or reduces a physical attack',()=>{
+ const g=table(true);
+ let a={...attackPower(lookup('frieza-005-red-energy-disk'),'hand'),owner:0,from:'hand',cardId:'frieza-005-red-energy-disk',damage:'1 life card'};
+ assert.equal(attackDamage(g,a).life,1);
+ a={...a,type:'physical',damage:'4 life cards'};assert.equal(attackDamage(g,a).life,4);
+});
+test('regular energy damage is moved automatically exactly once and undo restores both players',()=>{
+ const g=table();attack(g,'frieza-005-red-energy-disk');
+ const before=structuredClone(g.players),response=reply(g,'take');
+ act(g,1,response);assert.equal(g.players[1].zones.deck.length,24);assert.equal(g.lastDamage.life,6);
+ assert.deepEqual(view(g,0).lastDamage,view(g,1).lastDamage);
+ assert.throws(()=>act(g,1,response));assert.equal(g.players[1].zones.deck.length,24);
+ act(g,1,{type:'undo'});assert.deepEqual(g.players,before);assert.equal(g.lastDamage,undefined);
+ assert.throws(()=>act(g,1,response));act(g,1,reply(g,'take'));assert.equal(g.players[1].zones.deck.length,24);
+});
+test('physical stages overflow to life cards and permanent prevention applies after overflow',()=>{
+ const g=table();g.players[1].stages=1;
+ g.players[1].zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
+ attack(g,'cell-games-012-namekian-flying-kick');
+ const preview=view(g,1).pendingAttack.damageEstimate;
+ assert.equal(preview.stages,1);assert.equal(preview.life,1,'AT 1 +3, one stage, then prevent two life');
+ act(g,1,reply(g,'take'));assert.equal(g.players[1].stages,0);assert.equal(g.players[1].zones.deck.length,29);
+});
+test('passive drill damage bonuses and energy reduction apply only from face-up active cards',()=>{
+ const g=table();g.players[0].zones.drills.push(copy('frieza-073-red-implosion-drill'));
+ g.players[1].zones.drills.push(copy('frieza-065-red-energy-defense-drill'));
+ attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,0).pendingAttack.damageEstimate.life,7);
+ act(g,1,reply(g,'take'));assert.equal(g.lastDamage.life,7);
+ g.players[0].zones.drills[0].faceDown=true;g.players[1].zones.drills[0].faceDown=true;
+ attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,0).pendingAttack.damageEstimate.life,6);
+});
+test('focused generic defense still takes damage, while the correct typed block prevents it',()=>{
+ const g=table();attack(g,'cell-games-012-namekian-flying-kick');
+ const stages=g.players[1].stages;defend(g,'cell-078-smokescreen');
+ assert.ok(g.players[1].stages<stages);
+ attack(g,'cell-games-012-namekian-flying-kick');const before=structuredClone(g.players[1].zones.deck);
+ defend(g,'frieza-p9-red-blocking-hand');assert.deepEqual(g.players[1].zones.deck,before);assert.equal(g.lastDamage.life,0);
+});
+test('wrong attack type, attacker replies and stale responses cannot change either player',()=>{
+ const g=table();attack(g,'frieza-005-red-energy-disk');const c=copy('frieza-p9-red-blocking-hand');g.players[1].zones.hand.push(c);
+ const before=structuredClone(g.players);
+ assert.throws(()=>act(g,0,reply(g,'take')));
+ assert.throws(()=>act(g,1,reply(g,'card',{from:'hand',uid:c.uid})));
+ assert.throws(()=>act(g,1,{...reply(g,'take'),attackVersion:-1}));assert.deepEqual(g.players,before);
+});
+test('Dragon Balls do not absorb damage, and duplicates are banished',()=>{
+ for(const duplicate of [false,true]){
+  const g=table(),p=g.players[1],ball=copy('trunks-025-namek-dragon-ball-1');p.zones.deck.unshift(ball);
+  if(duplicate)g.players[0].zones.dragonballs.push(copy(ball.id));
+  attack(g,'frieza-005-red-energy-disk');act(g,1,reply(g,'take'));
+  assert.equal(p.zones.discard.length,6);assert.equal(g.lastDamage.life,6);
+  assert.equal(p.zones.deck.length,duplicate?24:25);
+  assert.equal(duplicate?p.zones.removed[0].id:p.zones.deck.at(-1).id,ball.id);
+ }
+});
+test('Endurance waits for the owner, survives reload and exposes only the revealed card',()=>{
+ const g=table(),p=g.players[1];p.tokui='Red';p.zones.deck.unshift(copy('cell-games-034-black-double-attack-drill'));
+ attack(g,'frieza-005-red-energy-disk');act(g,1,reply(g,'take'));
+ assert.equal(g.pendingAttack.endurance.value,2);assert.equal(g.pendingAttack.resolution.remaining,5);
+ const visible=JSON.stringify(view(g,0));assert.ok(visible.includes(g.pendingAttack.endurance.name));
+ assert.ok(!visible.includes(p.zones.deck[0].uid));assert.ok(!visible.includes('secret-b'));
+ assert.throws(()=>act(g,1,{type:'draw'}));assert.throws(()=>act(g,1,reply(g,'take')));
+ const restored=JSON.parse(JSON.stringify(g)),choice=reply(restored,'endurance');act(restored,1,choice);
+ assert.equal(restored.lastDamage.life,4);assert.equal(restored.lastDamage.prevented,2);
+ assert.equal(restored.players[1].zones.removed.length,1);assert.equal(restored.pendingAttack,undefined);
+ assert.throws(()=>act(restored,1,choice));
+ act(g,1,reply(g,'skipEndurance'));assert.equal(g.lastDamage.life,6);assert.equal(p.zones.removed.length,0);
+});
+test('survival and Dragon Ball loops finish without an infinite draw, and damage can be undone',()=>{
+ for(const ballOnly of [false,true]) {
+  const g=table();g.players[1].zones.deck=[copy(ballOnly?'trunks-025-namek-dragon-ball-1':'saiyan-006-red-lunge-punch')];
+  attack(g,'frieza-005-red-energy-disk');act(g,1,reply(g,'take'));
+  assert.equal(g.status,'finished');assert.equal(g.winner,0);assert.equal(view(g,1).canUndo,true);
+  act(g,1,{type:'undo'});assert.equal(g.status,'playing');assert.equal(g.players[1].zones.deck.length,1);
+ }
+});
+test('conditional board counts and X use current state rather than supplied damage values',()=>{
+ const g=table(), p=g.players[0];p.tokui='Blue';p.zones.allies.push(copy('trunks-154-krillin'));
+ attack(g,'android-057-blue-rush');assert.equal(view(g,1).pendingAttack.damageEstimate.stages,5);
+ act(g,1,reply(g,'take'));
+ attack(g,'cell-150-android-16-s-battle-charge');assert.equal(view(g,1).pendingAttack.damageEstimate.life,3,'AT 2 + one Ally, zero opposing stages');
+ act(g,1,{...reply(g,'take'),life:0,stages:0});assert.equal(g.lastDamage.life,3);
+});
+test('unresolved choice expressions stay explicit and never silently become zero or partial damage',()=>{
+ const g=table();attack(g,'frieza-024-straining-blocking-move');const before=structuredClone(g.players);
+ assert.ok(view(g,1).pendingAttack.damageEstimate.reason);
+ assert.throws(()=>act(g,1,reply(g,'take')));assert.deepEqual(g.players,before);
+ defend(g,'cell-001-blue-sliding-dodge');assert.equal(g.lastDamage.life,0,'a valid block still resolves without evaluating X');
+});
