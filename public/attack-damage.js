@@ -27,6 +27,11 @@ function attacker(g, attack) {
   const p = g.players[attack.owner];
   return attack.from === 'allies' ? p.zones.allies.find(c => c.uid === attack.uid) : mp(p);
 }
+function attackCard(g, attack) {
+  const p=g.players[attack.owner];
+  const source=[...p.personalities,p.mastery,...Object.values(p.zones).flat()].find(c=>c?.uid===attack.uid);
+  return source || {id:attack.cardId};
+}
 function printedX(g, attack, card) {
   const p = g.players[attack.owner], q = g.players[1-attack.owner], rules = printedRules(card);
   if (attack.x !== undefined) return attack.x;
@@ -171,7 +176,7 @@ export function automaticReduction(card, zone) {
 }
 function addModifiers(g, attack, damage, notes) {
   const p=g.players[attack.owner];
-  if (/damage cannot be modified/i.test(printedRules({id:attack.cardId}))) return;
+  if (/damage cannot be modified/i.test(printedRules(attackCard(g,attack)))) return;
   for (const {card} of passiveCards(p)) {
     // Exact, complete constant clauses only. Activated powers and HIT effects do
     // not become permanent modifiers merely because their text mentions damage.
@@ -186,7 +191,7 @@ function addModifiers(g, attack, damage, notes) {
   }
 }
 export function damageTraits(g, attack) {
-  const p=g.players[attack.owner], rules=printedRules({id:attack.cardId});
+  const p=g.players[attack.owner], rules=printedRules(attackCard(g,attack));
   const constants=passiveCards(p).filter(({card})=>!/^Physical attack|^Energy attack/.test(printedRules(card))).map(({card})=>printedRules(card)).join(' ');
   const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
@@ -214,7 +219,7 @@ function reductionPlan(g, attack, defense) {
 }
 export function attackDamage(g, attack, defense) {
   if (defense?.outcome==='blocked') return {stages:0,life:0,notes:[],blocked:true};
-  const card={id:attack.cardId || g.players[attack.owner].zones[attack.zone]?.find(c=>c.uid===attack.uid)?.id};
+  const card=attackCard(g,attack);
   const damage=baseDamage(g,attack,card);
   if(damage.reason)return damage;
   const notes=[];

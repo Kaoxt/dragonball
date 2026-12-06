@@ -165,3 +165,10 @@ test('Uub banishes damage and still lets the defender choose eligible Endurance'
  act(g,1,reply(g,'endurance'));
  assert.equal(g.lastDamage.life,4);assert.equal(p.zones.removed.length,4);assert.equal(p.zones.discard.length,0);
 });
+
+test('older pending attacks recover their current card rules after a saved game resumes',()=>{
+ const g=table();g.players[1].stages=0;g.players[1].zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
+ attack(g,'babidi-120-saiyan-headshot');delete g.pendingAttack.cardId;
+ const restored=JSON.parse(JSON.stringify(g));act(restored,1,reply(restored,'take'));
+ assert.equal(restored.lastDamage.life,5);
+});
