@@ -951,6 +951,12 @@ export function controlledPersonality(g, seat) {
   return control && control.combat === (g.combatId ?? g.turnNumber) ? p.zones.allies.find(c => c.uid ===
     control.uid) || mp(p) : mp(p);
 }
+// Current PUR includes permanent Mastery changes; printed PUR X copies the opposing printed rating.
+export function personalityPur(g,seat,c=controlledPersonality(g,seat)) {
+ let value=c?.pur;
+ if(value==='X'){const other=mp(g.players[1-seat]);value=other.backerId?other.pur:data(other).pur??other.pur;}
+ return value!==null&&value!==undefined&&Number.isFinite(Number(value))?Number(value)+(has(g,seat,'baby-220-orange-aura-mastery')?2:0):null;
+}
 export function tableDamageModifiers(g, attack) {
   const seat = attack.owner,
     p = g.players[seat],
@@ -966,7 +972,7 @@ export function tableDamageModifiers(g, attack) {
     stages += s === 'Black' ? 2 : 1;
     life += s === 'Black' ? 2 : 1;
   }
-  if (id === 'trunks-146-orange-style-mastery' && energy && (s === 'Orange' || controlledPersonality(g,
+  if (id === 'trunks-146-orange-style-mastery' && energy && (s === 'Orange' || attack.from !== 'allies' && controlledPersonality(g,
       seat) === mp(p) && attack.orangeChoice !== 'cost')) life++;
   if (['cell-140-orange-style-mastery', 'world-games-120-blue-style-mastery'].includes(id) && energy) life++;
   if (id === 'world-games-142-orange-style-mastery' && !energy) {

@@ -32,6 +32,8 @@ function table(ids=['saiyan-006-red-lunge-punch']) {
   const d=practiceDeck();d.cards=ids.map(id=>catalog.find(c=>c.id===id));
   act(g,0,{type:'load',deck:d});act(g,1,{type:'load',deck:practiceDeck(true)});act(g,0,{type:'start'});
   act(g,0,{type:'ready'});act(g,1,{type:'ready'});
+  // Retain one life card so these animation fixtures do not end in survival.
+  g.players[0].zones.deck.push({...g.players[0].zones.deck[0],uid:crypto.randomUUID()});
   for(const id of ids) act(g,0,{type:'draw'});
   return g;
 }
@@ -138,3 +140,4 @@ test('both seats see the attack and chosen block by name, including the printed 
     if(seat)assert.equal(h.animations.length,0);
   }
 });
+

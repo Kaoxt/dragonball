@@ -1,3 +1,4 @@
+import {attackDamage} from '../public/attack-damage.js';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -984,3 +985,16 @@ test('Saiyan Supreme rejects Kid Buu Vegeta 122 and Sensei capacity is enforced'
 test('audited printed text remains current',()=>{const audit=JSON.parse(readFileSync(new URL('../docs/arena-table-power-audit.json',import.meta.url),'utf8'));for(const c of audit.cards)assert.equal(lookup(c.id).rules,c.rules,c.id);});
 
 test('an attack breaks the consecutive pass sequence',()=>{const g=game();g.combatActor=0;act(g,0,{type:'passAttack'});attack(g,red,1);reply(g);act(g,0,{type:'passAttack'});assert.equal(g.phase,'Combat');assert.equal(g.combatActor,1);});
+
+test('Orange Aura current PUR feeds variable attack damage and Ally powering up',()=>{
+ const g=game();mastery(g,'baby-220-orange-aura-mastery');
+ const c=catalog.find(c=>/X is the PUR of the Personality performing this attack/.test(c.rules||''));assert.ok(c);
+ const a={owner:0,cardId:c.id,from:'hand',type:'energy',damage:'X life cards'};
+ assert.equal(attackDamage(g,a).life,Number(g.players[0].personalities[0].pur)+2);
+ const ally=card('trunks-154-krillin');g.players[0].zones.allies=[ally];ally.stages=0;act(g,0,{type:'powerUp'});
+ assert.equal(ally.stages,Number(ally.pur)+2);
+});
+test('Trunks Orange does not give a non-Orange Ally its MP-only bonus',()=>{
+ const g=game();mastery(g,'trunks-146-orange-style-mastery');
+ assert.equal(tableDamageModifiers(g,{owner:0,cardId:energy,from:'allies',type:'energy'}).life,0);
+});

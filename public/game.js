@@ -1,4 +1,4 @@
-import {activateTablePower, powerPlan, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement} from './table-powers.js?v=20261206-table-powers';
+import {personalityPur, activateTablePower, powerPlan, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement} from './table-powers.js?v=20261206-table-powers';
 import { attackPower, cardPlayPlan, combatCardName, combatCardsIn, defensePower } from './card-play.js?v=20261206-table-powers';
 import { attackDamage, damageLabel, damageTraits, enduranceValue, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261206-table-powers';
 import {gtBackers} from './cards/gt-backers.js';
@@ -120,7 +120,7 @@ function continueDamage(g, seat, attack, say) {
     }
     // Reveal one card at a time. Only this public card is exposed while the
     // owner decides whether to banish it for Endurance; later cards stay hidden.
-    const endurance=r.noEndurance ? 0 : enduranceValue(card,p);
+    const endurance=r.noEndurance ? 0 : enduranceValue(card,p,g,seat);
     const destination=r.banish?'removed':discardDestination(g,seat,card);
     p.zones.deck.shift();p.zones[destination].push(card);r.remaining--;r.dealt++;
     if(r.banish)recordBanishedDamage(g,attack,1);
@@ -235,9 +235,9 @@ function applyAction(g, seat, a) {
         p.power = null;
         const printedGain = pur === 'X' ? 0 : pur;
         p.stages = Math.min(mp.maxStages, p.stages + printedGain + (p.tokui ? 1 : 0) + (activeMastery(g,seat)==='baby-220-orange-aura-mastery'?2:0));
-        for (const ally of p.zones.allies) ally.stages = Math.min(ally.maxStages, ally.stages + 1 + (activeMastery(g,seat)==='baby-220-orange-aura-mastery'?2:0));
+        for (const ally of p.zones.allies) ally.stages = Math.min(ally.maxStages, ally.stages + (personalityPur(g,seat,ally)??0));
         const note = pur === 'X' ? 'Both MPs have printed PUR X. Adjust the MP stages manually.' : 'Adjust card exceptions manually.';
-        say(`powered up: ${mpStatus(p)}. Allies increased by one stage. ${note}`);
+        say(`powered up: ${mpStatus(p)}. Allies increased by their PUR. ${note}`);
         break;
       }
       case 'respond': answerAttack(g, seat, a, say); break;

@@ -1,4 +1,4 @@
-import {activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261206-table-powers';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261206-table-powers';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -41,12 +41,12 @@ function printedX(g, attack, card, at) {
   if (/X (?:is|=) (?:the )?number of Common cards in your discard pile/i.test(rules)) return Math.min(10,p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => current(c)?.rarity === 'Common').length);
   if (/X (?:is|=) (?:the )?number of Namek Dragon Balls in play/i.test(rules)) return inPlay(g).filter(c => /^Namek Dragon Ball/.test(current(c)?.name)).length;
   if (/X (?:is|=) the AT value/i.test(rules)) return at;
-  if (/X (?:is|=) (?:your Main Personality's|Krillin's current) PUR/i.test(rules)) return Number(attacker(g,attack)?.pur);
-  if (/X = attacker's PUR \+ Level/i.test(rules)) return Number(attacker(g,attack)?.pur) + p.level;
-  if (/X = the sum of all your Allies' PURs/i.test(rules)) return p.zones.allies.reduce((n,c) => n + Number(c.pur),0);
+  if (/X (?:is|=) (?:your Main Personality's|Krillin's current) PUR/i.test(rules)) return personalityPur(g,attack.owner,attacker(g,attack));
+  if (/X = attacker's PUR \+ Level/i.test(rules)) return personalityPur(g,attack.owner,attacker(g,attack))==null?null:personalityPur(g,attack.owner,attacker(g,attack))+p.level;
+  if (/X = the sum of all your Allies' PURs/i.test(rules)) return p.zones.allies.reduce((n,c) => n + (personalityPur(g,attack.owner,c)??NaN),0);
   if (/X = Majin only cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => /Majin only/.test(printedRules(c))).length;
   if (/X = Straining Move cards in your discard pile/i.test(rules)) return p.zones.discard.filter(c => c.uid !== attack.uid).filter(c => /Straining .*Move/.test(current(c)?.name)).length;
-  if (/X is the PUR of the Personality performing this attack/i.test(rules)) return Number(attacker(g,attack)?.pur);
+  if (/X is the PUR of the Personality performing this attack/i.test(rules)) return personalityPur(g,attack.owner,attacker(g,attack));
   return null;
 }
 function sumExpression(expression, at, x) {
@@ -268,14 +268,14 @@ export function attackDamage(g, attack, defense) {
   return {...damage,notes};
 }
 
-export function enduranceValue(card, player) {
+export function enduranceValue(card, player, game=null, seat=null) {
   if (!player.tokui || !player.mastery || /You cannot use Endurance/i.test(printedRules(mp(player)))) return 0;
   const rules=printedRules(card), printed=Number(current(card)?.endurance);
   let value=Number.isFinite(printed)?printed:Number(rules.match(/\bENDURANCE\s+(\d+)/i)?.[1]||0);
   if (/Endurance X/i.test(rules)) {
     if (/X (?:=|is) (?:the number of )?Dragon Balls you control/i.test(rules))value=player.zones.dragonballs.length;
     else if (/X (?:=|is) your (?:current )?anger/i.test(rules))value=player.anger;
-    else if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules))value=clamp(Number(mp(player).pur)-1);
+    else if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules))value=clamp((game?personalityPur(game,seat,mp(player)):Number(mp(player).pur))-1);
   }
   return Number.isFinite(value)?value:0;
 }
