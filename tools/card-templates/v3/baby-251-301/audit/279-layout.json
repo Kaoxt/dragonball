@@ -1,0 +1,30 @@
+{
+  "lines": 4,
+  "scale": 1,
+  "lines_and_widths": [
+    {
+      "text": "Physical attack. DAMAGE: AT +2 stages.",
+      "baseline": 1049.3,
+      "width": 752.6491555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Your opponent reveals a card",
+      "baseline": 1108.3,
+      "width": 604.4150000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of their choice from their hand.",
+      "baseline": 1167.3,
+      "width": 555.3170000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If it is an Event, lower their anger 1 level.",
+      "baseline": 1226.3,
+      "width": 719.761,
+      "icon_inline": false
+    }
+  ]
+}

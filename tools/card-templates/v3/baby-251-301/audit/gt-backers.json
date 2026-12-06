@@ -1,0 +1,247 @@
+{
+  "verified_character_stacks": 8,
+  "legal_card_backer_combinations": 69,
+  "rejected_incompatible_character_combinations": 483,
+  "default_card_fronts": 24,
+  "individual_cards": [
+    {
+      "number": "278",
+      "character": "Baby",
+      "legal_backers": [
+        "baby-104-baby-s-breakout",
+        "baby-105-baby-s-liquidity",
+        "baby-012-baby-s-evil-plans"
+      ],
+      "selected_backer": "baby-012-baby-s-evil-plans"
+    },
+    {
+      "number": "279",
+      "character": "Baby",
+      "legal_backers": [
+        "baby-104-baby-s-breakout",
+        "baby-105-baby-s-liquidity",
+        "baby-012-baby-s-evil-plans"
+      ],
+      "selected_backer": "baby-012-baby-s-evil-plans"
+    },
+    {
+      "number": "280",
+      "character": "Baby",
+      "legal_backers": [
+        "baby-104-baby-s-breakout",
+        "baby-105-baby-s-liquidity",
+        "baby-012-baby-s-evil-plans"
+      ],
+      "selected_backer": "baby-012-baby-s-evil-plans"
+    },
+    {
+      "number": "281",
+      "character": "Baby Vegeta",
+      "legal_backers": [
+        "baby-010-baby-vegeta-s-immobile-defense",
+        "baby-103-baby-vegeta-s-flaming-death-ball",
+        "baby-011-baby-vegeta-s-viciousness"
+      ],
+      "selected_backer": "baby-010-baby-vegeta-s-immobile-defense"
+    },
+    {
+      "number": "282",
+      "character": "Baby Vegeta",
+      "legal_backers": [
+        "baby-010-baby-vegeta-s-immobile-defense",
+        "baby-103-baby-vegeta-s-flaming-death-ball",
+        "baby-011-baby-vegeta-s-viciousness"
+      ],
+      "selected_backer": "baby-010-baby-vegeta-s-immobile-defense"
+    },
+    {
+      "number": "283",
+      "character": "Baby Vegeta",
+      "legal_backers": [
+        "baby-010-baby-vegeta-s-immobile-defense",
+        "baby-103-baby-vegeta-s-flaming-death-ball",
+        "baby-011-baby-vegeta-s-viciousness"
+      ],
+      "selected_backer": "baby-010-baby-vegeta-s-immobile-defense"
+    },
+    {
+      "number": "284",
+      "character": "Dr. Myuu",
+      "legal_backers": [
+        "baby-126-dr-myuu-s-destiny",
+        "baby-127-dr-myuu-s-horror"
+      ],
+      "selected_backer": "baby-126-dr-myuu-s-destiny"
+    },
+    {
+      "number": "285",
+      "character": "Dr. Myuu",
+      "legal_backers": [
+        "baby-126-dr-myuu-s-destiny",
+        "baby-127-dr-myuu-s-horror"
+      ],
+      "selected_backer": "baby-126-dr-myuu-s-destiny"
+    },
+    {
+      "number": "286",
+      "character": "Dr. Myuu",
+      "legal_backers": [
+        "baby-126-dr-myuu-s-destiny",
+        "baby-127-dr-myuu-s-horror"
+      ],
+      "selected_backer": "baby-126-dr-myuu-s-destiny"
+    },
+    {
+      "number": "287",
+      "character": "General Rilldo",
+      "legal_backers": [
+        "baby-130-general-rilldo-s-metalization",
+        "baby-205-general-rilldo-s-invulnerability",
+        "baby-044-general-rilldo-s-rocket-punch"
+      ],
+      "selected_backer": "baby-205-general-rilldo-s-invulnerability"
+    },
+    {
+      "number": "288",
+      "character": "General Rilldo",
+      "legal_backers": [
+        "baby-130-general-rilldo-s-metalization",
+        "baby-205-general-rilldo-s-invulnerability",
+        "baby-044-general-rilldo-s-rocket-punch"
+      ],
+      "selected_backer": "baby-205-general-rilldo-s-invulnerability"
+    },
+    {
+      "number": "289",
+      "character": "General Rilldo",
+      "legal_backers": [
+        "baby-130-general-rilldo-s-metalization",
+        "baby-205-general-rilldo-s-invulnerability",
+        "baby-044-general-rilldo-s-rocket-punch"
+      ],
+      "selected_backer": "baby-205-general-rilldo-s-invulnerability"
+    },
+    {
+      "number": "290",
+      "character": "Goku",
+      "legal_backers": [
+        "baby-207-goku-s-brawling",
+        "baby-046-goku-s-chin-break",
+        "baby-047-goku-s-energy-spray"
+      ],
+      "selected_backer": "baby-207-goku-s-brawling"
+    },
+    {
+      "number": "291",
+      "character": "Goku",
+      "legal_backers": [
+        "baby-207-goku-s-brawling",
+        "baby-046-goku-s-chin-break",
+        "baby-047-goku-s-energy-spray"
+      ],
+      "selected_backer": "baby-207-goku-s-brawling"
+    },
+    {
+      "number": "292",
+      "character": "Goku",
+      "legal_backers": [
+        "baby-207-goku-s-brawling",
+        "baby-046-goku-s-chin-break",
+        "baby-047-goku-s-energy-spray"
+      ],
+      "selected_backer": "baby-207-goku-s-brawling"
+    },
+    {
+      "number": "293",
+      "character": "Pan",
+      "legal_backers": [
+        "baby-042-fiesta-pan",
+        "baby-064-pan-s-anger-strike",
+        "baby-065-pan-s-spirit-attack"
+      ],
+      "selected_backer": "baby-064-pan-s-anger-strike"
+    },
+    {
+      "number": "294",
+      "character": "Pan",
+      "legal_backers": [
+        "baby-042-fiesta-pan",
+        "baby-064-pan-s-anger-strike",
+        "baby-065-pan-s-spirit-attack"
+      ],
+      "selected_backer": "baby-064-pan-s-anger-strike"
+    },
+    {
+      "number": "295",
+      "character": "Pan",
+      "legal_backers": [
+        "baby-042-fiesta-pan",
+        "baby-064-pan-s-anger-strike",
+        "baby-065-pan-s-spirit-attack"
+      ],
+      "selected_backer": "baby-064-pan-s-anger-strike"
+    },
+    {
+      "number": "296",
+      "character": "Trunks",
+      "legal_backers": [
+        "baby-173-trunks-searching",
+        "baby-095-trunks-flying-uppercut",
+        "baby-096-trunks-horizontal-encounter"
+      ],
+      "selected_backer": "baby-095-trunks-flying-uppercut"
+    },
+    {
+      "number": "297",
+      "character": "Trunks",
+      "legal_backers": [
+        "baby-173-trunks-searching",
+        "baby-095-trunks-flying-uppercut",
+        "baby-096-trunks-horizontal-encounter"
+      ],
+      "selected_backer": "baby-095-trunks-flying-uppercut"
+    },
+    {
+      "number": "298",
+      "character": "Trunks",
+      "legal_backers": [
+        "baby-173-trunks-searching",
+        "baby-095-trunks-flying-uppercut",
+        "baby-096-trunks-horizontal-encounter"
+      ],
+      "selected_backer": "baby-095-trunks-flying-uppercut"
+    },
+    {
+      "number": "299",
+      "character": "Uub",
+      "legal_backers": [
+        "baby-097-uub-s-blitz",
+        "baby-098-uub-s-finger-blast",
+        "baby-099-uub-s-majin-focus"
+      ],
+      "selected_backer": "baby-097-uub-s-blitz"
+    },
+    {
+      "number": "300",
+      "character": "Uub",
+      "legal_backers": [
+        "baby-097-uub-s-blitz",
+        "baby-098-uub-s-finger-blast",
+        "baby-099-uub-s-majin-focus"
+      ],
+      "selected_backer": "baby-097-uub-s-blitz"
+    },
+    {
+      "number": "301",
+      "character": "Uub",
+      "legal_backers": [
+        "baby-097-uub-s-blitz",
+        "baby-098-uub-s-finger-blast",
+        "baby-099-uub-s-majin-focus"
+      ],
+      "selected_backer": "baby-097-uub-s-blitz"
+    }
+  ],
+  "site_renderer_version": "v3-gt-1",
+  "selected_fronts_matching_website_vector_paths_and_placement": 24
+}

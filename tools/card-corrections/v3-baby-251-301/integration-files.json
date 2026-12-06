@@ -1,0 +1,72 @@
+[
+  {
+    "path": "package.json",
+    "before_sha256": "3a15ae25458dc0b50967eaac0a3ac22c07749d358614a5c4cc969eb6ae4558e6",
+    "after_sha256": "b932febf4838a6486ecc448a99592f8a481312593f25a686784cd59839320714",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/package.json.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "f60adc5cbb02342159e8a3f71a7b8361a9e4bb867b54b01fc27efb3c731f4ac8",
+    "after_sha256": "c109eb7256b336ae124b7aa3319ab47fddf945a0982050fb2b40e5eb52c0eba9",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "acb0ec014e822a4ba5baa3bb0808ecac4ceda93f2d088f1d6877fc005bc3af2b",
+    "after_sha256": "8bd59dc39f9dc65cecd3af4790d2d98b7c4b8e8945305d59d3d09cd3d3143314",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/store.js",
+    "before_sha256": "a2b6fffeb75ea6d4914cfe54845b2278a19dc823beebd8a61c7604f2ee5ee2b4",
+    "after_sha256": "fc7b1ce10f951732c870d34c3d44ff9f9044b0200efd94f9ffc8431489ba007e",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/public/decks/store.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "67c7249fa8928d1510efc8c1c30004dff28096b0f4c7adcd40dafd4adaa26e73",
+    "after_sha256": "1981c6f139fed00363def41da2470755c5073a989e98d394c8ee27f57c6289fd",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/public/personality-power.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-baby-201-250.test.js",
+    "before_sha256": "a04a015c9b0164a90f21121be0cc298a8df7ab17e85de5b7a6c487f7e1b31aed",
+    "after_sha256": "d2d58188f6a727e946ef5631bf622bd8190aff9dc8f658c728004c8bc81f4bb1",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/tests/card-baby-201-250.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-surface.test.js",
+    "before_sha256": "64420d5622528b12b6080f5d12bac2bcb5c34f2b96004e3386d57be23ed78ab3",
+    "after_sha256": "5c192127afff26e0d0e4afcbfe00fa6b00291a2d00aa0e9c8fd86d320123bc10",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/tests/card-surface.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/game.test.js",
+    "before_sha256": "864f5f0269da66eaf74c47d435e029a88a1b47a15a6b2a6cc32db7e817875618",
+    "after_sha256": "3be78041be45420fbcac835109910949fd89cafac11f915ac79cca149519b1ed",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/tests/game.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-baby-201-250.js",
+    "before_sha256": "18738c3d7aa14adcd9687c8bb8e485a82f4132b9055d65bb65f050baab118d3e",
+    "after_sha256": "a7bb836a200a15f27c3885a4745573f3ab6fd8b8548ae542da06612ad180c11b",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/tests/helpers/pre-baby-201-250.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "8d37e7efc17f7ef7f083ca1838fb6bc9d0025ce64b1442e12b605221cf11e763",
+    "after_sha256": "385a86ad8b53c2cee39ead9460d087daf555c320ec6c173331ef8efa27b26c0e",
+    "before_file": "tools/card-corrections/v3-baby-251-301/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip"
+  }
+]

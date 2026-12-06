@@ -1,0 +1,59 @@
+{
+  "number": 300,
+  "svg_sha256": "8ce5f4512c3856496a044b08429af080696e7dfd996a1c1fad1a2a3f3a0f54b2",
+  "art_sha256": "f36ea6bebd7ce64b57f9d02fabb76aaa3d102b29394057e31809a6e36faa322a",
+  "exports": {
+    "image": {
+      "path": "display/baby-300-majuub.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1530134,
+      "sha256": "c8b0e516f67fd9a211ffaff2659d01baab89ac3d93d27917fadf409e964b5d9d",
+      "decoded_rgb_sha256": "651afc559a13bf525b9b8e82e2dc45a52df92e454c72a559268c3d049fb0a461",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/300-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        },
+        {
+          "path": "site/base-patches/300-1060-pur.png",
+          "xy": [
+            42,
+            858
+          ]
+        }
+      ],
+      "site_rgb_sha256": "712bd442c7b5c07a8bcbce6d06496b2f72799afb9abc2ff80e6a40bc375cd826"
+    },
+    "download": {
+      "path": "downloads/baby-300-majuub.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4683148,
+      "sha256": "002c8d10b0a6cfbf7f3d364682f2af3bace90e5b0f554deb4f8123b8edfabdf8",
+      "decoded_rgb_sha256": "84a52c836562e5a03527fbfdbdb1eef986d5869686add8fff450cee830af5883",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/300-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        },
+        {
+          "path": "site/base-patches/300-2120-pur.png",
+          "xy": [
+            84,
+            1716
+          ]
+        }
+      ],
+      "site_rgb_sha256": "9fe4e2a4537d848cb2ddac202e685ee1cd3572ea1c4c198ae13d8019086fe741"
+    }
+  }
+}

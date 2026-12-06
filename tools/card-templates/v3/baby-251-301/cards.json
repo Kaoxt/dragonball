@@ -1,0 +1,6748 @@
+[
+  {
+    "id": "baby-251-orange-fishing-drill",
+    "number": 251,
+    "name": "Orange Fishing Drill",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "DRILL",
+    "style": "Orange",
+    "rarity": "Ultra Rare",
+    "rarity_stars": 6,
+    "modern_rules": "Limit 1 per deck. Once per Combat, after your Orange energy attack hits, you may put the bottom card of your discard pile into your hand. If you do, discard a card from your hand.",
+    "power_icon": "constant",
+    "icon_prefix": "Limit 1 per deck.",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": null,
+    "character": null,
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/251.png",
+    "svg": "native/masters/baby-251-orange-fishing-drill.svg",
+    "image": "display/baby-251-orange-fishing-drill.webp",
+    "download": "downloads/baby-251-orange-fishing-drill.webp",
+    "foil_capable": true
+  },
+  {
+    "id": "baby-252-red-toe-pierce",
+    "number": 252,
+    "name": "Red Toe Pierce",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "PHYSICAL COMBAT",
+    "style": "Red",
+    "rarity": "Ultra Rare",
+    "rarity_stars": 6,
+    "modern_rules": "Physical attack. DAMAGE: AT +3 stages. HIT: Raise your anger 1 level. If your MP began this attack at 0 stages, draw a card. Banish after use.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": null,
+    "character": null,
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/252.png",
+    "svg": "native/masters/baby-252-red-toe-pierce.svg",
+    "image": "display/baby-252-red-toe-pierce.webp",
+    "download": "downloads/baby-252-red-toe-pierce.webp",
+    "foil_capable": true
+  },
+  {
+    "id": "baby-253-saiyan-ground-slide",
+    "number": 253,
+    "name": "Saiyan Ground Slide",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "PHYSICAL COMBAT",
+    "style": "Saiyan",
+    "rarity": "Ultra Rare",
+    "rarity_stars": 6,
+    "modern_rules": "Physical attack. DAMAGE: AT +2 stages. You may lower your anger 1 level when you perform this attack to have it deal +3 stages. HIT: Raise your MP 2 stages.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": null,
+    "character": null,
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/253.png",
+    "svg": "native/masters/baby-253-saiyan-ground-slide.svg",
+    "image": "display/baby-253-saiyan-ground-slide.webp",
+    "download": "downloads/baby-253-saiyan-ground-slide.webp",
+    "foil_capable": true
+  },
+  {
+    "id": "baby-254-baby",
+    "number": 254,
+    "name": "Baby",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Look at the top 2 cards of your Life Deck. Put one on the bottom of your Life Deck and return the other to the top. Raise your MP 1 stage.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Baby",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/254.png",
+    "svg": "native/masters/baby-254-baby.svg",
+    "image": "display/baby-254-baby.webp",
+    "download": "downloads/baby-254-baby.webp",
+    "stages": [
+      760000,
+      732500,
+      705000,
+      677500,
+      650000,
+      622500,
+      595000,
+      567500,
+      540000,
+      512500,
+      485000,
+      457500,
+      430000,
+      402500,
+      375000,
+      347500,
+      0
+    ],
+    "pur": 2
+  },
+  {
+    "id": "baby-255-baby",
+    "number": 255,
+    "name": "Baby",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 1 stage. DAMAGE: 4 life cards. HIT: Look at the top card of your opponent's Life Deck. You may put it on the bottom of that deck.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Baby",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/255.png",
+    "svg": "native/masters/baby-255-baby.svg",
+    "image": "display/baby-255-baby.webp",
+    "download": "downloads/baby-255-baby.webp",
+    "stages": [
+      1580000,
+      1525000,
+      1470000,
+      1415000,
+      1360000,
+      1305000,
+      1250000,
+      1195000,
+      1140000,
+      1085000,
+      1030000,
+      975000,
+      920000,
+      865000,
+      810000,
+      755000,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-256-baby",
+    "number": 256,
+    "name": "Baby",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Once per Combat, after your opponent discards a card from their hand for one of your effects, you may draw a card, then discard a card from your hand.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Baby",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/256.png",
+    "svg": "native/masters/baby-256-baby.svg",
+    "image": "display/baby-256-baby.webp",
+    "download": "downloads/baby-256-baby.webp",
+    "stages": [
+      2680000,
+      2585000,
+      2490000,
+      2395000,
+      2300000,
+      2205000,
+      2110000,
+      2015000,
+      1920000,
+      1825000,
+      1730000,
+      1635000,
+      1540000,
+      1445000,
+      1350000,
+      1255000,
+      0
+    ],
+    "pur": 4
+  },
+  {
+    "id": "baby-257-baby-vegeta",
+    "number": 257,
+    "name": "Baby Vegeta",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +1 stage. HIT: Lower your opponent's anger 1 level.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Baby Vegeta",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/257.png",
+    "svg": "native/masters/baby-257-baby-vegeta.svg",
+    "image": "display/baby-257-baby-vegeta.webp",
+    "download": "downloads/baby-257-baby-vegeta.webp",
+    "stages": [
+      5400000,
+      5200000,
+      5000000,
+      4800000,
+      4600000,
+      4400000,
+      4200000,
+      4000000,
+      3800000,
+      3600000,
+      3400000,
+      3200000,
+      3000000,
+      2800000,
+      2600000,
+      2400000,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-258-baby-vegeta",
+    "number": 258,
+    "name": "Baby Vegeta",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. If your opponent's anger is higher than yours, this attack costs 0 stages instead.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Baby Vegeta",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/258.png",
+    "svg": "native/masters/baby-258-baby-vegeta.svg",
+    "image": "display/baby-258-baby-vegeta.webp",
+    "download": "downloads/baby-258-baby-vegeta.webp",
+    "stages": [
+      8000000,
+      7700000,
+      7400000,
+      7100000,
+      6800000,
+      6500000,
+      6200000,
+      5900000,
+      5600000,
+      5300000,
+      5000000,
+      4700000,
+      4400000,
+      4100000,
+      3800000,
+      3500000,
+      0
+    ],
+    "pur": 4
+  },
+  {
+    "id": "baby-259-baby-vegeta",
+    "number": 259,
+    "name": "Baby Vegeta",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Once per Combat, when your attack lowers your opponent's anger, your next physical attack this Combat deals +3 stages.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Baby Vegeta",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/259.png",
+    "svg": "native/masters/baby-259-baby-vegeta.svg",
+    "image": "display/baby-259-baby-vegeta.webp",
+    "download": "downloads/baby-259-baby-vegeta.webp",
+    "stages": [
+      11800000,
+      11400000,
+      11000000,
+      10600000,
+      10200000,
+      9800000,
+      9400000,
+      9000000,
+      8600000,
+      8200000,
+      7800000,
+      7400000,
+      7000000,
+      6600000,
+      6200000,
+      5800000,
+      0
+    ],
+    "pur": 5
+  },
+  {
+    "id": "baby-260-dr-myuu",
+    "number": 260,
+    "name": "Dr. Myuu",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Reveal the top card of your Life Deck. If it is a Drill, put it into your hand. Otherwise, you may place it on the bottom of your Life Deck.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Dr. Myuu",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/260.png",
+    "svg": "native/masters/baby-260-dr-myuu.svg",
+    "image": "display/baby-260-dr-myuu.webp",
+    "download": "downloads/baby-260-dr-myuu.webp",
+    "stages": [
+      340000,
+      328000,
+      316000,
+      304000,
+      292000,
+      280000,
+      268000,
+      256000,
+      244000,
+      232000,
+      220000,
+      208000,
+      196000,
+      184000,
+      172000,
+      160000,
+      0
+    ],
+    "pur": 2
+  },
+  {
+    "id": "baby-261-dr-myuu",
+    "number": 261,
+    "name": "Dr. Myuu",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Stops an energy attack. You may discard one of your Drills in play to draw a card.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Dr. Myuu",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/261.png",
+    "svg": "native/masters/baby-261-dr-myuu.svg",
+    "image": "display/baby-261-dr-myuu.webp",
+    "download": "downloads/baby-261-dr-myuu.webp",
+    "stages": [
+      740000,
+      712500,
+      685000,
+      657500,
+      630000,
+      602500,
+      575000,
+      547500,
+      520000,
+      492500,
+      465000,
+      437500,
+      410000,
+      382500,
+      355000,
+      327500,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-262-dr-myuu",
+    "number": 262,
+    "name": "Dr. Myuu",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Put a Drill from your discard pile on top of your Life Deck. You may lower your MP 2 stages to draw that card.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Dr. Myuu",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/262.png",
+    "svg": "native/masters/baby-262-dr-myuu.svg",
+    "image": "display/baby-262-dr-myuu.webp",
+    "download": "downloads/baby-262-dr-myuu.webp",
+    "stages": [
+      1180000,
+      1140000,
+      1100000,
+      1060000,
+      1020000,
+      980000,
+      940000,
+      900000,
+      860000,
+      820000,
+      780000,
+      740000,
+      700000,
+      660000,
+      620000,
+      580000,
+      0
+    ],
+    "pur": 4
+  },
+  {
+    "id": "baby-263-general-rilldo",
+    "number": 263,
+    "name": "General Rilldo",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Stops a physical attack. Raise your MP 1 stage for each Drill you have in play, to a maximum of 3 stages.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "General Rilldo",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/263.png",
+    "svg": "native/masters/baby-263-general-rilldo.svg",
+    "image": "display/baby-263-general-rilldo.webp",
+    "download": "downloads/baby-263-general-rilldo.webp",
+    "stages": [
+      3350000,
+      3225000,
+      3100000,
+      2975000,
+      2850000,
+      2725000,
+      2600000,
+      2475000,
+      2350000,
+      2225000,
+      2100000,
+      1975000,
+      1850000,
+      1725000,
+      1600000,
+      1475000,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-264-general-rilldo",
+    "number": 264,
+    "name": "General Rilldo",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +3 stages. HIT: You may discard one of your Setups in play to discard one of your opponent's Drills in play.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "General Rilldo",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/264.png",
+    "svg": "native/masters/baby-264-general-rilldo.svg",
+    "image": "display/baby-264-general-rilldo.webp",
+    "download": "downloads/baby-264-general-rilldo.webp",
+    "stages": [
+      5800000,
+      5600000,
+      5400000,
+      5200000,
+      5000000,
+      4800000,
+      4600000,
+      4400000,
+      4200000,
+      4000000,
+      3800000,
+      3600000,
+      3400000,
+      3200000,
+      3000000,
+      2800000,
+      0
+    ],
+    "pur": 4
+  },
+  {
+    "id": "baby-265-general-rilldo",
+    "number": 265,
+    "name": "General Rilldo",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "During your Attack Phase, if General Rilldo is your Main Personality, you may discard an Ally, Setup, or Drill you have in play to shuffle 5 cards from your discard pile into your Life Deck.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "rule_origin": "project Expanded CRD, existing OCG wording",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "General Rilldo",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/265.png",
+    "svg": "native/masters/baby-265-general-rilldo.svg",
+    "image": "display/baby-265-general-rilldo.webp",
+    "download": "downloads/baby-265-general-rilldo.webp",
+    "stages": [
+      8400000,
+      8100000,
+      7800000,
+      7500000,
+      7200000,
+      6900000,
+      6600000,
+      6300000,
+      6000000,
+      5700000,
+      5400000,
+      5100000,
+      4800000,
+      4500000,
+      4200000,
+      3900000,
+      0
+    ],
+    "pur": 5
+  },
+  {
+    "id": "baby-266-goku",
+    "number": 266,
+    "name": "Goku",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Raise your MP 2 stages. If your MP began this power at 0 stages, put the bottom card of your discard pile on the bottom of your Life Deck.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Goku",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/266.png",
+    "svg": "native/masters/baby-266-goku.svg",
+    "image": "display/baby-266-goku.webp",
+    "download": "downloads/baby-266-goku.webp",
+    "stages": [
+      2950000,
+      2850000,
+      2750000,
+      2650000,
+      2550000,
+      2450000,
+      2350000,
+      2250000,
+      2150000,
+      2050000,
+      1950000,
+      1850000,
+      1750000,
+      1650000,
+      1550000,
+      1450000,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-267-goku-super-saiyan",
+    "number": 267,
+    "name": "Goku, Super Saiyan",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: Raise your MP 2 stages.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Goku",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/267.png",
+    "svg": "native/masters/baby-267-goku-super-saiyan.svg",
+    "image": "display/baby-267-goku-super-saiyan.webp",
+    "download": "downloads/baby-267-goku-super-saiyan.webp",
+    "stages": [
+      7200000,
+      6950000,
+      6700000,
+      6450000,
+      6200000,
+      5950000,
+      5700000,
+      5450000,
+      5200000,
+      4950000,
+      4700000,
+      4450000,
+      4200000,
+      3950000,
+      3700000,
+      3450000,
+      0
+    ],
+    "pur": 4,
+    "portrait_offset_x": 14
+  },
+  {
+    "id": "baby-268-goku-super-saiyan-3",
+    "number": 268,
+    "name": "Goku, Super Saiyan 3",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 3 stages. DAMAGE: 7 life cards. You may lower your anger 1 level when you perform this attack to reduce its cost by 2 stages.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Goku",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/268.png",
+    "svg": "native/masters/baby-268-goku-super-saiyan-3.svg",
+    "image": "display/baby-268-goku-super-saiyan-3.webp",
+    "download": "downloads/baby-268-goku-super-saiyan-3.webp",
+    "stages": [
+      11850000,
+      11400000,
+      10950000,
+      10500000,
+      10050000,
+      9600000,
+      9150000,
+      8700000,
+      8250000,
+      7800000,
+      7350000,
+      6900000,
+      6450000,
+      6000000,
+      5550000,
+      5100000,
+      0
+    ],
+    "pur": 5
+  },
+  {
+    "id": "baby-269-pan",
+    "number": 269,
+    "name": "Pan",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Look at the top card of your Life Deck. You may put it on the bottom. If you do, raise your anger 1 level.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Pan",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/269.png",
+    "svg": "native/masters/baby-269-pan.svg",
+    "image": "display/baby-269-pan.webp",
+    "download": "downloads/baby-269-pan.webp",
+    "stages": [
+      850000,
+      820000,
+      790000,
+      760000,
+      730000,
+      700000,
+      670000,
+      640000,
+      610000,
+      580000,
+      550000,
+      520000,
+      490000,
+      460000,
+      430000,
+      400000,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-270-pan-the-youthful",
+    "number": 270,
+    "name": "Pan, the Youthful",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Stops a physical attack. Look at the top 2 cards of your Life Deck and return them in any order.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Pan",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/270.png",
+    "svg": "native/masters/baby-270-pan-the-youthful.svg",
+    "image": "display/baby-270-pan-the-youthful.webp",
+    "download": "downloads/baby-270-pan-the-youthful.webp",
+    "stages": [
+      1725000,
+      1665000,
+      1605000,
+      1545000,
+      1485000,
+      1425000,
+      1365000,
+      1305000,
+      1245000,
+      1185000,
+      1125000,
+      1065000,
+      1005000,
+      945000,
+      885000,
+      825000,
+      0
+    ],
+    "pur": 5
+  },
+  {
+    "id": "baby-271-pan-the-young-saiyan",
+    "number": 271,
+    "name": "Pan, the Young Saiyan",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +3 stages. HIT: Reveal the top card of your Life Deck. If it is a Physical Combat card, put it into your hand.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Pan",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/271.png",
+    "svg": "native/masters/baby-271-pan-the-young-saiyan.svg",
+    "image": "display/baby-271-pan-the-young-saiyan.webp",
+    "download": "downloads/baby-271-pan-the-young-saiyan.webp",
+    "stages": [
+      2950000,
+      2850000,
+      2750000,
+      2650000,
+      2550000,
+      2450000,
+      2350000,
+      2250000,
+      2150000,
+      2050000,
+      1950000,
+      1850000,
+      1750000,
+      1650000,
+      1550000,
+      1450000,
+      0
+    ],
+    "pur": 7
+  },
+  {
+    "id": "baby-272-trunks",
+    "number": 272,
+    "name": "Trunks",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Draw a card, then place a card from your hand on the bottom of your Life Deck.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Trunks",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/272.png",
+    "svg": "native/masters/baby-272-trunks.svg",
+    "image": "display/baby-272-trunks.webp",
+    "download": "downloads/baby-272-trunks.webp",
+    "stages": [
+      1100000,
+      1060000,
+      1020000,
+      980000,
+      940000,
+      900000,
+      860000,
+      820000,
+      780000,
+      740000,
+      700000,
+      660000,
+      620000,
+      580000,
+      540000,
+      500000,
+      0
+    ],
+    "pur": 2
+  },
+  {
+    "id": "baby-273-trunks-the-scientific",
+    "number": 273,
+    "name": "Trunks, the Scientific",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Reveal the top 3 cards of your Life Deck. You may put one revealed Setup into your hand. Put the other revealed cards on the bottom in any order.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Trunks",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/273.png",
+    "svg": "native/masters/baby-273-trunks-the-scientific.svg",
+    "image": "display/baby-273-trunks-the-scientific.webp",
+    "download": "downloads/baby-273-trunks-the-scientific.webp",
+    "stages": [
+      2150000,
+      2075000,
+      2000000,
+      1925000,
+      1850000,
+      1775000,
+      1700000,
+      1625000,
+      1550000,
+      1475000,
+      1400000,
+      1325000,
+      1250000,
+      1175000,
+      1100000,
+      1025000,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-274-trunks-super-saiyan",
+    "number": 274,
+    "name": "Trunks, Super Saiyan",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +4 stages. If you have a Setup in play when you perform this attack, raise your MP 2 stages after it resolves.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Trunks",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/274.png",
+    "svg": "native/masters/baby-274-trunks-super-saiyan.svg",
+    "image": "display/baby-274-trunks-super-saiyan.webp",
+    "download": "downloads/baby-274-trunks-super-saiyan.webp",
+    "stages": [
+      3225000,
+      3100000,
+      2975000,
+      2850000,
+      2725000,
+      2600000,
+      2475000,
+      2350000,
+      2225000,
+      2100000,
+      1975000,
+      1850000,
+      1725000,
+      1600000,
+      1475000,
+      1350000,
+      0
+    ],
+    "pur": 5
+  },
+  {
+    "id": "baby-275-uub",
+    "number": 275,
+    "name": "Uub",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Stops a physical attack. If your MP is below their highest stage, raise your MP 2 stages.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Uub",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/275.png",
+    "svg": "native/masters/baby-275-uub.svg",
+    "image": "display/baby-275-uub.webp",
+    "download": "downloads/baby-275-uub.webp",
+    "stages": [
+      2250000,
+      2170000,
+      2090000,
+      2010000,
+      1930000,
+      1850000,
+      1770000,
+      1690000,
+      1610000,
+      1530000,
+      1450000,
+      1370000,
+      1290000,
+      1210000,
+      1130000,
+      1050000,
+      0
+    ],
+    "pur": 3
+  },
+  {
+    "id": "baby-276-majuub",
+    "number": 276,
+    "name": "Majuub",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 1 stage. DAMAGE: 4 life cards. HIT: Put the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Uub",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/276.png",
+    "svg": "native/masters/baby-276-majuub.svg",
+    "image": "display/baby-276-majuub.webp",
+    "download": "downloads/baby-276-majuub.webp",
+    "stages": [
+      5800000,
+      5600000,
+      5400000,
+      5200000,
+      5000000,
+      4800000,
+      4600000,
+      4400000,
+      4200000,
+      4000000,
+      3800000,
+      3600000,
+      3400000,
+      3200000,
+      3000000,
+      2800000,
+      0
+    ],
+    "pur": 5
+  },
+  {
+    "id": "baby-277-majuub",
+    "number": 277,
+    "name": "Majuub",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Starter",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Shuffle up to 3 cards from your discard pile into your Life Deck. If you shuffled exactly 3, raise your MP 2 stages.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Uub",
+    "is_hi_tech": false,
+    "artwork_path": "native/assets/art/277.png",
+    "svg": "native/masters/baby-277-majuub.svg",
+    "image": "display/baby-277-majuub.webp",
+    "download": "downloads/baby-277-majuub.webp",
+    "stages": [
+      9200000,
+      8875000,
+      8550000,
+      8225000,
+      7900000,
+      7575000,
+      7250000,
+      6925000,
+      6600000,
+      6275000,
+      5950000,
+      5625000,
+      5300000,
+      4975000,
+      4650000,
+      4325000,
+      0
+    ],
+    "pur": 6,
+    "portrait_offset_x": -46
+  },
+  {
+    "id": "baby-278-baby",
+    "number": 278,
+    "name": "Baby",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Look at the top 2 cards of your opponent's Life Deck. Return them in any order. Lower your MP 1 stage.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Baby",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/278.png",
+    "svg": "native/masters/baby-278-baby.svg",
+    "image": "display/baby-278-baby.webp",
+    "download": "downloads/baby-278-baby.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Baby",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        175000,
+        160000,
+        145000,
+        130000,
+        115000,
+        100000,
+        85000,
+        70000,
+        55000,
+        40000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "POWER: Look at the top 2 cards of your opponent's Life Deck. Return them in any order. Lower your MP 1 stage."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-012-baby-s-evil-plans",
+      "number": 12,
+      "name": "Baby's Evil Plans",
+      "revision": "dd570c7223328d73"
+    },
+    "default_resolved": {
+      "stages": [
+        1300000,
+        1200000,
+        1150000,
+        1100000,
+        1050000,
+        1000000,
+        175000,
+        160000,
+        145000,
+        130000,
+        115000,
+        100000,
+        85000,
+        70000,
+        55000,
+        40000,
+        0
+      ],
+      "pur": 2
+    },
+    "palette": [
+      "#120d28",
+      "#382557",
+      "#65769d",
+      "#b6e4ed",
+      "#ffd557"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      175000,
+      160000,
+      145000,
+      130000,
+      115000,
+      100000,
+      85000,
+      70000,
+      55000,
+      40000,
+      0
+    ],
+    "pur": 2,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-279-baby",
+    "number": 279,
+    "name": "Baby",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent reveals a card of their choice from their hand. If it is an Event, lower their anger 1 level.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Baby",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/279.png",
+    "svg": "native/masters/baby-279-baby.svg",
+    "image": "display/baby-279-baby.webp",
+    "download": "downloads/baby-279-baby.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Baby",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        375000,
+        342500,
+        310000,
+        277500,
+        245000,
+        212500,
+        180000,
+        147500,
+        115000,
+        82500,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent reveals a card of their choice from their hand. If it is an Event, lower their anger 1 level."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-012-baby-s-evil-plans",
+      "number": 12,
+      "name": "Baby's Evil Plans",
+      "revision": "dd570c7223328d73"
+    },
+    "default_resolved": {
+      "stages": [
+        1300000,
+        1200000,
+        1150000,
+        1100000,
+        1050000,
+        1000000,
+        375000,
+        342500,
+        310000,
+        277500,
+        245000,
+        212500,
+        180000,
+        147500,
+        115000,
+        82500,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#120d28",
+      "#382557",
+      "#65769d",
+      "#b6e4ed",
+      "#ffd557"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      375000,
+      342500,
+      310000,
+      277500,
+      245000,
+      212500,
+      180000,
+      147500,
+      115000,
+      82500,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-280-baby",
+    "number": 280,
+    "name": "Baby",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Once per Combat, after one of your energy attacks hits, your opponent may discard a card from their hand. If they do not, they lose 2 stages.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Baby",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/280.png",
+    "svg": "native/masters/baby-280-baby.svg",
+    "image": "display/baby-280-baby.webp",
+    "download": "downloads/baby-280-baby.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Baby",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        675000,
+        615000,
+        555000,
+        495000,
+        435000,
+        375000,
+        315000,
+        255000,
+        195000,
+        135000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Once per Combat, after one of your energy attacks hits, your opponent may discard a card from their hand. If they do not, they lose 2 stages."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-012-baby-s-evil-plans",
+      "number": 12,
+      "name": "Baby's Evil Plans",
+      "revision": "dd570c7223328d73"
+    },
+    "default_resolved": {
+      "stages": [
+        1300000,
+        1200000,
+        1150000,
+        1100000,
+        1050000,
+        1000000,
+        675000,
+        615000,
+        555000,
+        495000,
+        435000,
+        375000,
+        315000,
+        255000,
+        195000,
+        135000,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#120d28",
+      "#382557",
+      "#65769d",
+      "#b6e4ed",
+      "#ffd557"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      675000,
+      615000,
+      555000,
+      495000,
+      435000,
+      375000,
+      315000,
+      255000,
+      195000,
+      135000,
+      0
+    ],
+    "pur": 5,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-281-baby-vegeta",
+    "number": 281,
+    "name": "Baby Vegeta",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +2 stages. If your anger is lower than your opponent's when you perform this attack, raise your anger 1 level.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Baby Vegeta",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/281.png",
+    "svg": "native/masters/baby-281-baby-vegeta.svg",
+    "image": "display/baby-281-baby-vegeta.webp",
+    "download": "downloads/baby-281-baby-vegeta.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Baby Vegeta",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2400000,
+        2200000,
+        2000000,
+        1800000,
+        1600000,
+        1400000,
+        1200000,
+        1000000,
+        800000,
+        600000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: AT +2 stages. If your anger is lower than your opponent's when you perform this attack, raise your anger 1 level."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-010-baby-vegeta-s-immobile-defense",
+      "number": 10,
+      "name": "Baby Vegeta's Immobile Defense",
+      "revision": "41ba9a839e451d93"
+    },
+    "default_resolved": {
+      "stages": [
+        11600000,
+        10600000,
+        9600000,
+        8600000,
+        7600000,
+        6600000,
+        2400000,
+        2200000,
+        2000000,
+        1800000,
+        1600000,
+        1400000,
+        1200000,
+        1000000,
+        800000,
+        600000,
+        0
+      ],
+      "pur": 3
+    },
+    "palette": [
+      "#140e19",
+      "#412048",
+      "#822a59",
+      "#c7616b",
+      "#f5cc75"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2400000,
+      2200000,
+      2000000,
+      1800000,
+      1600000,
+      1400000,
+      1200000,
+      1000000,
+      800000,
+      600000,
+      0
+    ],
+    "pur": 3,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-282-baby-vegeta",
+    "number": 282,
+    "name": "Baby Vegeta",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Stops an energy attack. Your next physical attack this Combat deals +1 stage for each anger level your opponent has, to a maximum of +3 stages.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Baby Vegeta",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/282.png",
+    "svg": "native/masters/baby-282-baby-vegeta.svg",
+    "image": "display/baby-282-baby-vegeta.webp",
+    "download": "downloads/baby-282-baby-vegeta.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Baby Vegeta",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        3500000,
+        3200000,
+        2900000,
+        2600000,
+        2300000,
+        2000000,
+        1700000,
+        1400000,
+        1100000,
+        800000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Stops an energy attack. Your next physical attack this Combat deals +1 stage for each anger level your opponent has, to a maximum of +3 stages."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-010-baby-vegeta-s-immobile-defense",
+      "number": 10,
+      "name": "Baby Vegeta's Immobile Defense",
+      "revision": "41ba9a839e451d93"
+    },
+    "default_resolved": {
+      "stages": [
+        11600000,
+        10600000,
+        9600000,
+        8600000,
+        7600000,
+        6600000,
+        3500000,
+        3200000,
+        2900000,
+        2600000,
+        2300000,
+        2000000,
+        1700000,
+        1400000,
+        1100000,
+        800000,
+        0
+      ],
+      "pur": 3
+    },
+    "palette": [
+      "#140e19",
+      "#412048",
+      "#822a59",
+      "#c7616b",
+      "#f5cc75"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      3500000,
+      3200000,
+      2900000,
+      2600000,
+      2300000,
+      2000000,
+      1700000,
+      1400000,
+      1100000,
+      800000,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-283-baby-vegeta",
+    "number": 283,
+    "name": "Baby Vegeta",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 3 stages. DAMAGE: 6 life cards. HIT: Lower your opponent's anger 1 level. If this lowers their anger to 0, they lose 2 stages.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Baby Vegeta",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/283.png",
+    "svg": "native/masters/baby-283-baby-vegeta.svg",
+    "image": "display/baby-283-baby-vegeta.webp",
+    "download": "downloads/baby-283-baby-vegeta.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Baby Vegeta",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4800000,
+        4400000,
+        4000000,
+        3600000,
+        3200000,
+        2800000,
+        2400000,
+        2000000,
+        1600000,
+        1200000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Energy attack costing 3 stages. DAMAGE: 6 life cards. HIT: Lower your opponent's anger 1 level. If this lowers their anger to 0, they lose 2 stages."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-010-baby-vegeta-s-immobile-defense",
+      "number": 10,
+      "name": "Baby Vegeta's Immobile Defense",
+      "revision": "41ba9a839e451d93"
+    },
+    "default_resolved": {
+      "stages": [
+        11600000,
+        10600000,
+        9600000,
+        8600000,
+        7600000,
+        6600000,
+        4800000,
+        4400000,
+        4000000,
+        3600000,
+        3200000,
+        2800000,
+        2400000,
+        2000000,
+        1600000,
+        1200000,
+        0
+      ],
+      "pur": 6
+    },
+    "palette": [
+      "#140e19",
+      "#412048",
+      "#822a59",
+      "#c7616b",
+      "#f5cc75"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4800000,
+      4400000,
+      4000000,
+      3600000,
+      3200000,
+      2800000,
+      2400000,
+      2000000,
+      1600000,
+      1200000,
+      0
+    ],
+    "pur": 6,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-284-dr-myuu",
+    "number": 284,
+    "name": "Dr. Myuu",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Put a card from your hand on the bottom of your Life Deck. If you do, reveal the top card of your Life Deck and put it into your hand.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Dr. Myuu",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/284.png",
+    "svg": "native/masters/baby-284-dr-myuu.svg",
+    "image": "display/baby-284-dr-myuu.webp",
+    "download": "downloads/baby-284-dr-myuu.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Dr. Myuu",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        130000,
+        119000,
+        108000,
+        97000,
+        86000,
+        75000,
+        64000,
+        53000,
+        42000,
+        31000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "POWER: Put a card from your hand on the bottom of your Life Deck. If you do, reveal the top card of your Life Deck and put it into your hand."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-126-dr-myuu-s-destiny",
+      "number": 126,
+      "name": "Dr. Myuu's Destiny",
+      "revision": "88fd726909385c84"
+    },
+    "default_resolved": {
+      "stages": [
+        1150000,
+        1140000,
+        1130000,
+        1120000,
+        1110000,
+        1000000,
+        130000,
+        119000,
+        108000,
+        97000,
+        86000,
+        75000,
+        64000,
+        53000,
+        42000,
+        31000,
+        0
+      ],
+      "pur": 2
+    },
+    "palette": [
+      "#071924",
+      "#123d49",
+      "#23726b",
+      "#60ba9c",
+      "#f9c259"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      130000,
+      119000,
+      108000,
+      97000,
+      86000,
+      75000,
+      64000,
+      53000,
+      42000,
+      31000,
+      0
+    ],
+    "pur": 2,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-285-dr-myuu",
+    "number": 285,
+    "name": "Dr. Myuu",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Once per Combat, when you discard one of your Drills from play, you may put the top card of your discard pile on the bottom of your Life Deck.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Dr. Myuu",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/285.png",
+    "svg": "native/masters/baby-285-dr-myuu.svg",
+    "image": "display/baby-285-dr-myuu.webp",
+    "download": "downloads/baby-285-dr-myuu.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Dr. Myuu",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        345000,
+        315000,
+        285000,
+        255000,
+        225000,
+        195000,
+        165000,
+        135000,
+        105000,
+        75000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Once per Combat, when you discard one of your Drills from play, you may put the top card of your discard pile on the bottom of your Life Deck."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-126-dr-myuu-s-destiny",
+      "number": 126,
+      "name": "Dr. Myuu's Destiny",
+      "revision": "88fd726909385c84"
+    },
+    "default_resolved": {
+      "stages": [
+        1150000,
+        1140000,
+        1130000,
+        1120000,
+        1110000,
+        1000000,
+        345000,
+        315000,
+        285000,
+        255000,
+        225000,
+        195000,
+        165000,
+        135000,
+        105000,
+        75000,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#071924",
+      "#123d49",
+      "#23726b",
+      "#60ba9c",
+      "#f9c259"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      345000,
+      315000,
+      285000,
+      255000,
+      225000,
+      195000,
+      165000,
+      135000,
+      105000,
+      75000,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-286-dr-myuu",
+    "number": 286,
+    "name": "Dr. Myuu",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: You may put a Drill from your discard pile into your hand, then discard a card from your hand.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Dr. Myuu",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/286.png",
+    "svg": "native/masters/baby-286-dr-myuu.svg",
+    "image": "display/baby-286-dr-myuu.webp",
+    "download": "downloads/baby-286-dr-myuu.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Dr. Myuu",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        685000,
+        625000,
+        565000,
+        505000,
+        445000,
+        385000,
+        325000,
+        265000,
+        205000,
+        145000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: You may put a Drill from your discard pile into your hand, then discard a card from your hand."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-126-dr-myuu-s-destiny",
+      "number": 126,
+      "name": "Dr. Myuu's Destiny",
+      "revision": "88fd726909385c84"
+    },
+    "default_resolved": {
+      "stages": [
+        1150000,
+        1140000,
+        1130000,
+        1120000,
+        1110000,
+        1000000,
+        685000,
+        625000,
+        565000,
+        505000,
+        445000,
+        385000,
+        325000,
+        265000,
+        205000,
+        145000,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#071924",
+      "#123d49",
+      "#23726b",
+      "#60ba9c",
+      "#f9c259"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      685000,
+      625000,
+      565000,
+      505000,
+      445000,
+      385000,
+      325000,
+      265000,
+      205000,
+      145000,
+      0
+    ],
+    "pur": 5,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-287-general-rilldo",
+    "number": 287,
+    "name": "General Rilldo",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Lower your MP 1 stage to put the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "General Rilldo",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/287.png",
+    "svg": "native/masters/baby-287-general-rilldo.svg",
+    "image": "display/baby-287-general-rilldo.webp",
+    "download": "downloads/baby-287-general-rilldo.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "General Rilldo",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        850000,
+        775000,
+        700000,
+        625000,
+        550000,
+        475000,
+        400000,
+        325000,
+        250000,
+        175000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "POWER: Lower your MP 1 stage to put the bottom 2 cards of your discard pile on the bottom of your Life Deck."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-205-general-rilldo-s-invulnerability",
+      "number": 205,
+      "name": "General Rilldo's Invulnerability",
+      "revision": "f069a17aa5a8b455"
+    },
+    "default_resolved": {
+      "stages": [
+        9000000,
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        850000,
+        775000,
+        700000,
+        625000,
+        550000,
+        475000,
+        400000,
+        325000,
+        250000,
+        175000,
+        0
+      ],
+      "pur": 3
+    },
+    "palette": [
+      "#131827",
+      "#26354d",
+      "#386879",
+      "#8bafc7",
+      "#e493c9"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      850000,
+      775000,
+      700000,
+      625000,
+      550000,
+      475000,
+      400000,
+      325000,
+      250000,
+      175000,
+      0
+    ],
+    "pur": 3,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-288-general-rilldo",
+    "number": 288,
+    "name": "General Rilldo",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +2 stages. HIT: You may discard one of your Setups in play to have your opponent lose 3 stages.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "General Rilldo",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/288.png",
+    "svg": "native/masters/baby-288-general-rilldo.svg",
+    "image": "display/baby-288-general-rilldo.webp",
+    "download": "downloads/baby-288-general-rilldo.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "General Rilldo",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1450000,
+        1325000,
+        1200000,
+        1075000,
+        950000,
+        825000,
+        700000,
+        575000,
+        450000,
+        325000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: You may discard one of your Setups in play to have your opponent lose 3 stages."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-205-general-rilldo-s-invulnerability",
+      "number": 205,
+      "name": "General Rilldo's Invulnerability",
+      "revision": "f069a17aa5a8b455"
+    },
+    "default_resolved": {
+      "stages": [
+        9000000,
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        1450000,
+        1325000,
+        1200000,
+        1075000,
+        950000,
+        825000,
+        700000,
+        575000,
+        450000,
+        325000,
+        0
+      ],
+      "pur": 3
+    },
+    "palette": [
+      "#131827",
+      "#26354d",
+      "#386879",
+      "#8bafc7",
+      "#e493c9"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1450000,
+      1325000,
+      1200000,
+      1075000,
+      950000,
+      825000,
+      700000,
+      575000,
+      450000,
+      325000,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-289-general-rilldo",
+    "number": 289,
+    "name": "General Rilldo",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Stops an energy attack. If you have a Drill in play, shuffle up to 2 cards from your discard pile into your Life Deck.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "General Rilldo",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/289.png",
+    "svg": "native/masters/baby-289-general-rilldo.svg",
+    "image": "display/baby-289-general-rilldo.webp",
+    "download": "downloads/baby-289-general-rilldo.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "General Rilldo",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2125000,
+        1950000,
+        1775000,
+        1600000,
+        1425000,
+        1250000,
+        1075000,
+        900000,
+        725000,
+        550000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Stops an energy attack. If you have a Drill in play, shuffle up to 2 cards from your discard pile into your Life Deck."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-205-general-rilldo-s-invulnerability",
+      "number": 205,
+      "name": "General Rilldo's Invulnerability",
+      "revision": "f069a17aa5a8b455"
+    },
+    "default_resolved": {
+      "stages": [
+        9000000,
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        2125000,
+        1950000,
+        1775000,
+        1600000,
+        1425000,
+        1250000,
+        1075000,
+        900000,
+        725000,
+        550000,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#131827",
+      "#26354d",
+      "#386879",
+      "#8bafc7",
+      "#e493c9"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2125000,
+      1950000,
+      1775000,
+      1600000,
+      1425000,
+      1250000,
+      1075000,
+      900000,
+      725000,
+      550000,
+      0
+    ],
+    "pur": 5,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-290-goku",
+    "number": 290,
+    "name": "Goku",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Stops a physical attack. If your MP is at 0 stages, raise your MP 2 stages.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Goku",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/290.png",
+    "svg": "native/masters/baby-290-goku.svg",
+    "image": "display/baby-290-goku.webp",
+    "download": "downloads/baby-290-goku.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Goku",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1250000,
+        1150000,
+        1050000,
+        950000,
+        850000,
+        750000,
+        650000,
+        550000,
+        450000,
+        350000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Stops a physical attack. If your MP is at 0 stages, raise your MP 2 stages."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-207-goku-s-brawling",
+      "number": 207,
+      "name": "Goku's Brawling",
+      "revision": "06aef6e4e0c5d41d"
+    },
+    "default_resolved": {
+      "stages": [
+        6700000,
+        6600000,
+        6500000,
+        6400000,
+        6300000,
+        6200000,
+        1250000,
+        1150000,
+        1050000,
+        950000,
+        850000,
+        750000,
+        650000,
+        550000,
+        450000,
+        350000,
+        0
+      ],
+      "pur": 3
+    },
+    "palette": [
+      "#0a1223",
+      "#123661",
+      "#216e9d",
+      "#98d7e1",
+      "#ffae44"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1250000,
+      1150000,
+      1050000,
+      950000,
+      850000,
+      750000,
+      650000,
+      550000,
+      450000,
+      350000,
+      0
+    ],
+    "pur": 3,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-291-goku-energized",
+    "number": 291,
+    "name": "Goku, Energized",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Raise your MP 3 stages. Your next energy attack this Combat costs 1 fewer stage, to a minimum of 0.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Goku",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/291.png",
+    "svg": "native/masters/baby-291-goku-energized.svg",
+    "image": "display/baby-291-goku-energized.webp",
+    "download": "downloads/baby-291-goku-energized.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Goku",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2750000,
+        2525000,
+        2300000,
+        2075000,
+        1850000,
+        1625000,
+        1400000,
+        1175000,
+        950000,
+        725000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "POWER: Raise your MP 3 stages. Your next energy attack this Combat costs 1 fewer stage, to a minimum of 0."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-207-goku-s-brawling",
+      "number": 207,
+      "name": "Goku's Brawling",
+      "revision": "06aef6e4e0c5d41d"
+    },
+    "default_resolved": {
+      "stages": [
+        6700000,
+        6600000,
+        6500000,
+        6400000,
+        6300000,
+        6200000,
+        2750000,
+        2525000,
+        2300000,
+        2075000,
+        1850000,
+        1625000,
+        1400000,
+        1175000,
+        950000,
+        725000,
+        0
+      ],
+      "pur": 2
+    },
+    "palette": [
+      "#0a1223",
+      "#123661",
+      "#216e9d",
+      "#98d7e1",
+      "#ffae44"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2750000,
+      2525000,
+      2300000,
+      2075000,
+      1850000,
+      1625000,
+      1400000,
+      1175000,
+      950000,
+      725000,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-292-goku-earth-s-protector",
+    "number": 292,
+    "name": "Goku, Earth's Protector",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: You may raise one of your Allies to their highest stage.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Goku",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/292.png",
+    "svg": "native/masters/baby-292-goku-earth-s-protector.svg",
+    "image": "display/baby-292-goku-earth-s-protector.webp",
+    "download": "downloads/baby-292-goku-earth-s-protector.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Goku",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4200000,
+        3850000,
+        3500000,
+        3150000,
+        2800000,
+        2450000,
+        2100000,
+        1750000,
+        1400000,
+        1050000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: You may raise one of your Allies to their highest stage."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-207-goku-s-brawling",
+      "number": 207,
+      "name": "Goku's Brawling",
+      "revision": "06aef6e4e0c5d41d"
+    },
+    "default_resolved": {
+      "stages": [
+        6700000,
+        6600000,
+        6500000,
+        6400000,
+        6300000,
+        6200000,
+        4200000,
+        3850000,
+        3500000,
+        3150000,
+        2800000,
+        2450000,
+        2100000,
+        1750000,
+        1400000,
+        1050000,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#0a1223",
+      "#123661",
+      "#216e9d",
+      "#98d7e1",
+      "#ffae44"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4200000,
+      3850000,
+      3500000,
+      3150000,
+      2800000,
+      2450000,
+      2100000,
+      1750000,
+      1400000,
+      1050000,
+      0
+    ],
+    "pur": 5,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-293-pan",
+    "number": 293,
+    "name": "Pan",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +1 stage. HIT: Look at the top card of your Life Deck. You may put it on the bottom.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Pan",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/293.png",
+    "svg": "native/masters/baby-293-pan.svg",
+    "image": "display/baby-293-pan.webp",
+    "download": "downloads/baby-293-pan.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Pan",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        155000,
+        142000,
+        129000,
+        116000,
+        103000,
+        90000,
+        77000,
+        64000,
+        51000,
+        38000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: AT +1 stage. HIT: Look at the top card of your Life Deck. You may put it on the bottom."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-064-pan-s-anger-strike",
+      "number": 64,
+      "name": "Pan's Anger Strike",
+      "revision": "de63475263f93c62"
+    },
+    "default_resolved": {
+      "stages": [
+        3000000,
+        2960000,
+        2920000,
+        2880000,
+        2840000,
+        2800000,
+        155000,
+        142000,
+        129000,
+        116000,
+        103000,
+        90000,
+        77000,
+        64000,
+        51000,
+        38000,
+        0
+      ],
+      "pur": 3
+    },
+    "palette": [
+      "#191323",
+      "#4d2749",
+      "#a64749",
+      "#ef9674",
+      "#ffdc81"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      155000,
+      142000,
+      129000,
+      116000,
+      103000,
+      90000,
+      77000,
+      64000,
+      51000,
+      38000,
+      0
+    ],
+    "pur": 3,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-294-pan-the-agile",
+    "number": 294,
+    "name": "Pan, the Agile",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Put a card from your hand on top of your Life Deck. If you do, raise your anger 1 level and your MP 2 stages.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Pan",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/294.png",
+    "svg": "native/masters/baby-294-pan-the-agile.svg",
+    "image": "display/baby-294-pan-the-agile.webp",
+    "download": "downloads/baby-294-pan-the-agile.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Pan",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        345000,
+        315000,
+        285000,
+        255000,
+        225000,
+        195000,
+        165000,
+        135000,
+        105000,
+        75000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "POWER: Put a card from your hand on top of your Life Deck. If you do, raise your anger 1 level and your MP 2 stages."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-064-pan-s-anger-strike",
+      "number": 64,
+      "name": "Pan's Anger Strike",
+      "revision": "de63475263f93c62"
+    },
+    "default_resolved": {
+      "stages": [
+        3000000,
+        2960000,
+        2920000,
+        2880000,
+        2840000,
+        2800000,
+        345000,
+        315000,
+        285000,
+        255000,
+        225000,
+        195000,
+        165000,
+        135000,
+        105000,
+        75000,
+        0
+      ],
+      "pur": 4
+    },
+    "palette": [
+      "#191323",
+      "#4d2749",
+      "#a64749",
+      "#ef9674",
+      "#ffdc81"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      345000,
+      315000,
+      285000,
+      255000,
+      225000,
+      195000,
+      165000,
+      135000,
+      105000,
+      75000,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-295-pan-the-vivacious",
+    "number": 295,
+    "name": "Pan, the Vivacious",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Once per Combat, when your physical attack hits, you may reveal the top card of your Life Deck. If it is an attack, raise your anger 1 level.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Pan",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/295.png",
+    "svg": "native/masters/baby-295-pan-the-vivacious.svg",
+    "image": "display/baby-295-pan-the-vivacious.webp",
+    "download": "downloads/baby-295-pan-the-vivacious.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Pan",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        635000,
+        580000,
+        525000,
+        470000,
+        415000,
+        360000,
+        305000,
+        250000,
+        195000,
+        140000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Once per Combat, when your physical attack hits, you may reveal the top card of your Life Deck. If it is an attack, raise your anger 1 level."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-064-pan-s-anger-strike",
+      "number": 64,
+      "name": "Pan's Anger Strike",
+      "revision": "de63475263f93c62"
+    },
+    "default_resolved": {
+      "stages": [
+        3000000,
+        2960000,
+        2920000,
+        2880000,
+        2840000,
+        2800000,
+        635000,
+        580000,
+        525000,
+        470000,
+        415000,
+        360000,
+        305000,
+        250000,
+        195000,
+        140000,
+        0
+      ],
+      "pur": 6
+    },
+    "palette": [
+      "#191323",
+      "#4d2749",
+      "#a64749",
+      "#ef9674",
+      "#ffdc81"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      635000,
+      580000,
+      525000,
+      470000,
+      415000,
+      360000,
+      305000,
+      250000,
+      195000,
+      140000,
+      0
+    ],
+    "pur": 6,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-296-trunks",
+    "number": 296,
+    "name": "Trunks",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Stops an energy attack. You may put the top card of your discard pile on the bottom of your Life Deck.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Trunks",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/296.png",
+    "svg": "native/masters/baby-296-trunks.svg",
+    "image": "display/baby-296-trunks.webp",
+    "download": "downloads/baby-296-trunks.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Trunks",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        260000,
+        237500,
+        215000,
+        192500,
+        170000,
+        147500,
+        125000,
+        102500,
+        80000,
+        57500,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Stops an energy attack. You may put the top card of your discard pile on the bottom of your Life Deck."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-095-trunks-flying-uppercut",
+      "number": 95,
+      "name": "Trunks' Flying Uppercut",
+      "revision": "92111de55622c730"
+    },
+    "default_resolved": {
+      "stages": [
+        3000000,
+        2970000,
+        2940000,
+        2910000,
+        2880000,
+        2850000,
+        260000,
+        237500,
+        215000,
+        192500,
+        170000,
+        147500,
+        125000,
+        102500,
+        80000,
+        57500,
+        0
+      ],
+      "pur": 2
+    },
+    "palette": [
+      "#111527",
+      "#28355b",
+      "#5d5c9b",
+      "#a49ccb",
+      "#77d9dc"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      260000,
+      237500,
+      215000,
+      192500,
+      170000,
+      147500,
+      125000,
+      102500,
+      80000,
+      57500,
+      0
+    ],
+    "pur": 2,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-297-trunks-teen-saiyan",
+    "number": 297,
+    "name": "Trunks, Teen Saiyan",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Look at the top 2 cards of your Life Deck. Put one on top and the other on the bottom.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Trunks",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/297.png",
+    "svg": "native/masters/baby-297-trunks-teen-saiyan.svg",
+    "image": "display/baby-297-trunks-teen-saiyan.webp",
+    "download": "downloads/baby-297-trunks-teen-saiyan.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Trunks",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        575000,
+        525000,
+        475000,
+        425000,
+        375000,
+        325000,
+        275000,
+        225000,
+        175000,
+        125000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Look at the top 2 cards of your Life Deck. Put one on top and the other on the bottom."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-095-trunks-flying-uppercut",
+      "number": 95,
+      "name": "Trunks' Flying Uppercut",
+      "revision": "92111de55622c730"
+    },
+    "default_resolved": {
+      "stages": [
+        3000000,
+        2970000,
+        2940000,
+        2910000,
+        2880000,
+        2850000,
+        575000,
+        525000,
+        475000,
+        425000,
+        375000,
+        325000,
+        275000,
+        225000,
+        175000,
+        125000,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#111527",
+      "#28355b",
+      "#5d5c9b",
+      "#a49ccb",
+      "#77d9dc"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      575000,
+      525000,
+      475000,
+      425000,
+      375000,
+      325000,
+      275000,
+      225000,
+      175000,
+      125000,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-298-trunks",
+    "number": 298,
+    "name": "Trunks",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Put a Setup from your discard pile on the bottom of your Life Deck. If you do, draw a card and raise your MP 1 stage.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Trunks",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/298.png",
+    "svg": "native/masters/baby-298-trunks.svg",
+    "image": "display/baby-298-trunks.webp",
+    "download": "downloads/baby-298-trunks.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Trunks",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        960000,
+        880000,
+        800000,
+        720000,
+        640000,
+        560000,
+        480000,
+        400000,
+        320000,
+        240000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "POWER: Put a Setup from your discard pile on the bottom of your Life Deck. If you do, draw a card and raise your MP 1 stage."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-095-trunks-flying-uppercut",
+      "number": 95,
+      "name": "Trunks' Flying Uppercut",
+      "revision": "92111de55622c730"
+    },
+    "default_resolved": {
+      "stages": [
+        3000000,
+        2970000,
+        2940000,
+        2910000,
+        2880000,
+        2850000,
+        960000,
+        880000,
+        800000,
+        720000,
+        640000,
+        560000,
+        480000,
+        400000,
+        320000,
+        240000,
+        0
+      ],
+      "pur": 5
+    },
+    "palette": [
+      "#111527",
+      "#28355b",
+      "#5d5c9b",
+      "#a49ccb",
+      "#77d9dc"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      960000,
+      880000,
+      800000,
+      720000,
+      640000,
+      560000,
+      480000,
+      400000,
+      320000,
+      240000,
+      0
+    ],
+    "pur": 5,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-299-uub",
+    "number": 299,
+    "name": "Uub",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "POWER: Put the bottom card of your discard pile on the bottom of your Life Deck. If you do, raise your MP 2 stages.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 1,
+    "character": "Uub",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/299.png",
+    "svg": "native/masters/baby-299-uub.svg",
+    "image": "display/baby-299-uub.webp",
+    "download": "downloads/baby-299-uub.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Uub",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        650000,
+        595000,
+        540000,
+        485000,
+        430000,
+        375000,
+        320000,
+        265000,
+        210000,
+        155000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "POWER: Put the bottom card of your discard pile on the bottom of your Life Deck. If you do, raise your MP 2 stages."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-097-uub-s-blitz",
+      "number": 97,
+      "name": "Uub's Blitz",
+      "revision": "a7337cb96c13f8b3"
+    },
+    "default_resolved": {
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000,
+        650000,
+        595000,
+        540000,
+        485000,
+        430000,
+        375000,
+        320000,
+        265000,
+        210000,
+        155000,
+        0
+      ],
+      "pur": 3
+    },
+    "palette": [
+      "#1c1427",
+      "#4a2248",
+      "#925079",
+      "#e593aa",
+      "#ffcf80"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      650000,
+      595000,
+      540000,
+      485000,
+      430000,
+      375000,
+      320000,
+      265000,
+      210000,
+      155000,
+      0
+    ],
+    "pur": 3,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-300-majuub",
+    "number": 300,
+    "name": "Majuub",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Stops a physical attack. You may lower your MP 2 stages to put the top 2 cards of your discard pile on the bottom of your Life Deck.",
+    "power_icon": "block",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 2,
+    "character": "Uub",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/300.png",
+    "svg": "native/masters/baby-300-majuub.svg",
+    "image": "display/baby-300-majuub.webp",
+    "download": "downloads/baby-300-majuub.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Uub",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1400000,
+        1275000,
+        1150000,
+        1025000,
+        900000,
+        775000,
+        650000,
+        525000,
+        400000,
+        275000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Stops a physical attack. You may lower your MP 2 stages to put the top 2 cards of your discard pile on the bottom of your Life Deck."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-097-uub-s-blitz",
+      "number": 97,
+      "name": "Uub's Blitz",
+      "revision": "a7337cb96c13f8b3"
+    },
+    "default_resolved": {
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000,
+        1400000,
+        1275000,
+        1150000,
+        1025000,
+        900000,
+        775000,
+        650000,
+        525000,
+        400000,
+        275000,
+        0
+      ],
+      "pur": 1
+    },
+    "palette": [
+      "#1c1427",
+      "#4a2248",
+      "#925079",
+      "#e593aa",
+      "#ffcf80"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1400000,
+      1275000,
+      1150000,
+      1025000,
+      900000,
+      775000,
+      650000,
+      525000,
+      400000,
+      275000,
+      0
+    ],
+    "pur": null,
+    "foil_capable": true
+  },
+  {
+    "id": "baby-301-majuub",
+    "number": 301,
+    "name": "Majuub",
+    "set": "Baby Saga",
+    "game": "Dragon Ball GT",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Hi-Tech",
+    "rarity_stars": 4,
+    "modern_rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: Shuffle up to 2 cards from your discard pile into your Life Deck. Raise your MP 1 stage for each card shuffled.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "rule_origin": "original OCG design",
+    "illustration_origin": "original OCG illustration",
+    "level": 3,
+    "character": "Uub",
+    "is_hi_tech": true,
+    "artwork_path": "native/assets/art/301.png",
+    "svg": "native/masters/baby-301-majuub.svg",
+    "image": "display/baby-301-majuub.webp",
+    "download": "downloads/baby-301-majuub.webp",
+    "gtHiTech": {
+      "verified": true,
+      "character": "Uub",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2300000,
+        2100000,
+        1900000,
+        1700000,
+        1500000,
+        1300000,
+        1100000,
+        900000,
+        700000,
+        500000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": false
+      },
+      "power": {
+        "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: Shuffle up to 2 cards from your discard pile into your Life Deck. Raise your MP 1 stage for each card shuffled."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821.0,
+            "y": 151.55,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 193.31470588235294,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 235.0794117647059,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 276.84411764705885,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 318.6088235294118,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 360.3735294117647,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 402.1382352941177,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 443.9029411764706,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 485.66764705882355,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 527.4323529411764,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 569.1970588235293,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 610.9617647058824,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 652.7264705882353,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 694.4911764705882,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 736.2558823529412,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 778.0205882352941,
+            "width": 210.0,
+            "height": 27.4
+          },
+          {
+            "x": 821.0,
+            "y": 819.785294117647,
+            "width": 210.0,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      }
+    },
+    "default_backer": {
+      "id": "baby-097-uub-s-blitz",
+      "number": 97,
+      "name": "Uub's Blitz",
+      "revision": "a7337cb96c13f8b3"
+    },
+    "default_resolved": {
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000,
+        2300000,
+        2100000,
+        1900000,
+        1700000,
+        1500000,
+        1300000,
+        1100000,
+        900000,
+        700000,
+        500000,
+        0
+      ],
+      "pur": 6
+    },
+    "palette": [
+      "#1c1427",
+      "#4a2248",
+      "#925079",
+      "#e593aa",
+      "#ffcf80"
+    ],
+    "stages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2300000,
+      2100000,
+      1900000,
+      1700000,
+      1500000,
+      1300000,
+      1100000,
+      900000,
+      700000,
+      500000,
+      0
+    ],
+    "pur": 6,
+    "foil_capable": true
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "number": 287,
+  "svg_sha256": "1be4e309cf139f865a77feeb18634d62ba3153fb531c5f0767e69ab873ac6c6e",
+  "art_sha256": "6339059f3bf33f7b0c5651ed7623cdaa6845e254eb8a608c717f714616acbc54",
+  "exports": {
+    "image": {
+      "path": "display/baby-287-general-rilldo.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1451410,
+      "sha256": "520dbf2a5b6bbf304a846e7a5d8220b799dd62be7cbe8eab31223ea4ed41617a",
+      "decoded_rgb_sha256": "4e22035db2b4bca239914f20dc1c5f9f61a36b2cea71718eefc43fcb78277db5",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/287-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        }
+      ],
+      "site_rgb_sha256": "4fcf73b348fbcb7122a40e76ec72058d32566011428b86f67d5fea1251505bdc"
+    },
+    "download": {
+      "path": "downloads/baby-287-general-rilldo.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4641036,
+      "sha256": "0b65f59236cce6d81a5abc6641ead08c2165b32b40bc0909032c6de17642f4ef",
+      "decoded_rgb_sha256": "d7b22bdfce8b7bf34c3a43505b962ba59830931c949d363ca146cb7b6b87b027",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/287-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        }
+      ],
+      "site_rgb_sha256": "ffef7f2ef7e4894260aaac6848917f276c39afb09301f71356c91d5c38ca2289"
+    }
+  }
+}

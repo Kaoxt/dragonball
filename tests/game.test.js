@@ -76,7 +76,16 @@ test('manual power is shared, validated, and cleared when MP stages or level cha
 test('printed personality chart follows stage and active level for both players',async()=>{
  const {powerChart}=await import('../public/personality-power.js');
  const {catalog}=await import('../public/cards/catalog.js');
- for(const c of catalog.filter(c=>c.type==='Main Personality')) {assert.equal(powerChart(c)?.length,c.powerStages?.length??11,c.id);assert.equal(powerChart(c)[0],0);if(c.powerStages)assert.deepEqual(powerChart(c),[...c.powerStages].reverse(),c.id);}
+ for (const c of catalog.filter(c => c.type === 'Main Personality')) {
+   const chart = powerChart(c);
+   if (c.gtHiTech) {
+     assert.equal(chart, null, c.id);
+     continue;
+   }
+   assert.equal(chart?.length, c.powerStages?.length ?? 11, c.id);
+   assert.equal(chart[0], 0);
+   if (c.powerStages) assert.deepEqual(chart, [...c.powerStages].reverse(), c.id);
+ }
  const g=setup();
  g.players[0].personalities[0].id='saiyan-158-goku';g.players[0].personalities[1].id='saiyan-159-goku';g.players[0].stages=1;
  assert.equal(view(g,0).players[0].power,500);assert.equal(view(g,1).players[0].power,500);

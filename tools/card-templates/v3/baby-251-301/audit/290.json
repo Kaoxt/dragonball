@@ -1,0 +1,45 @@
+{
+  "number": 290,
+  "svg_sha256": "1217f8b729341ddf9333f05965e2b5d195be19835920d31af3a693a5005a1ce2",
+  "art_sha256": "88c435b923da64e51123659d3dc015a007cf7c90d97ef819cc0f999c8f693fc9",
+  "exports": {
+    "image": {
+      "path": "display/baby-290-goku.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1532332,
+      "sha256": "a624c607c67c52ed55289f3ed6605bd6f17210a4a00388f711379e2928b2979f",
+      "decoded_rgb_sha256": "1a100a189b4426ccd58a295cbf8a6b225c030acc854826fb3ebe7980ec62dba7",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/290-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        }
+      ],
+      "site_rgb_sha256": "98234a9b252bac86068b81d270db51781a2e4ef36d9e8a9007893a79bc18c9f1"
+    },
+    "download": {
+      "path": "downloads/baby-290-goku.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4718068,
+      "sha256": "de0003e377d1152479bcda772741ee1922bfaca375cc1a46f0e9ec9ac2b4adb3",
+      "decoded_rgb_sha256": "be9a42e725eaf40c51a19b7720602781bf50249331095aea6425468d9ca8b547",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/290-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        }
+      ],
+      "site_rgb_sha256": "c48b6717b4101e796e2718ce02639bf38705b8e724818ac0d20dd241ae8d9bfb"
+    }
+  }
+}

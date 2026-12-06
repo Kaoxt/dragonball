@@ -1,0 +1,24 @@
+{
+  "lines": 3,
+  "scale": 1,
+  "lines_and_widths": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Reveal the top card of your Life Deck. If it",
+      "baseline": 1108.3,
+      "width": 818.3979999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "is a Physical Combat card, put it into your hand.",
+      "baseline": 1167.3,
+      "width": 847.406,
+      "icon_inline": false
+    }
+  ]
+}

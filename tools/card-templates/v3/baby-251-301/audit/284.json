@@ -1,0 +1,45 @@
+{
+  "number": 284,
+  "svg_sha256": "ceb075c6f8e7574ad1486a2419153f1482e8b41ffdfafc68d474024d8aed18fe",
+  "art_sha256": "661a0340ad7196d352657e43269531a274b8073a1b978d850578e1aae294453d",
+  "exports": {
+    "image": {
+      "path": "display/baby-284-dr-myuu.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1478308,
+      "sha256": "67e0bf59ef77a691248bba8930f7654b0ce9cdbef3c2e5c724addbe80d278fcf",
+      "decoded_rgb_sha256": "7ccb89f01826a455f468f1c827fb2c055c2b57964bb997696690141a9b344426",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/284-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        }
+      ],
+      "site_rgb_sha256": "ae4e15ec043a5dfcbc3396ee4b6baf2b93d3b1a43ad619cab5626337177d87b0"
+    },
+    "download": {
+      "path": "downloads/baby-284-dr-myuu.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4502490,
+      "sha256": "cfe6aba4a80516033c701c96f0048478b77972b195cf7fee73b2bf077577a92d",
+      "decoded_rgb_sha256": "f2053bbd95e799e22d37a7577bf68c697fc9237ca86dcd3dbf20de59019b3136",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/284-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        }
+      ],
+      "site_rgb_sha256": "f81b5298a850f36e7f373913a727d84bc02d282ec3800de0eb95803a32bfebe7"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 283,
+  "svg_sha256": "fb6707bbff18472f89e3a6eeac9919fdd84b76772edba92ed63456f89149ad88",
+  "art_sha256": "13d03bc38cd7eaacf7de6c45277aea92df5d018482dec103cbd20479edfdb974",
+  "exports": {
+    "image": {
+      "path": "display/baby-283-baby-vegeta.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1558820,
+      "sha256": "c490b5fab906170bb79d713a1f7285b8571af79777f6205d534f4845ea5f6e34",
+      "decoded_rgb_sha256": "d62b2f0dea13e415863ae5738e4a5fcdb6690cf8a96840e11af3ba26d3d8f1cc",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/283-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        }
+      ],
+      "site_rgb_sha256": "1742c213e2203908508209b0dfff79bd631a408a6a841f3dcc183463e1ab752c"
+    },
+    "download": {
+      "path": "downloads/baby-283-baby-vegeta.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4882216,
+      "sha256": "5780de523b7649fb7128af10f6065d3816c00ab02497e944776733fdb0a562e5",
+      "decoded_rgb_sha256": "c7447a7d33cb1d560b574e3f88bbe4fdf404fb2ce711fbf3ab81124c8d46bb11",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/283-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        }
+      ],
+      "site_rgb_sha256": "3034a916169da2b8dec03eb2a6692dda758d9bf7031bc349e99eecb81abb0b3c"
+    }
+  }
+}

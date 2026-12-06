@@ -1,0 +1,59 @@
+{
+  "number": 297,
+  "svg_sha256": "089e97a82d539c6a7a0f58ea1da3dd565dda78f765e631cd132d79b2063c50c2",
+  "art_sha256": "237a00d2bb366666ecd7d5f4c310430c3c86a179418bff76260140cc1b8ee1f5",
+  "exports": {
+    "image": {
+      "path": "display/baby-297-trunks-teen-saiyan.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1518572,
+      "sha256": "8c92b36e109721910d4c0a86e9f8631013e89e849db5a0093343441b8d032fba",
+      "decoded_rgb_sha256": "f62f69c91b0ac189089627b008a2557391418d0277b6286d9bcc1b280d3f0cf1",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/297-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        },
+        {
+          "path": "site/base-patches/297-1060-pur.png",
+          "xy": [
+            42,
+            858
+          ]
+        }
+      ],
+      "site_rgb_sha256": "b90f4e55bc77acb25b6f08697f84769841d8d943d37090ddf23984350a4d58e3"
+    },
+    "download": {
+      "path": "downloads/baby-297-trunks-teen-saiyan.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4731132,
+      "sha256": "5b4633329476b620bb97c0ac942c5b35dfd1590600311ef811f80fec3c570b16",
+      "decoded_rgb_sha256": "32e31a6b1163d79e7fff349f63224bdbba0b59a08e552077db5456ca45d1a072",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/297-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        },
+        {
+          "path": "site/base-patches/297-2120-pur.png",
+          "xy": [
+            84,
+            1716
+          ]
+        }
+      ],
+      "site_rgb_sha256": "e34d704c85131a6677c0c9e0ec5bcee0533de57a27284d2102227ed2770dd6e4"
+    }
+  }
+}

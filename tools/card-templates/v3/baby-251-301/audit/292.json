@@ -1,0 +1,45 @@
+{
+  "number": 292,
+  "svg_sha256": "cd1ef7620c707532abd83ddd2104a0dbdd2e136cff14c4c5ee819bc500501160",
+  "art_sha256": "78e6a031957d54de8c6ee6ef41405fec29b318ebfbee873711d7d1a77060a7bd",
+  "exports": {
+    "image": {
+      "path": "display/baby-292-goku-earth-s-protector.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1579316,
+      "sha256": "d3a29cf9f072fee84f07d5dffeef029d561e9c770a45bcce24f7e9ee51f1ed8b",
+      "decoded_rgb_sha256": "331b9e4218cc40486c70a97cb21de28927facbeb96b23ea764d02535d883d4c2",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/292-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        }
+      ],
+      "site_rgb_sha256": "48d1f5ed708f3b17b22e84058add90dece7bb66a155109fe4c1205b53e8547f0"
+    },
+    "download": {
+      "path": "downloads/baby-292-goku-earth-s-protector.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4876506,
+      "sha256": "1ce11301317bf699c9165dbfe5eec1a8a1de1b9ab2e35c82c1b020712c712818",
+      "decoded_rgb_sha256": "94e0111d26f7c2a6b79333b2e99718813e7fb9bfa65636e37b3637eeb4db55d2",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/292-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        }
+      ],
+      "site_rgb_sha256": "4c9f75177b29f52ba2480a7f8a01495b2c039572c13cdffdf833eba3c101d7fc"
+    }
+  }
+}

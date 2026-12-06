@@ -24,8 +24,8 @@ test('standard art, private backs, and external custom art never acquire a rarit
 
 test('all catalog Ultra Rares use their catalog identity and the appropriate masks', () => {
   const cards = catalog.filter(isUltraRare);
-  assert.equal(cards.length, 38);
-  assert.deepEqual(cards.filter(c=>c.set==='Baby Saga').map(c=>c.number), ['246','247','248','249','250']);
+  assert.equal(cards.length, 41);
+  assert.deepEqual(cards.filter(c=>c.set==='Baby Saga').map(c=>c.number), ['246','247','248','249','250','251','252','253']);
   assert.deepEqual(cards.filter(c=>c.set==='Kid Buu Saga').map(c=>c.number), ['124','125']);
   assert.deepEqual(cards.filter(c => c.set === 'Fusion Saga').map(c => c.number), ['124','125']);
   assert.deepEqual(cards.filter(c => c.set === 'Majin Buu Saga').map(c => c.number), ['150','151','152','153']);

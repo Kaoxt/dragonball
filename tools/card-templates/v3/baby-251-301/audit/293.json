@@ -1,0 +1,45 @@
+{
+  "number": 293,
+  "svg_sha256": "8d13011ce35d1af0699a2f01388a155c23e6775afa522bfcd3fcf53d93b02a59",
+  "art_sha256": "ee0dc3b5f53059f6bfe2e1726721addda38822e85cfdeb9caf220d8c028d925c",
+  "exports": {
+    "image": {
+      "path": "display/baby-293-pan.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1480176,
+      "sha256": "83260b7c47052da9019f5023d071e2d0efb20d8bf81cf1558cec5a1357bb17e4",
+      "decoded_rgb_sha256": "5f16473ee55fbd258cb9379da3b59b51cdcef270902314fee46c24b30573e57f",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/293-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        }
+      ],
+      "site_rgb_sha256": "93a538a0e7353527c236d54c2af234b759e36a4044b4e49ebf7559d14fc7ff71"
+    },
+    "download": {
+      "path": "downloads/baby-293-pan.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4627538,
+      "sha256": "55852016aacf5c45e2f5be411a07fec5565510511687dd4a24ac3c1dfd860d85",
+      "decoded_rgb_sha256": "e10bd4298ea666de40fd33538e1ece2cdc88760c711611e2fd878292186c7eda",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/293-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        }
+      ],
+      "site_rgb_sha256": "9ad7e86289816e0b40f1aba1a84b0d2b709886ccbc2dbc81399e2075c4f76cbf"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 295,
+  "svg_sha256": "f8db5e41d6b1deb41844323f758b2599cacb98b9ec7d5d1c186758b1d2e03041",
+  "art_sha256": "c15ff93e8614b8088dca2e414ec1719ed3d426c326cc5f8064a7ae815e00264e",
+  "exports": {
+    "image": {
+      "path": "display/baby-295-pan-the-vivacious.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1549464,
+      "sha256": "fe8b28462444041ccfc635b7a31a2feb52600458125d92b63c2d5163128b3796",
+      "decoded_rgb_sha256": "4c5a56e0cbfda8aff8879a0bbf8e775e13c6d05d36846bc11d01d3762d212b44",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/295-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        }
+      ],
+      "site_rgb_sha256": "33b02e1f6bee1f22afd8d854439c4a1e61ca23dc14e2d487a6e9b772bd172c00"
+    },
+    "download": {
+      "path": "downloads/baby-295-pan-the-vivacious.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4826520,
+      "sha256": "b678bce1af04f20f5da66e11c00008fc002a505c37db61f975da7ae56a217ab0",
+      "decoded_rgb_sha256": "8d9678d461c5a709bdabdd5e3ef3d4b91107ae0b3158effc355b8cb4431123f1",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/295-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        }
+      ],
+      "site_rgb_sha256": "bbeb6b4e3a7662f006a74037eed45cb3d2d8c4509a5091e6a8172b990feb6e91"
+    }
+  }
+}

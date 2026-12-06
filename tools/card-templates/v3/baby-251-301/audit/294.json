@@ -1,0 +1,59 @@
+{
+  "number": 294,
+  "svg_sha256": "263d38b3648253e035661f356ff2ed10d5dfd34988cc7cd1f8a043472b80075f",
+  "art_sha256": "a2a27cdd451b7bcd50d59123156be80c40908fbe376fda8e74c7a81d18699fca",
+  "exports": {
+    "image": {
+      "path": "display/baby-294-pan-the-agile.webp",
+      "width": 1060,
+      "height": 1484,
+      "size_bytes": 1546622,
+      "sha256": "609b4229e723e7f2f296bef24ce9fd79268087676d16223ad35044d59c5d407e",
+      "decoded_rgb_sha256": "c744993d60798fb2c059b3aedb921ae5354820f7843bdf8bcfc248c718c8fe93",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/294-1060-stages.png",
+          "xy": [
+            810,
+            145
+          ]
+        },
+        {
+          "path": "site/base-patches/294-1060-pur.png",
+          "xy": [
+            42,
+            858
+          ]
+        }
+      ],
+      "site_rgb_sha256": "6bba62a013f269dc601293f9a019170c8cad5470362d7533a8f492b99bf5b33c"
+    },
+    "download": {
+      "path": "downloads/baby-294-pan-the-agile.webp",
+      "width": 2120,
+      "height": 2968,
+      "size_bytes": 4783306,
+      "sha256": "7f425e434c2cdf22abe3ebd2dad68b0e052142678e70edf8e5b41d0c79f73581",
+      "decoded_rgb_sha256": "6987cb4f6c6545ab0213ec84ed3db20435980905d35c93b9eb4a90d054eb74d7",
+      "lossless": true,
+      "site_patches": [
+        {
+          "path": "site/base-patches/294-2120-stages.png",
+          "xy": [
+            1620,
+            290
+          ]
+        },
+        {
+          "path": "site/base-patches/294-2120-pur.png",
+          "xy": [
+            84,
+            1716
+          ]
+        }
+      ],
+      "site_rgb_sha256": "24ca950cdd0b6e208b1ae0ecdc0c0dec1b4492ec8497b98c23c31f56d01a69cb"
+    }
+  }
+}
