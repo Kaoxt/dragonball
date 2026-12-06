@@ -45,7 +45,7 @@ const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, inde
 // Main numbered checklists, including starter/Hi-Tech cards. Promos and
 // alternate printings do not replace missing numbers or delay a set's cover.
 const gtReleases = {
-  'baby-saga': {cover:'baby-saga', cards:301, showAfterFirstCard:true},
+  'baby-saga': {cover:'baby-saga', cards:301, showAfterFirstCard:true, banner:'/assets/sets/baby-saga-logo.png?v=c940697397dc'},
   'super-17-saga': {cover:'super-17-saga', cards:154},
   'shadow-dragon-saga': {cover:'shadow-dragon-saga', cards:292},
   'lost-episodes-saga': {cover:'lost-episodes-saga', cards:154}
@@ -66,7 +66,8 @@ function setDetails(name) {
   const cover = covers[slug] || (release ? `/assets/sets/${release.cover}-cover.webp?v=20261205-gt-covers` : '');
   return {
     name, slug, path:setPath(name), series:gt ? 'Dragon Ball GT' : 'Dragon Ball Z',
-    image:logos[slug] || (release ? cover : ''),
+    gtBanner:release?.banner,
+    image:logos[slug] || release?.banner || (release ? cover : ''),
     cover
   };
 }

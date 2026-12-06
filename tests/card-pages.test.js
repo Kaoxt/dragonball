@@ -204,6 +204,12 @@ test('Baby Saga shows its approved cover as soon as numbered cards are published
   assert.ok(body.includes(`<a class="set-tile" href="/cards/baby-saga/" aria-label="Baby Saga, ${published.length} cards">`));
   assert.ok(body.includes('/assets/sets/baby-saga-cover.webp?v=20261205-gt-covers'));
   assert.ok(body.includes('/assets/sets/baby-saga-cover-large.webp?v=20261205-gt-covers'));
+  const banner = '/assets/sets/baby-saga-logo.png?v=c940697397dc';
+  const setPage = await (await cardPage(new Request('https://dragonballocg.com/cards/baby-saga/'),assets)).text();
+  assert.ok(setPage.includes(`id="collection-logo-gt" alt="Baby Saga" src="${banner}"`));
+  assert.ok(setPage.includes(`property="og:image" content="https://dragonballocg.com${banner}"`));
+  const [alias] = catalogSets(gtChecklist('Dragon Ball GT Baby Saga',1));
+  assert.equal(alias.gtBanner,banner);
 });
 
 test('Baby Saga follows Z Promotional Cards in set selectors even when GT catalog rows arrive first', async () => {
