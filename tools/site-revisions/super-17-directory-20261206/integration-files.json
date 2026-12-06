@@ -1,0 +1,51 @@
+[
+  {
+    "path": "public/cards/card-links.js",
+    "before_sha256": "ce4f90846dec82de015f56fb1af22a6ae4e37079d13f3dbfa8134e0318a51190",
+    "after_sha256": "fe24c38d417aef2e0e38e8a42e6d98d9a50adfa623e1fecae1bb5659a5a3cccf",
+    "before_file": "tools/site-revisions/super-17-directory-20261206/before/public/cards/card-links.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_sha256": "6dd0c03c47c0bb2ce370bf50ef5031f8237b40e6af27bc64848f9ea862e57bfe",
+    "after_sha256": "90a2e4b95f114ea0a822c54c95ecd79dca959c2e3bdfb8f5a2affde488153a9d",
+    "before_file": "tools/site-revisions/super-17-directory-20261206/before/public/cards/cards.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "8fb8ffb2800bd346171ac49a48ad761c1671c1c0325c4ac88bbcd69606a3d359",
+    "after_sha256": "ef7c2c2fb4123b9fb38a6719f87f0687026113f9788f969d31c44c605c4fe8b3",
+    "before_file": "tools/site-revisions/super-17-directory-20261206/before/public/cards/index.html.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_sha256": "8600e1c0fca8e0dd9a9d624d503959c6c27ee0d4efd47b0211b499fabfe247dc",
+    "after_sha256": "78a3ca94ac6a162182a0b680ab7818ea3c5a057b7723042d521fa8ab42d5f1de",
+    "before_file": "tools/site-revisions/super-17-directory-20261206/before/tests/card-pages.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-baby-playable-extras.test.js",
+    "before_sha256": "d3dea5ab359d50accb2c51114d4fd782574b44da74802a6ac6cbc1020bc3e3ef",
+    "after_sha256": "5bd8987557b63c8ea2fc62012a22de18e4601d85dde3f5a5699e17396d1d6867",
+    "before_file": "tools/site-revisions/super-17-directory-20261206/before/tests/card-baby-playable-extras.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-super-17-001-050.test.js",
+    "before_sha256": "4d5eb71b55729b962f5ffa9e4ee50b91d7649332bb827f72fb1653bba681b153",
+    "after_sha256": "81db038b2d861dcffd48bd59694e72611f3dbcbf6c64c8d410eaff3511cbbaa7",
+    "before_file": "tools/site-revisions/super-17-directory-20261206/before/tests/card-super-17-001-050.test.js.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-super-17-001-050.js",
+    "before_sha256": "09c0297371b47ef8e3ac49dc336c98ce0ac1c54b3c72631393c799d0c8f3e0d0",
+    "after_sha256": "4f2ea58a2bb37e2ea475791f9228e44d724695c215dc9a5f0029b370b3e28e0d",
+    "before_file": "tools/site-revisions/super-17-directory-20261206/before/tests/helpers/pre-super-17-001-050.js.gz",
+    "before_encoding": "gzip"
+  }
+]

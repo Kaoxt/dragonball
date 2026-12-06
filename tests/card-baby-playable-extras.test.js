@@ -28,7 +28,7 @@ test('48 playable extras append stable IDs without changing any existing catalog
  assert.equal(new Set(catalog.map(c=>c.id)).size,2552);assert.equal(new Set(codeCardIds).size,1770);
  assert.equal(hash(oldFile('public/cards/catalog.js')),release.existingCatalogFileSha256);
  assert.deepEqual(catalog.filter(c=>c.set==='Baby Saga'&&/^\d+$/.test(c.number)).map(c=>Number(c.number)),Array.from({length:301},(_,i)=>i+1));
- assert.equal(hash(readFileSync('public/cards/card-links.js')),release.cardLinksSha256);
+ assert.equal(hash(beforeBabyAdditionalFile('public/cards/card-links.js')),release.cardLinksSha256);
 });
 
 test('three subsets preserve their exact identifiers and appear in Baby Saga and Promotional Cards',()=>{

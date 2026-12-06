@@ -27,9 +27,16 @@ test('50 new identities append without changing any existing card, deck code or 
  assert.equal(catalog.filter(c=>c.set==='Baby Saga').length,371);assert.equal(catalog.filter(c=>cardInSet(c,PROMOTIONAL_SET)).length,473);
 });
 
-test('Super 17 has working GT routes and set selection while retaining the existing complete-checklist cover rule',()=>{
- const sets=browserSets(catalog),set=sets.find(s=>s.name==='Super 17 Saga');assert.equal(set.count,50);assert.equal(set.series,'Dragon Ball GT');assert.equal(set.directoryReady,false);assert.equal(set.path,'/cards/super-17-saga/');assert.equal(sets[sets.indexOf(set)-1].name,'Baby Saga');assert.equal(catalogRoute(set.path,catalog).set,'Super 17 Saga');
- assert.doesNotMatch(setDirectoryHTML(sets),/href="\/cards\/super-17-saga\/"/);assert.equal(hash(readFileSync('public/cards/card-links.js')),release.cardLinksSha256);
+test('the first Super 17 release has a visible GT cover and working set and card links',()=>{
+ const sets=browserSets(catalog),set=sets.find(s=>s.name==='Super 17 Saga');
+ assert.equal(set.count,50);
+ assert.equal(set.series,'Dragon Ball GT');
+ assert.equal(set.directoryReady,true);
+ assert.equal(set.path,'/cards/super-17-saga/');
+ assert.equal(sets[sets.indexOf(set)-1].name,'Baby Saga');
+ assert.equal(catalogRoute(set.path,catalog).set,'Super 17 Saga');
+ assert.match(setDirectoryHTML(sets),/href="\/cards\/super-17-saga\/"/);
+ assert.equal(hash(beforeSuper17001050File('public/cards/card-links.js')),release.cardLinksSha256);
  for(const c of additions){assert.equal(cardPath(c),'/cards/super-17-saga/'+c.number.padStart(3,'0'));assert.equal(catalogRoute(cardPath(c),catalog).card.id,c.id);assert.equal(c.status,'Ready');assert.equal(cardInSet(c,PROMOTIONAL_SET),false);}
 });
 
