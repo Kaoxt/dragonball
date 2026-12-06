@@ -2,6 +2,35 @@ import {test, expect} from '@playwright/test';
 
 test.use({viewport:{width:390, height:844}, hasTouch:true, isMobile:true, reducedMotion:'reduce'});
 
+test('a finger can preview every card in a visible hand without opening or playing one', async ({page}) => {
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.locator('#start-draw-test').click();
+  const hand = page.locator('#hand'), slots = hand.locator('.hand-slot');
+  await expect(slots).toHaveCount(3);
+  await hand.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
+  const before = await hand.evaluate(el => el.scrollLeft);
+  const centers = await slots.evaluateAll(items => items.map(item => {
+    const rect = item.getBoundingClientRect();
+    return {x:rect.left + rect.width / 2, y:rect.top + rect.height / 2};
+  }));
+  const cdp = await page.context().newCDPSession(page);
+  for (const indices of [[0,1,2], [2,1,0]]) {
+    for (const [step, i] of indices.entries()) {
+      await cdp.send('Input.dispatchTouchEvent', {type:step ? 'touchMove' : 'touchStart', touchPoints:[centers[i]]});
+      await expect.poll(() => slots.nth(i).locator('button').evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
+      await expect(page.locator('#arena-play-target')).toBeHidden();
+    }
+    await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
+    await expect(page.locator('#card-zoom')).toBeHidden();
+    expect(Math.abs(await hand.evaluate(el => el.scrollLeft) - before)).toBeLessThan(2);
+    await expect(slots).toHaveCount(3);
+  }
+  await cdp.detach();
+  await slots.nth(1).locator('button').tap();
+  await expect(page.locator('#card-zoom')).toBeVisible();
+});
+
 test('browsing the hand lifts a card without inspecting or playing it', async ({page}) => {
   await page.goto('/arena/');
   await page.locator('#practice').click();

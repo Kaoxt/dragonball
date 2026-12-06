@@ -1,5 +1,5 @@
 export function setupArenaHand(hand) {
-  let slots = [], stride = 0, width = 0, centerIndex = 0, frame = 0, hovered = -1, lastMarkup;
+  let slots = [], stride = 0, width = 0, cardWidth = 0, centerIndex = 0, frame = 0, previewIndex = -1, lastMarkup;
 
   function position() {
     if (hand.clientWidth !== width) return centerIndex;
@@ -10,14 +10,16 @@ export function setupArenaHand(hand) {
     frame = 0;
     const center = position();
     centerIndex = Math.round(center);
-    const peak = hovered < 0 ? center : hovered;
+    const peak = previewIndex < 0 ? center : previewIndex;
+    const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
+    hand.toggleAttribute('data-hand-fits', slots.length > 0 && furthestCenter + cardWidth / 2 <= width / 2 + 1);
     for (let i = 0; i < slots.length; i++) {
       const distance = Math.max(-2.6, Math.min(2.6, i - center));
       const lift = Math.max(0, 1 - Math.abs(i - peak));
       const slot = slots[i];
-      slot.style.setProperty('--fan-turn', (distance * 5 * (1 - lift)).toFixed(2) + 'deg');
-      slot.style.setProperty('--fan-y', (Math.abs(distance) * 3.5 - lift * 4).toFixed(2) + 'px');
-      slot.style.setProperty('--fan-scale', (1 + .16 * lift).toFixed(3));
+      const turn = (distance * 5 * (1 - lift)).toFixed(2);
+      const y = (Math.abs(distance) * 3.5 - lift * 4).toFixed(2);
+      slot.firstElementChild.style.transform = `translateY(${y}px) rotate(${turn}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
       slot.style.zIndex = String(100 + Math.round(lift * 100) - Math.min(99, Math.round(Math.abs(i - center) * 8)));
     }
   }
@@ -26,16 +28,39 @@ export function setupArenaHand(hand) {
     if (!frame) frame = requestAnimationFrame(paint);
   }
 
+  function paintNow() {
+    if (frame) cancelAnimationFrame(frame);
+    paint();
+  }
+
+  function preview(index) {
+    if (previewIndex === index) return;
+    previewIndex = index;
+    // A finger only changes slots at a card boundary. Show that change in
+    // the input event, even when Firefox throttles animation frames on touch.
+    paintNow();
+  }
+
+  function previewAt(clientX) {
+    // A touch stays targeted at its starting card. Use the centers of the
+    // unscaled slots so raising a card cannot change which slot is hit next.
+    const offset = clientX - hand.getBoundingClientRect().left - hand.clientLeft - width / 2;
+    const index = stride ? Math.round(position() + offset / stride) : 0;
+    preview(Math.min(slots.length - 1, Math.max(0, index)));
+  }
+
   function centerOn(index) {
     centerIndex = index;
-    hovered = -1;
+    previewIndex = -1;
     hand.scrollLeft = index * stride;
     schedulePaint();
   }
 
   function measure(index) {
     width = hand.clientWidth;
-    stride = slots.length > 1 ? (hand.scrollWidth - width) / (slots.length - 1) : 0;
+    const first = slots[0]?.getBoundingClientRect();
+    cardWidth = first?.width || 0;
+    stride = slots.length > 1 ? slots[1].getBoundingClientRect().left - first.left : 0;
     centerOn(index);
   }
 
@@ -43,13 +68,15 @@ export function setupArenaHand(hand) {
     if (hand.clientWidth && width !== hand.clientWidth) measure(centerIndex);
   }).observe(hand);
 
-  hand.addEventListener('scroll', () => { hovered = -1; schedulePaint(); }, {passive: true});
+  hand.addEventListener('scroll', () => { previewIndex = -1; schedulePaint(); }, {passive: true});
   hand.addEventListener('pointermove', event => {
-    if (event.pointerType !== 'mouse' || event.buttons) return;
-    const index = slots.indexOf(event.target.closest('.hand-slot'));
-    if (hovered !== index) { hovered = index; schedulePaint(); }
+    if (event.pointerType === 'touch' || event.buttons) return;
+    if (event.target.closest('.hand-slot')) previewAt(event.clientX);
+    else preview(-1);
   });
-  hand.addEventListener('pointerleave', () => { hovered = -1; schedulePaint(); });
+  hand.addEventListener('pointerleave', event => {
+    if (event.pointerType !== 'touch') preview(-1);
+  });
   hand.addEventListener('wheel', event => {
     if (event.ctrlKey || event.shiftKey || event.deltaX || !event.deltaY || !stride) return;
     if (event.deltaMode === 0 && Math.abs(event.deltaY) < 24) return;
@@ -75,7 +102,7 @@ export function setupArenaHand(hand) {
     if (index >= 0) centerOn(index);
   });
 
-  return function renderHand(cards, owner, cardHTML) {
+  function render(cards, owner, cardHTML) {
     const markup = cards.map(card => '<div class="hand-slot">' + cardHTML(card, owner, 'hand') + '</div>').join('')
       || '<p class="empty">No opening hand. Draw three when the game reaches your Draw Step.</p>';
     const sameSeat = hand.dataset.owner === String(owner);
@@ -95,7 +122,8 @@ export function setupArenaHand(hand) {
       (button || slots[Math.min(index, slots.length - 1)].firstElementChild).focus({preventScroll: true});
     }
     // Set the fan geometry before the draw effect measures its landing card.
-    if (frame) cancelAnimationFrame(frame);
-    paint();
-  };
+    paintNow();
+  }
+
+  return {render, previewAt, previewCard: card => preview(slots.indexOf(card.parentElement)), clearPreview: () => preview(-1)};
 }

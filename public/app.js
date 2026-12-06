@@ -13,13 +13,13 @@ import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 import { setupArenaFullscreen } from './arena-fullscreen.js';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261205-combat-response';
-import { setupArenaHand } from './arena-hand.js?v=20261205-borderless-hand';
+import { setupArenaHand } from './arena-hand.js?v=20261206-touch-preview';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog();
 const arenaFullscreen = setupArenaFullscreen(toast, layoutPlayedCards);
 const arenaAudio = setupArenaAudio($('arena-sound'));
-const renderHand = setupArenaHand($('hand'));
+const arenaHand = setupArenaHand($('hand'));
 const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), cardImage);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
@@ -346,7 +346,7 @@ function render() {
     button.disabled = button.dataset.action === 'undo' ? !game.canUndo : !playing || (button.dataset.action === 'damage' && !!game.pendingAttack);
   }
   $('hand-count').textContent=`· ${p.zones.hand.length}`;
-  renderHand(p.zones.hand, seat, cardHTML);
+  arenaHand.render(p.zones.hand, seat, cardHTML);
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   $('log').innerHTML=game.log.map(x=>`<li><time>${new Date(x.at).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</time>${esc(x.text)}</li>`).join('');$('log').scrollTop=$('log').scrollHeight;renderInspector();renderPile();
   animatePlayMotion(motion, arenaAudio.play);
@@ -419,7 +419,7 @@ function renderInspector() {
 }
 
 document.addEventListener('click', e => {
-  if(suppressClick){e.preventDefault();return;}
+  if(suppressClick && e.detail!==0){suppressClick=false;e.preventDefault();return;}
   if(e.target.closest('#start-draw-test')) { startDrawTest(); return; }
   if(e.target.closest('[data-edit-power]')) { const value=prompt('Current power from the printed card at your current stage:',game.players[seat].power??''); if(value!==null&&value.trim()!=='')send({type:'power',value:Number(value.replaceAll(',',''))}); return; }
   const pile = e.target.closest('[data-pile]');
@@ -460,7 +460,9 @@ document.addEventListener('click', e => {
   if (e.target.closest('#move-selected')) { const s = getSelected(), dest = $('destination').value; if (s) send({ type: 'move', from: s.zone, uid: s.c.uid, to: dest === 'deck-bottom' ? 'deck' : dest, bottom: dest === 'deck-bottom' }); }
 });
 let dragging=null, suppressClick=false;
-function cancelCardDrag() {
+function cancelCardDrag({keepHandPreview = false} = {}) {
+ if (dragging?.browsing || dragging?.ghost) suppressClick=true;
+ if (dragging?.touchHand && !keepHandPreview) arenaHand.clearPreview();
  dragging?.dropTable?.classList.remove('manual-drop');
  if (dragging?.browsing) dragging.hand.classList.remove('is-panning');
  dragging?.ghost?.remove(); dragging=null;
@@ -479,29 +481,40 @@ function insidePlayTarget(d,x,y) {
 }
 document.addEventListener('dragstart',e=>{if(e.target.closest('[data-card]'))e.preventDefault();});
 document.addEventListener('pointerdown',e=>{
- const c=e.target.closest('[data-movable]');if(dragging||!c||e.button!==0||!['playing','setup'].includes(game.status))return;
+ if(e.isPrimary===false || dragging)return;
+ // A new physical press is independent of any delayed click from the last swipe.
+ suppressClick=false;
+ const c=e.target.closest('[data-movable]');if(!c||e.button!==0)return;
+ const hand=c.closest('#hand'), canMove=['playing','setup'].includes(game?.status);
+ if(!hand&&!canMove)return;
  const [owner,from,uid]=c.dataset.card.split(':');if(+owner!==seat)return;
  const handCard=from==='hand' && game.players[seat].zones.hand.find(card=>card.uid===uid);
  const play=handCard && game.status==='playing' ? cardPlayPlan(handCard) : null;
  const combat=handCard && combatAction(handCard, from);
- const hand=from==='hand' ? c.closest('#hand') : null;
- dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play,combat,hand,startScroll:hand?.scrollLeft};
+ const touchHand=hand && (e.pointerType==='touch'||e.pointerType==='pen');
+ if(touchHand)arenaHand.previewCard(c);
+ dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play,combat,
+  hand,canMove,touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
 });
 document.addEventListener('pointermove',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;
  const dx=e.clientX-d.startX,dy=e.clientY-d.startY;
  if(!d.ghost&&!d.browsing&&Math.hypot(dx,dy)<7)return;
- if(d.hand&&!d.ghost&&(d.browsing||Math.abs(dx)>1.2*Math.abs(dy))){
+ if(d.hand&&!d.ghost&&(d.browsing||Math.abs(dx)>=(d.touchHand ? 1 : 1.2)*Math.abs(dy))){
   d.browsing=true;
-  // Touch swipes use native horizontal scrolling and momentum. A mouse can grab the fan too.
-  if(e.pointerType==='mouse'){
+  if(d.scrub){
+   arenaHand.previewAt(e.clientX);e.preventDefault();
+  }else if(e.pointerType==='mouse'){
    d.hand.classList.add('is-panning');d.hand.setPointerCapture(e.pointerId);
    d.hand.scrollLeft=d.startScroll-dx;e.preventDefault();
   }
+  // A wider touch hand scrolls natively, including momentum after release.
   return;
  }
+ if(!d.canMove || (d.touchHand && !d.ghost && Math.abs(dy)<1.35*Math.abs(dx)))return;
  if(d.hand && game.pendingAttack && !d.combat) return;
  if(!d.ghost){
+  if(d.touchHand)arenaHand.clearPreview();
   d.ghost=d.card.cloneNode(true);d.ghost.classList.add('drag-ghost');d.ghost.removeAttribute('data-card');document.body.append(d.ghost);
   if(d.play){
    showPlayTarget(d);
@@ -520,9 +533,11 @@ document.addEventListener('pointerup',e=>{
  const target=d.ghost && !d.play ? document.elementFromPoint(e.clientX,e.clientY) : null;
  const table=target?.closest('[data-table]'), z=target?.closest('[data-zone]');
  const rect=table?.getBoundingClientRect();
- cancelCardDrag();if(!d.ghost&&!d.browsing)return;
- suppressClick=true;setTimeout(()=>suppressClick=false,0);
- if(d.browsing)return;
+ cancelCardDrag({keepHandPreview:d.scrub && d.browsing});if(!d.ghost&&!d.browsing)return;
+ if(d.browsing){
+  if(d.scrub)arenaHand.previewAt(e.clientX);
+  return;
+ }
  const [owner,from,uid]=d.key.split(':');if(+owner!==seat)return;
  if(d.play){if(insidePlayTarget(d,e.clientX,e.clientY))send(d.combat?.action || {type:'play',uid});return;}
  if(!z||+z.dataset.owner!==seat)return;

@@ -140,7 +140,7 @@ body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 }
 .arena-table-page #hand::-webkit-scrollbar {display: none}
 #hand:has(.hand-slot)::before, #hand:has(.hand-slot)::after {
-  content: ''; flex: 0 0 calc((100% - var(--hand-width)) / 2);
+  content: ''; flex: 0 0 calc((100% - var(--hand-width)) / 2); height: 1px;
 }
 #hand .hand-slot {
   position: relative; flex: 0 0 var(--hand-width); height: calc(var(--hand-width) * 1.4);
@@ -150,12 +150,12 @@ body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 .arena-table-page #hand .card {
   width: 100%; height: 100%; min-height: 0; pointer-events: auto; touch-action: pan-x pinch-zoom;
   transform-origin: center;
-  transform: translateY(var(--fan-y, 0px)) rotate(var(--fan-turn, 0deg)) scale(var(--fan-scale, 1));
   transition: transform 100ms ease-out;
 }
+.arena-table-page #hand[data-hand-fits] .card {touch-action: pinch-zoom}
 .arena-table-page #hand.is-panning {scroll-snap-type: none; cursor: grabbing; user-select: none}
 .arena-table-page #hand:has(> .empty) {height: auto; min-height: 38px}
-@media (prefers-reduced-motion: reduce) { .arena-table-page #hand .card {transition: none} }
+@media (any-pointer: coarse), (prefers-reduced-motion: reduce) { .arena-table-page #hand .card {transition: none} }
 .arena-table-page #arena-sound {text-transform: capitalize}
 /* Match the clockwise Cards gallery thumbnail inside a normal hand slot. */
 .arena-table-page .card[data-orientation="sideways"] img {
