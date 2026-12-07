@@ -1476,5 +1476,57 @@
     "historicalTests": [
       "tests/card-baby-001-050.test.js"
     ]
+  },
+  {
+    "id": "baby-168-shu",
+    "set": "Baby Saga",
+    "number": "168",
+    "name": "Shu",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-168-shu.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-02/native/art/baby-168-shu.png",
+    "nativeArtSha256": "076e8ceb6f8008eb0365470945a3661beff14ac1d2b1530cfb4a14bcb61dec64",
+    "note": "The wider seated view restores both hood tips and shoes inside the illustration. The two pale blue side windows frame the cockpit, and the handlebar and sword hilt stay visible.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-168-shu.webp",
+        "previous": "4adc06d475ac059a2b4f174e858a5aacf506bdae25c6fbf8d0f29106ba9baf56",
+        "sha256": "0559f183da6e4e03804101eda4eae7322b623a3fbef7d634be2a1f7e7a89c78e",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1289066,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 577765,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-168-shu.webp",
+        "previous": "9abef85ac9da3c926d38df32863f11561c0e649e0c63ce2a42b9696bbf96b592",
+        "sha256": "1a83ccd62565919a6cce751d80800d1aa0a6e5984b2c127bf85c82bc6c022572",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4134586,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2300221,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
   }
 ]

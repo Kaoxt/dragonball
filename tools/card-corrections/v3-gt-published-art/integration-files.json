@@ -112,6 +112,13 @@
     "after_sha256": "6a7ad241a9d1595e9a2db8b79870b7da41f05168921572e67960b39dce7b5cf5"
   },
   {
+    "path": "public/assets/cards/baby-168-shu.webp",
+    "before_file": "tools/card-corrections/v3-gt-published-art/history/4adc06d475ac059a2b4f174e858a5aacf506bdae25c6fbf8d0f29106ba9baf56.webp",
+    "before_sha256": "4adc06d475ac059a2b4f174e858a5aacf506bdae25c6fbf8d0f29106ba9baf56",
+    "before_encoding": "raw",
+    "after_sha256": "0559f183da6e4e03804101eda4eae7322b623a3fbef7d634be2a1f7e7a89c78e"
+  },
+  {
     "path": "public/assets/cards/baby-169-shusugoro.webp",
     "before_file": "tools/card-corrections/v3-gt-published-art/history/c9bafa6db80b3165e09f50986b8e8b246d20c7f036100473e21d0a522a82264b.webp",
     "before_sha256": "c9bafa6db80b3165e09f50986b8e8b246d20c7f036100473e21d0a522a82264b",
@@ -294,6 +301,13 @@
     "after_sha256": "46e09b833ababe533293fa7484ba230fba5af56b083884c12637d0d8d2a9633e"
   },
   {
+    "path": "public/assets/cards/downloads/baby-168-shu.webp",
+    "before_file": "tools/card-corrections/v3-gt-published-art/history/9abef85ac9da3c926d38df32863f11561c0e649e0c63ce2a42b9696bbf96b592.webp",
+    "before_sha256": "9abef85ac9da3c926d38df32863f11561c0e649e0c63ce2a42b9696bbf96b592",
+    "before_encoding": "raw",
+    "after_sha256": "1a83ccd62565919a6cce751d80800d1aa0a6e5984b2c127bf85c82bc6c022572"
+  },
+  {
     "path": "public/assets/cards/downloads/baby-169-shusugoro.webp",
     "before_file": "tools/card-corrections/v3-gt-published-art/history/4f214c0a62d17199e1efe65a49bff1e39639ca5c08275c9d40f18c3cf08d3a0a.webp",
     "before_sha256": "4f214c0a62d17199e1efe65a49bff1e39639ca5c08275c9d40f18c3cf08d3a0a",
@@ -410,7 +424,7 @@
     "before_file": "tools/card-corrections/v3-gt-published-art/history/35d4183c76d4d6b6371a6a55355aaafe1b9cb0237624f60ef09a25aeabe8efee.js",
     "before_sha256": "35d4183c76d4d6b6371a6a55355aaafe1b9cb0237624f60ef09a25aeabe8efee",
     "before_encoding": "raw",
-    "after_sha256": "5263367fe4191b72edb430aa0a31a5e9b5c052da557df3dbd3eb04e9a3913bcd"
+    "after_sha256": "b19e28bc5ae1389db42fccd26414606cb40c67f6fd80056b5f9f32388b6d2b36"
   },
   {
     "path": "public/cards/super-17-001-050-artwork-variants.json",
