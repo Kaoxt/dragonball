@@ -19,7 +19,9 @@ permissions:
 
 concurrency:
   group: security-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: true
+  # Keep a running main audit available as the baseline for the next batch.
+  # The publishing job already checks the current main SHA before promoting a release.
+  cancel-in-progress: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}
 
 jobs:
   checks:
