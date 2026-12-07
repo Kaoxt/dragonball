@@ -1060,5 +1060,421 @@
     "historicalTests": [
       "tests/card-baby-151-200.test.js"
     ]
+  },
+  {
+    "id": "baby-059-orange-scolding",
+    "set": "Baby Saga",
+    "number": "59",
+    "name": "Orange Scolding",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-059-orange-scolding.svg",
+    "illustration": "tools/card-templates/v3/baby-051-100/native/assets/art-059.png",
+    "nativeArtSha256": "8f979ab077f0ba217f3bdc3660a163d02ce22cedf37b154bc938c78e3d1333a0",
+    "note": "The enormous open mouth enters from the upper right in both. Compare the smaller figure’s size and the space below the tongue.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-059-orange-scolding.webp",
+        "previous": "92a9099210acf562ab448dae3d8b7ddf5cf996e5a90469957acc918bf043dd36",
+        "sha256": "3c084361fc897decdb534853b01c26a5db4ed6f7f7ed8593d5ed8c47ca0ce979",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1343436,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 725387,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-059-orange-scolding.webp",
+        "previous": "7c53d1a62c7c55f5a6919499ee6d848f07ae2626353f68e07c4f1eb8dd8444c1",
+        "sha256": "de68b513512201140be204de0deb235a345b7f342bb8641c60a32c9c4597a5bf",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4069760,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2897622,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-051-100.test.js"
+    ]
+  },
+  {
+    "id": "baby-152-red-dice-chucker",
+    "set": "Baby Saga",
+    "number": "152",
+    "name": "Red Dice Chucker",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-152-red-dice-chucker.svg",
+    "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-152.png",
+    "nativeArtSha256": "9c00f8ec80ba3b090e10147463d6d479567d0e4abf90aca25af0b036bf361a95",
+    "note": "The spotted die and its holder’s green fingers are larger in the original. The OCG view gives more room to the colored sky and land.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-152-red-dice-chucker.webp",
+        "previous": "12165b1eabc038953821f705f5a9f8e2d33e88e5fe7849aed618fc73cc030482",
+        "sha256": "6a7ad241a9d1595e9a2db8b79870b7da41f05168921572e67960b39dce7b5cf5",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1347648,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 705146,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-152-red-dice-chucker.webp",
+        "previous": "05ab50f1e82901b7405615874e57cd99f70da206b629a8484e6635f5fc52c3a5",
+        "sha256": "46e09b833ababe533293fa7484ba230fba5af56b083884c12637d0d8d2a9633e",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3907452,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2816594,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  },
+  {
+    "id": "baby-169-shusugoro",
+    "set": "Baby Saga",
+    "number": "169",
+    "name": "Shusugoro",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-169-shusugoro.svg",
+    "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-169.png",
+    "nativeArtSha256": "957a8f9e70d8f4b6f6cf9881089d726a94d0331e57f9d7f0fb660b3bb3a65ca3",
+    "note": "The alarmed die face fills the original window. The modern card exposes more of its holder and the right face of the cube.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-169-shusugoro.webp",
+        "previous": "c9bafa6db80b3165e09f50986b8e8b246d20c7f036100473e21d0a522a82264b",
+        "sha256": "6ef874b2a8c9c8aed38f7b7978056e81c3e60f7b7b1e70deed0a235b3c64b8b1",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1319812,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 557354,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-169-shusugoro.webp",
+        "previous": "4f214c0a62d17199e1efe65a49bff1e39639ca5c08275c9d40f18c3cf08d3a0a",
+        "sha256": "2a5a757338d94869c39b80089f3d553e5e1f45dd4d126e9a0984a95c2a9772f5",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3933248,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2224239,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  },
+  {
+    "id": "baby-171-sugoro",
+    "set": "Baby Saga",
+    "number": "171",
+    "name": "Sugoro",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-171-sugoro.svg",
+    "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-171.png",
+    "nativeArtSha256": "adf3b67ea07798b36971a7871700013c8d375913b80c40e4a53bbe86de1530a4",
+    "note": "Sugoro stands hands-on-hips in the black field. The entire body has more empty margin in the current picture.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-171-sugoro.webp",
+        "previous": "fdb785bc5fc48a2403f50848ad4b56f9c21afc16ac9e83385ef48d8a8b14e1e3",
+        "sha256": "82a7f2367f77fb98f610b07383288c6f8b110e22e7f5a80167d326db623102ae",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1214528,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 413412,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          15,
+          146,
+          1047,
+          851
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-171-sugoro.webp",
+        "previous": "0a4abfe71b69fc28562640e49a1d9b967c0fa651c70376d5367b9f4f73460ca9",
+        "sha256": "25fcb00ebd240d3c7d0425f71ac5b27a040699b369213ee6f28110ffef071cc2",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3713462,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 1669604,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  },
+  {
+    "id": "baby-172-sugoro-shapeshifter",
+    "set": "Baby Saga",
+    "number": "172",
+    "name": "Sugoro, Shapeshifter",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-172-sugoro-shapeshifter.svg",
+    "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-172.png",
+    "nativeArtSha256": "c65509e67d8c57b32339dd682b8efa5005d01b89b0d6539c3c24868a4a9646fe",
+    "note": "The green face, black cap and circular belly device are present, but the original crops the figure closer at the edges.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-172-sugoro-shapeshifter.webp",
+        "previous": "9dd56740524ee4ffdf1bb08f139d3679cbf106ae8226b414ffc2037d7bcbc4cb",
+        "sha256": "5053da20b576618f54b014ad6e71e0fe2d9b2fee2248cb483d273e7ed3efcbcc",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1381532,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 563343,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-172-sugoro-shapeshifter.webp",
+        "previous": "7b40cf82a3a6ab6fa329fa4ee0ba3932ec14cfec52a5a8114263fb04df483c83",
+        "sha256": "336156799dfc64a8af9d3bc7954bcb45725921d37c014643b13c87959e4c6af3",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4197008,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2242695,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  },
+  {
+    "id": "baby-177-baby-vegeta",
+    "set": "Baby Saga",
+    "number": "177",
+    "name": "Baby Vegeta",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-177-baby-vegeta.svg",
+    "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-177.png",
+    "nativeArtSha256": "bdf12c329d53ada9133cefd5cee38070a792802f21b483580861f9045ab01c0f",
+    "note": "The existing OCG already includes the pink diagonal streaks behind the golden Oozaru's hand and shoulder. Preserve those streaks and the character drawing. Check the crop around the palm and red eyes against the printed portrait.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-177-baby-vegeta.webp",
+        "previous": "576032d19ead31f352065421a476e6a047f5b4b8d71bd1826fe5cb44208d6d23",
+        "sha256": "ba681c4f95c9755ca657b09bf369f58859fb247897c516f58a079a61b459c74a",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1471230,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 569439,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-177-baby-vegeta.webp",
+        "previous": "591839f2e3536c4fa980dde7743fdcd8f5dca8883b45e5ab1c61b11d6030268f",
+        "sha256": "7333110411d3f47876342332f2ce446fa8d962bb1d50776be2f340a17b048138",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4604640,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2273475,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  },
+  {
+    "id": "super-17-043-saiyan-brawn",
+    "set": "Super 17 Saga",
+    "number": "43",
+    "name": "Saiyan Brawn",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/super-17-043-saiyan-brawn.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-02/native/art/super-17-043-saiyan-brawn.png",
+    "nativeArtSha256": "f3b6bacb8320b77b06269fd2cbc9e83dfa209ed4a93f899e2971eeec6650cd28",
+    "note": "The separately saved punch illustration replaces the boulder. A closer crop emphasizes the knuckles, the thumb and the edge of the face.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/super-17-043-saiyan-brawn.webp",
+        "previous": "00b64c02d9cb391f14ceb48cb7e56ffb9f304d1c31a971b95bb448dc1f87ef5a",
+        "sha256": "e246f7bbd0c2c91d6e2a2943dede3a6f34f152ebf067d54530d0f9cb4067e687",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1288774,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 728550,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/super-17-043-saiyan-brawn.webp",
+        "previous": "5a97736d0d28aebfdd90d5765f129747f0ac4a4eb5ddce4252155039a56f4196",
+        "sha256": "f27304a3399676995a495d4c63fb9ad873fc1c2820be73c6e397c43460836dfa",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3731250,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2909362,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-super-17-footer-001-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-018-black-flight",
+    "set": "Baby Saga",
+    "number": "18",
+    "name": "Black Flight",
+    "batch": 2,
+    "master": "tools/card-corrections/v3-gt-published-art-02/native/masters/baby-018-black-flight.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-02/native/art/baby-018-black-flight.png",
+    "nativeArtSha256": "02ba5a54c48332218b9379e6d2946b290c902983169541c794baebe2281263ec",
+    "note": "The left skyline is replaced by a section of pale wall. The original fighter, dark opening, flame, pink fragments and smoke contours retain their original pixels.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-018-black-flight.webp",
+        "previous": "0492f728bfc584337f5b446bf8ab3dcc5c3eae8862cd83f5b166892d8d19415a",
+        "sha256": "0db260b50136aab3053b2f9be12d249894906151e5fddcdcb3e6d58dde33c73b",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1362436,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 37255,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          143,
+          449
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-018-black-flight.webp",
+        "previous": "1b1fde23cc52da0e07dc78881b5c934df078c10a084ab81762bb54a277bf7e27",
+        "sha256": "304a3fbc03c5dab115b429327995f2fec54997e88ac5a92faea4993e1f8d7922",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4069464,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 147884,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          285,
+          899
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-001-050.test.js"
+    ]
   }
 ]
