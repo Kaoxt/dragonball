@@ -1,8 +1,7 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readBeforePlacement as readFileSync, catalog} from './helpers/pre-gt-personality-placement.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
 import {catalog as before} from './helpers/pre-gt-hi-tech-poses.js';
 import release from '../tools/card-corrections/v3-gt-hi-tech-poses-20261207/release.json' with {type:'json'};
 

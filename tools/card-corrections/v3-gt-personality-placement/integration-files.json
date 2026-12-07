@@ -1,0 +1,842 @@
+[
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/b14e02fa2fa4be5052176cb065305a1b1a71532729850ed4586a515fd063dc33.json",
+    "before_sha256": "b14e02fa2fa4be5052176cb065305a1b1a71532729850ed4586a515fd063dc33",
+    "before_encoding": "raw",
+    "after_sha256": "8a1666c213481102b4fd4d7346edd1e84fa11ec499a8ef71397e39a8f3b2f331"
+  },
+  {
+    "path": "public/assets/cards/baby-254-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/c1b50c5e68612f0e81ae312d53be37a7902882b139b3767ccc355eaf841faaf3.webp",
+    "before_sha256": "c1b50c5e68612f0e81ae312d53be37a7902882b139b3767ccc355eaf841faaf3",
+    "before_encoding": "raw",
+    "after_sha256": "a9f0100cdd86bd9c79d067c118b8d800ee4f55d741ed43a6e1f9de4b6939d1c3"
+  },
+  {
+    "path": "public/assets/cards/baby-267-goku-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/7a8ee2ab0465fe650a409e4f2be689776f0858c6a3121e94bea204c40c7b0785.webp",
+    "before_sha256": "7a8ee2ab0465fe650a409e4f2be689776f0858c6a3121e94bea204c40c7b0785",
+    "before_encoding": "raw",
+    "after_sha256": "49887329e66b038895a77bc74170b4de7b7efde9145c6d20d92a7d7c1caa357a"
+  },
+  {
+    "path": "public/assets/cards/baby-279-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/db1f8501a6195fcceee2edae5b044a7a3b1336d4aaf808ba91ad9ac39986b070.webp",
+    "before_sha256": "db1f8501a6195fcceee2edae5b044a7a3b1336d4aaf808ba91ad9ac39986b070",
+    "before_encoding": "raw",
+    "after_sha256": "963068c6a9081d222b5693ff378b18fd148a1110236f210121b21778bb0f5c49"
+  },
+  {
+    "path": "public/assets/cards/baby-281-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/0b3a8af7b7568e80c5ffaeeb6bc3edd1322cbbc615a12049bb7e57c5d482526f.webp",
+    "before_sha256": "0b3a8af7b7568e80c5ffaeeb6bc3edd1322cbbc615a12049bb7e57c5d482526f",
+    "before_encoding": "raw",
+    "after_sha256": "f74634ec3a3fd49116b3cc5e6020de72e9d20ece8860951791ede5dddea41b62"
+  },
+  {
+    "path": "public/assets/cards/baby-282-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/f95e9916d94b1eeabcc05abc40f227af65784b2088c7806e17e8517ac9cfdf63.webp",
+    "before_sha256": "f95e9916d94b1eeabcc05abc40f227af65784b2088c7806e17e8517ac9cfdf63",
+    "before_encoding": "raw",
+    "after_sha256": "3e653437a6182b7a72afdf74946134f346331dd31591cc82e541d2c55984bcd8"
+  },
+  {
+    "path": "public/assets/cards/baby-283-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/6445b68e1ac103c5f7d01262e6ca06c8eb820593de4b33a4b80dad1d1ca66a41.webp",
+    "before_sha256": "6445b68e1ac103c5f7d01262e6ca06c8eb820593de4b33a4b80dad1d1ca66a41",
+    "before_encoding": "raw",
+    "after_sha256": "1966ef68e3ae34b19ade0f3d72754ccb60d71fa91637fba4c2881cbf310d07d9"
+  },
+  {
+    "path": "public/assets/cards/baby-284-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/2903fb43e6849947a23a37c9c08a0e1bd897cb05b781a933c8003ed11cf358f7.webp",
+    "before_sha256": "2903fb43e6849947a23a37c9c08a0e1bd897cb05b781a933c8003ed11cf358f7",
+    "before_encoding": "raw",
+    "after_sha256": "7507e7f2c1c28a3ba52e9e62ec65d75cec87be2d7d91c94fc8a5c231834e7207"
+  },
+  {
+    "path": "public/assets/cards/baby-291-goku-energized.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/8da177c026e6dfe460c690c8ba83ac7f9f22d7db927b69f57da70ce8aab8641d.webp",
+    "before_sha256": "8da177c026e6dfe460c690c8ba83ac7f9f22d7db927b69f57da70ce8aab8641d",
+    "before_encoding": "raw",
+    "after_sha256": "5792883d232d2264ae096d90ce8685952c35c18f856a29d4497f5df9ac666d12"
+  },
+  {
+    "path": "public/assets/cards/baby-293-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/de137c432ce5d039c14b9748c840b97ba13fbc554e6dfd8ed007a6d73004d7a0.webp",
+    "before_sha256": "de137c432ce5d039c14b9748c840b97ba13fbc554e6dfd8ed007a6d73004d7a0",
+    "before_encoding": "raw",
+    "after_sha256": "63bafebf8bcec8bc79e537c18cd4731d3b3fc3261614888998dd71e50d8c4cc9"
+  },
+  {
+    "path": "public/assets/cards/baby-296-trunks.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/0da65d57a6366dbc87e66652dd624d92f11de6553435558a74e4272395897452.webp",
+    "before_sha256": "0da65d57a6366dbc87e66652dd624d92f11de6553435558a74e4272395897452",
+    "before_encoding": "raw",
+    "after_sha256": "38acb473bcd9cbce93737233ef0fd34690bdab7203876505067f71ea39be89ee"
+  },
+  {
+    "path": "public/assets/cards/baby-301-majuub.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/81ce56a1efe427cd29ee3a3773f8dee116caf8cf81f4fddfb91033167755ebc8.webp",
+    "before_sha256": "81ce56a1efe427cd29ee3a3773f8dee116caf8cf81f4fddfb91033167755ebc8",
+    "before_encoding": "raw",
+    "after_sha256": "c5753da3c2dd5e3cd3a70cbb4aaf41322442b276415dc13423dfb0867109b1ce"
+  },
+  {
+    "path": "public/assets/cards/baby-m11-broly.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/0a21d206838bfa17228fbb0f3a1714cbd6d5283897b99e090dd4ea84d4ef1eb9.webp",
+    "before_sha256": "0a21d206838bfa17228fbb0f3a1714cbd6d5283897b99e090dd4ea84d4ef1eb9",
+    "before_encoding": "raw",
+    "after_sha256": "580fc3d3835f9a5cea5856e6f5c4ae58369b7e82b337815d231c114861865136"
+  },
+  {
+    "path": "public/assets/cards/baby-m12-broly.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/55851d672739564acc3832e0b95375a6be6d038f6a3ee93615716b18b2fd281d.webp",
+    "before_sha256": "55851d672739564acc3832e0b95375a6be6d038f6a3ee93615716b18b2fd281d",
+    "before_encoding": "raw",
+    "after_sha256": "11a42287d474ba7f8c6437ad4226322520f382efac049161dc7088f0b50ac286"
+  },
+  {
+    "path": "public/assets/cards/baby-m15-broly.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/33b10b2a5fca93c4a55d24485658e6700a7418023955c603ac7c388faad427f9.webp",
+    "before_sha256": "33b10b2a5fca93c4a55d24485658e6700a7418023955c603ac7c388faad427f9",
+    "before_encoding": "raw",
+    "after_sha256": "6c64e5cbb9b4cecc298f0024be52c5a1b3f8348267937d3c3a19a0d62688065c"
+  },
+  {
+    "path": "public/assets/cards/baby-m20-krillin.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/3edd4da721cc9fd9e43b8bbff7d29818df6d13b2baa69c373f20cf222faf5eda.webp",
+    "before_sha256": "3edd4da721cc9fd9e43b8bbff7d29818df6d13b2baa69c373f20cf222faf5eda",
+    "before_encoding": "raw",
+    "after_sha256": "167f45c72dcc0e89a20586ffbdf6622a32ac6ef3114e318962c71fbbd8d62377"
+  },
+  {
+    "path": "public/assets/cards/baby-op10-valese.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a95bed6e9646f8086fa59833f3d9c078ce8ac621bcb1877690c2a7657b798e10.webp",
+    "before_sha256": "a95bed6e9646f8086fa59833f3d9c078ce8ac621bcb1877690c2a7657b798e10",
+    "before_encoding": "raw",
+    "after_sha256": "0cfc9a2b70a9745168042e6af84ee7a971b9cbd93a76a8f0a14fa7473956501b"
+  },
+  {
+    "path": "public/assets/cards/baby-pre6-vegeta-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/090eea34a956e35d6dd0c0d59734605988077a63a77e197a9b7b740f2adf1ecb.webp",
+    "before_sha256": "090eea34a956e35d6dd0c0d59734605988077a63a77e197a9b7b740f2adf1ecb",
+    "before_encoding": "raw",
+    "after_sha256": "4facb4146df851d86cc1bcfbe61821a99ab248d4d1f299bb2b9e29033e556107"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-254-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/8886683944f19b3c71df86ec57ddd6278b95f9cfafcabcf2503f4533bf6863aa.webp",
+    "before_sha256": "8886683944f19b3c71df86ec57ddd6278b95f9cfafcabcf2503f4533bf6863aa",
+    "before_encoding": "raw",
+    "after_sha256": "456ed21b80ba1c0177074faf3ac53ee52d582180901d3f14b5e50604957586ce"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-267-goku-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/0722b9eb3a44ca16e9257ca5ee21547ad39483be84c2c8f0f8b206c8ac3bd53f.webp",
+    "before_sha256": "0722b9eb3a44ca16e9257ca5ee21547ad39483be84c2c8f0f8b206c8ac3bd53f",
+    "before_encoding": "raw",
+    "after_sha256": "e80ef4e68c1e18828ac0e7c8d2fbb8d32d6feffd5916692e781df14aba11d422"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-279-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/03c8ca0549d2290df071095bf90c2cfe9e3aa68e378fdb84893c7decc5d6a631.webp",
+    "before_sha256": "03c8ca0549d2290df071095bf90c2cfe9e3aa68e378fdb84893c7decc5d6a631",
+    "before_encoding": "raw",
+    "after_sha256": "c76a35383e6546565fcc4ca33962493fc1fae0cdf512f22878684ac6af4201c2"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-281-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/5b987bf3250928831615f77d319485b56da596bc9089cd786a89b90137a828b2.webp",
+    "before_sha256": "5b987bf3250928831615f77d319485b56da596bc9089cd786a89b90137a828b2",
+    "before_encoding": "raw",
+    "after_sha256": "892ca9534a408f2fc4d3163d22c7d334cc7d296a73d5372416d967f754644a70"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-282-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/62f624cd8b46f308f8556c662644230a36844d37d1a2100b992c1ba19850411e.webp",
+    "before_sha256": "62f624cd8b46f308f8556c662644230a36844d37d1a2100b992c1ba19850411e",
+    "before_encoding": "raw",
+    "after_sha256": "6888386c9aa39e64fbbf7627224355094fd8cdde7cd893eff94f836c14a63f74"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-283-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/7367f682844da8a180c3afc9600228ca5d7cf46c963133ba11d670ea0a6f9b67.webp",
+    "before_sha256": "7367f682844da8a180c3afc9600228ca5d7cf46c963133ba11d670ea0a6f9b67",
+    "before_encoding": "raw",
+    "after_sha256": "0f3a87f5fa19b924a5ae536f58603c3a3209ec7f7f57ac5a77d3f173e7796aff"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-284-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/bf0ef6783d344a655ddad5d49b26e4c1a8c4f282b1eaedb612ee02daa31099d9.webp",
+    "before_sha256": "bf0ef6783d344a655ddad5d49b26e4c1a8c4f282b1eaedb612ee02daa31099d9",
+    "before_encoding": "raw",
+    "after_sha256": "f464fa5bb888f7ab09e9d88f8e55b2c4e7423ff279c173a26c0edf2bfc10091a"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-291-goku-energized.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/9927338403bee4fa826c06da4e7c3f5ae53603355ff12970de35c355f767169e.webp",
+    "before_sha256": "9927338403bee4fa826c06da4e7c3f5ae53603355ff12970de35c355f767169e",
+    "before_encoding": "raw",
+    "after_sha256": "e0a40bbdb02617e51382d67b01ff7b23d0c10847bf538f5e922928c84cef1d2e"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-293-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/680e71b7463116857ad753c5d091de5ca3644d875b614cfdf5875cac82586977.webp",
+    "before_sha256": "680e71b7463116857ad753c5d091de5ca3644d875b614cfdf5875cac82586977",
+    "before_encoding": "raw",
+    "after_sha256": "bccf52587771274e9a8d982363bce50894c113594b9b9be4bc02ac0dc25e5e4f"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-296-trunks.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/c1693c8e579d93b3511e2423925121ea240316fc43104b8103626f8532ae803c.webp",
+    "before_sha256": "c1693c8e579d93b3511e2423925121ea240316fc43104b8103626f8532ae803c",
+    "before_encoding": "raw",
+    "after_sha256": "d9027808d83a0bef79d0051353831eba9f5a7735c73ee3deddb6b2469a4d060a"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-301-majuub.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/c6ae92a8641fb51f0ee1fa1adea1088f194d8dab696b8989d2fd9795684cc05a.webp",
+    "before_sha256": "c6ae92a8641fb51f0ee1fa1adea1088f194d8dab696b8989d2fd9795684cc05a",
+    "before_encoding": "raw",
+    "after_sha256": "009ab3448bb516a6e869cef8bafc72909c31f4360349e68c33d0970393acaa85"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-m11-broly.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/64b1ff129733434f86b8fd1ba315d77931f4fb644c287f07155bb30508177b20.webp",
+    "before_sha256": "64b1ff129733434f86b8fd1ba315d77931f4fb644c287f07155bb30508177b20",
+    "before_encoding": "raw",
+    "after_sha256": "c15e98f85125a57caa1db7948df28952b2553a4bf22e92e839f186b014f1e83d"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-m12-broly.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/57e393219c8ffde656bd1986a81b5bdedb663c42bc7a25c2d232d5632f464631.webp",
+    "before_sha256": "57e393219c8ffde656bd1986a81b5bdedb663c42bc7a25c2d232d5632f464631",
+    "before_encoding": "raw",
+    "after_sha256": "979e82ee785cb7f614cb394eed22d7f3a865ce3aeb50fc8dd01023ca25279ba7"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-m15-broly.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/d435c7933202ef4120d675d28d2e0cabd4abb231df76e9deb2cd30f170fa9b60.webp",
+    "before_sha256": "d435c7933202ef4120d675d28d2e0cabd4abb231df76e9deb2cd30f170fa9b60",
+    "before_encoding": "raw",
+    "after_sha256": "62a3c0908ecb2d2051a3cea99b50dd302efd97a694d4ac2111bde7d913b95031"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-m20-krillin.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/44d79e0e3cfd47b9ce09543ef09af0e33ecb44431a1b090cc34d3bac691cf077.webp",
+    "before_sha256": "44d79e0e3cfd47b9ce09543ef09af0e33ecb44431a1b090cc34d3bac691cf077",
+    "before_encoding": "raw",
+    "after_sha256": "3a64c2bb2b737c008eb5544f9e917c4d1fc02ff92b2b381c2cafe6c1ecf30002"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-op10-valese.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/38eaa9227bc98ad544480fb4369ed54401b3885aa61ed9d4293bab6d6f258059.webp",
+    "before_sha256": "38eaa9227bc98ad544480fb4369ed54401b3885aa61ed9d4293bab6d6f258059",
+    "before_encoding": "raw",
+    "after_sha256": "fea61b5de2f9b4eadf18c0784fa0c6dc59403085283b044b67ba47a74fabd728"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-pre6-vegeta-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/f2ce75081b9a66ec203d3459efb0ee993465f7e6e4e5bc6ba637eadbb93821d3.webp",
+    "before_sha256": "f2ce75081b9a66ec203d3459efb0ee993465f7e6e4e5bc6ba637eadbb93821d3",
+    "before_encoding": "raw",
+    "after_sha256": "5cdf0f82a053419a96896eebbdeb038966ad75da8b77e13d8f3a1bc9770fc93f"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-279-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/c4deef49c98bf5353af4f19510ef26283fa4480969ab53a8213f58fc978f2a86.webp",
+    "before_sha256": "c4deef49c98bf5353af4f19510ef26283fa4480969ab53a8213f58fc978f2a86",
+    "before_encoding": "raw",
+    "after_sha256": "885e964a2723b851f31257aba5752ba0521e0b1aeb602e8af313c74616f8ac1f"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/95a8bf10f62b2d7c2314b7aabccda5c5faaa9f484e0dcaf5b1db2be3ecfb31f8.webp",
+    "before_sha256": "95a8bf10f62b2d7c2314b7aabccda5c5faaa9f484e0dcaf5b1db2be3ecfb31f8",
+    "before_encoding": "raw",
+    "after_sha256": "88ec532fa468f068753cfb2d9f1f8d3113f6ebd81a566e36a9d27f5ab88798e8"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/28a028c69c79354ec4706504371425aaea7cca746bce4419097807b4eec6efd4.webp",
+    "before_sha256": "28a028c69c79354ec4706504371425aaea7cca746bce4419097807b4eec6efd4",
+    "before_encoding": "raw",
+    "after_sha256": "da8e517b0b0a2ea244883986f8bfd4c4aac593cc95acb59979563be0fc53828f"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/c989415d8380655d1f133d2809ad57c5f4ec0cdc86f8e276738e5d415c556b69.webp",
+    "before_sha256": "c989415d8380655d1f133d2809ad57c5f4ec0cdc86f8e276738e5d415c556b69",
+    "before_encoding": "raw",
+    "after_sha256": "e9d3e1a45e3ff49315e742089ab9a2eaed7b4e3497139018946fdf4895f73db5"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/53487a4093067d28ff7e273cbe53d8af4b9f779eea97771fbe7db1eb0d65b5fa.webp",
+    "before_sha256": "53487a4093067d28ff7e273cbe53d8af4b9f779eea97771fbe7db1eb0d65b5fa",
+    "before_encoding": "raw",
+    "after_sha256": "b1a8b17d5875f7dbbdd976ecf1063fbef4be8b769f4edfc720ac499d115ee249"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/8f1f21a237140e3d9e4a7878641392f8d3b31c93b938e8871be2a8133856d9fc.webp",
+    "before_sha256": "8f1f21a237140e3d9e4a7878641392f8d3b31c93b938e8871be2a8133856d9fc",
+    "before_encoding": "raw",
+    "after_sha256": "f9dfbc55c82c687cadeb275835ac522f2e1412c85a6a22b315093ec4ce04d9b3"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-293-pan-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/9e03341dd3188e1a64771a357691a896e8f9b4420012414d020ce56bc9c620b9.webp",
+    "before_sha256": "9e03341dd3188e1a64771a357691a896e8f9b4420012414d020ce56bc9c620b9",
+    "before_encoding": "raw",
+    "after_sha256": "6c31c818d333dba5b741bab87e680a6a9f95160db5a41134695c9ce87b6b5d05"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-296-trunks-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a1a2313d0593ef03557fbb83f7fea2f6d3d850b5f86bb9a5823415dd8ccf9beb.webp",
+    "before_sha256": "a1a2313d0593ef03557fbb83f7fea2f6d3d850b5f86bb9a5823415dd8ccf9beb",
+    "before_encoding": "raw",
+    "after_sha256": "e6bb7ef5486792b737a14a4b0cdfa6ad9e78ce7310e87aeca90bbe68e0fc0521"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-301-majuub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/3d77126f43b4ec33ddf3cde28e7786112eb8a144b0916fe696c4b29d9ffc4eea.webp",
+    "before_sha256": "3d77126f43b4ec33ddf3cde28e7786112eb8a144b0916fe696c4b29d9ffc4eea",
+    "before_encoding": "raw",
+    "after_sha256": "7780418251235452620c7cbf80a673c21184911860cf167cd7218b545f1f5d99"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-052-vegeta-the-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/e2a504cfaf773b9e723a2e85240bf0205ec537bdd71170fd77c383650abe2b49.webp",
+    "before_sha256": "e2a504cfaf773b9e723a2e85240bf0205ec537bdd71170fd77c383650abe2b49",
+    "before_encoding": "raw",
+    "after_sha256": "223c79f6a3aa38dad22cfcf3ee19948d86b687cce9a40ef0ed91315ed43abd13"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-054-android-17-empowered-black-shirt.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/10ef083d18945e03907a75d2878b65258f34d6d0763091972a4f8eb7118ceb70.webp",
+    "before_sha256": "10ef083d18945e03907a75d2878b65258f34d6d0763091972a4f8eb7118ceb70",
+    "before_encoding": "raw",
+    "after_sha256": "012474d76f3cb1b3bc8a8a2cdf45efffea4909353aa14fff2f6a566095df6ab3"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-054-android-17-empowered.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/12e3aa9e7aca3d0df762daada3638317ee16e117dc3aa0b30299f62c79a5f07f.webp",
+    "before_sha256": "12e3aa9e7aca3d0df762daada3638317ee16e117dc3aa0b30299f62c79a5f07f",
+    "before_encoding": "raw",
+    "after_sha256": "ad33dccfb8ff3d1669a17547ef9a55d149974a8a33bfaabfe6703e124e2d3066"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-055-android-17-the-redesigned-black-shirt.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/e02c750f0133906adac2ecbfc917146fadb45ac7171037c26c5ce660929904f6.webp",
+    "before_sha256": "e02c750f0133906adac2ecbfc917146fadb45ac7171037c26c5ce660929904f6",
+    "before_encoding": "raw",
+    "after_sha256": "24ee25f176e0a7f11d7a3fd09f13161c7021dcef2443eef66fa4292da2a35e44"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-055-android-17-the-redesigned.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/6757bd58880c96dfa305826526df13347d8fb477afca675e540a701c8ed07954.webp",
+    "before_sha256": "6757bd58880c96dfa305826526df13347d8fb477afca675e540a701c8ed07954",
+    "before_encoding": "raw",
+    "after_sha256": "a1ebb5097e93b421ed1a4a20374f02bcf021419a327be28206ac08e569687882"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-056-android-18-the-vengeful.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/1a2931bbd36ac87a45b05b23f4ef6be69f79477a12c0cef35f0c96c14249c0e2.webp",
+    "before_sha256": "1a2931bbd36ac87a45b05b23f4ef6be69f79477a12c0cef35f0c96c14249c0e2",
+    "before_encoding": "raw",
+    "after_sha256": "6b38c6cbacbff1ac434e09e8c23172f995123fec9f54c6688d2715b521689def"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-057-android-18-the-wife.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/e4f6767b602bb159e71e76294580ba2d9a318b3fe4c5fb24030c9c3cba3a04c6.webp",
+    "before_sha256": "e4f6767b602bb159e71e76294580ba2d9a318b3fe4c5fb24030c9c3cba3a04c6",
+    "before_encoding": "raw",
+    "after_sha256": "fcea6ac6d460045b410efd8a3169f129d2a51bb534f1d0c3cdc8094af9abf8b9"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-058-android-20-android-leader.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/fdd6fc61ae391937cdc2a90f5cd33bf4a301ded962ea99b25b2177876ed5f4b6.webp",
+    "before_sha256": "fdd6fc61ae391937cdc2a90f5cd33bf4a301ded962ea99b25b2177876ed5f4b6",
+    "before_encoding": "raw",
+    "after_sha256": "88a7258fc3229f427a4ec91d8cec96ace7197edefe7f043f0c23de939a4382d1"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-059-android-20-the-genius.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a62eb710515998521401c002850808e7170f18092ec0b939ea17b5a0f29e213a.webp",
+    "before_sha256": "a62eb710515998521401c002850808e7170f18092ec0b939ea17b5a0f29e213a",
+    "before_encoding": "raw",
+    "after_sha256": "44c88f5fa89cac8a87a039e4250903d5dab8d1c3717a088d00a180e361824ee4"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-066-bulla-the-interested.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/90ac23ed2bab9372fa16dcee76723bb0686f2bdc3e1cc523246038815f87d798.webp",
+    "before_sha256": "90ac23ed2bab9372fa16dcee76723bb0686f2bdc3e1cc523246038815f87d798",
+    "before_encoding": "raw",
+    "after_sha256": "f816713d2d7be062350a3b3f1d9ffd18a80aa6d777c80f8b725c41ef8445e066"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-067-bulma-the-scientist.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/1ace9e417788d374c578ab33ac59828e44d3da70ebeb393e4d5552f9bbf009bd.webp",
+    "before_sha256": "1ace9e417788d374c578ab33ac59828e44d3da70ebeb393e4d5552f9bbf009bd",
+    "before_encoding": "raw",
+    "after_sha256": "8d34fb89d1819c695bf7e0096619b2f8d4d6ad251f980ffe28a6e8d1b50e04da"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-068-cell-overloaded.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/212e9b25667c28435943e42d86e6c0bc0a918939515a7009b1353bb968545cad.webp",
+    "before_sha256": "212e9b25667c28435943e42d86e6c0bc0a918939515a7009b1353bb968545cad",
+    "before_encoding": "raw",
+    "after_sha256": "068a59e80f25edc0ccf4feee4b11eaed7e170fb62c4de354f4ffd6504b038927"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-069-cell-resident-of-hfil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/2488cdf6d11553741f51da849f8bbd0bbf71be4fb0648db3cc798f455df679a1.webp",
+    "before_sha256": "2488cdf6d11553741f51da849f8bbd0bbf71be4fb0648db3cc798f455df679a1",
+    "before_encoding": "raw",
+    "after_sha256": "efd62b8abefd34c3965e843df45987e9ce9671806a59c56232b3d8aba39fbc18"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-070-chi-chi-the-defender.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/36d9d890e7f45d9ea4c9315d6e0cec61edd7b28d2672f16b47beca5222989581.webp",
+    "before_sha256": "36d9d890e7f45d9ea4c9315d6e0cec61edd7b28d2672f16b47beca5222989581",
+    "before_encoding": "raw",
+    "after_sha256": "9a14e32a134e6f750d96a65b7e4beb2dc89c154745e6075070c3e2d3e231e99d"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-071-dende-guardian.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/94e4ee7d049c2415ea2536bf9e06809bca651c5afc8773a4dd724900b5aa34b9.webp",
+    "before_sha256": "94e4ee7d049c2415ea2536bf9e06809bca651c5afc8773a4dd724900b5aa34b9",
+    "before_encoding": "raw",
+    "after_sha256": "d6408c2a90d6b29a24be108ae7857a726dc4224641cec4c2e7251be9c85cc789"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-072-frieza-resurrected.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/509c2608e3df34c4c22b9b1c29b573387b2e1ebba0db66a79b99d2de2002a61b.webp",
+    "before_sha256": "509c2608e3df34c4c22b9b1c29b573387b2e1ebba0db66a79b99d2de2002a61b",
+    "before_encoding": "raw",
+    "after_sha256": "efeb3e07f38bad61bff87d8168cbf5f897cb987a6279513c40a110901fcc09cd"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-073-frieza-the-maniacal.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/84c72b14162c10fcf3db584ddce073a9dd9170fad845def1c47491a6cd64f296.webp",
+    "before_sha256": "84c72b14162c10fcf3db584ddce073a9dd9170fad845def1c47491a6cd64f296",
+    "before_encoding": "raw",
+    "after_sha256": "5644c3af2bebab048c7992276b62676ff92f874605981ffb9d1b78e591db2f10"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-074-general-rilldo-the-assaulter.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/fda27e33fac29800502cb4c8b149ecc15d92c915e9a620bd4c05b05cc1ace548.webp",
+    "before_sha256": "fda27e33fac29800502cb4c8b149ecc15d92c915e9a620bd4c05b05cc1ace548",
+    "before_encoding": "raw",
+    "after_sha256": "0d33fb7ea5655d655aa07350a78b254945e249171494424f92afb3e19678d850"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-075-goku-the-heroic-fighter.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/65e349891cc77bd255ff9694d839f24fe7154225dd9e0a2eaddb7abbf2b48bf9.webp",
+    "before_sha256": "65e349891cc77bd255ff9694d839f24fe7154225dd9e0a2eaddb7abbf2b48bf9",
+    "before_encoding": "raw",
+    "after_sha256": "0a6be1de35d369f96a8a4e79b82003e0e970bb5d4bb5eeb1844d87bb05c5d29f"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-078-goten-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/9be03fd2ea06907973bb1ae5300396c757b14e32badbbfb4c75dabb5f38bfeab.webp",
+    "before_sha256": "9be03fd2ea06907973bb1ae5300396c757b14e32badbbfb4c75dabb5f38bfeab",
+    "before_encoding": "raw",
+    "after_sha256": "d109f7dfa6dab8a6137b6b5716715832d8eb1d690c6b00d23cb32ffd095eb35e"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-079-majuub-papayaman.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/fb758ccb166b1488f2be439fbc6a4208059ab3ab38378a05e317e2d4da317927.webp",
+    "before_sha256": "fb758ccb166b1488f2be439fbc6a4208059ab3ab38378a05e317e2d4da317927",
+    "before_encoding": "raw",
+    "after_sha256": "665bc751000bb37d0b6a19bfc083a3d290d2534796c60ba5638d1c8eec1ca2d3"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-080-maron.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/2ad0260e9d228edd0fbe68cd5e84b2567ccc410a26a6c61fd1ea96922a08059e.webp",
+    "before_sha256": "2ad0260e9d228edd0fbe68cd5e84b2567ccc410a26a6c61fd1ea96922a08059e",
+    "before_encoding": "raw",
+    "after_sha256": "19d2ced68ee374030c96f27d3062f8e344730f64ae24a6a54f42c115c4255300"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-087-pan-juvenile-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/63b510f37a2402a2b41c3acfda15a0d1d226017846ce073f758382d048c3f760.webp",
+    "before_sha256": "63b510f37a2402a2b41c3acfda15a0d1d226017846ce073f758382d048c3f760",
+    "before_encoding": "raw",
+    "after_sha256": "29b4345a3803dffe595319ad979872db15377c92ab38ffdcd3d3819bc338d47e"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-088-piccolo-earths-guardian.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/40c415feb47f5bf48258623c268fe4421dc176718375f8cc70d8773955114f11.webp",
+    "before_sha256": "40c415feb47f5bf48258623c268fe4421dc176718375f8cc70d8773955114f11",
+    "before_encoding": "raw",
+    "after_sha256": "8d676a89e9efc30b46a5f730ababe486106023bc5ffec52c339d0252e9fb3450"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-089-piccolo-synced.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/99853818f1512fe8273c50b4505f5e1df9b4b9433196d0a5436547db9e06542d.webp",
+    "before_sha256": "99853818f1512fe8273c50b4505f5e1df9b4b9433196d0a5436547db9e06542d",
+    "before_encoding": "raw",
+    "after_sha256": "c0557ed140ad01a2258b286a68dfd42b16d8e3c491775cb7353832203dec787a"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-095-super-android-17.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/134fe81dba7f49437ebf85a9bedbea6a178e9326c5a17a8776ea368ae108263c.webp",
+    "before_sha256": "134fe81dba7f49437ebf85a9bedbea6a178e9326c5a17a8776ea368ae108263c",
+    "before_encoding": "raw",
+    "after_sha256": "e5d525e73fea5aaf0786123deb18cc1b5e7ae884a0915a873b41ccc01ca315cc"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-096-super-android-17-the-mighty.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/51fbabe3dd5774c4f7614809187553937c38e026f568754f0dfaa7768975fe42.webp",
+    "before_sha256": "51fbabe3dd5774c4f7614809187553937c38e026f568754f0dfaa7768975fe42",
+    "before_encoding": "raw",
+    "after_sha256": "537e9aa227dcf696a963ba4c6b0bc598b2b715f8f872eef6cf191fe2fb17725b"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-097-super-android-17-the-wicked.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/ee8d2817a7cc217f78c0f7d0d773e4cd2f4fe01c140ff60e0e68ddd7a69f9701.webp",
+    "before_sha256": "ee8d2817a7cc217f78c0f7d0d773e4cd2f4fe01c140ff60e0e68ddd7a69f9701",
+    "before_encoding": "raw",
+    "after_sha256": "8305cbda0039a8d41d7d4dcfc769d819723d61096d34e620d9f41c27ef563ec2"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-100-trunks-battle-worn.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/aad7938b4afa5403c5e99b944df0a531e4f9de43ddd26ad5d6c049fd86c7024a.webp",
+    "before_sha256": "aad7938b4afa5403c5e99b944df0a531e4f9de43ddd26ad5d6c049fd86c7024a",
+    "before_encoding": "raw",
+    "after_sha256": "f85cf118331c2ecc0bf937ab67efa999084927471f49f098a777c60b0ff2dabc"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-101-vegeta-combat-ready.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/7af8ca696e4e8052f48d419c2eb973f54bdfb32a037c9a1136b9af2c844c998a.webp",
+    "before_sha256": "7af8ca696e4e8052f48d419c2eb973f54bdfb32a037c9a1136b9af2c844c998a",
+    "before_encoding": "raw",
+    "after_sha256": "f8095d287640e2d6d21cb7bc2f66ed23fd6e21f5b63340a3e942250cbf28388f"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-102-vegeta-saiyan-enraged.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/ee5960239e438af9a020b9eca187fe4ec16286c40b941f0e7e0d28b81658e83d.webp",
+    "before_sha256": "ee5960239e438af9a020b9eca187fe4ec16286c40b941f0e7e0d28b81658e83d",
+    "before_encoding": "raw",
+    "after_sha256": "7e1a941bd3b1b55696bc7327bdc6d1179193556ca7519edcc7f8410ceed9e7db"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-103-videl-super-hero.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a2bd8105dbed9ddb2adb5734d644ed412bb473385c8e7443aed9767803b77c38.webp",
+    "before_sha256": "a2bd8105dbed9ddb2adb5734d644ed412bb473385c8e7443aed9767803b77c38",
+    "before_encoding": "raw",
+    "after_sha256": "6f6e0fdc930eb362922ec40bfcfeff69790ba3bad16dedc96cad26d72c82934b"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-279-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/1f0437456a96901d67844a1f9e64c7737056663f591601c4021ec911c16b5bb2.webp",
+    "before_sha256": "1f0437456a96901d67844a1f9e64c7737056663f591601c4021ec911c16b5bb2",
+    "before_encoding": "raw",
+    "after_sha256": "c5c7f4e162c0c98da5db7b789ea568236feda831c8f68211e4dec11c68c2305e"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-281-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/84b7a20336f98d1cb8841f7b93137f73c8aeb23561b65c99ef4e26d9006e5335.webp",
+    "before_sha256": "84b7a20336f98d1cb8841f7b93137f73c8aeb23561b65c99ef4e26d9006e5335",
+    "before_encoding": "raw",
+    "after_sha256": "07fcd9b713ea93ff285ae69d4e373829ec479f778c25208ae5c8d54d1579f3b4"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-282-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/c7fbbfdd445a66ddfb823f2e1459c5f9a51e91d8d0994fd2b28205f906937c14.webp",
+    "before_sha256": "c7fbbfdd445a66ddfb823f2e1459c5f9a51e91d8d0994fd2b28205f906937c14",
+    "before_encoding": "raw",
+    "after_sha256": "fad3d742bbd2c07107837799c2d1952ce3c200e7a3d6e4ebf781ba903263f3f9"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-283-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/e787706fedff86da27b70308e57e6dce7b35d797576135fc2b626d76ee51b4db.webp",
+    "before_sha256": "e787706fedff86da27b70308e57e6dce7b35d797576135fc2b626d76ee51b4db",
+    "before_encoding": "raw",
+    "after_sha256": "7ffbc64a6fa48c24717fde3510ede54d8fa6872da2394c56e28d5dd204309936"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-284-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/68912c77a118514d7fc81e4a672122f4d64f819799632f343a01e49ce658719a.webp",
+    "before_sha256": "68912c77a118514d7fc81e4a672122f4d64f819799632f343a01e49ce658719a",
+    "before_encoding": "raw",
+    "after_sha256": "0dac45aced6aa810fb662f4325ac8e95a7c737e30ed7674792fa5305d07e0b6f"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-291-goku-energized-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/ac4f757f3d866db0704404688b11c4360af5d27b4846ad842ce718915e99aff7.webp",
+    "before_sha256": "ac4f757f3d866db0704404688b11c4360af5d27b4846ad842ce718915e99aff7",
+    "before_encoding": "raw",
+    "after_sha256": "31e568684fa646e8e9485c298f1635b23d92bc7337688bb46e655d24fe950106"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-293-pan-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/db3c28141597787def62e20aeeb91f7b22679c0b60fd14c0969435acfe543548.webp",
+    "before_sha256": "db3c28141597787def62e20aeeb91f7b22679c0b60fd14c0969435acfe543548",
+    "before_encoding": "raw",
+    "after_sha256": "1a30a316165e5559acff00ca4e2114c9fed2c083572e56baa722d8dc2aa98dd3"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-296-trunks-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a78c0f0a6ab14a881e01efca5b23ca36ca8e1dd91e45de8e9a0fdf5d7216eca2.webp",
+    "before_sha256": "a78c0f0a6ab14a881e01efca5b23ca36ca8e1dd91e45de8e9a0fdf5d7216eca2",
+    "before_encoding": "raw",
+    "after_sha256": "4dac6b1cb98559762b2809c113d6da8980650035cf06914ca837d3ba375199d9"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-301-majuub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/e294b35a78df2401bae189aaa3167ecc8436584c635c4739bc42ac60768ec9ee.webp",
+    "before_sha256": "e294b35a78df2401bae189aaa3167ecc8436584c635c4739bc42ac60768ec9ee",
+    "before_encoding": "raw",
+    "after_sha256": "468bfc6dc5d1c459f7327b9ce988623937025ad426958c7df4cb89cc337e4b13"
+  },
+  {
+    "path": "public/assets/cards/super-17-052-vegeta-the-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/0415a69b88f94e346d9045ef69670d341b43af9aa2f34d8f026dde5a9ebf9e6e.webp",
+    "before_sha256": "0415a69b88f94e346d9045ef69670d341b43af9aa2f34d8f026dde5a9ebf9e6e",
+    "before_encoding": "raw",
+    "after_sha256": "b7800004ab92dec71ef183d10349a074613ad38ec04d7fee72740bc6f681d0a8"
+  },
+  {
+    "path": "public/assets/cards/super-17-054-android-17-empowered-black-shirt.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/fe7d511bf5d1e73037e3938482f6d9ee0b8e20c09cd01e40c56f6175b532767c.webp",
+    "before_sha256": "fe7d511bf5d1e73037e3938482f6d9ee0b8e20c09cd01e40c56f6175b532767c",
+    "before_encoding": "raw",
+    "after_sha256": "ec7d4bda72110763e8fbcc1e4b7e7c890518073671d9d4e7ca1af3a75fa478c5"
+  },
+  {
+    "path": "public/assets/cards/super-17-054-android-17-empowered.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/9aebbd0ddd0fd94497edce23dfe03d8b15b1e0509e4ebc779bd24bfb54b12e15.webp",
+    "before_sha256": "9aebbd0ddd0fd94497edce23dfe03d8b15b1e0509e4ebc779bd24bfb54b12e15",
+    "before_encoding": "raw",
+    "after_sha256": "78a74d39ed863bb9c4d6066e0a7ee7887a5d141af20835201b773586422af997"
+  },
+  {
+    "path": "public/assets/cards/super-17-055-android-17-the-redesigned-black-shirt.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/37e8a382e64f1bfc4874f71531065bc778155f12321a66b6a9b1c5ae823f6d70.webp",
+    "before_sha256": "37e8a382e64f1bfc4874f71531065bc778155f12321a66b6a9b1c5ae823f6d70",
+    "before_encoding": "raw",
+    "after_sha256": "cf6fdb3d9b8e9e1c657631f895ec67539814165aec2c46771ad805f046ac2f57"
+  },
+  {
+    "path": "public/assets/cards/super-17-055-android-17-the-redesigned.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/7d167b4142999831f4bb370e5480a738035d4f44f0d3a1cc18fbf322ae0561d9.webp",
+    "before_sha256": "7d167b4142999831f4bb370e5480a738035d4f44f0d3a1cc18fbf322ae0561d9",
+    "before_encoding": "raw",
+    "after_sha256": "e6d69250ba00ac727d7d056ce1d7f4010c28b40482fe373a41297cceee4f8e88"
+  },
+  {
+    "path": "public/assets/cards/super-17-056-android-18-the-vengeful.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/73c8169083664c0a6a2a82f5ec227cbde27b1f5a3ba8b68c9cae9e17ad27c664.webp",
+    "before_sha256": "73c8169083664c0a6a2a82f5ec227cbde27b1f5a3ba8b68c9cae9e17ad27c664",
+    "before_encoding": "raw",
+    "after_sha256": "d0d18b86989d422cc32f594c3df67c66c16cb91b863a67741a15f8538e137e1c"
+  },
+  {
+    "path": "public/assets/cards/super-17-057-android-18-the-wife.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/e156255dbbc2fcf913f7131272d4136f33c80bc6fbd96114725d0d22b0f1fa3e.webp",
+    "before_sha256": "e156255dbbc2fcf913f7131272d4136f33c80bc6fbd96114725d0d22b0f1fa3e",
+    "before_encoding": "raw",
+    "after_sha256": "9f8f2fa3aa771e3ad748fc467a50b16ad49f11fe47da4e6bc9b5c9d5e7fb6b80"
+  },
+  {
+    "path": "public/assets/cards/super-17-058-android-20-android-leader.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/965277ccd7a413ed8d332c0d5c6ebf707af8baf60f75f4ce10bce370d0742c36.webp",
+    "before_sha256": "965277ccd7a413ed8d332c0d5c6ebf707af8baf60f75f4ce10bce370d0742c36",
+    "before_encoding": "raw",
+    "after_sha256": "27b63795ba1446f90bc8a503435162a02c9f1869fa56e22e9f9b7a518a60afd1"
+  },
+  {
+    "path": "public/assets/cards/super-17-059-android-20-the-genius.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/cd3bb541bcfc175f942b4cc614d09034988af20598de20fc46ae927f2538c032.webp",
+    "before_sha256": "cd3bb541bcfc175f942b4cc614d09034988af20598de20fc46ae927f2538c032",
+    "before_encoding": "raw",
+    "after_sha256": "3aba31707a81707ae82bcea4a9b96a8322c8543a09d05390178aee5dd601ea45"
+  },
+  {
+    "path": "public/assets/cards/super-17-066-bulla-the-interested.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/1aa632114d3a8def70ba7a9957763e98b31c7bb4db9860cd0921de7cab61eb99.webp",
+    "before_sha256": "1aa632114d3a8def70ba7a9957763e98b31c7bb4db9860cd0921de7cab61eb99",
+    "before_encoding": "raw",
+    "after_sha256": "f62283fc4695dd566ccb98e083250189fbae239ad9f83cb2b6ea11a1e7d8cd24"
+  },
+  {
+    "path": "public/assets/cards/super-17-067-bulma-the-scientist.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/e1ec6e5473398285c0ba74947b859a6f3a4c4aaea4a3d537ed4b24aa30657cf2.webp",
+    "before_sha256": "e1ec6e5473398285c0ba74947b859a6f3a4c4aaea4a3d537ed4b24aa30657cf2",
+    "before_encoding": "raw",
+    "after_sha256": "b90162fd9792e4a82a1d9d704e486a60cca9a573ab7a8dccbac7b5c09f6b9e8f"
+  },
+  {
+    "path": "public/assets/cards/super-17-068-cell-overloaded.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/7b8e2acba5e54240d69723ca6b5edf168010622120c88d15ac8fabec68d9996a.webp",
+    "before_sha256": "7b8e2acba5e54240d69723ca6b5edf168010622120c88d15ac8fabec68d9996a",
+    "before_encoding": "raw",
+    "after_sha256": "f9cf42d9e0613b3427d3647f6bc837d87778be2675c68016b8c0a1ef94dab9fa"
+  },
+  {
+    "path": "public/assets/cards/super-17-069-cell-resident-of-hfil.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/dbe90241f213fb74f11a323eb19b5b63c73b27d4dc76e61611c4fc9c4f16bf7c.webp",
+    "before_sha256": "dbe90241f213fb74f11a323eb19b5b63c73b27d4dc76e61611c4fc9c4f16bf7c",
+    "before_encoding": "raw",
+    "after_sha256": "1ebf9dc178769c83f97d5a73330b79b4d18ace3fec6dc0d1e632104b884d6e87"
+  },
+  {
+    "path": "public/assets/cards/super-17-070-chi-chi-the-defender.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/5479df5694f6692f5985291bb817c22072370b3bb95071f92c9989e9370e7406.webp",
+    "before_sha256": "5479df5694f6692f5985291bb817c22072370b3bb95071f92c9989e9370e7406",
+    "before_encoding": "raw",
+    "after_sha256": "70ee1f83accd4aa15c034f8d1fbd3fc4c52b6a9b1469821c19d8552937305f95"
+  },
+  {
+    "path": "public/assets/cards/super-17-071-dende-guardian.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/f870a41411597742e87497959f8c4ac8ae3ec99f4c4d24471106368e0e7f850b.webp",
+    "before_sha256": "f870a41411597742e87497959f8c4ac8ae3ec99f4c4d24471106368e0e7f850b",
+    "before_encoding": "raw",
+    "after_sha256": "34736f42f3d435cfc5d6f526c3e19cb90d9db08f052679c46973d1a58d944c6d"
+  },
+  {
+    "path": "public/assets/cards/super-17-072-frieza-resurrected.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/0f5a5c08cd9854e25a7147cb3292382c6f95f58be4d551965a25ed7a670c90c5.webp",
+    "before_sha256": "0f5a5c08cd9854e25a7147cb3292382c6f95f58be4d551965a25ed7a670c90c5",
+    "before_encoding": "raw",
+    "after_sha256": "bdd9f7748aa0e5d786dd60ea47ca96e442b10e41719e2d24bf5c42ea4be30e69"
+  },
+  {
+    "path": "public/assets/cards/super-17-073-frieza-the-maniacal.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a19cbbb7b6e12a05d2ec4273092385e800ac00fee08bd507198236e254cf9710.webp",
+    "before_sha256": "a19cbbb7b6e12a05d2ec4273092385e800ac00fee08bd507198236e254cf9710",
+    "before_encoding": "raw",
+    "after_sha256": "5e2750e5fb87ceb4c174828c49301a467cfdc07b13fc21bb8a05681336f1b022"
+  },
+  {
+    "path": "public/assets/cards/super-17-074-general-rilldo-the-assaulter.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/f9040ec4dcd5d95bdaea317e129e6bee14df584c589a16eb0ffa95fe83414551.webp",
+    "before_sha256": "f9040ec4dcd5d95bdaea317e129e6bee14df584c589a16eb0ffa95fe83414551",
+    "before_encoding": "raw",
+    "after_sha256": "e4ef5df688f4ea93d9964311a9ea029bdf2093a78364afa501c8cc25a0dee331"
+  },
+  {
+    "path": "public/assets/cards/super-17-075-goku-the-heroic-fighter.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/b9971d8dbd47c566f512b50e296e1b0eb1cb2d77e764f800620799b0e555110f.webp",
+    "before_sha256": "b9971d8dbd47c566f512b50e296e1b0eb1cb2d77e764f800620799b0e555110f",
+    "before_encoding": "raw",
+    "after_sha256": "abe6d65a3fe038748f384760039e5b8bd2e7936a706269d25f21e1874984e248"
+  },
+  {
+    "path": "public/assets/cards/super-17-078-goten-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/0b4347c0716217b64db76585cb8d84af6f52ae48dab4c2c873ffe16db4747f21.webp",
+    "before_sha256": "0b4347c0716217b64db76585cb8d84af6f52ae48dab4c2c873ffe16db4747f21",
+    "before_encoding": "raw",
+    "after_sha256": "31a33b37886e25a3eb1a04b22464178ecb73a41f737d17fcb7ce0c42df4cd016"
+  },
+  {
+    "path": "public/assets/cards/super-17-079-majuub-papayaman.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/741c802b665c00cb5543786405fd73c5fe6a011a49758e3cd9ae5a69b195643e.webp",
+    "before_sha256": "741c802b665c00cb5543786405fd73c5fe6a011a49758e3cd9ae5a69b195643e",
+    "before_encoding": "raw",
+    "after_sha256": "e259e0d57570766a0ff99057d1b4ee0fa806a923108ae561449a17c011766c98"
+  },
+  {
+    "path": "public/assets/cards/super-17-080-maron.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/c4b2ead56ba531cb459be10efef94dbae24327a7ac8681c6317b1e7782d5323f.webp",
+    "before_sha256": "c4b2ead56ba531cb459be10efef94dbae24327a7ac8681c6317b1e7782d5323f",
+    "before_encoding": "raw",
+    "after_sha256": "210dd22241efd3df27b4d24154e8094d1d96f494b97ba97cf8de1dffae99b2ce"
+  },
+  {
+    "path": "public/assets/cards/super-17-087-pan-juvenile-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/9baf0d2701e5a248e475f7b04b521f91262e0b39aa200494a9075faa8dec1980.webp",
+    "before_sha256": "9baf0d2701e5a248e475f7b04b521f91262e0b39aa200494a9075faa8dec1980",
+    "before_encoding": "raw",
+    "after_sha256": "5a1ffbbe8e0411474af845e25bd4e59367287dc06593c9b5cc48998af4669b25"
+  },
+  {
+    "path": "public/assets/cards/super-17-088-piccolo-earths-guardian.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/623734aaf6e4ae09a9bfcb84afeb558dc976e1a2761b2c0af3c4ef7092cf971c.webp",
+    "before_sha256": "623734aaf6e4ae09a9bfcb84afeb558dc976e1a2761b2c0af3c4ef7092cf971c",
+    "before_encoding": "raw",
+    "after_sha256": "c968fe23e31dc939c85077aa1ad01f9e988685f26ee660a3d2418ebbf4287908"
+  },
+  {
+    "path": "public/assets/cards/super-17-089-piccolo-synced.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/3c73c0d2a05fa827ccc806bab4bff8b4cfdd48f25ba81ec2195d366c9bb2e0f8.webp",
+    "before_sha256": "3c73c0d2a05fa827ccc806bab4bff8b4cfdd48f25ba81ec2195d366c9bb2e0f8",
+    "before_encoding": "raw",
+    "after_sha256": "11e79e33c660185db73167978e42b29c14fc1be80b591457fe0b8d76f2451004"
+  },
+  {
+    "path": "public/assets/cards/super-17-095-super-android-17.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/45c03fd18ed47a986617a3bd3e6538ababd231d6cbdab4300c8ec5bc76411d04.webp",
+    "before_sha256": "45c03fd18ed47a986617a3bd3e6538ababd231d6cbdab4300c8ec5bc76411d04",
+    "before_encoding": "raw",
+    "after_sha256": "32d64b263def2732240b8473f6d18bf914d8f0d1937d3ac2a76f62b8d3664c4a"
+  },
+  {
+    "path": "public/assets/cards/super-17-096-super-android-17-the-mighty.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/bfa6721512391fc408b05fd60c29795dc5f1c0dfd3ef60772cb6f410316e9fd7.webp",
+    "before_sha256": "bfa6721512391fc408b05fd60c29795dc5f1c0dfd3ef60772cb6f410316e9fd7",
+    "before_encoding": "raw",
+    "after_sha256": "01675d8279ad0ab7b0976ffe42787424b8a9a2378a80f37468a32297fce2c3d2"
+  },
+  {
+    "path": "public/assets/cards/super-17-097-super-android-17-the-wicked.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/4ead75f2ac8d1e3f7b4dbea494d0fcbd8b8b93ba7e7d1c89aac0dcaf7848c4d8.webp",
+    "before_sha256": "4ead75f2ac8d1e3f7b4dbea494d0fcbd8b8b93ba7e7d1c89aac0dcaf7848c4d8",
+    "before_encoding": "raw",
+    "after_sha256": "f4218b95f92aa66eba04c203fe1d4493af5e6750711964ded054e0f068b4957b"
+  },
+  {
+    "path": "public/assets/cards/super-17-100-trunks-battle-worn.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a5577b160595dba77b14727e46b41da01f3b23cd4755b7785efb0ca6f6e19b8b.webp",
+    "before_sha256": "a5577b160595dba77b14727e46b41da01f3b23cd4755b7785efb0ca6f6e19b8b",
+    "before_encoding": "raw",
+    "after_sha256": "7f79c7bd2dfc30d598be5b5937b63b0716fc312d5e4eb4e9452f6a092a0e5b82"
+  },
+  {
+    "path": "public/assets/cards/super-17-101-vegeta-combat-ready.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/1451647251a2af902eadde29f7a12a638d810368e7d76023c164fb0a42950dd4.webp",
+    "before_sha256": "1451647251a2af902eadde29f7a12a638d810368e7d76023c164fb0a42950dd4",
+    "before_encoding": "raw",
+    "after_sha256": "43798cce5942ba5370ad2f845b94d67d7e7a12b5045646a371e4ae354a02d37a"
+  },
+  {
+    "path": "public/assets/cards/super-17-102-vegeta-saiyan-enraged.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/72b1fe670c3811f35d17bb09e41fdd9e59c143d664e6530794137c9829620bef.webp",
+    "before_sha256": "72b1fe670c3811f35d17bb09e41fdd9e59c143d664e6530794137c9829620bef",
+    "before_encoding": "raw",
+    "after_sha256": "4ba4c8543c84b1dab0ce4e859282913e7cfee436deb1b6f0438ff7d6079e5202"
+  },
+  {
+    "path": "public/assets/cards/super-17-103-videl-super-hero.webp",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a8c1fd7aeb781bfc4f5472804439eb6800015c53c645f998e36f0dcf66ecf974.webp",
+    "before_sha256": "a8c1fd7aeb781bfc4f5472804439eb6800015c53c645f998e36f0dcf66ecf974",
+    "before_encoding": "raw",
+    "after_sha256": "ba5cda2eb6e90acc3ecfda6f9d6ee6cabdb7ae5d5c463d90858468926abfc087"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/b19e28bc5ae1389db42fccd26414606cb40c67f6fd80056b5f9f32388b6d2b36.js",
+    "before_sha256": "b19e28bc5ae1389db42fccd26414606cb40c67f6fd80056b5f9f32388b6d2b36",
+    "before_encoding": "raw",
+    "after_sha256": "a6fda80986441d957b6c7a8a5fbdd98d888ea36874d9fa1c9f226196545a0da6"
+  },
+  {
+    "path": "public/cards/super-17-051-100-artwork-variants.json",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/a200f844b7baeade34c372384b363b94b545139af6b225052a4858ce5b3a5736.json",
+    "before_sha256": "a200f844b7baeade34c372384b363b94b545139af6b225052a4858ce5b3a5736",
+    "before_encoding": "raw",
+    "after_sha256": "63bc9be33e750667e15aa57a163cd3a8dff1f453f0a36f9827d012d5e5318331"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-gt-personality-placement/history/b1c3a27071b2d5894f4a174107b32b835d2e27694f8cbce967b8610d24419549.json",
+    "before_sha256": "b1c3a27071b2d5894f4a174107b32b835d2e27694f8cbce967b8610d24419549",
+    "before_encoding": "raw",
+    "after_sha256": "55ffbea16488fb3e89d01e48b2fb4abae1037b38bc790aca28f422f64e3de713"
+  }
+]

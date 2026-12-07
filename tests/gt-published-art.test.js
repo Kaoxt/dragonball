@@ -1,8 +1,7 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readBeforePlacement as readFileSync, catalog} from './helpers/pre-gt-personality-placement.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
 import changes from '../tools/card-corrections/v3-gt-published-art/active.json' with {type:'json'};
 import {readPriorFile} from './helpers/pre-gt-published-art.js';
 

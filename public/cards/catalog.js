@@ -77170,8 +77170,8 @@ export const catalog = [
       732500,
       760000
     ],
-    "image": "/assets/cards/baby-254-baby.webp?v=c1b50c5e6861",
-    "downloadImage": "/assets/cards/downloads/baby-254-baby.webp?v=8886683944f1"
+    "image": "/assets/cards/baby-254-baby.webp?v=a9f0100cdd86",
+    "downloadImage": "/assets/cards/downloads/baby-254-baby.webp?v=456ed21b80ba"
   },
   {
     "id": "baby-255-baby",
@@ -78028,8 +78028,8 @@ export const catalog = [
       6950000,
       7200000
     ],
-    "image": "/assets/cards/baby-267-goku-super-saiyan.webp?v=7a8ee2ab0465",
-    "downloadImage": "/assets/cards/downloads/baby-267-goku-super-saiyan.webp?v=0722b9eb3a44"
+    "image": "/assets/cards/baby-267-goku-super-saiyan.webp?v=49887329e66b",
+    "downloadImage": "/assets/cards/downloads/baby-267-goku-super-saiyan.webp?v=e80ef4e68c1e"
   },
   {
     "id": "baby-268-goku-super-saiyan-3",
@@ -79071,12 +79071,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "59fae596f6f1565f"
+      "revision": "3b963e04d7916b80"
     },
-    "image": "/assets/cards/baby-279-baby.webp?v=db1f8501a619",
-    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=1f0437456a96",
-    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=03c8ca0549d2",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=c4deef49c98b"
+    "image": "/assets/cards/baby-279-baby.webp?v=963068c6a908",
+    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=c5c7f4e162c0",
+    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=c76a35383e65",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=885e964a2723"
   },
   {
     "id": "baby-280-baby",
@@ -79456,12 +79456,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "9b55f7ef1b9edd61"
+      "revision": "de9f6e8c5852c1f2"
     },
-    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=0b3a8af7b756",
-    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=84b7a20336f9",
-    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=5b987bf32509",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=95a8bf10f62b"
+    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=f74634ec3a3f",
+    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=07fcd9b713ea",
+    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=892ca9534a40",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=88ec532fa468"
   },
   {
     "id": "baby-282-baby-vegeta",
@@ -79642,12 +79642,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "5b0d5c77e4b9b26e"
+      "revision": "e3ea936d0383c869"
     },
-    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=f95e9916d94b",
-    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=c7fbbfdd445a",
-    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=62f624cd8b46",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=28a028c69c79"
+    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=3e653437a618",
+    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=fad3d742bbd2",
+    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=6888386c9aa3",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=da8e517b0b0a"
   },
   {
     "id": "baby-283-baby-vegeta",
@@ -79835,12 +79835,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "0faf232ecf5c6957"
+      "revision": "1cf0b77ba5f69708"
     },
-    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=6445b68e1ac1",
-    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=e787706fedff",
-    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=7367f682844d",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=c989415d8380"
+    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=1966ef68e3ae",
+    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=7ffbc64a6fa4",
+    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=0f3a87f5fa19",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=e9d3e1a45e3f"
   },
   {
     "id": "baby-284-dr-myuu",
@@ -80021,12 +80021,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "5e62307542b0a2e7"
+      "revision": "e26d21386e059c9b"
     },
-    "image": "/assets/cards/baby-284-dr-myuu.webp?v=2903fb43e684",
-    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=68912c77a118",
-    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=bf0ef6783d34",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=53487a409306"
+    "image": "/assets/cards/baby-284-dr-myuu.webp?v=7507e7f2c1c2",
+    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=0dac45aced6a",
+    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=f464fa5bb888",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=b1a8b17d5875"
   },
   {
     "id": "baby-285-dr-myuu",
@@ -81343,12 +81343,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "887aa894c8c2ed63"
+      "revision": "fda529a55459d14e"
     },
-    "image": "/assets/cards/baby-291-goku-energized.webp?v=8da177c026e6",
-    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=ac4f757f3d86",
-    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=9927338403be",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=8f1f21a23714"
+    "image": "/assets/cards/baby-291-goku-energized.webp?v=5792883d232d",
+    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=31e568684fa6",
+    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=e0a40bbdb026",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=f9dfbc55c82c"
   },
   {
     "id": "baby-292-goku-earth-s-protector",
@@ -81735,12 +81735,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "cc25e674d0611f9d"
+      "revision": "869b350494ad9f2d"
     },
-    "image": "/assets/cards/baby-293-pan.webp?v=de137c432ce5",
-    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=db3c28141597",
-    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=680e71b74631",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=9e03341dd318"
+    "image": "/assets/cards/baby-293-pan.webp?v=63bafebf8bce",
+    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=1a30a316165e",
+    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=bccf52587771",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=6c31c818d333"
   },
   {
     "id": "baby-294-pan-the-agile",
@@ -82293,12 +82293,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "3f43f780cc66662c"
+      "revision": "51813ad37dc1740f"
     },
-    "image": "/assets/cards/baby-296-trunks.webp?v=0da65d57a636",
-    "foilImage": "/assets/cards/foil/baby-296-trunks-foil.webp?v=a78c0f0a6ab1",
-    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=c1693c8e579d",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil.webp?v=a1a2313d0593"
+    "image": "/assets/cards/baby-296-trunks.webp?v=38acb473bcd9",
+    "foilImage": "/assets/cards/foil/baby-296-trunks-foil.webp?v=4dac6b1cb985",
+    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=d9027808d83a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil.webp?v=e6bb7ef54867"
   },
   {
     "id": "baby-297-trunks-teen-saiyan",
@@ -83243,12 +83243,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "84b0d62d88d72237"
+      "revision": "554d2f10e9bab002"
     },
-    "image": "/assets/cards/baby-301-majuub.webp?v=81ce56a1efe4",
-    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=e294b35a78df",
-    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=c6ae92a8641f",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=3d77126f43b4"
+    "image": "/assets/cards/baby-301-majuub.webp?v=c5753da3c2dd",
+    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=468bfc6dc5d1",
+    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=009ab3448bb5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=778041825123"
   },
   {
     "id": "baby-m1-a-simple-wish",
@@ -83586,8 +83586,8 @@ export const catalog = [
         "modifier": 6
       }
     },
-    "image": "/assets/cards/baby-m11-broly.webp?v=0a21d206838b",
-    "downloadImage": "/assets/cards/downloads/baby-m11-broly.webp?v=64b1ff129733",
+    "image": "/assets/cards/baby-m11-broly.webp?v=580fc3d3835f",
+    "downloadImage": "/assets/cards/downloads/baby-m11-broly.webp?v=c15e98f85125",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22643_carte.jpg"
   },
@@ -83645,8 +83645,8 @@ export const catalog = [
       "life_cards": 15,
       "stages": null
     },
-    "image": "/assets/cards/baby-m12-broly.webp?v=55851d672739",
-    "downloadImage": "/assets/cards/downloads/baby-m12-broly.webp?v=57e393219c8f",
+    "image": "/assets/cards/baby-m12-broly.webp?v=11a42287d474",
+    "downloadImage": "/assets/cards/downloads/baby-m12-broly.webp?v=979e82ee785c",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22644_carte.jpg"
   },
@@ -83821,8 +83821,8 @@ export const catalog = [
       "life_cards": 15,
       "stages": null
     },
-    "image": "/assets/cards/baby-m15-broly.webp?v=33b10b2a5fca",
-    "downloadImage": "/assets/cards/downloads/baby-m15-broly.webp?v=d435c7933202",
+    "image": "/assets/cards/baby-m15-broly.webp?v=6c64e5cbb9b4",
+    "downloadImage": "/assets/cards/downloads/baby-m15-broly.webp?v=62a3c0908ecb",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22649_carte.jpg"
   },
@@ -83989,8 +83989,8 @@ export const catalog = [
       "life_cards": 10,
       "stages": null
     },
-    "image": "/assets/cards/baby-m20-krillin.webp?v=3edd4da721cc",
-    "downloadImage": "/assets/cards/downloads/baby-m20-krillin.webp?v=44d79e0e3cfd",
+    "image": "/assets/cards/baby-m20-krillin.webp?v=167f45c72dcc",
+    "downloadImage": "/assets/cards/downloads/baby-m20-krillin.webp?v=3a64c2bb2b73",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22657_carte.jpg"
   },
@@ -85749,8 +85749,8 @@ export const catalog = [
       6600000,
       6700000
     ],
-    "image": "/assets/cards/baby-pre6-vegeta-super-saiyan.webp?v=090eea34a956",
-    "downloadImage": "/assets/cards/downloads/baby-pre6-vegeta-super-saiyan.webp?v=f2ce75081b9a",
+    "image": "/assets/cards/baby-pre6-vegeta-super-saiyan.webp?v=4facb4146df8",
+    "downloadImage": "/assets/cards/downloads/baby-pre6-vegeta-super-saiyan.webp?v=5cdf0f82a053",
     "promoCategory": "Super 17 Saga Previews",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22608_carte.jpg"
   },
@@ -86966,8 +86966,8 @@ export const catalog = [
       15,
       16
     ],
-    "image": "/assets/cards/baby-op10-valese.webp?v=a95bed6e9646",
-    "downloadImage": "/assets/cards/downloads/baby-op10-valese.webp?v=38eaa9227bc9",
+    "image": "/assets/cards/baby-op10-valese.webp?v=0cfc9a2b70a9",
+    "downloadImage": "/assets/cards/downloads/baby-op10-valese.webp?v=fea61b5de2f9",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op10-valese-lv-1-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op10-valese-lv-1_OP10_Valese_Lv._1.jpg?v=1795702287"
@@ -93426,8 +93426,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-052-vegeta-the-saiyan.webp?v=0415a69b88f9",
-    "downloadImage": "/assets/cards/downloads/super-17-052-vegeta-the-saiyan.webp?v=e2a504cfaf77",
+    "image": "/assets/cards/super-17-052-vegeta-the-saiyan.webp?v=b7800004ab92",
+    "downloadImage": "/assets/cards/downloads/super-17-052-vegeta-the-saiyan.webp?v=223c79f6a3aa",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93532,8 +93532,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-054-android-17-empowered.webp?v=9aebbd0ddd0f",
-    "downloadImage": "/assets/cards/downloads/super-17-054-android-17-empowered.webp?v=12e3aa9e7aca",
+    "image": "/assets/cards/super-17-054-android-17-empowered.webp?v=78a74d39ed86",
+    "downloadImage": "/assets/cards/downloads/super-17-054-android-17-empowered.webp?v=ad33dccfb8ff",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93602,8 +93602,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-055-android-17-the-redesigned.webp?v=7d167b414299",
-    "downloadImage": "/assets/cards/downloads/super-17-055-android-17-the-redesigned.webp?v=6757bd58880c",
+    "image": "/assets/cards/super-17-055-android-17-the-redesigned.webp?v=e6d69250ba00",
+    "downloadImage": "/assets/cards/downloads/super-17-055-android-17-the-redesigned.webp?v=a1ebb5097e93",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93676,8 +93676,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-056-android-18-the-vengeful.webp?v=73c816908366",
-    "downloadImage": "/assets/cards/downloads/super-17-056-android-18-the-vengeful.webp?v=1a2931bbd36a",
+    "image": "/assets/cards/super-17-056-android-18-the-vengeful.webp?v=d0d18b86989d",
+    "downloadImage": "/assets/cards/downloads/super-17-056-android-18-the-vengeful.webp?v=6b38c6cbacbf",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93746,8 +93746,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-057-android-18-the-wife.webp?v=e156255dbbc2",
-    "downloadImage": "/assets/cards/downloads/super-17-057-android-18-the-wife.webp?v=e4f6767b602b",
+    "image": "/assets/cards/super-17-057-android-18-the-wife.webp?v=9f8f2fa3aa77",
+    "downloadImage": "/assets/cards/downloads/super-17-057-android-18-the-wife.webp?v=fcea6ac6d460",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93823,8 +93823,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-058-android-20-android-leader.webp?v=965277ccd7a4",
-    "downloadImage": "/assets/cards/downloads/super-17-058-android-20-android-leader.webp?v=fdd6fc61ae39",
+    "image": "/assets/cards/super-17-058-android-20-android-leader.webp?v=27b63795ba14",
+    "downloadImage": "/assets/cards/downloads/super-17-058-android-20-android-leader.webp?v=88a7258fc322",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93893,8 +93893,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-059-android-20-the-genius.webp?v=cd3bb541bcfc",
-    "downloadImage": "/assets/cards/downloads/super-17-059-android-20-the-genius.webp?v=a62eb7105159",
+    "image": "/assets/cards/super-17-059-android-20-the-genius.webp?v=3aba31707a81",
+    "downloadImage": "/assets/cards/downloads/super-17-059-android-20-the-genius.webp?v=44c88f5fa89c",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95164,8 +95164,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-066-bulla-the-interested.webp?v=1aa632114d3a",
-    "downloadImage": "/assets/cards/downloads/super-17-066-bulla-the-interested.webp?v=90ac23ed2bab",
+    "image": "/assets/cards/super-17-066-bulla-the-interested.webp?v=f62283fc4695",
+    "downloadImage": "/assets/cards/downloads/super-17-066-bulla-the-interested.webp?v=f816713d2d7b",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95234,8 +95234,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-067-bulma-the-scientist.webp?v=e1ec6e547339",
-    "downloadImage": "/assets/cards/downloads/super-17-067-bulma-the-scientist.webp?v=1ace9e417788",
+    "image": "/assets/cards/super-17-067-bulma-the-scientist.webp?v=b90162fd9792",
+    "downloadImage": "/assets/cards/downloads/super-17-067-bulma-the-scientist.webp?v=8d34fb89d181",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95304,8 +95304,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-068-cell-overloaded.webp?v=7b8e2acba5e5",
-    "downloadImage": "/assets/cards/downloads/super-17-068-cell-overloaded.webp?v=212e9b25667c",
+    "image": "/assets/cards/super-17-068-cell-overloaded.webp?v=f9cf42d9e061",
+    "downloadImage": "/assets/cards/downloads/super-17-068-cell-overloaded.webp?v=068a59e80f25",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95378,8 +95378,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-069-cell-resident-of-hfil.webp?v=dbe90241f213",
-    "downloadImage": "/assets/cards/downloads/super-17-069-cell-resident-of-hfil.webp?v=2488cdf6d115",
+    "image": "/assets/cards/super-17-069-cell-resident-of-hfil.webp?v=1ebf9dc17876",
+    "downloadImage": "/assets/cards/downloads/super-17-069-cell-resident-of-hfil.webp?v=efd62b8abefd",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95452,8 +95452,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-070-chi-chi-the-defender.webp?v=5479df5694f6",
-    "downloadImage": "/assets/cards/downloads/super-17-070-chi-chi-the-defender.webp?v=36d9d890e7f4",
+    "image": "/assets/cards/super-17-070-chi-chi-the-defender.webp?v=70ee1f83accd",
+    "downloadImage": "/assets/cards/downloads/super-17-070-chi-chi-the-defender.webp?v=9a14e32a134e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95523,8 +95523,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-071-dende-guardian.webp?v=f870a4141159",
-    "downloadImage": "/assets/cards/downloads/super-17-071-dende-guardian.webp?v=94e4ee7d049c",
+    "image": "/assets/cards/super-17-071-dende-guardian.webp?v=34736f42f3d4",
+    "downloadImage": "/assets/cards/downloads/super-17-071-dende-guardian.webp?v=d6408c2a90d6",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95593,8 +95593,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-072-frieza-resurrected.webp?v=0f5a5c08cd98",
-    "downloadImage": "/assets/cards/downloads/super-17-072-frieza-resurrected.webp?v=509c2608e3df",
+    "image": "/assets/cards/super-17-072-frieza-resurrected.webp?v=bdd9f7748aa0",
+    "downloadImage": "/assets/cards/downloads/super-17-072-frieza-resurrected.webp?v=efeb3e07f38b",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95670,8 +95670,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-073-frieza-the-maniacal.webp?v=a19cbbb7b6e1",
-    "downloadImage": "/assets/cards/downloads/super-17-073-frieza-the-maniacal.webp?v=84c72b14162c",
+    "image": "/assets/cards/super-17-073-frieza-the-maniacal.webp?v=5e2750e5fb87",
+    "downloadImage": "/assets/cards/downloads/super-17-073-frieza-the-maniacal.webp?v=5644c3af2beb",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95747,8 +95747,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-074-general-rilldo-the-assaulter.webp?v=f9040ec4dcd5",
-    "downloadImage": "/assets/cards/downloads/super-17-074-general-rilldo-the-assaulter.webp?v=fda27e33fac2",
+    "image": "/assets/cards/super-17-074-general-rilldo-the-assaulter.webp?v=e4ef5df688f4",
+    "downloadImage": "/assets/cards/downloads/super-17-074-general-rilldo-the-assaulter.webp?v=0d33fb7ea565",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95817,8 +95817,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-075-goku-the-heroic-fighter.webp?v=b9971d8dbd47",
-    "downloadImage": "/assets/cards/downloads/super-17-075-goku-the-heroic-fighter.webp?v=65e349891cc7",
+    "image": "/assets/cards/super-17-075-goku-the-heroic-fighter.webp?v=abe6d65a3fe0",
+    "downloadImage": "/assets/cards/downloads/super-17-075-goku-the-heroic-fighter.webp?v=0a6be1de35d3",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95943,8 +95943,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-078-goten-super-saiyan.webp?v=0b4347c07162",
-    "downloadImage": "/assets/cards/downloads/super-17-078-goten-super-saiyan.webp?v=9be03fd2ea06",
+    "image": "/assets/cards/super-17-078-goten-super-saiyan.webp?v=31a33b37886e",
+    "downloadImage": "/assets/cards/downloads/super-17-078-goten-super-saiyan.webp?v=d109f7dfa6da",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -96017,8 +96017,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-079-majuub-papayaman.webp?v=741c802b665c",
-    "downloadImage": "/assets/cards/downloads/super-17-079-majuub-papayaman.webp?v=fb758ccb166b",
+    "image": "/assets/cards/super-17-079-majuub-papayaman.webp?v=e259e0d57570",
+    "downloadImage": "/assets/cards/downloads/super-17-079-majuub-papayaman.webp?v=665bc751000b",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -96087,8 +96087,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-080-maron.webp?v=c4b2ead56ba5",
-    "downloadImage": "/assets/cards/downloads/super-17-080-maron.webp?v=2ad0260e9d22",
+    "image": "/assets/cards/super-17-080-maron.webp?v=210dd22241ef",
+    "downloadImage": "/assets/cards/downloads/super-17-080-maron.webp?v=19d2ced68ee3",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -98485,8 +98485,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-087-pan-juvenile-saiyan.webp?v=9baf0d2701e5",
-    "downloadImage": "/assets/cards/downloads/super-17-087-pan-juvenile-saiyan.webp?v=63b510f37a24",
+    "image": "/assets/cards/super-17-087-pan-juvenile-saiyan.webp?v=5a1ffbbe8e04",
+    "downloadImage": "/assets/cards/downloads/super-17-087-pan-juvenile-saiyan.webp?v=29b4345a3803",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -98562,8 +98562,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-088-piccolo-earths-guardian.webp?v=623734aaf6e4",
-    "downloadImage": "/assets/cards/downloads/super-17-088-piccolo-earths-guardian.webp?v=40c415feb47f",
+    "image": "/assets/cards/super-17-088-piccolo-earths-guardian.webp?v=c968fe23e31d",
+    "downloadImage": "/assets/cards/downloads/super-17-088-piccolo-earths-guardian.webp?v=8d676a89e9ef",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -98632,8 +98632,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-089-piccolo-synced.webp?v=3c73c0d2a05f",
-    "downloadImage": "/assets/cards/downloads/super-17-089-piccolo-synced.webp?v=99853818f151",
+    "image": "/assets/cards/super-17-089-piccolo-synced.webp?v=11e79e33c660",
+    "downloadImage": "/assets/cards/downloads/super-17-089-piccolo-synced.webp?v=c0557ed140ad",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -100374,8 +100374,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-095-super-android-17.webp?v=45c03fd18ed4",
-    "downloadImage": "/assets/cards/downloads/super-17-095-super-android-17.webp?v=134fe81dba7f",
+    "image": "/assets/cards/super-17-095-super-android-17.webp?v=32d64b263def",
+    "downloadImage": "/assets/cards/downloads/super-17-095-super-android-17.webp?v=e5d525e73fea",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -100447,8 +100447,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-096-super-android-17-the-mighty.webp?v=bfa672151239",
-    "downloadImage": "/assets/cards/downloads/super-17-096-super-android-17-the-mighty.webp?v=51fbabe3dd57",
+    "image": "/assets/cards/super-17-096-super-android-17-the-mighty.webp?v=01675d8279ad",
+    "downloadImage": "/assets/cards/downloads/super-17-096-super-android-17-the-mighty.webp?v=537e9aa227dc",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -100520,8 +100520,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-097-super-android-17-the-wicked.webp?v=4ead75f2ac8d",
-    "downloadImage": "/assets/cards/downloads/super-17-097-super-android-17-the-wicked.webp?v=ee8d2817a7cc",
+    "image": "/assets/cards/super-17-097-super-android-17-the-wicked.webp?v=f4218b95f92a",
+    "downloadImage": "/assets/cards/downloads/super-17-097-super-android-17-the-wicked.webp?v=8305cbda0039",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -102365,8 +102365,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-100-trunks-battle-worn.webp?v=a5577b160595",
-    "downloadImage": "/assets/cards/downloads/super-17-100-trunks-battle-worn.webp?v=aad7938b4afa",
+    "image": "/assets/cards/super-17-100-trunks-battle-worn.webp?v=7f79c7bd2dfc",
+    "downloadImage": "/assets/cards/downloads/super-17-100-trunks-battle-worn.webp?v=f85cf118331c",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -102435,8 +102435,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-101-vegeta-combat-ready.webp?v=1451647251a2",
-    "downloadImage": "/assets/cards/downloads/super-17-101-vegeta-combat-ready.webp?v=7af8ca696e4e",
+    "image": "/assets/cards/super-17-101-vegeta-combat-ready.webp?v=43798cce5942",
+    "downloadImage": "/assets/cards/downloads/super-17-101-vegeta-combat-ready.webp?v=f8095d287640",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -102505,8 +102505,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-102-vegeta-saiyan-enraged.webp?v=72b1fe670c38",
-    "downloadImage": "/assets/cards/downloads/super-17-102-vegeta-saiyan-enraged.webp?v=ee5960239e43",
+    "image": "/assets/cards/super-17-102-vegeta-saiyan-enraged.webp?v=4ba4c8543c84",
+    "downloadImage": "/assets/cards/downloads/super-17-102-vegeta-saiyan-enraged.webp?v=7e1a941bd3b1",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -102579,8 +102579,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-103-videl-super-hero.webp?v=a8c1fd7aeb78",
-    "downloadImage": "/assets/cards/downloads/super-17-103-videl-super-hero.webp?v=a2bd8105dbed",
+    "image": "/assets/cards/super-17-103-videl-super-hero.webp?v=ba5cda2eb6e9",
+    "downloadImage": "/assets/cards/downloads/super-17-103-videl-super-hero.webp?v=6f6e0fdc930e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
