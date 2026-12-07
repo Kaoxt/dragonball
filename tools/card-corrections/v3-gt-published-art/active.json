@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "super-17-028-orange-android-17s-palm-blast",
+    "set": "Super 17 Saga",
+    "number": "28",
+    "name": "Orange Android 17's Palm Blast",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/super-17-028-orange-android-17s-palm-blast.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/super-17-028-orange-android-17s-palm-blast.png",
+    "nativeArtSha256": "ee2b3da03516ce2bb12d68ffeb6c115b0678b449f60bb9d00f2b1387158cfeb2",
+    "note": "Android 17 stands upright with his outstretched arm behind a solid pink blast. The plum-black background and reflected pink light replace the forest.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/super-17-028-orange-android-17s-palm-blast.webp",
+        "previous": "cb122d26a7cc539905cc1e666bee477dbb178db4a2a43ae5c509155815a5c814",
+        "sha256": "8cdf1515099b1a78e2d91c2f9cd507a1a97fcb00f95503c3578dae52759cd6e4",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1309500,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 728785,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/super-17-028-orange-android-17s-palm-blast.webp",
+        "previous": "5db7c30c1e4aa6d96d40b89b4b5486babc166f9c133846c2b3d11af8579674b9",
+        "sha256": "8628c26e36fc530b353a81e46f657a6223bef77e3709a2e10b995af0b62ac591",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3777964,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2910265,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-super-17-footer-001-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-011-baby-vegeta-s-viciousness",
+    "set": "Baby Saga",
+    "number": "11",
+    "name": "Baby Vegeta's Viciousness",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-011-baby-vegeta-s-viciousness.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-011-baby-vegeta-s-viciousness.png",
+    "nativeArtSha256": "0ac2e24903054b4a5105db491dd28a2198bc904d3f3531dda88ea9781dc0eea6",
+    "note": "The original two-fighter close-up is intact. A quieter blue field replaces the extra clouds.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-011-baby-vegeta-s-viciousness.webp",
+        "previous": "63a40a093d576c71fb69fd2d54345d67c29dc17c365c05ed98bd8219a77377fc",
+        "sha256": "25b350f7f1dd6f4b2ff6db69c05af788f89fbfb1083e8e3c06e8db3f847c16aa",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1305454,
+        "changedPixels": 227309,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          814,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-011-baby-vegeta-s-viciousness.webp",
+        "previous": "99fdcae3565c421ba004def34524bcf4d9485472beee2e014d741e80d8a03d37",
+        "sha256": "6cf3e3d156f3f94a45b5c00ed52d065e1f1bab0bd387a47b8b1fe8570b036305",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4014222,
+        "changedPixels": 904466,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          1627,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-001-050.test.js"
+    ]
+  },
+  {
+    "id": "baby-014-black-buffer",
+    "set": "Baby Saga",
+    "number": "14",
+    "name": "Black Buffer",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-014-black-buffer.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-014-black-buffer.png",
+    "nativeArtSha256": "a83b3b21c7ef068a3c9cee14c5a381bdb093caf8315f1160c3618d6e8e6a3585",
+    "note": "The printed kick, defender and narrow flight trails carry over. The simplified blue field clears unnecessary clouds.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-014-black-buffer.webp",
+        "previous": "cb5c25d87db3ecac61cc4b5f03cdd40f1a3f7ccd37737d3bfed3656d2a81b0c2",
+        "sha256": "2bd9c9f047f0463a14441eedeeb78e74c2330f58ace372a4b13fcd87421c0fbc",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1106558,
+        "changedPixels": 558239,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-014-black-buffer.webp",
+        "previous": "08901770b24fca0ae1a2370c6e384e2683bdcd9f0d466546ec507c2809ca91c5",
+        "sha256": "9ed847ba81b3db7b9ea6838dfae893076acc045c42bf0df1d65d7f2d402f3898",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3331610,
+        "changedPixels": 2224520,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-001-050.test.js"
+    ]
+  },
+  {
+    "id": "baby-056-orange-hand-lock",
+    "set": "Baby Saga",
+    "number": "56",
+    "name": "Orange Hand Lock",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-056-orange-hand-lock.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-056-orange-hand-lock.png",
+    "nativeArtSha256": "d68de9793e47fb810ad71a04c199f11d21cb799b0efdd49145c145417588e3fa",
+    "note": "The pale-haired attacker and smaller Goku retain their original placement. The open blue background gives the hands and hair a clean outline.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-056-orange-hand-lock.webp",
+        "previous": "ec87975fe036f3f8ac06fee7dacea3d9e34ccb82f9c03a4f77198a8973fe137a",
+        "sha256": "7803b1403e75a2d4bf4498609f461d18504f60e2a421fd06fe998e40dec83d62",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1335446,
+        "changedPixels": 261993,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-056-orange-hand-lock.webp",
+        "previous": "1e99b84a857c61b0adad888b81f49d0097e670104671f1b1ec5f94284d1de09b",
+        "sha256": "b7662a65e46f5b7969801219201c441af8b78caa43bf431b9f77dc1f00449651",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4166768,
+        "changedPixels": 1037617,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-051-100.test.js"
+    ]
+  },
+  {
+    "id": "baby-101-baby-gohan",
+    "set": "Baby Saga",
+    "number": "101",
+    "name": "Baby Gohan",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-101-baby-gohan.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-101-baby-gohan.png",
+    "nativeArtSha256": "927f7ee6505ec2ea69d23e659582566292683798b8d9c36b90f5f22a5b6593d2",
+    "note": "A tighter crop of the existing drawing brings Baby Gohan's head and bent knee closer to the printed portrait. The dark blue field is retained.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-101-baby-gohan.webp",
+        "previous": "f57591850f1a1f090f5f8c24e1616a3059fce077787b99596fedfabf34d25d07",
+        "sha256": "919a2393882201183da2e4f168329babd2bf32aefee5b9927ab991307e6ac374",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1412750,
+        "changedPixels": 546998,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-101-baby-gohan.webp",
+        "previous": "aa35e8c23730edbc6d653a0f7a5ab74f9a7b0547ed7040a83d41f66e430e0117",
+        "sha256": "fde3a36d3baf32a87a153126326c49d8fa21c405dba1ee007f5af123a79b1807",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4468534,
+        "changedPixels": 2207551,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-106-black-butterfingers",
+    "set": "Baby Saga",
+    "number": "106",
+    "name": "Black Butterfingers",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-106-black-butterfingers.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-106-black-butterfingers.png",
+    "nativeArtSha256": "f43ca200f506662093988f67462585a7d6cf158044e771bf03107ec95fc9ec48",
+    "note": "Trunks reaches toward the dropped green device. The strap stays intact and the extra desert horizon is gone.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-106-black-butterfingers.webp",
+        "previous": "a7a46f150a0b44b38293e167800198e779199749448fd79fc6f1c87757a40c71",
+        "sha256": "56bb7954d6e2203d391fcc673fd109ebdeab20ad89adc48d1c0cadf74e63bd59",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1310712,
+        "changedPixels": 271744,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-106-black-butterfingers.webp",
+        "previous": "1979aa3513da7049b1715f159644236436f737c0e05fe9aa23456d4dd8f0997d",
+        "sha256": "993cbd03678dfb760a4c7965872ea6020e4617d298940c9ccfba1617d7e159c3",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4203424,
+        "changedPixels": 1076171,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-110-black-power-strike",
+    "set": "Baby Saga",
+    "number": "110",
+    "name": "Black Power Strike",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-110-black-power-strike.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-110-black-power-strike.png",
+    "nativeArtSha256": "cce51bf625d489339688a53668a531d98b4f5e7d8675d8aaa3a44e3239cf1ad6",
+    "note": "Young Goku at upper left has been enlarged in place. The larger fighter, his reaching hand and other foreground outlines retain their original OCG pixels.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-110-black-power-strike.webp",
+        "previous": "977a87f91955024ced2d5df34c574911bece9fa75b288d48c300dfeea8f5b845",
+        "sha256": "a3bc0df57ab9d077969ba22b68b3b1fd45d930005249ab5fde09e9719f781012",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1418994,
+        "changedPixels": 54075,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          57,
+          161,
+          357,
+          507
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-110-black-power-strike.webp",
+        "previous": "1a96d9022361f319cae65a2c4c3e3327c14e9e9beec370b24736a5fc1a94b5e0",
+        "sha256": "8f93a80d0ad9fc1b8a38c5966c0296e1b4987a0465a827c8b97ef69021fab995",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4595484,
+        "changedPixels": 215802,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          115,
+          323,
+          713,
+          1014
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-118-blue-draining-kamehameha",
+    "set": "Baby Saga",
+    "number": "118",
+    "name": "Blue Draining Kamehameha",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-118-blue-draining-kamehameha.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-118-blue-draining-kamehameha.png",
+    "nativeArtSha256": "af22826c909bba3049192ac1627d2fd43f581898907014416a0cf19766be9c5b",
+    "note": "The existing Super Saiyan 4 fighter now occupies the right side at the printed scale. The single diagonal beam and lower rock stay in view.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-118-blue-draining-kamehameha.webp",
+        "previous": "4aa111793022c954ff62139efb48a45dc99017e6f26605dc79279f7ebce27ef9",
+        "sha256": "eac7dcaa0be04e184824a33f75f759fc99f09b670c8280b539222f22ca8a46d7",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1351632,
+        "changedPixels": 727517,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-118-blue-draining-kamehameha.webp",
+        "previous": "2ba66b3c27148df9474edad4358ab1c6d0a5a61133c79d4d6819be4bd9ed6cc8",
+        "sha256": "c3b84d458b2a5c8791f734d64dcf1f2b4f96a94bf81ceca713691f37be483b80",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3729590,
+        "changedPixels": 2905737,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-125-bulma-the-mom",
+    "set": "Baby Saga",
+    "number": "125",
+    "name": "Bulma, the Mom",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-125-bulma-the-mom.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-125-bulma-the-mom.png",
+    "nativeArtSha256": "7cae34a3d980fa626f215d56d70fd17b8769be2a2cbea781075d8bb8f433dab9",
+    "note": "A tighter crop brings Bulma's face, earrings and necklace forward. The added plant is gone and the clean existing character drawing is retained.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-125-bulma-the-mom.webp",
+        "previous": "9c3a008caea7ee699d2c11318b654fdfa3462c7201d14b308b12eddded874d68",
+        "sha256": "8c1f6133325f503ee5dfeb4331df809e39b4154d23c1eb9fece7b0a32f8b7973",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1416260,
+        "changedPixels": 568303,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-125-bulma-the-mom.webp",
+        "previous": "80d74df8496fc55954113d06bd1cd44869ea98587ae616a77e2365f9389af1cc",
+        "sha256": "3647553da416c31b671659c44ab4c045fa733d4ac2b1c7e59c58b351c65debce",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4483822,
+        "changedPixels": 2274157,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-137-kabito-kai",
+    "set": "Baby Saga",
+    "number": "137",
+    "name": "Kabito Kai",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-137-kabito-kai.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-137-kabito-kai.png",
+    "nativeArtSha256": "bbc03d908c3465f3649f475b83b1175f6a1f0876b7c4c45f440ee959bea014bd",
+    "note": "Kabito Kai's head and shoulders keep their printed emphasis. The background returns to a quiet pink field with broad cloud bands.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-137-kabito-kai.webp",
+        "previous": "6bae83c329f3cd6aa708f3cbc22e629d7978662eeedccd57c364551b1e31fb58",
+        "sha256": "ec9b8df32647b4d2a420053dcf2b72b2ac6c2d47ab05435b2e69e59c4f84dba5",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1334340,
+        "changedPixels": 214774,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-137-kabito-kai.webp",
+        "previous": "6cba6d856e0615658e56056cf7f538c319dd2c588d1d90cd345c3431076fd2a5",
+        "sha256": "c76160cba971badc81740f588789de2800bafe5785a87e45846395b2da4388c8",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4284168,
+        "changedPixels": 846247,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-175-videl",
+    "set": "Baby Saga",
+    "number": "175",
+    "name": "Videl",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-175-videl.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-175-videl.png",
+    "nativeArtSha256": "e1b44c63679c3031f1ddad4c77c6f177f1ed989a3b6c0390289f720f018af511",
+    "note": "Videl and the two wall pictures stay in position against yellow. The added cabinet and plant at the right edge have been removed.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-175-videl.webp",
+        "previous": "34bd9bfcd645f013e6d6112c81a2a1445d54a6cb260f7be5e1e16a696bf1e911",
+        "sha256": "11d6defd8d42a55e726af0ff795d65d4dcafb94d786672da396644ca5fc3caae",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1347310,
+        "changedPixels": 68957,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          712,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-175-videl.webp",
+        "previous": "baf38ae985dc161cd1640290fe2331b7b680183135d5f87e52a4185de478d1f2",
+        "sha256": "7c5b133d1444b5aedbac4665c75d3657fc27ddcadf2ffed5e959d5fd0d5f0223",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4418368,
+        "changedPixels": 281878,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          1425,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  },
+  {
+    "id": "baby-212-meanacing-evil",
+    "set": "Baby Saga",
+    "number": "212",
+    "name": "Meanacing Evil",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-212-meanacing-evil.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-212-meanacing-evil.png",
+    "nativeArtSha256": "8210fed8ac4e5002dcc0492c99e0646d6c3e50610a4530758c65fd82d9e3e345",
+    "note": "The leaning face and pointed shoulder retain their exact drawing. The distant rocky horizon has been removed from the teal field.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-212-meanacing-evil.webp",
+        "previous": "cf95e6aca6ea953b4bb27a1480db76b88c9e6cf390a9e8ae426e8d21f68787f7",
+        "sha256": "f312874bf5ba004580dd8efefdc53666b55e33503b9ce94c8f7d94f16cdc4317",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1309554,
+        "changedPixels": 245035,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-212-meanacing-evil.webp",
+        "previous": "26a78b827761581981797b2afd5b5a1a08c1d964f0fa0a413f87752eac6b6d68",
+        "sha256": "489b091afb4a5570501f02f195039a4511ac2f2c52618bebebc214579bae8a1f",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4414586,
+        "changedPixels": 973797,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-201-250.test.js"
+    ]
+  },
+  {
+    "id": "baby-245-vegeta-s-quickness-drill",
+    "set": "Baby Saga",
+    "number": "245",
+    "name": "Vegeta's Quickness Drill",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-245-vegeta-s-quickness-drill.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-245-vegeta-s-quickness-drill.png",
+    "nativeArtSha256": "7740e39c3266f98b9193dd02a6125a13a4a6ed34cfa21324469dc4b1c089ae0e",
+    "note": "Vegeta still cradles Bulla in the close two-character composition. The blue background is subdued around their faces and hair.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-245-vegeta-s-quickness-drill.webp",
+        "previous": "b7027398a106cc91b14bb92d41b2d0b13f9b34463451574cb5523e6bc5398f53",
+        "sha256": "93845bddfaf7366f47a1fc10fe2cb68331fc705373d8e192c2ff1fdbf04ad0d7",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1410808,
+        "changedPixels": 317763,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-245-vegeta-s-quickness-drill.webp",
+        "previous": "9f9eef9596de3eaa3948936134900ac88c497e1571653a8fe33c3c3e3c540300",
+        "sha256": "3cbf80415084052359153054e109287d71949f5b44c0e3c2b90832e38b88ac16",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4748092,
+        "changedPixels": 1264343,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-201-250.test.js"
+    ]
+  },
+  {
+    "id": "super-17-001-android-17-black-shirt",
+    "set": "Super 17 Saga",
+    "number": "1b",
+    "name": "Android 17",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/super-17-001-android-17-black-shirt.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/super-17-001-android-17-black-shirt.png",
+    "nativeArtSha256": "69c981d0fc033f73a9b73af74b8667cb2a3f09fef4bbb2793412af09f3d7ff8f",
+    "note": "The black-shirt alternate keeps its own face, shirt and badge. A tighter independent crop against near-black restores the printed portrait emphasis.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/super-17-001-android-17-black-shirt.webp",
+        "previous": "ec7f7f41f3aecbb45c88556cd0a3946f5b4c18660b69cb5a849088a5a8e09678",
+        "sha256": "b98b7520e14ae228950af3b648bd990ae0201c5eba00ce462505a03a90fa9c7a",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1181836,
+        "changedPixels": 570072,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/super-17-001-android-17-black-shirt.webp",
+        "previous": "3d638c33229613df56f8d84b619d9d731b6017372b5295b96e1059f325a636a8",
+        "sha256": "1133211ba96ef45e9ad48da420c33985012ca60c1a1340b037fbc78db9c69c35",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 3647168,
+        "changedPixels": 2278178,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-super-17-footer-001-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-002-goku-s-finger-throw",
+    "set": "Baby Saga",
+    "number": "2",
+    "name": "Goku's Finger Throw",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-002-goku-s-finger-throw.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-002-goku-s-finger-throw.png",
+    "nativeArtSha256": "cb702e7d3e9af597b7cb33f8741801ce22857db157370d2f8d7a3b794686e2da",
+    "note": "Goku’s facial construction follows a Super Saiyan 4 GT animation cel and still. The original card shows his uneven eyelid openings and the raised corner of the mouth. The preceding chest correction remains pixel-identical. The upper backdrop matches the print’s muted plum, with one soft band to the right.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-002-goku-s-finger-throw.webp",
+        "previous": "3dc47aa73d5b8763d83c30198d22ee1838ac9d8c2a664cf8e030cfed449fdde8",
+        "sha256": "2f955fcf3a6b9f9fed3848878b81a1f7f00cd0cc2d277facb12bb6e1624c7db4",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1366074,
+        "changedPixels": 728770,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-002-goku-s-finger-throw.webp",
+        "previous": "517b555aa24171b4dc03db9e8a0a04a3171d482f2bf82f55b71f78bb7288bdfa",
+        "sha256": "1f2615e336e85c8be1c78ce37ee66f39f244d2fd3f5b995e4835c0d3f375f7e5",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4665198,
+        "changedPixels": 2910434,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-001-050.test.js"
+    ]
+  },
+  {
+    "id": "baby-m18-dragon-radar",
+    "set": "Baby Saga",
+    "number": "M18",
+    "name": "Dragon Radar",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-m18-dragon-radar.svg",
+    "illustration": "tools/card-corrections/v3-gt-published-art-01/native/art/baby-m18-dragon-radar.png",
+    "nativeArtSha256": "209a214aba2c504b6044ef4dd51a48768507f9fc36defea2a2f4501a562883d0",
+    "note": "The GT print was the scene reference. The complete light casing, clustered dark nicks, green display, red marker, mauve clouds, and low terrain are visible in the new artwork.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-m18-dragon-radar.webp",
+        "previous": "04e8a2cdcc3602dee3df4338ef37a6bba3126f1996174102974ee95a3ac8a6ab",
+        "sha256": "dfc4d57e943fafff8abc9b6655cd3827573e6e9e999ae43271feb9b5770e81f8",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1381346,
+        "changedPixels": 728959,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-m18-dragon-radar.webp",
+        "previous": "dfb63b073bdf057fb6661967293dd0134a3a76fcb20d0b72995126575c023f5b",
+        "sha256": "9aff26eff54f4aaf234deed235cc95c2f91fd09ecb4a978ae754021851eb15fc",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4615674,
+        "changedPixels": 2910951,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-playable-extras.test.js"
+    ]
+  },
+  {
+    "id": "baby-128-elder-kai",
+    "set": "Baby Saga",
+    "number": "128",
+    "name": "Elder Kai",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-128-elder-kai.svg",
+    "illustration": "tools/card-templates/v3/baby-101-150/native/assets/art-128.png",
+    "nativeArtSha256": "1dedd374d09f4e30124594c723563a17b4d30be12c7065b41f861290fe26d5ef",
+    "note": "The printed portrait brings Elder Kai's face and upraised hand close to the edges. The draft leaves extra room on both sides and reveals more of his robe. Check the crop while preserving the character lines and the subdued setting.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-128-elder-kai.webp",
+        "previous": "c46247db691ef1bd88deff78720915455a706c4488b09b9e3d2e43109aa9b717",
+        "sha256": "40c85078ed1287814b82091a40f16987d1a920ae74c4e34d062d3a1c4a5c4a20",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1456794,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 573369,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-128-elder-kai.webp",
+        "previous": "0169cbae823737fe6bbc3031edc20e30b1a650f208c9ea58b4ada74e0baa3950",
+        "sha256": "abbaf4ea678b37d187e7e7dd02079ed1701b1525d51f5fc678c82854a8c08420",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4466380,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2284470,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-135-hercule",
+    "set": "Baby Saga",
+    "number": "135",
+    "name": "Hercule",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-135-hercule.svg",
+    "illustration": "tools/card-templates/v3/baby-101-150/native/assets/art-135.png",
+    "nativeArtSha256": "09914b7f8abfc37f32cb3cb019a21a90d61752f94521a95be4ac802f75289f9b",
+    "note": "The high knee and white cape identify the action. The print cuts close to Hercule's lifted arm and does not show the complete raised fist. Adjust the portrait crop while retaining the existing figure.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-135-hercule.webp",
+        "previous": "2ff7248d02a794c37a19acf89846be05e1d184c7716b1401ebda3ca3cf1f2b05",
+        "sha256": "48202b4956373e02fd36b1aba32f1fff36301c48b3396fbec66b1db67b0e6160",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1409832,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 569513,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-135-hercule.webp",
+        "previous": "440b367a23b3795b1ee2e5b2dd4d0786f229f0b152bbef9e8ac20f58ed595a2d",
+        "sha256": "751c7e2279c21e85d3fb0f373a75aefa1137515b631b26f56e421c18ff9af3c4",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4204416,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2270235,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-136-hercule-the-great",
+    "set": "Baby Saga",
+    "number": "136",
+    "name": "Hercule, the Great",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-136-hercule-the-great.svg",
+    "illustration": "tools/card-templates/v3/baby-101-150/native/assets/art-136.png",
+    "nativeArtSha256": "02aedaceb90fe92bb0643a0e691f4340363cfbb9cca8bbbeab778940609e7592",
+    "note": "The grin and raised thumb match. The print gives the face and thumb more of the image. The revised OCG still shows a second bent forearm at lower right and more of the chest. Preserve the ink while checking the scale.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-136-hercule-the-great.webp",
+        "previous": "ade592ffd4f02b059b99fa7828317c93d1ace8e26aa187991813411da5115fac",
+        "sha256": "50d43ee3d002b0a71684849bce48fa6cba0fdb933dd9e3d89f7e3801a97daf46",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1412506,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 576028,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-136-hercule-the-great.webp",
+        "previous": "b72ca38cc4cb099af3ff7c8e3821d54db3166a668dd4be741495904e0cf39eae",
+        "sha256": "0d950f4e41ada7c6333630d86089652aff41812749a9c603515e5d2234233a18",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4189286,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2291287,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-101-150.test.js"
+    ]
+  },
+  {
+    "id": "baby-170-sigma-force",
+    "set": "Baby Saga",
+    "number": "170",
+    "name": "Sigma Force",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-170-sigma-force.svg",
+    "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-170.png",
+    "nativeArtSha256": "7514f187d50eaaf891134abba9a1c35e271b192e266a5c39f96936adbaaf9d61",
+    "note": "The red robot and the larger silver machine overlap correctly. Their crowded printed framing is tighter than the OCG group portrait.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-170-sigma-force.webp",
+        "previous": "d5c176632635dedd4cc5521a9b0edc88fc87781e0892398d4d0eb623e0190dc7",
+        "sha256": "d479fa0c9fef0c2bc52767766020d465a12935ae5523f38ce7bafdc9f839456f",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1523446,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 568227,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-170-sigma-force.webp",
+        "previous": "e02fa8946ed28e93fc09289514087c5648d27e64e9b66fbe6f41e87f8177e260",
+        "sha256": "77b6f507ed59756b84d22143a1667be1d601ad25b5cec124e76c2edfa759dc05",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4712274,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2262752,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  },
+  {
+    "id": "baby-200-chi-chi-the-grandmother",
+    "set": "Baby Saga",
+    "number": "200",
+    "name": "Chi-Chi, the Grandmother",
+    "batch": 1,
+    "master": "tools/card-corrections/v3-gt-published-art-01/native/masters/baby-200-chi-chi-the-grandmother.svg",
+    "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-200.png",
+    "nativeArtSha256": "1ad50d5c273301e181e81d675dae6079e8331548270765eb167280d576d921d9",
+    "note": "Chi-Chi’s tied-back hair, brows, earrings and red collar match. The print gives the face more of the narrow panel.",
+    "exports": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-200-chi-chi-the-grandmother.webp",
+        "previous": "729e7e1276637bd4b32e118962bb208897f699da2fd5f1a106377fa2b94446b6",
+        "sha256": "c265e8e76d2c24e79cea479c77b17ce0681c602a843da677ada8446aab55c84f",
+        "width": 1060,
+        "height": 1484,
+        "bytes": 1385226,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 569326,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-200-chi-chi-the-grandmother.webp",
+        "previous": "291ec09bfefbd48c27a7e77a07b78ce3c9f9fc3874cfff509b0db2b7c82a53e6",
+        "sha256": "cd6dcd530addc73b6c68b4ed08c8afe7d3c4cfdb67fae1f4948c49050676b6b6",
+        "width": 2120,
+        "height": 2968,
+        "bytes": 4130398,
+        "baselineRenderAgreement": 1.0,
+        "changedPixels": 2267794,
+        "changedOutsideIllustration": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    ],
+    "historicalTests": [
+      "tests/card-baby-151-200.test.js"
+    ]
+  }
+]

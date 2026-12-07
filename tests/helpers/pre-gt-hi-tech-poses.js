@@ -2,7 +2,9 @@ import {fileURLToPath} from 'node:url';
 import {revisionReader} from './read-card-revision.js';
 import changes from '../../tools/card-corrections/v3-gt-hi-tech-poses-20261207/integration-files.json' with {type:'json'};
 
-export const beforeHiTechPoses = revisionReader(changes);
+import {beforeGTPublishedArtwork} from './pre-gt-published-art.js';
+
+export const beforeHiTechPoses = revisionReader(changes, beforeGTPublishedArtwork);
 
 export function readPriorFile(file, encoding) {
   const bytes = beforeHiTechPoses(file);

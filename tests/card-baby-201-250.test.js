@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readPriorFile as readFileSync} from './helpers/pre-gt-published-art.js';
 import test from 'node:test';
 import {catalog, codeCardIds, beforeBaby251301File} from './helpers/pre-baby-251-301.js';
 import {finishDownload} from '../public/cards/finish-download.js';
