@@ -1,7 +1,8 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { appendFile, mkdir, readFile, rmdir, unlink, writeFile } from 'node:fs/promises';
-import { dirname, resolve } from 'node:path';
+import { appendFile, mkdir, mkdtemp, readFile, rm, rmdir, unlink, writeFile } from 'node:fs/promises';
+import { dirname, join, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { validateManifest } from './sync-card-assets.mjs';
 
@@ -69,17 +70,50 @@ export async function saveAudit(root, manifestPath, output) {
   return audit;
 }
 
+async function verifyArtworkBatch(root, auditPath, previous, commit, records, inputHash) {
+  if (!sha(previous?.sourceCommit) || previous.sourceCommit === commit ||
+      !records.some(r => r.path === 'tools/card-corrections/v3-gt-published-art/active.json')) {
+    throw new Error('No prior artwork-batch baseline.');
+  }
+  // A restore-key candidate is useful only after validation against its original Git tree.
+  if (process.env.GITHUB_ACTIONS === 'true') {
+    try { git(root, ['cat-file', '-e', previous.sourceCommit + '^{commit}']); }
+    catch { git(root, ['fetch', '--quiet', '--no-write-fetch-head', '--no-tags', '--depth=1', '--filter=blob:none', 'origin', previous.sourceCommit]); }
+  }
+  validateAudit(previous, sourceRecords(root, previous.sourceCommit).records);
+  const temp = await mkdtemp(join(tmpdir(), 'checked-card-batch-'));
+  try {
+    const report = join(temp, 'changes.json');
+    const verifier = fileURLToPath(new URL('./check-artwork-batch.py', import.meta.url));
+    execFileSync(process.env.ARTWORK_PYTHON || 'python3', ['-I', verifier, previous.sourceCommit, commit, resolve(auditPath), report],
+      {cwd: root, stdio: ['ignore','pipe','pipe'], timeout: 10 * 60 * 1000});
+    const changed = JSON.parse(await readFile(report, 'utf8'));
+    const cardBlobs = Object.fromEntries(records.filter(r => r.path.startsWith('public/assets/cards/')).map(r => [r.path.slice(6), r.oid]));
+    const manifest = {...previous.manifest, sourceCommit: commit, assets: {...previous.manifest.assets, ...changed.assets}};
+    const candidate = {schema: 1, sourceCommit: commit, inputHash, cardBlobs, manifest};
+    validateAudit(candidate, records);
+    const candidatePath = auditPath + '.candidate';
+    await writeFile(candidatePath, JSON.stringify(candidate) + '\n');
+    return {mode: 'batch', commit, inputHash, auditPath: candidatePath, auditedSource: previous.sourceCommit,
+      count: changed.count, reason: 'Verified both image sizes, artwork bounds, native masters and catalog revisions for ' + changed.count + ' existing fronts.'};
+  } finally {
+    await rm(temp, {recursive: true, force: true});
+  }
+}
+
 export async function releasePlan(root, auditPath, { forceFull = false } = {}) {
   const { commit, records } = sourceRecords(root);
   const inputHash = auditFingerprint(records);
   if (forceFull) return { mode: 'full', commit, inputHash, reason: 'A full audit was requested.' };
   try {
     const audit = JSON.parse(await readFile(auditPath, 'utf8'));
+    if (audit.inputHash !== inputHash) return await verifyArtworkBatch(root, auditPath, audit, commit, records, inputHash);
     validateAudit(audit, records);
-    return { mode: 'site', commit, inputHash, auditedSource: audit.sourceCommit,
-      reason: 'All artwork audit inputs and image Git objects match a successful full audit.' };
+    return { mode: 'site', commit, inputHash, auditedSource: audit.sourceCommit, auditPath,
+      reason: 'All artwork audit inputs and image Git objects match a successful audit.' };
   } catch (error) {
-    return { mode: 'full', commit, inputHash, reason: `Full audit required: ${error.message}` };
+    const detail = error.stderr?.toString().trim().split('\n').pop() || error.message;
+    return { mode: 'full', commit, inputHash, reason: 'Full audit required: ' + detail };
   }
 }
 
@@ -130,7 +164,7 @@ async function main() {
     console.log(inputHash);
   } else if (command === 'plan') {
     const plan = await releasePlan(root, path, { forceFull: process.env.GITHUB_EVENT_NAME === 'schedule' || process.env.FULL_CARD_AUDIT === 'true' });
-    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `mode=${plan.mode}\n`);
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `mode=${plan.mode}\naudit_path=${plan.auditPath || ''}\n`);
     console.log(JSON.stringify(plan));
   } else if (command === 'record') {
     const audit = await saveAudit(root, path, output);

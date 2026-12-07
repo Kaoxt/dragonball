@@ -2,6 +2,7 @@
 // Validate current bytes first, then follow the explicit before/after chain. The
 // current title release and its actual catalog are tested separately.
 import fs from 'node:fs';
+import {withRevisionSnapshot} from './read-card-revision.js';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
@@ -14,7 +15,14 @@ const rows=release?[...release.cards.flatMap(r=>[r.source,...r.exports]),...(rel
 const revisions=new Map(rows.map(r=>[r.path,r]));
 const name=p=>path.relative(root,p instanceof URL?fileURLToPath(p):path.resolve(p));
 const hash=b=>createHash('sha256').update(b).digest('hex');
-function current(p){const bytes=beforeBannerFile(p),revision=revisions.get(name(p));if(revision)assert.equal(beforeBannerHash(p),revision.after_sha256,`Current title revision changed: ${p}`);return{bytes,revision};}
+function current(p) {
+ return withRevisionSnapshot(() => {
+  const bytes = beforeBannerFile(p);
+  const revision = revisions.get(name(p));
+  if (revision) assert.equal(beforeBannerHash(p), revision.after_sha256, `Current title revision changed: ${p}`);
+  return {bytes, revision};
+ });
+}
 export function historicalCardHash(p){const{bytes,revision}=current(p);return revision?.before_sha256??beforeBannerHash(p);}
 export function historicalCardSize(p){const{bytes,revision}=current(p);return revision?.before_size_bytes??bytes.length;}
 export function historicalCardGitHash(p){const{bytes,revision}=current(p);return revision?.before_git_blob_sha??createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${bytes.length}\0`),bytes])).digest('hex');}

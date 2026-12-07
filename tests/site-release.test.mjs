@@ -243,3 +243,100 @@ test('the source cache is size bounded and only stores unique published WebP blo
   const blobs = [...indexed.matchAll(/^([0-9a-f]{40}) blob /gm)].map(match => match[1]);
   assert.deepEqual(blobs, [f.git('rev-parse', 'HEAD:public/assets/cards/a.webp')]);
 });
+
+test('a small verified art correction reuses untouched images and keeps its cache isolated until publication', async t => {
+  const f = await fixture(t);
+  const {createHash} = await import('node:crypto');
+  const hash = data => createHash('sha256').update(data).digest('hex');
+  const samples = join(f.directory,'image-samples');
+  await mkdir(samples);
+  execFileSync(process.env.ARTWORK_PYTHON || 'python3',['-I','-c',[
+    'from PIL import Image',
+    'from pathlib import Path',
+    'import sys',
+    'root=Path(sys.argv[1])',
+    'for scale in (1,2):',
+    ' im=Image.new("RGB",(1060*scale,1484*scale),"white")',
+    ' im.save(root/f"before{scale}.webp",lossless=True,method=0)',
+    ' im.paste((1,2,3),(20*scale,200*scale,30*scale,210*scale))',
+    ' im.save(root/f"after{scale}.webp",lossless=True,method=0)',
+    'Image.new("RGB",(4,4),"red").save(root/"native.png")',
+  ].join('\n'),samples]);
+  const id='baby-999-fixture';
+  const arch='tools/card-corrections/v3-gt-published-art';
+  const active=arch+'/active.json', history=arch+'/integration-files.json';
+  const catalog='public/cards/catalog.js';
+  const canonical='tools/card-templates/v3/fixture/native/masters/'+id+'.svg';
+  const source='tools/card-templates/v3/fixture/native/assets/art.png';
+  const master=arch+'-02/native/masters/'+id+'.svg';
+  const newArt=arch+'-02/native/art/'+id+'.png';
+  const art=await readFile(join(samples,'native.png'));
+  const svg=href=>'<svg xmlns="http://www.w3.org/2000/svg"><text>Printed power</text><image id="card-illustration" x="14" y="146" width="1033" height="706" href="'+href+'"/></svg>';
+  await f.write(canonical,svg('../assets/art.png'));
+  await f.write(source,art);
+  await f.write(active,'[]'); await f.write(history,'[]');
+  for(const range of ['001-050','051-100']) await f.write('public/cards/super-17-'+range+'-artwork-variants.json','{"cards":[]}');
+  const row={id,set:'Baby Saga',rules:'Draw one card.'};
+  const baseData=new Map(), nextData=new Map(), exports=[];
+  for(const [field,scale,sub] of [['image',1,''],['downloadImage',2,'downloads/']]){
+    const path='public/assets/cards/'+sub+id+'.webp';
+    const old=await readFile(join(samples,'before'+scale+'.webp')), fresh=await readFile(join(samples,'after'+scale+'.webp'));
+    baseData.set(path,old); nextData.set(path,fresh); await f.write(path,old);
+    exports.push({field,path,previous:hash(old),sha256:hash(fresh),bytes:fresh.length,width:1060*scale,height:1484*scale,
+      bounds:[20*scale,200*scale,30*scale,210*scale],changedPixels:100*scale*scale,changedOutsideIllustration:0});
+    row[field]=path.slice(6)+'?v='+hash(old).slice(0,12);
+  }
+  const catalogText=()=>Buffer.from('export const catalog = '+JSON.stringify([row])+';\n');
+  baseData.set(catalog,catalogText());await f.write(catalog,catalogText());
+  const base=f.commit(), output=join(f.directory,'baseline-package');
+  await packageRelease(f.root,output,base);
+  const trusted=await saveAudit(f.root,join(output,'deployment/card-assets.json'),f.auditPath);
+  for(const e of exports)row[e.field]=e.path.slice(6)+'?v='+e.sha256.slice(0,12);
+  nextData.set(catalog,catalogText());
+  const snapshots=[];
+  for(const [path,old] of baseData){
+    const name=arch+'/history/'+hash(old)+'.'+path.split('.').pop(), next=nextData.get(path);
+    await f.write(name,old);await f.write(path,next);
+    snapshots.push({path,before_file:name,before_encoding:'raw',before_sha256:hash(old),after_sha256:hash(next)});
+  }
+  const entry={id,set:'Baby Saga',batch:2,master,illustration:newArt,nativeArtSha256:hash(art),exports};
+  await f.write(history,JSON.stringify(snapshots));await f.write(active,JSON.stringify([entry]));
+  await f.write(master,svg('../art/'+id+'.png'));await f.write(newArt,art);
+  const head=f.commit();
+  const plan=await releasePlan(f.root,f.auditPath);
+  assert.equal(plan.mode,'batch',plan.reason);assert.equal(plan.count,1);
+  assert.deepEqual(JSON.parse(await readFile(f.auditPath)),trusted);
+  const candidate=JSON.parse(await readFile(plan.auditPath));
+  await packageRelease(f.root,join(f.directory,'incremental-package'),head,{audit:candidate});
+  await packageRelease(f.root,join(f.directory,'complete-package'),head);
+  const manifest=async folder=>JSON.parse(await readFile(join(f.directory,folder,'deployment/card-assets.json')));
+  assert.deepEqual(await manifest('incremental-package'),await manifest('complete-package'));
+  assert.deepEqual(candidate.manifest.assets['/assets/cards/a.webp'],trusted.manifest.assets['/assets/cards/a.webp']);
+  const cases=[
+    [master,svg('../art/'+id+'.png').replace('Printed power','Modified power')],
+    [catalog,catalogText().toString().replace('Draw one card','Draw five cards')],
+    [history,JSON.stringify(snapshots.slice(1))],
+    [snapshots[0].before_file,'different historical image'],
+    [active,JSON.stringify([{...entry,exports:exports.slice(1)}])],
+    [active,JSON.stringify([{...entry,exports:exports.map(e=>({...e,changedPixels:e.changedPixels+1}))}])],
+    ['public/game.js','unrelated game rule'],
+  ];
+  for(const [path,bad] of cases){
+    f.git('reset','--hard',head);await f.write(path,bad);f.commit();
+    const rejected=await releasePlan(f.root,f.auditPath);assert.equal(rejected.mode,'full',path);
+  }
+});
+
+test('historical checks share the same immutable read within one lookup and reread on the next lookup', async () => {
+  const {revisionReader,withRevisionSnapshot}=await import('./helpers/read-card-revision.js');
+  let calls=0;
+  const read=revisionReader([],()=>Buffer.from(String(++calls)));
+  withRevisionSnapshot(()=>{
+    assert.equal(read('/card').toString(),'1');
+    withRevisionSnapshot(()=>assert.equal(read('/card').toString(),'1'));
+    assert.equal(read('/card').toString(),'1');
+  });
+  assert.equal(read('/card').toString(),'2');
+  assert.throws(()=>withRevisionSnapshot(()=>{read('/card');throw Error('invalid historical bytes');}),/invalid historical bytes/);
+  assert.equal(read('/card').toString(),'4');
+});

@@ -1,5 +1,6 @@
 // Validate current files, then follow the isolated banner-logo revision backward.
 import fs from 'node:fs';
+import {withRevisionSnapshot} from './read-card-revision.js';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
@@ -12,14 +13,21 @@ const revisions=new Map((bannerRelease?.cards??[]).flatMap(r=>[r.source,...r.exp
 const name=p=>path.relative(root,p instanceof URL?fileURLToPath(p):path.resolve(p));
 const hash=b=>createHash('sha256').update(b).digest('hex');
 function current(p){const bytes=beforeStageFile(p),revision=revisions.get(name(p));if(revision)assert.equal(beforeStageHash(p),revision.after_sha256,`Current banner-logo revision changed: ${p}`);return{bytes,revision};}
-export function beforeBannerHash(p){const{revision}=current(p);return revision?.before_sha256??beforeStageHash(p);}
+export function beforeBannerHash(p) {
+ return withRevisionSnapshot(() => {
+  const {revision} = current(p);
+  return revision?.before_sha256 ?? beforeStageHash(p);
+ });
+}
 export function beforeBannerFile(p){
+ return withRevisionSnapshot(() => {
  const{bytes,revision}=current(p);
  if(!revision?.old_emblem_group)return bytes;
  let text=bytes.toString('utf8');assert.equal(text.split(revision.new_emblem_group).length,2);
  text=text.replace(revision.new_emblem_group,revision.old_emblem_group);
  assert.equal(hash(Buffer.from(text)),revision.before_sha256,`Unrelated native content changed: ${p}`);
  return Buffer.from(text);
+ });
 }
 export const catalog=currentCatalog.map(c=>{
  const result={...c};
