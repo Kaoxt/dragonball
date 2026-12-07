@@ -1,0 +1,1379 @@
+{
+  "set": "Baby Saga",
+  "template": "GT Hi-Tech V3",
+  "cards": [
+    {
+      "id": "baby-278-baby",
+      "number": "278",
+      "title": "Baby",
+      "master": "editable/baby-251-301/native/masters/baby-278-baby.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-278-baby.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/278.png",
+      "foregroundSHA256": "809fe1ebb788e9da35ac0df68b492d8ade911c9ff464392a9bf2c907e5560b6a",
+      "masterSHA256": "9baae2c16d5891286d9c13e187e29d4a99af89aa0ad5297eeb6697406b14209b",
+      "siteMasterSHA256": "4c4ede9318ad68f1da3db418f7ea6a1e62a84798b058c51fa773f6c8c38a80fb",
+      "placement": {
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "alphaBounds": [
+          0,
+          45,
+          1104,
+          1386
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          142,
+          63,
+          991,
+          1288
+        ],
+        "scale": 0.566530612,
+        "x": 95.0604082,
+        "y": 113.3085714
+      },
+      "change": "Revised illustration",
+      "pose": "Baby curls beneath the teal crest with his face turned outward, one knee drawn up and his cable rising behind him.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-012-baby-s-evil-plans",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-278-baby.webp",
+          "sha256": "731a022a9e1dfec7df5408beba6dc31d40b1bcbed980cb9ae1d8cde34d7ff4a3"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-278-baby.webp",
+          "sha256": "1d0527cf9b1159eec796d36b40cc355a81974e6135c38fcf8b52939cbac934f9"
+        }
+      }
+    },
+    {
+      "id": "baby-279-baby",
+      "number": "279",
+      "title": "Baby",
+      "master": "editable/baby-251-301/native/masters/baby-279-baby.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-279-baby.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/279.png",
+      "foregroundSHA256": "cb5f49ab7612ed093722de53a734deb86b348aa9a3c0fbefa8df2d8f65a15593",
+      "masterSHA256": "c3452fc6c91f45e8f39cb8051768fd6c81e66da053e268d6f846b729480c26da",
+      "siteMasterSHA256": "30895d330351b05c0b28a73e99408d170f799a00f8a5f3460eb4dd6901802c25",
+      "placement": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "alphaBounds": [
+          81,
+          30,
+          998,
+          1536
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "opaqueBoundsAbove24": [
+          271,
+          32,
+          749,
+          1504
+        ],
+        "scale": 0.480978261,
+        "x": 169.701087,
+        "y": 134.6086957
+      },
+      "change": "Revised illustration",
+      "pose": "Baby stands under the blue dome with both arms lowered. Both hands and the splayed feet fit in the frame.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-012-baby-s-evil-plans",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-279-baby.webp",
+          "sha256": "ad769a60cec6be142f19b034ada57383b578d4caba252a8aec791c4eae194ae9"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-279-baby.webp",
+          "sha256": "aee124495942f6793df930ed73ad1a92934618684d5c12b8e052ad880e505b3e"
+        }
+      }
+    },
+    {
+      "id": "baby-280-baby",
+      "number": "280",
+      "title": "Baby",
+      "master": "editable/baby-251-301/native/masters/baby-280-baby.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-280-baby.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/280.png",
+      "foregroundSHA256": "a0b6b88ea233323bd83f65a75ae416603f6e6bba74775a6ebb4ac5316128022e",
+      "masterSHA256": "6ff691d6ff26ef07d1ee8493ff9fed3276f219fc02f6af10747debfb19967be9",
+      "siteMasterSHA256": "7b5ae4d7591361ad60d2c272dc6d6be100ba5b25baa19ddb63b0366f1cb9733a",
+      "placement": {
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          1086,
+          1402
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          61,
+          171,
+          954,
+          1267
+        ],
+        "scale": 0.625912409,
+        "x": 98.3494526,
+        "y": 43.9689781
+      },
+      "change": "Revised illustration",
+      "pose": "Baby folds his arms above his lap, drawing both knees up into a compact seated pose.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-012-baby-s-evil-plans",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-280-baby.webp",
+          "sha256": "2938333d1c5aac9c3e896e3c756528015c60fb43a12dda1d355f3f5f07c4e163"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-280-baby.webp",
+          "sha256": "76a4feee08466591b8369dcdc43de08ac45b0b3848411b68861ec920c8ad03ee"
+        }
+      }
+    },
+    {
+      "id": "baby-281-baby-vegeta",
+      "number": "281",
+      "title": "Baby Vegeta",
+      "master": "editable/baby-251-301/native/masters/baby-281-baby-vegeta.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-281-baby-vegeta.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/281.png",
+      "foregroundSHA256": "f93f980b16503d244bbaab14d7a3318b20f33d961a718863ee58b4330e1b3ae9",
+      "masterSHA256": "5f067a3667cac1c907104dc22f862c8af5c9dc715b255debf3c27a41130c3e1e",
+      "siteMasterSHA256": "00cbc5c4eb0d0400e673d522b0d1692e4edcdcafe1d5314b279fef665bba7e22",
+      "placement": {
+        "sourceSize": [
+          1060,
+          1484
+        ],
+        "alphaBounds": [
+          0,
+          4,
+          1044,
+          1484
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          51,
+          13,
+          997,
+          1474
+        ],
+        "scale": 0.484599589,
+        "x": 163.0698152,
+        "y": 144.7002053
+      },
+      "change": "Revised illustration",
+      "pose": "Baby Vegeta leans and shouts toward the left, with his fists apart and his weight on staggered legs.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-010-baby-vegeta-s-immobile-defense",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-281-baby-vegeta.webp",
+          "sha256": "c3329123a526f7d889c4ff5bf3f87d0998cfe7d1fc5d30595cfb5d490f256222"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-281-baby-vegeta.webp",
+          "sha256": "4ec4d4bd8d3ad1856fff16e8d72729fc04c7af15eac6adb7c1612b87e28351a3"
+        }
+      }
+    },
+    {
+      "id": "baby-282-baby-vegeta",
+      "number": "282",
+      "title": "Baby Vegeta",
+      "master": "editable/baby-251-301/native/masters/baby-282-baby-vegeta.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-282-baby-vegeta.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/282.png",
+      "foregroundSHA256": "01f7f2e6b5997a6805c69f84272aa2529bc19bcbf193549511f40d0306f92386",
+      "masterSHA256": "23ba30f6672bf739f75c4d92088c2290ce93ce665fa6ea0b455052bd49ebabd1",
+      "siteMasterSHA256": "a5d3e53c26d36af591349a3323b37bfc1ea770db012d3b48d3dd7ffcf0b575c5",
+      "placement": {
+        "sourceSize": [
+          1021,
+          1541
+        ],
+        "alphaBounds": [
+          0,
+          9,
+          1001,
+          1529
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          6,
+          12,
+          952,
+          1527
+        ],
+        "scale": 0.471287129,
+        "x": 190.2534653,
+        "y": 142.3445545
+      },
+      "change": "Revised illustration",
+      "pose": "Baby Vegeta bends forward at the waist. His head drops below the rear gold shoulder guard and both fists hang forward.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-010-baby-vegeta-s-immobile-defense",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-282-baby-vegeta.webp",
+          "sha256": "be085ef5e829a1837b58f5200ab857e90945bb7a4741be517d9f3018f88ebce6"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-282-baby-vegeta.webp",
+          "sha256": "d45ca9af9d50e5f58a7442e28a9fbdf26a6db176ed5983ba515d6e06e14a5ef4"
+        }
+      }
+    },
+    {
+      "id": "baby-283-baby-vegeta",
+      "number": "283",
+      "title": "Baby Vegeta",
+      "master": "editable/baby-251-301/native/masters/baby-283-baby-vegeta.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-283-baby-vegeta.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/283.png",
+      "foregroundSHA256": "e749ec46e64148f3189e3585886a3689e72d820cbb2c3e930eadb0a6a64d0df0",
+      "masterSHA256": "31151d2d2525c4446eb576ba0de412069dc9c8b3adbebbd7f7b47f711b64eb40",
+      "siteMasterSHA256": "c7cfe53ef863002671b210b0c0da7bd090862dc8589200edec9f80839e7cef2a",
+      "placement": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "alphaBounds": [
+          0,
+          17,
+          1006,
+          1536
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "opaqueBoundsAbove24": [
+          159,
+          19,
+          802,
+          1517
+        ],
+        "scale": 0.475967957,
+        "x": 185.2973965,
+        "y": 137.9566088
+      },
+      "change": "Revised illustration",
+      "pose": "Baby Vegeta stands upright and angles his chin down, carrying both gloved hands out beside his waist.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-010-baby-vegeta-s-immobile-defense",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-283-baby-vegeta.webp",
+          "sha256": "da8d783009f711e95dec4dcbc5ee7e9bfbc5ddf7a6e8aeff021293c7b7483dfe"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-283-baby-vegeta.webp",
+          "sha256": "4e48e13ed084687bc7b2a8dfcffdfcf0951e735d601c6beb077675bcdfbc517d"
+        }
+      }
+    },
+    {
+      "id": "baby-284-dr-myuu",
+      "number": "284",
+      "title": "Dr. Myuu",
+      "master": "editable/baby-251-301/native/masters/baby-284-dr-myuu.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-284-dr-myuu.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/284.png",
+      "foregroundSHA256": "ef14a08efe986c9db9a0eda6791cc49c8f1257c4a382aca28c1e9d9a08c9cdb6",
+      "masterSHA256": "74cb447cd8e660f1f7421285ca67a543566a45ad3f3d0ecf63b09fa573cdcddf",
+      "siteMasterSHA256": "076e0fb7358497c89f54304aeb1406d840536cf31ad7408c2f504ec47976a38b",
+      "placement": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "alphaBounds": [
+          57,
+          42,
+          1006,
+          1500
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "opaqueBoundsAbove24": [
+          296,
+          45,
+          756,
+          1495
+        ],
+        "scale": 0.490344828,
+        "x": 152.0786207,
+        "y": 125.9344828
+      },
+      "change": "Revised illustration",
+      "pose": "Dr. Myuu stands with his shoulders forward, his face turned to the left and both arms hanging beside his coat.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-126-dr-myuu-s-destiny",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-284-dr-myuu.webp",
+          "sha256": "2760f2a35a27dd20b1b50821e9a2fd0dad6c17e29d0fd7c859fa4d2cd724fada"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-284-dr-myuu.webp",
+          "sha256": "47683e878d8a2cef1d9357b779b99bbbb20cc50c7c0f961279e9313f246292ab"
+        }
+      }
+    },
+    {
+      "id": "baby-285-dr-myuu",
+      "number": "285",
+      "title": "Dr. Myuu",
+      "master": "editable/baby-251-301/native/masters/baby-285-dr-myuu.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-285-dr-myuu.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/285.png",
+      "foregroundSHA256": "d56194852da2c7e7ef66793c299d7eda48af4241682d74fb9bb9cf868000ac95",
+      "masterSHA256": "6e75ffb829afdf3e7f10b0764094b96599dacd2c76c170710f7373e7ab102176",
+      "siteMasterSHA256": "3bb8f06a4d9dd00a27a87cb37bd8f60775e35d46eacd6c3b6912087148d5891a",
+      "placement": {
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "alphaBounds": [
+          28,
+          76,
+          1035,
+          1402
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "sourceLeftCut": false,
+        "sourceRightCut": false,
+        "scale": 0.6226104,
+        "x": 60.736058,
+        "y": 98.681609
+      },
+      "change": "Retained illustration",
+      "pose": "Dr. Myuu reaches toward the left with an open hand. The foreshortened hand leads the pose.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-126-dr-myuu-s-destiny",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-285-dr-myuu.webp",
+          "sha256": "8a8e6badd5577633e094d98eabe4591077241dde408ec94fb0e7379918980613"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-285-dr-myuu.webp",
+          "sha256": "dc55b4956a1781549f22431f771a6a54761f064310bb008729ddaa6618ed3df3"
+        }
+      }
+    },
+    {
+      "id": "baby-286-dr-myuu",
+      "number": "286",
+      "title": "Dr. Myuu",
+      "master": "editable/baby-251-301/native/masters/baby-286-dr-myuu.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-286-dr-myuu.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/286.png",
+      "foregroundSHA256": "976aeb92240dcedd837289c2a23a7c90ba31d2cce8c58b7746ac22f1562013ce",
+      "masterSHA256": "156e021ccd1a7a39f6f3caafabc27cab6e8a4e44ab780d108685d0ee9b746ebc",
+      "siteMasterSHA256": "df01c18a5c5be4081092b599a352725f341b0b0b65c732d9e596b3b6d0f03682",
+      "placement": {
+        "sourceSize": [
+          1312,
+          1199
+        ],
+        "alphaBounds": [
+          37,
+          21,
+          1280,
+          1183
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "sourceLeftCut": false,
+        "sourceRightCut": false,
+        "scale": 0.5989673,
+        "x": 24.056707,
+        "y": 129.421687
+      },
+      "change": "Retained illustration",
+      "pose": "Dr. Myuu braces himself on both palms, with his knees drawn under his body and his head lifted.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-126-dr-myuu-s-destiny",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-286-dr-myuu.webp",
+          "sha256": "e4ca2518220e9d8110e1b21e75a08e2d3f599a1f055a4ac3554d426ef30d7e5a"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-286-dr-myuu.webp",
+          "sha256": "0cfa3ef6e9dff9db7d6cb1b043fb7a1abe213e9f35110d0d1174488e536a9ba9"
+        }
+      }
+    },
+    {
+      "id": "baby-287-general-rilldo",
+      "number": "287",
+      "title": "General Rilldo",
+      "master": "editable/baby-251-301/native/masters/baby-287-general-rilldo.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-287-general-rilldo.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/287.png",
+      "foregroundSHA256": "f8e14d77d3d4f001cdc76c0ea426657aeed734bec5a9cfcb7c22991907b2d8b3",
+      "masterSHA256": "d1b6419edf1bb2f8a4a3e4f386fac76682614ac6d1a7b36bff3c7640da72bca8",
+      "siteMasterSHA256": "40e5b5f8bdcc5ca7c9edc09b9bc2120e6d43f91c2c1a6265bfbc9f2f17dcd929",
+      "placement": {
+        "sourceSize": [
+          1199,
+          1312
+        ],
+        "alphaBounds": [
+          0,
+          16,
+          1199,
+          1312
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          6,
+          19,
+          1189,
+          1307
+        ],
+        "scale": 0.655959425,
+        "x": 19.0642434,
+        "y": 132.5367709
+      },
+      "change": "Revised illustration",
+      "pose": "Rilldo lowers his chin toward the raised shoulder on the left. The gold shoulder now sits beneath the tilted helmet.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-205-general-rilldo-s-invulnerability",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-287-general-rilldo.webp",
+          "sha256": "2a4317e8f18074b1bf73b1f46a7afdeabe52af3be67464437743ca33f939d1b3"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-287-general-rilldo.webp",
+          "sha256": "9530cfce21abbaaae0edae2f641f1424cd6ef10f5e3e7cae9fd8623590b3053b"
+        }
+      }
+    },
+    {
+      "id": "baby-288-general-rilldo",
+      "number": "288",
+      "title": "General Rilldo",
+      "master": "editable/baby-251-301/native/masters/baby-288-general-rilldo.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-288-general-rilldo.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/288.png",
+      "foregroundSHA256": "0e662cd3db16b2bade135c038a612472b911fc8897c6760e83e718d8e45f719f",
+      "masterSHA256": "f41e829b932f51f347980ea802967344e36bed275c24185b514631409385bb56",
+      "siteMasterSHA256": "e56ba486d9c4d0efefa74a8f886cd85e70011a0a0cf3fa18be78f0fabad8a57c",
+      "placement": {
+        "sourceSize": [
+          1213,
+          1297
+        ],
+        "alphaBounds": [
+          17,
+          15,
+          1213,
+          1281
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          39,
+          17,
+          1205,
+          1279
+        ],
+        "scale": 0.558637084,
+        "x": 75.5277338,
+        "y": 142.5031696
+      },
+      "change": "Revised illustration",
+      "pose": "Rilldo lunges diagonally toward the lower left. The forearm drill leads and the opposite arm and leg trail behind.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-205-general-rilldo-s-invulnerability",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-288-general-rilldo.webp",
+          "sha256": "57a75565edd3c50d39495b5e4388d925e7ba26fb4e0c051034fc49258d50bcde"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-288-general-rilldo.webp",
+          "sha256": "953dc176318d2f0ce01e72357fcbc4929247cf991494ab46e66a04a01a9c77da"
+        }
+      }
+    },
+    {
+      "id": "baby-289-general-rilldo",
+      "number": "289",
+      "title": "General Rilldo",
+      "master": "editable/baby-251-301/native/masters/baby-289-general-rilldo.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-289-general-rilldo.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/289.png",
+      "foregroundSHA256": "2dd041a1245220aa5acf0fdd8c49357713d3806ba323e72957e2091a00d0fb0b",
+      "masterSHA256": "cde68e430e4a65b6476da34b828b18554d77d21664131a2160a32839da6f9dee",
+      "siteMasterSHA256": "e14b2e9f276cd18a669d6a91dbffc921e2586ad39dbd050c866dd656d53d17b0",
+      "placement": {
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "alphaBounds": [
+          0,
+          30,
+          1117,
+          1402
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          134,
+          32,
+          959,
+          1390
+        ],
+        "scale": 0.588365243,
+        "x": 92.4583947,
+        "y": 128.1723122
+      },
+      "change": "Revised illustration",
+      "pose": "Rilldo turns his head down and left. Both fists are visible beside his thighs, below the higher shoulder on the right.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-205-general-rilldo-s-invulnerability",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-289-general-rilldo.webp",
+          "sha256": "d073f40978c34e058d106b15ac650c9b104369564c4b85a2524a7dd9be633cc9"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-289-general-rilldo.webp",
+          "sha256": "6e254fc2e5935b7ac029032c7a5d0131512011c63899d2d9dc5229fdd79d7171"
+        }
+      }
+    },
+    {
+      "id": "baby-290-goku",
+      "number": "290",
+      "title": "Goku",
+      "master": "editable/baby-251-301/native/masters/baby-290-goku.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-290-goku.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/290.png",
+      "foregroundSHA256": "15e674d3f5f8508c29a4329f921f63f8d6687da3068d98d67288b58db1dd97ed",
+      "masterSHA256": "7480eed15a87117b19563b3600c2d4d84214a86e4d0f76338173ed5a2cb1ce69",
+      "siteMasterSHA256": "4ec0c3ca39619f0a4c78c025e22169f069621de5eb7675be5b4924fa60088961",
+      "placement": {
+        "sourceSize": [
+          1199,
+          1312
+        ],
+        "alphaBounds": [
+          0,
+          26,
+          1185,
+          1268
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          126,
+          29,
+          1112,
+          1265
+        ],
+        "scale": 0.572815534,
+        "x": 64.4271845,
+        "y": 130.3883495
+      },
+      "change": "Revised illustration",
+      "pose": "Goku flies into an overhead punch, with the leading fist enlarged above his forehead and his other arm drawn back.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-207-goku-s-brawling",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-290-goku.webp",
+          "sha256": "c4eebcaa61b812cb3d62973a623d92ac795851c9a4ed1139be420322f3716b47"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-290-goku.webp",
+          "sha256": "c5c206aefe087bacf6da266cbbff20dad5987f8b4a1e2c6af68d597a0939039c"
+        }
+      }
+    },
+    {
+      "id": "baby-291-goku-energized",
+      "number": "291",
+      "title": "Goku, Energized",
+      "master": "editable/baby-251-301/native/masters/baby-291-goku-energized.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-291-goku-energized.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/291.png",
+      "foregroundSHA256": "e7b5e4822abd732172a10f3b866ed88881d3f7538c9390989a49c05b425b8f0f",
+      "masterSHA256": "40069f8262fa87ec1d06c0cd2927888b4bfad62e383945ff859c98f68d6c75c8",
+      "siteMasterSHA256": "fe0b0ef964b11afa6054d51768df32223135b5e2836d79acdad684051acada71",
+      "placement": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "alphaBounds": [
+          0,
+          18,
+          1004,
+          1536
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "opaqueBoundsAbove24": [
+          238,
+          23,
+          788,
+          1511
+        ],
+        "scale": 0.472446237,
+        "x": 173.6350806,
+        "y": 140.1337366
+      },
+      "change": "Revised illustration",
+      "pose": "Goku hovers facing left, one fist turned outward at his waist and one knee lifted.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-207-goku-s-brawling",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-291-goku-energized.webp",
+          "sha256": "fe761812b1a59da991aa875cb4201cd56cbbe91e0b7c689edb2d3fbc7ff6acf8"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-291-goku-energized.webp",
+          "sha256": "269b44ba90a54551e5ad1c14e2a258185afdf69de020f784f1f9775e68c6e498"
+        }
+      }
+    },
+    {
+      "id": "baby-292-goku-earth-s-protector",
+      "number": "292",
+      "title": "Goku, Earth's Protector",
+      "master": "editable/baby-251-301/native/masters/baby-292-goku-earth-s-protector.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-292-goku-earth-s-protector.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/292.png",
+      "foregroundSHA256": "2248087193fa029db3d3ea09d227634c8f5a71a8513b4be5823afa6e6d5ee23c",
+      "masterSHA256": "dda6c99e4f31ba6db45ed926019f09cff17702003bed40557599fcc4bc90fb1a",
+      "siteMasterSHA256": "5d1c1fb3d3af0c4e2fbd20faab2a8b1c6cb0a884cd18d6d5267409d3b4d4bdd4",
+      "placement": {
+        "sourceSize": [
+          1156,
+          1361
+        ],
+        "alphaBounds": [
+          105,
+          6,
+          1041,
+          1352
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "sourceLeftCut": false,
+        "sourceRightCut": false,
+        "scale": 0.5170877,
+        "x": 118.292278,
+        "y": 138.897474
+      },
+      "change": "Retained illustration",
+      "pose": "Goku flies forward with the leading fist on the right and the other arm trailing beside his head.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-207-goku-s-brawling",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-292-goku-earth-s-protector.webp",
+          "sha256": "535cb09d94b749afbb54d715ab56c05755d9b44ac2661a86bdeff360c0cfa247"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-292-goku-earth-s-protector.webp",
+          "sha256": "cc10e9538b59a688568d8a5e33b6446c30f6d6923f8291102500563348df6f26"
+        }
+      }
+    },
+    {
+      "id": "baby-293-pan",
+      "number": "293",
+      "title": "Pan",
+      "master": "editable/baby-251-301/native/masters/baby-293-pan.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-293-pan.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/293.png",
+      "foregroundSHA256": "57fff1ac62a4ffd869f11392afb958f99b026e6a06cde3f622b51b511995bcc4",
+      "masterSHA256": "19c3b3a6cd5acfc8f9b2cb1592c73d68bb796f4c60263be82d0a07bdf0527e90",
+      "siteMasterSHA256": "97b8e39ef021f970faa3cdc797dc4050cd137412a6a920050be71683d6cf21f4",
+      "placement": {
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          1098,
+          1402
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          94,
+          8,
+          986,
+          1399
+        ],
+        "scale": 0.506829619,
+        "x": 140.3120058,
+        "y": 145.945363
+      },
+      "change": "Revised illustration",
+      "pose": "Pan twists over her backpack. The high fist is to the right of her head, while the low fist reaches past the bent knee.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-064-pan-s-anger-strike",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-293-pan.webp",
+          "sha256": "92d08794aefc4257f9bb59458a0cd423447849044059ad8b7dedb857ac5660b1"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-293-pan.webp",
+          "sha256": "a648cde163272b3fd4ad3473986569a8f419755231248efce8c6dd22e8dc13d2"
+        }
+      }
+    },
+    {
+      "id": "baby-294-pan-the-agile",
+      "number": "294",
+      "title": "Pan, the Agile",
+      "master": "editable/baby-251-301/native/masters/baby-294-pan-the-agile.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-294-pan-the-agile.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/294.png",
+      "foregroundSHA256": "239783fcce7a712f2fb9c6f0a96859d367826cd0eef7cc42ca184e0483531ed1",
+      "masterSHA256": "8359de98ea9b204fb73ed72de004fde2724cbecaae5a7b66f0caff78b90ddd6f",
+      "siteMasterSHA256": "8a0047f34f95033fc8c3497714b632ef100d69ec0a161865add18d0dc5b34ce3",
+      "placement": {
+        "sourceSize": [
+          1295,
+          1215
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          1228,
+          1215
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          105,
+          8,
+          1171,
+          1209
+        ],
+        "scale": 0.581182348,
+        "x": 47.2056619,
+        "y": 147.3505412
+      },
+      "change": "Revised illustration",
+      "pose": "Pan flies almost head-on, hands on the straps beside her cheeks and both knees tucked underneath.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-064-pan-s-anger-strike",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-294-pan-the-agile.webp",
+          "sha256": "de2a8b810f58dc99032bf0a157dfb76861b0617a04a078efaa3585105fafa12e"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-294-pan-the-agile.webp",
+          "sha256": "3ab3dad2ecfd06e9a56790221ce399e97dcb7aa7ffbf6145ff8fea0db9e3e9cb"
+        }
+      }
+    },
+    {
+      "id": "baby-295-pan-the-vivacious",
+      "number": "295",
+      "title": "Pan, the Vivacious",
+      "master": "editable/baby-251-301/native/masters/baby-295-pan-the-vivacious.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-295-pan-the-vivacious.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/295.png",
+      "foregroundSHA256": "8a9b2f3cbf53e2c4848c77563279f8137cb4d5d2508f53fca78139391c1fd764",
+      "masterSHA256": "c5b5410d226bbf59c1314f77d3b8a9b88337cf4433336b1ae89467f290ef3f51",
+      "siteMasterSHA256": "11875e082a3fdb085a7a2e59cc039b1aa5e725b75f4deeada1f720598e200583",
+      "placement": {
+        "sourceSize": [
+          1158,
+          1359
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          1158,
+          1359
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          5,
+          6,
+          1152,
+          1353
+        ],
+        "scale": 0.524127691,
+        "x": 110.7921307,
+        "y": 147.8552339
+      },
+      "change": "Revised illustration",
+      "pose": "Pan side-kicks to the right with the striking thigh crossing her waist, her other leg folded and one hand guarding her cheek.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-064-pan-s-anger-strike",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-295-pan-the-vivacious.webp",
+          "sha256": "26c091c0717c149312ffff651711681f051905a544b789fbe1d09a9211340439"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-295-pan-the-vivacious.webp",
+          "sha256": "bac698fb9735981eabc3d7f754acd2344287771784565bed03b3c6366e0e44f1"
+        }
+      }
+    },
+    {
+      "id": "baby-296-trunks",
+      "number": "296",
+      "title": "Trunks",
+      "master": "editable/baby-251-301/native/masters/baby-296-trunks.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-296-trunks.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/296.png",
+      "foregroundSHA256": "d1fedd67df88e83d436c0f3af5e3d9a42efd780b6c51f7424fbee7fdf67d0eb1",
+      "masterSHA256": "e499a02d0d51ba453b07da0914b0eefdbbe79ddec6b54c9bbcfe29bc12b496f2",
+      "siteMasterSHA256": "696f60d09b676918f81d691ceea17c7a8e88f31e070829f7671d91e101d70bbc",
+      "placement": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "alphaBounds": [
+          33,
+          8,
+          984,
+          1536
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "opaqueBoundsAbove24": [
+          247,
+          12,
+          734,
+          1528
+        ],
+        "scale": 0.465699208,
+        "x": 187.5745383,
+        "y": 146.4116095
+      },
+      "change": "Reframed existing illustration",
+      "pose": "Trunks stands with both hands in his pockets. The wider framing shows his jacket, straight legs and boots.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-095-trunks-flying-uppercut",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-296-trunks.webp",
+          "sha256": "261038288959c6e7bb884cb1ca71c972d801dfad49b4f7a50d8f17daf60689bb"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-296-trunks.webp",
+          "sha256": "a6528d85895dab4d8517011f29130f0429e81815a330d04ebd144ab104fb423f"
+        }
+      }
+    },
+    {
+      "id": "baby-297-trunks-teen-saiyan",
+      "number": "297",
+      "title": "Trunks, Teen Saiyan",
+      "master": "editable/baby-251-301/native/masters/baby-297-trunks-teen-saiyan.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-297-trunks-teen-saiyan.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/297.png",
+      "foregroundSHA256": "e9041d70e91618dfe8e3b0cac6d5aa273a091ca37f23b55839f326cfd0b0b543",
+      "masterSHA256": "9d0881db245b1f8abbbaceb24e517d4def1495d29a118c730de31d991266cd12",
+      "siteMasterSHA256": "01853ede22c94abf3674b1c2876e280c5b779f4eda7093ba125e863c5e4e4ef7",
+      "placement": {
+        "sourceSize": [
+          1143,
+          1376
+        ],
+        "alphaBounds": [
+          33,
+          25,
+          1106,
+          1355
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "sourceLeftCut": false,
+        "sourceRightCut": false,
+        "scale": 0.5233083,
+        "x": 116.712693,
+        "y": 128.917293
+      },
+      "change": "Retained illustration",
+      "pose": "Trunks flies diagonally forward with one fist extended, the other arm drawn back and Giru above his shoulder.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-095-trunks-flying-uppercut",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-297-trunks-teen-saiyan.webp",
+          "sha256": "3f897bc957b247c0fe271886e47c649aef025c7316a44eb6f39fe63f52ea328c"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-297-trunks-teen-saiyan.webp",
+          "sha256": "64ddd241e48d74fb101e8b7fc69c50b0b929c75a084f4b76759284337869dd08"
+        }
+      }
+    },
+    {
+      "id": "baby-298-trunks",
+      "number": "298",
+      "title": "Trunks",
+      "master": "editable/baby-251-301/native/masters/baby-298-trunks.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-298-trunks.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/298.png",
+      "foregroundSHA256": "a809c977402340d9775c19012dda4b4803c8910a1e3a1550872ef2d64a568819",
+      "masterSHA256": "fad8e53d280ab4e9e8bc079c482ed1bf3fc1822cd41631fe6aa4b02c0969539e",
+      "siteMasterSHA256": "124193c2bd4075f83501f72acec5721cd3fdd9cc19491021dc0d1acc97219034",
+      "placement": {
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "alphaBounds": [
+          118,
+          26,
+          996,
+          1395
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "sourceLeftCut": false,
+        "sourceRightCut": false,
+        "scale": 0.5084003,
+        "x": 132.741661,
+        "y": 128.781592
+      },
+      "change": "Retained illustration",
+      "pose": "Trunks sits cross-legged with his hands resting by his legs and Giru balanced above him.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-095-trunks-flying-uppercut",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-298-trunks.webp",
+          "sha256": "a235b4b3d9095dce38a455b3e37c3aee3fbdb22414f3b982a979c158558941ee"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-298-trunks.webp",
+          "sha256": "36e0c6068a422038bca36b60d837361d8a2935485694c53ecfe6d5a39bcec9a7"
+        }
+      }
+    },
+    {
+      "id": "baby-299-uub",
+      "number": "299",
+      "title": "Uub",
+      "master": "editable/baby-251-301/native/masters/baby-299-uub.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-299-uub.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/299.png",
+      "foregroundSHA256": "1faf64a5c19f2dab2a5c55dd152ed26e68fd79c58bfd6a0c68ae8520f1bdfa03",
+      "masterSHA256": "fe7b8abc52b5882183d65f574e3d41058b8c4ab472f6cb96bed7f12307b06be8",
+      "siteMasterSHA256": "f2dcbd70e4b4837f76ef011cc3edde70e5af64303aea565a87915893a7107058",
+      "placement": {
+        "sourceSize": [
+          1536,
+          1024
+        ],
+        "alphaBounds": [
+          0,
+          18,
+          1496,
+          1024
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "opaqueBoundsAbove24": [
+          262,
+          20,
+          1214,
+          997
+        ],
+        "scale": 0.706243603,
+        "x": -107.2077789,
+        "y": 141.8751279
+      },
+      "change": "Revised illustration",
+      "pose": "Uub flies face-first. His near elbow bends toward the camera with the fist tucked in, and his far arm trails behind.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-097-uub-s-blitz",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-299-uub.webp",
+          "sha256": "b793746c288d0ba97a480000435eba5ca5305f2d760ba1d0a3e9ddf58140bd18"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-299-uub.webp",
+          "sha256": "5cf68f76e3475d11c2ad7ab3014354c3e2e155b52f663caceb5e4b0ed7209de9"
+        }
+      }
+    },
+    {
+      "id": "baby-300-majuub",
+      "number": "300",
+      "title": "Majuub",
+      "master": "editable/baby-251-301/native/masters/baby-300-majuub.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-300-majuub.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/300.png",
+      "foregroundSHA256": "e85c668e0573c600068915093f47b320e85a7df25dd5b5ac211cef4d39bde0d5",
+      "masterSHA256": "23a9511dabdbebf1dfab2924a98994c8c924275d5d6352a5849fd52e1fb326bd",
+      "siteMasterSHA256": "269bf22abe095d38fad6437a6b50dbe7a1e51006ed9874fc2cc96552fe094d54",
+      "placement": {
+        "sourceSize": [
+          1254,
+          1254
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          1254,
+          1254
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          1,
+          0,
+          1254,
+          1254
+        ],
+        "scale": 0.562200957,
+        "x": 65.2188995,
+        "y": 148.0
+      },
+      "change": "Revised illustration",
+      "pose": "Majuub flies beneath the viewer. His lowered head and mohawk lead the foreshortened shoulders.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-097-uub-s-blitz",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-300-majuub.webp",
+          "sha256": "599fe1ac0472b8541827830e563fbc61b23ce4179e2b27d36cbde421d94cb352"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-300-majuub.webp",
+          "sha256": "58c6f587f3294f66a175d5fbc3f7db7d84ebbb65dc11adca95709e4cc22f8cf7"
+        }
+      }
+    },
+    {
+      "id": "baby-301-majuub",
+      "number": "301",
+      "title": "Majuub",
+      "master": "editable/baby-251-301/native/masters/baby-301-majuub.svg",
+      "siteMaster": "editable/baby-251-301/native/site-masters/baby-301-majuub.svg",
+      "foreground": "editable/baby-251-301/native/assets/art/301.png",
+      "foregroundSHA256": "5f029855a95d97aae3137e9f8e19e508514c4b1ce27c11789baeaf47d2e7d388",
+      "masterSHA256": "29825a01c829d8f8e56be6e6caaf1c3baa1c1e40f405af37fc90d53afb81d991",
+      "siteMasterSHA256": "395f93570875e63a7a2c8ddfa80fa6fdb3f3e9490e2b43e74f2ed0a29116f3a9",
+      "placement": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          1008,
+          1536
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "opaqueBoundsAbove24": [
+          174,
+          8,
+          848,
+          1529
+        ],
+        "scale": 0.466798159,
+        "x": 177.4661407,
+        "y": 144.2656147
+      },
+      "change": "Revised illustration",
+      "pose": "Majuub stands with his chin turned down and left, elbows bent and both fists lifted away from his body.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-097-uub-s-blitz",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-301-majuub.webp",
+          "sha256": "9aa252fa66715fa454966ade7bc7db1741edfe1dfe51e71ce2445d47e1d3a437"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-301-majuub.webp",
+          "sha256": "a79a56f0216e4eb4725095e9abe35d2545187102bb66aa436cca3da040ffa8f5"
+        }
+      }
+    },
+    {
+      "id": "baby-ht1-goku-the-victorious",
+      "number": "HT1",
+      "title": "Goku, the Victorious",
+      "master": "editable/baby-additional-promos/native/masters/baby-ht1-goku-the-victorious.svg",
+      "siteMaster": "editable/baby-additional-promos/native/site-masters/baby-ht1-goku-the-victorious.svg",
+      "foreground": "editable/baby-additional-promos/native/assets/art/HT1.png",
+      "foregroundSHA256": "78a83b55b766e7a76c9c425b192647b37d1f64f6a110914af84389b3e4555f53",
+      "masterSHA256": "8ee9343335e2b81979d0fc034d32e10669e4d7f7b98fee62f9d979bd7df35b46",
+      "siteMasterSHA256": "d9d2973cd8fe04337f8446ef5ab0c3019c47119531f8c468110fe38cc7ef5e12",
+      "placement": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "alphaBounds": [
+          66,
+          10,
+          934,
+          1536
+        ],
+        "sourceAlphaRange": [
+          0,
+          254
+        ],
+        "sourceLeftCut": false,
+        "sourceRightCut": false,
+        "scale": 0.5227738,
+        "x": 153.434171,
+        "y": 140.772262
+      },
+      "change": "Retained illustration",
+      "pose": "Goku stands straight on with his shoulders square and both closed fists lowered beside him.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-207-goku-s-brawling",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-ht1-goku-the-victorious.webp",
+          "sha256": "301c3574323dd62797b3c36aa6de523b08833a73679c7e9107f7cd81b82a4dbb"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-ht1-goku-the-victorious.webp",
+          "sha256": "03eedf311b1dce25da3b8f21f52681e7f5fe699a5051d309b0d1acc602c5e895"
+        }
+      }
+    },
+    {
+      "id": "baby-ht2-baby-vegeta-the-maniacal",
+      "number": "HT2",
+      "title": "Baby Vegeta, the Maniacal",
+      "master": "editable/baby-additional-promos/native/masters/baby-ht2-baby-vegeta-the-maniacal.svg",
+      "siteMaster": "editable/baby-additional-promos/native/site-masters/baby-ht2-baby-vegeta-the-maniacal.svg",
+      "foreground": "editable/baby-additional-promos/native/assets/art/HT2.png",
+      "foregroundSHA256": "6796648714d52a23d5afe753678fef0dc32def31fbbe7b5086dcf502bbe28377",
+      "masterSHA256": "d83b6e76a8724eb58f26f5796998a9c94e596984a571c4a1b54ba435a924ffd2",
+      "siteMasterSHA256": "1b25b4701d2fe097d84e93169c48bf5b43a4d9d9f8eaa5c5cf1111dbb0e4f6b4",
+      "placement": {
+        "sourceSize": [
+          1324,
+          1188
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          1316,
+          1188
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          10,
+          3,
+          1312,
+          1184
+        ],
+        "scale": 0.576804916,
+        "x": 32.7319508,
+        "y": 148.2695853
+      },
+      "change": "Revised illustration",
+      "pose": "Great Ape Baby Vegeta crouches over his raised knee, bringing the near forearm back against his body with the tail curling behind.",
+      "selectedBacker": true,
+      "standaloneBackerID": "baby-010-baby-vegeta-s-immobile-defense",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-ht2-baby-vegeta-the-maniacal.webp",
+          "sha256": "1d08b84337e9860b64b36dded8d4ff5fae55c7e67866521282c469a585f6a678"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-ht2-baby-vegeta-the-maniacal.webp",
+          "sha256": "5bce771545eb992a46a75cf133148f323dfc04a4cd02a327589ea87a4b43d4a3"
+        }
+      }
+    },
+    {
+      "id": "baby-ht3-super-android-17",
+      "number": "HT3",
+      "title": "Super Android 17",
+      "master": "editable/baby-additional-promos/native/masters/baby-ht3-super-android-17.svg",
+      "siteMaster": "editable/baby-additional-promos/native/site-masters/baby-ht3-super-android-17.svg",
+      "foreground": "editable/baby-additional-promos/native/assets/art/HT3.png",
+      "foregroundSHA256": "291d7360e6f0b328fe44f24c5d7b4427ac6a47519cdae84d123a45a35ca86dfb",
+      "masterSHA256": "7c857a4a2c3b12c970cd51c33b60413b84885d6c38ee745fc1203f0d4403e2ac",
+      "siteMasterSHA256": "83b16595720bbe346cbfb7d4aab5bf6237853652f6bf87cf5946c8f1267aa275",
+      "placement": {
+        "sourceSize": [
+          1199,
+          1312
+        ],
+        "alphaBounds": [
+          60,
+          35,
+          1138,
+          1312
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "sourceLeftCut": false,
+        "sourceRightCut": false,
+        "scale": 0.6780373,
+        "x": 14.050636,
+        "y": 122.268694
+      },
+      "change": "Retained illustration",
+      "pose": "Super Android 17 looks down toward the left in three-quarter view, with the near shoulder on the right.",
+      "selectedBacker": true,
+      "standaloneBackerID": "super-17-098-super-android-17s-dark-ki",
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-ht3-super-android-17.webp",
+          "sha256": "461c8420a1443477be231418248844a428d8ac95e9bd720d29f2d6777f50995d"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-ht3-super-android-17.webp",
+          "sha256": "024848298859caf5bfb4f86a1dab7ee226becfeb35211ce0ceb95f3feb8532a9"
+        }
+      }
+    },
+    {
+      "id": "baby-f1-broly",
+      "number": "F1",
+      "title": "Broly",
+      "master": "editable/baby-additional-promos/native/masters/baby-f1-broly.svg",
+      "siteMaster": "editable/baby-additional-promos/native/site-masters/baby-f1-broly.svg",
+      "foreground": "editable/baby-additional-promos/native/assets/art/F1.png",
+      "foregroundSHA256": "b3ef329defa899bec2eb844f51c6fb6bd158c9bdba3fb1ad6138f77752ea6ca3",
+      "masterSHA256": "012ffc7d2fbdda0413cfa36e8a7fb8fe4483a1409e5d05ff8c0b5c8588924906",
+      "siteMasterSHA256": "012ffc7d2fbdda0413cfa36e8a7fb8fe4483a1409e5d05ff8c0b5c8588924906",
+      "placement": {
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "alphaBounds": [
+          0,
+          12,
+          1102,
+          1402
+        ],
+        "sourceAlphaRange": [
+          0,
+          255
+        ],
+        "opaqueBoundsAbove24": [
+          44,
+          14,
+          1074,
+          1396
+        ],
+        "scale": 0.585383502,
+        "x": 85.7706223,
+        "y": 137.804631
+      },
+      "change": "Revised illustration",
+      "pose": "Broly faces forward in a roar, chin lifted and both fists lowered beside the red waist cloth.",
+      "selectedBacker": false,
+      "standaloneBackerID": null,
+      "standalone": {
+        "regular": {
+          "path": "standalone/regular/baby-f1-broly.webp",
+          "sha256": "70bac699a9bb1601d8b31b7e232b76aaae860ea728ca25537aa8043265ae5e09"
+        },
+        "foil": {
+          "path": "standalone/foil/baby-f1-broly.webp",
+          "sha256": "d89779c64344b99a8bb8a8ee51bc197cb8bd88ee3dc2480765f0430b2dd54fe6"
+        }
+      }
+    }
+  ],
+  "linkedImageFiles": 40
+}

@@ -1,0 +1,1071 @@
+{
+  "set": "Baby Saga",
+  "game": "Dragon Ball GT",
+  "cardCount": 28,
+  "assetCount": 112,
+  "cards": [
+    {
+      "id": "baby-278-baby",
+      "number": "278",
+      "title": "Baby",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-278-baby.webp",
+          "sha256": "3798465c43a7c5e887d3cfcb2cf236a7a0149b6925b5762e1e8c28052bc8e592",
+          "bytes": 1623728,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-278-baby-foil.webp",
+          "sha256": "6be4bded0059b9392ed7e5b780829e5da7fbadae6ceaa4c01b572dcb9a02c8cd",
+          "bytes": 1858200,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-278-baby.webp",
+          "sha256": "947dc64291db37cd7cc3d5d05e52d3795c0606c963ad411e036986e3e843ab67",
+          "bytes": 5039236,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-278-baby-foil.webp",
+          "sha256": "8f7a4db531aabbdefbe014e5f1aae66b4319317e34260fb3cca3e7a27493b247",
+          "bytes": 5915182,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "0973e26e32ae429f"
+    },
+    {
+      "id": "baby-279-baby",
+      "number": "279",
+      "title": "Baby",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-279-baby.webp",
+          "sha256": "db1f8501a6195fcceee2edae5b044a7a3b1336d4aaf808ba91ad9ac39986b070",
+          "bytes": 1704038,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-279-baby-foil.webp",
+          "sha256": "1f0437456a96901d67844a1f9e64c7737056663f591601c4021ec911c16b5bb2",
+          "bytes": 1920584,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-279-baby.webp",
+          "sha256": "03c8ca0549d2290df071095bf90c2cfe9e3aa68e378fdb84893c7decc5d6a631",
+          "bytes": 5392634,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-279-baby-foil.webp",
+          "sha256": "c4deef49c98bf5353af4f19510ef26283fa4480969ab53a8213f58fc978f2a86",
+          "bytes": 6002142,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "59fae596f6f1565f"
+    },
+    {
+      "id": "baby-280-baby",
+      "number": "280",
+      "title": "Baby",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-280-baby.webp",
+          "sha256": "dd3abd44e3306df8afe8c6772035f5190b065ee2d9fa2433112865bf52bc66c4",
+          "bytes": 1648620,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-280-baby-foil.webp",
+          "sha256": "96825e47cf6c0953363003d96cf99a266cb8948ffeedbb0e0b7352334dc757ae",
+          "bytes": 1872154,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-280-baby.webp",
+          "sha256": "7082c80f497043e94cd89fa17990d51256c76269777671b51965ca2bf4dc7771",
+          "bytes": 5233600,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-280-baby-foil.webp",
+          "sha256": "09c5529c949a813c9da4e6f094b3c28deed6e23f3a2575ad93bffd23e257d227",
+          "bytes": 5950362,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "5664daed27c69337"
+    },
+    {
+      "id": "baby-281-baby-vegeta",
+      "number": "281",
+      "title": "Baby Vegeta",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-281-baby-vegeta.webp",
+          "sha256": "0b3a8af7b7568e80c5ffaeeb6bc3edd1322cbbc615a12049bb7e57c5d482526f",
+          "bytes": 1617608,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-281-baby-vegeta-foil.webp",
+          "sha256": "84b7a20336f98d1cb8841f7b93137f73c8aeb23561b65c99ef4e26d9006e5335",
+          "bytes": 1864592,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-281-baby-vegeta.webp",
+          "sha256": "5b987bf3250928831615f77d319485b56da596bc9089cd786a89b90137a828b2",
+          "bytes": 5144662,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp",
+          "sha256": "95a8bf10f62b2d7c2314b7aabccda5c5faaa9f484e0dcaf5b1db2be3ecfb31f8",
+          "bytes": 5873028,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "9b55f7ef1b9edd61"
+    },
+    {
+      "id": "baby-282-baby-vegeta",
+      "number": "282",
+      "title": "Baby Vegeta",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-282-baby-vegeta.webp",
+          "sha256": "f95e9916d94b1eeabcc05abc40f227af65784b2088c7806e17e8517ac9cfdf63",
+          "bytes": 1671336,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-282-baby-vegeta-foil.webp",
+          "sha256": "c7fbbfdd445a66ddfb823f2e1459c5f9a51e91d8d0994fd2b28205f906937c14",
+          "bytes": 1955552,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-282-baby-vegeta.webp",
+          "sha256": "62f624cd8b46f308f8556c662644230a36844d37d1a2100b992c1ba19850411e",
+          "bytes": 5279268,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp",
+          "sha256": "28a028c69c79354ec4706504371425aaea7cca746bce4419097807b4eec6efd4",
+          "bytes": 6015190,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "5b0d5c77e4b9b26e"
+    },
+    {
+      "id": "baby-283-baby-vegeta",
+      "number": "283",
+      "title": "Baby Vegeta",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-283-baby-vegeta.webp",
+          "sha256": "6445b68e1ac103c5f7d01262e6ca06c8eb820593de4b33a4b80dad1d1ca66a41",
+          "bytes": 1673996,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-283-baby-vegeta-foil.webp",
+          "sha256": "e787706fedff86da27b70308e57e6dce7b35d797576135fc2b626d76ee51b4db",
+          "bytes": 1935416,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-283-baby-vegeta.webp",
+          "sha256": "7367f682844da8a180c3afc9600228ca5d7cf46c963133ba11d670ea0a6f9b67",
+          "bytes": 5279160,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp",
+          "sha256": "c989415d8380655d1f133d2809ad57c5f4ec0cdc86f8e276738e5d415c556b69",
+          "bytes": 6063056,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "0faf232ecf5c6957"
+    },
+    {
+      "id": "baby-284-dr-myuu",
+      "number": "284",
+      "title": "Dr. Myuu",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-284-dr-myuu.webp",
+          "sha256": "2903fb43e6849947a23a37c9c08a0e1bd897cb05b781a933c8003ed11cf358f7",
+          "bytes": 1589038,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-284-dr-myuu-foil.webp",
+          "sha256": "68912c77a118514d7fc81e4a672122f4d64f819799632f343a01e49ce658719a",
+          "bytes": 1848436,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-284-dr-myuu.webp",
+          "sha256": "bf0ef6783d344a655ddad5d49b26e4c1a8c4f282b1eaedb612ee02daa31099d9",
+          "bytes": 4973686,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp",
+          "sha256": "53487a4093067d28ff7e273cbe53d8af4b9f779eea97771fbe7db1eb0d65b5fa",
+          "bytes": 5899280,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "5e62307542b0a2e7"
+    },
+    {
+      "id": "baby-285-dr-myuu",
+      "number": "285",
+      "title": "Dr. Myuu",
+      "change": "Retained illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-285-dr-myuu.webp",
+          "sha256": "7f791d594afbcccc68430f0e87891c26b15d662249354070e65c181cd3d01a98",
+          "bytes": 1618574,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-285-dr-myuu-foil.webp",
+          "sha256": "1bd98198bbf077a5fbe8444c60ab8755d693d8955e9e32dd1b9066238b837596",
+          "bytes": 1876984,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-285-dr-myuu.webp",
+          "sha256": "2c942d37643498d6a3db15b5749ef17d71cc245aadf2a1fadc3f35d7b061fa8c",
+          "bytes": 5034044,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp",
+          "sha256": "3db7920fc55d5da6e93744e901802552f479d05f00d66c80852c67762530c8ab",
+          "bytes": 5891428,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "d1ea87366b125278"
+    },
+    {
+      "id": "baby-286-dr-myuu",
+      "number": "286",
+      "title": "Dr. Myuu",
+      "change": "Retained illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-286-dr-myuu.webp",
+          "sha256": "4576210c9341f25bfc2f5659ea9a7220dd279dcbbb297c374d86ff077154dc3c",
+          "bytes": 1614522,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-286-dr-myuu-foil.webp",
+          "sha256": "75a89f427997ac87b297c706299cd73fe542778eb91defd47c3c7c4220fdf4c0",
+          "bytes": 1861196,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-286-dr-myuu.webp",
+          "sha256": "e61735075420df364361f04a6837763207ababfd3bdc54263f8e1b8b2267db22",
+          "bytes": 4970138,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp",
+          "sha256": "63d6882b5e5145fc16a273af0db723ee62fd69f6c3814989b4dfdd347bf37bbb",
+          "bytes": 5906650,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "06599fd61c95e01a"
+    },
+    {
+      "id": "baby-287-general-rilldo",
+      "number": "287",
+      "title": "General Rilldo",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-287-general-rilldo.webp",
+          "sha256": "71b3852862d22415597c5d0263162527048ff1b037ac142ef883ce4b8ae08e7d",
+          "bytes": 1535364,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-287-general-rilldo-foil.webp",
+          "sha256": "102e46380c48e26da80723a507ebfb0a3a74e132a1eb0fe7cc774ccc026c450a",
+          "bytes": 1745086,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-287-general-rilldo.webp",
+          "sha256": "983fdf9642294d95dbcd362a1461967d4be0627f45299da28229c30a2c873009",
+          "bytes": 4661624,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp",
+          "sha256": "4da0cb3e6ab6597b4555df32c4f195d750bc8f09da462e7b7e06c2dfcf82b68d",
+          "bytes": 5563596,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "233bfb31de7d741e"
+    },
+    {
+      "id": "baby-288-general-rilldo",
+      "number": "288",
+      "title": "General Rilldo",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-288-general-rilldo.webp",
+          "sha256": "1b2c9a6cd3a18e5fd8378b689f22d9326383e2e2705e966c237c276b603e570a",
+          "bytes": 1654114,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-288-general-rilldo-foil.webp",
+          "sha256": "160eb2dfaf70c9c94f7492a3e345c47a8fa51973f18837aea19fc7e7f56cc8c5",
+          "bytes": 1877838,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-288-general-rilldo.webp",
+          "sha256": "5be46d50860e6e2ada886b70af40456117f45d8cc487e48b13a0924b95466c79",
+          "bytes": 5195224,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp",
+          "sha256": "2a83077e35c44544dc895a547868354c8e6ef7e4446525aa5b9d9eec0f1129c9",
+          "bytes": 5883346,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "7886416532dc68ec"
+    },
+    {
+      "id": "baby-289-general-rilldo",
+      "number": "289",
+      "title": "General Rilldo",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-289-general-rilldo.webp",
+          "sha256": "bd5ffafaa43f52998caeb8a11684a86130a717b94051805c4eaf37d480be50ea",
+          "bytes": 1618596,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-289-general-rilldo-foil.webp",
+          "sha256": "588567675c9aec0c5f8c1101db9e4e7c06d14a3debbebe1f4cc74da05c187766",
+          "bytes": 1871728,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-289-general-rilldo.webp",
+          "sha256": "bfc7d701a0346d953263b4a5291ffe856c1ed011cd7a6202a6e8f14d17848f97",
+          "bytes": 5115328,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp",
+          "sha256": "3ec42122f38071aa35301f8d68880d93f6201df7917b1a85b2741520f58d5355",
+          "bytes": 5946654,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "5bc97c74ab279e97"
+    },
+    {
+      "id": "baby-290-goku",
+      "number": "290",
+      "title": "Goku",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-290-goku.webp",
+          "sha256": "e565a42f3f8bef13ecd50f1baf9a31a4d9d58cd052cc8796a1d3fa9ca5cbeec7",
+          "bytes": 1656116,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-290-goku-foil.webp",
+          "sha256": "0ef0fdd7fda4bff4032c31763524decd1b58e52447b9e686dd63a75ce64ccab6",
+          "bytes": 1907022,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-290-goku.webp",
+          "sha256": "3496b09955de64613c8178702c93f369a272972e8159c5b1c4be9bb66b3bae74",
+          "bytes": 5153314,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-290-goku-foil.webp",
+          "sha256": "e43d75a4db6e62739dc9e128f5ec02e4d9d7f8ac54da0e7f128a1315c8e28cdd",
+          "bytes": 6101290,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "5f74fe32f68c339d"
+    },
+    {
+      "id": "baby-291-goku-energized",
+      "number": "291",
+      "title": "Goku, Energized",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-291-goku-energized.webp",
+          "sha256": "8da177c026e6dfe460c690c8ba83ac7f9f22d7db927b69f57da70ce8aab8641d",
+          "bytes": 1737662,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-291-goku-energized-foil.webp",
+          "sha256": "ac4f757f3d866db0704404688b11c4360af5d27b4846ad842ce718915e99aff7",
+          "bytes": 1983110,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-291-goku-energized.webp",
+          "sha256": "9927338403bee4fa826c06da4e7c3f5ae53603355ff12970de35c355f767169e",
+          "bytes": 5525178,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-291-goku-energized-foil.webp",
+          "sha256": "8f1f21a237140e3d9e4a7878641392f8d3b31c93b938e8871be2a8133856d9fc",
+          "bytes": 6251960,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "887aa894c8c2ed63"
+    },
+    {
+      "id": "baby-292-goku-earth-s-protector",
+      "number": "292",
+      "title": "Goku, Earth's Protector",
+      "change": "Retained illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-292-goku-earth-s-protector.webp",
+          "sha256": "cd2ae0eb964b36fa7843659fbd428d4ad325d032a8b097f7d0851dfae01901d5",
+          "bytes": 1743082,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp",
+          "sha256": "701a04be61a8224b6d472743b6b881595bd0e118f187cf116fadac815ecd7e0c",
+          "bytes": 1974202,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-292-goku-earth-s-protector.webp",
+          "sha256": "e30a5303be250a3e5b9e34b074b3a15dc056819939dd1d94e7bf24f4bb3938a0",
+          "bytes": 5461216,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp",
+          "sha256": "0f48a31dbd580e68dfa903d64c46706ab2429236f5cfe65c24964f5e18c7a348",
+          "bytes": 6317166,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "00e81f72bb93559c"
+    },
+    {
+      "id": "baby-293-pan",
+      "number": "293",
+      "title": "Pan",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-293-pan.webp",
+          "sha256": "de137c432ce5d039c14b9748c840b97ba13fbc554e6dfd8ed007a6d73004d7a0",
+          "bytes": 1648314,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-293-pan-foil.webp",
+          "sha256": "db3c28141597787def62e20aeeb91f7b22679c0b60fd14c0969435acfe543548",
+          "bytes": 1878708,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-293-pan.webp",
+          "sha256": "680e71b7463116857ad753c5d091de5ca3644d875b614cfdf5875cac82586977",
+          "bytes": 5176946,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-293-pan-foil.webp",
+          "sha256": "9e03341dd3188e1a64771a357691a896e8f9b4420012414d020ce56bc9c620b9",
+          "bytes": 5949530,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "cc25e674d0611f9d"
+    },
+    {
+      "id": "baby-294-pan-the-agile",
+      "number": "294",
+      "title": "Pan, the Agile",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-294-pan-the-agile.webp",
+          "sha256": "d68dea690e463a972f9761d407aa5bd9697d298124c4952536d29a99a9e713e7",
+          "bytes": 1653958,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-294-pan-the-agile-foil.webp",
+          "sha256": "c48d77eb513db19793fcc20afacba6466621d7a301c7bbfad5bb06c49577049e",
+          "bytes": 1908950,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-294-pan-the-agile.webp",
+          "sha256": "ff2feef2527d010bbd3b55d06a106ee84a41a1e0c2ff24050af7f777f0112b59",
+          "bytes": 5198496,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp",
+          "sha256": "fbcae720c5bc22d066c8fabbfb31c59aeb90fece62c6e727d07a715834c055a7",
+          "bytes": 5995538,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "de1eb69dd1824c4b"
+    },
+    {
+      "id": "baby-295-pan-the-vivacious",
+      "number": "295",
+      "title": "Pan, the Vivacious",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-295-pan-the-vivacious.webp",
+          "sha256": "9c1c45b791b65428be44f7541ec0a1960629e374e16c038cddeccaa83c45b3d1",
+          "bytes": 1681612,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-295-pan-the-vivacious-foil.webp",
+          "sha256": "05955a8b95e40bc9096333e9252049cc22dd659010f46c2eed8923c8b0a6d665",
+          "bytes": 1931942,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-295-pan-the-vivacious.webp",
+          "sha256": "fb44996a84a2cd858a00e7cbd51c296e50b8fd9e10a7a3bdd5a1b7bd59223b8d",
+          "bytes": 5322516,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp",
+          "sha256": "731b5637cc382e20ce6284d4e71c8b89e27a9c55162e320d0d10eb28fa455201",
+          "bytes": 6149728,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "a3648e2ae7f6c0f0"
+    },
+    {
+      "id": "baby-296-trunks",
+      "number": "296",
+      "title": "Trunks",
+      "change": "Reframed existing illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-296-trunks.webp",
+          "sha256": "0da65d57a6366dbc87e66652dd624d92f11de6553435558a74e4272395897452",
+          "bytes": 1603264,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-296-trunks-foil.webp",
+          "sha256": "a78c0f0a6ab14a881e01efca5b23ca36ca8e1dd91e45de8e9a0fdf5d7216eca2",
+          "bytes": 1841838,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-296-trunks.webp",
+          "sha256": "c1693c8e579d93b3511e2423925121ea240316fc43104b8103626f8532ae803c",
+          "bytes": 4985216,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-296-trunks-foil.webp",
+          "sha256": "a1a2313d0593ef03557fbb83f7fea2f6d3d850b5f86bb9a5823415dd8ccf9beb",
+          "bytes": 5886804,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "3f43f780cc66662c"
+    },
+    {
+      "id": "baby-297-trunks-teen-saiyan",
+      "number": "297",
+      "title": "Trunks, Teen Saiyan",
+      "change": "Retained illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-297-trunks-teen-saiyan.webp",
+          "sha256": "6d2a1834efcd4d3cc691f4d87cdb834f2e556b6c3c65365133c4f3c062631e04",
+          "bytes": 1676698,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp",
+          "sha256": "257f060161edab0f1226d8c78bc2819a2ad18d3b9fa15f3f86ee8a4be642a501",
+          "bytes": 1913068,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-297-trunks-teen-saiyan.webp",
+          "sha256": "0aeaa67eb3f57aa9cf111b5695df619fbe33df1f887f70b85ac79cdf369e2c02",
+          "bytes": 5217428,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp",
+          "sha256": "c8566f953b6b66ad52c844f9d17250d5824486887f3d5bdaac7b764c4f6d50f5",
+          "bytes": 6010174,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "826764e5be57f271"
+    },
+    {
+      "id": "baby-298-trunks",
+      "number": "298",
+      "title": "Trunks",
+      "change": "Retained illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-298-trunks.webp",
+          "sha256": "b61f864f9897792044283aad07b68e6be9538402142a88a27e8611936806247c",
+          "bytes": 1663638,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-298-trunks-foil.webp",
+          "sha256": "b6c95f95d4a09cec0187e56d4c169c21eb95a1ee9774adbd32f7f3df6d933f7f",
+          "bytes": 1894354,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-298-trunks.webp",
+          "sha256": "36cbb2c8b616379f66443222b237c8471e6ede6aa1ace2915ba742bde3692141",
+          "bytes": 5226486,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-298-trunks-foil.webp",
+          "sha256": "c047567e629b0959f345105aea83c4bfcbde058371f43b4f5bfb5b455656185c",
+          "bytes": 6073020,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "b74efb79af2fce7d"
+    },
+    {
+      "id": "baby-299-uub",
+      "number": "299",
+      "title": "Uub",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-299-uub.webp",
+          "sha256": "56566b47f39f426eccfae60145c3950836060db5985ae2bbea3045cd9b8661ef",
+          "bytes": 1576832,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-299-uub-foil.webp",
+          "sha256": "695fd1ba05a1c6a23dd6debfc781a5b6fd64060a02543e538e2b828fe9b377e3",
+          "bytes": 1816288,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-299-uub.webp",
+          "sha256": "f6adc82a0be0c1a77348ce6d607e288287bec46d4ab47d3f5054ea8cbc02caf4",
+          "bytes": 4828066,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-299-uub-foil.webp",
+          "sha256": "5074f45feb9d3f3a079729627df5933c479815984b0fdfdc4f1ece7cee174811",
+          "bytes": 5758746,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "e044c16fb8dfddc0"
+    },
+    {
+      "id": "baby-300-majuub",
+      "number": "300",
+      "title": "Majuub",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-300-majuub.webp",
+          "sha256": "ac98f9c30a19e222563404f2733252bdc69b3609ceed60701e3175273e013bc9",
+          "bytes": 1554824,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-300-majuub-foil.webp",
+          "sha256": "8ce0b044f29a69fc48ac82b17586e94ca7f2e77a29b918f1d341f2882ca87344",
+          "bytes": 1810534,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-300-majuub.webp",
+          "sha256": "5baf4b6ea9a1d87c14024f6f2f1b366f06cec442d07654f4d1298470db1d45b7",
+          "bytes": 4792194,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-300-majuub-foil.webp",
+          "sha256": "e61280e052bb7e7c382ec663470cf36f95a3a6a6b343b7f30915a88c69487cef",
+          "bytes": 5720884,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "70175c4a18365c95"
+    },
+    {
+      "id": "baby-301-majuub",
+      "number": "301",
+      "title": "Majuub",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-301-majuub.webp",
+          "sha256": "81ce56a1efe427cd29ee3a3773f8dee116caf8cf81f4fddfb91033167755ebc8",
+          "bytes": 1669604,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-301-majuub-foil.webp",
+          "sha256": "e294b35a78df2401bae189aaa3167ecc8436584c635c4739bc42ac60768ec9ee",
+          "bytes": 1914172,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-301-majuub.webp",
+          "sha256": "c6ae92a8641fb51f0ee1fa1adea1088f194d8dab696b8989d2fd9795684cc05a",
+          "bytes": 5275144,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-301-majuub-foil.webp",
+          "sha256": "3d77126f43b4ec33ddf3cde28e7786112eb8a144b0916fe696c4b29d9ffc4eea",
+          "bytes": 6091604,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "84b0d62d88d72237"
+    },
+    {
+      "id": "baby-ht1-goku-the-victorious",
+      "number": "HT1",
+      "title": "Goku, the Victorious",
+      "change": "Retained illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-ht1-goku-the-victorious.webp",
+          "sha256": "c57dde12d22090ed2b444a671faea8a9f9a5e2e0c8ea55835a072bb2efc78d1a",
+          "bytes": 1588824,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-ht1-goku-the-victorious-foil.webp",
+          "sha256": "8a9598185aa0e2aba875ebcd05413bc9a0b714db82fe0a82fc9925499c9c3274",
+          "bytes": 1808522,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-ht1-goku-the-victorious.webp",
+          "sha256": "2a1a38e486cda55a02a2938df9d7c0966e15b05184325aaf415a78dcb93c48f2",
+          "bytes": 4988556,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-ht1-goku-the-victorious-foil.webp",
+          "sha256": "a8a93eecc34559c51ed32c2aff309a1a1576de20feefab254813332799ccb605",
+          "bytes": 5821238,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "497065e695aae476"
+    },
+    {
+      "id": "baby-ht2-baby-vegeta-the-maniacal",
+      "number": "HT2",
+      "title": "Baby Vegeta, the Maniacal",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp",
+          "sha256": "28665b8910b6f05beeee1c875c899de9de2a3c80ce076b687a242854c06917ee",
+          "bytes": 1644350,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+          "sha256": "fd2fc936461a82d41c835150471dd6a72013f02affbe47c238bd459dbbbedcc0",
+          "bytes": 1862654,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp",
+          "sha256": "29ae0f902519454766fdafb9d32a43a557ee97fae68b1b4e9e163b60aa247e75",
+          "bytes": 5327096,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+          "sha256": "786a7ea1de5398155e9ff315b442cb56de1fc34144cc3bf2b72bc5c501ec6c8f",
+          "bytes": 5949996,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "f4b3322703b131ec"
+    },
+    {
+      "id": "baby-ht3-super-android-17",
+      "number": "HT3",
+      "title": "Super Android 17",
+      "change": "Retained illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-ht3-super-android-17.webp",
+          "sha256": "6426dccbbd13cef08f34d96b51ea8220f9b2591edb8beddca51c76c6cc167da3",
+          "bytes": 1481824,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-ht3-super-android-17-foil.webp",
+          "sha256": "0d4c6ba8ecfbb0d2399e9a8dbfb9e24c24176d8bf56581ee3a36d3de1232ed52",
+          "bytes": 1756842,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-ht3-super-android-17.webp",
+          "sha256": "58eebe1cd98dd22bb911410e2dd1fcb6073a2788c6315e788b6fc1e23a5ee94c",
+          "bytes": 4529002,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-ht3-super-android-17-foil.webp",
+          "sha256": "5ddc5def2d1294acbaba6eafc40b2a44cd83c39a01eb76bde6409e4d8c3ba1ba",
+          "bytes": 5577390,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": false,
+      "revision": "235782f8ad9bb505"
+    },
+    {
+      "id": "baby-f1-broly",
+      "number": "F1",
+      "title": "Broly",
+      "change": "Revised illustration",
+      "assets": {
+        "image": {
+          "path": "assets/cards/baby-f1-broly.webp",
+          "sha256": "6323aa5356d3297abd14a75fd03584b87f873c9fd81f108e1eab02e2b3f694ed",
+          "bytes": 1611488,
+          "width": 1060,
+          "height": 1484
+        },
+        "foilImage": {
+          "path": "assets/cards/foil/baby-f1-broly-foil.webp",
+          "sha256": "08bdec3f426864cbf62317f7c1e6c06dbe3ebefa1313e1bb5c634c70f76eeaaf",
+          "bytes": 1852974,
+          "width": 1060,
+          "height": 1484
+        },
+        "downloadImage": {
+          "path": "assets/cards/downloads/baby-f1-broly.webp",
+          "sha256": "70bac699a9bb1601d8b31b7e232b76aaae860ea728ca25537aa8043265ae5e09",
+          "bytes": 4920804,
+          "width": 2120,
+          "height": 2968
+        },
+        "foilDownloadImage": {
+          "path": "assets/cards/downloads/foil/baby-f1-broly-foil.webp",
+          "sha256": "d89779c64344b99a8bb8a8ee51bc197cb8bd88ee3dc2480765f0430b2dd54fe6",
+          "bytes": 5827162,
+          "width": 2120,
+          "height": 2968
+        }
+      },
+      "fixedStats": true
+    }
+  ]
+}

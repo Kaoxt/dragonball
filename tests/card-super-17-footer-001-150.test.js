@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-gt-hi-tech-poses.js';
 import {cardPath, catalogRoute, browserSets} from '../public/cards/card-links.js';
 import {createBackerSystem} from '../public/cards/gt-backers.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';

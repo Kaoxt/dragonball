@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readPriorFile as readFileSync} from './helpers/pre-gt-hi-tech-poses.js';
 import test from 'node:test';
 import {catalog, codeCardIds} from './helpers/pre-baby-playable-extras.js';
 import {finishForImage, isHiTech, isUltraRare, usesBrushedFoil} from '../public/card-surface.js';

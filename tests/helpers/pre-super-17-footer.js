@@ -1,7 +1,9 @@
 import {revisionReader} from './read-card-revision.js';
 import revisions from '../../tools/card-corrections/v3-super-17-footer-20261206/integration-files.json' with {type:'json'};
 
-export const beforeSuper17FooterFile = revisionReader(revisions);
+import {beforeHiTechPoses} from './pre-gt-hi-tech-poses.js';
+
+export const beforeSuper17FooterFile = revisionReader(revisions, beforeHiTechPoses);
 export function readPrevious(path, encoding) {
   const bytes = beforeSuper17FooterFile(path);
   return encoding ? bytes.toString(encoding) : bytes;
