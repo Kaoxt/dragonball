@@ -300,6 +300,14 @@ body.arena-table-page #card-zoom {
   .arena-table-page main:has(> .lobby:not([hidden])) {padding-top: 25px}
 }
 
+/* Masteries need only their artwork and available power buttons. */
+body.arena-table-page #card-zoom.mastery-preview {width: min(520px, 96vw)}
+.mastery-preview .arena-card-layout {grid-template-columns: minmax(0, 1fr); gap: 16px}
+.mastery-preview .arena-card-info {padding: 0; border: 0}
+.mastery-preview .arena-card-info .inspect-actions {display: grid; gap: 12px; margin: 0}
+.mastery-preview .arena-card-info .wide {margin: 0}
+.arena-table-page #card-zoom.mastery-preview .card-motion-view {--card-motion-height: 60dvh}
+
 /* A play moves one existing card image with compositor-only transform and opacity. */
 .arena-play-ghost{position:fixed;z-index:1000;pointer-events:none;object-fit:contain;transform-origin:top left;border-radius:5%;contain:layout paint;will-change:transform,opacity}
 body.arena-table-page #inspect .arena-play-card{display:flex;align-items:center;justify-content:center;gap:8px}
