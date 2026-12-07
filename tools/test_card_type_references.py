@@ -3,6 +3,7 @@ import json
 import hashlib
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from check_card_type_references import inspect_file, inspect_json, review
 
@@ -85,18 +86,42 @@ class CardTypeReferences(unittest.TestCase):
         # These three supplied GT bases intentionally inherit their entire power.
         # Pin the reviewed blank image and native master; do not exempt other HTs.
         blank_powers = json.loads((ROOT / 'tools/card-corrections/v3-baby-additional-promos/blank-power-review.json').read_text())
+        poses = ROOT / 'tools/card-corrections/v3-gt-hi-tech-poses-20261207'
+        pose_cards = {row['id']: row for row in json.loads((poses / 'release.json').read_text())['cards']}
+        pose_sources = {row['id']: row for row in json.loads((poses / 'sources/manifest.json').read_text())['cards']}
+        pose_patches = {row['id']: row for row in json.loads((poses / 'catalog-image-patch.json').read_text())}
+        pose_history = {row['path']: row for row in json.loads((poses / 'integration-files.json').read_text())}
         self.assertEqual(len(blank_powers), 3)
         for blank in blank_powers:
             card = next(card for card in cards if card['id'] == blank['id'])
-            self.assertEqual(card['image'], blank['image'])
-            self.assertEqual(card['gtHiTech']['revision'], blank['hiTechRevision'])
+            pose = pose_cards[card['id']]
+            image = pose['assets']['image']
+            source = pose_sources[card['id']]
+            # Retain the original blank-power review and prove its exact image history.
+            previous = pose_patches[card['id']]['previous']
+            self.assertEqual(previous['image'], blank['image'])
+            self.assertEqual(previous['gtHiTech.revision'], blank['hiTechRevision'])
+            history = pose_history['public/' + image['path']]
+            self.assertEqual(history['before_sha256'], blank['imageSha256'])
+            self.assertEqual(history['after_sha256'], image['sha256'])
+            self.assertEqual(hashlib.sha256((ROOT / history['before_file']).read_bytes()).hexdigest(), blank['imageSha256'])
+            self.assertEqual(card['image'], '/' + image['path'] + '?v=' + image['sha256'][:12])
+            self.assertEqual(card['gtHiTech']['revision'], pose['revision'])
             self.assertTrue(card['gtHiTech']['inherit']['power'])
             self.assertEqual(card['rules'], '')
             self.assertEqual(card['gtHiTech']['power']['rules'], '')
             self.assertEqual(hashlib.sha256((ROOT / blank['native']).read_bytes()).hexdigest(), blank['nativeSha256'])
             self.assertEqual(json.loads((ROOT / blank['audit']).read_text())['rules'], [])
-            self.assertEqual(hashlib.sha256((ROOT / 'public' / blank['image'].split('?', 1)[0].lstrip('/')).read_bytes()).hexdigest(), blank['imageSha256'])
-            image_reviews[blank['id']] = blank['image']
+            # Check the current clean site master, not the filled standalone example.
+            native = (poses / 'sources' / source['siteMaster']).read_bytes()
+            self.assertEqual(hashlib.sha256(native).hexdigest(), source['siteMasterSHA256'])
+            rules = ET.fromstring(native).find(".//*[@id='rules']")
+            self.assertIsNotNone(rules)
+            self.assertEqual(rules.get('aria-label'), 'Power supplied by selected GT backer')
+            self.assertEqual(len(rules), 0)
+            self.assertEqual((rules.text or '').strip(), '')
+            self.assertEqual(hashlib.sha256((ROOT / 'public' / image['path']).read_bytes()).hexdigest(), image['sha256'])
+            image_reviews[blank['id']] = card['image']
         remaining_base = ROOT / 'tools/card-corrections/remaining-personality-fixes-20261115'
         remaining_release = json.loads((remaining_base / 'manifest.json').read_text())
         remaining_revisions = {row['id']: row for row in remaining_release['cards'] if row.get('exports')}
