@@ -789,5 +789,12 @@
     "before_sha256": "ccf6892e0bc76d55ac5812c764ba3f74129f6b5a51211ae2ec6cbffaceca7d0b",
     "after_sha256": "d89779c64344b99a8bb8a8ee51bc197cb8bd88ee3dc2480765f0430b2dd54fe6",
     "before_encoding": "raw"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-gt-hi-tech-poses-20261207/previous/tools/test_card_type_references.py.gz",
+    "before_sha256": "828c5bccee3b23c40f75db95139b04c5ecd537afcbf3fb0391a5b75ed131ba39",
+    "after_sha256": "d8605dce167e34f0ae3b658112d0eb274b4a61bc25433d8e54004597f7709d85",
+    "before_encoding": "gzip"
   }
 ]
