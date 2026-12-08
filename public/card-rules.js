@@ -17,6 +17,23 @@ const manual = text => ({op:'manual', text});
 export function compileClause(input) {
   let text = normalize(input).replace(/[.]$/,'').trim().replace(/that opponent's/gi,"your opponent's"), m;
   if (!text) return [];
+  text=text.replace(/^(Raise|Lower) (your|your opponent's|an opponent's) anger by /i,'$1 $2 anger ')
+    .replace(/^(Raise|Lower) your opponent's (?:Main Personality|MP)'s anger /i,"$1 your opponent's anger ")
+    .replace(/^Lower (?:their|all opponents') anger /i,"Lower your opponent's anger ")
+    .replace(/^Lower opposing anger /i,"Lower your opponent's anger ")
+    .replace(/^Your opponent gains (\d+) anger$/i,"Raise your opponent's anger $1 levels")
+    .replace(/^(?:Your )?Opponent loses (\d+) anger$/i,"Lower your opponent's anger $1 levels");
+  if((m=text.match(/^(Raise|Lower) (your|your opponent's) anger up to (\d+)(?: levels?)?$/i)))return [{op:'angerChoice',target:m[2].toLowerCase()==='your'?'self':'opponent',amount:Number(m[3]),sign:/^Lower/i.test(m[1])?-1:1}];
+  if((m=text.match(/^(Raise|Lower|Set) (?:all|both|each) players?'? anger (to )?(\d+)(?: levels?)?$/i)))return ['self','opponent'].map(target=>({op:m[2]?'angerSet':'anger',target,amount:Number(m[3])*(/^Lower/i.test(m[1])&&!m[2]?-1:1)}));
+  if((m=text.match(/^All players gain (\d+) anger$/i)))return ['self','opponent'].map(target=>({op:'anger',target,amount:Number(m[1])}));
+  if((m=text.match(/^Raise (?:either player's|your or your opponent's) anger (\d+)(?: levels?)?$/i)) || (m=text.match(/^Raise your anger or your opponent's anger (\d+)(?: levels?)?$/i)))return [{op:'angerTarget',amount:Number(m[1])}];
+  if((m=text.match(/^Raise or lower your opponent's anger (\d+)(?: levels?)?$/i)))return [{op:'angerDirection',target:'opponent',amount:Number(m[1])}];
+  if((m=text.match(/^Raise your anger (\d+) levels? for each Dragon Ball (you|your opponent) controls?$/i)))return [{op:'angerCount',amount:Number(m[1]),countTarget:m[2]==='you'?'self':'opponent',zone:'dragonballs'}];
+  if((m=text.match(/^Raise your anger (\d+) levels? for each (.+) in your discard pile$/i)))return [{op:'angerCount',amount:Number(m[1]),countTarget:'self',zone:'discard',name:m[2]}];
+  if((m=text.match(/^(Raise|Lower) (your|an opponent's|your opponent's) anger (\d+) levels?, or (\d+) levels? instead if (.+)$/i)))return [{op:'conditional',condition:m[5],yes:compileClause(`${m[1]} ${m[2]} anger ${m[4]} levels`),no:compileClause(`${m[1]} ${m[2]} anger ${m[3]} levels`)}];
+  if((m=text.match(/^Banish (\d+) (?:of )?your Allies to (.+)$/i)))return [{op:'move',target:'self',from:'table',filter:'Allies',to:'removed',choose:true,cost:true,amount:Number(m[1])},...compileClause(m[2])];
+  if((m=text.match(/^Lower (?:an|your) opponent's anger (\d+) levels and their Main Personality (\d+) stages$/i)))return [{op:'anger',target:'opponent',amount:-Number(m[1])},{op:'stages',target:'opponent',amount:-Number(m[2])}];
+
   if (/^(?:You may )?Use this power (?:twice|\d+ times) per Combat$|^Use during your Attack Phase$|^Do not use the AT$/i.test(text)) return [];
   if (/^(?:This (?:card|attack) stays|Remains) in play to be used \d+ more times? this Combat$/i.test(text)) return [];
   if (/^(?:Shuffle|Place|Put) this(?: card)? (?:into|on the bottom of) your Life Deck after use$/i.test(text)) return [];
@@ -100,7 +117,7 @@ export function supportedCondition(text) {
 }
 export function compileCard(card) {
   const rules=normalize(cardRules(card)),key=card.id+'\0'+rules;if(cache.has(key))return cache.get(key);
-  const d=cardData(card),result={rules,immediate:[],hit:[],afterHit:[],afterBlock:[],afterDamaged:[],onAttack:[],onPlay:[],entry:[],turnStart:[],endTurn:[],endCombat:[],constants:[],empower:[],warnings:[],limit:'combat',uses:1,remain:Number(rules.match(/\bRemain:? (\d+)/i)?.[1]||rules.match(/(?:Remains|This (?:card|attack) stays) in play to be used (\d+) more times? this Combat/i)?.[1]||0)};
+  const d=cardData(card),result={rules,immediate:[],hit:[],afterHit:[],afterBlock:[],afterDamaged:[],onAttack:[],onPlay:[],entry:[],turnStart:[],rejuvenation:[],endTurn:[],endCombat:[],constants:[],empower:[],warnings:[],limit:'combat',uses:1,remain:Number(rules.match(/\bRemain:? (\d+)/i)?.[1]||rules.match(/(?:Remains|This (?:card|attack) stays) in play to be used (\d+) more times? this Combat/i)?.[1]||0)};
   if(/once per (?:game|turn)/i.test(rules))result.limit=rules.match(/once per (game|turn)/i)[1].toLowerCase();
   result.uses=/use this power twice per Combat/i.test(rules)?2:Number(rules.match(/(?:used|use(?: this power)?) (\d+) times per Combat/i)?.[1]||1);
   let scope='immediate',activationScope='immediate',trigger={};
@@ -119,6 +136,7 @@ export function compileCard(card) {
     text=text.replace(/^Once per (?:Combat|turn|game),? /i,'').replace(/^(?:during your turn )?in place of (?:an|your) attack,? /i,'');
     if((m=text.match(/^(?:When entering Combat(?: as the (attacker|defender|active player|defending player))?|At the beginning of (?:each|every) Combat),? (.+)$/i))){scope='entry';trigger={entryRole:m[1]||'',triggerLimit:limit};text=m[2];}
     else if((m=text.match(/^(?:At the beginning|At the start) of (each|your|every) turn,? (.+)$/i))){scope='turnStart';trigger={ownTurn:m[1].toLowerCase()==='your'};text=m[2];}
+    else if((m=text.match(/^(?:At the start|At the beginning) of (your|every|each|any) Rejuvenation Step,? (.+)$/i))){scope='rejuvenation';trigger={ownTurn:m[1].toLowerCase()==='your'};text=m[2];}
     else if((m=text.match(/^At the end of (your|each player's|every|each) turn,? (.+)$/i))){scope='endTurn';trigger={ownTurn:m[1].toLowerCase()==='your'};text=m[2];}
     else if((m=text.match(/^At the end of (?:each|every|this) Combat,? (.+)$/i))){scope='endCombat';trigger={};text=m[1];}
     else if((m=text.match(/^(?:After (?:each of )?your (physical |energy )?attack (?:hits(?: (?:an opponent|your opponent))?|is successful)|After (?:each of )?your successful (physical |energy )?attack),? (.+)$/i))){scope='afterHit';trigger={triggerAttackType:(m[1]||m[2]||'').trim().toLowerCase(),triggerLimit:limit};text=m[3];}
@@ -138,7 +156,7 @@ export function compileCard(card) {
   }
   if(!rules)result.immediate=[manual('This card has no recorded gameplay text. Check its printed power.')];
   const warnings=ops=>ops.flatMap(x=>x.op==='manual'?[x.text]:x.condition&&!supportedCondition(x.condition)?[x.text||x.condition]:x.ops?warnings(x.ops):x.yes?[...warnings(x.yes),...warnings(x.no)]:[]);
-  result.warnings=warnings(['immediate','hit','afterHit','afterBlock','afterDamaged','onAttack','onPlay','entry','turnStart','endTurn','endCombat'].flatMap(k=>result[k]));
+  result.warnings=warnings(['immediate','hit','afterHit','afterBlock','afterDamaged','onAttack','onPlay','entry','turnStart','rejuvenation','endTurn','endCombat'].flatMap(k=>result[k]));
   if(dragonBallEffects[card.id])Object.assign(result,structuredClone(dragonBallEffects[card.id]));
   cache.set(key,result);return result;
 }
