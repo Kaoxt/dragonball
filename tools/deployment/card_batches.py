@@ -141,7 +141,9 @@ def validate_review(review, directory):
             require(isinstance(c.get(field), str) and c[field].strip(), "Missing reviewed card field: " + field)
         require(c["status"] == "Ready" and c["templateVersion"] == 3, "Only ready V3 cards can use a batch publication")
         require(c["type"] not in ("Combat", "Event Combat", "Non-Combat", "Non-Combat Drill"), "Legacy public card type")
-        require(isinstance(c.get("rules"), str) and (c["rules"].strip() or row.get("blankPowerReason")), "Missing reviewed power")
+        blank_reason = row.get("blankPowerReason")
+        require(isinstance(c.get("rules"), str) and (c["rules"].strip() or isinstance(blank_reason, str) and blank_reason.strip()), "Missing reviewed power")
+        require(c["type"] not in ("Main Personality", "Personality") or c.get("level") is not None, "Missing reviewed Personality level")
         if c.get("level") is not None:
             require(type(c["level"]) is int and 1 <= c["level"] <= 5, "Invalid reviewed Personality level")
             hi = c.get("gtHiTech")
@@ -149,7 +151,7 @@ def validate_review(review, directory):
                 stages, inherit = hi["stages"], hi["inherit"]
                 require(hi.get("verified") is True and len(stages) == 17 and stages[-1] == 0, "Unverified GT Hi-Tech stages")
                 blanks = inherit["stages"]
-                require(isinstance(blanks, list) and all(type(i) is int and 0 <= i < 16 for i in blanks)
+                require(isinstance(blanks, list) and all(type(i) is int and 0 <= i < 6 for i in blanks)
                         and len(set(blanks)) == len(blanks), "Invalid inherited stage positions")
                 require(all((s is None if i in blanks else type(s) is int and s >= 0) for i, s in enumerate(stages)),
                         "Inherited and printed stages disagree")

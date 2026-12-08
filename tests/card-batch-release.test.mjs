@@ -169,6 +169,7 @@ test('unrelated changes, invalid reviews and damaged batch bytes fall back to a 
     ['duplicate ID', b.reviewPath, changeReview(r => r.cards[1].card.id = r.cards[0].card.id)],
     ['stage order', b.reviewPath, changeReview(r => r.cards[0].card.powerLevels.reverse())],
     ['missing power', b.reviewPath, changeReview(r => delete r.cards[0].card.rules)],
+    ['missing level', b.reviewPath, changeReview(r => delete r.cards[0].card.level)],
     ['missing evidence', b.reviewPath, changeReview(r => r.cards[0].evidence = [])],
     ['missing native', b.reviewPath, changeReview(r => r.cards[0].master = 'missing.svg')],
     ['51 cards', b.reviewPath, changeReview(r => r.cards = Array.from({ length: 51 }, () => r.cards[0]))],
