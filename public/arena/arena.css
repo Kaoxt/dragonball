@@ -301,7 +301,7 @@ body.arena-table-page #card-zoom {
 }
 
 /* One continuous table, with the two players' readouts on its outer edges. */
-.arena-table-page.at-table main {max-width: 1600px; padding: 10px 12px 30px}
+.arena-table-page.at-table main {max-width: 1600px; padding-top: 10px; padding-left: 12px; padding-right: 12px}
 .arena-table-page .shared-playmat {
   border: 1px solid #484047; border-radius: 12px; margin-bottom: 8px;
   background: linear-gradient(115deg, #20191ce6, #17191cc9 48%, #20191ce6),
