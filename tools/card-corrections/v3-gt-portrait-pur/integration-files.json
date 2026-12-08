@@ -1,0 +1,794 @@
+[
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/8a1666c213481102b4fd4d7346edd1e84fa11ec499a8ef71397e39a8f3b2f331.json",
+    "before_encoding": "raw",
+    "before_sha256": "8a1666c213481102b4fd4d7346edd1e84fa11ec499a8ef71397e39a8f3b2f331",
+    "after_sha256": "0da0f06dbb5a39032e8f9367bbe5b8bc013b204e9b9155258c63f3d468315b20",
+    "oldGitBlob": "38d8294c3d8c06403cb5ac92bd4e5d65b1ab5d93"
+  },
+  {
+    "path": "public/assets/cards/baby-278-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/3798465c43a7c5e887d3cfcb2cf236a7a0149b6925b5762e1e8c28052bc8e592.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3798465c43a7c5e887d3cfcb2cf236a7a0149b6925b5762e1e8c28052bc8e592",
+    "after_sha256": "b36f9cd013bc8c5a121cfe00d84a55815efce90fac7e243b1a45dc9ec0fe83af",
+    "oldGitBlob": "cbcd66e7ccafa8e52e4355e5c303a3fa12f349e7"
+  },
+  {
+    "path": "public/assets/cards/baby-279-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/963068c6a9081d222b5693ff378b18fd148a1110236f210121b21778bb0f5c49.webp",
+    "before_encoding": "raw",
+    "before_sha256": "963068c6a9081d222b5693ff378b18fd148a1110236f210121b21778bb0f5c49",
+    "after_sha256": "3e5697810b4521bd22378b62a36b973a4784f02a3064268aeee541d0d1845844",
+    "oldGitBlob": "e248778c1fb848af167d9900c3369d288acfe635"
+  },
+  {
+    "path": "public/assets/cards/baby-280-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/dd3abd44e3306df8afe8c6772035f5190b065ee2d9fa2433112865bf52bc66c4.webp",
+    "before_encoding": "raw",
+    "before_sha256": "dd3abd44e3306df8afe8c6772035f5190b065ee2d9fa2433112865bf52bc66c4",
+    "after_sha256": "dbb8b2c642314b5e41ffd9e24d19cc4be878921f4d83b0093f34f03c912f489c",
+    "oldGitBlob": "59245044bb2e7d37ed9a8bc0c912229592fcc370"
+  },
+  {
+    "path": "public/assets/cards/baby-281-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/f74634ec3a3fd49116b3cc5e6020de72e9d20ece8860951791ede5dddea41b62.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f74634ec3a3fd49116b3cc5e6020de72e9d20ece8860951791ede5dddea41b62",
+    "after_sha256": "4492a254c8669d67bc8472fb6cebf85b1ac64ad0c59bd6872eaf9fa1866a1258",
+    "oldGitBlob": "8093ca54bcb5209a923d65f3e8259daeeb397967"
+  },
+  {
+    "path": "public/assets/cards/baby-282-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/3e653437a6182b7a72afdf74946134f346331dd31591cc82e541d2c55984bcd8.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3e653437a6182b7a72afdf74946134f346331dd31591cc82e541d2c55984bcd8",
+    "after_sha256": "0da325419b18347a3124f98a8fc3fc14eaa1bba053736a43161b4fcc547faed0",
+    "oldGitBlob": "e6e2b3fbf9b997bc6a3338058c1340f40d687ce9"
+  },
+  {
+    "path": "public/assets/cards/baby-283-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/1966ef68e3ae34b19ade0f3d72754ccb60d71fa91637fba4c2881cbf310d07d9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1966ef68e3ae34b19ade0f3d72754ccb60d71fa91637fba4c2881cbf310d07d9",
+    "after_sha256": "4ab8d0b275a5d7c6acaa452c142dee322ec0bb60034318607f0f42625c5ee5f9",
+    "oldGitBlob": "9576eac8dc8f2e0f5ebcbc196c6403c92a99771e"
+  },
+  {
+    "path": "public/assets/cards/baby-284-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/7507e7f2c1c28a3ba52e9e62ec65d75cec87be2d7d91c94fc8a5c231834e7207.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7507e7f2c1c28a3ba52e9e62ec65d75cec87be2d7d91c94fc8a5c231834e7207",
+    "after_sha256": "18caed5149f09edb7d7e9adafe329e57a17dbdbf31792baa1358df0ee47c49da",
+    "oldGitBlob": "8602f07c0e4779bcbdd34da8320ddb19ac446500"
+  },
+  {
+    "path": "public/assets/cards/baby-285-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/7f791d594afbcccc68430f0e87891c26b15d662249354070e65c181cd3d01a98.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7f791d594afbcccc68430f0e87891c26b15d662249354070e65c181cd3d01a98",
+    "after_sha256": "c7e0f9995609610c15d8b73000cce88a14f335aa29470b2610fb4d9bd863d4ff",
+    "oldGitBlob": "4d6806fc8d8e981545972a5e65b3b58c21cb8182"
+  },
+  {
+    "path": "public/assets/cards/baby-286-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/4576210c9341f25bfc2f5659ea9a7220dd279dcbbb297c374d86ff077154dc3c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4576210c9341f25bfc2f5659ea9a7220dd279dcbbb297c374d86ff077154dc3c",
+    "after_sha256": "ee38b53a00d7bc57fbeb1c1a559a15e8651bdeebae24b0bcdf7ed301363e6729",
+    "oldGitBlob": "80bc1be1d76d1cee794779ed1a364e52a857aaec"
+  },
+  {
+    "path": "public/assets/cards/baby-288-general-rilldo.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/1b2c9a6cd3a18e5fd8378b689f22d9326383e2e2705e966c237c276b603e570a.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1b2c9a6cd3a18e5fd8378b689f22d9326383e2e2705e966c237c276b603e570a",
+    "after_sha256": "7b717f185e4aad0abecd363dd0483edd43edda000c15ce4f2368a3d4dcf7db6a",
+    "oldGitBlob": "15c49aab4bd07ed1841b088994c180415833a90e"
+  },
+  {
+    "path": "public/assets/cards/baby-289-general-rilldo.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/bd5ffafaa43f52998caeb8a11684a86130a717b94051805c4eaf37d480be50ea.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bd5ffafaa43f52998caeb8a11684a86130a717b94051805c4eaf37d480be50ea",
+    "after_sha256": "28e83f4a15256d3e7b07dd5308f64be783e1e16570ffe298d42aa15383e3bad5",
+    "oldGitBlob": "dd7628cfd86bd07b779043e5bae0920bc60cfa91"
+  },
+  {
+    "path": "public/assets/cards/baby-290-goku.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e565a42f3f8bef13ecd50f1baf9a31a4d9d58cd052cc8796a1d3fa9ca5cbeec7.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e565a42f3f8bef13ecd50f1baf9a31a4d9d58cd052cc8796a1d3fa9ca5cbeec7",
+    "after_sha256": "d30581255fd523c6698dcb11573ec5f6315c7a375f605fdd4d8542cab92c88df",
+    "oldGitBlob": "3e2d3beb48183e207e7295372081ff04f3483059"
+  },
+  {
+    "path": "public/assets/cards/baby-291-goku-energized.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/5792883d232d2264ae096d90ce8685952c35c18f856a29d4497f5df9ac666d12.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5792883d232d2264ae096d90ce8685952c35c18f856a29d4497f5df9ac666d12",
+    "after_sha256": "e4ca2fd96eed58c1e199825409423e8de1e94a7723bee0e8017c9e9e101618cf",
+    "oldGitBlob": "3f0d102010d289cc4719f6aadd9cc093bb0a5e95"
+  },
+  {
+    "path": "public/assets/cards/baby-292-goku-earth-s-protector.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/cd2ae0eb964b36fa7843659fbd428d4ad325d032a8b097f7d0851dfae01901d5.webp",
+    "before_encoding": "raw",
+    "before_sha256": "cd2ae0eb964b36fa7843659fbd428d4ad325d032a8b097f7d0851dfae01901d5",
+    "after_sha256": "089e22aa80e8d084a2b74a2097f51e86fe63ee68ab6b7d62da51aa059d3775ee",
+    "oldGitBlob": "8727ed9ea4248295453faccd84b14ecd076fbf8c"
+  },
+  {
+    "path": "public/assets/cards/baby-293-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/63bafebf8bcec8bc79e537c18cd4731d3b3fc3261614888998dd71e50d8c4cc9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "63bafebf8bcec8bc79e537c18cd4731d3b3fc3261614888998dd71e50d8c4cc9",
+    "after_sha256": "e395ea22e5b1bacb0c2f263580cd875fe0f5f673be4ea34ea89cf480aa42ec7c",
+    "oldGitBlob": "876da197c774b2ca84c6aee3e1b154456b5f1c79"
+  },
+  {
+    "path": "public/assets/cards/baby-294-pan-the-agile.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/d68dea690e463a972f9761d407aa5bd9697d298124c4952536d29a99a9e713e7.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d68dea690e463a972f9761d407aa5bd9697d298124c4952536d29a99a9e713e7",
+    "after_sha256": "0bf4dc15e2504f1fb6ef73fcf19e49e9f761e6338e9553077f6de5cee1ac2ad1",
+    "oldGitBlob": "ac510af717d2e34d351828e38f3f37dee65ce7eb"
+  },
+  {
+    "path": "public/assets/cards/baby-295-pan-the-vivacious.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/9c1c45b791b65428be44f7541ec0a1960629e374e16c038cddeccaa83c45b3d1.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9c1c45b791b65428be44f7541ec0a1960629e374e16c038cddeccaa83c45b3d1",
+    "after_sha256": "ecccac829694df829c7334dc950e20068247104c9caca02b658ae20f1f8c3470",
+    "oldGitBlob": "514594efeec45d2b04f73ae847570dbd979771a4"
+  },
+  {
+    "path": "public/assets/cards/baby-296-trunks.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/38acb473bcd9cbce93737233ef0fd34690bdab7203876505067f71ea39be89ee.webp",
+    "before_encoding": "raw",
+    "before_sha256": "38acb473bcd9cbce93737233ef0fd34690bdab7203876505067f71ea39be89ee",
+    "after_sha256": "3746dd9d2a8677d97bfddab1e4514a47bdc5de4788ffc4105e54c96708a8f568",
+    "oldGitBlob": "f80be6190e4ccdd0f669344979aa9f6666d94f11"
+  },
+  {
+    "path": "public/assets/cards/baby-297-trunks-teen-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/6d2a1834efcd4d3cc691f4d87cdb834f2e556b6c3c65365133c4f3c062631e04.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6d2a1834efcd4d3cc691f4d87cdb834f2e556b6c3c65365133c4f3c062631e04",
+    "after_sha256": "d1ac7b6bce8c8ebea7a952e125ca421fbe8584a138ef222c31a81cc6b0eaceb3",
+    "oldGitBlob": "5c57f430ed78c217880a601ba1822e3d523d92ff"
+  },
+  {
+    "path": "public/assets/cards/baby-298-trunks.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/b61f864f9897792044283aad07b68e6be9538402142a88a27e8611936806247c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b61f864f9897792044283aad07b68e6be9538402142a88a27e8611936806247c",
+    "after_sha256": "d18b683e2e62dbf7b0aa2b75602a72d51f209558a46063e390d259ee23c5ba0c",
+    "oldGitBlob": "bf47f9f494e6e2531b2612089e3e82d29454e1c3"
+  },
+  {
+    "path": "public/assets/cards/baby-299-uub.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/56566b47f39f426eccfae60145c3950836060db5985ae2bbea3045cd9b8661ef.webp",
+    "before_encoding": "raw",
+    "before_sha256": "56566b47f39f426eccfae60145c3950836060db5985ae2bbea3045cd9b8661ef",
+    "after_sha256": "e537d0cfe9db19e1033edbc4be3f0677935a72e76c786ccfeebb61591267efb1",
+    "oldGitBlob": "2b3fd8bdd408582b78fbd121ea2a870924a1e041"
+  },
+  {
+    "path": "public/assets/cards/baby-300-majuub.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/ac98f9c30a19e222563404f2733252bdc69b3609ceed60701e3175273e013bc9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ac98f9c30a19e222563404f2733252bdc69b3609ceed60701e3175273e013bc9",
+    "after_sha256": "1d760d29878834dd0f4ada8b2a0a46ccccd360cbecbdafc27b40b454c6030671",
+    "oldGitBlob": "507417cfbafabf00cd3e14279f769e9698cf48ac"
+  },
+  {
+    "path": "public/assets/cards/baby-301-majuub.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/c5753da3c2dd5e3cd3a70cbb4aaf41322442b276415dc13423dfb0867109b1ce.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c5753da3c2dd5e3cd3a70cbb4aaf41322442b276415dc13423dfb0867109b1ce",
+    "after_sha256": "27305b604b814f04249aa6213509f60428293372900ac5fada3be9a61563945e",
+    "oldGitBlob": "96db4951d260b029c98c13ded7e0b05dcf30a88a"
+  },
+  {
+    "path": "public/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/28665b8910b6f05beeee1c875c899de9de2a3c80ce076b687a242854c06917ee.webp",
+    "before_encoding": "raw",
+    "before_sha256": "28665b8910b6f05beeee1c875c899de9de2a3c80ce076b687a242854c06917ee",
+    "after_sha256": "a8a5bcde25d68b5815772e45b5e289ef1960d1408147da6c89c6973452d5cf41",
+    "oldGitBlob": "0840385b0f3ab7cbed2f2f3788afece7945bdf01"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-278-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/947dc64291db37cd7cc3d5d05e52d3795c0606c963ad411e036986e3e843ab67.webp",
+    "before_encoding": "raw",
+    "before_sha256": "947dc64291db37cd7cc3d5d05e52d3795c0606c963ad411e036986e3e843ab67",
+    "after_sha256": "277101a75f48ba2ff5fc8249cbf6bf1b3959beccbc7939fc3f94ec6824b6ed82",
+    "oldGitBlob": "799f9453c331b1480b1f0e31ee64bac81167f973"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-279-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/c76a35383e6546565fcc4ca33962493fc1fae0cdf512f22878684ac6af4201c2.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c76a35383e6546565fcc4ca33962493fc1fae0cdf512f22878684ac6af4201c2",
+    "after_sha256": "f00228d38a6f959d88fea458f034ff597661e0697829a38ffb2f6ca05d2ca91b",
+    "oldGitBlob": "2aa83c75eaf43761f1504c841bbe37bf535db058"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-280-baby.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/7082c80f497043e94cd89fa17990d51256c76269777671b51965ca2bf4dc7771.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7082c80f497043e94cd89fa17990d51256c76269777671b51965ca2bf4dc7771",
+    "after_sha256": "0cfc54c5ddd7e364083d18d30e8f1a1992c8f2c9bedccf0ffdea33bbb9b2eb92",
+    "oldGitBlob": "8cf3e5052aa3187ace18976b33857eb1162ee683"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-281-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/892ca9534a408f2fc4d3163d22c7d334cc7d296a73d5372416d967f754644a70.webp",
+    "before_encoding": "raw",
+    "before_sha256": "892ca9534a408f2fc4d3163d22c7d334cc7d296a73d5372416d967f754644a70",
+    "after_sha256": "39776185ed3aad3c57481b20059556cfc04be94c937a608e28f5b866351ed1b8",
+    "oldGitBlob": "f82296075b86e3e8b620d362f314dd1efceeee54"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-282-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/6888386c9aa39e64fbbf7627224355094fd8cdde7cd893eff94f836c14a63f74.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6888386c9aa39e64fbbf7627224355094fd8cdde7cd893eff94f836c14a63f74",
+    "after_sha256": "4bc14b4135d4bdcad774e3b51dad0d6fbd55ac74f4750d98c6ef62e80fbb20b0",
+    "oldGitBlob": "ca7e1f3fe74f9d2d88c910b115bd448afad4fc1f"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-283-baby-vegeta.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/0f3a87f5fa19b924a5ae536f58603c3a3209ec7f7f57ac5a77d3f173e7796aff.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0f3a87f5fa19b924a5ae536f58603c3a3209ec7f7f57ac5a77d3f173e7796aff",
+    "after_sha256": "f497a6173e9075850956bbdc5b44927bc9cca0faed358ccc6d7cd252b79f830f",
+    "oldGitBlob": "fb055d389e3fba6e9280b8c1c2746cc6adc9b7a1"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-284-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/f464fa5bb888f7ab09e9d88f8e55b2c4e7423ff279c173a26c0edf2bfc10091a.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f464fa5bb888f7ab09e9d88f8e55b2c4e7423ff279c173a26c0edf2bfc10091a",
+    "after_sha256": "87190abe9410ff9d63f7755c8e86969ee9b6df1e9d2fbb617af89b352c1661d0",
+    "oldGitBlob": "fa8120ca2349bba4e33c984fcc634c7b6d9c0d16"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-285-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/2c942d37643498d6a3db15b5749ef17d71cc245aadf2a1fadc3f35d7b061fa8c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2c942d37643498d6a3db15b5749ef17d71cc245aadf2a1fadc3f35d7b061fa8c",
+    "after_sha256": "83e13bd2a325a2f98eb0a51febbbaaf749ec27e185fa4cabc85186e6223f10fb",
+    "oldGitBlob": "a8c21c57b4fb3478e4fe0900f42b51a1050532c0"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-286-dr-myuu.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e61735075420df364361f04a6837763207ababfd3bdc54263f8e1b8b2267db22.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e61735075420df364361f04a6837763207ababfd3bdc54263f8e1b8b2267db22",
+    "after_sha256": "b9c2ca9610c5f0297f51fcb5b72d097a069d70ad8ae32cfd4728668f37cf6839",
+    "oldGitBlob": "b98aa544631b1349072fb1e1110173176a521753"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-288-general-rilldo.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/5be46d50860e6e2ada886b70af40456117f45d8cc487e48b13a0924b95466c79.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5be46d50860e6e2ada886b70af40456117f45d8cc487e48b13a0924b95466c79",
+    "after_sha256": "13962288b4d541bd592369b8525450458a3c073b8d533205719fa6cb9c68bcb1",
+    "oldGitBlob": "fb3cb42202b61a3b6e1d69d15ee9a2b2b82058bc"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-289-general-rilldo.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/bfc7d701a0346d953263b4a5291ffe856c1ed011cd7a6202a6e8f14d17848f97.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bfc7d701a0346d953263b4a5291ffe856c1ed011cd7a6202a6e8f14d17848f97",
+    "after_sha256": "9b2f3eb1732c7ac9cb5eba676cff2c724159edf0f1f5325533b9c8a70dbe6163",
+    "oldGitBlob": "c48d7f53bd6cac30ac2b4c71abcf42cd5ea0f095"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-290-goku.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/3496b09955de64613c8178702c93f369a272972e8159c5b1c4be9bb66b3bae74.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3496b09955de64613c8178702c93f369a272972e8159c5b1c4be9bb66b3bae74",
+    "after_sha256": "e50dd59204fed3591b1aa2510ca5e8e80451ac063e6acdb4ca5fb22c043984b7",
+    "oldGitBlob": "ed10f686f7605eb51a49f6b888202c259ffa34a5"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-291-goku-energized.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e0a40bbdb02617e51382d67b01ff7b23d0c10847bf538f5e922928c84cef1d2e.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e0a40bbdb02617e51382d67b01ff7b23d0c10847bf538f5e922928c84cef1d2e",
+    "after_sha256": "4d67f5cd2ab9c956ec343039b66444deef9117ae339d116a81115207aafaa1ec",
+    "oldGitBlob": "80b0d55cf041c4e5cdd083bb914f41afe56efd22"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-292-goku-earth-s-protector.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e30a5303be250a3e5b9e34b074b3a15dc056819939dd1d94e7bf24f4bb3938a0.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e30a5303be250a3e5b9e34b074b3a15dc056819939dd1d94e7bf24f4bb3938a0",
+    "after_sha256": "ef4adf59b23b592569b2cc2462a60b3a0a0df577bb6947f968f76872e1ac413b",
+    "oldGitBlob": "d1271d94d5783a168eb72ba567a0efe4b4969e28"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-293-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/bccf52587771274e9a8d982363bce50894c113594b9b9be4bc02ac0dc25e5e4f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bccf52587771274e9a8d982363bce50894c113594b9b9be4bc02ac0dc25e5e4f",
+    "after_sha256": "0c9614189bb5bb5baf3c8363e9adb0b4a5770488ed931581de385a03c175d310",
+    "oldGitBlob": "3577d6dea629bd9001e934ed7ee94a31efb381c9"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-294-pan-the-agile.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/ff2feef2527d010bbd3b55d06a106ee84a41a1e0c2ff24050af7f777f0112b59.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ff2feef2527d010bbd3b55d06a106ee84a41a1e0c2ff24050af7f777f0112b59",
+    "after_sha256": "5d14fc6a37b5e0c6bfd99eb5f31339d4445e22cf373b44fe06a1c29e2ca7d19f",
+    "oldGitBlob": "141102830a65819499c8823dfece119dd434fc26"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-295-pan-the-vivacious.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/fb44996a84a2cd858a00e7cbd51c296e50b8fd9e10a7a3bdd5a1b7bd59223b8d.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fb44996a84a2cd858a00e7cbd51c296e50b8fd9e10a7a3bdd5a1b7bd59223b8d",
+    "after_sha256": "6b918a10e3d28daf902dfd30a58d3d12c0175bcd9c39e9dcfa8fe1abbefc5508",
+    "oldGitBlob": "be7d97e1e1d0588c9e1723d8d8a34ff986b84586"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-296-trunks.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/d9027808d83a0bef79d0051353831eba9f5a7735c73ee3deddb6b2469a4d060a.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d9027808d83a0bef79d0051353831eba9f5a7735c73ee3deddb6b2469a4d060a",
+    "after_sha256": "38c63a7bc416b7cdf51c76720e553831cbc65d2012a164a740590d4f6f658cf6",
+    "oldGitBlob": "12f14c39540f5fed7a449ea7835ce53fd80083a9"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/0aeaa67eb3f57aa9cf111b5695df619fbe33df1f887f70b85ac79cdf369e2c02.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0aeaa67eb3f57aa9cf111b5695df619fbe33df1f887f70b85ac79cdf369e2c02",
+    "after_sha256": "60ee8e0df3fa85afd643e2744b2ecfcd624c08e85d1c706cbed97cdf311e073b",
+    "oldGitBlob": "4d8cfc359efcc45c8af7cf5520af19183ad2f770"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-298-trunks.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/36cbb2c8b616379f66443222b237c8471e6ede6aa1ace2915ba742bde3692141.webp",
+    "before_encoding": "raw",
+    "before_sha256": "36cbb2c8b616379f66443222b237c8471e6ede6aa1ace2915ba742bde3692141",
+    "after_sha256": "4d8202831bf29ed3d1fd5b5b4bc4cff242503e679f000fbada1c97a25872d2f0",
+    "oldGitBlob": "d249bb6f16127fca85ccab2d17c2f72b8d5cb016"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-299-uub.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/f6adc82a0be0c1a77348ce6d607e288287bec46d4ab47d3f5054ea8cbc02caf4.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f6adc82a0be0c1a77348ce6d607e288287bec46d4ab47d3f5054ea8cbc02caf4",
+    "after_sha256": "118bce88b97d33b3aa19b47faf2e1e4d1cfb33f3d1aef766de0f4c32de2071d3",
+    "oldGitBlob": "24f5a0405c184ec82c2e38a5d3c5c49c66c8a3a6"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-300-majuub.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/5baf4b6ea9a1d87c14024f6f2f1b366f06cec442d07654f4d1298470db1d45b7.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5baf4b6ea9a1d87c14024f6f2f1b366f06cec442d07654f4d1298470db1d45b7",
+    "after_sha256": "abfa5505949e5df0d08a05916846fecf717b6cffa9933f6fa2018b6bc42504ac",
+    "oldGitBlob": "ba66df39eae9b028814dd61e2712ee2aff0906cc"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-301-majuub.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/009ab3448bb516a6e869cef8bafc72909c31f4360349e68c33d0970393acaa85.webp",
+    "before_encoding": "raw",
+    "before_sha256": "009ab3448bb516a6e869cef8bafc72909c31f4360349e68c33d0970393acaa85",
+    "after_sha256": "3e970953031969fd30e220091f0ee2ecac2069186ea01850bc999439d15ca190",
+    "oldGitBlob": "d7ad9c861786e8f6c49cd499947102808d5dc682"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/29ae0f902519454766fdafb9d32a43a557ee97fae68b1b4e9e163b60aa247e75.webp",
+    "before_encoding": "raw",
+    "before_sha256": "29ae0f902519454766fdafb9d32a43a557ee97fae68b1b4e9e163b60aa247e75",
+    "after_sha256": "d96fd792c1058b512ab281f587a268e866c46cabde29af9f7e314c59289aaf81",
+    "oldGitBlob": "5a58677955b72cabd19bdd6320425118ef9c4e52"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-278-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/8f7a4db531aabbdefbe014e5f1aae66b4319317e34260fb3cca3e7a27493b247.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8f7a4db531aabbdefbe014e5f1aae66b4319317e34260fb3cca3e7a27493b247",
+    "after_sha256": "aab80e474d6f1cb183f6e1d7ce663e5d3af273860252aa3f6046713d4c43502f",
+    "oldGitBlob": "af3f75b058cdbb0e10c1361f1414a32e1b710b8d"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-279-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/885e964a2723b851f31257aba5752ba0521e0b1aeb602e8af313c74616f8ac1f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "885e964a2723b851f31257aba5752ba0521e0b1aeb602e8af313c74616f8ac1f",
+    "after_sha256": "53f6e5356367c368e68187e6fa5d5bda8641ad8cc8b259a11c0fcff0f0cf9883",
+    "oldGitBlob": "ef22b01f23e0a7ce15ccdb1e2ec35c27b5d4d787"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-280-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/09c5529c949a813c9da4e6f094b3c28deed6e23f3a2575ad93bffd23e257d227.webp",
+    "before_encoding": "raw",
+    "before_sha256": "09c5529c949a813c9da4e6f094b3c28deed6e23f3a2575ad93bffd23e257d227",
+    "after_sha256": "b0fbe7b2232093624e35e303715f8fa6330a8cc2d056ad93d0cfd4f80d400a6a",
+    "oldGitBlob": "98fe310e6f72c9687cf8404c8917676e49ba74cb"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/88ec532fa468f068753cfb2d9f1f8d3113f6ebd81a566e36a9d27f5ab88798e8.webp",
+    "before_encoding": "raw",
+    "before_sha256": "88ec532fa468f068753cfb2d9f1f8d3113f6ebd81a566e36a9d27f5ab88798e8",
+    "after_sha256": "0f7ae15f1da628b9f5858c9e262172b58428295a78ba83b64395e6bcd32d3b26",
+    "oldGitBlob": "27d92fc653aab7f3787a6d1ebb2c1c8129d5644d"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/da8e517b0b0a2ea244883986f8bfd4c4aac593cc95acb59979563be0fc53828f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "da8e517b0b0a2ea244883986f8bfd4c4aac593cc95acb59979563be0fc53828f",
+    "after_sha256": "18113901477c6e747c1f48c8f1f838526e14fb7235c4f4f9537161503bbf7a3d",
+    "oldGitBlob": "b9b8b84b1475c7aaf79d89901efa2eee17d1ae4b"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e9d3e1a45e3ff49315e742089ab9a2eaed7b4e3497139018946fdf4895f73db5.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e9d3e1a45e3ff49315e742089ab9a2eaed7b4e3497139018946fdf4895f73db5",
+    "after_sha256": "7eb06787f8256d2def86a1e97bd1a6e52385ceb784e0b070ff89f5d3b5935ac3",
+    "oldGitBlob": "5520f35ccb9b321e4f32b9dc940949625ed54308"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/b1a8b17d5875f7dbbdd976ecf1063fbef4be8b769f4edfc720ac499d115ee249.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b1a8b17d5875f7dbbdd976ecf1063fbef4be8b769f4edfc720ac499d115ee249",
+    "after_sha256": "b18764689aa9b68362b684063dcd11321a388fe537cc6a8d10ad0513e60cb9e6",
+    "oldGitBlob": "552c883cb154e69793f6272ec98c8655b71ecd8c"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/3db7920fc55d5da6e93744e901802552f479d05f00d66c80852c67762530c8ab.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3db7920fc55d5da6e93744e901802552f479d05f00d66c80852c67762530c8ab",
+    "after_sha256": "0dbc7677e8e18b74090f270215ed7e58be0093e4dc6d15afbf9bb0e6ad32dbab",
+    "oldGitBlob": "e0588227b22f9856d025412a27aac43c1509059a"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/63d6882b5e5145fc16a273af0db723ee62fd69f6c3814989b4dfdd347bf37bbb.webp",
+    "before_encoding": "raw",
+    "before_sha256": "63d6882b5e5145fc16a273af0db723ee62fd69f6c3814989b4dfdd347bf37bbb",
+    "after_sha256": "16359260ce6a04ead99642a427d9ae2202e6f6ca8c29cec6f6830c2313a16513",
+    "oldGitBlob": "8b624ba00ec491b14630b9fd1af656e773f4e04b"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/2a83077e35c44544dc895a547868354c8e6ef7e4446525aa5b9d9eec0f1129c9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2a83077e35c44544dc895a547868354c8e6ef7e4446525aa5b9d9eec0f1129c9",
+    "after_sha256": "5e8fdb2d363f9115dfe1ff1b30bd6041ee4b5f88e1c56e859ebc71207e92dd88",
+    "oldGitBlob": "e5da474928982a76ab7b8437f2688b1556e3ddff"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/3ec42122f38071aa35301f8d68880d93f6201df7917b1a85b2741520f58d5355.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3ec42122f38071aa35301f8d68880d93f6201df7917b1a85b2741520f58d5355",
+    "after_sha256": "9a628840afae1b5693073ec0f32c4d852683314a564ad74641c773616d437441",
+    "oldGitBlob": "6ee6d71a3c28a9d039996bbbf98afad4c002abab"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-290-goku-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e43d75a4db6e62739dc9e128f5ec02e4d9d7f8ac54da0e7f128a1315c8e28cdd.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e43d75a4db6e62739dc9e128f5ec02e4d9d7f8ac54da0e7f128a1315c8e28cdd",
+    "after_sha256": "be3c609579437cf813c56d1b802815645c98bdd66304e8a64c9e17a0ddbcf282",
+    "oldGitBlob": "ebecdbab6d34cbdd95461567700086636d70a048"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/f9dfbc55c82c687cadeb275835ac522f2e1412c85a6a22b315093ec4ce04d9b3.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f9dfbc55c82c687cadeb275835ac522f2e1412c85a6a22b315093ec4ce04d9b3",
+    "after_sha256": "dfc7d0b44e6d677c767e2cdaf96f7c6ed12c9dc0e5dfd79db1797ddf6a2125ca",
+    "oldGitBlob": "6d826ff624e309a51b5c82da77dfc11243731098"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/0f48a31dbd580e68dfa903d64c46706ab2429236f5cfe65c24964f5e18c7a348.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0f48a31dbd580e68dfa903d64c46706ab2429236f5cfe65c24964f5e18c7a348",
+    "after_sha256": "83fa6d85fb574c710b1f06ed0c4e5fefb8306d009e07a050934fb11fbc451838",
+    "oldGitBlob": "f270771e6d2cad903af079a2aad9bf0717318430"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-293-pan-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/6c31c818d333dba5b741bab87e680a6a9f95160db5a41134695c9ce87b6b5d05.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6c31c818d333dba5b741bab87e680a6a9f95160db5a41134695c9ce87b6b5d05",
+    "after_sha256": "aeb2cd80921ee533cf750d3b14dcfd237d2c5efd13ab74d51dab74c3d4a2c76f",
+    "oldGitBlob": "974dff11c433adfec0af9ab2a631411d1d6afa69"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/fbcae720c5bc22d066c8fabbfb31c59aeb90fece62c6e727d07a715834c055a7.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fbcae720c5bc22d066c8fabbfb31c59aeb90fece62c6e727d07a715834c055a7",
+    "after_sha256": "d900b3cc19d02b99c0c0d75735c92db66d944a9d973b22048d2bbcf21c1c8586",
+    "oldGitBlob": "26d7c7b6ce8cce21b68886634b5a84f61ec098c1"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/731b5637cc382e20ce6284d4e71c8b89e27a9c55162e320d0d10eb28fa455201.webp",
+    "before_encoding": "raw",
+    "before_sha256": "731b5637cc382e20ce6284d4e71c8b89e27a9c55162e320d0d10eb28fa455201",
+    "after_sha256": "af61e14c46a9d7628bb8af00a170902ba312ffa15b92b0a72d9a26ea862b7939",
+    "oldGitBlob": "b6899a5e5bb7db4c580f11f10b46656321b79d3b"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-296-trunks-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e6bb7ef5486792b737a14a4b0cdfa6ad9e78ce7310e87aeca90bbe68e0fc0521.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e6bb7ef5486792b737a14a4b0cdfa6ad9e78ce7310e87aeca90bbe68e0fc0521",
+    "after_sha256": "9b059f49ed7a24edf4d8fe0bf6c0058ce67784c4411f1b8959953e0083090d12",
+    "oldGitBlob": "d6037091f5731c27a3527e2b8a3688190956d443"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/c8566f953b6b66ad52c844f9d17250d5824486887f3d5bdaac7b764c4f6d50f5.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c8566f953b6b66ad52c844f9d17250d5824486887f3d5bdaac7b764c4f6d50f5",
+    "after_sha256": "260652fa4e9a09e6985b14bc7647c30741faadbc62d8a2547d2abea2d6e3c542",
+    "oldGitBlob": "db60b0868e3ac202aac8f3886b5c88af2bdf576f"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-298-trunks-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/c047567e629b0959f345105aea83c4bfcbde058371f43b4f5bfb5b455656185c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c047567e629b0959f345105aea83c4bfcbde058371f43b4f5bfb5b455656185c",
+    "after_sha256": "7fb29f516ac3f21fbc3f67d4b20d217ed62d312c3d4ecfcda4baa15eedf5f4f8",
+    "oldGitBlob": "2f8ae49e6630dbb713bfa1a9022f9b1e94dece85"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-299-uub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/5074f45feb9d3f3a079729627df5933c479815984b0fdfdc4f1ece7cee174811.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5074f45feb9d3f3a079729627df5933c479815984b0fdfdc4f1ece7cee174811",
+    "after_sha256": "0d59287e0f39a08e043f78a5d7325e63a232d8a1b00f2af42ea283abc7c374a1",
+    "oldGitBlob": "2e74228b41293c15d60b559d3e6dbb8f080d19fa"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-300-majuub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/e61280e052bb7e7c382ec663470cf36f95a3a6a6b343b7f30915a88c69487cef.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e61280e052bb7e7c382ec663470cf36f95a3a6a6b343b7f30915a88c69487cef",
+    "after_sha256": "596acfe92e7ccc6a465c90cb6028e32c4234270828344da5afa2291dec316ca3",
+    "oldGitBlob": "5f08c3dac69e8f716141bb256b5ab940f1849a88"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-301-majuub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/7780418251235452620c7cbf80a673c21184911860cf167cd7218b545f1f5d99.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7780418251235452620c7cbf80a673c21184911860cf167cd7218b545f1f5d99",
+    "after_sha256": "97cd0fff7ad003c80452eef1f08a47d419815dfd7e1c5682706cb25bfccadb0c",
+    "oldGitBlob": "b70ee3ac2829f503a76c5fb579067705f20270f4"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/786a7ea1de5398155e9ff315b442cb56de1fc34144cc3bf2b72bc5c501ec6c8f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "786a7ea1de5398155e9ff315b442cb56de1fc34144cc3bf2b72bc5c501ec6c8f",
+    "after_sha256": "9cd0165bab3370ac910443e75583331d43fea79915ab5510fd5c9dc55c6da093",
+    "oldGitBlob": "a79ced66de9fd2a2ca0739cf460132879834e9f7"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-278-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/6be4bded0059b9392ed7e5b780829e5da7fbadae6ceaa4c01b572dcb9a02c8cd.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6be4bded0059b9392ed7e5b780829e5da7fbadae6ceaa4c01b572dcb9a02c8cd",
+    "after_sha256": "97bb296d35b70b25042fdf81de0e6d9bc663b7c147737e640658cabb1c7c6746",
+    "oldGitBlob": "fb7129a66169ab5a047873fcde2b2c7fc5363613"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-279-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/c5c7f4e162c0c98da5db7b789ea568236feda831c8f68211e4dec11c68c2305e.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c5c7f4e162c0c98da5db7b789ea568236feda831c8f68211e4dec11c68c2305e",
+    "after_sha256": "086647b5d717095ff17ed58acd6d3b02e8c9c4d511d3df7898dd4c29fb45db4c",
+    "oldGitBlob": "74df878578e059fbd277d16f1053e20153dd1fde"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-280-baby-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/96825e47cf6c0953363003d96cf99a266cb8948ffeedbb0e0b7352334dc757ae.webp",
+    "before_encoding": "raw",
+    "before_sha256": "96825e47cf6c0953363003d96cf99a266cb8948ffeedbb0e0b7352334dc757ae",
+    "after_sha256": "e3e7c5fa188ba0925d9ef14c126f992a52f56ae738355e49d976f724f95fa5d3",
+    "oldGitBlob": "115aad08c7431ab4fb969eeb9caf206f92b988a8"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-281-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/07fcd9b713ea93ff285ae69d4e373829ec479f778c25208ae5c8d54d1579f3b4.webp",
+    "before_encoding": "raw",
+    "before_sha256": "07fcd9b713ea93ff285ae69d4e373829ec479f778c25208ae5c8d54d1579f3b4",
+    "after_sha256": "fbd5fc20dcc12282f2ec38cf4ca7d99db9401969f0e2841179c02966033da670",
+    "oldGitBlob": "a7f9c3b64da2df3f97de7daa0daf56524860686d"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-282-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/fad3d742bbd2c07107837799c2d1952ce3c200e7a3d6e4ebf781ba903263f3f9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fad3d742bbd2c07107837799c2d1952ce3c200e7a3d6e4ebf781ba903263f3f9",
+    "after_sha256": "2c09994646170239dc00019ff3155bfc3f7b3e87a3b0e7289376c3fb24031b85",
+    "oldGitBlob": "e27b3645e40c67bfa005fcf5d0ee1db1e574018c"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-283-baby-vegeta-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/7ffbc64a6fa48c24717fde3510ede54d8fa6872da2394c56e28d5dd204309936.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7ffbc64a6fa48c24717fde3510ede54d8fa6872da2394c56e28d5dd204309936",
+    "after_sha256": "f2bd7868a84e1cb8bfec9cba338430292ca5c26f96e692ea4cde9ef000e6315b",
+    "oldGitBlob": "7c4e32ad3b3d0f7f1fba54849439cdffa5c774dd"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-284-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/0dac45aced6aa810fb662f4325ac8e95a7c737e30ed7674792fa5305d07e0b6f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0dac45aced6aa810fb662f4325ac8e95a7c737e30ed7674792fa5305d07e0b6f",
+    "after_sha256": "8324bf9f2f292d4dcc01d0d6c9a7721070bf611c8488289f070ed08e7f2fcecd",
+    "oldGitBlob": "cec6d0dc88de26c2e89cf43ffc0ead20806dc555"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-285-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/1bd98198bbf077a5fbe8444c60ab8755d693d8955e9e32dd1b9066238b837596.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1bd98198bbf077a5fbe8444c60ab8755d693d8955e9e32dd1b9066238b837596",
+    "after_sha256": "26f64cb94ba18891dcfce5db02ed4d9cc537de87d4dd8cadddccdf718c590586",
+    "oldGitBlob": "0711a0a10384e38ef8488f1df349a4b3cd2f4db4"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-286-dr-myuu-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/75a89f427997ac87b297c706299cd73fe542778eb91defd47c3c7c4220fdf4c0.webp",
+    "before_encoding": "raw",
+    "before_sha256": "75a89f427997ac87b297c706299cd73fe542778eb91defd47c3c7c4220fdf4c0",
+    "after_sha256": "c2198f88e8d01df7f3ab4138efecd67e2ad3e4ee59aa1c05789c8ca4311612a3",
+    "oldGitBlob": "4e7604247ad5375edbb7447ced9e29ec6ab5992c"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-288-general-rilldo-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/160eb2dfaf70c9c94f7492a3e345c47a8fa51973f18837aea19fc7e7f56cc8c5.webp",
+    "before_encoding": "raw",
+    "before_sha256": "160eb2dfaf70c9c94f7492a3e345c47a8fa51973f18837aea19fc7e7f56cc8c5",
+    "after_sha256": "d99f032fafbf792c42f52810f748e781254f1e8ff573fbff27505660b4d9e590",
+    "oldGitBlob": "c41e71b3055a444f547d0746af7184746f807b35"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-289-general-rilldo-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/588567675c9aec0c5f8c1101db9e4e7c06d14a3debbebe1f4cc74da05c187766.webp",
+    "before_encoding": "raw",
+    "before_sha256": "588567675c9aec0c5f8c1101db9e4e7c06d14a3debbebe1f4cc74da05c187766",
+    "after_sha256": "b87ff9fda02b9f78c0cd49b71395e7b280e6f973986e05a6eff4b115d9410778",
+    "oldGitBlob": "9cb2b9f6b7d8d1108476e0020ea1ad9be976aeb1"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-290-goku-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/0ef0fdd7fda4bff4032c31763524decd1b58e52447b9e686dd63a75ce64ccab6.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0ef0fdd7fda4bff4032c31763524decd1b58e52447b9e686dd63a75ce64ccab6",
+    "after_sha256": "86db9ad8c3757fd4a3190d333d15e5b57b9b9b7aacff48cea6dad70f71a8bebc",
+    "oldGitBlob": "bc87dcccbff0c5ff32f226209c4f889cfd4d6da2"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-291-goku-energized-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/31e568684fa646e8e9485c298f1635b23d92bc7337688bb46e655d24fe950106.webp",
+    "before_encoding": "raw",
+    "before_sha256": "31e568684fa646e8e9485c298f1635b23d92bc7337688bb46e655d24fe950106",
+    "after_sha256": "6851b613e72aed6f468127185d2c25d21049d8d6b59ca7192bb922c988113ea5",
+    "oldGitBlob": "710754ab7a29eec10116726d57264e78c00e5e27"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/701a04be61a8224b6d472743b6b881595bd0e118f187cf116fadac815ecd7e0c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "701a04be61a8224b6d472743b6b881595bd0e118f187cf116fadac815ecd7e0c",
+    "after_sha256": "2ad8c5eb51fe1c1936ead6c2eab0e818bfb7ee2952709ba3baa7829628f5057b",
+    "oldGitBlob": "bd87141b9be7a703d7f4dbcc89dcc898a250c1c7"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-293-pan-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/1a30a316165e5559acff00ca4e2114c9fed2c083572e56baa722d8dc2aa98dd3.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1a30a316165e5559acff00ca4e2114c9fed2c083572e56baa722d8dc2aa98dd3",
+    "after_sha256": "e4e906a45373e76030e1667082b8f09bc254dc76ce67e861b3726c402300459b",
+    "oldGitBlob": "7043c06cf03ca0706d1dbeda365ce85137f87ea4"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-294-pan-the-agile-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/c48d77eb513db19793fcc20afacba6466621d7a301c7bbfad5bb06c49577049e.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c48d77eb513db19793fcc20afacba6466621d7a301c7bbfad5bb06c49577049e",
+    "after_sha256": "b0a2b8fba71b283d8c34be32914f881f09384f02cc7d216d7dc6733e654e211b",
+    "oldGitBlob": "816de2fd11aab178a8a1a25c95514c346af010ef"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/05955a8b95e40bc9096333e9252049cc22dd659010f46c2eed8923c8b0a6d665.webp",
+    "before_encoding": "raw",
+    "before_sha256": "05955a8b95e40bc9096333e9252049cc22dd659010f46c2eed8923c8b0a6d665",
+    "after_sha256": "28f0904711d231f7106aa66a8c43dc7e0c3831cb0c14475314d0bfe45447e519",
+    "oldGitBlob": "6a4adb989b1495a2953fd04308d1c0ec1e10cfb9"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-296-trunks-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/4dac6b1cb98559762b2809c113d6da8980650035cf06914ca837d3ba375199d9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4dac6b1cb98559762b2809c113d6da8980650035cf06914ca837d3ba375199d9",
+    "after_sha256": "a8d302c50a7baf7ca127f16614c86fc7f4d9adca07ebe58e67e34ce7356d20c5",
+    "oldGitBlob": "51d289cbabfb0937aa3a7bb2dfe236c78c980099"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/257f060161edab0f1226d8c78bc2819a2ad18d3b9fa15f3f86ee8a4be642a501.webp",
+    "before_encoding": "raw",
+    "before_sha256": "257f060161edab0f1226d8c78bc2819a2ad18d3b9fa15f3f86ee8a4be642a501",
+    "after_sha256": "0014327515de4fade7cf1033317d95d4dc87cd2ebfb4f86f321bca96c6ccfc8a",
+    "oldGitBlob": "78bac80ac670766799cd0d4c55b58b9b73d788ac"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-298-trunks-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/b6c95f95d4a09cec0187e56d4c169c21eb95a1ee9774adbd32f7f3df6d933f7f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b6c95f95d4a09cec0187e56d4c169c21eb95a1ee9774adbd32f7f3df6d933f7f",
+    "after_sha256": "c4bf03080e18913b82f0f6dba7f2a0d5dd042c1d2b2749933d2c8c538a2b6bcf",
+    "oldGitBlob": "2bd8be1ef5bc45394491d16cc3812e1b68346765"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-299-uub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/695fd1ba05a1c6a23dd6debfc781a5b6fd64060a02543e538e2b828fe9b377e3.webp",
+    "before_encoding": "raw",
+    "before_sha256": "695fd1ba05a1c6a23dd6debfc781a5b6fd64060a02543e538e2b828fe9b377e3",
+    "after_sha256": "da5e6bfbf4bf5c58e300a8be35b757a73890454a303e43b6bb5c9e78b44b4383",
+    "oldGitBlob": "f8bf71407a6e192a52f6280dcb19191194e2d840"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-300-majuub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/8ce0b044f29a69fc48ac82b17586e94ca7f2e77a29b918f1d341f2882ca87344.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8ce0b044f29a69fc48ac82b17586e94ca7f2e77a29b918f1d341f2882ca87344",
+    "after_sha256": "3a12dfe5b78cdb87aa11be34b55f728e7c37ed965bdbeba7a5313b0e1f7bf528",
+    "oldGitBlob": "f00e2b51e8bd736ce6db54a740930176ee041dfe"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-301-majuub-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/468bfc6dc5d1c459f7327b9ce988623937025ad426958c7df4cb89cc337e4b13.webp",
+    "before_encoding": "raw",
+    "before_sha256": "468bfc6dc5d1c459f7327b9ce988623937025ad426958c7df4cb89cc337e4b13",
+    "after_sha256": "5bd769858c2b683a8513747eed234b987393552c26e0cedc268212f72839de10",
+    "oldGitBlob": "d319632fde88170a20f7330cf17788ee05fc21df"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/fd2fc936461a82d41c835150471dd6a72013f02affbe47c238bd459dbbbedcc0.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fd2fc936461a82d41c835150471dd6a72013f02affbe47c238bd459dbbbedcc0",
+    "after_sha256": "47814802b3708bc1f0b7ec5aa17a7626777210b1d31b62b5ebcf8c70b481b186",
+    "oldGitBlob": "29c0ec42a1eace275f51fe87c979f90afd93a006"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/a6fda80986441d957b6c7a8a5fbdd98d888ea36874d9fa1c9f226196545a0da6.js",
+    "before_encoding": "raw",
+    "before_sha256": "a6fda80986441d957b6c7a8a5fbdd98d888ea36874d9fa1c9f226196545a0da6",
+    "after_sha256": "288f4cd54f3a11bfcea64093df41e0876f3bebd4055dfa931ea159b33649f3c7",
+    "oldGitBlob": "43e1a497742fa5348c9c3b36e06a34ec1a4ac983"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/history/55ffbea16488fb3e89d01e48b2fb4abae1037b38bc790aca28f422f64e3de713.json",
+    "before_encoding": "raw",
+    "before_sha256": "55ffbea16488fb3e89d01e48b2fb4abae1037b38bc790aca28f422f64e3de713",
+    "after_sha256": "8c79bafa5ba428fe20b215ca1e9b5eff9f58bbd63ab3ac6f498a6475c3a2a216",
+    "oldGitBlob": "8c4660afb13690f52aa8d424e2d3a4a15cd146be"
+  }
+]

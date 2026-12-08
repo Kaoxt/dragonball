@@ -78714,7 +78714,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Villain",
     "level": 1,
-    "pur": 2,
+    "pur": null,
     "personalityName": "Baby",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -78748,7 +78748,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -78872,12 +78872,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "0973e26e32ae429f"
+      "revision": "949aa95d0a0499a0"
     },
-    "image": "/assets/cards/baby-278-baby.webp?v=3798465c43a7",
-    "foilImage": "/assets/cards/foil/baby-278-baby-foil.webp?v=6be4bded0059",
-    "downloadImage": "/assets/cards/downloads/baby-278-baby.webp?v=947dc64291db",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-278-baby-foil.webp?v=8f7a4db531aa"
+    "image": "/assets/cards/baby-278-baby.webp?v=b36f9cd013bc",
+    "foilImage": "/assets/cards/foil/baby-278-baby-foil.webp?v=97bb296d35b7",
+    "downloadImage": "/assets/cards/downloads/baby-278-baby.webp?v=277101a75f48",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-278-baby-foil.webp?v=aab80e474d6f"
   },
   {
     "id": "baby-279-baby",
@@ -79071,12 +79071,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "3b963e04d7916b80"
+      "revision": "b9bbdbdb26fb6cbe"
     },
-    "image": "/assets/cards/baby-279-baby.webp?v=963068c6a908",
-    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=c5c7f4e162c0",
-    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=c76a35383e65",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=885e964a2723"
+    "image": "/assets/cards/baby-279-baby.webp?v=3e5697810b45",
+    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=086647b5d717",
+    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=f00228d38a6f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=53f6e5356367"
   },
   {
     "id": "baby-280-baby",
@@ -79257,12 +79257,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "5664daed27c69337"
+      "revision": "b2c969ab2888cbe2"
     },
-    "image": "/assets/cards/baby-280-baby.webp?v=dd3abd44e330",
-    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=96825e47cf6c",
-    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=7082c80f4970",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=09c5529c949a"
+    "image": "/assets/cards/baby-280-baby.webp?v=dbb8b2c64231",
+    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=e3e7c5fa188b",
+    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=0cfc54c5ddd7",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=b0fbe7b22320"
   },
   {
     "id": "baby-281-baby-vegeta",
@@ -79292,7 +79292,7 @@ export const catalog = [
     },
     "alignment": "Villain",
     "level": 1,
-    "pur": 3,
+    "pur": null,
     "personalityName": "Baby Vegeta",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -79326,7 +79326,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -79456,12 +79456,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "de9f6e8c5852c1f2"
+      "revision": "d38c63ec8c545eef"
     },
-    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=f74634ec3a3f",
-    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=07fcd9b713ea",
-    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=892ca9534a40",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=88ec532fa468"
+    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=4492a254c866",
+    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=fbd5fc20dcc1",
+    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=39776185ed3a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=0f7ae15f1da6"
   },
   {
     "id": "baby-282-baby-vegeta",
@@ -79642,12 +79642,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "e3ea936d0383c869"
+      "revision": "d741f6576fbab207"
     },
-    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=3e653437a618",
-    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=fad3d742bbd2",
-    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=6888386c9aa3",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=da8e517b0b0a"
+    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=0da325419b18",
+    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=2c0999464617",
+    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=4bc14b4135d4",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=18113901477c"
   },
   {
     "id": "baby-283-baby-vegeta",
@@ -79674,7 +79674,7 @@ export const catalog = [
     },
     "alignment": "Villain",
     "level": 3,
-    "pur": 6,
+    "pur": 5,
     "personalityName": "Baby Vegeta",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -79835,12 +79835,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "1cf0b77ba5f69708"
+      "revision": "59bfb1ce2597113b"
     },
-    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=1966ef68e3ae",
-    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=7ffbc64a6fa4",
-    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=0f3a87f5fa19",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=e9d3e1a45e3f"
+    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=4ab8d0b275a5",
+    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=f2bd7868a84e",
+    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=f497a6173e90",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=7eb06787f825"
   },
   {
     "id": "baby-284-dr-myuu",
@@ -79863,7 +79863,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Villain",
     "level": 1,
-    "pur": 2,
+    "pur": null,
     "personalityName": "Dr. Myuu",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -79897,7 +79897,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -80021,12 +80021,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "e26d21386e059c9b"
+      "revision": "ab7b30ab8a8d5b7a"
     },
-    "image": "/assets/cards/baby-284-dr-myuu.webp?v=7507e7f2c1c2",
-    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=0dac45aced6a",
-    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=f464fa5bb888",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=b1a8b17d5875"
+    "image": "/assets/cards/baby-284-dr-myuu.webp?v=18caed5149f0",
+    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=8324bf9f2f29",
+    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=87190abe9410",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=b18764689aa9"
   },
   {
     "id": "baby-285-dr-myuu",
@@ -80207,12 +80207,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "d1ea87366b125278"
+      "revision": "f884575089e8bd3d"
     },
-    "image": "/assets/cards/baby-285-dr-myuu.webp?v=7f791d594afb",
-    "foilImage": "/assets/cards/foil/baby-285-dr-myuu-foil.webp?v=1bd98198bbf0",
-    "downloadImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=2c942d376434",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp?v=3db7920fc55d"
+    "image": "/assets/cards/baby-285-dr-myuu.webp?v=c7e0f9995609",
+    "foilImage": "/assets/cards/foil/baby-285-dr-myuu-foil.webp?v=26f64cb94ba1",
+    "downloadImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=83e13bd2a325",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp?v=0dbc7677e8e1"
   },
   {
     "id": "baby-286-dr-myuu",
@@ -80239,7 +80239,7 @@ export const catalog = [
     },
     "alignment": "Villain",
     "level": 3,
-    "pur": 5,
+    "pur": 4,
     "personalityName": "Dr. Myuu",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -80400,12 +80400,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "06599fd61c95e01a"
+      "revision": "a6e36ef062a7ff0b"
     },
-    "image": "/assets/cards/baby-286-dr-myuu.webp?v=4576210c9341",
-    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=75a89f427997",
-    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=e61735075420",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=63d6882b5e51"
+    "image": "/assets/cards/baby-286-dr-myuu.webp?v=ee38b53a00d7",
+    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=c2198f88e8d0",
+    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=b9c2ca9610c5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=16359260ce6a"
   },
   {
     "id": "baby-287-general-rilldo",
@@ -80621,7 +80621,7 @@ export const catalog = [
     },
     "alignment": "Villain",
     "level": 2,
-    "pur": null,
+    "pur": 4,
     "personalityName": "General Rilldo",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -80655,7 +80655,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": true,
+        "pur": false,
         "power": false
       },
       "power": {
@@ -80785,12 +80785,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "7886416532dc68ec"
+      "revision": "eeffc0a457087551"
     },
-    "image": "/assets/cards/baby-288-general-rilldo.webp?v=1b2c9a6cd3a1",
-    "foilImage": "/assets/cards/foil/baby-288-general-rilldo-foil.webp?v=160eb2dfaf70",
-    "downloadImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=5be46d50860e",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp?v=2a83077e35c4"
+    "image": "/assets/cards/baby-288-general-rilldo.webp?v=7b717f185e4a",
+    "foilImage": "/assets/cards/foil/baby-288-general-rilldo-foil.webp?v=d99f032fafbf",
+    "downloadImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=13962288b4d5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp?v=5e8fdb2d363f"
   },
   {
     "id": "baby-289-general-rilldo",
@@ -80813,7 +80813,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Villain",
     "level": 3,
-    "pur": 5,
+    "pur": null,
     "personalityName": "General Rilldo",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -80847,7 +80847,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -80971,12 +80971,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "5bc97c74ab279e97"
+      "revision": "f1bc7436f8253cc6"
     },
-    "image": "/assets/cards/baby-289-general-rilldo.webp?v=bd5ffafaa43f",
-    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=588567675c9a",
-    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=bfc7d701a034",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=3ec42122f380"
+    "image": "/assets/cards/baby-289-general-rilldo.webp?v=28e83f4a1525",
+    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=b87ff9fda02b",
+    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=9b2f3eb1732c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=9a628840afae"
   },
   {
     "id": "baby-290-goku",
@@ -80999,7 +80999,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Hero",
     "level": 1,
-    "pur": 3,
+    "pur": null,
     "personalityName": "Goku",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -81033,7 +81033,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -81157,12 +81157,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "5f74fe32f68c339d"
+      "revision": "a60b99223333e57d"
     },
-    "image": "/assets/cards/baby-290-goku.webp?v=e565a42f3f8b",
-    "foilImage": "/assets/cards/foil/baby-290-goku-foil.webp?v=0ef0fdd7fda4",
-    "downloadImage": "/assets/cards/downloads/baby-290-goku.webp?v=3496b09955de",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-290-goku-foil.webp?v=e43d75a4db6e"
+    "image": "/assets/cards/baby-290-goku.webp?v=d30581255fd5",
+    "foilImage": "/assets/cards/foil/baby-290-goku-foil.webp?v=86db9ad8c375",
+    "downloadImage": "/assets/cards/downloads/baby-290-goku.webp?v=e50dd59204fe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-290-goku-foil.webp?v=be3c60957943"
   },
   {
     "id": "baby-291-goku-energized",
@@ -81185,7 +81185,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Hero",
     "level": 2,
-    "pur": null,
+    "pur": 4,
     "personalityName": "Goku",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -81219,7 +81219,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": true,
+        "pur": false,
         "power": false
       },
       "power": {
@@ -81343,12 +81343,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "fda529a55459d14e"
+      "revision": "2212f4f9e20de5eb"
     },
-    "image": "/assets/cards/baby-291-goku-energized.webp?v=5792883d232d",
-    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=31e568684fa6",
-    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=e0a40bbdb026",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=f9dfbc55c82c"
+    "image": "/assets/cards/baby-291-goku-energized.webp?v=e4ca2fd96eed",
+    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=6851b613e72a",
+    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=4d67f5cd2ab9",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=dfc7d0b44e6d"
   },
   {
     "id": "baby-292-goku-earth-s-protector",
@@ -81375,7 +81375,7 @@ export const catalog = [
     },
     "alignment": "Hero",
     "level": 3,
-    "pur": 5,
+    "pur": null,
     "personalityName": "Goku",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -81409,7 +81409,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -81536,12 +81536,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "00e81f72bb93559c"
+      "revision": "c0bb3fd50126554f"
     },
-    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=cd2ae0eb964b",
-    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=701a04be61a8",
-    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=e30a5303be25",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=0f48a31dbd58"
+    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=089e22aa80e8",
+    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=2ad8c5eb51fe",
+    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=ef4adf59b23b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=83fa6d85fb57"
   },
   {
     "id": "baby-293-pan",
@@ -81571,7 +81571,7 @@ export const catalog = [
     },
     "alignment": "Hero",
     "level": 1,
-    "pur": 3,
+    "pur": 4,
     "personalityName": "Pan",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -81735,12 +81735,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "869b350494ad9f2d"
+      "revision": "94dd3e54ab7713c4"
     },
-    "image": "/assets/cards/baby-293-pan.webp?v=63bafebf8bce",
-    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=1a30a316165e",
-    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=bccf52587771",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=6c31c818d333"
+    "image": "/assets/cards/baby-293-pan.webp?v=e395ea22e5b1",
+    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=e4e906a45373",
+    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=0c9614189bb5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=aeb2cd80921e"
   },
   {
     "id": "baby-294-pan-the-agile",
@@ -81921,12 +81921,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "de1eb69dd1824c4b"
+      "revision": "2bea25f0a1d6f6da"
     },
-    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=d68dea690e46",
-    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=c48d77eb513d",
-    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=ff2feef2527d",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=fbcae720c5bc"
+    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=0bf4dc15e250",
+    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=b0a2b8fba71b",
+    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=5d14fc6a37b5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=d900b3cc19d0"
   },
   {
     "id": "baby-295-pan-the-vivacious",
@@ -81949,7 +81949,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Hero",
     "level": 3,
-    "pur": 6,
+    "pur": null,
     "personalityName": "Pan",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -81983,7 +81983,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -82107,12 +82107,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "a3648e2ae7f6c0f0"
+      "revision": "aa14fef7e6e83d2f"
     },
-    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=9c1c45b791b6",
-    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=05955a8b95e4",
-    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=fb44996a84a2",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=731b5637cc38"
+    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=ecccac829694",
+    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=28f0904711d2",
+    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=6b918a10e3d2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=af61e14c46a9"
   },
   {
     "id": "baby-296-trunks",
@@ -82135,7 +82135,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Hero",
     "level": 1,
-    "pur": 2,
+    "pur": null,
     "personalityName": "Trunks",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -82169,7 +82169,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -82293,12 +82293,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "51813ad37dc1740f"
+      "revision": "da0f9241dda0cff9"
     },
-    "image": "/assets/cards/baby-296-trunks.webp?v=38acb473bcd9",
-    "foilImage": "/assets/cards/foil/baby-296-trunks-foil.webp?v=4dac6b1cb985",
-    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=d9027808d83a",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil.webp?v=e6bb7ef54867"
+    "image": "/assets/cards/baby-296-trunks.webp?v=3746dd9d2a86",
+    "foilImage": "/assets/cards/foil/baby-296-trunks-foil.webp?v=a8d302c50a7b",
+    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=38c63a7bc416",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil.webp?v=9b059f49ed7a"
   },
   {
     "id": "baby-297-trunks-teen-saiyan",
@@ -82492,12 +82492,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "826764e5be57f271"
+      "revision": "01133ba851bff00e"
     },
-    "image": "/assets/cards/baby-297-trunks-teen-saiyan.webp?v=6d2a1834efcd",
-    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp?v=257f060161ed",
-    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp?v=0aeaa67eb3f5",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp?v=c8566f953b6b"
+    "image": "/assets/cards/baby-297-trunks-teen-saiyan.webp?v=d1ac7b6bce8c",
+    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp?v=0014327515de",
+    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp?v=60ee8e0df3fa",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp?v=260652fa4e9a"
   },
   {
     "id": "baby-298-trunks",
@@ -82520,7 +82520,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Hero",
     "level": 3,
-    "pur": 5,
+    "pur": null,
     "personalityName": "Trunks",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -82554,7 +82554,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -82678,12 +82678,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "b74efb79af2fce7d"
+      "revision": "dc81f364e9738175"
     },
-    "image": "/assets/cards/baby-298-trunks.webp?v=b61f864f9897",
-    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=b6c95f95d4a0",
-    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=36cbb2c8b616",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=c047567e629b"
+    "image": "/assets/cards/baby-298-trunks.webp?v=d18b683e2e62",
+    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=c4bf03080e18",
+    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=4d8202831bf2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=7fb29f516ac3"
   },
   {
     "id": "baby-299-uub",
@@ -82706,7 +82706,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Hero",
     "level": 1,
-    "pur": 3,
+    "pur": null,
     "personalityName": "Uub",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -82740,7 +82740,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -82864,12 +82864,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "e044c16fb8dfddc0"
+      "revision": "2f2a756bc089a07d"
     },
-    "image": "/assets/cards/baby-299-uub.webp?v=56566b47f39f",
-    "foilImage": "/assets/cards/foil/baby-299-uub-foil.webp?v=695fd1ba05a1",
-    "downloadImage": "/assets/cards/downloads/baby-299-uub.webp?v=f6adc82a0be0",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-299-uub-foil.webp?v=5074f45feb9d"
+    "image": "/assets/cards/baby-299-uub.webp?v=e537d0cfe9db",
+    "foilImage": "/assets/cards/foil/baby-299-uub-foil.webp?v=da5e6bfbf4bf",
+    "downloadImage": "/assets/cards/downloads/baby-299-uub.webp?v=118bce88b97d",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-299-uub-foil.webp?v=0d59287e0f39"
   },
   {
     "id": "baby-300-majuub",
@@ -82892,7 +82892,7 @@ export const catalog = [
     "designOrigin": "original OCG design",
     "alignment": "Hero",
     "level": 2,
-    "pur": null,
+    "pur": 4,
     "personalityName": "Uub",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -82926,7 +82926,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": true,
+        "pur": false,
         "power": false
       },
       "power": {
@@ -83050,12 +83050,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "70175c4a18365c95"
+      "revision": "bd14ceaecf48f48a"
     },
-    "image": "/assets/cards/baby-300-majuub.webp?v=ac98f9c30a19",
-    "foilImage": "/assets/cards/foil/baby-300-majuub-foil.webp?v=8ce0b044f29a",
-    "downloadImage": "/assets/cards/downloads/baby-300-majuub.webp?v=5baf4b6ea9a1",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-300-majuub-foil.webp?v=e61280e052bb"
+    "image": "/assets/cards/baby-300-majuub.webp?v=1d760d298788",
+    "foilImage": "/assets/cards/foil/baby-300-majuub-foil.webp?v=3a12dfe5b78c",
+    "downloadImage": "/assets/cards/downloads/baby-300-majuub.webp?v=abfa5505949e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-300-majuub-foil.webp?v=596acfe92e7c"
   },
   {
     "id": "baby-301-majuub",
@@ -83082,7 +83082,7 @@ export const catalog = [
     },
     "alignment": "Hero",
     "level": 3,
-    "pur": 6,
+    "pur": null,
     "personalityName": "Uub",
     "foilProfile": "brushed-v3",
     "gtHiTech": {
@@ -83116,7 +83116,7 @@ export const catalog = [
           4,
           5
         ],
-        "pur": false,
+        "pur": true,
         "power": false
       },
       "power": {
@@ -83243,12 +83243,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "554d2f10e9bab002"
+      "revision": "0a3ff011856f6478"
     },
-    "image": "/assets/cards/baby-301-majuub.webp?v=c5753da3c2dd",
-    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=468bfc6dc5d1",
-    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=009ab3448bb5",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=778041825123"
+    "image": "/assets/cards/baby-301-majuub.webp?v=27305b604b81",
+    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=5bd769858c2b",
+    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=3e9709530319",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=97cd0fff7ad0"
   },
   {
     "id": "baby-m1-a-simple-wish",
@@ -87539,12 +87539,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "f4b3322703b131ec"
+      "revision": "e53adbb895717967"
     },
-    "image": "/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp?v=28665b8910b6",
-    "foilImage": "/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=fd2fc936461a",
-    "downloadImage": "/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp?v=29ae0f902519",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=786a7ea1de53",
+    "image": "/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp?v=a8a5bcde25d6",
+    "foilImage": "/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=47814802b370",
+    "downloadImage": "/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp?v=d96fd792c105",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=9cd0165bab33",
     "promoCategory": "Hi-Tech Promos",
     "source": "https://dbzoutpost.com/products/gt-misc-promo-ht2-baby-vegeta-the-maniacal-lv-5-high-tech-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-miscellaneous-ht2-baby-vegeta-the-maniacal-lv-5-ht_HT2_Baby_Vegeta_the_Maniacal_Lv._5_HT.jpg?v=1795705436",
