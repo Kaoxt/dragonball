@@ -45,7 +45,7 @@ jobs:
       - name: Enable the lossless card-image verifier
         run: /usr/bin/python3 -I -c "from PIL import Image" || sudo apt-get install -y python3-pil
       - name: Check release selection and packaging before downloading artwork
-        run: node --test tests/site-release.test.mjs
+        run: node --test tests/site-release.test.mjs tests/card-batch-release.test.mjs
       - name: Identify unchanged artwork audit inputs
         id: audit-key
         run: node tools/deployment/site-release.mjs key
@@ -105,7 +105,9 @@ jobs:
       - run: npm audit --audit-level=high
       - name: Run the full source and artwork tests
         if: steps.plan.outputs.mode == 'full'
-        run: npm test
+        run: |
+          "$ARTWORK_PYTHON" -I tools/deployment/card_batches.py verify-all
+          npm test
       - name: Run all application tests
         if: steps.plan.outputs.mode != 'full'
         env:

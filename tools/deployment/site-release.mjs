@@ -71,8 +71,7 @@ export async function saveAudit(root, manifestPath, output) {
 }
 
 async function verifyArtworkBatch(root, auditPath, previous, commit, records, inputHash) {
-  if (!sha(previous?.sourceCommit) || previous.sourceCommit === commit ||
-      !records.some(r => r.path === 'tools/card-corrections/v3-gt-published-art/active.json')) {
+  if (!sha(previous?.sourceCommit) || previous.sourceCommit === commit) {
     throw new Error('No prior artwork-batch baseline.');
   }
   // A restore-key candidate is useful only after validation against its original Git tree.
@@ -80,12 +79,18 @@ async function verifyArtworkBatch(root, auditPath, previous, commit, records, in
     try { git(root, ['cat-file', '-e', previous.sourceCommit + '^{commit}']); }
     catch { git(root, ['fetch', '--quiet', '--no-write-fetch-head', '--no-tags', '--depth=1', '--filter=blob:none', 'origin', previous.sourceCommit]); }
   }
-  validateAudit(previous, sourceRecords(root, previous.sourceCommit).records);
+  const baseline = sourceRecords(root, previous.sourceCommit).records;
+  validateAudit(previous, baseline);
+  const index = 'tools/card-batches/index.json';
+  const newCards = records.find(r => r.path === index)?.oid !== baseline.find(r => r.path === index)?.oid;
+  if (!newCards && !records.some(r => r.path === 'tools/card-corrections/v3-gt-published-art/active.json')) {
+    throw new Error('No new card batch or supported artwork correction.');
+  }
   const temp = await mkdtemp(join(tmpdir(), 'checked-card-batch-'));
   try {
     const report = join(temp, 'changes.json');
-    const verifier = fileURLToPath(new URL('./check-artwork-batch.py', import.meta.url));
-    execFileSync(process.env.ARTWORK_PYTHON || 'python3', ['-I', verifier, previous.sourceCommit, commit, resolve(auditPath), report],
+    const verifier = fileURLToPath(new URL(newCards ? './card_batches.py' : './check-artwork-batch.py', import.meta.url));
+    execFileSync(process.env.ARTWORK_PYTHON || 'python3', ['-I', verifier, ...(newCards ? ['verify'] : []), previous.sourceCommit, commit, resolve(auditPath), report],
       {cwd: root, stdio: ['ignore','pipe','pipe'], timeout: 10 * 60 * 1000});
     const changed = JSON.parse(await readFile(report, 'utf8'));
     const cardBlobs = Object.fromEntries(records.filter(r => r.path.startsWith('public/assets/cards/')).map(r => [r.path.slice(6), r.oid]));
@@ -95,7 +100,12 @@ async function verifyArtworkBatch(root, auditPath, previous, commit, records, in
     const candidatePath = auditPath + '.candidate';
     await writeFile(candidatePath, JSON.stringify(candidate) + '\n');
     return {mode: 'batch', commit, inputHash, auditPath: candidatePath, auditedSource: previous.sourceCommit,
-      count: changed.count, reason: 'Verified both image sizes, artwork bounds, native masters and catalog revisions for ' + changed.count + ' existing fronts.'};
+      count: changed.count, kind: newCards ? 'new-cards' : 'artwork',
+      checkedImages: Object.keys(changed.assets).length,
+      reusedImages: Object.keys(previous.manifest.assets).filter(path => !Object.hasOwn(changed.assets, path)).length,
+      reason: newCards
+        ? `Verified ${changed.count} new cards, both image sizes, reviewed records, native sources and append-only deck IDs.`
+        : 'Verified both image sizes, artwork bounds, native masters and catalog revisions for ' + changed.count + ' existing fronts.'};
   } finally {
     await rm(temp, {recursive: true, force: true});
   }

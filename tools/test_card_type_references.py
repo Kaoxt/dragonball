@@ -7,6 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from check_card_type_references import inspect_file, inspect_json, review
+from deployment.card_batches import read_before_batches, catalog_review_overrides
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -80,6 +81,11 @@ class CardTypeReferences(unittest.TestCase):
         audit = json.loads((ROOT / 'docs/card-type-audit-2026-10-25.json').read_text())
         exceptions = {item['id']: item for item in [*audit['unresolved_references'], *audit.get('reviewed_references', [])]}
         image_reviews = {item['id']: item['image'] for item in audit['missing_rules_image_reviewed']}
+        batch_images, batch_exceptions = catalog_review_overrides(ROOT)
+        self.assertFalse(set(batch_images).intersection(image_reviews), 'New packages cannot replace older image reviews.')
+        self.assertFalse(set(batch_exceptions).intersection(exceptions), 'New packages cannot replace older semantic reviews.')
+        image_reviews.update(batch_images)
+        exceptions.update(batch_exceptions)
         # Elder Kai Sensei has a printed deck capacity and an intentionally blank power panel.
         sensei_audit = json.loads((ROOT / 'tools/card-templates/v3/majin-buu-101-150/audit/138.json').read_text())
         sensei_image = next(row for row in sensei_audit['exports'] if row['path'].startswith('display/'))
@@ -92,7 +98,7 @@ class CardTypeReferences(unittest.TestCase):
         batch_history = {row['path']: row for row in json.loads(batch_history_path.read_text())}
 
         def before_portrait(name):
-            current = (ROOT / name).read_bytes()
+            current = read_before_batches(name, ROOT)
             for revision in (batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
