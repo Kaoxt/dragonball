@@ -190,6 +190,11 @@ body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
   mask: url('/assets/navigation-title-v2-mask.svg') center / 100% 100% no-repeat;
 }
 .arena-table-page #battle-log-toggle:focus-visible {outline: 2px solid #d8dee2; outline-offset: 3px}
+@media(min-width:1001px){
+  .arena-table-page .workspace{grid-template-columns:minmax(0,1fr) clamp(300px,23vw,360px)}
+  .arena-table-page #battle-log-toggle,
+  .arena-table-page #battle-log-toggle:is(:hover,:focus,:active){padding-inline:28px}
+}
 .battle-log-menu {width: 28px; height: 28px; flex: none; fill: currentColor}
 .battle-log-menu .menu-close,
 #battle-log-toggle[aria-expanded=true] .menu-open {display: none}
@@ -600,11 +605,12 @@ body.arena-table-page #defense-picker {width: min(500px, 94vw); max-height: 84dv
 body.arena-table-page .shared-playmat .player-meta,
 body.arena-table-page .shared-playmat .player-meta .counter{background:none!important;box-shadow:none;border:0}
 .shared-playmat .player-identity{align-items:center;gap:6px}
-.shared-playmat .player-badge{display:flex;align-items:center;gap:8px;position:relative;isolation:isolate;min-width:0;max-width:100%;padding:6px 14px}
+.shared-playmat .player-badge{display:flex;align-items:center;gap:8px;position:relative;isolation:isolate;flex:1;min-width:0;width:100%;max-width:380px;padding:6px 28px}
 .shared-playmat .player-badge::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--v2-brush-fill,#111);mask:url('/assets/navigation-title-v2-mask.svg') center/100% 100% no-repeat}
 .shared-playmat .opponent .player-badge{flex-direction:row-reverse}
 .shared-playmat .player-avatar{width:28px;height:28px;object-fit:cover;border-radius:50%;flex:none}
-.shared-playmat .player-identity .player-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;line-height:1.3}
+.shared-playmat .player-identity .player-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;line-height:1.3}
+.shared-playmat .opponent .player-name{text-align:right}
 .table-exit-actions{display:inline-flex;gap:8px;flex:none}
 body.arena-table-page .shared-playmat .player-meta .mp-readout .counter-row{display:flex;grid-column:auto;gap:9px;justify-content:flex-end}
 body.arena-table-page .shared-playmat .player-meta{grid-template-columns:minmax(0,1fr) auto;padding:4px 8px;gap:1px 8px}
@@ -641,11 +647,34 @@ body.arena-table-page .turn-bar>.arena-fullscreen-toggle{font-size:0!important;m
 .matchup-banner span{font-size:11px;text-transform:uppercase;letter-spacing:1.6px;color:#ddd}
 .matchup-vs{position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(62px,12vw,100px)/1 'Arena Navigation',sans-serif;text-shadow:3px 3px #510b19;pointer-events:none;animation:matchup-vs .4s .35s both}
 .matchup-skip{position:absolute;bottom:0;right:15px;background:#111a;border:1px solid #ffffff40;font-size:12px;padding:8px 12px}
+.matchup-coin[hidden]{display:none}
+.matchup-coin{position:absolute;inset:23% 4% 28%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;perspective:1000px;text-align:center}
+.matchup-coin h2{font:400 clamp(18px,4vw,26px)/1.2 'Arena Navigation',sans-serif;margin:0;color:#fff}
+.matchup-coin-phase .matchup-vs{display:none}
+.matchup-coin-phase .matchup-banner{height:20%;gap:3px}
+.matchup-coin-phase .matchup-opponent{top:2%}
+.matchup-coin-phase .matchup-self{bottom:8%}
+.matchup-coin-phase .matchup-banner img{width:58px;height:58px}
+.matchup-coin-phase .matchup-banner strong{font-size:clamp(17px,4vw,22px)}
+.matchup-coin-phase .matchup-skip{min-height:44px}
+.coin-launch{width:clamp(164px,45vmin,228px);height:clamp(164px,45vmin,228px);flex-shrink:0;transform-style:preserve-3d}
+.coin-rotor{width:100%;height:100%;position:relative;transform-style:preserve-3d;transform:rotateX(0deg)}
+.coin-face{position:absolute;inset:0;background-image:url('/assets/arena-coin.webp?v=20261208');background-size:200% 100%;background-repeat:no-repeat;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.coin-front{background-position:left center;transform:translateZ(2px)}
+.coin-back{background-position:right center;transform:rotateX(180deg) translateZ(2px)}
+.coin-edge{position:absolute;inset:4%;border-radius:50%;background:linear-gradient(135deg,#151820,#aeb1b5 25%,#2b2f36 50%,#797d81 75%,#151820);transform:translateZ(var(--coin-depth))}
+.coin-rotor.is-flipping{animation:arena-coin-spin 2.2s cubic-bezier(.12,.45,.35,1) both}
+.coin-launch.is-flipping{animation:arena-coin-toss 2.2s ease-out both}
+.coin-rotor.coin-landed{transform:rotateX(var(--coin-end))}
+.coin-result{min-height:2.8em;margin:0;max-width:100%;font-size:clamp(13px,3.5vw,17px);line-height:1.4;color:#ffda94;overflow-wrap:anywhere}
+@keyframes arena-coin-spin{from{transform:rotateX(0deg)}to{transform:rotateX(var(--coin-end))}}
+@keyframes arena-coin-toss{0%{transform:translateY(14px) scale(.82)}35%{transform:translateY(-28px) scale(1.08)}82%{transform:translateY(0) scale(1)}90%{transform:translateY(-5px)}100%{transform:none}}
+@media(max-height:480px){.matchup-coin-phase .matchup-banner{width:28%;height:65%;top:15%;bottom:auto;right:auto;left:1%}.matchup-coin-phase .matchup-self{left:auto;right:1%}.matchup-coin{inset:4% 29% 10%;gap:3px}.coin-launch{width:clamp(110px,40vmin,168px);height:clamp(110px,40vmin,168px)}.matchup-coin-phase .matchup-banner strong{font-size:17px}.matchup-coin-phase .matchup-banner span{font-size:10px}.matchup-coin h2{font-size:18px}.coin-result{font-size:13px}}
 @keyframes matchup-left{from{transform:translateX(-110%);opacity:0}to{transform:none;opacity:1}}
 @keyframes matchup-right{from{transform:translateX(110%);opacity:0}to{transform:none;opacity:1}}
 @keyframes matchup-vs{from{transform:scale(1.7);opacity:0}to{transform:scale(1);opacity:1}}
 @media(min-width:701px){body.arena-table-page .shared-playmat .player-meta{display:flex}.shared-playmat .player-identity{flex:1}.shared-playmat .player-avatar{width:32px;height:32px}}
 @media(max-width:700px){body.arena-table-page .turn-bar{display:flex!important;flex-wrap:wrap}body.arena-table-page #turn-bar{flex:1}body.arena-table-page .turn-status{max-width:115px}body.arena-table-page .shared-playmat .player-meta .counter{justify-content:flex-start}body.arena-table-page .shared-playmat .player-meta .counter>span{flex-basis:auto}.shared-playmat .player-identity .hand-size{margin-left:auto}.shared-playmat .opponent .player-identity .hand-size{margin-left:0;margin-right:auto}}
-@media(prefers-reduced-motion:reduce){.matchup-banner,.matchup-vs{animation:none}}
+@media(prefers-reduced-motion:reduce){.matchup-banner,.matchup-vs,.coin-launch.is-flipping,.coin-rotor.is-flipping{animation:none}}
 
 .first-player-choice{flex:1;font-size:12px}.first-player-choice .toolbar{gap:12px;flex-wrap:wrap}.setup-start-note{font-size:11px;color:var(--muted,#c0c2c8)}

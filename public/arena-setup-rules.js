@@ -87,7 +87,7 @@ export function firstPlayerRule(players) {
     if(ratings[stronger]>=2*ratings[weaker])return {method:'double-power',winner:weaker,ratings,stages:charts.map((chart,i)=>i===weaker?chart.length-1:2)};
   }
   if(players[0].alignment!==players[1].alignment)return {method:'hero',winner:players[0].alignment==='hero'?0:1,ratings,stages:[5,5]};
-  return {method:'rps',winner:null,ratings,stages:[5,5],round:1,choices:[null,null]};
+  return {method:'coin',winner:null,ratings,stages:[5,5]};
 }
 export function rpsWinner(choices) {
   if(choices[0]===choices[1])return null;
@@ -97,5 +97,6 @@ export function publicFirstPlayer(g,seat) {
   const rule=g.firstPlayer;
   if(!rule)return null;
   return {method:rule.method,winner:rule.winner,ratings:rule.ratings,round:rule.round,
+    ...(rule.method==='coin'?{face:rule.face,flipId:rule.flipId}:{}),
     ...(rule.method==='rps'?{choice:rule.choices[seat],opponentChosen:!!rule.choices[1-seat],...(rule.winner!==null?{choices:rule.choices}:{})}:{})};
 }

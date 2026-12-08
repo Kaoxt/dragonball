@@ -6,10 +6,14 @@ export function setupMatchup() {
   document.body.append(dialog);
   const seen = new Set();
   const waiting = [];
-  let timer;
-  const close = (discard = false) => { clearTimeout(timer); if (discard) waiting.length = 0; if (dialog.open) dialog.close(); };
+  const timers = new Set();
+  const later = (run, delay) => { const id = setTimeout(() => { timers.delete(id); run(); }, delay); timers.add(id); };
+  const clearTimers = () => { for (const id of timers) clearTimeout(id); timers.clear(); };
+  let revealCoin;
+  const close = (discard = false) => { clearTimers(); revealCoin = null; if (discard) waiting.length = 0; if (dialog.open) dialog.close(); };
   dialog.addEventListener('close', () => { for (const run of waiting.splice(0)) run(); });
-  dialog.addEventListener('click', e => { if (e.target.closest('button')) close(); });
+  dialog.addEventListener('click', e => { if (e.target.closest('button')) { if (revealCoin) revealCoin(); else close(); } });
+  dialog.addEventListener('cancel', e => { if (revealCoin) { e.preventDefault(); revealCoin(); } else clearTimers(); });
   return {
     close,
     after(run) { if (dialog.open) waiting.push(run); else run(); },
@@ -21,7 +25,11 @@ export function setupMatchup() {
       try { if (sessionStorage.getItem('arena-intro:' + key)) return; sessionStorage.setItem('arena-intro:' + key, '1'); } catch { /* The in-memory guard still prevents replay. */ }
       // Reconnecting to an established game should never interrupt an attack.
       if (game.turnNumber !== 1 || game.phase !== 'Draw') return;
-      dialog.replaceChildren();
+      clearTimers();
+      dialog.replaceChildren(); dialog.className = '';
+      const coin = game.firstPlayer?.method === 'coin';
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const labels = [];
       for (const owner of [1 - seat, seat]) {
         const player = game.players[owner];
         const banner = document.createElement('div');
@@ -30,13 +38,45 @@ export function setupMatchup() {
         avatar.src = arenaAvatar(player.avatarUrl); avatar.alt = ''; avatar.referrerPolicy = 'no-referrer';
         avatar.onerror = () => { avatar.onerror = null; avatar.src = DEFAULT_AVATAR; };
         const name = document.createElement('strong'); name.textContent = player.name;
-        const first = document.createElement('span'); first.textContent = owner === game.turn ? 'Going first' : 'Going second';
+        const first = document.createElement('span');
+        first.textContent = coin ? (owner === 0 ? 'Heads' : 'Tails') : (owner === game.turn ? 'Going first' : 'Going second');
+        labels[owner] = first;
         banner.append(avatar, name, first); dialog.append(banner);
       }
       const versus = document.createElement('b'); versus.className = 'matchup-vs'; versus.textContent = 'VS';
       const skip = document.createElement('button'); skip.type = 'button'; skip.className = 'matchup-skip'; skip.textContent = 'Continue';
-      dialog.append(versus, skip); dialog.showModal();
-      timer = setTimeout(close, matchMedia('(prefers-reduced-motion: reduce)').matches ? 1400 : 3200);
+      dialog.append(versus, skip);
+      if (coin) {
+        const face = game.firstPlayer.face;
+        const panel = document.createElement('section'); panel.className = 'matchup-coin'; panel.hidden = true;
+        panel.setAttribute('aria-label', 'First-player coin flip'); panel.dataset.face = face;
+        const title = document.createElement('h2'); title.textContent = 'Who goes first?';
+        const launch = document.createElement('div'); launch.className = 'coin-launch'; launch.setAttribute('aria-hidden', 'true');
+        const rotor = document.createElement('div'); rotor.className = 'coin-rotor';
+        rotor.style.setProperty('--coin-end', face === 'heads' ? '1800deg' : '1980deg');
+        for (const depth of [-1.5, -.5, .5, 1.5]) {
+          const edge = document.createElement('i'); edge.className = 'coin-edge'; edge.style.setProperty('--coin-depth', depth + 'px'); rotor.append(edge);
+        }
+        for (const side of ['front', 'back']) { const surface = document.createElement('div'); surface.className = 'coin-face coin-' + side; rotor.append(surface); }
+        launch.append(rotor);
+        const result = document.createElement('p'); result.className = 'coin-result'; result.setAttribute('role', 'status'); result.textContent = 'Flipping…';
+        panel.append(title, launch, result); dialog.append(panel);
+        const showCoin = () => { dialog.classList.add('matchup-coin-phase'); panel.hidden = false; };
+        revealCoin = () => {
+          clearTimers(); revealCoin = null; showCoin();
+          launch.classList.remove('is-flipping'); rotor.classList.remove('is-flipping'); rotor.classList.add('coin-landed');
+          panel.dataset.revealed = 'true';
+          result.textContent = `${face === 'heads' ? 'Heads' : 'Tails'} · ${game.players[game.firstPlayer.winner].name} goes first`;
+          for (const owner of [0, 1]) labels[owner].textContent = owner === game.firstPlayer.winner ? 'Going first' : 'Going second';
+          skip.textContent = 'Continue'; later(close, 2200);
+        };
+        skip.textContent = 'Skip animation';
+        dialog.showModal();
+        if (reduced) revealCoin();
+        else later(() => { showCoin(); launch.classList.add('is-flipping'); rotor.classList.add('is-flipping'); later(() => revealCoin?.(), 2200); }, 900);
+      } else {
+        dialog.showModal(); later(close, reduced ? 1400 : 3200);
+      }
     }
   };
 }

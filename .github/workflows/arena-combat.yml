@@ -21,6 +21,10 @@ jobs:
           sparse-checkout: |
             /public/
             !/public/assets/
+            /public/assets/arena-coin.webp
+            /public/assets/default-avatar-dragonball.webp
+            /public/assets/fonts/db-ocg-navigation.ttf
+            /public/assets/navigation-title-v2-mask.svg
             /tests/
             /package.json
             /package-lock.json

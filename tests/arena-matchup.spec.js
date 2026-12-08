@@ -2,7 +2,7 @@ import {newGame,addPlayer,act,view} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {test,expect} from '@playwright/test';
 
-for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${width}px`,async({page})=>{
+for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass at ${width}px`,async({page},testInfo)=>{
   await page.setViewportSize({width,height:width===844?390:844});
   // CI omits the large artwork bundle. Keep native card dimensions so this
   // verifies the scouter's attachment and geometry rather than a broken image.
@@ -39,6 +39,7 @@ for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${
   await expect(page.locator('#board .personality-scouter')).toHaveCount(2);
   await expect(page.locator('#table .arena-fullscreen-toggle')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  if(width===1440)await page.screenshot({path:testInfo.outputPath('arena-desktop-brushes.png'),fullPage:true});
   await page.getByRole('button',{name:'Draw',exact:true}).click();
   await page.getByRole('button',{name:'Continue',exact:true}).click();
   await page.locator('#turn-bar').getByRole('button',{name:'Power Up',exact:true}).click();
@@ -54,29 +55,61 @@ for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${
   await expect(page.locator('#turn-bar')).toContainText('Turn 2');
 });
 
-test('matching alignments choose first player privately, reconnect and concede beside Leave Table',async({browser,baseURL})=>{
+for(const {winner,width,reduced} of [{winner:0,width:390},{winner:1,width:320},{winner:1,width:844,reduced:true}])
+test(`shared coin ${winner?'tails':'heads'} at ${width}px${reduced?' with reduced motion':''}`,async({browser,baseURL},testInfo)=>{
   const g=newGame(),sockets=new Map(),errors=[],room='d'.repeat(32);
   for(const seat of [0,1]){addPlayer(g,'secret-'+seat,seat?'Opponent':'A very long player name');act(g,seat,{type:'load',deck:practiceDeck()});}
   act(g,0,{type:'start'});
-  const pages=[await browser.newPage({baseURL,viewport:{width:390,height:844}}),await browser.newPage({baseURL,viewport:{width:320,height:740}})];
+  const pages=await Promise.all([0,1].map(()=>browser.newPage({baseURL,viewport:{width,height:width===844?390:844},reducedMotion:reduced?'reduce':'no-preference'})));
   const broadcast=()=>{for(const [seat,socket] of sockets)socket.send(JSON.stringify({type:'state',seat,game:view(g,seat)}));};
   try {
     for(const [seat,page] of pages.entries()) {
+      await page.clock.install({time:new Date('2026-12-08T12:00:00Z')});await page.clock.pauseAt(new Date('2026-12-08T12:00:00Z'));
       page.on('pageerror',error=>errors.push(error.message));
       await page.route('**/api/room/*/resume',r=>r.fulfill({json:{id:room,seat}}));
-      await page.routeWebSocket('**/api/room/*/socket',socket=>{sockets.set(seat,socket);socket.onMessage(message=>{if(message==='ping'){socket.send('pong');return;}try{act(g,seat,JSON.parse(message));broadcast();}catch(error){socket.send(JSON.stringify({type:'error',error:error.message}));}});socket.send(JSON.stringify({type:'state',seat,game:view(g,seat)}));});
+      await page.routeWebSocket('**/api/room/*/socket',socket=>{
+        sockets.set(seat,socket);socket.onMessage(message=>{
+          if(message==='ping'){socket.send('pong');return;}
+          const original=crypto.getRandomValues;
+          try {
+            crypto.getRandomValues=array=>{array[0]=winner;return array;};
+            act(g,seat,JSON.parse(message));broadcast();
+          } catch(error) {socket.send(JSON.stringify({type:'error',error:error.message}));}
+          finally {crypto.getRandomValues=original;}
+        });socket.send(JSON.stringify({type:'state',seat,game:view(g,seat)}));
+      });
       await page.goto('/arena/#'+room);await page.getByRole('button',{name:'Ready',exact:true}).click();
     }
-    await pages[0].getByRole('button',{name:'Rock',exact:true}).click();
-    await expect(pages[0].locator('#setup-bar')).toContainText('Rock locked in');
-    await expect(pages[1].locator('#setup-bar')).not.toContainText('locked in');
-    await pages[0].reload();await expect(pages[0].locator('#setup-bar')).toContainText('Rock locked in');
-    await pages[1].getByRole('button',{name:'Rock',exact:true}).click();
-    for(const page of pages)await expect(page.locator('#setup-bar')).toContainText('Round 2');
-    await pages[1].getByRole('button',{name:'Paper',exact:true}).click();
-    await pages[0].getByRole('button',{name:'Rock',exact:true}).click();
-    for(const page of pages){await expect(page.locator('#arena-matchup')).toBeVisible();await page.locator('.matchup-skip').click();await expect(page.locator('#turn-bar')).toContainText('Opponent');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);}
-    expect(g.turn).toBe(1);
+    const face=winner?'tails':'heads',name=g.players[winner].name,result={...g.firstPlayer};
+    expect(g.status).toBe('playing');expect(g.turn).toBe(winner);
+    for(const [seat,page] of pages.entries()) {
+      const intro=page.locator('#arena-matchup'),coin=intro.locator('.matchup-coin');
+      await expect(intro).toBeVisible();await expect(coin).toHaveAttribute('data-face',face);
+      await expect(page.getByRole('button',{name:'Rock',exact:true})).toHaveCount(0);
+      if(!reduced) {
+        await expect(intro.locator('.matchup-banner span')).toHaveText(seat?['Heads','Tails']:['Tails','Heads']);
+        await page.clock.runFor(900);await expect(coin).toBeVisible();
+        await expect(coin.locator('.coin-rotor')).toHaveClass(/is-flipping/);
+        expect(await coin.locator('.coin-rotor').evaluate(el=>getComputedStyle(el).animationName)).toBe('arena-coin-spin');
+        if(seat===0)await page.clock.runFor(2200);
+        else await intro.getByRole('button',{name:'Skip animation',exact:true}).click();
+      } else await expect(coin.locator('.is-flipping')).toHaveCount(0);
+      await expect(coin).toHaveAttribute('data-revealed','true');
+      await expect(coin.locator('.coin-result')).toHaveText(`${winner?'Tails':'Heads'} · ${name} goes first`);
+      const rotation=await coin.locator('.coin-rotor').evaluate(el=>{const matrix=new DOMMatrix(getComputedStyle(el).transform);return [matrix.m11,matrix.m22,matrix.m33];});
+      expect(rotation[0]).toBeCloseTo(1);expect(rotation[1]).toBeCloseTo(winner?-1:1);expect(rotation[2]).toBeCloseTo(winner?-1:1);
+      expect(await coin.locator('.coin-face').first().evaluate(async el=>{
+        const image=new Image();image.src=getComputedStyle(el).backgroundImage.slice(5,-2);await image.decode();return image.naturalWidth/image.naturalHeight;
+      })).toBe(2);
+      const bounds=await coin.boundingBox(),dialogBounds=await intro.boundingBox();
+      expect(bounds.x).toBeGreaterThanOrEqual(dialogBounds.x);expect(bounds.x+bounds.width).toBeLessThanOrEqual(dialogBounds.x+dialogBounds.width);
+      if(seat===0)await intro.screenshot({path:testInfo.outputPath(`arena-coin-${face}-${width}.png`),animations:'disabled'});
+      await intro.getByRole('button',{name:'Continue',exact:true}).click();await expect(intro).toBeHidden();
+      await expect(page.locator('#turn-bar')).toContainText(name);
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    }
+    await pages[0].reload();await expect(pages[0].locator('#table')).toBeVisible();
+    await expect(pages[0].locator('#arena-matchup')).toBeHidden();expect(g.firstPlayer).toEqual(result);expect(g.turn).toBe(winner);
     pages[0].once('dialog',d=>d.accept());await pages[0].getByRole('button',{name:'Concede',exact:true}).click();
     for(const page of pages)await expect(page.locator('#turn-bar')).toContainText('Opponent wins');
     expect(errors).toEqual([]);
