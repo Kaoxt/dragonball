@@ -53,7 +53,7 @@ export default {
 };
 export class GameRoom extends DurableObject {
   constructor(ctx, env) {
-    super(ctx, env); this.game = null;
+    super(ctx, env); this.arenaEnv = env; this.game = null;
     ctx.blockConcurrencyWhile(async () => { this.game = await ctx.storage.get('game') || null; });
     ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong'));
   }
@@ -89,7 +89,17 @@ export class GameRoom extends DurableObject {
         this.game = newGame();
       } else if (!this.game) return json({ error: 'Room not found or expired.' }, 404);
       let seat = this.game.players.findIndex(p => p.token === hash);
-      if (seat < 0) { secret = token(); hash = await digest(secret); seat = addPlayer(this.game, hash, body.name); }
+      if (seat < 0) {
+        // Resolve profile identity from the authenticated site session, never from the join body.
+        let user = null;
+        if (this.arenaEnv.COMMUNITY) {
+          const profile = await this.arenaEnv.COMMUNITY.getByName('dragonball-community-v1').fetch(new Request(u.origin + '/api/auth/session', {headers: {Cookie: req.headers.get('Cookie') || ''}}));
+          if (!profile.ok) throw new Error('Unable to load your profile. Please try joining again.');
+          user = (await profile.json()).user;
+        }
+        secret = token(); hash = await digest(secret);
+        seat = addPlayer(this.game, hash, user?.displayName || user?.username || body.name, user?.avatarUrl);
+      }
       await this.save(); this.broadcast();
       return json({ id, seat }, 200, { 'Set-Cookie': `score_session=${secret}; Path=/api/room/${id}/; HttpOnly; SameSite=Strict; Max-Age=604800${secure}` });
     } catch (e) { return json({ error: e.message || 'Unable to join.' }, 400); }

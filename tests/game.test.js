@@ -35,7 +35,7 @@ test('phase branch skips Combat and permits one normal rejuvenation',()=>{const 
 test('declared Combat blocks ordinary rejuvenation and opponent cannot advance steps',()=>{const g=playing();for(let i=0;i<3;i++)act(g,0,{type:'phase'});act(g,0,{type:'phase',combat:true});assert.equal(g.phase,'Combat');assert.throws(()=>act(g,1,{type:'phase'}));act(g,0,{type:'phase'});act(g,0,{type:'phase'});assert.throws(()=>act(g,0,{type:'rejuvenate'}));});
 test('ownership prevents opponent card movement, Dragon Ball transfers are controller-only',()=>{const g=playing();act(g,0,{type:'draw'});const uid=g.players[0].zones.hand[0].uid;assert.throws(()=>act(g,1,{type:'move',from:'hand',to:'combat',uid}));act(g,0,{type:'move',from:'hand',to:'dragonballs',uid});assert.throws(()=>act(g,1,{type:'giveDragonBall',uid}));act(g,0,{type:'giveDragonBall',uid});assert.equal(g.players[1].zones.dragonballs.length,1);});
 test('search and face-down cards are filtered; shuffle replaces tracking IDs',()=>{const g=playing();act(g,0,{type:'search'});assert.equal(view(g,1).players[0].searchCards,null);const uid=g.players[0].zones.deck[0].uid;act(g,0,{type:'move',from:'deck',to:'combat',uid});act(g,0,{type:'flip',from:'combat',uid});assert.deepEqual(Object.keys(view(g,1).players[0].zones.combat[0]).sort(),['faceDown','rested','uid']);const old=g.players[0].zones.deck.map(c=>c.uid);act(g,0,{type:'shuffle'});assert.equal(view(g,0).players[0].searchCards,null);assert.ok(g.players[0].zones.deck.every(c=>!old.includes(c.uid)));});
-test('anger and MP level are manual, stage power-up uses PUR and Tokui-Waza',()=>{const g=playing();for(let i=0;i<6;i++)act(g,0,{type:'counter',counter:'anger',delta:1});assert.equal(g.players[0].anger,5);assert.equal(g.players[0].level,1);g.players[0].tokui='Red';act(g,0,{type:'powerUp'});assert.equal(g.players[0].stages,8);act(g,0,{type:'counter',counter:'level',delta:1});assert.equal(g.players[0].level,2);assert.equal(g.players[0].anger,5);});
+test('anger edits are rejected, while stage power-up uses PUR and Tokui-Waza',()=>{const g=playing();assert.throws(()=>act(g,0,{type:'counter',counter:'anger',delta:1}),/Invalid counter/);assert.equal(g.players[0].anger,0);assert.equal(g.players[0].level,1);g.players[0].tokui='Red';act(g,0,{type:'powerUp'});assert.equal(g.players[0].stages,8);act(g,0,{type:'counter',counter:'level',delta:1});assert.equal(g.players[0].level,2);assert.equal(g.players[0].anger,0);});
 test('Score import permits format exceptions with warnings; rejects old schema and invalid quantities',()=>{assert.throws(()=>parseDeck({leader:{id:'L'},cards:[]}));const d=deck('A');d.cards[0].qty=40;assert.equal(parseDeck(d).warnings.length>0,true);d.cards[0].qty=100;assert.throws(()=>parseDeck(d));const valid=deck('A');valid.personalities[0].image='javascript:alert(1)';assert.equal(parseDeck(valid).personalities[0].image,'');});
 test('shuffle preserves card multiset and concession locks gameplay',()=>{const g=playing(),cards=g.players[0].zones.deck,ids=cards.map(c=>c.id).sort();shuffle(cards);assert.deepEqual(cards.map(c=>c.id).sort(),ids);act(g,0,{type:'concede'});assert.equal(g.winner,1);assert.throws(()=>act(g,1,{type:'draw'}));});
 
@@ -130,9 +130,9 @@ test('undo restores counters and cards, stays private, and stops at another acti
  assert.equal(view(g,0).canUndo,true);assert.equal(view(g,1).canUndo,false);assert.equal(view(g,0).undo,undefined);
  act(g,0,{type:'chat',text:'One moment'});act(g,0,{type:'undo'});
  assert.equal(g.players[0].stages,stages);assert.ok(g.log.some(x=>x.text.includes('One moment')));assert.equal(view(g,0).canUndo,false);
- act(g,0,{type:'counter',counter:'anger',delta:1});act(g,0,{type:'undo'});assert.equal(g.players[0].anger,0);
+ assert.throws(()=>act(g,0,{type:'counter',counter:'anger',delta:1}),/Invalid counter/);
  const count=g.players[0].zones.deck.length;act(g,0,{type:'draw'});act(g,0,{type:'undo'});assert.equal(g.players[0].zones.deck.length,count);assert.equal(g.players[0].zones.hand.length,0);
- act(g,0,{type:'counter',counter:'level',delta:1});act(g,1,{type:'counter',counter:'anger',delta:1});
+ act(g,0,{type:'counter',counter:'level',delta:1});act(g,1,{type:'counter',counter:'stages',delta:1});
  assert.throws(()=>act(g,0,{type:'undo'}));act(g,1,{type:'undo'});assert.equal(g.players[0].level,2);
 });
 
@@ -179,4 +179,40 @@ test('Planning follows Draw and legacy Non-Combat saves advance to Power Up',()=
  assert.equal(g.phase,'Power Up');
  act(g,0,{type:'phase'});
  assert.equal(g.phase,'Declare');
+});
+
+test('one turn action draws once, powers up once, and rejects a replay or the other seat',()=>{
+ const g=playing(),version=g.version;
+ assert.throws(()=>act(g,1,{type:'turnAction',expectedVersion:version}));
+ act(g,0,{type:'turnAction',expectedVersion:version});
+ assert.equal(g.phase,'Planning');assert.equal(g.players[0].zones.hand.length,3);
+ assert.throws(()=>act(g,0,{type:'turnAction',expectedVersion:version}));
+ act(g,0,{type:'turnAction',expectedVersion:g.version});assert.equal(g.phase,'Power Up');
+ const before=g.players[0].stages;
+ act(g,0,{type:'turnAction',expectedVersion:g.version});assert.equal(g.phase,'Declare');assert.ok(g.players[0].stages>before);
+});
+test('passing keeps private discard choices, rejuvenates once, then hands over the turn',()=>{
+ const g=playing();for(const seat of [0,1])act(g,seat,{type:'draw',count:3});g.phase='Declare';
+ const deckSize=g.players[0].zones.deck.length;
+ act(g,0,{type:'turnAction',combat:false,expectedVersion:g.version});
+ assert.equal(g.phase,'Discard');assert.ok(g.autoTurn);assert.equal(g.pendingPower.seat,0);
+ assert.equal(view(g,1).pendingPower.options,undefined);
+ const first=g.pendingPower;act(g,0,{type:'powerChoice',id:first.id,values:first.options.slice(0,2).map(o=>o.value)});
+ assert.equal(g.pendingPower.seat,1);assert.equal(view(g,0).pendingPower.options,undefined);
+ const second=g.pendingPower;act(g,1,{type:'powerChoice',id:second.id,values:second.options.slice(0,2).map(o=>o.value)});
+ assert.equal(g.turn,1);assert.equal(g.turnNumber,2);assert.equal(g.phase,'Draw');assert.equal(g.autoTurn,undefined);
+ assert.equal(g.players[0].zones.deck.length,deckSize+1);assert.equal(g.players[0].zones.discard.length,1);
+ assert.equal(g.players[1].zones.discard.length,2);assert.ok(g.players.every(p=>p.zones.hand.length===1));
+ assert.throws(()=>act(g,1,{type:'powerChoice',id:second.id,values:second.options.slice(0,2).map(o=>o.value)}));
+ act(g,1,{type:'undo'});assert.equal(g.turn,0);assert.equal(g.pendingPower.seat,1);assert.equal(g.players[0].zones.deck.length,deckSize);
+});
+test('automatic end of turn handles an empty discard and never rejuvenates after Combat',()=>{
+ for(const combat of [false,true]){const g=playing();g.phase=combat?'Discard':'Declare';g.combatDeclared=combat;
+ if(combat)act(g,0,{type:'damage'});const size=g.players[0].zones.deck.length;
+ act(g,0,{type:'turnAction',combat:false,expectedVersion:g.version});
+ assert.equal(g.turn,1);assert.equal(g.players[0].zones.deck.length,size);assert.equal(g.pendingPower,undefined);}
+});
+test('practice drawing three before Continue does not draw another opening hand',()=>{
+ const g=playing();act(g,0,{type:'draw',count:3});act(g,0,{type:'turnAction',expectedVersion:g.version});
+ assert.equal(g.players[0].zones.hand.length,3);assert.equal(g.phase,'Planning');
 });

@@ -38,6 +38,7 @@ function condition(g,seat,text) {
   if(t==='you have an ally in play')return p.zones.allies.length>0;
   if(t==='you have no cards in your hand')return p.zones.hand.length===0;
   if(t==='your opponent has no cards in their hand')return q.zones.hand.length===0;
+  if((m=t.match(/^(.+) is (?:anywhere )?in play$/))){const wanted=m[1];return g.players.some(x=>[...x.zones.drills,...x.zones.noncombat,...x.zones.dragonballs,...x.zones.allies].some(c=>!c.faceDown&&cardName(c).toLowerCase()===wanted));}
   if((m=t.match(/^your (?:main personality|mp) is (?:a )?(hero|villain)$/)))return condition(g,seat,m[1]);
   return null;
 }
@@ -175,13 +176,17 @@ export function runCardEffectJob(g,job) {
     else if(op.op==='optional') {
       const r=choose(g,job,key,op.text,[{value:'yes',label:'Use effect'},{value:'no',label:'Skip'}]);if(r===null)return false;
       if(r[0]==='yes')job.ops.splice(job.pc+1,0,...op.ops);
-    } else if(op.op==='conditional'){const yes=condition(g,job.owner,op.condition);if(yes===null){if(!manualChoice(g,job,key,op.text))return false;}else job.ops.splice(job.pc+1,0,...structuredClone(yes?op.yes:op.no));
+    } else if(op.op==='conditional'){let yes=condition(g,job.owner,op.condition);if(yes===null){const r=choose(g,job,key,'Does this condition apply? '+op.condition,[{value:'yes',label:'Yes — apply effect'},{value:'no',label:'No'}]);if(r===null)return false;yes=r[0]==='yes';}job.ops.splice(job.pc+1,0,...structuredClone(yes?op.yes:op.no));
     } else if(op.op==='if'||op.op==='require') {
-      const yes=condition(g,job.owner,op.condition);
-      if(yes===null){if(!manualChoice(g,job,key,op.text))return false;}
-      else if(op.op==='require')require(yes,'This card requires: '+op.text);
+      let yes=condition(g,job.owner,op.condition);
+      if(yes===null){const r=choose(g,job,key,'Does this condition apply? '+op.condition,[{value:'yes',label:'Yes — apply effect'},{value:'no',label:'No'}]);if(r===null)return false;yes=r[0]==='yes';}
+      if(op.op==='require')require(yes,'This card requires: '+op.text);
       else if(yes)job.ops.splice(job.pc+1,0,...op.ops);
-    } else if(op.op==='anger')changeAnger(g,job,seat,op.amount);
+    } else if(op.op==='angerChoice'){const r=choose(g,job,key,'Choose the anger change from this card.',Array.from({length:op.amount+1},(_,i)=>({value:String(i),label:String(i)})));if(r===null)return false;changeAnger(g,job,seat,Number(r[0])*op.sign);}
+    else if(op.op==='angerTarget'){const r=choose(g,job,key,'Choose whose anger this card raises.',g.players.map((x,i)=>({value:String(i),label:x.name})));if(r===null)return false;changeAnger(g,job,Number(r[0]),op.amount);}
+    else if(op.op==='angerDirection'){const r=choose(g,job,key,'Choose the effect.',[{value:'raise',label:'Raise opponent’s anger'},{value:'lower',label:'Lower opponent’s anger'}]);if(r===null)return false;changeAnger(g,job,seat,op.amount*(r[0]==='lower'?-1:1));}
+    else if(op.op==='angerCount'){const owner=op.countTarget==='opponent'?1-job.owner:job.owner;const cards=g.players[owner].zones[op.zone].filter(c=>!op.name||cardName(c).toLowerCase()===op.name.toLowerCase());changeAnger(g,job,job.owner,op.amount*cards.length);}
+    else if(op.op==='anger')changeAnger(g,job,seat,op.amount);
     else if(op.op==='angerSet')changeAnger(g,job,seat,op.amount-g.players[seat].anger);
     else if(op.op==='draw')drawCards(g,job,job.owner,op.until?Math.max(0,op.until-p.zones.hand.length):op.amount,!!op.bottom);
     else if(op.op==='stageChoice'){const r=choose(g,job,key,'How many stages?',Array.from({length:op.amount+1},(_,i)=>({value:String(i),label:String(i)})));if(r===null)return false;gainStages(g,job,job.owner,Number(r[0]));}
@@ -315,7 +320,7 @@ export function checkDragonBallVictory(g,seat,captured=false) {
 export function cardPhaseTriggers(g,previous) {
   const phase=g.phase;
   if(phase==='Draw'&&previous!=='Draw'&&g.players[g.turn].dragonBallVictoryPending)checkDragonBallVictory(g,g.turn);
-  const which=phase==='Combat'&&previous!=='Combat'?'entry':phase==='Draw'&&previous!=='Draw'?'turnStart':previous==='Combat'&&phase!=='Combat'?'endCombat':null;
+  const which=phase==='Combat'&&previous!=='Combat'?'entry':phase==='Draw'&&previous!=='Draw'?'turnStart':phase==='Rejuvenation'&&previous!=='Rejuvenation'?'rejuvenation':previous==='Combat'&&phase!=='Combat'?'endCombat':null;
   if(!which)return;
   if(which==='endCombat')for(const owner of [0,1])for(const c of [...g.players[owner].zones.combat])if(compileCard(c).remain)finishCardUse(g,{owner,source:source(c,'combat'),context:{forceCleanup:true}});
   if(which==='entry'){const defender=g.players[1-g.turn];for(const c of defender.zones.dragonballs){const f=defender.cardEffects?.floating?.[c.uid];if(f?.skipCombat){delete f.skipCombat;g.phase='Discard';delete g.combatActor;g.powerQueue=[];delete g.pendingPower;note(g,{owner:1-g.turn,source:source(c,'dragonballs')},'Skipped the declared Combat.');return;}}}
@@ -371,4 +376,18 @@ export function cardEndTurnPowers(g) {
     const p=g.players[owner];
     for(const {c,zone} of [{c:mp(p),zone:'mp'},...p.zones.noncombat.map(c=>({c,zone:'noncombat'})),...p.zones.drills.map(c=>({c,zone:'drills'})),...p.zones.dragonballs.map(c=>({c,zone:'dragonballs'}))])if(c&&!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false){const ops=compileCard(c).endTurn;if(zone==='noncombat'&&ops.length)queueCardEffects(g,owner,c,zone,'endTurn',{optional:true,cleanup:true});else queueCardEffects(g,owner,c,zone,'endTurn');}
   }
+}
+
+// The Arena retains the published core Z one-card hand limit. Printed unconditional
+// increases are counted only while their source remains face up and active.
+export function cardHandLimit(g, seat) {
+  const p=g.players[seat]; let limit=1;
+  for(const c of [mp(p),...p.zones.drills,...p.zones.noncombat,...p.zones.dragonballs]) {
+    if(!c||c.faceDown||c.blankTurn===g.turnNumber||c.ballPowerActive===false)continue;
+    for(const sentence of cardRules(c).split(/\.\s*/)) {
+      const m=sentence.match(/^(?:CONSTANT: )?You may (?:keep|have) (an?|\d+) additional cards?(?: in your hand)? (?:at the end of|during) (?:any |the |your )?(?:Discard|Rejuvenation) Steps?$/i);
+      if(m)limit+=/^a/i.test(m[1])?1:Number(m[1]);
+    }
+  }
+  return limit;
 }

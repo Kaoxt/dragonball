@@ -43,7 +43,7 @@ test('East Kai stages, animation, usage limit and Undo reach both clients',async
   await guest.locator('[data-pile="1:senseiDeck"]').click();await guest.locator('#pile-cards [data-card*=":sensei:"]').click();await guest.getByRole('button',{name:'Raise your MP to full power',exact:true}).click();
   for(const page of run.pages)await expect(page.locator('.arena-power-counter')).toContainText('+10 Stages');expect(run.game.players[1].stages).toBe(10);
   await guest.locator('[data-pile="1:senseiDeck"]').click();await guest.locator('#pile-cards [data-card*=":sensei:"]').click();await expect(guest.getByRole('button',{name:'Raise your MP to full power',exact:true})).toBeDisabled();
-  await guest.getByRole('button',{name:'Close enlarged card',exact:true}).click();await guest.locator('[data-action=undo]').click();expect(run.game.players[1].stages).toBe(0);await expect(host.locator('#arena-mastery-layer')).toBeHidden();expect(run.errors).toEqual([]);
+  await guest.getByRole('button',{name:'Close enlarged card',exact:true}).click();await guest.locator('#controls > summary').click();await guest.locator('[data-action=undo]').click();expect(run.game.players[1].stages).toBe(0);await expect(host.locator('#arena-mastery-layer')).toBeHidden();expect(run.errors).toEqual([]);
  }finally{await run.close();}
 });
 test('Cell Blue appears in defenses, asks for a cost and applies the block',async({browser,baseURL})=>{
