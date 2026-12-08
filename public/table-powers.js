@@ -1281,8 +1281,8 @@ export function beginGamePowers(g) {
   for (let seat = 0; seat < g.players.length; seat++) {
     const p = g.players[seat];
     if (has(g, seat, 'baby-239-saiyan-supreme-mastery')) {
-      p.level = 2;
-      p.stages = Math.min(5, maximum(mp(p)));
+      // New matches prepare level 2 before checking Double Power.
+      if (!g.firstPlayer) { p.level = 2; p.stages = Math.min(5, maximum(mp(p))); }
       state(p).noMppv = true;
     }
     if (has(g, seat, 'baby-221-orange-technique-mastery')) enqueuePower(g, {

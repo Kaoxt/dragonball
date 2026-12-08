@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {newGame, addPlayer, act, view, parseDeck, shuffle, cardImage} from '../public/game.js';
-const deck = prefix => ({personalities:[1,2,3].map(n=>({id:`${prefix}-MP-${n}`,pur:2})), cards:Array.from({length:17},(_,i)=>({id:`${prefix}-${i}`,qty:i===16?2:3}))});
+const deck = prefix => ({alignment:prefix==='B'?'villain':'hero',personalities:[1,2,3].map(n=>({id:`${prefix}-MP-${n}`,pur:2,powerLevels:[0,100,200,300,400,500,600,700,800,900,1000]})), cards:Array.from({length:17},(_,i)=>({id:`${prefix}-${i}`,qty:i===16?2:3}))});
 function setup(){const g=newGame();addPlayer(g,'secret-a','Alice');addPlayer(g,'secret-b','Bob');act(g,0,{type:'load',deck:deck('A')});act(g,1,{type:'load',deck:deck('B')});act(g,0,{type:'start'});return g;}
 function playing(){const g=setup();act(g,0,{type:'ready'});act(g,1,{type:'ready'});return g;}
 test('updated catalog cards retain lossless artwork in Arena imports and older saved snapshots', async () => {
@@ -28,7 +28,7 @@ test('Arena image resolution preserves custom images and rejects unsafe relative
   for (const image of ['javascript:alert(1)', 'http://example.com/card.webp', '/assets/cards/downloads/../private.webp', '/api/admin/uploads', '//example.com/card.webp']) assert.equal(cardImage({id, image}), '');
   assert.equal(cardImage({uid: 'hidden', faceDown: true}), '');
 });
-test('Score setup has no opening hand, life pile, energy marker or mulligan',()=>{const g=setup();for(const p of g.players){assert.equal(p.zones.hand.length,0);assert.equal(p.zones.deck.length,50);assert.equal(p.stages,5);assert.equal(p.anger,0);assert.equal(p.level,1);assert.equal(p.zones.life,undefined);assert.equal(p.marker,undefined);}assert.throws(()=>act(g,0,{type:'mulligan'}));act(g,0,{type:'first',seat:1});act(g,0,{type:'ready'});act(g,1,{type:'ready'});assert.equal(g.turn,1);assert.equal(g.phase,'Draw');});
+test('Score setup has no opening hand, life pile, energy marker or mulligan',()=>{const g=setup();for(const p of g.players){assert.equal(p.zones.hand.length,0);assert.equal(p.zones.deck.length,50);assert.equal(p.stages,5);assert.equal(p.anger,0);assert.equal(p.level,1);assert.equal(p.zones.life,undefined);assert.equal(p.marker,undefined);}assert.throws(()=>act(g,0,{type:'mulligan'}));assert.throws(()=>act(g,0,{type:'first',seat:1}));act(g,0,{type:'ready'});act(g,1,{type:'ready'});assert.equal(g.turn,0);assert.equal(g.phase,'Draw');});
 test('Draw three and damage use the Life Deck; opponent sees only hand counts',()=>{const g=playing();act(g,0,{type:'draw',count:3});act(g,0,{type:'damage'});assert.equal(g.players[0].zones.deck.length,46);assert.equal(g.players[0].zones.discard.length,1);const v=view(g,1);assert.deepEqual(v.players[0].zones.hand,{count:3});assert.ok(!JSON.stringify(v).includes('secret-a'));for(const c of g.players[0].zones.hand)assert.ok(!JSON.stringify(v).includes(c.uid));});
 test('private Sensei choices swap together against original top cards exactly once',()=>{const g=newGame();addPlayer(g,'a','A');addPlayer(g,'b','B');const d=deck('A');d.sensei={id:'SENSEI'};d.senseiDeck=[{id:'SIDE-A'},{id:'SIDE-B'}];act(g,0,{type:'load',deck:d});act(g,1,{type:'load',deck:deck('B')});act(g,0,{type:'start'});const top=g.players[0].zones.deck.slice(0,2).map(c=>c.id),ids=g.players[0].zones.senseiDeck.map(c=>c.uid);assert.deepEqual(view(g,1).players[0].zones.senseiDeck,{count:2});act(g,0,{type:'senseiSwap',uids:ids});assert.deepEqual(g.players[0].zones.senseiDeck.map(c=>c.id),top);assert.equal(g.players[0].zones.deck.length,50);assert.ok(g.log.at(-1).text.includes('SIDE-A'));assert.throws(()=>act(g,0,{type:'senseiSwap',uids:g.players[0].zones.senseiDeck.map(c=>c.uid)}));});
 test('phase branch skips Combat and permits one normal rejuvenation',()=>{const g=playing();act(g,0,{type:'damage'});for(let i=0;i<3;i++)act(g,0,{type:'phase'});assert.equal(g.phase,'Declare');assert.throws(()=>act(g,0,{type:'phase'}));act(g,0,{type:'phase',combat:false});assert.equal(g.phase,'Discard');act(g,0,{type:'phase'});act(g,0,{type:'rejuvenate'});assert.equal(g.players[0].zones.deck.length,50);assert.throws(()=>act(g,0,{type:'rejuvenate'}));act(g,0,{type:'phase'});assert.equal(g.turn,1);assert.equal(g.phase,'Draw');});
@@ -66,7 +66,7 @@ test('practice card images use WebP and legacy JPG deck imports migrate', async 
 });
 
 test('manual power is shared, validated, and cleared when MP stages or level change',()=>{
- const g=setup();act(g,0,{type:'power',value:900000});assert.equal(view(g,1).players[0].power,900000);assert.equal(view(g,1).players[1].power,null);
+ const g=setup();for(const p of g.players)for(const c of p.personalities)delete c.powerLevels;act(g,0,{type:'power',value:900000});assert.equal(view(g,1).players[0].power,900000);assert.equal(view(g,1).players[1].power,null);
  for(const value of [-1,1.5,Infinity,'900000',1000000000])assert.throws(()=>act(g,0,{type:'power',value}));
  act(g,0,{type:'counter',counter:'stages',delta:-1});assert.equal(view(g,0).players[0].power,null);
  act(g,0,{type:'power',value:42});act(g,0,{type:'counter',counter:'level',delta:1});assert.equal(view(g,0).players[0].power,null);
@@ -99,7 +99,7 @@ test('printed personality chart follows stage and active level for both players'
 
 test('Cell Android 19 preserves all twelve nonzero stages in Arena',async()=>{
  const {catalog}=await import('../public/cards/catalog.js');
- const input=deck('cell');input.personalities=['cell-090-android-19','cell-095-android-19-recalled','cell-098-android-19-recharged'].map(id=>catalog.find(c=>c.id===id));
+ const input=deck('cell');input.alignment='villain';input.personalities=['cell-090-android-19','cell-095-android-19-recalled','cell-098-android-19-recharged'].map(id=>catalog.find(c=>c.id===id));
  const parsed=parseDeck(input);assert.equal(parsed.personalities[0].maxStages,12);
  const g=newGame();addPlayer(g,'a','A');addPlayer(g,'b','B');act(g,0,{type:'load',deck:input});act(g,1,{type:'load',deck:deck('B')});act(g,0,{type:'start'});
  for(let i=0;i<20;i++)act(g,0,{type:'counter',counter:'stages',delta:1});
@@ -158,7 +158,7 @@ test('stage, level, power-up and undo logs include the matching printed power',a
  act(g,0,{type:'counter',counter:'stages',delta:1});assert.match(g.log.at(-1).text,/6 stages above 0, power 1,000/);
  act(g,0,{type:'counter',counter:'level',delta:1});assert.match(g.log.at(-1).text,/MP level 2, 6 stages above 0, power 5,700/);
  act(g,0,{type:'undo'});assert.match(g.log.at(-1).text,/MP level 1, 6 stages above 0, power 1,000/);
- act(g,0,{type:'ready'});act(g,1,{type:'ready'});act(g,0,{type:'powerUp'});assert.match(g.log.at(-1).text,/7 stages above 0, power 1,100/);
+ act(g,0,{type:'ready'});act(g,1,{type:'ready'});g.players[0].stages=6;act(g,0,{type:'powerUp'});assert.match(g.log.at(-1).text,/7 stages above 0, power 1,100/);
  g.players[0].stages=1;act(g,0,{type:'counter',counter:'stages',delta:-1});assert.match(g.log.at(-1).text,/0 stages above 0, power 0/);
 });
 

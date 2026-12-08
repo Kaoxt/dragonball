@@ -29,7 +29,7 @@ function condition(g,seat,text) {
   if(t.startsWith('named:'))return t.slice(6).split(' and ').some(n=>personalityCharacter(controlledPersonality(g,seat)).startsWith(n));
   if(t==='saiyanheritage')return /^(?:goku|gohan|vegeta|nappa|raditz|trunks|future gohan|goten|kid trunks|majin vegeta|broly|paragus|cell|turles|bardock|baby gohan|baby goten|baby vegeta|bulla|pan|mighty mask|gogeta|vegito|gotenks|den-goku|hercule-goku|cell jr)(?:[ .,-]|$)/.test(personalityCharacter(controlledPersonality(g,seat)));
   if(t==='namekianheritage')return /^(?:piccolo|nail|cell|lord slug|dende|guru|cell jr)(?:[ .,-]|$)/.test(personalityCharacter(controlledPersonality(g,seat)));
-  if(t==='hero'||t==='villain')return cardData(mp(p)).alignment?cardData(mp(p)).alignment.toLowerCase()===t:null;
+  if(t==='hero'||t==='villain'){const alignment=p.alignment||cardData(mp(p)).alignment;return alignment?alignment.toLowerCase()===t:null;}
   if(/^you (?:have |declared )?(?:a )?tokui[- ]waza$/.test(t))return !!p.tokui;
   if((m=t.match(/^your opponent has (\d+) or (fewer|more) cards in (?:their|his|her) (hand|life deck)$/)))return m[2]==='fewer'?q.zones[m[3]==='hand'?'hand':'deck'].length<=Number(m[1]):q.zones[m[3]==='hand'?'hand':'deck'].length>=Number(m[1]);
   if((m=t.match(/^you (?:have|control) at least (\d+) (dragon balls|(?:black|blue|red|orange|saiyan|namekian) setups)(?: in play)?$/))){const cards=m[2]==='dragon balls'?p.zones.dragonballs:p.zones.noncombat.filter(c=>cardData(c).style?.toLowerCase()===m[2].split(' ')[0]);return cards.length>=Number(m[1]);}

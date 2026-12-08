@@ -49887,8 +49887,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-015-black-combat-defense.webp?v=c4072846b4f2",
-    "downloadImage": "/assets/cards/downloads/baby-015-black-combat-defense.webp?v=ddf7480d575a"
+    "image": "/assets/cards/baby-015-black-combat-defense.webp?v=ad2f749de812",
+    "downloadImage": "/assets/cards/downloads/baby-015-black-combat-defense.webp?v=7509aeef8c4e"
   },
   {
     "id": "baby-016-black-energy-dodge",
@@ -50749,8 +50749,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-041-energy-overload-drill.webp?v=9fae8162a916",
-    "downloadImage": "/assets/cards/downloads/baby-041-energy-overload-drill.webp?v=fbc569523bcb"
+    "image": "/assets/cards/baby-041-energy-overload-drill.webp?v=ccd2f5760aa0",
+    "downloadImage": "/assets/cards/downloads/baby-041-energy-overload-drill.webp?v=d621b9ee153b"
   },
   {
     "id": "baby-042-fiesta-pan",
@@ -50782,8 +50782,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-042-fiesta-pan.webp?v=f31226086332",
-    "downloadImage": "/assets/cards/downloads/baby-042-fiesta-pan.webp?v=881d4df5b7c5",
+    "image": "/assets/cards/baby-042-fiesta-pan.webp?v=bc55421ec521",
+    "downloadImage": "/assets/cards/downloads/baby-042-fiesta-pan.webp?v=04e6b23834fe",
     "gtBacker": {
       "verified": true,
       "characters": [
