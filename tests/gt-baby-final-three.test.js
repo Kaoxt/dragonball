@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readBeforeGTBabyBatch04 as readFileSync} from './helpers/pre-gt-baby-batch-04.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-gt-baby-batch-04.js';
 import {powerChart} from '../public/personality-power.js';
 import {catalog as previous, readBeforeGTBabyFinalThree} from './helpers/pre-gt-baby-final-three.js';
 import {addCard, createDeck, exportDeck, snapshot} from '../public/decks/store.js';

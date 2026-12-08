@@ -1,0 +1,2212 @@
+[
+  {
+    "code": "M1",
+    "id": "baby-m1-a-simple-wish",
+    "name": "A Simple Wish",
+    "type": "Setup",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22620_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m1",
+    "printDigest": "b9b773e7590dab38881823221828f3a1a40878528774b001cddd4cb6c45e5cf3",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 0,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "POWER: Shuffle 3 Dragon Balls you control into their owners' Life Decks. Search your Life Deck for a card and put it in your hand. Banish after use.",
+    "rules": "Endurance 0. POWER: Shuffle 3 Dragon Balls you control into their owners' Life Decks. Search your Life Deck for a card and put it in your hand. Banish after use.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 0. POWER: Banish a Dragon Ball you control to search your Life Deck for a card. Put it in your hand, then shuffle your Life Deck. Banish after use.",
+        "beforePresent": true,
+        "after": "Endurance 0. POWER: Shuffle 3 Dragon Balls you control into their owners' Life Decks. Search your Life Deck for a card and put it in your hand. Banish after use.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 1,
+    "queueFinding": "The original places a small figure at the center of a ring of Dragon Balls. Goku kneeling beside balls on the ground changes the arrangement.",
+    "status": "Ready for Codex",
+    "artworkNote": "Seven separate Dragon Balls surround the small seated figure on pink ground. The front ball has one star. All seven counts are drawn as individually editable markings.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M2",
+    "id": "baby-m2-baited",
+    "name": "Baited!",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22622_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m2",
+    "printDigest": "0d683060eabaa542749fa37005c9d626d4475aea1cd9c0c14a331babf288a63d",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 0,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "POWER: Name a non-Personality card that can perform an attack. For the rest of Combat, whenever your opponent uses that card, they discard the top 10 cards of their Life Deck.",
+    "rules": "Endurance 0. POWER: Name a non-Personality card that can perform an attack. For the rest of Combat, whenever your opponent uses that card, they discard the top 10 cards of their Life Deck.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 0. POWER: Name an attack card. The next time your opponent plays a card with that name this Combat, they discard the top 3 cards of their Life Deck.",
+        "beforePresent": true,
+        "after": "Endurance 0. POWER: Name a non-Personality card that can perform an attack. For the rest of Combat, whenever your opponent uses that card, they discard the top 10 cards of their Life Deck.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 2,
+    "queueFinding": "Broly remains the subject. Restore the forward-lunging scowl and red-orange atmosphere surrounding his shoulders.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly leans into the frame with lowered brow and raised fists. The red-orange glow surrounds his shoulders.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M3",
+    "id": "baby-m3-black-broly-blast",
+    "name": "Black Broly Blast",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://static.zbindr.io/cards/dbz-gt/broly-second-coming/M3.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m3",
+    "printDigest": "e0d3d05e97fa343a1e75ae2b6d3310943eef5a00511959d6fd115dc375f90d88",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 3,
+    "lifeDamage": 8,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Your opponent shuffles their hand into their Life Deck and draws the same number of cards.",
+    "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards. Your opponent shuffles their hand into their Life Deck and draws the same number of cards.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards. HIT: Your opponent puts a card from their hand on the bottom of their Life Deck.",
+        "beforePresent": true,
+        "after": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards. Your opponent shuffles their hand into their Life Deck and draws the same number of cards.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 3,
+    "queueFinding": "The green blast belongs above Broly's hand. The new outdoor lake and low-angle upright figure lose the printed dark, off-balance attack.",
+    "status": "Artwork held",
+    "artworkNote": "The raised green blast and dark diagonal pose are in place. Broly’s hair is still too green and his lower hand is closed. The print shows pale-gold hair and an open hand.",
+    "openIssue": "Broly’s hair is too green and his lower hand is closed. The print shows pale-gold hair and an open hand.",
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M4",
+    "id": "baby-m4-black-diamond-throw",
+    "name": "Black Diamond Throw",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22626_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m4",
+    "printDigest": "ca6a7f03d8126e293bae8c17a1a497d016213b11d0496fdcb6f0ca288424d870",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 2
+    },
+    "printedEffectParaphrase": "HIT: Your opponent discards a random card from their hand.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent discards a random card from their hand.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent reveals their hand. You may put a Setup from it on the bottom of their Life Deck.",
+        "beforePresent": true,
+        "after": "Endurance 1. Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent discards a random card from their hand.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 4,
+    "queueFinding": "The print centers the twisting white-garbed fighter. The new canyon shot makes a large purple projectile the foreground subject.",
+    "status": "Ready for Codex",
+    "artworkNote": "The fighter twists left in a red blouse, yellow apron and broad white skirt with a dark hem. Warm rocky ground sits below a dark sky.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M5",
+    "id": "baby-m5-black-leapfrog",
+    "name": "Black Leapfrog",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22627_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m5",
+    "printDigest": "b89913f657e23eb1ed86168b0870052eff9d66fbfeff5c7955e34ea7d3f8b9ee",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Stops a physical attack. Discard one of your opponent's Drills in play.",
+    "rules": "Endurance 1. Stops a physical attack. Discard one of your opponent's Drills in play.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Stops a physical attack. You may discard a Black card from your hand to discard one of your opponent's Drills.",
+        "beforePresent": true,
+        "after": "Endurance 1. Stops a physical attack. Discard one of your opponent's Drills in play.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 5,
+    "queueFinding": "The blond child leans toward the viewer with a second orange-clad body behind him. The current log and water discard that interaction.",
+    "status": "Ready for Codex",
+    "artworkNote": "The blond child supports his weight on the orange-clad figure and looks down. The close crop keeps their hands, bright expression and overlapping bodies together.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M6",
+    "id": "baby-m6-black-torture-hold",
+    "name": "Black Torture Hold",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22629_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m6",
+    "printDigest": "864d2024c90b9bfa18075d14e76a5263eb4d7f4c0efa8546e9ee6c4dff6ece8c",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 3
+    },
+    "printedEffectParaphrase": "Empower 3. HIT: Name an Event. Search your opponent's Life Deck for every copy of that Event and banish them.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +3 stages. Empower 3. HIT: Name an Event. Search your opponent's Life Deck for every copy of that Event and banish them.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Physical attack. DAMAGE: AT +3 stages. HIT: Name an Event. Your opponent cannot play a card with that name during their next action this Combat.",
+        "beforePresent": true,
+        "after": "Endurance 1. Physical attack. DAMAGE: AT +3 stages. Empower 3. HIT: Name an Event. Search your opponent's Life Deck for every copy of that Event and banish them.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 6,
+    "queueFinding": "The print has a fighter held above Broly's shoulders. The frontal three-character group has neither the hold nor the lifted target.",
+    "status": "Ready for Codex",
+    "artworkNote": "The captive lies across Broly’s shoulders, with his legs and torso on opposite sides of Broly’s head. A muted, horizontally streaked field sits behind them.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M7",
+    "id": "baby-m7-blue-accelerated-volley",
+    "name": "Blue Accelerated Volley",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22631_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m7",
+    "printDigest": "d541067d7f75d02dff393450642f2f86518cbfdc67851f5d17e18384ec804d4f",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 9,
+    "stageDamage": null,
+    "printedEffectParaphrase": "This attack deals +3 life cards for each Dragon Ball you control.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 9 life cards. This attack deals +3 life cards for each Dragon Ball you control.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 9 life cards. HIT: Raise your MP 1 stage for each Dragon Ball you control.",
+        "beforePresent": true,
+        "after": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 9 life cards. This attack deals +3 life cards for each Dragon Ball you control.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 7,
+    "queueFinding": "The original is a distant diagonal rush toward an orange wedge. A Super Saiyan firing blue shots along a lake is another action.",
+    "status": "Ready for Codex",
+    "artworkNote": "A small blond fighter rushes diagonally along the narrow tip of an orange energy wedge against a dark field.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M8",
+    "id": "baby-m8-blue-bone-crusher",
+    "name": "Blue Bone Crusher",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22634_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m8",
+    "printDigest": "ec7174177ac01f2154369941959726af4051b4d85db3f816dd379963937f2afa",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "fixed",
+      "value": 8
+    },
+    "printedEffectParaphrase": "HIT: If this attack dealt at least 4 life cards of damage, discard up to 3 Setups or Drills in play.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 8 stages. HIT: If this attack dealt at least 4 life cards of damage, discard up to 3 Setups or Drills in play.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Physical attack. DAMAGE: 8 stages. HIT: If your opponent lost at least 4 stages to this attack, discard one of their Setups.",
+        "beforePresent": true,
+        "after": "Endurance 1. Physical attack. DAMAGE: 8 stages. HIT: If this attack dealt at least 4 life cards of damage, discard up to 3 Setups or Drills in play.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 8,
+    "queueFinding": "The print pairs Broly and his captive in a crushing grip. The backlit solo portrait with one clenched hand omits the captive.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly’s arms close around the captive’s upper body. Their overlapping faces and hands fill the dark close-up.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M9",
+    "id": "baby-m9-blue-careen",
+    "name": "Blue Careen",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22636_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m9",
+    "printDigest": "af00b5df8d3274f09873c2d764273a0f2c869b391fe68fbe18229d8f677c099c",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Prevent 7 stages of damage from a physical attack. Discard one of your opponent's Setups in play.",
+    "rules": "Endurance 1. Prevent 7 stages of damage from a physical attack. Discard one of your opponent's Setups in play.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Prevent up to 7 stages of damage from a physical attack. If you prevent all its stage damage, lower your opponent's anger 1 level.",
+        "beforePresent": true,
+        "after": "Endurance 1. Prevent 7 stages of damage from a physical attack. Discard one of your opponent's Setups in play.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 9,
+    "queueFinding": "A dark-haired youth and Broly collide on rocky ground. The single sliding dark-haired fighter has no visible opponent.",
+    "status": "Ready for Codex",
+    "artworkNote": "The dark-haired fighter and Broly meet at close range on broken, warm-colored rock. Both faces turn toward the collision.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M10",
+    "id": "baby-m10-blue-overhead-catch",
+    "name": "Blue Overhead Catch",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22637_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m10",
+    "printDigest": "af8f41d6f1bbbac08fe0288efbf3af3502dc81134d3761bcc083e88d37dedfaa",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Prevent 7 stages of damage from a physical attack. Draw a card.",
+    "rules": "Endurance 1. Prevent 7 stages of damage from a physical attack. Draw a card.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Prevent up to 7 stages of damage from a physical attack. If your MP is still at 0 stages afterward, draw a card.",
+        "beforePresent": true,
+        "after": "Endurance 1. Prevent 7 stages of damage from a physical attack. Draw a card.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 10,
+    "queueFinding": "Goku holds a large object overhead in both. The print crops tightly into his surprised open mouth and the object's dark underside.",
+    "status": "Ready for Codex",
+    "artworkNote": "The child looks up between the dark shapes overhead. His head tilt, inward-set pupils, open smile and raised hands follow the printed expression.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M11",
+    "id": "baby-m11-broly",
+    "name": "Broly",
+    "type": "Main Personality",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22643_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m11",
+    "printDigest": "21312df225c425fc4ddd3e5b22125682912e6cd64b756dabb26b10366f57f628",
+    "level": 4,
+    "pur": 7,
+    "stages": [
+      7200000,
+      7100000,
+      7000000,
+      6900000,
+      6800000,
+      6700000,
+      6600000,
+      6500000,
+      6400000,
+      6300000,
+      0
+    ],
+    "endurance": null,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": 1,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 6
+    },
+    "printedEffectParaphrase": "If the top card of your discard pile is Saiyan, discard a Setup or Drill in play. If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step.",
+    "rules": "Physical attack. DAMAGE: AT +6 stages and 1 life card. If the top card of your discard pile is Saiyan, discard a Setup or Drill in play. If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Physical attack. DAMAGE: AT +6 stages and 1 life card. HIT: Reveal the top card of your Life Deck. If it is Saiyan, put it in your hand.",
+        "beforePresent": true,
+        "after": "Physical attack. DAMAGE: AT +6 stages and 1 life card. If the top card of your discard pile is Saiyan, discard a Setup or Drill in play. If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 11,
+    "queueFinding": "Broly's angled head and gold-lit upper torso fill the original. Revisit his head direction and the green energy in his lowered hand.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly turns toward picture right in warm gold light. The face and upper torso sit in the open space to the left of the stage chart.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M12",
+    "id": "baby-m12-broly",
+    "name": "Broly",
+    "type": "Main Personality",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22644_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m12",
+    "printDigest": "6deb65f5fda1d626de1fbe02426e0ffe490b35a95db03c9a20bd8885f88f121e",
+    "level": 5,
+    "pur": 9,
+    "stages": [
+      8200000,
+      8180000,
+      8160000,
+      8140000,
+      8120000,
+      8100000,
+      8080000,
+      8060000,
+      8040000,
+      8020000,
+      0
+    ],
+    "endurance": null,
+    "attackSide": "Energy",
+    "printedStageCost": 6,
+    "lifeDamage": 15,
+    "stageDamage": null,
+    "printedEffectParaphrase": "If the top card of your discard pile is Saiyan, your other attacks deal +5 stages and +5 life cards for the rest of Combat.",
+    "rules": "Energy attack costing 6 stages. DAMAGE: 15 life cards. If the top card of your discard pile is Saiyan, your other attacks deal +5 stages and +5 life cards for the rest of Combat.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Energy attack costing 6 stages. DAMAGE: 15 life cards. HIT: You may banish a Saiyan card from your discard pile to draw a card.",
+        "beforePresent": true,
+        "after": "Energy attack costing 6 stages. DAMAGE: 15 life cards. If the top card of your discard pile is Saiyan, your other attacks deal +5 stages and +5 life cards for the rest of Combat.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 12,
+    "queueFinding": "The original views Broly from below with a strongly diagonal shoulder. The green-haired outdoor side view straightens the pose.",
+    "status": "Ready for Codex",
+    "artworkNote": "A low viewpoint brings Broly’s upturned chin, shoulder and extended hand forward against a dark backdrop. His face clears the Personality stage chart.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M13",
+    "id": "baby-m13-broly",
+    "name": "Broly",
+    "type": "Main Personality",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22645_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m13",
+    "printDigest": "a4d2a3ac7d04db9a83fd3ea35077a7c86cb288e8ec904c2a3813dab2a04014a7",
+    "level": 2,
+    "pur": 4,
+    "stages": [
+      4800000,
+      4700000,
+      4600000,
+      4500000,
+      4450000,
+      4400000,
+      4350000,
+      4300000,
+      4250000,
+      4200000,
+      0
+    ],
+    "endurance": null,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 6
+    },
+    "printedEffectParaphrase": "Your attacks deal +3 stages for the rest of Combat.",
+    "rules": "Physical attack. DAMAGE: AT +6 stages. Your attacks deal +3 stages for the rest of Combat.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Physical attack. DAMAGE: AT +6 stages. HIT: Your next physical attack this Combat deals +3 stages of damage.",
+        "beforePresent": true,
+        "after": "Physical attack. DAMAGE: AT +6 stages. Your attacks deal +3 stages for the rest of Combat.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 13,
+    "queueFinding": "Broly dives toward the viewer in both. Restore the print's more compact tucked limbs and close foreshortened head.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly dives face-first toward the viewer with an open hand below-left and a tucked white knee under his face. Pink fades into blue behind him.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M15",
+    "id": "baby-m15-broly",
+    "name": "Broly",
+    "type": "Main Personality",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22649_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m15",
+    "printDigest": "2057572bfe9becfb4abce261d1f81ea32a1328182d9cb992d141397019ef79bd",
+    "level": 3,
+    "pur": 5,
+    "stages": [
+      6700000,
+      6600000,
+      6500000,
+      6400000,
+      6300000,
+      6200000,
+      6100000,
+      6000000,
+      5900000,
+      5800000,
+      0
+    ],
+    "endurance": null,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 15,
+    "stageDamage": null,
+    "printedEffectParaphrase": "If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step. HIT: Discard a Setup or Drill in play. Your attacks deal +3 life cards for the rest of Combat.",
+    "rules": "Energy attack costing 4 stages. DAMAGE: 15 life cards. If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step. HIT: Discard a Setup or Drill in play. Your attacks deal +3 life cards for the rest of Combat.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Energy attack costing 4 stages. DAMAGE: 15 life cards. HIT: You may return a Saiyan Drill from your discard pile to your hand.",
+        "beforePresent": true,
+        "after": "Energy attack costing 4 stages. DAMAGE: 15 life cards. If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step. HIT: Discard a Setup or Drill in play. Your attacks deal +3 life cards for the rest of Combat.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 14,
+    "queueFinding": "Broly throws his head back and roars while light breaks across his torso. The standing closed-mouth green-haired portrait changes the moment.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly tips his head back in an open-mouth roar. A narrow streak of light runs up his chest and the portrait clears the stage values.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M16",
+    "id": "baby-m16-broly-s-dashing-punch",
+    "name": "Broly's Dashing Punch",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22651_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m16",
+    "printDigest": "7ae38550ee64a6396fd49792c593f33fe6441beb64634b94885328ad3d09672e",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 0,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 5
+    },
+    "printedEffectParaphrase": "Banish any life cards of damage dealt by this attack.",
+    "rules": "Endurance 0. Physical attack. DAMAGE: AT +5 stages. Banish any life cards of damage dealt by this attack.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 0. Physical attack. DAMAGE: AT +5 stages. HIT: Banish the top card of your opponent's discard pile for each life card they lost to this attack.",
+        "beforePresent": true,
+        "after": "Endurance 0. Physical attack. DAMAGE: AT +5 stages. Banish any life cards of damage dealt by this attack.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 15,
+    "queueFinding": "The print sends Broly down on a steep diagonal toward another small figure. The horizontal punch over the landscape loses the target.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly dives diagonally toward a second, much smaller figure. The reaching arm and dark, streaked backdrop follow the direction of the dive.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M17",
+    "id": "baby-m17-crazy-ritual",
+    "name": "Crazy Ritual",
+    "type": "Setup",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22652_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m17",
+    "printDigest": "f25bbf08456cbc02dc0970b773bc7fd86801dcf111e059683f3733b3a7237612",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Stops any attack.",
+    "rules": "Endurance 2. Stops any attack.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 2. Stops any attack. If you control a Dragon Ball, raise your MP 2 stages and discard a card from your hand.",
+        "beforePresent": true,
+        "after": "Endurance 2. Stops any attack.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 16,
+    "queueFinding": "The print fills its frame with a rounded red object and dark opening. The current image is a distant view of a figure beside an orange building.",
+    "status": "Ready for Codex",
+    "artworkNote": "A round red face fills the frame, with two small eyes and a large dark mouth. The tight crop follows the printed ritual scene.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M19",
+    "id": "baby-m19-frightened",
+    "name": "Frightened",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22656_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m19",
+    "printDigest": "747f98dcd53956e306a2eb21326756dd3fca9768f9232b6bcfca7860a0674aba",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "POWER: Choose a Personality to lose 5 stages, to a minimum of 0.",
+    "rules": "Endurance 2. POWER: Choose a Personality to lose 5 stages, to a minimum of 0.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 2. POWER: Lower a personality 3 stages. If it reaches 0 stages this way, your opponent chooses and discards a card from their hand.",
+        "beforePresent": true,
+        "after": "Endurance 2. POWER: Choose a Personality to lose 5 stages, to a minimum of 0.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 17,
+    "queueFinding": "The original character stares ahead, hand spread across the mouth in fright. The quieter side view with a fist under the chin weakens the expression.",
+    "status": "Ready for Codex",
+    "artworkNote": "The character looks forward with wide eyes and a hand across her mouth. Violet hair and the red sleeve frame the close-up.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M20",
+    "id": "baby-m20-krillin",
+    "name": "Krillin",
+    "type": "Main Personality",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22657_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m20",
+    "printDigest": "3c8a9dcbb9af0b209fb346cb4a13a77a6f0d9b45a5bf74584e42607c543e38b8",
+    "level": 1,
+    "pur": 4,
+    "stages": [
+      700000,
+      660000,
+      620000,
+      580000,
+      540000,
+      500000,
+      460000,
+      420000,
+      380000,
+      340000,
+      0
+    ],
+    "endurance": null,
+    "attackSide": "Energy",
+    "printedStageCost": 3,
+    "lifeDamage": 10,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Give your MP either +2 PUR or -2 PUR until the end of your next turn.",
+    "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. Give your MP either +2 PUR or -2 PUR until the end of your next turn.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Energy attack costing 3 stages. DAMAGE: 10 life cards. HIT: Choose a Hero you control. That Hero gains 2 stages.",
+        "beforePresent": true,
+        "after": "Energy attack costing 3 stages. DAMAGE: 10 life cards. Give your MP either +2 PUR or -2 PUR until the end of your next turn.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 18,
+    "queueFinding": "Krillin appears in a white cape in both. The print has him leaning forward, smaller and more frontal, with the cape stretched across his shoulders.",
+    "status": "Ready for Codex",
+    "artworkNote": "Krillin runs toward the viewer with both sides of his white cape raised. His figure is centered in the space beside the stage chart.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M21",
+    "id": "baby-m21-orange-energy-toss",
+    "name": "Orange Energy Toss",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22658_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m21",
+    "printDigest": "1d26216ed255aff2177df830d87e007e4a8d240e7fb8a97ddb118b83967e6188",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 8,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Empower 4. HIT: Search your Life Deck for an Orange Drill and play it.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 8 life cards. Empower 4. HIT: Search your Life Deck for an Orange Drill and play it.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 8 life cards. HIT: Put an Orange Drill from your discard pile on top of your Life Deck.",
+        "beforePresent": true,
+        "after": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 8 life cards. Empower 4. HIT: Search your Life Deck for an Orange Drill and play it.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 19,
+    "queueFinding": "Trunks launches the shot nearly vertically with his body reaching up. The side-on arm and distant orange orb flatten the movement.",
+    "status": "Ready for Codex",
+    "artworkNote": "Trunks’s raised boot is on picture left and the orange ball is by his lowered arm on picture right. Dark trees and warm ground sit under the arc.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M22",
+    "id": "baby-m22-orange-lockdown",
+    "name": "Orange Lockdown",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22659_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m22",
+    "printDigest": "5a4137f32edc5f046d0ca87094d035e1ac5f9264051d4fa723a12d53fe6ef7e2",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 5
+    },
+    "printedEffectParaphrase": "Empower 3. Discard a Setup in play.",
+    "rules": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. Empower 3. Discard a Setup in play.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. HIT: Choose an opposing Setup. Its powers cannot be used for the rest of Combat.",
+        "beforePresent": true,
+        "after": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. Empower 3. Discard a Setup in play.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 20,
+    "queueFinding": "Broly looms directly above a much smaller fighter amid red energy. The modern image separates the two across an open canyon.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly looms above a much smaller dark-haired fighter. Both raised arms, the difference in scale and the red energy field are visible.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M23",
+    "id": "baby-m23-orange-shift",
+    "name": "Orange Shift",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22660_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m23",
+    "printDigest": "57e892f11049b2c7b5cc4ac4409d905672d978b4d86f1326ad71d0ca8c544239",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Stops a physical attack. Search your Life Deck for an Ally and play it at 5 stages above 0.",
+    "rules": "Endurance 1. Stops a physical attack. Search your Life Deck for an Ally and play it at 5 stages above 0.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Stops a physical attack. An Ally you control gains 3 stages. If that Ally reaches its highest stage, lower your opponent's anger 1 level.",
+        "beforePresent": true,
+        "after": "Endurance 1. Stops a physical attack. Search your Life Deck for an Ally and play it at 5 stages above 0.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 21,
+    "queueFinding": "The original includes the blond fighter striking through a group amongst rubble. The current foreground is dominated by the dark-haired fighter bracing.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly reaches down across the dark-haired fighter on broken tan rock. The two figures fill the frame at different heights.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M24",
+    "id": "baby-m24-orange-soul-exertion",
+    "name": "Orange Soul Exertion",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22661_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m24",
+    "printDigest": "ddb2fd64d9d464c669fdd5af645505fd6f2841ac3ed1bf393f5b0623e1d4e302",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 11,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Until the end of your next turn, keep your Orange Drills in play when your MP changes Personality levels.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 11 life cards. Until the end of your next turn, keep your Orange Drills in play when your MP changes Personality levels.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 11 life cards. HIT: If your MP changes levels this Combat, keep one of your Orange Drills in play.",
+        "beforePresent": true,
+        "after": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 11 life cards. Until the end of your next turn, keep your Orange Drills in play when your MP changes Personality levels.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 22,
+    "queueFinding": "The original fighter thrusts both hands downward and forward. The glowing hand against his chest in a purple canyon changes the gesture.",
+    "status": "Ready for Codex",
+    "artworkNote": "Gohan leans forward, looking down along two open hands at different heights. Purple clothing and a low violet horizon sit against the dark ridge.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M25",
+    "id": "baby-m25-red-palm-deflection",
+    "name": "Red Palm Deflection",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22662_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m25",
+    "printDigest": "b48563d76d3d3efb03ecc61355449b203db28d8b67d9f00f798ca9fc006492fe",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Stops an energy attack. Discard the bottom card of your Life Deck. If it is Red, draw it instead. Banish after use.",
+    "rules": "Endurance 1. Stops an energy attack. Discard the bottom card of your Life Deck. If it is Red, draw it instead. Banish after use.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Stops an energy attack. Reveal the bottom card of your Life Deck. If it is Red, you may put it in your hand. Banish after use.",
+        "beforePresent": true,
+        "after": "Endurance 1. Stops an energy attack. Discard the bottom card of your Life Deck. If it is Red, draw it instead. Banish after use.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 23,
+    "queueFinding": "The modern open palm is clear. The print pulls back to show the deflection against a tall green energy surface and more of the small figure.",
+    "status": "Ready for Codex",
+    "artworkNote": "The tall green barrier separates the fighter on the left from the fingers curling around its right edge. The surrounding field stays dark.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M26",
+    "id": "baby-m26-red-pummel",
+    "name": "Red Pummel",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://static.zbindr.io/cards/dbz-gt/broly-second-coming/M26.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m26",
+    "printDigest": "3ffb88bfcc210fefa9df2d9b6c97295c6552484210cbb8313b3d63462cfdc62a",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "fixed",
+      "value": 8
+    },
+    "printedEffectParaphrase": "If the bottom card of your discard pile is a Red attack, shuffle the top 2 cards of your discard pile into your Life Deck and banish the bottom card of your discard pile. Banish after use.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 8 stages. If the bottom card of your discard pile is a Red attack, shuffle the top 2 cards of your discard pile into your Life Deck and banish the bottom card of your discard pile. Banish after use.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Physical attack. DAMAGE: 8 stages. HIT: If the top card of your discard pile is Red, raise your anger 1 level. Banish after use.",
+        "beforePresent": true,
+        "after": "Endurance 1. Physical attack. DAMAGE: 8 stages. If the bottom card of your discard pile is a Red attack, shuffle the top 2 cards of your discard pile into your Life Deck and banish the bottom card of your discard pile. Banish after use.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 24,
+    "queueFinding": "Broly drives downward into a second fighter in the original. A solitary punch into the cliff wall removes the opponent.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly and the second fighter overlap in a tightly cropped, tumbling grapple against broken rock.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M27",
+    "id": "baby-m27-red-throwdown",
+    "name": "Red Throwdown",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22664_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m27",
+    "printDigest": "0fae88c96af0c194bd64332c15bc75cc0d26be7c8c1d7acf62c8b7b874ff6eab",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "fixed",
+      "value": 9
+    },
+    "printedEffectParaphrase": "If the bottom card of your discard pile is Red, draw the top card of your discard pile. Banish after use.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 9 stages. If the bottom card of your discard pile is Red, draw the top card of your discard pile. Banish after use.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Physical attack. DAMAGE: 9 stages. HIT: You may put a Red card from the bottom of your Life Deck into your hand. Banish after use.",
+        "beforePresent": true,
+        "after": "Endurance 1. Physical attack. DAMAGE: 9 stages. If the bottom card of your discard pile is Red, draw the top card of your discard pile. Banish after use.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 25,
+    "queueFinding": "The original shows Broly holding another fighter close to his shoulder. The overhead boulder replaces that person and the printed hold.",
+    "status": "Ready for Codex",
+    "artworkNote": "The green-shirted, lavender-haired passenger hangs over Broly’s shoulder on picture left. Broly’s face turns down and right under a blue-to-pink dusk sky.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M28",
+    "id": "baby-m28-red-uncontrolled-salvo",
+    "name": "Red Uncontrolled Salvo",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22665_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m28",
+    "printDigest": "740b7475f25016962e8b249d32040941557dc3997747dcbd7eeb828f80b524d5",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 9,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Empower 3. If there are at least 3 Dragon Balls in play, discard up to 2 Drills in play.",
+    "rules": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 9 life cards. Empower 3. If there are at least 3 Dragon Balls in play, discard up to 2 Drills in play.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 9 life cards. HIT: If there are at least 3 Dragon Balls in play, discard an opposing Drill.",
+        "beforePresent": true,
+        "after": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 9 life cards. Empower 3. If there are at least 3 Dragon Balls in play, discard up to 2 Drills in play.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 26,
+    "queueFinding": "The original places two blond fighters close together with reddish and green accents. The new parallel flying poses and blue sky change their staging.",
+    "status": "Ready for Codex",
+    "artworkNote": "Two blond fighters surge forward together. Their offset faces and red-and-gold radiating field echo the printed attack.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M29",
+    "id": "baby-m29-saiyan-broly-charge",
+    "name": "Saiyan Broly Charge",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22666_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m29",
+    "printDigest": "e60fdb48726ab4072ac8087d89c43915cc5fc8dc4e6847ab7883590a63a4d22d",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 5
+    },
+    "printedEffectParaphrase": "For the rest of Combat, whenever your opponent stops one of your attacks, they discard the top card of their Life Deck.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. For the rest of Combat, whenever your opponent stops one of your attacks, they discard the top card of their Life Deck.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. If this attack is stopped, your opponent discards the top card of their Life Deck.",
+        "beforePresent": true,
+        "after": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. For the rest of Combat, whenever your opponent stops one of your attacks, they discard the top card of their Life Deck.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 27,
+    "queueFinding": "Broly charges in both. His original hands hang forward as his torso dips, against a dark field rather than the snowy mid-stride setting.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly charges straight toward the viewer with his torso pitched forward and gold hair backlit against blue motion streaks.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M30",
+    "id": "baby-m30-saiyan-doubled-kamehameha",
+    "name": "Saiyan Doubled Kamehameha",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22667_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m30",
+    "printDigest": "594d244e283728cabf36201149f6d6105a95e066843c1a6196abe5b1402590c3",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 3,
+    "stageDamage": null,
+    "printedEffectParaphrase": "This attack deals +5 life cards for each level of your current MP.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 3 life cards plus 5 life cards for each level of your current MP.",
+    "crd": "Expanded CRD, Saiyan Doubled Kamehameha, Broly Second Coming #M30: use the current MP level.",
+    "edits": {},
+    "position": 28,
+    "queueFinding": "Two blond fighters fire together. The original burst spreads into a single broad white mass that hides more of them than the two modern beams.",
+    "status": "Ready for Codex",
+    "artworkNote": "Two blond fighters fire from the right into one pale beam on the left. The nearer figure’s face and the second head remain separately visible.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M31",
+    "id": "baby-m31-saiyan-handstand-kick",
+    "name": "Saiyan Handstand Kick",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22668_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m31",
+    "printDigest": "01c1fb1632e6c2c56f61b679fb823814adc34a66370ceb747e801ab5ca9691e0",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 5
+    },
+    "printedEffectParaphrase": "If your opponent has not used a card in their Attack Phase this Combat, your Saiyan attacks deal +3 life cards for the rest of Combat.",
+    "rules": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. If your opponent has not used a card in their Attack Phase this Combat, your Saiyan attacks deal +3 life cards for the rest of Combat.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. HIT: If this was your first attack this Combat, put a Saiyan card from your discard pile on the bottom of your Life Deck.",
+        "beforePresent": true,
+        "after": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. If your opponent has not used a card in their Attack Phase this Combat, your Saiyan attacks deal +3 life cards for the rest of Combat.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 29,
+    "queueFinding": "The printed performer is nearly upside down with a second figure beneath the raised leg. Rebuild that contact and the vertical axis.",
+    "status": "Ready for Codex",
+    "artworkNote": "One hand bears the inverted fighter’s weight as his upright boot reaches the second figure. Rock ledges cross the base below a pink and teal sky.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M32",
+    "id": "baby-m32-saiyan-head-crush",
+    "name": "Saiyan Head Crush",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22669_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m32",
+    "printDigest": "9f46708696bc574ae9d8870a4520995acff2c5c73d6cb6da7f0dffa0110945b2",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 5
+    },
+    "printedEffectParaphrase": "If your MP is level 3 or higher, your opponent must discard an additional card from their hand to stop this attack.",
+    "rules": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. If your MP is level 3 or higher, your opponent must discard an additional card from their hand to stop this attack.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. HIT: If your MP is level 3 or higher, your opponent discards a card from their hand.",
+        "beforePresent": true,
+        "after": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. If your MP is level 3 or higher, your opponent must discard an additional card from their hand to stop this attack.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 30,
+    "queueFinding": "The original contains both attackers in a steeply inverted crushing motion. The current solo Broly striking snow removes the second fighter.",
+    "status": "Ready for Codex",
+    "artworkNote": "The intertwined fighters tumble upside down in a rocky violet setting. One arm reaches for the ground while both bodies remain visible.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M33",
+    "id": "baby-m33-saiyan-nose-clip",
+    "name": "Saiyan Nose Clip",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22670_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m33",
+    "printDigest": "37d8115e929330771a55d6ae71e2a198a206ac1095e9ba6a632a2a9c2bcae920",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 5
+    },
+    "printedEffectParaphrase": "If your opponent has not used a card in their Attack Phase this Combat, search your Life Deck for a Saiyan Drill and play it.",
+    "rules": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. If your opponent has not used a card in their Attack Phase this Combat, search your Life Deck for a Saiyan Drill and play it.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. HIT: Put a Saiyan Drill from your discard pile into your hand. You may lower your anger 1 level to play it.",
+        "beforePresent": true,
+        "after": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. If your opponent has not used a card in their Attack Phase this Combat, search your Life Deck for a Saiyan Drill and play it.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 31,
+    "queueFinding": "The red creature's nose, teeth and mouth fill the original frame. The modern wide scene reduces the snout and sets the other figures farther away.",
+    "status": "Ready for Codex",
+    "artworkNote": "The red creature’s nostrils, muzzle and exposed teeth dominate the crop. A much smaller figure appears at the edge of its nose.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M34",
+    "id": "baby-m34-sinister-onslaught",
+    "name": "Sinister Onslaught",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22671_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m34",
+    "printDigest": "b6ebf441b751082de24191641216e5dc1c5846c7e2f6bd9a1e1224fd4b3bca38",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 0,
+    "attackSide": "Energy",
+    "printedStageCost": 5,
+    "lifeDamage": 10,
+    "stageDamage": null,
+    "printedEffectParaphrase": "HIT: Your opponent discards their Drills in play until they have only 1 left.",
+    "rules": "Endurance 0. Energy attack costing 5 stages. DAMAGE: 10 life cards. HIT: Your opponent discards their Drills in play until they have only 1 left.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 0. Energy attack costing 12 stages. DAMAGE: 18 life cards. HIT: Discard an opposing Drill. If you do, your MP gains 3 stages.",
+        "beforePresent": true,
+        "after": "Endurance 0. Energy attack costing 5 stages. DAMAGE: 10 life cards. HIT: Your opponent discards their Drills in play until they have only 1 left.",
+        "afterPresent": true
+      },
+      "attackPanel": {
+        "before": {
+          "life_cards": 18,
+          "stages": null
+        },
+        "beforePresent": true,
+        "after": {
+          "life_cards": 10,
+          "stages": null
+        },
+        "afterPresent": true
+      },
+      "printedCost": {
+        "before": 12,
+        "beforePresent": true,
+        "after": 5,
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 32,
+    "queueFinding": "A green fist fills the foreground in front of a pale-faced figure. The modern side view of Broly looking at his hand is another shot.",
+    "status": "Ready for Codex",
+    "artworkNote": "Broly looks down behind the large pointing hand. Deep green shading across the palm and the warm fingertip distinguish the foreground gesture.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M35",
+    "id": "baby-m35-ultimate-kamehameha",
+    "name": "Ultimate Kamehameha",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22672_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m35",
+    "printDigest": "3eb5e28ad3b6a570dd4c699fe7c2ef2e4d1dce837566b64f34135c030d85e8ce",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 5,
+    "lifeDamage": 12,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Choose an Ally with an attack on their card. That Ally may pay 3 stages to add the base damage of its attack to this attack.",
+    "rules": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 12 life cards. Choose an Ally with an attack on their card. That Ally may pay 3 stages to add the base damage of its attack to this attack.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 12 life cards. You may lower an Ally 3 stages to add 3 life cards of damage to this attack.",
+        "beforePresent": true,
+        "after": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 12 life cards. Choose an Ally with an attack on their card. That Ally may pay 3 stages to add the base damage of its attack to this attack.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 33,
+    "queueFinding": "The original groups pale, strongly backlit figures in a diagonal line. The current brightly colored blond figures fire toward the opposite edge.",
+    "status": "Ready for Codex",
+    "artworkNote": "Three pale backlit fighters face left at different heights, their open hands extended diagonally. Their faces and fingers remain visible against the warm and cool sky.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "M36",
+    "id": "baby-m36-unexpected-arrival",
+    "name": "Unexpected Arrival",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Broly: The Second Coming",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22673_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/m36",
+    "printDigest": "dcafbe4a4d0b8bba7adb3ba482d0aaf60ee64d229f66aef43d5f575227e6cbf3",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "POWER: Search your Life Deck or discard pile for an Ally and play it at its highest stage.",
+    "rules": "Endurance 2. POWER: Search your Life Deck or discard pile for an Ally and play it at its highest stage.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 2. POWER: Play a Hero Ally from your discard pile at 3 stages above 0. If you control a Dragon Ball, that Ally gains 2 more stages.",
+        "beforePresent": true,
+        "after": "Endurance 2. POWER: Search your Life Deck or discard pile for an Ally and play it at its highest stage.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 34,
+    "queueFinding": "A water impact is central in both. The original is a dark overhead splash, while the modern view includes a large standing Goku on the shore.",
+    "status": "Ready for Codex",
+    "artworkNote": "The splash is centered in dark water viewed from above. The small figure stays at the lower edge.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "OP2",
+    "id": "baby-op2-blue-dusting-drill",
+    "name": "Blue Dusting Drill",
+    "type": "Drill",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op02-blue-dusting-drill_OP02_Blue_Dusting_Drill.jpg?v=1795702286",
+    "site": "https://dragonballocg.com/cards/baby-saga/op2",
+    "printDigest": "d36f4516c1622aed0bcfb389600acfae3b996e284fb5448ab2284feaca14797a",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Capturing an opposing Dragon Ball does not allow that opponent to use its power.",
+    "rules": "Endurance 1. When your opponent captures one of your Dragon Balls, they cannot use its power.",
+    "crd": null,
+    "edits": {},
+    "position": 35,
+    "queueFinding": "The original clusters two figures around a dark red-and-black vehicle. The bright round vehicle carrying passengers in an underwater scene changes the arrangement.",
+    "status": "Ready for Codex",
+    "artworkNote": "Two small occupants, including the red-capped figure, cluster around a low red-and-black tracked vehicle amid gray-green dust and loose stone.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP3",
+    "id": "baby-op3-circle-of-power",
+    "name": "Circle of Power",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op03-circle-of-power_OP03_Circle_of_Power.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op3",
+    "printDigest": "2b4a637105dfa6c16d9029ae26becff86727d5b90b137cdbd26ccb2d6d9396e3",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Having at least four Allies in play allows the MP to advance one level.",
+    "rules": "Endurance 2. POWER: If you have at least 4 Allies in play, advance your MP 1 level.",
+    "crd": null,
+    "edits": {},
+    "position": 36,
+    "queueFinding": "Figures form a circle of power in both. Compare their spacing and overhead positions with the original thin outer green ring.",
+    "status": "Ready for Codex",
+    "artworkNote": "Four figures surround a central participant in a thin green ring. The overhead view keeps the spacing and energy lines legible.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP4",
+    "id": "baby-op4-pure-annihilation",
+    "name": "Pure Annihilation",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op04-pure-annihilation_OP04_Pure_Annihilation.jpg?v=1795702286",
+    "site": "https://dragonballocg.com/cards/baby-saga/op4",
+    "printDigest": "45eac770d858584f5c66169dad7e0f894fcf2ad396cb4445dfb0a7f35f514e4d",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Banish one Ally in play.",
+    "rules": "Endurance 2. POWER: Banish an Ally in play.",
+    "crd": null,
+    "edits": {},
+    "position": 37,
+    "queueFinding": "A stark open-mouthed silhouette dominates the printed image. The modern armored Baby cupping a blue sphere has a different face, pose and palette.",
+    "status": "Ready for Codex",
+    "artworkNote": "The dark and pale planes of the open-mouthed face fill the panel. The surrounding red shows through at the edges.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "OP5",
+    "id": "baby-op5-orange-two-palm-woo",
+    "name": "Orange Two Palm Woo",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op05-orange-two-palm-woo_OP05_Orange_Two_Palm_Woo.jpg?v=1795702286",
+    "site": "https://dragonballocg.com/cards/baby-saga/op5",
+    "printDigest": "f525ba5a028bb855b0cc59b1b5db979c7fed0e704678473948f8be6897001992",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 0,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 10,
+    "stageDamage": null,
+    "printedEffectParaphrase": "The separate four-stage cost pays for a ten-life-card Energy attack with Remain 1.",
+    "rules": "Endurance 0. Energy attack costing 4 stages. DAMAGE: 10 life cards. Remain 1.",
+    "crd": null,
+    "edits": {},
+    "position": 38,
+    "queueFinding": "The child charges both hands with pink energy. Restore the original overhead viewpoint and smaller scale between the vertical dark surfaces.",
+    "status": "Ready for Codex",
+    "artworkNote": "Seen from above, the blond fighter holds two pink charges between dark vertical surfaces. Both hands remain visible.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP6",
+    "id": "baby-op6-going-super-saiyan",
+    "name": "Going Super Saiyan",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op06-going-super-saiyan_OP06_Going_Super_Saiyan.jpg?v=1795702286",
+    "site": "https://dragonballocg.com/cards/baby-saga/op6",
+    "printDigest": "71b4b3fc35f2f7b17b611877ac311b86008f3807789417dc6c7cc18f91e446e9",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Banish nine cards in the discard pile to advance the MP one level.",
+    "rules": "Endurance 2. POWER: Banish 9 cards from your discard pile to advance your MP 1 level.",
+    "crd": null,
+    "edits": {},
+    "position": 39,
+    "queueFinding": "The original shows a complete body suspended in a pale blue aura field. The modern waist-up figure in a landscape loses that open space.",
+    "status": "Ready for Codex",
+    "artworkNote": "The full figure hangs front-facing inside a yellow aura on pale blue, with short auburn hair and room above the head and below the boots.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP7",
+    "id": "baby-op7-teamwork-drill",
+    "name": "Teamwork Drill",
+    "type": "Drill",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op07-teamwork-drill_OP07_Teamwork_Drill.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op7",
+    "printDigest": "c875f739469dd3e414d996cd4e8e0a60aa07b7e6a0239d00b598071b585d90b9",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Every Ally you control gains two PUR.",
+    "rules": "Endurance 2. Each of your Allies gains +2 PUR.",
+    "crd": null,
+    "edits": {},
+    "position": 40,
+    "queueFinding": "The dark-haired fighters are separated by a tall white energy streak in the original. The modern blond-purple-haired foreground portrait changes the pair and composition.",
+    "status": "Ready for Codex",
+    "artworkNote": "The two dark-haired figures stand on opposite sides of a tall white energy streak. The nearer face is larger and the farther figure remains visible.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "OP8",
+    "id": "baby-op8-red-neck-breaker",
+    "name": "Red Neck Breaker",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op08-red-neck-breaker_OP08_Red_Neck_Breaker.jpg?v=1795702286",
+    "site": "https://dragonballocg.com/cards/baby-saga/op8",
+    "printDigest": "a085a223e6e852c231e55fae8f662dceefe9551b54b88c835d300e5b0f8b5ff7",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "fixed",
+      "value": 8
+    },
+    "printedEffectParaphrase": "Discard two Red non-combat cards in play to find a Red attack. Banish after use.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 8 stages. Discard 2 of your Red Setups or Drills in play to search your Life Deck for a Red attack and put it in your hand. Banish after use.",
+    "crd": null,
+    "edits": {},
+    "position": 41,
+    "queueFinding": "The figure attacks across the original in a foreshortened close-up. The modern wide canyon, extended boot and trailing white scarf change its focus.",
+    "status": "Ready for Codex",
+    "artworkNote": "The white headwrap and trailing cloth frame the attacker’s face. The foreshortened limb crosses the red-toned close-up.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP9",
+    "id": "baby-op9-solar-flare",
+    "name": "Solar Flare",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op09-solar-flare_OP09_Solar_Flare.jpg?v=1795702285",
+    "site": "https://dragonballocg.com/cards/baby-saga/op9",
+    "printDigest": "4490d683456065fe13c1da7afc6408d3f20fad6e0c33b414f33a779d08fa75b9",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 9,
+    "stageDamage": null,
+    "printedEffectParaphrase": "On a hit, find a Drill in the Life Deck and play it.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 9 life cards. HIT: Search your Life Deck for a Drill and play it.",
+    "crd": null,
+    "edits": {},
+    "position": 42,
+    "queueFinding": "Goku already has the spread-finger pose. The printed flare casts strong dark and pale shapes across the fingers and face. The OCG picture puts most of the light behind his hair and reveals distant terrain. Revisit how the flare lights the existing figure.",
+    "status": "Ready for Codex",
+    "artworkNote": "Dark and pale rays cross Goku’s face. His hands frame his eyes, with the fingers spread on both sides of the flare.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP10",
+    "id": "baby-op10-valese",
+    "name": "Valese",
+    "type": "Main Personality",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op10-valese-lv-1_OP10_Valese_Lv._1.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op10",
+    "printDigest": "3c3ce9aeb4aa211ad83889b10d9890f15aacbfb202c70682116a7e0b77bcf8ff",
+    "level": 1,
+    "pur": 1,
+    "stages": [
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "endurance": null,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Valese leaves play first when your Allies are discarded or banished. When Goten is in play, only Valese leaves.",
+    "rules": "If an effect discards or banishes any of your Allies, Valese must leave play first. If you have Goten in play, only Valese leaves play.",
+    "crd": null,
+    "edits": {},
+    "position": 43,
+    "queueFinding": "Valese turns her head in a close portrait on the print. Compare the blue field and neckline with the new terrace, railing and landscape.",
+    "status": "Ready for Codex",
+    "artworkNote": "Valese looks right in a centered three-quarter portrait. Her yellow shoulder straps, black choker and the small tilted frame stand out against muted teal.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  },
+  {
+    "code": "OP11",
+    "id": "baby-op11-saiyan-side-crash",
+    "name": "Saiyan Side Crash",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op11-saiyan-side-crash_OP11_Saiyan_Side_Crash.jpg?v=1795702286",
+    "site": "https://dragonballocg.com/cards/baby-saga/op11",
+    "printDigest": "5ffc40bc58f6cc895e5ef69d6275cdcff6a0882338031b1ed2c9a6b7967752b5",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 0,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "AT",
+      "modifier": 3
+    },
+    "printedEffectParaphrase": "The opponent must have used no card in their Attack Phase this Combat. The first three life cards of damage from your attacks have their Endurance reduced by one for the rest of Combat.",
+    "rules": "Endurance 0. Physical attack. DAMAGE: AT +3 stages. If your opponent has yet to use a card in their Attack Phase this Combat, the first 3 life cards of damage from each of your attacks have -1 Endurance for the rest of Combat.",
+    "crd": null,
+    "edits": {},
+    "position": 44,
+    "queueFinding": "Two fighters meet in a side kick. The crop and overlap of their faces across the middle of the original are lost in the modern wide shot.",
+    "status": "Ready for Codex",
+    "artworkNote": "The white-haired fighter and black-haired Goku collide face to face. Both expressions remain visible through the overlapping foreground limbs.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP12",
+    "id": "baby-op12-majin-buu-s-gift",
+    "name": "Majin Buu's Gift",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op12-majin-buu-s-gift_OP12_Majin_Buu_s_Gift.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op12",
+    "printDigest": "d8d9624ed2a1370a8625fdf5ce4eced3f55a0ac3aeb23323188662a64aca6959",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Attach to your Drill other than Orange Focusing Drill. Discard this attachment in place of that Drill when your MP advances or loses a level.",
+    "rules": "Endurance 2. POWER: Attach this card to one of your Drills other than Orange Focusing Drill. When your MP gains or loses a level, discard this card in place of that Drill.",
+    "crd": null,
+    "edits": {},
+    "position": 45,
+    "queueFinding": "The original layers a large dark silhouette with other figures around Buu. The new profile of Uub against a pink figure in the sky is a different grouping.",
+    "status": "Ready for Codex",
+    "artworkNote": "Uub’s dark profile tilts up toward a pink Buu at upper right. His green shoulder spans the lower edge beneath the fragmented red and gold light.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP13",
+    "id": "baby-op13-run-like-a-madman",
+    "name": "Run Like a Madman",
+    "type": "Setup",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op13-run-like-a-madman_OP13_Run_Like_a_Madman.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op13",
+    "printDigest": "aa5cbcdd08df712db0fb62cb41ea64dce8616b3d3ad90298ba399a0f82c6a224",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "End Combat. If Hercule used it, find an Ally and play it at five stages above zero, then shuffle five cards back. Banish after use. Limit one except with Hercule as MP.",
+    "rules": "Limit 1 per deck unless your MP is Hercule. Endurance 2. POWER: End Combat. If Hercule used this, search your Life Deck for an Ally and play it 5 stages above 0, then shuffle 5 cards from your discard pile into your Life Deck. Banish after use.",
+    "crd": null,
+    "edits": {},
+    "position": 46,
+    "queueFinding": "Hercule flees with a strained expression in the print. The modern wider running scene adds a girl and a much more open-mouthed response.",
+    "status": "Ready for Codex",
+    "artworkNote": "The second figure is back at Hercule’s cheek. His wide eyes, clenched rectangular teeth, gold tunic and white cape fill the close-up.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP14",
+    "id": "baby-op14-goten-s-side-block",
+    "name": "Goten's Side Block",
+    "type": "Event",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op14-goten-s-side-block_OP14_Goten_s_Side_Block.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op14",
+    "printDigest": "4815cc73d4e6c31a3836b2b93a736c846f84681516fd1fd0a3c307bbdad120af",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 0,
+    "attackSide": null,
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Stop any attack. The opponent banishes the bottom three cards of their discard pile. Banish after use.",
+    "rules": "Endurance 0. Stops an attack. Your opponent banishes the bottom 3 cards of their discard pile. Banish after use.",
+    "crd": null,
+    "edits": {},
+    "position": 47,
+    "queueFinding": "A large red-clothed limb crosses the original at close range. The newer cleanly separated arm-blocking pose on a road rearranges the impact.",
+    "status": "Ready for Codex",
+    "artworkNote": "A red-clothed arm cuts across the opposing fighter at close range. The right-hand fighter looks left, with pale cloth and muted surroundings behind them.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP15",
+    "id": "baby-op15-goten-s-straight-beam",
+    "name": "Goten's Straight Beam",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op15-goten-s-straight-beam_OP15_Goten_s_Straight_Beam.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op15",
+    "printDigest": "d07ed7c94277553dd2886675a8b98c4be019865cc7a46349367e3bcd45f039ad",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 1,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 6,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Four-stage Energy attack. Empower 4. Discard up to two Drills in play.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 6 life cards. Empower 4. Discard up to 2 Drills in play.",
+    "crd": null,
+    "edits": {},
+    "position": 48,
+    "queueFinding": "The pink beam lights and partially hides the figure in the original. A distant full-body shot redirects attention to the landscape and two-handed firing stance.",
+    "status": "Ready for Codex",
+    "artworkNote": "The pink beam crosses the foreground and lower face. The eyes and gold hair remain visible above the bright blast.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "OP16",
+    "id": "baby-op16-triple-whammy",
+    "name": "Triple Whammy",
+    "type": "Energy Combat",
+    "set": "Baby Saga",
+    "subset": "Organized Play Tournament Promos",
+    "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op16-triple-whammy_OP16_Triple_Whammy.jpg?v=1795702287",
+    "site": "https://dragonballocg.com/cards/baby-saga/op16",
+    "printDigest": "e8fc40fb1f72198474809049f3ea9ccc4571be4420b2ec49711140e34c10d186",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": "Energy",
+    "printedStageCost": 4,
+    "lifeDamage": 10,
+    "stageDamage": null,
+    "printedEffectParaphrase": "Four-stage Energy attack. Remain 2. Each Personality can use the card once.",
+    "rules": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 10 life cards. Remain 2. Each Personality can use this card only once.",
+    "crd": null,
+    "edits": {},
+    "position": 49,
+    "queueFinding": "The three characters appear together amid a pale energy attack on the original. Handheld devices and a starry setting replace their printed action.",
+    "status": "Ready for Codex",
+    "artworkNote": "Three distinct fighters share the pale blue energy attack. Their heads form a diagonal behind the forward hands.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage",
+      "foilImage",
+      "foilDownloadImage"
+    ]
+  },
+  {
+    "code": "P1",
+    "id": "baby-p1-black-machine-gun",
+    "name": "Black Machine Gun",
+    "type": "Physical Combat",
+    "set": "Baby Saga",
+    "subset": "Baby Saga Promos",
+    "reference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22609_carte.jpg",
+    "site": "https://dragonballocg.com/cards/baby-saga/p1",
+    "printDigest": "6dc4acd2417bdb3100f883512c030f4dcfa25a43429ff1220d221d8db86cfedc",
+    "level": null,
+    "pur": null,
+    "stages": null,
+    "endurance": 2,
+    "attackSide": "Physical",
+    "printedStageCost": null,
+    "lifeDamage": null,
+    "stageDamage": {
+      "base": "fixed",
+      "value": 4
+    },
+    "printedEffectParaphrase": "Remain 2.",
+    "rules": "Endurance 2. Physical attack. DAMAGE: 4 stages. Remain 2.",
+    "crd": null,
+    "edits": {
+      "rules": {
+        "before": "Endurance 2. Physical attack. DAMAGE: 4 stages. HIT: If this is the second Black attack you have played this Combat, raise your MP 2 stages.",
+        "beforePresent": true,
+        "after": "Endurance 2. Physical attack. DAMAGE: 4 stages. Remain 2.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "position": 50,
+    "queueFinding": "Rilldo's twin orange weapon openings dominate the print. The new wider view emphasizes the whole figure and streams of projectiles.",
+    "status": "Ready for Codex",
+    "artworkNote": "The two adjacent metal weapon openings fill the mechanical close-up. Each has a bright orange center against the gray and violet plating.",
+    "openIssue": null,
+    "exports": [
+      "image",
+      "downloadImage"
+    ]
+  }
+]

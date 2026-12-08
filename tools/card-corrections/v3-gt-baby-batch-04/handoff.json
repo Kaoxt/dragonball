@@ -1,0 +1,19 @@
+{
+  "sourceURL": "https://drive.google.com/file/d/1VVLbSOYCXeN-YIL8hoDAbfBBaA0I7U4k/view",
+  "filename": "GT-Baby-Batch-04-Reviewed-Codex.zip",
+  "zipSHA256": "7dda99c006a76e8d9698f6ee91ec90142cb7954ca2db3f2570be1268cc475a68",
+  "baseCommit": "4a4e9dcc44cb331845f09b4af0d1bee1c657c42c",
+  "reviewedCards": 50,
+  "publishedCards": 49,
+  "publishedExports": 122,
+  "held": [
+    {
+      "id": "baby-m3-black-broly-blast",
+      "number": "M3",
+      "reason": "Broly hair must be pale gold and the lower hand open.",
+      "currentCatalogAndExportsUnchanged": true
+    }
+  ],
+  "authorization": "The user requested publication after validation.",
+  "integration": "The unchanged package installer is adapted to the already published final three Batch 03 cards by apply-current.py."
+}

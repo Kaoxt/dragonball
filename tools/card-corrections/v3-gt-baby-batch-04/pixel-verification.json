@@ -1,0 +1,1471 @@
+{
+  "cards": 49,
+  "images": [
+    {
+      "path": "public/assets/cards/baby-m1-a-simple-wish.webp",
+      "pixels": 786604,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "f0185e94e0898183b8698946f41060d92f025cf160ebb343824286e6dc7d9def"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m1-a-simple-wish.webp",
+      "pixels": 3112605,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e82a2d89f9a7ced4edc666404feecc5c2b72aa943c5196a6b3c91374a6cc7998"
+    },
+    {
+      "path": "public/assets/cards/baby-m2-baited.webp",
+      "pixels": 794823,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "60619eafbd1b7af3763455e47fe532c6d08317a03011bbb723891356e99767b3"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m2-baited.webp",
+      "pixels": 3141564,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9cffc5ddfbdd5da83799c4d650bf65b054929d83dbdfd6d4ad8f43b34b2cae1c"
+    },
+    {
+      "path": "public/assets/cards/baby-m4-black-diamond-throw.webp",
+      "pixels": 755744,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1227
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "1bd6072e0dc3409d724fd56ea538fbe54f349d1d7d62b0bc0994dc5af79eaaf3"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m4-black-diamond-throw.webp",
+      "pixels": 3006853,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2454
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "287b3c34b2d0db452b5c429d3c592b5a59698cfc0eb461df4f3111d9b4e78aba"
+    },
+    {
+      "path": "public/assets/cards/baby-m5-black-leapfrog.webp",
+      "pixels": 760105,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "de5e24d5691e76f8ec17b548557af93a918dc86da47da04adcdb896e6578c843"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m5-black-leapfrog.webp",
+      "pixels": 3023411,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "0eaffe0b8a01a7cd30a6c74dd12c14b7fb149f6f61f72f834055c7c52c84830a"
+    },
+    {
+      "path": "public/assets/cards/baby-m6-black-torture-hold.webp",
+      "pixels": 776054,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "eb6d17a5cdd2fd704d73757f6631963d99126861839163eac92a352265e17e36"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m6-black-torture-hold.webp",
+      "pixels": 3075209,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "99add1eed9076cd242b03c915756907166dce2e7e3f5645d9189bebd9794909d"
+    },
+    {
+      "path": "public/assets/cards/baby-m7-blue-accelerated-volley.webp",
+      "pixels": 787793,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "fb2f8f8f7a821eba7f01ac17ce2fb3cd7f95a534d8c26fa30dc03ef0fc8f1439"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp",
+      "pixels": 3121728,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5f3e5373ffc93050228555a19d13abf0be2809314c51e326119dff885594725d"
+    },
+    {
+      "path": "public/assets/cards/baby-m8-blue-bone-crusher.webp",
+      "pixels": 769007,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "dc5b9f574f0d66b6050c49f6c7c4274d54b49dbb361c0a2d4842e6755c2fb153"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m8-blue-bone-crusher.webp",
+      "pixels": 3050356,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "85f3cc173a18df26c4e85dd1cb41e1241edc883887c4fc91099195d6af39d5b3"
+    },
+    {
+      "path": "public/assets/cards/baby-m9-blue-careen.webp",
+      "pixels": 783306,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "29831e772a021553e7346836e481b4bfaee5501163e8f8f8a8a65fb72762f510"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m9-blue-careen.webp",
+      "pixels": 3104896,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "82f47cdae1a0c1d764eefb7822dfde670ceb42b24809d1808138404c76be3659"
+    },
+    {
+      "path": "public/assets/cards/baby-m10-blue-overhead-catch.webp",
+      "pixels": 773569,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5fbaf03f8d23860c0e3e3d6d3aba09c8fb17159712068f4415c0a7426df8c8cb"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m10-blue-overhead-catch.webp",
+      "pixels": 3070207,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "1f7520e1d35b3342ece8a7f5386d439eb6afad1142bcd7ad0241bdaae949524b"
+    },
+    {
+      "path": "public/assets/cards/baby-m11-broly.webp",
+      "pixels": 651641,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1293
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "d2f05d1cb34461943574c07296fc0ef3d1bc5c31f44ca7dc3d5589172dfe0798"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m11-broly.webp",
+      "pixels": 2562526,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2586
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "c09682896b58034a6a2614f3d77fc47011fa0d065982e47f892667e922e77518"
+    },
+    {
+      "path": "public/assets/cards/baby-m12-broly.webp",
+      "pixels": 624801,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "4b4f88e9c1a390570bbe06a378e70b9d576e3bba412260150c8f369c338893bc"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m12-broly.webp",
+      "pixels": 2467741,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "7dc3ffecbbabaa27b71d30aa798a89fb96caa0fb190c787e0316e87d6af5dcbc"
+    },
+    {
+      "path": "public/assets/cards/baby-m13-broly.webp",
+      "pixels": 619731,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "6219501d0020257785072a80d22c492566ca5356852458631ab3348225c0c119"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m13-broly.webp",
+      "pixels": 2449354,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "81a5afa4edadf604892d70407787de05e2e53e0597dc0baa882c1b091c7bcac7"
+    },
+    {
+      "path": "public/assets/cards/baby-m15-broly.webp",
+      "pixels": 648327,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1283
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ae9c88a97c5e1c88d58679042b636f8d48299e27f840b0ccc5829e3e5aaecb93"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m15-broly.webp",
+      "pixels": 2551287,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2566
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "b587e7014c9129fc94734f4bc83aa0c4773a19962d5568c5826ebee786a1b0de"
+    },
+    {
+      "path": "public/assets/cards/baby-m16-broly-s-dashing-punch.webp",
+      "pixels": 772766,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9a1a54de85fd158c75d0066a80793b843ab3366046f5873b0d2030b376cbf459"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m16-broly-s-dashing-punch.webp",
+      "pixels": 3067713,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "affdca2ca27f00bae3d8b48a7e3740c60b2490a31038899bdd86b8332a792ce5"
+    },
+    {
+      "path": "public/assets/cards/baby-m17-crazy-ritual.webp",
+      "pixels": 757130,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "8dd1af4d53f47e026f122a18592f2bb7c8549de741a97629fbd7d4c261c5a5b5"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m17-crazy-ritual.webp",
+      "pixels": 3015089,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "48bb4f162840b1d81867cd545f3e73a5d08a33c2a6d365d4bab75f91ea88c536"
+    },
+    {
+      "path": "public/assets/cards/baby-m19-frightened.webp",
+      "pixels": 783263,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1227
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9f8539a54632a0ec325f4ec2a77075d3490734348d1a6d867ccbe9e1a7113e98"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m19-frightened.webp",
+      "pixels": 3106669,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2454
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "0a78d6800fd3135ce679a25c5f581b2c17059e34107fdba4b6192e988bcdf143"
+    },
+    {
+      "path": "public/assets/cards/baby-m20-krillin.webp",
+      "pixels": 608278,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "a2dd73f793557d35ccd793e3c6de0a5ca376537adc7c0d74590b409cc0975bda"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m20-krillin.webp",
+      "pixels": 2408288,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "c85a303c97ce893786191a36aca647710645fddc280605ce4e7d0437f6783403"
+    },
+    {
+      "path": "public/assets/cards/baby-m21-orange-energy-toss.webp",
+      "pixels": 764644,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "bae62d63c17664c15bc6a98d386b9824dfe90f7656b1e2033252fefe43d87f07"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m21-orange-energy-toss.webp",
+      "pixels": 3037391,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e5b8687d5aa0f4210f02c50bfda9efb770a8e976add1b297492d07f4bae708e9"
+    },
+    {
+      "path": "public/assets/cards/baby-m22-orange-lockdown.webp",
+      "pixels": 760540,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1227
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "03e6274cce293ebd1e41c9a645a1fb87345dbcf9fef4f5a3f0f61e000c740103"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m22-orange-lockdown.webp",
+      "pixels": 3021978,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2454
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "cdf1aa58c7a7a56b79632ccb9d0b0b068d614a5b021edc3ee5774a6e5a06ac30"
+    },
+    {
+      "path": "public/assets/cards/baby-m23-orange-shift.webp",
+      "pixels": 766378,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "30bb7e5565de541d7f81eaf47836d0d834c2a310a8865c685010f5ad1b1709d8"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m23-orange-shift.webp",
+      "pixels": 3044537,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "2e55f66f67a133aa7cc93ef85cef3107e9b08072568793cf66796dc9782e16f4"
+    },
+    {
+      "path": "public/assets/cards/baby-m24-orange-soul-exertion.webp",
+      "pixels": 793638,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5505889d6fae524e7c19ca47cbfafad142dc3fcf55c2f017e7c70b2fc8c923a6"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m24-orange-soul-exertion.webp",
+      "pixels": 3140260,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "39e281fa99a980de1bfde82647951ea199bf64ffe9d296aa8aa007f6abe30411"
+    },
+    {
+      "path": "public/assets/cards/baby-m25-red-palm-deflection.webp",
+      "pixels": 776922,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "8916eb30de0297b246dfa8813e595c03cc9bf9cd00c5bd9e7ec6abf6135e5784"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m25-red-palm-deflection.webp",
+      "pixels": 3078800,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "0ffbb38e6d215916c66131cbbacc053f37a0c9666c8dad4a62c385fd689b6e2c"
+    },
+    {
+      "path": "public/assets/cards/baby-m26-red-pummel.webp",
+      "pixels": 806830,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1294
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "0a12bf11d8a5f776f5ea0124a68b7a4bb43e447a57ddaffadd4e3a404d3af1d4"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m26-red-pummel.webp",
+      "pixels": 3188453,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2588
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "13b15c56507ef24ddf732ebbccb87b56221f68758f0db2052b1925ac12088eab"
+    },
+    {
+      "path": "public/assets/cards/baby-m27-red-throwdown.webp",
+      "pixels": 772641,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "10baca3494cceba931044b969b57d1e1a8ca7ec7724f35b9fd91bed7f021202e"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m27-red-throwdown.webp",
+      "pixels": 3063885,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "2262ca35afd28bda070cd3616dbfc0b1d9049533cfa9b4b8e4d9aee4119aa4e5"
+    },
+    {
+      "path": "public/assets/cards/baby-m28-red-uncontrolled-salvo.webp",
+      "pixels": 776060,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9776cf8cadec3157acd7359e19da1e975a5202f2a31c19e62ad35ab57edb3530"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m28-red-uncontrolled-salvo.webp",
+      "pixels": 3080442,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "c5b23ba8fc471e01640cae2da0c2518e61179e4d309136d48c8bb36bcb9193b5"
+    },
+    {
+      "path": "public/assets/cards/baby-m29-saiyan-broly-charge.webp",
+      "pixels": 778163,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1295
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "babc41dcec6df7609db2e414fb7629ca54f13ea0082b1d684514ab8dbc126abe"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m29-saiyan-broly-charge.webp",
+      "pixels": 3085230,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2589
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "f42562859acb287af14b323fcb943d66317534534497987b2fa08cf24b4b7336"
+    },
+    {
+      "path": "public/assets/cards/baby-m30-saiyan-doubled-kamehameha.webp",
+      "pixels": 728536,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e2077644250d1c892145343d94f466e2fee51948144722787ed77e7643f0581f"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m30-saiyan-doubled-kamehameha.webp",
+      "pixels": 2909282,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "bb57a32b37fc511e0bd4b8686f7c576ad46b18fe9174fbf14ab61a755bc36516"
+    },
+    {
+      "path": "public/assets/cards/baby-m31-saiyan-handstand-kick.webp",
+      "pixels": 776756,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1296
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "50bf8ba22490209b6ae32870f0c83dda98b4af4b472fc786f21006a84ee3d8fe"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m31-saiyan-handstand-kick.webp",
+      "pixels": 3079310,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2591
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "c6d8d2340d97c3905d354e9a7a5f32cdcd39c2da109e7b77f8e8f63898cd93cc"
+    },
+    {
+      "path": "public/assets/cards/baby-m32-saiyan-head-crush.webp",
+      "pixels": 776408,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1236
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ce90e4c095acc7ea02e408941c0c8ce0cc19289589b0067d8b9bcf310d2955e4"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m32-saiyan-head-crush.webp",
+      "pixels": 3078522,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2471
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "d588e33408c628fd5c78ae3ee1825322abdd7738e3ae1191f66380baec21a3ea"
+    },
+    {
+      "path": "public/assets/cards/baby-m33-saiyan-nose-clip.webp",
+      "pixels": 769989,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1296
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "73d96149bbc4c1c9eb73dd5c705e270263301c2e300a336e3a62e89f49755215"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m33-saiyan-nose-clip.webp",
+      "pixels": 3054706,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2591
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e14d9e040eb5e88e339c1490f76a4f098ef295ce409965bae67f89e7b610c17a"
+    },
+    {
+      "path": "public/assets/cards/baby-m34-sinister-onslaught.webp",
+      "pixels": 791482,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "2735ef0380d1a0e1aac7cecc1fe58a489e5886be61ad1f8cc50fc1dc5f5fbde8"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m34-sinister-onslaught.webp",
+      "pixels": 3134905,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5ed5a56c8d395ab886bb714f5bc9907cf72727c764e946e39917e4b4753902ee"
+    },
+    {
+      "path": "public/assets/cards/baby-m35-ultimate-kamehameha.webp",
+      "pixels": 771106,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1296
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "6fca634617ae52efe1d75372e4c4f4cb1d6dc20168c2cfd73fdfca34363cc199"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m35-ultimate-kamehameha.webp",
+      "pixels": 3061124,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2591
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9daa4ada6dbbcc289ec86fe35c58bba0610371ea0df995d14ab2fcd49935d8d5"
+    },
+    {
+      "path": "public/assets/cards/baby-m36-unexpected-arrival.webp",
+      "pixels": 778215,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1178
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "f14e0e6ad95be5b169a14870a9af9314b8b64c7875890cd60a151ac4f1d5a6b5"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-m36-unexpected-arrival.webp",
+      "pixels": 3085614,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2355
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "921a0d35b3dcaef44289542744b7a929d22869e05909f0fa528f7925e3243192"
+    },
+    {
+      "path": "public/assets/cards/baby-op2-blue-dusting-drill.webp",
+      "pixels": 729124,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "3c66d13020068dd51cc525d7023888b76113e4ec74d8a32810dafb0774b3593a"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op2-blue-dusting-drill.webp",
+      "pixels": 2911620,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "3ef5177592506073a8508450212c2c790fc97820aa1503c834023aabb742e26a"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op2-blue-dusting-drill-foil.webp",
+      "pixels": 728236,
+      "bounds": [
+        11,
+        143,
+        1048,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5e389704dfa70eb4906013805d9e12e4cc51ed301add8bc3e5a914a52aad5059"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op2-blue-dusting-drill-foil.webp",
+      "pixels": 2908200,
+      "bounds": [
+        22,
+        286,
+        2097,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "73ea330edc0561d4058fe1ba6bf7759a8a66857ed55d9f6a83ed601386f7315b"
+    },
+    {
+      "path": "public/assets/cards/baby-op3-circle-of-power.webp",
+      "pixels": 728961,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "05e7a60407a85f37a1492bd0ef79110b67e402da7acaa9aca6f8cd5eb79eab7d"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op3-circle-of-power.webp",
+      "pixels": 2910962,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "229b5f02629ec0bb25cba88b748ffac840b52a841dbad5bd62e802bd8ab972fe"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op3-circle-of-power-foil.webp",
+      "pixels": 728361,
+      "bounds": [
+        11,
+        146,
+        1049,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ba18d1f9487be9842203d71660a842f6fae7ce201ecb73cd829ef1cb43b8475c"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op3-circle-of-power-foil.webp",
+      "pixels": 2908536,
+      "bounds": [
+        22,
+        292,
+        2098,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "640509640a65f1bfeaeb546031e0d8686ce5ea25e1da3958ab0d2c974f2ab780"
+    },
+    {
+      "path": "public/assets/cards/baby-op4-pure-annihilation.webp",
+      "pixels": 728789,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "31da642c1ee6bdf25c90685741c2d47be8b25c69335317b513beec498a55cb4c"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op4-pure-annihilation.webp",
+      "pixels": 2910160,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "be80f425ffa872d73569e4788bc43793d8fd3b11d3072c599d4017e931f0866a"
+    },
+    {
+      "path": "public/assets/cards/baby-op5-orange-two-palm-woo.webp",
+      "pixels": 728786,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "fe60082137392a47e0f7f7a500bcaf79002814f4b1cfeb27239ea1a1d43dba36"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op5-orange-two-palm-woo.webp",
+      "pixels": 2910278,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5e3a2a20cb8ec17f7c686787a6dc9c5fc54dc6c90d8074fc244fc69bbf5d2064"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op5-orange-two-palm-woo-foil.webp",
+      "pixels": 727789,
+      "bounds": [
+        14,
+        143,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "05de6bab3d6f74b2f59926b94810bc5d7a3bd8ba7aee302ac18c5f5c59971168"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op5-orange-two-palm-woo-foil.webp",
+      "pixels": 2905951,
+      "bounds": [
+        29,
+        286,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "1a5f7765120289d529011ef30a92564c45d166d124abcaacf95c56d50e310c08"
+    },
+    {
+      "path": "public/assets/cards/baby-op6-going-super-saiyan.webp",
+      "pixels": 728963,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ed0f3905c36bbe384657c23a2baa99b3e9569e93a7a6bca7ca76a594c39f1343"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op6-going-super-saiyan.webp",
+      "pixels": 2910972,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "0f45bfc49ff97ab5e904ac25e0c40835e5881a5885ff39240df03143a579bce4"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op6-going-super-saiyan-foil.webp",
+      "pixels": 729571,
+      "bounds": [
+        13,
+        143,
+        1049,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "41fb0f15e175db57785159f093e2171bf3a56a72d274b2c9e976d5e786bb24e2"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op6-going-super-saiyan-foil.webp",
+      "pixels": 2913921,
+      "bounds": [
+        23,
+        286,
+        2097,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "01a2d5d9454c49ab2a2e5f8737fb5af324a29cd7e45bf102353f76f78c8cbf72"
+    },
+    {
+      "path": "public/assets/cards/baby-op7-teamwork-drill.webp",
+      "pixels": 728964,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "33b5d15425de85eb970f66ce98caeaa0adab8bd60aed50f34de5bee686482a3c"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op7-teamwork-drill.webp",
+      "pixels": 2910948,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "355b81c0986f5f404f5af4b2850cfce1dd409717286817b633252bb063e12433"
+    },
+    {
+      "path": "public/assets/cards/baby-op8-red-neck-breaker.webp",
+      "pixels": 729087,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "84b9bc71f14acf5cb9e23e83f2f917f956c359d9dd46061ef75f6b1f01362f35"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op8-red-neck-breaker.webp",
+      "pixels": 2911437,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "f5ae32f40133a3d2033441e828bb28c3b97147a421d4c153329ab883839758f9"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op8-red-neck-breaker-foil.webp",
+      "pixels": 728266,
+      "bounds": [
+        11,
+        143,
+        1049,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "7b68d5847c2a991a4b3d2d2b5d8c1304097ae5932cc8bc1f30b9d20de89f9b54"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil.webp",
+      "pixels": 2909099,
+      "bounds": [
+        22,
+        286,
+        2098,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5a286574be89b80ff79699e0c136812ff31654167f10d9e118ea113f45cd6fe1"
+    },
+    {
+      "path": "public/assets/cards/baby-op9-solar-flare.webp",
+      "pixels": 728957,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ac76c3205d9528455cc54ea8c7991c94e44de07f864dbc8aaf4cc81b6e5022a0"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op9-solar-flare.webp",
+      "pixels": 2910830,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ef4a2872b50f1c202b172428d92e1fe58cdadf73c8f575aa4b226ebdc689dc64"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op9-solar-flare-foil.webp",
+      "pixels": 711846,
+      "bounds": [
+        11,
+        146,
+        1049,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "b4665115f1fa5f0fcbee47f6c892b8a763afae22877b4a6b98dff5e78c27a6a3"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op9-solar-flare-foil.webp",
+      "pixels": 2840030,
+      "bounds": [
+        22,
+        287,
+        2097,
+        1704
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "3757c94c64a30cabcb36597a1c59537ef9fcb5ba6cf62138751ceee325272fdd"
+    },
+    {
+      "path": "public/assets/cards/baby-op10-valese.webp",
+      "pixels": 579580,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "dab7d455ce4bb66cd7c38047e32d0233f100cdbcbb215dea814ecc7a94ee7a64"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op10-valese.webp",
+      "pixels": 2305537,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "fc48300e650964da87e7d954729ef5b11266cd66959c489bf07efd7118cd37b5"
+    },
+    {
+      "path": "public/assets/cards/baby-op11-saiyan-side-crash.webp",
+      "pixels": 728503,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "4b502847f1ec2d847e8f1c906627b6259853d8c1fe0edde880220dec6df78088"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op11-saiyan-side-crash.webp",
+      "pixels": 2909117,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "6218e437f9db864f687a19af92ca1794f903a2ff8e9d25f9af9f703075c7a516"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op11-saiyan-side-crash-foil.webp",
+      "pixels": 728243,
+      "bounds": [
+        11,
+        146,
+        1048,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "04beac31dfd6129629fd615e66e807a1e1313bcfa9ff1ed2d548b08cd05b0257"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil.webp",
+      "pixels": 2908660,
+      "bounds": [
+        22,
+        292,
+        2098,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "8cd356243760ba10d8f78bdcdf162ebb69e59ec9de0b60fd99612309491ef5f7"
+    },
+    {
+      "path": "public/assets/cards/baby-op12-majin-buu-s-gift.webp",
+      "pixels": 728964,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "635d38e2b2432ba5b1159ec9b41fbbd4a27a055209061544f8b21a0a57f49a18"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op12-majin-buu-s-gift.webp",
+      "pixels": 2910968,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "eb4929d96cbd8904bcb7b935819b0ae84010d448cf65017ce010ecac33cad7ff"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op12-majin-buu-s-gift-foil.webp",
+      "pixels": 729349,
+      "bounds": [
+        11,
+        143,
+        1049,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "f717f90733ec3a0706b934967c0824d75e8e7f0fe0c11187c1090fd4f61f21e7"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op12-majin-buu-s-gift-foil.webp",
+      "pixels": 2913141,
+      "bounds": [
+        22,
+        286,
+        2098,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "7bc305727c5d0535ba890af1d628cbf179dda9b17313a7b15199c0dbaca69834"
+    },
+    {
+      "path": "public/assets/cards/baby-op13-run-like-a-madman.webp",
+      "pixels": 728955,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "562dc14ee01c61967d118506414f96a1cf8ef7d24bafb7ae2cd67a41ef27eb3a"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op13-run-like-a-madman.webp",
+      "pixels": 2910920,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "23995178e92e645e77b5d2428b1d4401b557e038c49d7e68750bf7af52d0435f"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op13-run-like-a-madman-foil.webp",
+      "pixels": 721967,
+      "bounds": [
+        11,
+        143,
+        1049,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "206f50a4112a9d9117d20cb582b52a92a3b28414452d1383182f469d0c6246aa"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil.webp",
+      "pixels": 2882638,
+      "bounds": [
+        22,
+        286,
+        2097,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "0e6611f5de351e6b519d635efd84aecdab33e53cdc5cff7b616742e888d8279e"
+    },
+    {
+      "path": "public/assets/cards/baby-op14-goten-s-side-block.webp",
+      "pixels": 728956,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "d7f5ba51f08ade80bbef76fa57534df266fdc9a685af523cdc49b26181b15efd"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op14-goten-s-side-block.webp",
+      "pixels": 2910940,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "f2c8300e35051dd5cd91cc1febb1ecd0f7fe2e603040bbc1b471c543c4788b47"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op14-goten-s-side-block-foil.webp",
+      "pixels": 726943,
+      "bounds": [
+        11,
+        143,
+        1049,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "1c82c40512d4b9301b236db1c97a7465f1a3255fe96852a14b6d8f713d1aab9b"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op14-goten-s-side-block-foil.webp",
+      "pixels": 2903056,
+      "bounds": [
+        22,
+        286,
+        2098,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "15763a68150e40756242284a49de57d745949514a87a8b86d4c2ae191616c474"
+    },
+    {
+      "path": "public/assets/cards/baby-op15-goten-s-straight-beam.webp",
+      "pixels": 728951,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "bf370adcd3c69ec4a5a5ccecb3881e8447ef07b6f284f1a9221be80768a43233"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op15-goten-s-straight-beam.webp",
+      "pixels": 2910923,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ac978a06b16f1d53ae327a83529153fe1406c19167132914fa82ba5cd21e745c"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op15-goten-s-straight-beam-foil.webp",
+      "pixels": 718811,
+      "bounds": [
+        14,
+        143,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "63371bb2a0bba91a1a6a8e00c3961c68707e478c5848372eae0d226d9197e1b3"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op15-goten-s-straight-beam-foil.webp",
+      "pixels": 2868578,
+      "bounds": [
+        29,
+        286,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9183ad747eb10c122e4734ec817e3b597a1eacb7777c10f333554393d2db36cf"
+    },
+    {
+      "path": "public/assets/cards/baby-op16-triple-whammy.webp",
+      "pixels": 728921,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ba3368852180c6832e73b3437ff8fbe02bd8dfc28891b793570e978815fe094b"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-op16-triple-whammy.webp",
+      "pixels": 2910842,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "62a2e4ad12d736fd3efd983409977da19726ed19bad76f98ba77d6dc87132b22"
+    },
+    {
+      "path": "public/assets/cards/foil/baby-op16-triple-whammy-foil.webp",
+      "pixels": 727023,
+      "bounds": [
+        12,
+        146,
+        1047,
+        855
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "8a939616d71f513170313538d5855526c574b7606d5fc9323d516f17d5008f87"
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-op16-triple-whammy-foil.webp",
+      "pixels": 2902950,
+      "bounds": [
+        23,
+        292,
+        2093,
+        1710
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "14f4a4f7925dc07c4884cd5c653b8f70be1d3b609e993623a3cb8958f729398c"
+    },
+    {
+      "path": "public/assets/cards/baby-p1-black-machine-gun.webp",
+      "pixels": 767357,
+      "bounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9a8e321fddba0523b5896cebc3226db686b1556947fa646efa57a4aebe6dfa32"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-p1-black-machine-gun.webp",
+      "pixels": 3050961,
+      "bounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "a2f604bb43c7a2808575c5633886f66a08b77e8f95088a55e8a20ed979805293"
+    }
+  ],
+  "encodingDifferencesFromPackage": [],
+  "nativeMastersWithResolvedDependencies": 49
+}

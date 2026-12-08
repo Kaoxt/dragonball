@@ -1,0 +1,88 @@
+[
+  {
+    "number": "M3",
+    "id": "baby-m3-black-broly-blast",
+    "name": "Black Broly Blast",
+    "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m3-black-broly-blast.svg",
+    "sourceMasterSHA256": "03d2f1c0363fbb35f06cbed6cc3c30f2158104b57c0d09a82e0d3b67154ed58d",
+    "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M3.png",
+    "sourceArtSHA256": "9881f61d66db0c6e2c3c9f53067fe02c71a4ee6ea2cfd8b7d415a46a5ab02b17",
+    "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m3-black-broly-blast.svg",
+    "masterMember": "masters/M3.svg",
+    "masterSHA256": "d5c21914122eeb5e7f97e4b59c8eed4def933ca06445361089ac8876bf3180d8",
+    "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M3.png",
+    "artMember": "art/M3.webp",
+    "artMemberSHA256": "5ec2b5a91523e6178ece1abed512fdd8fbb6604daceb7c400f1d000b41728fdd",
+    "artPixelSHA256": "e8752023ea05715a04c36ebee03f4fcf05f9ba963093efd014044cb7dda572bd",
+    "nativeArtSHA256": "2a0abd059b822ebc01911488c177f3287403c7711c74518793a9b21f1d93fae6",
+    "zones": [
+      [
+        14,
+        146,
+        1047,
+        852
+      ],
+      [
+        16,
+        972,
+        1044,
+        1350
+      ]
+    ],
+    "updates": {
+      "rules": {
+        "before": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards. HIT: Your opponent puts a card from their hand on the bottom of their Life Deck.",
+        "beforePresent": true,
+        "after": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards. Your opponent shuffles their hand into their Life Deck and draws the same number of cards.",
+        "afterPresent": true
+      },
+      "designOrigin": {
+        "before": "Original Dragon Ball Online V3 gameplay.",
+        "beforePresent": true,
+        "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+        "afterPresent": true
+      }
+    },
+    "exports": [
+      {
+        "field": "image",
+        "before": "edcf359a5fb824f5b668461633214e06d6b3f6e9d8bb74d5cee6328a46e3bd09",
+        "beforeURL": "/assets/cards/baby-m3-black-broly-blast.webp?v=edcf359a5fb8",
+        "path": "public/assets/cards/baby-m3-black-broly-blast.webp",
+        "width": 1060,
+        "sha256": "8e50198d6fe47bc285399fae4c108ae19cc76af2f875589a48aef6b787279eda",
+        "pixelSHA256": "5a46fea791e58e241638f608b4cdcd536d654fec0cfa001070588b377d4ea06b",
+        "changedPixels": 789724,
+        "changedBounds": [
+          14,
+          146,
+          1047,
+          1227
+        ]
+      },
+      {
+        "field": "downloadImage",
+        "before": "f914e6fa3e2dcb0fe41bbab1d9e063d79f94dda80b6a862bc621814aa36a4149",
+        "beforeURL": "/assets/cards/downloads/baby-m3-black-broly-blast.webp?v=f914e6fa3e2d",
+        "path": "public/assets/cards/downloads/baby-m3-black-broly-blast.webp",
+        "width": 2120,
+        "sha256": "6b9e6df0c2556bfef7727a1e3b012ac2ff015754ba87d334c4a639a181d9e5dd",
+        "pixelSHA256": "8e2e4e295cfefcc33f6bde219eda287250df9e5e23f7accfb9b66634fafc9e73",
+        "changedPixels": 3125246,
+        "changedBounds": [
+          29,
+          292,
+          2093,
+          2454
+        ]
+      }
+    ],
+    "finishGroup": "baby-playable-extras",
+    "personality": false,
+    "openIssue": "Broly’s hair is too green and his lower hand is closed. The print shows pale-gold hair and an open hand.",
+    "proofFiles": {
+      "image": "held/M3/preview.webp",
+      "downloadImage": "held/M3/download.webp"
+    }
+  }
+]

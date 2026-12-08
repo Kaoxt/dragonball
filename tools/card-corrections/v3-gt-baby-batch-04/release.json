@@ -1,0 +1,4075 @@
+{
+  "batchDigest": "15202105a12ea1837d3c89c5db63442f9527bc5151d35af8de813c14fa031b3d",
+  "auditDigest": "8cc8f715eb6c396dcb238f776ac6d53b34ad90280a4c94fd41ed60a2b0235fa8",
+  "historyDigest": "7ca4e217f1ee49a14c1f3625492700ae736f34a7149658df2ab35c7d5f5cdaef",
+  "reviewed": 50,
+  "changes": [
+    {
+      "number": "M1",
+      "id": "baby-m1-a-simple-wish",
+      "name": "A Simple Wish",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m1-a-simple-wish.svg",
+      "sourceMasterSHA256": "403a69a850e2c525af5843c61dd60e31a37ea9378afbecb6bfbca0a179ec5a9f",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M1.png",
+      "sourceArtSHA256": "18d7018d977c000d5ae811426397d087ee7d9e06c2b0c131973cfe54ec57cff5",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m1-a-simple-wish.svg",
+      "masterMember": "masters/M1.svg",
+      "masterSHA256": "838148a74729d3e79af9b03bd263d9a1f30365eb3cbdd38b2cad2c73a43b1a01",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M1.png",
+      "artMember": "art/M1.webp",
+      "artMemberSHA256": "8c0e624a5410231f54d00f3370785d823551e2d46dd2612bc703ecfbb637f580",
+      "artPixelSHA256": "5ffd5d7f2f15927cdcff6812474cd4ead4752878a4219dddd754821203020627",
+      "nativeArtSHA256": "5af6242574247d577e955d064ad1291ef4eb4ce353c41d6104d7dc0a9c61ed93",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 0. POWER: Banish a Dragon Ball you control to search your Life Deck for a card. Put it in your hand, then shuffle your Life Deck. Banish after use.",
+          "beforePresent": true,
+          "after": "Endurance 0. POWER: Shuffle 3 Dragon Balls you control into their owners' Life Decks. Search your Life Deck for a card and put it in your hand. Banish after use.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "6622265a22ae2d757c1cbd2622a3ea67820ee90fce4b685396caeecada69db99",
+          "beforeURL": "/assets/cards/baby-m1-a-simple-wish.webp?v=6622265a22ae",
+          "path": "public/assets/cards/baby-m1-a-simple-wish.webp",
+          "width": 1060,
+          "sha256": "4571bab58180aaacae67dd05759d12be71265c2b933e4c01b8695504b2efee22",
+          "pixelSHA256": "f0185e94e0898183b8698946f41060d92f025cf160ebb343824286e6dc7d9def",
+          "changedPixels": 786604,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "454983e96c737f2c3d974e74a64267664656697ba7db00897fe2dca6a218377f",
+          "beforeURL": "/assets/cards/downloads/baby-m1-a-simple-wish.webp?v=454983e96c73",
+          "path": "public/assets/cards/downloads/baby-m1-a-simple-wish.webp",
+          "width": 2120,
+          "sha256": "1adb4d77cc313fe12615c777411e57aac78c100ca1b6a0478a43e6cfe09c4f0b",
+          "pixelSHA256": "e82a2d89f9a7ced4edc666404feecc5c2b72aa943c5196a6b3c91374a6cc7998",
+          "changedPixels": 3112605,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M2",
+      "id": "baby-m2-baited",
+      "name": "Baited!",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m2-baited.svg",
+      "sourceMasterSHA256": "9d646a8c5dc4564e03a3a8c89067452856a886944a2f6c51cb43d11c1854b3a7",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M2.png",
+      "sourceArtSHA256": "5c43f90a962dab5188df40f60f39d4896e3b5053618db164f1bf1a572650bb5c",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m2-baited.svg",
+      "masterMember": "masters/M2.svg",
+      "masterSHA256": "ddc272a39059ddc6ff9ae10848438f0aaf117a2a30d881b8e92d44235fef2b78",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M2.png",
+      "artMember": "art/M2.webp",
+      "artMemberSHA256": "73bab7a5eb1afa9fe53b73c1eaf6ea3944f62ceafa681990c4424bb3837e9928",
+      "artPixelSHA256": "2b166a3dcbdc9addde419815538d28cf3d34826256f57b5b712553ce7552e03f",
+      "nativeArtSHA256": "25cea8755527a6310486c1b3cd3ffd040673a00e43d9199ed3c705a99842bb8a",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 0. POWER: Name an attack card. The next time your opponent plays a card with that name this Combat, they discard the top 3 cards of their Life Deck.",
+          "beforePresent": true,
+          "after": "Endurance 0. POWER: Name a non-Personality card that can perform an attack. For the rest of Combat, whenever your opponent uses that card, they discard the top 10 cards of their Life Deck.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "6f64c4073e6cd1005779ca14ba6061ea400e6c46b4cbf7a9841a0f5e24f3b20f",
+          "beforeURL": "/assets/cards/baby-m2-baited.webp?v=6f64c4073e6c",
+          "path": "public/assets/cards/baby-m2-baited.webp",
+          "width": 1060,
+          "sha256": "c2f3258570af6a62db645efe0da1a05acde200b53ca7f03da41c92eb4bdd73f2",
+          "pixelSHA256": "60619eafbd1b7af3763455e47fe532c6d08317a03011bbb723891356e99767b3",
+          "changedPixels": 794823,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "77c23a1c23e943ebb050c86ee3baf01635088d381f0f6666b068b7743817bd1a",
+          "beforeURL": "/assets/cards/downloads/baby-m2-baited.webp?v=77c23a1c23e9",
+          "path": "public/assets/cards/downloads/baby-m2-baited.webp",
+          "width": 2120,
+          "sha256": "7797bb14c8fbfd7e108857973563cc4924577cd130aa9501e1c4b3abc0550f91",
+          "pixelSHA256": "9cffc5ddfbdd5da83799c4d650bf65b054929d83dbdfd6d4ad8f43b34b2cae1c",
+          "changedPixels": 3141564,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M4",
+      "id": "baby-m4-black-diamond-throw",
+      "name": "Black Diamond Throw",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m4-black-diamond-throw.svg",
+      "sourceMasterSHA256": "b22e6e74c1b4a42c2a5a428112d619f1dcbfe6b7385f1cad1bcf9af6f6964aeb",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M4.png",
+      "sourceArtSHA256": "8c72fa8d3016babcff3b0233034b66e8789c1694a7304a15574aea629b88bcec",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m4-black-diamond-throw.svg",
+      "masterMember": "masters/M4.svg",
+      "masterSHA256": "679f0978c32b743913a6cee4f9223b6ce62dd6a14c5d8b5ab511bec233a86ee1",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M4.png",
+      "artMember": "art/M4.webp",
+      "artMemberSHA256": "bceabd4650c8dc5524b10466bc3c10fb49253e8e33ef3fcf8201fbaa2d891dc1",
+      "artPixelSHA256": "1618f6584739ff1b64f0ced9ac1863518abd09d3577adc691f5f8e4d22757d4a",
+      "nativeArtSHA256": "7300080fb354a411a5762c0cc75c4b6e9abe89d8844ca707cfe31dad76c46bbb",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent reveals their hand. You may put a Setup from it on the bottom of their Life Deck.",
+          "beforePresent": true,
+          "after": "Endurance 1. Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent discards a random card from their hand.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "6bfba6c2558f071f37e30d1b6a195123a8557c6008d779ef181b4bade6907f48",
+          "beforeURL": "/assets/cards/baby-m4-black-diamond-throw.webp?v=6bfba6c2558f",
+          "path": "public/assets/cards/baby-m4-black-diamond-throw.webp",
+          "width": 1060,
+          "sha256": "15f996367289adfa5f5e99d8abd395f6085e21aaf0c139aa418055549757e8cb",
+          "pixelSHA256": "1bd6072e0dc3409d724fd56ea538fbe54f349d1d7d62b0bc0994dc5af79eaaf3",
+          "changedPixels": 755744,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1227
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "143ea59655aa00f5cc5e89927748b4e7e3af86e2884a9d69e1f62c9fb431746f",
+          "beforeURL": "/assets/cards/downloads/baby-m4-black-diamond-throw.webp?v=143ea59655aa",
+          "path": "public/assets/cards/downloads/baby-m4-black-diamond-throw.webp",
+          "width": 2120,
+          "sha256": "a24810a7e27a6887b62d25d1cdd75154c58b88711ba1b27754de88e4fca32432",
+          "pixelSHA256": "287b3c34b2d0db452b5c429d3c592b5a59698cfc0eb461df4f3111d9b4e78aba",
+          "changedPixels": 3006853,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2454
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M5",
+      "id": "baby-m5-black-leapfrog",
+      "name": "Black Leapfrog",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m5-black-leapfrog.svg",
+      "sourceMasterSHA256": "9a3b4cd7882b67cfb4252b99c6dd6c7a1f4426c7318ecadff81fadb8389c3b0d",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M5.png",
+      "sourceArtSHA256": "4853e65b90532ecd5b7a566ea7dd5e50062ecaf84a8447536e1ebbd19bca9d8e",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m5-black-leapfrog.svg",
+      "masterMember": "masters/M5.svg",
+      "masterSHA256": "c3d6c196d14debd0d101d3d8fb4bb2ed181a4866ffd6933985c6d2e2878d8702",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M5.png",
+      "artMember": "art/M5.webp",
+      "artMemberSHA256": "197f185ec2addafd0a113246a0926eab0903f4a246011cfeb79c38f205edebff",
+      "artPixelSHA256": "31480f36e2e191e748b9925fdb530fac485692e139dd2656fd5e7651372e24a3",
+      "nativeArtSHA256": "b03e1a11196941575f7cc0b486f9dd3b7c8001a47b47ca61549a7e17c0a75046",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Stops a physical attack. You may discard a Black card from your hand to discard one of your opponent's Drills.",
+          "beforePresent": true,
+          "after": "Endurance 1. Stops a physical attack. Discard one of your opponent's Drills in play.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "f04c636f2b1fde2dadc8f3baf6bf75ba7add13f24e7bc86b90ac2eea33989c94",
+          "beforeURL": "/assets/cards/baby-m5-black-leapfrog.webp?v=f04c636f2b1f",
+          "path": "public/assets/cards/baby-m5-black-leapfrog.webp",
+          "width": 1060,
+          "sha256": "7111ce0b9006932137d56772060c9b493ded6c19446d8250682bab64de0ce1cf",
+          "pixelSHA256": "de5e24d5691e76f8ec17b548557af93a918dc86da47da04adcdb896e6578c843",
+          "changedPixels": 760105,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "044baa74a5ff0bd9b5c00867127291251190451bf4ef341354a8e1941c8bc218",
+          "beforeURL": "/assets/cards/downloads/baby-m5-black-leapfrog.webp?v=044baa74a5ff",
+          "path": "public/assets/cards/downloads/baby-m5-black-leapfrog.webp",
+          "width": 2120,
+          "sha256": "f958230a9f57b5a513ea2b504bad9de4526973055ff5bf9e4fb8f39f573dd396",
+          "pixelSHA256": "0eaffe0b8a01a7cd30a6c74dd12c14b7fb149f6f61f72f834055c7c52c84830a",
+          "changedPixels": 3023411,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M6",
+      "id": "baby-m6-black-torture-hold",
+      "name": "Black Torture Hold",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m6-black-torture-hold.svg",
+      "sourceMasterSHA256": "2d19c5861cb9736382c1d6e49dd18052bd953fb547e61eb26d7dd5373d6fbbd2",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M6.png",
+      "sourceArtSHA256": "9ee95ead72dd7a49fbbb312ee4e5b557c2020656aba935e71897a74d8bfc56bb",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m6-black-torture-hold.svg",
+      "masterMember": "masters/M6.svg",
+      "masterSHA256": "b564bb8262536e0326be3244fcfb0cc372b4ba3d9de1aed291a17e3acdbbef9b",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M6.png",
+      "artMember": "art/M6.webp",
+      "artMemberSHA256": "f0d12790c4308aea72b8c26323fb307d835efc08cfcb8b41636a89d674341be9",
+      "artPixelSHA256": "82c227dc5cd6090eaef371a377de44da2917f853e16dc524c74dd25923ed1f04",
+      "nativeArtSHA256": "d0ffb18aae5b5d1817a3454fed255d8a1e282cd92d926b7c739ce5a83dba4496",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Physical attack. DAMAGE: AT +3 stages. HIT: Name an Event. Your opponent cannot play a card with that name during their next action this Combat.",
+          "beforePresent": true,
+          "after": "Endurance 1. Physical attack. DAMAGE: AT +3 stages. Empower 3. HIT: Name an Event. Search your opponent's Life Deck for every copy of that Event and banish them.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "8a6db51304d3efd8e6e52a87ced378a81428beb9f1636906330e7babd4800e77",
+          "beforeURL": "/assets/cards/baby-m6-black-torture-hold.webp?v=8a6db51304d3",
+          "path": "public/assets/cards/baby-m6-black-torture-hold.webp",
+          "width": 1060,
+          "sha256": "e245a77d42206b4580526861f9779515d1763a5da369ebe8d7b2d5f0a7241999",
+          "pixelSHA256": "eb6d17a5cdd2fd704d73757f6631963d99126861839163eac92a352265e17e36",
+          "changedPixels": 776054,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "e2439f0a5f98f3ab14c4c3df49d50cec529472597c1bc6a3adb31cba7b5a3a7e",
+          "beforeURL": "/assets/cards/downloads/baby-m6-black-torture-hold.webp?v=e2439f0a5f98",
+          "path": "public/assets/cards/downloads/baby-m6-black-torture-hold.webp",
+          "width": 2120,
+          "sha256": "dbd6b29d36501c81ae6811164a09226d2f904fdb5dcd01c5b039e724e8070a60",
+          "pixelSHA256": "99add1eed9076cd242b03c915756907166dce2e7e3f5645d9189bebd9794909d",
+          "changedPixels": 3075209,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M7",
+      "id": "baby-m7-blue-accelerated-volley",
+      "name": "Blue Accelerated Volley",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m7-blue-accelerated-volley.svg",
+      "sourceMasterSHA256": "23cf8376545cf3c559ad3d22d6365828a30d4bef588f459f8b7c9ef543d82d2d",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M7.png",
+      "sourceArtSHA256": "41537bc88870484577fe4788ebfd68a88051273161f77ee541c0b20cb3eb53ed",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m7-blue-accelerated-volley.svg",
+      "masterMember": "masters/M7.svg",
+      "masterSHA256": "f7de3c394a8034754b7b3dfca49d120e70e0282653f312765736139e4f7081a9",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M7.png",
+      "artMember": "art/M7.webp",
+      "artMemberSHA256": "ed385474d7b0ecb07a9ab5eada32b7cae4b7f09ce1b355d57f250ac0ee8d2ac3",
+      "artPixelSHA256": "e7c2eaea4fc57bc7c6adab18cf71776202c4f164d15cf955c57582ad8dbe22b8",
+      "nativeArtSHA256": "1688117cd1a33fe81a5bb432578e98e76105b3ded15940e90520e532a725214b",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 9 life cards. HIT: Raise your MP 1 stage for each Dragon Ball you control.",
+          "beforePresent": true,
+          "after": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 9 life cards. This attack deals +3 life cards for each Dragon Ball you control.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "0fa7315f229c447380978245e9deee9fe49459477a5db4629ad17d766e70b33d",
+          "beforeURL": "/assets/cards/baby-m7-blue-accelerated-volley.webp?v=0fa7315f229c",
+          "path": "public/assets/cards/baby-m7-blue-accelerated-volley.webp",
+          "width": 1060,
+          "sha256": "89c25ae6a3cf20d0a69d8263dbc05bdde7e8ee7754e65f2ab494ead272970820",
+          "pixelSHA256": "fb2f8f8f7a821eba7f01ac17ce2fb3cd7f95a534d8c26fa30dc03ef0fc8f1439",
+          "changedPixels": 787793,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "a00e7b5cd439a089b2c9afaf2d3aa942b4f08d91ef4396302284700c6f5b8342",
+          "beforeURL": "/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp?v=a00e7b5cd439",
+          "path": "public/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp",
+          "width": 2120,
+          "sha256": "fed377009ff930ff87298e18f02d51b49135cd51bf50a6e4778a37c18509dc7a",
+          "pixelSHA256": "5f3e5373ffc93050228555a19d13abf0be2809314c51e326119dff885594725d",
+          "changedPixels": 3121728,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M8",
+      "id": "baby-m8-blue-bone-crusher",
+      "name": "Blue Bone Crusher",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m8-blue-bone-crusher.svg",
+      "sourceMasterSHA256": "f3d4c344488936d26a278ca9dd46441107857e7798c57a6de7f53296e48460a1",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M8.png",
+      "sourceArtSHA256": "c2fbcfabb9ce4a1ea946305b4e71c559468542409dc56be1314f6caae2aa8e46",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m8-blue-bone-crusher.svg",
+      "masterMember": "masters/M8.svg",
+      "masterSHA256": "7c4631005b0d7577beda64b749763b88fa425f6b313aa22c527f17668969166c",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M8.png",
+      "artMember": "art/M8.webp",
+      "artMemberSHA256": "628511f28e225dca55a61eb928332c0e09dc57e4f9815c1f5ca05892426d0fe9",
+      "artPixelSHA256": "e1f7e85603ebd2dc66ce2d0ad329a1bcc26ee3dc701e787d381d15aade4bc11f",
+      "nativeArtSHA256": "877810ed03f65fe494c1778737f8bf13e56d29a357fcc75bca43d356b8b05d05",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Physical attack. DAMAGE: 8 stages. HIT: If your opponent lost at least 4 stages to this attack, discard one of their Setups.",
+          "beforePresent": true,
+          "after": "Endurance 1. Physical attack. DAMAGE: 8 stages. HIT: If this attack dealt at least 4 life cards of damage, discard up to 3 Setups or Drills in play.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "53a0fa270d0cd4190a8f521c924a974db044cde589bedd6fdc8057d6140ce903",
+          "beforeURL": "/assets/cards/baby-m8-blue-bone-crusher.webp?v=53a0fa270d0c",
+          "path": "public/assets/cards/baby-m8-blue-bone-crusher.webp",
+          "width": 1060,
+          "sha256": "11f8a211ffef73bc6f8d9265658c423d5392bb594109e1f7420be59645d3fe11",
+          "pixelSHA256": "dc5b9f574f0d66b6050c49f6c7c4274d54b49dbb361c0a2d4842e6755c2fb153",
+          "changedPixels": 769007,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "e4fc11522a523c78d841a31931384fabfe3c6deb59627ca33e993a12ffeae9ec",
+          "beforeURL": "/assets/cards/downloads/baby-m8-blue-bone-crusher.webp?v=e4fc11522a52",
+          "path": "public/assets/cards/downloads/baby-m8-blue-bone-crusher.webp",
+          "width": 2120,
+          "sha256": "bb82055ab91f044f77c7cb857e3f8cd20bdf5b2a9112b549ad26260a17c1e52f",
+          "pixelSHA256": "85f3cc173a18df26c4e85dd1cb41e1241edc883887c4fc91099195d6af39d5b3",
+          "changedPixels": 3050356,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M9",
+      "id": "baby-m9-blue-careen",
+      "name": "Blue Careen",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m9-blue-careen.svg",
+      "sourceMasterSHA256": "51768abe152755b61ba7b1fcd26fb86f77a1e3d9c5a50edee3ec8c0a0f4373ae",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M9.png",
+      "sourceArtSHA256": "7ab8058d4b396ddd7c1cbd6a42bb33b23e9e0c6d5cbc36f129ce3e7bca59edd6",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m9-blue-careen.svg",
+      "masterMember": "masters/M9.svg",
+      "masterSHA256": "415270d360f6053cfc20e4efd3215cc80c0bb7c108fdbe4916241c0561f55e43",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M9.png",
+      "artMember": "art/M9.webp",
+      "artMemberSHA256": "c2f5b06e940521a1815b712e6dbdd3ce5fb5b297c0bb251b05d8563f19f0715e",
+      "artPixelSHA256": "3f86b420f8092064b1275409fccfc210295ce1315f30f877468d113361925046",
+      "nativeArtSHA256": "401af62a8fc9c4d35dd45d201006d32c0b08cbeb0fdc4d0795c75db701c0aa68",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Prevent up to 7 stages of damage from a physical attack. If you prevent all its stage damage, lower your opponent's anger 1 level.",
+          "beforePresent": true,
+          "after": "Endurance 1. Prevent 7 stages of damage from a physical attack. Discard one of your opponent's Setups in play.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "3736ef1bc488bcd6bacb514b3841fb47ba7683cdd1311c3a09d44b9758ae37b5",
+          "beforeURL": "/assets/cards/baby-m9-blue-careen.webp?v=3736ef1bc488",
+          "path": "public/assets/cards/baby-m9-blue-careen.webp",
+          "width": 1060,
+          "sha256": "4a1d3895ffd566ccb0d26bc143cbd0ba251011b18d01e98fc85ceb15984136d4",
+          "pixelSHA256": "29831e772a021553e7346836e481b4bfaee5501163e8f8f8a8a65fb72762f510",
+          "changedPixels": 783306,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "6511e9e0fcf623ba69575d019fe680ccb7adb57c9987ed33d1dee42105cc57aa",
+          "beforeURL": "/assets/cards/downloads/baby-m9-blue-careen.webp?v=6511e9e0fcf6",
+          "path": "public/assets/cards/downloads/baby-m9-blue-careen.webp",
+          "width": 2120,
+          "sha256": "b4ed92f964963f68409931013b8966454f342cc96891c9b7fe558af6728586e3",
+          "pixelSHA256": "82f47cdae1a0c1d764eefb7822dfde670ceb42b24809d1808138404c76be3659",
+          "changedPixels": 3104896,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M10",
+      "id": "baby-m10-blue-overhead-catch",
+      "name": "Blue Overhead Catch",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m10-blue-overhead-catch.svg",
+      "sourceMasterSHA256": "0a74d608e938323ab77c149143d3248ae8129bf178206634481f3c3f1cad78ca",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M10.png",
+      "sourceArtSHA256": "0f012132eb19b0801c62f31690fa0391d6583c52ee1afcc6caf8fefd116daad6",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m10-blue-overhead-catch.svg",
+      "masterMember": "masters/M10.svg",
+      "masterSHA256": "2942fd68f62c23390b1212ac8d3502e1bbe8c69f5dbac136b15c4743176a3a12",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M10.png",
+      "artMember": "art/M10.webp",
+      "artMemberSHA256": "913c7f46dc3466157095a625d9374da5ef30c682da37ef1c564b2f367ffe4c60",
+      "artPixelSHA256": "226bd7a7d562248cef0f0817bb70a6ebe4b2c8abc4056e1de10074d68016e7cd",
+      "nativeArtSHA256": "0dce98bf78dbb4798484ad218a31e40caf9119ddfc6ce0fb6e52f970ee7f0a2e",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Prevent up to 7 stages of damage from a physical attack. If your MP is still at 0 stages afterward, draw a card.",
+          "beforePresent": true,
+          "after": "Endurance 1. Prevent 7 stages of damage from a physical attack. Draw a card.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "e57a8eb0c6bf8f16ac1d78df6d6a72e672da5d53ff690ff8b94e30437fb55412",
+          "beforeURL": "/assets/cards/baby-m10-blue-overhead-catch.webp?v=e57a8eb0c6bf",
+          "path": "public/assets/cards/baby-m10-blue-overhead-catch.webp",
+          "width": 1060,
+          "sha256": "8cb658693b0fa966b6a0025a512ce9141238b913bc1aa48db7784c847b787838",
+          "pixelSHA256": "5fbaf03f8d23860c0e3e3d6d3aba09c8fb17159712068f4415c0a7426df8c8cb",
+          "changedPixels": 773569,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "9e98681e00afe085427b64a990b837403fc6485350b4420ec5ca1448925c73b4",
+          "beforeURL": "/assets/cards/downloads/baby-m10-blue-overhead-catch.webp?v=9e98681e00af",
+          "path": "public/assets/cards/downloads/baby-m10-blue-overhead-catch.webp",
+          "width": 2120,
+          "sha256": "530b0e79dde5bcc3183ae4b209d91ec6106512efe22a72a5d1264c96ab441579",
+          "pixelSHA256": "1f7520e1d35b3342ece8a7f5386d439eb6afad1142bcd7ad0241bdaae949524b",
+          "changedPixels": 3070207,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M11",
+      "id": "baby-m11-broly",
+      "name": "Broly",
+      "sourceMaster": "tools/card-corrections/v3-gt-personality-placement/site/baby-m11-broly.svg",
+      "sourceMasterSHA256": "0be902929db9a813f980bf4a99c4df1acb16ae69614d28ede5e06ec508f0e43f",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M11.png",
+      "sourceArtSHA256": "050860d49e6661d5904516f0755921fe9a4fa3e0ba9f8cc24415767c887c657f",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m11-broly.svg",
+      "masterMember": "masters/M11.svg",
+      "masterSHA256": "e1721a73d389e05dedc1fc077c3d4d018ce0321bc428e34ab7cb8a3a230fe36f",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M11.png",
+      "artMember": "art/M11.webp",
+      "artMemberSHA256": "81df84536e34d3bdbacc26f7517016b319d41112d2daf490476170861dd3284d",
+      "artPixelSHA256": "5cb56e392cc761c2ce0fb2bb051322328e9872af10bf36a37b9e467030b72107",
+      "nativeArtSHA256": "13aec0f854cee9d9fa1054a771c1588f03a2efedd909867ed3d6127a5a09ff94",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Physical attack. DAMAGE: AT +6 stages and 1 life card. HIT: Reveal the top card of your Life Deck. If it is Saiyan, put it in your hand.",
+          "beforePresent": true,
+          "after": "Physical attack. DAMAGE: AT +6 stages and 1 life card. If the top card of your discard pile is Saiyan, discard a Setup or Drill in play. If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "580fc3d3835f9a5cea5856e6f5c4ae58369b7e82b337815d231c114861865136",
+          "beforeURL": "/assets/cards/baby-m11-broly.webp?v=580fc3d3835f",
+          "path": "public/assets/cards/baby-m11-broly.webp",
+          "width": 1060,
+          "sha256": "0d8d3cf6543b1b1e8853a75129d5f17422f835efe6f526e0573592a67482dc97",
+          "pixelSHA256": "d2f05d1cb34461943574c07296fc0ef3d1bc5c31f44ca7dc3d5589172dfe0798",
+          "changedPixels": 651641,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1293
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "c15e98f85125a57caa1db7948df28952b2553a4bf22e92e839f186b014f1e83d",
+          "beforeURL": "/assets/cards/downloads/baby-m11-broly.webp?v=c15e98f85125",
+          "path": "public/assets/cards/downloads/baby-m11-broly.webp",
+          "width": 2120,
+          "sha256": "640da677acc2b09f9dad1a802e68e9b064b165d24ffb96b92c745259d6b38c1e",
+          "pixelSHA256": "c09682896b58034a6a2614f3d77fc47011fa0d065982e47f892667e922e77518",
+          "changedPixels": 2562526,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2586
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": true
+    },
+    {
+      "number": "M12",
+      "id": "baby-m12-broly",
+      "name": "Broly",
+      "sourceMaster": "tools/card-corrections/v3-gt-personality-placement/site/baby-m12-broly.svg",
+      "sourceMasterSHA256": "9b767d15725c667b8effce6cb440aa6cc2bbd7b1143b8f7243427162ababc7d1",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M12.png",
+      "sourceArtSHA256": "fe2213007f68a50d1a79c4ba825dee78da474d1e830480bc6acafde6587055f3",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m12-broly.svg",
+      "masterMember": "masters/M12.svg",
+      "masterSHA256": "19fc5a1cbc808e4be0b133d0c2ae3148bca423f4625141024fe273d422f0a760",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M12.png",
+      "artMember": "art/M12.webp",
+      "artMemberSHA256": "a0e387dc1bb54586caa8f93c8bf1d4727eb64671ba836d9fc6521caafd98ccfd",
+      "artPixelSHA256": "d160a0d52b4d1dbdb8b69b3b454e6d4286692fee8946764f7d91a0da9443500a",
+      "nativeArtSHA256": "5562bcb48e0555bbb0950382a3fc913203554e76b543665588be8a1bb7c2e5c9",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Energy attack costing 6 stages. DAMAGE: 15 life cards. HIT: You may banish a Saiyan card from your discard pile to draw a card.",
+          "beforePresent": true,
+          "after": "Energy attack costing 6 stages. DAMAGE: 15 life cards. If the top card of your discard pile is Saiyan, your other attacks deal +5 stages and +5 life cards for the rest of Combat.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "11a42287d474ba7f8c6437ad4226322520f382efac049161dc7088f0b50ac286",
+          "beforeURL": "/assets/cards/baby-m12-broly.webp?v=11a42287d474",
+          "path": "public/assets/cards/baby-m12-broly.webp",
+          "width": 1060,
+          "sha256": "71f1c5eeba627f6768f23fa1739a7634d406f090df59065bf6eacf3f821c4323",
+          "pixelSHA256": "4b4f88e9c1a390570bbe06a378e70b9d576e3bba412260150c8f369c338893bc",
+          "changedPixels": 624801,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "979e82ee785cb7f614cb394eed22d7f3a865ce3aeb50fc8dd01023ca25279ba7",
+          "beforeURL": "/assets/cards/downloads/baby-m12-broly.webp?v=979e82ee785c",
+          "path": "public/assets/cards/downloads/baby-m12-broly.webp",
+          "width": 2120,
+          "sha256": "cd7016f2b051d01975247a812f160d4ee30ea30b74dfe05d5328af9d6571b735",
+          "pixelSHA256": "7dc3ffecbbabaa27b71d30aa798a89fb96caa0fb190c787e0316e87d6af5dcbc",
+          "changedPixels": 2467741,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": true
+    },
+    {
+      "number": "M13",
+      "id": "baby-m13-broly",
+      "name": "Broly",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m13-broly.svg",
+      "sourceMasterSHA256": "72e2a95cf5b7796b6a6bdfc9b4bd53ec490a1a061e7d60da0dfb9c84d2d687f7",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M13.png",
+      "sourceArtSHA256": "09933a1a19d4a61ec6032374f41d0a7de21559e64658852a291b0311015d1499",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m13-broly.svg",
+      "masterMember": "masters/M13.svg",
+      "masterSHA256": "69c612288cee48efa19a0cf627f35544119b12aa47f09dcd337c6146b4922490",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M13.png",
+      "artMember": "art/M13.webp",
+      "artMemberSHA256": "cabe5ee5a6fcedeff48a77b18455afdd5fef165cf811a176d69f3a7a96b6f79e",
+      "artPixelSHA256": "9e20d270ba70150e82403aed1eba26d9865f939175b9733aa996b366e91d6367",
+      "nativeArtSHA256": "2bdaee91319e7b04c9b3a216b4a79b388061ba3cd49934d4a7aee0f1500a1165",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Physical attack. DAMAGE: AT +6 stages. HIT: Your next physical attack this Combat deals +3 stages of damage.",
+          "beforePresent": true,
+          "after": "Physical attack. DAMAGE: AT +6 stages. Your attacks deal +3 stages for the rest of Combat.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "0a508852a2e7fed0f234f7d256ee9afa3b10dec9ba5249fa98c8b86500d0a7af",
+          "beforeURL": "/assets/cards/baby-m13-broly.webp?v=0a508852a2e7",
+          "path": "public/assets/cards/baby-m13-broly.webp",
+          "width": 1060,
+          "sha256": "a4777424a9f37f8aa5dd429040607b1455656b2f188a17eba940c63d18d70a13",
+          "pixelSHA256": "6219501d0020257785072a80d22c492566ca5356852458631ab3348225c0c119",
+          "changedPixels": 619731,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "2f928f5b94087dae5ead7a71dd68887d965dcb694123aa2b8615fb8f2309dc4d",
+          "beforeURL": "/assets/cards/downloads/baby-m13-broly.webp?v=2f928f5b9408",
+          "path": "public/assets/cards/downloads/baby-m13-broly.webp",
+          "width": 2120,
+          "sha256": "8dea4ab6ea8d86b7c7eff763bf06559902c7b4764fa45ea505ab36990ee42853",
+          "pixelSHA256": "81a5afa4edadf604892d70407787de05e2e53e0597dc0baa882c1b091c7bcac7",
+          "changedPixels": 2449354,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": true
+    },
+    {
+      "number": "M15",
+      "id": "baby-m15-broly",
+      "name": "Broly",
+      "sourceMaster": "tools/card-corrections/v3-gt-personality-placement/site/baby-m15-broly.svg",
+      "sourceMasterSHA256": "37869af0e93e42332c8997e6d7c9512ae91b6fa75df55a0df973c3f62b696ff1",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M15.png",
+      "sourceArtSHA256": "a0b40fe46770bd5d7a5cb533df0b352785f24bd6e57ac9df58171df0f36bfe05",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m15-broly.svg",
+      "masterMember": "masters/M15.svg",
+      "masterSHA256": "28705cb24c943a948e5c274933c007ef75b3d89a576a9a504c621bc998f14fd3",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M15.png",
+      "artMember": "art/M15.webp",
+      "artMemberSHA256": "0dcd1cfb60140c5bde125443578dcb30888d0d798ff729a50fb850ef1906f97b",
+      "artPixelSHA256": "ad60d98f8b7e2ee65bdb0a8a6f70e55b2efeb845d1f4ba71c40ea219dbb0fd04",
+      "nativeArtSHA256": "e437d0d0e40d2dff88845e4de059d0c3324b58a73b4d67208c0570f4413a7b2b",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Energy attack costing 4 stages. DAMAGE: 15 life cards. HIT: You may return a Saiyan Drill from your discard pile to your hand.",
+          "beforePresent": true,
+          "after": "Energy attack costing 4 stages. DAMAGE: 15 life cards. If Broly is your MP, you may banish 10 cards from your discard pile to advance a level as if it were your Power Up Step. HIT: Discard a Setup or Drill in play. Your attacks deal +3 life cards for the rest of Combat.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "6c64e5cbb9b4cecc298f0024be52c5a1b3f8348267937d3c3a19a0d62688065c",
+          "beforeURL": "/assets/cards/baby-m15-broly.webp?v=6c64e5cbb9b4",
+          "path": "public/assets/cards/baby-m15-broly.webp",
+          "width": 1060,
+          "sha256": "6cb60e2e2ae5fb92bc56bad31217580b17a4072fb33ae190e8a06cb42eaf9c8a",
+          "pixelSHA256": "ae9c88a97c5e1c88d58679042b636f8d48299e27f840b0ccc5829e3e5aaecb93",
+          "changedPixels": 648327,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1283
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "62a3c0908ecb2d2051a3cea99b50dd302efd97a694d4ac2111bde7d913b95031",
+          "beforeURL": "/assets/cards/downloads/baby-m15-broly.webp?v=62a3c0908ecb",
+          "path": "public/assets/cards/downloads/baby-m15-broly.webp",
+          "width": 2120,
+          "sha256": "83da18aea77c27afba3a29d569d7cd4dc3cf966ab6f3329d041569a12e820261",
+          "pixelSHA256": "b587e7014c9129fc94734f4bc83aa0c4773a19962d5568c5826ebee786a1b0de",
+          "changedPixels": 2551287,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2566
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": true
+    },
+    {
+      "number": "M16",
+      "id": "baby-m16-broly-s-dashing-punch",
+      "name": "Broly's Dashing Punch",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m16-broly-s-dashing-punch.svg",
+      "sourceMasterSHA256": "4bbbce86cb5e5f0a58f63934d059f2b9bc65998ddb7cbea1c3d9dae8b60ddcf1",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M16.png",
+      "sourceArtSHA256": "1fbd6da342c639da98b1d93039358afebe97dc72e146c299f6f442c828e797fa",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m16-broly-s-dashing-punch.svg",
+      "masterMember": "masters/M16.svg",
+      "masterSHA256": "710d7f80e552a0e6d56f0c4156b3407f6f0fca73fe4c1bfd335db7a04a59c07c",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M16.png",
+      "artMember": "art/M16.webp",
+      "artMemberSHA256": "8aa3068b97e6253758ebdf00e4adf71be5820b462073043cbd478d9df0d8c60f",
+      "artPixelSHA256": "ff423fb77bc52b527a6ea6c3159156fbd55aac4f4919679b4d9d49d99d2284df",
+      "nativeArtSHA256": "0d9e4260304b41d60479d9f8c040ad83753616045b38d9f26481099a58815b1b",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 0. Physical attack. DAMAGE: AT +5 stages. HIT: Banish the top card of your opponent's discard pile for each life card they lost to this attack.",
+          "beforePresent": true,
+          "after": "Endurance 0. Physical attack. DAMAGE: AT +5 stages. Banish any life cards of damage dealt by this attack.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "3171e10a7040061b3fc845397bf30795e2d845d0abd5d2976d9e4d4c308cace5",
+          "beforeURL": "/assets/cards/baby-m16-broly-s-dashing-punch.webp?v=3171e10a7040",
+          "path": "public/assets/cards/baby-m16-broly-s-dashing-punch.webp",
+          "width": 1060,
+          "sha256": "cf8a6a33790fdd4198d151aed908a8db4b4e20a390faad7b8c3985247bfa02a7",
+          "pixelSHA256": "9a1a54de85fd158c75d0066a80793b843ab3366046f5873b0d2030b376cbf459",
+          "changedPixels": 772766,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "d556e43e8f4f6e9ebaed58b87f1867b0347125434ced5e403af1369d88eeebeb",
+          "beforeURL": "/assets/cards/downloads/baby-m16-broly-s-dashing-punch.webp?v=d556e43e8f4f",
+          "path": "public/assets/cards/downloads/baby-m16-broly-s-dashing-punch.webp",
+          "width": 2120,
+          "sha256": "c901f5eb658a2651db4c80bd4fa8c488d9c3b0e020a52e2fad429bf347d98642",
+          "pixelSHA256": "affdca2ca27f00bae3d8b48a7e3740c60b2490a31038899bdd86b8332a792ce5",
+          "changedPixels": 3067713,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M17",
+      "id": "baby-m17-crazy-ritual",
+      "name": "Crazy Ritual",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m17-crazy-ritual.svg",
+      "sourceMasterSHA256": "3ecb5a72822ba558c9a83ba7e5f3dd735d502e5e2103077f87a4909d38ab9ab4",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M17.png",
+      "sourceArtSHA256": "ac64910f3fea221af3f9b537248db337b96f725c66b13189ea56c46f7085400e",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m17-crazy-ritual.svg",
+      "masterMember": "masters/M17.svg",
+      "masterSHA256": "2dae8b35bf563062ed57d472a306ef03474629f4715d2ff3b41f113079c7f41a",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M17.png",
+      "artMember": "art/M17.webp",
+      "artMemberSHA256": "344264149f3024a53c7e3ee06575f52f2db8f4d7e3475c2b7983af0ad510e0f8",
+      "artPixelSHA256": "26f83b5676a749cd3169ec8456455a3d0a79de3570259320a24f3e5689a02d0a",
+      "nativeArtSHA256": "ed1213d2ca2df5267cd354627f3eceb8409b3b305214000486babcf1fb2a352f",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 2. Stops any attack. If you control a Dragon Ball, raise your MP 2 stages and discard a card from your hand.",
+          "beforePresent": true,
+          "after": "Endurance 2. Stops any attack.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "c48b3e6c5f4eeaa86d198d45ca4db5671a8fde1deff8262088534e0ba878da9f",
+          "beforeURL": "/assets/cards/baby-m17-crazy-ritual.webp?v=c48b3e6c5f4e",
+          "path": "public/assets/cards/baby-m17-crazy-ritual.webp",
+          "width": 1060,
+          "sha256": "9ad4e1305e8419d164a7450021c49caa833f13b7d2729dcc8285524c35f2bc2f",
+          "pixelSHA256": "8dd1af4d53f47e026f122a18592f2bb7c8549de741a97629fbd7d4c261c5a5b5",
+          "changedPixels": 757130,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "dd697929858f072cd353272c50a09d9edd199edd54413304e50de4580e54a396",
+          "beforeURL": "/assets/cards/downloads/baby-m17-crazy-ritual.webp?v=dd697929858f",
+          "path": "public/assets/cards/downloads/baby-m17-crazy-ritual.webp",
+          "width": 2120,
+          "sha256": "002e57f48afdf3cdc5c023de4666c2901d64480af32af2576e295276fdb493d9",
+          "pixelSHA256": "48bb4f162840b1d81867cd545f3e73a5d08a33c2a6d365d4bab75f91ea88c536",
+          "changedPixels": 3015089,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M19",
+      "id": "baby-m19-frightened",
+      "name": "Frightened",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m19-frightened.svg",
+      "sourceMasterSHA256": "d26b1ba8a564392d44c0430ad393f6dd07d757d3adb338c892d55bd15e263ad3",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M19.png",
+      "sourceArtSHA256": "66bc20ec1f9e7cb2f6a549f16ec29050da7e894e05214b721a1e3daadf710ad8",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m19-frightened.svg",
+      "masterMember": "masters/M19.svg",
+      "masterSHA256": "a0c3a9e81c972a05cde46c8938a70fae2bb07d0a1678e151476101a4a6d06290",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M19.png",
+      "artMember": "art/M19.webp",
+      "artMemberSHA256": "abc500310f4a6100db718f8f8f7758d73b257b06a46b1c01f76f1b9b1834ada4",
+      "artPixelSHA256": "4f54cfd67b8528d04c26850719e43b25860dba4638be552de8df379423cd0477",
+      "nativeArtSHA256": "b5c3f34ae880ee9607c4664b5abed57918dc2adc2fcc9ef8598d7d7a4d87d2be",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 2. POWER: Lower a personality 3 stages. If it reaches 0 stages this way, your opponent chooses and discards a card from their hand.",
+          "beforePresent": true,
+          "after": "Endurance 2. POWER: Choose a Personality to lose 5 stages, to a minimum of 0.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "d7ad2e0cf4325ac396f431189c5665c9a80e99ffda2412b12290139610089aeb",
+          "beforeURL": "/assets/cards/baby-m19-frightened.webp?v=d7ad2e0cf432",
+          "path": "public/assets/cards/baby-m19-frightened.webp",
+          "width": 1060,
+          "sha256": "e1c639f5cfc38bb6427820308e769c1ab3ec392109ccd6862270118365ae2753",
+          "pixelSHA256": "9f8539a54632a0ec325f4ec2a77075d3490734348d1a6d867ccbe9e1a7113e98",
+          "changedPixels": 783263,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1227
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "c35f26ca60685456ef4e6e8a3b5f6efbe621ad2323ae11ba15970ab8a4acdf7c",
+          "beforeURL": "/assets/cards/downloads/baby-m19-frightened.webp?v=c35f26ca6068",
+          "path": "public/assets/cards/downloads/baby-m19-frightened.webp",
+          "width": 2120,
+          "sha256": "f57eba1be58f8e8cb4c6a8f22109a7bbb0a67108236a280956c3c1077fe23714",
+          "pixelSHA256": "0a78d6800fd3135ce679a25c5f581b2c17059e34107fdba4b6192e988bcdf143",
+          "changedPixels": 3106669,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2454
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M20",
+      "id": "baby-m20-krillin",
+      "name": "Krillin",
+      "sourceMaster": "tools/card-corrections/v3-gt-personality-placement/site/baby-m20-krillin.svg",
+      "sourceMasterSHA256": "cbbbe28aee27b92ff1534bbc78dd5696f0f7b326bf35d794a03d3dbb3d460203",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M20.png",
+      "sourceArtSHA256": "8a6599a7afab8a2c0ea7ea328fa51dc83fc970acadb7be12719cddc0c9fbce85",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m20-krillin.svg",
+      "masterMember": "masters/M20.svg",
+      "masterSHA256": "8ff02399c118a1e7e76ec1b2de6df0888fdd4a62dc8dc7c0b94bdec75d1a7dee",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M20.png",
+      "artMember": "art/M20.webp",
+      "artMemberSHA256": "820edf2ac43f8b10e1c367c11f6feaa27d6b7f0900cb5dd533ffb6208bce6bf3",
+      "artPixelSHA256": "e4a195fc47bff751d89eeb1489d285b2efa7c247516c2f7a13a0788d5d68ad42",
+      "nativeArtSHA256": "90ed4d33669b0e783a43d59095aa8bdfec983ff9558f08751a725f5d251d429e",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Energy attack costing 3 stages. DAMAGE: 10 life cards. HIT: Choose a Hero you control. That Hero gains 2 stages.",
+          "beforePresent": true,
+          "after": "Energy attack costing 3 stages. DAMAGE: 10 life cards. Give your MP either +2 PUR or -2 PUR until the end of your next turn.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "167f45c72dcc0e89a20586ffbdf6622a32ac6ef3114e318962c71fbbd8d62377",
+          "beforeURL": "/assets/cards/baby-m20-krillin.webp?v=167f45c72dcc",
+          "path": "public/assets/cards/baby-m20-krillin.webp",
+          "width": 1060,
+          "sha256": "7a17ba30500824736c38836acb26f3b5f78ec5113f78d1f513792e17b6c30eb4",
+          "pixelSHA256": "a2dd73f793557d35ccd793e3c6de0a5ca376537adc7c0d74590b409cc0975bda",
+          "changedPixels": 608278,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "3a64c2bb2b737c008eb5544f9e917c4d1fc02ff92b2b381c2cafe6c1ecf30002",
+          "beforeURL": "/assets/cards/downloads/baby-m20-krillin.webp?v=3a64c2bb2b73",
+          "path": "public/assets/cards/downloads/baby-m20-krillin.webp",
+          "width": 2120,
+          "sha256": "b71a417da4517642cb52087e730c02968205d066e489233ded4f556b4a2199b4",
+          "pixelSHA256": "c85a303c97ce893786191a36aca647710645fddc280605ce4e7d0437f6783403",
+          "changedPixels": 2408288,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": true
+    },
+    {
+      "number": "M21",
+      "id": "baby-m21-orange-energy-toss",
+      "name": "Orange Energy Toss",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m21-orange-energy-toss.svg",
+      "sourceMasterSHA256": "b0b771a992a69703d3ad90805fa32c08ffb8f16e8c0c932af5b9182ab6a87d6e",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M21.png",
+      "sourceArtSHA256": "156a2c9a5ddff0bb8e88f878c5a376f737299d982192a8b550d95b413de3f28a",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m21-orange-energy-toss.svg",
+      "masterMember": "masters/M21.svg",
+      "masterSHA256": "2af7b46b0495b943b9a57735f379b71a869bcdab477a7fb855381d2193f5f2f0",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M21.png",
+      "artMember": "art/M21.webp",
+      "artMemberSHA256": "50e011890e4147e49a2400d71bc6741360ea311d497a6fec5c229b26ae4a9f35",
+      "artPixelSHA256": "70637ffaa863628165fbd2d581f6917af3ede0b77e4126a6323dd1979ff9a408",
+      "nativeArtSHA256": "d9164f31da38be13dd7e2314efd6256705cf02af519cb36baa69eb88a8b7e5ad",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 8 life cards. HIT: Put an Orange Drill from your discard pile on top of your Life Deck.",
+          "beforePresent": true,
+          "after": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 8 life cards. Empower 4. HIT: Search your Life Deck for an Orange Drill and play it.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "340cad87ffd1ecaae37047fa060c663374b8bb7253b55cf220193a44f8b22615",
+          "beforeURL": "/assets/cards/baby-m21-orange-energy-toss.webp?v=340cad87ffd1",
+          "path": "public/assets/cards/baby-m21-orange-energy-toss.webp",
+          "width": 1060,
+          "sha256": "6479cc4ae4b815cd74815acacaa4237de6e369f7f8cfd656fcea5a322e10b9bf",
+          "pixelSHA256": "bae62d63c17664c15bc6a98d386b9824dfe90f7656b1e2033252fefe43d87f07",
+          "changedPixels": 764644,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "d14fe83161a764e02d3eb5d5686dea2892eb8780614cffad3a71c782f38a3778",
+          "beforeURL": "/assets/cards/downloads/baby-m21-orange-energy-toss.webp?v=d14fe83161a7",
+          "path": "public/assets/cards/downloads/baby-m21-orange-energy-toss.webp",
+          "width": 2120,
+          "sha256": "6e2aac2e478b8af5d18d8cceb8b36b6f743368ea62326d0a137a9e74a76ee662",
+          "pixelSHA256": "e5b8687d5aa0f4210f02c50bfda9efb770a8e976add1b297492d07f4bae708e9",
+          "changedPixels": 3037391,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M22",
+      "id": "baby-m22-orange-lockdown",
+      "name": "Orange Lockdown",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m22-orange-lockdown.svg",
+      "sourceMasterSHA256": "6d24d75150b5e5e360c6b70a91fa866b408c0f45c688f50ea1c9dd72d29ce556",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M22.png",
+      "sourceArtSHA256": "be5df87f822233f0731109b934072ba885b3fd425c87c55b9aa4265129be1a26",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m22-orange-lockdown.svg",
+      "masterMember": "masters/M22.svg",
+      "masterSHA256": "11d5f1a4a46cd5a6ac62f8c439cbf1640831fa6c55f55beb8c30558980c7d745",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M22.png",
+      "artMember": "art/M22.webp",
+      "artMemberSHA256": "3376977da52dae674199cd2b2f0fb1ecfafe974e1935457780094af35f59692c",
+      "artPixelSHA256": "dd8b0b1639898359268819db02c8f8bc1ea517454e7885569c5fb72eeec8e767",
+      "nativeArtSHA256": "6b27b1bdc3fdc3c9eb3089d4724bce4a3b6efc2ccac1633179024253994f777e",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. HIT: Choose an opposing Setup. Its powers cannot be used for the rest of Combat.",
+          "beforePresent": true,
+          "after": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. Empower 3. Discard a Setup in play.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "aad5858038d6ed435cae46e4462e03374f93f81d70f9467c4dd778e5e8a14c97",
+          "beforeURL": "/assets/cards/baby-m22-orange-lockdown.webp?v=aad5858038d6",
+          "path": "public/assets/cards/baby-m22-orange-lockdown.webp",
+          "width": 1060,
+          "sha256": "940fa6e3292a89476267599c2ec4f957e02993aca01338625ee67b938a83a4ee",
+          "pixelSHA256": "03e6274cce293ebd1e41c9a645a1fb87345dbcf9fef4f5a3f0f61e000c740103",
+          "changedPixels": 760540,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1227
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "6aea049b15949188b8647ee30a5a02b33d4e19d53b7230720c033de74a50d565",
+          "beforeURL": "/assets/cards/downloads/baby-m22-orange-lockdown.webp?v=6aea049b1594",
+          "path": "public/assets/cards/downloads/baby-m22-orange-lockdown.webp",
+          "width": 2120,
+          "sha256": "ae78be594613d3134cad4745a61ba3ed66812c53b53a49c6bd2c779b5bed01f4",
+          "pixelSHA256": "cdf1aa58c7a7a56b79632ccb9d0b0b068d614a5b021edc3ee5774a6e5a06ac30",
+          "changedPixels": 3021978,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2454
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M23",
+      "id": "baby-m23-orange-shift",
+      "name": "Orange Shift",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m23-orange-shift.svg",
+      "sourceMasterSHA256": "081e8b6544ed7a8068df71c638b734b0ecb2768f322d621191e65b6bafaa7861",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M23.png",
+      "sourceArtSHA256": "30222baf68a90fe71f3b055ef3ce22f5f003ff1cff4711e0a9330a83ea4e6496",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m23-orange-shift.svg",
+      "masterMember": "masters/M23.svg",
+      "masterSHA256": "62814bcafdc5653f4fe98f65aa7e954726b06ac1cbe265d0260e7644f968f0df",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M23.png",
+      "artMember": "art/M23.webp",
+      "artMemberSHA256": "1bb16a63caac272216a87d9cfa5ce4140cb0c2ea3c2d987d506b1935da8879c5",
+      "artPixelSHA256": "f5356151dc439e286f03d59443bad95b434f0161eb317d1b7838ffd9c7bbf406",
+      "nativeArtSHA256": "97d7d4a3a4b197f79ade9a80f698d1a1e80a3e46f3c354a5f5e4b077210b54ee",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Stops a physical attack. An Ally you control gains 3 stages. If that Ally reaches its highest stage, lower your opponent's anger 1 level.",
+          "beforePresent": true,
+          "after": "Endurance 1. Stops a physical attack. Search your Life Deck for an Ally and play it at 5 stages above 0.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "8b736bd306c2183f73a2c35ad96e43e70ee330acaa3ee58e8b0794d15ab4a856",
+          "beforeURL": "/assets/cards/baby-m23-orange-shift.webp?v=8b736bd306c2",
+          "path": "public/assets/cards/baby-m23-orange-shift.webp",
+          "width": 1060,
+          "sha256": "463a6d8c16c9b180f523b8a961ea801b2f5a1d19525ea0aefa21a8e6cde7f9d3",
+          "pixelSHA256": "30bb7e5565de541d7f81eaf47836d0d834c2a310a8865c685010f5ad1b1709d8",
+          "changedPixels": 766378,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "0f40fbe42a7caf7ab5c7857d482b2379c98c1290eeb452690e525638b05d1874",
+          "beforeURL": "/assets/cards/downloads/baby-m23-orange-shift.webp?v=0f40fbe42a7c",
+          "path": "public/assets/cards/downloads/baby-m23-orange-shift.webp",
+          "width": 2120,
+          "sha256": "385dc7cd745c8ab9d3f6e477885a88a4f2d17d4137c29a40293cd674286b7129",
+          "pixelSHA256": "2e55f66f67a133aa7cc93ef85cef3107e9b08072568793cf66796dc9782e16f4",
+          "changedPixels": 3044537,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M24",
+      "id": "baby-m24-orange-soul-exertion",
+      "name": "Orange Soul Exertion",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m24-orange-soul-exertion.svg",
+      "sourceMasterSHA256": "fcbd2a0dbd09607f7497b83b147eed9f43ba57999502d1d507332523229dea3d",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M24.png",
+      "sourceArtSHA256": "4f034f463b56277008ec3ba7988ce43ea0af2db610fdb68f77acec4b0ffb93c9",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m24-orange-soul-exertion.svg",
+      "masterMember": "masters/M24.svg",
+      "masterSHA256": "b74469716821aeaceb242a4bddaaae171d80b78e15e19396b5ef26951dc18d41",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M24.png",
+      "artMember": "art/M24.webp",
+      "artMemberSHA256": "2c93a3a1386b139a7eb00063172b2a526eda61d45ebe55467e32c20e5ba20b1b",
+      "artPixelSHA256": "037c71015aa14e72c66ef9b935a35871b01ad3c07d1975aa8149117257ac95d5",
+      "nativeArtSHA256": "7bb982e49464b79cf2dcf55afc0fdc8f2e42a9982acccdef552491711cd5f93e",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 11 life cards. HIT: If your MP changes levels this Combat, keep one of your Orange Drills in play.",
+          "beforePresent": true,
+          "after": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 11 life cards. Until the end of your next turn, keep your Orange Drills in play when your MP changes Personality levels.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "4abf58037aa4025a17fdcc9b278438c222767e7e41303a1b7b511b41a764be7a",
+          "beforeURL": "/assets/cards/baby-m24-orange-soul-exertion.webp?v=4abf58037aa4",
+          "path": "public/assets/cards/baby-m24-orange-soul-exertion.webp",
+          "width": 1060,
+          "sha256": "e6e28017b0fb8c0146dbe8f14b4ab4a2e70091171b4b97691a5b6ef1d7e85218",
+          "pixelSHA256": "5505889d6fae524e7c19ca47cbfafad142dc3fcf55c2f017e7c70b2fc8c923a6",
+          "changedPixels": 793638,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "c310a430cc2d2730133ae3ea49a7551e94b24bdada2976e859b2820eeb4bf5c9",
+          "beforeURL": "/assets/cards/downloads/baby-m24-orange-soul-exertion.webp?v=c310a430cc2d",
+          "path": "public/assets/cards/downloads/baby-m24-orange-soul-exertion.webp",
+          "width": 2120,
+          "sha256": "347c86783f0cf83be314e46c56ef5113979bd47d0052409dcf692afb6929471a",
+          "pixelSHA256": "39e281fa99a980de1bfde82647951ea199bf64ffe9d296aa8aa007f6abe30411",
+          "changedPixels": 3140260,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M25",
+      "id": "baby-m25-red-palm-deflection",
+      "name": "Red Palm Deflection",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m25-red-palm-deflection.svg",
+      "sourceMasterSHA256": "c6bba5a55b63a11a26f4a2b76693dc1756fe78ebe2094c6800f160b90251d7da",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M25.png",
+      "sourceArtSHA256": "b6618d709c12f97b17c749a5fedf4625d0710d1a43a9b69df87584dcec16c338",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m25-red-palm-deflection.svg",
+      "masterMember": "masters/M25.svg",
+      "masterSHA256": "641e11ff442014c51225be9bca6325217436f4a13c4fc31574f95d7cf3cd5b79",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M25.png",
+      "artMember": "art/M25.webp",
+      "artMemberSHA256": "7fec754ec3d396fe272b59a10c6edb9e0f5523dd877c93aed11d9b8fc14a0b45",
+      "artPixelSHA256": "638bc713f65f764562adfb08bd71153236daf5b40bd0a0d255e20b7935e0f1bd",
+      "nativeArtSHA256": "b41554626851bfabf7c147a254380caf523ae7ccadfeb1ac8ac516c7bf9907bb",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Stops an energy attack. Reveal the bottom card of your Life Deck. If it is Red, you may put it in your hand. Banish after use.",
+          "beforePresent": true,
+          "after": "Endurance 1. Stops an energy attack. Discard the bottom card of your Life Deck. If it is Red, draw it instead. Banish after use.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "56e32be2a37c6d11c3e3c310a42ae6fa56f6a104868c05cd3cef8e03b5ea578b",
+          "beforeURL": "/assets/cards/baby-m25-red-palm-deflection.webp?v=56e32be2a37c",
+          "path": "public/assets/cards/baby-m25-red-palm-deflection.webp",
+          "width": 1060,
+          "sha256": "0181165d2d93c185b41025ff426d23fa85447f956bf8632792be76ff74589948",
+          "pixelSHA256": "8916eb30de0297b246dfa8813e595c03cc9bf9cd00c5bd9e7ec6abf6135e5784",
+          "changedPixels": 776922,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "88564b6a5262c742c2356bd40b7f5e40e0c6ac43b6fc11785192778b8e6c878b",
+          "beforeURL": "/assets/cards/downloads/baby-m25-red-palm-deflection.webp?v=88564b6a5262",
+          "path": "public/assets/cards/downloads/baby-m25-red-palm-deflection.webp",
+          "width": 2120,
+          "sha256": "067507416e4b0b81c6a827612a9c801f995d35b5c25f8e456b0caeae1635833a",
+          "pixelSHA256": "0ffbb38e6d215916c66131cbbacc053f37a0c9666c8dad4a62c385fd689b6e2c",
+          "changedPixels": 3078800,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M26",
+      "id": "baby-m26-red-pummel",
+      "name": "Red Pummel",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m26-red-pummel.svg",
+      "sourceMasterSHA256": "c8ecae45ad0b7790aaeae608b74fd684bb7b8e45e69e54f8f611170bcb1fdc94",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M26.png",
+      "sourceArtSHA256": "96f1f5a4b5e09c6671df146925f85c7ebf0e5851aeb3d38321d8547a8c7f8367",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m26-red-pummel.svg",
+      "masterMember": "masters/M26.svg",
+      "masterSHA256": "707ce0f64507aea72a4514008d2c4d1ce4c351d2cb35fc34f2d8c3ddf90b42ae",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M26.png",
+      "artMember": "art/M26.webp",
+      "artMemberSHA256": "2937dedb2010b74f5d179663ae7d6c549472907ceaea90e64487f5927b1387c6",
+      "artPixelSHA256": "c3473c3ea316724fe06838f6670bab299d4e3e50a798e2b0cec0585d4ad1c573",
+      "nativeArtSHA256": "83da5642523f0c7888eab74d7d1adffb76722fa383b48346fd71f6c90062d33a",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Physical attack. DAMAGE: 8 stages. HIT: If the top card of your discard pile is Red, raise your anger 1 level. Banish after use.",
+          "beforePresent": true,
+          "after": "Endurance 1. Physical attack. DAMAGE: 8 stages. If the bottom card of your discard pile is a Red attack, shuffle the top 2 cards of your discard pile into your Life Deck and banish the bottom card of your discard pile. Banish after use.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "e095791fdd02e1e10298a4a551d6afeac1b986b64e0520bed6f1fd010f31db56",
+          "beforeURL": "/assets/cards/baby-m26-red-pummel.webp?v=e095791fdd02",
+          "path": "public/assets/cards/baby-m26-red-pummel.webp",
+          "width": 1060,
+          "sha256": "dda7257b10e2eee518f2c52b245dae33c36dfd8324f2d09d751d04ae75f9f0d5",
+          "pixelSHA256": "0a12bf11d8a5f776f5ea0124a68b7a4bb43e447a57ddaffadd4e3a404d3af1d4",
+          "changedPixels": 806830,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1294
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "a4a14207030514e569b5eed4c4eea99bda87b198c5a96c52f95263a862a3c7be",
+          "beforeURL": "/assets/cards/downloads/baby-m26-red-pummel.webp?v=a4a142070305",
+          "path": "public/assets/cards/downloads/baby-m26-red-pummel.webp",
+          "width": 2120,
+          "sha256": "f8271c1f0035714cf400fb0f2806d0b1d057445ea6a080adc516b92f6d871690",
+          "pixelSHA256": "13b15c56507ef24ddf732ebbccb87b56221f68758f0db2052b1925ac12088eab",
+          "changedPixels": 3188453,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2588
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M27",
+      "id": "baby-m27-red-throwdown",
+      "name": "Red Throwdown",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m27-red-throwdown.svg",
+      "sourceMasterSHA256": "8bab1e479e32e2efb06e68b9120af16b6289b746208d52945f0e596a38916c53",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M27.png",
+      "sourceArtSHA256": "184f8a8594c8154d4de4467d97aa3cb3efa2e8bb78150bc1251628abab311049",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m27-red-throwdown.svg",
+      "masterMember": "masters/M27.svg",
+      "masterSHA256": "66f7d7360d3d3b6beed8eb7ebf021bc860a6b5907608d50d7d55845a6dfce05c",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M27.png",
+      "artMember": "art/M27.webp",
+      "artMemberSHA256": "6ebe00e973f1a249ff5d865a42eda60fcf0cc462099540e59a76361a2210a224",
+      "artPixelSHA256": "5014ab6bb58634f8c582b6a35ef5c773f12e3a8719d22bedd3aed4de7c11a370",
+      "nativeArtSHA256": "fbaeeeff20b4a951602833199d73f7cddab769b15c927d529cac757f389db05b",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Physical attack. DAMAGE: 9 stages. HIT: You may put a Red card from the bottom of your Life Deck into your hand. Banish after use.",
+          "beforePresent": true,
+          "after": "Endurance 1. Physical attack. DAMAGE: 9 stages. If the bottom card of your discard pile is Red, draw the top card of your discard pile. Banish after use.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "506eb2ade9a256cd70e892ed28824b3d86ac45d60aeeb9e00deae6e5d5679719",
+          "beforeURL": "/assets/cards/baby-m27-red-throwdown.webp?v=506eb2ade9a2",
+          "path": "public/assets/cards/baby-m27-red-throwdown.webp",
+          "width": 1060,
+          "sha256": "52d1025b68d041e34fce4466fe9d4ac19202b57d88e73a369eb4d11e0e61a267",
+          "pixelSHA256": "10baca3494cceba931044b969b57d1e1a8ca7ec7724f35b9fd91bed7f021202e",
+          "changedPixels": 772641,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "b275fabdbab1043a4da43dbd70e9b972d187879b432cc9f641ab03daacddb458",
+          "beforeURL": "/assets/cards/downloads/baby-m27-red-throwdown.webp?v=b275fabdbab1",
+          "path": "public/assets/cards/downloads/baby-m27-red-throwdown.webp",
+          "width": 2120,
+          "sha256": "3e0672af5911db8254dcdc734496ebc788980ffc39713fb32bf258daa1d6d637",
+          "pixelSHA256": "2262ca35afd28bda070cd3616dbfc0b1d9049533cfa9b4b8e4d9aee4119aa4e5",
+          "changedPixels": 3063885,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M28",
+      "id": "baby-m28-red-uncontrolled-salvo",
+      "name": "Red Uncontrolled Salvo",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m28-red-uncontrolled-salvo.svg",
+      "sourceMasterSHA256": "3f08295c8c64455a44fe98b4a61169806b230fcb75c1bcbe59da2ce4e95f40cf",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M28.png",
+      "sourceArtSHA256": "03556aaf87c707e1150740510c45819fb2a3b81defe7e18bf37d39273b5bd5e7",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m28-red-uncontrolled-salvo.svg",
+      "masterMember": "masters/M28.svg",
+      "masterSHA256": "f0cd66d198a6658fcd55fb4153322724f8ede5d227ef8b1c91cc697bb4532fa6",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M28.png",
+      "artMember": "art/M28.webp",
+      "artMemberSHA256": "e1be763f5224615882cb2850a3f9149f3dd7184ce866928a0593ff6813df5280",
+      "artPixelSHA256": "7ca954dcebd8904ef58c3221d246ac0ce78c819cccb98f895522ce395c6ffea6",
+      "nativeArtSHA256": "8147e67eab8ce078e7158bc89d43a7833d37ae071373bbe4e3753e93c2143239",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 9 life cards. HIT: If there are at least 3 Dragon Balls in play, discard an opposing Drill.",
+          "beforePresent": true,
+          "after": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 9 life cards. Empower 3. If there are at least 3 Dragon Balls in play, discard up to 2 Drills in play.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "13d429749431fb0b3d678aa3cdb2328d788c0c442dd596103ba36c9181ef498a",
+          "beforeURL": "/assets/cards/baby-m28-red-uncontrolled-salvo.webp?v=13d429749431",
+          "path": "public/assets/cards/baby-m28-red-uncontrolled-salvo.webp",
+          "width": 1060,
+          "sha256": "2abbe9de25dd6547e572aff1a6fe0c9ccfd46e6654bb2a1d7170ab6a53a503a4",
+          "pixelSHA256": "9776cf8cadec3157acd7359e19da1e975a5202f2a31c19e62ad35ab57edb3530",
+          "changedPixels": 776060,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "0d13fd461b1b2b2435f4a2b8a87e2d853e84ef19c7798817ef9df32587603cf0",
+          "beforeURL": "/assets/cards/downloads/baby-m28-red-uncontrolled-salvo.webp?v=0d13fd461b1b",
+          "path": "public/assets/cards/downloads/baby-m28-red-uncontrolled-salvo.webp",
+          "width": 2120,
+          "sha256": "0fa6056843b0fd3d8f072bd5f21614b86a2b4f9f19d78c76ede79a6165d5c6d9",
+          "pixelSHA256": "c5b23ba8fc471e01640cae2da0c2518e61179e4d309136d48c8bb36bcb9193b5",
+          "changedPixels": 3080442,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M29",
+      "id": "baby-m29-saiyan-broly-charge",
+      "name": "Saiyan Broly Charge",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m29-saiyan-broly-charge.svg",
+      "sourceMasterSHA256": "14b25f24d78ef706cf0a7a3d3fed17434b977ef5a5bdd70a927cd43ec5151c47",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M29.png",
+      "sourceArtSHA256": "720d3ae3c757547d8053378fc92b188851067ec9ad2a362b5715b4c6b6205eef",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m29-saiyan-broly-charge.svg",
+      "masterMember": "masters/M29.svg",
+      "masterSHA256": "98281725384b5246ed992df68d3690f472db62483e217886868a3730a574916b",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M29.png",
+      "artMember": "art/M29.webp",
+      "artMemberSHA256": "ec38d9db7fa010d32f39f14696899f281ce22ea48afd0b90f961c9d0eeec1008",
+      "artPixelSHA256": "2b9ead591e717951e1e3b1f96b3992fdbea41e23536a3b2c8a91a396e132325a",
+      "nativeArtSHA256": "440b9bb512280f34a76f94a24eced8066c8cf57574fe410e29d581a2c660bae0",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. If this attack is stopped, your opponent discards the top card of their Life Deck.",
+          "beforePresent": true,
+          "after": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. For the rest of Combat, whenever your opponent stops one of your attacks, they discard the top card of their Life Deck.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "e00439574d8c4c793fd9648375830d5f0714e23bf303eff1d725b8ea4df41e74",
+          "beforeURL": "/assets/cards/baby-m29-saiyan-broly-charge.webp?v=e00439574d8c",
+          "path": "public/assets/cards/baby-m29-saiyan-broly-charge.webp",
+          "width": 1060,
+          "sha256": "9ece6c83d0128244bb9f513f027c4d8646a01d3b38aa5f7b444b0586b0bcb546",
+          "pixelSHA256": "babc41dcec6df7609db2e414fb7629ca54f13ea0082b1d684514ab8dbc126abe",
+          "changedPixels": 778163,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1295
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "75e745f12caaf2e661b9ac54f486311620780898fe4e4771f685dfa8279b8210",
+          "beforeURL": "/assets/cards/downloads/baby-m29-saiyan-broly-charge.webp?v=75e745f12caa",
+          "path": "public/assets/cards/downloads/baby-m29-saiyan-broly-charge.webp",
+          "width": 2120,
+          "sha256": "5122d4fbd10aba1409a6b70727c4ebcf91bd6bcf5dd922c78538d7298ac01c81",
+          "pixelSHA256": "f42562859acb287af14b323fcb943d66317534534497987b2fa08cf24b4b7336",
+          "changedPixels": 3085230,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2589
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M30",
+      "id": "baby-m30-saiyan-doubled-kamehameha",
+      "name": "Saiyan Doubled Kamehameha",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m30-saiyan-doubled-kamehameha.svg",
+      "sourceMasterSHA256": "72ba96167d3416d7e479fbdde1d01660feac8ad314085d6eb431b0a98e280a64",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M30.png",
+      "sourceArtSHA256": "95aad2ec0df7940b030f81a8e052901a2d8a38a216a46d7ec788d13824749230",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m30-saiyan-doubled-kamehameha.svg",
+      "masterMember": "masters/M30.svg",
+      "masterSHA256": "b0c8c28319c013af9aeec3bae91c18ab5b3eacca658bc36768e8113dd4a73ac2",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M30.png",
+      "artMember": "art/M30.webp",
+      "artMemberSHA256": "1ec474c2dc59a889e399b698981a631d6779044deb04f458bb9796906ef1203c",
+      "artPixelSHA256": "0cc9158d682fc207f480463b4a1f548f494fc8446477f342c5079e12cbaa0f35",
+      "nativeArtSHA256": "5643493b61fdba6e48777b08107f1c48314e7c75633029b861998162f99284ee",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "e8e91db286576290ff56b8b094113d6168961f82c4402fa949bf5c411876ded7",
+          "beforeURL": "/assets/cards/baby-m30-saiyan-doubled-kamehameha.webp?v=e8e91db28657",
+          "path": "public/assets/cards/baby-m30-saiyan-doubled-kamehameha.webp",
+          "width": 1060,
+          "sha256": "d9b59a33738dab7caf63b63df6171c5e2e279be4903fc43707ed96b1647328b3",
+          "pixelSHA256": "e2077644250d1c892145343d94f466e2fee51948144722787ed77e7643f0581f",
+          "changedPixels": 728536,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "ead2352e425d17af0dd4b08ae924d76c2787151ab7924360cc2b8ddaa5e094f1",
+          "beforeURL": "/assets/cards/downloads/baby-m30-saiyan-doubled-kamehameha.webp?v=ead2352e425d",
+          "path": "public/assets/cards/downloads/baby-m30-saiyan-doubled-kamehameha.webp",
+          "width": 2120,
+          "sha256": "42367424dc5aee6beb1d1038e6a6084a5e0ea9d207d4cbe060659462a4eefa17",
+          "pixelSHA256": "bb57a32b37fc511e0bd4b8686f7c576ad46b18fe9174fbf14ab61a755bc36516",
+          "changedPixels": 2909282,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M31",
+      "id": "baby-m31-saiyan-handstand-kick",
+      "name": "Saiyan Handstand Kick",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m31-saiyan-handstand-kick.svg",
+      "sourceMasterSHA256": "49425043f1ea6084dd127eced3c280f829a278bf73d9d3beec420bc2ca003781",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M31.png",
+      "sourceArtSHA256": "52f84eef3e20d228463af21884f9baa8e71a3cbda276c9b69e3a6d90819bc3fa",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m31-saiyan-handstand-kick.svg",
+      "masterMember": "masters/M31.svg",
+      "masterSHA256": "66a68096a95d1ee3c420f6114ef17f228c49b9c2f7d200207f07d7aedf669cc8",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M31.png",
+      "artMember": "art/M31.webp",
+      "artMemberSHA256": "79d9620c8b03d9ac7bc943ff543a924ef0a49a855051ba1af5c9b0edb95b8b42",
+      "artPixelSHA256": "5f72112931d953cf2e0f79de55bd26d2efe2c7a685c43c53b01bd8d20086aaa3",
+      "nativeArtSHA256": "eab6c0ec0c29291ab7d9084a1d951221464803245a84f70c59aa2ab7f8a0f8f8",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. HIT: If this was your first attack this Combat, put a Saiyan card from your discard pile on the bottom of your Life Deck.",
+          "beforePresent": true,
+          "after": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. If your opponent has not used a card in their Attack Phase this Combat, your Saiyan attacks deal +3 life cards for the rest of Combat.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "55db68a53e00add77a7787379e7166f71328b77a242b790404c6bef9c1b83bd7",
+          "beforeURL": "/assets/cards/baby-m31-saiyan-handstand-kick.webp?v=55db68a53e00",
+          "path": "public/assets/cards/baby-m31-saiyan-handstand-kick.webp",
+          "width": 1060,
+          "sha256": "869512024f3d18f6742e1e8ff5f325857a83ba0a10bc7e65bbaff9cd550344f0",
+          "pixelSHA256": "50bf8ba22490209b6ae32870f0c83dda98b4af4b472fc786f21006a84ee3d8fe",
+          "changedPixels": 776756,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1296
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "ea777dc42e99f3e0b7b94c67d8f636b4acee8fc1a00edb2e8c2418cc452af9cb",
+          "beforeURL": "/assets/cards/downloads/baby-m31-saiyan-handstand-kick.webp?v=ea777dc42e99",
+          "path": "public/assets/cards/downloads/baby-m31-saiyan-handstand-kick.webp",
+          "width": 2120,
+          "sha256": "f98cb01a718436361f5e4abd96a41b1979239d2c1efd9438fe05348967bc251d",
+          "pixelSHA256": "c6d8d2340d97c3905d354e9a7a5f32cdcd39c2da109e7b77f8e8f63898cd93cc",
+          "changedPixels": 3079310,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2591
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M32",
+      "id": "baby-m32-saiyan-head-crush",
+      "name": "Saiyan Head Crush",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m32-saiyan-head-crush.svg",
+      "sourceMasterSHA256": "d6dacfc9978f7cabbab2f1873584c29963605980341704076ed6092861fd1487",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M32.png",
+      "sourceArtSHA256": "e8d358f6a4a57b097996eefa19a1add5072d5c312ca79dd984bc8b8a4516d4b0",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m32-saiyan-head-crush.svg",
+      "masterMember": "masters/M32.svg",
+      "masterSHA256": "19d4364d7e14fd962be7850056fc49c6367e5b4b497146fc0bed220bb3e53fc4",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M32.png",
+      "artMember": "art/M32.webp",
+      "artMemberSHA256": "893027c72f570b199b316a50e7049283b2f0fa893dfe62fdb10d341bcfb0bc6c",
+      "artPixelSHA256": "932042896378289b8d53061cd07c402c24811b94f85a30b5b1af51265e2aa073",
+      "nativeArtSHA256": "5df3f8927bc187ac0043bfca1c24993d7b6ceffc4db4a903e02c880aecdf805e",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. HIT: If your MP is level 3 or higher, your opponent discards a card from their hand.",
+          "beforePresent": true,
+          "after": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. If your MP is level 3 or higher, your opponent must discard an additional card from their hand to stop this attack.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "2d56b22fcde696ddec993c30a07c0d9d0a7f5a30843eec9812db6b9162ff4838",
+          "beforeURL": "/assets/cards/baby-m32-saiyan-head-crush.webp?v=2d56b22fcde6",
+          "path": "public/assets/cards/baby-m32-saiyan-head-crush.webp",
+          "width": 1060,
+          "sha256": "2b2e69c603e9d1bf2120572cd5a20e15bb1f2a5acc96b59e1c0ca44d3fafb726",
+          "pixelSHA256": "ce90e4c095acc7ea02e408941c0c8ce0cc19289589b0067d8b9bcf310d2955e4",
+          "changedPixels": 776408,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1236
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "0fe68b28b121d031af1935c6d50722da8f5fe3e1c1fcb962228fdc7ecfe8bae1",
+          "beforeURL": "/assets/cards/downloads/baby-m32-saiyan-head-crush.webp?v=0fe68b28b121",
+          "path": "public/assets/cards/downloads/baby-m32-saiyan-head-crush.webp",
+          "width": 2120,
+          "sha256": "3efd2b98512b56e3519e9cbc95b66daf1e7c3b692a82e78710ec6f05579a5338",
+          "pixelSHA256": "d588e33408c628fd5c78ae3ee1825322abdd7738e3ae1191f66380baec21a3ea",
+          "changedPixels": 3078522,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2471
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M33",
+      "id": "baby-m33-saiyan-nose-clip",
+      "name": "Saiyan Nose Clip",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m33-saiyan-nose-clip.svg",
+      "sourceMasterSHA256": "437ab572999270258a4f09b7da45a2e7c06e07256291eb49a2b3f99b00aa7264",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M33.png",
+      "sourceArtSHA256": "4af175dace2f25e6362dc7c6c3b1c5efff8a06399e3e8c56ee03e54ad3e8c93b",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m33-saiyan-nose-clip.svg",
+      "masterMember": "masters/M33.svg",
+      "masterSHA256": "56123a8ebe74b485cfdfebcdc159d35737d1e24c2c987c0f00887c937fe68cfb",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M33.png",
+      "artMember": "art/M33.webp",
+      "artMemberSHA256": "706c6176f73944c619f63a6ff7d73ff93c0f2263dc3ee84ef2ad311b4d474724",
+      "artPixelSHA256": "84fe5929139c9281750b15f4198a861c2e0b4fb214a297b00699fd26e950f014",
+      "nativeArtSHA256": "7b5dbe68dd56b6e2e451ba154117df40f15b17ab64d4b11032e0f0dd2ab12b15",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. HIT: Put a Saiyan Drill from your discard pile into your hand. You may lower your anger 1 level to play it.",
+          "beforePresent": true,
+          "after": "Saiyan Heritage only. Endurance 1. Physical attack. DAMAGE: AT +5 stages. If your opponent has not used a card in their Attack Phase this Combat, search your Life Deck for a Saiyan Drill and play it.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "473830b7afd82cca3b6364894f73ecdaf46d46940cd65cd6edc1cc1f38ccff97",
+          "beforeURL": "/assets/cards/baby-m33-saiyan-nose-clip.webp?v=473830b7afd8",
+          "path": "public/assets/cards/baby-m33-saiyan-nose-clip.webp",
+          "width": 1060,
+          "sha256": "342495b8b46bd359df7b7be2afcf0d47841a784ca45364cbdb257ce13787450b",
+          "pixelSHA256": "73d96149bbc4c1c9eb73dd5c705e270263301c2e300a336e3a62e89f49755215",
+          "changedPixels": 769989,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1296
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "972d3c66b0377a0969bdf58d75ff77bdcde2a465601859376f732b33739201a3",
+          "beforeURL": "/assets/cards/downloads/baby-m33-saiyan-nose-clip.webp?v=972d3c66b037",
+          "path": "public/assets/cards/downloads/baby-m33-saiyan-nose-clip.webp",
+          "width": 2120,
+          "sha256": "715d471e75827db4d50038ed4a06f4d3adb123facd2c5fcf0905ee79a5534313",
+          "pixelSHA256": "e14d9e040eb5e88e339c1490f76a4f098ef295ce409965bae67f89e7b610c17a",
+          "changedPixels": 3054706,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2591
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M34",
+      "id": "baby-m34-sinister-onslaught",
+      "name": "Sinister Onslaught",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m34-sinister-onslaught.svg",
+      "sourceMasterSHA256": "ac6d951c21a6cb9ada55132d69080ae01618309486044c3b5a8e7e17361de339",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M34.png",
+      "sourceArtSHA256": "90bf14f3e5aba2f068e476a9177c376d60ea64b912e92aad6f137459f1d74dda",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m34-sinister-onslaught.svg",
+      "masterMember": "masters/M34.svg",
+      "masterSHA256": "561418cedaeb793346ab09f4bbf102eca7db48cfb4b85ab8de104d3f6825629a",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M34.png",
+      "artMember": "art/M34.webp",
+      "artMemberSHA256": "8ac5abd8a884aca764f99f2e1be71bcd72c4aef380696aca00372a11c0235153",
+      "artPixelSHA256": "5dd68eb2117208297ee2effd8a6f7d4e7d1fcf5a5ab4b69b48253f0fbe9d0b3a",
+      "nativeArtSHA256": "1f529af93478d209b7106d0c60807ba9505d36cd7a0c5f5037c383b6bdfd762f",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 0. Energy attack costing 12 stages. DAMAGE: 18 life cards. HIT: Discard an opposing Drill. If you do, your MP gains 3 stages.",
+          "beforePresent": true,
+          "after": "Endurance 0. Energy attack costing 5 stages. DAMAGE: 10 life cards. HIT: Your opponent discards their Drills in play until they have only 1 left.",
+          "afterPresent": true
+        },
+        "attackPanel": {
+          "before": {
+            "life_cards": 18,
+            "stages": null
+          },
+          "beforePresent": true,
+          "after": {
+            "life_cards": 10,
+            "stages": null
+          },
+          "afterPresent": true
+        },
+        "printedCost": {
+          "before": 12,
+          "beforePresent": true,
+          "after": 5,
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "6d64bd5c82aa2e7b73de653f654766c67233d60abbcf561f253810b81d297188",
+          "beforeURL": "/assets/cards/baby-m34-sinister-onslaught.webp?v=6d64bd5c82aa",
+          "path": "public/assets/cards/baby-m34-sinister-onslaught.webp",
+          "width": 1060,
+          "sha256": "c470eea183514d4ac4737766642e632d012a44d0b0f1a7cff986d22a1173e303",
+          "pixelSHA256": "2735ef0380d1a0e1aac7cecc1fe58a489e5886be61ad1f8cc50fc1dc5f5fbde8",
+          "changedPixels": 791482,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "9a5c0086d85055f257283bd4e03c420c3c03ca86bda231bf9bdd320fa2351271",
+          "beforeURL": "/assets/cards/downloads/baby-m34-sinister-onslaught.webp?v=9a5c0086d850",
+          "path": "public/assets/cards/downloads/baby-m34-sinister-onslaught.webp",
+          "width": 2120,
+          "sha256": "ae18efed1de8199675e6a40af5d632ef1e7bf8d26b0794734f8847c76bd5d6dc",
+          "pixelSHA256": "5ed5a56c8d395ab886bb714f5bc9907cf72727c764e946e39917e4b4753902ee",
+          "changedPixels": 3134905,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M35",
+      "id": "baby-m35-ultimate-kamehameha",
+      "name": "Ultimate Kamehameha",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m35-ultimate-kamehameha.svg",
+      "sourceMasterSHA256": "f0a06d747f361713d95e19e127c277efc0aad0ef900924e21b1179e58034a9c7",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M35.png",
+      "sourceArtSHA256": "4e4e8e2329df2cf3b2f21a59002684b64eb14535654d263e9643f4026dd87aac",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m35-ultimate-kamehameha.svg",
+      "masterMember": "masters/M35.svg",
+      "masterSHA256": "db3ad8e8ffc83014781a37f857840f64be50b5260bbbac0979633868d4f3ee70",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M35.png",
+      "artMember": "art/M35.webp",
+      "artMemberSHA256": "4125e9931f9bb8cb72d52d842bc7327dab21d553cf528944e5da21755d6d05b3",
+      "artPixelSHA256": "734d58c2ef2756799840ca7e6fbc49b83bcba502f5270e2984fca5f5e53809cb",
+      "nativeArtSHA256": "fc694a90687a5030ca118e7dbf1b3e776357529c260560c30c0b5e8a33550826",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 12 life cards. You may lower an Ally 3 stages to add 3 life cards of damage to this attack.",
+          "beforePresent": true,
+          "after": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 12 life cards. Choose an Ally with an attack on their card. That Ally may pay 3 stages to add the base damage of its attack to this attack.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "aa23512f7fb01efa20c2200683bc601db717a37fd47a64c44f92934c0ce3b8d4",
+          "beforeURL": "/assets/cards/baby-m35-ultimate-kamehameha.webp?v=aa23512f7fb0",
+          "path": "public/assets/cards/baby-m35-ultimate-kamehameha.webp",
+          "width": 1060,
+          "sha256": "ca48e783b0d5d21dcc02d06d22841448788ae902d66290d34ae1f1d2e35b1aaf",
+          "pixelSHA256": "6fca634617ae52efe1d75372e4c4f4cb1d6dc20168c2cfd73fdfca34363cc199",
+          "changedPixels": 771106,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1296
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "d44ecd1fa9a2e207d543f7d51c221acd58fc78db222c1627f51f7317552a0b7f",
+          "beforeURL": "/assets/cards/downloads/baby-m35-ultimate-kamehameha.webp?v=d44ecd1fa9a2",
+          "path": "public/assets/cards/downloads/baby-m35-ultimate-kamehameha.webp",
+          "width": 2120,
+          "sha256": "dce61c3f4418ddf907e1b3f746f8a3ff436301e951313c827ff71f3bc7737105",
+          "pixelSHA256": "9daa4ada6dbbcc289ec86fe35c58bba0610371ea0df995d14ab2fcd49935d8d5",
+          "changedPixels": 3061124,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2591
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "M36",
+      "id": "baby-m36-unexpected-arrival",
+      "name": "Unexpected Arrival",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m36-unexpected-arrival.svg",
+      "sourceMasterSHA256": "be96ab8d487fdaa6927591335afb70dee1728e3b18188f74013cbe14f6521582",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/M36.png",
+      "sourceArtSHA256": "edc8b27ed5eb2ce84c49c48a252a1c4c0b15f258d50ceb90b23f4a427c5a2ace",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m36-unexpected-arrival.svg",
+      "masterMember": "masters/M36.svg",
+      "masterSHA256": "68ef72a0a3b19d8f92f113b05469570c12dd9182f3521dcc19b2d0f16a4bbb19",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/M36.png",
+      "artMember": "art/M36.webp",
+      "artMemberSHA256": "8196da40453b5cdcc361fb2b292fb68ff4b46db0cbb3491c7c1728810132c056",
+      "artPixelSHA256": "c403f3fd202e17b3db4b85ecf471566116c2372579ff5fa274363ef0117d06fa",
+      "nativeArtSHA256": "f2f4ff604e67d5dc5fae6f4203dbd110effc0e6e6be4cdedb18581c2b413347d",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 2. POWER: Play a Hero Ally from your discard pile at 3 stages above 0. If you control a Dragon Ball, that Ally gains 2 more stages.",
+          "beforePresent": true,
+          "after": "Endurance 2. POWER: Search your Life Deck or discard pile for an Ally and play it at its highest stage.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "19a0d2d3b46f090cdcf4d8d03524e985a0da5a634c8b3fc56ad5db7d8c10314c",
+          "beforeURL": "/assets/cards/baby-m36-unexpected-arrival.webp?v=19a0d2d3b46f",
+          "path": "public/assets/cards/baby-m36-unexpected-arrival.webp",
+          "width": 1060,
+          "sha256": "c17719106f9b8932acfe2596814e1ab5da9b691dc5538d2460dcb4539b041394",
+          "pixelSHA256": "f14e0e6ad95be5b169a14870a9af9314b8b64c7875890cd60a151ac4f1d5a6b5",
+          "changedPixels": 778215,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1178
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "2d6892b615ba66d44ebbfdc9350e3c1b4e926679e9b37153fd611c3114e90134",
+          "beforeURL": "/assets/cards/downloads/baby-m36-unexpected-arrival.webp?v=2d6892b615ba",
+          "path": "public/assets/cards/downloads/baby-m36-unexpected-arrival.webp",
+          "width": 2120,
+          "sha256": "000038ad5b45939ca337b75485e318fa2f1aea6219252b9208f81021b915163b",
+          "pixelSHA256": "921a0d35b3dcaef44289542744b7a929d22869e05909f0fa528f7925e3243192",
+          "changedPixels": 3085614,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2355
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    },
+    {
+      "number": "OP2",
+      "id": "baby-op2-blue-dusting-drill",
+      "name": "Blue Dusting Drill",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op2-blue-dusting-drill.svg",
+      "sourceMasterSHA256": "276aaa5fc5da2692542f7934116bbe49773015e02020d6ffa4e802abddca3091",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP2.png",
+      "sourceArtSHA256": "3028f944a60b25862e75ff7b9b1beaf83b5121fdf00b9d8748530c6bb1ea4c3b",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op2-blue-dusting-drill.svg",
+      "masterMember": "masters/OP2.svg",
+      "masterSHA256": "0fe9e75c1f3114e25e78d6bf37a9fc33ad876b427d67039e6146c47c467c75b6",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP2.png",
+      "artMember": "art/OP2.webp",
+      "artMemberSHA256": "3fa4ef2d76632da6a1af1e7e34fc2d8d61f01dd3190695437217ee4e08387724",
+      "artPixelSHA256": "1bc4c9faceb300842f75cdc69bf828d243f49f9a20507f4daa8c8d519b079420",
+      "nativeArtSHA256": "9ed7155cf94aed661b252ec90d1774ab8a4c3d683787ace6a2b22b0c1a1be1f2",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "d29aef6bb9ea5c61ab9a5061b8f14955300bf4ff71d6fb6961e3115d9c2061a8",
+          "beforeURL": "/assets/cards/baby-op2-blue-dusting-drill.webp?v=d29aef6bb9ea",
+          "path": "public/assets/cards/baby-op2-blue-dusting-drill.webp",
+          "width": 1060,
+          "sha256": "cc16ff8eed2d03c2ebd6a49602179fdd72973a3a548dbf348dca1f0e0589103b",
+          "pixelSHA256": "3c66d13020068dd51cc525d7023888b76113e4ec74d8a32810dafb0774b3593a",
+          "changedPixels": 729124,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "e7ac6bb3414a8e3bae73cca3c038ee5bf553284a0aec993a37c0067e5b4021f9",
+          "beforeURL": "/assets/cards/foil/baby-op2-blue-dusting-drill-foil.webp?v=e7ac6bb3414a",
+          "path": "public/assets/cards/foil/baby-op2-blue-dusting-drill-foil.webp",
+          "width": 1060,
+          "sha256": "57b874bbed45abee1f1626ab40e66b98bc16db4ca5fbc60f3ca1bdc144299ae6",
+          "pixelSHA256": "5e389704dfa70eb4906013805d9e12e4cc51ed301add8bc3e5a914a52aad5059",
+          "changedPixels": 728236,
+          "changedBounds": [
+            11,
+            143,
+            1048,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "0e5681ff94f36fc7df2386b8c318dca60171f4c220c7175dcbbb061723a6e64e",
+          "beforeURL": "/assets/cards/downloads/baby-op2-blue-dusting-drill.webp?v=0e5681ff94f3",
+          "path": "public/assets/cards/downloads/baby-op2-blue-dusting-drill.webp",
+          "width": 2120,
+          "sha256": "19d0445c3434c03bf59fa358c0ce1023ebf11371a6bcb2c3555434493200c05d",
+          "pixelSHA256": "3ef5177592506073a8508450212c2c790fc97820aa1503c834023aabb742e26a",
+          "changedPixels": 2911620,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "09934d6b83b610c92694f37a27409ca2f209309caacf0ae079bacf952cd3447a",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op2-blue-dusting-drill-foil.webp?v=09934d6b83b6",
+          "path": "public/assets/cards/downloads/foil/baby-op2-blue-dusting-drill-foil.webp",
+          "width": 2120,
+          "sha256": "81d4f07576e8db483800c78faa3eb3538be69abca72f61a591bc6b9a820c7bfc",
+          "pixelSHA256": "73ea330edc0561d4058fe1ba6bf7759a8a66857ed55d9f6a83ed601386f7315b",
+          "changedPixels": 2908200,
+          "changedBounds": [
+            22,
+            286,
+            2097,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP3",
+      "id": "baby-op3-circle-of-power",
+      "name": "Circle of Power",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op3-circle-of-power.svg",
+      "sourceMasterSHA256": "29332feb2e1bf5ef2f98d42551d0db51e93fdc9c954b882f36c7eaed4b0c09d8",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP3.png",
+      "sourceArtSHA256": "ce410fabd7849874e9caf8d3d02ebc12ce0c0a1c36a0b8560b53c4b23e7c9d6d",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op3-circle-of-power.svg",
+      "masterMember": "masters/OP3.svg",
+      "masterSHA256": "96c58d55fa5a00a7772e3b68a58547fced6cb4aae7c4b2058e6b7c0fa8ed5206",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP3.png",
+      "artMember": "art/OP3.webp",
+      "artMemberSHA256": "4c7d09b51a276107d2137adf9831e35e1fd10f024ddb5ea753f6ad1c293568f5",
+      "artPixelSHA256": "596af791830c5c8fa965bdd6805a9dfdf0c51f55f1446c333d53a7dae2dcaacb",
+      "nativeArtSHA256": "55a3ba064b70fa42ed590d59cb2256e1d2f6acccd9cc4f458711da9a4d1918c3",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "f94225f36ccc2fc97a54dd7978ff8ee8550a44589ea4292734cd6166e29caf8f",
+          "beforeURL": "/assets/cards/baby-op3-circle-of-power.webp?v=f94225f36ccc",
+          "path": "public/assets/cards/baby-op3-circle-of-power.webp",
+          "width": 1060,
+          "sha256": "d78248c3ca7894520774eafa98eb7f2b7a87315843567b429983e1dc75fbe753",
+          "pixelSHA256": "05e7a60407a85f37a1492bd0ef79110b67e402da7acaa9aca6f8cd5eb79eab7d",
+          "changedPixels": 728961,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "97799749363bb8de496833a1aeeb97d9798066e8bb6ba99e05a71a10b9b54aaa",
+          "beforeURL": "/assets/cards/foil/baby-op3-circle-of-power-foil.webp?v=97799749363b",
+          "path": "public/assets/cards/foil/baby-op3-circle-of-power-foil.webp",
+          "width": 1060,
+          "sha256": "0e9c4b1c1b73aad9efeab601b2b6b17062d4844158834432327a7c13c28aad06",
+          "pixelSHA256": "ba18d1f9487be9842203d71660a842f6fae7ce201ecb73cd829ef1cb43b8475c",
+          "changedPixels": 728361,
+          "changedBounds": [
+            11,
+            146,
+            1049,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "2ece6c36119bcddb0bf5a11efbdec75d4a3d53d779c4d66725ab1cc1f1766eb1",
+          "beforeURL": "/assets/cards/downloads/baby-op3-circle-of-power.webp?v=2ece6c36119b",
+          "path": "public/assets/cards/downloads/baby-op3-circle-of-power.webp",
+          "width": 2120,
+          "sha256": "21f9e98781b1b7ea8b973839289f3cdf2a050dc9e321f2cbed9e0b39fbb41eaf",
+          "pixelSHA256": "229b5f02629ec0bb25cba88b748ffac840b52a841dbad5bd62e802bd8ab972fe",
+          "changedPixels": 2910962,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "10026c1220fbffb89696e620a4eca875f59b2b9dca0cc436d1c4a7504e73f7f6",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op3-circle-of-power-foil.webp?v=10026c1220fb",
+          "path": "public/assets/cards/downloads/foil/baby-op3-circle-of-power-foil.webp",
+          "width": 2120,
+          "sha256": "ee41d45aaa912874c5d78de47db9205472f2867fd223774bf04e4fb1e48e479c",
+          "pixelSHA256": "640509640a65f1bfeaeb546031e0d8686ce5ea25e1da3958ab0d2c974f2ab780",
+          "changedPixels": 2908536,
+          "changedBounds": [
+            22,
+            292,
+            2098,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP4",
+      "id": "baby-op4-pure-annihilation",
+      "name": "Pure Annihilation",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op4-pure-annihilation.svg",
+      "sourceMasterSHA256": "25f2ec5397da9163e5d1210200d6021f5a6c50c9b726bc0fdb8c742a17999d2f",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP4.png",
+      "sourceArtSHA256": "035365b69c45cd443b79cd99d4f47c03bdf906c2e2497d6ed849d4cc146be6f6",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op4-pure-annihilation.svg",
+      "masterMember": "masters/OP4.svg",
+      "masterSHA256": "9fd2c6959372c6733991635824a8ca234baedfd5ec0515038c62962bf1ab9321",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP4.png",
+      "artMember": "art/OP4.webp",
+      "artMemberSHA256": "b957c5b36d2e863214f523e03be79f57fbc9943f418d4df7c05d4dc8c30d498a",
+      "artPixelSHA256": "e0d482547c6e168c9245072651b4b433214269e35094c924a9e46ca040fa1aff",
+      "nativeArtSHA256": "e3e4c64bce3516fe68ea2623aa4a994cd632ed23ee6a41682eefe8832ce343c6",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "6b1ba58be70b19772da477c7d9174986dc391baf7a423c32f32e15a8a1b878a0",
+          "beforeURL": "/assets/cards/baby-op4-pure-annihilation.webp?v=6b1ba58be70b",
+          "path": "public/assets/cards/baby-op4-pure-annihilation.webp",
+          "width": 1060,
+          "sha256": "36305a04708a145ab6cfe98fa853ada630686e88ca4bc91455ce437b9ae01e20",
+          "pixelSHA256": "31da642c1ee6bdf25c90685741c2d47be8b25c69335317b513beec498a55cb4c",
+          "changedPixels": 728789,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "a9e3d2068ca5c8ba69ffe4ff963d6ca3d1c57b37cd62bf3df2e760137dc8ab3d",
+          "beforeURL": "/assets/cards/downloads/baby-op4-pure-annihilation.webp?v=a9e3d2068ca5",
+          "path": "public/assets/cards/downloads/baby-op4-pure-annihilation.webp",
+          "width": 2120,
+          "sha256": "4d165a8824336ba9e81394d31e74cf056ddf38867e670918eab8c049cebe794e",
+          "pixelSHA256": "be80f425ffa872d73569e4788bc43793d8fd3b11d3072c599d4017e931f0866a",
+          "changedPixels": 2910160,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP5",
+      "id": "baby-op5-orange-two-palm-woo",
+      "name": "Orange Two Palm Woo",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op5-orange-two-palm-woo.svg",
+      "sourceMasterSHA256": "b7690a659b7bcde19c32e01de013f8600d4072cead0edb795f44548ad9dbb67c",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP5.png",
+      "sourceArtSHA256": "89f96875a7d6b2c77dc6a392f635a6a7d967062d8b247ca0c838e471a00e2342",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op5-orange-two-palm-woo.svg",
+      "masterMember": "masters/OP5.svg",
+      "masterSHA256": "b506777a7ca9d029bbadc359e266be2229af88a8d461355dbca3e8fe54a3c8de",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP5.png",
+      "artMember": "art/OP5.webp",
+      "artMemberSHA256": "e9422876a626beae1ec36b64be25de48962507f6d9f67679d4845046d2a13c97",
+      "artPixelSHA256": "79d1d635979b92997204ca4c259da1c60a53b27dff88569cbc93cf25cdb4622c",
+      "nativeArtSHA256": "5d59785a5feb154fa4ccf3dc9c0898983492b575a8d77874bda09d3393adc4a7",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "7b2c5c4b20dfe5fbca9350cbf1d07547abe279d0dee9f15b022c213e30c104ee",
+          "beforeURL": "/assets/cards/baby-op5-orange-two-palm-woo.webp?v=7b2c5c4b20df",
+          "path": "public/assets/cards/baby-op5-orange-two-palm-woo.webp",
+          "width": 1060,
+          "sha256": "862969da2ab0c46194a1d9772a41ea34f5b46ce27bd8ae1d127b3413ed5c9d84",
+          "pixelSHA256": "fe60082137392a47e0f7f7a500bcaf79002814f4b1cfeb27239ea1a1d43dba36",
+          "changedPixels": 728786,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "8ae8493a695348bcf47b9536fe2f50b5bbf8f30a9443c5a4595fd8a6742a8810",
+          "beforeURL": "/assets/cards/foil/baby-op5-orange-two-palm-woo-foil.webp?v=8ae8493a6953",
+          "path": "public/assets/cards/foil/baby-op5-orange-two-palm-woo-foil.webp",
+          "width": 1060,
+          "sha256": "972c6a714227f511f44a678884808b67b4bca598a33f88aa5b14db73e5b0bf3b",
+          "pixelSHA256": "05de6bab3d6f74b2f59926b94810bc5d7a3bd8ba7aee302ac18c5f5c59971168",
+          "changedPixels": 727789,
+          "changedBounds": [
+            14,
+            143,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "0f8d96f684753f3414992c042f3a9c619424bb48302e879d5546bcc59f5a744d",
+          "beforeURL": "/assets/cards/downloads/baby-op5-orange-two-palm-woo.webp?v=0f8d96f68475",
+          "path": "public/assets/cards/downloads/baby-op5-orange-two-palm-woo.webp",
+          "width": 2120,
+          "sha256": "bf915f01809e6b0cf41bfc0e0682cf281f274e346a1398bbecf0f7f67a1ef68e",
+          "pixelSHA256": "5e3a2a20cb8ec17f7c686787a6dc9c5fc54dc6c90d8074fc244fc69bbf5d2064",
+          "changedPixels": 2910278,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "42f1cb82d53d440e3b1e62e69fb17f13d7c731659a06b155facde0711e98e9b4",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op5-orange-two-palm-woo-foil.webp?v=42f1cb82d53d",
+          "path": "public/assets/cards/downloads/foil/baby-op5-orange-two-palm-woo-foil.webp",
+          "width": 2120,
+          "sha256": "cb6c48e8fc64b236e8f0b87207432eb580ce4a7b1cc9a43dbb79148101eb1b4f",
+          "pixelSHA256": "1a5f7765120289d529011ef30a92564c45d166d124abcaacf95c56d50e310c08",
+          "changedPixels": 2905951,
+          "changedBounds": [
+            29,
+            286,
+            2093,
+            1703
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP6",
+      "id": "baby-op6-going-super-saiyan",
+      "name": "Going Super Saiyan",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op6-going-super-saiyan.svg",
+      "sourceMasterSHA256": "20bd189515b28ef744b2aafd22df1dd7f64d787ab1babbc8f01cd90b0124d868",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP6.png",
+      "sourceArtSHA256": "b7d15b636a8598d48a4a1498ec458d8ce8df281b78f2588b19bf6029eb4709fc",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op6-going-super-saiyan.svg",
+      "masterMember": "masters/OP6.svg",
+      "masterSHA256": "f1e6dcadcf0896efe8c20ecbe403330e2ad3e5d8cb6fb802444dc87818cf43a7",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP6.png",
+      "artMember": "art/OP6.webp",
+      "artMemberSHA256": "176ca204bf0924174177a1551118d4ad2699f0b2f195a3b0100b5d2979dcdc85",
+      "artPixelSHA256": "8c35f776dbd0ff6c004c5e55304b66bfd39925e7dca450a3073814d69e376b8f",
+      "nativeArtSHA256": "f0c005194ede9c4d53efa79e6e78bf5f5ae8fa8c6c7768f32b8fe44e0ebcbb00",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "07be9d65a94da295681feac3a578cf53aa4f52003e2793c3dad88f022a4e9d3b",
+          "beforeURL": "/assets/cards/baby-op6-going-super-saiyan.webp?v=07be9d65a94d",
+          "path": "public/assets/cards/baby-op6-going-super-saiyan.webp",
+          "width": 1060,
+          "sha256": "449daa3a53b4a8077eb430cf1fda54ddc5e2a916365a4a456c60299ad2e8082b",
+          "pixelSHA256": "ed0f3905c36bbe384657c23a2baa99b3e9569e93a7a6bca7ca76a594c39f1343",
+          "changedPixels": 728963,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "b4abf4dc2d7b15c377a011b2f0175ab207201249b27909ca026d549828e48a59",
+          "beforeURL": "/assets/cards/foil/baby-op6-going-super-saiyan-foil.webp?v=b4abf4dc2d7b",
+          "path": "public/assets/cards/foil/baby-op6-going-super-saiyan-foil.webp",
+          "width": 1060,
+          "sha256": "3b4a4b6cd42cf08b51b26d1b6d080751ecaeebbca710b954e88204aab05bf9fb",
+          "pixelSHA256": "41fb0f15e175db57785159f093e2171bf3a56a72d274b2c9e976d5e786bb24e2",
+          "changedPixels": 729571,
+          "changedBounds": [
+            13,
+            143,
+            1049,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "dc8701743c422f47f988c1b72f4d0aa291d86e96af189ada7457abeb643a1c25",
+          "beforeURL": "/assets/cards/downloads/baby-op6-going-super-saiyan.webp?v=dc8701743c42",
+          "path": "public/assets/cards/downloads/baby-op6-going-super-saiyan.webp",
+          "width": 2120,
+          "sha256": "471a49e957348ab938ed0132a266197fba998d22bb5f3dfaecb6adf89da84cca",
+          "pixelSHA256": "0f45bfc49ff97ab5e904ac25e0c40835e5881a5885ff39240df03143a579bce4",
+          "changedPixels": 2910972,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "5a1cb7bbe2fd554ac66ed1870d986b2ac192b0a0fdbc94de0619a34fe3322eb9",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op6-going-super-saiyan-foil.webp?v=5a1cb7bbe2fd",
+          "path": "public/assets/cards/downloads/foil/baby-op6-going-super-saiyan-foil.webp",
+          "width": 2120,
+          "sha256": "1c86bc083195ecd03459f3281c93e84d5e670e5bec300fdfe12fb6003ba64fba",
+          "pixelSHA256": "01a2d5d9454c49ab2a2e5f8737fb5af324a29cd7e45bf102353f76f78c8cbf72",
+          "changedPixels": 2913921,
+          "changedBounds": [
+            23,
+            286,
+            2097,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP7",
+      "id": "baby-op7-teamwork-drill",
+      "name": "Teamwork Drill",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op7-teamwork-drill.svg",
+      "sourceMasterSHA256": "45ef74966cddb42707ced1d12713d00b430035210c6c4f8315d1ed4db46c14bc",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP7.png",
+      "sourceArtSHA256": "93f89a632a56b985793e4d50c5b9b1510ac52982dbed0f4c4828b9e407fbad5d",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op7-teamwork-drill.svg",
+      "masterMember": "masters/OP7.svg",
+      "masterSHA256": "007e2e776ed06d1300aae22fbec8ea7a565b9fca8726c01221209123d661cc80",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP7.png",
+      "artMember": "art/OP7.webp",
+      "artMemberSHA256": "adb0f5a72bd1202478291132569ab16c39dc61d47158dadf92ced3ed8b6a77bc",
+      "artPixelSHA256": "a87e20a944fb8eeecfecdcc5e06923d2020f4e8b9222526826d15b25858cead9",
+      "nativeArtSHA256": "dfe26ad62ff2865ff2ae4bf8bdc7e156f2b6e1cf1e0a275eb7dc6d827f3add59",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "b1cbf77b0e96bbbbdf83496853f37b20939dee27d463b5391ba766b7cd1bddbe",
+          "beforeURL": "/assets/cards/baby-op7-teamwork-drill.webp?v=b1cbf77b0e96",
+          "path": "public/assets/cards/baby-op7-teamwork-drill.webp",
+          "width": 1060,
+          "sha256": "3871c0b873f2e5865452ae68a4d69ef334fb6f3839ff3ec2b4d2df7c8980b6f5",
+          "pixelSHA256": "33b5d15425de85eb970f66ce98caeaa0adab8bd60aed50f34de5bee686482a3c",
+          "changedPixels": 728964,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "b5c83cb09b991d6e0386c19f3b3bc8326b4b40be27d591c1dd22633f894b5a13",
+          "beforeURL": "/assets/cards/downloads/baby-op7-teamwork-drill.webp?v=b5c83cb09b99",
+          "path": "public/assets/cards/downloads/baby-op7-teamwork-drill.webp",
+          "width": 2120,
+          "sha256": "a6836956752db7263d3f49f686900ea900569613dcf91c5e38b168fdae6f42eb",
+          "pixelSHA256": "355b81c0986f5f404f5af4b2850cfce1dd409717286817b633252bb063e12433",
+          "changedPixels": 2910948,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP8",
+      "id": "baby-op8-red-neck-breaker",
+      "name": "Red Neck Breaker",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op8-red-neck-breaker.svg",
+      "sourceMasterSHA256": "c49302194b9b4d3f25cdd6bda1ab0f8cec37b2d7610da34ea999e88d4f0ea0bf",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP8.png",
+      "sourceArtSHA256": "d72c24aa02908acde809d01ca0acb602857ccba179f5e9712f47916abb0b3f83",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op8-red-neck-breaker.svg",
+      "masterMember": "masters/OP8.svg",
+      "masterSHA256": "76291024914707de90a8dd7c648c28132b29c05b2e7688f6cbd18148e086e4ab",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP8.png",
+      "artMember": "art/OP8.webp",
+      "artMemberSHA256": "4f23f4b01083b52da0234ae3e9a574cd6ab13c0908992ea5a0c7b804d154d22d",
+      "artPixelSHA256": "5d332a6a805ebde731f688e1d460407452cfb05b8cd76d1164f2c62d6d6eff16",
+      "nativeArtSHA256": "e902d183196ebd354f8bd02cafa45551456e8aa51ef7c52f8e166d0a477ec1b1",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "d227cbf15911dcc3045d5d747a719f800c5a3f61245dd44c1059e577beddb9ec",
+          "beforeURL": "/assets/cards/baby-op8-red-neck-breaker.webp?v=d227cbf15911",
+          "path": "public/assets/cards/baby-op8-red-neck-breaker.webp",
+          "width": 1060,
+          "sha256": "08b2df08f16185eba045bc7185975160d8a46ee7c159581561d6e6419d5b3fb7",
+          "pixelSHA256": "84b9bc71f14acf5cb9e23e83f2f917f956c359d9dd46061ef75f6b1f01362f35",
+          "changedPixels": 729087,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "749a18d25a0c11e043887a63bc087b662170683c7a1aa9eb96f3ad56872729fd",
+          "beforeURL": "/assets/cards/foil/baby-op8-red-neck-breaker-foil.webp?v=749a18d25a0c",
+          "path": "public/assets/cards/foil/baby-op8-red-neck-breaker-foil.webp",
+          "width": 1060,
+          "sha256": "9ad6ddcdd079c7e2fe0c8279a51b5e0a05efee743010479ca97565222d30978c",
+          "pixelSHA256": "7b68d5847c2a991a4b3d2d2b5d8c1304097ae5932cc8bc1f30b9d20de89f9b54",
+          "changedPixels": 728266,
+          "changedBounds": [
+            11,
+            143,
+            1049,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "0034ed19333a7bfed5241dd854c2061f4d253a2f31d1d9d282d44303112d64e1",
+          "beforeURL": "/assets/cards/downloads/baby-op8-red-neck-breaker.webp?v=0034ed19333a",
+          "path": "public/assets/cards/downloads/baby-op8-red-neck-breaker.webp",
+          "width": 2120,
+          "sha256": "f44dc500c08b6f24bcc16670add61f7add8ee39f2b95c6e96afdd2234a224a1f",
+          "pixelSHA256": "f5ae32f40133a3d2033441e828bb28c3b97147a421d4c153329ab883839758f9",
+          "changedPixels": 2911437,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "44cde512ac17aab5788000f6a81e29efbc9eb695c8a6b7ffa0f6d7d702fc1833",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil.webp?v=44cde512ac17",
+          "path": "public/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil.webp",
+          "width": 2120,
+          "sha256": "cbb13542b4d1449a675ceb548d2e3dacca600aaef755b952f6d0671d731734b5",
+          "pixelSHA256": "5a286574be89b80ff79699e0c136812ff31654167f10d9e118ea113f45cd6fe1",
+          "changedPixels": 2909099,
+          "changedBounds": [
+            22,
+            286,
+            2098,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP9",
+      "id": "baby-op9-solar-flare",
+      "name": "Solar Flare",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op9-solar-flare.svg",
+      "sourceMasterSHA256": "18e686027b17d9101cbc2cd71926260931fbecc02ecd4eb66c8fec9c2e543793",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP9.png",
+      "sourceArtSHA256": "bd69533cbfebdd3db65c6070d32baff0abb744195e0475060d5149ad1ac7255b",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op9-solar-flare.svg",
+      "masterMember": "masters/OP9.svg",
+      "masterSHA256": "af7d088a81aadfc6afa7fc74ed8b8f95b19e8ee78f055b06f371cf6e7f343664",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP9.png",
+      "artMember": "art/OP9.webp",
+      "artMemberSHA256": "3a2026ee496231305f36c81ade039d3c75160c2b41bfc6d613304199880ba42b",
+      "artPixelSHA256": "fe357158ee11db830631d51c08653f6315d91e341f166d12872f88e6f46ffc78",
+      "nativeArtSHA256": "63b2694b4f1bdd1adb0979f6d32feaa613c70c16bd842ad9eb2f76b75720914b",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "7f223dc26712dd3d82793ff5800a3f986237190e12102534ccbf3bb5fa3dd2e7",
+          "beforeURL": "/assets/cards/baby-op9-solar-flare.webp?v=7f223dc26712",
+          "path": "public/assets/cards/baby-op9-solar-flare.webp",
+          "width": 1060,
+          "sha256": "f33c9a40c883924268ef6197443f0901ecd573f6d064053384e1c8376e849caa",
+          "pixelSHA256": "ac76c3205d9528455cc54ea8c7991c94e44de07f864dbc8aaf4cc81b6e5022a0",
+          "changedPixels": 728957,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "9723dd0c01238cdaee3f994a9d7816dbb5a495746897d15a39259a9ca0399680",
+          "beforeURL": "/assets/cards/foil/baby-op9-solar-flare-foil.webp?v=9723dd0c0123",
+          "path": "public/assets/cards/foil/baby-op9-solar-flare-foil.webp",
+          "width": 1060,
+          "sha256": "c88897b8756b78a0e709910f653ea9a77e630133cde6a363a04174333f5f7b97",
+          "pixelSHA256": "b4665115f1fa5f0fcbee47f6c892b8a763afae22877b4a6b98dff5e78c27a6a3",
+          "changedPixels": 711846,
+          "changedBounds": [
+            11,
+            146,
+            1049,
+            852
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "8f88870b5f9a01542e30d6f01810cf7f8ab5249c7c793f1fe3705ece337b958a",
+          "beforeURL": "/assets/cards/downloads/baby-op9-solar-flare.webp?v=8f88870b5f9a",
+          "path": "public/assets/cards/downloads/baby-op9-solar-flare.webp",
+          "width": 2120,
+          "sha256": "7755cb66e7735805f029e9f3e441037138eb5b060c778e657c879e35ea33c894",
+          "pixelSHA256": "ef4a2872b50f1c202b172428d92e1fe58cdadf73c8f575aa4b226ebdc689dc64",
+          "changedPixels": 2910830,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "3b1caff1a59107213a52647f0daffa8d9b877a5e5f7784fd2ad6ffee4da9bcc7",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op9-solar-flare-foil.webp?v=3b1caff1a591",
+          "path": "public/assets/cards/downloads/foil/baby-op9-solar-flare-foil.webp",
+          "width": 2120,
+          "sha256": "c9ffbe7af0959e35fbc729d759079bc12a26a063d91a29f5d911ddc364701556",
+          "pixelSHA256": "3757c94c64a30cabcb36597a1c59537ef9fcb5ba6cf62138751ceee325272fdd",
+          "changedPixels": 2840030,
+          "changedBounds": [
+            22,
+            287,
+            2097,
+            1704
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP10",
+      "id": "baby-op10-valese",
+      "name": "Valese",
+      "sourceMaster": "tools/card-corrections/v3-gt-personality-placement/site/baby-op10-valese.svg",
+      "sourceMasterSHA256": "b8e84b0882cfef93fc08d7f74dda3e3337946c63a47a423d5de32100d597cfae",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP10.png",
+      "sourceArtSHA256": "5edf406e58e5dc6677eed02005bc6688232bb9185d3dace4beb8557f9d336c9f",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op10-valese.svg",
+      "masterMember": "masters/OP10.svg",
+      "masterSHA256": "0a761dbfce3e2758a9619fa0f21a775b0a9a165f193c6462fcf246f3065c95ab",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP10.png",
+      "artMember": "art/OP10.webp",
+      "artMemberSHA256": "0823df656b088cbf80ac182dd5414a126adae01e8be650cae86fd49669f6aec0",
+      "artPixelSHA256": "36f14884a4500a8c540c9cb1a4d30bb50955b5b916a16f81e4ab9c9cf02624ea",
+      "nativeArtSHA256": "5f05fb0049648f0c03f0fe4044c4c3f9b580f7b9a5d5ef73a3bd14cb7bc707a4",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "0cfc9a2b70a9745168042e6af84ee7a971b9cbd93a76a8f0a14fa7473956501b",
+          "beforeURL": "/assets/cards/baby-op10-valese.webp?v=0cfc9a2b70a9",
+          "path": "public/assets/cards/baby-op10-valese.webp",
+          "width": 1060,
+          "sha256": "c36b0af3bd0f22a2115e7104a1e676986fbc7bbdd83ab4c970bf791d53b39cbc",
+          "pixelSHA256": "dab7d455ce4bb66cd7c38047e32d0233f100cdbcbb215dea814ecc7a94ee7a64",
+          "changedPixels": 579580,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "fea61b5de2f9b4eadf18c0784fa0c6dc59403085283b044b67ba47a74fabd728",
+          "beforeURL": "/assets/cards/downloads/baby-op10-valese.webp?v=fea61b5de2f9",
+          "path": "public/assets/cards/downloads/baby-op10-valese.webp",
+          "width": 2120,
+          "sha256": "fcd3c628554eb2a28862c949f7bb37795782c78c9fddee6614e09fc685656e74",
+          "pixelSHA256": "fc48300e650964da87e7d954729ef5b11266cd66959c489bf07efd7118cd37b5",
+          "changedPixels": 2305537,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": true
+    },
+    {
+      "number": "OP11",
+      "id": "baby-op11-saiyan-side-crash",
+      "name": "Saiyan Side Crash",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op11-saiyan-side-crash.svg",
+      "sourceMasterSHA256": "2169d157f95b53bcce183062d3de8c580dc45f53f365a88ca7f6eeb806b7a50c",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP11.png",
+      "sourceArtSHA256": "f71d4d41ee24ded6882a1f8292d6376ab3ff4509dad7da5dc27f988958218977",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op11-saiyan-side-crash.svg",
+      "masterMember": "masters/OP11.svg",
+      "masterSHA256": "1d5b67eba54e3b173af206d8c6c1f2b29a8e7445e4fad3dda4889d4b46793114",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP11.png",
+      "artMember": "art/OP11.webp",
+      "artMemberSHA256": "b05bc5da139bd98eb2766799a61a25b26c4a3e15eeca72b403ec87eeeb5778b0",
+      "artPixelSHA256": "de0ff76e45e9cb6d775d8656fe58add2f83e0ee675a67f7b2c656234cf4e4ed8",
+      "nativeArtSHA256": "b5964b57b52ade9c6cd77093e04e3c492182783d5c27f5b5c4bbaed9384e4996",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "382cb79b79ae688ea62f4e493942ad448999f60364b3273ca36296e7ed168b2c",
+          "beforeURL": "/assets/cards/baby-op11-saiyan-side-crash.webp?v=382cb79b79ae",
+          "path": "public/assets/cards/baby-op11-saiyan-side-crash.webp",
+          "width": 1060,
+          "sha256": "a650ff26b15673bf273f32d294b278a87fc8c208287cbe870f58306336619bb4",
+          "pixelSHA256": "4b502847f1ec2d847e8f1c906627b6259853d8c1fe0edde880220dec6df78088",
+          "changedPixels": 728503,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "cf35201377b9a29e151cab43dc7075f9e47db194ab8cb7e0b42f0c27e3cd7d41",
+          "beforeURL": "/assets/cards/foil/baby-op11-saiyan-side-crash-foil.webp?v=cf35201377b9",
+          "path": "public/assets/cards/foil/baby-op11-saiyan-side-crash-foil.webp",
+          "width": 1060,
+          "sha256": "5e3cb3e65fd295d2da674eea8ebe77b93ba622f3810925c8e7de2ad31c656bc7",
+          "pixelSHA256": "04beac31dfd6129629fd615e66e807a1e1313bcfa9ff1ed2d548b08cd05b0257",
+          "changedPixels": 728243,
+          "changedBounds": [
+            11,
+            146,
+            1048,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "83dd8f73243e152b5540af2557f7cc41f31eb6d530c15b047fa4d1912825257e",
+          "beforeURL": "/assets/cards/downloads/baby-op11-saiyan-side-crash.webp?v=83dd8f73243e",
+          "path": "public/assets/cards/downloads/baby-op11-saiyan-side-crash.webp",
+          "width": 2120,
+          "sha256": "60976e125aa727a163d70b37871549d3c6557530ef382bbd939a5d0beb9dbfc6",
+          "pixelSHA256": "6218e437f9db864f687a19af92ca1794f903a2ff8e9d25f9af9f703075c7a516",
+          "changedPixels": 2909117,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "f27d3abe9347348f5db101cc59a5fadc544664b8eacfd82b8af9fe5d73bed8f1",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil.webp?v=f27d3abe9347",
+          "path": "public/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil.webp",
+          "width": 2120,
+          "sha256": "79ecf2ce3cce2236abe4b29dc8159d571110769beb509be0072e4d8ce5789288",
+          "pixelSHA256": "8cd356243760ba10d8f78bdcdf162ebb69e59ec9de0b60fd99612309491ef5f7",
+          "changedPixels": 2908660,
+          "changedBounds": [
+            22,
+            292,
+            2098,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP12",
+      "id": "baby-op12-majin-buu-s-gift",
+      "name": "Majin Buu's Gift",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op12-majin-buu-s-gift.svg",
+      "sourceMasterSHA256": "0549d2dabd01d186c23050b2031cbb44985845ed27e42bfd75be8894d216f9bd",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP12.png",
+      "sourceArtSHA256": "77de1108a11202bb0217fb7347e9f1eea4fd470e7878507c14bf03db66937b2a",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op12-majin-buu-s-gift.svg",
+      "masterMember": "masters/OP12.svg",
+      "masterSHA256": "f5f58b2e9cfd34d98dad5a573a7e8deb51037d9edcac58fe67821f6abaabb809",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP12.png",
+      "artMember": "art/OP12.webp",
+      "artMemberSHA256": "b105eec1bbcffe3a9f8d1e6354d653ab1adeffc3bfb80b7f1a0f3272f16b1cc2",
+      "artPixelSHA256": "93cff295c7d6b2860292b4e63686cae05fdce230a3417fa3cfe047b66fe5a0fb",
+      "nativeArtSHA256": "a46ccd96d47f4d4795ed47adfb06744cd8702211258be1d0ead90b990a2b1005",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "042e14f49f9db9fe6c6dbcdfe5e1c580a95922d36f5900b236e2e5e8a3a65f1d",
+          "beforeURL": "/assets/cards/baby-op12-majin-buu-s-gift.webp?v=042e14f49f9d",
+          "path": "public/assets/cards/baby-op12-majin-buu-s-gift.webp",
+          "width": 1060,
+          "sha256": "5dc256ac25a3ad5423567d4849357151deadb4a17e281f2c6332be9a5245f654",
+          "pixelSHA256": "635d38e2b2432ba5b1159ec9b41fbbd4a27a055209061544f8b21a0a57f49a18",
+          "changedPixels": 728964,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "afa64f08db68c565010a255c4ee0c978b69282c74d0dba154a988620105246a7",
+          "beforeURL": "/assets/cards/foil/baby-op12-majin-buu-s-gift-foil.webp?v=afa64f08db68",
+          "path": "public/assets/cards/foil/baby-op12-majin-buu-s-gift-foil.webp",
+          "width": 1060,
+          "sha256": "3136ab4de3131b687114267c05594b9dcb89449cf9c7044a1d762a066eec17a7",
+          "pixelSHA256": "f717f90733ec3a0706b934967c0824d75e8e7f0fe0c11187c1090fd4f61f21e7",
+          "changedPixels": 729349,
+          "changedBounds": [
+            11,
+            143,
+            1049,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "0d3bf50a8272d6bddb9a44ee973de91a0d25d686ad79eefdb61b301eb07c1d3c",
+          "beforeURL": "/assets/cards/downloads/baby-op12-majin-buu-s-gift.webp?v=0d3bf50a8272",
+          "path": "public/assets/cards/downloads/baby-op12-majin-buu-s-gift.webp",
+          "width": 2120,
+          "sha256": "36d30276b9c986f546433e4a0864b0b00019943bcf1ac6b1f2f4b6bc7baf65ec",
+          "pixelSHA256": "eb4929d96cbd8904bcb7b935819b0ae84010d448cf65017ce010ecac33cad7ff",
+          "changedPixels": 2910968,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "79517e4527440361fba67ce453c728716d35d17ba83016b74617446cebfd2fc1",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op12-majin-buu-s-gift-foil.webp?v=79517e452744",
+          "path": "public/assets/cards/downloads/foil/baby-op12-majin-buu-s-gift-foil.webp",
+          "width": 2120,
+          "sha256": "4168965adcdbe7343df72583db344504a46f7b6c6839a027c59c4ce8c23f77a0",
+          "pixelSHA256": "7bc305727c5d0535ba890af1d628cbf179dda9b17313a7b15199c0dbaca69834",
+          "changedPixels": 2913141,
+          "changedBounds": [
+            22,
+            286,
+            2098,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP13",
+      "id": "baby-op13-run-like-a-madman",
+      "name": "Run Like a Madman",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op13-run-like-a-madman.svg",
+      "sourceMasterSHA256": "2004c73d14477abfabf745fa122ac9c628d18564c68058ace5309764130afce8",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP13.png",
+      "sourceArtSHA256": "c1b1418b7b25e731db072a7d868b23f08e5cd8c9948632cb436018490d72262a",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op13-run-like-a-madman.svg",
+      "masterMember": "masters/OP13.svg",
+      "masterSHA256": "ccdd5b79e355ee301af05e3add6c5458704f658e8db1b8eb464cd726366bf2c7",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP13.png",
+      "artMember": "art/OP13.webp",
+      "artMemberSHA256": "226cf16348371864b332def4cf3d1a07226b6d2fd5426a7cf6059885a5a8f30a",
+      "artPixelSHA256": "0d34950f0154c8c11f53cfd899a52cf9717f70a66c052cc5bd8cf213adc989e8",
+      "nativeArtSHA256": "b391d4e41903b8b893d3fad739f665a721d20b2d174bfd75392d0ba05ce668ac",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "0b3835c9503e88858b13d9abe0769c75b6f32dc6da3bf6a95516520ced1c1407",
+          "beforeURL": "/assets/cards/baby-op13-run-like-a-madman.webp?v=0b3835c9503e",
+          "path": "public/assets/cards/baby-op13-run-like-a-madman.webp",
+          "width": 1060,
+          "sha256": "d0515007812405759a59afe08965465a9e33f4b5a64bbb0475152b1e3d237cf7",
+          "pixelSHA256": "562dc14ee01c61967d118506414f96a1cf8ef7d24bafb7ae2cd67a41ef27eb3a",
+          "changedPixels": 728955,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "369ed03e87b8ee8dbf1a59827c4de9ad04de1d2a3ebd212368dbde8e01fe5da3",
+          "beforeURL": "/assets/cards/foil/baby-op13-run-like-a-madman-foil.webp?v=369ed03e87b8",
+          "path": "public/assets/cards/foil/baby-op13-run-like-a-madman-foil.webp",
+          "width": 1060,
+          "sha256": "a68a89c6acd6dbe575f68987d04505ef94f7977746bbc6807eb46ece95ccb50e",
+          "pixelSHA256": "206f50a4112a9d9117d20cb582b52a92a3b28414452d1383182f469d0c6246aa",
+          "changedPixels": 721967,
+          "changedBounds": [
+            11,
+            143,
+            1049,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "fffc0bead70a9cfafb4cbcb474b0396c7a7f06308f4de8dc957829e1ad67533a",
+          "beforeURL": "/assets/cards/downloads/baby-op13-run-like-a-madman.webp?v=fffc0bead70a",
+          "path": "public/assets/cards/downloads/baby-op13-run-like-a-madman.webp",
+          "width": 2120,
+          "sha256": "03b9980d6016b1ba9ebfb6674d1b81929a2cf05c0ffed99d75e14fdfffb7f0b3",
+          "pixelSHA256": "23995178e92e645e77b5d2428b1d4401b557e038c49d7e68750bf7af52d0435f",
+          "changedPixels": 2910920,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "27d46341c91723f9c135159ada455eafa41b3d7c0935c6e2e11fe54d3c06ad61",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil.webp?v=27d46341c917",
+          "path": "public/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil.webp",
+          "width": 2120,
+          "sha256": "8307489da72c591a5625fe619f9a85e36987b200b9abf8fde75d5ff26c38b05d",
+          "pixelSHA256": "0e6611f5de351e6b519d635efd84aecdab33e53cdc5cff7b616742e888d8279e",
+          "changedPixels": 2882638,
+          "changedBounds": [
+            22,
+            286,
+            2097,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP14",
+      "id": "baby-op14-goten-s-side-block",
+      "name": "Goten's Side Block",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op14-goten-s-side-block.svg",
+      "sourceMasterSHA256": "8774ab3015a0ec37e6d74f7bbdbffc0ab13c4abe4b55f66bed2ccbce93a76101",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP14.png",
+      "sourceArtSHA256": "c990d5c6fb2ea873feceed7ad1e006d158f85a7e62f53cf808ef6d32e87cc1c6",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op14-goten-s-side-block.svg",
+      "masterMember": "masters/OP14.svg",
+      "masterSHA256": "a3d79e66f1e19bf714b26d23aed73ad944f40db8aeb8111433d54dd8cf8ef92f",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP14.png",
+      "artMember": "art/OP14.webp",
+      "artMemberSHA256": "41fd06c2ae7bedba525a358e7846d83d3a4d9dfd12c4f622d8c269d833f366a7",
+      "artPixelSHA256": "f364316aab078c9529a8ffc53bbafa6da91546e0d4e55c49d824ce9515132ba0",
+      "nativeArtSHA256": "f3f6951f50dd5fc67341b1a795a6628761b850627e65a9bfaddb3cb80efd5a63",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "440707a62a3ce7cae96bdef83467f0b7c04a6afbf20e985eaacdd1c3860c55cb",
+          "beforeURL": "/assets/cards/baby-op14-goten-s-side-block.webp?v=440707a62a3c",
+          "path": "public/assets/cards/baby-op14-goten-s-side-block.webp",
+          "width": 1060,
+          "sha256": "08b2186c866c4dab7058feeba1f03951d370654d8102e696618ffab3f41ecd96",
+          "pixelSHA256": "d7f5ba51f08ade80bbef76fa57534df266fdc9a685af523cdc49b26181b15efd",
+          "changedPixels": 728956,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "ed2a589914c2151f3a4d165a9342b39365703971d4dc8d5b5671f2dc43f38c7e",
+          "beforeURL": "/assets/cards/foil/baby-op14-goten-s-side-block-foil.webp?v=ed2a589914c2",
+          "path": "public/assets/cards/foil/baby-op14-goten-s-side-block-foil.webp",
+          "width": 1060,
+          "sha256": "715c688974984788f0988ea24d40fceb251117d8339662cfd8d7afcb10e1dfdc",
+          "pixelSHA256": "1c82c40512d4b9301b236db1c97a7465f1a3255fe96852a14b6d8f713d1aab9b",
+          "changedPixels": 726943,
+          "changedBounds": [
+            11,
+            143,
+            1049,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "eca46b20a8746528ed8b95f8a07a7e71adffcb17435094d9288673643637c096",
+          "beforeURL": "/assets/cards/downloads/baby-op14-goten-s-side-block.webp?v=eca46b20a874",
+          "path": "public/assets/cards/downloads/baby-op14-goten-s-side-block.webp",
+          "width": 2120,
+          "sha256": "1ee93e16ffd4c8d7bb442b564b6bae0a983eded45add9599f9de2480fc7cf13e",
+          "pixelSHA256": "f2c8300e35051dd5cd91cc1febb1ecd0f7fe2e603040bbc1b471c543c4788b47",
+          "changedPixels": 2910940,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "cad16a7beae94d8a257bd420b0cd2d14d4ea362c47557762fb2996810909bcd5",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op14-goten-s-side-block-foil.webp?v=cad16a7beae9",
+          "path": "public/assets/cards/downloads/foil/baby-op14-goten-s-side-block-foil.webp",
+          "width": 2120,
+          "sha256": "f8ed82976d7cd619db9118c5ee071bd673a92c3a94aa0b18b22dd1fcc01f9b69",
+          "pixelSHA256": "15763a68150e40756242284a49de57d745949514a87a8b86d4c2ae191616c474",
+          "changedPixels": 2903056,
+          "changedBounds": [
+            22,
+            286,
+            2098,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP15",
+      "id": "baby-op15-goten-s-straight-beam",
+      "name": "Goten's Straight Beam",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op15-goten-s-straight-beam.svg",
+      "sourceMasterSHA256": "90f471cd692bcd83eb51fd49a92825129b4e8176a259206153140f0859700871",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP15.png",
+      "sourceArtSHA256": "917aa02820b1313d398eafad1db33565df353bb70daf4de7b83638c8c8bdc3c0",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op15-goten-s-straight-beam.svg",
+      "masterMember": "masters/OP15.svg",
+      "masterSHA256": "05c8bed4b51e8c7b86515beed6d4036c869030bf95b161e0c0f604ab2ce148b0",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP15.png",
+      "artMember": "art/OP15.webp",
+      "artMemberSHA256": "f00fcbdde91e4acb61f4ae8c3de30d7755bd427d5fcf6bd06545bff472da9506",
+      "artPixelSHA256": "d0e162e80725c06f1173b7b490bb4a639853e5b1ea8159a200967de29251de8b",
+      "nativeArtSHA256": "3b6a493c3f53892c52abd8ca9605abd95c18cc51abbd9fcf4697b5b9cdf0158e",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "9d2bd84926c80384b2b0b92e31fc9b34dba448b392b77fd15ed6e31062711ba1",
+          "beforeURL": "/assets/cards/baby-op15-goten-s-straight-beam.webp?v=9d2bd84926c8",
+          "path": "public/assets/cards/baby-op15-goten-s-straight-beam.webp",
+          "width": 1060,
+          "sha256": "abfaa8d852ba169862b811dc519f53ea49cba3005b4a1aaa7c935dccb7cb0b74",
+          "pixelSHA256": "bf370adcd3c69ec4a5a5ccecb3881e8447ef07b6f284f1a9221be80768a43233",
+          "changedPixels": 728951,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "af6485571ba744a49d2e008537aaee2dc560bec25ddd7963c4796344873b6d75",
+          "beforeURL": "/assets/cards/foil/baby-op15-goten-s-straight-beam-foil.webp?v=af6485571ba7",
+          "path": "public/assets/cards/foil/baby-op15-goten-s-straight-beam-foil.webp",
+          "width": 1060,
+          "sha256": "7e27f1e2270c79cec657df7ae7b921090cc43a64581c9cc69de780d55c5575db",
+          "pixelSHA256": "63371bb2a0bba91a1a6a8e00c3961c68707e478c5848372eae0d226d9197e1b3",
+          "changedPixels": 718811,
+          "changedBounds": [
+            14,
+            143,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "4677ed7852a4a999cf2298e7f7632a29cbd671797ac346d27a1d45547c5ab884",
+          "beforeURL": "/assets/cards/downloads/baby-op15-goten-s-straight-beam.webp?v=4677ed7852a4",
+          "path": "public/assets/cards/downloads/baby-op15-goten-s-straight-beam.webp",
+          "width": 2120,
+          "sha256": "67dae54adb836f8121b40c53949f2c048a6cd41e839afdd978df421e306dfba0",
+          "pixelSHA256": "ac978a06b16f1d53ae327a83529153fe1406c19167132914fa82ba5cd21e745c",
+          "changedPixels": 2910923,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "3a8fd8ae65b2e0dc620a8e9f5204ad9c55f15dd8bf6db58b4d0983ef1e636de9",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op15-goten-s-straight-beam-foil.webp?v=3a8fd8ae65b2",
+          "path": "public/assets/cards/downloads/foil/baby-op15-goten-s-straight-beam-foil.webp",
+          "width": 2120,
+          "sha256": "627b4da390163bf6db1d8f918ffc18219e7cf24aaaa343308fa9d9b70fb8bc7f",
+          "pixelSHA256": "9183ad747eb10c122e4734ec817e3b597a1eacb7777c10f333554393d2db36cf",
+          "changedPixels": 2868578,
+          "changedBounds": [
+            29,
+            286,
+            2093,
+            1703
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "OP16",
+      "id": "baby-op16-triple-whammy",
+      "name": "Triple Whammy",
+      "sourceMaster": "tools/card-templates/v3/baby-additional-promos/native/masters/baby-op16-triple-whammy.svg",
+      "sourceMasterSHA256": "19e947b7d501c0a47a4d55c91f9e879897edff899e11990ddd82b60dba0cdbd2",
+      "sourceArt": "tools/card-templates/v3/baby-additional-promos/native/assets/art/OP16.png",
+      "sourceArtSHA256": "4f72117c6ff7086cb3d347afb60ea2cb8f48700ef41b8df1fcbf118bcd9a7125",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-op16-triple-whammy.svg",
+      "masterMember": "masters/OP16.svg",
+      "masterSHA256": "11393c7516d420c8697d13b3aad1566ebe2eb7aea93ab2b87a156be4736bf989",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/OP16.png",
+      "artMember": "art/OP16.webp",
+      "artMemberSHA256": "f43fde5d004fe4c72b8a394c35ff5bdf9c98226c5c12d5744f55c16a1636b7c2",
+      "artPixelSHA256": "6039cea4f73d10bb01bd9da1d0473959cdd26d513871f0e8be21fce73c0ccac5",
+      "nativeArtSHA256": "aa293f2e6fdd8a73721338ff0578185100ecab8e6388866045dfa2a9ca089aee",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "updates": {},
+      "exports": [
+        {
+          "field": "image",
+          "before": "3e09fecfe5925efd6cf8cdf045021e181b74585a2cb3df516395d0693677b99f",
+          "beforeURL": "/assets/cards/baby-op16-triple-whammy.webp?v=3e09fecfe592",
+          "path": "public/assets/cards/baby-op16-triple-whammy.webp",
+          "width": 1060,
+          "sha256": "b9e384cd0c32ab5ac6631cf6e90e6c1c7bbdde8351bd4a7bf61aea6490ec278f",
+          "pixelSHA256": "ba3368852180c6832e73b3437ff8fbe02bd8dfc28891b793570e978815fe094b",
+          "changedPixels": 728921,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ]
+        },
+        {
+          "field": "foilImage",
+          "before": "5ab6004775bddff5f93351b76d7999beaa827fc3956ea25794e3cf1b7dd37ea0",
+          "beforeURL": "/assets/cards/foil/baby-op16-triple-whammy-foil.webp?v=5ab6004775bd",
+          "path": "public/assets/cards/foil/baby-op16-triple-whammy-foil.webp",
+          "width": 1060,
+          "sha256": "6cdada1f652aac637c8966beb435575c18467b5c058993a2a6da53e9b5ba1d92",
+          "pixelSHA256": "8a939616d71f513170313538d5855526c574b7606d5fc9323d516f17d5008f87",
+          "changedPixels": 727023,
+          "changedBounds": [
+            12,
+            146,
+            1047,
+            855
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "53473110995e62fc87eb6915e24b166b1691c480cdf646449f6b7821b34eafd9",
+          "beforeURL": "/assets/cards/downloads/baby-op16-triple-whammy.webp?v=53473110995e",
+          "path": "public/assets/cards/downloads/baby-op16-triple-whammy.webp",
+          "width": 2120,
+          "sha256": "ec512af25a50132fae4778a7d8e9eec87c4222e8e86b111ca30ae5a0f8058d9e",
+          "pixelSHA256": "62a2e4ad12d736fd3efd983409977da19726ed19bad76f98ba77d6dc87132b22",
+          "changedPixels": 2910842,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ]
+        },
+        {
+          "field": "foilDownloadImage",
+          "before": "1d434a42771e47eb8b58a571d8bf86598cdc08fd78737838a42d8cf02c5e80c2",
+          "beforeURL": "/assets/cards/downloads/foil/baby-op16-triple-whammy-foil.webp?v=1d434a42771e",
+          "path": "public/assets/cards/downloads/foil/baby-op16-triple-whammy-foil.webp",
+          "width": 2120,
+          "sha256": "24cb9ef8f9ddf681fc4a4d7c5217d447cf5866e88557a20ed2eb38cfb9c57a71",
+          "pixelSHA256": "14f4a4f7925dc07c4884cd5c653b8f70be1d3b609e993623a3cb8958f729398c",
+          "changedPixels": 2902950,
+          "changedBounds": [
+            23,
+            292,
+            2093,
+            1710
+          ]
+        }
+      ],
+      "finishGroup": "baby-additional-promos",
+      "personality": false
+    },
+    {
+      "number": "P1",
+      "id": "baby-p1-black-machine-gun",
+      "name": "Black Machine Gun",
+      "sourceMaster": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-p1-black-machine-gun.svg",
+      "sourceMasterSHA256": "d1a1f2233984f089ca6f74329bd9fc9d0633028c2c77ecfe1e2339a3b75c6698",
+      "sourceArt": "tools/card-templates/v3/baby-playable-extras/native/assets/art/P1.png",
+      "sourceArtSHA256": "0917746d9feb8f68fe44fc2ed902e742c222d616bd3a99ed92618d0d836cbf08",
+      "master": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-p1-black-machine-gun.svg",
+      "masterMember": "masters/P1.svg",
+      "masterSHA256": "8e62ca3f496ca36f85c03e32820a3a3e06bea926cda543c9a1e2fe58d4647ed1",
+      "art": "tools/card-corrections/v3-gt-baby-batch-04/native/art/P1.png",
+      "artMember": "art/P1.webp",
+      "artMemberSHA256": "0945b6846fd1084e138f6e3e16cfce1b5799e3146dc78a08b7687fc857f32c96",
+      "artPixelSHA256": "7a12b58777760ffd40fe651f0ce803728676aea94799fa5724509eb8e4165bb9",
+      "nativeArtSHA256": "f55ba701a26010aefe00b6abe093010c88fcf0a66a58c97c61b41023d0d3e691",
+      "zones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          972,
+          1044,
+          1350
+        ]
+      ],
+      "updates": {
+        "rules": {
+          "before": "Endurance 2. Physical attack. DAMAGE: 4 stages. HIT: If this is the second Black attack you have played this Combat, raise your MP 2 stages.",
+          "beforePresent": true,
+          "after": "Endurance 2. Physical attack. DAMAGE: 4 stages. Remain 2.",
+          "afterPresent": true
+        },
+        "designOrigin": {
+          "before": "Original Dragon Ball Online V3 gameplay.",
+          "beforePresent": true,
+          "after": "Score GT printed rules adapted to Dragon Ball OCG wording.",
+          "afterPresent": true
+        }
+      },
+      "exports": [
+        {
+          "field": "image",
+          "before": "c14823874ad10c3f91b9e7dc4242733504f7e2946a659e74a92e03dbb12c8fe4",
+          "beforeURL": "/assets/cards/baby-p1-black-machine-gun.webp?v=c14823874ad1",
+          "path": "public/assets/cards/baby-p1-black-machine-gun.webp",
+          "width": 1060,
+          "sha256": "1a5614739b4846d97e4ef3f5436bcfca90ab72e2ce2841db3138d2d20af1f24f",
+          "pixelSHA256": "9a8e321fddba0523b5896cebc3226db686b1556947fa646efa57a4aebe6dfa32",
+          "changedPixels": 767357,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "before": "f74401b802f3602cf821662e0f06c1701322d460114059c68024cbf0487ad8a6",
+          "beforeURL": "/assets/cards/downloads/baby-p1-black-machine-gun.webp?v=f74401b802f3",
+          "path": "public/assets/cards/downloads/baby-p1-black-machine-gun.webp",
+          "width": 2120,
+          "sha256": "c033772438dd6b6c2b1837ad28fe8ad25001814cc08f2642bf1dd97306dbce7e",
+          "pixelSHA256": "a2f604bb43c7a2808575c5633886f66a08b77e8f95088a55e8a20ed979805293",
+          "changedPixels": 3050961,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ]
+        }
+      ],
+      "finishGroup": "baby-playable-extras",
+      "personality": false
+    }
+  ]
+}
