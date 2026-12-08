@@ -169,6 +169,7 @@ test('unrelated changes, invalid reviews and damaged batch bytes fall back to a 
     ['duplicate ID', b.reviewPath, changeReview(r => r.cards[1].card.id = r.cards[0].card.id)],
     ['stage order', b.reviewPath, changeReview(r => r.cards[0].card.powerLevels.reverse())],
     ['missing power', b.reviewPath, changeReview(r => delete r.cards[0].card.rules)],
+    ['unreviewed legacy rule', b.reviewPath, changeReview(r => r.cards[0].card.rules = 'Name a Combat card.')],
     ['missing level', b.reviewPath, changeReview(r => delete r.cards[0].card.level)],
     ['missing evidence', b.reviewPath, changeReview(r => r.cards[0].evidence = [])],
     ['missing native', b.reviewPath, changeReview(r => r.cards[0].master = 'missing.svg')],
@@ -232,10 +233,32 @@ test('GT inherited blanks and the separate foil pair retain every reviewed value
   const plan = await releasePlan(f.root, f.auditPath);
   assert.equal(plan.mode, 'batch', plan.reason); assert.equal(plan.checkedImages, 4);
   assert.match(cmd(f.root, python, ['-I', verifier, 'verify-all']), /1 card batches \(1 cards\)/);
+  const overrides = JSON.parse(cmd(f.root, python, ['-I', '-c',
+    'import json,pathlib,runpy,sys; print(json.dumps(runpy.run_path(sys.argv[1])["catalog_review_overrides"](pathlib.Path.cwd())))', verifier]));
+  assert.deepEqual(overrides, [{ [b.review.cards[0].card.id]: b.review.cards[0].card.image }, {}]);
   const bad = structuredClone(b.review);
   bad.cards[0].card.gtHiTech.inherit.stages.push(16);
   await f.write(b.reviewPath, JSON.stringify(bad)); f.commit();
   assert.equal((await releasePlan(f.root, f.auditPath)).mode, 'full', 'printed zero cannot be inherited');
+});
+
+test('an exact reviewed legacy reference is shared with the full wording audit', async t => {
+  const f = await fixture(t);
+  const b = await addBatch(f, { count: 1, configure: async ([row]) => {
+    row.card.rules = 'Name a Combat card.';
+    row.terminologyReview = { rules: row.card.rules,
+      findings: [['$.rules', 'Resolve Combat card reference: standalone Event type or broad three-type family.']],
+      resolution: 'The supplied original-card review confirms the broad Combat family.' };
+  } });
+  const plan = await releasePlan(f.root, f.auditPath);
+  assert.equal(plan.mode, 'batch', plan.reason);
+  const overrides = JSON.parse(cmd(f.root, python, ['-I', '-c',
+    'import json,pathlib,runpy,sys; print(json.dumps(runpy.run_path(sys.argv[1])["catalog_review_overrides"](pathlib.Path.cwd())))', verifier]));
+  assert.deepEqual(overrides, [{}, { [b.review.cards[0].card.id]: b.review.cards[0].terminologyReview }]);
+  const invalid = structuredClone(b.review);
+  invalid.cards[0].terminologyReview.rules = 'Different reviewed wording.';
+  await f.write(b.reviewPath, JSON.stringify(invalid)); f.commit();
+  assert.equal((await releasePlan(f.root, f.auditPath)).mode, 'full');
 });
 
 test('preparation refuses dirty catalog data and does not replace a prepared release', async t => {

@@ -9,6 +9,7 @@ import hashlib
 import json
 import posixpath
 import re
+import runpy
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -23,6 +24,7 @@ MODULES = {CATALOG: "catalog", IDS: "codeCardIds"}
 EXTENSIONS = {".json", ".svg", ".png", ".webp", ".jpg", ".jpeg", ".md", ".txt"}
 FIELDS = {"image": (1, "", ""), "downloadImage": (2, "downloads/", ""),
           "foilImage": (1, "foil/", "-foil"), "foilDownloadImage": (2, "downloads/foil/", "-foil")}
+INSPECT_RULES = runpy.run_path(str(Path(__file__).resolve().parents[1] / "check_card_type_references.py"))["inspect_json"]
 
 
 def require(condition, message):
@@ -143,6 +145,14 @@ def validate_review(review, directory):
         require(c["type"] not in ("Combat", "Event Combat", "Non-Combat", "Non-Combat Drill"), "Legacy public card type")
         blank_reason = row.get("blankPowerReason")
         require(isinstance(c.get("rules"), str) and (c["rules"].strip() or isinstance(blank_reason, str) and blank_reason.strip()), "Missing reviewed power")
+        findings = [list(f) for f in INSPECT_RULES(c)]
+        terminology = row.get("terminologyReview")
+        if findings:
+            require(isinstance(terminology, dict) and terminology.get("rules") == c["rules"]
+                    and terminology.get("findings") == findings and isinstance(terminology.get("resolution"), str)
+                    and terminology["resolution"].strip(), "New legacy references need an exact semantic review")
+        else:
+            require(terminology is None, "Stale terminology review")
         require(c["type"] not in ("Main Personality", "Personality") or c.get("level") is not None, "Missing reviewed Personality level")
         if c.get("level") is not None:
             require(type(c["level"]) is int and 1 <= c["level"] <= 5, "Invalid reviewed Personality level")
@@ -364,6 +374,34 @@ def read_before_batches(path, root):
                 data = (root / safe_path(h["before_file"])).read_bytes()
                 require(h["before_encoding"] == "raw" and sha(data) == h["before_sha256"], "Historical snapshot checksum differs")
     return data
+
+
+def catalog_review_overrides(root):
+    """Share the exact package's blank-power and terminology reviews with full QA."""
+    images, exceptions = {}, {}
+    read = lambda p: (root / safe_path(p)).read_bytes()
+    for entry in json.loads(read(INDEX)):
+        manifest_path(entry)
+        manifest = json.loads(read(entry))
+        files = {r["path"]: r for r in manifest["files"]}
+        review = json.loads(check_file(files[manifest["review"]], read))
+        validate_review(review, posixpath.dirname(entry))
+        for row in review["cards"]:
+            c = row["card"]
+            if c["rules"] and not row.get("terminologyReview"):
+                continue
+            require(files[row["master"]]["sha256"] == row["masterSHA256"], "Reviewed master differs")
+            check_file(files[row["master"]], read)
+            for evidence in row["evidence"]:
+                require(files[evidence["path"]] == evidence, "Reviewed evidence differs")
+                check_file(evidence, read)
+            if not c["rules"]:
+                require(c["id"] not in images, "Duplicate blank-power review")
+                images[c["id"]] = c["image"]
+            if row.get("terminologyReview"):
+                require(c["id"] not in exceptions, "Duplicate terminology review")
+                exceptions[c["id"]] = row["terminologyReview"]
+    return images, exceptions
 
 
 def verify_all(root):

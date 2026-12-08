@@ -25,6 +25,7 @@ The review has `schema: 1` and a `cards` array of 1–50 entries:
 | `evidence` | Original-card/CRD review files, each with `path`, `sha256`, and `bytes`. |
 | `exports` | Each approved export with `field`, `path`, `sha256`, `bytes`, `width`, and `height`. |
 | `blankPowerReason` | Reviewed explanation when the printed power is intentionally blank. |
+| `terminologyReview` | Only for flagged legacy references: exact `rules`, the wording checker's `findings` pairs, and the reviewed `resolution`. |
 
 Required exports are `image` and `downloadImage`. If a card has a separate foil
 pair, include `foilImage` and `foilDownloadImage` too. Regular paths are
