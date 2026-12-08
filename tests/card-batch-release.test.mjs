@@ -8,6 +8,8 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { releasePlan, saveAudit } from '../tools/deployment/site-release.mjs';
 import { packageRelease } from '../tools/deployment/package-release.mjs';
+import { revisionReader } from './helpers/read-card-revision.js';
+import instructions from '../tools/deployment/card-batch-instructions-history.json' with {type:'json'};
 
 const verifier = fileURLToPath(new URL('../tools/deployment/card_batches.py', import.meta.url));
 const historyHelper = fileURLToPath(new URL('./helpers/pre-card-batches.js', import.meta.url));
@@ -18,6 +20,18 @@ const catalogPath = 'public/cards/catalog.js', idsPath = 'public/decks/code-card
 const indexPath = 'tools/card-batches/index.json';
 const dataModule = (name, data) => `export const ${name} = ${JSON.stringify(data)};\n`;
 const parseModule = text => JSON.parse(text.slice(text.indexOf('['), text.lastIndexOf(']') + 1));
+
+test('new publishing instructions retain the exact file used by historical audits', async () => {
+  const current = await readFile(new URL('../AGENTS.md', import.meta.url));
+  const historical = revisionReader(instructions)(new URL('../AGENTS.md', import.meta.url));
+  assert.equal(instructions.length, 1);
+  assert.equal(instructions[0].path, 'AGENTS.md');
+  assert.equal(hash(historical), 'f96de43644d694ef1b1aeaa54612c49ae5a7b420c1a46086e7776bc116bc1731');
+  assert.notDeepEqual(historical, current);
+  assert.match(current.toString(), /card_batches\.py prepare/);
+  assert.ok(current.subarray(current.length - historical.length).equals(historical), 'existing instructions remain byte-identical');
+  assert.throws(() => revisionReader(instructions, () => Buffer.from('unrecorded edit'))(new URL('../AGENTS.md', import.meta.url)), /AGENTS\.md/);
+});
 
 async function fixture(t) {
   const dir = await mkdtemp(join(tmpdir(), 'new-card-batch-'));
