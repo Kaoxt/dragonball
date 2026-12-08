@@ -2,6 +2,9 @@ import {test,expect} from '@playwright/test';
 
 for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:width===844?390:844});
+  // CI omits the large artwork bundle. Keep native card dimensions so this
+  // verifies the scouter's attachment and geometry rather than a broken image.
+  await page.route('**/assets/cards/**',r=>r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484" viewBox="0 0 1060 1484"><rect width="1060" height="1484" fill="#20242a"/></svg>'}));
   await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
   await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();

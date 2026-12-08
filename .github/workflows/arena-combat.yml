@@ -2,10 +2,10 @@ name: Arena combat browser checks
 on:
   push:
     branches: [main, security-arena-auto-damage]
-    paths: ['public/**', 'tests/arena-damage*', '.github/workflows/arena-combat.yml']
+    paths: ['public/**', 'tests/arena-*', '.github/workflows/arena-combat.yml']
   pull_request:
     branches: [main]
-    paths: ['public/**', 'tests/arena-damage*', '.github/workflows/arena-combat.yml']
+    paths: ['public/**', 'tests/arena-*', '.github/workflows/arena-combat.yml']
 permissions:
   contents: read
 concurrency:
