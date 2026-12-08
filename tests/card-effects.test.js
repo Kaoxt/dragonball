@@ -1,3 +1,4 @@
+import {finishFirstPlayer} from './arena-setup-fixture.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../public/cards/catalog.js';
@@ -10,7 +11,7 @@ import {attackDamage,enduranceValue,sameDragonBall} from '../public/attack-damag
 const data=id=>{const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
 const card=id=>({...data(id),uid:crypto.randomUUID(),stages:3,maxStages:10});
 const red='saiyan-006-red-lunge-punch';
-function game(){const g=newGame();addPlayer(g,'secret-a','Alice');addPlayer(g,'secret-b','Bob');for(const seat of [0,1])act(g,seat,{type:'load',deck:practiceDeck()});act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});g.phase='Combat';g.combatId=1;g.combatActor=0;g.combatSequence=0;for(const p of g.players){p.mastery=null;p.sensei=null;p.anger=0;p.zones.deck=Array.from({length:40},()=>card(red));}return g;}
+function game(){const g=newGame();addPlayer(g,'secret-a','Alice');addPlayer(g,'secret-b','Bob');for(const seat of [0,1])act(g,seat,{type:'load',deck:practiceDeck()});act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});finishFirstPlayer(g);g.phase='Combat';g.combatId=1;g.combatActor=0;g.combatSequence=0;for(const p of g.players){p.mastery=null;p.sensei=null;p.anger=0;p.zones.deck=Array.from({length:40},()=>card(red));}return g;}
 function add(g,id,zone='hand',seat=0){const c=card(id);g.players[seat].zones[zone].push(c);return c;}
 function play(g,id,seat=0){const c=add(g,id,'hand',seat);act(g,seat,{type:'play',uid:c.uid});return c;}
 function answer(g,values){const q=g.pendingPower;assert.ok(q);act(g,q.seat,{type:'powerChoice',id:q.id,values});}
@@ -103,4 +104,13 @@ test('anger applies to both players and counts the printed card targets',()=>{
 });
 test('alternate anger amounts check the in-play card before applying the gain',()=>{
  for(const present of [false,true]){const g=game();if(present)add(g,'saiyan-186-earth-dragon-ball-6','dragonballs',1);effect(g,'Raise your anger 2 levels, or 3 levels instead if Earth Dragon Ball 6 is in play');assert.equal(g.players[0].anger,present?3:2);assert.ok(!g.pendingPower);}
+});
+
+test('conceding during a block search ends the game without resuming damage',()=>{
+ const g=game();play(g,red);const block=add(g,'cell-games-092-tiens-block','hand',1);add(g,'frieza-065-red-energy-defense-drill','discard',1);
+ act(g,1,{type:'respond',choice:'card',from:'hand',uid:block.uid,attackVersion:g.pendingAttack.version});
+ assert.ok(g.pendingPower);assert.ok(g.cardResponse);
+ act(g,1,{type:'concede'});assert.equal(g.status,'finished');assert.equal(g.winner,0);
+ assert.equal(g.pendingAttack,undefined);assert.equal(g.pendingPower,undefined);assert.equal(g.cardResponse,undefined);assert.equal(g.lastDamage,undefined);
+ assert.throws(()=>act(g,1,{type:'undo'}));
 });

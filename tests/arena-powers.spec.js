@@ -1,3 +1,4 @@
+import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {test,expect} from '@playwright/test';
 import {newGame,addPlayer,act,view} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
@@ -7,7 +8,7 @@ async function clients(browser,baseURL,configure){
  const game=newGame(),sockets=new Map(),errors=[],room='b'.repeat(32);
  addPlayer(game,'a','Alice');addPlayer(game,'b','Bob');
  for(let i=0;i<2;i++)act(game,i,{type:'load',deck:practiceDeck(false)});
- act(game,0,{type:'start'});act(game,0,{type:'ready'});act(game,1,{type:'ready'});configure(game);
+ act(game,0,{type:'start'});act(game,0,{type:'ready'});act(game,1,{type:'ready'});finishFirstPlayer(game);configure(game);
  const pages=[await browser.newPage({baseURL,viewport:{width:1120,height:840}}),await browser.newPage({baseURL,viewport:{width:390,height:844}})];
  const broadcast=()=>{for(const [seat,socket] of sockets)socket.send(JSON.stringify({type:'state',seat,game:view(game,seat)}));};
  for(const [seat,page] of pages.entries()){
@@ -43,7 +44,7 @@ test('East Kai stages, animation, usage limit and Undo reach both clients',async
   await guest.locator('[data-pile="1:senseiDeck"]').click();await guest.locator('#pile-cards [data-card*=":sensei:"]').click();await guest.getByRole('button',{name:'Raise your MP to full power',exact:true}).click();
   for(const page of run.pages)await expect(page.locator('.arena-power-counter')).toContainText('+10 Stages');expect(run.game.players[1].stages).toBe(10);
   await guest.locator('[data-pile="1:senseiDeck"]').click();await guest.locator('#pile-cards [data-card*=":sensei:"]').click();await expect(guest.getByRole('button',{name:'Raise your MP to full power',exact:true})).toBeDisabled();
-  await guest.getByRole('button',{name:'Close enlarged card',exact:true}).click();await guest.locator('#controls > summary').click();await guest.locator('[data-action=undo]').click();expect(run.game.players[1].stages).toBe(0);await expect(host.locator('#arena-mastery-layer')).toBeHidden();expect(run.errors).toEqual([]);
+  await guest.getByRole('button',{name:'Close enlarged card',exact:true}).click();act(run.game,1,{type:'undo'});run.broadcast();expect(run.game.players[1].stages).toBe(0);await expect(host.locator('#arena-mastery-layer')).toBeHidden();expect(run.errors).toEqual([]);
  }finally{await run.close();}
 });
 test('Cell Blue appears in defenses, asks for a cost and applies the block',async({browser,baseURL})=>{

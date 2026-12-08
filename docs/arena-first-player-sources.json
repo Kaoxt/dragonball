@@ -1,0 +1,204 @@
+{
+  "rulebook": "https://www.lackeyccg.com/dbzccg/dbzccg_rules.pdf",
+  "rulebookPages": "22\u201323",
+  "crd": "Expanded CRD: setup steps 1, 4 and 5; Rogue Personalities; King Kai Double Power exception",
+  "sourceCommit": "dfce726eced669437ee210398fa26d7977c3d4f5",
+  "saiyanAlignments": {
+    "saiyan-082-tien": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    },
+    "saiyan-083-tien": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    },
+    "saiyan-084-yamcha": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    },
+    "saiyan-085-yamcha": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    },
+    "saiyan-086-chi-chi": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    },
+    "saiyan-087-bulma": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-051-100/cards.json"
+    },
+    "saiyan-104-chiaotzu": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    },
+    "saiyan-105-chiaotzu": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    },
+    "saiyan-106-yajirobe": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    },
+    "saiyan-107-yajirobe": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-101-150/cards.json"
+    },
+    "saiyan-158-goku": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-159-goku": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-160-goku": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-161-piccolo": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-162-piccolo": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-163-piccolo": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-164-gohan": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-165-gohan": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-166-gohan": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-167-krillin": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-168-krillin": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-169-krillin": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-170-raditz": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-151-170/cards.json"
+    },
+    "saiyan-171-raditz": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-172-raditz": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-173-vegeta": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-174-vegeta": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-175-vegeta": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-176-nappa": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-177-nappa": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-178-nappa": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-179-goku-lvl-1-ht": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-180-piccolo-lvl-1-ht": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-181-gohan-lvl-1-ht": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-182-krillin-lvl-1-ht": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-183-raditz-lvl-1-ht": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-184-vegeta-lvl-1-ht": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-185-nappa-lvl-1-ht": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-171-220/cards.json"
+    },
+    "saiyan-243-saibaimen": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-244-saibaimen": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-245-saibaimen": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-246-saibaimen": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-0P1-goku-silver-variant": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-0P2-piccolo-silver-variant": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-0P3-vegeta-silver-variant": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-0P4-raditz-silver-variant": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-0P5-gohan-silver-variant": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-0P6-krillin-silver-variant": {
+      "alignment": "hero",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    },
+    "saiyan-0P7-nappa-silver-variant": {
+      "alignment": "villain",
+      "source": "tools/card-corrections/v3-saiyan-221-250-promos/cards.json"
+    }
+  }
+}

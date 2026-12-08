@@ -35,8 +35,8 @@ for (const viewport of [{width:390,height:844},{width:1120,height:840}]) {
    await expect(page.locator('#combat-response')).toBeHidden();
    await expect(page.locator('#hand .can-defend')).toHaveCount(0);
    await expect(page.locator('#log')).toContainText('0 damage applied');
-   await page.locator('#controls > summary').click();await page.locator('[data-action=undo]').click();
-   await expect(page.locator('#hand .can-defend')).toHaveCount(1);
+   // Restore the block through the reducer; manual table tools are no longer exposed.
+   await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));act(saved.game,1,{type:'undo'});sessionStorage.setItem(key,JSON.stringify(saved));});
    await page.reload();await expect(page.locator('#combat-response')).toBeVisible();
    await expect(page.locator('#hand .can-defend')).toHaveCount(1);
    await page.locator('#take-hit').click();

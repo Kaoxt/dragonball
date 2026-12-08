@@ -1,3 +1,4 @@
+import {finishFirstPlayer} from './arena-setup-fixture.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../public/cards/catalog.js';
@@ -10,8 +11,8 @@ const copy=id=>({...lookup(id),uid:crypto.randomUUID(),faceDown:false});
 function table(vegeta=false) {
  const g=newGame();addPlayer(g,'secret-a','Alice');addPlayer(g,'secret-b','Bob');
  for(let i=0;i<2;i++)act(g,i,{type:'load',deck:practiceDeck(i===1&&vegeta)});
- act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});g.phase='Combat';
- for(const p of g.players){p.sensei=null;p.zones.deck=Array.from({length:30},()=>copy('saiyan-006-red-lunge-punch'));}
+ act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});finishFirstPlayer(g);g.phase='Combat';
+ for(const p of g.players){p.stages=5;p.sensei=null;p.zones.deck=Array.from({length:30},()=>copy('saiyan-006-red-lunge-punch'));}
  return g;
 }
 function attack(g,id) {
