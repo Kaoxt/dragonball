@@ -536,3 +536,5 @@ Movie 7 is a separate 34-number subset under Promos & Subsets, related to Babidi
 ## GT Hi-Tech Backers (approved November 26, 2026)
 
 Use the V3 composition contract in `docs/gt-hi-tech-backers.md`. Keep real GT Hi-Tech blank-field masks explicit; preserve printed zero, fixed stages/PUR/powers and original art/frame. One canonical eligible Backer supplies every GT Hi-Tech level, persists with the deck, and locks at Arena setup. Never publish synthetic example/test mechanics as GT cards. Native vectors and clean approved artwork are required; do not generate thousands of precombined catalog entries or redraw card text with AI.
+
+For Score GT attack panels, read the side label for the attack type. The rectangular life-card box gives life-card damage. The lower stage symbol gives power-stage damage and can carry a PAT modifier. A stage cost in the rules text is a separate value. Preserve the printed type, damage units and cost in the card image and catalog. Use AT for PAT in OCG wording.

@@ -200,9 +200,9 @@
   "cards": [
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-278-baby.svg",
-      "siteMasterSha256": "58431bcf5a80ec3036deeeddcd459b618036f6a1efef5719aaa4f0a69fad2cee",
+      "siteMasterSha256": "b886364fa7b4e220009cd7762e6a4369467b96b5db7b70a20a89c189910838a3",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-278-baby.svg",
-      "masterSha256": "10028bed646074a133780fe0cf8b386df03ef88a5c0ecde14650b187ff812815",
+      "masterSha256": "07b0c69fbd78e18abbdbababb7697ac606ee921595ae07166c4140315f5a1c40",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-278-baby.png",
       "artSha256": "b29ecb3e686e6389b3fd52d96e6565f3b8fd5a649c2b61fe1a33c206c675e901",
       "placement": {
@@ -231,75 +231,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-278-baby.webp",
           "before": "3798465c43a7c5e887d3cfcb2cf236a7a0149b6925b5762e1e8c28052bc8e592",
-          "after": "b36f9cd013bc8c5a121cfe00d84a55815efce90fac7e243b1a45dc9ec0fe83af",
+          "after": "7294ff226f90129b43cafe55670a82fc9d03e23efe840b8799d361ecfb0fc8f9",
           "width": 1060,
           "height": 1484,
           "bounds": [
             79,
             147,
-            719,
-            943
+            1031,
+            1178
           ],
-          "pixels": 198137,
-          "agreement": 1.0
+          "pixels": 260735,
+          "gameFieldPixels": 62598,
+          "agreement": 0.9995847
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-278-baby-foil.webp",
           "before": "6be4bded0059b9392ed7e5b780829e5da7fbadae6ceaa4c01b572dcb9a02c8cd",
-          "after": "97bb296d35b70b25042fdf81de0e6d9bc663b7c147737e640658cabb1c7c6746",
+          "after": "92f282d28962e3b9b1bfbabf8318e7b2d53599925a177d4cfeef25c9ce61163f",
           "width": 1060,
           "height": 1484,
           "bounds": [
             79,
             147,
-            719,
-            943
+            1031,
+            1178
           ],
-          "pixels": 199471,
+          "pixels": 262069,
+          "gameFieldPixels": 62598,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-278-baby.webp",
           "before": "947dc64291db37cd7cc3d5d05e52d3795c0606c963ad411e036986e3e843ab67",
-          "after": "277101a75f48ba2ff5fc8249cbf6bf1b3959beccbc7939fc3f94ec6824b6ed82",
+          "after": "00a92362f8e51edbe9945cc7e8a8740d6ba3d881fe26ec1d17eb6864b7f7186e",
           "width": 2120,
           "height": 2968,
           "bounds": [
             159,
             294,
-            1411,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 784590,
+          "pixels": 1005913,
+          "gameFieldPixels": 221323,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-278-baby-foil.webp",
           "before": "8f7a4db531aabbdefbe014e5f1aae66b4319317e34260fb3cca3e7a27493b247",
-          "after": "aab80e474d6f1cb183f6e1d7ce663e5d3af273860252aa3f6046713d4c43502f",
+          "after": "33ddfaf0d90716798d181ec8c391bd961a0009cd8661a37930c5ef703ac54804",
           "width": 2120,
           "height": 2968,
           "bounds": [
             159,
             294,
-            1410,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 791209,
+          "pixels": 1012529,
+          "gameFieldPixels": 221320,
           "agreement": 1.0
         }
       ],
       "oldRevision": "0973e26e32ae429f",
-      "revision": "949aa95d0a0499a0"
+      "revision": "5b458bcefc5f91b3",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-279-baby.svg",
-      "siteMasterSha256": "fdff66694f682bc11a844f3f6eae653445858cb0b5f1b6b320ca68020be9ad66",
+      "siteMasterSha256": "e596f3ff9a85a2b3befb12825ed1069e5c066be3d0d6384c8cffb0d3c6b3dc4b",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-279-baby.svg",
-      "masterSha256": "b484ba9ed02033205940b67159aa2f4f95762d4a5f84048b37392eff6fea0711",
+      "masterSha256": "9d1f6b702768a69a4d204ecf172aaa778fbe7caf1582d8351aac91cfa9d061bf",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-279-baby.png",
       "artSha256": "91d798eec863889d5c591e39508487f26d319e05164ec215d997babcf5b003e8",
       "placement": {
@@ -328,75 +333,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-279-baby.webp",
           "before": "963068c6a9081d222b5693ff378b18fd148a1110236f210121b21778bb0f5c49",
-          "after": "3e5697810b4521bd22378b62a36b973a4784f02a3064268aeee541d0d1845844",
+          "after": "fe37c7ab6252270ca9a7cf73c59d23dbc368f100c3b9da6e36033405f0dd077f",
           "width": 1060,
           "height": 1484,
           "bounds": [
-            229,
+            141,
             148,
-            686,
-            858
+            1031,
+            1237
           ],
-          "pixels": 186318,
-          "agreement": 1.0
+          "pixels": 261540,
+          "gameFieldPixels": 75222,
+          "agreement": 0.9996677
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-279-baby-foil.webp",
           "before": "c5c7f4e162c0c98da5db7b789ea568236feda831c8f68211e4dec11c68c2305e",
-          "after": "086647b5d717095ff17ed58acd6d3b02e8c9c4d511d3df7898dd4c29fb45db4c",
+          "after": "f2e05bb2c50da08ea2e3d75d1136b9bfb1180841a9a693ace0f8812414852933",
           "width": 1060,
           "height": 1484,
           "bounds": [
-            229,
+            141,
             148,
-            686,
-            858
+            1031,
+            1237
           ],
-          "pixels": 176970,
+          "pixels": 252192,
+          "gameFieldPixels": 75222,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-279-baby.webp",
           "before": "c76a35383e6546565fcc4ca33962493fc1fae0cdf512f22878684ac6af4201c2",
-          "after": "f00228d38a6f959d88fea458f034ff597661e0697829a38ffb2f6ca05d2ca91b",
+          "after": "9ad5b462bfffb7103c064863fdcf6d196bfa7182b7192f871d9b15d6c4398228",
           "width": 2120,
           "height": 2968,
           "bounds": [
-            458,
+            282,
             295,
-            1216,
-            1716
+            2062,
+            2473
           ],
-          "pixels": 743988,
+          "pixels": 1010795,
+          "gameFieldPixels": 266807,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-279-baby-foil.webp",
           "before": "885e964a2723b851f31257aba5752ba0521e0b1aeb602e8af313c74616f8ac1f",
-          "after": "53f6e5356367c368e68187e6fa5d5bda8641ad8cc8b259a11c0fcff0f0cf9883",
+          "after": "b89c2eb111d30819bfc7c1cae437e2c394ac9436bec1a0f88e73a985a9767c0a",
           "width": 2120,
           "height": 2968,
           "bounds": [
-            458,
+            282,
             295,
-            1216,
-            1716
+            2062,
+            2473
           ],
-          "pixels": 706589,
+          "pixels": 973390,
+          "gameFieldPixels": 266801,
           "agreement": 1.0
         }
       ],
       "oldRevision": "3b963e04d7916b80",
-      "revision": "b9bbdbdb26fb6cbe"
+      "revision": "19c68d6f9cb379e9",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-280-baby.svg",
-      "siteMasterSha256": "c205bbe8df6b40bd68d34def4b5f7a2a2730506206c63a4373aa8bf7e0a1d557",
+      "siteMasterSha256": "bd364dc66082b54a9af7187e88a7a739aabe3480c1970e216bc2e74d0cf2e66e",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-280-baby.svg",
-      "masterSha256": "ab41de79a40fe68c77ed148bd0577733038c24523c82e8c72fd3a5b866b67fe0",
+      "masterSha256": "f385ee4e5141b95e784db0a46dd03ceb8c7996a1d122296ea7b2ae3b9e7937b6",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-280-baby.png",
       "artSha256": "f642e2341110680e28d9096b7780cd3332a3c5ef474c31c76a99b07facef6e63",
       "placement": {
@@ -425,75 +435,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-280-baby.webp",
           "before": "dd3abd44e3306df8afe8c6772035f5190b065ee2d9fa2433112865bf52bc66c4",
-          "after": "dbb8b2c642314b5e41ffd9e24d19cc4be878921f4d83b0093f34f03c912f489c",
+          "after": "4a8b20f17b4794a3222b2fe32fedee353bcb68907438a200934f146a7519ae00",
           "width": 1060,
           "height": 1484,
           "bounds": [
             98,
             144,
-            751,
-            854
+            970,
+            1237
           ],
-          "pixels": 270204,
-          "agreement": 1.0
+          "pixels": 325654,
+          "gameFieldPixels": 55450,
+          "agreement": 0.9998016
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-280-baby-foil.webp",
           "before": "96825e47cf6c0953363003d96cf99a266cb8948ffeedbb0e0b7352334dc757ae",
-          "after": "e3e7c5fa188ba0925d9ef14c126f992a52f56ae738355e49d976f724f95fa5d3",
+          "after": "d6c38fca3cac9b90783261c2387a1eab03e9b50ed68572e1986d4c5aaf501555",
           "width": 1060,
           "height": 1484,
           "bounds": [
             98,
             144,
-            751,
-            854
+            970,
+            1237
           ],
-          "pixels": 253535,
+          "pixels": 308985,
+          "gameFieldPixels": 55450,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-280-baby.webp",
           "before": "7082c80f497043e94cd89fa17990d51256c76269777671b51965ca2bf4dc7771",
-          "after": "0cfc54c5ddd7e364083d18d30e8f1a1992c8f2c9bedccf0ffdea33bbb9b2eb92",
+          "after": "b1bff25b4ad1bcf185bc59021db3cf5bde745094ec3f50eb37676805d5e367bd",
           "width": 2120,
           "height": 2968,
           "bounds": [
             197,
             288,
-            1498,
-            1709
+            1939,
+            2473
           ],
-          "pixels": 1064657,
+          "pixels": 1265893,
+          "gameFieldPixels": 201236,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-280-baby-foil.webp",
           "before": "09c5529c949a813c9da4e6f094b3c28deed6e23f3a2575ad93bffd23e257d227",
-          "after": "b0fbe7b2232093624e35e303715f8fa6330a8cc2d056ad93d0cfd4f80d400a6a",
+          "after": "abd956fdc72c6bdfab8482f1f871c2a48608ebe988ec5eb5fde341a94dae5277",
           "width": 2120,
           "height": 2968,
           "bounds": [
             197,
             288,
-            1498,
-            1709
+            1939,
+            2473
           ],
-          "pixels": 1001065,
+          "pixels": 1202298,
+          "gameFieldPixels": 201233,
           "agreement": 1.0
         }
       ],
       "oldRevision": "5664daed27c69337",
-      "revision": "b2c969ab2888cbe2"
+      "revision": "1fbed9bcab42bb40",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-281-baby-vegeta.svg",
-      "siteMasterSha256": "91c944a33bc29c41d06703a4455fb5954c327f4434500cc2851ff7e0a5692f92",
+      "siteMasterSha256": "71488e88390e2a4b49474060255e56beb63852da852dc2d23eb5c85a1e3e7716",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-281-baby-vegeta.svg",
-      "masterSha256": "dddbfec2c9992b75edfbc7698fccfd8395cf215f053679a09d89ab40a3c91e6a",
+      "masterSha256": "c7ec3961a0305f37c48de6d2e74e02afc581409fbf9c3d6b0c861ef832d981d7",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-281-baby-vegeta.png",
       "artSha256": "26b1707cbf663f8b33299f71f95c93cb93bbebbc4c834fbaade400dfa02979a1",
       "placement": {
@@ -522,75 +537,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-281-baby-vegeta.webp",
           "before": "f74634ec3a3fd49116b3cc5e6020de72e9d20ece8860951791ede5dddea41b62",
-          "after": "4492a254c8669d67bc8472fb6cebf85b1ac64ad0c59bd6872eaf9fa1866a1258",
+          "after": "9f51c62a3379dc5ec08dbd27e5521b2bd4887d522a1d5818785a6511c687cca2",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             146,
-            793,
-            943
+            1031,
+            1178
           ],
-          "pixels": 221430,
-          "agreement": 1.0
+          "pixels": 286709,
+          "gameFieldPixels": 65279,
+          "agreement": 0.9994792
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-281-baby-vegeta-foil.webp",
           "before": "07fcd9b713ea93ff285ae69d4e373829ec479f778c25208ae5c8d54d1579f3b4",
-          "after": "fbd5fc20dcc12282f2ec38cf4ca7d99db9401969f0e2841179c02966033da670",
+          "after": "b4fe1cf7877c46968b8af9eaccbd654c5cece54d646729f5dfe7c642c800ca60",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             146,
-            793,
-            943
+            1031,
+            1178
           ],
-          "pixels": 218486,
+          "pixels": 283764,
+          "gameFieldPixels": 65278,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-281-baby-vegeta.webp",
           "before": "892ca9534a408f2fc4d3163d22c7d334cc7d296a73d5372416d967f754644a70",
-          "after": "39776185ed3aad3c57481b20059556cfc04be94c937a608e28f5b866351ed1b8",
+          "after": "39a7566095348a1b7ce8e41edf39f60850a3cafb4e6c1d3caf26cc8e7d264e28",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             292,
-            1564,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 874930,
+          "pixels": 1114217,
+          "gameFieldPixels": 239287,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp",
           "before": "88ec532fa468f068753cfb2d9f1f8d3113f6ebd81a566e36a9d27f5ab88798e8",
-          "after": "0f7ae15f1da628b9f5858c9e262172b58428295a78ba83b64395e6bcd32d3b26",
+          "after": "1708eba1138d1fa4b3387960e869c3a1e1acebb305f0fad646f9a14eb27a0024",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             292,
-            1454,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 866825,
+          "pixels": 1106110,
+          "gameFieldPixels": 239285,
           "agreement": 1.0
         }
       ],
       "oldRevision": "de9f6e8c5852c1f2",
-      "revision": "d38c63ec8c545eef"
+      "revision": "3a95339812fec240",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-282-baby-vegeta.svg",
-      "siteMasterSha256": "f8749ac733b6bf6f760746a1b011a459376664189616fdc38290d00b411bbe35",
+      "siteMasterSha256": "9a43b4b50489082153500fb4c6e1a181ded45750262acfc6444ca1b09c4bcaab",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-282-baby-vegeta.svg",
-      "masterSha256": "8081c080d2d929029d69f888a4037f7a0de63351c38c1a7875289e1139f4aa44",
+      "masterSha256": "238ff60b94d7ade4264f6c81808f526905bcacd20c2135cd22036ec410025877",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-282-baby-vegeta.png",
       "artSha256": "16fde2e48f72429232f4eb8b21bd9fe538f15b740fc59729b2a43d0014fcbed7",
       "placement": {
@@ -619,75 +639,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-282-baby-vegeta.webp",
           "before": "3e653437a6182b7a72afdf74946134f346331dd31591cc82e541d2c55984bcd8",
-          "after": "0da325419b18347a3124f98a8fc3fc14eaa1bba053736a43161b4fcc547faed0",
+          "after": "587ed0d09c76c2b038b268708d1defe411395d1d3c87f957c45b86ad9deeef2d",
           "width": 1060,
           "height": 1484,
           "bounds": [
             86,
             141,
-            740,
-            860
+            1031,
+            1237
           ],
-          "pixels": 302429,
-          "agreement": 1.0
+          "pixels": 364271,
+          "gameFieldPixels": 61842,
+          "agreement": 0.9995634
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-282-baby-vegeta-foil.webp",
           "before": "fad3d742bbd2c07107837799c2d1952ce3c200e7a3d6e4ebf781ba903263f3f9",
-          "after": "2c09994646170239dc00019ff3155bfc3f7b3e87a3b0e7289376c3fb24031b85",
+          "after": "76adc733cbc570c89aa959ec2c1218bf3975e73a16ca3b528ee1141664868db1",
           "width": 1060,
           "height": 1484,
           "bounds": [
             83,
             141,
-            740,
-            860
+            1031,
+            1237
           ],
-          "pixels": 297268,
+          "pixels": 359110,
+          "gameFieldPixels": 61842,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-282-baby-vegeta.webp",
           "before": "6888386c9aa39e64fbbf7627224355094fd8cdde7cd893eff94f836c14a63f74",
-          "after": "4bc14b4135d4bdcad774e3b51dad0d6fbd55ac74f4750d98c6ef62e80fbb20b0",
+          "after": "94495c88079bf442add2e03d24f637c2f43329afbf11414e6684e953ca1078cc",
           "width": 2120,
           "height": 2968,
           "bounds": [
             173,
             283,
-            1469,
-            1724
+            2062,
+            2473
           ],
-          "pixels": 1196107,
+          "pixels": 1413072,
+          "gameFieldPixels": 216965,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp",
           "before": "da8e517b0b0a2ea244883986f8bfd4c4aac593cc95acb59979563be0fc53828f",
-          "after": "18113901477c6e747c1f48c8f1f838526e14fb7235c4f4f9537161503bbf7a3d",
+          "after": "3f7962dd851d0d238ea1ba59b32a57d1e0f68caaece9a6c3d983e8eb23d7d13a",
           "width": 2120,
           "height": 2968,
           "bounds": [
             168,
             283,
-            1469,
-            1724
+            2062,
+            2473
           ],
-          "pixels": 1179842,
+          "pixels": 1396803,
+          "gameFieldPixels": 216961,
           "agreement": 1.0
         }
       ],
       "oldRevision": "e3ea936d0383c869",
-      "revision": "d741f6576fbab207"
+      "revision": "e028cb564c1f95b2",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-283-baby-vegeta.svg",
-      "siteMasterSha256": "2c4cbc57274b386e063e512d8bfd1296e063a080d62d2446c5935a3019348373",
+      "siteMasterSha256": "81997b659b0165bd4ae443037aa5d31d486fb72dddf3a86be20b0330e87ff04c",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-283-baby-vegeta.svg",
-      "masterSha256": "1d5ab77743c0b3d3048334a2b395cdb28af489fb6d36ef15af0b57c98dbfd32b",
+      "masterSha256": "c517ba1659ced9543053248b57f457e68199dd44172e2713e9e797bcdc69adb8",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-283-baby-vegeta.png",
       "artSha256": "9bd7a6a6c37262bca1f670b23fbc45071135baec5c8014724fd332f971f2faf3",
       "placement": {
@@ -716,75 +741,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-283-baby-vegeta.webp",
           "before": "1966ef68e3ae34b19ade0f3d72754ccb60d71fa91637fba4c2881cbf310d07d9",
-          "after": "4ab8d0b275a5d7c6acaa452c142dee322ec0bb60034318607f0f42625c5ee5f9",
+          "after": "f16deb52a47226782975c6c26ff03e87693231ca4ab1c4294da3d55727668e33",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
             148,
-            731,
-            943
+            935,
+            1237
           ],
-          "pixels": 205347,
-          "agreement": 1.0
+          "pixels": 258453,
+          "gameFieldPixels": 53106,
+          "agreement": 0.9998305
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-283-baby-vegeta-foil.webp",
           "before": "7ffbc64a6fa48c24717fde3510ede54d8fa6872da2394c56e28d5dd204309936",
-          "after": "f2bd7868a84e1cb8bfec9cba338430292ca5c26f96e692ea4cde9ef000e6315b",
+          "after": "0a0c661341249c7f3e69b7e4c235e9a791f71b5ec3cdf957bbd52344edb3f615",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
             148,
-            727,
-            943
+            935,
+            1237
           ],
-          "pixels": 200973,
+          "pixels": 254079,
+          "gameFieldPixels": 53106,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-283-baby-vegeta.webp",
           "before": "0f3a87f5fa19b924a5ae536f58603c3a3209ec7f7f57ac5a77d3f173e7796aff",
-          "after": "f497a6173e9075850956bbdc5b44927bc9cca0faed358ccc6d7cd252b79f830f",
+          "after": "147bc6abe84f54e0c1e3d058baf6728b7b1764180993fef671c037fb57324a6b",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
             297,
-            1457,
-            1885
+            1870,
+            2473
           ],
-          "pixels": 814428,
+          "pixels": 1007886,
+          "gameFieldPixels": 193458,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp",
           "before": "e9d3e1a45e3ff49315e742089ab9a2eaed7b4e3497139018946fdf4895f73db5",
-          "after": "7eb06787f8256d2def86a1e97bd1a6e52385ceb784e0b070ff89f5d3b5935ac3",
+          "after": "5301f37130797a46677c011842c9c2bd28152c14e0897387bf79460f094c4a99",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
             297,
-            1457,
-            1885
+            1870,
+            2473
           ],
-          "pixels": 798275,
+          "pixels": 991732,
+          "gameFieldPixels": 193457,
           "agreement": 1.0
         }
       ],
       "oldRevision": "1cf0b77ba5f69708",
-      "revision": "59bfb1ce2597113b"
+      "revision": "6dc6c2f0edae5112",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-284-dr-myuu.svg",
-      "siteMasterSha256": "bbba9d200214abe2292b24c677873044e118f17cefa0fc1c598638499775b816",
+      "siteMasterSha256": "e05f9ab9e7c72fbbd4e547b96c194d9eb7ccb98ba1db01dcd91e97cb545c5960",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-284-dr-myuu.svg",
-      "masterSha256": "713cf740646851e669d89916b8fe23ea0c9087acbb9b73b3a3a696d614f18bc8",
+      "masterSha256": "9494c45ad4f3a7ce20194feefbfe1d43bd4ba6caf774333bb845f480c48006f4",
       "number": "284",
       "id": "baby-284-dr-myuu",
       "beforePur": 2,
@@ -795,75 +825,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-284-dr-myuu.webp",
           "before": "7507e7f2c1c28a3ba52e9e62ec65d75cec87be2d7d91c94fc8a5c231834e7207",
-          "after": "18caed5149f09edb7d7e9adafe329e57a17dbdbf31792baa1358df0ee47c49da",
+          "after": "cb59dc097346fbab28615e1f7f9fb9ef259f539f9332a9faa4f5bbcca6199b97",
           "width": 1060,
           "height": 1484,
           "bounds": [
             79,
-            874,
-            141,
-            943
+            403,
+            971,
+            1237
           ],
-          "pixels": 2720,
+          "pixels": 70863,
+          "gameFieldPixels": 68143,
           "agreement": 1.0
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-284-dr-myuu-foil.webp",
           "before": "0dac45aced6aa810fb662f4325ac8e95a7c737e30ed7674792fa5305d07e0b6f",
-          "after": "8324bf9f2f292d4dcc01d0d6c9a7721070bf611c8488289f070ed08e7f2fcecd",
+          "after": "515e7240f63bf036605d2d736e548e0844e6799df25c0efb620076f163c02aa2",
           "width": 1060,
           "height": 1484,
           "bounds": [
             79,
-            874,
-            141,
-            943
+            403,
+            971,
+            1237
           ],
-          "pixels": 2719,
+          "pixels": 70861,
+          "gameFieldPixels": 68142,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-284-dr-myuu.webp",
           "before": "f464fa5bb888f7ab09e9d88f8e55b2c4e7423ff279c173a26c0edf2bfc10091a",
-          "after": "87190abe9410ff9d63f7755c8e86969ee9b6df1e9d2fbb617af89b352c1661d0",
+          "after": "ffebb23cc7e0101f7272b94bab65d5ffb10b429e282ebd4ce18cd67fc2b7c9be",
           "width": 2120,
           "height": 2968,
           "bounds": [
             159,
-            1749,
-            281,
-            1885
+            806,
+            1941,
+            2473
           ],
-          "pixels": 10415,
+          "pixels": 252582,
+          "gameFieldPixels": 242167,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp",
           "before": "b1a8b17d5875f7dbbdd976ecf1063fbef4be8b769f4edfc720ac499d115ee249",
-          "after": "b18764689aa9b68362b684063dcd11321a388fe537cc6a8d10ad0513e60cb9e6",
+          "after": "21f248dfbb282655a64c220449899ed177201bcc030ae0f21acbb75f6d43c1cf",
           "width": 2120,
           "height": 2968,
           "bounds": [
             159,
-            1749,
-            281,
-            1885
+            806,
+            1941,
+            2473
           ],
-          "pixels": 10415,
+          "pixels": 252582,
+          "gameFieldPixels": 242167,
           "agreement": 1.0
         }
       ],
       "oldRevision": "e26d21386e059c9b",
-      "revision": "ab7b30ab8a8d5b7a"
+      "revision": "c12f812a8dd57554",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-285-dr-myuu.svg",
-      "siteMasterSha256": "a7782e84a523bad58bc8ae421aefa5a4c00173d7e32ded6eaf6bc2f00602fccc",
+      "siteMasterSha256": "c4783819141d41033b0b3a1a9311e6727d51c3a408b6acd1a35b9a45d58db0f9",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-285-dr-myuu.svg",
-      "masterSha256": "0be7742ad9d503ed4f294fced2efdea1d1c596811d7251a3e3793cca72f1f5ab",
+      "masterSha256": "0f61404bd2161fccd976b5ef2331292fde3fce5be34b09b6fd82192f0082e374",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-285-dr-myuu.png",
       "artSha256": "45b037451161bee939722f088a41e94d4e1c3cb9a8a2e0309294334188bdf06f",
       "placement": {
@@ -892,75 +927,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-285-dr-myuu.webp",
           "before": "7f791d594afbcccc68430f0e87891c26b15d662249354070e65c181cd3d01a98",
-          "after": "c7e0f9995609610c15d8b73000cce88a14f335aa29470b2610fb4d9bd863d4ff",
+          "after": "6c2d9b3d69e806ae2db1a7a8ed933e1a47ae705e4a47a8cfa561747792751f3c",
           "width": 1060,
           "height": 1484,
           "bounds": [
             35,
             144,
-            744,
-            866
+            1031,
+            1178
           ],
-          "pixels": 294944,
-          "agreement": 1.0
+          "pixels": 362337,
+          "gameFieldPixels": 67393,
+          "agreement": 0.9996736
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-285-dr-myuu-foil.webp",
           "before": "1bd98198bbf077a5fbe8444c60ab8755d693d8955e9e32dd1b9066238b837596",
-          "after": "26f64cb94ba18891dcfce5db02ed4d9cc537de87d4dd8cadddccdf718c590586",
+          "after": "f9dd86272f4073698a471812ae1f8dd12848cebe6e322de180eaef192b25d9a6",
           "width": 1060,
           "height": 1484,
           "bounds": [
             35,
             143,
-            744,
-            866
+            1031,
+            1178
           ],
-          "pixels": 294279,
+          "pixels": 361672,
+          "gameFieldPixels": 67393,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-285-dr-myuu.webp",
           "before": "2c942d37643498d6a3db15b5749ef17d71cc245aadf2a1fadc3f35d7b061fa8c",
-          "after": "83e13bd2a325a2f98eb0a51febbbaaf749ec27e185fa4cabc85186e6223f10fb",
+          "after": "14bedecaaf5a9e4d3c0649574f6e45b1d7b7d843e205052a49931b3c5dc597dc",
           "width": 2120,
           "height": 2968,
           "bounds": [
             70,
             288,
-            1483,
-            1732
+            2062,
+            2355
           ],
-          "pixels": 1173758,
+          "pixels": 1419440,
+          "gameFieldPixels": 245682,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp",
           "before": "3db7920fc55d5da6e93744e901802552f479d05f00d66c80852c67762530c8ab",
-          "after": "0dbc7677e8e18b74090f270215ed7e58be0093e4dc6d15afbf9bb0e6ad32dbab",
+          "after": "70b1a87fbdfeeedc81c82b2a1b7e3209eb1d510b2c75a82edffe9825019d7d15",
           "width": 2120,
           "height": 2968,
           "bounds": [
             70,
             286,
-            1486,
-            1732
+            2062,
+            2355
           ],
-          "pixels": 1173695,
+          "pixels": 1419373,
+          "gameFieldPixels": 245678,
           "agreement": 1.0
         }
       ],
       "oldRevision": "d1ea87366b125278",
-      "revision": "f884575089e8bd3d"
+      "revision": "36a939b2196d7bfb",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-286-dr-myuu.svg",
-      "siteMasterSha256": "fc0c3ae0b121ee55abb7af4d29fb866d2ca68a9c8beef7170dd6546bd09e6d4d",
+      "siteMasterSha256": "ce61dabccced22ed0e533e26e481c128f5098393a1cbd91645233f04d98b0c87",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-286-dr-myuu.svg",
-      "masterSha256": "33e3da41d50d19960fe17eb8689b26717ac0a3f338df157dbbd1fab551f36c32",
+      "masterSha256": "202fd221e0508193653f6605c13ead72b05ac30e1297a9275478dd24f04fea02",
       "number": "286",
       "id": "baby-286-dr-myuu",
       "beforePur": 5,
@@ -971,75 +1011,164 @@
           "field": "image",
           "path": "public/assets/cards/baby-286-dr-myuu.webp",
           "before": "4576210c9341f25bfc2f5659ea9a7220dd279dcbbb297c374d86ff077154dc3c",
-          "after": "ee38b53a00d7bc57fbeb1c1a559a15e8651bdeebae24b0bcdf7ed301363e6729",
+          "after": "32724b822b6ef78e8f317a0d9b0d5e155aa609516efaa3055123957c659fc5f0",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
-            874,
-            143,
-            943
+            403,
+            970,
+            1237
           ],
-          "pixels": 1796,
+          "pixels": 58663,
+          "gameFieldPixels": 56867,
           "agreement": 1.0
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-286-dr-myuu-foil.webp",
           "before": "75a89f427997ac87b297c706299cd73fe542778eb91defd47c3c7c4220fdf4c0",
-          "after": "c2198f88e8d01df7f3ab4138efecd67e2ad3e4ee59aa1c05789c8ca4311612a3",
+          "after": "514cfee7baf43ad2cdff19d9b30b551274c30baf57a95e3623244eda58d14c08",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
-            874,
-            143,
-            943
+            403,
+            970,
+            1237
           ],
-          "pixels": 1796,
+          "pixels": 58663,
+          "gameFieldPixels": 56867,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-286-dr-myuu.webp",
           "before": "e61735075420df364361f04a6837763207ababfd3bdc54263f8e1b8b2267db22",
-          "after": "b9c2ca9610c5f0297f51fcb5b72d097a069d70ad8ae32cfd4728668f37cf6839",
+          "after": "9532260f971409e44e1a1068048cf2a7f185e8b87d6b258e540803308f77d6e4",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
-            1749,
-            285,
-            1885
+            806,
+            1939,
+            2473
           ],
-          "pixels": 6459,
+          "pixels": 212318,
+          "gameFieldPixels": 205859,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp",
           "before": "63d6882b5e5145fc16a273af0db723ee62fd69f6c3814989b4dfdd347bf37bbb",
-          "after": "16359260ce6a04ead99642a427d9ae2202e6f6ca8c29cec6f6830c2313a16513",
+          "after": "6a8dd3564fcc04b1f40e774b1afa86e1828628e84ca682f47821a9a6d13d2ba5",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
-            1749,
-            285,
-            1885
+            806,
+            1939,
+            2473
           ],
-          "pixels": 6459,
+          "pixels": 212317,
+          "gameFieldPixels": 205858,
           "agreement": 1.0
         }
       ],
       "oldRevision": "06599fd61c95e01a",
-      "revision": "a6e36ef062a7ff0b"
+      "revision": "b07562d5ee7a728f",
+      "gameFieldsRevised": true
+    },
+    {
+      "number": "287",
+      "id": "baby-287-general-rilldo",
+      "beforePur": 3,
+      "printedPur": 3,
+      "selectedBacker": "baby-205-general-rilldo-s-invulnerability",
+      "oldRevision": "233bfb31de7d741e",
+      "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-287-general-rilldo.svg",
+      "siteMasterSha256": "aacef37cce9c9b592df5ac321c3264614361fe0b0277e21b314aa31cf806dc2a",
+      "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-287-general-rilldo.svg",
+      "masterSha256": "1336f9b1f45e866325a3a7198dc033e31367e58118bc0ec5da9cadfd0b66c522",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-287-general-rilldo.webp",
+          "before": "71b3852862d22415597c5d0263162527048ff1b037ac142ef883ce4b8ae08e7d",
+          "after": "aa2af19b63e8ecb28850ecb5301b8d4800f5568b35a86da4521ac2e09605ab00",
+          "width": 1060,
+          "height": 1484,
+          "bounds": [
+            204,
+            152,
+            1031,
+            1178
+          ],
+          "pixels": 51378,
+          "gameFieldPixels": 51378,
+          "agreement": 0.9995329
+        },
+        {
+          "field": "foilImage",
+          "path": "public/assets/cards/foil/baby-287-general-rilldo-foil.webp",
+          "before": "102e46380c48e26da80723a507ebfb0a3a74e132a1eb0fe7cc774ccc026c450a",
+          "after": "29a2039f6c09135b8dc47bdcc019c5720f74106e9259c27673ff1e5fde6cba2a",
+          "width": 1060,
+          "height": 1484,
+          "bounds": [
+            204,
+            152,
+            1031,
+            1178
+          ],
+          "pixels": 51378,
+          "gameFieldPixels": 51378,
+          "agreement": 1.0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-287-general-rilldo.webp",
+          "before": "983fdf9642294d95dbcd362a1461967d4be0627f45299da28229c30a2c873009",
+          "after": "57224a35e00ac7372aa45cffc3bd9adf8958bf8a65dec4b89501098a13f9c701",
+          "width": 2120,
+          "height": 2968,
+          "bounds": [
+            408,
+            305,
+            2062,
+            2355
+          ],
+          "pixels": 187347,
+          "gameFieldPixels": 187347,
+          "agreement": 1.0
+        },
+        {
+          "field": "foilDownloadImage",
+          "path": "public/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp",
+          "before": "4da0cb3e6ab6597b4555df32c4f195d750bc8f09da462e7b7e06c2dfcf82b68d",
+          "after": "c9ab1f1e61867515536fb1b8d54a6cfa90d8440f724adb45c8515106ca50f2fd",
+          "width": 2120,
+          "height": 2968,
+          "bounds": [
+            408,
+            305,
+            2062,
+            2355
+          ],
+          "pixels": 187344,
+          "gameFieldPixels": 187344,
+          "agreement": 1.0
+        }
+      ],
+      "revision": "2644fdcc3089c45d",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-288-general-rilldo.svg",
-      "siteMasterSha256": "5620cb37d9bceab61aff8db1081de31574e485e92146033d5c12f3f3305bd282",
+      "siteMasterSha256": "e2d5784a1edb5f4e4a765c769a69e2bac8e0d7be014cf4e33d4b11d2491963c6",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-288-general-rilldo.svg",
-      "masterSha256": "492ed14eaec40ce8b6672242e2b88797cc2f6381bf49510d5711c6de4aad6fc3",
+      "masterSha256": "3bfeb82d7568aa30aad2018a631706e6a86a5ebaee1488afbc9241612cde7444",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-288-general-rilldo.png",
       "artSha256": "5a6cf456d0d7501def6c769e23b2ef844600c802c63c91af85da8199ea774209",
       "placement": {
@@ -1068,75 +1197,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-288-general-rilldo.webp",
           "before": "1b2c9a6cd3a18e5fd8378b689f22d9326383e2e2705e966c237c276b603e570a",
-          "after": "7b717f185e4aad0abecd363dd0483edd43edda000c15ce4f2368a3d4dcf7db6a",
+          "after": "8c52369624eb771a73aee3bd887974096244a911e745c0137b3c6f64008cacc9",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             147,
-            753,
-            943
+            970,
+            1178
           ],
-          "pixels": 235240,
-          "agreement": 1.0
+          "pixels": 288345,
+          "gameFieldPixels": 53105,
+          "agreement": 0.9996987
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-288-general-rilldo-foil.webp",
           "before": "160eb2dfaf70c9c94f7492a3e345c47a8fa51973f18837aea19fc7e7f56cc8c5",
-          "after": "d99f032fafbf792c42f52810f748e781254f1e8ff573fbff27505660b4d9e590",
+          "after": "e8586857562ab2059c4bd9983039629fdd46ceb3001b9ca00938fb45d399ca71",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             147,
-            753,
-            943
+            970,
+            1178
           ],
-          "pixels": 233864,
+          "pixels": 286968,
+          "gameFieldPixels": 53104,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-288-general-rilldo.webp",
           "before": "5be46d50860e6e2ada886b70af40456117f45d8cc487e48b13a0924b95466c79",
-          "after": "13962288b4d541bd592369b8525450458a3c073b8d533205719fa6cb9c68bcb1",
+          "after": "e2007cdcc0fe61681ce298fb874366750fd7f1b43dc88ca87b08b355c008f246",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             295,
-            1506,
-            1885
+            1939,
+            2355
           ],
-          "pixels": 935103,
+          "pixels": 1123837,
+          "gameFieldPixels": 188734,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp",
           "before": "2a83077e35c44544dc895a547868354c8e6ef7e4446525aa5b9d9eec0f1129c9",
-          "after": "5e8fdb2d363f9115dfe1ff1b30bd6041ee4b5f88e1c56e859ebc71207e92dd88",
+          "after": "44e77c5691a15bc18a4864823c534d567b37207a3e92aa8a2078922c8a645db7",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             295,
-            1506,
-            1885
+            1939,
+            2355
           ],
-          "pixels": 929081,
+          "pixels": 1117810,
+          "gameFieldPixels": 188729,
           "agreement": 1.0
         }
       ],
       "oldRevision": "7886416532dc68ec",
-      "revision": "eeffc0a457087551"
+      "revision": "20361ad8b7502e8f",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-289-general-rilldo.svg",
-      "siteMasterSha256": "6935aaf8de7e7af2a6ed127dd9fbe844ce08287d338237f7effd55e9a5a221df",
+      "siteMasterSha256": "34d03a613376fee73f0d898dc5e38fa24e958efee6294a7ac64df25484865633",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-289-general-rilldo.svg",
-      "masterSha256": "9acccc4da3ff9b94f09550c8730cb0478d7c23ae95096a9cc96487a448e93986",
+      "masterSha256": "94fba4fd47f055092828bbcfbbec49d6529583a5f76f2fb185d456ce171cc8be",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-289-general-rilldo.png",
       "artSha256": "d27769a586d0986dff0f36f835e113e8be74bdaa1695010e02e8f260e370a9c5",
       "placement": {
@@ -1165,75 +1299,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-289-general-rilldo.webp",
           "before": "bd5ffafaa43f52998caeb8a11684a86130a717b94051805c4eaf37d480be50ea",
-          "after": "28e83f4a15256d3e7b07dd5308f64be783e1e16570ffe298d42aa15383e3bad5",
+          "after": "25077d0580dfbb266dee999e5c344fbee12233d3dc7f284413b3813b10c65f35",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
             145,
-            715,
-            943
+            1031,
+            1178
           ],
-          "pixels": 235499,
-          "agreement": 1.0
+          "pixels": 296580,
+          "gameFieldPixels": 61081,
+          "agreement": 0.9993779
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-289-general-rilldo-foil.webp",
           "before": "588567675c9aec0c5f8c1101db9e4e7c06d14a3debbebe1f4cc74da05c187766",
-          "after": "b87ff9fda02b9f78c0cd49b71395e7b280e6f973986e05a6eff4b115d9410778",
+          "after": "281f0025207fb613c8f6c0e99e8618447c5588b42d3eda9b427c5bfcde96a9dc",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
             145,
-            713,
-            943
+            1031,
+            1178
           ],
-          "pixels": 233755,
+          "pixels": 294833,
+          "gameFieldPixels": 61078,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-289-general-rilldo.webp",
           "before": "bfc7d701a0346d953263b4a5291ffe856c1ed011cd7a6202a6e8f14d17848f97",
-          "after": "9b2f3eb1732c7ac9cb5eba676cff2c724159edf0f1f5325533b9c8a70dbe6163",
+          "after": "6093416ab3ff33c490fd7cd2d2db044c5973e753eebbc7d544c54c0d66d11ace",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
             290,
-            1385,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 933601,
+          "pixels": 1155922,
+          "gameFieldPixels": 222321,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp",
           "before": "3ec42122f38071aa35301f8d68880d93f6201df7917b1a85b2741520f58d5355",
-          "after": "9a628840afae1b5693073ec0f32c4d852683314a564ad74641c773616d437441",
+          "after": "dedf02e99f2fc2b902d88258485a396e3d31074ba037aa6df611ae6bc746603f",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
             290,
-            1385,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 926902,
+          "pixels": 1149217,
+          "gameFieldPixels": 222315,
           "agreement": 1.0
         }
       ],
       "oldRevision": "5bc97c74ab279e97",
-      "revision": "f1bc7436f8253cc6"
+      "revision": "100986880e1149c3",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-290-goku.svg",
-      "siteMasterSha256": "f47d921812aea65a410ce27ac648d547672fa51fb4b1ad90c734c33e6be5b2e3",
+      "siteMasterSha256": "9466c5b85318a22b0d1b77731f128f8545f1db8a6f144951f6a2b083521053e7",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-290-goku.svg",
-      "masterSha256": "1c287f1d0c4dcf621fb0e90cc8cb2bbd0d511f4ec4827cacc129ac5e23e56f32",
+      "masterSha256": "7dd268eed9b5e72bf7787b43eb7763ece03c0ed3c7ff950936ecd8d0bf9609e2",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-290-goku.png",
       "artSha256": "e12d23bcacdc3885660c654af97cc1138524541d7082bbdaf40678c0b912637b",
       "placement": {
@@ -1262,75 +1401,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-290-goku.webp",
           "before": "e565a42f3f8bef13ecd50f1baf9a31a4d9d58cd052cc8796a1d3fa9ca5cbeec7",
-          "after": "d30581255fd523c6698dcb11573ec5f6315c7a375f605fdd4d8542cab92c88df",
+          "after": "04691f7eaeab6b719700a03b4ed6f819d595a0e1be0d610b5f257504070a0717",
           "width": 1060,
           "height": 1484,
           "bounds": [
             64,
             146,
-            740,
-            943
+            1031,
+            1119
           ],
-          "pixels": 259589,
-          "agreement": 1.0
+          "pixels": 308584,
+          "gameFieldPixels": 48995,
+          "agreement": 0.9994897
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-290-goku-foil.webp",
           "before": "0ef0fdd7fda4bff4032c31763524decd1b58e52447b9e686dd63a75ce64ccab6",
-          "after": "86db9ad8c3757fd4a3190d333d15e5b57b9b9b7aacff48cea6dad70f71a8bebc",
+          "after": "3c4468030ca9ef4b42bd33214038df0b44c76afc273b202642e27e44b6602634",
           "width": 1060,
           "height": 1484,
           "bounds": [
             64,
             146,
-            729,
-            943
+            1031,
+            1119
           ],
-          "pixels": 260376,
+          "pixels": 309371,
+          "gameFieldPixels": 48995,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-290-goku.webp",
           "before": "3496b09955de64613c8178702c93f369a272972e8159c5b1c4be9bb66b3bae74",
-          "after": "e50dd59204fed3591b1aa2510ca5e8e80451ac063e6acdb4ca5fb22c043984b7",
+          "after": "408b96603df3cba81141dbad20179f668e7972455d85210ee610c3a6d63bde10",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             291,
-            1457,
-            1885
+            2062,
+            2237
           ],
-          "pixels": 1031221,
+          "pixels": 1203679,
+          "gameFieldPixels": 172458,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-290-goku-foil.webp",
           "before": "e43d75a4db6e62739dc9e128f5ec02e4d9d7f8ac54da0e7f128a1315c8e28cdd",
-          "after": "be3c609579437cf813c56d1b802815645c98bdd66304e8a64c9e17a0ddbcf282",
+          "after": "a8b55afe5fbfdde151d58fb9f80963d7bf3f6908dab3144c0d25c7d2c1bae7e0",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             292,
-            1457,
-            1885
+            2062,
+            2237
           ],
-          "pixels": 1035897,
+          "pixels": 1208347,
+          "gameFieldPixels": 172450,
           "agreement": 1.0
         }
       ],
       "oldRevision": "5f74fe32f68c339d",
-      "revision": "a60b99223333e57d"
+      "revision": "cf0d22686631df14",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-291-goku-energized.svg",
-      "siteMasterSha256": "a48bcb1555e0a4f925a306b977fab65195092bba5f061b0ae1418557338dcb6f",
+      "siteMasterSha256": "ab8d85710c58532a6052fc4c75cc5c956cf923b1d15eaf8d0787f2f1f7554a62",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-291-goku-energized.svg",
-      "masterSha256": "11ffc2640fb0202a680489104e4b2dc757e7e3506856c634d78e48042151a12b",
+      "masterSha256": "ccbb0e2f28cc15f89956f666b06345372a67b0bc7d258e285decd32790537d36",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-291-goku-energized.png",
       "artSha256": "6b0a452ce31c9d691f45b260cd7234cbf2edb0346e305e6afa7c7f7933ad8071",
       "placement": {
@@ -1359,75 +1503,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-291-goku-energized.webp",
           "before": "5792883d232d2264ae096d90ce8685952c35c18f856a29d4497f5df9ac666d12",
-          "after": "e4ca2fd96eed58c1e199825409423e8de1e94a7723bee0e8017c9e9e101618cf",
+          "after": "0bbd8a8e81d4186bcf0e19b363d7febe7d2aee59d21c47466c5868681016df1b",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             143,
-            624,
-            943
+            1031,
+            1178
           ],
-          "pixels": 217100,
-          "agreement": 1.0
+          "pixels": 268434,
+          "gameFieldPixels": 51334,
+          "agreement": 0.9994935
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-291-goku-energized-foil.webp",
           "before": "31e568684fa646e8e9485c298f1635b23d92bc7337688bb46e655d24fe950106",
-          "after": "6851b613e72aed6f468127185d2c25d21049d8d6b59ca7192bb922c988113ea5",
+          "after": "8815748e62108b3aac56bd0d7313600bc3be7b9d90592bc5967fc6dba1f15073",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             143,
-            626,
-            943
+            1031,
+            1178
           ],
-          "pixels": 218729,
+          "pixels": 270061,
+          "gameFieldPixels": 51332,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-291-goku-energized.webp",
           "before": "e0a40bbdb02617e51382d67b01ff7b23d0c10847bf538f5e922928c84cef1d2e",
-          "after": "4d67f5cd2ab9c956ec343039b66444deef9117ae339d116a81115207aafaa1ec",
+          "after": "0018cdae6ebe738b82f1b53ef8853f6abf250bb3201ebd78e3d0b8e5bcc938be",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             286,
-            1255,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 866221,
+          "pixels": 1052402,
+          "gameFieldPixels": 186181,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp",
           "before": "f9dfbc55c82c687cadeb275835ac522f2e1412c85a6a22b315093ec4ce04d9b3",
-          "after": "dfc7d0b44e6d677c767e2cdaf96f7c6ed12c9dc0e5dfd79db1797ddf6a2125ca",
+          "after": "ee770e87d0c98fcb988414fc22392547e2549f71d6dcc8d587a21ec8439745f1",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             286,
-            1255,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 872956,
+          "pixels": 1059132,
+          "gameFieldPixels": 186176,
           "agreement": 1.0
         }
       ],
       "oldRevision": "fda529a55459d14e",
-      "revision": "2212f4f9e20de5eb"
+      "revision": "d3f6ca022d914c2d",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-292-goku-earth-s-protector.svg",
-      "siteMasterSha256": "5410e91d8e19331c5585bd2bc4f19246ba99c281a210049bd64579e63a4c1e02",
+      "siteMasterSha256": "ce7f63b5bf64fe04df65fb9c84bcbe6e1e8c819516b67ac1baf3201ec148edcc",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-292-goku-earth-s-protector.svg",
-      "masterSha256": "0d8bdf00b3a19a77c8538790bdfa9997f258c0b5c458c7de11be44fc0dab00d7",
+      "masterSha256": "c3fbef942b73706683e224bc1f074fb294c891bb1e70d6df27fa7adfc4e752ea",
       "number": "292",
       "id": "baby-292-goku-earth-s-protector",
       "beforePur": 5,
@@ -1438,75 +1587,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-292-goku-earth-s-protector.webp",
           "before": "cd2ae0eb964b36fa7843659fbd428d4ad325d032a8b097f7d0851dfae01901d5",
-          "after": "089e22aa80e8d084a2b74a2097f51e86fe63ee68ab6b7d62da51aa059d3775ee",
+          "after": "c6ff125d1e9b63727d1c3a89ca106503f6ca13af8aed0f8a9b83730c1bd27980",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
-            874,
-            143,
-            943
+            194,
+            1031,
+            1178
           ],
-          "pixels": 2994,
-          "agreement": 1.0
+          "pixels": 57109,
+          "gameFieldPixels": 54115,
+          "agreement": 0.9996119
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp",
           "before": "701a04be61a8224b6d472743b6b881595bd0e118f187cf116fadac815ecd7e0c",
-          "after": "2ad8c5eb51fe1c1936ead6c2eab0e818bfb7ee2952709ba3baa7829628f5057b",
+          "after": "1eaa5d1a86474e22feb100ea781cb26232b889fcdda509a10d058d30a07d9127",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
-            874,
-            143,
-            943
+            194,
+            1031,
+            1178
           ],
-          "pixels": 2994,
+          "pixels": 57106,
+          "gameFieldPixels": 54112,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-292-goku-earth-s-protector.webp",
           "before": "e30a5303be250a3e5b9e34b074b3a15dc056819939dd1d94e7bf24f4bb3938a0",
-          "after": "ef4adf59b23b592569b2cc2462a60b3a0a0df577bb6947f968f76872e1ac413b",
+          "after": "c8b1af6bb0285db067a81f7e2cc47b56ffafea7c26f8ce9b94176630230932b1",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
-            1749,
-            285,
-            1885
+            389,
+            2062,
+            2355
           ],
-          "pixels": 11591,
+          "pixels": 205129,
+          "gameFieldPixels": 193538,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp",
           "before": "0f48a31dbd580e68dfa903d64c46706ab2429236f5cfe65c24964f5e18c7a348",
-          "after": "83fa6d85fb574c710b1f06ed0c4e5fefb8306d009e07a050934fb11fbc451838",
+          "after": "34410eb388636fb183566987ed82e4348df75b9970eb16de509f5cf3999c24e4",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
-            1749,
-            285,
-            1885
+            389,
+            2062,
+            2355
           ],
-          "pixels": 11591,
+          "pixels": 205124,
+          "gameFieldPixels": 193533,
           "agreement": 1.0
         }
       ],
       "oldRevision": "00e81f72bb93559c",
-      "revision": "c0bb3fd50126554f"
+      "revision": "a758753babc56911",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-293-pan.svg",
-      "siteMasterSha256": "f6fa6867ea8312b5b935e9708fbae1c9f513419e6e3b66a76dd4f11a73c210c9",
+      "siteMasterSha256": "95b0bc1a9d7313adc653fd0c97c74fcb22a75508cfccb754e616511703dd6278",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-293-pan.svg",
-      "masterSha256": "e119a3710044402c20016f656ca3d1a6444bf979bf54637c55297d538aafdbdc",
+      "masterSha256": "cc750f7a9aafd5ec2287208af53d42c7e29e4e77ca87d9b75422b6dfc3ff3597",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-293-pan.png",
       "artSha256": "638554516fa875311ea9a5a4499a81723c722e6b38b9181a21ccc42c42e9202c",
       "placement": {
@@ -1535,75 +1689,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-293-pan.webp",
           "before": "63bafebf8bcec8bc79e537c18cd4731d3b3fc3261614888998dd71e50d8c4cc9",
-          "after": "e395ea22e5b1bacb0c2f263580cd875fe0f5f673be4ea34ea89cf480aa42ec7c",
+          "after": "93403c8da929504c1de4bb56da3dbdd7ccbb08630107e1b9221b4d750d1ea880",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             145,
-            773,
-            943
+            1031,
+            1178
           ],
-          "pixels": 284626,
-          "agreement": 1.0
+          "pixels": 333267,
+          "gameFieldPixels": 48641,
+          "agreement": 0.9997739
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-293-pan-foil.webp",
           "before": "1a30a316165e5559acff00ca4e2114c9fed2c083572e56baa722d8dc2aa98dd3",
-          "after": "e4e906a45373e76030e1667082b8f09bc254dc76ce67e861b3726c402300459b",
+          "after": "bf336aaffbfad38d644d5e6a3715d1c0a2dc1567ac0f97be290dca0ba731f8b0",
           "width": 1060,
           "height": 1484,
           "bounds": [
             78,
             145,
-            773,
-            943
+            1031,
+            1178
           ],
-          "pixels": 283747,
+          "pixels": 332387,
+          "gameFieldPixels": 48640,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-293-pan.webp",
           "before": "bccf52587771274e9a8d982363bce50894c113594b9b9be4bc02ac0dc25e5e4f",
-          "after": "0c9614189bb5bb5baf3c8363e9adb0b4a5770488ed931581de385a03c175d310",
+          "after": "90945f849d9093b82e121d19392bd2db2de0cd0e3bfe9135c1c37a1bc8e5e810",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             292,
-            1511,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 1128198,
+          "pixels": 1304960,
+          "gameFieldPixels": 176762,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-293-pan-foil.webp",
           "before": "6c31c818d333dba5b741bab87e680a6a9f95160db5a41134695c9ce87b6b5d05",
-          "after": "aeb2cd80921ee533cf750d3b14dcfd237d2c5efd13ab74d51dab74c3d4a2c76f",
+          "after": "5fbe1649a11b5008be4ffba1c24c6a33d22550dab3cf0ec8de3fcd5c962b8d15",
           "width": 2120,
           "height": 2968,
           "bounds": [
             157,
             292,
-            1511,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 1127882,
+          "pixels": 1304641,
+          "gameFieldPixels": 176759,
           "agreement": 1.0
         }
       ],
       "oldRevision": "869b350494ad9f2d",
-      "revision": "94dd3e54ab7713c4"
+      "revision": "4f896c69497c2f13",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-294-pan-the-agile.svg",
-      "siteMasterSha256": "3ebb94c03bafb27ccd2f7c8fb4673ff30e79189c565da51d0ad6b336ef2dca66",
+      "siteMasterSha256": "e7c030d5298d28b379a2bd2a5b2852d18e2ff925fe80162f072e71fab20ee6c1",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-294-pan-the-agile.svg",
-      "masterSha256": "083f60b24594f815cee64bf9a05782dc95d2fe05aab4959c6a0a10028ab29095",
+      "masterSha256": "645703c791ada791da31b66b712e43c641ed55ddca861eb2d883d632fafe3360",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-294-pan-the-agile.png",
       "artSha256": "e58d1cf1c624cc691ab62c47a7909878914f5bb7951c46196b3fb3bf36270c3e",
       "placement": {
@@ -1632,75 +1791,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-294-pan-the-agile.webp",
           "before": "d68dea690e463a972f9761d407aa5bd9697d298124c4952536d29a99a9e713e7",
-          "after": "0bf4dc15e2504f1fb6ef73fcf19e49e9f761e6338e9553077f6de5cee1ac2ad1",
+          "after": "5f41d4b1b15d1f8c7bd7fec453255df42871190f655714b53d70bf6392fbe580",
           "width": 1060,
           "height": 1484,
           "bounds": [
             47,
             145,
-            759,
-            853
+            1031,
+            1178
           ],
-          "pixels": 320375,
-          "agreement": 1.0
+          "pixels": 380428,
+          "gameFieldPixels": 60053,
+          "agreement": 0.9994172
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-294-pan-the-agile-foil.webp",
           "before": "c48d77eb513db19793fcc20afacba6466621d7a301c7bbfad5bb06c49577049e",
-          "after": "b0a2b8fba71b283d8c34be32914f881f09384f02cc7d216d7dc6733e654e211b",
+          "after": "643403bd31e719c22e03c865de803f0f93f0233ed105f52d1793835b27154ecc",
           "width": 1060,
           "height": 1484,
           "bounds": [
             47,
             144,
-            754,
-            853
+            1031,
+            1178
           ],
-          "pixels": 319502,
+          "pixels": 379555,
+          "gameFieldPixels": 60053,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-294-pan-the-agile.webp",
           "before": "ff2feef2527d010bbd3b55d06a106ee84a41a1e0c2ff24050af7f777f0112b59",
-          "after": "5d14fc6a37b5e0c6bfd99eb5f31339d4445e22cf373b44fe06a1c29e2ca7d19f",
+          "after": "b21683ad0e00894579f4a6c95057cb6e172369b255d1cd85f24959d8ee95d5d9",
           "width": 2120,
           "height": 2968,
           "bounds": [
             94,
             290,
-            1458,
-            1707
+            2062,
+            2355
           ],
-          "pixels": 1272224,
+          "pixels": 1490277,
+          "gameFieldPixels": 218053,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp",
           "before": "fbcae720c5bc22d066c8fabbfb31c59aeb90fece62c6e727d07a715834c055a7",
-          "after": "d900b3cc19d02b99c0c0d75735c92db66d944a9d973b22048d2bbcf21c1c8586",
+          "after": "29e7b5c33fb86ada5b4021212ad29fc49a703aa666b1f41e3c254cc2d11f5872",
           "width": 2120,
           "height": 2968,
           "bounds": [
             94,
             286,
-            1468,
-            1707
+            2062,
+            2355
           ],
-          "pixels": 1270928,
+          "pixels": 1488973,
+          "gameFieldPixels": 218045,
           "agreement": 1.0
         }
       ],
       "oldRevision": "de1eb69dd1824c4b",
-      "revision": "2bea25f0a1d6f6da"
+      "revision": "0818cbb756aba247",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-295-pan-the-vivacious.svg",
-      "siteMasterSha256": "08616591bd498ab3be2062aef75c2a93e319ae1ed3607b3736751924308374a5",
+      "siteMasterSha256": "cec4a8f3f490687f4c4190bd550052409d9f503a8419b5c48098e24aab94c2e3",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-295-pan-the-vivacious.svg",
-      "masterSha256": "94d159666a0fc10807e928d8f672cf36ff22e88df6f606c26ccdee9e423f3764",
+      "masterSha256": "2541973ab991430cfc740865b3930355b3ae645f4f4d562d641490572fa2fbb6",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-295-pan-the-vivacious.png",
       "artSha256": "679ca222b997b95921f37d978e9f674055277f771a0a3628f60ba16228f0dde7",
       "placement": {
@@ -1729,75 +1893,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-295-pan-the-vivacious.webp",
           "before": "9c1c45b791b65428be44f7541ec0a1960629e374e16c038cddeccaa83c45b3d1",
-          "after": "ecccac829694df829c7334dc950e20068247104c9caca02b658ae20f1f8c3470",
+          "after": "92293361c30b02651b3198e218e01baa028a724f5c5f2fb460e7c7ced76f8d9b",
           "width": 1060,
           "height": 1484,
           "bounds": [
             88,
             147,
-            744,
-            943
+            1031,
+            1237
           ],
-          "pixels": 237994,
-          "agreement": 1.0
+          "pixels": 298563,
+          "gameFieldPixels": 60569,
+          "agreement": 0.9996203
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp",
           "before": "05955a8b95e40bc9096333e9252049cc22dd659010f46c2eed8923c8b0a6d665",
-          "after": "28f0904711d231f7106aa66a8c43dc7e0c3831cb0c14475314d0bfe45447e519",
+          "after": "7203f04d6f9ad327b3d453ad8ae7c55bbb77aa9e26328303a837daef955ef32a",
           "width": 1060,
           "height": 1484,
           "bounds": [
             88,
             147,
-            749,
-            943
+            1031,
+            1237
           ],
-          "pixels": 240466,
+          "pixels": 301035,
+          "gameFieldPixels": 60569,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-295-pan-the-vivacious.webp",
           "before": "fb44996a84a2cd858a00e7cbd51c296e50b8fd9e10a7a3bdd5a1b7bd59223b8d",
-          "after": "6b918a10e3d28daf902dfd30a58d3d12c0175bcd9c39e9dcfa8fe1abbefc5508",
+          "after": "0c47eb9556d4492427275772b5af439b6131cccbba7964f02da47e9e341991bd",
           "width": 2120,
           "height": 2968,
           "bounds": [
             176,
             294,
-            1488,
-            1885
+            2062,
+            2473
           ],
-          "pixels": 944463,
+          "pixels": 1164622,
+          "gameFieldPixels": 220159,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp",
           "before": "731b5637cc382e20ce6284d4e71c8b89e27a9c55162e320d0d10eb28fa455201",
-          "after": "af61e14c46a9d7628bb8af00a170902ba312ffa15b92b0a72d9a26ea862b7939",
+          "after": "09475abc34af6ae65a233a4328cd7b524c2010f447c009cb8fec0cbdc7a650fb",
           "width": 2120,
           "height": 2968,
           "bounds": [
             176,
             294,
-            1489,
-            1885
+            2062,
+            2473
           ],
-          "pixels": 956479,
+          "pixels": 1176632,
+          "gameFieldPixels": 220153,
           "agreement": 1.0
         }
       ],
       "oldRevision": "a3648e2ae7f6c0f0",
-      "revision": "aa14fef7e6e83d2f"
+      "revision": "c76625a0516f7c6f",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-296-trunks.svg",
-      "siteMasterSha256": "6eb9c6dda16d6603a36afca170a8995cf9a897a64b0fda451c1995faf2e5374d",
+      "siteMasterSha256": "8fd3960d872843427f21fd47ab20551db588e65d8728043558403b55f6028fbe",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-296-trunks.svg",
-      "masterSha256": "ff20546ca904e447cd7107055a521afb19c300767c03a3e86505c5288edaafd3",
+      "masterSha256": "23031313487cd7289d81c1e5fc188f3a37f515ef35ec4a5da8c301fdb2839c1a",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-296-trunks.png",
       "artSha256": "6289db5a75b144b2cd0c031b8647a7d8fceb8dac15345db2417ea99198965532",
       "placement": {
@@ -1826,75 +1995,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-296-trunks.webp",
           "before": "38acb473bcd9cbce93737233ef0fd34690bdab7203876505067f71ea39be89ee",
-          "after": "3746dd9d2a8677d97bfddab1e4514a47bdc5de4788ffc4105e54c96708a8f568",
+          "after": "78959db1d162f2c431ff2d4a5778591278570ca2cd12b58fb8291ac2fed7deef",
           "width": 1060,
           "height": 1484,
           "bounds": [
             79,
             147,
-            615,
-            943
+            1031,
+            1178
           ],
-          "pixels": 206092,
-          "agreement": 1.0
+          "pixels": 265935,
+          "gameFieldPixels": 59843,
+          "agreement": 0.9994151
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-296-trunks-foil.webp",
           "before": "4dac6b1cb98559762b2809c113d6da8980650035cf06914ca837d3ba375199d9",
-          "after": "a8d302c50a7baf7ca127f16614c86fc7f4d9adca07ebe58e67e34ce7356d20c5",
+          "after": "fa9bfe0db818b7569be8827e4f9167c5c7456e89ff436e7c155bb2ef0004cf04",
           "width": 1060,
           "height": 1484,
           "bounds": [
             79,
             147,
-            615,
-            943
+            1031,
+            1178
           ],
-          "pixels": 201444,
+          "pixels": 261286,
+          "gameFieldPixels": 59842,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-296-trunks.webp",
           "before": "d9027808d83a0bef79d0051353831eba9f5a7735c73ee3deddb6b2469a4d060a",
-          "after": "38c63a7bc416b7cdf51c76720e553831cbc65d2012a164a740590d4f6f658cf6",
+          "after": "86a69e8a665b6c702b5825bae9964802e6d430b610ab096aa86a05693707fa07",
           "width": 2120,
           "height": 2968,
           "bounds": [
             159,
             294,
-            1245,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 822922,
+          "pixels": 1032306,
+          "gameFieldPixels": 209384,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-296-trunks-foil.webp",
           "before": "e6bb7ef5486792b737a14a4b0cdfa6ad9e78ce7310e87aeca90bbe68e0fc0521",
-          "after": "9b059f49ed7a24edf4d8fe0bf6c0058ce67784c4411f1b8959953e0083090d12",
+          "after": "0957e4565e93cc3abaedea9752ca32f38256529cb94228970dcd13b2472be28c",
           "width": 2120,
           "height": 2968,
           "bounds": [
             159,
             294,
-            1245,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 804604,
+          "pixels": 1013982,
+          "gameFieldPixels": 209378,
           "agreement": 1.0
         }
       ],
       "oldRevision": "51813ad37dc1740f",
-      "revision": "da0f9241dda0cff9"
+      "revision": "732278633e68e9c9",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-297-trunks-teen-saiyan.svg",
-      "siteMasterSha256": "9da479865466b48bcb050c00ff701404f4bf8d2f8114201b53793a9cb35b7358",
+      "siteMasterSha256": "3a8521ade68a36512835e66acdae955717ff187c7892a6437093d41a31892b03",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-297-trunks-teen-saiyan.svg",
-      "masterSha256": "097c2480408ed1fd605f18de17ed7452d922e290d924c0a0b82d0ce24ce14b08",
+      "masterSha256": "790024c10f3edfda3fca1b65784cd6c4cfc347d9e32880311063d608df1f7f62",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-297-trunks-teen-saiyan.png",
       "artSha256": "332efd0bf40c936d8815c2972d0922a6d2530db7cf1f27d80b36f3141c506bac",
       "placement": {
@@ -1923,75 +2097,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-297-trunks-teen-saiyan.webp",
           "before": "6d2a1834efcd4d3cc691f4d87cdb834f2e556b6c3c65365133c4f3c062631e04",
-          "after": "d1ac7b6bce8c8ebea7a952e125ca421fbe8584a138ef222c31a81cc6b0eaceb3",
+          "after": "ba010528c25c8cd14e4327b72348a9a75bf643c96cc6c65a4e61f810eac94143",
           "width": 1060,
           "height": 1484,
           "bounds": [
-            132,
+            125,
             144,
-            699,
-            854
+            1031,
+            1177
           ],
-          "pixels": 212572,
-          "agreement": 1.0
+          "pixels": 278084,
+          "gameFieldPixels": 65512,
+          "agreement": 0.999481
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp",
           "before": "257f060161edab0f1226d8c78bc2819a2ad18d3b9fa15f3f86ee8a4be642a501",
-          "after": "0014327515de4fade7cf1033317d95d4dc87cd2ebfb4f86f321bca96c6ccfc8a",
+          "after": "03f235265c803ed922a70b0444bedfce6dc980e1e1ca9238af4a450e3848a3f7",
           "width": 1060,
           "height": 1484,
           "bounds": [
-            132,
+            125,
             144,
-            699,
-            854
+            1031,
+            1177
           ],
-          "pixels": 208787,
+          "pixels": 274299,
+          "gameFieldPixels": 65512,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp",
           "before": "0aeaa67eb3f57aa9cf111b5695df619fbe33df1f887f70b85ac79cdf369e2c02",
-          "after": "60ee8e0df3fa85afd643e2744b2ecfcd624c08e85d1c706cbed97cdf311e073b",
+          "after": "d1a87fa66b84f7c4074785fdd5a9327582845a0fd209858b8d3f0aa47d3263d9",
           "width": 2120,
           "height": 2968,
           "bounds": [
             233,
             288,
-            1394,
-            1708
+            2062,
+            2353
           ],
-          "pixels": 840604,
+          "pixels": 1078957,
+          "gameFieldPixels": 238353,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp",
           "before": "c8566f953b6b66ad52c844f9d17250d5824486887f3d5bdaac7b764c4f6d50f5",
-          "after": "260652fa4e9a09e6985b14bc7647c30741faadbc62d8a2547d2abea2d6e3c542",
+          "after": "de9bd770508af0b7b59e673635b5b76e0fbdcc08b6a705c2aeb4b847ed0d5b80",
           "width": 2120,
           "height": 2968,
           "bounds": [
             233,
             288,
-            1394,
-            1707
+            2062,
+            2353
           ],
-          "pixels": 826139,
+          "pixels": 1064486,
+          "gameFieldPixels": 238347,
           "agreement": 1.0
         }
       ],
       "oldRevision": "826764e5be57f271",
-      "revision": "01133ba851bff00e"
+      "revision": "855cb90d77f63fb7",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-298-trunks.svg",
-      "siteMasterSha256": "de12a39acfa7bc180f1ddaba5f7fa81ff9500313c2e2306c754b8aa728561168",
+      "siteMasterSha256": "cff34d78813ff2d8dba14732a7197ab66dcee6a4438ce3a6cac7ac768271e671",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-298-trunks.svg",
-      "masterSha256": "17c518cb855dc61c099bc92b3e46925dc391e827aa92e276ce888c720a13ee7a",
+      "masterSha256": "73466bdd6e42b7233e4d8ee76e3a1954229793899e05d8fb45e3042c79d694ee",
       "number": "298",
       "id": "baby-298-trunks",
       "beforePur": 5,
@@ -2002,75 +2181,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-298-trunks.webp",
           "before": "b61f864f9897792044283aad07b68e6be9538402142a88a27e8611936806247c",
-          "after": "d18b683e2e62dbf7b0aa2b75602a72d51f209558a46063e390d259ee23c5ba0c",
+          "after": "1b61cc64120bdc75f7fd39e52c3046f1ef158af1744ceae7540213ffa514c6d5",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
-            874,
-            143,
-            943
+            236,
+            1031,
+            1178
           ],
-          "pixels": 2994,
-          "agreement": 1.0
+          "pixels": 57208,
+          "gameFieldPixels": 54214,
+          "agreement": 0.9997787
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-298-trunks-foil.webp",
           "before": "b6c95f95d4a09cec0187e56d4c169c21eb95a1ee9774adbd32f7f3df6d933f7f",
-          "after": "c4bf03080e18913b82f0f6dba7f2a0d5dd042c1d2b2749933d2c8c538a2b6bcf",
+          "after": "7a18bfc17fd9c4817362967e8f8129a71f3ca29e9e53030d86fb9f619b941d7d",
           "width": 1060,
           "height": 1484,
           "bounds": [
             77,
-            874,
-            143,
-            943
+            236,
+            1031,
+            1178
           ],
-          "pixels": 2994,
+          "pixels": 57208,
+          "gameFieldPixels": 54214,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-298-trunks.webp",
           "before": "36cbb2c8b616379f66443222b237c8471e6ede6aa1ace2915ba742bde3692141",
-          "after": "4d8202831bf29ed3d1fd5b5b4bc4cff242503e679f000fbada1c97a25872d2f0",
+          "after": "2e21884c6ebe969e7a694bf94a76e9ab5f88b1d4d22b3f9f14626058e050a4f7",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
-            1749,
-            285,
-            1885
+            472,
+            2062,
+            2355
           ],
-          "pixels": 11591,
+          "pixels": 203256,
+          "gameFieldPixels": 191665,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-298-trunks-foil.webp",
           "before": "c047567e629b0959f345105aea83c4bfcbde058371f43b4f5bfb5b455656185c",
-          "after": "7fb29f516ac3f21fbc3f67d4b20d217ed62d312c3d4ecfcda4baa15eedf5f4f8",
+          "after": "186a3547a37b8c15a698784ed47e366c3880d4e5bf65e3f3af431b2e39e9e936",
           "width": 2120,
           "height": 2968,
           "bounds": [
             155,
-            1749,
-            285,
-            1885
+            472,
+            2062,
+            2355
           ],
-          "pixels": 11591,
+          "pixels": 203252,
+          "gameFieldPixels": 191661,
           "agreement": 1.0
         }
       ],
       "oldRevision": "b74efb79af2fce7d",
-      "revision": "dc81f364e9738175"
+      "revision": "2e4fa9fe1f08f36b",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-299-uub.svg",
-      "siteMasterSha256": "3f3385fcaced78613846103c68e8f965918e331bdae9103cae650ecb9818f8c9",
+      "siteMasterSha256": "3f1079b25cab8b8a65962a6dad49afecbd503f925def1ab16190115fcea15b17",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-299-uub.svg",
-      "masterSha256": "75b3d3de9ab19dff5034c36a7c101ce1c79412af4699027a85fe71938b3f00a0",
+      "masterSha256": "995c2792aaedb92f0033edb00e810ff4c695c7f59e545a9029ba019e9f994a54",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-299-uub.png",
       "artSha256": "59f21357c3ec23d14c73ee4cc88f00f955d1e05b62dfce89aa14638ebd91398e",
       "placement": {
@@ -2099,75 +2283,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-299-uub.webp",
           "before": "56566b47f39f426eccfae60145c3950836060db5985ae2bbea3045cd9b8661ef",
-          "after": "e537d0cfe9db19e1033edbc4be3f0677935a72e76c786ccfeebb61591267efb1",
+          "after": "ac64b381e65d22797d96b4157226ae8d6ef1671fbd7746d99d41097f90a15890",
           "width": 1060,
           "height": 1484,
           "bounds": [
             76,
             147,
-            804,
-            943
+            1031,
+            1237
           ],
-          "pixels": 295227,
-          "agreement": 1.0
+          "pixels": 367440,
+          "gameFieldPixels": 72213,
+          "agreement": 0.9996953
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-299-uub-foil.webp",
           "before": "695fd1ba05a1c6a23dd6debfc781a5b6fd64060a02543e538e2b828fe9b377e3",
-          "after": "da5e6bfbf4bf5c58e300a8be35b757a73890454a303e43b6bb5c9e78b44b4383",
+          "after": "8907643329f9844782015269756d27277d86593dafa91e40ec5373969b5c570f",
           "width": 1060,
           "height": 1484,
           "bounds": [
             76,
             147,
-            804,
-            943
+            1031,
+            1237
           ],
-          "pixels": 296107,
+          "pixels": 368319,
+          "gameFieldPixels": 72212,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-299-uub.webp",
           "before": "f6adc82a0be0c1a77348ce6d607e288287bec46d4ab47d3f5054ea8cbc02caf4",
-          "after": "118bce88b97d33b3aa19b47faf2e1e4d1cfb33f3d1aef766de0f4c32de2071d3",
+          "after": "14791f745ba8ef1e37b7f06f6aafad74fb0c38bdb6ff6c1cf0bf8302e69d2ff3",
           "width": 2120,
           "height": 2968,
           "bounds": [
             152,
             295,
-            1503,
-            1885
+            2062,
+            2473
           ],
-          "pixels": 1172003,
+          "pixels": 1427717,
+          "gameFieldPixels": 255714,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-299-uub-foil.webp",
           "before": "5074f45feb9d3f3a079729627df5933c479815984b0fdfdc4f1ece7cee174811",
-          "after": "0d59287e0f39a08e043f78a5d7325e63a232d8a1b00f2af42ea283abc7c374a1",
+          "after": "94034c9a14cc06c3ece563ebc3bebcacd31fde8ae0c354bf43ceace6fbfd04c2",
           "width": 2120,
           "height": 2968,
           "bounds": [
             152,
             295,
-            1505,
-            1885
+            2062,
+            2473
           ],
-          "pixels": 1177559,
+          "pixels": 1433269,
+          "gameFieldPixels": 255710,
           "agreement": 1.0
         }
       ],
       "oldRevision": "e044c16fb8dfddc0",
-      "revision": "2f2a756bc089a07d"
+      "revision": "56c8fe35ab7238bd",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-300-majuub.svg",
-      "siteMasterSha256": "080f756c66464d460a19f09fd36514816d00cd2ff1ca57a1ce667ac036c42b0f",
+      "siteMasterSha256": "55b0398f19e56850716f6ad20fddadd2444daa3f69fdb13aea83e7da4e719aff",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-300-majuub.svg",
-      "masterSha256": "ee26cb22d3f717d597c083990dd6b470e826ec17d6703d0657c1ac2146ecf322",
+      "masterSha256": "0347e276b5c0c23cf5b7ba0bd52580345b935ba0d4a30fc5d226e8d3880b1eb0",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-300-majuub.png",
       "artSha256": "53e2948859199b9bab8e12104495686c99532234b04a79f4ae85c5400419fd1a",
       "placement": {
@@ -2196,75 +2385,80 @@
           "field": "image",
           "path": "public/assets/cards/baby-300-majuub.webp",
           "before": "ac98f9c30a19e222563404f2733252bdc69b3609ceed60701e3175273e013bc9",
-          "after": "1d760d29878834dd0f4ada8b2a0a46ccccd360cbecbdafc27b40b454c6030671",
+          "after": "caf37519617ff54d7d4cc4588167343fde8d75f3a82568b4b733340d1b02562f",
           "width": 1060,
           "height": 1484,
           "bounds": [
             16,
             143,
-            804,
-            943
+            1031,
+            1178
           ],
-          "pixels": 444368,
-          "agreement": 1.0
+          "pixels": 501890,
+          "gameFieldPixels": 57522,
+          "agreement": 0.9995306
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-300-majuub-foil.webp",
           "before": "8ce0b044f29a69fc48ac82b17586e94ca7f2e77a29b918f1d341f2882ca87344",
-          "after": "3a12dfe5b78cdb87aa11be34b55f728e7c37ed965bdbeba7a5313b0e1f7bf528",
+          "after": "645418a2279d390610a0126076480525b321023b3294c6f3b272d2de753a0333",
           "width": 1060,
           "height": 1484,
           "bounds": [
             12,
             143,
-            810,
-            943
+            1031,
+            1178
           ],
-          "pixels": 446228,
+          "pixels": 503750,
+          "gameFieldPixels": 57522,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-300-majuub.webp",
           "before": "5baf4b6ea9a1d87c14024f6f2f1b366f06cec442d07654f4d1298470db1d45b7",
-          "after": "abfa5505949e5df0d08a05916846fecf717b6cffa9933f6fa2018b6bc42504ac",
+          "after": "766aef8d0a055d116d5e5f3f4d6f4d29e11393f6919c857b449e35a70f9fa67e",
           "width": 2120,
           "height": 2968,
           "bounds": [
             32,
             287,
-            1608,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 1772679,
+          "pixels": 1981490,
+          "gameFieldPixels": 208811,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-300-majuub-foil.webp",
           "before": "e61280e052bb7e7c382ec663470cf36f95a3a6a6b343b7f30915a88c69487cef",
-          "after": "596acfe92e7ccc6a465c90cb6028e32c4234270828344da5afa2291dec316ca3",
+          "after": "4cd1bce04e44d7bdec7f152e129e1080451fbcc4139e2e89cebb61f4d7817a40",
           "width": 2120,
           "height": 2968,
           "bounds": [
             24,
             286,
-            1620,
-            1885
+            2062,
+            2355
           ],
-          "pixels": 1781849,
+          "pixels": 1990656,
+          "gameFieldPixels": 208807,
           "agreement": 1.0
         }
       ],
       "oldRevision": "70175c4a18365c95",
-      "revision": "bd14ceaecf48f48a"
+      "revision": "a27b7ae917e94dd1",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-301-majuub.svg",
-      "siteMasterSha256": "7307ebf9560957d9f5ecebb7775c5dcb933d18b603f223be5ddd4495ba6d1274",
+      "siteMasterSha256": "c7f1d6a3fb4539330338146cbc1a29a58c0498cb2773686feb59764f9eeb6c36",
       "master": "tools/card-corrections/v3-gt-portrait-pur/standalone/baby-301-majuub.svg",
-      "masterSha256": "8060d037ba90eb432cfb262663e534409ded9e82f09062cb4e4b9d98081ca19f",
+      "masterSha256": "7fd296e05058a6d43a2a52a8ec5ff52b0a359a9b30f4df9b9aa4836d98a54a21",
       "art": "tools/card-corrections/v3-gt-portrait-pur/art/baby-301-majuub.png",
       "artSha256": "f195a688d71732b3de059db6bf78c926f2104b1e771cc9829119ebc1e94a6c20",
       "placement": {
@@ -2293,69 +2487,74 @@
           "field": "image",
           "path": "public/assets/cards/baby-301-majuub.webp",
           "before": "c5753da3c2dd5e3cd3a70cbb4aaf41322442b276415dc13423dfb0867109b1ce",
-          "after": "27305b604b814f04249aa6213509f60428293372900ac5fada3be9a61563945e",
+          "after": "daf9c452b25d29712786c5395baa305d344fbe78175f34402c3c4a24a7085efe",
           "width": 1060,
           "height": 1484,
           "bounds": [
             88,
             147,
-            736,
-            943
+            953,
+            1237
           ],
-          "pixels": 188830,
-          "agreement": 1.0
+          "pixels": 252100,
+          "gameFieldPixels": 63270,
+          "agreement": 0.9997155
         },
         {
           "field": "foilImage",
           "path": "public/assets/cards/foil/baby-301-majuub-foil.webp",
           "before": "468bfc6dc5d1c459f7327b9ce988623937025ad426958c7df4cb89cc337e4b13",
-          "after": "5bd769858c2b683a8513747eed234b987393552c26e0cedc268212f72839de10",
+          "after": "148cb22324a5342fc790b5e455d3339ace659f6a87f2035efcdd5ab5b0b088fe",
           "width": 1060,
           "height": 1484,
           "bounds": [
             88,
             147,
-            736,
-            943
+            953,
+            1237
           ],
-          "pixels": 189060,
+          "pixels": 252329,
+          "gameFieldPixels": 63269,
           "agreement": 1.0
         },
         {
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/baby-301-majuub.webp",
           "before": "009ab3448bb516a6e869cef8bafc72909c31f4360349e68c33d0970393acaa85",
-          "after": "3e970953031969fd30e220091f0ee2ecac2069186ea01850bc999439d15ca190",
+          "after": "bc2f5b80955142235dea2e1b7ec677ef86f81f755b421b878ae270b73ff812cd",
           "width": 2120,
           "height": 2968,
           "bounds": [
             176,
             295,
-            1473,
-            1885
+            1905,
+            2473
           ],
-          "pixels": 751330,
+          "pixels": 981459,
+          "gameFieldPixels": 230129,
           "agreement": 1.0
         },
         {
           "field": "foilDownloadImage",
           "path": "public/assets/cards/downloads/foil/baby-301-majuub-foil.webp",
           "before": "7780418251235452620c7cbf80a673c21184911860cf167cd7218b545f1f5d99",
-          "after": "97cd0fff7ad003c80452eef1f08a47d419815dfd7e1c5682706cb25bfccadb0c",
+          "after": "84dfc8f1c1bf2edaf3f780dd5f917ae465f62c56c2cb373a075083ca0c5faa03",
           "width": 2120,
           "height": 2968,
           "bounds": [
             176,
             295,
-            1473,
-            1885
+            1905,
+            2473
           ],
-          "pixels": 752618,
+          "pixels": 982744,
+          "gameFieldPixels": 230126,
           "agreement": 1.0
         }
       ],
       "oldRevision": "554d2f10e9bab002",
-      "revision": "0a3ff011856f6478"
+      "revision": "be455a7c155c037e",
+      "gameFieldsRevised": true
     },
     {
       "siteMaster": "tools/card-corrections/v3-gt-portrait-pur/site/baby-ht2-baby-vegeta-the-maniacal.svg",
@@ -2452,7 +2651,18 @@
         }
       ],
       "oldRevision": "f4b3322703b131ec",
-      "revision": "e53adbb895717967"
+      "revision": "e53adbb895717967",
+      "gameFieldsRevised": false
     }
-  ]
+  ],
+  "scope": {
+    "checked": 28,
+    "numberedPowersAndStages": 24,
+    "portraitsChanged": 20,
+    "purCorrections": 17,
+    "stagePositionsChecked": 476,
+    "differingStagePositions": 310,
+    "distinctCardsChanged": 25
+  },
+  "audit": "tools/card-corrections/v3-gt-portrait-pur/printed-game-fields.json"
 }

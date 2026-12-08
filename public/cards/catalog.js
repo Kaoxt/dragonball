@@ -78704,8 +78704,8 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "POWER: Look at the top 2 cards of your opponent's Life Deck. Return them in any order. Lower your MP 1 stage.",
-    "printedCost": null,
+    "rules": "Energy attack costing 2 stages. DAMAGE: 7 life cards. You may banish a card from your opponent's discard pile.",
+    "printedCost": 2,
     "endurance": null,
     "sourceNumber": "278",
     "templateVersion": 3,
@@ -78721,38 +78721,34 @@ export const catalog = [
       "verified": true,
       "character": "Baby",
       "stages": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        175000,
-        160000,
-        145000,
-        130000,
-        115000,
-        100000,
-        85000,
-        70000,
-        55000,
-        40000,
+        1800000,
+        1700000,
+        1600000,
+        1500000,
+        1400000,
+        1300000,
+        1200000,
+        1100000,
+        1000000,
+        900000,
+        800000,
+        700000,
+        600000,
+        500000,
+        400000,
+        300000,
         0
       ],
       "inherit": {
-        "stages": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
+        "stages": [],
         "pur": true,
         "power": false
       },
       "power": {
-        "rules": "POWER: Look at the top 2 cards of your opponent's Life Deck. Return them in any order. Lower your MP 1 stage."
+        "rules": "Energy attack costing 2 stages. DAMAGE: 7 life cards. You may banish a card from your opponent's discard pile.",
+        "attack": "energy",
+        "cost": 2,
+        "damage": 7
       },
       "render": {
         "stageSlots": [
@@ -78872,12 +78868,16 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "949aa95d0a0499a0"
+      "revision": "5b458bcefc5f91b3"
     },
-    "image": "/assets/cards/baby-278-baby.webp?v=b36f9cd013bc",
-    "foilImage": "/assets/cards/foil/baby-278-baby-foil.webp?v=97bb296d35b7",
-    "downloadImage": "/assets/cards/downloads/baby-278-baby.webp?v=277101a75f48",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-278-baby-foil.webp?v=aab80e474d6f"
+    "image": "/assets/cards/baby-278-baby.webp?v=7294ff226f90",
+    "foilImage": "/assets/cards/foil/baby-278-baby-foil.webp?v=92f282d28962",
+    "downloadImage": "/assets/cards/downloads/baby-278-baby.webp?v=00a92362f8e5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-278-baby-foil.webp?v=33ddfaf0d907",
+    "attackPanel": {
+      "life_cards": 7,
+      "stages": null
+    }
   },
   {
     "id": "baby-279-baby",
@@ -78890,8 +78890,8 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent reveals a card of their choice from their hand. If it is an Event, lower their anger 1 level.",
-    "printedCost": 0,
+    "rules": "Energy attack costing 3 stages. DAMAGE: 11 life cards. HIT: You may take control of an Ally your opponent has in play.",
+    "printedCost": 3,
     "endurance": null,
     "sourceNumber": "279",
     "templateVersion": 3,
@@ -78899,11 +78899,8 @@ export const catalog = [
     "height": 1484,
     "designOrigin": "original OCG design",
     "attackPanel": {
-      "life_cards": null,
-      "stages": {
-        "base": "AT",
-        "modifier": 2
-      }
+      "life_cards": 11,
+      "stages": null
     },
     "alignment": "Villain",
     "level": 2,
@@ -78917,41 +78914,35 @@ export const catalog = [
         null,
         null,
         null,
-        null,
-        null,
-        null,
-        375000,
-        342500,
-        310000,
-        277500,
-        245000,
-        212500,
-        180000,
-        147500,
-        115000,
-        82500,
+        2250000,
+        2100000,
+        1950000,
+        1800000,
+        1650000,
+        1500000,
+        1350000,
+        1200000,
+        1000000,
+        800000,
+        600000,
+        400000,
+        200000,
         0
       ],
       "inherit": {
         "stages": [
           0,
           1,
-          2,
-          3,
-          4,
-          5
+          2
         ],
         "pur": true,
         "power": false
       },
       "power": {
-        "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Your opponent reveals a card of their choice from their hand. If it is an Event, lower their anger 1 level.",
-        "attack": "physical",
-        "cost": 0,
-        "damage": {
-          "base": "AT",
-          "modifier": 2
-        }
+        "rules": "Energy attack costing 3 stages. DAMAGE: 11 life cards. HIT: You may take control of an Ally your opponent has in play.",
+        "attack": "energy",
+        "cost": 3,
+        "damage": 11
       },
       "render": {
         "stageSlots": [
@@ -79071,12 +79062,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "b9bbdbdb26fb6cbe"
+      "revision": "19c68d6f9cb379e9"
     },
-    "image": "/assets/cards/baby-279-baby.webp?v=3e5697810b45",
-    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=086647b5d717",
-    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=f00228d38a6f",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=53f6e5356367"
+    "image": "/assets/cards/baby-279-baby.webp?v=fe37c7ab6252",
+    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=f2e05bb2c50d",
+    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=9ad5b462bfff",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=b89c2eb111d3"
   },
   {
     "id": "baby-280-baby",
@@ -79089,7 +79080,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Once per Combat, after one of your energy attacks hits, your opponent may discard a card from their hand. If they do not, they lose 2 stages.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "280",
@@ -79112,16 +79103,16 @@ export const catalog = [
         null,
         null,
         null,
-        675000,
-        615000,
-        555000,
-        495000,
-        435000,
-        375000,
-        315000,
-        255000,
-        195000,
-        135000,
+        2200000,
+        2050000,
+        1900000,
+        1750000,
+        1600000,
+        1450000,
+        1300000,
+        1100000,
+        900000,
+        700000,
         0
       ],
       "inherit": {
@@ -79134,10 +79125,10 @@ export const catalog = [
           5
         ],
         "pur": false,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Once per Combat, after one of your energy attacks hits, your opponent may discard a card from their hand. If they do not, they lose 2 stages."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -79257,12 +79248,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "b2c969ab2888cbe2"
+      "revision": "1fbed9bcab42bb40"
     },
-    "image": "/assets/cards/baby-280-baby.webp?v=dbb8b2c64231",
-    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=e3e7c5fa188b",
-    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=0cfc54c5ddd7",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=b0fbe7b22320"
+    "image": "/assets/cards/baby-280-baby.webp?v=4a8b20f17b47",
+    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=d6c38fca3cac",
+    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=b1bff25b4ad1",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=abd956fdc72c"
   },
   {
     "id": "baby-281-baby-vegeta",
@@ -79275,21 +79266,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Physical attack. DAMAGE: AT +2 stages. If your anger is lower than your opponent's when you perform this attack, raise your anger 1 level.",
-    "printedCost": 0,
+    "rules": "",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "281",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": null,
-      "stages": {
-        "base": "AT",
-        "modifier": 2
-      }
-    },
     "alignment": "Villain",
     "level": 1,
     "pur": null,
@@ -79299,44 +79283,31 @@ export const catalog = [
       "verified": true,
       "character": "Baby Vegeta",
       "stages": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        2400000,
-        2200000,
-        2000000,
-        1800000,
-        1600000,
-        1400000,
-        1200000,
-        1000000,
-        800000,
-        600000,
+        5400000,
+        5300000,
+        5200000,
+        5100000,
+        5000000,
+        4900000,
+        4800000,
+        4700000,
+        4600000,
+        4500000,
+        4400000,
+        4300000,
+        4200000,
+        4100000,
+        4000000,
+        3900000,
         0
       ],
       "inherit": {
-        "stages": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
+        "stages": [],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Physical attack. DAMAGE: AT +2 stages. If your anger is lower than your opponent's when you perform this attack, raise your anger 1 level.",
-        "attack": "physical",
-        "cost": 0,
-        "damage": {
-          "base": "AT",
-          "modifier": 2
-        }
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -79456,12 +79427,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "d38c63ec8c545eef"
+      "revision": "3a95339812fec240"
     },
-    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=4492a254c866",
-    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=fbd5fc20dcc1",
-    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=39776185ed3a",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=0f7ae15f1da6"
+    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=9f51c62a3379",
+    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=b4fe1cf7877c",
+    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=39a756609534",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=1708eba1138d"
   },
   {
     "id": "baby-282-baby-vegeta",
@@ -79474,8 +79445,8 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Stops an energy attack. Your next physical attack this Combat deals +1 stage for each anger level your opponent has, to a maximum of +3 stages.",
-    "printedCost": null,
+    "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. HIT: Your opponent discards a card at random from their hand.",
+    "printedCost": 3,
     "endurance": null,
     "sourceNumber": "282",
     "templateVersion": 3,
@@ -79496,17 +79467,17 @@ export const catalog = [
         null,
         null,
         null,
-        null,
-        3500000,
-        3200000,
-        2900000,
-        2600000,
-        2300000,
-        2000000,
-        1700000,
-        1400000,
-        1100000,
-        800000,
+        7300000,
+        7100000,
+        6900000,
+        6700000,
+        6500000,
+        6300000,
+        6100000,
+        5900000,
+        5700000,
+        5500000,
+        5300000,
         0
       ],
       "inherit": {
@@ -79515,14 +79486,16 @@ export const catalog = [
           1,
           2,
           3,
-          4,
-          5
+          4
         ],
         "pur": true,
         "power": false
       },
       "power": {
-        "rules": "Stops an energy attack. Your next physical attack this Combat deals +1 stage for each anger level your opponent has, to a maximum of +3 stages."
+        "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. HIT: Your opponent discards a card at random from their hand.",
+        "attack": "energy",
+        "cost": 3,
+        "damage": 10
       },
       "render": {
         "stageSlots": [
@@ -79642,12 +79615,16 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "d741f6576fbab207"
+      "revision": "e028cb564c1f95b2"
     },
-    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=0da325419b18",
-    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=2c0999464617",
-    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=4bc14b4135d4",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=18113901477c"
+    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=587ed0d09c76",
+    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=76adc733cbc5",
+    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=94495c88079b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=3f7962dd851d",
+    "attackPanel": {
+      "life_cards": 10,
+      "stages": null
+    }
   },
   {
     "id": "baby-283-baby-vegeta",
@@ -79660,18 +79637,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Energy attack costing 3 stages. DAMAGE: 6 life cards. HIT: Lower your opponent's anger 1 level. If this lowers their anger to 0, they lose 2 stages.",
-    "printedCost": 3,
+    "rules": "",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "283",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": 6,
-      "stages": null
-    },
     "alignment": "Villain",
     "level": 3,
     "pur": 5,
@@ -79687,16 +79660,16 @@ export const catalog = [
         null,
         null,
         null,
-        4800000,
-        4400000,
-        4000000,
-        3600000,
-        3200000,
-        2800000,
-        2400000,
-        2000000,
-        1600000,
-        1200000,
+        9500000,
+        9200000,
+        8900000,
+        8600000,
+        8300000,
+        8000000,
+        7700000,
+        7400000,
+        7100000,
+        6800000,
         0
       ],
       "inherit": {
@@ -79709,13 +79682,10 @@ export const catalog = [
           5
         ],
         "pur": false,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Energy attack costing 3 stages. DAMAGE: 6 life cards. HIT: Lower your opponent's anger 1 level. If this lowers their anger to 0, they lose 2 stages.",
-        "attack": "energy",
-        "cost": 3,
-        "damage": 6
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -79835,12 +79805,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "59bfb1ce2597113b"
+      "revision": "6dc6c2f0edae5112"
     },
-    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=4ab8d0b275a5",
-    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=f2bd7868a84e",
-    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=f497a6173e90",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=7eb06787f825"
+    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=f16deb52a472",
+    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=0a0c66134124",
+    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=147bc6abe84f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=5301f3713079"
   },
   {
     "id": "baby-284-dr-myuu",
@@ -79853,7 +79823,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "POWER: Put a card from your hand on the bottom of your Life Deck. If you do, reveal the top card of your Life Deck and put it into your hand.",
+    "rules": "POWER: Discard one of your Setups or Drills in play to search the top 5 cards of your Life Deck for a Setup or Drill and play it. Shuffle your Life Deck.",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "284",
@@ -79876,16 +79846,16 @@ export const catalog = [
         null,
         null,
         null,
-        130000,
-        119000,
-        108000,
-        97000,
-        86000,
-        75000,
-        64000,
-        53000,
-        42000,
-        31000,
+        1000000,
+        900000,
+        800000,
+        700000,
+        600000,
+        500000,
+        400000,
+        300000,
+        200000,
+        100000,
         0
       ],
       "inherit": {
@@ -79901,7 +79871,7 @@ export const catalog = [
         "power": false
       },
       "power": {
-        "rules": "POWER: Put a card from your hand on the bottom of your Life Deck. If you do, reveal the top card of your Life Deck and put it into your hand."
+        "rules": "POWER: Discard one of your Setups or Drills in play to search the top 5 cards of your Life Deck for a Setup or Drill and play it. Shuffle your Life Deck."
       },
       "render": {
         "stageSlots": [
@@ -80021,12 +79991,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "ab7b30ab8a8d5b7a"
+      "revision": "c12f812a8dd57554"
     },
-    "image": "/assets/cards/baby-284-dr-myuu.webp?v=18caed5149f0",
-    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=8324bf9f2f29",
-    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=87190abe9410",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=b18764689aa9"
+    "image": "/assets/cards/baby-284-dr-myuu.webp?v=cb59dc097346",
+    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=515e7240f63b",
+    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=ffebb23cc7e0",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=21f248dfbb28"
   },
   {
     "id": "baby-285-dr-myuu",
@@ -80039,7 +80009,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Once per Combat, when you discard one of your Drills from play, you may put the top card of your discard pile on the bottom of your Life Deck.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "285",
@@ -80056,38 +80026,31 @@ export const catalog = [
       "verified": true,
       "character": "Dr. Myuu",
       "stages": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        345000,
-        315000,
-        285000,
-        255000,
-        225000,
-        195000,
-        165000,
-        135000,
-        105000,
-        75000,
+        1400000,
+        1350000,
+        1300000,
+        1250000,
+        1200000,
+        1100000,
+        1000000,
+        900000,
+        800000,
+        700000,
+        600000,
+        500000,
+        400000,
+        300000,
+        200000,
+        100000,
         0
       ],
       "inherit": {
-        "stages": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
+        "stages": [],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Once per Combat, when you discard one of your Drills from play, you may put the top card of your discard pile on the bottom of your Life Deck."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -80207,12 +80170,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "f884575089e8bd3d"
+      "revision": "36a939b2196d7bfb"
     },
-    "image": "/assets/cards/baby-285-dr-myuu.webp?v=c7e0f9995609",
-    "foilImage": "/assets/cards/foil/baby-285-dr-myuu-foil.webp?v=26f64cb94ba1",
-    "downloadImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=83e13bd2a325",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp?v=0dbc7677e8e1"
+    "image": "/assets/cards/baby-285-dr-myuu.webp?v=6c2d9b3d69e8",
+    "foilImage": "/assets/cards/foil/baby-285-dr-myuu-foil.webp?v=f9dd86272f40",
+    "downloadImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=14bedecaaf5a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp?v=70b1a87fbdfe"
   },
   {
     "id": "baby-286-dr-myuu",
@@ -80225,18 +80188,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: You may put a Drill from your discard pile into your hand, then discard a card from your hand.",
-    "printedCost": 2,
+    "rules": "",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "286",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": 5,
-      "stages": null
-    },
     "alignment": "Villain",
     "level": 3,
     "pur": 4,
@@ -80252,16 +80211,16 @@ export const catalog = [
         null,
         null,
         null,
-        685000,
-        625000,
-        565000,
-        505000,
-        445000,
-        385000,
-        325000,
-        265000,
-        205000,
-        145000,
+        1000000,
+        900000,
+        800000,
+        700000,
+        600000,
+        500000,
+        400000,
+        300000,
+        200000,
+        100000,
         0
       ],
       "inherit": {
@@ -80274,13 +80233,10 @@ export const catalog = [
           5
         ],
         "pur": false,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: You may put a Drill from your discard pile into your hand, then discard a card from your hand.",
-        "attack": "energy",
-        "cost": 2,
-        "damage": 5
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -80400,12 +80356,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "a6e36ef062a7ff0b"
+      "revision": "b07562d5ee7a728f"
     },
-    "image": "/assets/cards/baby-286-dr-myuu.webp?v=ee38b53a00d7",
-    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=c2198f88e8d0",
-    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=b9c2ca9610c5",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=16359260ce6a"
+    "image": "/assets/cards/baby-286-dr-myuu.webp?v=32724b822b6e",
+    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=514cfee7baf4",
+    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=9532260f9714",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=6a8dd3564fcc"
   },
   {
     "id": "baby-287-general-rilldo",
@@ -80418,7 +80374,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "POWER: Lower your MP 1 stage to put the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "287",
@@ -80435,38 +80391,35 @@ export const catalog = [
       "verified": true,
       "character": "General Rilldo",
       "stages": [
+        4000000,
+        3800000,
+        3600000,
         null,
         null,
         null,
-        null,
-        null,
-        null,
-        850000,
-        775000,
-        700000,
-        625000,
-        550000,
-        475000,
-        400000,
-        325000,
-        250000,
-        175000,
+        2800000,
+        2600000,
+        2400000,
+        2200000,
+        2000000,
+        1800000,
+        1600000,
+        1400000,
+        1200000,
+        1000000,
         0
       ],
       "inherit": {
         "stages": [
-          0,
-          1,
-          2,
           3,
           4,
           5
         ],
         "pur": false,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "POWER: Lower your MP 1 stage to put the bottom 2 cards of your discard pile on the bottom of your Life Deck."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -80583,15 +80536,15 @@ export const catalog = [
           "x": 78,
           "y": 1016,
           "width": 903,
-          "height": 279
+          "height": 282
         }
       },
-      "revision": "233bfb31de7d741e"
+      "revision": "2644fdcc3089c45d"
     },
-    "image": "/assets/cards/baby-287-general-rilldo.webp?v=71b3852862d2",
-    "foilImage": "/assets/cards/foil/baby-287-general-rilldo-foil.webp?v=102e46380c48",
-    "downloadImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=983fdf964229",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp?v=4da0cb3e6ab6"
+    "image": "/assets/cards/baby-287-general-rilldo.webp?v=aa2af19b63e8",
+    "foilImage": "/assets/cards/foil/baby-287-general-rilldo-foil.webp?v=29a2039f6c09",
+    "downloadImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=57224a35e00a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp?v=c9ab1f1e6186"
   },
   {
     "id": "baby-288-general-rilldo",
@@ -80604,21 +80557,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: You may discard one of your Setups in play to have your opponent lose 3 stages.",
-    "printedCost": 0,
+    "rules": "POWER: Your opponent discards a card at random from their hand.",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "288",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": null,
-      "stages": {
-        "base": "AT",
-        "modifier": 2
-      }
-    },
     "alignment": "Villain",
     "level": 2,
     "pur": 4,
@@ -80634,16 +80580,16 @@ export const catalog = [
         null,
         null,
         null,
-        1450000,
-        1325000,
-        1200000,
-        1075000,
-        950000,
-        825000,
-        700000,
-        575000,
-        450000,
-        325000,
+        4300000,
+        4000000,
+        3700000,
+        3400000,
+        3100000,
+        2800000,
+        2500000,
+        2200000,
+        1900000,
+        1600000,
         0
       ],
       "inherit": {
@@ -80659,13 +80605,7 @@ export const catalog = [
         "power": false
       },
       "power": {
-        "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: You may discard one of your Setups in play to have your opponent lose 3 stages.",
-        "attack": "physical",
-        "cost": 0,
-        "damage": {
-          "base": "AT",
-          "modifier": 2
-        }
+        "rules": "POWER: Your opponent discards a card at random from their hand."
       },
       "render": {
         "stageSlots": [
@@ -80785,12 +80725,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "eeffc0a457087551"
+      "revision": "20361ad8b7502e8f"
     },
-    "image": "/assets/cards/baby-288-general-rilldo.webp?v=7b717f185e4a",
-    "foilImage": "/assets/cards/foil/baby-288-general-rilldo-foil.webp?v=d99f032fafbf",
-    "downloadImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=13962288b4d5",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp?v=5e8fdb2d363f"
+    "image": "/assets/cards/baby-288-general-rilldo.webp?v=8c52369624eb",
+    "foilImage": "/assets/cards/foil/baby-288-general-rilldo-foil.webp?v=e8586857562a",
+    "downloadImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=e2007cdcc0fe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp?v=44e77c5691a1"
   },
   {
     "id": "baby-289-general-rilldo",
@@ -80803,7 +80743,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Stops an energy attack. If you have a Drill in play, shuffle up to 2 cards from your discard pile into your Life Deck.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "289",
@@ -80820,38 +80760,31 @@ export const catalog = [
       "verified": true,
       "character": "General Rilldo",
       "stages": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        2125000,
-        1950000,
-        1775000,
-        1600000,
-        1425000,
-        1250000,
-        1075000,
-        900000,
-        725000,
-        550000,
+        9100000,
+        8700000,
+        8300000,
+        7900000,
+        7500000,
+        7100000,
+        6700000,
+        6300000,
+        5900000,
+        5500000,
+        5100000,
+        4700000,
+        4300000,
+        3900000,
+        3500000,
+        3100000,
         0
       ],
       "inherit": {
-        "stages": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
+        "stages": [],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Stops an energy attack. If you have a Drill in play, shuffle up to 2 cards from your discard pile into your Life Deck."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -80968,15 +80901,15 @@ export const catalog = [
           "x": 78,
           "y": 1016,
           "width": 903,
-          "height": 279
+          "height": 282
         }
       },
-      "revision": "f1bc7436f8253cc6"
+      "revision": "100986880e1149c3"
     },
-    "image": "/assets/cards/baby-289-general-rilldo.webp?v=28e83f4a1525",
-    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=b87ff9fda02b",
-    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=9b2f3eb1732c",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=9a628840afae"
+    "image": "/assets/cards/baby-289-general-rilldo.webp?v=25077d0580df",
+    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=281f0025207f",
+    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=6093416ab3ff",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=dedf02e99f2f"
   },
   {
     "id": "baby-290-goku",
@@ -80989,7 +80922,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Stops a physical attack. If your MP is at 0 stages, raise your MP 2 stages.",
+    "rules": "Stops a physical attack. You may take a Drill from your discard pile into your hand.",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "290",
@@ -81008,36 +80941,32 @@ export const catalog = [
       "stages": [
         null,
         null,
-        null,
-        null,
-        null,
-        null,
-        1250000,
-        1150000,
-        1050000,
-        950000,
-        850000,
-        750000,
-        650000,
-        550000,
-        450000,
-        350000,
+        2960000,
+        2940000,
+        2920000,
+        2900000,
+        2880000,
+        2860000,
+        2840000,
+        2820000,
+        2800000,
+        2780000,
+        2760000,
+        2740000,
+        2720000,
+        2700000,
         0
       ],
       "inherit": {
         "stages": [
           0,
-          1,
-          2,
-          3,
-          4,
-          5
+          1
         ],
         "pur": true,
         "power": false
       },
       "power": {
-        "rules": "Stops a physical attack. If your MP is at 0 stages, raise your MP 2 stages."
+        "rules": "Stops a physical attack. You may take a Drill from your discard pile into your hand."
       },
       "render": {
         "stageSlots": [
@@ -81157,12 +81086,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "a60b99223333e57d"
+      "revision": "cf0d22686631df14"
     },
-    "image": "/assets/cards/baby-290-goku.webp?v=d30581255fd5",
-    "foilImage": "/assets/cards/foil/baby-290-goku-foil.webp?v=86db9ad8c375",
-    "downloadImage": "/assets/cards/downloads/baby-290-goku.webp?v=e50dd59204fe",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-290-goku-foil.webp?v=be3c60957943"
+    "image": "/assets/cards/baby-290-goku.webp?v=04691f7eaeab",
+    "foilImage": "/assets/cards/foil/baby-290-goku-foil.webp?v=3c4468030ca9",
+    "downloadImage": "/assets/cards/downloads/baby-290-goku.webp?v=408b96603df3",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-290-goku-foil.webp?v=a8b55afe5fbf"
   },
   {
     "id": "baby-291-goku-energized",
@@ -81175,7 +81104,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "POWER: Raise your MP 3 stages. Your next energy attack this Combat costs 1 fewer stage, to a minimum of 0.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "291",
@@ -81195,35 +81124,32 @@ export const catalog = [
         null,
         null,
         null,
-        null,
-        null,
-        null,
-        2750000,
-        2525000,
-        2300000,
-        2075000,
-        1850000,
-        1625000,
-        1400000,
-        1175000,
-        950000,
-        725000,
+        6300000,
+        6100000,
+        5900000,
+        5700000,
+        5500000,
+        5300000,
+        5100000,
+        4900000,
+        4700000,
+        4500000,
+        4300000,
+        4100000,
+        3900000,
         0
       ],
       "inherit": {
         "stages": [
           0,
           1,
-          2,
-          3,
-          4,
-          5
+          2
         ],
         "pur": false,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "POWER: Raise your MP 3 stages. Your next energy attack this Combat costs 1 fewer stage, to a minimum of 0."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -81343,12 +81269,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "2212f4f9e20de5eb"
+      "revision": "d3f6ca022d914c2d"
     },
-    "image": "/assets/cards/baby-291-goku-energized.webp?v=e4ca2fd96eed",
-    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=6851b613e72a",
-    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=4d67f5cd2ab9",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=dfc7d0b44e6d"
+    "image": "/assets/cards/baby-291-goku-energized.webp?v=0bbd8a8e81d4",
+    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=8815748e6210",
+    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=0018cdae6ebe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=ee770e87d0c9"
   },
   {
     "id": "baby-292-goku-earth-s-protector",
@@ -81361,18 +81287,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: You may raise one of your Allies to their highest stage.",
-    "printedCost": 2,
+    "rules": "",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "292",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": 6,
-      "stages": null
-    },
     "alignment": "Hero",
     "level": 3,
     "pur": null,
@@ -81383,40 +81305,34 @@ export const catalog = [
       "character": "Goku",
       "stages": [
         null,
+        11065000,
         null,
+        10345000,
         null,
-        null,
-        null,
-        null,
-        4200000,
-        3850000,
-        3500000,
-        3150000,
-        2800000,
-        2450000,
-        2100000,
-        1750000,
-        1400000,
-        1050000,
+        9625000,
+        9265000,
+        8905000,
+        8545000,
+        8185000,
+        7825000,
+        7465000,
+        7105000,
+        6745000,
+        6385000,
+        6025000,
         0
       ],
       "inherit": {
         "stages": [
           0,
-          1,
           2,
-          3,
-          4,
-          5
+          4
         ],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: You may raise one of your Allies to their highest stage.",
-        "attack": "energy",
-        "cost": 2,
-        "damage": 6
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -81536,12 +81452,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "c0bb3fd50126554f"
+      "revision": "a758753babc56911"
     },
-    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=089e22aa80e8",
-    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=2ad8c5eb51fe",
-    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=ef4adf59b23b",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=83fa6d85fb57"
+    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=c6ff125d1e9b",
+    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=1eaa5d1a8647",
+    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=c8b1af6bb028",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=34410eb38863"
   },
   {
     "id": "baby-293-pan",
@@ -81554,21 +81470,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Physical attack. DAMAGE: AT +1 stage. HIT: Look at the top card of your Life Deck. You may put it on the bottom.",
-    "printedCost": 0,
+    "rules": "",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "293",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": null,
-      "stages": {
-        "base": "AT",
-        "modifier": 1
-      }
-    },
     "alignment": "Hero",
     "level": 1,
     "pur": 4,
@@ -81582,18 +81491,18 @@ export const catalog = [
         null,
         null,
         null,
-        null,
-        null,
-        155000,
-        142000,
-        129000,
-        116000,
-        103000,
-        90000,
-        77000,
-        64000,
-        51000,
-        38000,
+        1080000,
+        1050000,
+        1020000,
+        990000,
+        960000,
+        930000,
+        900000,
+        870000,
+        840000,
+        810000,
+        780000,
+        750000,
         0
       ],
       "inherit": {
@@ -81601,21 +81510,13 @@ export const catalog = [
           0,
           1,
           2,
-          3,
-          4,
-          5
+          3
         ],
         "pur": false,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Physical attack. DAMAGE: AT +1 stage. HIT: Look at the top card of your Life Deck. You may put it on the bottom.",
-        "attack": "physical",
-        "cost": 0,
-        "damage": {
-          "base": "AT",
-          "modifier": 1
-        }
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -81735,12 +81636,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "94dd3e54ab7713c4"
+      "revision": "4f896c69497c2f13"
     },
-    "image": "/assets/cards/baby-293-pan.webp?v=e395ea22e5b1",
-    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=e4e906a45373",
-    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=0c9614189bb5",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=aeb2cd80921e"
+    "image": "/assets/cards/baby-293-pan.webp?v=93403c8da929",
+    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=bf336aaffbfa",
+    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=90945f849d90",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=5fbe1649a11b"
   },
   {
     "id": "baby-294-pan-the-agile",
@@ -81753,7 +81654,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "POWER: Put a card from your hand on top of your Life Deck. If you do, raise your anger 1 level and your MP 2 stages.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "294",
@@ -81770,38 +81671,31 @@ export const catalog = [
       "verified": true,
       "character": "Pan",
       "stages": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        345000,
-        315000,
-        285000,
-        255000,
-        225000,
-        195000,
-        165000,
-        135000,
-        105000,
-        75000,
+        1950000,
+        1900000,
+        1850000,
+        1800000,
+        1750000,
+        1700000,
+        1650000,
+        1600000,
+        1550000,
+        1500000,
+        1450000,
+        1400000,
+        1350000,
+        1300000,
+        1250000,
+        1200000,
         0
       ],
       "inherit": {
-        "stages": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
+        "stages": [],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "POWER: Put a card from your hand on top of your Life Deck. If you do, raise your anger 1 level and your MP 2 stages."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -81921,12 +81815,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "2bea25f0a1d6f6da"
+      "revision": "0818cbb756aba247"
     },
-    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=0bf4dc15e250",
-    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=b0a2b8fba71b",
-    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=5d14fc6a37b5",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=d900b3cc19d0"
+    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=5f41d4b1b15d",
+    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=643403bd31e7",
+    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=b21683ad0e00",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=29e7b5c33fb8"
   },
   {
     "id": "baby-295-pan-the-vivacious",
@@ -81939,7 +81833,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Once per Combat, when your physical attack hits, you may reveal the top card of your Life Deck. If it is an attack, raise your anger 1 level.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "295",
@@ -81957,37 +81851,34 @@ export const catalog = [
       "character": "Pan",
       "stages": [
         null,
+        2800000,
+        2700000,
         null,
         null,
-        null,
-        null,
-        null,
-        635000,
-        580000,
-        525000,
-        470000,
-        415000,
-        360000,
-        305000,
-        250000,
-        195000,
-        140000,
+        2400000,
+        2300000,
+        2200000,
+        2100000,
+        2000000,
+        1900000,
+        1800000,
+        1700000,
+        1600000,
+        1500000,
+        1400000,
         0
       ],
       "inherit": {
         "stages": [
           0,
-          1,
-          2,
           3,
-          4,
-          5
+          4
         ],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Once per Combat, when your physical attack hits, you may reveal the top card of your Life Deck. If it is an attack, raise your anger 1 level."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -82107,12 +81998,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "aa14fef7e6e83d2f"
+      "revision": "c76625a0516f7c6f"
     },
-    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=ecccac829694",
-    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=28f0904711d2",
-    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=6b918a10e3d2",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=af61e14c46a9"
+    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=92293361c30b",
+    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=7203f04d6f9a",
+    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=0c47eb9556d4",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=09475abc34af"
   },
   {
     "id": "baby-296-trunks",
@@ -82125,7 +82016,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Stops an energy attack. You may put the top card of your discard pile on the bottom of your Life Deck.",
+    "rules": "For each Dragon Ball you control, prevent 1 stage of damage from each of your opponent's attacks.",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "296",
@@ -82142,38 +82033,31 @@ export const catalog = [
       "verified": true,
       "character": "Trunks",
       "stages": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        260000,
-        237500,
-        215000,
-        192500,
-        170000,
-        147500,
-        125000,
-        102500,
-        80000,
-        57500,
+        1800000,
+        1725000,
+        1650000,
+        1575000,
+        1500000,
+        1425000,
+        1350000,
+        1275000,
+        1200000,
+        1125000,
+        1050000,
+        975000,
+        900000,
+        825000,
+        750000,
+        625000,
         0
       ],
       "inherit": {
-        "stages": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
+        "stages": [],
         "pur": true,
         "power": false
       },
       "power": {
-        "rules": "Stops an energy attack. You may put the top card of your discard pile on the bottom of your Life Deck."
+        "rules": "For each Dragon Ball you control, prevent 1 stage of damage from each of your opponent's attacks."
       },
       "render": {
         "stageSlots": [
@@ -82293,12 +82177,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "da0f9241dda0cff9"
+      "revision": "732278633e68e9c9"
     },
-    "image": "/assets/cards/baby-296-trunks.webp?v=3746dd9d2a86",
-    "foilImage": "/assets/cards/foil/baby-296-trunks-foil.webp?v=a8d302c50a7b",
-    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=38c63a7bc416",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil.webp?v=9b059f49ed7a"
+    "image": "/assets/cards/baby-296-trunks.webp?v=78959db1d162",
+    "foilImage": "/assets/cards/foil/baby-296-trunks-foil.webp?v=fa9bfe0db818",
+    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=86a69e8a665b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil.webp?v=0957e4565e93"
   },
   {
     "id": "baby-297-trunks-teen-saiyan",
@@ -82311,21 +82195,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Look at the top 2 cards of your Life Deck. Put one on top and the other on the bottom.",
-    "printedCost": 0,
+    "rules": "",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "297",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": null,
-      "stages": {
-        "base": "AT",
-        "modifier": 2
-      }
-    },
     "alignment": "Hero",
     "level": 2,
     "pur": null,
@@ -82335,44 +82212,31 @@ export const catalog = [
       "verified": true,
       "character": "Trunks",
       "stages": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        575000,
-        525000,
-        475000,
-        425000,
-        375000,
-        325000,
-        275000,
-        225000,
-        175000,
-        125000,
+        2430000,
+        2330000,
+        2230000,
+        2130000,
+        2030000,
+        1930000,
+        1830000,
+        1730000,
+        1630000,
+        1530000,
+        1430000,
+        1330000,
+        1230000,
+        1130000,
+        1030000,
+        930000,
         0
       ],
       "inherit": {
-        "stages": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
+        "stages": [],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: Look at the top 2 cards of your Life Deck. Put one on top and the other on the bottom.",
-        "attack": "physical",
-        "cost": 0,
-        "damage": {
-          "base": "AT",
-          "modifier": 2
-        }
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -82492,12 +82356,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "01133ba851bff00e"
+      "revision": "855cb90d77f63fb7"
     },
-    "image": "/assets/cards/baby-297-trunks-teen-saiyan.webp?v=d1ac7b6bce8c",
-    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp?v=0014327515de",
-    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp?v=60ee8e0df3fa",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp?v=260652fa4e9a"
+    "image": "/assets/cards/baby-297-trunks-teen-saiyan.webp?v=ba010528c25c",
+    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp?v=03f235265c80",
+    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp?v=d1a87fa66b84",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp?v=de9bd770508a"
   },
   {
     "id": "baby-298-trunks",
@@ -82510,8 +82374,8 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "POWER: Put a Setup from your discard pile on the bottom of your Life Deck. If you do, draw a card and raise your MP 1 stage.",
-    "printedCost": null,
+    "rules": "Physical attack. DAMAGE: AT +5 stages. You may use this power twice per Combat.",
+    "printedCost": 0,
     "endurance": null,
     "sourceNumber": "298",
     "templateVersion": 3,
@@ -82529,27 +82393,26 @@ export const catalog = [
       "stages": [
         null,
         null,
+        2960000,
         null,
         null,
         null,
-        null,
-        960000,
-        880000,
-        800000,
-        720000,
-        640000,
-        560000,
-        480000,
-        400000,
-        320000,
-        240000,
+        2880000,
+        2860000,
+        2840000,
+        2820000,
+        2800000,
+        2780000,
+        2760000,
+        2740000,
+        2720000,
+        2700000,
         0
       ],
       "inherit": {
         "stages": [
           0,
           1,
-          2,
           3,
           4,
           5
@@ -82558,7 +82421,13 @@ export const catalog = [
         "power": false
       },
       "power": {
-        "rules": "POWER: Put a Setup from your discard pile on the bottom of your Life Deck. If you do, draw a card and raise your MP 1 stage."
+        "rules": "Physical attack. DAMAGE: AT +5 stages. You may use this power twice per Combat.",
+        "attack": "physical",
+        "cost": 0,
+        "damage": {
+          "base": "AT",
+          "modifier": 5
+        }
       },
       "render": {
         "stageSlots": [
@@ -82678,12 +82547,19 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "dc81f364e9738175"
+      "revision": "2e4fa9fe1f08f36b"
     },
-    "image": "/assets/cards/baby-298-trunks.webp?v=d18b683e2e62",
-    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=c4bf03080e18",
-    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=4d8202831bf2",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=7fb29f516ac3"
+    "image": "/assets/cards/baby-298-trunks.webp?v=1b61cc64120b",
+    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=7a18bfc17fd9",
+    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=2e21884c6ebe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=186a3547a37b",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 5
+      }
+    }
   },
   {
     "id": "baby-299-uub",
@@ -82696,7 +82572,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "POWER: Put the bottom card of your discard pile on the bottom of your Life Deck. If you do, raise your MP 2 stages.",
+    "rules": "POWER: Choose Freestyle or one Martial Arts Style. From the bottom 3 cards of your discard pile, shuffle any that match your choice into your Life Deck.",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "299",
@@ -82713,38 +82589,35 @@ export const catalog = [
       "verified": true,
       "character": "Uub",
       "stages": [
+        4300000,
         null,
+        3900000,
         null,
+        3500000,
         null,
-        null,
-        null,
-        null,
-        650000,
-        595000,
-        540000,
-        485000,
-        430000,
-        375000,
-        320000,
-        265000,
-        210000,
-        155000,
+        3100000,
+        2900000,
+        2700000,
+        2500000,
+        2300000,
+        2100000,
+        1900000,
+        1700000,
+        1500000,
+        1300000,
         0
       ],
       "inherit": {
         "stages": [
-          0,
           1,
-          2,
           3,
-          4,
           5
         ],
         "pur": true,
         "power": false
       },
       "power": {
-        "rules": "POWER: Put the bottom card of your discard pile on the bottom of your Life Deck. If you do, raise your MP 2 stages."
+        "rules": "POWER: Choose Freestyle or one Martial Arts Style. From the bottom 3 cards of your discard pile, shuffle any that match your choice into your Life Deck."
       },
       "render": {
         "stageSlots": [
@@ -82864,12 +82737,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "2f2a756bc089a07d"
+      "revision": "56c8fe35ab7238bd"
     },
-    "image": "/assets/cards/baby-299-uub.webp?v=e537d0cfe9db",
-    "foilImage": "/assets/cards/foil/baby-299-uub-foil.webp?v=da5e6bfbf4bf",
-    "downloadImage": "/assets/cards/downloads/baby-299-uub.webp?v=118bce88b97d",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-299-uub-foil.webp?v=0d59287e0f39"
+    "image": "/assets/cards/baby-299-uub.webp?v=ac64b381e65d",
+    "foilImage": "/assets/cards/foil/baby-299-uub-foil.webp?v=8907643329f9",
+    "downloadImage": "/assets/cards/downloads/baby-299-uub.webp?v=14791f745ba8",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-299-uub-foil.webp?v=94034c9a14cc"
   },
   {
     "id": "baby-300-majuub",
@@ -82882,7 +82755,7 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Stops a physical attack. You may lower your MP 2 stages to put the top 2 cards of your discard pile on the bottom of your Life Deck.",
+    "rules": "",
     "printedCost": null,
     "endurance": null,
     "sourceNumber": "300",
@@ -82903,18 +82776,18 @@ export const catalog = [
         null,
         null,
         null,
-        null,
-        null,
-        1400000,
-        1275000,
-        1150000,
-        1025000,
-        900000,
-        775000,
-        650000,
-        525000,
-        400000,
-        275000,
+        5380000,
+        5150000,
+        4920000,
+        4690000,
+        4460000,
+        4230000,
+        4000000,
+        3770000,
+        3540000,
+        3310000,
+        3080000,
+        2850000,
         0
       ],
       "inherit": {
@@ -82922,15 +82795,13 @@ export const catalog = [
           0,
           1,
           2,
-          3,
-          4,
-          5
+          3
         ],
         "pur": false,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Stops a physical attack. You may lower your MP 2 stages to put the top 2 cards of your discard pile on the bottom of your Life Deck."
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -83050,12 +82921,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "bd14ceaecf48f48a"
+      "revision": "a27b7ae917e94dd1"
     },
-    "image": "/assets/cards/baby-300-majuub.webp?v=1d760d298788",
-    "foilImage": "/assets/cards/foil/baby-300-majuub-foil.webp?v=3a12dfe5b78c",
-    "downloadImage": "/assets/cards/downloads/baby-300-majuub.webp?v=abfa5505949e",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-300-majuub-foil.webp?v=596acfe92e7c"
+    "image": "/assets/cards/baby-300-majuub.webp?v=caf37519617f",
+    "foilImage": "/assets/cards/foil/baby-300-majuub-foil.webp?v=645418a2279d",
+    "downloadImage": "/assets/cards/downloads/baby-300-majuub.webp?v=766aef8d0a05",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-300-majuub-foil.webp?v=4cd1bce04e44"
   },
   {
     "id": "baby-301-majuub",
@@ -83068,18 +82939,14 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 4,
     "status": "Ready",
-    "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: Shuffle up to 2 cards from your discard pile into your Life Deck. Raise your MP 1 stage for each card shuffled.",
-    "printedCost": 2,
+    "rules": "",
+    "printedCost": null,
     "endurance": null,
     "sourceNumber": "301",
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "attackPanel": {
-      "life_cards": 6,
-      "stages": null
-    },
     "alignment": "Hero",
     "level": 3,
     "pur": null,
@@ -83095,16 +82962,16 @@ export const catalog = [
         null,
         null,
         null,
-        2300000,
-        2100000,
-        1900000,
-        1700000,
-        1500000,
-        1300000,
-        1100000,
-        900000,
-        700000,
-        500000,
+        6730000,
+        6460000,
+        6190000,
+        5920000,
+        5650000,
+        5380000,
+        5110000,
+        4840000,
+        4570000,
+        4300000,
         0
       ],
       "inherit": {
@@ -83117,13 +82984,10 @@ export const catalog = [
           5
         ],
         "pur": true,
-        "power": false
+        "power": true
       },
       "power": {
-        "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: Shuffle up to 2 cards from your discard pile into your Life Deck. Raise your MP 1 stage for each card shuffled.",
-        "attack": "energy",
-        "cost": 2,
-        "damage": 6
+        "rules": ""
       },
       "render": {
         "stageSlots": [
@@ -83243,12 +83107,12 @@ export const catalog = [
           "height": 279
         }
       },
-      "revision": "0a3ff011856f6478"
+      "revision": "be455a7c155c037e"
     },
-    "image": "/assets/cards/baby-301-majuub.webp?v=27305b604b81",
-    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=5bd769858c2b",
-    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=3e9709530319",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=97cd0fff7ad0"
+    "image": "/assets/cards/baby-301-majuub.webp?v=daf9c452b25d",
+    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=148cb22324a5",
+    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=bc2f5b809551",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=84dfc8f1c1bf"
   },
   {
     "id": "baby-m1-a-simple-wish",

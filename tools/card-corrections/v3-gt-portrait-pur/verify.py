@@ -39,3 +39,55 @@ for row in release['cards']:
             assert abs(row['placement']['opticalCenter'] - 414.875) < 1
     if row.get('art'):
         check_hash(root / row['art'], row['artSha256'])
+
+audit = {r['id']: r for r in json.loads((base/'printed-game-fields.json').read_text())}
+def element(svg, ident):
+    return svg.find(f".//*[@id='{ident}']")
+def native_backer(svg, ident, component):
+    group = element(svg, ident)
+    assert group is not None and group.get('aria-label') == component['text'], ident
+    assert [p.get('d') for p in group] == [p['d'] for p in component['paths']], ident
+
+for row in release['cards']:
+    if not row['gameFieldsRevised']:
+        continue
+    rec = audit[row['id']]
+    card = cards[row['id']]
+    backing = cards[row['selectedBacker']]['gtBacker']
+    high = card['gtHiTech']
+    for field in ('siteMaster','master'):
+        doc = E.parse(root/row[field])
+        native = doc.getroot()
+        selected = field == 'master'
+        pur_value = rec['printedPUR']
+        assert native.get('data-pur') == (None if pur_value is None else str(pur_value))
+        meta = json.loads(element(doc,'backer-data').text)
+        assert meta['fixed_stages'] == rec['printedStages']
+        assert meta['fixed_pur'] == pur_value
+        assert meta['inherit'] == high['inherit']
+        assert meta['fixed_power'] == (None if rec['printedPowerIsBlank'] else rec['printedPower'])
+        for i, value in enumerate(rec['printedStages']):
+            row_group = element(doc, f'power-stage-{i}')
+            digit = element(doc, f'power-stage-value-{i}')
+            assert digit.get('data-stage-index') == str(i)
+            assert row_group.get('data-stage-value') == (None if value is None else str(value))
+            if value is None:
+                assert digit.get('data-state') == 'backer' and len(digit) == 0
+                assert digit.get('data-backer-slot') == str(i)
+            else:
+                assert digit.get('data-state') == 'filled' and 'data-backer-slot' not in digit.attrib
+                assert digit.get('aria-label') == f'{value:,}' == element(doc,f'stage-ink-{i}').get('aria-label')
+            if selected and value is None:
+                native_backer(doc,f'backed-stage-{i}',backing['native']['stages'][i])
+            else:
+                assert element(doc,f'backed-stage-{i}') is None
+        power_group = element(doc,'rules')
+        words = ' '.join(n.get('aria-label') for n in power_group if n.get('id','').startswith('rules-line-'))
+        assert words == rec['printedPower']['rules'], row['id']
+        assert power_group.get('data-state') == ('backer' if rec['printedPowerIsBlank'] else 'filled')
+        if rec['printedPowerIsBlank']:
+            assert len(power_group) == 0
+        if selected and rec['printedPowerIsBlank']:
+            native_backer(doc,'backed-power',backing['native']['power'])
+        else:
+            assert element(doc,'backed-power') is None
