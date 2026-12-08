@@ -46956,8 +46956,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-008-blue-concentrated-blast.webp?v=91c8c883df55",
-    "downloadImage": "/assets/cards/downloads/baby-008-blue-concentrated-blast.webp?v=0f5b0af60f76"
+    "image": "/assets/cards/baby-008-blue-concentrated-blast.webp?v=c4fbcc6b4607",
+    "downloadImage": "/assets/cards/downloads/baby-008-blue-concentrated-blast.webp?v=237465192e8e"
   },
   {
     "id": "baby-009-orange-close-guard",
@@ -46989,8 +46989,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-009-orange-close-guard.webp?v=4cd992be0e0e",
-    "downloadImage": "/assets/cards/downloads/baby-009-orange-close-guard.webp?v=8408642ecdbf"
+    "image": "/assets/cards/baby-009-orange-close-guard.webp?v=df8f0ea58e8f",
+    "downloadImage": "/assets/cards/downloads/baby-009-orange-close-guard.webp?v=e946435645ae"
   },
   {
     "id": "baby-010-baby-vegeta-s-immobile-defense",
@@ -49864,7 +49864,7 @@ export const catalog = [
     "set": "Baby Saga",
     "game": "Dragon Ball GT",
     "style": "Black",
-    "type": "Energy Combat",
+    "type": "Event",
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
@@ -49887,8 +49887,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-015-black-combat-defense.webp?v=db3294370a6f",
-    "downloadImage": "/assets/cards/downloads/baby-015-black-combat-defense.webp?v=ac7a9eff094b"
+    "image": "/assets/cards/baby-015-black-combat-defense.webp?v=c4072846b4f2",
+    "downloadImage": "/assets/cards/downloads/baby-015-black-combat-defense.webp?v=ddf7480d575a"
   },
   {
     "id": "baby-016-black-energy-dodge",
@@ -50151,8 +50151,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-023-black-robot-wallop.webp?v=5cb87dd93200",
-    "downloadImage": "/assets/cards/downloads/baby-023-black-robot-wallop.webp?v=68fed23c8b51"
+    "image": "/assets/cards/baby-023-black-robot-wallop.webp?v=d5975b1713e0",
+    "downloadImage": "/assets/cards/downloads/baby-023-black-robot-wallop.webp?v=f1a822c2779d"
   },
   {
     "id": "baby-024-black-star-dragon-ball-1",
@@ -50287,8 +50287,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-027-black-torso-shift.webp?v=01a0dfc29fcc",
-    "downloadImage": "/assets/cards/downloads/baby-027-black-torso-shift.webp?v=265322e3fb34"
+    "image": "/assets/cards/baby-027-black-torso-shift.webp?v=19a556d44d24",
+    "downloadImage": "/assets/cards/downloads/baby-027-black-torso-shift.webp?v=dee342159346"
   },
   {
     "id": "baby-028-blue-aversion",
@@ -50485,8 +50485,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-033-blue-full-defense.webp?v=9ffbc129db4d",
-    "downloadImage": "/assets/cards/downloads/baby-033-blue-full-defense.webp?v=fe900b7fe640"
+    "image": "/assets/cards/baby-033-blue-full-defense.webp?v=91d9703a7604",
+    "downloadImage": "/assets/cards/downloads/baby-033-blue-full-defense.webp?v=84e115172e58"
   },
   {
     "id": "baby-034-blue-gliding-shirk",
@@ -50693,7 +50693,7 @@ export const catalog = [
     "set": "Baby Saga",
     "game": "Dragon Ball GT",
     "style": "Freestyle",
-    "type": "Energy Combat",
+    "type": "Event",
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
@@ -50716,8 +50716,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-040-elevation.webp?v=84073cabcdd1",
-    "downloadImage": "/assets/cards/downloads/baby-040-elevation.webp?v=da6dbbe85551"
+    "image": "/assets/cards/baby-040-elevation.webp?v=5cdfecfcf1dc",
+    "downloadImage": "/assets/cards/downloads/baby-040-elevation.webp?v=56cd8e286428"
   },
   {
     "id": "baby-041-energy-overload-drill",
@@ -50749,8 +50749,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-041-energy-overload-drill.webp?v=4b07d6c2d59e",
-    "downloadImage": "/assets/cards/downloads/baby-041-energy-overload-drill.webp?v=833bab145df9"
+    "image": "/assets/cards/baby-041-energy-overload-drill.webp?v=9fae8162a916",
+    "downloadImage": "/assets/cards/downloads/baby-041-energy-overload-drill.webp?v=fbc569523bcb"
   },
   {
     "id": "baby-042-fiesta-pan",
@@ -50782,8 +50782,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-042-fiesta-pan.webp?v=4eb658bd61a5",
-    "downloadImage": "/assets/cards/downloads/baby-042-fiesta-pan.webp?v=a8a438dff1f7",
+    "image": "/assets/cards/baby-042-fiesta-pan.webp?v=f31226086332",
+    "downloadImage": "/assets/cards/downloads/baby-042-fiesta-pan.webp?v=881d4df5b7c5",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -51621,8 +51621,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp?v=9d9c2e5e0825",
-    "downloadImage": "/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp?v=fe8d2df9c490",
+    "image": "/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp?v=507f1f8c5ea7",
+    "downloadImage": "/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp?v=49b721b26a8a",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -52918,8 +52918,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-046-goku-s-chin-break.webp?v=2f2c9942e3d2",
-    "downloadImage": "/assets/cards/downloads/baby-046-goku-s-chin-break.webp?v=6349b0c7a878",
+    "image": "/assets/cards/baby-046-goku-s-chin-break.webp?v=0c7abda67e89",
+    "downloadImage": "/assets/cards/downloads/baby-046-goku-s-chin-break.webp?v=a20379e2dc2b",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -55065,8 +55065,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-051-orange-blurred-movement.webp?v=d1d19244dd39",
-    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement.webp?v=cf5e4772fa1d"
+    "image": "/assets/cards/baby-051-orange-blurred-movement.webp?v=f0a25118981e",
+    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement.webp?v=56f16616754f"
   },
   {
     "id": "baby-052-orange-distortion",
@@ -55177,8 +55177,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-055-orange-ducking-resistance.webp?v=fdd44c7a2e91",
-    "downloadImage": "/assets/cards/downloads/baby-055-orange-ducking-resistance.webp?v=19826e515647"
+    "image": "/assets/cards/baby-055-orange-ducking-resistance.webp?v=b680533e4c2f",
+    "downloadImage": "/assets/cards/downloads/baby-055-orange-ducking-resistance.webp?v=bc1eb3f34a9a"
   },
   {
     "id": "baby-056-orange-hand-lock",
@@ -55429,8 +55429,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-064-pan-s-anger-strike.webp?v=ed8ec5b3d501",
-    "downloadImage": "/assets/cards/downloads/baby-064-pan-s-anger-strike.webp?v=4fb0fa2f95fa",
+    "image": "/assets/cards/baby-064-pan-s-anger-strike.webp?v=f7ed8ee1ecdc",
+    "downloadImage": "/assets/cards/downloads/baby-064-pan-s-anger-strike.webp?v=4980e3ef8322",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -57370,8 +57370,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-072-red-headbutt.webp?v=da28a9e4df16",
-    "downloadImage": "/assets/cards/downloads/baby-072-red-headbutt.webp?v=28b0935e02c6"
+    "image": "/assets/cards/baby-072-red-headbutt.webp?v=7d5840ac9da3",
+    "downloadImage": "/assets/cards/downloads/baby-072-red-headbutt.webp?v=103f9faca6cd"
   },
   {
     "id": "baby-073-red-hypersonic-knockout",
@@ -57960,8 +57960,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-093-strengthened-ki-drill.webp?v=2c7d40e9d95a",
-    "downloadImage": "/assets/cards/downloads/baby-093-strengthened-ki-drill.webp?v=95e64dc86a21"
+    "image": "/assets/cards/baby-093-strengthened-ki-drill.webp?v=7d8d4b5d19e1",
+    "downloadImage": "/assets/cards/downloads/baby-093-strengthened-ki-drill.webp?v=3e0caffadf16"
   },
   {
     "id": "baby-094-super-saiyans-unite",
@@ -59684,8 +59684,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-097-uub-s-blitz.webp?v=78fa80e55074",
-    "downloadImage": "/assets/cards/downloads/baby-097-uub-s-blitz.webp?v=49eb4cf40f16",
+    "image": "/assets/cards/baby-097-uub-s-blitz.webp?v=b55b62669ab8",
+    "downloadImage": "/assets/cards/downloads/baby-097-uub-s-blitz.webp?v=cd61b6aacd3d",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -65793,8 +65793,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-107-black-covert-operations-drill.webp?v=2fb9277ded84",
-    "downloadImage": "/assets/cards/downloads/baby-107-black-covert-operations-drill.webp?v=d537263f01d0"
+    "image": "/assets/cards/baby-107-black-covert-operations-drill.webp?v=19781c4547ed",
+    "downloadImage": "/assets/cards/downloads/baby-107-black-covert-operations-drill.webp?v=c9032ad85b59"
   },
   {
     "id": "baby-108-black-elbow-block",
@@ -65912,8 +65912,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-111-black-rising-knee.webp?v=0930674e0662",
-    "downloadImage": "/assets/cards/downloads/baby-111-black-rising-knee.webp?v=415ae2864a75",
+    "image": "/assets/cards/baby-111-black-rising-knee.webp?v=40d6d113e468",
+    "downloadImage": "/assets/cards/downloads/baby-111-black-rising-knee.webp?v=cd879385f0fa",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -66155,8 +66155,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-119-blue-imminent-destruction.webp?v=75d56b31403b",
-    "downloadImage": "/assets/cards/downloads/baby-119-blue-imminent-destruction.webp?v=cc5268a24b4b",
+    "image": "/assets/cards/baby-119-blue-imminent-destruction.webp?v=437c648bd471",
+    "downloadImage": "/assets/cards/downloads/baby-119-blue-imminent-destruction.webp?v=e9e1d62e3218",
     "attackPanel": {
       "life_cards": 11,
       "stages": null
@@ -66303,8 +66303,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-124-bulla.webp?v=1af51741468a",
-    "downloadImage": "/assets/cards/downloads/baby-124-bulla.webp?v=f20ebea56727",
+    "image": "/assets/cards/baby-124-bulla.webp?v=229c338c69ad",
+    "downloadImage": "/assets/cards/downloads/baby-124-bulla.webp?v=fb460ded3c7a",
     "alignment": "Hero",
     "level": 1,
     "pur": 1,
@@ -66441,8 +66441,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-126-dr-myuu-s-destiny.webp?v=13dfeec2cd4a",
-    "downloadImage": "/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp?v=af00f3d781ee",
+    "image": "/assets/cards/baby-126-dr-myuu-s-destiny.webp?v=8bde48fed7be",
+    "downloadImage": "/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp?v=a47c0089697c",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -69380,8 +69380,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-134-goten.webp?v=f9a1a558e959",
-    "downloadImage": "/assets/cards/downloads/baby-134-goten.webp?v=d1099e0bd7ec",
+    "image": "/assets/cards/baby-134-goten.webp?v=0041512fb284",
+    "downloadImage": "/assets/cards/downloads/baby-134-goten.webp?v=775528afebbe",
     "alignment": "Hero",
     "level": 1,
     "pur": 3,
@@ -69671,8 +69671,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-138-mai.webp?v=1a42affe8f50",
-    "downloadImage": "/assets/cards/downloads/baby-138-mai.webp?v=af4c69f42331",
+    "image": "/assets/cards/baby-138-mai.webp?v=cf92f95c80f0",
+    "downloadImage": "/assets/cards/downloads/baby-138-mai.webp?v=5701f4bf6885",
     "alignment": "Villain",
     "level": 1,
     "pur": 2,
@@ -69816,8 +69816,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-140-majin-buu-the-cherub.webp?v=68366b986dc9",
-    "downloadImage": "/assets/cards/downloads/baby-140-majin-buu-the-cherub.webp?v=90e8e19b494e",
+    "image": "/assets/cards/baby-140-majin-buu-the-cherub.webp?v=eaa1d091c712",
+    "downloadImage": "/assets/cards/downloads/baby-140-majin-buu-the-cherub.webp?v=3c9c2ee1df01",
     "alignment": "Hero",
     "level": 2,
     "pur": 4,
@@ -69968,8 +69968,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-142-orange-effective-illusion.webp?v=c620f1598082",
-    "downloadImage": "/assets/cards/downloads/baby-142-orange-effective-illusion.webp?v=edd6e4830b46"
+    "image": "/assets/cards/baby-142-orange-effective-illusion.webp?v=54f99bdeb13e",
+    "downloadImage": "/assets/cards/downloads/baby-142-orange-effective-illusion.webp?v=92acff98913e"
   },
   {
     "id": "baby-143-orange-fierce-discharge",
@@ -69996,8 +69996,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-143-orange-fierce-discharge.webp?v=3fa602994cb4",
-    "downloadImage": "/assets/cards/downloads/baby-143-orange-fierce-discharge.webp?v=2e0028409244",
+    "image": "/assets/cards/baby-143-orange-fierce-discharge.webp?v=004ff871b2df",
+    "downloadImage": "/assets/cards/downloads/baby-143-orange-fierce-discharge.webp?v=21e08fc06296",
     "attackPanel": {
       "life_cards": 12,
       "stages": null
@@ -70243,8 +70243,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-151-red-anticipation.webp?v=a94faa92849b",
-    "downloadImage": "/assets/cards/downloads/baby-151-red-anticipation.webp?v=0512f9f46729"
+    "image": "/assets/cards/baby-151-red-anticipation.webp?v=72b7a43aa0e9",
+    "downloadImage": "/assets/cards/downloads/baby-151-red-anticipation.webp?v=3e3c80339b44"
   },
   {
     "id": "baby-152-red-dice-chucker",
@@ -70640,8 +70640,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-164-saiyan-planet-explosion.webp?v=3de188273743",
-    "downloadImage": "/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp?v=4b0d56d0d2ae",
+    "image": "/assets/cards/baby-164-saiyan-planet-explosion.webp?v=d917fab488fe",
+    "downloadImage": "/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp?v=d486275432cf",
     "restriction": "Saiyan Heritage only."
   },
   {
@@ -70677,8 +70677,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-165-saiyan-power-deflection.webp?v=ae4ca4427abe",
-    "downloadImage": "/assets/cards/downloads/baby-165-saiyan-power-deflection.webp?v=01700c108740"
+    "image": "/assets/cards/baby-165-saiyan-power-deflection.webp?v=d7a15350230e",
+    "downloadImage": "/assets/cards/downloads/baby-165-saiyan-power-deflection.webp?v=72f897abf5df"
   },
   {
     "id": "baby-166-saiyan-spirit-shock",
@@ -70705,8 +70705,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-166-saiyan-spirit-shock.webp?v=0e0c82bdd404",
-    "downloadImage": "/assets/cards/downloads/baby-166-saiyan-spirit-shock.webp?v=847f637a6fac",
+    "image": "/assets/cards/baby-166-saiyan-spirit-shock.webp?v=a8fe18464a98",
+    "downloadImage": "/assets/cards/downloads/baby-166-saiyan-spirit-shock.webp?v=929ed8b0ff13",
     "restriction": "Saiyan Heritage only.",
     "attackPanel": {
       "life_cards": 8,
@@ -72194,8 +72194,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-180-black-geezer-patrol.webp?v=d44dc1c4fd4d",
-    "downloadImage": "/assets/cards/downloads/baby-180-black-geezer-patrol.webp?v=41f2d0780181"
+    "image": "/assets/cards/baby-180-black-geezer-patrol.webp?v=7448ba01ea3f",
+    "downloadImage": "/assets/cards/downloads/baby-180-black-geezer-patrol.webp?v=6b8473d4fd33"
   },
   {
     "id": "baby-181-black-interruption",
@@ -72257,8 +72257,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-182-black-leadership-drill.webp?v=9278d2e30b8f",
-    "downloadImage": "/assets/cards/downloads/baby-182-black-leadership-drill.webp?v=09afa158f759"
+    "image": "/assets/cards/baby-182-black-leadership-drill.webp?v=42814bd8b00d",
+    "downloadImage": "/assets/cards/downloads/baby-182-black-leadership-drill.webp?v=91205f3e91f5"
   },
   {
     "id": "baby-183-black-leg-drop",
@@ -72418,8 +72418,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-187-black-science-mastery.webp?v=f36e193b043c",
-    "downloadImage": "/assets/cards/downloads/baby-187-black-science-mastery.webp?v=a9a308ecca04"
+    "image": "/assets/cards/baby-187-black-science-mastery.webp?v=3b8d329e3844",
+    "downloadImage": "/assets/cards/downloads/baby-187-black-science-mastery.webp?v=faafe3e2ca13"
   },
   {
     "id": "baby-188-black-energetic-mastery",
@@ -72446,8 +72446,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-188-black-energetic-mastery.webp?v=a329e68c2546",
-    "downloadImage": "/assets/cards/downloads/baby-188-black-energetic-mastery.webp?v=6f2d50d872c0"
+    "image": "/assets/cards/baby-188-black-energetic-mastery.webp?v=a7607f757385",
+    "downloadImage": "/assets/cards/downloads/baby-188-black-energetic-mastery.webp?v=d1fdb607839d"
   },
   {
     "id": "baby-189-black-throwdown",

@@ -1,0 +1,3064 @@
+{
+  "schema": 1,
+  "scope": "Existing GT Baby Saga fronts, second original batch",
+  "support": {
+    "apply.py": "f31ce1d8185ce17f0e2d6c21c29566e5ba50e6cb5f130d1783e87c0790e4a154",
+    "history.js": "27df377c415d82e8475688aaa1d44ccd74d589ea8ee19711cea7979c81473585",
+    "verify.test.mjs": "2369368a05f8f84018a69cb65dffe612fdb121e14348c8a9fb4a30dae8338c61",
+    "review.json": "b61fec10ef3074c3b712462bf08b33042bd517a80ec4a5a3136091c9cd0f4d6b"
+  },
+  "changes": [
+    {
+      "number": 8,
+      "id": "baby-008-blue-concentrated-blast",
+      "name": "Blue Concentrated Blast",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-008-blue-concentrated-blast.svg",
+      "originalMasterSHA256": "3f0e2d6e2bd85b6ad9721762d1a21c1567da3f9e5dff949dbd9095c0977f4597",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-008-blue-concentrated-blast.svg",
+      "masterSHA256": "bf1b570d44d83f16c2df0c08868e3064289b55b1fb57a2d989894b42d5923137",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-008.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/8.png",
+      "sourceSHA256": "766bcab02d85badbea8cac094d83af01a4360358b3738f264d64c9412ef78d2b",
+      "nativeArtSHA256": "fb4cd3fe5fb1f22dea9a417c2c93db7a773b4ca880bdbeeb54700ed1ce39d606",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-008-blue-concentrated-blast.webp",
+          "previous": "91c8c883df5578e490065fc7a0b64d6f7d5f1becd1c6dadd7ecbc72a0537e1be",
+          "sha256": "c4fbcc6b4607b2d4bd688b6ff1bee2cdb17625a1e54e24eff47bb1f6dfdcc71b",
+          "pixelSHA256": "5db746b04b77db9cbf4b249d747d983b897ebe9c255febf0290d1a76a0e119ee",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 728173,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/8-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "cd20f15596d1fb96d52832fa36922bc6b8671c3572cec050389ddb81b447d6ae",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-008-blue-concentrated-blast.webp",
+          "previous": "0f5b0af60f7692ddc3c01cd5b018c6dcb5023b60ecfef34041fc2db92ee1a5b4",
+          "sha256": "237465192e8e1e6f530b5a56afa7bf1d9f9e210969e3cdea5c7888b2f6276b2d",
+          "pixelSHA256": "23545be1cc16d581941924f85f0fbf216bdc1906b30b76fcadc110040ea6b991",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2907883,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/8-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "61e96246559d677c10d76503a902f47d3e46ca51a17af0be9e04fd9e8df8e3c6",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/8.svg",
+      "nativeMember": {
+        "file": "art/8.webp",
+        "sha256": "ce4900676f5b668c34ca71f775b5e3fcddf4222b07deb3078ea688ad8f98f256",
+        "pixelSHA256": "bd5b410a5fc4edca15891bb9ec8665bf97a90176d47b2333f2a30581cb417086",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 9,
+      "id": "baby-009-orange-close-guard",
+      "name": "Orange Close Guard",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-009-orange-close-guard.svg",
+      "originalMasterSHA256": "8425371cca66eb7cab801439bae04f603637124aa6920c12f7da48d641a9c77c",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-009-orange-close-guard.svg",
+      "masterSHA256": "97cb24d2498522834c18c78113f9e87f757bf671b92a2f89ff187b048589ec29",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-009.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/9.png",
+      "sourceSHA256": "56f944ed8aa90d3f9f0f46ca83638d35b33eb7e1c381f71399c8c6d4fa6034ab",
+      "nativeArtSHA256": "fcc3c8ff09cb88e2fd4ba0556f46f1a22d968bceee918f33c07ddac02b34e75b",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-009-orange-close-guard.webp",
+          "previous": "4cd992be0e0e980ccb2b5382d9c6c2d110357e3d828cfd8206bc27bfd176c676",
+          "sha256": "df8f0ea58e8fea7181e1e3ae00600a3895a00ea8d249d72316db5272d9300296",
+          "pixelSHA256": "87208bbf855ee57f29e6f51d2cb8d50a9ea05297c4e62b8fcc9726d98dc3e757",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 725778,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/9-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "e7b288cdab8409e4eafe299be75425a7ea9df6d38faa220f68f90af177f39d3b",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-009-orange-close-guard.webp",
+          "previous": "8408642ecdbfb93e5b7e0e12e48e235f987bc1e3c5e15caf6ad646b2d4cbede3",
+          "sha256": "e946435645ae85035039c25769c96e4f5fc10ac908487055013e8f5d8f0aa938",
+          "pixelSHA256": "1fce533645b3e636f51234c17a9f673f216476594044ffd4a176c5e9f3b9e75b",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2902916,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/9-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "10cbd51f618e811e2f611ebcb6b4a2aea051383684c778168518402a6c75dbf2",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/9.svg",
+      "nativeMember": {
+        "file": "art/9.webp",
+        "sha256": "863937fee40ec5f0ced38f2748992be437df513533b8a47331f39aa1e11208cf",
+        "pixelSHA256": "4dcad5ca5eb6ec87e30c4889017e5865b9215ae038b0849de8b63aed9326388e",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 15,
+      "id": "baby-015-black-combat-defense",
+      "name": "Black Combat Defense",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-015-black-combat-defense.svg",
+      "originalMasterSHA256": "677014a816e4c3db4127271a5b6528052845d81e22374236eafb96cc585f1e7e",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-015-black-combat-defense.svg",
+      "masterSHA256": "3b2d45ad37a51eb6c611203185c5343f47f9602bad0b293e06cfd201109ff524",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-015.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/15.png",
+      "sourceSHA256": "79930e5f21d7899dc8b91f3385f979900dfcb3a22374a1fe8edd8096325cff74",
+      "nativeArtSHA256": "7e630684cd58b25d6a470394d3ef4483f51f160ede1f1d33fc754ce3ecfe87e8",
+      "typeChange": {
+        "before": "Energy Combat",
+        "after": "Event"
+      },
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-015-black-combat-defense.webp",
+          "previous": "db3294370a6f1be38701bc13c4c3a6f3674f7c9600e303249a5829d50fe1f8c0",
+          "sha256": "c4072846b4f24012a0da62a8b2d1559953259cddccce828ba33b8548531ab723",
+          "pixelSHA256": "7aa67ac34196a323ded3285cc82e06be90cfb7d66b999e697786589d49d1a8e7",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 737010,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            926
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/15-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "695564aa4c4f5aef90390d562801c6624bba07c255ad18170308005b96f2b2e8",
+              "mode": "native-delta"
+            },
+            {
+              "file": "patches/15-1-type.webp",
+              "bounds": [
+                270,
+                891,
+                789,
+                926
+              ],
+              "sha256": "4a1550248f347566f82906ee4935828075eb76e2a9de99f2aedc7596ca64e360",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-015-black-combat-defense.webp",
+          "previous": "ac7a9eff094b3ba2c4f4aad6b846f4389eddf8af88b6e3669fdeb51fb34e7e68",
+          "sha256": "ddf7480d575a383d3dd86b72244652d2778897bb7bbd226b5c0c5462d411cd18",
+          "pixelSHA256": "ed77cb8eabe6e00cf6d01da5847c686f68ca11e9f0018275cb2e8edb2f7ac903",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2942980,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/15-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "aaa4fcc454bed3ba3719ffb6e5590b2eb72d89eb23b87b10827343916e09b15a",
+              "mode": "native-delta"
+            },
+            {
+              "file": "patches/15-2-type.webp",
+              "bounds": [
+                541,
+                1782,
+                1577,
+                1852
+              ],
+              "sha256": "3717d48b48be06798518f4d89a9927c4961605377894c3ac52d79e968258bc98",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/15.svg",
+      "nativeMember": {
+        "file": "art/15.webp",
+        "sha256": "8c5562931d92b313f2ac5a1a8d951419beb6ba7e5cca55db38b60ab61874a199",
+        "pixelSHA256": "14527f7062edc1fe0d599d9fbd5058f6925d23e42f55e1e87d6a7ebc5a872b61",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 23,
+      "id": "baby-023-black-robot-wallop",
+      "name": "Black Robot Wallop",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-023-black-robot-wallop.svg",
+      "originalMasterSHA256": "3258e53cd53cfd11b7dca8199a303bb61b3fa537b6cac30f6e838d307f959660",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-023-black-robot-wallop.svg",
+      "masterSHA256": "10613b2f146bea5b0adb412736cfb8b9930f3bee4195cc6733884a1a03d5204f",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-023.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/23.png",
+      "sourceSHA256": "10ace6956aa723a26c51519d050f8761cb5ee63a996f2d975a55d40c5fb0addd",
+      "nativeArtSHA256": "6d35253eb68db0e1cb0120165698b8220dfeb57aead50a7b9f0ba5bdd1135d9a",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-023-black-robot-wallop.webp",
+          "previous": "5cb87dd93200a74f3ca60d8a8da7665de553c10af3e415143782bc6426c8ce8f",
+          "sha256": "d5975b1713e0cd8ff4f9b6151a800edd43df610df7a393c69998d973f924d132",
+          "pixelSHA256": "34615651a7532b306ef5812e9bb821705b36e6c2cb84eb73cbdc61e7277122b6",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 726038,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/23-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "f980bea6b5ec5b07fba33c57bbd874db06686e971071573a88d914a94d12a926",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-023-black-robot-wallop.webp",
+          "previous": "68fed23c8b51f10132606e815756a787498a202c69ff1709bb6c5c7479234fee",
+          "sha256": "f1a822c2779d575772d2ff06ba41ea9949a165dce911bf1b61811c2d7970bd6e",
+          "pixelSHA256": "76ec0a82d5915eacfd620a9686388dd87d712310523106248e958d9ce4c8e866",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2903704,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/23-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "f8503a150aacc582c72948f704650b3284866ab6f5f0f581f123aa9970071d8d",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/23.svg",
+      "nativeMember": {
+        "file": "art/23.webp",
+        "sha256": "81c270432c74683121992f795657cc14215626b819e861f891dca639d1e39cbc",
+        "pixelSHA256": "d3e06e8d2a889024f043601ea81410aa63247bafbb3bdac9c090e7a27c3134a2",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 27,
+      "id": "baby-027-black-torso-shift",
+      "name": "Black Torso Shift",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-027-black-torso-shift.svg",
+      "originalMasterSHA256": "9358631e4383206e770c73ef4bfbd6bb623fb575487f7358f4ffbe585146df5f",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-027-black-torso-shift.svg",
+      "masterSHA256": "318a7c2878279c3366c46391407da0693caa2a446b35c355ca53df4ff2a74197",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-027.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/27.png",
+      "sourceSHA256": "19ea3b4a7cc8c1048e3dc1e3fd2870d6c72f1698da043fd2055f44a5820be857",
+      "nativeArtSHA256": "6ea8dcb1c7edcdea8d95d73819a338e176bba4b5d94ae33f12574bcd780379f5",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-027-black-torso-shift.webp",
+          "previous": "01a0dfc29fccc090949d2620da8ba7582d62e772909a0a560e94c022df691332",
+          "sha256": "19a556d44d248a4dac6e3ef3c0a61363000aa58745d6967652454f5d1572cdd9",
+          "pixelSHA256": "e8d5ec8a2f6a32f99d3a7963ac46b593ff80ddf32fc7e02cc5499949aec67f84",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 719733,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/27-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "2dae91bd9d34789e80fbb99012b7114e4942c6e26857d8064715f78b60360505",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-027-black-torso-shift.webp",
+          "previous": "265322e3fb34d9b7f50c711f9789745ad5d53eb3d373b14c4d4d1beb9f7d972f",
+          "sha256": "dee342159346b955c1714f0e086c930b8367af11fee8e9146a0bd03d43ac9695",
+          "pixelSHA256": "a79c1269b2bcd8125c10ad7deeb4a1e97a6f9ba4862c2698b3a301ce06348fef",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2889648,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/27-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "64d3ba0db67ba1421bdf6cd4e83fa42c22c1cf655b03f83ba91587e8a11a326a",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/27.svg",
+      "nativeMember": {
+        "file": "art/27.webp",
+        "sha256": "0b6a2a367627c60b63eafc87be7f8ec965ed503b3bb26e2b6e7899600ce0c01f",
+        "pixelSHA256": "634d56c22fa6116d3a6e21f2369b12cb09fe8c09318cf6a2188275a66a333da0",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 33,
+      "id": "baby-033-blue-full-defense",
+      "name": "Blue Full Defense",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-033-blue-full-defense.svg",
+      "originalMasterSHA256": "6e5b8727e9cc1ba637b50579b6f8565438c06d30c280884d138d2692efc619d5",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-033-blue-full-defense.svg",
+      "masterSHA256": "5e6dd9876d28a14119ab575a9b2fcbbff53547edf8cdae4edbb41d900e1960f7",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-033.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/33.png",
+      "sourceSHA256": "18268e1f55cc69c40162048b6a28566fba6d85d9d86611d9991fe6e5f2c68bf0",
+      "nativeArtSHA256": "c6b56635bc7623a79976b84527c91a7a3f1e19fb46f450322d5f47299be30709",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-033-blue-full-defense.webp",
+          "previous": "9ffbc129db4d81c01db8f0f80e62ea7cce04408128311e65a017824004ab5bb1",
+          "sha256": "91d9703a760417746e8fe2f6d1070fa5871702409dfba26accc181c871d66e6b",
+          "pixelSHA256": "80a3f8a84a5bd16d2de88789742eec283b838b16d24da4f83e69ed76336f85f2",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 727754,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/33-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "98c8c8b8e39e446bc8c408aa012514671d0087c6de28f92f60200ce0f273289c",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-033-blue-full-defense.webp",
+          "previous": "fe900b7fe640cf6247ffb9a045b5dfdc9327a4fca2ef3bd0e97a0ee4522914ff",
+          "sha256": "84e115172e58ff381d7786d05905d6424241fb13da8cf39a087f0f6b04c0374b",
+          "pixelSHA256": "ec03a90d596bb5ca72925fba5a23ce5005995436e67953d31517852c38c09cc4",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2908712,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/33-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "c6fb333affe31ea73f387dd9fba6011846e6a8b70792512dafd97df7347e0a07",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/33.svg",
+      "nativeMember": {
+        "file": "art/33.webp",
+        "sha256": "843a49613df4bace200b394b144fd4cf11d9ab0784c40f9743cc7f4e1ffa4e35",
+        "pixelSHA256": "b29ba41898946f11cca04be260f16db564ffa47f5d585be2c3fea700365797f7",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 40,
+      "id": "baby-040-elevation",
+      "name": "Elevation",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-040-elevation.svg",
+      "originalMasterSHA256": "2c5ba1f0000f5510e3c3fc96d77a6d0a390fa049bc9ec457c2aa4773f49ded50",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-040-elevation.svg",
+      "masterSHA256": "c2c8590bda69090a0a61e6bfe99428001f3f4f9401457eee86330e0da5152b1b",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-040.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/40.png",
+      "sourceSHA256": "33b8e556a24a660883018a2e5bf079ad17bbdd2561a68b0f3a487f872d3c86e0",
+      "nativeArtSHA256": "a8cb2486328f3654573e93c1c48026f5a35028c0b81c1581cec9c66e0198019f",
+      "typeChange": {
+        "before": "Energy Combat",
+        "after": "Event"
+      },
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-040-elevation.webp",
+          "previous": "84073cabcdd1854e65a64133aff3f02dff1a66df3df6401ca525330d99f42879",
+          "sha256": "5cdfecfcf1dc0e2bbea44be1782ddefedffe532f6b03f10d384be60586158ddf",
+          "pixelSHA256": "fb184c4d46635403e58b2263206b63594b0b6b9fc9133941a80226212de4f421",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 734850,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            926
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/40-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "c547c9a72f5e85874c82e6b99f868ae59a7ebb9dc9834bfe83706eab602f7fb5",
+              "mode": "native-delta"
+            },
+            {
+              "file": "patches/40-1-type.webp",
+              "bounds": [
+                270,
+                891,
+                789,
+                926
+              ],
+              "sha256": "4a1550248f347566f82906ee4935828075eb76e2a9de99f2aedc7596ca64e360",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-040-elevation.webp",
+          "previous": "da6dbbe85551700541250e45944d6aa90e8b6224ce3e2d114de31706213f2f4f",
+          "sha256": "56cd8e286428a447d239f91d2bb4197639be95bad5c1790b83ef7135ae057eac",
+          "pixelSHA256": "21d64740449c21d3eaa1fd97e886008c66d49ccc24ec3cc144a7400c34f569d3",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2907027,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/40-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "41c80dea5281fd42743b23636cf1500ee53892c26163e31f0557900aaed19974",
+              "mode": "native-delta"
+            },
+            {
+              "file": "patches/40-2-type.webp",
+              "bounds": [
+                541,
+                1782,
+                1577,
+                1852
+              ],
+              "sha256": "3717d48b48be06798518f4d89a9927c4961605377894c3ac52d79e968258bc98",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/40.svg",
+      "nativeMember": {
+        "file": "art/40.webp",
+        "sha256": "f22272d1f117c1c9fe6c31210a2c1e14819fcd67712fa5016432d819a4892ab1",
+        "pixelSHA256": "8ecbcd8f910019706a8eb4537c2efcd5eb2c7a64e90038cc01bed6d6d36cdd73",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 41,
+      "id": "baby-041-energy-overload-drill",
+      "name": "Energy Overload Drill",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-041-energy-overload-drill.svg",
+      "originalMasterSHA256": "0394ed7d4d240dfde7bc739dc110af14147229fac8fd24d7ea92f63c92a86c3a",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-041-energy-overload-drill.svg",
+      "masterSHA256": "6fd12b111d2b021066708bfd9d401180c3a46307d475b79c00fb3737410a9a4b",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-041.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/41.png",
+      "sourceSHA256": "5924c8825c2ac544a827c4db7359f0883448d0d1a116a31bf8c4eaac51a17d12",
+      "nativeArtSHA256": "4079334774b82a72ca827ec2c0c0e5a467bcb282b0d08d86987a2d88b3116c64",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-041-energy-overload-drill.webp",
+          "previous": "4b07d6c2d59e7bcc502c5ef703353ecadf6c986bc81588f7e8315927b0e1c809",
+          "sha256": "9fae8162a916a97c3465ef987f0420a47552b89c6b79dc3299c56b1340fd2597",
+          "pixelSHA256": "483a9815217841848ee30abef5bdd02edd00464194834eba9a48096b3486aabe",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 724975,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/41-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "f3696c00ebf9f718298173946334a621db5a9a60be371956674b6a5189bfe682",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-041-energy-overload-drill.webp",
+          "previous": "833bab145df957092751566d70a797647876d9dec74db4757c684a68e2bd7b9b",
+          "sha256": "fbc569523bcbf01282eb5a8096bf5658e4d97fae20d8ed9d06dd1506e5b00b62",
+          "pixelSHA256": "b798feeb5697276fa84873881fc19b57b93f6bf7183f1ec354ea1d4be7dc1612",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2903400,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/41-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "e2ee3dcf96ba913febe8d1bcd01b5b3d5d657fa93b08a93546ea6139e010692a",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/41.svg",
+      "nativeMember": {
+        "file": "art/41.webp",
+        "sha256": "86dc3c05b567f2017daf9b35d15c385ab307aeec85dc63189ee70a69665bd831",
+        "pixelSHA256": "e2c3f58b49d668e69d05df9f06331ae1f35ffb6eb9977f8e7a0feccc1b8498ef",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 42,
+      "id": "baby-042-fiesta-pan",
+      "name": "Fiesta Pan",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-042-fiesta-pan.svg",
+      "originalMasterSHA256": "22f8629d016eaa16ed5d1d867fb385be1879acab58649ee005ed5d962bb1cb3f",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-042-fiesta-pan.svg",
+      "masterSHA256": "07f374adced1a6b7fa9f2db8a3d9524f8e634de37a39bc9780743425c41b31e7",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-042.png",
+      "illustration": "tools/card-templates/v3/baby-001-050/native/assets/art-042.png",
+      "sourceSHA256": "0446b669c0f9c6361cfd76e42fb39b65a8234f1c6ab42c0bec4976062aa55f53",
+      "nativeArtSHA256": "0446b669c0f9c6361cfd76e42fb39b65a8234f1c6ab42c0bec4976062aa55f53",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-042-fiesta-pan.webp",
+          "previous": "4eb658bd61a529209a74699b1beb20a9b1993b7e3aa17dfb293fbee9e45f9fb2",
+          "sha256": "f3122608633237648cd3c10451f03d98077ac1268deb09bd7ced835ccd39067d",
+          "pixelSHA256": "4f9822c77096e1786902136fde2bbd7a61745fe0dc394edd72896b21bcc0e846",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 642342,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/42-1-art.webp",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "068471805dc8675e2e6e9d9cfa3c99cf04c2408397d0a4014fc546d7bafc3267",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-042-fiesta-pan.webp",
+          "previous": "a8a438dff1f754e58dc0d0dc64ba042c7f7e9ba69cab4f03017f4e42097a57b2",
+          "sha256": "881d4df5b7c52b33a0285c55891892236853913846904f480d65dffc328b2d0f",
+          "pixelSHA256": "3cf97bd5eaccb288d3aea8558ed981e472e95eb4aefecead0dad1b91a36b0d99",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2559740,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/42-2-art.webp",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "6f46e9a76c6408759c7740316a66bd63e4d26c0b7243f0fed89b4f6f1ca68883",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/42.svg"
+    },
+    {
+      "number": 44,
+      "id": "baby-044-general-rilldo-s-rocket-punch",
+      "name": "General Rilldo's Rocket Punch",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-044-general-rilldo-s-rocket-punch.svg",
+      "originalMasterSHA256": "d5aa961efe90ed214b840c5c78efdab8358b4c7792f3f936e476cb6756038e5f",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-044-general-rilldo-s-rocket-punch.svg",
+      "masterSHA256": "7760e2c853f8924ca45bda73198c3d485250bab2f3a9c2bb01bf31bf553083e5",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-044.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/44.png",
+      "sourceSHA256": "0eec5b923d0f79804135100574a534a158279a4c3a9c64aea0d2eadadb7e0922",
+      "nativeArtSHA256": "c2e530f59ed1c0e1d7f0e85bb6a03d71df8f07f7f730d32b33acbc4d77345333",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp",
+          "previous": "9d9c2e5e0825ea884b813424121039f2ab8ad20c56c5e5d45fa729ea91e4829b",
+          "sha256": "507f1f8c5ea7cbc1e800833d95467485539f83e965dc37040a3d618ee3aad16e",
+          "pixelSHA256": "ae1c9070257bf62a044c6aaa86034dabd82e0ccf007d869f50816eeb2d4dec5d",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 635298,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/44-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "932ec174d9c41c4105382f30240b448515cf97d19c51720cfd3fe0a436e451e2",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp",
+          "previous": "fe8d2df9c49054c4e32e309e53b0fc0e00a6ca1aab6523d6f404efdc5b7d3bc0",
+          "sha256": "49b721b26a8a2de6a25e435f58d9151fd88779c18b60279e9758040071d5ab5a",
+          "pixelSHA256": "a9157cda8b3537df5895277c060d3300ea9186cfd78178f62493a1fdc398a7f7",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2556260,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/44-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "e8db54142209d6eed858a5a1a3968b942e875780fd8aaa712fccb933122f2ec8",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/44.svg",
+      "nativeMember": {
+        "file": "art/44.webp",
+        "sha256": "cf5c2a6060a722de54debec8fb1f5a2548bfaf45262c952e79bb4095f3843fd5",
+        "pixelSHA256": "c9daa5b5095dd4221cd666343d8cab67da6658ae510abc3cd585e1d58d02865c",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 46,
+      "id": "baby-046-goku-s-chin-break",
+      "name": "Goku's Chin Break",
+      "originalMaster": "tools/card-templates/v3/baby-001-050/native/masters/baby-046-goku-s-chin-break.svg",
+      "originalMasterSHA256": "12608fe03018089efb76a281e4bde147bfca7ee99f63761307b492e096e586b8",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-046-goku-s-chin-break.svg",
+      "masterSHA256": "db7d1e35cd4964f1e8b8c3ab6d27a5e6a7b88da67ee823dd77a0b9849582d82d",
+      "originalArt": "tools/card-templates/v3/baby-001-050/native/assets/art-046.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/46.png",
+      "sourceSHA256": "9e2b01d2ce2b9e3725815ad01c75bf4735a5f3e5a43c0da37d4ec6dc0c89a4a0",
+      "nativeArtSHA256": "c1d92edacc7270b296f09de955ca75d6c53ae09904e3141749eec906750e7c1c",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-046-goku-s-chin-break.webp",
+          "previous": "2f2c9942e3d29bc3a26f7bdc9ce084883d34ed27f6de339ffc14a5122b446960",
+          "sha256": "0c7abda67e89dcfea076515bd9fd59bea1d62659a833184b82b9e575ab948ade",
+          "pixelSHA256": "f11a8dd7a2bcb75277805bf6b4fff1d3cf67713635f4086d6d4c6728417d899b",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 645519,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/46-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "d0e10d680411650bef7dc9e84ac0d8f966f40636e38934da44718c945577b7d3",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-046-goku-s-chin-break.webp",
+          "previous": "6349b0c7a87883881cd31d25f9d2bd07c15a0610fe597527078109e26e8b9e32",
+          "sha256": "a20379e2dc2b58eacbf9e4c7d8bf9196c320a542a84d59305adf3185e1e4cf52",
+          "pixelSHA256": "e1ce06240cea4cac65f3f6a2e0ce3a7a04290ef6e60b48278c480965e11c88fc",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2574020,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/46-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "95ed32be56d7e7d06eaa1a682f06453db3e3f053e4a807773905d50b0350f827",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/46.svg",
+      "nativeMember": {
+        "file": "art/46.webp",
+        "sha256": "f4c2866f9868adc5e89dec62d13f4380fae8355a950c94d41fa02fd76c1c86ab",
+        "pixelSHA256": "2a7e8119cba591ba3c717628b6b8ce2e8952f65cfc970ca442eeeb9c889a31c2",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 51,
+      "id": "baby-051-orange-blurred-movement",
+      "name": "Orange Blurred Movement",
+      "originalMaster": "tools/card-templates/v3/baby-051-100/native/masters/baby-051-orange-blurred-movement.svg",
+      "originalMasterSHA256": "aab5eac925fd55ced6bfa44e7f929c51628aa5de51765c0526e5a8b14d736144",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-051-orange-blurred-movement.svg",
+      "masterSHA256": "847424705b321d9f88d4c8219178db6b897bc9fb3a6ed9bde7f0b9d1d1b4bcf9",
+      "originalArt": "tools/card-templates/v3/baby-051-100/native/assets/art-051.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/51.png",
+      "sourceSHA256": "0a4bd67697a6cb7eb732a2b35b7a5ca4f638e821141a129feea5ef44288bb11e",
+      "nativeArtSHA256": "4faf30f094f2e70f2228d7f7940feb82666effda43779dc55f6334b7c272c081",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-051-orange-blurred-movement.webp",
+          "previous": "d1d19244dd39df6e299bea2cd1e22f12ade12e9a05730b35544dfb199bf4cdda",
+          "sha256": "f0a25118981e1534e9a526930cc3e54c6493804585eae14870bac3b5da9647ea",
+          "pixelSHA256": "2e1837ad8a8253a803e91acb29486234db5df17e993a4c4365cfb7f6a8e5dffd",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 703258,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/51-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "c489db3716169667762a076c8e193c3529970cd38e5ce57be834bdbb2cfab03f",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-051-orange-blurred-movement.webp",
+          "previous": "cf5e4772fa1d7a945a01ea6f5b9c29db714a92df0d587ff21aa967830d55801f",
+          "sha256": "56f16616754f8657c13c757371eaaead50f9525da2e561f842dd11f51701a4b8",
+          "pixelSHA256": "96347457a29661a11a233744b82361d190c800e70fe4d30aeda73ddcedb89b2d",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2834418,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/51-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "49ed98043ba859bb92caebc805c2250ca2971a7bf54d96c92f0ad53ee7ac5819",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/51.svg",
+      "nativeMember": {
+        "file": "art/51.webp",
+        "sha256": "288fe0a3466ebbad7698af0deddf4502e170c7f3b92b4715cff3c3c52c1be945",
+        "pixelSHA256": "999bfab50989845246772490e9be111d918f30c8648d5a56f9a526efe1423cbd",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 55,
+      "id": "baby-055-orange-ducking-resistance",
+      "name": "Orange Ducking Resistance",
+      "originalMaster": "tools/card-templates/v3/baby-051-100/native/masters/baby-055-orange-ducking-resistance.svg",
+      "originalMasterSHA256": "b113f3bf0d857679b6daf74368c41e54900d3f8a97be74c364adb7491c8f804e",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-055-orange-ducking-resistance.svg",
+      "masterSHA256": "8df2f4c820d65667b8d7bc950f452d5c2c9d0924cbceac95fdea297a4a592571",
+      "originalArt": "tools/card-templates/v3/baby-051-100/native/assets/art-055.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/55.png",
+      "sourceSHA256": "19e5564aabbd31995d897001cd624ecc4b6631c7cbe915f4be3f3e3cae5aba50",
+      "nativeArtSHA256": "495fd959c1395a5a887d5131019a0f18843118ec011f939ec1acf0484eb20fb4",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-055-orange-ducking-resistance.webp",
+          "previous": "fdd44c7a2e9121904f89b82ded714b35aec683cac0456061e2e388cef16322bd",
+          "sha256": "b680533e4c2f8435c1d1921ebcd8545d5775c3f04711d4e02a600bf5ae7ccc2b",
+          "pixelSHA256": "6e2e196aba5f8e6d162b44a0cd1334ae5cedde82a96e46480a4073e5ecac4101",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 716276,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/55-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "30a3da15ec49ca71c098940b547058db0cde9c31b3928c3c55bb4f03f0500ac9",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-055-orange-ducking-resistance.webp",
+          "previous": "19826e51564752535ae7e19ccde9bcd3d02c5b3ff5142559786136f9860beea7",
+          "sha256": "bc1eb3f34a9afd24988a9b69c21987bcf27f7370705fd67aa22a592ccdb94f19",
+          "pixelSHA256": "7a2f75a149e0eef380c76389264d8d34e6db44795d4e002ea6925aa9f780ca6c",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2861382,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/55-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "7abd0aad1913a453a0e0f173d81867b8a50a504a2929af8f1dccd42af77ceffd",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/55.svg",
+      "nativeMember": {
+        "file": "art/55.webp",
+        "sha256": "9afb69a9b55ad3099765d102656aee1207b0959071a1326951404642c6b30a30",
+        "pixelSHA256": "6c8b46d29878050002c8f0d08464ea1b0aa6d5076918846176391790f88e74f6",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 64,
+      "id": "baby-064-pan-s-anger-strike",
+      "name": "Pan's Anger Strike",
+      "originalMaster": "tools/card-templates/v3/baby-051-100/native/masters/baby-064-pan-s-anger-strike.svg",
+      "originalMasterSHA256": "ab3af8256a412bad92fef9d2847ad0f1794a83fd6cd7c5825df47a2d28eaf252",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-064-pan-s-anger-strike.svg",
+      "masterSHA256": "138d8a077625fb74acbbcaf4c65ece5b75fd3b5f54ad214b53bac100492a19e2",
+      "originalArt": "tools/card-templates/v3/baby-051-100/native/assets/art-064.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/64.png",
+      "sourceSHA256": "c9a689eae54be6cf2d61dcd43fc9f923ab42927f9a20a38428c9dc2ba70b447b",
+      "nativeArtSHA256": "05635c33d486ddc8b55db898fafc99d82b95db2be2116a4714bdddf4b906420c",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-064-pan-s-anger-strike.webp",
+          "previous": "ed8ec5b3d5018cb855bd94833776ebe1011b7069fe8c3a7eb4f7efb718d3c3f5",
+          "sha256": "f7ed8ee1ecdc2331c656d739f1280093d34a42edaefcb85b88ad0279f9aac168",
+          "pixelSHA256": "9e3c776bfe5cebeba9a52f8bac662f07a2a934c02cd624e66da1989f21bd2bce",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 642279,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/64-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "7df6c3887760ebc63756c68bc31f70ca2d16c0a6b0c2d0790e6d17a721ad20a1",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-064-pan-s-anger-strike.webp",
+          "previous": "4fb0fa2f95fa14c17b35e0adaa53ec2a5e4b0ce8fd37d763a81f99c87bff40c4",
+          "sha256": "4980e3ef832246d2a0eebb4a3d7420c2b7dfedca5e38c231aa7c399dfe8a4b7b",
+          "pixelSHA256": "dd3943d09510e36d410cbabf49d54017afdc6eb68f558863fadf96f63ef7b517",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2559786,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/64-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "3ed8f8c9b46721d1245786101dfa968696d2d76febb268b59205c987f60fa385",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/64.svg",
+      "nativeMember": {
+        "file": "art/64.webp",
+        "sha256": "d714182f637963952ea98b90d2d7ceb0913b2136690b2551db92008d7d96b0d2",
+        "pixelSHA256": "f63fd88810dcd9c3f69cea400d53571e225d7a3fbfbd194ad4bb6abc7c432eba",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 72,
+      "id": "baby-072-red-headbutt",
+      "name": "Red Headbutt",
+      "originalMaster": "tools/card-templates/v3/baby-051-100/native/masters/baby-072-red-headbutt.svg",
+      "originalMasterSHA256": "03e1421aa5900b8431bd850c21043a86bdd5aa6584beb9b52c712ced92f3bacc",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-072-red-headbutt.svg",
+      "masterSHA256": "b13f7e4a3eb20e4a9ffc9b4a6097ba01fea062ef6710cb73a21836eb1403d08a",
+      "originalArt": "tools/card-templates/v3/baby-051-100/native/assets/art-072.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/72.png",
+      "sourceSHA256": "fffb3a4490e74297f66938811c442815f783acaf7f07b06375edac1b51433800",
+      "nativeArtSHA256": "eb362e2a2106057c39feaa1d02e3956acce10d2f67327a6be80e8b9c19f75fff",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-072-red-headbutt.webp",
+          "previous": "da28a9e4df169269b0fbc02b21a1e3085b05011c02bdd422309ec1045289ae9b",
+          "sha256": "7d5840ac9da368ae68bf742504039b004767ca7e54cef1c396f289ed012ad3b2",
+          "pixelSHA256": "e8eb17399185ce420b0cae19ca16ba858caa19a6f8930d377c8fbe583f99d9bd",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 727179,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/72-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "9b623b9e7b6770a483484edf359e903b32952e39d7190830f0d9cf9ba348c41a",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-072-red-headbutt.webp",
+          "previous": "28b0935e02c6061754708d376c319e9de1040899393bb3df15126a0110dc0ab5",
+          "sha256": "103f9faca6cd6d5a586881bbbd2d4f100f7b0d14d1949fd3c4454338edbe9bdb",
+          "pixelSHA256": "fcebb8166f6dc18ec19a3ef135e235acb1705485592c16b220f0e1ac6e7c464e",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2903270,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/72-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "46904ba0cf9833ad8636146003561fa95bd2255ab976a2a82cc830b7c8b60b92",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/72.svg",
+      "nativeMember": {
+        "file": "art/72.webp",
+        "sha256": "a987363f2b7e7908fe9fe24478af9da3cdf145e2dfd0f63cbe149f4df2ad0f1e",
+        "pixelSHA256": "5cba40ec6c9402c7aef77abb061df47164cdb1c46b8aca9a33a278bc3e9c3761",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 93,
+      "id": "baby-093-strengthened-ki-drill",
+      "name": "Strengthened Ki Drill",
+      "originalMaster": "tools/card-templates/v3/baby-051-100/native/masters/baby-093-strengthened-ki-drill.svg",
+      "originalMasterSHA256": "e5d7457dcb7b1a3798db78687af64c05487c271eee24512ee56891ded5d50d50",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-093-strengthened-ki-drill.svg",
+      "masterSHA256": "0805e190ef0d3afee9ccb6c5e8a7bca1d71fa8a19e6a6e26e1f7818e108af45a",
+      "originalArt": "tools/card-templates/v3/baby-051-100/native/assets/art-093.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/93.png",
+      "sourceSHA256": "9d1adea0fc0760e996dbdc84d7d6eeeaff21d9da940414f71b8c7ce1e283f2a2",
+      "nativeArtSHA256": "64dd4e6db3c05a867a8d1b934c1171b25f10783b8f067e11c8d5e251bb6ad948",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-093-strengthened-ki-drill.webp",
+          "previous": "2c7d40e9d95a1b9bc0e149869c04d6f1ed0beb0cf55d2ccdfef42e27c42331d4",
+          "sha256": "7d8d4b5d19e1daa45bf0cc2cb9922962d81d4f12b97a3897c6939bcb74f57a5b",
+          "pixelSHA256": "9279196bfb39151b16d477a1d67d6affa0b367488b97748fb9fefc747a93024f",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 726232,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/93-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "bf6aea01deb4e88fde719a6fbf99447384ac48e0b0211ce3c44d768989812f20",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-093-strengthened-ki-drill.webp",
+          "previous": "95e64dc86a21b0715d77c1559cdb67078764e0bc9ebe32d6ef8b3fe027251fec",
+          "sha256": "3e0caffadf16c84ac6757d33b80dc2b6b7aca664b98b4239acf482743cec2f6b",
+          "pixelSHA256": "e31b5cd969ca452ddbd7424419135c8513f94dd5ae1dd158976f4467bfd4b062",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2902007,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/93-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "641b461ed90ae9900c2639bf856e7eeed7e336ce9c697aa51f1bb8301e7e033a",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/93.svg",
+      "nativeMember": {
+        "file": "art/93.webp",
+        "sha256": "b8fe7d65b0ad4d66f33506f1a47cbd61615b1370c9af776c22feff1f6a1a5606",
+        "pixelSHA256": "3c08621f7186f2496bf4fbc5080e1db6f453419d69467c5dce8d96a73757b4ed",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 97,
+      "id": "baby-097-uub-s-blitz",
+      "name": "Uub's Blitz",
+      "originalMaster": "tools/card-templates/v3/baby-051-100/native/masters/baby-097-uub-s-blitz.svg",
+      "originalMasterSHA256": "84a8ba6c49cec1e5114c9f8a7380ac108e01d99a0f23eb6d0c68c6401b98bd54",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-097-uub-s-blitz.svg",
+      "masterSHA256": "e520b4dd9c54b7f8701fa66144c29b6f135106081cb302ac80728bb7998f2147",
+      "originalArt": "tools/card-templates/v3/baby-051-100/native/assets/art-097.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/97.png",
+      "sourceSHA256": "d9bb32b5d39b60cc4f2c6b386252d57662cb5173a201e9b450dae7ea8aaaa938",
+      "nativeArtSHA256": "3bb88c87f98834d0366e67d35fc322991d98376d83f076b26bdab4055d56bedd",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-097-uub-s-blitz.webp",
+          "previous": "78fa80e55074b4de724e341183cfd5d35231eeabec272af50e322520783da293",
+          "sha256": "b55b62669ab860a2fb9fe1f13a6fb0a099973d45cbb732c34c444ed90285f98f",
+          "pixelSHA256": "917e6dd89537232e1c01214e2269aa8aaefa615e5ed6f00b73b797485456306a",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 585160,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/97-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "099db359d88843d5ccde4147f1173445fb95f6b8c4f661bb83f62e218a4699a5",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-097-uub-s-blitz.webp",
+          "previous": "49eb4cf40f166aec535667b48c34c633210db631e27a9284f2cfc7ca2b61d36f",
+          "sha256": "cd61b6aacd3d42879793d0ed3fb0d093718572fdbf25552ee95cd4ff079cb199",
+          "pixelSHA256": "df7539901403721ee61be90e3387042dce0688e23d716e8355e60f2f5a67f693",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2381556,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/97-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "870c84837743fcc095eef4e9c1689b5a57268578cb67704fab54fb934e6a5813",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/97.svg",
+      "nativeMember": {
+        "file": "art/97.webp",
+        "sha256": "7517e2fa94fa98a071e4caea2f6bb1303f5b340791da608b853f256774085568",
+        "pixelSHA256": "b775325587dc9597855653fbadff8788a5a4ffb10c7784b4ee13bb12cf9c1352",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 107,
+      "id": "baby-107-black-covert-operations-drill",
+      "name": "Black Covert Operations Drill",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-107-black-covert-operations-drill.svg",
+      "originalMasterSHA256": "d89b30320732bd4bda32e5be4f0e35acdde6cbf6658bef7ba701052c8e4d9fa3",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-107-black-covert-operations-drill.svg",
+      "masterSHA256": "7f41d7347acf60dbff93d659e692bf3fc7c3f4ab7c53e9a80bda80d5c89a90b3",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-107.png",
+      "illustration": "tools/card-templates/v3/baby-101-150/native/assets/art-107.png",
+      "sourceSHA256": "cf28a616ba69ae2d6dacd9fe3c21f099ed2b8ea0f1fbbb281ae2252699f439e8",
+      "nativeArtSHA256": "cf28a616ba69ae2d6dacd9fe3c21f099ed2b8ea0f1fbbb281ae2252699f439e8",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-107-black-covert-operations-drill.webp",
+          "previous": "2fb9277ded847dcbc5831a4b89a8ceca863e59c959c1d29dfffbe2e46f8ee5c8",
+          "sha256": "19781c4547ed7616f219546b85a6b4cecbad0eeb503a9a00ca96ab3da2e15a1e",
+          "pixelSHA256": "be4716230dfea6288bb6ef9981601c4efb8662f5998b8f586277c512765dc0a3",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 725486,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/107-1-art.webp",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "19fd5c0c60538d84fa6defd818d2afaffae06101304b270e62b2f5b7ef2d594b",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-107-black-covert-operations-drill.webp",
+          "previous": "d537263f01d0d8d02f4301b177e2503b4340d369b5155d35c38eb3ea210f6c26",
+          "sha256": "c9032ad85b5945db20e067f7c71655b9e2a4e8ea31ccf8315fc9f7ebb6101dae",
+          "pixelSHA256": "7b6af34d0088be2195c28566907d2f06e395bbae7663b815d591a3df215b6840",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2898476,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/107-2-art.webp",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "e877bec64d7aa4293539ff85576cc86f20a2c4cf740c195f530e9c94f484784b",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/107.svg"
+    },
+    {
+      "number": 111,
+      "id": "baby-111-black-rising-knee",
+      "name": "Black Rising Knee",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-111-black-rising-knee.svg",
+      "originalMasterSHA256": "3e2904858aebe87eec14d968f91409809537625174fdb5cac3e2e12a533aaacf",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-111-black-rising-knee.svg",
+      "masterSHA256": "1273f93a015d283c689203b55cae48b640739a4ede2043383cc7faf7636450a1",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-111.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/111.png",
+      "sourceSHA256": "80802def12834a07633b98276707d2283608d802f752d01343814ca23e6d97e0",
+      "nativeArtSHA256": "c08a741f174f790b99e25cf3e3b6f487a11516b6f06c26692f186f4c7a4f0038",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-111-black-rising-knee.webp",
+          "previous": "0930674e0662ee57a4f71ee14c115d3dc53c9af449c030f57a9c558109a67696",
+          "sha256": "40d6d113e468a97895dc13280b1a7b0fbb917d72f571c7498165eaf52b67ef5d",
+          "pixelSHA256": "ddcacfb8085e946db3b09e8a11f88e9afef9692dda99e345e3dba099fc796932",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 702266,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/111-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "9f74b0c6feaa897634fc6b7b59813807025aa3e32ea6e314ae103b228ac23667",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-111-black-rising-knee.webp",
+          "previous": "415ae2864a75f57822b805cf4244ea7b8e79111757c1f4b0a05947ce0fba20f4",
+          "sha256": "cd879385f0fac4c51ba6106bab72e49f2424ab8f82b05d2898026a4c8511a825",
+          "pixelSHA256": "34517bb714849a9cfc38e1c6e86c255e7518275655a2b191ce972b5c6ffc1581",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2825868,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/111-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "f4b6b5a7e045e8c071f5cbb3cfda00d21ee1595ec4dd1ff475f05e75573dc6b4",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/111.svg",
+      "nativeMember": {
+        "file": "art/111.webp",
+        "sha256": "b0f78e88fa3cb498fc881bc0a783cf59a2323622c356ded331b6945899dcb863",
+        "pixelSHA256": "064c6a17229ee3cc9fd6e7a2da64ff23e0649d15f155d846acfaf3e44eae940f",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 119,
+      "id": "baby-119-blue-imminent-destruction",
+      "name": "Blue Imminent Destruction",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-119-blue-imminent-destruction.svg",
+      "originalMasterSHA256": "08d4660f2765a7c8b4f833f5e2b4a8b0b989e1c0c104f4adc91c9cea6c58cddf",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-119-blue-imminent-destruction.svg",
+      "masterSHA256": "1c605a985a4ee8c7de74a518aba66871f25e09a8f6fb537a278f8e9e24d1b86f",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-119.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/119.png",
+      "sourceSHA256": "1ea8d2990c5022787ab4463ee05d2d2056b426f0aa497027a268ba11bb8603b1",
+      "nativeArtSHA256": "059fd3e8007fd9b06b64622f9ef49aeb0d0e0e17468d85ebf0be7b9fdf545ee6",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-119-blue-imminent-destruction.webp",
+          "previous": "75d56b31403bf41691399ce646e9fe33e615e1dc3ecddf1300900432fa8fbdd3",
+          "sha256": "437c648bd471b365665d4f88cb0197db93ebcdf89dfbcbe9024874e5db4aadb0",
+          "pixelSHA256": "11d5667b44af04d34be53c11d837c0781bc089f487fa76780477a4fa6e6bd843",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 379843,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            260,
+            1047,
+            636
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/119-1-art.delta",
+              "bounds": [
+                14,
+                260,
+                1047,
+                636
+              ],
+              "sha256": "53d54285c23a53197d4defe69c12890dd44a7c757237ca6b1e0ddb602d148702",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-119-blue-imminent-destruction.webp",
+          "previous": "cc5268a24b4b05093d2ac509775ff8abfe3041054399b9beea5c1fb1dbefc589",
+          "sha256": "e9e1d62e3218542cc869ee8351857a16a6ecdc0134941ba74d8fb4be5789230f",
+          "pixelSHA256": "e52a82e533244fff29ca57ff920bbce0f3dda34f334a7048cbf157477fb61009",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 1524168,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            520,
+            2093,
+            1272
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/119-2-art.delta",
+              "bounds": [
+                29,
+                520,
+                2093,
+                1272
+              ],
+              "sha256": "7f351adaaa45cfe6a68af3651c8065551fa51c29c689fe197745eeff3a18341c",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/119.svg",
+      "nativeMember": {
+        "file": "art/119.webp",
+        "sha256": "6afddd850cb7c2a721e4e2c02a3409ce3d966b2291bdde152f0ed03aa5d48ed1",
+        "pixelSHA256": "4d01895805b459df36bad511b22aec0aaa2ae0bbdeb35bf4581f6aaa44d46b67",
+        "encoding": "full",
+        "bounds": null
+      }
+    },
+    {
+      "number": 124,
+      "id": "baby-124-bulla",
+      "name": "Bulla",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-124-bulla.svg",
+      "originalMasterSHA256": "197dc575b7d00e5c4794545dcc3aa51ba2132a8fa15c5dd9b2096995648b0950",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-124-bulla.svg",
+      "masterSHA256": "9c339d90a5ccc5e5f0068509f10ee9e342d3d06190351c4d438e7ae153e62290",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-124.png",
+      "illustration": "tools/card-templates/v3/baby-101-150/native/assets/art-124.png",
+      "sourceSHA256": "d48671eba0ee5b33e2cd61fcccefcc2da7651d367b42c05aa216b68a30ed4251",
+      "nativeArtSHA256": "d48671eba0ee5b33e2cd61fcccefcc2da7651d367b42c05aa216b68a30ed4251",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-124-bulla.webp",
+          "previous": "1af51741468a2caa98fe92c528b3792ddf148eacb98d32531f48aab95c7c6cdf",
+          "sha256": "229c338c69ad13bf47b4d86f555a1cd755fddeb62e354cb855310f1b746284be",
+          "pixelSHA256": "de19a49ff0875a09d10fea7ecd4e057a5f1819335695b1d9fe816672b0ff29b6",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 573266,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/124-1-art.webp",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "f02d25d17cf29afc11c047d0a45f2404ec3851620459127752406e7a981cbfed",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-124-bulla.webp",
+          "previous": "f20ebea56727e5233e14821543997d9b37737ecc95c50785d0c863521fd3dc9f",
+          "sha256": "fb460ded3c7abd948ed768d56105fecf696f0e2aff6ba20fe4a9fdf061aba5cb",
+          "pixelSHA256": "05955c3bcd08ff42fcbc296f5ac390fa016c355a6534f3c78152dd8bbba8ee2d",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2284746,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/124-2-art.webp",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "de0a2862f7d2f0dc96d50ab464562af02e967f329c8e789d1e77dbec38483a39",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/124.svg"
+    },
+    {
+      "number": 126,
+      "id": "baby-126-dr-myuu-s-destiny",
+      "name": "Dr. Myuu's Destiny",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-126-dr-myuu-s-destiny.svg",
+      "originalMasterSHA256": "a409c4f5e31b183a7d31a2f87b2f2c4bd51235e0bc2eda6431dd59c3ac42460b",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-126-dr-myuu-s-destiny.svg",
+      "masterSHA256": "b5af0ef963f3740b55d58d0ad4fab817796d6192b11027617b7529a44120d504",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-126.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/126.png",
+      "sourceSHA256": "edffccdee876f6f6c47f0ffa2b8c887b641fe17e43b43ee280cc2dc5633824d3",
+      "nativeArtSHA256": "f25be5cce0603d671f73d092455fedfa56442ae4e0cfa5b252e101b9b67551db",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-126-dr-myuu-s-destiny.webp",
+          "previous": "13dfeec2cd4af3acb3eb740a0f011d599a9fefebe85062ba7284af682565b24d",
+          "sha256": "8bde48fed7bef9419aa57796d05b6b2a359e48e0fd700e49da2d82590511cd0a",
+          "pixelSHA256": "c6f771c1df8951f764a96229d79f322d2b1cd5e4cb33fb028d0be2aa82505efd",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 24974,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            15,
+            547,
+            249,
+            849
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/126-1-art.delta",
+              "bounds": [
+                15,
+                547,
+                249,
+                849
+              ],
+              "sha256": "8e667da8f525042a325bacaa6d85ff378fec45149cd13afeb38f05d144917070",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp",
+          "previous": "af00f3d781ee44b0724aa1a640efde9fd39e38a5ac101d95d9fc94fed6cf3301",
+          "sha256": "a47c0089697c86ab7c077f98e6adff6c555d10f37cced065e68cc4ec33202567",
+          "pixelSHA256": "bee0867444eb1a49054fba0b19f7a15fd1204d6fce6293a5201c2e392bef5c57",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 109186,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            1094,
+            498,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/126-2-art.delta",
+              "bounds": [
+                29,
+                1094,
+                498,
+                1703
+              ],
+              "sha256": "2d336e4d441628a9347a3cbb82eddbf52fea5875c026b1238104cb6a345ccd21",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/126.svg",
+      "nativeMember": {
+        "file": "art/126.delta",
+        "sha256": "509bf4fa1c62a29e03289870adfa8dc70394f940618a1e5ea72f7c4c031c2e57",
+        "pixelSHA256": "19ce3e93e328733bbd4ee0e460c44cda78b0f3f982ce43527c9a86d8cd65f495",
+        "encoding": "original-delta",
+        "bounds": [
+          0,
+          802,
+          470,
+          1412
+        ]
+      }
+    },
+    {
+      "number": 134,
+      "id": "baby-134-goten",
+      "name": "Goten",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-134-goten.svg",
+      "originalMasterSHA256": "2e7b704b8538d73653af079f49bcb867ea357592a56918a6b157ec902d4b66e8",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-134-goten.svg",
+      "masterSHA256": "b559255f29543ab5cc8b1c131b135134e596a6e4f58233b9fe4b5a82aa6fceb3",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-134.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/134.png",
+      "sourceSHA256": "5bf5814af303e3a9a2c979e9dd50f448d272069ad244e60276fc30df5701a5a4",
+      "nativeArtSHA256": "1852452c49406628c22aeae57b66704c015e0847e4d2f03dc5d902c78409ad7a",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-134-goten.webp",
+          "previous": "f9a1a558e959d40378468744eb26a9e575c8496ab008f793cf7cc591f6673611",
+          "sha256": "0041512fb284a4860e3dfed6ff2cf9345fcfdad1a47dba2e53c3928d5c04584e",
+          "pixelSHA256": "df2607cdb5285dd551edda60f37359e50e3b19dc3d49d08bdede082b31bb5b7a",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 570506,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/134-1-art.webp",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "58b68a43e6978f4defd545c73e120bf7a3074129d0632d7da1a7315e1df5eba0",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-134-goten.webp",
+          "previous": "d1099e0bd7ec172b60f539dd2be6f9834a4b82c92d7bc0651c4fc0260e25815e",
+          "sha256": "775528afebbe17147cf9a6846496560e72f84fd727367ec7d5e8257122fd7119",
+          "pixelSHA256": "7de8b44ef56b3c29def2141a65349f2e483582f69ab12a5d9ccae756e9bc68d1",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2271535,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/134-2-art.webp",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "cfa1b9f1d0546f77546ebdd263b18c0eb5d33242ede4c222b6f4beb61689bf04",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/134.svg",
+      "nativeMember": {
+        "file": "art/134.delta",
+        "sha256": "8ceff3f35ddf54107172f7c783f37933b2fae489d79e26976cc71fa61d0fd077",
+        "pixelSHA256": "d38fa35a255149616ce67219074ba446e367d0a3c3d5b6c73e9ca9a1265fdb18",
+        "encoding": "original-delta",
+        "bounds": [
+          606,
+          900,
+          756,
+          1036
+        ]
+      }
+    },
+    {
+      "number": 138,
+      "id": "baby-138-mai",
+      "name": "Mai",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-138-mai.svg",
+      "originalMasterSHA256": "70f4a84a2a6d72d0453206825ba5e99c38a4fbdec24e3714bf735add2b370b61",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-138-mai.svg",
+      "masterSHA256": "c0f5d8e0132b1c5ec16d658acc4bcc276b2b39ea37e32eb20f8cf0541f54b5ff",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-138.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/138.png",
+      "sourceSHA256": "f506570bdf3bf026633ab8ed6b234a76a97e390f0e9d1ddb6966a8f97820a22c",
+      "nativeArtSHA256": "48e3e7f2c0e487330dbfab87758f7a85c851a118af1309bb0562b346fc8032a9",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-138-mai.webp",
+          "previous": "1a42affe8f50ba5440c13cda6e046e1a4f0ac95de6f57036af53d6f22a0cc849",
+          "sha256": "cf92f95c80f0e52f7beb5bba7e6d4bc82657182fc25754bb9764d3feb3aa0cca",
+          "pixelSHA256": "1b92d1c60a47e16dfd92effcd12d48d1f31ab226da8e01ce45967c51c89ce3d0",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 578181,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/138-1-art.webp",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "fe2bf2708369b8c86500bc2becaf73e2f05947490d6ad55776f0af41af134ccd",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-138-mai.webp",
+          "previous": "af4c69f4233139363a6a3169e5070c9dd6b377a646619a93801fcb60fd761522",
+          "sha256": "5701f4bf6885ea6d62303859691e6868ed0d5404b4bfb696ba2967f83f5af136",
+          "pixelSHA256": "4f1dc5124c44287864adf55db2bf0918815dc9c1a3ee338ee5fe88919fc7f711",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2300512,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/138-2-art.webp",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "c8a5607527dd9e8ef7da7813a9478679d9c02858c2a996ef5ec958a7b3229bcc",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/138.svg",
+      "nativeMember": {
+        "file": "art/138.webp",
+        "sha256": "8f4b7034fb8ae9dd2e27f470699337bf67cc9a83a4d878afdf75037c7106d08d",
+        "pixelSHA256": "11410086333f7fdcc4b86f7918e828beb9995ba1f544efc56309cf8c6330eeaa",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 140,
+      "id": "baby-140-majin-buu-the-cherub",
+      "name": "Majin Buu, the Cherub",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-140-majin-buu-the-cherub.svg",
+      "originalMasterSHA256": "f2fddf7b55e0645c21d8a87fd596de7b73e4f210f6181d05a814fcd6788f304a",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-140-majin-buu-the-cherub.svg",
+      "masterSHA256": "41876e4de0c358b5d319d34f002b87eeefd3b623e47684e6414f86c9326ff846",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-140.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/140.png",
+      "sourceSHA256": "d24940d7c3f7d45334e30ed6fe610fb6ab85f617d579280079876fa0d3add21e",
+      "nativeArtSHA256": "223f7a17842b5cddb441db0459655cc821725310bbf5e99e28bee407c9353664",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-140-majin-buu-the-cherub.webp",
+          "previous": "68366b986dc965d29acfd10b3234802de84552a5c071ce3c958ca93eb9c74902",
+          "sha256": "eaa1d091c712bb405858e4bbe2f856f09e1752f49b4d6d522595ce03c389fe67",
+          "pixelSHA256": "15173926fbff58d9675899bbca81b1d013ede0acb807e87333e8acd9f716c825",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 576425,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/140-1-art.webp",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "0ca3bee89fa1bf2c8b471cedce3174189b36df75de304ecfa80534e6f2143096",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-140-majin-buu-the-cherub.webp",
+          "previous": "90e8e19b494e5d2652eaf823639bda9d075d032e4c0351c2348cb083e03dfa3c",
+          "sha256": "3c9c2ee1df01b97b4ddcc14c663bd2b59d04e93e992bcca9007cf083bff23aa2",
+          "pixelSHA256": "4e1476935fd68daaa0099c323da449e96b89cd81839c455169051df7f37ef85c",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2293753,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/140-2-art.webp",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "d81c088a9eadce499711f98579820bc8b74b5cd5039131e1f14df88d1df0aa1f",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/140.svg",
+      "nativeMember": {
+        "file": "art/140.webp",
+        "sha256": "f3aed00f99dd175823236928ef3e00cf3d9592428a3a1a5cb72c75dd57d43325",
+        "pixelSHA256": "acd40b07a3117c389215cb32bda8ee3045594d5e20b83dd747c849195857862f",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 142,
+      "id": "baby-142-orange-effective-illusion",
+      "name": "Orange Effective Illusion",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-142-orange-effective-illusion.svg",
+      "originalMasterSHA256": "88143acf1ddb7af99699a46d8a883810919db632cfdbf09aa1efafb7e3d7217f",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-142-orange-effective-illusion.svg",
+      "masterSHA256": "4e5a3e6dd45649f101b1ebfb38ba033cf7a563e9a382d58f4b612fb65c4496a1",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-142.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/142.png",
+      "sourceSHA256": "23ca6a2543f7041d316496023abf7588722c3856424b8f5fa5e9cb62e4ef574f",
+      "nativeArtSHA256": "15fa3e9686521015641e10f98a1e4a56224b1aa35272bfa7c9ab1798f562084f",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-142-orange-effective-illusion.webp",
+          "previous": "c620f1598082d29f224021c13670e84ae214ba647f62064b1505b01993c8619a",
+          "sha256": "54f99bdeb13e9449c3142c31e874e4f68b91317b5d47347fcb9559586b93c5cd",
+          "pixelSHA256": "4c057f4b2e434e7fe217ec65e87f8c760e792a7240f5e287c80d128af5c45f64",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 728213,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/142-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "c78354f72488e59d70d122ffb32bf8a47847a4d39d86d6ad5a35e2b0a03cd35c",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-142-orange-effective-illusion.webp",
+          "previous": "edd6e4830b46cf40c426d61d7a2dca141feef0d8d35c114fa0cdfcc7e507e570",
+          "sha256": "92acff98913e05fb9ae44b530523db448808fe534276ea66631c6f6aae1c8fea",
+          "pixelSHA256": "97adfd1a778425e5aafe20c3b83ed6623b28e86d0d1485fb6932d0f2c3d4bef0",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2906617,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/142-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "1365621079ab0cbad3619048774dc7ae76b110ec829048089f5e20e4424fd207",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/142.svg",
+      "nativeMember": {
+        "file": "art/142.webp",
+        "sha256": "0ca1e17169b88bfafe72bb4b8768cf6f2ac70a43be4246d9ffdb2bb6ed5c2f6e",
+        "pixelSHA256": "096b835b3a7cbe5c9920add9ebbade0d3ae14d5b2d7b271aa390f5d4efc1e944",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 143,
+      "id": "baby-143-orange-fierce-discharge",
+      "name": "Orange Fierce Discharge",
+      "originalMaster": "tools/card-templates/v3/baby-101-150/native/masters/baby-143-orange-fierce-discharge.svg",
+      "originalMasterSHA256": "03464011e691881dd09c9574a0d69a081c9071a0c90cd18e6385c10ab684ca92",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-143-orange-fierce-discharge.svg",
+      "masterSHA256": "4329d29e94c45c7d6a835e53f14ea7a1d40c5121427d44bb42ee28bb71975c6a",
+      "originalArt": "tools/card-templates/v3/baby-101-150/native/assets/art-143.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/143.png",
+      "sourceSHA256": "537cbdac61c6b840c4e88e81ca0bd58252c0fca64fb9242bd6f68d9ea092b7c6",
+      "nativeArtSHA256": "6d3db4a0ab15c64f24a570e43a6ecde98ecdc7131c7bb48c0bf85edee46d84b2",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-143-orange-fierce-discharge.webp",
+          "previous": "3fa602994cb4c91fba5c58c08b6d2ee8a0d4b197409329d9a2ec0ebbe4a4fabc",
+          "sha256": "004ff871b2dfcb188d94c3218f931e271228d67b9fa3cc9d65da3305970a4a61",
+          "pixelSHA256": "91b979f9e3adffd9221e504ccfe0dbea38bbe16b9bc6d92d39aa53691691d9aa",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 698872,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/143-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "25179bd2a622d3e1617698e7b8a0f7de434f106ba3a081cc9a73452360e40831",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-143-orange-fierce-discharge.webp",
+          "previous": "2e0028409244af9f6a47c774ba956f2526fbd663fbdaf9113fb8a6347064fbb8",
+          "sha256": "21e08fc0629662efff8d6eb3c6b5b8cf53a67dacaff9c9fcda6ac3bed966633f",
+          "pixelSHA256": "e37ac7bb6a1430a5cece9fe3c371235fb1e6bc34b8f023be15f0c9aead248796",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2820659,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/143-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "695e0e8faa255e0958d4ce769fb4c51c83c7766430c9c09bae4c444d44b14c2e",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/143.svg",
+      "nativeMember": {
+        "file": "art/143.webp",
+        "sha256": "9ed2953cadd4ba7cab5729c6fa7cb60819368e3bc25ec853f5e439df1bdfe8d4",
+        "pixelSHA256": "5860278a7a309398cdeb4fb957110ce884f9f621e79d2800f1e58e081039da76",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 151,
+      "id": "baby-151-red-anticipation",
+      "name": "Red Anticipation",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-151-red-anticipation.svg",
+      "originalMasterSHA256": "0023f309caaf7788ac42729c4886d2ee66d0bcff4ce3b24bf6099b4bc80b604d",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-151-red-anticipation.svg",
+      "masterSHA256": "33ba48f20e01883444f126ecab9c6f79a39331096eadad036ad2124608f47b4b",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-151.png",
+      "illustration": "tools/card-templates/v3/baby-151-200/native/assets/art-151.png",
+      "sourceSHA256": "6241d5076ebea35d1fb56dd57bf708f94d5572df135e0d4e95561e7871027325",
+      "nativeArtSHA256": "6241d5076ebea35d1fb56dd57bf708f94d5572df135e0d4e95561e7871027325",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-151-red-anticipation.webp",
+          "previous": "a94faa92849b2f912098466b40460bb71a85611f85b92bcc542a30c8be3cb041",
+          "sha256": "72b7a43aa0e92c7a0a1dce9e322e515019af7676ece283a03eeddd4d46479f69",
+          "pixelSHA256": "b318f29004992d5ef1a371f0625a9f2d15c99ad2359b721000599c299827eb26",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 713261,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/151-1-art.webp",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "d4c3d6b99d4090546105736968978b77f09fee446e79000c9b7a32d7f929e541",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-151-red-anticipation.webp",
+          "previous": "0512f9f4672965fa9e02445b8c8f4f07be70436f4d6c9476eb780b1a88537671",
+          "sha256": "3e3c80339b44b698e6d4277155c940cf431da32f0252c0c71c0a43206e490ef8",
+          "pixelSHA256": "266c9fb3de1e722442278176829d2932b69f4a0553a7e34310932f4e68755745",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2851028,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/151-2-art.webp",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "bc3dab894761679d23713de6039702e19018033aa9a856a97fe86ffa8c897b0b",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/151.svg"
+    },
+    {
+      "number": 164,
+      "id": "baby-164-saiyan-planet-explosion",
+      "name": "Saiyan Planet Explosion",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-164-saiyan-planet-explosion.svg",
+      "originalMasterSHA256": "0c5381dde3de38b33aab7534c98f13cecc735b0495873dec0f49c923653fe995",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-164-saiyan-planet-explosion.svg",
+      "masterSHA256": "4394e6732426a07a9a941b92c7ad66df0fc3b76bdad7d40377ec31ef2ad1e704",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-164.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/164.png",
+      "sourceSHA256": "c73586347f28de4485ede587c6563ea87a6a9f647b522b36de0cbb4afe425cb0",
+      "nativeArtSHA256": "bb6ba32e2a7338c0742c17cc274b6042889c0e2f4662b3417ed2abdbd0c7adcf",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-164-saiyan-planet-explosion.webp",
+          "previous": "3de188273743df7c6c8aa8b15194be9fa53d91af7d3259c0b966c2a67d5d58e1",
+          "sha256": "d917fab488fe57b983acd8c1c067f7162479252b7da0903a167eda7441a9bef7",
+          "pixelSHA256": "c38de615c15acc506c777bf5e5f9198591d8b26273f3228b04df33183dfdc566",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 718840,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/164-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "3fa58479f8633ab0a3e361c2f8614682567e9c4671a88b1d87ee78178594059a",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp",
+          "previous": "4b0d56d0d2ae8d987e186bc42bd56bb21bee728555563f3f306be9826c4a20d0",
+          "sha256": "d486275432cf53f464f219e75cf0585fc2505ff0093740a18f5cf29f3278671d",
+          "pixelSHA256": "95ee20378f7f595680f3aadd2a9bbac7fa2681fb483dfdc1d66510ae20d8b746",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2875672,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/164-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "8faf5fab8ded4a20dee10f046e8d4b5bba3bc09db6726b7fbe41c4b3ea89284a",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/164.svg",
+      "nativeMember": {
+        "file": "art/164.webp",
+        "sha256": "dd04d03e1a2c44c696f85e3c6818449061466f16c84faa48012c24fdd6ea4654",
+        "pixelSHA256": "60299db2f97370a75bc2c62731de349ba1d2351347f8017ae848cc03005dfc82",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 165,
+      "id": "baby-165-saiyan-power-deflection",
+      "name": "Saiyan Power Deflection",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-165-saiyan-power-deflection.svg",
+      "originalMasterSHA256": "bb99146c02d343b5dda5e2e1e5bcdb7c7c690fbf61afca1bb821417de519fce6",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-165-saiyan-power-deflection.svg",
+      "masterSHA256": "5d90c55ad754119c985cf0c864c09c75559ce086474bebc9e6c8450f97116cc4",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-165.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/165.png",
+      "sourceSHA256": "fb161e320b638196ea5df4475f463dacd35967e0a6c6e3a8bdeff8c1b1b96144",
+      "nativeArtSHA256": "66660e616f4c84f639b6f0b9c69ff651977cb58e5bcb95ee2029d6d065a53b8f",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-165-saiyan-power-deflection.webp",
+          "previous": "ae4ca4427abe2c21fcded85cea649820e18d43a55d8da3f2e4cdfb783ae676ae",
+          "sha256": "d7a15350230ed0e381b9f028e7f64161c7a599d50e9e9a2745e14f5b9dab2b8f",
+          "pixelSHA256": "dd4ea5090228833d3a0965689fd24a0f283c8e8615a75115a360c5dabaf6f44e",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 728190,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/165-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "d6e3762be9dbdf78abc8c8bb2ca3a143a7d55da3c90130b860f5fbead156765e",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-165-saiyan-power-deflection.webp",
+          "previous": "01700c1087402a0eb235c887c8297a86f5600b8b3b4e15ef36feebc112a7ae3c",
+          "sha256": "72f897abf5df43318bd78d36cde6aee642d0933a14e8d1514d99f05acf8a65b1",
+          "pixelSHA256": "4b13e4882ae47c13bdccf9edf5f56f5fd30c55700950a5ff5f6d2f998b5f0caf",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2907753,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/165-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "52a0f0fad279f7c0d944e3672616eb6c5dfa4ff1037d135fc361bfc680b3e73a",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/165.svg",
+      "nativeMember": {
+        "file": "art/165.webp",
+        "sha256": "27e10f5bef9fb9cd96b385c1430d99f8ed339371e08af285e29ec5d0deb0d321",
+        "pixelSHA256": "0b049fc36db33b63a68f8520805c1b3d0fa44260f49edd26f63dfacda5a4f9f1",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 166,
+      "id": "baby-166-saiyan-spirit-shock",
+      "name": "Saiyan Spirit Shock",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-166-saiyan-spirit-shock.svg",
+      "originalMasterSHA256": "558e331db7b4b47606491339adf9ebe4cf43dd6768b91b0073a8b0fd694bbe9e",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-166-saiyan-spirit-shock.svg",
+      "masterSHA256": "991a76ec629d0b895a856515edd8999ec6828b080f0ec9a190ada2b5ee3469f8",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-166.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/166.png",
+      "sourceSHA256": "f313e42753ac2e0a5b42d9013b24ed72ca6dd69198fdb2781026ef7148120a07",
+      "nativeArtSHA256": "62b3ec4372227fa236d905c4b025f3b8a54cf7b1af6ce42902384a1906fb8264",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-166-saiyan-spirit-shock.webp",
+          "previous": "0e0c82bdd404de8a850d40309f48a22f50bfe95fc917d1af01baa2b35f2124d9",
+          "sha256": "a8fe18464a98ba221981d30bb88e84b1f6e51ef6546138c1739919338d1e0a4f",
+          "pixelSHA256": "08cdce838635d22264a78c13fb819add4d0254169d63d61674b71ac74e71bfcf",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 716487,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/166-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                852
+              ],
+              "sha256": "282a125aacc183cbe0f0989174b367fb9419ae0eb381e15ae042f88049f6a135",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-166-saiyan-spirit-shock.webp",
+          "previous": "847f637a6fac5a8a2a2f21a40103a8d6add04697fe716732e69823ed274b5dcd",
+          "sha256": "929ed8b0ff13764e847d0554d975d22c2fc72e2c3b43fc9672c47be158559629",
+          "pixelSHA256": "3497b47e9a3671e76399edfabdd7a12069fa2cc19f581b160821688849271ef1",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2867239,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/166-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                1703
+              ],
+              "sha256": "631e3a9e412605066296206a23b1cdb2a902bf619c487d7d301c254a1ff5dc34",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/166.svg",
+      "nativeMember": {
+        "file": "art/166.webp",
+        "sha256": "1fea32e4934520ee60634cf43be1cb2cc781e55eb71569b323b2e4206ff8e677",
+        "pixelSHA256": "d2930e8558fe2c54b17125a4ba48e3de1245ea08d8fe058f0d28fa1bb95cf2ad",
+        "encoding": "scale",
+        "bounds": null
+      }
+    },
+    {
+      "number": 180,
+      "id": "baby-180-black-geezer-patrol",
+      "name": "Black Geezer Patrol",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-180-black-geezer-patrol.svg",
+      "originalMasterSHA256": "b83b51216d17520665c0e4a97f3a077fe9c5edb3731d720a701a658e5767e5c7",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-180-black-geezer-patrol.svg",
+      "masterSHA256": "7735f3cd69b7fcf8378b1199c84b45b0d9c7ee3614ac89e4f3ddd28af2a2608f",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-180.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/180.png",
+      "sourceSHA256": "3261fcd039d8d9edfe48debf650808e644b1c7c2430612676040a23d370a2a00",
+      "nativeArtSHA256": "f08b4e90d70fef56e67d401bd53b285d60ba6d0e23b50d69a2639b347f9d2121",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-180-black-geezer-patrol.webp",
+          "previous": "d44dc1c4fd4d62b1ac8679a1784e3164d052bb695571d54180a9f585b81208a3",
+          "sha256": "7448ba01ea3fbab4cae651e199f39a36a302460bb92bf07d1a2efdfe14f6eb61",
+          "pixelSHA256": "b504b33a2cf084e788c9c78c693ecc1dd5fcab658478c8f98f9fed43f9f79740",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 105833,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            14,
+            146,
+            1047,
+            297
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/180-1-art.delta",
+              "bounds": [
+                14,
+                146,
+                1047,
+                297
+              ],
+              "sha256": "2adba224080f3a46fa8c557b4ec1ff7669c24f613f507e3b4672f9b89a293b1b",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-180-black-geezer-patrol.webp",
+          "previous": "41f2d0780181d4282b069dd602d475ce5bbd6542b1996b0b4b1df0db4d1c77c9",
+          "sha256": "6b8473d4fd3364c0211e73802f9c6e5a740445242a6047c49cd72712e4b457b8",
+          "pixelSHA256": "978fde65b5f8280e845cf8a56c35bf640970d6b672b4e72e8ffacf0da8aa3092",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 421945,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            29,
+            292,
+            2093,
+            594
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/180-2-art.delta",
+              "bounds": [
+                29,
+                292,
+                2093,
+                594
+              ],
+              "sha256": "e25360ac3bf9ecf7e76cdd7560d0dc8ba82fe9212fa965ddfba124c7495f545c",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/180.svg",
+      "nativeMember": {
+        "file": "art/180.delta",
+        "sha256": "98eaaf62a47d015ec06b85ee54f16c8cd62d50995a1f3bb3ec45d8c8cbadbc3a",
+        "pixelSHA256": "14838aefff491922128f11113dec2b2ce40d5e65be140379b3693511587ef08d",
+        "encoding": "original-delta",
+        "bounds": [
+          0,
+          0,
+          2066,
+          302
+        ]
+      }
+    },
+    {
+      "number": 182,
+      "id": "baby-182-black-leadership-drill",
+      "name": "Black Leadership Drill",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-182-black-leadership-drill.svg",
+      "originalMasterSHA256": "96799bceb567be474dff7b2570f6895686e0aca5fd426fd455d7ff43583d22a6",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-182-black-leadership-drill.svg",
+      "masterSHA256": "33e56a23a149012495a88bde4d34f5dd27565aaa26dd972cd5ec6086250c42f9",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-182.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/182.png",
+      "sourceSHA256": "424f85d97575eeb2928b358dc6f325d2161d1badea18f444865ceb8b8ed8bd5a",
+      "nativeArtSHA256": "9b21373be5219a6ceca985dc1856d1813a53933174a9b7fa389a4d5973f4c913",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-182-black-leadership-drill.webp",
+          "previous": "9278d2e30b8fd48de5629630ade5b911364e3176d14bd68b20a35abb256e779c",
+          "sha256": "42814bd8b00dad36f4d12128e35bd07b7ce06ce0d4a11f372dac7131f5496a6e",
+          "pixelSHA256": "9d488682cbe7ab32f24bade2674e7df780e91e010ef48fb4fd8e452040827116",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 85288,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            488,
+            268,
+            882,
+            522
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/182-1-art.delta",
+              "bounds": [
+                488,
+                268,
+                882,
+                522
+              ],
+              "sha256": "c2a0782e05b523e1a8198fb28adc689261825363b67147683a93eec4a8c1cb4d",
+              "mode": "native-delta"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-182-black-leadership-drill.webp",
+          "previous": "09afa158f75935f857ea044e7640a868122a15d496f39f61320cf6d5b61f90b1",
+          "sha256": "91205f3e91f59dcf72563c30e386ed3c04333e01cce92b17d61f28c1750664a7",
+          "pixelSHA256": "61d31fc3fe8c1bd7f868c888387a3b76b7dd334ff321f71a65c07b4f8bcdc4da",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 340122,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            977,
+            536,
+            1764,
+            1044
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/182-2-art.delta",
+              "bounds": [
+                977,
+                536,
+                1764,
+                1044
+              ],
+              "sha256": "e044e82daf4300c101637e284ff6296ed97347d66f7c6fa356e65fb0405dd648",
+              "mode": "native-delta"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/182.svg",
+      "nativeMember": {
+        "file": "art/182.delta",
+        "sha256": "c0e14c8bbfb82d3860d6712a0894346e467d61377a82192daef080b7c80b6db6",
+        "pixelSHA256": "433d78f0c5448ec2415408c45ed2b74717d3432b5a8bcf5035be66dd10cc8bbe",
+        "encoding": "original-delta",
+        "bounds": [
+          949,
+          244,
+          1736,
+          752
+        ]
+      }
+    },
+    {
+      "number": 187,
+      "id": "baby-187-black-science-mastery",
+      "name": "Black Science Mastery",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-187-black-science-mastery.svg",
+      "originalMasterSHA256": "7a630b041d7032d57a64a2f946e8643b71abe20091a8fd0ea9dfa71ab0a416c1",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-187-black-science-mastery.svg",
+      "masterSHA256": "a0e5a2c04741da4794d51ff24285f0ef7a2104b2f026a78436dc623ee4d8c232",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-187.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/187.png",
+      "sourceSHA256": "34a3d0eaf3a6a1025a4ef4e43bba2c08bec06f97569914da1112fb45839be7b9",
+      "nativeArtSHA256": "3d8528e16feeb7a9c4f77161cff64f8396322bb843582d4903fcd863100b73c2",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-187-black-science-mastery.webp",
+          "previous": "f36e193b043c03a4bff8f822f5060fa9218b70082b039b3b142a9ec993bb5459",
+          "sha256": "3b8d329e384447170f697f23ef875d0d428323d8dfb86998f0ff8af10b8bfd03",
+          "pixelSHA256": "bf9b9a1ea6dc7c3ece3e1d6069016a215e6f4f4e4f00ef64eb9b2b8c59a16ee8",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 588021,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            18,
+            148,
+            1041,
+            850
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/187-1-art.webp",
+              "bounds": [
+                18,
+                148,
+                1041,
+                850
+              ],
+              "sha256": "054b7487771c311efafeb03d530bdc2a15cb76b3f9fba5c67e568119c4666d34",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-187-black-science-mastery.webp",
+          "previous": "a9a308ecca04c0d1991635087ace9993033bac0161e40ed4888d00ecbda97f1c",
+          "sha256": "faafe3e2ca1331bdf18640a90478ef4a38cb1bbbb985022548c4b6940e1d5cd4",
+          "pixelSHA256": "c6719e75ce5dcbb9e63f1597d4cd7ca12b9d98f5b9e9703ba6469f9d225476d6",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2353680,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            36,
+            296,
+            2082,
+            1700
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/187-2-art.webp",
+              "bounds": [
+                36,
+                296,
+                2082,
+                1700
+              ],
+              "sha256": "cbaeb8654db535e4ffeef552ad576167b41830020edf64eca5125d33c64ddd34",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/187.svg",
+      "nativeMember": {
+        "file": "art/187.webp",
+        "sha256": "56c017730526d30ae9315b340ffe65b4a6d6aab8770c3e860b0d4e5a1c8623cd",
+        "pixelSHA256": "a6d2f42253068e1c9a525e5e3a8c3b1ecf008e84131584700e80bb5a58f8cf01",
+        "encoding": "full",
+        "bounds": null
+      }
+    },
+    {
+      "number": 188,
+      "id": "baby-188-black-energetic-mastery",
+      "name": "Black Energetic Mastery",
+      "originalMaster": "tools/card-templates/v3/baby-151-200/native/masters/baby-188-black-energetic-mastery.svg",
+      "originalMasterSHA256": "a453f2c39133755fdf8b3b94d4e2e07d59c7ec320aeb401776e3a9f9bc7b80f9",
+      "master": "tools/card-corrections/v3-gt-baby-batch-02-review/masters/baby-188-black-energetic-mastery.svg",
+      "masterSHA256": "b232340ac61e1c6ca76db4bbeac715778447564c450eb95172ac78c848c44dd9",
+      "originalArt": "tools/card-templates/v3/baby-151-200/native/assets/art-188.png",
+      "illustration": "tools/card-corrections/v3-gt-baby-batch-02-review/art/188.png",
+      "sourceSHA256": "da93198bc9c0584b5643df163714e5dbde140b807117ab01b88823c738292d7d",
+      "nativeArtSHA256": "23611cda1a299f7380ceff60586ea7447d6d41e6fb72338c25be6735bdcb7863",
+      "typeChange": null,
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-188-black-energetic-mastery.webp",
+          "previous": "a329e68c25462dcd9d8fd39ce784d777c8590f1d90acafefeb448b4d4680a473",
+          "sha256": "a7607f757385d9dcfb7e0da4724a68e0b3c7d459225b667c087e227bcd9445d2",
+          "pixelSHA256": "0228374fa2fa72bdee0b9f9d9690583dc64f7ba597db06909e8ea1301a6fb3cf",
+          "width": 1060,
+          "height": 1484,
+          "changedPixels": 586211,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            18,
+            148,
+            1041,
+            850
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/188-1-art.webp",
+              "bounds": [
+                18,
+                148,
+                1041,
+                850
+              ],
+              "sha256": "73ece610773e0042d3348662987d0767000bf4a94a1b23fe92344b79c99310cc",
+              "mode": "literal"
+            }
+          ]
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-188-black-energetic-mastery.webp",
+          "previous": "6f2d50d872c0026771f994d1991e8d1c4abe78c25913b6719d854d7fb752f7cc",
+          "sha256": "d1fdb607839d19213c3d27e2f951895d65e2c36f42d10346415b59df2da695a3",
+          "pixelSHA256": "08c202cb9ea47ca9b5e18fc31096d8cb1a098fdc6191b4e02557f3ad195474d4",
+          "width": 2120,
+          "height": 2968,
+          "changedPixels": 2343039,
+          "changedOutsideReviewedAreas": 0,
+          "bounds": [
+            36,
+            296,
+            2082,
+            1699
+          ],
+          "baselineAgreement": 1.0,
+          "patches": [
+            {
+              "file": "patches/188-2-art.webp",
+              "bounds": [
+                36,
+                296,
+                2082,
+                1699
+              ],
+              "sha256": "2434b341f264266bb7aea0a84946928e202315b1782b9528b0da8fc60bddeb6f",
+              "mode": "literal"
+            }
+          ]
+        }
+      ],
+      "masterMember": "masters/188.svg",
+      "nativeMember": {
+        "file": "art/188.webp",
+        "sha256": "cc627e93599c06e220f4f612feb8f2f19761686cc75dc505453aad0df13da0bb",
+        "pixelSHA256": "ed0346729878d1de01041c99f6ad8d296c3f61a85bcc2c69b84a759dd94ed56a",
+        "encoding": "scale",
+        "bounds": null
+      }
+    }
+  ]
+}

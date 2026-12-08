@@ -1,0 +1,847 @@
+{
+  "cards": 35,
+  "images": [
+    {
+      "path": "public/assets/cards/baby-008-blue-concentrated-blast.webp",
+      "pixels": 728173,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "5db746b04b77db9cbf4b249d747d983b897ebe9c255febf0290d1a76a0e119ee"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-008-blue-concentrated-blast.webp",
+      "pixels": 2907883,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "23545be1cc16d581941924f85f0fbf216bdc1906b30b76fcadc110040ea6b991"
+    },
+    {
+      "path": "public/assets/cards/baby-009-orange-close-guard.webp",
+      "pixels": 725778,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "87208bbf855ee57f29e6f51d2cb8d50a9ea05297c4e62b8fcc9726d98dc3e757"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-009-orange-close-guard.webp",
+      "pixels": 2902916,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "1fce533645b3e636f51234c17a9f673f216476594044ffd4a176c5e9f3b9e75b"
+    },
+    {
+      "path": "public/assets/cards/baby-015-black-combat-defense.webp",
+      "pixels": 737010,
+      "bounds": [
+        14,
+        146,
+        1047,
+        926
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "7aa67ac34196a323ded3285cc82e06be90cfb7d66b999e697786589d49d1a8e7"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-015-black-combat-defense.webp",
+      "pixels": 2942980,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ed77cb8eabe6e00cf6d01da5847c686f68ca11e9f0018275cb2e8edb2f7ac903"
+    },
+    {
+      "path": "public/assets/cards/baby-023-black-robot-wallop.webp",
+      "pixels": 726038,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "34615651a7532b306ef5812e9bb821705b36e6c2cb84eb73cbdc61e7277122b6"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-023-black-robot-wallop.webp",
+      "pixels": 2903704,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "76ec0a82d5915eacfd620a9686388dd87d712310523106248e958d9ce4c8e866"
+    },
+    {
+      "path": "public/assets/cards/baby-027-black-torso-shift.webp",
+      "pixels": 719733,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e8d5ec8a2f6a32f99d3a7963ac46b593ff80ddf32fc7e02cc5499949aec67f84"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-027-black-torso-shift.webp",
+      "pixels": 2889648,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "a79c1269b2bcd8125c10ad7deeb4a1e97a6f9ba4862c2698b3a301ce06348fef"
+    },
+    {
+      "path": "public/assets/cards/baby-033-blue-full-defense.webp",
+      "pixels": 727754,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "80a3f8a84a5bd16d2de88789742eec283b838b16d24da4f83e69ed76336f85f2"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-033-blue-full-defense.webp",
+      "pixels": 2908712,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ec03a90d596bb5ca72925fba5a23ce5005995436e67953d31517852c38c09cc4"
+    },
+    {
+      "path": "public/assets/cards/baby-040-elevation.webp",
+      "pixels": 734850,
+      "bounds": [
+        14,
+        146,
+        1047,
+        926
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "fb184c4d46635403e58b2263206b63594b0b6b9fc9133941a80226212de4f421"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-040-elevation.webp",
+      "pixels": 2907027,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "21d64740449c21d3eaa1fd97e886008c66d49ccc24ec3cc144a7400c34f569d3"
+    },
+    {
+      "path": "public/assets/cards/baby-041-energy-overload-drill.webp",
+      "pixels": 724975,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "483a9815217841848ee30abef5bdd02edd00464194834eba9a48096b3486aabe"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-041-energy-overload-drill.webp",
+      "pixels": 2903400,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "b798feeb5697276fa84873881fc19b57b93f6bf7183f1ec354ea1d4be7dc1612"
+    },
+    {
+      "path": "public/assets/cards/baby-042-fiesta-pan.webp",
+      "pixels": 642342,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "4f9822c77096e1786902136fde2bbd7a61745fe0dc394edd72896b21bcc0e846"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-042-fiesta-pan.webp",
+      "pixels": 2559740,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "3cf97bd5eaccb288d3aea8558ed981e472e95eb4aefecead0dad1b91a36b0d99"
+    },
+    {
+      "path": "public/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp",
+      "pixels": 635298,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ae1c9070257bf62a044c6aaa86034dabd82e0ccf007d869f50816eeb2d4dec5d"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp",
+      "pixels": 2556260,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "a9157cda8b3537df5895277c060d3300ea9186cfd78178f62493a1fdc398a7f7"
+    },
+    {
+      "path": "public/assets/cards/baby-046-goku-s-chin-break.webp",
+      "pixels": 645519,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "f11a8dd7a2bcb75277805bf6b4fff1d3cf67713635f4086d6d4c6728417d899b"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-046-goku-s-chin-break.webp",
+      "pixels": 2574020,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e1ce06240cea4cac65f3f6a2e0ce3a7a04290ef6e60b48278c480965e11c88fc"
+    },
+    {
+      "path": "public/assets/cards/baby-051-orange-blurred-movement.webp",
+      "pixels": 703258,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "2e1837ad8a8253a803e91acb29486234db5df17e993a4c4365cfb7f6a8e5dffd"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-051-orange-blurred-movement.webp",
+      "pixels": 2834418,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "96347457a29661a11a233744b82361d190c800e70fe4d30aeda73ddcedb89b2d"
+    },
+    {
+      "path": "public/assets/cards/baby-055-orange-ducking-resistance.webp",
+      "pixels": 716276,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "6e2e196aba5f8e6d162b44a0cd1334ae5cedde82a96e46480a4073e5ecac4101"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-055-orange-ducking-resistance.webp",
+      "pixels": 2861382,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "7a2f75a149e0eef380c76389264d8d34e6db44795d4e002ea6925aa9f780ca6c"
+    },
+    {
+      "path": "public/assets/cards/baby-064-pan-s-anger-strike.webp",
+      "pixels": 642279,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9e3c776bfe5cebeba9a52f8bac662f07a2a934c02cd624e66da1989f21bd2bce"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-064-pan-s-anger-strike.webp",
+      "pixels": 2559786,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "dd3943d09510e36d410cbabf49d54017afdc6eb68f558863fadf96f63ef7b517"
+    },
+    {
+      "path": "public/assets/cards/baby-072-red-headbutt.webp",
+      "pixels": 727179,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e8eb17399185ce420b0cae19ca16ba858caa19a6f8930d377c8fbe583f99d9bd"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-072-red-headbutt.webp",
+      "pixels": 2903270,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "fcebb8166f6dc18ec19a3ef135e235acb1705485592c16b220f0e1ac6e7c464e"
+    },
+    {
+      "path": "public/assets/cards/baby-093-strengthened-ki-drill.webp",
+      "pixels": 726232,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9279196bfb39151b16d477a1d67d6affa0b367488b97748fb9fefc747a93024f"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-093-strengthened-ki-drill.webp",
+      "pixels": 2902007,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e31b5cd969ca452ddbd7424419135c8513f94dd5ae1dd158976f4467bfd4b062"
+    },
+    {
+      "path": "public/assets/cards/baby-097-uub-s-blitz.webp",
+      "pixels": 585160,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "917e6dd89537232e1c01214e2269aa8aaefa615e5ed6f00b73b797485456306a"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-097-uub-s-blitz.webp",
+      "pixels": 2381556,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "df7539901403721ee61be90e3387042dce0688e23d716e8355e60f2f5a67f693"
+    },
+    {
+      "path": "public/assets/cards/baby-107-black-covert-operations-drill.webp",
+      "pixels": 725486,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "be4716230dfea6288bb6ef9981601c4efb8662f5998b8f586277c512765dc0a3"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-107-black-covert-operations-drill.webp",
+      "pixels": 2898476,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "7b6af34d0088be2195c28566907d2f06e395bbae7663b815d591a3df215b6840"
+    },
+    {
+      "path": "public/assets/cards/baby-111-black-rising-knee.webp",
+      "pixels": 702266,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "ddcacfb8085e946db3b09e8a11f88e9afef9692dda99e345e3dba099fc796932"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-111-black-rising-knee.webp",
+      "pixels": 2825868,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "34517bb714849a9cfc38e1c6e86c255e7518275655a2b191ce972b5c6ffc1581"
+    },
+    {
+      "path": "public/assets/cards/baby-119-blue-imminent-destruction.webp",
+      "pixels": 379843,
+      "bounds": [
+        14,
+        260,
+        1047,
+        636
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "11d5667b44af04d34be53c11d837c0781bc089f487fa76780477a4fa6e6bd843"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-119-blue-imminent-destruction.webp",
+      "pixels": 1524168,
+      "bounds": [
+        29,
+        520,
+        2093,
+        1272
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e52a82e533244fff29ca57ff920bbce0f3dda34f334a7048cbf157477fb61009"
+    },
+    {
+      "path": "public/assets/cards/baby-124-bulla.webp",
+      "pixels": 573266,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "de19a49ff0875a09d10fea7ecd4e057a5f1819335695b1d9fe816672b0ff29b6"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-124-bulla.webp",
+      "pixels": 2284746,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "05955c3bcd08ff42fcbc296f5ac390fa016c355a6534f3c78152dd8bbba8ee2d"
+    },
+    {
+      "path": "public/assets/cards/baby-126-dr-myuu-s-destiny.webp",
+      "pixels": 24974,
+      "bounds": [
+        15,
+        547,
+        249,
+        849
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "c6f771c1df8951f764a96229d79f322d2b1cd5e4cb33fb028d0be2aa82505efd"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp",
+      "pixels": 109186,
+      "bounds": [
+        29,
+        1094,
+        498,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "bee0867444eb1a49054fba0b19f7a15fd1204d6fce6293a5201c2e392bef5c57"
+    },
+    {
+      "path": "public/assets/cards/baby-134-goten.webp",
+      "pixels": 570506,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "df2607cdb5285dd551edda60f37359e50e3b19dc3d49d08bdede082b31bb5b7a"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-134-goten.webp",
+      "pixels": 2271535,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "7de8b44ef56b3c29def2141a65349f2e483582f69ab12a5d9ccae756e9bc68d1"
+    },
+    {
+      "path": "public/assets/cards/baby-138-mai.webp",
+      "pixels": 578181,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "1b92d1c60a47e16dfd92effcd12d48d1f31ab226da8e01ce45967c51c89ce3d0"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-138-mai.webp",
+      "pixels": 2300512,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "4f1dc5124c44287864adf55db2bf0918815dc9c1a3ee338ee5fe88919fc7f711"
+    },
+    {
+      "path": "public/assets/cards/baby-140-majin-buu-the-cherub.webp",
+      "pixels": 576425,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "15173926fbff58d9675899bbca81b1d013ede0acb807e87333e8acd9f716c825"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-140-majin-buu-the-cherub.webp",
+      "pixels": 2293753,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "4e1476935fd68daaa0099c323da449e96b89cd81839c455169051df7f37ef85c"
+    },
+    {
+      "path": "public/assets/cards/baby-142-orange-effective-illusion.webp",
+      "pixels": 728213,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "4c057f4b2e434e7fe217ec65e87f8c760e792a7240f5e287c80d128af5c45f64"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-142-orange-effective-illusion.webp",
+      "pixels": 2906617,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "97adfd1a778425e5aafe20c3b83ed6623b28e86d0d1485fb6932d0f2c3d4bef0"
+    },
+    {
+      "path": "public/assets/cards/baby-143-orange-fierce-discharge.webp",
+      "pixels": 698872,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "91b979f9e3adffd9221e504ccfe0dbea38bbe16b9bc6d92d39aa53691691d9aa"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-143-orange-fierce-discharge.webp",
+      "pixels": 2820659,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "e37ac7bb6a1430a5cece9fe3c371235fb1e6bc34b8f023be15f0c9aead248796"
+    },
+    {
+      "path": "public/assets/cards/baby-151-red-anticipation.webp",
+      "pixels": 713261,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "b318f29004992d5ef1a371f0625a9f2d15c99ad2359b721000599c299827eb26"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-151-red-anticipation.webp",
+      "pixels": 2851028,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "266c9fb3de1e722442278176829d2932b69f4a0553a7e34310932f4e68755745"
+    },
+    {
+      "path": "public/assets/cards/baby-164-saiyan-planet-explosion.webp",
+      "pixels": 718840,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "c38de615c15acc506c777bf5e5f9198591d8b26273f3228b04df33183dfdc566"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp",
+      "pixels": 2875672,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "95ee20378f7f595680f3aadd2a9bbac7fa2681fb483dfdc1d66510ae20d8b746"
+    },
+    {
+      "path": "public/assets/cards/baby-165-saiyan-power-deflection.webp",
+      "pixels": 728190,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "dd4ea5090228833d3a0965689fd24a0f283c8e8615a75115a360c5dabaf6f44e"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-165-saiyan-power-deflection.webp",
+      "pixels": 2907753,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "4b13e4882ae47c13bdccf9edf5f56f5fd30c55700950a5ff5f6d2f998b5f0caf"
+    },
+    {
+      "path": "public/assets/cards/baby-166-saiyan-spirit-shock.webp",
+      "pixels": 716487,
+      "bounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "08cdce838635d22264a78c13fb819add4d0254169d63d61674b71ac74e71bfcf"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-166-saiyan-spirit-shock.webp",
+      "pixels": 2867239,
+      "bounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "3497b47e9a3671e76399edfabdd7a12069fa2cc19f581b160821688849271ef1"
+    },
+    {
+      "path": "public/assets/cards/baby-180-black-geezer-patrol.webp",
+      "pixels": 105833,
+      "bounds": [
+        14,
+        146,
+        1047,
+        297
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "b504b33a2cf084e788c9c78c693ecc1dd5fcab658478c8f98f9fed43f9f79740"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-180-black-geezer-patrol.webp",
+      "pixels": 421945,
+      "bounds": [
+        29,
+        292,
+        2093,
+        594
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "978fde65b5f8280e845cf8a56c35bf640970d6b672b4e72e8ffacf0da8aa3092"
+    },
+    {
+      "path": "public/assets/cards/baby-182-black-leadership-drill.webp",
+      "pixels": 85288,
+      "bounds": [
+        488,
+        268,
+        882,
+        522
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "9d488682cbe7ab32f24bade2674e7df780e91e010ef48fb4fd8e452040827116"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-182-black-leadership-drill.webp",
+      "pixels": 340122,
+      "bounds": [
+        977,
+        536,
+        1764,
+        1044
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "61d31fc3fe8c1bd7f868c888387a3b76b7dd334ff321f71a65c07b4f8bcdc4da"
+    },
+    {
+      "path": "public/assets/cards/baby-187-black-science-mastery.webp",
+      "pixels": 588021,
+      "bounds": [
+        18,
+        148,
+        1041,
+        850
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "bf9b9a1ea6dc7c3ece3e1d6069016a215e6f4f4e4f00ef64eb9b2b8c59a16ee8"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-187-black-science-mastery.webp",
+      "pixels": 2353680,
+      "bounds": [
+        36,
+        296,
+        2082,
+        1700
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "c6719e75ce5dcbb9e63f1597d4cd7ca12b9d98f5b9e9703ba6469f9d225476d6"
+    },
+    {
+      "path": "public/assets/cards/baby-188-black-energetic-mastery.webp",
+      "pixels": 586211,
+      "bounds": [
+        18,
+        148,
+        1041,
+        850
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "0228374fa2fa72bdee0b9f9d9690583dc64f7ba597db06909e8ea1301a6fb3cf"
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-188-black-energetic-mastery.webp",
+      "pixels": 2343039,
+      "bounds": [
+        36,
+        296,
+        2082,
+        1699
+      ],
+      "changedOutsideReviewedAreas": 0,
+      "pixelSHA256": "08c202cb9ea47ca9b5e18fc31096d8cb1a098fdc6191b4e02557f3ad195474d4"
+    }
+  ],
+  "encodingDifferencesFromPackage": [],
+  "nativeMastersWithResolvedDependencies": 35
+}

@@ -1,0 +1,534 @@
+[
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/before/package.json",
+    "before_encoding": "raw",
+    "before_sha256": "0da0f06dbb5a39032e8f9367bbe5b8bc013b204e9b9155258c63f3d468315b20",
+    "after_sha256": "2645837291bbb31cf44430bbcd909c5f592c8bbb0a4b3e4a35ab53c8d0521111"
+  },
+  {
+    "path": "public/assets/cards/baby-008-blue-concentrated-blast.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/91c8c883df5578e490065fc7a0b64d6f7d5f1becd1c6dadd7ecbc72a0537e1be.webp",
+    "before_encoding": "raw",
+    "before_sha256": "91c8c883df5578e490065fc7a0b64d6f7d5f1becd1c6dadd7ecbc72a0537e1be",
+    "after_sha256": "c4fbcc6b4607b2d4bd688b6ff1bee2cdb17625a1e54e24eff47bb1f6dfdcc71b"
+  },
+  {
+    "path": "public/assets/cards/baby-009-orange-close-guard.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/4cd992be0e0e980ccb2b5382d9c6c2d110357e3d828cfd8206bc27bfd176c676.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4cd992be0e0e980ccb2b5382d9c6c2d110357e3d828cfd8206bc27bfd176c676",
+    "after_sha256": "df8f0ea58e8fea7181e1e3ae00600a3895a00ea8d249d72316db5272d9300296"
+  },
+  {
+    "path": "public/assets/cards/baby-015-black-combat-defense.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/db3294370a6f1be38701bc13c4c3a6f3674f7c9600e303249a5829d50fe1f8c0.webp",
+    "before_encoding": "raw",
+    "before_sha256": "db3294370a6f1be38701bc13c4c3a6f3674f7c9600e303249a5829d50fe1f8c0",
+    "after_sha256": "c4072846b4f24012a0da62a8b2d1559953259cddccce828ba33b8548531ab723"
+  },
+  {
+    "path": "public/assets/cards/baby-023-black-robot-wallop.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/5cb87dd93200a74f3ca60d8a8da7665de553c10af3e415143782bc6426c8ce8f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5cb87dd93200a74f3ca60d8a8da7665de553c10af3e415143782bc6426c8ce8f",
+    "after_sha256": "d5975b1713e0cd8ff4f9b6151a800edd43df610df7a393c69998d973f924d132"
+  },
+  {
+    "path": "public/assets/cards/baby-027-black-torso-shift.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/01a0dfc29fccc090949d2620da8ba7582d62e772909a0a560e94c022df691332.webp",
+    "before_encoding": "raw",
+    "before_sha256": "01a0dfc29fccc090949d2620da8ba7582d62e772909a0a560e94c022df691332",
+    "after_sha256": "19a556d44d248a4dac6e3ef3c0a61363000aa58745d6967652454f5d1572cdd9"
+  },
+  {
+    "path": "public/assets/cards/baby-033-blue-full-defense.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/9ffbc129db4d81c01db8f0f80e62ea7cce04408128311e65a017824004ab5bb1.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9ffbc129db4d81c01db8f0f80e62ea7cce04408128311e65a017824004ab5bb1",
+    "after_sha256": "91d9703a760417746e8fe2f6d1070fa5871702409dfba26accc181c871d66e6b"
+  },
+  {
+    "path": "public/assets/cards/baby-040-elevation.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/84073cabcdd1854e65a64133aff3f02dff1a66df3df6401ca525330d99f42879.webp",
+    "before_encoding": "raw",
+    "before_sha256": "84073cabcdd1854e65a64133aff3f02dff1a66df3df6401ca525330d99f42879",
+    "after_sha256": "5cdfecfcf1dc0e2bbea44be1782ddefedffe532f6b03f10d384be60586158ddf"
+  },
+  {
+    "path": "public/assets/cards/baby-041-energy-overload-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/4b07d6c2d59e7bcc502c5ef703353ecadf6c986bc81588f7e8315927b0e1c809.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4b07d6c2d59e7bcc502c5ef703353ecadf6c986bc81588f7e8315927b0e1c809",
+    "after_sha256": "9fae8162a916a97c3465ef987f0420a47552b89c6b79dc3299c56b1340fd2597"
+  },
+  {
+    "path": "public/assets/cards/baby-042-fiesta-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/4eb658bd61a529209a74699b1beb20a9b1993b7e3aa17dfb293fbee9e45f9fb2.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4eb658bd61a529209a74699b1beb20a9b1993b7e3aa17dfb293fbee9e45f9fb2",
+    "after_sha256": "f3122608633237648cd3c10451f03d98077ac1268deb09bd7ced835ccd39067d"
+  },
+  {
+    "path": "public/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/9d9c2e5e0825ea884b813424121039f2ab8ad20c56c5e5d45fa729ea91e4829b.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9d9c2e5e0825ea884b813424121039f2ab8ad20c56c5e5d45fa729ea91e4829b",
+    "after_sha256": "507f1f8c5ea7cbc1e800833d95467485539f83e965dc37040a3d618ee3aad16e"
+  },
+  {
+    "path": "public/assets/cards/baby-046-goku-s-chin-break.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/2f2c9942e3d29bc3a26f7bdc9ce084883d34ed27f6de339ffc14a5122b446960.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2f2c9942e3d29bc3a26f7bdc9ce084883d34ed27f6de339ffc14a5122b446960",
+    "after_sha256": "0c7abda67e89dcfea076515bd9fd59bea1d62659a833184b82b9e575ab948ade"
+  },
+  {
+    "path": "public/assets/cards/baby-051-orange-blurred-movement.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/d1d19244dd39df6e299bea2cd1e22f12ade12e9a05730b35544dfb199bf4cdda.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d1d19244dd39df6e299bea2cd1e22f12ade12e9a05730b35544dfb199bf4cdda",
+    "after_sha256": "f0a25118981e1534e9a526930cc3e54c6493804585eae14870bac3b5da9647ea"
+  },
+  {
+    "path": "public/assets/cards/baby-055-orange-ducking-resistance.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/fdd44c7a2e9121904f89b82ded714b35aec683cac0456061e2e388cef16322bd.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fdd44c7a2e9121904f89b82ded714b35aec683cac0456061e2e388cef16322bd",
+    "after_sha256": "b680533e4c2f8435c1d1921ebcd8545d5775c3f04711d4e02a600bf5ae7ccc2b"
+  },
+  {
+    "path": "public/assets/cards/baby-064-pan-s-anger-strike.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/ed8ec5b3d5018cb855bd94833776ebe1011b7069fe8c3a7eb4f7efb718d3c3f5.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ed8ec5b3d5018cb855bd94833776ebe1011b7069fe8c3a7eb4f7efb718d3c3f5",
+    "after_sha256": "f7ed8ee1ecdc2331c656d739f1280093d34a42edaefcb85b88ad0279f9aac168"
+  },
+  {
+    "path": "public/assets/cards/baby-072-red-headbutt.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/da28a9e4df169269b0fbc02b21a1e3085b05011c02bdd422309ec1045289ae9b.webp",
+    "before_encoding": "raw",
+    "before_sha256": "da28a9e4df169269b0fbc02b21a1e3085b05011c02bdd422309ec1045289ae9b",
+    "after_sha256": "7d5840ac9da368ae68bf742504039b004767ca7e54cef1c396f289ed012ad3b2"
+  },
+  {
+    "path": "public/assets/cards/baby-093-strengthened-ki-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/2c7d40e9d95a1b9bc0e149869c04d6f1ed0beb0cf55d2ccdfef42e27c42331d4.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2c7d40e9d95a1b9bc0e149869c04d6f1ed0beb0cf55d2ccdfef42e27c42331d4",
+    "after_sha256": "7d8d4b5d19e1daa45bf0cc2cb9922962d81d4f12b97a3897c6939bcb74f57a5b"
+  },
+  {
+    "path": "public/assets/cards/baby-097-uub-s-blitz.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/78fa80e55074b4de724e341183cfd5d35231eeabec272af50e322520783da293.webp",
+    "before_encoding": "raw",
+    "before_sha256": "78fa80e55074b4de724e341183cfd5d35231eeabec272af50e322520783da293",
+    "after_sha256": "b55b62669ab860a2fb9fe1f13a6fb0a099973d45cbb732c34c444ed90285f98f"
+  },
+  {
+    "path": "public/assets/cards/baby-107-black-covert-operations-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/2fb9277ded847dcbc5831a4b89a8ceca863e59c959c1d29dfffbe2e46f8ee5c8.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2fb9277ded847dcbc5831a4b89a8ceca863e59c959c1d29dfffbe2e46f8ee5c8",
+    "after_sha256": "19781c4547ed7616f219546b85a6b4cecbad0eeb503a9a00ca96ab3da2e15a1e"
+  },
+  {
+    "path": "public/assets/cards/baby-111-black-rising-knee.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/0930674e0662ee57a4f71ee14c115d3dc53c9af449c030f57a9c558109a67696.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0930674e0662ee57a4f71ee14c115d3dc53c9af449c030f57a9c558109a67696",
+    "after_sha256": "40d6d113e468a97895dc13280b1a7b0fbb917d72f571c7498165eaf52b67ef5d"
+  },
+  {
+    "path": "public/assets/cards/baby-119-blue-imminent-destruction.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/75d56b31403bf41691399ce646e9fe33e615e1dc3ecddf1300900432fa8fbdd3.webp",
+    "before_encoding": "raw",
+    "before_sha256": "75d56b31403bf41691399ce646e9fe33e615e1dc3ecddf1300900432fa8fbdd3",
+    "after_sha256": "437c648bd471b365665d4f88cb0197db93ebcdf89dfbcbe9024874e5db4aadb0"
+  },
+  {
+    "path": "public/assets/cards/baby-124-bulla.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/1af51741468a2caa98fe92c528b3792ddf148eacb98d32531f48aab95c7c6cdf.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1af51741468a2caa98fe92c528b3792ddf148eacb98d32531f48aab95c7c6cdf",
+    "after_sha256": "229c338c69ad13bf47b4d86f555a1cd755fddeb62e354cb855310f1b746284be"
+  },
+  {
+    "path": "public/assets/cards/baby-126-dr-myuu-s-destiny.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/13dfeec2cd4af3acb3eb740a0f011d599a9fefebe85062ba7284af682565b24d.webp",
+    "before_encoding": "raw",
+    "before_sha256": "13dfeec2cd4af3acb3eb740a0f011d599a9fefebe85062ba7284af682565b24d",
+    "after_sha256": "8bde48fed7bef9419aa57796d05b6b2a359e48e0fd700e49da2d82590511cd0a"
+  },
+  {
+    "path": "public/assets/cards/baby-134-goten.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/f9a1a558e959d40378468744eb26a9e575c8496ab008f793cf7cc591f6673611.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f9a1a558e959d40378468744eb26a9e575c8496ab008f793cf7cc591f6673611",
+    "after_sha256": "0041512fb284a4860e3dfed6ff2cf9345fcfdad1a47dba2e53c3928d5c04584e"
+  },
+  {
+    "path": "public/assets/cards/baby-138-mai.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/1a42affe8f50ba5440c13cda6e046e1a4f0ac95de6f57036af53d6f22a0cc849.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1a42affe8f50ba5440c13cda6e046e1a4f0ac95de6f57036af53d6f22a0cc849",
+    "after_sha256": "cf92f95c80f0e52f7beb5bba7e6d4bc82657182fc25754bb9764d3feb3aa0cca"
+  },
+  {
+    "path": "public/assets/cards/baby-140-majin-buu-the-cherub.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/68366b986dc965d29acfd10b3234802de84552a5c071ce3c958ca93eb9c74902.webp",
+    "before_encoding": "raw",
+    "before_sha256": "68366b986dc965d29acfd10b3234802de84552a5c071ce3c958ca93eb9c74902",
+    "after_sha256": "eaa1d091c712bb405858e4bbe2f856f09e1752f49b4d6d522595ce03c389fe67"
+  },
+  {
+    "path": "public/assets/cards/baby-142-orange-effective-illusion.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/c620f1598082d29f224021c13670e84ae214ba647f62064b1505b01993c8619a.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c620f1598082d29f224021c13670e84ae214ba647f62064b1505b01993c8619a",
+    "after_sha256": "54f99bdeb13e9449c3142c31e874e4f68b91317b5d47347fcb9559586b93c5cd"
+  },
+  {
+    "path": "public/assets/cards/baby-143-orange-fierce-discharge.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/3fa602994cb4c91fba5c58c08b6d2ee8a0d4b197409329d9a2ec0ebbe4a4fabc.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3fa602994cb4c91fba5c58c08b6d2ee8a0d4b197409329d9a2ec0ebbe4a4fabc",
+    "after_sha256": "004ff871b2dfcb188d94c3218f931e271228d67b9fa3cc9d65da3305970a4a61"
+  },
+  {
+    "path": "public/assets/cards/baby-151-red-anticipation.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/a94faa92849b2f912098466b40460bb71a85611f85b92bcc542a30c8be3cb041.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a94faa92849b2f912098466b40460bb71a85611f85b92bcc542a30c8be3cb041",
+    "after_sha256": "72b7a43aa0e92c7a0a1dce9e322e515019af7676ece283a03eeddd4d46479f69"
+  },
+  {
+    "path": "public/assets/cards/baby-164-saiyan-planet-explosion.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/3de188273743df7c6c8aa8b15194be9fa53d91af7d3259c0b966c2a67d5d58e1.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3de188273743df7c6c8aa8b15194be9fa53d91af7d3259c0b966c2a67d5d58e1",
+    "after_sha256": "d917fab488fe57b983acd8c1c067f7162479252b7da0903a167eda7441a9bef7"
+  },
+  {
+    "path": "public/assets/cards/baby-165-saiyan-power-deflection.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/ae4ca4427abe2c21fcded85cea649820e18d43a55d8da3f2e4cdfb783ae676ae.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ae4ca4427abe2c21fcded85cea649820e18d43a55d8da3f2e4cdfb783ae676ae",
+    "after_sha256": "d7a15350230ed0e381b9f028e7f64161c7a599d50e9e9a2745e14f5b9dab2b8f"
+  },
+  {
+    "path": "public/assets/cards/baby-166-saiyan-spirit-shock.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/0e0c82bdd404de8a850d40309f48a22f50bfe95fc917d1af01baa2b35f2124d9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0e0c82bdd404de8a850d40309f48a22f50bfe95fc917d1af01baa2b35f2124d9",
+    "after_sha256": "a8fe18464a98ba221981d30bb88e84b1f6e51ef6546138c1739919338d1e0a4f"
+  },
+  {
+    "path": "public/assets/cards/baby-180-black-geezer-patrol.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/d44dc1c4fd4d62b1ac8679a1784e3164d052bb695571d54180a9f585b81208a3.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d44dc1c4fd4d62b1ac8679a1784e3164d052bb695571d54180a9f585b81208a3",
+    "after_sha256": "7448ba01ea3fbab4cae651e199f39a36a302460bb92bf07d1a2efdfe14f6eb61"
+  },
+  {
+    "path": "public/assets/cards/baby-182-black-leadership-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/9278d2e30b8fd48de5629630ade5b911364e3176d14bd68b20a35abb256e779c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9278d2e30b8fd48de5629630ade5b911364e3176d14bd68b20a35abb256e779c",
+    "after_sha256": "42814bd8b00dad36f4d12128e35bd07b7ce06ce0d4a11f372dac7131f5496a6e"
+  },
+  {
+    "path": "public/assets/cards/baby-187-black-science-mastery.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/f36e193b043c03a4bff8f822f5060fa9218b70082b039b3b142a9ec993bb5459.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f36e193b043c03a4bff8f822f5060fa9218b70082b039b3b142a9ec993bb5459",
+    "after_sha256": "3b8d329e384447170f697f23ef875d0d428323d8dfb86998f0ff8af10b8bfd03"
+  },
+  {
+    "path": "public/assets/cards/baby-188-black-energetic-mastery.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/a329e68c25462dcd9d8fd39ce784d777c8590f1d90acafefeb448b4d4680a473.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a329e68c25462dcd9d8fd39ce784d777c8590f1d90acafefeb448b4d4680a473",
+    "after_sha256": "a7607f757385d9dcfb7e0da4724a68e0b3c7d459225b667c087e227bcd9445d2"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-008-blue-concentrated-blast.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/0f5b0af60f7692ddc3c01cd5b018c6dcb5023b60ecfef34041fc2db92ee1a5b4.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0f5b0af60f7692ddc3c01cd5b018c6dcb5023b60ecfef34041fc2db92ee1a5b4",
+    "after_sha256": "237465192e8e1e6f530b5a56afa7bf1d9f9e210969e3cdea5c7888b2f6276b2d"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-009-orange-close-guard.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/8408642ecdbfb93e5b7e0e12e48e235f987bc1e3c5e15caf6ad646b2d4cbede3.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8408642ecdbfb93e5b7e0e12e48e235f987bc1e3c5e15caf6ad646b2d4cbede3",
+    "after_sha256": "e946435645ae85035039c25769c96e4f5fc10ac908487055013e8f5d8f0aa938"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-015-black-combat-defense.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/ac7a9eff094b3ba2c4f4aad6b846f4389eddf8af88b6e3669fdeb51fb34e7e68.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ac7a9eff094b3ba2c4f4aad6b846f4389eddf8af88b6e3669fdeb51fb34e7e68",
+    "after_sha256": "ddf7480d575a383d3dd86b72244652d2778897bb7bbd226b5c0c5462d411cd18"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-023-black-robot-wallop.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/68fed23c8b51f10132606e815756a787498a202c69ff1709bb6c5c7479234fee.webp",
+    "before_encoding": "raw",
+    "before_sha256": "68fed23c8b51f10132606e815756a787498a202c69ff1709bb6c5c7479234fee",
+    "after_sha256": "f1a822c2779d575772d2ff06ba41ea9949a165dce911bf1b61811c2d7970bd6e"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-027-black-torso-shift.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/265322e3fb34d9b7f50c711f9789745ad5d53eb3d373b14c4d4d1beb9f7d972f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "265322e3fb34d9b7f50c711f9789745ad5d53eb3d373b14c4d4d1beb9f7d972f",
+    "after_sha256": "dee342159346b955c1714f0e086c930b8367af11fee8e9146a0bd03d43ac9695"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-033-blue-full-defense.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/fe900b7fe640cf6247ffb9a045b5dfdc9327a4fca2ef3bd0e97a0ee4522914ff.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fe900b7fe640cf6247ffb9a045b5dfdc9327a4fca2ef3bd0e97a0ee4522914ff",
+    "after_sha256": "84e115172e58ff381d7786d05905d6424241fb13da8cf39a087f0f6b04c0374b"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-040-elevation.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/da6dbbe85551700541250e45944d6aa90e8b6224ce3e2d114de31706213f2f4f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "da6dbbe85551700541250e45944d6aa90e8b6224ce3e2d114de31706213f2f4f",
+    "after_sha256": "56cd8e286428a447d239f91d2bb4197639be95bad5c1790b83ef7135ae057eac"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-041-energy-overload-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/833bab145df957092751566d70a797647876d9dec74db4757c684a68e2bd7b9b.webp",
+    "before_encoding": "raw",
+    "before_sha256": "833bab145df957092751566d70a797647876d9dec74db4757c684a68e2bd7b9b",
+    "after_sha256": "fbc569523bcbf01282eb5a8096bf5658e4d97fae20d8ed9d06dd1506e5b00b62"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-042-fiesta-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/a8a438dff1f754e58dc0d0dc64ba042c7f7e9ba69cab4f03017f4e42097a57b2.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a8a438dff1f754e58dc0d0dc64ba042c7f7e9ba69cab4f03017f4e42097a57b2",
+    "after_sha256": "881d4df5b7c52b33a0285c55891892236853913846904f480d65dffc328b2d0f"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/fe8d2df9c49054c4e32e309e53b0fc0e00a6ca1aab6523d6f404efdc5b7d3bc0.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fe8d2df9c49054c4e32e309e53b0fc0e00a6ca1aab6523d6f404efdc5b7d3bc0",
+    "after_sha256": "49b721b26a8a2de6a25e435f58d9151fd88779c18b60279e9758040071d5ab5a"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-046-goku-s-chin-break.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/6349b0c7a87883881cd31d25f9d2bd07c15a0610fe597527078109e26e8b9e32.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6349b0c7a87883881cd31d25f9d2bd07c15a0610fe597527078109e26e8b9e32",
+    "after_sha256": "a20379e2dc2b58eacbf9e4c7d8bf9196c320a542a84d59305adf3185e1e4cf52"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-051-orange-blurred-movement.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/cf5e4772fa1d7a945a01ea6f5b9c29db714a92df0d587ff21aa967830d55801f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "cf5e4772fa1d7a945a01ea6f5b9c29db714a92df0d587ff21aa967830d55801f",
+    "after_sha256": "56f16616754f8657c13c757371eaaead50f9525da2e561f842dd11f51701a4b8"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-055-orange-ducking-resistance.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/19826e51564752535ae7e19ccde9bcd3d02c5b3ff5142559786136f9860beea7.webp",
+    "before_encoding": "raw",
+    "before_sha256": "19826e51564752535ae7e19ccde9bcd3d02c5b3ff5142559786136f9860beea7",
+    "after_sha256": "bc1eb3f34a9afd24988a9b69c21987bcf27f7370705fd67aa22a592ccdb94f19"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-064-pan-s-anger-strike.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/4fb0fa2f95fa14c17b35e0adaa53ec2a5e4b0ce8fd37d763a81f99c87bff40c4.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4fb0fa2f95fa14c17b35e0adaa53ec2a5e4b0ce8fd37d763a81f99c87bff40c4",
+    "after_sha256": "4980e3ef832246d2a0eebb4a3d7420c2b7dfedca5e38c231aa7c399dfe8a4b7b"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-072-red-headbutt.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/28b0935e02c6061754708d376c319e9de1040899393bb3df15126a0110dc0ab5.webp",
+    "before_encoding": "raw",
+    "before_sha256": "28b0935e02c6061754708d376c319e9de1040899393bb3df15126a0110dc0ab5",
+    "after_sha256": "103f9faca6cd6d5a586881bbbd2d4f100f7b0d14d1949fd3c4454338edbe9bdb"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-093-strengthened-ki-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/95e64dc86a21b0715d77c1559cdb67078764e0bc9ebe32d6ef8b3fe027251fec.webp",
+    "before_encoding": "raw",
+    "before_sha256": "95e64dc86a21b0715d77c1559cdb67078764e0bc9ebe32d6ef8b3fe027251fec",
+    "after_sha256": "3e0caffadf16c84ac6757d33b80dc2b6b7aca664b98b4239acf482743cec2f6b"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-097-uub-s-blitz.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/49eb4cf40f166aec535667b48c34c633210db631e27a9284f2cfc7ca2b61d36f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "49eb4cf40f166aec535667b48c34c633210db631e27a9284f2cfc7ca2b61d36f",
+    "after_sha256": "cd61b6aacd3d42879793d0ed3fb0d093718572fdbf25552ee95cd4ff079cb199"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-107-black-covert-operations-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/d537263f01d0d8d02f4301b177e2503b4340d369b5155d35c38eb3ea210f6c26.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d537263f01d0d8d02f4301b177e2503b4340d369b5155d35c38eb3ea210f6c26",
+    "after_sha256": "c9032ad85b5945db20e067f7c71655b9e2a4e8ea31ccf8315fc9f7ebb6101dae"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-111-black-rising-knee.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/415ae2864a75f57822b805cf4244ea7b8e79111757c1f4b0a05947ce0fba20f4.webp",
+    "before_encoding": "raw",
+    "before_sha256": "415ae2864a75f57822b805cf4244ea7b8e79111757c1f4b0a05947ce0fba20f4",
+    "after_sha256": "cd879385f0fac4c51ba6106bab72e49f2424ab8f82b05d2898026a4c8511a825"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-119-blue-imminent-destruction.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/cc5268a24b4b05093d2ac509775ff8abfe3041054399b9beea5c1fb1dbefc589.webp",
+    "before_encoding": "raw",
+    "before_sha256": "cc5268a24b4b05093d2ac509775ff8abfe3041054399b9beea5c1fb1dbefc589",
+    "after_sha256": "e9e1d62e3218542cc869ee8351857a16a6ecdc0134941ba74d8fb4be5789230f"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-124-bulla.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/f20ebea56727e5233e14821543997d9b37737ecc95c50785d0c863521fd3dc9f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f20ebea56727e5233e14821543997d9b37737ecc95c50785d0c863521fd3dc9f",
+    "after_sha256": "fb460ded3c7abd948ed768d56105fecf696f0e2aff6ba20fe4a9fdf061aba5cb"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/af00f3d781ee44b0724aa1a640efde9fd39e38a5ac101d95d9fc94fed6cf3301.webp",
+    "before_encoding": "raw",
+    "before_sha256": "af00f3d781ee44b0724aa1a640efde9fd39e38a5ac101d95d9fc94fed6cf3301",
+    "after_sha256": "a47c0089697c86ab7c077f98e6adff6c555d10f37cced065e68cc4ec33202567"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-134-goten.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/d1099e0bd7ec172b60f539dd2be6f9834a4b82c92d7bc0651c4fc0260e25815e.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d1099e0bd7ec172b60f539dd2be6f9834a4b82c92d7bc0651c4fc0260e25815e",
+    "after_sha256": "775528afebbe17147cf9a6846496560e72f84fd727367ec7d5e8257122fd7119"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-138-mai.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/af4c69f4233139363a6a3169e5070c9dd6b377a646619a93801fcb60fd761522.webp",
+    "before_encoding": "raw",
+    "before_sha256": "af4c69f4233139363a6a3169e5070c9dd6b377a646619a93801fcb60fd761522",
+    "after_sha256": "5701f4bf6885ea6d62303859691e6868ed0d5404b4bfb696ba2967f83f5af136"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-140-majin-buu-the-cherub.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/90e8e19b494e5d2652eaf823639bda9d075d032e4c0351c2348cb083e03dfa3c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "90e8e19b494e5d2652eaf823639bda9d075d032e4c0351c2348cb083e03dfa3c",
+    "after_sha256": "3c9c2ee1df01b97b4ddcc14c663bd2b59d04e93e992bcca9007cf083bff23aa2"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-142-orange-effective-illusion.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/edd6e4830b46cf40c426d61d7a2dca141feef0d8d35c114fa0cdfcc7e507e570.webp",
+    "before_encoding": "raw",
+    "before_sha256": "edd6e4830b46cf40c426d61d7a2dca141feef0d8d35c114fa0cdfcc7e507e570",
+    "after_sha256": "92acff98913e05fb9ae44b530523db448808fe534276ea66631c6f6aae1c8fea"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-143-orange-fierce-discharge.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/2e0028409244af9f6a47c774ba956f2526fbd663fbdaf9113fb8a6347064fbb8.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2e0028409244af9f6a47c774ba956f2526fbd663fbdaf9113fb8a6347064fbb8",
+    "after_sha256": "21e08fc0629662efff8d6eb3c6b5b8cf53a67dacaff9c9fcda6ac3bed966633f"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-151-red-anticipation.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/0512f9f4672965fa9e02445b8c8f4f07be70436f4d6c9476eb780b1a88537671.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0512f9f4672965fa9e02445b8c8f4f07be70436f4d6c9476eb780b1a88537671",
+    "after_sha256": "3e3c80339b44b698e6d4277155c940cf431da32f0252c0c71c0a43206e490ef8"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/4b0d56d0d2ae8d987e186bc42bd56bb21bee728555563f3f306be9826c4a20d0.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4b0d56d0d2ae8d987e186bc42bd56bb21bee728555563f3f306be9826c4a20d0",
+    "after_sha256": "d486275432cf53f464f219e75cf0585fc2505ff0093740a18f5cf29f3278671d"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-165-saiyan-power-deflection.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/01700c1087402a0eb235c887c8297a86f5600b8b3b4e15ef36feebc112a7ae3c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "01700c1087402a0eb235c887c8297a86f5600b8b3b4e15ef36feebc112a7ae3c",
+    "after_sha256": "72f897abf5df43318bd78d36cde6aee642d0933a14e8d1514d99f05acf8a65b1"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-166-saiyan-spirit-shock.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/847f637a6fac5a8a2a2f21a40103a8d6add04697fe716732e69823ed274b5dcd.webp",
+    "before_encoding": "raw",
+    "before_sha256": "847f637a6fac5a8a2a2f21a40103a8d6add04697fe716732e69823ed274b5dcd",
+    "after_sha256": "929ed8b0ff13764e847d0554d975d22c2fc72e2c3b43fc9672c47be158559629"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-180-black-geezer-patrol.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/41f2d0780181d4282b069dd602d475ce5bbd6542b1996b0b4b1df0db4d1c77c9.webp",
+    "before_encoding": "raw",
+    "before_sha256": "41f2d0780181d4282b069dd602d475ce5bbd6542b1996b0b4b1df0db4d1c77c9",
+    "after_sha256": "6b8473d4fd3364c0211e73802f9c6e5a740445242a6047c49cd72712e4b457b8"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-182-black-leadership-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/09afa158f75935f857ea044e7640a868122a15d496f39f61320cf6d5b61f90b1.webp",
+    "before_encoding": "raw",
+    "before_sha256": "09afa158f75935f857ea044e7640a868122a15d496f39f61320cf6d5b61f90b1",
+    "after_sha256": "91205f3e91f59dcf72563c30e386ed3c04333e01cce92b17d61f28c1750664a7"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-187-black-science-mastery.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/a9a308ecca04c0d1991635087ace9993033bac0161e40ed4888d00ecbda97f1c.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a9a308ecca04c0d1991635087ace9993033bac0161e40ed4888d00ecbda97f1c",
+    "after_sha256": "faafe3e2ca1331bdf18640a90478ef4a38cb1bbbb985022548c4b6940e1d5cd4"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-188-black-energetic-mastery.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/6f2d50d872c0026771f994d1991e8d1c4abe78c25913b6719d854d7fb752f7cc.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6f2d50d872c0026771f994d1991e8d1c4abe78c25913b6719d854d7fb752f7cc",
+    "after_sha256": "d1fdb607839d19213c3d27e2f951895d65e2c36f42d10346415b59df2da695a3"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/history/366b6efc7a90793d9d4d6d7b06e241145cef3017fba8381efdc94fa2984f192d.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "366b6efc7a90793d9d4d6d7b06e241145cef3017fba8381efdc94fa2984f192d",
+    "after_sha256": "0cfe457248b451850b881b0754e255278f515dcbbf86663494eb0d144cbef400"
+  },
+  {
+    "path": "tests/gt-portrait-pur.test.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/before/tests/gt-portrait-pur.test.js",
+    "before_encoding": "raw",
+    "before_sha256": "f42ba816fa83bd12ecbe8aa8e66c341f4d5f9eabbf9425c7e4324ffc9f0b7a09",
+    "after_sha256": "3dff6f3ab85a4fe13bd1ff9f06af7851247e140ca28713514bf2924024ace79a"
+  },
+  {
+    "path": "tests/helpers/pre-gt-portrait-pur.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/before/tests/helpers/pre-gt-portrait-pur.js",
+    "before_encoding": "raw",
+    "before_sha256": "17ebdfa3727c13a720f51a96e3499721857148abecff2ed09c4d5616e802d0a6",
+    "after_sha256": "6dc3f8746a982f19d9c4b394d0e20072e527d5f8f4ad7eb6e6cc2e8602b031f9"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/before/tools/deployment/artwork-tests.json",
+    "before_encoding": "raw",
+    "before_sha256": "8c79bafa5ba428fe20b215ca1e9b5eff9f58bbd63ab3ac6f498a6475c3a2a216",
+    "after_sha256": "8361e28200edabb8dde9dd4ea5506c42d9c19989706f383777e99d0b51f10dc4"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-gt-baby-batch-02-review/before/tools/test_card_type_references.py",
+    "before_encoding": "raw",
+    "before_sha256": "92a9e62967c57f273b1c1d943e461985ff93ef0fa6b5a3ea5b0ffd6d486ecb79",
+    "after_sha256": "284179df37f2294539b89ea1a9ebd5cd7efd998ae84db3b820e3cdedbae699db"
+  }
+]

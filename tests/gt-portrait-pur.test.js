@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readBeforeGTBabyBatch02 as readFileSync} from './helpers/pre-gt-baby-batch-02-review.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-gt-baby-batch-02-review.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import {renderGTComposite} from '../src/gt-composite.js';
 import {createDeck, addCard, selectBacker, exportDeck, snapshot} from '../public/decks/store.js';

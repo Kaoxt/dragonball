@@ -1,0 +1,20 @@
+{
+  "archive": "GT-Baby-Batch-02-Reviewed-Codex.zip",
+  "archiveSHA256": "ebf15ad4accfca39d1dc55bde8ee0eb10c02a7bd1e8b3acf00834365a0b5d009",
+  "baseCommit": "0d6dadd71fd2fa46842310d5795077cc2f3de289",
+  "batchPositions": 50,
+  "newlyReviewed": 39,
+  "changedCards": 35,
+  "changedImages": 70,
+  "typeCorrections": {
+    "15": "Event",
+    "40": "Event"
+  },
+  "heldArtProofs": [
+    "79",
+    "94",
+    "M14",
+    "OP1"
+  ],
+  "integrationNote": "Retained complete pre-change snapshots and made the Python card-type audit read the verified Batch 02 history before the prior Hi-Tech review."
+}

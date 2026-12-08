@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import json
 import hashlib
+import gzip
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -87,17 +88,22 @@ class CardTypeReferences(unittest.TestCase):
         portrait_cards = json.loads((portraits / 'release.json').read_text())['cards']
         portrait_history = {row['path']: row for row in json.loads((portraits / 'integration-files.json').read_text())}
         printed_cards = {row['id']: row for row in json.loads((portraits / 'printed-game-fields.json').read_text())}
+        batch_history_path = ROOT / 'tools/card-corrections/v3-gt-baby-batch-02-review/integration-files.json'
+        batch_history = {row['path']: row for row in json.loads(batch_history_path.read_text())}
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            history = portrait_history.get(name)
-            if history is None:
-                return current
-            self.assertEqual(hashlib.sha256(current).hexdigest(), history['after_sha256'], name)
-            self.assertEqual(history['before_encoding'], 'raw')
-            previous = (ROOT / history['before_file']).read_bytes()
-            self.assertEqual(hashlib.sha256(previous).hexdigest(), history['before_sha256'], name)
-            return previous
+            for revision in (batch_history, portrait_history):
+                history = revision.get(name)
+                if history is None:
+                    continue
+                self.assertEqual(hashlib.sha256(current).hexdigest(), history['after_sha256'], name)
+                self.assertIn(history['before_encoding'], ('raw', 'gzip'))
+                current = (ROOT / history['before_file']).read_bytes()
+                if history['before_encoding'] == 'gzip':
+                    current = gzip.decompress(current)
+                self.assertEqual(hashlib.sha256(current).hexdigest(), history['before_sha256'], name)
+            return current
 
         prior_catalog = before_portrait('public/cards/catalog.js').decode()
         prior_cards = json.loads(prior_catalog.split('=', 1)[1].strip().removesuffix(';'))
