@@ -55004,8 +55004,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-049-inner-strength-drill.webp?v=33b00ed65332",
-    "downloadImage": "/assets/cards/downloads/baby-049-inner-strength-drill.webp?v=4686c9f6c9bf"
+    "image": "/assets/cards/baby-049-inner-strength-drill.webp?v=4e25f2fd5c2e",
+    "downloadImage": "/assets/cards/downloads/baby-049-inner-strength-drill.webp?v=45de75c310df"
   },
   {
     "id": "baby-050-lookin-pimp-like",
