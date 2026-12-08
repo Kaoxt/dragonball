@@ -8,9 +8,9 @@ import release from '../tools/card-corrections/v3-gt-baby-numbered-001-050/relea
 
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 
-test('numbered Baby artwork replaces only the six reviewed image references', () => {
+test('numbered Baby artwork replaces only the eight reviewed image references', () => {
   const expected = structuredClone(previous);
-  assert.deepEqual(release.cards.map(card => card.number), [15, 41, 42]);
+  assert.deepEqual(release.cards.map(card => card.number), [15, 41, 42, 49]);
   for (const card of release.cards) {
     const entry = expected.find(item => item.id === card.id);
     assert.deepEqual(card.exports.map(row => row.field), ['image', 'downloadImage']);

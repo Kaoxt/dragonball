@@ -46,7 +46,7 @@
     "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "f73dfa3de730bd577655e110fe809438f2dca6cd8ca24a640427727a017d5fa0",
-    "after_sha256": "6b235c161e20e121d001e826cc3790c5b376d6ec8870ce006881613e08ac67b2"
+    "after_sha256": "3242c070734f794230a9e5f0c8d2e0c49a87bcdd20c7af4598fb19c9c9aa4668"
   },
   {
     "path": "tools/test_card_type_references.py",
@@ -54,5 +54,19 @@
     "before_encoding": "raw",
     "before_sha256": "ee28bf3671f16489481d1266c5d52d83de409c6bb6c4de4edff479e50066235b",
     "after_sha256": "5208b9ce844ab1351525f3222d20119a3daff4260c76ba2afc8fa175498b8e4d"
+  },
+  {
+    "path": "public/assets/cards/baby-049-inner-strength-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/33b00ed65332e2250940689e198050021b854ba0e5f0c23596278bc351ec2bbd.webp",
+    "before_encoding": "raw",
+    "before_sha256": "33b00ed65332e2250940689e198050021b854ba0e5f0c23596278bc351ec2bbd",
+    "after_sha256": "4e25f2fd5c2e99a1e9164f44e4eab1fa3bbc3898bb068118280e40209ed741c3"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-049-inner-strength-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/4686c9f6c9bf45a863cccd7f2b76b491a0126ba12b0075c12b40c492b560cc15.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4686c9f6c9bf45a863cccd7f2b76b491a0126ba12b0075c12b40c492b560cc15",
+    "after_sha256": "45de75c310df6e9d535919dd6f51cd8097178880f560e925a2e08dfb5c5d4785"
   }
 ]

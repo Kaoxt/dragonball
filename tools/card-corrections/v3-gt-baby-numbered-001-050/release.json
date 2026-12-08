@@ -116,6 +116,45 @@
           "height": 2968
         }
       ]
+    },
+    {
+      "id": "baby-049-inner-strength-drill",
+      "number": 49,
+      "name": "Inner Strength Drill",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-001-050/native/masters/baby-049-inner-strength-drill.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-049_Inner_Strength_Drill.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22167_carte.jpg",
+      "change": "The extended boot points right in side profile, with the ankle wraps following the shin and a narrow sole below the toe. The face, hands, rear leg and printed gameplay area are preserved.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-049-inner-strength-drill.webp",
+          "before": "33b00ed65332e2250940689e198050021b854ba0e5f0c23596278bc351ec2bbd",
+          "sha256": "4e25f2fd5c2e99a1e9164f44e4eab1fa3bbc3898bb068118280e40209ed741c3",
+          "bounds": [
+            616,
+            507,
+            1047,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-049-inner-strength-drill.webp",
+          "before": "4686c9f6c9bf45a863cccd7f2b76b491a0126ba12b0075c12b40c492b560cc15",
+          "sha256": "45de75c310df6e9d535919dd6f51cd8097178880f560e925a2e08dfb5c5d4785",
+          "bounds": [
+            1232,
+            1014,
+            2094,
+            1704
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
     }
   ]
 }
