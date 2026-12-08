@@ -9,6 +9,7 @@ for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${
   await expect(intro.locator('img')).toHaveCount(2);
   expect(await intro.locator('img').first().getAttribute('src')).toContain('default-avatar-dragonball');
   expect(await page.locator('.arena-play-reveal:popover-open').count()).toBe(0);
+  await expect(page.locator('#arena-draw-layer')).toBeHidden();
   await page.locator('.matchup-skip').click();await expect(intro).toBeHidden();
   await expect(page.locator('[data-counter=anger]')).toHaveCount(0);
   await expect(page.locator('.personality-scouter')).toHaveCount(2);
