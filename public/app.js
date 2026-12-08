@@ -1,4 +1,4 @@
-import {setupMatchup} from './arena-matchup.js';
+import {setupMatchup} from './arena-matchup.js?v=20261208-coin-flip';
 import {arenaAvatar, DEFAULT_AVATAR} from './arena-identity.js';
 import {scouterHTML} from './arena-scouter.js';
 import {setupTablePowerChoices} from './arena-powers.js?v=20261206-card-effects';
@@ -10,7 +10,7 @@ import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=202612
 import { setupCombatResponse } from './arena-combat.js?v=20261206-card-effects';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-combat-response';
-import { newGame, addPlayer, act, view, randomInt, cardImage as gameCardImage } from './game.js?v=20261208-first-player';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261208-coin-flip';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
@@ -100,7 +100,7 @@ function restoreTable() {
 }
 function send(action) {
   if (practiceGame) {
-    try { const next = structuredClone(practiceGame); act(next, seat, action); practiceFirstChoice(next); practiceGame = next; game = view(practiceGame, seat); render(); } catch (e) { toast(e.message); }
+    try { const next = structuredClone(practiceGame); act(next, seat, action); practiceGame = next; game = view(practiceGame, seat); render(); } catch (e) { toast(e.message); }
   } else if (socket?.readyState === WebSocket.OPEN && connected) socket.send(JSON.stringify(action));
   else toast('Not connected. Wait for reconnection before making a move.');
 }
@@ -150,18 +150,13 @@ const landscapeCardIds = new Set(catalog
   .filter(card => card.type === 'Battleground' || card.type === 'Location')
   .map(card => card.id));
 const labels = { deck: 'Life Deck', hand: 'Hand', combat: 'Combat cards', noncombat: 'Setups', drills: 'Drills', allies: 'Allies', dragonballs: 'Dragon Balls', location: 'Battleground / Location', discard: 'Discard', removed: 'Banished', senseiDeck: 'Sensei Deck', mp: 'Main Personality', mastery: 'Mastery', sensei: 'Sensei' };
-function practiceFirstChoice(next) {
-  const rule=next.firstPlayer;
-  if(next.status==='setup'&&rule?.method==='rps'&&!rule.choices[1-seat])
-    act(next,1-seat,{type:'firstChoice',round:rule.round,choice:['rock','paper','scissors'][randomInt(3)]});
-}
 function startDrawTest() {
   if (!practiceGame || practiceGame.status !== 'setup') return;
   const next = structuredClone(practiceGame);
   for (let i = 0; i < next.players.length; i++) {
     if (!next.players[i].ready) act(next, i, { type: 'ready' });
   }
-  practiceFirstChoice(next);
+
   if(next.status==='playing')act(next, next.turn, { type: 'draw', count: 3 });
   practiceGame = next; game = view(practiceGame, seat); selected = null; render();
   $('hand').scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -333,7 +328,7 @@ function setupHTML(p) {
   if(game.status==='waiting')return `${p.loaded?'Deck ready':'Load your deck'}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
   if(game.status!=='setup')return '';
   const first=game.firstPlayer;
-  if(first?.method==='rps')return `<div class="first-player-choice" aria-live="polite"><span>Who goes first? · Rock, Paper, Scissors · Round ${first.round}</span><div class="toolbar">${first.choice?`<span>${esc(first.choice[0].toUpperCase()+first.choice.slice(1))} locked in. Waiting for your opponent…</span>`:['rock','paper','scissors'].map(choice=>`<button class="arena-command" data-action="firstChoice" data-choice="${choice}" data-round="${first.round}">${choice[0].toUpperCase()+choice.slice(1)}</button>`).join('')}</div></div>`;
+  if(first?.method==='rps')return `<div class="first-player-choice"><span>Both players are ready.</span><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
   const options=p.alignmentOptions||[], label=p.alignment?`${p.alignment[0].toUpperCase()+p.alignment.slice(1)}`:'Choose alignment';
   return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>Ready</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
 }
@@ -495,7 +490,7 @@ document.addEventListener('click', e => {
     $('attack-picker').showModal(); return;
   }
   const action = e.target.closest('[data-action]');
-  if (action) { if (action.dataset.action === 'concede' && !confirm('Concede this game?')) return; send(action.dataset.action === 'draw3' ? { type: 'draw', count: 3 } : { type: action.dataset.action, ...(action.dataset.action === 'firstChoice' ? {choice:action.dataset.choice,round:Number(action.dataset.round)} : {}), ...(action.dataset.action === 'turnAction' ? {expectedVersion:game.version} : {}), ...(action.dataset.combat !== undefined ? { combat: action.dataset.combat === 'true' } : {}) }); }
+  if (action) { if (action.dataset.action === 'concede' && !confirm('Concede this game?')) return; send(action.dataset.action === 'draw3' ? { type: 'draw', count: 3 } : { type: action.dataset.action, ...(action.dataset.action === 'turnAction' ? {expectedVersion:game.version} : {}), ...(action.dataset.combat !== undefined ? { combat: action.dataset.combat === 'true' } : {}) }); }
   const counter = e.target.closest('[data-counter]'); if (counter) send({ type: 'counter', counter: counter.dataset.counter, delta: Number(counter.dataset.delta) });
   if (e.target.closest('#swap-sensei')) send({ type: 'senseiSwap', uids: [...document.querySelectorAll('.sensei-choice:checked')].map(x=>x.value),deckUids:[...document.querySelectorAll('.piccolo-choice:checked')].map(x=>x.value) });
   const ca = e.target.closest('[data-card-action]');

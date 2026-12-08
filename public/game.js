@@ -1,4 +1,4 @@
-import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayerRule, rpsWinner, publicFirstPlayer} from './arena-setup-rules.js';
+import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayerRule, publicFirstPlayer} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {arenaAvatar} from './arena-identity.js';
 import {cardRules,compileCard} from './card-rules.js';
 import {cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand} from './card-effects.js?v=20261206-card-effects';
@@ -258,9 +258,17 @@ function applyAttackDamage(g,seat,attack,defense,response,say){
 
 function beginMatch(g) {
   g.turn=g.firstPlayer.winner;g.status='playing';
-  const reason=g.firstPlayer.method==='double-power'?'Double Power: weaker MP at maximum stages; stronger MP two stages above zero.':g.firstPlayer.method==='hero'?'Hero goes first.':'Rock-paper-scissors resolved.';
+  const reason=g.firstPlayer.method==='double-power'?'Double Power: weaker MP at maximum stages; stronger MP two stages above zero.':g.firstPlayer.method==='hero'?'Hero goes first.':g.firstPlayer.method==='coin'?`Coin flip: Heads for ${g.players[0].name}, Tails for ${g.players[1].name}. ${g.firstPlayer.face==='heads'?'Heads':'Tails'} wins.`:'First-player choice resolved.';
   log(g,`${reason} ${g.players[g.turn].name} takes the first turn. Draw three cards in the Draw Step.`);
   beginGamePowers(g);
+}
+
+function flipFirstPlayer(g) {
+  // This runs in the authoritative room reducer (or the solo practice reducer).
+  // Clients cannot supply a face, winner or seed, and Ready cannot be repeated.
+  const winner=randomInt(2), {ratings,stages}=g.firstPlayer;
+  g.firstPlayer={method:'coin',winner,ratings,stages,face:winner===0?'heads':'tails',flipId:crypto.randomUUID()};
+  beginMatch(g);
 }
 
 function applyAction(g, seat, a) {
@@ -281,18 +289,15 @@ function applyAction(g, seat, a) {
     check(alignmentOptions(p).includes(a.alignment),'Choose an allowed Hero or Villain alignment.');
     p.alignment=a.alignment;
   }
-  else if(a.type==='firstChoice') {
+  else if(a.type==='flipFirst'||a.type==='firstChoice') {
     const rule=g.firstPlayer;
-    check(g.status==='setup'&&g.players.every(x=>x.ready)&&rule?.method==='rps','Rock-paper-scissors is not available.');
-    check(a.round===rule.round&&!rule.choices[seat],'This round has already been submitted.');
-    check(['rock','paper','scissors'].includes(a.choice),'Choose Rock, Paper or Scissors.');
-    rule.choices[seat]=a.choice;
-    if(rule.choices.every(Boolean)) {
-      rule.winner=rpsWinner(rule.choices);
-      log(g,`Rock-paper-scissors: ${g.players[0].name} chose ${rule.choices[0]}; ${g.players[1].name} chose ${rule.choices[1]}.`);
-      if(rule.winner===null){rule.round++;rule.choices=[null,null];log(g,'Tie — choose again.');}
-      else beginMatch(g);
+    // Resume a table that was already waiting for the old tiebreaker at deployment.
+    check(g.status==='setup'&&g.players.every(x=>x.ready)&&rule?.method==='rps'&&rule.winner===null,'The first-player coin has already been resolved or is not available.');
+    if(a.type==='firstChoice') {
+      check(a.round===rule.round&&!rule.choices[seat],'This round has already been submitted.');
+      check(['rock','paper','scissors'].includes(a.choice),'Invalid first-player choice.');
     }
+    flipFirstPlayer(g);
   }
   else if (a.type === 'ready') {
     check(g.status==='setup'&&!p.ready,'Already ready.');
@@ -303,7 +308,7 @@ function applyAction(g, seat, a) {
       for(const x of g.players)prepareStartingPersonality(x);
       g.firstPlayer=firstPlayerRule(g.players);
       g.players.forEach((x,i)=>{x.stages=g.firstPlayer.stages[i];});
-      if(g.firstPlayer.winner===null)log(g,'Matching alignments: choose Rock, Paper or Scissors privately to decide who starts.');
+      if(g.firstPlayer.method==='coin')flipFirstPlayer(g);
       else beginMatch(g);
     }
   }
