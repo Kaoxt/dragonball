@@ -878,5 +878,12 @@
     "before_encoding": "raw",
     "before_sha256": "ea3fc6e32f831a636a4b14cc95b8d0d15468df8628f5d27205e4159e075f78f2",
     "after_sha256": "0e77832ad3b9e3da72b1bfca7110ad69e10b85caf09d75e5ceb1e81dee65824b"
+  },
+  {
+    "path": "tests/card-baby-playable-extras.test.js",
+    "before_file": "tools/card-corrections/v3-gt-portrait-pur/before/tests/card-baby-playable-extras.test.js",
+    "before_encoding": "raw",
+    "before_sha256": "f579f8ad6dc68bb3ab2ab66a3f8a0e233b038565a414269540db34256c77261a",
+    "after_sha256": "d5eab602ae259bc656e13676b1dec35ee689e13515d249a426e4cacbde49ae2d"
   }
 ]

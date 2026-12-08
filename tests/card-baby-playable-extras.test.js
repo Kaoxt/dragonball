@@ -95,7 +95,7 @@ test('Black Clash fills every compatible GT Hi-Tech only in inherited slots and 
 });
 
 test('every three-level GT stack saves the new Backer through deck codes and Arena without counting it as a deck card',async()=>{
- for(let n=278;n<=299;n+=3){const deck=createDeck();deck.tokui='Black';for(let i=0;i<3;i++)addCard(deck,catalog.find(c=>c.set==='Baby Saga'&&c.number===String(n+i)));addCard(deck,get('P1'));const size=deckSize(deck);selectBacker(deck,get('Pre4'));assert.equal(deckSize(deck),size);const saved=await decodeDeck(await encodeDeck(deck),catalog);assert.equal(saved.backer.id,get('Pre4').id);const arena=parseDeck(exportDeck(saved));for(const c of arena.personalities){const resolved=gtBackers.resolve(c.id,get('Pre4'),'Black');assert.deepEqual(c.powerLevels,resolved.powerLevels);assert.equal(c.pur,resolved.pur);}}
+ for(let n=278;n<=299;n+=3){const deck=createDeck();deck.tokui='Black';for(let i=0;i<3;i++)addCard(deck,catalog.find(c=>c.set==='Baby Saga'&&c.number===String(n+i)));addCard(deck,get('P1'));const size=deckSize(deck);selectBacker(deck,get('Pre4'),gtBackers);assert.equal(deckSize(deck),size);const saved=await decodeDeck(await encodeDeck(deck),catalog);assert.equal(saved.backer.id,get('Pre4').id);const arena=parseDeck(exportDeck(saved),{backers:gtBackers});for(const c of arena.personalities){const resolved=gtBackers.resolve(c.id,get('Pre4'),'Black');assert.deepEqual(c.powerLevels,resolved.powerLevels);assert.equal(c.pur,resolved.pur);}}
 });
 
 test('native Black Clash power fits a blank GT power field without resizing and cannot overwrite printed zero',()=>{
