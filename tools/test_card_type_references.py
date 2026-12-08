@@ -7,6 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from check_card_type_references import inspect_file, inspect_json, review
+from deployment.card_batches import read_before_batches
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -92,7 +93,7 @@ class CardTypeReferences(unittest.TestCase):
         batch_history = {row['path']: row for row in json.loads(batch_history_path.read_text())}
 
         def before_portrait(name):
-            current = (ROOT / name).read_bytes()
+            current = read_before_batches(name, ROOT)
             for revision in (batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:

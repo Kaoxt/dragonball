@@ -1,3 +1,16 @@
+## Publishing new card batches
+
+For a reviewed release of 1–50 new V3 cards, follow
+`docs/card-batch-publication.md`. Retain the reviewed package under
+`tools/card-batches/<batch>/`, then use
+`python3 tools/deployment/card_batches.py prepare tools/card-batches/<batch>/review.json`
+to append the catalog, permanent deck IDs, immutable history and batch manifest.
+Do not generate review evidence from unreviewed artwork or rewrite existing
+batch manifests. Keep unrelated source, workflow and template changes in their
+own commits. The publishing workflow verifies the complete Git diff and selects
+the batch path only with a valid prior audit; all other changes retain full checks.
+Normal application/security checks and the scheduled full audit remain required.
+
 ## Set-selection cover lettering — December 5, 2026
 
 Read `docs/set-cover-art-direction.md` before creating or changing Cards-page

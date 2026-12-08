@@ -5,7 +5,7 @@ import test from 'node:test';
 import {catalog} from './helpers/pre-gt-hi-tech-poses.js';
 import {cardPath, catalogRoute, browserSets} from '../public/cards/card-links.js';
 import {createBackerSystem} from '../public/cards/gt-backers.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+import {codeCardIds} from './helpers/pre-card-batches.js';
 import {snapshot} from '../public/decks/store.js';
 import {powerChart} from '../public/personality-power.js';
 import {renderGTComposite} from '../src/gt-composite.js';

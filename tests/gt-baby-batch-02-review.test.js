@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-card-batches.js';
 import {catalog as previous, readBeforeGTBabyBatch02} from './helpers/pre-gt-baby-batch-02-review.js';
 import release from '../tools/card-corrections/v3-gt-baby-batch-02-review/release.json' with {type:'json'};
 import audit from '../tools/card-corrections/v3-gt-baby-batch-02-review/printed-review.json' with {type:'json'};
