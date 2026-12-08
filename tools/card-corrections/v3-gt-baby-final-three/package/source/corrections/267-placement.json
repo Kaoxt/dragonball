@@ -1,0 +1,38 @@
+{
+  "patchResize": [
+    280,
+    280
+  ],
+  "filter": "Lanczos",
+  "origin": [
+    600,
+    110
+  ],
+  "base": "267-before.webp",
+  "generatedPatch": "267-face-patch.png",
+  "alphaMask": "267-face-mask.png",
+  "nativeArtworkSize": [
+    2066,
+    1412
+  ],
+  "sourceArtSize": [
+    1517,
+    1037
+  ],
+  "note": "Apply the generated crop through the supplied alpha mask, then use Pillow ImageOps.fit RGB to the native artwork size. The final native PNG is already included.",
+  "followingCorrection": {
+    "patch": "267-costume-patch.png",
+    "resize": [
+      1517,
+      1037
+    ],
+    "mask": "267-clothing-mask.png",
+    "origin": [
+      0,
+      0
+    ],
+    "filter": "Lanczos",
+    "appliesAfter": "Face patch, before native-size normalization",
+    "purpose": "Restore base clothing colors while retaining yellow aura lighting"
+  }
+}

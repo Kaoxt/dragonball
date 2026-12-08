@@ -1,0 +1,55 @@
+{
+  "originalArtSHA256": "35d689d42a31b0f09efbab52ffc4ea2ff8f66eea11f457c6b4b3307f10443b76",
+  "generatedArtSHA256": "10ef0e13a45bba9aa7a3a6c9dc9663e0b21effa26e93fd65431a259e50b9e132",
+  "maskSHA256": "59de4c3d9e80b9ee1d338d9c95cb3f6ce20f7705085485488bc764fd17c02129",
+  "changedArtworkPixels": 91949,
+  "outsideMaskChanges": 0,
+  "faceHairAndTrousersUnchanged": true,
+  "reference": "https://en.dragon-ball-official.com/news/01_2003.html",
+  "colors": {
+    "gi": "blue with golden aura highlights",
+    "waistSash": "white",
+    "wristbands": "pink",
+    "trousers": "yellow (retained)",
+    "shoes": "dark navy/black",
+    "ankleWraps": "white"
+  },
+  "exports": [
+    {
+      "field": "image",
+      "path": "public/assets/cards/baby-267-goku-super-saiyan.webp",
+      "width": 1060,
+      "height": 1484,
+      "previousSHA256": "ef110d6af85c706f28fa980d920c135ad3c9abe813759cc3bc3ac02f389489d3",
+      "sha256": "51cfee9dbddcad0eb7a34375ed1dbd6db57edf9b75a238ca5294159007aa15c4",
+      "decodedPixelSHA256": "855f00e3b50ee2d5c7b457e73b9f16e54a3b2852e904bcdfdf5b8a8907b64c12",
+      "changedPixels": 43584,
+      "changedBounds": [
+        215,
+        358,
+        595,
+        785
+      ],
+      "protectedUIChanges": 0,
+      "faceAndHairChanges": 0
+    },
+    {
+      "field": "downloadImage",
+      "path": "public/assets/cards/downloads/baby-267-goku-super-saiyan.webp",
+      "width": 2120,
+      "height": 2968,
+      "previousSHA256": "3aaa0a268a2b029a0e35e982fba8e1c385b6487941d6934fc11db0423608b2ff",
+      "sha256": "a35a7df0f08eb1910305d5ed0baadb5525b6a17cdfe2b111b96b8bb871442bc6",
+      "decodedPixelSHA256": "1edd26f9e754155d1e54f03682b4fab789ba3f410fb9b3594b87eceecd9f3cb6",
+      "changedPixels": 173950,
+      "changedBounds": [
+        430,
+        718,
+        1190,
+        1569
+      ],
+      "protectedUIChanges": 0,
+      "faceAndHairChanges": 0
+    }
+  ]
+}

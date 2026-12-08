@@ -1,0 +1,318 @@
+{
+  "set": "Baby Saga",
+  "game": "Dragon Ball GT",
+  "cardNumbers": [
+    249,
+    266,
+    267
+  ],
+  "cardCount": 3,
+  "exportCount": 8,
+  "status": "Corrected files; not published in this task",
+  "cards": [
+    {
+      "number": 249,
+      "id": "baby-249-goku-super-saiyan-4",
+      "name": "Goku, Super Saiyan 4",
+      "status": "Corrected and rechecked",
+      "master": "source/masters/249.svg",
+      "masterSHA256": "bc499a816c6539a2b1d7faf2a9d037c7e53514d35cfceba382996a7c9f52fa3b",
+      "nativeArtwork": "source/art/249.png",
+      "nativeArtworkSHA256": "29f6a5d28a5f3015a0a17451009057b5f6c598e433cf16b43fbdc405deecfc77",
+      "repositoryPreviousMaster": "tools/card-templates/v3/baby-201-250/native/masters/baby-249-goku-super-saiyan-4.svg",
+      "repositorySuggestedMaster": "tools/card-corrections/v3-gt-baby-batch-03/native/masters/baby-249-goku-super-saiyan-4.svg",
+      "repositorySuggestedArtwork": "tools/card-corrections/v3-gt-baby-batch-03/native/art/249.png",
+      "allowedChangeZones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ]
+      ],
+      "exports": [
+        {
+          "number": 249,
+          "field": "image",
+          "path": "public/assets/cards/baby-249-goku-super-saiyan-4.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "7ded8a72be92a7de7b2d4ddc672f43a00588efabb33fecf2e205dc558baa789c",
+          "decodedPixelSHA256": "cc9e8840a63902a03be858eeb99face20d1beefe67ce1f7b2937492f6e10f1d7",
+          "beforeSHA256": "8e8aecce25762396704f951fcba67df534c65aff9d02ea507311230f0dd3c695",
+          "previousProofSHA256": "7ded8a72be92a7de7b2d4ddc672f43a00588efabb33fecf2e205dc558baa789c",
+          "matchesPreviousReviewedPixels": true,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "changedPixels": 579690
+        },
+        {
+          "number": 249,
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-249-goku-super-saiyan-4.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "99b8a1d7b0309e12b5e61b550c318d5d38cf8f839198769e7775b4991c512b1e",
+          "decodedPixelSHA256": "304a08812cb339ef3e73c0d75bbae2677dd9d0c54cc41cbdf6750f59a4d9b7e6",
+          "beforeSHA256": "e35ec109abc06eb4b3491c48162ea93b598b9f45054f234566a569b5ba8d3cbf",
+          "previousProofSHA256": "99b8a1d7b0309e12b5e61b550c318d5d38cf8f839198769e7775b4991c512b1e",
+          "matchesPreviousReviewedPixels": true,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "changedPixels": 2305940
+        },
+        {
+          "number": 249,
+          "field": "foilImage",
+          "path": "public/assets/cards/foil/baby-249-goku-super-saiyan-4-foil.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "c321acbadad05161c398c021093be7845a00592da48c46ba85f552c43918f262",
+          "decodedPixelSHA256": "d05585535fc7d82e221b46823e8dba312de652fdb45740e2a50263c3853f909e",
+          "beforeSHA256": "1689b50ff9ed2ce2d49a5c701ce1852905f29b1a123d61131d6c79d69cb41444",
+          "previousProofSHA256": "c321acbadad05161c398c021093be7845a00592da48c46ba85f552c43918f262",
+          "matchesPreviousReviewedPixels": true,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            11,
+            143,
+            1047,
+            855
+          ],
+          "changedPixels": 580527
+        },
+        {
+          "number": 249,
+          "field": "foilDownloadImage",
+          "path": "public/assets/cards/downloads/foil/baby-249-goku-super-saiyan-4-foil.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "c631c98b783415035ba730ccbee1fba2f9091b9da20db82b9afe6d04c3c16cc9",
+          "decodedPixelSHA256": "2d4c2fae54997896a396aad5f699fc2173429705834b1d1d5e74bc76020caddd",
+          "beforeSHA256": "b4dd4d7ef33e8a30569f0cffdaeed5dac7f41751f320eda180840fbe19996583",
+          "previousProofSHA256": "c631c98b783415035ba730ccbee1fba2f9091b9da20db82b9afe6d04c3c16cc9",
+          "matchesPreviousReviewedPixels": true,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            22,
+            286,
+            2093,
+            1710
+          ],
+          "changedPixels": 2311815
+        }
+      ]
+    },
+    {
+      "number": 266,
+      "id": "baby-266-goku",
+      "name": "Goku",
+      "status": "Corrected and rechecked",
+      "master": "source/masters/266.svg",
+      "masterSHA256": "f699b7c48d620a881b4f824d434dc17be2332a031627e6d851c4895587cfad8b",
+      "nativeArtwork": "source/art/266.png",
+      "nativeArtworkSHA256": "5a62e56df2f9e0034c95981d1386e3ee110437a021be32276afebdb387db30f5",
+      "repositoryPreviousMaster": "tools/card-templates/v3/baby-251-301/native/masters/baby-266-goku.svg",
+      "repositorySuggestedMaster": "tools/card-corrections/v3-gt-baby-batch-03/native/masters/baby-266-goku.svg",
+      "repositorySuggestedArtwork": "tools/card-corrections/v3-gt-baby-batch-03/native/art/266.png",
+      "allowedChangeZones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          970,
+          1044,
+          1350
+        ]
+      ],
+      "exports": [
+        {
+          "number": 266,
+          "field": "image",
+          "path": "public/assets/cards/baby-266-goku.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "30da4f6a702afb33c82ff71660e51afd0d75b551987bc036c4850a35a1ccb47a",
+          "decodedPixelSHA256": "708e1763b239f7b2569aecc6e3b38dcb751db6a3c91f6b1c6db9cb0db60e1f99",
+          "beforeSHA256": "15a7cf2e5c803c62827f52b911a55f5279ab120a2bc2d75ca2aa70c85e95642a",
+          "previousProofSHA256": "30da4f6a702afb33c82ff71660e51afd0d75b551987bc036c4850a35a1ccb47a",
+          "matchesPreviousReviewedPixels": true,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1237
+          ],
+          "changedPixels": 646662
+        },
+        {
+          "number": 266,
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-266-goku.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "c9187ccfc4667c92c81a0dd1145317ec6257ecab8c0fba540ebbdee56d6d09c9",
+          "decodedPixelSHA256": "bb44fee25d67a3be9d73b62d7d4baf7d3e79914a932c3d936252da6e82f262e7",
+          "beforeSHA256": "c8323fada8eb6da9d2f306e8a1da13058db2b34c6a1f7a45d845ab46fedd65da",
+          "previousProofSHA256": "c9187ccfc4667c92c81a0dd1145317ec6257ecab8c0fba540ebbdee56d6d09c9",
+          "matchesPreviousReviewedPixels": true,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2473
+          ],
+          "changedPixels": 2541925
+        }
+      ]
+    },
+    {
+      "number": 267,
+      "id": "baby-267-goku-super-saiyan",
+      "name": "Goku, Super Saiyan",
+      "status": "Corrected and rechecked",
+      "master": "source/masters/267.svg",
+      "masterSHA256": "54f7562e2ac1c5efd158035c18beace6bce0b695306a2a6b10bfdd54ab34c46e",
+      "nativeArtwork": "source/art/267.png",
+      "nativeArtworkSHA256": "d85d167eb00049de9a41589c165f22143a8cbba1813d809f0e6c307978f22089",
+      "repositoryPreviousMaster": "tools/card-corrections/v3-gt-personality-placement/site/baby-267-goku-super-saiyan.svg",
+      "repositorySuggestedMaster": "tools/card-corrections/v3-gt-baby-batch-03/native/masters/baby-267-goku-super-saiyan.svg",
+      "repositorySuggestedArtwork": "tools/card-corrections/v3-gt-baby-batch-03/native/art/267.png",
+      "allowedChangeZones": [
+        [
+          14,
+          146,
+          1047,
+          852
+        ],
+        [
+          16,
+          970,
+          1044,
+          1350
+        ]
+      ],
+      "exports": [
+        {
+          "number": 267,
+          "field": "image",
+          "path": "public/assets/cards/baby-267-goku-super-saiyan.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "51cfee9dbddcad0eb7a34375ed1dbd6db57edf9b75a238ca5294159007aa15c4",
+          "decodedPixelSHA256": "855f00e3b50ee2d5c7b457e73b9f16e54a3b2852e904bcdfdf5b8a8907b64c12",
+          "beforeSHA256": "49887329e66b038895a77bc74170b4de7b7efde9145c6d20d92a7d7c1caa357a",
+          "previousProofSHA256": "1b57d7519da758e001ba1fc724a66d4e3a155a91b305f0f070ad85e9f2e3db07",
+          "matchesPreviousReviewedPixels": null,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            14,
+            146,
+            1047,
+            1119
+          ],
+          "changedPixels": 621820,
+          "acceptedPreviousSHA256": [
+            "49887329e66b038895a77bc74170b4de7b7efde9145c6d20d92a7d7c1caa357a",
+            "ef110d6af85c706f28fa980d920c135ad3c9abe813759cc3bc3ac02f389489d3"
+          ],
+          "costumeCorrectionFromPreviousPackage": {
+            "field": "image",
+            "path": "public/assets/cards/baby-267-goku-super-saiyan.webp",
+            "width": 1060,
+            "height": 1484,
+            "previousSHA256": "ef110d6af85c706f28fa980d920c135ad3c9abe813759cc3bc3ac02f389489d3",
+            "sha256": "51cfee9dbddcad0eb7a34375ed1dbd6db57edf9b75a238ca5294159007aa15c4",
+            "decodedPixelSHA256": "855f00e3b50ee2d5c7b457e73b9f16e54a3b2852e904bcdfdf5b8a8907b64c12",
+            "changedPixels": 43584,
+            "changedBounds": [
+              215,
+              358,
+              595,
+              785
+            ],
+            "protectedUIChanges": 0,
+            "faceAndHairChanges": 0
+          },
+          "priorFaceRevisionFromProof": {
+            "changedPixels": 16567,
+            "bounds": [
+              341,
+              231,
+              488,
+              389
+            ]
+          }
+        },
+        {
+          "number": 267,
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-267-goku-super-saiyan.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "a35a7df0f08eb1910305d5ed0baadb5525b6a17cdfe2b111b96b8bb871442bc6",
+          "decodedPixelSHA256": "1edd26f9e754155d1e54f03682b4fab789ba3f410fb9b3594b87eceecd9f3cb6",
+          "beforeSHA256": "e80ef4e68c1e18828ac0e7c8d2fbb8d32d6feffd5916692e781df14aba11d422",
+          "previousProofSHA256": "36845cb02db3cc6ce4d929c517017cdc02fce1635f28dc30fecaf9ee88aa6a74",
+          "matchesPreviousReviewedPixels": null,
+          "unrelatedPixelsChanged": 0,
+          "changedBounds": [
+            29,
+            292,
+            2093,
+            2237
+          ],
+          "changedPixels": 2453754,
+          "acceptedPreviousSHA256": [
+            "e80ef4e68c1e18828ac0e7c8d2fbb8d32d6feffd5916692e781df14aba11d422",
+            "3aaa0a268a2b029a0e35e982fba8e1c385b6487941d6934fc11db0423608b2ff"
+          ],
+          "costumeCorrectionFromPreviousPackage": {
+            "field": "downloadImage",
+            "path": "public/assets/cards/downloads/baby-267-goku-super-saiyan.webp",
+            "width": 2120,
+            "height": 2968,
+            "previousSHA256": "3aaa0a268a2b029a0e35e982fba8e1c385b6487941d6934fc11db0423608b2ff",
+            "sha256": "a35a7df0f08eb1910305d5ed0baadb5525b6a17cdfe2b111b96b8bb871442bc6",
+            "decodedPixelSHA256": "1edd26f9e754155d1e54f03682b4fab789ba3f410fb9b3594b87eceecd9f3cb6",
+            "changedPixels": 173950,
+            "changedBounds": [
+              430,
+              718,
+              1190,
+              1569
+            ],
+            "protectedUIChanges": 0,
+            "faceAndHairChanges": 0
+          },
+          "priorFaceRevisionFromProof": {
+            "changedPixels": 66206,
+            "bounds": [
+              682,
+              460,
+              976,
+              777
+            ]
+          }
+        }
+      ],
+      "costumeCorrection": "Restored blue gi, white sash, pink wristbands and dark shoes with yellow aura highlights; retained yellow trousers and face correction."
+    }
+  ]
+}

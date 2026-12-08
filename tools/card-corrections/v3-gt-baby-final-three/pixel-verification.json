@@ -1,0 +1,110 @@
+{
+  "cards": 3,
+  "exports": [
+    {
+      "path": "public/assets/cards/baby-249-goku-super-saiyan-4.webp",
+      "sha256": "7ded8a72be92a7de7b2d4ddc672f43a00588efabb33fecf2e205dc558baa789c",
+      "decodedPixelSHA256": "cc9e8840a63902a03be858eeb99face20d1beefe67ce1f7b2937492f6e10f1d7",
+      "changedPixels": 579690,
+      "changedBounds": [
+        14,
+        146,
+        1047,
+        852
+      ],
+      "changesOutsideApprovedAreas": 0
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-249-goku-super-saiyan-4.webp",
+      "sha256": "99b8a1d7b0309e12b5e61b550c318d5d38cf8f839198769e7775b4991c512b1e",
+      "decodedPixelSHA256": "304a08812cb339ef3e73c0d75bbae2677dd9d0c54cc41cbdf6750f59a4d9b7e6",
+      "changedPixels": 2305940,
+      "changedBounds": [
+        29,
+        292,
+        2093,
+        1703
+      ],
+      "changesOutsideApprovedAreas": 0
+    },
+    {
+      "path": "public/assets/cards/foil/baby-249-goku-super-saiyan-4-foil.webp",
+      "sha256": "c321acbadad05161c398c021093be7845a00592da48c46ba85f552c43918f262",
+      "decodedPixelSHA256": "d05585535fc7d82e221b46823e8dba312de652fdb45740e2a50263c3853f909e",
+      "changedPixels": 580527,
+      "changedBounds": [
+        11,
+        143,
+        1047,
+        855
+      ],
+      "changesOutsideApprovedAreas": 0
+    },
+    {
+      "path": "public/assets/cards/downloads/foil/baby-249-goku-super-saiyan-4-foil.webp",
+      "sha256": "c631c98b783415035ba730ccbee1fba2f9091b9da20db82b9afe6d04c3c16cc9",
+      "decodedPixelSHA256": "2d4c2fae54997896a396aad5f699fc2173429705834b1d1d5e74bc76020caddd",
+      "changedPixels": 2311815,
+      "changedBounds": [
+        22,
+        286,
+        2093,
+        1710
+      ],
+      "changesOutsideApprovedAreas": 0
+    },
+    {
+      "path": "public/assets/cards/baby-266-goku.webp",
+      "sha256": "30da4f6a702afb33c82ff71660e51afd0d75b551987bc036c4850a35a1ccb47a",
+      "decodedPixelSHA256": "708e1763b239f7b2569aecc6e3b38dcb751db6a3c91f6b1c6db9cb0db60e1f99",
+      "changedPixels": 646662,
+      "changedBounds": [
+        14,
+        146,
+        1047,
+        1237
+      ],
+      "changesOutsideApprovedAreas": 0
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-266-goku.webp",
+      "sha256": "c9187ccfc4667c92c81a0dd1145317ec6257ecab8c0fba540ebbdee56d6d09c9",
+      "decodedPixelSHA256": "bb44fee25d67a3be9d73b62d7d4baf7d3e79914a932c3d936252da6e82f262e7",
+      "changedPixels": 2541925,
+      "changedBounds": [
+        29,
+        292,
+        2093,
+        2473
+      ],
+      "changesOutsideApprovedAreas": 0
+    },
+    {
+      "path": "public/assets/cards/baby-267-goku-super-saiyan.webp",
+      "sha256": "51cfee9dbddcad0eb7a34375ed1dbd6db57edf9b75a238ca5294159007aa15c4",
+      "decodedPixelSHA256": "855f00e3b50ee2d5c7b457e73b9f16e54a3b2852e904bcdfdf5b8a8907b64c12",
+      "changedPixels": 621820,
+      "changedBounds": [
+        14,
+        146,
+        1047,
+        1119
+      ],
+      "changesOutsideApprovedAreas": 0
+    },
+    {
+      "path": "public/assets/cards/downloads/baby-267-goku-super-saiyan.webp",
+      "sha256": "a35a7df0f08eb1910305d5ed0baadb5525b6a17cdfe2b111b96b8bb871442bc6",
+      "decodedPixelSHA256": "1edd26f9e754155d1e54f03682b4fab789ba3f410fb9b3594b87eceecd9f3cb6",
+      "changedPixels": 2453754,
+      "changedBounds": [
+        29,
+        292,
+        2093,
+        2237
+      ],
+      "changesOutsideApprovedAreas": 0
+    }
+  ],
+  "nativeMasters": 3
+}

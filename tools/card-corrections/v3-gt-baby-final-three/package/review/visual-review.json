@@ -1,0 +1,21 @@
+{
+  "249": {
+    "status": "Corrected and rechecked",
+    "notes": "Retained reviewed Super Saiyan 4 stance, narrowed gaze, closed mouth, black hair, red fur and tail, gold trousers, pale gold aura and mauve ground. The six-star rarity, Level 5, PUR 7, 17 descending stage values, cost 4 and Energy damage of 20 life cards are retained. Regular and foil exports match the earlier reviewed pixels exactly."
+  },
+  "266": {
+    "status": "Corrected and rechecked",
+    "notes": "Retained reviewed eyes-shut shout, gold hair, purple top, white sash ends, gold trousers, planted boots, cracked ledge and red-orange aura. The constant effect reduces the discard banish requirement for advancing a Personality level by 5. Level 1, PUR 3 and all 17 stages match the primary print reference. Both exports match the earlier reviewed pixels exactly."
+  },
+  "267": {
+    "status": "Corrected and rechecked",
+    "notes": "Forward-facing shout with squeezed eyes and lower chin retained. Corrected blue gi and lapels, white waist sash, pink wristbands and dark navy/black shoes; retained yellow trousers and white ankle wraps. Golden aura remains as warm reflected light, not a yellow fabric color. Face/hair and card UI are unchanged from the previous ZIP. Clothing palette checked against the official GT Goku reference; pose and power fields remain based on the original card.",
+    "costumeReference": "https://en.dragon-ball-official.com/news/01_2003.html"
+  },
+  "crdReview": {
+    "source": "User-provided Expanded CRD.odt.txt",
+    "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "result": "Checked Goku and Baby Saga entries; no card-specific errata found for Baby #249, #266 or #267."
+  },
+  "publication": "No repository writes or website publication performed."
+}

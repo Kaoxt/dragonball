@@ -1,0 +1,107 @@
+[
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/b5edf253250b74da3464388a4d7f1cc982df3e7515672362cb1dcb1bc15d6d2b.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "b5edf253250b74da3464388a4d7f1cc982df3e7515672362cb1dcb1bc15d6d2b",
+    "after_sha256": "441632127d0f7d768406bf7ac14f34c083e79509dc819e4d0b108d00c0d362a8"
+  },
+  {
+    "path": "public/assets/cards/baby-249-goku-super-saiyan-4.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/8e8aecce25762396704f951fcba67df534c65aff9d02ea507311230f0dd3c695.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8e8aecce25762396704f951fcba67df534c65aff9d02ea507311230f0dd3c695",
+    "after_sha256": "7ded8a72be92a7de7b2d4ddc672f43a00588efabb33fecf2e205dc558baa789c"
+  },
+  {
+    "path": "public/assets/cards/baby-266-goku.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/15a7cf2e5c803c62827f52b911a55f5279ab120a2bc2d75ca2aa70c85e95642a.webp",
+    "before_encoding": "raw",
+    "before_sha256": "15a7cf2e5c803c62827f52b911a55f5279ab120a2bc2d75ca2aa70c85e95642a",
+    "after_sha256": "30da4f6a702afb33c82ff71660e51afd0d75b551987bc036c4850a35a1ccb47a"
+  },
+  {
+    "path": "public/assets/cards/baby-267-goku-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/49887329e66b038895a77bc74170b4de7b7efde9145c6d20d92a7d7c1caa357a.webp",
+    "before_encoding": "raw",
+    "before_sha256": "49887329e66b038895a77bc74170b4de7b7efde9145c6d20d92a7d7c1caa357a",
+    "after_sha256": "51cfee9dbddcad0eb7a34375ed1dbd6db57edf9b75a238ca5294159007aa15c4"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-249-goku-super-saiyan-4.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/e35ec109abc06eb4b3491c48162ea93b598b9f45054f234566a569b5ba8d3cbf.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e35ec109abc06eb4b3491c48162ea93b598b9f45054f234566a569b5ba8d3cbf",
+    "after_sha256": "99b8a1d7b0309e12b5e61b550c318d5d38cf8f839198769e7775b4991c512b1e"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-266-goku.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/c8323fada8eb6da9d2f306e8a1da13058db2b34c6a1f7a45d845ab46fedd65da.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c8323fada8eb6da9d2f306e8a1da13058db2b34c6a1f7a45d845ab46fedd65da",
+    "after_sha256": "c9187ccfc4667c92c81a0dd1145317ec6257ecab8c0fba540ebbdee56d6d09c9"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-267-goku-super-saiyan.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/e80ef4e68c1e18828ac0e7c8d2fbb8d32d6feffd5916692e781df14aba11d422.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e80ef4e68c1e18828ac0e7c8d2fbb8d32d6feffd5916692e781df14aba11d422",
+    "after_sha256": "a35a7df0f08eb1910305d5ed0baadb5525b6a17cdfe2b111b96b8bb871442bc6"
+  },
+  {
+    "path": "public/assets/cards/downloads/foil/baby-249-goku-super-saiyan-4-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/b4dd4d7ef33e8a30569f0cffdaeed5dac7f41751f320eda180840fbe19996583.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b4dd4d7ef33e8a30569f0cffdaeed5dac7f41751f320eda180840fbe19996583",
+    "after_sha256": "c631c98b783415035ba730ccbee1fba2f9091b9da20db82b9afe6d04c3c16cc9"
+  },
+  {
+    "path": "public/assets/cards/foil/baby-249-goku-super-saiyan-4-foil.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/1689b50ff9ed2ce2d49a5c701ce1852905f29b1a123d61131d6c79d69cb41444.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1689b50ff9ed2ce2d49a5c701ce1852905f29b1a123d61131d6c79d69cb41444",
+    "after_sha256": "c321acbadad05161c398c021093be7845a00592da48c46ba85f552c43918f262"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/a52f15cfb9ae2f0bfcd64b99be855b31910e409827d5a7b87c82781a4a4c09df.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "a52f15cfb9ae2f0bfcd64b99be855b31910e409827d5a7b87c82781a4a4c09df",
+    "after_sha256": "b6a2136777535c82441e21d273a765a68eccac4fa0c002a0bdf990fbd82e42fa"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/838b6d19756f9b95615280bf28bbf217b9f2c2c5b5e7c864751d19f4a6874e19.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "838b6d19756f9b95615280bf28bbf217b9f2c2c5b5e7c864751d19f4a6874e19",
+    "after_sha256": "d81ca6de0248fd4b2998eb0a698771a6dc3ff734ba07637fc4a8fc632df9eb77"
+  },
+  {
+    "path": "tests/gt-baby-batch-03.test.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/1add485a675a89f66e2660bd23e0ce95c58ee99eec8914c40115bba87bf1ae1e.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "1add485a675a89f66e2660bd23e0ce95c58ee99eec8914c40115bba87bf1ae1e",
+    "after_sha256": "69355c599763bf4694180be7c5c70098aa7f13457fc322a4d9cab0ceca0187d8"
+  },
+  {
+    "path": "tests/helpers/pre-gt-baby-batch-03.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/cbb59cafb89acdc98e542ccbe3b365a3ff28c0944843e989753d87df9880d5d6.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "cbb59cafb89acdc98e542ccbe3b365a3ff28c0944843e989753d87df9880d5d6",
+    "after_sha256": "64b6f3cc2829e53c3ab6c6580a19c95d465c408880aa8c665f8f9788c1533f77"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/38f6c1b4677829906dc1bd0de2cc1b4276703fbe5b43d787baebbea3bd93d194.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "38f6c1b4677829906dc1bd0de2cc1b4276703fbe5b43d787baebbea3bd93d194",
+    "after_sha256": "07a3c323eef7ba53f6e5f467d153d2dfbff435c8c9e7043c096f991ca13ca8d5"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-gt-baby-final-three/history/85da085f1d077e60cedffc41065c459911df0a08e90bbaf6dbe79eff65cda008.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "85da085f1d077e60cedffc41065c459911df0a08e90bbaf6dbe79eff65cda008",
+    "after_sha256": "880c946a7428d648d352e711d79d1174857056b3f3bd016cccbf9df75fd1544b"
+  }
+]

@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readBeforeGTBabyFinalThree as readFileSync} from './helpers/pre-gt-baby-final-three.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-gt-baby-final-three.js';
+import {catalog as currentCatalog} from '../public/cards/catalog.js';
 import {catalog as previous, readBeforeGTBabyBatch03} from './helpers/pre-gt-baby-batch-03.js';
 import release from '../tools/card-corrections/v3-gt-baby-batch-03/release.json' with {type:'json'};
 import audit from '../tools/card-corrections/v3-gt-baby-batch-03/printed-review.json' with {type:'json'};
@@ -113,9 +114,10 @@ test('reviewed Personality charts and PUR survive stale decks, deck codes and Ar
   const revised = release.changes.filter(c => c.updates.powerLevels);
   assert.equal(revised.length,22);
   const oldRuntime = await import('data:text/javascript;base64,' + readBeforeGTBabyBatch03('public/personality-power.js').toString('base64'));
+  const auditedRuntime = await import('data:text/javascript;base64,' + readFileSync('public/personality-power.js').toString('base64'));
   const changedIDs = new Set(revised.map(c => c.id));
   for (const card of previous.filter(c => !changedIDs.has(c.id))) {
-    assert.deepEqual(powerChart(card),oldRuntime.powerChart(card),card.id);
+    assert.deepEqual(auditedRuntime.powerChart(card),oldRuntime.powerChart(card),card.id);
   }
   for (const row of revised) {
     const printed = audit.find(c => c.id === row.id).stages.toReversed();
@@ -123,11 +125,11 @@ test('reviewed Personality charts and PUR survive stale decks, deck codes and Ar
     assert.deepEqual(powerChart(oldByID.get(row.id)),printed,row.id);
   }
   for (let first=254;first<=275;first+=3) {
-    const cards=[first,first+1,first+2].map(n=>catalog.find(c=>c.set==='Baby Saga'&&Number(c.number)===n));
+    const cards=[first,first+1,first+2].map(n=>currentCatalog.find(c=>c.set==='Baby Saga'&&Number(c.number)===n));
     const deck=createDeck();
     for (const card of cards) addCard(deck,oldByID.get(card.id));
     addCard(deck,byID.get('baby-252-red-toe-pierce'));
-    const decoded=await decodeDeck(await encodeDeck(deck),catalog);
+    const decoded=await decodeDeck(await encodeDeck(deck),currentCatalog);
     for (const imported of [parseDeck(exportDeck(decoded)),parseDeck({...deck,personalities:cards.map(c=>oldByID.get(c.id))})]) {
       for (const [i,card] of cards.entries()) {
         assert.equal(imported.personalities[i].id,card.id);
