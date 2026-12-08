@@ -1,0 +1,375 @@
+[
+  {
+    "number": 249,
+    "id": "baby-249-goku-super-saiyan-4",
+    "name": "Goku, Super Saiyan 4",
+    "sourceMaster": "tools/card-templates/v3/baby-201-250/native/masters/baby-249-goku-super-saiyan-4.svg",
+    "sourceMasterSHA256": "590f0083b3b285c74c9622b3b1a32d7bf2b6ff7edca2eca0aef47554c0027053",
+    "sourceArt": "tools/card-templates/v3/baby-201-250/native/assets/art-249.png",
+    "sourceArtSHA256": "74b55436a5726b18b759f44f8466c30bcca227f69b4f46ca59b8496c9abc2714",
+    "master": "tools/card-corrections/v3-gt-baby-batch-03/native/masters/baby-249-goku-super-saiyan-4.svg",
+    "masterMember": "masters/249.svg",
+    "masterSHA256": "6ed3d5848d5f556bffcd4b7c19db83fe93d57ff8d797a1b8f5f4082f998098ba",
+    "art": "tools/card-templates/v3/baby-201-250/native/assets/art-249.png",
+    "artMember": null,
+    "artMemberSHA256": null,
+    "artPixelSHA256": null,
+    "sourceChoice": "site",
+    "zones": [
+      [
+        14,
+        146,
+        1047,
+        852
+      ]
+    ],
+    "updates": {},
+    "exports": [
+      {
+        "field": "image",
+        "width": 1060,
+        "path": "public/assets/cards/baby-249-goku-super-saiyan-4.webp",
+        "before": "8e8aecce25762396704f951fcba67df534c65aff9d02ea507311230f0dd3c695",
+        "beforeURL": "/assets/cards/baby-249-goku-super-saiyan-4.webp?v=8e8aecce2576"
+      },
+      {
+        "field": "downloadImage",
+        "width": 2120,
+        "path": "public/assets/cards/downloads/baby-249-goku-super-saiyan-4.webp",
+        "before": "e35ec109abc06eb4b3491c48162ea93b598b9f45054f234566a569b5ba8d3cbf",
+        "beforeURL": "/assets/cards/downloads/baby-249-goku-super-saiyan-4.webp?v=e35ec109abc0"
+      },
+      {
+        "field": "foilImage",
+        "width": 1060,
+        "path": "public/assets/cards/foil/baby-249-goku-super-saiyan-4-foil.webp",
+        "before": "1689b50ff9ed2ce2d49a5c701ce1852905f29b1a123d61131d6c79d69cb41444",
+        "beforeURL": "/assets/cards/foil/baby-249-goku-super-saiyan-4-foil.webp?v=1689b50ff9ed"
+      },
+      {
+        "field": "foilDownloadImage",
+        "width": 2120,
+        "path": "public/assets/cards/downloads/foil/baby-249-goku-super-saiyan-4-foil.webp",
+        "before": "b4dd4d7ef33e8a30569f0cffdaeed5dac7f41751f320eda180840fbe19996583",
+        "beforeURL": "/assets/cards/downloads/foil/baby-249-goku-super-saiyan-4-foil.webp?v=b4dd4d7ef33e"
+      }
+    ],
+    "finishGroup": "baby-201-250",
+    "personality": true
+  },
+  {
+    "number": 266,
+    "id": "baby-266-goku",
+    "name": "Goku",
+    "sourceMaster": "tools/card-templates/v3/baby-251-301/native/masters/baby-266-goku.svg",
+    "sourceMasterSHA256": "fdae5b5c1e2bfdaaa1ad867f804e4857c35bc9a77cfecb9bec4b61a23d3a8463",
+    "sourceArt": "tools/card-templates/v3/baby-251-301/native/assets/art/266.png",
+    "sourceArtSHA256": "90fe90093b9c660b9886d9395de04654fe822e8ed7a394ae2946e23a06ce3ae7",
+    "master": "tools/card-corrections/v3-gt-baby-batch-03/native/masters/baby-266-goku.svg",
+    "masterMember": "masters/266.svg",
+    "masterSHA256": "973362959650d14bed2861c9f54c46511c64e32c525eec85276ed61b860f74d8",
+    "art": "tools/card-corrections/v3-gt-baby-batch-03/native/art/266.png",
+    "artMember": "art/266.webp",
+    "artMemberSHA256": "6d13d6410c5951b666aa9754da01f1f97901b857c504641fcccb6adad9f54edb",
+    "artPixelSHA256": "d9678ae02ece8def10e84c78b612536a1737e9ff51509aef2baa65acc890b853",
+    "sourceChoice": "266",
+    "zones": [
+      [
+        14,
+        146,
+        1047,
+        852
+      ],
+      [
+        16,
+        970,
+        1044,
+        1350
+      ]
+    ],
+    "updates": {
+      "rules": {
+        "before": "POWER: Raise your MP 2 stages. If your MP began this power at 0 stages, put the bottom card of your discard pile on the bottom of your Life Deck.",
+        "beforePresent": true,
+        "after": "You may banish 5 fewer cards from your discard pile to advance a Personality level.",
+        "afterPresent": true
+      },
+      "powerStages": {
+        "before": [
+          2950000,
+          2850000,
+          2750000,
+          2650000,
+          2550000,
+          2450000,
+          2350000,
+          2250000,
+          2150000,
+          2050000,
+          1950000,
+          1850000,
+          1750000,
+          1650000,
+          1550000,
+          1450000,
+          0
+        ],
+        "beforePresent": true,
+        "after": [
+          3000000,
+          2980000,
+          2960000,
+          2940000,
+          2920000,
+          2900000,
+          2880000,
+          2860000,
+          2840000,
+          2820000,
+          2800000,
+          2780000,
+          2760000,
+          2740000,
+          2720000,
+          2700000,
+          0
+        ],
+        "afterPresent": true
+      },
+      "powerLevels": {
+        "before": [
+          0,
+          1450000,
+          1550000,
+          1650000,
+          1750000,
+          1850000,
+          1950000,
+          2050000,
+          2150000,
+          2250000,
+          2350000,
+          2450000,
+          2550000,
+          2650000,
+          2750000,
+          2850000,
+          2950000
+        ],
+        "beforePresent": true,
+        "after": [
+          0,
+          2700000,
+          2720000,
+          2740000,
+          2760000,
+          2780000,
+          2800000,
+          2820000,
+          2840000,
+          2860000,
+          2880000,
+          2900000,
+          2920000,
+          2940000,
+          2960000,
+          2980000,
+          3000000
+        ],
+        "afterPresent": true
+      },
+      "sourceScan": {
+        "before": null,
+        "beforePresent": false,
+        "after": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-266_Goku_Lv._1.jpg?v=1781351784",
+        "afterPresent": true
+      }
+    },
+    "exports": [
+      {
+        "field": "image",
+        "width": 1060,
+        "path": "public/assets/cards/baby-266-goku.webp",
+        "before": "15a7cf2e5c803c62827f52b911a55f5279ab120a2bc2d75ca2aa70c85e95642a",
+        "beforeURL": "/assets/cards/baby-266-goku.webp?v=15a7cf2e5c80"
+      },
+      {
+        "field": "downloadImage",
+        "width": 2120,
+        "path": "public/assets/cards/downloads/baby-266-goku.webp",
+        "before": "c8323fada8eb6da9d2f306e8a1da13058db2b34c6a1f7a45d845ab46fedd65da",
+        "beforeURL": "/assets/cards/downloads/baby-266-goku.webp?v=c8323fada8eb"
+      }
+    ],
+    "finishGroup": "baby-251-301",
+    "personality": true
+  },
+  {
+    "number": 267,
+    "id": "baby-267-goku-super-saiyan",
+    "name": "Goku, Super Saiyan",
+    "sourceMaster": "tools/card-corrections/v3-gt-personality-placement/site/baby-267-goku-super-saiyan.svg",
+    "sourceMasterSHA256": "38961a4230fe72a9de858045914cb17f9dc60ce98df9e8d82589121fd0cecff7",
+    "sourceArt": "tools/card-templates/v3/baby-251-301/native/assets/art/267.png",
+    "sourceArtSHA256": "78265a76c510ec410376cd9379e4c08028e54ade10494316f05a3a88ef980f1e",
+    "master": "tools/card-corrections/v3-gt-baby-batch-03/native/masters/baby-267-goku-super-saiyan.svg",
+    "masterMember": "masters/267.svg",
+    "masterSHA256": "bae07d18746ee5af4119d2e1bde310c9bed2105282107754e6a1415d550a2e25",
+    "art": "tools/card-templates/v3/baby-251-301/native/assets/art/267.png",
+    "artMember": null,
+    "artMemberSHA256": null,
+    "artPixelSHA256": null,
+    "sourceChoice": "site",
+    "zones": [
+      [
+        14,
+        146,
+        1047,
+        852
+      ],
+      [
+        16,
+        970,
+        1044,
+        1350
+      ]
+    ],
+    "updates": {
+      "rules": {
+        "before": "Energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: Raise your MP 2 stages.",
+        "beforePresent": true,
+        "after": "Physical attack. DAMAGE: AT +5 stages.",
+        "afterPresent": true
+      },
+      "powerStages": {
+        "before": [
+          7200000,
+          6950000,
+          6700000,
+          6450000,
+          6200000,
+          5950000,
+          5700000,
+          5450000,
+          5200000,
+          4950000,
+          4700000,
+          4450000,
+          4200000,
+          3950000,
+          3700000,
+          3450000,
+          0
+        ],
+        "beforePresent": true,
+        "after": [
+          6900000,
+          6700000,
+          6500000,
+          6300000,
+          6100000,
+          5900000,
+          5700000,
+          5500000,
+          5300000,
+          5100000,
+          4900000,
+          4700000,
+          4500000,
+          4300000,
+          4100000,
+          3900000,
+          0
+        ],
+        "afterPresent": true
+      },
+      "powerLevels": {
+        "before": [
+          0,
+          3450000,
+          3700000,
+          3950000,
+          4200000,
+          4450000,
+          4700000,
+          4950000,
+          5200000,
+          5450000,
+          5700000,
+          5950000,
+          6200000,
+          6450000,
+          6700000,
+          6950000,
+          7200000
+        ],
+        "beforePresent": true,
+        "after": [
+          0,
+          3900000,
+          4100000,
+          4300000,
+          4500000,
+          4700000,
+          4900000,
+          5100000,
+          5300000,
+          5500000,
+          5700000,
+          5900000,
+          6100000,
+          6300000,
+          6500000,
+          6700000,
+          6900000
+        ],
+        "afterPresent": true
+      },
+      "attackPanel": {
+        "before": {
+          "life_cards": 5,
+          "stages": null
+        },
+        "beforePresent": true,
+        "after": {
+          "life_cards": null,
+          "stages": {
+            "base": "AT",
+            "modifier": 5
+          }
+        },
+        "afterPresent": true
+      },
+      "printedCost": {
+        "before": 2,
+        "beforePresent": true,
+        "after": 0,
+        "afterPresent": true
+      },
+      "sourceScan": {
+        "before": null,
+        "beforePresent": false,
+        "after": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-267_Goku_Super_Saiyan_Lv._2.jpg?v=1788893324",
+        "afterPresent": true
+      }
+    },
+    "exports": [
+      {
+        "field": "image",
+        "width": 1060,
+        "path": "public/assets/cards/baby-267-goku-super-saiyan.webp",
+        "before": "49887329e66b038895a77bc74170b4de7b7efde9145c6d20d92a7d7c1caa357a",
+        "beforeURL": "/assets/cards/baby-267-goku-super-saiyan.webp?v=49887329e66b"
+      },
+      {
+        "field": "downloadImage",
+        "width": 2120,
+        "path": "public/assets/cards/downloads/baby-267-goku-super-saiyan.webp",
+        "before": "e80ef4e68c1e18828ac0e7c8d2fbb8d32d6feffd5916692e781df14aba11d422",
+        "beforeURL": "/assets/cards/downloads/baby-267-goku-super-saiyan.webp?v=e80ef4e68c1e"
+      }
+    ],
+    "finishGroup": "baby-251-301",
+    "personality": true
+  }
+]

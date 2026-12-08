@@ -12,7 +12,7 @@ import {renderGTComposite, gtCompositeRequest} from '../src/gt-composite.js';
 import {createDeck, addCard, selectBacker, exportDeck, deckSize, snapshot} from '../public/decks/store.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
 import {parseDeck} from '../public/game.js';
-import {powerChart} from '../public/personality-power.js';
+const {powerChart} = await import('data:text/javascript;base64,' + readFileSync('public/personality-power.js').toString('base64'));
 import {finishForImage} from '../public/card-surface.js';
 const root='tools/card-templates/v3/super-17-051-100/', evidence='tools/card-corrections/v3-super-17-051-100/';
 const json=p=>JSON.parse(readFileSync(p)), hash=b=>createHash('sha256').update(b).digest('hex');

@@ -13,6 +13,7 @@ import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
 import {addCard, createDeck, exportDeck, selectBacker} from '../public/decks/store.js';
 import {parseDeck} from '../public/game.js';
 import {powerChart} from '../public/personality-power.js';
+import {catalog as currentCatalog} from '../public/cards/catalog.js';
 import {renderGTComposite} from '../src/gt-composite.js';
 import {catalog as previousCatalog, codeCardIds as previousIds} from './helpers/pre-baby-251-301.js';
 
@@ -120,7 +121,7 @@ test('the GT viewer uses the exact brushed material supplied for all 27 foil car
   assert.equal(gtCards.filter(card => usesBrushedFoil(finishForImage(card.image))).length, 27);
 });
 
-test('all 16 three-level stacks keep their stage charts and selected Backer through deck codes and Arena', async () => {
+test('all 16 three-level stacks use current regular charts and preserve selected Backers through deck codes and Arena', async () => {
   for (let first = 254; first <= 299; first += 3) {
     const deck = createDeck();
     const stack = [0, 1, 2].map(offset => byNumber.get(String(first + offset)));
@@ -136,7 +137,7 @@ test('all 16 three-level stacks keep their stage charts and selected Backer thro
     assert.deepEqual(saved.backer, deck.backer);
     const arena = parseDeck(exportDeck(saved), {backers: gtBackers});
     for (const [i, card] of stack.entries()) {
-      const expected = card.gtHiTech ? gtBackers.resolve(card, saved.backer) : card;
+      const expected = card.gtHiTech ? gtBackers.resolve(card, saved.backer) : currentCatalog.find(c => c.id === card.id);
       assert.equal(arena.personalities[i].id, card.id);
       assert.equal(arena.personalities[i].pur, expected.pur);
       assert.deepEqual(powerChart(arena.personalities[i]), expected.powerLevels);
