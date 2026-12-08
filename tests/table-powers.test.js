@@ -1,3 +1,4 @@
+import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {attackDamage} from '../public/attack-damage.js';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
@@ -65,7 +66,7 @@ function game() {
   });
   act(g, 1, {
     type: 'ready'
-  });
+  });finishFirstPlayer(g);
   g.phase = 'Combat';
   for (const p of g.players) {
     p.mastery = null;
@@ -740,7 +741,7 @@ test('Orange Technique starts with a searched Orange Drill and permits exactly t
   });
   act(g, 1, {
     type: 'ready'
-  });
+  });finishFirstPlayer(g);
   choose(g, [d.uid]);
   const b = card(d.id),
     c = card(d.id);
@@ -822,8 +823,10 @@ test('Saiyan Supreme starts at level two and returns Saiyan advancement costs to
   });
   act(g, 1, {
     type: 'ready'
-  });
+  });finishFirstPlayer(g);
   assert.equal(g.players[0].level, 2);
+  assert.equal(g.turn,1); // Its stronger starting level triggers Double Power.
+  g.turn=0; // Exercise its later Power Up Step.
   g.phase = 'Power Up';
   g.players[0].advancement = 'discard';
   g.players[0].zones.discard = [...Array.from({

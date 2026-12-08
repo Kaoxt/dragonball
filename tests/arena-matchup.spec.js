@@ -1,3 +1,5 @@
+import {newGame,addPlayer,act,view} from '../public/game.js';
+import {practiceDeck} from '../public/practice-deck.js';
 import {test,expect} from '@playwright/test';
 
 for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${width}px`,async({page})=>{
@@ -22,6 +24,18 @@ for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${
   })).toBe(true);
   await page.getByRole('button',{name:'Close enlarged card',exact:true}).click();
   await expect(page.locator('[data-counter=anger]')).toHaveCount(0);
+  await expect(page.locator('#controls')).toHaveCount(0);
+  await expect(page.locator('.player-badge')).toHaveCount(2);
+  for(const badge of await page.locator('.player-badge').all()) {
+    await expect(badge.locator('.player-avatar')).toHaveCount(1);
+    await expect(badge.locator('.player-name')).toHaveCount(1);
+    await expect(badge.locator('.hand-size')).toHaveCount(1);
+    expect(await badge.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('navigation-title-v2-mask.svg');
+  }
+  expect(await page.locator('#concede').evaluate(el=>el.nextElementSibling.id)).toBe('leave');
+  await expect(page.locator('#concede')).toBeEnabled();
+  await expect(page.locator('#arena-stages-0 > strong')).toHaveText('10');
+  await expect(page.locator('#arena-stages-1 > strong')).toHaveText('2');
   await expect(page.locator('#board .personality-scouter')).toHaveCount(2);
   await expect(page.locator('#table .arena-fullscreen-toggle')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
@@ -38,4 +52,33 @@ for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${
   await expect(page.locator('#hand .card')).toHaveCount(1);
   await page.reload();await expect(page.locator('#table')).toBeVisible();await expect(intro).toBeHidden();
   await expect(page.locator('#turn-bar')).toContainText('Turn 2');
+});
+
+test('matching alignments choose first player privately, reconnect and concede beside Leave Table',async({browser,baseURL})=>{
+  const g=newGame(),sockets=new Map(),errors=[],room='d'.repeat(32);
+  for(const seat of [0,1]){addPlayer(g,'secret-'+seat,seat?'Opponent':'A very long player name');act(g,seat,{type:'load',deck:practiceDeck()});}
+  act(g,0,{type:'start'});
+  const pages=[await browser.newPage({baseURL,viewport:{width:390,height:844}}),await browser.newPage({baseURL,viewport:{width:320,height:740}})];
+  const broadcast=()=>{for(const [seat,socket] of sockets)socket.send(JSON.stringify({type:'state',seat,game:view(g,seat)}));};
+  try {
+    for(const [seat,page] of pages.entries()) {
+      page.on('pageerror',error=>errors.push(error.message));
+      await page.route('**/api/room/*/resume',r=>r.fulfill({json:{id:room,seat}}));
+      await page.routeWebSocket('**/api/room/*/socket',socket=>{sockets.set(seat,socket);socket.onMessage(message=>{if(message==='ping'){socket.send('pong');return;}try{act(g,seat,JSON.parse(message));broadcast();}catch(error){socket.send(JSON.stringify({type:'error',error:error.message}));}});socket.send(JSON.stringify({type:'state',seat,game:view(g,seat)}));});
+      await page.goto('/arena/#'+room);await page.getByRole('button',{name:'Ready',exact:true}).click();
+    }
+    await pages[0].getByRole('button',{name:'Rock',exact:true}).click();
+    await expect(pages[0].locator('#setup-bar')).toContainText('Rock locked in');
+    await expect(pages[1].locator('#setup-bar')).not.toContainText('locked in');
+    await pages[0].reload();await expect(pages[0].locator('#setup-bar')).toContainText('Rock locked in');
+    await pages[1].getByRole('button',{name:'Rock',exact:true}).click();
+    for(const page of pages)await expect(page.locator('#setup-bar')).toContainText('Round 2');
+    await pages[1].getByRole('button',{name:'Paper',exact:true}).click();
+    await pages[0].getByRole('button',{name:'Rock',exact:true}).click();
+    for(const page of pages){await expect(page.locator('#arena-matchup')).toBeVisible();await page.locator('.matchup-skip').click();await expect(page.locator('#turn-bar')).toContainText('Opponent');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);}
+    expect(g.turn).toBe(1);
+    pages[0].once('dialog',d=>d.accept());await pages[0].getByRole('button',{name:'Concede',exact:true}).click();
+    for(const page of pages)await expect(page.locator('#turn-bar')).toContainText('Opponent wins');
+    expect(errors).toEqual([]);
+  } finally {await Promise.all(pages.map(page=>page.close()));}
 });

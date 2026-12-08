@@ -1,3 +1,4 @@
+import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {test,expect} from '@playwright/test';
 import {newGame,addPlayer,act,view} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
@@ -7,7 +8,7 @@ async function clients(browser,baseURL,configure){
  const game=newGame(),sockets=new Map(),errors=[],room='c'.repeat(32);
  addPlayer(game,'a','Alice');addPlayer(game,'b','Bob');
  for(let i=0;i<2;i++)act(game,i,{type:'load',deck:practiceDeck()});
- act(game,0,{type:'start'});act(game,0,{type:'ready'});act(game,1,{type:'ready'});
+ act(game,0,{type:'start'});act(game,0,{type:'ready'});act(game,1,{type:'ready'});finishFirstPlayer(game);
  for(const p of game.players){p.mastery=null;p.sensei=null;p.zones.deck=Array.from({length:40},()=>card('saiyan-006-red-lunge-punch'));}
  configure(game);
  const pages=[await browser.newPage({baseURL,viewport:{width:1120,height:840}}),await browser.newPage({baseURL,viewport:{width:390,height:844}})];

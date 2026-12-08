@@ -5,12 +5,12 @@ import {setupTablePowerChoices} from './arena-powers.js?v=20261206-card-effects'
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
-import { practiceDeck } from './practice-deck.js?v=20261127-catalog';
+import { practiceDeck } from './practice-deck.js?v=20261208-first-player';
 import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=20261206-card-effects';
 import { setupCombatResponse } from './arena-combat.js?v=20261206-card-effects';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-combat-response';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261206-card-effects';
+import { newGame, addPlayer, act, view, randomInt, cardImage as gameCardImage } from './game.js?v=20261208-first-player';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
@@ -100,7 +100,7 @@ function restoreTable() {
 }
 function send(action) {
   if (practiceGame) {
-    try { const next = structuredClone(practiceGame); act(next, seat, action); practiceGame = next; game = view(practiceGame, seat); render(); } catch (e) { toast(e.message); }
+    try { const next = structuredClone(practiceGame); act(next, seat, action); practiceFirstChoice(next); practiceGame = next; game = view(practiceGame, seat); render(); } catch (e) { toast(e.message); }
   } else if (socket?.readyState === WebSocket.OPEN && connected) socket.send(JSON.stringify(action));
   else toast('Not connected. Wait for reconnection before making a move.');
 }
@@ -150,13 +150,19 @@ const landscapeCardIds = new Set(catalog
   .filter(card => card.type === 'Battleground' || card.type === 'Location')
   .map(card => card.id));
 const labels = { deck: 'Life Deck', hand: 'Hand', combat: 'Combat cards', noncombat: 'Setups', drills: 'Drills', allies: 'Allies', dragonballs: 'Dragon Balls', location: 'Battleground / Location', discard: 'Discard', removed: 'Banished', senseiDeck: 'Sensei Deck', mp: 'Main Personality', mastery: 'Mastery', sensei: 'Sensei' };
+function practiceFirstChoice(next) {
+  const rule=next.firstPlayer;
+  if(next.status==='setup'&&rule?.method==='rps'&&!rule.choices[1-seat])
+    act(next,1-seat,{type:'firstChoice',round:rule.round,choice:['rock','paper','scissors'][randomInt(3)]});
+}
 function startDrawTest() {
   if (!practiceGame || practiceGame.status !== 'setup') return;
   const next = structuredClone(practiceGame);
   for (let i = 0; i < next.players.length; i++) {
     if (!next.players[i].ready) act(next, i, { type: 'ready' });
   }
-  act(next, seat, { type: 'draw', count: 3 });
+  practiceFirstChoice(next);
+  if(next.status==='playing')act(next, next.turn, { type: 'draw', count: 3 });
   practiceGame = next; game = view(practiceGame, seat); selected = null; render();
   $('hand').scrollIntoView({ behavior: 'smooth', block: 'center' });
 
@@ -322,14 +328,22 @@ function assignDraggedCards(slots, width, height) {
   for (const slot of available) slot.card = automatic[index++];
 }
 window.addEventListener('resize',()=>{if(game)layoutPlayedCards();});
-function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong>${name !== 'anger' && owner === seat && game.status === 'setup' ? `<button data-counter="${name}" data-delta="-1" aria-label="Decrease ${title}">−</button><button data-counter="${name}" data-delta="1" aria-label="Increase ${title}">+</button>` : ''}</div>`; }
+function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
+function setupHTML(p) {
+  if(game.status==='waiting')return `${p.loaded?'Deck ready':'Load your deck'}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
+  if(game.status!=='setup')return '';
+  const first=game.firstPlayer;
+  if(first?.method==='rps')return `<div class="first-player-choice" aria-live="polite"><span>Who goes first? · Rock, Paper, Scissors · Round ${first.round}</span><div class="toolbar">${first.choice?`<span>${esc(first.choice[0].toUpperCase()+first.choice.slice(1))} locked in. Waiting for your opponent…</span>`:['rock','paper','scissors'].map(choice=>`<button class="arena-command" data-action="firstChoice" data-choice="${choice}" data-round="${first.round}">${choice[0].toUpperCase()+choice.slice(1)}</button>`).join('')}</div></div>`;
+  const options=p.alignmentOptions||[], label=p.alignment?`${p.alignment[0].toUpperCase()+p.alignment.slice(1)}`:'Choose alignment';
+  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>Ready</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
+}
 function mpReadout(p,owner) {
  const rating=personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
  return `<div class="mp-readout" aria-label="${esc(p.name)} Main Personality counters"><div class="power-readout">Power <strong>${rating==null?'—':rating.toLocaleString()}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit</button>':''}</div><div class="counter-row">${counterHTML(p,owner,'level','Level')}${counterHTML(p,owner,'stages','Stages above 0')}${counterHTML(p,owner,'anger','Anger')}</div></div>`;
 }
 function fieldHTML(p, owner) {
   if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
-  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta"><div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><img class="player-avatar" src="${esc(arenaAvatar(p.avatarUrl))}" alt="" referrerpolicy="no-referrer"><strong class="player-name">${esc(p.name)}</strong><span class="hand-size" id="arena-hand-count-${owner}">Hand: ${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</span></div>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}${owner===seat&&game.status==='setup'&&!p.ready&&!p.senseiSwapped&&p.zones.senseiDeck.length?`<details class="sensei-choices"><summary>Sensei setup swaps</summary>${p.zones.senseiDeck.map(c=>`<label><input type="checkbox" class="sensei-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}${p.piccoloSwapCards?`<p>Piccolo Sensei: choose the same number of Life Deck cards to swap out.</p><div class="piccolo-swap-options">${p.piccoloSwapCards.map(c=>`<label><input type="checkbox" class="piccolo-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}</div>`:''}<button id="swap-sensei">Reveal & swap selected Sensei cards</button></details>`:''}</section>`;
+  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta"><div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"><img class="player-avatar" src="${esc(arenaAvatar(p.avatarUrl))}" alt="" referrerpolicy="no-referrer"><strong class="player-name">${esc(p.name)}</strong><span class="hand-size" id="arena-hand-count-${owner}">Hand: ${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</span></span></div>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}${owner===seat&&game.status==='setup'&&!p.ready&&!p.senseiSwapped&&p.zones.senseiDeck.length?`<details class="sensei-choices"><summary>Sensei setup swaps</summary>${p.zones.senseiDeck.map(c=>`<label><input type="checkbox" class="sensei-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}${p.piccoloSwapCards?`<p>Piccolo Sensei: choose the same number of Life Deck cards to swap out.</p><div class="piccolo-swap-options">${p.piccoloSwapCards.map(c=>`<label><input type="checkbox" class="piccolo-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}</div>`:''}<button id="swap-sensei">Reveal & swap selected Sensei cards</button></details>`:''}</section>`;
 }
 
 function render() {
@@ -358,16 +372,14 @@ function render() {
     if(game.phase==='Power Up'&&p.advancement==='discard') actions += action('Advance','ascend');
   }
   $('turn-bar').innerHTML = `<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
-  $('setup-bar').innerHTML = game.status==='waiting' ? `${p.loaded?'Deck ready':'Load your deck'}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}` : game.status==='setup' ? `${seat===0?`<label>First player<select id="first-player" ${p.ready?'disabled':''}>${game.players.map((x,i)=>`<option value="${i}" ${game.turn===i?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label>`:''}${p.ready?'<span>Ready</span>':'<button class="arena-command" data-action="ready">Ready</button>'}` : '';
+  $('setup-bar').innerHTML = setupHTML(p);
   if(game.status==='setup'&&!p.ready)$('setup-bar').insertAdjacentHTML('beforeend',`<label>Advance with<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>10 discards (GT)</option></select></label>`);
-  if(practiceGame&&game.status==='setup')$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
+  if(practiceGame&&game.status==='setup'&&!game.firstPlayer)$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
   $('board').innerHTML=fieldHTML(opponent,1-seat)+fieldHTML(p,seat);
   for(const img of $('board').querySelectorAll('.player-avatar'))img.onerror=()=>{img.onerror=null;img.src=DEFAULT_AVATAR;};
   layoutPlayedCards();
   matchup.render(game, seat);
-  for (const button of $('controls').querySelectorAll('button[data-action]')) {
-    button.disabled = button.dataset.action === 'undo' ? !game.canUndo : !playing || !!game.pendingPower&&!(game.pendingPower.canDraw&&['draw','draw3'].includes(button.dataset.action)) || (button.dataset.action === 'damage' && !!game.pendingAttack);
-  }
+  $('concede').disabled = !playing;
   $('hand-count').textContent=`· ${p.zones.hand.length}`;
   arenaHand.render(p.zones.hand, seat, cardHTML);
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
@@ -483,7 +495,7 @@ document.addEventListener('click', e => {
     $('attack-picker').showModal(); return;
   }
   const action = e.target.closest('[data-action]');
-  if (action) { if (action.dataset.action === 'concede' && !confirm('Concede this game?')) return; send(action.dataset.action === 'draw3' ? { type: 'draw', count: 3 } : { type: action.dataset.action, ...(action.dataset.action === 'turnAction' ? {expectedVersion:game.version} : {}), ...(action.dataset.combat !== undefined ? { combat: action.dataset.combat === 'true' } : {}) }); }
+  if (action) { if (action.dataset.action === 'concede' && !confirm('Concede this game?')) return; send(action.dataset.action === 'draw3' ? { type: 'draw', count: 3 } : { type: action.dataset.action, ...(action.dataset.action === 'firstChoice' ? {choice:action.dataset.choice,round:Number(action.dataset.round)} : {}), ...(action.dataset.action === 'turnAction' ? {expectedVersion:game.version} : {}), ...(action.dataset.combat !== undefined ? { combat: action.dataset.combat === 'true' } : {}) }); }
   const counter = e.target.closest('[data-counter]'); if (counter) send({ type: 'counter', counter: counter.dataset.counter, delta: Number(counter.dataset.delta) });
   if (e.target.closest('#swap-sensei')) send({ type: 'senseiSwap', uids: [...document.querySelectorAll('.sensei-choice:checked')].map(x=>x.value),deckUids:[...document.querySelectorAll('.piccolo-choice:checked')].map(x=>x.value) });
   const ca = e.target.closest('[data-card-action]');
@@ -659,7 +671,7 @@ try { $('name').value = localStorage.getItem('score-name') || ''; const draft = 
 // Failed image URLs leave the readable card name and ID available.
 document.addEventListener('error', e => { if (e.target.tagName === 'IMG') { e.target.hidden = true; e.target.parentElement.classList.remove('has-image'); } }, true);
 
-document.addEventListener('change', e => { if(e.target.id==='first-player')send({type:'first',seat:Number(e.target.value)}); });
+document.addEventListener('change', e => { if(e.target.id==='alignment-choice')send({type:'alignment',alignment:e.target.value}); });
 
 $('close-card-zoom').onclick=()=>$('card-zoom').close();
 

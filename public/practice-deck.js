@@ -24,6 +24,7 @@ export const sampleCards = [...new Set([...lifeCards,...singleCards,...heroMP,..
 
 export function practiceDeck(opponent = false) {
   return {
+    alignment:opponent?'villain':'hero',
     personalities:(opponent ? villainMP : heroMP).map((id,index)=>({...lookup(id),level:index+1,pur:opponent?[2,4,4,4][index]:index+1})),
     mastery:lookup(mastery), sensei:lookup(senseis[opponent ? 1 : 0]),
     cards:[...lifeCards.map(id=>({...lookup(id),qty:3})), ...singleCards.map(lookup)],

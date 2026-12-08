@@ -1,3 +1,4 @@
+import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createBackerSystem} from '../public/cards/gt-backers.js';
@@ -57,7 +58,7 @@ test('Arena uses canonical Backer data, shares resolved card with both players, 
  act(g,0,{type:'start'});const a=view(g,0),b=view(g,1);
  assert.deepEqual(a.players[0].personalities,b.players[0].personalities);assert.equal(b.players[0].backer.id,f.backer.id);
  assert.throws(()=>act(g,0,{type:'load',deck:{...f.deck,backer:null}}),/lock/);
- act(g,0,{type:'ready'});act(g,1,{type:'ready'});const before=g.players[0].stages;act(g,0,{type:'powerUp'});assert.equal(g.players[0].stages,Math.min(8,before+5));act(g,0,{type:'undo'});assert.equal(g.players[0].stages,before);
+ for(const p of g.players)p.alignment='hero';act(g,0,{type:'ready'});act(g,1,{type:'ready'});finishFirstPlayer(g);const before=g.players[0].stages;act(g,0,{type:'powerUp'});assert.equal(g.players[0].stages,Math.min(8,before+5));act(g,0,{type:'undo'});assert.equal(g.players[0].stages,before);
  assert.equal(view(g,1).players[0].backer.id,f.backer.id);
  assert.throws(()=>parseDeck({...f.deck,backer:null},{backers:f.system}),/Select one Backer/);
 });

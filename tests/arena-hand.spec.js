@@ -39,8 +39,8 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await page.locator('.matchup-skip').click();
   const hand = page.locator('#hand'), cards = hand.locator('button');
   const height = await hand.evaluate(el => el.clientHeight);
-  await page.locator('#controls > summary').click();
-  await page.getByRole('button', {name:'Draw 3', exact:true}).click();
+  await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));});
+  await page.reload();
   await expect(cards).toHaveCount(6);
   expect(await hand.evaluate(el => el.clientHeight)).toBe(height);
   await cards.nth(1).focus();
@@ -71,7 +71,7 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect(page.locator('#arena-play-target')).toBeHidden();
   await expect(cards).toHaveCount(6);
 
-  await page.getByRole('button', {name:'Take 1 Damage', exact:true}).click();
-  await expect(page.locator('.player-field:not(.opponent) [data-zone=discard] .zone-label')).toContainText('1');
+  await page.getByRole('button', {name:'Draw', exact:true}).click();
+  await page.getByRole('button', {name:'Continue', exact:true}).click();
   await expect(page.getByRole('button', {name:'Power Up', exact:true})).toBeVisible();
 });

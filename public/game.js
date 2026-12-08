@@ -1,3 +1,4 @@
+import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayerRule, rpsWinner, publicFirstPlayer} from './arena-setup-rules.js';
 import {arenaAvatar} from './arena-identity.js';
 import {cardRules,compileCard} from './card-rules.js';
 import {cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand} from './card-effects.js?v=20261206-card-effects';
@@ -58,7 +59,7 @@ export function parseDeck(input, {backers = gtBackers} = {}) {
   if (total < 50 || total > max) warnings.push(`Deck size ${total}: Score generally uses 50–${max} including starting cards; verify your format.`);
   const counts = Object.create(null); for (const c of cards) counts[c.id] = (counts[c.id] || 0) + 1;
   for (const [id,n] of Object.entries(counts)) if (n > 3) warnings.push(`${id}: ${n} copies; check Named-card and card-text exceptions.`);
-  return { personalities, cards, mastery, sensei, senseiDeck, tokui, warnings, backer:backing?{id:backing.id,name:backing.name,image:backing.image}:null };
+  return { alignment:deckAlignment({personalities},input.alignment), personalities, cards, mastery, sensei, senseiDeck, tokui, warnings, backer:backing?{id:backing.id,name:backing.name,image:backing.image}:null };
 }
 function powerUpStep(g, seat, say) {
  const p=g.players[seat];
@@ -255,17 +256,61 @@ function applyAttackDamage(g,seat,attack,defense,response,say){
   continueDamage(g,seat,attack,say);
 }
 
+function beginMatch(g) {
+  g.turn=g.firstPlayer.winner;g.status='playing';
+  const reason=g.firstPlayer.method==='double-power'?'Double Power: weaker MP at maximum stages; stronger MP two stages above zero.':g.firstPlayer.method==='hero'?'Hero goes first.':'Rock-paper-scissors resolved.';
+  log(g,`${reason} ${g.players[g.turn].name} takes the first turn. Draw three cards in the Draw Step.`);
+  beginGamePowers(g);
+}
+
 function applyAction(g, seat, a) {
   const previousPhase=g.phase;
   check(a && typeof a === 'object' && !Array.isArray(a), 'Invalid action.'); const p = g.players[seat]; check(p, 'Not a player.'); const say = text => log(g, `${p.name} ${text}`);
   if (a.type === 'chat') { const text = clean(a.text, 300); check(text, 'Enter a message.'); say(`: ${text}`); }
-  else if (a.type === 'load') { check(g.status === 'waiting', 'Decks lock when setup begins.'); const d = parseDeck(a.deck); Object.assign(p, { personalities: d.personalities, mastery: d.mastery, sensei: d.sensei, backer: d.backer, tokui: d.tokui, warnings: d.warnings, loaded: true }); p.zones.deck = d.cards;for(const c of p.zones.deck)if(catalogById.get(c.id)?.type==='Dragon Ball')c.originalOwner=seat; p.zones.senseiDeck = d.senseiDeck; say(`loaded ${d.cards.length} Life Deck cards and ${d.personalities.length} MP levels.`); }
-  else if (a.type === 'start') { check(seat === 0 && g.status === 'waiting' && g.players.length === 2 && g.players.every(x => x.loaded), 'Both players must load a deck; the host starts setup.'); g.status = 'setup'; for (const x of g.players) shuffle(x.zones.deck); g.lastShuffle = {version:g.version+1, owners:[0,1]}; log(g, 'Setup: declare alignment and Tokui-Waza, check Double Power, choose first player, and resolve Sensei swaps. No opening hand is dealt.'); }
-  else if (a.type === 'first') { check(seat === 0 && g.status === 'setup' && [0,1].includes(a.seat), 'The host chooses the first player during setup.'); g.turn = a.seat; log(g, `${g.players[g.turn].name} will take the first turn.`); }
-  else if (a.type === 'ready') { check(g.status === 'setup' && !p.ready, 'Already ready.'); p.ready = true; say('finished setup.'); if (g.players.every(x => x.ready)) { g.status = 'playing'; log(g, 'Game started. Active player: draw three cards in the Draw Step.'); beginGamePowers(g); } }
+  else if (a.type === 'load') { check(g.status === 'waiting', 'Decks lock when setup begins.'); const d = parseDeck(a.deck); Object.assign(p, { personalities: d.personalities, mastery: d.mastery, sensei: d.sensei, backer: d.backer, tokui: d.tokui, warnings: d.warnings, alignment:d.alignment, loaded: true }); p.zones.deck = d.cards;for(const c of p.zones.deck)if(catalogById.get(c.id)?.type==='Dragon Ball')c.originalOwner=seat; p.zones.senseiDeck = d.senseiDeck; say(`loaded ${d.cards.length} Life Deck cards and ${d.personalities.length} MP levels.`); }
+  else if (a.type === 'start') {
+    check(seat===0 && g.status==='waiting' && g.players.length===2 && g.players.every(x=>x.loaded),'Both players must load a deck; the host starts setup.');
+    for(const x of g.players)prepareStartingPersonality(x);
+    g.status='setup';
+    for(const x of g.players)shuffle(x.zones.deck);
+    g.lastShuffle={version:g.version+1,owners:[0,1]};
+    log(g,'Setup: confirm alignment and Sensei swaps. Arena determines the first player after both players are ready.');
+  }
+  else if(a.type==='alignment') {
+    check(g.status==='setup'&&!p.ready,'Alignment locks when you finish setup.');
+    check(alignmentOptions(p).includes(a.alignment),'Choose an allowed Hero or Villain alignment.');
+    p.alignment=a.alignment;
+  }
+  else if(a.type==='firstChoice') {
+    const rule=g.firstPlayer;
+    check(g.status==='setup'&&g.players.every(x=>x.ready)&&rule?.method==='rps','Rock-paper-scissors is not available.');
+    check(a.round===rule.round&&!rule.choices[seat],'This round has already been submitted.');
+    check(['rock','paper','scissors'].includes(a.choice),'Choose Rock, Paper or Scissors.');
+    rule.choices[seat]=a.choice;
+    if(rule.choices.every(Boolean)) {
+      rule.winner=rpsWinner(rule.choices);
+      log(g,`Rock-paper-scissors: ${g.players[0].name} chose ${rule.choices[0]}; ${g.players[1].name} chose ${rule.choices[1]}.`);
+      if(rule.winner===null){rule.round++;rule.choices=[null,null];log(g,'Tie — choose again.');}
+      else beginMatch(g);
+    }
+  }
+  else if (a.type === 'ready') {
+    check(g.status==='setup'&&!p.ready,'Already ready.');
+    p.alignment=deckAlignment(p,p.alignment);
+    check(alignmentOptions(p).includes(p.alignment),'Declare your Main Personality as a Hero or Villain first.');
+    p.ready=true;say('finished setup as a '+p.alignment+'.');
+    if(g.players.every(x=>x.ready)) {
+      for(const x of g.players)prepareStartingPersonality(x);
+      g.firstPlayer=firstPlayerRule(g.players);
+      g.players.forEach((x,i)=>{x.stages=g.firstPlayer.stages[i];});
+      if(g.firstPlayer.winner===null)log(g,'Matching alignments: choose Rock, Paper or Scissors privately to decide who starts.');
+      else beginMatch(g);
+    }
+  }
   else {
     check(g.status === 'playing' || g.status === 'setup', 'Start setup first.');
     if(g.autoTurn)check(['powerChoice','concede','position','chat'].includes(a.type)||g.pendingPower?.manual&&['move','power','stages','draw','search','shuffle','giveDragonBall','rest','flip'].includes(a.type),'Finish the current turn choices first.');
+    check(g.status!=='setup'||!p.ready||a.type==='position','Setup locks when you are ready.');
     const setupActions = ['counter', 'power', 'senseiSwap', 'position', 'advancement']; check(g.status === 'playing' || setupActions.includes(a.type), 'This action is available after setup.');
     if(g.pendingPower)check(['powerChoice','concede','position'].includes(a.type)||g.pendingPower.manual&&['move','counter','power','stages','draw','search','shuffle','giveDragonBall','rest','flip'].includes(a.type) || a.type==='draw' && g.pendingPower.job.confirm && g.pendingPower.seat===seat && g.pendingPower.job.key!=='saiyan-cell','Finish the current card effect choice first.');
     if (g.pendingAttack) {
@@ -348,7 +393,7 @@ function applyAction(g, seat, a) {
         break;
       }
       case 'phase': { check(g.turn === seat, 'Only the active player advances steps.'); if(g.phase==='Rejuvenation'){endTurnPowers(g);cardEndTurnPowers(g);drainPowers(g);if(g.pendingPower){g.resumePhase={seat};break;}}const previousPhase=g.phase;delete g.effectSource; if (g.phase === 'Declare') { check(typeof a.combat === 'boolean', 'Choose declare or skip Combat.'); g.combatDeclared = a.combat; g.phase = a.combat ? 'Combat' : 'Discard'; } else if (g.phase === 'Rejuvenation') { g.turn = 1-g.turn; g.turnNumber++; g.phase = 'Draw'; g.combatDeclared = false; g.rejuvenated = false; } else g.phase = PHASES[PHASES.indexOf(g.phase === 'Non-Combat' ? 'Planning' : g.phase)+1]; log(g, `Turn ${g.turnNumber} · ${g.players[g.turn].name} · ${g.phase} Step.`); phasePowerTriggers(g,previousPhase); break; }
-      case 'concede': delete g.pendingAttack;delete g.pendingPower;g.powerQueue=[]; g.status = 'finished'; g.winner = 1-seat; say('conceded the game.'); break;
+      case 'concede': for(const key of ['pendingAttack','pendingPower','cardResponse','powerDefense','resumePhase','autoTurn'])delete g[key];g.powerQueue=[]; g.status = 'finished'; g.winner = 1-seat; say('conceded the game.'); break;
       default: throw new Error('Unknown action.');
     }
   }
@@ -389,7 +434,7 @@ export function act(g, seat, a) {
   if(previous) g.undo={seat,state:previous,action:a.type};
  }
 }
-export function view(g, seat) { return { matchId:g.matchId, turnResolving:!!g.autoTurn, pendingPower:publicPowerChoice(g,seat),combatActor:g.combatActor,moveEffectSources:moveEffectOptions(g), lastDamage:g.lastDamage || null, pendingAttack:g.pendingAttack ? {...g.pendingAttack, damageEstimate:g.pendingAttack.resolution ? null : attackDamage(g,g.pendingAttack)} : null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay:g.lastPlay || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && (['setup','playing'].includes(g.status) || g.status==='finished' && !!g.undo), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, avatarUrl:arenaAvatar(p.avatarUrl), personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:personalityPower(p), mastery:p.mastery, masteryPower:i===seat?masteryPower(g,i):null, senseiPower:i===seat?powerPlan(g,i,'sensei'):null, cardPowers:i===seat?Object.fromEntries([['mp',p.personalities.slice(p.level-1,p.level)],...['allies','noncombat','drills','dragonballs'].map(z=>[z,p.zones[z]])].flatMap(([z,cards])=>cards.map(c=>[c.uid,cardPowerPlan(g,i,c,z)]))):{},sensei:p.sensei, advancement:p.advancement||'anger', blackFocused:activeMastery(g,i)==='majin-buu-126-black-style-mastery', controlledAlly:controlledPersonality(g,i)?.uid===p.personalities[p.level-1]?.uid?null:controlledPersonality(g,i)?.uid, piccoloSwapCards:i===seat&&g.status==='setup'&&activeSensei(g,i)==='kid-buu-125-piccolo-sensei'?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||((z==='senseiDeck'||z==='hand'&&!revealedHand(g,i))&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
+export function view(g, seat) { return { matchId:g.matchId, firstPlayer:publicFirstPlayer(g,seat), turnResolving:!!g.autoTurn, pendingPower:publicPowerChoice(g,seat),combatActor:g.combatActor,moveEffectSources:moveEffectOptions(g), lastDamage:g.lastDamage || null, pendingAttack:g.pendingAttack ? {...g.pendingAttack, damageEstimate:g.pendingAttack.resolution ? null : attackDamage(g,g.pendingAttack)} : null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay:g.lastPlay || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && (['setup','playing'].includes(g.status) || g.status==='finished' && !!g.undo), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, alignment:p.alignment||deckAlignment(p,null), alignmentOptions:alignmentOptions(p), avatarUrl:arenaAvatar(p.avatarUrl), personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:personalityPower(p), mastery:p.mastery, masteryPower:i===seat?masteryPower(g,i):null, senseiPower:i===seat?powerPlan(g,i,'sensei'):null, cardPowers:i===seat?Object.fromEntries([['mp',p.personalities.slice(p.level-1,p.level)],...['allies','noncombat','drills','dragonballs'].map(z=>[z,p.zones[z]])].flatMap(([z,cards])=>cards.map(c=>[c.uid,cardPowerPlan(g,i,c,z)]))):{},sensei:p.sensei, advancement:p.advancement||'anger', blackFocused:activeMastery(g,i)==='majin-buu-126-black-style-mastery', controlledAlly:controlledPersonality(g,i)?.uid===p.personalities[p.level-1]?.uid?null:controlledPersonality(g,i)?.uid, piccoloSwapCards:i===seat&&g.status==='setup'&&activeSensei(g,i)==='kid-buu-125-piccolo-sensei'?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||((z==='senseiDeck'||z==='hand'&&!revealedHand(g,i))&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
 
 
 

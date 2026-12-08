@@ -1,3 +1,4 @@
+import {finishFirstPlayer} from './arena-setup-fixture.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -95,7 +96,7 @@ test('both Yakon levels copy the opposing active printed PUR at power-up', () =>
       act(game, seat, {type:'load', deck:{personalities:levels.map(byNumber), cards:[byNumber(51)], tokui:seat === 0 ? 'Black' : ''}});
     }
     act(game, 0, {type:'start'});
-    for (const seat of [0, 1]) act(game, seat, {type:'ready'});
+    for (const seat of [0, 1]) act(game, seat, {type:'ready'});finishFirstPlayer(game);
     return game;
   };
   const game = start([47, 57, 113]);
