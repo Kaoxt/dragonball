@@ -1,8 +1,7 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readBeforeNumberedBaby as readFileSync, catalog} from './helpers/pre-numbered-baby.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
 import {catalog as previous,readBeforeGTBabyBatch04} from './helpers/pre-gt-baby-batch-04.js';
 import audit from '../tools/card-corrections/v3-gt-baby-batch-04/printed-review.json' with {type:'json'};
 import release from '../tools/card-corrections/v3-gt-baby-batch-04/release.json' with {type:'json'};

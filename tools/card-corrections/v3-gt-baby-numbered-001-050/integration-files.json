@@ -1,0 +1,51 @@
+[
+  {
+    "path": "public/assets/cards/baby-015-black-combat-defense.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/c4072846b4f24012a0da62a8b2d1559953259cddccce828ba33b8548531ab723.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c4072846b4f24012a0da62a8b2d1559953259cddccce828ba33b8548531ab723",
+    "after_sha256": "ad2f749de81293fb1e78612e04bdbbd7d35a3a72ebdb349eab187bae0c9dca73"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-015-black-combat-defense.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/ddf7480d575a383d3dd86b72244652d2778897bb7bbd226b5c0c5462d411cd18.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ddf7480d575a383d3dd86b72244652d2778897bb7bbd226b5c0c5462d411cd18",
+    "after_sha256": "7509aeef8c4e8d8a9de7ffa7d450f977243eb1991b5dbc2ad0b907151a261405"
+  },
+  {
+    "path": "public/assets/cards/baby-041-energy-overload-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/9fae8162a916a97c3465ef987f0420a47552b89c6b79dc3299c56b1340fd2597.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9fae8162a916a97c3465ef987f0420a47552b89c6b79dc3299c56b1340fd2597",
+    "after_sha256": "ccd2f5760aa022c9edb7e54c7eebcf8a9b5a55de0ef7f64d05fae35668d3d216"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-041-energy-overload-drill.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/fbc569523bcbf01282eb5a8096bf5658e4d97fae20d8ed9d06dd1506e5b00b62.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fbc569523bcbf01282eb5a8096bf5658e4d97fae20d8ed9d06dd1506e5b00b62",
+    "after_sha256": "d621b9ee153bcc19c02ecb65e9cdc3d4b5df2a5429fb92af979313ab21749267"
+  },
+  {
+    "path": "public/assets/cards/baby-042-fiesta-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/f3122608633237648cd3c10451f03d98077ac1268deb09bd7ced835ccd39067d.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f3122608633237648cd3c10451f03d98077ac1268deb09bd7ced835ccd39067d",
+    "after_sha256": "bc55421ec5210a0ac53859b508ea3555f007bb1485ae45020c7019792a98b467"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-042-fiesta-pan.webp",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/881d4df5b7c52b33a0285c55891892236853913846904f480d65dffc328b2d0f.webp",
+    "before_encoding": "raw",
+    "before_sha256": "881d4df5b7c52b33a0285c55891892236853913846904f480d65dffc328b2d0f",
+    "after_sha256": "04e6b23834feaf213bf3ba22acab43447a6324c8a20b8ba2947a215f25848a47"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-001-050/history/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "f73dfa3de730bd577655e110fe809438f2dca6cd8ca24a640427727a017d5fa0",
+    "after_sha256": "6b235c161e20e121d001e826cc3790c5b376d6ec8870ce006881613e08ac67b2"
+  }
+]

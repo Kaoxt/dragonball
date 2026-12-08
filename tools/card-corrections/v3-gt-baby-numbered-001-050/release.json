@@ -1,0 +1,121 @@
+{
+  "cards": [
+    {
+      "id": "baby-015-black-combat-defense",
+      "number": 15,
+      "name": "Black Combat Defense",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-001-050/native/masters/baby-015-black-combat-defense.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-015_Black_Combat_Defense.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22133_carte.jpg",
+      "change": "The forward boot was replaced with a bare arm and fist. The angular gold aura and open cyan sky preserve the airborne block.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-015-black-combat-defense.webp",
+          "before": "c4072846b4f24012a0da62a8b2d1559953259cddccce828ba33b8548531ab723",
+          "sha256": "ad2f749de81293fb1e78612e04bdbbd7d35a3a72ebdb349eab187bae0c9dca73",
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-015-black-combat-defense.webp",
+          "before": "ddf7480d575a383d3dd86b72244652d2778897bb7bbd226b5c0c5462d411cd18",
+          "sha256": "7509aeef8c4e8d8a9de7ffa7d450f977243eb1991b5dbc2ad0b907151a261405",
+          "bounds": [
+            28,
+            292,
+            2094,
+            1704
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-041-energy-overload-drill",
+      "number": 41,
+      "name": "Energy Overload Drill",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-001-050/native/masters/baby-041-energy-overload-drill.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-041_Energy_Overload_Drill.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22159_carte.jpg",
+      "change": "The right canyon remains visible as white blast light washes out the nearer terrain and throws the braced fighter into blue shadow.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-041-energy-overload-drill.webp",
+          "before": "9fae8162a916a97c3465ef987f0420a47552b89c6b79dc3299c56b1340fd2597",
+          "sha256": "ccd2f5760aa022c9edb7e54c7eebcf8a9b5a55de0ef7f64d05fae35668d3d216",
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-041-energy-overload-drill.webp",
+          "before": "fbc569523bcbf01282eb5a8096bf5658e4d97fae20d8ed9d06dd1506e5b00b62",
+          "sha256": "d621b9ee153bcc19c02ecb65e9cdc3d4b5df2a5429fb92af979313ab21749267",
+          "bounds": [
+            28,
+            292,
+            2094,
+            1704
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-042-fiesta-pan",
+      "number": 42,
+      "name": "Fiesta Pan",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-001-050/native/masters/baby-042-fiesta-pan.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-042_Fiesta_Pan.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22160_carte.jpg",
+      "change": "Restored the in-scene diary and recording captions while preserving Pan's illustration and the stage chart.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-042-fiesta-pan.webp",
+          "before": "f3122608633237648cd3c10451f03d98077ac1268deb09bd7ced835ccd39067d",
+          "sha256": "bc55421ec5210a0ac53859b508ea3555f007bb1485ae45020c7019792a98b467",
+          "bounds": [
+            33,
+            187,
+            1005,
+            839
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-042-fiesta-pan.webp",
+          "before": "881d4df5b7c52b33a0285c55891892236853913846904f480d65dffc328b2d0f",
+          "sha256": "04e6b23834feaf213bf3ba22acab43447a6324c8a20b8ba2947a215f25848a47",
+          "bounds": [
+            66,
+            375,
+            2010,
+            1677
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    }
+  ]
+}
