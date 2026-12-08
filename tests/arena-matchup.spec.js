@@ -2,7 +2,7 @@ import {newGame,addPlayer,act,view} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {test,expect} from '@playwright/test';
 
-for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${width}px`,async({page})=>{
+for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass at ${width}px`,async({page},testInfo)=>{
   await page.setViewportSize({width,height:width===844?390:844});
   // CI omits the large artwork bundle. Keep native card dimensions so this
   // verifies the scouter's attachment and geometry rather than a broken image.
@@ -39,6 +39,7 @@ for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${
   await expect(page.locator('#board .personality-scouter')).toHaveCount(2);
   await expect(page.locator('#table .arena-fullscreen-toggle')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  if(width===1440)await page.screenshot({path:testInfo.outputPath('arena-desktop-brushes.png'),fullPage:true});
   await page.getByRole('button',{name:'Draw',exact:true}).click();
   await page.getByRole('button',{name:'Continue',exact:true}).click();
   await page.locator('#turn-bar').getByRole('button',{name:'Power Up',exact:true}).click();
