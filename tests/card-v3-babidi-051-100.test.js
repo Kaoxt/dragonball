@@ -93,7 +93,7 @@ test('both Yakon levels copy the opposing active printed PUR at power-up', () =>
     for (const seat of [0, 1]) {
       addPlayer(game, String(seat), 'Player ' + seat);
       const levels = seat === 0 ? [70, 71, 105] : opponentLevels;
-      act(game, seat, {type:'load', deck:{personalities:levels.map(byNumber), cards:[byNumber(51)], tokui:seat === 0 ? 'Black' : ''}});
+      act(game, seat, {type:'load', deck:{alignment:'villain', personalities:levels.map(byNumber), cards:[byNumber(51)], tokui:seat === 0 ? 'Black' : ''}});
     }
     act(game, 0, {type:'start'});
     for (const seat of [0, 1]) act(game, seat, {type:'ready'});finishFirstPlayer(game);
