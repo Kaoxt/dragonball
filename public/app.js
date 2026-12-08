@@ -436,6 +436,8 @@ function renderInspector() {
   const scouter = $('card-zoom-scouter');
   if(scouter)scouter.innerHTML=!hidden&&isCurrent&&(zone==='mp'||zone==='allies')?scouterHTML(c,zone==='mp'?game.players[owner].stages:c.stages):'';
   const image = $('card-zoom-image');
+  // Share the card face's size and 3D transform, excluding the stage's padding.
+  if(scouter)image.closest?.('.card-face')?.append(scouter);
   const source = hidden ? '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1' : c.image;
   $('card-zoom-art').hidden = !source;
   $('card-zoom-placeholder').hidden = !!source;

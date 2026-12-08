@@ -11,8 +11,15 @@ for(const width of [320,390,844])test(`matchup, scouter and automatic pass at ${
   expect(await page.locator('.arena-play-reveal:popover-open').count()).toBe(0);
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
   await page.locator('.matchup-skip').click();await expect(intro).toBeHidden();
+  await page.locator('.player-field:not(.opponent) [data-zone=mp] .card').click();
+  await expect(page.locator('#card-zoom .card-face #card-zoom-scouter .personality-scouter')).toBeVisible();
+  expect(await page.locator('#card-zoom-scouter').evaluate(el=>{
+    const marker=el.getBoundingClientRect(),image=el.parentElement.querySelector('img').getBoundingClientRect();
+    return Math.abs(marker.width-image.width)<1&&Math.abs(marker.height-image.height)<1;
+  })).toBe(true);
+  await page.getByRole('button',{name:'Close enlarged card',exact:true}).click();
   await expect(page.locator('[data-counter=anger]')).toHaveCount(0);
-  await expect(page.locator('.personality-scouter')).toHaveCount(2);
+  await expect(page.locator('#board .personality-scouter')).toHaveCount(2);
   await expect(page.locator('#table .arena-fullscreen-toggle')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.getByRole('button',{name:'Draw',exact:true}).click();
