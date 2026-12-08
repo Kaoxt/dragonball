@@ -1,8 +1,9 @@
 import {act} from '../public/game.js';
-// Combat fixtures resolve matching-alignment setup deterministically for seat 0.
+// Combat tests require seat 0's first turn. Coin randomness and both real
+// outcomes are tested independently in arena-first-player.test.js.
 export function finishFirstPlayer(game) {
-  if(game.status==='setup'&&game.firstPlayer?.method==='rps') {
-    act(game,0,{type:'firstChoice',round:game.firstPlayer.round,choice:'rock'});
-    act(game,1,{type:'firstChoice',round:game.firstPlayer.round,choice:'scissors'});
+  if(game.status==='setup'&&game.firstPlayer?.method==='rps')act(game,0,{type:'flipFirst'});
+  if(game.firstPlayer?.method==='coin'&&game.turnNumber===1&&game.phase==='Draw') {
+    game.turn=0;game.firstPlayer.winner=0;game.firstPlayer.face='heads';
   }
 }

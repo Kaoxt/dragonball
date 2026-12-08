@@ -13,7 +13,6 @@ function setup(decks) {
   act(g,0,{type:'start'});return g;
 }
 function ready(g){for(const seat of [0,1])act(g,seat,{type:'ready'});return g;}
-const choose=(g,seat,choice,round=g.firstPlayer.round)=>act(g,seat,{type:'firstChoice',round,choice});
 
 test('Double Power overrides alignment at the exact double threshold in either seat',()=>{
   for(const reversed of [false,true]) {
@@ -29,32 +28,48 @@ test('below double, the Hero starts; equal zero does not trigger Double Power',(
   assert.deepEqual(g.players.map(p=>p.stages),[5,5]);
   const zero=ready(setup([custom(0,'hero'),custom(0,'villain')]));assert.equal(zero.firstPlayer.method,'hero');
 });
-test('matching Heroes and matching Villains use secret, persistent rock-paper-scissors',()=>{
-  for(const alignment of ['hero','villain']) {
-    let g=ready(setup([custom(100,alignment),custom(100,alignment)]));
-    assert.equal(g.status,'setup');assert.equal(g.firstPlayer.method,'rps');
-    choose(g,1,'scissors');
-    assert.equal(view(g,0).firstPlayer.choice,null);assert.equal(view(g,0).firstPlayer.opponentChosen,true);
-    assert.equal(JSON.stringify(view(g,0)).includes('scissors'),false);
+test('matching Heroes and Villains flip once, with the same persisted result for both players',t=>{
+  for(const alignment of ['hero','villain'])for(const winner of [0,1]) {
+    let g=setup([custom(100,alignment),custom(100,alignment)]);
+    act(g,0,{type:'ready'});
+    const rng=t.mock.method(crypto,'getRandomValues',array=>{array[0]=winner;return array;});
+    // Submitted outcomes have no authority over the room's random draw.
+    act(g,1,{type:'ready',winner:1-winner,face:winner?'heads':'tails',seed:123});
+    assert.equal(rng.mock.callCount(),1);rng.mock.restore();
+    assert.equal(g.status,'playing');assert.equal(g.turn,winner);assert.equal(g.firstPlayer.method,'coin');
+    assert.equal(g.firstPlayer.face,winner?'tails':'heads');assert.ok(g.firstPlayer.flipId);
+    assert.deepEqual(g.players.map(p=>p.stages),[5,5]);
+    assert.deepEqual(g.players.map(p=>p.zones.hand.length),[0,0]);
+    const result=structuredClone(view(g,0).firstPlayer);
+    assert.deepEqual(view(g,1).firstPlayer,result);
     assert.equal(JSON.stringify(view(g,0)).includes('secret-'),false);
-    assert.equal(view(g,1).firstPlayer.choice,'scissors');
-    assert.throws(()=>choose(g,1,'paper'),/submitted/);assert.throws(()=>act(g,1,{type:'undo'}));
-    g=JSON.parse(JSON.stringify(g));choose(g,0,'rock');
-    assert.equal(g.status,'playing');assert.equal(g.turn,0);assert.deepEqual(view(g,0).firstPlayer.choices,['rock','scissors']);
-    assert.throws(()=>choose(g,0,'paper'),/not available/);
+    g=JSON.parse(JSON.stringify(g));act(g,0,{type:'chat',text:'Reconnected'});
+    assert.deepEqual(view(g,1).firstPlayer,result);assert.equal(g.turn,winner);
+    for(const action of [{type:'ready'},{type:'flipFirst'}, {type:'firstChoice',round:1,choice:'rock'}, {type:'undo'}]) {
+      const before=JSON.stringify(g);assert.throws(()=>act(g,0,action));assert.equal(JSON.stringify(g),before);
+    }
   }
 });
-test('RPS ties start a fresh round; invalid and stale submissions are rejected atomically',()=>{
-  const g=ready(setup([custom(100,'hero'),custom(100,'hero')]));
-  const before=JSON.stringify(g);assert.throws(()=>choose(g,0,'lizard'));assert.equal(JSON.stringify(g),before);
-  choose(g,0,'paper');choose(g,1,'paper');assert.equal(g.firstPlayer.round,2);assert.equal(g.status,'setup');
-  assert.deepEqual(g.firstPlayer.choices,[null,null]);assert.throws(()=>choose(g,0,'rock',1),/submitted/);
-  choose(g,0,'rock');choose(g,1,'paper');assert.equal(g.turn,1);
+test('waiting legacy RPS tables migrate to one coin flip, including a previously submitted choice',t=>{
+  for(const action of [{type:'flipFirst'},{type:'firstChoice',round:2,choice:'paper'}]) {
+    const g=setup([custom(100,'hero'),custom(100,'hero')]);
+    g.players.forEach(p=>{p.ready=true;});
+    g.firstPlayer={method:'rps',winner:null,ratings:[100,100],stages:[5,5],round:2,choices:['rock',null]};
+    const rng=t.mock.method(crypto,'getRandomValues',array=>{array[0]=1;return array;});
+    act(g,1,action);assert.equal(rng.mock.callCount(),1);rng.mock.restore();
+    assert.equal(g.status,'playing');assert.equal(g.turn,1);assert.equal(g.firstPlayer.face,'tails');
+    assert.equal(g.firstPlayer.choices,undefined);assert.deepEqual(view(g,0).firstPlayer,view(g,1).firstPlayer);
+    assert.throws(()=>act(g,1,action));
+  }
 });
-test('Z power ratings bypass Double Power and use alignment or RPS',()=>{
+test('a coin cannot be requested before both players are ready',()=>{
+  const g=setup([custom(100,'hero'),custom(100,'hero')]);act(g,0,{type:'ready'});
+  const before=JSON.stringify(g);assert.throws(()=>act(g,0,{type:'flipFirst'}));assert.equal(JSON.stringify(g),before);
+});
+test('Z power ratings bypass Double Power and use alignment or the Arena coin',()=>{
   const king=catalog.find(c=>c.id==='kid-buu-104-king-kai-earth-s-mentor');assert.equal(powerChart(king)[5],'Z');
   const players=[{personalities:[king],alignment:'hero'},{personalities:[{powerLevels:[0,1,2,3,4,99999999]}],alignment:'villain'}];
-  assert.equal(firstPlayerRule(players).method,'hero');players[1].alignment='hero';assert.equal(firstPlayerRule(players).method,'rps');
+  assert.equal(firstPlayerRule(players).method,'hero');players[1].alignment='hero';assert.equal(firstPlayerRule(players).method,'coin');
 });
 test('Rogue alignment must be declared and locks when ready; fixed alignment cannot be spoofed',()=>{
   const rogue=practiceDeck(true);delete rogue.alignment;
