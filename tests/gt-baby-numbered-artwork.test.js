@@ -2,7 +2,9 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog as current} from '../public/cards/catalog.js';
+import {catalog, beforeNumberedBaby051100} from './helpers/pre-numbered-baby-051-100.js';
+import nextRelease from '../tools/card-corrections/v3-gt-baby-numbered-051-100/release.json' with {type:'json'};
 import {catalog as previous, beforeNumberedBaby} from './helpers/pre-numbered-baby.js';
 import release from '../tools/card-corrections/v3-gt-baby-numbered-001-050/release.json' with {type:'json'};
 
@@ -27,4 +29,26 @@ test('numbered Baby artwork replaces only the eight reviewed image references', 
     }
   }
   assert.deepEqual(catalog, expected);
+});
+
+test('Baby Saga #51–100 changes only the approved nine artwork pairs', () => {
+  const expected = structuredClone(catalog);
+  assert.deepEqual(nextRelease.cards.map(c => c.number), [51,59,73,75,76,79,93,94,97]);
+  for (const card of nextRelease.cards) {
+    const row = expected.find(x => x.id === card.id);
+    assert.equal(row.set, 'Baby Saga');
+    assert.deepEqual(card.exports.map(e => e.field), ['image', 'downloadImage']);
+    for (const e of card.exports) {
+      const url = e.path.slice('public'.length);
+      assert.equal(row[e.field], url + '?v=' + e.before.slice(0, 12));
+      assert.equal(digest(beforeNumberedBaby051100(e.path)), e.before);
+      const front = readFileSync(e.path);
+      assert.equal(digest(front), e.sha256);
+      assert.equal(front.toString('ascii', 8, 16), 'WEBPVP8L');
+      const size = front.readUInt32LE(21);
+      assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [e.width, e.height]);
+      row[e.field] = url + '?v=' + e.sha256.slice(0, 12);
+    }
+  }
+  assert.deepEqual(current, expected);
 });

@@ -1,0 +1,355 @@
+{
+  "cards": [
+    {
+      "id": "baby-051-orange-blurred-movement",
+      "number": 51,
+      "name": "Orange Blurred Movement",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-051-orange-blurred-movement.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-051_Orange_Blurred_Movement.jpg?v=1781351749",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22169_carte.jpg",
+      "change": "Softened the palm orb to translucent lilac and carried the motion lines across the reaching hand and shirt.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-051-orange-blurred-movement.webp",
+          "before": "f0a25118981e1534e9a526930cc3e54c6493804585eae14870bac3b5da9647ea",
+          "sha256": "29736f2a7c4d68bb93afe3096ff93cd60f4edc23fe7d2f4d39fb6d32c5e3f56c",
+          "bounds": [
+            14,
+            227,
+            1047,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-051-orange-blurred-movement.webp",
+          "before": "56f16616754f8657c13c757371eaaead50f9525da2e561f842dd11f51701a4b8",
+          "sha256": "5219b893197c8ecf644f4b6d0bf25bd5f78b690877dff14be21bdab5a6c9e1bf",
+          "bounds": [
+            29,
+            453,
+            2093,
+            1703
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-059-orange-scolding",
+      "number": 59,
+      "name": "Orange Scolding",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-059-orange-scolding.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-059_Orange_Scolding.jpg?v=1781351749",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22177_carte.jpg",
+      "change": "Opened the smaller figure’s eyes and restored the downward glance and uneven eyelids beneath the shouting face.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-059-orange-scolding.webp",
+          "before": "3c084361fc897decdb534853b01c26a5db4ed6f7f7ed8593d5ed8c47ca0ce979",
+          "sha256": "9b7af06e8b1dba83092943f10bb7ab9ebb11c1287af837a913984223cf668b72",
+          "bounds": [
+            345,
+            637,
+            469,
+            688
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-059-orange-scolding.webp",
+          "before": "de68b513512201140be204de0deb235a345b7f342bb8641c60a32c9c4597a5bf",
+          "sha256": "7c2b048fdb52ea90b0cd47aa3dd547ba5f5767c5a41880f22911ed7ea5da3292",
+          "bounds": [
+            689,
+            1274,
+            937,
+            1376
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-073-red-hypersonic-knockout",
+      "number": 73,
+      "name": "Red Hypersonic Knockout",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-073-red-hypersonic-knockout.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-073_Red_Hypersonic_Knockout.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22191_carte.jpg",
+      "change": "Extended tapered motion streaks across the punching arm, face, and dark gi.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-073-red-hypersonic-knockout.webp",
+          "before": "b2a3282c2fa231f412069b6eaf4d74fa4dd709ca60a1aaaa2f4cbfc254a0c9dd",
+          "sha256": "7365019c7819592dde50b7b0628c164966ba9be11721649bb07b440c082a1abd",
+          "bounds": [
+            14,
+            224,
+            1047,
+            677
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-073-red-hypersonic-knockout.webp",
+          "before": "23d85c96345c45ab5f52fad04aa0afcdc17e862782e171916b7bcc3e8bc8b8f3",
+          "sha256": "9bc576c689dd9cb6c3b4a39c123071cf3750252a8545d0ec4d33fb55661c61ff",
+          "bounds": [
+            29,
+            449,
+            2093,
+            1354
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-075-red-perfection",
+      "number": 75,
+      "name": "Red Perfection",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-075-red-perfection.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-075_Red_Perfection.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22193_carte.jpg",
+      "change": "Added a translucent pink afterimage to the raised two-finger gesture, using the existing hand silhouette.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-075-red-perfection.webp",
+          "before": "75e086aedb088bd50839862448cfc4f84661df1cd23f92d6b20ffc405732b9d0",
+          "sha256": "270647c4b3380c4a49d83df174842820325275772e0b990377e78adde94e8331",
+          "bounds": [
+            342,
+            308,
+            510,
+            488
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-075-red-perfection.webp",
+          "before": "59a66d7f70645b20f6f17701ef8f6f580b5f50f5b0d9698c6529942d3c18e2a2",
+          "sha256": "9a0b34f21a687e422761794b389ebab0556c7a6e2e4ba3aecf795e506b555479",
+          "bounds": [
+            685,
+            616,
+            1019,
+            976
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-076-red-stout-restraint",
+      "number": 76,
+      "name": "Red Stout Restraint",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-076-red-stout-restraint.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-076_Red_Stout_Restraint.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22194_carte.jpg",
+      "change": "Restored the rose-colored light on Pan’s face, forearms, gloves, and headband.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-076-red-stout-restraint.webp",
+          "before": "ea8f5940c95e3130d0ded7f3e9ce0d3b806929240e731d395690ca9cd9344e8b",
+          "sha256": "cca2f8c9c01731154b435bb45211fb95fbdd9b09335977c9b0a1557d124367b1",
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-076-red-stout-restraint.webp",
+          "before": "695ed1899b7eb33fed924ec17b7bf246c22ee3d7968ed7688da99188b8a2cf5a",
+          "sha256": "a3788bdc68c90f3b6765646c749770a82adfcd6700a68e1bb7523c18ce028396",
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-079-saiyan-anchored-clamp",
+      "number": 79,
+      "name": "Saiyan Anchored Clamp",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-079-saiyan-anchored-clamp.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-079_Saiyan_Anchored_Clamp.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22197_carte.jpg",
+      "change": "Tightened the crop around the two foreground palms and the face between them, reducing the rear face visible at left.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-079-saiyan-anchored-clamp.webp",
+          "before": "ae305c716b2c60c3584e90f299ce60dbd71419835f47ccfb49cf0e29346b3f18",
+          "sha256": "eb5b94412d5c1d8257c82d7d768a0978a659240304bf84fd10621b3b74e72fc2",
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-079-saiyan-anchored-clamp.webp",
+          "before": "9d9c0d85fe7cc18a12cd2da8cf641eea3744e3646887e7b547655e8b482bd49f",
+          "sha256": "53430609177c976ff4504a96e9cba36d04025bb3a42b5629a9b653924d244c45",
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-093-strengthened-ki-drill",
+      "number": 93,
+      "name": "Strengthened Ki Drill",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-093-strengthened-ki-drill.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-093_Strengthened_Ki_Drill.jpg?v=1781351750",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22211_carte.jpg",
+      "change": "Enlarged the centered figure and its raised fists, reducing the strip of blue rock around the subject.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-093-strengthened-ki-drill.webp",
+          "before": "7d8d4b5d19e1daa45bf0cc2cb9922962d81d4f12b97a3897c6939bcb74f57a5b",
+          "sha256": "79d593960039bb52b91f7bd3ea1dcfa8699ebe160682b6bb5ef2551d1bb15feb",
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-093-strengthened-ki-drill.webp",
+          "before": "3e0caffadf16c84ac6757d33b80dc2b6b7aca664b98b4239acf482743cec2f6b",
+          "sha256": "9bc350a7692be3bf052a148bd407505befdcaa70bbe333dc3981a7bd7d8a25e7",
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-094-super-saiyans-unite",
+      "number": 94,
+      "name": "Super Saiyans Unite",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-094-super-saiyans-unite.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-094_Super_Saiyans_Unite.jpg?v=1781351749",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22212_carte.jpg",
+      "change": "Brought broad gold aura trails in front of the group, including the left figure at eye level.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-094-super-saiyans-unite.webp",
+          "before": "d1476e4ab0c43546b380004d15f5f06ac754b7b752af5ec36e71f990d885d990",
+          "sha256": "47628c1853e307c1bd9105e36f907588fce7f0820944dc96d87708c9e1c2359a",
+          "bounds": [
+            14,
+            209,
+            1047,
+            810
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-094-super-saiyans-unite.webp",
+          "before": "2c8d54490c3fb3f9723ac6bd7ba17a19341c65b80905cb854e6d53fd00c38101",
+          "sha256": "f5af2fd7ac845e38479c746d014a547f64023a6525bd86bbd7aee18fe3db8c4d",
+          "bounds": [
+            29,
+            418,
+            2093,
+            1619
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    },
+    {
+      "id": "baby-097-uub-s-blitz",
+      "number": 97,
+      "name": "Uub's Blitz",
+      "master": "tools/card-corrections/v3-gt-baby-numbered-051-100/native/masters/baby-097-uub-s-blitz.svg",
+      "reference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-097_Uub_s_Blitz.jpg?v=1781351749",
+      "secondReference": "https://www.dbzcollection.fr/cartes/92/363/h3000_22215_carte.jpg",
+      "change": "Expanded the warm backlight behind Uub’s lower arm and gold cuff.",
+      "exports": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/baby-097-uub-s-blitz.webp",
+          "before": "b55b62669ab860a2fb9fe1f13a6fb0a099973d45cbb732c34c444ed90285f98f",
+          "sha256": "ae8d895ebe5e7ebcc9c402ca54e709f491707ce180b00471b2ca28368c487988",
+          "bounds": [
+            693,
+            676,
+            1022,
+            852
+          ],
+          "width": 1060,
+          "height": 1484
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/baby-097-uub-s-blitz.webp",
+          "before": "cd61b6aacd3d42879793d0ed3fb0d093718572fdbf25552ee95cd4ff079cb199",
+          "sha256": "db3039fec3bed6e5c2b3adb410168208b7b3291a325d2a670de8dee7cdff364d",
+          "bounds": [
+            1386,
+            1352,
+            2043,
+            1703
+          ],
+          "width": 2120,
+          "height": 2968
+        }
+      ]
+    }
+  ]
+}

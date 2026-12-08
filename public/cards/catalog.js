@@ -55065,8 +55065,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-051-orange-blurred-movement.webp?v=f0a25118981e",
-    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement.webp?v=56f16616754f"
+    "image": "/assets/cards/baby-051-orange-blurred-movement.webp?v=29736f2a7c4d",
+    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement.webp?v=5219b893197c"
   },
   {
     "id": "baby-052-orange-distortion",
@@ -55289,8 +55289,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-059-orange-scolding.webp?v=3c084361fc89",
-    "downloadImage": "/assets/cards/downloads/baby-059-orange-scolding.webp?v=de68b5135122"
+    "image": "/assets/cards/baby-059-orange-scolding.webp?v=9b7af06e8b1d",
+    "downloadImage": "/assets/cards/downloads/baby-059-orange-scolding.webp?v=7c2b048fdb52"
   },
   {
     "id": "baby-060-orange-soaring-evasion",
@@ -57398,8 +57398,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-073-red-hypersonic-knockout.webp?v=b2a3282c2fa2",
-    "downloadImage": "/assets/cards/downloads/baby-073-red-hypersonic-knockout.webp?v=23d85c96345c"
+    "image": "/assets/cards/baby-073-red-hypersonic-knockout.webp?v=7365019c7819",
+    "downloadImage": "/assets/cards/downloads/baby-073-red-hypersonic-knockout.webp?v=9bc576c689dd"
   },
   {
     "id": "baby-074-red-mix-up",
@@ -57454,8 +57454,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-075-red-perfection.webp?v=75e086aedb08",
-    "downloadImage": "/assets/cards/downloads/baby-075-red-perfection.webp?v=59a66d7f7064"
+    "image": "/assets/cards/baby-075-red-perfection.webp?v=270647c4b338",
+    "downloadImage": "/assets/cards/downloads/baby-075-red-perfection.webp?v=9a0b34f21a68"
   },
   {
     "id": "baby-076-red-stout-restraint",
@@ -57482,8 +57482,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-076-red-stout-restraint.webp?v=ea8f5940c95e",
-    "downloadImage": "/assets/cards/downloads/baby-076-red-stout-restraint.webp?v=695ed1899b7e"
+    "image": "/assets/cards/baby-076-red-stout-restraint.webp?v=cca2f8c9c017",
+    "downloadImage": "/assets/cards/downloads/baby-076-red-stout-restraint.webp?v=a3788bdc68c9"
   },
   {
     "id": "baby-077-red-strength-squeeze",
@@ -57566,8 +57566,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-079-saiyan-anchored-clamp.webp?v=ae305c716b2c",
-    "downloadImage": "/assets/cards/downloads/baby-079-saiyan-anchored-clamp.webp?v=9d9c0d85fe7c"
+    "image": "/assets/cards/baby-079-saiyan-anchored-clamp.webp?v=eb5b94412d5c",
+    "downloadImage": "/assets/cards/downloads/baby-079-saiyan-anchored-clamp.webp?v=53430609177c"
   },
   {
     "id": "baby-080-saiyan-arrogant-snare",
@@ -57960,8 +57960,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-093-strengthened-ki-drill.webp?v=7d8d4b5d19e1",
-    "downloadImage": "/assets/cards/downloads/baby-093-strengthened-ki-drill.webp?v=3e0caffadf16"
+    "image": "/assets/cards/baby-093-strengthened-ki-drill.webp?v=79d593960039",
+    "downloadImage": "/assets/cards/downloads/baby-093-strengthened-ki-drill.webp?v=9bc350a7692b"
   },
   {
     "id": "baby-094-super-saiyans-unite",
@@ -57988,8 +57988,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-094-super-saiyans-unite.webp?v=d1476e4ab0c4",
-    "downloadImage": "/assets/cards/downloads/baby-094-super-saiyans-unite.webp?v=2c8d54490c3f"
+    "image": "/assets/cards/baby-094-super-saiyans-unite.webp?v=47628c1853e3",
+    "downloadImage": "/assets/cards/downloads/baby-094-super-saiyans-unite.webp?v=f5af2fd7ac84"
   },
   {
     "id": "baby-095-trunks-flying-uppercut",
@@ -59684,8 +59684,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-097-uub-s-blitz.webp?v=b55b62669ab8",
-    "downloadImage": "/assets/cards/downloads/baby-097-uub-s-blitz.webp?v=cd61b6aacd3d",
+    "image": "/assets/cards/baby-097-uub-s-blitz.webp?v=ae8d895ebe5e",
+    "downloadImage": "/assets/cards/downloads/baby-097-uub-s-blitz.webp?v=db3039fec3be",
     "gtBacker": {
       "verified": true,
       "characters": [

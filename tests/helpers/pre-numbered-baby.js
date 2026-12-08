@@ -1,7 +1,8 @@
+import {beforeNumberedBaby051100} from './pre-numbered-baby-051-100.js';
 import {revisionReader} from './read-card-revision.js';
 import history from '../../tools/card-corrections/v3-gt-baby-numbered-001-050/integration-files.json' with {type:'json'};
 
-export const beforeNumberedBaby = revisionReader(history);
+export const beforeNumberedBaby = revisionReader(history, beforeNumberedBaby051100);
 
 export function readBeforeNumberedBaby(file, encoding) {
   const data = beforeNumberedBaby(file);
