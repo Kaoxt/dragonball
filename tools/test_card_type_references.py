@@ -100,9 +100,12 @@ class CardTypeReferences(unittest.TestCase):
         batch04_index = ROOT / 'tools/card-corrections/v3-gt-baby-batch-04/integration-files.json'
         batch04_history = {row['path']: row for row in json.loads(batch04_index.read_text())}
 
+        numbered_index = ROOT / 'tools/card-corrections/v3-gt-baby-numbered-001-050/integration-files.json'
+        numbered_history = {row['path']: row for row in json.loads(numbered_index.read_text())}
+
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue
