@@ -86,13 +86,13 @@ test('Dr. Myuu’s named Backer keeps six positional values, native power and se
 });
 
 test('new Hi-Tech draft selections retain canonical Backer values through deck codes without counting the Backer',async()=>{
- for(const c of additions.filter(c=>c.gtHiTech)){const d=createDeck();d.tokui='Black';addCard(d,c);addCard(d,get('OP4'));const size=deckSize(d);selectBacker(d,catalog.find(c=>c.id==='baby-pre4-black-clash'));assert.equal(deckSize(d),size);const saved=await decodeDeck(await encodeDeck(d),catalog);assert.equal(saved.backer.id,d.backer.id);const resolved=gtBackers.resolve(saved.personalities.filter(Boolean)[0],saved.backer,'Black');assert.deepEqual(resolved.powerLevels,[...resolved.stages].reverse());assert.equal(resolved.pur,3);assert.throws(()=>parseDeck(exportDeck(saved)),/consecutive Main Personality/);}
+ for(const c of additions.filter(c=>c.gtHiTech)){const d=createDeck();d.tokui='Black';addCard(d,c);addCard(d,get('OP4'));const size=deckSize(d);selectBacker(d,catalog.find(c=>c.id==='baby-pre4-black-clash'),gtBackers);assert.equal(deckSize(d),size);const saved=await decodeDeck(await encodeDeck(d),catalog);assert.equal(saved.backer.id,d.backer.id);const resolved=gtBackers.resolve(saved.personalities.filter(Boolean)[0],saved.backer,'Black');assert.deepEqual(resolved.powerLevels,[...resolved.stages].reverse());assert.equal(resolved.pur,3);assert.throws(()=>parseDeck(exportDeck(saved), {backers: gtBackers}),/consecutive Main Personality/);}
 });
 
 test('Goku and Baby Vegeta level-five Hi-Techs complete five-level Arena stacks with the chosen Backer',async()=>{
  for(const [number,lower] of [['HT1',['baby-290-goku','baby-291-goku-energized','baby-292-goku-earth-s-protector','baby-206-goku-golden-oozaru']],['HT2',['baby-281-baby-vegeta','baby-282-baby-vegeta','baby-283-baby-vegeta','baby-177-baby-vegeta']]]){
-  const d=createDeck();d.tokui='Black';for(const id of lower)addCard(d,catalog.find(c=>c.id===id));addCard(d,get(number));addCard(d,get('OP4'));selectBacker(d,catalog.find(c=>c.id==='baby-pre4-black-clash'));
-  const saved=await decodeDeck(await encodeDeck(d),catalog),arena=parseDeck(exportDeck(saved));assert.deepEqual(saved.personalities.filter(Boolean).map(c=>c.level),[1,2,3,4,5]);const resolved=gtBackers.resolve(get(number),saved.backer,'Black');assert.deepEqual(arena.personalities[4].powerLevels,resolved.powerLevels);assert.equal(arena.personalities[4].pur,3);assert.equal(deckSize(saved),6);
+  const d=createDeck();d.tokui='Black';for(const id of lower)addCard(d,catalog.find(c=>c.id===id));addCard(d,get(number));addCard(d,get('OP4'));selectBacker(d,catalog.find(c=>c.id==='baby-pre4-black-clash'),gtBackers);
+  const saved=await decodeDeck(await encodeDeck(d),catalog),arena=parseDeck(exportDeck(saved), {backers: gtBackers});assert.deepEqual(saved.personalities.filter(Boolean).map(c=>c.level),[1,2,3,4,5]);const resolved=gtBackers.resolve(get(number),saved.backer,'Black');assert.deepEqual(arena.personalities[4].powerLevels,resolved.powerLevels);assert.equal(arena.personalities[4].pur,3);assert.equal(deckSize(saved),6);
  }
 });
 

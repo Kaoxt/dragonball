@@ -128,13 +128,13 @@ test('all 16 three-level stacks keep their stage charts and selected Backer thro
     addCard(deck, byNumber.get('251'));
     if (stack[0].gtHiTech) {
       const {selected_backer} = backerAudit.individual_cards.find(row => row.number === stack[0].number);
-      selectBacker(deck, gtBackers.current(selected_backer));
+      selectBacker(deck, gtBackers.current(selected_backer), gtBackers);
       assert.equal(snapshot(stack[1]).pur, undefined);
     }
     const saved = await decodeDeck(await encodeDeck(deck), catalog);
     assert.deepEqual(saved.personalities, deck.personalities);
     assert.deepEqual(saved.backer, deck.backer);
-    const arena = parseDeck(exportDeck(saved));
+    const arena = parseDeck(exportDeck(saved), {backers: gtBackers});
     for (const [i, card] of stack.entries()) {
       const expected = card.gtHiTech ? gtBackers.resolve(card, saved.backer) : card;
       assert.equal(arena.personalities[i].id, card.id);

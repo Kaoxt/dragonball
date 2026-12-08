@@ -6,6 +6,8 @@ import test from 'node:test';
 import {catalog} from '../public/cards/catalog.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import {renderGTComposite} from '../src/gt-composite.js';
+import {createDeck, addCard, selectBacker, exportDeck} from '../public/decks/store.js';
+import {parseDeck} from '../public/game.js';
 import {catalog as previous} from './helpers/pre-gt-portrait-pur.js';
 import release from '../tools/card-corrections/v3-gt-portrait-pur/release.json' with {type:'json'};
 
@@ -67,4 +69,17 @@ test('only reviewed GT base fields, cache versions and lossless art exports chan
   }
   assert.deepEqual(catalog,expected);
   execFileSync('python3',['tools/card-corrections/v3-gt-portrait-pur/verify.py']);
+});
+
+
+test('Arena uses the chosen Baby backer PUR and Goku’s fixed printed 4', () => {
+  for (const [start,backerId,observed,expected] of [
+    [278,'baby-012-baby-s-evil-plans',0,5],[290,'baby-207-goku-s-brawling',1,4]
+  ]) {
+    const deck=createDeck();
+    for (let n=start;n<start+3;n++) addCard(deck,catalog.find(c=>c.set==='Baby Saga' && c.number===String(n)));
+    addCard(deck,catalog.find(c=>c.set==='Baby Saga' && c.number==='251'));
+    selectBacker(deck,byID.get(backerId));
+    assert.equal(parseDeck(exportDeck(deck)).personalities[observed].pur,expected);
+  }
 });
