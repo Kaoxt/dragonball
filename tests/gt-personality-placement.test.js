@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readBeforePortraitPUR as readFileSync, catalog} from './helpers/pre-gt-portrait-pur.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
-import {gtBackers} from '../public/cards/gt-backers.js';
+import {createBackerSystem} from '../public/cards/gt-backers.js';
+const gtBackers = createBackerSystem(catalog);
 import release from '../tools/card-corrections/v3-gt-personality-placement/release.json' with {type:'json'};
 import {catalog as previous, readBeforePlacement} from './helpers/pre-gt-personality-placement.js';
 

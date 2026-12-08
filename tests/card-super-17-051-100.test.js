@@ -88,7 +88,7 @@ test('all 135 compatible Backer combinations preserve fixed fields, positional s
 
 test('new Backers survive five-level deck codes and Arena with inherited power on Level 5',async()=>{
  const mp=['baby-290-goku','baby-291-goku-energized','baby-292-goku-earth-s-protector','baby-206-goku-golden-oozaru','baby-ht1-goku-the-victorious'].map(id=>catalog.find(c=>c.id===id));
- for(const b of backs.filter(b=>b.gtBacker.style)){const d=createDeck();d.tokui=b.gtBacker.style;mp.forEach(c=>addCard(d,c));addCard(d,b);const size=deckSize(d);selectBacker(d,b);assert.equal(deckSize(d),size);const saved=await decodeDeck(await encodeDeck(d),catalog);assert.equal(saved.backer.id,b.id);const arena=parseDeck(exportDeck(saved));for(const [i,c]of mp.entries()){if(!c.gtHiTech)continue;const resolved=gtBackers.resolve(c,b,d.tokui);assert.deepEqual(arena.personalities[i].powerLevels,resolved.powerLevels);assert.equal(arena.personalities[i].pur,resolved.pur);assert.equal(arena.personalities[i].rules,resolved.power.rules);}assert.equal(arena.personalities[4].rules,b.gtBacker.power.rules);}
+ for(const b of backs.filter(b=>b.gtBacker.style)){const d=createDeck();d.tokui=b.gtBacker.style;mp.forEach(c=>addCard(d,c));addCard(d,b);const size=deckSize(d);selectBacker(d,b,gtBackers);assert.equal(deckSize(d),size);const saved=await decodeDeck(await encodeDeck(d),catalog);assert.equal(saved.backer.id,b.id);const arena=parseDeck(exportDeck(saved), {backers: gtBackers});for(const [i,c]of mp.entries()){if(!c.gtHiTech)continue;const resolved=gtBackers.resolve(c,b,d.tokui);assert.deepEqual(arena.personalities[i].powerLevels,resolved.powerLevels);assert.equal(arena.personalities[i].pur,resolved.pur);assert.equal(arena.personalities[i].rules,resolved.power.rules);}assert.equal(arena.personalities[4].rules,b.gtBacker.power.rules);}
 });
 
 test('the Backer endpoint retains display/download bases and rejects the wrong style',async()=>{
@@ -110,7 +110,7 @@ test('Named Backers apply only to the existing Super Android 17 Hi-Tech, in any 
  for(const b of backs.filter(b=>b.gtBacker.characters.length)){
   for(const c of catalog.filter(c=>c.gtHiTech))assert.equal(gtBackers.eligible(c,b,''),c.id===hi.id);
   for(const style of ['','Black','Blue','Orange','Red','Saiyan','Namekian']){const resolved=gtBackers.resolve(hi,b,style);assert.equal(resolved.power.rules,b.gtBacker.power.rules);for(const download of [false,true])assert.doesNotThrow(()=>renderGTComposite(resolved,'data:image/webp;base64,AAAA',download));}
-  const d=createDeck();addCard(d,hi);for(const n of [97,96])addCard(d,get(n));addCard(d,b);selectBacker(d,b);const saved=await decodeDeck(await encodeDeck(d),catalog);assert.equal(saved.backer.id,b.id);const arena=parseDeck(exportDeck(saved));assert.equal(arena.personalities[0].rules,b.gtBacker.power.rules);
+  const d=createDeck();addCard(d,hi);for(const n of [97,96])addCard(d,get(n));addCard(d,b);selectBacker(d,b,gtBackers);const saved=await decodeDeck(await encodeDeck(d),catalog);assert.equal(saved.backer.id,b.id);const arena=parseDeck(exportDeck(saved), {backers: gtBackers});assert.equal(arena.personalities[0].rules,b.gtBacker.power.rules);
   const android17={...hi,id:'test-android-17',gtHiTech:{...hi.gtHiTech,character:'Android 17'}};assert.equal(createBackerSystem([android17,b]).eligible(android17,b,''),false);
  }
 });

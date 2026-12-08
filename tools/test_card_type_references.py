@@ -83,8 +83,26 @@ class CardTypeReferences(unittest.TestCase):
         sensei_audit = json.loads((ROOT / 'tools/card-templates/v3/majin-buu-101-150/audit/138.json').read_text())
         sensei_image = next(row for row in sensei_audit['exports'] if row['path'].startswith('display/'))
         image_reviews[sensei_audit['id']] = '/assets/cards/' + Path(sensei_image['path']).name + '?v=' + sensei_image['sha256'][:12]
+        portraits = ROOT / 'tools/card-corrections/v3-gt-portrait-pur'
+        portrait_cards = json.loads((portraits / 'release.json').read_text())['cards']
+        portrait_history = {row['path']: row for row in json.loads((portraits / 'integration-files.json').read_text())}
+        printed_cards = {row['id']: row for row in json.loads((portraits / 'printed-game-fields.json').read_text())}
+
+        def before_portrait(name):
+            current = (ROOT / name).read_bytes()
+            history = portrait_history.get(name)
+            if history is None:
+                return current
+            self.assertEqual(hashlib.sha256(current).hexdigest(), history['after_sha256'], name)
+            self.assertEqual(history['before_encoding'], 'raw')
+            previous = (ROOT / history['before_file']).read_bytes()
+            self.assertEqual(hashlib.sha256(previous).hexdigest(), history['before_sha256'], name)
+            return previous
+
+        prior_catalog = before_portrait('public/cards/catalog.js').decode()
+        prior_cards = json.loads(prior_catalog.split('=', 1)[1].strip().removesuffix(';'))
         # These three supplied GT bases intentionally inherit their entire power.
-        # Pin the reviewed blank image and native master; do not exempt other HTs.
+        # Preserve the original review through the verified later image history.
         blank_powers = json.loads((ROOT / 'tools/card-corrections/v3-baby-additional-promos/blank-power-review.json').read_text())
         poses = ROOT / 'tools/card-corrections/v3-gt-hi-tech-poses-20261207'
         pose_cards = {row['id']: row for row in json.loads((poses / 'release.json').read_text())['cards']}
@@ -93,7 +111,7 @@ class CardTypeReferences(unittest.TestCase):
         pose_history = {row['path']: row for row in json.loads((poses / 'integration-files.json').read_text())}
         self.assertEqual(len(blank_powers), 3)
         for blank in blank_powers:
-            card = next(card for card in cards if card['id'] == blank['id'])
+            card = next(card for card in prior_cards if card['id'] == blank['id'])
             pose = pose_cards[card['id']]
             image = pose['assets']['image']
             source = pose_sources[card['id']]
@@ -120,8 +138,38 @@ class CardTypeReferences(unittest.TestCase):
             self.assertEqual(rules.get('aria-label'), 'Power supplied by selected GT backer')
             self.assertEqual(len(rules), 0)
             self.assertEqual((rules.text or '').strip(), '')
-            self.assertEqual(hashlib.sha256((ROOT / 'public' / image['path']).read_bytes()).hexdigest(), image['sha256'])
+            self.assertEqual(hashlib.sha256(before_portrait('public/' + image['path'])).hexdigest(), image['sha256'])
             image_reviews[blank['id']] = card['image']
+        # The printed-card review adds fifteen numbered blank powers and revises HT2.
+        # Accept only the reviewed image and an explicitly empty native power layer.
+        reviewed_blanks = {str(n) for n in [280, 281, 283, 285, 286, 287, 289, 291, 292, 293, 294, 295, 297, 300, 301]} | {'HT2'}
+        checked_blanks = set()
+        for revision in portrait_cards:
+            printed = printed_cards[revision['id']]
+            if not printed['printedPowerIsBlank']:
+                continue
+            card = next(card for card in cards if card['id'] == revision['id'])
+            self.assertEqual(card['set'], 'Baby Saga')
+            self.assertIn(card['number'], reviewed_blanks)
+            self.assertEqual(card['rules'], '')
+            self.assertEqual(card['gtHiTech']['power'], printed['printedPower'])
+            self.assertEqual(card['gtHiTech']['power']['rules'], '')
+            self.assertTrue(card['gtHiTech']['inherit']['power'])
+            self.assertEqual(card['gtHiTech']['revision'], revision['revision'])
+            image = next(row for row in revision['exports'] if row['field'] == 'image')
+            self.assertEqual(card['image'], image['path'].removeprefix('public') + '?v=' + image['after'][:12])
+            self.assertEqual(hashlib.sha256(before_portrait(image['path'])).hexdigest(), image['before'])
+            self.assertEqual(hashlib.sha256((ROOT / image['path']).read_bytes()).hexdigest(), image['after'])
+            native = (ROOT / revision['siteMaster']).read_bytes()
+            self.assertEqual(hashlib.sha256(native).hexdigest(), revision['siteMasterSha256'])
+            rules = ET.fromstring(native).find(".//*[@id='rules']")
+            self.assertIsNotNone(rules)
+            self.assertEqual(rules.get('data-state'), 'backer')
+            self.assertEqual(len(rules), 0)
+            self.assertEqual((rules.text or '').strip(), '')
+            image_reviews[card['id']] = card['image']
+            checked_blanks.add(card['number'])
+        self.assertEqual(checked_blanks, reviewed_blanks)
         remaining_base = ROOT / 'tools/card-corrections/remaining-personality-fixes-20261115'
         remaining_release = json.loads((remaining_base / 'manifest.json').read_text())
         remaining_revisions = {row['id']: row for row in remaining_release['cards'] if row.get('exports')}

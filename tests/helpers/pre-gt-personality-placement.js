@@ -1,7 +1,9 @@
 import {revisionReader} from './read-card-revision.js';
 import history from '../../tools/card-corrections/v3-gt-personality-placement/integration-files.json' with {type:'json'};
 
-export const beforeGTPersonalityPlacement = revisionReader(history);
+import {beforeGTPortraitPUR} from './pre-gt-portrait-pur.js';
+
+export const beforeGTPersonalityPlacement = revisionReader(history, beforeGTPortraitPUR);
 
 export function readBeforePlacement(file, encoding) {
   const bytes = beforeGTPersonalityPlacement(file);
