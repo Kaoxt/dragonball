@@ -52,3 +52,16 @@ test('expired rooms and cross-origin resume requests fail safely', async () => {
   assert.equal((await worker.fetch(request(secret, 'https://other.test'), f.env)).status, 403);
   assert.equal(f.writes(), 0);
 });
+
+test('new seats use authenticated forum identity and ignore body-supplied avatars', async () => {
+  for (const user of [{displayName:'Kaoxt',avatarUrl:'/api/avatars/12345678-1234-1234-1234-123456789abc'},null]) {
+    let ready,seenCookie;
+    const ctx={storage:{get:async()=>null,put:async()=>{},setAlarm:async()=>{}},blockConcurrencyWhile:fn=>{ready=fn();},setWebSocketAutoResponse(){},getWebSockets:()=>[]};
+    const room=new GameRoom(ctx,{COMMUNITY:{getByName:()=>({fetch:async req=>{seenCookie=req.headers.get('Cookie');return Response.json({user});}})}});await ready;
+    const response=await room.fetch(new Request('https://arena.test/api/room/'+id+'/create',{method:'POST',headers:{Cookie:'community_session=authenticated'},body:JSON.stringify({name:'Guest name',avatarUrl:'https://untrusted.test/avatar.png'})}));
+    assert.equal(response.status,200);assert.equal(seenCookie,'community_session=authenticated');
+    const player=view(room.game,0).players[0];assert.equal(player.name,user?'Kaoxt':'Guest name');
+    assert.equal(player.avatarUrl,user?user.avatarUrl:'/assets/default-avatar-dragonball.webp?v=20261103-card-back');
+    assert.ok(!JSON.stringify(player).includes('community_session'));
+  }
+});

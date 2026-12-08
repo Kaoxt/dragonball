@@ -53,7 +53,7 @@ for(const reduced of [false,true]) {
    // immediately clears the effect in both clients.
    act(game,1,{type:'chat',text:'Checking the Mastery'});broadcast();
    await expect(host.locator('.arena-anger-gain')).toHaveCount(1);
-   await host.locator('[data-action=undo]').click();
+   await host.locator('#controls > summary').click();await host.locator('[data-action=undo]').click();
    for(const page of pages){
     await expect(page.locator('#arena-anger-0 > strong')).toHaveText('0');
     await expect(page.locator('#arena-mastery-layer')).toBeHidden();

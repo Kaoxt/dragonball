@@ -35,7 +35,7 @@ for (const viewport of [{width:390,height:844},{width:1120,height:840}]) {
    await expect(page.locator('#combat-response')).toBeHidden();
    await expect(page.locator('#hand .can-defend')).toHaveCount(0);
    await expect(page.locator('#log')).toContainText('0 damage applied');
-   await page.locator('[data-action=undo]').click();
+   await page.locator('#controls > summary').click();await page.locator('[data-action=undo]').click();
    await expect(page.locator('#hand .can-defend')).toHaveCount(1);
    await page.reload();await expect(page.locator('#combat-response')).toBeVisible();
    await expect(page.locator('#hand .can-defend')).toHaveCount(1);

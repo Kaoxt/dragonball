@@ -34,14 +34,14 @@ test('practice refresh restores exact deck order, cards, positions, counters, tu
   act(game, 1, { type: 'flip', from: 'combat', uid });
   act(game, 0, { type: 'phase' });
   const beforeCounter = structuredClone(game);
-  act(game, 1, { type: 'counter', counter: 'anger', delta: 1 });
+  act(game, 1, { type: 'counter', counter: 'stages', delta: 1 });
   assert.equal(saveArenaSession({ kind: 'practice', seat: 1, game }), true);
   const restored = readArenaSession();
   assert.equal(restored.seat, 1); assert.deepEqual(restored.game, game);
   assert.notEqual(restored.game, game);
   assert.deepEqual(view(restored.game, 1), view(game, 1));
   act(restored.game, 1, { type: 'undo' });
-  assert.equal(restored.game.players[1].anger, beforeCounter.players[1].anger);
+  assert.equal(restored.game.players[1].stages, beforeCounter.players[1].stages);
   assert.deepEqual(restored.game.players[1].zones, beforeCounter.players[1].zones);
 });
 test('multiplayer remembers only its room and an explicit invite wins over saved practice', t => {

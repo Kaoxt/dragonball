@@ -1,3 +1,4 @@
+import {scouterHTML, scouterPosition} from '../public/arena-scouter.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -30,7 +31,7 @@ function arena() {
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
   const document = {addEventListener:(type, handler) => {events[type] = handler;},querySelectorAll:() => [],body:{append(){}},elementFromPoint:() => null};
-  const context = vm.createContext({selected:null, openPile:null, seat:0, game:view(game,0), labels, cardImage, cardPlayPlan, attackPower, defensePower,
+  const context = vm.createContext({selected:null, openPile:null, seat:0, game:view(game,0), labels, scouterHTML, cardImage, cardPlayPlan, attackPower, defensePower,
     $:id => elements[id], esc:value => String(value ?? '').replaceAll('<','&lt;'), document,
     innerWidth:900, innerHeight:900, setTimeout:fn => timers.push(fn), requestAnimationFrame(){}, window:{scrollBy(){},addEventListener:(type,handler)=>{events['window:'+type]=handler;}},
     send(action) {act(game, context.seat, action);context.game = view(game,context.seat);vm.runInContext('renderInspector()',context);}
@@ -273,3 +274,14 @@ test('opponent cards and setup do not show an automatic play square', () => {
   assert.equal(a.elements['arena-play-target'].hidden,true);
 });
 
+
+test('scouter tracks the printed row, including repeated values and longer GT charts', () => {
+  for (const [id,max] of [['saiyan-179-goku-lvl-1-ht',10],['super-17-080-maron',16]]) {
+    const c={id},low=scouterPosition(c,0),high=scouterPosition(c,max);
+    assert.equal(low.value,0);assert.ok(low.top>high.top);assert.ok(high.top>9&&low.top<60);
+    assert.match(scouterHTML(c,max),new RegExp('Scouter: '+max+' stages'));
+    assert.equal(scouterPosition(c,max+1),null);
+  }
+  assert.notEqual(scouterPosition({id:'super-17-080-maron'},1).top,scouterPosition({id:'super-17-080-maron'},2).top);
+  assert.equal(scouterHTML({id:'unknown-import'},5),'');
+});

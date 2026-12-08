@@ -516,7 +516,7 @@ function runPower(g, job) {
         value: 'no',
         label: 'Skip this time'
       }] : [])],
-      r = choose(g, job, 'confirm', 'When entering Combat: ' + name(job.source) +
+      r = choose(g, job, 'confirm', job.prompt || 'When entering Combat: ' + name(job.source) +
         '. Resolve this power before attacks begin.', options);
     if (r === null) return false;
     job.done.confirm = true;

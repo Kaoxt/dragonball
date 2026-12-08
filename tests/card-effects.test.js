@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import {catalog} from '../public/cards/catalog.js';
 import {newGame,addPlayer,act,view} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
-import {compileCard,cardRules} from '../public/card-rules.js';
+import {compileCard,cardRules,compileClause} from '../public/card-rules.js';
 import {dragonBallEffects} from '../public/dragon-ball-effects.js';
-import {activeMastery,activeSensei,personalityPur,controlledPersonality} from '../public/table-powers.js';
+import {activeMastery,activeSensei,personalityPur,controlledPersonality,enqueuePower,drainPowers} from '../public/table-powers.js';
 import {attackDamage,enduranceValue,sameDragonBall} from '../public/attack-damage.js';
 const data=id=>{const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
 const card=id=>({...data(id),uid:crypto.randomUUID(),stages:3,maxStages:10});
@@ -67,3 +67,40 @@ test('an optional secondary stage cost is not charged as the base attack cost',(
 test('Dragon Ball MP PUR bonuses never increase an Ally’s PUR',()=>{const g=game(),ally=add(g,'saiyan-171-raditz','allies'),base=personalityPur(g,0,ally),mpPur=personalityPur(g,0);add(g,'majin-buu-040-alt-dende-dragon-ball-5','dragonballs');assert.equal(personalityPur(g,0),mpPur+3);assert.equal(personalityPur(g,0,ally),base);});
 test('conditions naming the Main Personality do not switch to the controlling Ally',()=>{const g=game();g.players[0].personalities[0]=card('saiyan-161-piccolo');g.players[0].stages=1;const ally=add(g,'saiyan-171-raditz','allies');act(g,0,{type:'usePower',key:'control',from:'allies',uid:ally.uid,previousUse:0});use(g,add(g,'frieza-013-empowerment','noncombat'));assert.equal(g.players[0].anger,2);});
 test('Namek Dragon Ball 2 lowers a level to five stages and preserves anger',()=>{const g=game();g.phase='Planning';g.players[1].level=2;g.players[1].stages=10;g.players[1].anger=3;const d=add(g,'saiyan-130-orange-tripping-drill','drills',1);play(g,'trunks-003-namek-dragon-ball-2');assert.equal(g.players[1].level,1);assert.equal(g.players[1].stages,5);assert.equal(g.players[1].anger,3);assert.equal(g.players[1].zones.discard.at(-1).id,d.id);});
+
+test('a conditional anger effect confirms only the condition, then applies anger automatically',()=>{
+ const g=game(),c={id:'condition-anger',name:'Conditional anger',uid:crypto.randomUUID()};g.players[0].zones.noncombat.push(c);c.rules='If the special condition is met, raise your anger 2 levels.';
+ use(g,c);assert.match(g.pendingPower.prompt,/Does this condition apply/);assert.equal(g.players[0].anger,0);
+ answer(g,['yes']);assert.equal(g.players[0].anger,2);assert.equal(g.pendingPower,undefined);
+ act(g,0,{type:'undo'});assert.equal(g.players[0].anger,0);assert.ok(g.pendingPower);
+});
+test('passing applies Saiyan Mastery rejuvenation anger and stages before changing turn',()=>{
+ const g=game();g.players[0].mastery=card('majin-buu-146-saiyan-style-mastery');g.players[0].stages=1;
+ const c=add(g,red,'discard');
+ // Use a catalog Saiyan card so the printed Mastery bonus is authoritative.
+ const saiyan=catalog.find(c=>c.style==='Saiyan'&&c.type==='Physical Combat');Object.assign(c,{id:saiyan.id,name:saiyan.name});
+ g.phase='Declare';act(g,0,{type:'turnAction',combat:false,expectedVersion:g.version});
+ assert.equal(g.players[0].anger,2);assert.equal(g.players[0].stages,5);assert.equal(g.turn,1);
+});
+test('end-of-turn choices finish before handing over and do not repeat their anger',()=>{
+ const g=game(),c={id:'end-anger',name:'End anger',uid:crypto.randomUUID()};g.players[0].zones.drills.push(c);c.rules='At the end of your turn, raise your anger 1 level. Draw a card.';
+ g.phase='Declare';act(g,0,{type:'turnAction',combat:false,expectedVersion:g.version});
+ assert.equal(g.players[0].anger,1);assert.equal(g.players[0].zones.hand.length,1);assert.equal(g.turn,1);
+});
+
+function effect(g,text){enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:0,source:{name:'Printed anger effect'},ops:compileClause(text),context:{}});drainPowers(g);}
+test('printed anger choices apply only the selected legal target and amount',()=>{
+ const g=game();effect(g,"Raise your opponent's anger up to 2 levels");assert.equal(g.players[1].anger,0);
+ assert.throws(()=>answer(g,['3']));answer(g,['2']);assert.equal(g.players[1].anger,2);
+ effect(g,"Raise either player's anger 1 level");answer(g,['1']);assert.equal(g.players[1].anger,3);assert.equal(g.players[0].anger,0);
+ effect(g,"Raise or lower your opponent's anger 3 levels");answer(g,['lower']);assert.equal(g.players[1].anger,0);
+});
+test('anger applies to both players and counts the printed card targets',()=>{
+ const g=game();effect(g,"Set all players' anger to 3");assert.deepEqual(g.players.map(p=>p.anger),[3,3]);
+ effect(g,"Lower all players' anger to 0");assert.deepEqual(g.players.map(p=>p.anger),[0,0]);
+ add(g,'saiyan-015-earth-dragon-ball-1','dragonballs',1);effect(g,'Raise your anger 1 level for each Dragon Ball your opponent controls');assert.equal(g.players[0].anger,1);
+ add(g,'trunks-057-frieza-s-irritation-grows','discard');add(g,'trunks-057-frieza-s-irritation-grows','discard');effect(g,"Raise your anger 1 level for each Frieza's Irritation Grows in your discard pile");assert.equal(g.players[0].anger,3);
+});
+test('alternate anger amounts check the in-play card before applying the gain',()=>{
+ for(const present of [false,true]){const g=game();if(present)add(g,'saiyan-186-earth-dragon-ball-6','dragonballs',1);effect(g,'Raise your anger 2 levels, or 3 levels instead if Earth Dragon Ball 6 is in play');assert.equal(g.players[0].anger,present?3:2);assert.ok(!g.pendingPower);}
+});

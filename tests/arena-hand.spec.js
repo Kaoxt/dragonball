@@ -6,6 +6,7 @@ test('a finger can preview every card in a visible hand without opening or playi
   await page.goto('/arena/');
   await page.locator('#practice').click();
   await page.locator('#start-draw-test').click();
+  await page.locator('.matchup-skip').click();
   const hand = page.locator('#hand'), slots = hand.locator('.hand-slot');
   await expect(slots).toHaveCount(3);
   await hand.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
@@ -35,8 +36,10 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await page.goto('/arena/');
   await page.locator('#practice').click();
   await page.locator('#start-draw-test').click();
+  await page.locator('.matchup-skip').click();
   const hand = page.locator('#hand'), cards = hand.locator('button');
   const height = await hand.evaluate(el => el.clientHeight);
+  await page.locator('#controls > summary').click();
   await page.getByRole('button', {name:'Draw 3', exact:true}).click();
   await expect(cards).toHaveCount(6);
   expect(await hand.evaluate(el => el.clientHeight)).toBe(height);
