@@ -26,6 +26,12 @@ let arenaProfile = null;
 const arenaFullscreen = setupArenaFullscreen(toast, layoutPlayedCards);
 const arenaAudio = setupArenaAudio($('arena-sound'));
 const arenaHand = setupArenaHand($('hand'));
+const playmat = document.querySelector('.shared-playmat');
+if (playmat) new ResizeObserver(([entry]) => {
+  const height = entry.borderBoxSize?.[0]?.blockSize || entry.target.offsetHeight;
+  // Keep the far edge at a consistent inset as the table grows during play.
+  if (height) playmat.style.setProperty('--mat-perspective', `${Math.max(1500, height * 2.5)}px`);
+}).observe(playmat);
 const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), cardImage);
 const renderPowers = setupTablePowerChoices(send, () => $('switch-seat').click(), cardImage);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
