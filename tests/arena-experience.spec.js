@@ -30,6 +30,14 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
  }
  const scales=await page.locator('#hand .card').evaluateAll(cards=>cards.map(c=>Math.hypot(new DOMMatrix(getComputedStyle(c).transform).a,new DOMMatrix(getComputedStyle(c).transform).b)));
  expect(scales.every(s=>s<=1.001)).toBe(true);
+ const bounds=await page.locator('#hand').evaluate(hand=>{
+   const fan=hand.getBoundingClientRect();
+   return [...hand.querySelectorAll('.card')].map(card=>{
+     const r=card.getBoundingClientRect();
+     return r.left>=fan.left-1 && r.right<=fan.right+1 && r.top>=fan.top-1 && r.bottom<=fan.bottom+1;
+   });
+ });
+ expect(bounds).toEqual([true,true,true]);
  const stacking=await page.locator('#hand .hand-slot').evaluateAll(slots=>slots.map(s=>Number(s.style.zIndex)));expect(stacking[2]).toBeGreaterThan(stacking[1]);
  await mat.screenshot({path:testInfo.outputPath(`character-table-${width}.png`),animations:'disabled'});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

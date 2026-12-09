@@ -51,9 +51,13 @@ body.arena-table-page .shared-playmat .player-badge .anger-aura{width:35px;heigh
 body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) .character-art>.player-avatar{position:absolute;top:-20%;left:-2%;display:block;width:148%;height:auto;max-width:none;border:0;border-radius:0;box-shadow:none;object-fit:contain}
 body.arena-table-page .character-fallback .character-art>.player-avatar{inset:0;width:100%;height:100%;object-fit:cover}
 /* Every card rests in the fan; only direct pointer/keyboard selection lifts one. */
-.arena-table-page #hand{height:calc(var(--hand-width)*1.6 + 22px);align-items:flex-end;padding-bottom:18px;scroll-margin-block-end:calc(88px + env(safe-area-inset-bottom,0px));scroll-snap-type:none}
-#hand .hand-slot+.hand-slot{margin-inline-start:calc(var(--hand-width)*-.5)}
-.arena-table-page #hand .card{transform-origin:50% 85%}
+.arena-table-page #hand{height:calc(var(--hand-width)*1.86 + 4px);align-items:flex-end;padding-bottom:calc(var(--hand-width)*.16);scroll-margin-block-end:calc(88px + env(safe-area-inset-bottom,0px));scroll-snap-type:none}
+#hand .hand-slot+.hand-slot{margin-inline-start:calc(var(--hand-width)*-.65)}
+.arena-table-page #hand .card{transform-origin:50% 85%;user-select:none;-webkit-touch-callout:none}
+@media (any-pointer:coarse) and (prefers-reduced-motion:no-preference){
+ .arena-table-page #hand:not([data-hand-preview],.is-scrolling,.is-panning) .card{transition:transform 110ms ease-out}
+}
+.arena-table-page .shared-playmat:has(#hand .hand-slot){padding-bottom:8px}
 .arena-table-page #hand:has(>.empty){min-height:38px;padding:0}
 /* A single, opacity-only light layer. No filter or shadow is repainted per frame. */
 .arena-table-page :is(.card,.pile-open).is-available{isolation:isolate;overflow:visible}

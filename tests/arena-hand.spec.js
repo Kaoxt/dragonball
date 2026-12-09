@@ -15,9 +15,13 @@ test('a finger can preview every card in a visible hand without opening or playi
   await expect(slots).toHaveCount(3);
   await hand.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
   const before = await hand.evaluate(el => el.scrollLeft);
-  const centers = await slots.evaluateAll(items => items.map(item => {
+  const resting = await slots.evaluateAll(items => items.map(slot => ({
+    transform:slot.firstElementChild.style.transform, stack:slot.style.zIndex
+  })));
+  const centers = await slots.evaluateAll(items => items.map((item, i) => {
     const rect = item.getBoundingClientRect();
-    return {x:rect.left + rect.width / 2, y:rect.top + rect.height / 2};
+    const next = items[i + 1]?.getBoundingClientRect().left ?? rect.right;
+    return {x:(rect.left + next) / 2, y:rect.top + rect.height / 2};
   }));
   const cdp = browserName === 'chromium' ? await page.context().newCDPSession(page) : null;
   for (const indices of [[0,1,2], [2,1,0]]) {
@@ -29,12 +33,22 @@ test('a finger can preview every card in a visible hand without opening or playi
     }
     if(cdp) await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
     else await slots.nth(indices[0]).locator('button').dispatchEvent('pointerup',{pointerType:'touch',pointerId:7,isPrimary:true,button:0,clientX:centers[indices.at(-1)].x,clientY:centers[indices.at(-1)].y});
+    await expect.poll(() => slots.evaluateAll(items => items.map(slot => ({
+      transform:slot.firstElementChild.style.transform, stack:slot.style.zIndex
+    })))).toEqual(resting);
     await expect(page.locator('#card-zoom')).toBeHidden();
     expect(Math.abs(await hand.evaluate(el => el.scrollLeft) - before)).toBeLessThan(2);
     await expect(slots).toHaveCount(3);
   }
-  if(cdp) await cdp.detach();
-  await slots.nth(1).locator('button').tap();
+  if(cdp) {
+    await cdp.send('Input.dispatchTouchEvent', {type:'touchStart', touchPoints:[centers[1]]});
+    await page.waitForTimeout(350);
+    await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
+    await expect(page.locator('#card-zoom')).toBeHidden();
+    await expect(hand).not.toHaveAttribute('data-hand-preview', '');
+    await cdp.detach();
+  }
+  await page.touchscreen.tap(centers[1].x, centers[1].y);
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
@@ -45,9 +59,9 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await page.locator('.matchup-skip').click();
   const hand = page.locator('#hand'), cards = hand.locator('button');
   const height = await hand.evaluate(el => el.clientHeight);
-  await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));});
+  await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));for(let i=0;i<4;i++)act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));});
   await page.reload();
-  await expect(cards).toHaveCount(6);
+  await expect(cards).toHaveCount(15);
   expect(await hand.evaluate(el => el.clientHeight)).toBe(height);
   await cards.nth(1).focus();
   await page.keyboard.press('ArrowRight');
@@ -80,7 +94,7 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect.poll(() => hand.evaluate(el => el.scrollLeft)).toBeGreaterThan(before + 35);
   await expect(page.locator('#card-zoom')).toBeHidden();
   await expect(page.locator('#arena-play-target')).toBeHidden();
-  await expect(cards).toHaveCount(6);
+  await expect(cards).toHaveCount(15);
 
   await page.getByRole('button', {name:'Continue', exact:true}).click();
   await expect(page.getByRole('button', {name:'Power Up', exact:true})).toBeVisible();
