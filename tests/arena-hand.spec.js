@@ -52,6 +52,42 @@ test('a finger can preview every card in a visible hand without opening or playi
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
+test('the alternate board keeps its rim clear of the badges and its raised cards fully visible', async ({page}) => {
+  await page.goto('/arena/?design=v3');
+  await page.locator('#practice').click();
+  await page.locator('#start-draw-test').click();
+  await page.locator('.matchup-skip').click();
+  const mat = page.locator('.shared-playmat');
+  const cards = mat.locator('#hand .hand-slot button');
+  await expect(page.locator('#arena-matchup')).toBeHidden();
+  await expect(page.locator('#arena-draw-layer')).toBeHidden();
+  if (await cards.count() === 0) await page.locator('#switch-seat').click();
+  await expect(cards).toHaveCount(3);
+  await expect(cards.first()).toBeVisible();
+  for (const viewport of [{width:1007,height:643}, {width:390,height:844}]) {
+    await page.setViewportSize(viewport);
+    const clearances = await mat.evaluate(el => {
+      const bounds = el.getBoundingClientRect(), rim = getComputedStyle(el, '::before');
+      const top = bounds.top + parseFloat(rim.top), bottom = bounds.bottom - parseFloat(rim.bottom);
+      return [
+        top - el.querySelector('.opponent .player-badge').getBoundingClientRect().bottom,
+        bottom - el.querySelector('#hand').getBoundingClientRect().bottom,
+        el.querySelector('.player-field:not(.opponent) .player-badge').getBoundingClientRect().top - bottom
+      ];
+    });
+    expect(Math.min(...clearances)).toBeGreaterThan(1);
+    await cards.first().focus();
+    for (const [index, key] of ['Home', 'ArrowRight', 'End'].entries()) {
+      await page.keyboard.press(key);
+      await expect.poll(() => cards.nth(index).evaluate(card => {
+        const rect = card.getBoundingClientRect(), hand = card.closest('#hand').getBoundingClientRect();
+        return new DOMMatrix(getComputedStyle(card).transform).a > 1.14 &&
+          Math.min(rect.top - hand.top, hand.bottom - rect.bottom, rect.left - hand.left, hand.right - rect.right) >= 1;
+      })).toBe(true);
+    }
+  }
+});
+
 test('browsing the hand lifts a card without inspecting or playing it', async ({page,browserName}) => {
   await page.goto('/arena/');
   await page.locator('#practice').click();

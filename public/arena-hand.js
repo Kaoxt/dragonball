@@ -27,7 +27,16 @@ export function setupArenaHand(hand) {
       const lift = i === peak ? 1 : 0;
       const turn = lift ? 0 : Math.max(-7, Math.min(7, (i - center) * degreesPerCard));
       const y = (cardWidth * (lift ? -.08 : .025 + Math.abs(turn) * .005)).toFixed(2);
-      const transform = `translate3d(0,${y}px,0) rotate(${turn.toFixed(2)}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
+      const scale = 1 + .16 * lift;
+      let x = '0';
+      if (lift && document.documentElement.dataset.siteVariant === 'v3') {
+        // Pull a partially visible preview inside the scrollport without moving the slots under the finger.
+        const slotCenter = width / 2 + (i - center) * stride;
+        const inset = cardWidth * scale / 2 + 3;
+        const visibleCenter = Math.max(inset, Math.min(width - inset, slotCenter));
+        x = (visibleCenter - slotCenter).toFixed(2) + 'px';
+      }
+      const transform = `translate3d(${x},${y}px,0) rotate(${turn.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
       const zIndex = String(100 + i + Math.round(lift * slots.length));
       const previous = painted.get(slot);
       if (previous?.transform !== transform) slot.firstElementChild.style.transform = transform;
