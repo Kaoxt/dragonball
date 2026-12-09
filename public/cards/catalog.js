@@ -66441,8 +66441,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-126-dr-myuu-s-destiny.webp?v=8bde48fed7be",
-    "downloadImage": "/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp?v=a47c0089697c",
+    "image": "/assets/cards/baby-126-dr-myuu-s-destiny.webp?v=bc9541023c55",
+    "downloadImage": "/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp?v=0d3338a55715",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -69464,8 +69464,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-135-hercule.webp?v=48202b495637",
-    "downloadImage": "/assets/cards/downloads/baby-135-hercule.webp?v=751c7e2279c2",
+    "image": "/assets/cards/baby-135-hercule.webp?v=2ff7248d02a7",
+    "downloadImage": "/assets/cards/downloads/baby-135-hercule.webp?v=440b367a23b3",
     "alignment": "Hero",
     "level": 1,
     "pur": 1,

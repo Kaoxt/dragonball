@@ -1,0 +1,37 @@
+[
+  {
+    "path": "public/assets/cards/baby-126-dr-myuu-s-destiny.webp",
+    "before_sha256": "8bde48fed7bef9419aa57796d05b6b2a359e48e0fd700e49da2d82590511cd0a",
+    "after_sha256": "bc9541023c55eed335ef22044ba83046a2c883c2debe45789e6be9103e63026f",
+    "before_file": "tools/card-corrections/v3-baby-101-150-reviewed/history/8bde48fed7bef9419aa57796d05b6b2a359e48e0fd700e49da2d82590511cd0a.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp",
+    "before_sha256": "a47c0089697c86ab7c077f98e6adff6c555d10f37cced065e68cc4ec33202567",
+    "after_sha256": "0d3338a55715bf41bf43fd88eb8acdc18531d5ed25a7541e54eaa9ffa13ff48e",
+    "before_file": "tools/card-corrections/v3-baby-101-150-reviewed/history/a47c0089697c86ab7c077f98e6adff6c555d10f37cced065e68cc4ec33202567.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/baby-135-hercule.webp",
+    "before_sha256": "48202b4956373e02fd36b1aba32f1fff36301c48b3396fbec66b1db67b0e6160",
+    "after_sha256": "2ff7248d02a794c37a19acf89846be05e1d184c7716b1401ebda3ca3cf1f2b05",
+    "before_file": "tools/card-corrections/v3-baby-101-150-reviewed/history/48202b4956373e02fd36b1aba32f1fff36301c48b3396fbec66b1db67b0e6160.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-135-hercule.webp",
+    "before_sha256": "751c7e2279c21e85d3fb0f373a75aefa1137515b631b26f56e421c18ff9af3c4",
+    "after_sha256": "440b367a23b3795b1ee2e5b2dd4d0786f229f0b152bbef9e8ac20f58ed595a2d",
+    "before_file": "tools/card-corrections/v3-baby-101-150-reviewed/history/751c7e2279c21e85d3fb0f373a75aefa1137515b631b26f56e421c18ff9af3c4.webp",
+    "before_encoding": "raw"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "b6ee1e48e00aec3049fd459b2b8541d2af4094c92f29f73c2a74b23ca905d03a",
+    "after_sha256": "85722efe32d21bd3806c8707801fb11794e79ae28f15c3457332baf6976ce786",
+    "before_file": "tools/card-corrections/v3-baby-101-150-reviewed/history/catalog.js.gz",
+    "before_encoding": "gzip"
+  }
+]

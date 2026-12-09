@@ -3,6 +3,8 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {catalog as current} from '../public/cards/catalog.js';
+import {catalog as beforeReview, beforeNumberedBaby101150} from './helpers/pre-numbered-baby-101-150.js';
+import reviewed from '../tools/card-corrections/v3-baby-101-150-reviewed/image-versions.json' with {type:'json'};
 import {catalog, beforeNumberedBaby051100} from './helpers/pre-numbered-baby-051-100.js';
 import nextRelease from '../tools/card-corrections/v3-gt-baby-numbered-051-100/release.json' with {type:'json'};
 import {catalog as previous, beforeNumberedBaby} from './helpers/pre-numbered-baby.js';
@@ -49,6 +51,27 @@ test('Baby Saga #51–100 changes only the approved nine artwork pairs', () => {
       assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [e.width, e.height]);
       row[e.field] = url + '?v=' + e.sha256.slice(0, 12);
     }
+  }
+  assert.deepEqual(beforeReview, expected);
+});
+
+test('Baby Saga #126 and #135 publish the four reviewed lossless images', () => {
+  const expected = structuredClone(beforeReview);
+  const ids = ['baby-126-dr-myuu-s-destiny', 'baby-135-hercule'];
+  assert.deepEqual(reviewed.map(row => [row.id, row.key]),
+    ids.flatMap(id => ['image', 'downloadImage'].map(key => [id, key])));
+  for (const row of reviewed) {
+    const card = expected.find(entry => entry.id === row.id);
+    assert.equal(card[row.key], row.before_url);
+    assert.equal(digest(beforeNumberedBaby101150(row.file)), row.before_sha256);
+    const bytes = readFileSync(row.file);
+    assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
+    const size = bytes.readUInt32LE(21);
+    const scale = row.key === 'image' ? 1 : 2;
+    assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [1060 * scale, 1484 * scale]);
+    assert.equal(digest(bytes), row.after_sha256);
+    assert.equal(row.after_url, row.file.slice(6) + '?v=' + row.after_sha256.slice(0, 12));
+    card[row.key] = row.after_url;
   }
   assert.deepEqual(current, expected);
 });
