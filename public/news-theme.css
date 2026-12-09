@@ -87,26 +87,26 @@
   .latest-arena-action span {width:.42em;height:.42em;border:solid currentColor;border-width:.15em .15em 0 0;transform:rotate(45deg);line-height:0;text-indent:-9999px;overflow:hidden}
   html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:hover {--arena-face:linear-gradient(175deg,#ffe477,#ffc62c);color:#100d06}
   html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:focus-visible {outline:3px solid #15100b;outline-offset:-6px;color:#100d06}
-  /* The two status readouts sit outside the metal rim of the playing surface. */
+  /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
     html[data-site-variant=v3] .arena-table-page .workspace {grid-template-columns:minmax(0,1fr) clamp(230px,20vw,320px)}
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat {
     --mat-gutter:clamp(14px,3vw,48px);--emblem-height:clamp(34px,5.2vw,64px);
-    --rim:clamp(7px,.9vw,13px);--hud-row:0px;--own-hud:clamp(44px,5vw,52px);
+    --rim:clamp(7px,.9vw,13px);--hud-edge:calc(var(--rim) + clamp(6px,1vw,12px));
+    --preview-lift:32px;
     container-type:inline-size;border-radius:clamp(16px,2.3vw,30px);
-    padding:var(--hud-row) var(--mat-gutter) calc(var(--own-hud) + var(--rim) + 2px);
+    padding:0 var(--mat-gutter) calc(var(--rim) + 2px);
   }
-  html[data-site-variant=v3] .shared-playmat:has(.opponent .player-identity) {--hud-row:clamp(44px,5vw,52px)}
-  html[data-site-variant=v3] .arena-table-page .shared-playmat:has(#hand .hand-slot) {padding-bottom:calc(var(--own-hud) + var(--rim) + 2px)}
+  html[data-site-variant=v3] .arena-table-page .shared-playmat:has(#hand .hand-slot) {padding-bottom:calc(var(--rim) + 2px)}
   html[data-site-variant=v3] .arena-table-page .shared-playmat::before {
-    inset:var(--hud-row) 0 var(--own-hud);z-index:-2;transform:none;border:2px solid transparent;border-radius:inherit;
+    inset:0;z-index:-2;transform:none;border:2px solid transparent;border-radius:inherit;
     background:linear-gradient(112deg,#181719,#070709 42%,#181618 84%,#363133) padding-box,
       linear-gradient(127deg,#eee8de,#777574 16%,#353336 37%,#9f9a92 63%,#393637 81%,#c3bcb2) border-box;
     box-shadow:inset 0 0 0 2px #101013,0 0 0 2px #090809,1px 4px 0 #302e31,1px 8px 12px #000a;
   }
   html[data-site-variant=v3] .shared-playmat::after {
-    content:"";position:absolute;inset:calc(var(--hud-row) + var(--rim)) var(--rim) calc(var(--own-hud) + var(--rim));
+    content:"";position:absolute;inset:var(--rim);
     border-radius:clamp(8px,1.3vw,17px);z-index:-1;pointer-events:none;
     background:#421d20 url('/assets/news/alternate/oxblood-mat.webp') center bottom / 100% 100% no-repeat;
   }
@@ -121,7 +121,8 @@
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {position:static;padding-top:calc(var(--emblem-height) * .47)}
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .player-meta {
-    position:absolute;inset:auto var(--mat-gutter) 2px;display:flex;justify-content:flex-start;
+    position:absolute;bottom:var(--hud-edge);left:var(--hud-edge);z-index:2;
+    display:flex;margin:0;padding:0;pointer-events:none;
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent)::before {content:none}
   html[data-site-variant=v3] .shared-playmat .player-field.opponent::after {
@@ -149,12 +150,17 @@
   /* Counts face their owner, leaving both Personality cards close to the seam. */
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock .zone-label {order:1;margin:4px 0 0}
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock :is(.starting-slot,.sensei-pile) {padding-top:0}
+  /* Align the three counts below even the thickest Life Deck. */
+  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is([data-zone=deck],[data-zone=discard],[data-zone=removed]) .zone-label {height:auto;line-height:1.15}
+  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock :is([data-zone=deck],[data-zone=discard],[data-zone=removed]) .zone-label {
+    margin-top:16px;
+  }
   html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:2px}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:clamp(54px,10cqw,88px)}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:clamp(66px,14.1cqw,116px)}
   /* Allow for the 16% zoom about the lower pivot, upward lift, fan rotation and focus ring. */
   html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {
-    --hand-width:clamp(76px,12cqw,105px);height:calc(var(--hand-width)*1.86 + 6px);padding-bottom:calc(var(--hand-width)*.15);
+    --hand-width:clamp(76px,12cqw,105px);height:calc(var(--hand-width)*1.86 + 6px + var(--preview-lift));padding-bottom:calc(var(--hand-width)*.15);
   }
   html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.48)}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life}
@@ -188,9 +194,12 @@
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=mastery]>.empty::after {
     content:"Mastery";color:#e8e5e1;font:600 clamp(8px,.9vw,12px)/1 sans-serif;
   }
-  html[data-site-variant=v3] .shared-playmat .player-meta {padding:2px 6px;margin-inline:4px}
-  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {padding:1px 8px;gap:clamp(5px,.6vw,8px)}
-  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {inset:-1px -12px}
+  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
+    box-sizing:border-box;width:max-content;max-width:min(92cqw,360px);
+    padding:2px clamp(12px,2cqw,22px);gap:clamp(10px,2cqw,24px);
+  }
+  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {inset:-2px -5px}
+  html[data-site-variant=v3] .shared-playmat .player-badge button {pointer-events:auto}
   html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {width:clamp(34px,3.6vw,45px);height:clamp(28px,2.8vw,36px)}
   html[data-site-variant=v3] .shared-playmat .player-badge .character-stage {height:9px;bottom:-1px}
   html[data-site-variant=v3] .shared-playmat .character-stage i {padding:2px 3px 1px}
@@ -199,16 +208,17 @@
   html[data-site-variant=v3] .shared-playmat .player-meta .mp-readout {margin-top:0}
   html[data-site-variant=v3] .shared-playmat .player-meta .power-icon {width:10px;height:12px}
   html[data-site-variant=v3] .shared-playmat .player-meta .power-readout strong {font-size:clamp(11px,1.05vw,13px)}
-  html[data-site-variant=v3] .shared-playmat .player-badge .badge-stats {gap:6px}
-  html[data-site-variant=v3] .shared-playmat .player-badge :is(.hand-size,.anger-readout) {font-size:13px;gap:3px}
+  html[data-site-variant=v3] .shared-playmat .player-badge .badge-stats {gap:clamp(10px,1.8cqw,20px)}
+  html[data-site-variant=v3] .shared-playmat .player-badge :is(.hand-size,.anger-readout) {font-size:13px;gap:5px}
   html[data-site-variant=v3] .shared-playmat .player-badge .hand-count-icon {width:15px;height:21px}
   html[data-site-variant=v3] .shared-playmat .player-badge .anger-aura {width:18px;height:21px}
   html[data-site-variant=v3] .shared-playmat .opponent .player-meta {
     position:static;display:flex;justify-content:center;align-items:start;
-    min-height:clamp(16px,2.5cqw,28px);margin:0;padding:0;
+    min-height:clamp(38px,5.5cqw,52px);margin:0;padding:0;
   }
   html[data-site-variant=v3] .shared-playmat .opponent .player-identity {
-    position:absolute;left:0;right:0;bottom:calc(100% + 5px);justify-content:flex-end;
+    position:absolute;top:var(--hud-edge);right:calc(var(--hud-edge) - var(--mat-gutter));
+    z-index:2;justify-content:flex-end;pointer-events:none;
   }
   html[data-site-variant=v3] .opponent-hand-backs {
     display:flex;justify-content:center;align-items:flex-end;height:clamp(22px,3.9cqw,42px);

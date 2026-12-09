@@ -20,7 +20,7 @@ import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261209-icon';
 import { automaticDrawAction, setupTurnConfirmation } from './arena-turn-flow.js?v=20261209';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261206-card-effects';
-import { setupArenaHand } from './arena-hand.js?v=20261209-full-preview';
+import { setupArenaHand } from './arena-hand.js?v=20261209-corner-readouts';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog(catalog, cardImage);

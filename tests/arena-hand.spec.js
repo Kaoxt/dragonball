@@ -52,7 +52,7 @@ test('a finger can preview every card in a visible hand without opening or playi
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
-test('the alternate board keeps its rim clear of the badges and its raised cards fully visible', async ({page}) => {
+test('the alternate board overlays its corner badges and keeps raised cards and Life Deck counts clear', async ({page}) => {
   await page.goto('/arena/?design=v3');
   await page.locator('#practice').click();
   await page.locator('#start-draw-test').click();
@@ -66,22 +66,35 @@ test('the alternate board keeps its rim clear of the badges and its raised cards
   await expect(cards.first()).toBeVisible();
   for (const viewport of [{width:1007,height:643}, {width:390,height:844}]) {
     await page.setViewportSize(viewport);
-    const clearances = await mat.evaluate(el => {
-      const bounds = el.getBoundingClientRect(), rim = getComputedStyle(el, '::before');
-      const top = bounds.top + parseFloat(rim.top), bottom = bounds.bottom - parseFloat(rim.bottom);
-      return [
-        top - el.querySelector('.opponent .player-badge').getBoundingClientRect().bottom,
-        bottom - el.querySelector('#hand').getBoundingClientRect().bottom,
-        el.querySelector('.player-field:not(.opponent) .player-badge').getBoundingClientRect().top - bottom
-      ];
+    const layout = await mat.evaluate(el => {
+      const bounds = el.getBoundingClientRect();
+      return [...el.querySelectorAll('.player-field')].map(field => {
+        const opponent = field.classList.contains('opponent');
+        const badge = field.querySelector('.player-badge').getBoundingClientRect();
+        const deck = field.querySelector('[data-zone=deck] .life-deck-stack');
+        const pile = deck.getBoundingClientRect();
+        const count = field.querySelector('[data-zone=deck] .zone-label').getBoundingClientRect();
+        return {
+          edgeX:opponent ? bounds.right - badge.right : badge.left - bounds.left,
+          edgeY:opponent ? badge.top - bounds.top : bounds.bottom - badge.bottom,
+          countGap:opponent ? pile.top - count.bottom : count.top - pile.bottom - parseFloat(getComputedStyle(deck).getPropertyValue('--deck-depth'))
+        };
+      });
     });
-    expect(Math.min(...clearances)).toBeGreaterThan(1);
+    for (const side of layout) {
+      expect(side.edgeX).toBeGreaterThan(0);
+      expect(side.edgeX).toBeLessThan(32);
+      expect(side.edgeY).toBeGreaterThan(0);
+      expect(side.edgeY).toBeLessThan(32);
+      expect(side.countGap).toBeGreaterThan(2);
+    }
     await cards.first().focus();
     for (const [index, key] of ['Home', 'ArrowRight', 'End'].entries()) {
       await page.keyboard.press(key);
       await expect.poll(() => cards.nth(index).evaluate(card => {
         const rect = card.getBoundingClientRect(), hand = card.closest('#hand').getBoundingClientRect();
-        return new DOMMatrix(getComputedStyle(card).transform).a > 1.14 &&
+        const badge = card.closest('.shared-playmat').querySelector('.player-field:not(.opponent) .player-badge').getBoundingClientRect();
+        return new DOMMatrix(getComputedStyle(card).transform).a > 1.14 && rect.bottom < badge.top &&
           Math.min(rect.top - hand.top, hand.bottom - rect.bottom, rect.left - hand.left, hand.right - rect.right) >= 1;
       })).toBe(true);
     }

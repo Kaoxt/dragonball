@@ -16,7 +16,7 @@ if (alternate) {
   root.dataset.siteVariant = 'v3';
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = '/news-theme.css?v=20261209-printed-board';
+  stylesheet.href = '/news-theme.css?v=20261209-corner-readouts';
   document.head.append(stylesheet);
   for (const image of document.querySelectorAll('#site-navigation > a > img.nav-wordmark')) {
     const label = image.parentElement.getAttribute('aria-label')?.toLowerCase();
