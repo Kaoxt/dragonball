@@ -27,11 +27,13 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
   await expect(side.locator('.arena-dock .mp-readout')).toHaveCount(0);
   await expect(side.locator('.player-badge .mp-readout')).toHaveCount(1);
   await expect(side.locator('.character-stage>strong')).toHaveText(/^\d+$/);
-  const bounds=await side.evaluate(el=>Object.fromEntries(['player-meta','player-badge','mp-readout','character-avatar','badge-stats'].map(cls=>{const r=el.querySelector('.'+cls).getBoundingClientRect();return [cls,{x:r.x,y:r.y,right:r.right,bottom:r.bottom,height:r.height}]})));
+  const bounds=await side.evaluate(el=>Object.fromEntries(['player-meta','player-identity','player-badge','mp-readout','character-avatar','badge-stats'].map(cls=>{const r=el.querySelector('.'+cls).getBoundingClientRect();return [cls,{x:r.x,y:r.y,right:r.right,bottom:r.bottom,height:r.height}]})));
   const b=bounds['player-badge'],r=bounds['mp-readout'];
   expect(bounds['player-meta'].height).toBeLessThanOrEqual(width>600?65:50);
   expect(r.x).toBeGreaterThanOrEqual(b.x);expect(r.right).toBeLessThanOrEqual(b.right+1);
   expect(r.y).toBeGreaterThanOrEqual(b.y);expect(r.bottom).toBeLessThanOrEqual(b.bottom+1);
+  const opponent=await side.evaluate(el=>el.classList.contains('opponent'));
+  expect(Math.abs(opponent?bounds['player-identity'].right-b.right:b.x-bounds['player-identity'].x)).toBeLessThan(1);
   for(const area of ['mp','mastery','deck','discard','removed','senseiDeck']){
    const surface=side.locator(`.arena-dock [data-zone=${area}]`).locator('.card,.pile-cover').first();
    const ratio=await surface.evaluate(el=>el.offsetWidth/el.offsetHeight);expect(Math.abs(ratio-5/7)).toBeLessThan(.025);

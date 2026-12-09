@@ -30,8 +30,8 @@ body.arena-table-page .shared-playmat .player-meta [data-edit-power]{font-size:9
 .ally-stage-counter .power-icon{width:13px;height:15px}
 /* Compact character HUD: portrait/stage bar, username/power and icon counts. */
 body.arena-table-page .shared-playmat .player-meta{display:block;margin:0 8px;padding:4px 10px;border:0;background:none;min-height:0}
-body.arena-table-page .shared-playmat .player-identity{display:flex;container-type:normal;min-width:0;justify-content:flex-start}
-body.arena-table-page .shared-playmat .opponent .player-identity{justify-content:flex-end}
+body.arena-table-page .shared-playmat .player-identity{display:flex;flex-direction:row;container-type:normal;min-width:0;justify-content:flex-start}
+body.arena-table-page .shared-playmat .opponent .player-identity{flex-direction:row;justify-content:flex-end}
 body.arena-table-page .shared-playmat .player-badge{display:flex;flex-direction:row;align-items:center;gap:10px;width:max-content;max-width:100%;padding:3px 14px;min-height:0;flex:0 1 auto}
 body.arena-table-page .shared-playmat .player-badge::before{inset:-3px -22px;background:#111419}
 body.arena-table-page .shared-playmat .opponent .player-badge{flex-direction:row-reverse}
