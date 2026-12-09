@@ -39,8 +39,9 @@ export function characterHTML(player, imageFor = card => card?.image, {stageId='
  const character = portraitCharacter(card);
  // Named variants and higher levels can depict a different form of the same character.
  const useLevelArt = preferFormArt && card && (Number(player.level) > 1 || card.name?.trim().toLowerCase() !== character);
- const portrait = useLevelArt && card.image ? null : portraitUrl(character);
- const src = portrait || (card && imageFor(card));
+ const levelArt = useLevelArt ? imageFor(card) : null;
+ const portrait = levelArt ? null : portraitUrl(character);
+ const src = levelArt || portrait || (card && imageFor(card));
  const stages=Math.max(0,Number(player?.stages)||0);
  const maxStages=Math.max(1,Number(card?.maxStages)||10);
  const [color,dark]=characterPalette(character);

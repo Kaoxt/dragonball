@@ -171,7 +171,7 @@
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .character-avatar {width:min(100%,84px,14dvh)}
   @media(max-height:480px) and (orientation:landscape) {
     html[data-site-variant=v3] #arena-matchup .matchup-banner {
-      grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(40px,1fr) auto auto;
+      grid-template-columns:minmax(0,1fr);grid-template-rows:clamp(48px,23dvh,96px) auto auto;align-content:center;
       justify-items:center;padding:18px 3%;gap:5px;text-align:center;
     }
     html[data-site-variant=v3] #arena-matchup .matchup-portrait {grid-area:1/1;justify-self:center;max-width:104px}
