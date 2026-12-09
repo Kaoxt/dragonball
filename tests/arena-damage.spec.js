@@ -30,7 +30,10 @@ for (const viewport of [{width:390,height:844},{width:1120,height:840}]) {
    await page.locator('#defense-close').click();
    await page.locator('#hand').scrollIntoViewIfNeeded();
    await page.screenshot({path:`test-results/arena-defense-${viewport.width}.png`,fullPage:true});
-   await page.locator('#hand .can-defend').click();
+   const block = page.locator('#hand .can-defend');
+   const bounds = await block.boundingBox();
+   // The next card covers the center of this card in the resting fan.
+   await block.click({position: {x: 12, y: Math.round(bounds.height / 2)}});
    await page.getByRole('button',{name:'Block with this card',exact:true}).click();
    await expect(page.locator('#combat-response')).toBeHidden();
    await expect(page.locator('#hand .can-defend')).toHaveCount(0);
