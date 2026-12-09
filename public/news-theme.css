@@ -126,7 +126,14 @@
   }
   html[data-site-variant=v3] .shared-playmat::after {
     content:"";position:absolute;inset:var(--rim);pointer-events:none;border-radius:12px;
-    background:url('/assets/news/alternate/board-trim.svg') center / 100% 100% no-repeat;
+    background:url('/assets/news/alternate/board-trim.svg?v=upper-edge') center / 100% 100% no-repeat;
+  }
+  /* The lower trim follows the hand even when played cards make the board taller. */
+  html[data-site-variant=v3] .shared-playmat>.player-hand {isolation:isolate}
+  html[data-site-variant=v3] .shared-playmat>.player-hand::before {
+    inset:auto calc(var(--rim) - var(--mat-gutter)) 0;
+    height:min(100%,clamp(74px,17vw,128px));z-index:-1;pointer-events:none;
+    background:url('/assets/news/alternate/hand-trim.svg') center / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
     width:100%;max-width:none;grid-template-areas:"life discard banished mp . mastery sensei";
