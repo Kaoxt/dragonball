@@ -10,7 +10,7 @@ import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=202612
 import { setupCombatResponse } from './arena-combat.js?v=20261206-card-effects';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261205-combat-response';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261208-coin-flip';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261209-turn-draw';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
 import { setupBattleLog } from './arena-battle-log.js?v=20261209-compact-events';
@@ -209,7 +209,7 @@ function zoneHTML(p, owner, zone) {
     const last = data.at(-1), top = last ? {...last, image: cardImage(last)} : null, concealed = top?.faceDown && owner !== seat;
     return `<div class="zone compact-pile" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${labels[zone]} <span>${count}</span></div><button class="pile-open" data-pile="${owner}:${zone}" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${labels[zone]} pile, ${count} cards"><span class="pile-cover ${count > 1 ? 'stacked' : ''} ${!top ? 'empty-cover' : ''}">${top ? top.image && !concealed ? `<img src="${esc(top.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : concealed ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : `<span>${esc(top.name)}</span>` : '<span>Empty</span>'}</span></button></div>`;
   }
-  return `<div class="zone" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${labels[zone]} <span>${count}</span></div>${hidden ? `<div class="pile"><span class="card back" aria-hidden="true"></span></div>` : `<div class="cards">${data.map(c => cardHTML(c, owner, zone)).join('') || '<span class="empty">Empty</span>'}</div>`}</div>`;
+  return `<div class="zone" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${labels[zone]} <span>${count}</span></div>${hidden ? `<div class="pile"><span class="card ${count ? 'back life-deck-stack' : 'life-deck-empty'}" style="--deck-depth:${count > 1 ? Math.min(7,Math.ceil(count/8)) : 0}px" aria-hidden="true"></span></div>` : `<div class="cards">${data.map(c => cardHTML(c, owner, zone)).join('') || '<span class="empty">Empty</span>'}</div>`}</div>`;
 }
 function renderPile() {
   if (!openPile) return;

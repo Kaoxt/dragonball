@@ -27,6 +27,11 @@ test('automatic Draw uses the authoritative step once, resumes partial draws, an
  assert.throws(()=>act(g,owner,request.action),/turn changed/);
  assert.equal(g.players[owner].zones.hand.length,3);
  assert.deepEqual(view(g,1-owner).players[owner].zones.hand,{count:3});
+ // The last two cards are drawn and survival resolves without a stuck Draw step.
+ g.turnNumber++;g.phase='Draw';g.players[owner].zones.deck.splice(2);
+ act(g,owner,automaticDrawAction(view(g,owner),owner).action);
+ assert.equal(g.players[owner].zones.deck.length,0);
+ assert.equal(g.status,'finished');assert.equal(g.winner,1-owner);
 });
 test('Battle Log labels distinguish public damage, defense, draw and chat',()=>{
  for(const [message,kind] of [

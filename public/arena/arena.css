@@ -749,6 +749,7 @@ body.arena-table-page #arena-turn-confirm{width:min(390px,92vw);padding:24px;bor
 #arena-turn-confirm .fine{font-size:12px;color:#b7bdc5}
 .turn-confirm-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}
 .turn-confirm-actions button{min-width:100px}
+html[data-site-design=v2] body.arena-table-page #arena-turn-confirm [data-confirm-turn]{background:#b50d1b;border-color:#d14a55;color:#fff}
 
 /* Hand and anger stay together inside the player's brush. */
 .shared-playmat .player-badge{max-width:420px;padding-inline:20px}
@@ -759,6 +760,16 @@ body.arena-table-page .shared-playmat .player-identity .hand-size{font-size:11px
 .shared-playmat .anger-readout strong{font-size:14px;color:#fff;font-variant-numeric:tabular-nums}
 .anger-aura{width:18px;height:23px;flex:none}
 .arena-table-page .shared-playmat .arena-mat:has(.free-table [data-card]){row-gap:clamp(20px,3vw,32px)}
+.arena-table-page .shared-playmat .arena-dock .life-deck-stack{
+  box-shadow:0 calc(var(--deck-depth)*.15) 0 #d1d5cd,
+    .3px calc(var(--deck-depth)*.3) 0 #3e4544,
+    .5px calc(var(--deck-depth)*.45) 0 #c9cec8,
+    .7px calc(var(--deck-depth)*.6) 0 #343c3a,
+    1px calc(var(--deck-depth)*.8) 0 #c4cbc4,
+    1px var(--deck-depth) 0 #3b4441,
+    0 calc(var(--deck-depth) + 4px) 9px #0008;
+}
+.arena-table-page .shared-playmat .arena-dock .life-deck-empty{background:#180e1424;border:1.5px solid #ecd6dd70;border-radius:6px;box-shadow:none}
 @media(max-width:360px){.shared-playmat .player-badge{padding-inline:12px;gap:6px}.shared-playmat .badge-stats{gap:8px}.shared-playmat .player-identity .player-name{font-size:12px}}
 
 /* Card art floats over the dimmed table; Mastery has one centered action. */

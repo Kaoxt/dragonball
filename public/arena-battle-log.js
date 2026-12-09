@@ -32,7 +32,7 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
     ]).filter(card => card && !card.faceDown);
     const rows = game.log.map(entry => {
       const item = document.createElement('li');
-      const owner = game.players.findIndex(p => entry.text.startsWith(p.name + ' '));
+      const owner = game.players.map((p, seat) => ({name:p.name, seat})).sort((a,b) => b.name.length-a.name.length).find(p => entry.text.startsWith(p.name + ' '))?.seat ?? -1;
       const detail = owner < 0 ? entry.text : entry.text.slice(game.players[owner].name.length + 1);
       const kind = logKind(detail);
       item.className = `battle-entry battle-entry-${kind} ${owner < 0 ? 'battle-system' : owner === seat ? 'battle-self' : 'battle-opponent'}`;

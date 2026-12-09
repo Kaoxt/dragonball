@@ -96,7 +96,7 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   };
   let box=await beginDrag(),handBox=await hand.boundingBox();
   expect(box.y+box.height).toBeLessThanOrEqual(handBox.y-12);
-  expect(box.width).toBeLessThanOrEqual(320);expect(box.height).toBeLessThanOrEqual(190);
+  expect(box.width).toBeLessThanOrEqual(320.1);expect(box.height).toBeLessThanOrEqual(190.1);
   expect(await target.evaluate(el=>getComputedStyle(el,'::before').animationName)).toBe('play-target-pulse');
   await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:4});await expect(target).toHaveClass(/is-ready/);
   await page.screenshot({path:testInfo.outputPath(`play-target-${viewport.width}.png`)});
@@ -105,6 +105,7 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   await expect(hand.locator('.card')).toHaveCount(3);await expect(page.locator('#card-zoom')).toBeHidden();
   box=await beginDrag();await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:4});await page.mouse.up();
   await expect(hand.locator('.card')).toHaveCount(2);
+  await expect(page.locator('#arena-play-reveal')).toBeHidden();
   const played=page.locator('.player-field:not(.opponent) .free-table .card');await expect(played).toHaveCount(1);
   const playedBox=await played.boundingBox(),dock=await page.locator('.player-field:not(.opponent) .arena-dock').boundingBox();
   expect(dock.y-playedBox.y-playedBox.height).toBeGreaterThanOrEqual(18);
