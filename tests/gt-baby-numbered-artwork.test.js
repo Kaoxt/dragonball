@@ -6,6 +6,9 @@ import {catalog as previous151, beforeNumberedBaby151200} from './helpers/pre-nu
 import batch151 from '../tools/card-corrections/v3-baby-151-200-reviewed/image-versions.json' with {type:'json'};
 import {catalog as previous201, beforeNumberedBaby201250} from './helpers/pre-numbered-baby-201-250.js';
 import batch201 from '../tools/card-corrections/v3-baby-201-250-reviewed/image-versions.json' with {type:'json'};
+import {catalog as previous251, beforeNumberedBaby251300} from './helpers/pre-numbered-baby-251-300.js';
+import batch251 from '../tools/card-corrections/v3-baby-251-300-reviewed/image-versions.json' with {type:'json'};
+import backers251 from '../tools/card-corrections/v3-baby-251-300-reviewed/backer-render-versions.json' with {type:'json'};
 import {catalog as current} from '../public/cards/catalog.js';
 import {catalog as beforeReview, beforeNumberedBaby101150} from './helpers/pre-numbered-baby-101-150.js';
 import reviewed from '../tools/card-corrections/v3-baby-101-150-reviewed/image-versions.json' with {type:'json'};
@@ -121,6 +124,40 @@ test('Baby Saga #201–250 applies reviewed regular and foil artwork and preserv
     assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [1060 * scale, 1484 * scale]);
     assert.equal(row.after_url, row.file.slice(6) + '?v=' + row.after_sha256.slice(0, 12));
     card[row.key] = row.after_url;
+  }
+  assert.deepEqual(previous251, expected);
+});
+
+test('Baby #251–300 and all GT Hi-Techs use the reviewed regular, foil and backer revisions', () => {
+  const expected = structuredClone(previous251);
+  const byId = new Map(expected.map(card => [card.id, card]));
+  const high = expected.filter(card => card.game === 'Dragon Ball GT' && card.rarity === 'Hi-Tech');
+  assert.equal(high.length, 28);
+  const artworks = expected.filter(card => card.set === 'Baby Saga' && /^\d+$/.test(card.number) &&
+    Number(card.number) >= 251 && Number(card.number) <= 277 && !['257','258','266'].includes(card.number));
+  const pairs = [...high, ...artworks].flatMap(card =>
+    ['image','downloadImage','foilImage','foilDownloadImage'].filter(key => card[key]).map(key => card.id + '/' + key));
+  assert.equal(batch251.length, 166);
+  assert.deepEqual(batch251.map(row => row.id + '/' + row.key).sort(), pairs.sort());
+  for (const row of batch251) {
+    const card = byId.get(row.id);
+    assert.equal(card[row.key], row.before_url);
+    assert.equal(digest(beforeNumberedBaby251300(row.file)), row.before_sha256);
+    const bytes = readFileSync(row.file);
+    assert.equal(digest(bytes), row.after_sha256);
+    assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
+    const size = bytes.readUInt32LE(21);
+    const scale = /download/i.test(row.key) ? 2 : 1;
+    assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [1060 * scale, 1484 * scale]);
+    assert.equal(row.after_url, row.file.slice(6) + '?v=' + row.after_sha256.slice(0, 12));
+    card[row.key] = row.after_url;
+  }
+  assert.deepEqual(backers251.map(row => row.id).sort(), high.filter(card => card.gtHiTech).map(card => card.id).sort());
+  for (const row of backers251) {
+    const highData = byId.get(row.id).gtHiTech;
+    assert.equal(highData.revision, row.before);
+    assert.match(row.after, /^[a-f0-9]{16}$/);
+    highData.revision = row.after;
   }
   assert.deepEqual(current, expected);
 });
