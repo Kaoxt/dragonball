@@ -30,7 +30,22 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   expect(h.x+h.width).toBeLessThanOrEqual(m.x+m.width+1);
   expect(await mat.evaluate(el=>getComputedStyle(el,'::before').transform)).not.toBe('none');
   expect(await page.locator('.empty-cover').first().evaluate(el=>getComputedStyle(el).borderStyle)).toBe('solid');
+  await expect(page.locator('#hand-title')).toHaveCount(0);
+  await expect(page.locator('.arena-dock .zone-label')).toHaveCount(6);
+  for(const count of await page.locator('.arena-dock .zone-label').all()){
+    await expect(count).toHaveText(/^\d+$/);
+    expect(await count.evaluate(el=>getComputedStyle(el).fontFamily)).toContain('DB OCG Personality Numbers');
+  }
+  await page.evaluate(()=>document.fonts.ready);
+  expect(await page.evaluate(()=>document.fonts.check('20px "DB OCG Personality Numbers"'))).toBe(true);
+  await expect(page.locator('[id^=arena-level-]')).toHaveCount(0);
   for(const badge of await page.locator('.player-badge').all()){
+    await expect(badge.locator('.hand-size')).toContainText('Hand:');
+    await expect(badge.locator('.hand-count-icon')).toBeVisible();
+    await expect(badge.locator('.anger-readout')).toContainText('Anger:');
+    const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
+    expect(stats.x-b.x).toBeGreaterThanOrEqual(27);
+    expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(27);
     expect(await badge.evaluate(el=>parseFloat(getComputedStyle(el,'::before').width)-el.clientWidth)).toBeGreaterThanOrEqual(25);
   }
   for(const pointer of await page.locator('#board .scouter-pointer').all()){
@@ -97,7 +112,11 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   };
   let box=await beginDrag(),handBox=await hand.boundingBox();
   expect(box.y+box.height).toBeLessThanOrEqual(handBox.y-12);
-  expect(box.width).toBeLessThanOrEqual(320.1);expect(box.height).toBeLessThanOrEqual(190.1);
+  expect(box.width).toBeLessThanOrEqual(620.1);expect(box.height).toBeLessThanOrEqual(340.1);
+  expect(box.width).toBeGreaterThanOrEqual(Math.min(620,handBox.width)-1);
+  expect(box.height).toBeGreaterThan(viewport.height>420?190:120);
+  expect(box.x).toBeGreaterThanOrEqual(16);expect(box.x+box.width).toBeLessThanOrEqual(viewport.width-15);
+  await expect(target).toHaveText('Play Here');await expect(target.locator('svg')).toBeVisible();
   expect(await target.evaluate(el=>getComputedStyle(el,'::before').animationName)).toBe('play-target-pulse');
   await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:4});await expect(target).toHaveClass(/is-ready/);
   await page.screenshot({path:testInfo.outputPath(`play-target-${viewport.width}.png`)});
@@ -120,6 +139,8 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   const preview=page.locator('#card-zoom');await expect(preview).toBeVisible();
   expect(await preview.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
   const button=preview.getByRole('button',{name:'Use Mastery Power',exact:true}),b=await button.boundingBox(),d=await preview.boundingBox();
+  expect(await button.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgb(48, 52, 59)');
+  expect(await button.evaluate(el=>getComputedStyle(el).opacity)).toBe('1');
   expect(b.width).toBeLessThan(d.width-30);expect(Math.abs(b.x+b.width/2-d.x-d.width/2)).toBeLessThan(2);
   await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
   await page.locator('#close-card-zoom').click();
@@ -128,4 +149,57 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   expect(Math.abs(f.y+f.height/2-icon.y-icon.height/2)).toBeLessThan(1);
   await full.click();await expect(full).toHaveAttribute('aria-pressed','true');
   await full.click();await expect(full).toHaveAttribute('aria-pressed','false');
+});
+
+test('Sensei setup offers an explicit swap or skip and preserves Piccolo choices',async({page},testInfo)=>{
+  await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');await page.locator('#practice').click();
+  const prepare=async(piccolo=false)=>{
+    const result=await page.evaluate(async piccolo=>{
+      const {newGame,addPlayer,act}=await import('/game.js');
+      const {practiceDeck}=await import('/practice-deck.js');
+      const {catalog}=await import('/cards/catalog.js');
+      const g=newGame();addPlayer(g,'self','Kaoxt');addPlayer(g,'other','Practice opponent');
+      const deck=practiceDeck();
+      deck.senseiDeck=catalog.filter(c=>c.type==='Setup'&&c.style==='Red').slice(0,2).map(c=>({id:c.id}));
+      if(deck.senseiDeck.length<2)deck.senseiDeck=catalog.filter(c=>c.type==='Setup').slice(0,2).map(c=>({id:c.id}));
+      if(piccolo)deck.sensei={id:'kid-buu-125-piccolo-sensei'};
+      act(g,0,{type:'load',deck});act(g,1,{type:'load',deck:practiceDeck(true)});act(g,0,{type:'start'});
+      const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));saved.game=g;saved.seat=0;sessionStorage.setItem(key,JSON.stringify(saved));
+      return {before:g.players[0].zones.deck.map(c=>c.id),side:g.players[0].zones.senseiDeck.map(c=>c.id)};
+    },piccolo);
+    await page.reload();return result;
+  };
+  const before=await prepare(),dialog=page.locator('#sensei-setup');
+  await expect(page.locator('#start-draw-test')).toHaveCount(0);
+  await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
+  await expect(dialog).toBeVisible();await expect(dialog.locator('[data-confirm-sensei]')).toBeDisabled();
+  await expect(page.locator('#sensei-outgoing')).toBeHidden();
+  await dialog.locator('#sensei-setup-cards input').first().check();
+  await expect(dialog.locator('[data-confirm-sensei]')).toBeEnabled();
+  await dialog.screenshot({path:testInfo.outputPath('sensei-setup-mobile.png')});
+  await dialog.getByRole('button',{name:'Swap Selected Cards',exact:true}).click();
+  await expect(dialog).toBeHidden();
+  const swapped=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
+  expect(swapped.zones.deck).toHaveLength(before.before.length);
+  expect(swapped.zones.senseiDeck.map(c=>c.id)).toEqual([before.side[1],before.before[0]]);
+  expect(swapped.senseiSwapped).toBe(true);expect(swapped.ready).toBeFalsy();
+  await expect(page.getByRole('button',{name:'Choose Sensei Cards',exact:true})).toHaveCount(0);
+
+  const skip=await prepare();
+  await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
+  await dialog.getByRole('button',{name:'Skip Swaps & Ready',exact:true}).click();
+  const skipped=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
+  expect(skipped.ready).toBe(true);expect(skipped.zones.deck.map(c=>c.id)).toEqual(skip.before);
+  expect(skipped.zones.senseiDeck.map(c=>c.id)).toEqual(skip.side);
+
+  await prepare(true);await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
+  await expect(page.locator('#sensei-outgoing')).toBeVisible();
+  await dialog.locator('#sensei-setup-cards input').first().check();
+  await expect(dialog.locator('[data-confirm-sensei]')).toBeDisabled();
+  const outgoing=dialog.locator('#sensei-outgoing-cards input').last(),uid=await outgoing.inputValue();
+  await outgoing.check();await expect(dialog.locator('[data-confirm-sensei]')).toBeEnabled();
+  await dialog.getByRole('button',{name:'Swap Selected Cards',exact:true}).click();
+  const chosen=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
+  expect(chosen.zones.senseiDeck.some(c=>c.uid===uid)).toBe(true);
 });

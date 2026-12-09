@@ -1,3 +1,4 @@
+import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
 import {setupMatchup} from './arena-matchup.js?v=20261208-coin-flip';
 import {arenaAvatar, DEFAULT_AVATAR} from './arena-identity.js';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
@@ -39,6 +40,7 @@ const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let automaticDrawKey = '', automaticDrawFailed = '';
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
+const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
 const demo = () => practiceDeck();
 function toast(message) { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(toast.timer); toast.timer = setTimeout(() => $('toast').hidden = true, 5500); }
@@ -51,7 +53,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
-  automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close();
+  automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close(); senseiSetup.close();
   matchup.close(true); resetPlayMotion(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
@@ -203,13 +205,13 @@ function zoneHTML(p, owner, zone) {
   if (zone === 'senseiDeck') {
     const top = p.sensei || (!hidden ? data.at(-1) : null), image = top && cardImage(top);
     const cover = top ? image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top.name)}</span>` : count ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : '<span>Empty</span>';
-    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><div class="zone-label" title="Sensei and Sensei Deck">Sensei <span>${count}</span></div><button class="pile-open" data-pile="${owner}:senseiDeck" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
+    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open" data-pile="${owner}:senseiDeck" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
   }
   if (!hidden && ['discard', 'removed', 'senseiDeck', 'location'].includes(zone)) {
     const last = data.at(-1), top = last ? {...last, image: cardImage(last)} : null, concealed = top?.faceDown && owner !== seat;
-    return `<div class="zone compact-pile" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${labels[zone]} <span>${count}</span></div><button class="pile-open" data-pile="${owner}:${zone}" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${labels[zone]} pile, ${count} cards"><span class="pile-cover ${count > 1 ? 'stacked' : ''} ${!top ? 'empty-cover' : ''}">${top ? top.image && !concealed ? `<img src="${esc(top.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : concealed ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : `<span>${esc(top.name)}</span>` : '<span>Empty</span>'}</span></button></div>`;
+    return `<div class="zone compact-pile" data-zone="${zone}" data-owner="${owner}"><div class="zone-label" aria-label="${labels[zone]}: ${count} cards" title="${labels[zone]}">${count}</div><button class="pile-open" data-pile="${owner}:${zone}" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${labels[zone]} pile, ${count} cards"><span class="pile-cover ${count > 1 ? 'stacked' : ''} ${!top ? 'empty-cover' : ''}">${top ? top.image && !concealed ? `<img src="${esc(top.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : concealed ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : `<span>${esc(top.name)}</span>` : '<span>Empty</span>'}</span></button></div>`;
   }
-  return `<div class="zone" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${labels[zone]} <span>${count}</span></div>${hidden ? `<div class="pile"><span class="card ${count ? 'back life-deck-stack deck-depth-' + (count > 1 ? Math.min(7,Math.ceil(count/8)) : 0) : 'life-deck-empty'}" aria-hidden="true"></span></div>` : `<div class="cards">${data.map(c => cardHTML(c, owner, zone)).join('') || '<span class="empty">Empty</span>'}</div>`}</div>`;
+  return `<div class="zone" data-zone="${zone}" data-owner="${owner}"><div class="zone-label" aria-label="${labels[zone]}: ${count} cards" title="${labels[zone]}">${count}</div>${hidden ? `<div class="pile"><span class="card ${count ? 'back life-deck-stack deck-depth-' + (count > 1 ? Math.min(7,Math.ceil(count/8)) : 0) : 'life-deck-empty'}" aria-hidden="true"></span></div>` : `<div class="cards">${data.map(c => cardHTML(c, owner, zone)).join('') || '<span class="empty">Empty</span>'}</div>`}</div>`;
 }
 function renderPile() {
   if (!openPile) return;
@@ -238,7 +240,7 @@ function tableHTML(player, owner) {
     const label = zone === 'mp' ? `MP · L${player.level}` : labels[zone];
     const content = card && !card.position ? cardHTML(card, owner, zone)
       : `<span class="empty pile-cover">${card ? 'Drop here to return' : 'No card'}</span>`;
-    return `<div class="zone starting-slot" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${label}</div>${content}</div>`;
+    return `<div class="zone starting-slot" data-zone="${zone}" data-owner="${owner}" role="group" aria-label="${label}">${content}</div>`;
   };
   const played = playZones.map(zone => {
     const cards = player.zones[zone].map(card => cardHTML(card, owner, zone, true)).join('');
@@ -256,7 +258,7 @@ function layoutPlayedCards() {
     const width = table.clientWidth;
     if (!width) continue;
     const dockCard = table.parentElement.querySelector('.arena-dock .pile-cover');
-    const short = Math.min(70, dockCard?.getBoundingClientRect().width || 70, width / 1.4);
+    const short = Math.min(70, dockCard?.offsetWidth || 70, width / 1.4);
     const long = short * 1.4;
     table.dataset.cardWidth = short;
     table.dataset.cardHeight = long;
@@ -354,23 +356,23 @@ function setupHTML(p) {
   const first=game.firstPlayer;
   if(first?.method==='rps')return `<div class="first-player-choice"><span>Both players are ready.</span><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
   const options=p.alignmentOptions||[], label=p.alignment?`${p.alignment[0].toUpperCase()+p.alignment.slice(1)}`:'Choose alignment';
-  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>Ready</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
+  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
 }
 function mpReadout(p,owner) {
  const rating=personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
- return `<div class="mp-readout" aria-label="${esc(p.name)} Main Personality counters"><div class="power-readout">Power <strong>${rating==null?'—':rating.toLocaleString()}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit</button>':''}</div><div class="counter-row">${counterHTML(p,owner,'level','Level')}${counterHTML(p,owner,'stages','Stages above 0')}</div></div>`;
+ return `<div class="mp-readout" aria-label="${esc(p.name)} Main Personality counters"><div class="power-readout">Power <strong>${rating==null?'—':rating.toLocaleString()}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit</button>':''}</div><div class="counter-row">${counterHTML(p,owner,'stages','Stages above 0')}</div></div>`;
 }
 function badgeStats(p, owner) {
-  return `<span class="badge-stats"><span class="hand-size" id="arena-hand-count-${owner}">Hand: <b>${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</b></span><span class="anger-readout" id="arena-anger-${owner}" title="Anger: ${p.anger}" aria-label="Anger ${p.anger}"><svg class="anger-aura" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 8 11 4 7 5 17 1 15 4 23 12 27 20 23 23 15 19 17 20 7 16 11Z" fill="#e83e4d"/><path d="m12 10-3 9-2-2 1 7 4 2 4-2 1-7-2 2Z" fill="#ffd1bd"/></svg><strong>${p.anger}</strong></span></span>`;
+  return `<span class="badge-stats"><span class="hand-size" id="arena-hand-count-${owner}"><img class="hand-count-icon" src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="" aria-hidden="true">Hand: <b>${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</b></span><span class="anger-readout" id="arena-anger-${owner}" title="Anger: ${p.anger}" aria-label="Anger ${p.anger}"><svg class="anger-aura" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 8 11 4 7 5 17 1 15 4 23 12 27 20 23 23 15 19 17 20 7 16 11Z" fill="#e83e4d"/><path d="m12 10-3 9-2-2 1 7 4 2 4-2 1-7-2 2Z" fill="#ffd1bd"/></svg>Anger: <strong>${p.anger}</strong></span></span>`;
 }
 function fieldHTML(p, owner) {
   if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
-  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta"><div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"><img class="player-avatar" src="${esc(arenaAvatar(p.avatarUrl))}" alt="" referrerpolicy="no-referrer"><strong class="player-name">${esc(p.name)}</strong>${badgeStats(p,owner)}</span></div>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}${owner===seat&&game.status==='setup'&&!p.ready&&!p.senseiSwapped&&p.zones.senseiDeck.length?`<details class="sensei-choices"><summary>Sensei setup swaps</summary>${p.zones.senseiDeck.map(c=>`<label><input type="checkbox" class="sensei-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}${p.piccoloSwapCards?`<p>Piccolo Sensei: choose the same number of Life Deck cards to swap out.</p><div class="piccolo-swap-options">${p.piccoloSwapCards.map(c=>`<label><input type="checkbox" class="piccolo-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}</div>`:''}<button id="swap-sensei">Reveal & swap selected Sensei cards</button></details>`:''}</section>`;
+  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta"><div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"><img class="player-avatar" src="${esc(arenaAvatar(p.avatarUrl))}" alt="" referrerpolicy="no-referrer"><strong class="player-name">${esc(p.name)}</strong>${badgeStats(p,owner)}</span></div>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}</section>`;
 }
 
 function render() {
   cancelCardDrag();
-  turnConfirmation.sync(game, seat);
+  turnConfirmation.sync(game, seat); senseiSetup.sync();
   const motion = capturePlayMotion(game, seat, cardImage);
   rememberTable(); $('arena-resume').hidden = true;
   $('lobby').hidden = true; $('table').hidden = false;
@@ -398,13 +400,12 @@ function render() {
   $('turn-bar').innerHTML = `<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
   $('setup-bar').innerHTML = setupHTML(p);
   if(game.status==='setup'&&!p.ready)$('setup-bar').insertAdjacentHTML('beforeend',`<label>Advance with<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>10 discards (GT)</option></select></label>`);
-  if(practiceGame&&game.status==='setup'&&!game.firstPlayer)$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
+  if(practiceGame&&game.status==='setup'&&!game.firstPlayer&&!game.players.some((_,i)=>needsSenseiChoice(game,i)))$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
   $('board').innerHTML=fieldHTML(opponent,1-seat)+fieldHTML(p,seat);
   for(const img of $('board').querySelectorAll('.player-avatar'))img.onerror=()=>{img.onerror=null;img.src=DEFAULT_AVATAR;};
   layoutPlayedCards();
   matchup.render(game, seat);
   $('concede').disabled = !playing;
-  $('hand-count').textContent=`· ${p.zones.hand.length}`;
   arenaHand.render(p.zones.hand, seat, cardHTML);
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   battleLog.render(game, seat); renderInspector(); renderPile();
@@ -498,7 +499,7 @@ document.addEventListener('click', e => {
   if(e.target.closest('#start-draw-test')) { startDrawTest(); return; }
   if(e.target.closest('[data-edit-power]')) { const value=prompt('Current power from the printed card at your current stage:',game.players[seat].power??''); if(value!==null&&value.trim()!=='')send({type:'power',value:Number(value.replaceAll(',',''))}); return; }
   const pile = e.target.closest('[data-pile]');
-  if (pile) { const [owner, zone] = pile.dataset.pile.split(':'); openPile = { owner: Number(owner), zone }; renderPile(); $('pile-dialog').showModal(); return; }
+  if (pile) { const [owner, zone] = pile.dataset.pile.split(':'); if(+owner===seat&&zone==='senseiDeck'&&needsSenseiChoice(game,seat)){senseiSetup.open();return;} openPile = { owner: Number(owner), zone }; renderPile(); $('pile-dialog').showModal(); return; }
   const preview = e.target.closest('[data-mp-preview]');
   if (preview) {
     const [owner, index] = preview.dataset.mpPreview.split(':').map(Number), c = game.players[owner]?.personalities[index];
@@ -529,10 +530,10 @@ document.addEventListener('click', e => {
     if (next.type === 'turnAction' && (['Discard','Rejuvenation'].includes(game.phase) || game.phase === 'Declare' && next.combat === false)) {
       turnConfirmation.ask(game, seat, next); return;
     }
+    if(next.type==='ready'&&needsSenseiChoice(game,seat)){senseiSetup.open();return;}
     send(next);
   }
   const counter = e.target.closest('[data-counter]'); if (counter) send({ type: 'counter', counter: counter.dataset.counter, delta: Number(counter.dataset.delta) });
-  if (e.target.closest('#swap-sensei')) send({ type: 'senseiSwap', uids: [...document.querySelectorAll('.sensei-choice:checked')].map(x=>x.value),deckUids:[...document.querySelectorAll('.piccolo-choice:checked')].map(x=>x.value) });
   const ca = e.target.closest('[data-card-action]');
   if (ca) {
     const s = getSelected();
@@ -571,7 +572,6 @@ function cancelCardDrag({keepHandPreview = false, returnToHand = false} = {}) {
 }
 function showPlayTarget(d) {
  const target=$('arena-play-target');
- $('arena-play-target-destination').textContent=(d.combat ? d.combat.label+' · ' : '')+'Moves to '+labels[d.play.to];
  const hand = d.hand || $('hand');
  const topEdge = window.visualViewport?.offsetTop || 0;
  const viewportHeight = window.visualViewport?.height || innerHeight;
@@ -583,13 +583,12 @@ function showPlayTarget(d) {
   handTop = hand.getBoundingClientRect().top;
  }
  const handRect = hand.getBoundingClientRect();
- const width = Math.min(320, viewportWidth - 40, handRect.width * .86);
- const bottom = Math.min(handTop - 18, topEdge + viewportHeight * .72);
- const height = Math.min(190, Math.max(72, bottom - topEdge - 14));
- const left = Math.max(20, Math.min(viewportWidth - width - 20, handRect.left + (handRect.width - width) / 2));
+ const width = Math.min(620, viewportWidth - 32, handRect.width);
+ const bottom = Math.min(handTop - 18, topEdge + viewportHeight * .8);
+ const height = Math.min(340, Math.max(72, bottom - topEdge - 14));
+ const left = Math.max(16, Math.min(viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
  target.style.left = `${left}px`; target.style.top = `${Math.max(topEdge + 12, bottom - height)}px`;
  target.style.width = `${width}px`; target.style.height = `${height}px`;
- target.classList.toggle('is-compact', height < 140);
  target.hidden=false;
  d.targetRect=target.getBoundingClientRect();
 }
