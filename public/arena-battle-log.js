@@ -50,7 +50,7 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
       body.append(header, message);
       const lower = detail.toLowerCase();
       const candidates = new Set((lower.match(/[a-z0-9]+/g) || []).flatMap(word => byWord.get(word) || []));
-      const name = kind === 'chat' ? null : [...candidates].filter(name => {
+      const name = ['chat', 'setup'].includes(kind) ? null : [...candidates].filter(name => {
         const index = lower.indexOf(name);
         return index >= 0 && !/[a-z0-9]/.test(lower[index - 1] || '') && !/[a-z0-9]/.test(lower[index + name.length] || '');
       }).sort((a,b) => b.length - a.length)[0];
@@ -63,7 +63,7 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
         item.append(art);
       } else {
         const icon = document.createElement('span'); icon.className = 'battle-entry-icon'; icon.setAttribute('aria-hidden','true');
-        icon.textContent = ({attack:'↗',defense:'◇',damage:'−',draw:'▤',power:'✦',recovery:'↺',chat:'…',turn:'→',action:'•'})[kind];
+        icon.textContent = ({attack:'↗',defense:'◇',damage:'−',draw:'▤',power:'✦',recovery:'↺',chat:'…',turn:'→',setup:'◇',action:'•'})[kind];
         item.append(icon);
       }
       item.append(body); return item;
@@ -100,12 +100,13 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
 
 export function logKind(text) {
   if (/^:/.test(text)) return 'chat';
+  if (/^setup:|^loaded \d+ Life Deck|^finished setup|takes the first turn|goes first/i.test(text)) return 'setup';
   if (/damage.*applied|(?:life cards?|stages).*applied|took .*damage|life cards? .*damage/i.test(text)) return 'damage';
   if (/blocked|stopped|defen[cs]e|endurance prevented/i.test(text)) return 'defense';
   if (/may respond|used .*attack/i.test(text)) return 'attack';
   if (/\bdrew\b|draw step/i.test(text)) return 'draw';
   if (/rejuvenat|recover/i.test(text)) return 'recovery';
-  if (/anger|power|stages|level/i.test(text)) return 'power';
+  if (/\b(?:anger|power|stages?|levels?)\b/i.test(text)) return 'power';
   if (/turn|passed|combat step/i.test(text)) return 'turn';
   return 'action';
 }

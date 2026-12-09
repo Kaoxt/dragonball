@@ -38,6 +38,9 @@ test('Battle Log labels distinguish public damage, defense, draw and chat',()=>{
   ['used Red Energy Disk for an energy attack. Bob may respond.','attack'],
   ['blocked with Blue Sliding Dodge.','defense'],['took the hit. 2 life cards applied.','damage'],
   ['drew 3 cards.','draw'],['raised anger 2 levels.','power'],
+  ['played Empowerment! from hand to Setups.','action'],
+  ['loaded 50 Life Deck cards and 4 MP levels.','setup'],
+  ['Double Power: Kaoxt takes the first turn. Draw three cards in the Draw Step.','setup'],
   ['rejuvenated the top card.','recovery'],[': I drew an attack.','chat']
  ])assert.equal(logKind(message),kind);
 });

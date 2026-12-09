@@ -23,6 +23,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
   const mat=page.locator('.shared-playmat'),hand=page.locator('#hand');
   await expect(mat.locator('#hand .card')).toHaveCount(3);
+  await expect(page.locator('#arena-draw-layer')).toBeHidden();
   const m=await mat.boundingBox(),h=await hand.boundingBox();
   expect(h.y+h.height).toBeLessThan(m.y+m.height);
   expect(h.x).toBeGreaterThanOrEqual(m.x);
