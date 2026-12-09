@@ -1,4 +1,4 @@
-import {characterHTML} from './arena-character.js?v=20261209-character-hud';
+import {characterHTML} from './arena-character.js?v=20261209-compact-portrait';
 import {DEFAULT_AVATAR} from './arena-identity.js';
 export function setupMatchup(imageFor) {
   const dialog = document.createElement('dialog');

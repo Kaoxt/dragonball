@@ -16,18 +16,28 @@ async function start(page,testInfo) {
 for(const width of [320,390,1440])test(`character HUD, card proportions and neutral hand at ${width}px`,async({page},testInfo)=>{
  await page.setViewportSize({width,height:900});await page.emulateMedia({reducedMotion:'reduce'});await start(page,width===390?testInfo:null);
  const mat=page.locator('.shared-playmat');
+ expect(await page.locator('body').evaluate(el=>getComputedStyle(el,'::before').backgroundImage)).toContain('legends-x-background.webp');
+ expect(await page.locator('body').evaluate(el=>getComputedStyle(el,'::after').content)).toBe('none');
  for(const side of await page.locator('.player-field').all()){
   const card=side.locator('.starting-slot[data-zone=mp]>.card'),readout=side.locator('.mp-readout');
   await expect(card).not.toHaveAttribute('data-movable');await expect(side.locator('[data-zone=mastery]>.card')).not.toHaveAttribute('data-movable');
   await expect(side.locator('.player-avatar')).toHaveAttribute('src',/saiyan-(158|173)/);
   await expect(side.locator('.hand-size')).toHaveText(/^\d+$/);await expect(side.locator('.hand-size')).toHaveAttribute('aria-label',/^Hand:/);
   await expect(side.locator('.anger-readout')).toHaveText(/^\d+$/);
-  const [c,r]=await side.evaluate(el=>[el.querySelector('.starting-slot[data-zone=mp]>.card'),el.querySelector('.mp-readout')].map(node=>{const r=node.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};}));expect(Math.abs(c.x+c.width/2-r.x-r.width/2)).toBeLessThan(2);expect(r.y).toBeGreaterThan(c.y+c.height-4);
+  await expect(side.locator('.arena-dock .mp-readout')).toHaveCount(0);
+  await expect(side.locator('.player-badge .mp-readout')).toHaveCount(1);
+  await expect(side.locator('.character-stage>strong')).toHaveText(/^\d+$/);
+  const bounds=await side.evaluate(el=>Object.fromEntries(['player-meta','player-badge','mp-readout','character-avatar','badge-stats'].map(cls=>{const r=el.querySelector('.'+cls).getBoundingClientRect();return [cls,{x:r.x,y:r.y,right:r.right,bottom:r.bottom,height:r.height}]})));
+  const b=bounds['player-badge'],r=bounds['mp-readout'];
+  expect(bounds['player-meta'].height).toBeLessThanOrEqual(width>600?65:50);
+  expect(r.x).toBeGreaterThanOrEqual(b.x);expect(r.right).toBeLessThanOrEqual(b.right+1);
+  expect(r.y).toBeGreaterThanOrEqual(b.y);expect(r.bottom).toBeLessThanOrEqual(b.bottom+1);
   for(const area of ['mp','mastery','deck','discard','removed','senseiDeck']){
    const surface=side.locator(`.arena-dock [data-zone=${area}]`).locator('.card,.pile-cover').first();
    const ratio=await surface.evaluate(el=>el.offsetWidth/el.offsetHeight);expect(Math.abs(ratio-5/7)).toBeLessThan(.025);
   }
  }
+ const palette=await page.locator('.player-badge .character-avatar').evaluateAll(els=>els.map(el=>el.style.getPropertyValue('--character-color')));expect(palette[0]).not.toBe(palette[1]);
  const scales=await page.locator('#hand .card').evaluateAll(cards=>cards.map(c=>Math.hypot(new DOMMatrix(getComputedStyle(c).transform).a,new DOMMatrix(getComputedStyle(c).transform).b)));
  expect(scales.every(s=>s<=1.001)).toBe(true);
  const stacking=await page.locator('#hand .hand-slot').evaluateAll(slots=>slots.map(s=>Number(s.style.zIndex)));expect(stacking[2]).toBeGreaterThan(stacking[1]);
