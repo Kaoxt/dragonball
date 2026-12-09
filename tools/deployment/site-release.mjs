@@ -14,7 +14,10 @@ const sha = value => /^[a-f0-9]{40}$/.test(value || '');
 // Card data, images, native sources, core game/deck rules, tests, dependencies,
 // build instructions and every unknown path remain part of the fingerprint.
 export function isSiteFile(path) {
+  if (/^public\/assets\/news\/(?:[a-z0-9][a-z0-9-]*\/)*[a-z0-9][a-z0-9-]*\.(?:webp|svg)$/.test(path)) return true;
   if (path.startsWith('public/assets/')) return false;
+  // These six files only reproduce the News illustrations from finished card exports.
+  if (/^tools\/card-corrections\/dbz-hi-tech-no-silhouettes\/news\/(?:original-(?:layout|decks|table)\.webp|(?:project-card|render(?:-theme)?)\.mjs)$/.test(path)) return true;
   if (path.startsWith('public/') && /\.(?:html|css)$/.test(path)) return true;
   if (/^public\/(?:account|admin|forum|forums|mail)\/.*\.js$/.test(path)) return true;
   if (/^public\/(?:app|navigation(?:-design)?|load-recovery|arena-[a-z-]+)\.js$/.test(path)) return true;
@@ -23,6 +26,8 @@ export function isSiteFile(path) {
   if (/^src\/community\/.*\.js$/.test(path) || path === 'src/mail-receiver.js') return true;
   return path === 'README.md' || path.startsWith('docs/') && /\.md$/.test(path);
 }
+
+const isSiteRecord = record => record.type === 'blob' && record.mode === '100644' && isSiteFile(record.path);
 
 export function sourceRecords(root, source = 'HEAD') {
   const commit = git(root, ['rev-parse', `${source}^{commit}`]).trim();
@@ -36,7 +41,7 @@ export function sourceRecords(root, source = 'HEAD') {
 }
 
 export function auditFingerprint(records) {
-  return digest('site-audit-v1\0' + records.filter(r => !isSiteFile(r.path))
+  return digest('site-audit-v1\0' + records.filter(r => !isSiteRecord(r))
     .map(r => `${r.mode} ${r.type} ${r.oid}\t${r.path}\0`).sort().join(''));
 }
 
@@ -127,15 +132,45 @@ export function nodeTests(script) {
   return tests;
 }
 
-export function siteTests(script, artworkTests) {
+export async function readArtworkTests() {
+  const lists = await Promise.all(['artwork-tests.json', 'batch-test-sources.json'].map(async name =>
+    JSON.parse(await readFile(new URL(name, import.meta.url), 'utf8'))));
+  if (!lists.every(Array.isArray)) throw new Error('Review the artwork-only test registry');
+  return lists.flat();
+}
+
+function siteChecks(script, artworkTests, mode) {
   const tests = nodeTests(script);
-  if (!Array.isArray(artworkTests) || !artworkTests.length || new Set(artworkTests).size !== artworkTests.length ||
-      artworkTests.some(path => !tests.includes(path))) throw new Error('Review the artwork-only test registry');
-  const excluded = new Set(artworkTests);
+  if (!['site', 'batch'].includes(mode)) throw new Error('Unknown site check mode');
+  if (!Array.isArray(artworkTests) || !artworkTests.length) throw new Error('Review the artwork-only test registry');
+  const registered = new Set();
+  const excluded = new Set();
+  const sources = new Set();
+  for (const entry of artworkTests) {
+    const path = typeof entry === 'string' ? entry : entry?.file;
+    if (!tests.includes(path) || registered.has(path)) throw new Error('Review the artwork-only test registry');
+    registered.add(path);
+    if (typeof entry === 'string') {
+      excluded.add(path);
+      continue;
+    }
+    if (!Array.isArray(entry.batchSources) || !entry.batchSources.length ||
+        entry.batchSources.some(pattern => typeof pattern !== 'string' || !/^\/(?:[a-zA-Z0-9_*.-]+\/)*[a-zA-Z0-9_*.-]+$/.test(pattern) || pattern.split('/').includes('..'))) {
+      throw new Error('Review the batch source paths in the artwork-only test registry');
+    }
+    if (mode === 'site') excluded.add(path);
+    else {
+      for (const pattern of entry.batchSources) sources.add(pattern);
+    }
+  }
   // Newly registered tests run by default; omissions require an explicit review.
   const selected = tests.filter(path => !excluded.has(path));
   if (!selected.length) throw new Error('No application tests selected');
-  return selected;
+  return { tests: selected, sources: [...sources] };
+}
+
+export function siteTests(script, artworkTests, mode = 'batch') {
+  return siteChecks(script, artworkTests, mode).tests;
 }
 
 export async function withVerifiedImages(root, audit, run) {
@@ -157,7 +192,11 @@ export async function withVerifiedImages(root, audit, run) {
 async function main() {
   const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
   const [command, path, output] = process.argv.slice(2);
-  if (command === 'key') {
+  if (command === 'site-paths') {
+    if (!sha(path)) throw new Error('Expected a pinned source commit');
+    const { records } = sourceRecords(process.cwd(), path);
+    console.log(JSON.stringify(records.filter(isSiteRecord).map(record => record.path)));
+  } else if (command === 'key') {
     const { records } = sourceRecords(root);
     const inputHash = auditFingerprint(records);
     if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `key=verified-card-audit-v1-${inputHash}\n`);
@@ -169,14 +208,20 @@ async function main() {
   } else if (command === 'record') {
     const audit = await saveAudit(root, path, output);
     console.log(`Saved artwork audit for ${Object.keys(audit.cardBlobs).length} image files.`);
-  } else if (command === 'test') {
+  } else if (command === 'test' || command === 'batch-sources') {
     const pkg = JSON.parse(await readFile(resolve(root, 'package.json'), 'utf8'));
-    const artwork = JSON.parse(await readFile(resolve(root, 'tools/deployment/artwork-tests.json'), 'utf8'));
-    const tests = ['tests/site-pages.test.mjs', ...siteTests(pkg.scripts.test, artwork)];
-    console.log(`Running all ${tests.length} application test files; unchanged artwork uses its verified audit.`);
+    const artwork = await readArtworkTests();
+    const checks = siteChecks(pkg.scripts.test, artwork, command === 'batch-sources' ? 'batch' : output || 'batch');
+    if (command === 'batch-sources') {
+      for (const pattern of checks.sources) console.log(pattern);
+      return;
+    }
+    if (output === 'site' && !path) throw new Error('Site-only test reuse requires a verified artwork manifest');
+    const tests = ['tests/site-pages.test.mjs', ...checks.tests];
+    console.log(`Running ${tests.length} test files with the verified artwork manifest.`);
     const audit = path ? JSON.parse(await readFile(path, 'utf8')) : undefined;
     await withVerifiedImages(root, audit, () => execFileSync(process.execPath, ['--test', ...tests], { cwd: root, stdio: 'inherit' }));
-  } else throw new Error('Use key, plan <audit>, record <manifest> <audit>, or test');
+  } else throw new Error('Use key, plan <audit>, record <manifest> <audit>, batch-sources, or test <audit> <mode>');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

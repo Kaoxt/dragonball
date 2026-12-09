@@ -17,16 +17,57 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: security-${{ github.event_name }}-${{ github.ref }}
-  # Keep a running main audit available as the baseline for the next batch.
-  # The publishing job already checks the current main SHA before promoting a release.
-  cancel-in-progress: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}
-
 jobs:
+  queue:
+    name: Identify verified artwork
+    runs-on: ubuntu-latest
+    outputs:
+      key: ${{ steps.audit-key.outputs.key }}
+      verified: ${{ steps.probe.outputs.cache-hit }}
+      superseded: ${{ steps.source.outputs.superseded }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: tools/deployment
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fingerprint artwork and audit inputs
+        id: audit-key
+        run: node tools/deployment/site-release.mjs key
+      - name: Look for an exact main-branch proof
+        id: probe
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/verified-card-audit
+          key: ${{ steps.audit-key.outputs.key }}
+          lookup-only: true
+      - name: Check whether the push still heads main
+        id: source
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        shell: bash
+        run: |
+          git ls-remote --exit-code origin refs/heads/main > "$RUNNER_TEMP/main-ref"
+          read -r head ref < "$RUNNER_TEMP/main-ref"
+          if [[ "$ref" == refs/heads/main && "$head" != "$GITHUB_SHA" ]]; then
+            echo 'superseded=true' >> "$GITHUB_OUTPUT"
+            echo 'Main has advanced. The current push will run the release checks.'
+          fi
+
   checks:
     name: Tests and dependency audit
+    needs: queue
+    if: needs.queue.outputs.superseded != 'true'
     runs-on: ubuntu-latest
+    # Exact cache hits can run alongside an unrelated audit. Always validate the proof
+    # again on this runner; an unavailable or invalid cache still triggers full checks.
+    concurrency:
+      group: security-checks-${{ github.event_name }}-${{ github.ref }}-${{ needs.queue.outputs.verified == 'true' && 'verified' || 'artwork' }}
+      cancel-in-progress: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}
     env:
       ARTWORK_PYTHON: /usr/bin/python3
     steps:
@@ -46,15 +87,12 @@ jobs:
         run: /usr/bin/python3 -I -c "from PIL import Image" || sudo apt-get install -y python3-pil
       - name: Check release selection and packaging before downloading artwork
         run: node --test tests/site-release.test.mjs
-      - name: Identify unchanged artwork audit inputs
-        id: audit-key
-        run: node tools/deployment/site-release.mjs key
       - name: Restore the small verified artwork manifest
         id: audit-cache
         uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/verified-card-audit
-          key: ${{ steps.audit-key.outputs.key }}
+          key: ${{ needs.queue.outputs.key }}
           restore-keys: verified-card-audit-v1-
       - name: Validate the artwork manifest and choose the checks
         id: plan
@@ -63,6 +101,8 @@ jobs:
         run: node tools/deployment/site-release.mjs plan "$RUNNER_TEMP/verified-card-audit/audit.json"
       - name: Check out site code without card sources or exports
         if: steps.plan.outputs.mode != 'full'
+        env:
+          CHECK_MODE: ${{ steps.plan.outputs.mode }}
         shell: bash
         run: |
           git sparse-checkout set --no-cone --stdin <<'PATHS'
@@ -85,6 +125,9 @@ jobs:
           /wrangler.jsonc
           /wrangler-mail.jsonc
           PATHS
+          if [ "$CHECK_MODE" = batch ]; then
+            node tools/deployment/site-release.mjs batch-sources | git sparse-checkout add --stdin
+          fi
       - name: Restore reusable card image bytes for a full audit
         id: image-source
         if: steps.plan.outputs.mode == 'full'
@@ -111,7 +154,8 @@ jobs:
         if: steps.plan.outputs.mode != 'full'
         env:
           AUDIT_PATH: ${{ steps.plan.outputs.audit_path }}
-        run: node tools/deployment/site-release.mjs test "$AUDIT_PATH"
+          CHECK_MODE: ${{ steps.plan.outputs.mode }}
+        run: node tools/deployment/site-release.mjs test "$AUDIT_PATH" "$CHECK_MODE"
       - name: Check every card page and shared viewer after a full audit
         if: steps.plan.outputs.mode == 'full'
         run: node --test tests/site-pages.test.mjs
@@ -146,7 +190,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: ${{ runner.temp }}/verified-card-audit
-          key: ${{ steps.audit-key.outputs.key }}
+          key: ${{ needs.queue.outputs.key }}
       - name: Prepare a bounded source cache from verified card images
         id: seed-images
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.plan.outputs.mode == 'full' && steps.image-source.outputs.cache-hit != 'true'
@@ -163,6 +207,10 @@ jobs:
   codeql:
     name: CodeQL
     runs-on: ubuntu-latest
+    # Scan incoming main commits immediately, including while a prior artwork audit is running.
+    concurrency:
+      group: security-codeql-${{ github.event_name }}-${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && github.run_id || github.ref }}
+      cancel-in-progress: true
     permissions:
       actions: read
       contents: read

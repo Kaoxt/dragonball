@@ -1,0 +1,12 @@
+[
+  {
+    "file": "tests/card-dbz-hi-tech-backgrounds.test.js",
+    "batchSources": [
+      "/tools/card-corrections/dbz-hi-tech-no-silhouettes/release.json",
+      "/tools/card-corrections/dbz-hi-tech-no-silhouettes/integration-files.json",
+      "/tools/card-corrections/dbz-hi-tech-no-silhouettes/before/public/cards/catalog.js.gz",
+      "/public/assets/cards/*-no-silhouette.webp",
+      "/public/assets/cards/downloads/*-no-silhouette.webp"
+    ]
+  }
+]

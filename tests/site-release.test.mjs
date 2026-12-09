@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { packageRelease } from '../tools/deployment/package-release.mjs';
-import { auditFingerprint, isSiteFile, nodeTests, releasePlan, saveAudit, siteTests, sourceRecords, validateAudit, withVerifiedImages } from '../tools/deployment/site-release.mjs';
+import { auditFingerprint, isSiteFile, nodeTests, readArtworkTests, releasePlan, saveAudit, siteTests, sourceRecords, validateAudit, withVerifiedImages } from '../tools/deployment/site-release.mjs';
 
 async function fixture(t) {
   const directory = await mkdtemp(join(tmpdir(), 'site-release-'));
@@ -50,6 +50,10 @@ test('a site update packages exact verified image hashes without reading image o
   const f = await fixture(t);
   await f.write('public/decks/decks-layout.css', 'input { width: 220px; }');
   await f.write('public/decks/gallery.js', 'export const cover = false;');
+  const newsImage = 'public/assets/news/alternate/decks.webp';
+  await f.write(newsImage, 'reviewed News illustration');
+  await f.write('public/assets/news/alternate/latest-news.svg', '<svg/>');
+  await f.write('tools/card-corrections/dbz-hi-tech-no-silhouettes/news/render-theme.mjs', '// redraw News illustration');
   const source = f.commit();
   const plan = await releasePlan(f.root, f.auditPath);
   assert.equal(plan.mode, 'site');
@@ -63,6 +67,7 @@ test('a site update packages exact verified image hashes without reading image o
   assert.deepEqual(manifest.assets, f.audit.manifest.assets);
   assert.deepEqual(JSON.parse(await readFile(join(output, 'src/card-assets-manifest.json'))), manifest.assets);
   assert.equal(await readFile(join(output, 'public/decks/decks-layout.css'), 'utf8'), 'input { width: 220px; }');
+  assert.equal(await readFile(join(output, newsImage), 'utf8'), 'reviewed News illustration');
   assert.equal(result.cardFiles, 2);
   assert.equal(result.cardBytes, Object.values(manifest.assets).reduce((sum, a) => sum + a.size, 0));
   await assert.rejects(readFile(join(output, 'public/assets/cards/a.webp')), { code: 'ENOENT' });
@@ -73,6 +78,8 @@ test('artwork, card data, core rules, audit tooling, tests and unknown changes r
     'public/cards/card-links.js', 'public/game.js', 'public/decks/store.js', 'public/decks/code-card-ids.js',
     'src/card-pages.js', 'tools/card-templates/card.svg', 'tools/card-corrections/evidence.json',
     '.github/workflows/security.yml', 'tools/deployment/site-release.mjs', 'package.json', 'package-lock.json',
+    'public/assets/news/instructions.js', 'public/assets/newsletter/art.webp',
+    'tools/card-corrections/dbz-hi-tech-no-silhouettes/news/release.json',
     'tests/card-assets.test.js', 'unreviewed/new-file.js']) {
     await t.test(path, async t => {
       const f = await fixture(t);
@@ -123,6 +130,12 @@ test('input fingerprints include deletions and modes and do not depend on record
   assert.notEqual(auditFingerprint(records), auditFingerprint(changed));
   assert.notEqual(auditFingerprint(records), auditFingerprint(records.filter(r => r.path !== 'public/cards/catalog.js')));
   assert.equal(isSiteFile('public/assets/cards/unusual.css'), false);
+  const image = { path: 'public/assets/news/banner.webp', mode: '100644', type: 'blob', oid: 'a'.repeat(40) };
+  const original = auditFingerprint(records);
+  assert.equal(auditFingerprint([...records, image]), original);
+  for (const mode of ['100755', '120000', '160000']) {
+    assert.notEqual(auditFingerprint([...records, { ...image, mode }]), original);
+  }
 });
 
 test('application checks include new tests by default and reject unreviewed test commands', () => {
@@ -130,6 +143,11 @@ test('application checks include new tests by default and reject unreviewed test
   assert.deepEqual(siteTests(script, ['tests/card-art.test.js']), ['tests/game.test.js', 'tests/new-feature.test.mjs']);
   assert.throws(() => siteTests(script, ['tests/missing.test.js']), /registry/);
   assert.throws(() => siteTests(script, ['tests/card-art.test.js', 'tests/card-art.test.js']), /registry/);
+  const requiresOriginals = { file: 'tests/card-art.test.js', batchSources: ['/public/assets/cards/front.webp'] };
+  assert.deepEqual(siteTests(script, [requiresOriginals], 'site'), ['tests/game.test.js', 'tests/new-feature.test.mjs']);
+  assert.deepEqual(siteTests(script, [requiresOriginals], 'batch'), nodeTests(script));
+  assert.throws(() => siteTests(script, [{ ...requiresOriginals, batchSources: ['../untracked'] }]), /source paths/);
+  assert.throws(() => siteTests(script, ['tests/card-art.test.js', requiresOriginals]), /registry/);
   for (const command of [script + ' && echo unsafe', script.replace('tests/game.test.js', '--test-name-pattern=skip'), 'node --test']) {
     assert.throws(() => nodeTests(command), /Review/);
   }
@@ -137,10 +155,13 @@ test('application checks include new tests by default and reject unreviewed test
 
 test('the checked-in registry retains every application suite', async () => {
   const pkg = JSON.parse(await readFile(new URL('../package.json', import.meta.url)));
-  const artwork = JSON.parse(await readFile(new URL('../tools/deployment/artwork-tests.json', import.meta.url)));
-  const selected = siteTests(pkg.scripts.test, artwork);
-  for (const path of ['tests/game.test.js', 'tests/community.test.js', 'tests/card-browser.test.js', 'tests/deck-builder.test.js', 'tests/deployment-assets.test.mjs']) {
-    assert.ok(selected.includes(path), path);
+  const artwork = await readArtworkTests();
+  for (const mode of ['site', 'batch']) {
+    const selected = siteTests(pkg.scripts.test, artwork, mode);
+    for (const path of ['tests/game.test.js', 'tests/community.test.js', 'tests/card-browser.test.js', 'tests/deck-builder.test.js', 'tests/deployment-assets.test.mjs']) {
+      assert.ok(selected.includes(path), path);
+    }
+    assert.equal(selected.includes('tests/card-dbz-hi-tech-backgrounds.test.js'), mode === 'batch');
   }
 });
 
@@ -302,6 +323,10 @@ test('a small verified art correction reuses untouched images and keeps its cach
   const entry={id,set:'Baby Saga',batch:2,master,illustration:newArt,nativeArtSha256:hash(art),exports};
   await f.write(history,JSON.stringify(snapshots));await f.write(active,JSON.stringify([entry]));
   await f.write(master,svg('../art/'+id+'.png'));await f.write(newArt,art);
+  f.commit();
+  assert.equal((await releasePlan(f.root,f.auditPath)).mode,'batch');
+  await f.write('public/assets/news/alternate/decks.webp','updated News illustration');
+  await f.write('public/decks/index.html','<input id="deck-name" required>');
   const head=f.commit();
   const plan=await releasePlan(f.root,f.auditPath);
   assert.equal(plan.mode,'batch',plan.reason);assert.equal(plan.count,1);

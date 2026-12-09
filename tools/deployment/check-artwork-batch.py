@@ -109,6 +109,11 @@ def verify_batch(before, after, audit_path, output):
         require(status in ("M","A") and new_mode=="100644" and old_mode in (":000000",":100644"), "Deletion or file-mode change")
         changed[path]=(old_oid,new_oid)
     require(ACTIVE in changed and HISTORY in changed, "No complete artwork-batch history")
+    # Use the planner's reviewed paths from the same immutable target tree.
+    # Regular site files still run the application suite and package byte checks.
+    planner = Path(__file__).with_name("site-release.mjs")
+    site_files = set(json.loads(subprocess.check_output(["node", planner, "site-paths", after])))
+    changed = {path: oids for path, oids in changed.items() if path not in site_files}
     # Unrelated code, tests, libraries, rules and templates always go through the full suite.
     possible=re.compile(r"(?:public/assets/cards/(?:downloads/)?(?:baby|super-17)-[a-z0-9-]+\.webp|tools/card-corrections/v3-gt-published-art-\d{2}/native/(?:art|masters)/[a-z0-9-]+\.(?:png|svg)|tools/card-corrections/v3-gt-published-art/history/[a-f0-9]{64}\.(?:webp|js|json))")
     require(all(p in ({ACTIVE,HISTORY,CATALOG}|VARIANTS) or possible.fullmatch(p) for p in changed), "The change also includes other artwork or site inputs")
