@@ -71,7 +71,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
     status.className = 'fine';
     button.type = 'submit';
     button.className = 'primary';
-    button.textContent = power.min === 0 ? 'Continue' : 'Confirm choice';
+    button.textContent = power.min === 0 ? 'Continue' : 'Confirm Choice';
     const update = () => {
       const valid = selected.size >= power.min && selected.size <= power.max && (!power.distinctNames ||
         new Set([...selected].map(v => options.find(o => o.value === v)?.label)).size === selected.size);

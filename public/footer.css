@@ -12,3 +12,6 @@ body.arena-page .site-footer p{margin:8px 0;color:#ffffff80;font:inherit;letter-
 @media(max-width:767px){body.arena-page .site-footer{font-size:12px;line-height:16px}}
 @media(max-width:650px){body.arena-page .site-footer{margin-top:28px;padding:24px 6% 26px}}
 @media print{body.arena-page .site-footer{display:none!important}}
+.site-footer .site-theme-picker{display:flex;justify-content:center;flex-wrap:wrap;gap:18px}
+.site-footer .site-theme-picker a{display:inline-flex;align-items:center;min-height:44px;color:#b8bec6;font-size:13px;text-underline-offset:4px}
+.site-footer .site-theme-picker a[aria-current]{color:#fff;font-weight:700}

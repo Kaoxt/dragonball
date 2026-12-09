@@ -4,6 +4,7 @@
   const forumPage=newsPage?null:root.closest('.secondary-page');
   const pagePath=newsPage?'/':'/forums/';
   let version=0;
+  let alternateView;
   // Forum/news links stay in-page, including Back and links that omit the design query.
   root.addEventListener('click',event=>{
     if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
@@ -176,10 +177,10 @@
       const plain=readable.replace(/!\[([^\]\n]*)\]\(\/api\/forum\/images\/[0-9a-f-]{36}\)/gi,'').replace(/\[([^\]]+)\]\(https?:[^)]+\)/g,'$1').replace(/[*+`>#]/g,'').trim();
       const excerpt=plain.replace(/\s+/g,' ').trim();
       const preview=excerpt.length>640?excerpt.slice(0,640).replace(/\s+\S*$/,'')+'…':excerpt;
-      return `<article class="release news-article news-post" id="news-${t.id}"><div class="news-entry-content"><div class="release-tag">Dragon Ball Online</div><h2><a href="#topic/${t.id}">${esc(t.title)}</a></h2><div class="release-meta">${date(t.created_at)} · <a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></div><div class="news-preview" data-summary>${leadImage?`<div class="forum-rich news-preview-image">${leadImage}</div>`:''}${plain?`<p class="release-summary">${esc(preview)}</p>`:''}</div><div class="forum-rich news-full" id="news-body-${t.id}" hidden>${articleBody}</div></div><div class="release-actions post-actions"><button type="button" class="read-more" data-expand aria-expanded="false" aria-controls="news-body-${t.id}"><span data-expand-label>Show more</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"/></svg></button>${articleLink(t)}${releaseLink(t)}<a class="news-comment-link" href="#topic/${t.id}" aria-label="${t.reply_count} ${t.reply_count===1?'comment':'comments'} on ${esc(t.title)}" title="View comments"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg><span aria-hidden="true">${t.reply_count}</span></a></div></article>`;
+      return `<article class="release news-article news-post" id="news-${t.id}"><div class="news-entry-content"><div class="release-tag">Dragon Ball Online</div><h2><a href="#topic/${t.id}">${esc(t.title)}</a></h2><div class="release-meta">${date(t.created_at)} · <a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></div><div class="news-preview" data-summary>${leadImage?`<div class="forum-rich news-preview-image">${leadImage}</div>`:''}${plain?`<p class="release-summary">${esc(preview)}</p>`:''}</div><div class="forum-rich news-full" id="news-body-${t.id}" hidden>${articleBody}</div></div><div class="release-actions post-actions"><button type="button" class="read-more" data-expand aria-expanded="false" aria-controls="news-body-${t.id}"><span data-expand-label>Show More</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"/></svg></button>${articleLink(t)}${releaseLink(t)}<a class="news-comment-link" href="#topic/${t.id}" aria-label="${t.reply_count} ${t.reply_count===1?'comment':'comments'} on ${esc(t.title)}" title="View comments"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg><span aria-hidden="true">${t.reply_count}</span></a></div></article>`;
   };
   function newsView(d){
-    root.innerHTML=`<div id="forum-list">${d.articles.map(newsArticle).join('')||'<p>No news posts yet.</p>'}</div>${d.hasMore?'<div class="news-load-more-wrap"><button type="button" id="more-news" class="news-load-more" aria-controls="forum-list">Load more</button></div><p id="news-load-status" class="sr-only" role="status"></p>':''}`;
+    root.innerHTML=`<div id="forum-list">${d.articles.map(newsArticle).join('')||'<p>No news posts yet.</p>'}</div>${d.hasMore?'<div class="news-load-more-wrap"><button type="button" id="more-news" class="news-load-more" aria-controls="forum-list">Load More</button></div><p id="news-load-status" class="sr-only" role="status"></p>':''}`;
     if($('post-news')){$('post-news').hidden=!d.isAdmin;$('post-news').onclick=()=>newTopic(d);}
     bindNewsExpand();
     let page=d.page;const route=version,seen=new Set(d.articles.map(t=>t.id));
@@ -198,7 +199,7 @@
         bindNewsExpand();
         if(articles.length)$('news-'+articles[0].id).querySelector('h2 a').focus({preventScroll:true});
       }catch(e){if(route===version)$('forum-error').textContent=e.message;}
-      finally{moreButton.disabled=false;moreButton.textContent='Load more';}
+      finally{moreButton.disabled=false;moreButton.textContent='Load More';}
     };
   }
   function bindNewsExpand(){
@@ -211,13 +212,14 @@
         if(image)(show?slot:cover).append(image);
       }
       full.hidden=!show;preview.hidden=show;
-      button.querySelector('[data-expand-label]').textContent=show?'Show less':'Show more';
+      button.querySelector('[data-expand-label]').textContent=show?'Show Less':'Show More';
       button.setAttribute('aria-expanded',String(show));
     });
   }
   async function load(){
     document.getElementById('forum-search-dialog')?.close();
     if($('post-news'))$('post-news').hidden=true;
+    alternateView?.abort();
     const current=++version;
     $('forum-error').textContent='';root.setAttribute('aria-busy','true');
     const [route,query='']=location.hash.slice(1).split('?'),params=new URLSearchParams(query),[view,key]=route.split('/');
@@ -233,7 +235,16 @@
       if(current!==version)return;
       // Keep the old layout stable until the new route is ready to paint.
       applyLayout();document.title=(newsPage?'News':'Forums')+' | Dragon Ball OCG';
-      if(newsPage){if(view==='topic'||view==='archive')topicView(data);else newsView(data);}
+      if(newsPage){
+        if(view==='topic'||view==='archive')topicView(data);
+        else if(document.documentElement?.dataset.siteVariant==='v3'){
+          const {renderAlternateNews}=await import('./alternate-news.js?v=20261209');
+          if(current!==version)return;
+          alternateView=new AbortController();
+          renderAlternateNews(root,data,{archive:view==='all-news',rich,api,signal:alternateView.signal});
+          if($('post-news')){$('post-news').hidden=!data.isAdmin;$('post-news').onclick=()=>newTopic(data);}
+        }else newsView(data);
+      }
       else if(view==='topic')topicView(data);
       else if(view==='member')memberView(data,params);
       else if(!view||view==='section')categoriesView(data);

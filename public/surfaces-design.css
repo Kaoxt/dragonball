@@ -594,19 +594,27 @@
 }
 
 @media screen {
- /* Compact black actions with a red offset edge; navigation keeps its brush art. */
- html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,#create,#join-form button,#practice,#start-draw-test,#turn-bar .arena-command,#setup-bar .arena-command,.turn-confirm-actions button,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.results-log-heading button,.matchup-skip,.sensei-setup-actions button){
-  --button-edge:var(--action-red,#b50d1b);position:var(--action-position,relative);isolation:isolate;background:var(--button-edge);color:#fff;border:0;border-radius:0;box-shadow:none;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);font-weight:700;min-height:40px;padding:11px 20px;max-width:100%;text-align:center;text-shadow:none;transition:transform .16s ease,background-color .16s ease}
- html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,#create,#join-form button,#practice,#start-draw-test,#turn-bar .arena-command,#setup-bar .arena-command,.turn-confirm-actions button,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.results-log-heading button,.matchup-skip,.sensei-setup-actions button)::before{
-  content:'';position:absolute;inset:0 3px 3px 0;z-index:-1;background:var(--button-face,#08090c);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);pointer-events:none}
- html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,#create,#join-form button,#practice,#start-draw-test,#turn-bar .arena-command,#setup-bar .arena-command,.turn-confirm-actions button,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.results-log-heading button,.matchup-skip,.sensei-setup-actions button):hover:not(:disabled){background:var(--action-red,#b50d1b);color:#fff;transform:translateY(-1px)}
- html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,button.read-more,#turn-bar .arena-command,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.matchup-skip,.sensei-setup-actions button):disabled{background:#52565c;color:#abb0b9;opacity:1;transform:none}
- html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,.arena-command,.results-actions button,.results-proceed):focus-visible{outline:2px solid #fff;outline-offset:-4px}
- /* Card actions need a visible charcoal face against the dark modal backdrop. */
- html:root[data-site-design=v2] body.arena-page dialog .inspect-actions button{--button-face:#30363c}
- html:root[data-site-design=v2] body.arena-page dialog .inspect-actions button:hover:not(:disabled){--button-face:#414951}
- html:root[data-site-design=v2] body.arena-page dialog .inspect-actions button:disabled{--button-face:#30363c;color:#d4d9df}
- html:root[data-site-design=v2] body.home-page .post-actions button.read-more{width:auto;min-width:110px;padding-inline:24px}
+ /* News links and expansion controls share the same cut corners and offset edge. */
+ html:root[data-site-design=v2] body.arena-page:not(.arena-table-page) :is(main,dialog)
+ :is(button.primary,a.primary-link,button.read-more,#forum-content .post-actions a:not(.news-comment-link),#more-news) {
+  --cut:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+  position:relative;isolation:isolate;background:var(--button-edge,var(--action-red,#b50d1b));
+  color:#fff;border:0;border-radius:0;box-shadow:none;clip-path:var(--cut);
+  font-weight:700;min-height:40px;padding:11px 20px;max-width:100%;text-align:center;text-shadow:none;
+  transition:transform .16s ease,background-color .16s ease;
+  &:is(.post-actions button,.post-actions a,#more-news) {width:auto;min-height:44px}
+  &::before {
+   content:'';position:absolute;inset:0 3px 3px 0;z-index:-1;pointer-events:none;
+   background:#08090c;clip-path:var(--cut);
+  }
+  &:hover:not(:disabled) {transform:translateY(-1px);color:#fff;background:var(--button-edge,var(--action-red,#b50d1b))}
+  &:focus-visible {outline:2px solid #fff;outline-offset:-4px}
+  &:disabled {background:#52565c;color:#abb0b9;opacity:1;transform:none}
+ }
+ html:root[data-site-design=v2] body.home-page #forum-content .post-actions a:not(.news-comment-link) {
+  --button-edge:#79838b;text-transform:capitalize;text-decoration:none;
+ }
+ html:root[data-site-design=v2] body.home-page .post-actions button.read-more {min-width:110px}
  html:root[data-site-design=v2] body.home-page .post-actions button.read-more::after,
- html:root[data-site-design=v2] body.home-page .post-actions button.read-more .ui-icon{display:none}
+ html:root[data-site-design=v2] body.home-page .post-actions button.read-more .ui-icon {display:none}
 }

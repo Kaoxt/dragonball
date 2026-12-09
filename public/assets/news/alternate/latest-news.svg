@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 94" width="484" height="94" role="img" aria-label="Latest News">
+  <!-- Letter faces drawn from the NEWS and ABOUT reference lettering. -->
+  <defs>
+    <path id="L" d="M13 0h12l-10.6 33h18L29 43H-1z"/>
+    <path id="A" fill-rule="evenodd" d="M25 0h16l-.5 43H27.8l.3-7.9H15.7L10.9 43H-2zm3.7 13-7.5 12.4h7.1z"/>
+    <path id="T" d="M2.5 0h36l-3 10H23.4L12.7 43H.4L11 10H-.7z"/>
+    <path id="E" d="M13 0h30.5l-3.1 9.5H21.8l-2.2 6.8h17.6l-3 9.1H16.6l-2.7 8.1h19.2L30 43H-1z"/>
+    <path id="S" d="M44.5 2.1l-5.3 9.7c-4-2-8.1-3.2-12.1-3.2-4.5 0-7 1.3-7.2 3.6-.2 2.3 2.4 3.2 7.4 5.1 7.5 2.7 10.9 5.4 10 11.1C35.9 37.6 27.7 44 16.1 44 8.9 44 3.5 42.8-1.2 39.9l5.4-10.1c4.6 2.4 9 3.6 13.1 3.6 4.3 0 6.6-1.2 6.9-3.5.3-2.1-2.1-3.3-7.1-5-7.5-2.5-11.2-5.7-10.1-12C8.5 4.3 17.3-1.1 28.7-1.1c6.9 0 11.5 1.1 15.8 3.2z"/>
+    <path id="N" d="M13 0h11.6L30.2 22.7 37.6 0H49L35.2 43H23.4l-5.6-22.2L10.6 43H-1z"/>
+    <path id="W" d="M4.3 0h12.2l-4.9 28L23.1 4h14.4l-4.2 25.2L46.9 0h12L36 43H21.6l4.1-25.1L13.4 43H-.8z"/>
+    <g id="words">
+      <use href="#L"/><use href="#A" x="33"/><use href="#T" x="77"/><use href="#E" x="103"/><use href="#S" x="139"/><use href="#T" x="180"/>
+      <use href="#N" x="229"/><use href="#E" x="273"/><use href="#W" x="317"/><use href="#S" x="367"/>
+    </g>
+  </defs>
+  <path fill="#ffad00" d="M30.5 0h20L20 93H0z"/>
+  <g transform="translate(61 27)" stroke-linejoin="miter" stroke-miterlimit="2">
+    <use href="#words" transform="translate(5.5 6)" fill="#000" stroke="#000" stroke-width="8"/>
+    <use href="#words" fill="#000" stroke="#000" stroke-width="8"/>
+    <use href="#words" fill="#fff"/>
+  </g>
+</svg>

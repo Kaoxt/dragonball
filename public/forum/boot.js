@@ -2,7 +2,7 @@
 (() => {
   const admin = location.pathname.startsWith('/forums/admin');
   const files = admin ? ['media', 'common', 'admin'] : ['media', 'common', 'editor', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
-  const scriptURL = name => '/forum/' + name + '.js?v=' + (name === 'forum' ? '20261205-topic-actions' : '20261104-navigation-layout');
+  const scriptURL = name => '/forum/' + name + '.js?v=' + (name === 'forum' ? '20261209-action-buttons' : '20261104-navigation-layout');
   // Fetch in parallel, but execute only once each preceding dependency is ready.
   for (const name of files) {
     const preload = document.createElement('link');
@@ -28,6 +28,7 @@
     root.setAttribute('aria-busy', 'true');
     root.textContent = 'Loading…';
     try {
+      if (root.dataset.news === 'true') await import('/navigation-design.js?v=20261115-initial-theme');
       while (next < files.length) {
         for (let attempt = 0; ; attempt++) {
           try { await script(files[next]); break; }

@@ -1,4 +1,4 @@
-import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-csp-portrait';
+import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-ink-portraits';
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 export function setupMatchResults(imageFor) {
