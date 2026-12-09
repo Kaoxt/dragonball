@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 657 454">
+  <defs><clipPath id="screen"><path d="M58 30 609 14 587 439 0 423Z"/></clipPath></defs>
+  <g clip-path="url(#screen)" fill="none" stroke="#111012" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The opposing hand, two life decks, and active personalities. -->
+    <path d="m247 19-12 39q-2 5 5 5l37 1q4 0 5-5l10-40m-11 44 40 0q5 0 6-5l6-40m-7 44 40 0q5 0 5-6l3-38m-3 43 39-1q6 0 6-5V16m0 44 40-2q7-1 5-6l-5-39"/>
+    <path d="m78 72 53-1q5 0 4 6l-18 80q-1 5-6 5H57q-5 0-3-6l18-79q1-5 6-5Zm57 2q8 9 6 16l-17 79q-1 6-6 6H60l-5-12"/>
+    <path d="m54 229 54-1q5 0 5 5l-18 88q-1 6-6 5l-57-1q-5 0-4-6l19-85q1-5 7-5Zm60 2q6 7 5 14l-17 88q-1 6-7 6l-61-1-5-11"/>
+    <path d="m309 71 76-1q6 0 5 7l-7 83q-1 6-6 6l-79-1q-6 0-5-6l10-82q1-6 6-6Z"/>
+    <path d="m286 232 84 1q7 0 7 7l-9 95q-1 6-7 6l-86-3q-6 0-5-7l11-93q0-6 5-6Z"/>
+    <!-- The hand is cropped by the tablet bezel. -->
+    <path d="m120 430-7-59q-1-5 5-6l77-14q6-1 7 5l6 74"/>
+    <path d="m208 432-3-73q0-6 6-6l82-4q6 0 5 7l-5 74"/>
+    <path d="m292 434 12-79q1-6 7-5l84 6q7 0 5 7l-11 74"/>
+    <path d="m390 436 16-76q1-5 7-3l89 18q6 2 4 8l-13 57"/>
+  </g>
+</svg>

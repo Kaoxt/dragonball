@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 94" width="484" height="94" role="img" aria-label="Latest News">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 94" width="512" height="94" role="img" aria-label="Latest News">
   <!-- Letter faces drawn from the NEWS and ABOUT reference lettering. -->
   <defs>
     <path id="L" d="M13 0h12l-10.6 33h18L29 43H-1z"/>
@@ -9,11 +9,11 @@
     <path id="N" d="M13 0h11.6L30.2 22.7 37.6 0H49L35.2 43H23.4l-5.6-22.2L10.6 43H-1z"/>
     <path id="W" d="M4.3 0h12.2l-4.9 28L23.1 4h14.4l-4.2 25.2L46.9 0h12L36 43H21.6l4.1-25.1L13.4 43H-.8z"/>
     <g id="words">
-      <use href="#L"/><use href="#A" x="33"/><use href="#T" x="77"/><use href="#E" x="103"/><use href="#S" x="139"/><use href="#T" x="180"/>
-      <use href="#N" x="229"/><use href="#E" x="273"/><use href="#W" x="317"/><use href="#S" x="367"/>
+      <use href="#L"/><use href="#A" x="37"/><use href="#T" x="85"/><use href="#E" x="117.5"/><use href="#S" x="156.5"/><use href="#T" x="205.5"/>
+      <use href="#N" x="253.5"/><use href="#E" x="296.5"/><use href="#W" x="342.5"/><use href="#S" x="395"/>
     </g>
   </defs>
-  <path fill="#ffad00" d="M30.5 0h20L20 93H0z"/>
+  <path fill="#ca1033" d="M30.5 0h20L20 93H0z"/>
   <g transform="translate(61 27)" stroke-linejoin="miter" stroke-miterlimit="2">
     <use href="#words" transform="translate(5.5 6)" fill="#000" stroke="#000" stroke-width="8"/>
     <use href="#words" fill="#000" stroke="#000" stroke-width="8"/>

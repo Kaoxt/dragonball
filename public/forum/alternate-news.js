@@ -20,7 +20,16 @@ function storyCard(article, rich, featured) {
   link.href = '#topic/' + article.id;
   const heading = document.createElement('h3');
   heading.textContent = article.title;
-  link.append(image, heading);
+  const sourcePath = new URL(image.src).pathname;
+  const deckMockup = sourcePath === '/assets/news/build-your-next-deck-v3.webp' ||
+    sourcePath === '/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89';
+  if (deckMockup) {
+    const picture = document.createElement('picture');
+    picture.className = 'news-mockup mockup-feature';
+    picture.append(image);
+    link.append(picture);
+  } else link.append(image);
+  link.append(heading);
   if (featured) {
     const action = document.createElement('span');
     action.className = 'latest-read';
