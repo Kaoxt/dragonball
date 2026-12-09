@@ -312,7 +312,7 @@ body.arena-table-page #card-zoom {
 .arena-table-page.at-table main {max-width: 1600px; padding-top: 10px; padding-left: 12px; padding-right: 12px}
 .arena-table-page .shared-playmat {
   position: relative; isolation: isolate; margin: 10px 0 22px;
-  padding: 14px 12px 18px; border: 0; border-radius: 20px 20px 38px 38px;
+  padding: 28px clamp(32px, 5%, 72px) 30px; border: 0; border-radius: 20px 20px 38px 38px;
   background: none;
 }
 /* Tilt the continuous table surface, keeping cards and input geometry stable.
@@ -322,7 +322,7 @@ body.arena-table-page #card-zoom {
   border: 2px solid #8e4653; border-radius: inherit;
   background: linear-gradient(180deg, #22171bd9, #251219a6 50%, #38131fc4),
     url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat #2d171e;
-  transform: perspective(1500px) rotateX(8deg); transform-origin: 50% 100%;
+  transform: perspective(var(--mat-perspective, 1800px)) rotateX(8deg); transform-origin: 50% 100%;
   box-shadow: inset 0 0 0 2px #f9a6ad13, inset 0 -28px 50px #0b080b60,
     0 7px 0 #261016, 0 9px 0 #64303c, 0 20px 26px #0006;
 }
@@ -351,7 +351,12 @@ body.arena-table-page .shared-playmat .player-field {
 .arena-table-page .shared-playmat .opponent .arena-mat {flex-direction: column-reverse}
 .arena-table-page .shared-playmat .arena-mat .free-table {min-height: 26px}
 .arena-table-page .shared-playmat .arena-mat .free-table.manual-drop {min-height: 112px}
-.arena-table-page .shared-playmat .arena-dock {margin: 0 auto; padding: 3px 0; gap: 8px}
+.arena-table-page .shared-playmat .arena-dock {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.8fr) repeat(2, minmax(0, 1fr));
+  align-items: end; max-width: 700px; margin: 0 auto; padding: 6px 0; gap: 9px;
+}
+.arena-table-page .shared-playmat .arena-dock [data-zone="mp"] :is(.card, .pile-cover) {max-width: min(112px, 100%)}
+.shared-playmat .opponent .arena-dock :is([data-zone="deck"] .card, [data-zone="discard"] .pile-cover, [data-zone="removed"] .pile-cover) {transform: rotate(180deg)}
 .arena-table-page .shared-playmat .arena-dock .zone-label {font-size: clamp(7px, 2.1vw, 9px); height: 23px; min-height: 23px; margin-bottom: 3px; white-space: nowrap; overflow-wrap: normal; letter-spacing: .2px}
 .arena-table-page .shared-playmat .arena-dock :is(.empty-cover, .starting-slot > .empty.pile-cover) {
   background: #180e1424; border: 1.5px solid #ecd6dd70; border-radius: 6px;
@@ -403,8 +408,8 @@ body.arena-table-page.at-table .turn-bar {padding: 8px 10px; gap: 8px}
   .arena-table-page .turn-bar:has(~ .setup-bar[hidden]) > .arena-fullscreen-toggle {grid-area: 1 / 3; min-width: 36px; font-size: 0; gap: 0}
   .arena-table-page .turn-bar:has(~ .setup-bar[hidden]) #turn-bar > :nth-child(2) {grid-area: 1 / 2}
   .arena-table-page .turn-bar:has(~ .setup-bar[hidden]) #turn-bar > :nth-child(n+3) {grid-column: 1 / -1}
-  .arena-table-page .shared-playmat {padding: 12px 8px 14px; border-radius: 15px 15px 28px 28px}
-  .arena-table-page .shared-playmat .arena-dock {gap: 7px}
+  .arena-table-page .shared-playmat {padding: 22px 24px 28px; border-radius: 15px 15px 28px 28px}
+  .arena-table-page .shared-playmat .arena-dock {gap: 5px}
   .arena-table-page .shared-playmat .player-meta {padding: 6px 8px}
   .arena-table-page .shared-playmat .player-meta .mp-readout .counter-row {gap: 4px}
   .arena-table-page .shared-playmat .player-meta .mp-readout .counter {font-size: 9px; gap: 3px; padding: 2px 3px}
@@ -635,15 +640,14 @@ body.arena-table-page .shared-playmat .player-meta,
 body.arena-table-page .shared-playmat .player-meta .counter{background:none!important;box-shadow:none;border:0}
 .shared-playmat .player-identity{align-items:center;gap:6px}
 .shared-playmat .player-badge{display:flex;align-items:center;gap:8px;position:relative;isolation:isolate;flex:1;min-width:0;width:100%;max-width:380px;padding:6px 28px}
-.shared-playmat .player-badge::before{content:'';position:absolute;inset:-3px -8px -3px -18px;z-index:-1;pointer-events:none;background:var(--v2-brush-fill,#111);mask:url('/assets/navigation-title-v2-mask.svg') center/100% 100% no-repeat}
-.shared-playmat .opponent .player-badge::before{inset-inline:-8px -18px}
+.shared-playmat .player-badge::before{content:'';position:absolute;inset:-3px -18px;z-index:-1;pointer-events:none;background:var(--v2-brush-fill,#111);mask:url('/assets/navigation-title-v2-mask.svg') center/100% 100% no-repeat}
 .shared-playmat .opponent .player-badge{flex-direction:row-reverse}
 .shared-playmat .player-avatar{width:28px;height:28px;object-fit:cover;border-radius:50%;flex:none}
 .shared-playmat .player-identity .player-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;line-height:1.3}
 .shared-playmat .opponent .player-name{text-align:right}
 .table-exit-actions{display:inline-flex;gap:8px;flex:none}
 body.arena-table-page .shared-playmat .player-meta .mp-readout .counter-row{display:flex;grid-column:auto;gap:9px;justify-content:flex-end}
-body.arena-table-page .shared-playmat .player-meta{grid-template-columns:minmax(0,1fr) auto;padding:4px 8px;gap:1px 8px}
+body.arena-table-page .shared-playmat .player-meta{grid-template-columns:minmax(0,1fr) auto;margin-inline:10px;padding:4px 8px;gap:1px 8px}
 body.arena-table-page .shared-playmat .player-meta .power-readout{grid-column:1;grid-row:2;justify-self:start;padding-left:4px}
 body.arena-table-page .shared-playmat .player-meta .counter-row{grid-column:2;grid-row:2}
 body.arena-table-page .shared-playmat .player-identity{grid-column:1/-1;grid-row:1}
