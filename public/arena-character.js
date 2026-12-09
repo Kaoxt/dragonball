@@ -46,5 +46,7 @@ export function characterHTML(player, imageFor = card => card?.image, {stageId='
  const width=Number(card?.width)||1060,height=Number(card?.height)||1484;
  const crop=width*.62, cropX=width*.055, cropY=height*.112;
  const style=`--character-color:${color};--character-dark:${dark};--portrait-width:${width/crop*100}%;--portrait-left:${-cropX/crop*100}%;--portrait-top:${-cropY/crop*100}%;--stage-fill:${Math.min(100,stages/10*100)}%`;
- return `<span class="character-avatar ${src ? '' : 'character-fallback'}" style="${style}" role="img" aria-label="${esc(card?.name || 'Main Personality')}, ${stages} stages above zero"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span><span class="character-stage"${stageId?` id="${esc(stageId)}"`:''} title="${stages} stages above zero" aria-hidden="true"><strong>${stages}</strong><i></i></span></span>`;
+ const stage = stageId ? `<span class="character-stage" id="${esc(stageId)}" title="${stages} stages above zero" aria-hidden="true"><strong>${stages}</strong><i></i></span>` : '';
+ const label = `${card?.name || 'Main Personality'}${stageId ? `, ${stages} stages above zero` : ''}`;
+ return `<span class="character-avatar ${src ? '' : 'character-fallback'}" style="${style}" role="img" aria-label="${esc(label)}"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span>${stage}</span>`;
 }
