@@ -31,6 +31,14 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   expect(await mat.evaluate(el=>getComputedStyle(el,'::before').transform)).not.toBe('none');
   expect(await page.locator('.empty-cover').first().evaluate(el=>getComputedStyle(el).borderStyle)).toBe('solid');
   await expect(page.locator('#hand-title')).toHaveCount(0);
+  await expect(page.locator('.arena-dock .zone-label')).toHaveCount(6);
+  for(const count of await page.locator('.arena-dock .zone-label').all()){
+    await expect(count).toHaveText(/^\d+$/);
+    expect(await count.evaluate(el=>getComputedStyle(el).fontFamily)).toContain('DB OCG Personality Numbers');
+  }
+  await page.evaluate(()=>document.fonts.ready);
+  expect(await page.evaluate(()=>document.fonts.check('20px "DB OCG Personality Numbers"'))).toBe(true);
+  await expect(page.locator('[id^=arena-level-]')).toHaveCount(0);
   for(const badge of await page.locator('.player-badge').all()){
     await expect(badge.locator('.hand-size')).toContainText('Hand:');
     await expect(badge.locator('.hand-count-icon')).toBeVisible();
@@ -131,6 +139,8 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   const preview=page.locator('#card-zoom');await expect(preview).toBeVisible();
   expect(await preview.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
   const button=preview.getByRole('button',{name:'Use Mastery Power',exact:true}),b=await button.boundingBox(),d=await preview.boundingBox();
+  expect(await button.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgb(48, 52, 59)');
+  expect(await button.evaluate(el=>getComputedStyle(el).opacity)).toBe('1');
   expect(b.width).toBeLessThan(d.width-30);expect(Math.abs(b.x+b.width/2-d.x-d.width/2)).toBeLessThan(2);
   await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
   await page.locator('#close-card-zoom').click();

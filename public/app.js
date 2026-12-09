@@ -203,13 +203,13 @@ function zoneHTML(p, owner, zone) {
   if (zone === 'senseiDeck') {
     const top = p.sensei || (!hidden ? data.at(-1) : null), image = top && cardImage(top);
     const cover = top ? image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top.name)}</span>` : count ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : '<span>Empty</span>';
-    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><div class="zone-label" title="Sensei and Sensei Deck">Sensei <span>${count}</span></div><button class="pile-open" data-pile="${owner}:senseiDeck" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
+    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open" data-pile="${owner}:senseiDeck" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
   }
   if (!hidden && ['discard', 'removed', 'senseiDeck', 'location'].includes(zone)) {
     const last = data.at(-1), top = last ? {...last, image: cardImage(last)} : null, concealed = top?.faceDown && owner !== seat;
-    return `<div class="zone compact-pile" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${labels[zone]} <span>${count}</span></div><button class="pile-open" data-pile="${owner}:${zone}" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${labels[zone]} pile, ${count} cards"><span class="pile-cover ${count > 1 ? 'stacked' : ''} ${!top ? 'empty-cover' : ''}">${top ? top.image && !concealed ? `<img src="${esc(top.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : concealed ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : `<span>${esc(top.name)}</span>` : '<span>Empty</span>'}</span></button></div>`;
+    return `<div class="zone compact-pile" data-zone="${zone}" data-owner="${owner}"><div class="zone-label" aria-label="${labels[zone]}: ${count} cards" title="${labels[zone]}">${count}</div><button class="pile-open" data-pile="${owner}:${zone}" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${labels[zone]} pile, ${count} cards"><span class="pile-cover ${count > 1 ? 'stacked' : ''} ${!top ? 'empty-cover' : ''}">${top ? top.image && !concealed ? `<img src="${esc(top.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : concealed ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : `<span>${esc(top.name)}</span>` : '<span>Empty</span>'}</span></button></div>`;
   }
-  return `<div class="zone" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${labels[zone]} <span>${count}</span></div>${hidden ? `<div class="pile"><span class="card ${count ? 'back life-deck-stack deck-depth-' + (count > 1 ? Math.min(7,Math.ceil(count/8)) : 0) : 'life-deck-empty'}" aria-hidden="true"></span></div>` : `<div class="cards">${data.map(c => cardHTML(c, owner, zone)).join('') || '<span class="empty">Empty</span>'}</div>`}</div>`;
+  return `<div class="zone" data-zone="${zone}" data-owner="${owner}"><div class="zone-label" aria-label="${labels[zone]}: ${count} cards" title="${labels[zone]}">${count}</div>${hidden ? `<div class="pile"><span class="card ${count ? 'back life-deck-stack deck-depth-' + (count > 1 ? Math.min(7,Math.ceil(count/8)) : 0) : 'life-deck-empty'}" aria-hidden="true"></span></div>` : `<div class="cards">${data.map(c => cardHTML(c, owner, zone)).join('') || '<span class="empty">Empty</span>'}</div>`}</div>`;
 }
 function renderPile() {
   if (!openPile) return;
@@ -238,7 +238,7 @@ function tableHTML(player, owner) {
     const label = zone === 'mp' ? `MP · L${player.level}` : labels[zone];
     const content = card && !card.position ? cardHTML(card, owner, zone)
       : `<span class="empty pile-cover">${card ? 'Drop here to return' : 'No card'}</span>`;
-    return `<div class="zone starting-slot" data-zone="${zone}" data-owner="${owner}"><div class="zone-label">${label}</div>${content}</div>`;
+    return `<div class="zone starting-slot" data-zone="${zone}" data-owner="${owner}" role="group" aria-label="${label}">${content}</div>`;
   };
   const played = playZones.map(zone => {
     const cards = player.zones[zone].map(card => cardHTML(card, owner, zone, true)).join('');
@@ -358,7 +358,7 @@ function setupHTML(p) {
 }
 function mpReadout(p,owner) {
  const rating=personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
- return `<div class="mp-readout" aria-label="${esc(p.name)} Main Personality counters"><div class="power-readout">Power <strong>${rating==null?'—':rating.toLocaleString()}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit</button>':''}</div><div class="counter-row">${counterHTML(p,owner,'level','Level')}${counterHTML(p,owner,'stages','Stages above 0')}</div></div>`;
+ return `<div class="mp-readout" aria-label="${esc(p.name)} Main Personality counters"><div class="power-readout">Power <strong>${rating==null?'—':rating.toLocaleString()}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit</button>':''}</div><div class="counter-row">${counterHTML(p,owner,'stages','Stages above 0')}</div></div>`;
 }
 function badgeStats(p, owner) {
   return `<span class="badge-stats"><span class="hand-size" id="arena-hand-count-${owner}"><img class="hand-count-icon" src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="" aria-hidden="true">Hand: <b>${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</b></span><span class="anger-readout" id="arena-anger-${owner}" title="Anger: ${p.anger}" aria-label="Anger ${p.anger}"><svg class="anger-aura" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 8 11 4 7 5 17 1 15 4 23 12 27 20 23 23 15 19 17 20 7 16 11Z" fill="#e83e4d"/><path d="m12 10-3 9-2-2 1 7 4 2 4-2 1-7-2 2Z" fill="#ffd1bd"/></svg>Anger: <strong>${p.anger}</strong></span></span>`;

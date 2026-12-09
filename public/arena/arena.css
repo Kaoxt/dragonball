@@ -341,7 +341,7 @@ body.arena-table-page .shared-playmat .player-field {
   background: linear-gradient(90deg, transparent, #be53615e, transparent); pointer-events: none;
 }
 .arena-table-page .shared-playmat .arena-mat {
-  min-height: 0; margin: 0; padding: 6px 8px;
+  min-height: 0; margin: 0; padding: 6px 0;
   border: 0; border-radius: 0; background: none; box-shadow: none;
 }
 .arena-table-page .shared-playmat .opponent .arena-mat {flex-direction: column-reverse}
@@ -349,9 +349,10 @@ body.arena-table-page .shared-playmat .player-field {
 .arena-table-page .shared-playmat .arena-mat .free-table.manual-drop {min-height: 112px}
 .arena-table-page .shared-playmat .arena-dock {
   grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.8fr) repeat(2, minmax(0, 1fr));
-  align-items: end; max-width: 700px; margin: 0 auto; padding: 6px 0; gap: 9px;
+  align-items: end; max-width: 760px; margin: 0 auto; padding: 6px 0; gap: 9px;
 }
-.arena-table-page .shared-playmat .arena-dock [data-zone="mp"] :is(.card, .pile-cover) {max-width: min(112px, 100%)}
+.arena-table-page .shared-playmat .arena-dock :is(.card, .pile-cover) {max-width: min(88px, 100%)}
+.arena-table-page .shared-playmat .arena-dock [data-zone="mp"] :is(.card, .pile-cover) {max-width: min(128px, 100%)}
 /* Tilt each resting card, leaving its layout slot and drop coordinates stable.
    Turn only opposing pile faces, so their layered edges still face the viewer. */
 .arena-table-page .shared-playmat .arena-mat :is(.card, .pile-cover),
@@ -366,7 +367,8 @@ body.arena-table-page .shared-playmat .player-field {
 .shared-playmat .opponent .arena-dock :is([data-zone="discard"], [data-zone="removed"]) .pile-cover > :is(img, span) {transform: rotate(180deg)}
 /* Keep the pointer clear of the card's nearer, wider edge after perspective. */
 .shared-playmat .arena-mat .scouter-pointer {transform: translateX(4px)}
-.arena-table-page .shared-playmat .arena-dock .zone-label {font-size: clamp(7px, 2.1vw, 9px); height: 23px; min-height: 23px; margin-bottom: 8px; white-space: nowrap; overflow-wrap: normal; letter-spacing: .2px}
+@font-face{font-family:'DB OCG Personality Numbers';src:url('/assets/fonts/db-ocg-personality-numbers.ttf?v=20261026-open-zero') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+.arena-table-page .shared-playmat .arena-dock .zone-label {font-family:'DB OCG Personality Numbers',var(--font-ui,sans-serif);font-size:clamp(18px,3vw,23px);font-weight:400;font-synthesis:none;line-height:1;min-height:0;margin-bottom:6px;color:#fff;white-space:nowrap;letter-spacing:0}
 .arena-table-page .shared-playmat .arena-dock :is(.empty-cover, .starting-slot > .empty.pile-cover) {
   background: #180e1424; border: 1.5px solid #ecd6dd70; border-radius: 6px;
   box-shadow: inset 0 0 0 1px #110b1040, 0 1px 0 #f3d8df14;
@@ -798,6 +800,9 @@ body.arena-table-page #card-zoom.mastery-preview{background:transparent;border:0
 html[data-site-design=v2] body.arena-table-page #close-card-zoom{display:grid;place-items:center;width:40px;height:40px;padding:6px;color:#fff;background:none;border:0;box-shadow:none;border-radius:0}
 body.arena-table-page #card-zoom.mastery-preview .inspect-actions{display:flex;flex-direction:column;align-items:center;gap:8px}
 body.arena-table-page #card-zoom.mastery-preview .inspect-actions button{width:auto;max-width:100%;min-width:160px;min-height:40px;justify-content:center;padding:9px 18px;margin:0;font-size:12px}
+html[data-site-design=v2] body.arena-table-page #inspect .inspect-actions button{background:#b50d1b;border:1px solid #d14a55;color:#fff;box-shadow:0 2px 8px #0006;opacity:1}
+html[data-site-design=v2] body.arena-table-page #inspect .inspect-actions button:hover:not(:disabled){background:#cd1828}
+html[data-site-design=v2] body.arena-table-page #inspect .inspect-actions button:disabled{background:#30343b;border-color:#62666e;color:#e0e2e7;opacity:1}
 
 /* An explicit SVG remains centered at every font size and fullscreen state. */
 .arena-fullscreen-toggle::before{content:none}
