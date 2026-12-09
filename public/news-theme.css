@@ -13,7 +13,7 @@
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
   html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {position:relative;border-radius:0;box-shadow:none;background:transparent}
-  html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:22px;width:auto;filter:none;transform:none}
+  html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:24px;width:auto;filter:none;transform:none}
   html[data-site-variant=v3] body .site-header #site-navigation>a:is([aria-current=page],:hover,:focus-visible):has(.nav-wordmark)::after {content:"";position:absolute;bottom:0;left:9px;right:9px;height:4px;background:var(--news-red)}
   html[data-site-variant=v3] body .site-header #site-navigation>a:focus-visible {outline:2px solid #fff;outline-offset:2px}
   html[data-site-variant=v3] body.home-page:not(.news-detail-page)::before {
@@ -44,7 +44,7 @@
   .latest-story .mockup-feature img {border:0}
   .latest-heading {text-align:center;margin:0 0 clamp(20px,3vw,34px)}
   .latest-heading h2 {margin:0;line-height:0}
-  .latest-heading h2 img {display:inline-block;width:clamp(228px,37vw,496px);max-width:96%;height:auto}
+  .latest-heading h2 img {display:inline-block;width:auto;max-width:96%;height:clamp(38.4px,5.96vw,74px)}
   .latest-heading a,.latest-archive-heading a {display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-style:italic;color:white;text-decoration:none}
   .latest-heading a span {font:800 1.5em/1 sans-serif}
   .latest-heading a:hover,.latest-archive-heading a:hover {text-decoration:underline}
@@ -94,28 +94,90 @@
     padding:0 var(--mat-gutter) 14px;
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat::before {
-    inset:0;transform:none;border:2px solid #171416;border-radius:16px;
+    inset:0;transform:none;border:2px solid #a1a0a2;border-radius:16px;
     background:linear-gradient(112deg,#35090950,#70191c30 50%,#23090b65),
       url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat #652329;
     background-blend-mode:normal,soft-light;
-    box-shadow:inset 0 0 0 1px #9d48464a,0 4px 0 #130e10,0 10px 18px #0006;
+    box-shadow:inset 0 0 0 5px #0d0d10,0 0 0 2px #09090b,0 4px 0 #130e10,0 10px 18px #0006;
   }
   html[data-site-variant=v3] .shared-playmat .player-field.opponent {
     isolation:isolate;padding-top:12px;padding-bottom:calc(var(--emblem-height) / 2);
   }
   html[data-site-variant=v3] .shared-playmat .player-field.opponent::before {
-    content:"";position:absolute;inset:2px calc(2px - var(--mat-gutter)) 0;
-    z-index:-1;pointer-events:none;border-radius:14px 14px 0 0;
+    content:"";position:absolute;inset:7px calc(7px - var(--mat-gutter)) 0;
+    z-index:-1;pointer-events:none;border-radius:9px 9px 0 0;
     background:linear-gradient(120deg,#29292be6,#363639d9 50%,#212124e3),
       url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat #464649;
     background-blend-mode:normal,luminosity;
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {padding-top:calc(var(--emblem-height) / 2)}
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent)::before {
-    inset:0 calc(3px - var(--mat-gutter)) auto;height:var(--emblem-height);transform:translateY(-50%);
+    inset:0 calc(7px - var(--mat-gutter)) auto;height:var(--emblem-height);transform:translateY(-50%);
     background:url('/assets/dragon-ball-online-logo.webp') center / auto 100% no-repeat,
-      linear-gradient(90deg,#7a282c,#db4547 38%,#0000 46% 54%,#db4547 62%,#7a282c) center / 100% 2px no-repeat;
+      url('/assets/news/alternate/center-line.svg') center / auto 100% no-repeat,
+      linear-gradient(90deg,#912b31,#ea5355) left center / calc(50% - var(--emblem-height) * 1.8 + 1px) 2px no-repeat,
+      linear-gradient(90deg,#ea5355,#912b31) right center / calc(50% - var(--emblem-height) * 1.8 + 1px) 2px no-repeat;
     pointer-events:none;
+  }
+  html[data-site-variant=v3] .shared-playmat::after {
+    content:"";position:absolute;inset:8px;pointer-events:none;border-radius:8px;
+    background:url('/assets/news/alternate/board-trim.svg') center / 100% 100% no-repeat;
+  }
+  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.empty-cover,.starting-slot>.empty.pile-cover,.life-deck-empty) {
+    background:#15151788;border:1.5px solid #c4c2c1;border-radius:5px;
+    box-shadow:inset 0 0 0 1px #111b,0 1px 2px #0009;
+  }
+  html[data-site-variant=v3] .arena-table-page #lobby .lobby-panel button.wide {
+    width:min(100%,272px);min-height:44px;margin-inline:auto;display:flex;align-items:center;
+    justify-content:center;gap:8px;text-align:center;
+  }
+  /* Each introduction has its own ink panel, paint stroke and current Personality. */
+  html[data-site-variant=v3] #arena-matchup .matchup-banner {
+    --paint-light:#65c7ff;--paint-dark:#24649a;--panel-cut:polygon(0 15%,100% 0,100% 85%,0 100%);
+    isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);
+    grid-template-rows:1fr 1fr;gap:3px 4%;padding:clamp(12px,2vw,24px) 7%;
+    clip-path:var(--panel-cut);background:var(--paint-light);box-sizing:border-box;
+  }
+  html[data-site-variant=v3] #arena-matchup .matchup-opponent {--paint-light:#ff8961;--paint-dark:#a22b37}
+  html[data-site-variant=v3] #arena-matchup .matchup-banner::before {
+    inset:4px 0;transform:none;mask:none;z-index:-2;clip-path:var(--panel-cut);
+    background:linear-gradient(110deg,#2e3034dd 0 35%,#11121626 80%),
+      radial-gradient(ellipse at center,#16171a 33%,transparent 43%) 0 0 / 9px 9px,#393a3d;
+  }
+  html[data-site-variant=v3] #arena-matchup .matchup-banner::after {
+    inset:23% -9% 15% -13%;z-index:-1;transform:rotate(-7deg);
+    mask:url('/assets/navigation-title-v2-mask.svg') center/100% 100% no-repeat;
+    background:linear-gradient(160deg,var(--paint-light),var(--paint-dark));
+  }
+  html[data-site-variant=v3] #arena-matchup .matchup-portrait {
+    grid-column:2;grid-row:1/3;justify-self:end;align-self:center;width:100%;height:100%;min-height:0;
+  }
+  html[data-site-variant=v3] #arena-matchup .matchup-banner .character-avatar {
+    width:min(100%,165px,24dvh);height:auto;aspect-ratio:1;max-height:100%;
+  }
+  html[data-site-variant=v3] #arena-matchup .matchup-banner .character-avatar::before,
+  html[data-site-variant=v3] #arena-matchup .matchup-banner .character-avatar::after {display:none}
+  html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
+    grid-column:1;grid-row:1;align-self:end;max-width:100%;margin:0;
+    font-size:clamp(18px,3.8vw,38px);line-height:1.07;color:#fff;letter-spacing:-.025em;
+    -webkit-text-stroke:.12em #101115;paint-order:stroke fill;text-shadow:2px 3px #101115;
+  }
+  html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
+    grid-column:1;grid-row:2;align-self:start;width:auto;max-width:100%;margin:4px 0 0;
+    color:#fff;text-shadow:1px 2px 2px #08090c;
+  }
+  html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner {padding-block:8px}
+  html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner>strong {font-size:clamp(17px,3vw,28px)}
+  html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .character-avatar {width:min(100%,84px,14dvh)}
+  @media(max-height:480px) and (orientation:landscape) {
+    html[data-site-variant=v3] #arena-matchup .matchup-banner {
+      grid-template-columns:minmax(0,1fr);grid-template-rows:clamp(48px,23dvh,96px) auto auto;align-content:center;
+      justify-items:center;padding:18px 3%;gap:5px;text-align:center;
+    }
+    html[data-site-variant=v3] #arena-matchup .matchup-portrait {grid-area:1/1;justify-self:center;max-width:104px}
+    html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {grid-area:2/1;font-size:clamp(15px,3.5vh,22px)}
+    html[data-site-variant=v3] #arena-matchup .matchup-banner>span {grid-area:3/1;margin:0}
+    html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner {padding-block:16px}
   }
   .latest-hub h2 {display:flex;align-items:center;justify-content:center;gap:16px;margin:30px 0 20px;font-size:clamp(26px,3vw,44px);text-align:center}
   .latest-hub h2::before,.latest-hub h2::after {content:'';height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--news-red))}
@@ -133,12 +195,12 @@
   .home-page .latest-status {margin:12px 0}
   html[data-site-variant=v3] .home-page .latest-carousel [hidden],.latest-more[hidden] {display:none}
   @media(min-width:900px) and (orientation:landscape),(min-width:1201px) {
-    html[data-site-variant=v3] body .site-header {height:64px;justify-content:flex-start;gap:clamp(20px,5vw,80px)}
-    html[data-site-variant=v3] body .site-header .brand-logo {width:152px;height:52px}
+    html[data-site-variant=v3] body .site-header {height:64px;justify-content:flex-start;padding-inline:clamp(12px,calc(15vw - 135px),96px);gap:clamp(10px,calc(8vw - 64px),56px)}
+    html[data-site-variant=v3] body .site-header .brand-logo {width:clamp(108px,12vw,152px);height:52px}
     html[data-site-variant=v3] body .site-header nav {flex:1;justify-content:space-evenly}
-    html[data-site-variant=v3] body .site-header .brand {padding-right:clamp(16px,2vw,32px);border-right:1px solid #686a6e}
-    html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {min-height:48px;padding-inline:clamp(6px,.85vw,14px)}
-    html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:clamp(18px,1.85vw,28px)}
+    html[data-site-variant=v3] body .site-header .brand {padding-right:clamp(8px,1.3vw,20px);border-right:1px solid #686a6e}
+    html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {min-height:48px;padding-inline:clamp(4px,calc(2vw - 14px),14px)}
+    html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:clamp(21px,2vw,31px)}
   }
   @media(max-width:620px) {
     html[data-site-variant=v3] body.home-page main {padding-inline:12px}

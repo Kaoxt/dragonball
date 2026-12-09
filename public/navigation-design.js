@@ -16,12 +16,12 @@ if (alternate) {
   root.dataset.siteVariant = 'v3';
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = '/news-theme.css?v=20261209-playmat-stock';
+  stylesheet.href = '/news-theme.css?v=20261209-legends-matchup';
   document.head.append(stylesheet);
   for (const image of document.querySelectorAll('#site-navigation > a > img.nav-wordmark')) {
     const label = image.parentElement.getAttribute('aria-label')?.toLowerCase();
     if (['news', 'arena', 'cards', 'decks', 'forums', 'rules'].includes(label)) {
-      image.src = '/assets/news/alternate/navigation/' + label + '.svg';
+      image.src = '/assets/news/alternate/navigation/' + label + '.svg?v=mplus-black';
     }
   }
 }
