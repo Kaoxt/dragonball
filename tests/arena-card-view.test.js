@@ -70,7 +70,7 @@ test('game actions are available in the large view and moving a card closes its 
   assert.equal(a.elements['card-zoom'].open,false); assert.equal(a.context.selected,null);
   a.tap('combat',card); a.click('[data-card-action]',{cardAction:'rest'});
   assert.equal(a.game.players[0].zones.combat[0].rested,true);
-  assert.equal(a.elements['card-zoom'].open,true); assert.match(a.elements.inspect.innerHTML,/Mark unused/);
+  assert.equal(a.elements['card-zoom'].open,true); assert.match(a.elements.inspect.innerHTML,/Mark Unused/);
   a.click('[data-card-action]',{cardAction:'flip'});
   assert.equal(a.game.players[0].zones.combat[0].faceDown,true);
   assert.equal(a.elements['card-zoom-image'].alt,card.name,'owner retains access to own card');

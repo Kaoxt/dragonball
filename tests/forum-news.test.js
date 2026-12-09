@@ -10,7 +10,7 @@ async function news(body){
  const imageNode={parent:null};
  const container=()=>({child:null,querySelector(){return this.child;},append(node){if(node.parent)node.parent.child=null;this.child=node;node.parent=this;}});
  const cover=container(),slot=container();cover.append(imageNode);
- const preview={hidden:false},full={hidden:true,querySelector:()=>slot},label={textContent:'Show more'},attributes={};
+ const preview={hidden:false},full={hidden:true,querySelector:()=>slot},label={textContent:'Show More'},attributes={};
  const article={querySelector:selector=>({'.news-full':full,'[data-summary]':preview,'.news-preview-image':cover})[selector]};
  const button={closest:()=>article,querySelector:()=>label,setAttribute:(name,value)=>attributes[name]=value};
  const handlers={};
@@ -38,7 +38,7 @@ test('collapsed News shows the uploaded lead image and readable copy instead of 
  assert.equal(result.preview.hidden,true);
  assert.equal(result.full.hidden,false);
  assert.equal(result.attributes['aria-expanded'],'true');
- assert.equal(result.label.textContent,'Show less');
+ assert.equal(result.label.textContent,'Show Less');
  assert.equal(result.slot.child,result.imageNode);
  assert.equal(result.cover.child,null);
  result.button.onclick();

@@ -74,10 +74,10 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       : estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : 'Choose a block or take the hit. Damage resolves automatically.');
     $('choose-defense').hidden = !!attack.resolution;
     $('take-hit').hidden = !!attack.resolution;
-    $('take-hit').textContent = estimate?.reason ? 'Resolve on the table' : 'Take the hit';
+    $('take-hit').textContent = estimate?.reason ? 'Resolve on the Table' : 'Take the Hit';
     $('use-endurance').hidden = !attack.resolution;
     $('skip-endurance').hidden = !attack.resolution;
-    $('skip-endurance').textContent = attack.endurance?.zone === 'removed' ? 'Continue damage' : 'Keep in discard';
+    $('skip-endurance').textContent = attack.endurance?.zone === 'removed' ? 'Continue Damage' : 'Keep in Discard';
     $('use-endurance').textContent = `Use Endurance ${attack.endurance?.value || ''}`;
     if (newChoice) {
       $('combat-response-status').textContent = heading;

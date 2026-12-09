@@ -29,10 +29,10 @@ test('Cell Black private choices survive reconnect without leaking the opposing 
  try{
   await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();await host.getByRole('button',{name:'Discard a card',exact:true}).click();
   await expect(host.locator('#power-response')).toContainText('Choose a card to discard');
-  await host.locator('#power-response input[type=radio]').check();await host.getByRole('button',{name:'Confirm choice',exact:true}).click();
+  await host.locator('#power-response input[type=radio]').check();await host.getByRole('button',{name:'Confirm Choice',exact:true}).click();
   await expect(host.locator('#power-response')).toContainText('Waiting for Bob');await expect(host.locator('#power-response input')).toHaveCount(0);
   await guest.reload();await expect(guest.locator('#power-response input[type=radio]')).toHaveCount(2);
-  await guest.locator('#power-response input[type=radio]').first().check();await guest.getByRole('button',{name:'Confirm choice',exact:true}).click();
+  await guest.locator('#power-response input[type=radio]').first().check();await guest.getByRole('button',{name:'Confirm Choice',exact:true}).click();
   for(const page of run.pages){await expect(page.locator('#power-response')).toBeHidden();await expect(page.locator('[data-owner="0"][data-zone="discard"] .zone-label')).toContainText('1');await expect(page.locator('[data-owner="1"][data-zone="discard"] .zone-label')).toContainText('1');}
   expect(run.game.players[0].zones.hand).toHaveLength(0);expect(run.game.combatActor).toBe(1);expect(run.errors).toEqual([]);
   await guest.screenshot({path:test.info().outputPath('mastery-opponent-choice-mobile.png')});
@@ -51,6 +51,6 @@ test('Cell Blue appears in defenses, asks for a cost and applies the block',asyn
  const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.players[1].mastery=card('cell-126-blue-style-mastery');g.players[1].zones.hand=[card('saiyan-006-red-lunge-punch')];const c=card('saiyan-007-red-reverse-punch');g.players[0].zones.hand=[c];act(g,0,{type:'attack',from:'hand',uid:c.uid});});const guest=run.pages[1];
  try{
   await guest.locator('#choose-defense').click();await guest.getByRole('button',{name:'Blue Style Mastery · Discard to defend',exact:true}).click();await expect(guest.locator('#combat-response')).toBeHidden();
-  await guest.locator('#power-response input[type=radio]').check();await guest.getByRole('button',{name:'Confirm choice',exact:true}).click();await expect(guest.locator('#power-response')).toBeHidden();expect(run.game.lastDamage.life+run.game.lastDamage.stages).toBe(0);expect(run.game.players[1].zones.discard).toHaveLength(1);expect(run.errors).toEqual([]);
+  await guest.locator('#power-response input[type=radio]').check();await guest.getByRole('button',{name:'Confirm Choice',exact:true}).click();await expect(guest.locator('#power-response')).toBeHidden();expect(run.game.lastDamage.life+run.game.lastDamage.stages).toBe(0);expect(run.game.players[1].zones.discard).toHaveLength(1);expect(run.errors).toEqual([]);
  }finally{await run.close();}
 });

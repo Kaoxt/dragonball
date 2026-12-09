@@ -50,7 +50,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await page.locator('[data-confirm-turn]').click();
   const choices=page.locator('#power-response input');await expect(choices).toHaveCount(3);
   await choices.nth(0).check();await choices.nth(1).check();
-  await page.getByRole('button',{name:'Confirm choice',exact:true}).click();
+  await page.getByRole('button',{name:'Confirm Choice',exact:true}).click();
   await expect(page.locator('#power-response')).toBeHidden();
   await expect(page.locator('#turn-bar')).toContainText('Turn 2');
   await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toContainText('48');
