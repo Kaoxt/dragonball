@@ -364,9 +364,16 @@ function mpReadout(p,owner) {
 function badgeStats(p, owner) {
   return `<span class="badge-stats"><span class="hand-size" id="arena-hand-count-${owner}" aria-label="Hand: ${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}" title="Hand"><img class="hand-count-icon" src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="" aria-hidden="true"><b>${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</b></span><span class="anger-readout" id="arena-anger-${owner}" title="Anger: ${p.anger}" aria-label="Anger ${p.anger}"><svg class="anger-aura" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 8 11 4 7 5 17 1 15 4 23 12 27 20 23 23 15 19 17 20 7 16 11Z" fill="#e83e4d"/><path d="m12 10-3 9-2-2 1 7 4 2 4-2 1-7-2 2Z" fill="#ffd1bd"/></svg><strong>${p.anger}</strong></span></span>`;
 }
+// The far edge shows card backs based only on the publicly visible hand count.
+function opponentHandBacks(hand) {
+  const count = Math.min(7, Array.isArray(hand) ? hand.length : hand.count);
+  if (!count) return '';
+  return `<div class="opponent-hand-backs" aria-hidden="true">${'<i></i>'.repeat(count)}</div>`;
+}
+
 function fieldHTML(p, owner) {
   if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
-  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta"><div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge">${characterHTML(p,cardImage,{stageId:`arena-stages-${owner}`})}<span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></div></div>${tableHTML(p,owner)}</section>`;
+  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge">${characterHTML(p,cardImage,{stageId:`arena-stages-${owner}`})}<span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></div></div>${tableHTML(p,owner)}</section>`;
 }
 
 function render() {
