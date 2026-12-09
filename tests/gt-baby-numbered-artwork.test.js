@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
+import {catalog as previous151, beforeNumberedBaby151200} from './helpers/pre-numbered-baby-151-200.js';
+import batch151 from '../tools/card-corrections/v3-baby-151-200-reviewed/image-versions.json' with {type:'json'};
 import {catalog as current} from '../public/cards/catalog.js';
 import {catalog as beforeReview, beforeNumberedBaby101150} from './helpers/pre-numbered-baby-101-150.js';
 import reviewed from '../tools/card-corrections/v3-baby-101-150-reviewed/image-versions.json' with {type:'json'};
@@ -70,6 +72,27 @@ test('Baby Saga #126 and #135 publish the four reviewed lossless images', () => 
     const scale = row.key === 'image' ? 1 : 2;
     assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [1060 * scale, 1484 * scale]);
     assert.equal(digest(bytes), row.after_sha256);
+    assert.equal(row.after_url, row.file.slice(6) + '?v=' + row.after_sha256.slice(0, 12));
+    card[row.key] = row.after_url;
+  }
+  assert.deepEqual(previous151, expected);
+});
+
+test('Baby Saga #151–200 applies the reviewed regular artwork and preserves card data', () => {
+  const numbers = [158, 165, 167, 169, 170, 180, 187, 192, 200];
+  const expected = structuredClone(previous151);
+  assert.deepEqual(batch151.map(row => [Number(row.id.split('-')[1]), row.key]),
+    numbers.flatMap(number => ['image', 'downloadImage'].map(key => [number, key])));
+  for (const row of batch151) {
+    const card = expected.find(entry => entry.id === row.id);
+    assert.equal(card[row.key], row.before_url);
+    assert.equal(digest(beforeNumberedBaby151200(row.file)), row.before_sha256);
+    const front = readFileSync(row.file);
+    assert.equal(digest(front), row.after_sha256);
+    assert.equal(front.toString('ascii', 8, 16), 'WEBPVP8L');
+    const size = front.readUInt32LE(21);
+    const scale = row.key === 'image' ? 1 : 2;
+    assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [1060 * scale, 1484 * scale]);
     assert.equal(row.after_url, row.file.slice(6) + '?v=' + row.after_sha256.slice(0, 12));
     card[row.key] = row.after_url;
   }
