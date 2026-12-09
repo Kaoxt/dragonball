@@ -4,6 +4,8 @@ import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {catalog as previous151, beforeNumberedBaby151200} from './helpers/pre-numbered-baby-151-200.js';
 import batch151 from '../tools/card-corrections/v3-baby-151-200-reviewed/image-versions.json' with {type:'json'};
+import {catalog as previous201, beforeNumberedBaby201250} from './helpers/pre-numbered-baby-201-250.js';
+import batch201 from '../tools/card-corrections/v3-baby-201-250-reviewed/image-versions.json' with {type:'json'};
 import {catalog as current} from '../public/cards/catalog.js';
 import {catalog as beforeReview, beforeNumberedBaby101150} from './helpers/pre-numbered-baby-101-150.js';
 import reviewed from '../tools/card-corrections/v3-baby-101-150-reviewed/image-versions.json' with {type:'json'};
@@ -92,6 +94,30 @@ test('Baby Saga #151–200 applies the reviewed regular artwork and preserves ca
     assert.equal(front.toString('ascii', 8, 16), 'WEBPVP8L');
     const size = front.readUInt32LE(21);
     const scale = row.key === 'image' ? 1 : 2;
+    assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [1060 * scale, 1484 * scale]);
+    assert.equal(row.after_url, row.file.slice(6) + '?v=' + row.after_sha256.slice(0, 12));
+    card[row.key] = row.after_url;
+  }
+  assert.deepEqual(previous201, expected);
+});
+
+test('Baby Saga #201–250 applies reviewed regular and foil artwork and preserves card data', () => {
+  const numbers = [213, 218, 223, 224, 227, 244, 247, 250];
+  const expected = structuredClone(previous201);
+  const keys = n => n >= 246
+    ? ['image', 'downloadImage', 'foilImage', 'foilDownloadImage']
+    : ['image', 'downloadImage'];
+  assert.deepEqual(batch201.map(row => [Number(row.id.split('-')[1]), row.key]),
+    numbers.flatMap(n => keys(n).map(key => [n, key])));
+  for (const row of batch201) {
+    const card = expected.find(entry => entry.id === row.id);
+    assert.equal(card[row.key], row.before_url);
+    assert.equal(digest(beforeNumberedBaby201250(row.file)), row.before_sha256);
+    const image = readFileSync(row.file);
+    assert.equal(digest(image), row.after_sha256);
+    assert.equal(image.toString('ascii', 8, 16), 'WEBPVP8L');
+    const size = image.readUInt32LE(21);
+    const scale = /download/i.test(row.key) ? 2 : 1;
     assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], [1060 * scale, 1484 * scale]);
     assert.equal(row.after_url, row.file.slice(6) + '?v=' + row.after_sha256.slice(0, 12));
     card[row.key] = row.after_url;

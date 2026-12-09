@@ -75663,8 +75663,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-213-orange-absorbing-drill.webp?v=4de9bfb355e4",
-    "downloadImage": "/assets/cards/downloads/baby-213-orange-absorbing-drill.webp?v=72883b187f25"
+    "image": "/assets/cards/baby-213-orange-absorbing-drill.webp?v=172c658daebc",
+    "downloadImage": "/assets/cards/downloads/baby-213-orange-absorbing-drill.webp?v=9590d4477e8b"
   },
   {
     "id": "baby-214-orange-augmenting-drill",
@@ -75811,8 +75811,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-218-orange-gameshow-drill.webp?v=9a4a9f996a78",
-    "downloadImage": "/assets/cards/downloads/baby-218-orange-gameshow-drill.webp?v=fe8ebab51ca7"
+    "image": "/assets/cards/baby-218-orange-gameshow-drill.webp?v=1ec6cfe37e66",
+    "downloadImage": "/assets/cards/downloads/baby-218-orange-gameshow-drill.webp?v=610e555c9c2a"
   },
   {
     "id": "baby-219-orange-removal-system",
@@ -76004,8 +76004,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-223-red-blowback.webp?v=c518d98c8ffe",
-    "downloadImage": "/assets/cards/downloads/baby-223-red-blowback.webp?v=a7de260e5e91",
+    "image": "/assets/cards/baby-223-red-blowback.webp?v=15ca031a3602",
+    "downloadImage": "/assets/cards/downloads/baby-223-red-blowback.webp?v=0d0e5458e703",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -76047,8 +76047,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-224-red-bolstered-defense.webp?v=e33e49a66dca",
-    "downloadImage": "/assets/cards/downloads/baby-224-red-bolstered-defense.webp?v=5ae490b70bc6"
+    "image": "/assets/cards/baby-224-red-bolstered-defense.webp?v=c604b2bc9dcc",
+    "downloadImage": "/assets/cards/downloads/baby-224-red-bolstered-defense.webp?v=9835042ec969"
   },
   {
     "id": "baby-225-red-fingertip-blast",
@@ -76142,8 +76142,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-227-red-personal-vendetta.webp?v=b72e868d31cb",
-    "downloadImage": "/assets/cards/downloads/baby-227-red-personal-vendetta.webp?v=ea51da948d3c",
+    "image": "/assets/cards/baby-227-red-personal-vendetta.webp?v=62d3c8481be6",
+    "downloadImage": "/assets/cards/downloads/baby-227-red-personal-vendetta.webp?v=dcb72fb12505",
     "attackPanel": {
       "life_cards": 7,
       "stages": null
@@ -76706,8 +76706,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-244-majuub.webp?v=edf93f08d71c",
-    "downloadImage": "/assets/cards/downloads/baby-244-majuub.webp?v=fa5b7b677115",
+    "image": "/assets/cards/baby-244-majuub.webp?v=a5daf762a8f6",
+    "downloadImage": "/assets/cards/downloads/baby-244-majuub.webp?v=2f8e357efe3b",
     "alignment": "Hero",
     "level": 4,
     "pur": 8,
@@ -76882,10 +76882,10 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-247-black-crosscheck.webp?v=0659c7de3e40",
-    "downloadImage": "/assets/cards/downloads/baby-247-black-crosscheck.webp?v=cc9d6709ab3d",
-    "foilImage": "/assets/cards/foil/baby-247-black-crosscheck-foil.webp?v=0da096b13691",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-247-black-crosscheck-foil.webp?v=2a577fc35d6f"
+    "image": "/assets/cards/baby-247-black-crosscheck.webp?v=01006a7b1b36",
+    "downloadImage": "/assets/cards/downloads/baby-247-black-crosscheck.webp?v=ee14f883daf6",
+    "foilImage": "/assets/cards/foil/baby-247-black-crosscheck-foil.webp?v=7a6bd4d9f20c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-247-black-crosscheck-foil.webp?v=5c747eea5353"
   },
   {
     "id": "baby-248-blue-narrow-escape",
@@ -77017,10 +77017,10 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-250-it-s-the-inside-that-counts.webp?v=7d0349fd40c7",
-    "downloadImage": "/assets/cards/downloads/baby-250-it-s-the-inside-that-counts.webp?v=80cc5bf9ae68",
-    "foilImage": "/assets/cards/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=6111e3e9d94e",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=34252fe50db1"
+    "image": "/assets/cards/baby-250-it-s-the-inside-that-counts.webp?v=8de38ad711d8",
+    "downloadImage": "/assets/cards/downloads/baby-250-it-s-the-inside-that-counts.webp?v=c2c9c670e4b5",
+    "foilImage": "/assets/cards/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=9f1b9a102bd4",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=ab0bca5bc635"
   },
   {
     "id": "baby-251-orange-fishing-drill",
