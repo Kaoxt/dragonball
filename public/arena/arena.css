@@ -63,7 +63,7 @@ body.arena-table-page .setup-bar {
 .arena-table-page .setup-bar label {display: flex; align-items: center; gap: 10px; margin: 0; white-space: nowrap}
 .arena-table-page .setup-bar select {width: auto; max-width: 190px; margin: 0; padding: 9px 30px 9px 11px}
 .arena-table-page .setup-bar button {margin: 0}
-.arena-table-page .setup-bar[hidden] + #board {margin-top: 6px}
+.arena-table-page .setup-bar[hidden] + .shared-playmat {margin-top: 6px}
 .arena-table-page .turn-bar:has(~ .setup-bar[hidden]) {border-radius: 14px}
 body.arena-table-page .player-field {padding: 14px; margin: 0 0 16px; border-radius: 14px}
 .arena-table-page .player-meta {gap: 12px; margin: 0 0 12px; padding: 0 0 12px; border-color: var(--arena-border)}
@@ -318,7 +318,7 @@ body.arena-table-page #card-zoom {
 /* Tilt the continuous table surface, keeping cards and input geometry stable.
    One static layer gives depth without repainting the board during hand motion. */
 .arena-table-page .shared-playmat::before {
-  content: ''; position: absolute; inset: 0 0 4px; z-index: -1; pointer-events: none;
+  content: ''; position: absolute; inset: -8% 0 4px; z-index: -1; pointer-events: none;
   border: 2px solid #8e4653; border-radius: inherit;
   background: linear-gradient(180deg, #22171bd9, #251219a6 50%, #38131fc4),
     url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat #2d171e;
@@ -352,7 +352,7 @@ body.arena-table-page .shared-playmat .player-field {
 .arena-table-page .shared-playmat .arena-mat .free-table {min-height: 26px}
 .arena-table-page .shared-playmat .arena-mat .free-table.manual-drop {min-height: 112px}
 .arena-table-page .shared-playmat .arena-dock {margin: 0 auto; padding: 3px 0; gap: 8px}
-.arena-table-page .shared-playmat .arena-dock .zone-label {font-size: 9px; min-height: 23px; margin-bottom: 3px}
+.arena-table-page .shared-playmat .arena-dock .zone-label {font-size: clamp(7px, 2.1vw, 9px); height: 23px; min-height: 23px; margin-bottom: 3px; white-space: nowrap; overflow-wrap: normal; letter-spacing: .2px}
 .arena-table-page .shared-playmat .arena-dock :is(.empty-cover, .starting-slot > .empty.pile-cover) {
   background: #180e1424; border: 1.5px solid #ecd6dd70; border-radius: 6px;
   box-shadow: inset 0 0 0 1px #110b1040, 0 1px 0 #f3d8df14;
@@ -676,6 +676,7 @@ body.arena-table-page .turn-bar>.arena-fullscreen-toggle{font-size:0!important;m
 .matchup-self{bottom:10%;animation:matchup-right .55s .12s cubic-bezier(.2,.8,.25,1) both}
 .matchup-self::before{background:linear-gradient(110deg,#19191c,#302326 50%,#151719);transform:rotate(3deg)}
 .matchup-self::after{background:#69303b;transform:rotate(5deg)}
+.matchup-banner > *{flex-shrink:0}
 .matchup-banner img{width:clamp(64px,12vw,94px);height:clamp(64px,12vw,94px);border-radius:50%;object-fit:cover;border:2px solid #e9d8d9;box-shadow:0 0 0 4px #1b111780,0 5px 20px #0005}
 .matchup-banner strong{font-size:clamp(19px,4vw,30px);max-width:90%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 2px 4px #000}
 .matchup-banner span{font-size:11px;text-transform:uppercase;letter-spacing:1.6px;color:#ddd}
@@ -703,7 +704,14 @@ body.arena-table-page .turn-bar>.arena-fullscreen-toggle{font-size:0!important;m
 .coin-result{min-height:2.8em;margin:0;max-width:100%;font-size:clamp(13px,3.5vw,17px);line-height:1.4;color:#ffda94;overflow-wrap:anywhere}
 @keyframes arena-coin-spin{from{transform:rotateX(0deg)}to{transform:rotateX(var(--coin-end))}}
 @keyframes arena-coin-toss{0%{transform:translateY(14px) scale(.82)}35%{transform:translateY(-28px) scale(1.08)}82%{transform:translateY(0) scale(1)}90%{transform:translateY(-5px)}100%{transform:none}}
-@media(max-height:480px){.matchup-coin-phase .matchup-banner{width:28%;height:65%;top:15%;bottom:auto;right:auto;left:1%}.matchup-coin-phase .matchup-self{left:auto;right:1%}.matchup-coin{inset:4% 29% 10%;gap:3px}.coin-launch{width:clamp(110px,40vmin,168px);height:clamp(110px,40vmin,168px)}.matchup-coin-phase .matchup-banner strong{font-size:17px}.matchup-coin-phase .matchup-banner span{font-size:10px}.matchup-coin h2{font-size:18px}.coin-result{font-size:13px}}
+@media(max-height:480px){
+  #arena-matchup:not(.matchup-coin-phase) .matchup-banner{left:1%;right:auto;top:12%;bottom:auto;width:42%;height:70%}
+  #arena-matchup:not(.matchup-coin-phase) .matchup-self{left:auto;right:1%}
+  #arena-matchup:not(.matchup-coin-phase) .matchup-banner img{width:clamp(54px,20vh,78px);height:clamp(54px,20vh,78px)}
+  #arena-matchup:not(.matchup-coin-phase) .matchup-banner strong{font-size:clamp(16px,2.5vw,24px)}
+  #arena-matchup:not(.matchup-coin-phase) .matchup-vs{font-size:62px}
+  .matchup-coin-phase .matchup-banner{width:28%;height:65%;top:15%;bottom:auto;right:auto;left:1%}.matchup-coin-phase .matchup-self{left:auto;right:1%}.matchup-coin{inset:4% 29% 10%;gap:3px}.coin-launch{width:clamp(110px,40vmin,168px);height:clamp(110px,40vmin,168px)}.matchup-coin-phase .matchup-banner strong{font-size:17px}.matchup-coin-phase .matchup-banner span{font-size:10px}.matchup-coin h2{font-size:18px}.coin-result{font-size:13px}
+}
 @keyframes matchup-left{from{transform:translateX(-110%);opacity:0}to{transform:none;opacity:1}}
 @keyframes matchup-right{from{transform:translateX(110%);opacity:0}to{transform:none;opacity:1}}
 @keyframes matchup-vs{from{transform:scale(1.7);opacity:0}to{transform:scale(1);opacity:1}}

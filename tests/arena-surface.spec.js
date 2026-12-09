@@ -15,7 +15,10 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   for(const banner of await intro.locator('.matchup-banner').all()){
     expect(await banner.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('navigation-title-v2-mask.svg');
   }
-  await intro.screenshot({path:testInfo.outputPath(`matchup-brush-${viewport.width}.png`)});
+  await intro.screenshot({path:testInfo.outputPath(`matchup-brush-${viewport.width}.png`),animations:'disabled'});
+  for(const name of await intro.locator('.matchup-banner strong').all()){
+    expect(await name.evaluate(el=>el.clientHeight>=parseFloat(getComputedStyle(el).fontSize))).toBe(true);
+  }
   await page.locator('.matchup-skip').click();await page.clock.resume();
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
   const mat=page.locator('.shared-playmat'),hand=page.locator('#hand');
@@ -47,7 +50,7 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
   await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();await page.locator('.matchup-skip').click();
   await page.evaluate(async()=>{
     const {act}=await import('/game.js');const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));
-    act(saved.game,0,{type:'draw',count:21});sessionStorage.setItem(key,JSON.stringify(saved));
+    for(let i=0;i<7;i++)act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));
   });
   await page.reload();const hand=page.locator('#hand'),cards=hand.locator('.card');await expect(cards).toHaveCount(24);
   await hand.scrollIntoViewIfNeeded();

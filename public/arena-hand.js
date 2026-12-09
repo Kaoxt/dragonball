@@ -74,8 +74,8 @@ export function setupArenaHand(hand) {
     width = hand.clientWidth;
     originDirty = true;
     cardWidth = slots[0]?.offsetWidth || 0;
-    // offsetLeft stays independent of the raised card's transform. Use the
-    // fractional layout width for the overlap stride to avoid cumulative drift.
+    // Measure the untransformed slots only when layout changes. Preserve the
+    // fractional overlap stride to avoid cumulative drift across a large hand.
     const first = slots[0]?.getBoundingClientRect();
     stride = slots.length > 1 ? slots[1].getBoundingClientRect().left - first.left : 0;
     centerOn(index);
