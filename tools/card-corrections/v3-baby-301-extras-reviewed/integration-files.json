@@ -257,5 +257,12 @@
     "after_sha256": "fadfeb03c34e34a4ec2d5ff46cf1e6c98cb079f9b60ed70df687a93ffc60a096",
     "before_file": "tools/card-corrections/v3-baby-301-extras-reviewed/history/865bda4fb23eddd5e18a88f279b595e18cbcc22a5eccd4ef4c792cb8399215a1.raw",
     "before_encoding": "raw"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "fb15fd266206687b3a7e7d4c5faac0adca974c74d2efa42620b5d9ee4c618927",
+    "after_sha256": "3fbdd5128a0236c854675c3ab49ac1ac5046de4e752374b2ede1e1132aaa5d77",
+    "before_file": "tools/card-corrections/v3-baby-301-extras-reviewed/history/fb15fd266206687b3a7e7d4c5faac0adca974c74d2efa42620b5d9ee4c618927.raw",
+    "before_encoding": "raw"
   }
 ]
