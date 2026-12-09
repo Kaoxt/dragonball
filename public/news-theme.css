@@ -12,7 +12,10 @@
   }
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
-  html[data-site-variant=v3] body .site-header nav>a[aria-current=page] {box-shadow:inset 0 -3px var(--news-red);border-radius:0}
+  html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {position:relative;border-radius:0;box-shadow:none;background:transparent}
+  html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:22px;width:auto;filter:none;transform:none}
+  html[data-site-variant=v3] body .site-header #site-navigation>a:is([aria-current=page],:hover,:focus-visible):has(.nav-wordmark)::after {content:"";position:absolute;bottom:0;left:9px;right:9px;height:4px;background:var(--news-red)}
+  html[data-site-variant=v3] body .site-header #site-navigation>a:focus-visible {outline:2px solid #fff;outline-offset:2px}
   html[data-site-variant=v3] body.home-page:not(.news-detail-page)::before {
     background:linear-gradient(#1c1e22da,#1c1e22da),white url('/assets/legends-x-background.webp') center/cover no-repeat;
     background-blend-mode:normal,difference;
@@ -28,7 +31,7 @@
   .latest-heading h2 {margin:0;line-height:0}
   .latest-heading h2 img {display:inline-block;width:clamp(215px,35vw,468px);max-width:96%;height:auto}
   .latest-heading a,.latest-archive-heading a {display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-style:italic;color:white;text-decoration:none}
-  .latest-heading a span,.latest-arena-action span {font:800 1.5em/1 sans-serif}
+  .latest-heading a span {font:800 1.5em/1 sans-serif}
   .latest-heading a:hover,.latest-archive-heading a:hover {text-decoration:underline}
   .latest-carousel {display:grid;grid-template-columns:40px minmax(0,1fr) 40px;gap:0 clamp(6px,1.2vw,14px);align-items:center}
   .latest-track {grid-column:2;grid-row:1;display:flex;position:relative;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
@@ -39,15 +42,13 @@
   .latest-story img {display:block;width:100%;height:auto;aspect-ratio:1.72;object-fit:cover;object-position:center 50%;border-bottom:1px solid var(--news-line)}
   .latest-story h3,.latest-tiles strong,.latest-arena h2,.latest-hub h2,.latest-archive-heading h2 {font-family:var(--font-ui),sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.035em;line-height:1.12}
   .latest-story h3 {font-size:clamp(18px,2.1vw,30px);margin:16px 12px}
-  .latest-read,.latest-arena-action,.latest-more {position:relative;isolation:isolate;display:inline-grid;place-items:center;box-sizing:border-box;min-height:44px;padding:8px 24px;clip-path:var(--news-cut);background:var(--news-red);font:italic 700 1rem/1.2 var(--font-ui),sans-serif;color:white}
+  .latest-read,.latest-more {position:relative;isolation:isolate;display:inline-grid;place-items:center;box-sizing:border-box;min-height:44px;padding:8px 24px;clip-path:var(--news-cut);background:var(--news-red);font:italic 700 1rem/1.2 var(--font-ui),sans-serif;color:white}
   .latest-read {margin:auto 0 0}
-  .latest-read::before,.latest-read::after {content:'';position:absolute;z-index:-1;clip-path:var(--news-cut)}
-  .latest-read::before {inset:0 3px 3px 0;background:#c2c6c9}
-  .latest-read::after {inset:1px 4px 4px 1px;background:#101114}
+  .latest-read::before {content:'';position:absolute;inset:0 3px 3px 0;z-index:-1;background:#101114;clip-path:var(--news-cut)}
   .latest-story:hover,.latest-tiles>a:hover {color:white;background:#c2c6ca}
   .latest-story:focus-visible,.latest-tiles>a:focus-visible {background:#fff;outline:0}
   .latest-story:focus-visible h3,.latest-tiles>a:focus-visible strong {text-decoration:underline}
-  .latest-story:is(:focus-visible,:hover) .latest-read::after {background:#292a30}
+  .latest-story:is(:focus-visible,:hover) .latest-read::before {background:#292a30}
   html[data-site-variant=v3] .home-page .latest-carousel :is(.latest-prev,.latest-next) {grid-row:1;display:grid;place-items:center;width:100%;height:52px;min-width:0;padding:0;border:1px solid var(--news-line);border-radius:0;background:#14171ae6;box-shadow:none;color:white;font:700 34px/1 sans-serif}
   .latest-prev {grid-column:1}
   .latest-next {grid-column:3}
@@ -59,8 +60,18 @@
   .latest-arena h2 {font-size:clamp(32px,4.4vw,64px);margin:0 0 10px}
   .latest-arena p {color:#e3e5e8;margin:0 0 16px;line-height:1.5}
   .latest-arena img {width:100%;height:auto}
-  .latest-arena-action {display:inline-flex;gap:10px;align-items:center;background:#ffba16;color:#111;text-decoration:none}
-  .latest-arena-action:hover,.latest-arena-action:focus-visible {background:#ffda6b;color:#111}
+  html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link {
+    --arena-cut:polygon(15px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 15px),calc(100% - 15px) 100%,9px 100%,0 calc(100% - 9px),0 15px);
+    --arena-face:linear-gradient(175deg,#ffd344 0%,#ffbf17 55%,#f3a800 100%);
+    position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.65em;
+    min-height:50px;box-sizing:border-box;padding:10px 22px;clip-path:var(--arena-cut);
+    background:#ffe584;color:#100d06;text-decoration:none;text-shadow:none;
+    font:italic 800 clamp(18px,1.6vw,24px)/1.15 var(--font-ui),sans-serif;
+  }
+  .latest-arena-action::before {content:"";position:absolute;inset:2px;z-index:-1;background:var(--arena-face);clip-path:var(--arena-cut)}
+  .latest-arena-action span {width:.42em;height:.42em;border:solid currentColor;border-width:.15em .15em 0 0;transform:rotate(45deg);line-height:0;text-indent:-9999px;overflow:hidden}
+  html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:hover {--arena-face:linear-gradient(175deg,#ffe477,#ffc62c);color:#100d06}
+  html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:focus-visible {outline:3px solid #15100b;outline-offset:-6px;color:#100d06}
   .latest-hub h2 {display:flex;align-items:center;justify-content:center;gap:16px;margin:30px 0 20px;font-size:clamp(26px,3vw,44px);text-align:center}
   .latest-hub h2::before,.latest-hub h2::after {content:'';height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--news-red))}
   .latest-hub h2::after {transform:scaleX(-1)}
@@ -80,8 +91,9 @@
     html[data-site-variant=v3] body .site-header {height:64px;justify-content:flex-start;gap:clamp(20px,5vw,80px)}
     html[data-site-variant=v3] body .site-header .brand-logo {width:152px;height:52px}
     html[data-site-variant=v3] body .site-header nav {flex:1;justify-content:space-evenly}
-    html[data-site-variant=v3] body .site-header .nav-wordmark {height:17px}
-    html[data-site-variant=v3] body .site-header nav>a {padding-inline:8px}
+    html[data-site-variant=v3] body .site-header .brand {padding-right:clamp(16px,2vw,32px);border-right:1px solid #686a6e}
+    html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {min-height:48px;padding-inline:clamp(6px,.85vw,14px)}
+    html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:clamp(18px,1.85vw,28px)}
   }
   @media(max-width:620px) {
     html[data-site-variant=v3] body.home-page main {padding-inline:12px}
