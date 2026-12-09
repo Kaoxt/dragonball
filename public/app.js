@@ -1,6 +1,6 @@
 import {setupMatchup} from './arena-matchup.js?v=20261208-coin-flip';
 import {arenaAvatar, DEFAULT_AVATAR} from './arena-identity.js';
-import {scouterHTML} from './arena-scouter.js';
+import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
 import {setupTablePowerChoices} from './arena-powers.js?v=20261206-card-effects';
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
@@ -17,7 +17,7 @@ import { setupBattleLog } from './arena-battle-log.js?v=20261204-collapsible';
 import { setupArenaFullscreen } from './arena-fullscreen.js';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261206-card-effects';
-import { setupArenaHand } from './arena-hand.js?v=20261206-touch-preview';
+import { setupArenaHand } from './arena-hand.js?v=20261209-hand-motion';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog();
@@ -443,8 +443,9 @@ function renderInspector() {
   const scouter = $('card-zoom-scouter');
   if(scouter)scouter.innerHTML=!hidden&&isCurrent&&(zone==='mp'||zone==='allies')?scouterHTML(c,zone==='mp'?game.players[owner].stages:c.stages):'';
   const image = $('card-zoom-image');
-  // Share the card face's size and 3D transform, excluding the stage's padding.
-  if(scouter)image.closest?.('.card-face')?.append(scouter);
+  // Follow the card's tilt while keeping the right-hand pointer outside its
+  // clipped artwork face. The physical card and foil keep their own clipping.
+  if(scouter)image.closest?.('.card-object')?.append(scouter);
   const source = hidden ? '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1' : c.image;
   $('card-zoom-art').hidden = !source;
   $('card-zoom-placeholder').hidden = !!source;

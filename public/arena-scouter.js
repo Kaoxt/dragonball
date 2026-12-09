@@ -12,5 +12,5 @@ export function scouterPosition(card, stages) {
 export function scouterHTML(card, stages) {
   const row = scouterPosition(card, stages);
   if (!row) return '';
-  return `<svg class="personality-scouter" viewBox="0 0 100 100" preserveAspectRatio="none" role="img" aria-label="Scouter: ${stages} stages above zero, power ${row.value.toLocaleString()}"><rect x="76.4" y="${row.top-row.height/2}" width="21.6" height="${row.height}" rx="0.3" fill="#69fc5450" stroke="#b1ff9a" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M71 ${row.top-2} L75 ${row.top} L71 ${row.top+2}Z" fill="#b1ff9a"/></svg>`;
+  return `<svg class="personality-scouter" viewBox="0 0 100 100" preserveAspectRatio="none" role="img" aria-label="Scouter: ${stages} stages above zero, power ${row.value.toLocaleString()}"><rect class="scouter-row" x="77" y="${row.top-row.height/2}" width="21" height="${row.height}" rx="0.3" fill="#69fc5426" stroke="#b1ff9a" stroke-width="0.65" vector-effect="non-scaling-stroke"/><path class="scouter-pointer" d="M108 ${row.top-2.2} L103 ${row.top} L108 ${row.top+2.2}Z" fill="#b1ff9a" stroke="#15271b" stroke-width="0.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>`;
 }

@@ -25,6 +25,12 @@ jobs:
             /public/assets/default-avatar-dragonball.webp
             /public/assets/fonts/db-ocg-navigation.ttf
             /public/assets/navigation-title-v2-mask.svg
+            /public/assets/crimson-shatter-playmat.webp
+            /public/assets/dragon-ball-online-card-back.webp
+            /public/assets/dragon-ball-online-logo.webp
+            /public/assets/nav-*-refined.svg
+            /public/assets/fonts/google-sans-*.woff2
+            /public/assets/fonts/jetbrains-sans-*.woff2
             /tests/
             /package.json
             /package-lock.json
@@ -34,7 +40,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium firefox
       - run: npx playwright test --config tests/arena-damage.config.js
       - uses: actions/upload-artifact@v4
         if: always()
