@@ -21,12 +21,47 @@ jobs:
           sparse-checkout: |
             /public/
             !/public/assets/
+            /public/assets/cards/saiyan-006-red-lunge-punch.webp
+            /public/assets/cards/saiyan-007-red-reverse-punch.webp
+            /public/assets/cards/frieza-004-red-energy-suspension.webp
+            /public/assets/cards/frieza-005-red-energy-disk.webp
+            /public/assets/cards/frieza-006-red-energy-disk-blasting.webp
+            /public/assets/cards/frieza-p9-red-blocking-hand.webp
+            /public/assets/cards/frieza-014-gokus-righteous-force.webp
+            /public/assets/cards/frieza-085-straining-outburst-move.webp
+            /public/assets/cards/frieza-013-empowerment.webp
+            /public/assets/cards/frieza-019-powerful-followers.webp
+            /public/assets/cards/frieza-065-red-energy-defense-drill.webp
+            /public/assets/cards/frieza-069-red-phasing-drill.webp
+            /public/assets/cards/frieza-073-red-implosion-drill.webp
+            /public/assets/cards/cell-091-tien-s-tri-beam.webp
+            /public/assets/cards/trunks-137-nail-combat-drill.webp
+            /public/assets/cards/trunks-025-namek-dragon-ball-1.webp
+            /public/assets/cards/android-008-gravity-chamber.webp
+            /public/assets/cards/android-007-blasted-land.webp
+            /public/assets/cards/trunks-154-krillin.webp
+            /public/assets/cards/frieza-030-time-is-a-warriors-tool.webp
+            /public/assets/cards/saiyan-158-goku.webp
+            /public/assets/cards/saiyan-159-goku.webp
+            /public/assets/cards/saiyan-160-goku.webp
+            /public/assets/cards/saiyan-0P1-goku-silver-variant.webp
+            /public/assets/cards/saiyan-173-vegeta.webp
+            /public/assets/cards/saiyan-174-vegeta.webp
+            /public/assets/cards/saiyan-175-vegeta.webp
+            /public/assets/cards/saiyan-0P3-vegeta-silver-variant.webp
+            /public/assets/cards/trunks-144-red-style-mastery.webp
+            /public/assets/cards/majin-buu-153-master-roshi-sensei.webp
+            /public/assets/cards/world-games-140-north-kai-sensei.webp
             /public/assets/arena-coin.webp
             /public/assets/default-avatar-dragonball.webp
             /public/assets/fonts/db-ocg-navigation.ttf
             /public/assets/fonts/db-ocg-personality-numbers.ttf
+            /public/assets/fonts/play-bold.ttf
             /public/assets/navigation-title-v2-mask.svg
             /public/assets/crimson-shatter-playmat.webp
+            /public/assets/burnt-orange-playmat.webp
+            /public/assets/panel-worn-v2.webp
+            /public/assets/power-panel-graphite-v2.svg
             /public/assets/dragon-ball-online-card-back.webp
             /public/assets/dragon-ball-online-logo.webp
             /public/assets/nav-*-refined.svg

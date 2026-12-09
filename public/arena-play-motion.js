@@ -32,7 +32,9 @@ export function capturePlayMotion(game, seat, imageFor = card => card.image) {
   lastVersion = play.version;
   const card = cardsAt(play)?.find(c => c.uid === play.uid);
   if (!areas[play.to] || !card?.name || card.faceDown) return null;
-  return {play:{...play}, name:card.name, image:imageFor(card), player:game.players[play.owner].name, mine:play.owner === seat};
+  const from = cardNode(play.owner,play.from,play.uid);
+  const origin = from?.getBoundingClientRect();
+  return {origin:visible(origin) ? {left:origin.left,top:origin.top,width:origin.width,height:origin.height} : null, play:{...play}, name:card.name, image:imageFor(card), player:game.players[play.owner].name, mine:play.owner === seat};
 }
 
 function syncDestinations() {
@@ -96,7 +98,7 @@ function flyToDestination(state) {
   const x = end.left-start.left, y = end.top-start.top, sx = end.width/start.width, sy = end.height/start.height;
   const animation = ghost.animate([
     {transform:'translate(0,0) scale(1)',opacity:1},
-    {transform:`translate(${x*.55}px,${y*.55-18}px) scale(${1+(sx-1)*.55},${1+(sy-1)*.55}) rotate(-3deg)`,opacity:1,offset:.48},
+    {transform:`translate(${x*.55}px,${y*.55-18}px) scale(${1+(sx-1)*.55},${1+(sy-1)*.55})`,opacity:1,offset:.48},
     {transform:`translate(${x}px,${y-2}px) scale(${sx*1.04},${sy*1.04})`,opacity:1,offset:.86},
     {transform:`translate(${x}px,${y}px) scale(${sx},${sy})`,opacity:1}
   ],{duration:380,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});
@@ -130,28 +132,16 @@ function showNext() {
     if (active !== state || state.holding) return;
     state.holding = true; clearTimeout(state.timer);
     state.sounds.push(motion.sound?.('reveal'));
-    if (cue && !reduced()) {
-      overlay.classList.add('is-revealing');
-    } else if (!reduced() && panel.animate) {
-      const back = $('arena-play-reveal-back');
-      if (back && image.naturalWidth) {
-        const rect = image.getBoundingClientRect();
-        back.classList.toggle('is-landscape', rect.width > rect.height);
-        Object.assign(back.style,{left:`${rect.left}px`,top:`${rect.top}px`,width:`${rect.width}px`,height:`${rect.height}px`});
-        back.hidden = false;
-        state.backAnimation = back.animate([
-          {transform:'perspective(1200px) translateY(24px) rotateZ(-4deg) rotateY(0deg) scale(.82)'},
-          {transform:'perspective(1200px) translateY(-6px) rotateZ(1deg) rotateY(98deg) scale(1.03)',offset:.48},
-          {transform:'perspective(1200px) translateY(0) rotateZ(0deg) rotateY(180deg) scale(1)'}
-        ],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)',fill:'forwards'});
-        state.backAnimation.onfinish = () => { if (active === state) back.hidden = true; };
-      }
+    if (!reduced() && panel.animate) {
+      const rect = panel.getBoundingClientRect(), origin = motion.origin;
+      const dx = origin ? origin.left + origin.width/2 - rect.left - rect.width/2 : 0;
+      const dy = origin ? origin.top + origin.height/2 - rect.top - rect.height/2 : (motion.mine ? 90 : -90);
+      const scale = origin ? Math.min(.8, Math.max(.2, origin.height/rect.height)) : .72;
       state.animation = panel.animate([
-        {transform:'perspective(1200px) translateY(24px) rotateZ(-4deg) rotateY(-180deg) scale(.82)',opacity:1},
-        {transform:'perspective(1200px) translateY(-6px) rotateZ(1deg) rotateY(-82deg) scale(1.03)',opacity:1,offset:.48},
-        {transform:'perspective(1200px) translateY(-2px) rotateZ(0deg) rotateY(0deg) scale(1.02)',opacity:1,offset:.85},
-        {transform:'perspective(1200px) translateY(0) rotateZ(0deg) rotateY(0deg) scale(1)',opacity:1}
-      ],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)'});
+        {transform:`translate(${dx}px,${dy}px) scale(${scale})`,opacity:.3},
+        {transform:'translate(0,-6px) scale(1.025)',opacity:1,offset:.78},
+        {transform:'translate(0,0) scale(1)',opacity:1}
+      ],{duration:380,easing:'cubic-bezier(.18,.7,.22,1)'});
       overlay.classList.add('is-revealing');
     }
     state.timer = setTimeout(() => flyToDestination(state), cue ? 1650 : 2200);

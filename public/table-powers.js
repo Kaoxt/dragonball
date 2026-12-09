@@ -1,5 +1,5 @@
 import {cardRules} from './card-rules.js';
-import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261206-card-effects';
+import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261209-availability';
 import {
   catalog
 } from './cards/catalog.js';
@@ -1039,6 +1039,17 @@ function printedCost(c) {
   const m = cardRules(c).match(/(?:physical|energy) attack costing (\d+) (?:power )?stages?/i);
   return m ? Number(m[1]) : 0;
 }
+// Shared with the read-only availability view. Orange's optional discount counts
+// as an available payment route; the actual choice remains with the player.
+export function attackStageCost(g, seat, c, actor, energy, orangeDiscount = false) {
+  const p = g.players[seat], id = activeMastery(g, seat), base = printedCost(c);
+  let cost = base;
+  if (id === 'trunks-146-orange-style-mastery' && energy &&
+      (data(c).style === 'Orange' || actor === mp(p) && orangeDiscount)) cost = Math.max(Math.min(base, 1), base - 1);
+  if (id === 'baby-197-blue-destruction-mastery' && energy && data(c).style === 'Blue') cost = Math.max(0, base - 1);
+  if (energy && p.zones.drills.some(c => !c.faceDown && c.id === 'frieza-072-black-energy-stamina-drill')) cost = 1;
+  return cost;
+}
 export function prepareAttackPowers(g, seat, attack, c) {
   g.combatStarted = true;
   g.combatPasses = 0;
@@ -1095,8 +1106,7 @@ function setupAttack(g, job) {
       if (attack.orangeChoice === 'cost') cost = Math.max(Math.min(base, 1), base - 1);
     }
   }
-  if (id === 'baby-197-blue-destruction-mastery' && energy && s === 'Blue') cost = Math.max(0, base - 1);
-  if(energy&&p.zones.drills.some(c=>!c.faceDown&&c.id==='frieza-072-black-energy-stamina-drill'))cost=1;
+  cost = attackStageCost(g, seat, job.source, actor, energy, attack.orangeChoice === 'cost');
   once(job, 'cost', () => {
     const available = actor === mp(p) ? p.stages : actor.stages;
     require(available >= cost, 'Not enough power stages to pay this attack’s cost.');

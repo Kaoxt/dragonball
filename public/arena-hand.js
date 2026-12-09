@@ -12,7 +12,7 @@ export function setupArenaHand(hand) {
     const center = position();
     paintedScroll = hand.scrollLeft;
     centerIndex = Math.round(center);
-    const peak = previewIndex < 0 ? center : previewIndex;
+    const peak = previewIndex;
     const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
     hand.toggleAttribute('data-hand-fits', slots.length > 0 && furthestCenter + cardWidth / 2 <= width / 2 + 1);
     // The scroll container clips distant cards. Only promote and paint the
@@ -23,11 +23,11 @@ export function setupArenaHand(hand) {
       if (slot.hasAttribute('data-hand-near') !== near) slot.toggleAttribute('data-hand-near', near);
       if (!near) continue;
       const distance = Math.max(-2.6, Math.min(2.6, i - center));
-      const lift = Math.max(0, 1 - Math.abs(i - peak));
+      const lift = peak < 0 ? 0 : Math.max(0, 1 - Math.abs(i - peak));
       const turn = (distance * 5 * (1 - lift)).toFixed(2);
-      const y = (Math.abs(distance) * 3.5 - lift * 4).toFixed(2);
+      const y = (12 + Math.abs(distance) * 3.5 - lift * 24).toFixed(2);
       const transform = `translate3d(0,${y}px,0) rotate(${turn}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
-      const zIndex = String(100 + Math.round(lift * 100) - Math.round(Math.abs(distance) * 8));
+      const zIndex = String(100 + i + Math.round(lift * slots.length));
       const previous = painted.get(slot);
       if (previous?.transform !== transform) slot.firstElementChild.style.transform = transform;
       if (previous?.zIndex !== zIndex) slot.style.zIndex = zIndex;
@@ -61,7 +61,9 @@ export function setupArenaHand(hand) {
     }
     const offset = clientX - handLeft - width / 2;
     const index = stride ? Math.round(position() + offset / stride) : 0;
-    preview(Math.min(slots.length - 1, Math.max(0, index)));
+    const target = Math.min(slots.length - 1, Math.max(0, index));
+    preview(target);
+    return slots[target]?.firstElementChild;
   }
 
   function centerOn(index) {
@@ -131,17 +133,17 @@ export function setupArenaHand(hand) {
     event.preventDefault();
     const target = Math.max(0, Math.min(slots.length - 1, to));
     slots[target].firstElementChild.focus({preventScroll: true});
-    centerOn(target);
+    centerOn(target); preview(target);
   });
   hand.addEventListener('focusin', event => {
     if (!event.target.matches('button:focus-visible')) return;
     const index = slots.indexOf(event.target.closest('.hand-slot'));
-    if (index >= 0) centerOn(index);
+    if (index >= 0) { centerOn(index); preview(index); }
   });
 
   function render(cards, owner, cardHTML) {
     const markup = cards.map(card => '<div class="hand-slot">' + cardHTML(card, owner, 'hand') + '</div>').join('')
-      || '<p class="empty">No opening hand. Draw three when the game reaches your Draw Step.</p>';
+      || '<p class="empty" aria-label="Your hand is empty"></p>';
     const sameSeat = hand.dataset.owner === String(owner);
     if (sameSeat && markup === lastMarkup) return;
     const index = Math.round(position());
