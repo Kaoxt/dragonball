@@ -1,7 +1,7 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261206-card-effects';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261209-availability';
 import {cardRules,compileCard} from './card-rules.js';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {cardDamageModifiers,ballEffect} from './card-effects.js?v=20261206-card-effects';
+import {cardDamageModifiers,ballEffect} from './card-effects.js?v=20261209-availability';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';

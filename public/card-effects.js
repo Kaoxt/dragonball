@@ -2,7 +2,7 @@ import { cardData, cardRules, cardName, compileCard } from './card-rules.js';
 import { cardPlayPlan } from './card-play.js?v=20261206-card-effects';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261206-card-effects';
+import { choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
@@ -68,7 +68,7 @@ export function takeAllyControl(g,seat,c) {
   note(g,{owner:seat,source:source(c,'allies')},'Takes control of Combat.');
 }
 export function validateCardPlacement(g,seat,c){for(const op of compileCard(c).immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);}
-export function validateCardUse(g,seat,c,zone,{defense=false,attackType=''}={}) {
+export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',preview=false}={}) {
   const p=g.players[seat], program=compileCard(c);
   if(!defense&&attackType&&g.combatSequence!==undefined&&p.cardEffects?.forbiddenSequence===g.combatSequence)require(p.cardEffects.forbiddenAttack!==attackType,'This card effect prevents '+attackType+' attacks during this Attack Phase.');
   for(const op of program.immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);
@@ -78,7 +78,9 @@ export function validateCardUse(g,seat,c,zone,{defense=false,attackType=''}={}) 
     if(zone==='mp')require(c.uid===mp(p).uid&&controlledPersonality(g,seat).uid===c.uid,'Use the Personality currently controlling Combat.');
     if(zone==='allies') {
       if(controlledPersonality(g,seat).uid!==c.uid) {
-        require(!defense,'Only the Ally controlling Combat can use this defensive power.');takeAllyControl(g,seat,c);
+        require(!defense,'Only the Ally controlling Combat can use this defensive power.');
+        require(!allyControlPlan(g,seat,c),allyControlPlan(g,seat,c));
+        if(!preview)takeAllyControl(g,seat,c);
       }
     }
   }

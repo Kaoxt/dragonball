@@ -1,5 +1,6 @@
-import {arenaAvatar, DEFAULT_AVATAR} from './arena-identity.js';
-export function setupMatchup() {
+import {characterHTML} from './arena-character.js?v=20261209-character-hud';
+import {DEFAULT_AVATAR} from './arena-identity.js';
+export function setupMatchup(imageFor) {
   const dialog = document.createElement('dialog');
   dialog.id = 'arena-matchup';
   dialog.setAttribute('aria-label', 'Matchup');
@@ -34,14 +35,13 @@ export function setupMatchup() {
         const player = game.players[owner];
         const banner = document.createElement('div');
         banner.className = 'matchup-banner ' + (owner === seat ? 'matchup-self' : 'matchup-opponent');
-        const avatar = document.createElement('img');
-        avatar.src = arenaAvatar(player.avatarUrl); avatar.alt = ''; avatar.referrerPolicy = 'no-referrer';
-        avatar.onerror = () => { avatar.onerror = null; avatar.src = DEFAULT_AVATAR; };
+        const portrait = document.createElement('div'); portrait.className = 'matchup-portrait'; portrait.innerHTML = characterHTML(player,imageFor);
+        const avatar = portrait.querySelector('img'); avatar.onerror = () => { avatar.onerror = null; avatar.src = DEFAULT_AVATAR; avatar.closest('.character-avatar').classList.add('character-fallback'); };
         const name = document.createElement('strong'); name.textContent = player.name;
         const first = document.createElement('span');
         first.textContent = coin ? (owner === 0 ? 'Heads' : 'Tails') : (owner === game.turn ? 'Going first' : 'Going second');
         labels[owner] = first;
-        banner.append(avatar, name, first); dialog.append(banner);
+        banner.append(portrait, name, first); dialog.append(banner);
       }
       const versus = document.createElement('b'); versus.className = 'matchup-vs'; versus.textContent = 'VS';
       const skip = document.createElement('button'); skip.type = 'button'; skip.className = 'matchup-skip'; skip.textContent = 'Continue';
