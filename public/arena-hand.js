@@ -1,6 +1,6 @@
 export function setupArenaHand(hand) {
   let slots = [], stride = 0, width = 0, cardWidth = 0, centerIndex = 0, frame = 0, previewIndex = -1, lastMarkup;
-  let handLeft = 0, originDirty = true, scrollTimer = 0;
+  let handLeft = 0, originDirty = true, scrollTimer = 0, paintedScroll = -1;
   const painted = new WeakMap();
 
   function position() {
@@ -10,6 +10,7 @@ export function setupArenaHand(hand) {
   function paint() {
     frame = 0;
     const center = position();
+    paintedScroll = hand.scrollLeft;
     centerIndex = Math.round(center);
     const peak = previewIndex < 0 ? center : previewIndex;
     const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
@@ -90,7 +91,12 @@ export function setupArenaHand(hand) {
     clearTimeout(scrollTimer);
     scrollTimer = setTimeout(() => hand.classList.remove('is-scrolling'), 140);
   }
-  hand.addEventListener('scroll', () => { previewIndex = -1; scrolling(); schedulePaint(); }, {passive: true});
+  hand.addEventListener('scroll', () => {
+    // Firefox can deliver a queued scroll after the mouse has already previewed
+    // a card at that offset. Keep that newer preview; clear it for fresh motion.
+    if (hand.scrollLeft !== paintedScroll) previewIndex = -1;
+    scrolling(); schedulePaint();
+  }, {passive: true});
   // Refresh the hit-test origin on entry or document movement, not after each
   // transform write. Touch previews still update immediately at card boundaries.
   hand.addEventListener('pointerenter', () => { originDirty = true; }, {passive: true});
