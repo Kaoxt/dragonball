@@ -48,6 +48,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
 test('desktop hover, fine wheel, keyboard and large hands stay responsive without playing cards',async({page})=>{
   await page.setViewportSize({width:1440,height:900});await page.emulateMedia({reducedMotion:'reduce'});
   await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();await page.locator('.matchup-skip').click();
+  await expect(page.locator('#hand .card')).toHaveCount(3);
   await page.evaluate(async()=>{
     const {act}=await import('/game.js');const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));
     for(let i=0;i<7;i++)act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));
@@ -67,4 +68,62 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
   await page.keyboard.press('End');await expect(cards.last()).toBeFocused();
   await expect.poll(()=>cards.last().evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
   await expect(page.locator('#card-zoom')).toBeHidden();await expect(page.locator('#arena-play-target')).toBeHidden();await expect(cards).toHaveCount(24);
+});
+
+for(const viewport of [{width:320,height:740},{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
+test(`deliberate play target, compact log and controls at ${viewport.width}px`,async({page},testInfo)=>{
+  await page.setViewportSize(viewport);await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();await page.locator('.matchup-skip').click();
+  await expect(page.locator('#hand .card')).toHaveCount(3);
+  await expect(page.locator('#turn-bar')).toContainText('Planning');
+  await page.evaluate(async()=>{
+    const {catalog}=await import('/cards/catalog.js'), key='score-arena-session-v1', saved=JSON.parse(sessionStorage.getItem(key));
+    saved.game.players[0].zones.hand=Array.from({length:3},()=>({...catalog.find(c=>c.id==='frieza-013-empowerment'),uid:crypto.randomUUID()}));
+    sessionStorage.setItem(key,JSON.stringify(saved));
+  });
+  await page.reload();await expect(page.locator('#hand .card')).toHaveCount(3);
+  await expect(page.locator('.player-field:not(.opponent) .player-badge #arena-anger-0 > strong')).toHaveText('0');
+  const handLabel=page.locator('.player-field:not(.opponent) .hand-size');
+  expect(await handLabel.evaluate(el=>getComputedStyle(el).color)).toBe('rgb(255, 255, 255)');
+  expect(Number(await handLabel.evaluate(el=>getComputedStyle(el).fontWeight))).toBeGreaterThanOrEqual(700);
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  const hand=page.locator('#hand'),card=hand.locator('.card').nth(1),target=page.locator('#arena-play-target');
+  const beginDrag=async()=>{
+    await hand.evaluate(el=>el.scrollIntoView({block:'end',behavior:'instant'}));
+    const r=await card.boundingBox(),x=r.x+r.width/2,y=r.y+r.height/2;
+    await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});
+    await expect(target).toBeVisible();return target.boundingBox();
+  };
+  let box=await beginDrag(),handBox=await hand.boundingBox();
+  expect(box.y+box.height).toBeLessThanOrEqual(handBox.y-12);
+  expect(box.width).toBeLessThanOrEqual(320);expect(box.height).toBeLessThanOrEqual(190);
+  expect(await target.evaluate(el=>getComputedStyle(el,'::before').animationName)).toBe('play-target-pulse');
+  await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:4});await expect(target).toHaveClass(/is-ready/);
+  await page.screenshot({path:testInfo.outputPath(`play-target-${viewport.width}.png`)});
+  await page.mouse.move(box.x+box.width/2,box.y+box.height+20,{steps:4});await expect(target).not.toHaveClass(/is-ready/);
+  await page.mouse.up();await expect(target).toBeHidden();await expect(page.locator('.drag-ghost')).toHaveCount(0);
+  await expect(hand.locator('.card')).toHaveCount(3);await expect(page.locator('#card-zoom')).toBeHidden();
+  box=await beginDrag();await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:4});await page.mouse.up();
+  await expect(hand.locator('.card')).toHaveCount(2);
+  const played=page.locator('.player-field:not(.opponent) .free-table .card');await expect(played).toHaveCount(1);
+  const playedBox=await played.boundingBox(),dock=await page.locator('.player-field:not(.opponent) .arena-dock').boundingBox();
+  expect(dock.y-playedBox.y-playedBox.height).toBeGreaterThanOrEqual(18);
+  await page.locator('#battle-log-toggle').click();
+  const row=page.locator('#log .battle-entry').filter({hasText:'played Empowerment'});
+  await expect(row).toHaveCount(1);await expect(row.locator('.battle-entry-art')).toHaveCount(1);
+  await expect(row.locator('.battle-entry-heading strong')).toHaveText('Kaoxt');
+  await page.locator('#battle-log-content').screenshot({path:testInfo.outputPath(`compact-log-${viewport.width}.png`)});
+  await page.locator('#battle-log-toggle').click();
+  await page.locator('.player-field:not(.opponent) [data-zone=mastery] .card').click();
+  const preview=page.locator('#card-zoom');await expect(preview).toBeVisible();
+  expect(await preview.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
+  const button=preview.getByRole('button',{name:'Use Mastery Power',exact:true}),b=await button.boundingBox(),d=await preview.boundingBox();
+  expect(b.width).toBeLessThan(d.width-30);expect(Math.abs(b.x+b.width/2-d.x-d.width/2)).toBeLessThan(2);
+  await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
+  await page.locator('#close-card-zoom').click();
+  const full=page.locator('#table .arena-fullscreen-toggle'),f=await full.boundingBox(),icon=await full.locator('svg').boundingBox();
+  expect(Math.abs(f.x+f.width/2-icon.x-icon.width/2)).toBeLessThan(1);
+  expect(Math.abs(f.y+f.height/2-icon.y-icon.height/2)).toBeLessThan(1);
+  await full.click();await expect(full).toHaveAttribute('aria-pressed','true');
+  await full.click();await expect(full).toHaveAttribute('aria-pressed','false');
 });

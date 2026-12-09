@@ -40,10 +40,14 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await expect(page.locator('#table .arena-fullscreen-toggle')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   if(width===1440)await page.screenshot({path:testInfo.outputPath('arena-desktop-brushes.png'),fullPage:true});
-  await page.getByRole('button',{name:'Draw',exact:true}).click();
   await page.getByRole('button',{name:'Continue',exact:true}).click();
   await page.locator('#turn-bar').getByRole('button',{name:'Power Up',exact:true}).click();
   await page.getByRole('button',{name:'Pass',exact:true}).click();
+  await expect(page.locator('#arena-turn-confirm')).toBeVisible();
+  await page.locator('[data-cancel-turn]').click();
+  await expect(page.locator('#turn-bar')).toContainText('Declare');
+  await page.getByRole('button',{name:'Pass',exact:true}).click();
+  await page.locator('[data-confirm-turn]').click();
   const choices=page.locator('#power-response input');await expect(choices).toHaveCount(3);
   await choices.nth(0).check();await choices.nth(1).check();
   await page.getByRole('button',{name:'Confirm choice',exact:true}).click();
@@ -53,6 +57,9 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await expect(page.locator('#hand .card')).toHaveCount(1);
   await page.reload();await expect(page.locator('#table')).toBeVisible();await expect(intro).toBeHidden();
   await expect(page.locator('#turn-bar')).toContainText('Turn 2');
+  await expect(page.locator('#turn-bar')).toContainText('Planning');
+  await expect(page.locator('.opponent .hand-size')).toContainText('3');
+  await expect(page.locator('.opponent [data-zone=deck] .zone-label')).toContainText('47');
 });
 
 for(const {winner,width,reduced} of [{winner:0,width:390},{winner:1,width:320},{winner:1,width:844,reduced:true}])
