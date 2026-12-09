@@ -115,8 +115,11 @@ class CardTypeReferences(unittest.TestCase):
         batch201_index = ROOT / 'tools/card-corrections/v3-baby-201-250-reviewed/integration-files.json'
         batch201_history = {row['path']: row for row in json.loads(batch201_index.read_text())}
 
-        batch251_index = ROOT / 'tools/card-corrections/v3-baby-251-300-reviewed/integration-files.json'
-        batch251_history = {row['path']: row for row in json.loads(batch251_index.read_text())}
+        batch251 = ROOT / 'tools/card-corrections/v3-baby-251-300-reviewed'
+        batch251_history = {row['path']: row for row in json.loads((batch251 / 'integration-files.json').read_text())}
+        batch251_images = {row['id']: row for row in json.loads((batch251 / 'image-versions.json').read_text())
+                           if row['key'] == 'image'}
+        batch251_backers = {row['id']: row for row in json.loads((batch251 / 'backer-render-versions.json').read_text())}
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
@@ -188,11 +191,10 @@ class CardTypeReferences(unittest.TestCase):
             self.assertEqual(card['gtHiTech']['power'], printed['printedPower'])
             self.assertEqual(card['gtHiTech']['power']['rules'], '')
             self.assertTrue(card['gtHiTech']['inherit']['power'])
-            self.assertEqual(card['gtHiTech']['revision'], revision['revision'])
+            self.assertEqual(batch251_backers[card['id']]['before'], revision['revision'])
             image = next(row for row in revision['exports'] if row['field'] == 'image')
-            self.assertEqual(card['image'], image['path'].removeprefix('public') + '?v=' + image['after'][:12])
             self.assertEqual(hashlib.sha256(before_portrait(image['path'])).hexdigest(), image['before'])
-            self.assertEqual(hashlib.sha256((ROOT / image['path']).read_bytes()).hexdigest(), image['after'])
+            self.assertEqual(batch251_history[image['path']]['before_sha256'], image['after'])
             native = (ROOT / revision['siteMaster']).read_bytes()
             self.assertEqual(hashlib.sha256(native).hexdigest(), revision['siteMasterSha256'])
             rules = ET.fromstring(native).find(".//*[@id='rules']")
@@ -200,7 +202,7 @@ class CardTypeReferences(unittest.TestCase):
             self.assertEqual(rules.get('data-state'), 'backer')
             self.assertEqual(len(rules), 0)
             self.assertEqual((rules.text or '').strip(), '')
-            image_reviews[card['id']] = card['image']
+            image_reviews[card['id']] = image['path'].removeprefix('public') + '?v=' + image['after'][:12]
             checked_blanks.add(card['number'])
         self.assertEqual(checked_blanks, reviewed_blanks)
         remaining_base = ROOT / 'tools/card-corrections/remaining-personality-fixes-20261115'
@@ -232,6 +234,24 @@ class CardTypeReferences(unittest.TestCase):
                     reviewed_image = card['image']
                     image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
                     current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
+                    if card['id'] in batch251_images:
+                        # Trace the changed artwork back to the image whose blank power was reviewed.
+                        export = batch251_images[card['id']]
+                        self.assertEqual('public/' + image_path, export['file'])
+                        self.assertEqual(current_hash, export['after_sha256'])
+                        self.assertEqual(reviewed_image, export['after_url'])
+                        self.assertEqual(export['before_sha256'], batch251_history[export['file']]['before_sha256'])
+                        self.assertLessEqual(export['changed_bounds'][3], 852, 'Artwork must stay above the power panel.')
+                        self.assertTrue(card['gtHiTech']['inherit']['power'])
+                        self.assertEqual(card['gtHiTech']['power']['rules'], '')
+                        self.assertEqual(card['gtHiTech']['revision'], batch251_backers[card['id']]['after'])
+                        master = batch251 / 'native' / 'masters' / (card['id'] + '.svg')
+                        rules = ET.parse(master).find(".//*[@id='rules']")
+                        self.assertIsNotNone(rules)
+                        self.assertEqual(rules.get('data-state'), 'backer')
+                        self.assertEqual(len(rules), 0)
+                        self.assertEqual((rules.text or '').strip(), '')
+                        current_hash, reviewed_image = export['before_sha256'], export['before_url']
                     if card['id'] in star_images:
                         export = star_images[card['id']]
                         self.assertEqual(current_hash, export['after_sha256'])
