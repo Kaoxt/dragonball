@@ -5,7 +5,11 @@ test.beforeEach(async({page})=>{
 });
 async function start(page,testInfo) {
  await page.goto('/arena/');await expect(page.locator('#arena-results')).toBeHidden();await page.locator('#practice').click();await page.locator('#start-draw-test').click();
- if(testInfo)await page.locator('#arena-matchup').screenshot({path:testInfo.outputPath('character-intro.png'),animations:'disabled'});
+ if(testInfo){
+  const bounds=await page.locator('#arena-matchup').evaluate(el=>{const d=el.getBoundingClientRect(),b=el.querySelector('.matchup-skip').getBoundingClientRect();return {top:b.top,bottom:b.bottom,left:b.left,right:b.right,dialogTop:d.top,dialogBottom:d.bottom,width:innerWidth,height:innerHeight};});
+  expect(bounds.top).toBeGreaterThanOrEqual(Math.max(0,bounds.dialogTop));expect(bounds.bottom).toBeLessThanOrEqual(Math.min(bounds.height,bounds.dialogBottom));expect(bounds.left).toBeGreaterThanOrEqual(0);expect(bounds.right).toBeLessThanOrEqual(bounds.width);
+  await page.locator('#arena-matchup').screenshot({path:testInfo.outputPath('character-intro.png'),animations:'disabled'});
+ }
  await page.locator('.matchup-skip').click();await expect(page.locator('#hand .card')).toHaveCount(3);
  await expect(page.locator('#arena-draw-layer')).toBeHidden();
 }
@@ -62,7 +66,7 @@ for(const win of [true,false])test(`match ${win?'victory':'defeat'} opens celebr
  // In practice the currently selected seat is the conceding player; switch to
  // the winning seat in the saved state to exercise the winner's live view too.
  if(win){await page.evaluate(()=>{const k='score-arena-session-v1',s=JSON.parse(sessionStorage.getItem(k));s.seat=0;sessionStorage.setItem(k,JSON.stringify(s));});await page.reload();}
- const result=page.locator('#arena-results');await expect(result).toBeVisible();await expect(result.locator('h2')).toHaveText(win?'Victory!':'Defeat');
+ const result=page.locator('#arena-results');await expect(result).toBeVisible();await expect(result.locator('h2')).toHaveText(win?'Victory!':'Defeat');await expect(result.locator('.results-heading>p')).toHaveText('Kaoxt');
  await result.screenshot({path:testInfo.outputPath(win?'victory.png':'defeat.png'),animations:'disabled'});
  await result.locator('[data-results=summary]').click();await expect(result.locator('.results-details')).toContainText('Turns played');
  await result.screenshot({path:testInfo.outputPath('results-summary.png'),animations:'disabled'});
