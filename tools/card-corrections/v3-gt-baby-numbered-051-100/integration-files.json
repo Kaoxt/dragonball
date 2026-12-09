@@ -131,5 +131,12 @@
     "before_encoding": "gzip",
     "before_sha256": "3242c070734f794230a9e5f0c8d2e0c49a87bcdd20c7af4598fb19c9c9aa4668",
     "after_sha256": "b6ee1e48e00aec3049fd459b2b8541d2af4094c92f29f73c2a74b23ca905d03a"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-gt-baby-numbered-051-100/history/test_card_type_references.py",
+    "before_encoding": "raw",
+    "before_sha256": "5208b9ce844ab1351525f3222d20119a3daff4260c76ba2afc8fa175498b8e4d",
+    "after_sha256": "865a548bda5ba1746de4f7cf8eef273d64ae519c62c715bc16430757a4636591"
   }
 ]

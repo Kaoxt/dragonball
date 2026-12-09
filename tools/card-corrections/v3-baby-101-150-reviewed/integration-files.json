@@ -33,5 +33,12 @@
     "after_sha256": "85722efe32d21bd3806c8707801fb11794e79ae28f15c3457332baf6976ce786",
     "before_file": "tools/card-corrections/v3-baby-101-150-reviewed/history/catalog.js.gz",
     "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-baby-101-150-reviewed/history/test_card_type_references.py",
+    "before_encoding": "raw",
+    "before_sha256": "865a548bda5ba1746de4f7cf8eef273d64ae519c62c715bc16430757a4636591",
+    "after_sha256": "a31bdc98542fe6b02f67327e79a59c3c0c2fb3f747abc3860524f693ea85138c"
   }
 ]
