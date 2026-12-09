@@ -27,19 +27,34 @@
   html[data-site-variant=v3] .home-page:not(.news-detail-page) .news-feed::before,
   html[data-site-variant=v3] .home-page:not(.news-detail-page) .news-feed::after {display:none}
   html[data-site-variant=v3] .home-page #forum-content {min-width:0}
+  /* Keep the printed edge registered to each photographed card during responsive crops. */
+  .news-mockup {display:block;position:relative;width:100%;min-width:0}
+  .news-mockup>img {display:block;width:100%}
+  .home-page .forum-post-image[href="/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89"] {
+    position:relative;--stock-edges:url('/assets/news/alternate/feature-edges.svg');
+  }
+  .home-page .forum-post-image[href="/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89"]::after,
+  .news-mockup::after {content:"";position:absolute;inset:0;pointer-events:none;background:var(--stock-edges) center/cover no-repeat}
+  .mockup-feature {--stock-edges:url('/assets/news/alternate/feature-edges.svg')}
+  .mockup-cards {--stock-edges:url('/assets/news/alternate/cards-edges.svg')}
+  .mockup-decks {--stock-edges:url('/assets/news/alternate/decks-edges.svg')}
+  .mockup-table {--stock-edges:url('/assets/news/alternate/table-edges.svg')}
+  .mockup-table::after {background-size:contain}
+  .latest-story .mockup-feature {border-bottom:1px solid #09090b}
+  .latest-story .mockup-feature img {border:0}
   .latest-heading {text-align:center;margin:0 0 clamp(20px,3vw,34px)}
   .latest-heading h2 {margin:0;line-height:0}
-  .latest-heading h2 img {display:inline-block;width:clamp(215px,35vw,468px);max-width:96%;height:auto}
+  .latest-heading h2 img {display:inline-block;width:clamp(228px,37vw,496px);max-width:96%;height:auto}
   .latest-heading a,.latest-archive-heading a {display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-style:italic;color:white;text-decoration:none}
   .latest-heading a span {font:800 1.5em/1 sans-serif}
   .latest-heading a:hover,.latest-archive-heading a:hover {text-decoration:underline}
   .latest-carousel {display:grid;grid-template-columns:40px minmax(0,1fr) 40px;gap:0 clamp(6px,1.2vw,14px);align-items:center}
   .latest-track {grid-column:2;grid-row:1;display:flex;position:relative;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
   .latest-track::-webkit-scrollbar {display:none}
-  .latest-story,.latest-tiles>a {display:flex;min-width:0;flex-direction:column;overflow:hidden;align-items:stretch;position:relative;isolation:isolate;margin:0;background:var(--news-line);color:white;text-decoration:none;clip-path:var(--news-cut)}
+  .latest-story,.latest-tiles>a {display:flex;min-width:0;flex-direction:column;overflow:hidden;align-items:stretch;position:relative;isolation:isolate;margin:0;background:#09090b;color:white;text-decoration:none;clip-path:var(--news-cut)}
   .latest-story::before,.latest-tiles>a::before {content:'';position:absolute;inset:1px;z-index:-1;background:linear-gradient(135deg,#25292d,#121418);clip-path:var(--news-cut)}
   .latest-track .latest-story {flex:0 0 calc((100% - 16px)/2);align-items:center;scroll-snap-align:start;text-align:center;padding:1px 1px 18px;box-sizing:border-box}
-  .latest-story img {display:block;width:100%;height:auto;aspect-ratio:1.72;object-fit:cover;object-position:center 50%;border-bottom:1px solid var(--news-line)}
+  .latest-story img {display:block;width:100%;height:auto;aspect-ratio:1.72;object-fit:cover;object-position:center 50%;border-bottom:1px solid #09090b}
   .latest-story h3,.latest-tiles strong,.latest-arena h2,.latest-hub h2,.latest-archive-heading h2 {font-family:var(--font-ui),sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.035em;line-height:1.12}
   .latest-story h3 {font-size:clamp(18px,2.1vw,30px);margin:16px 12px}
   .latest-read,.latest-more {position:relative;isolation:isolate;display:inline-grid;place-items:center;box-sizing:border-box;min-height:44px;padding:8px 24px;clip-path:var(--news-cut);background:var(--news-red);font:italic 700 1rem/1.2 var(--font-ui),sans-serif;color:white}
@@ -72,6 +87,36 @@
   .latest-arena-action span {width:.42em;height:.42em;border:solid currentColor;border-width:.15em .15em 0 0;transform:rotate(45deg);line-height:0;text-indent:-9999px;overflow:hidden}
   html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:hover {--arena-face:linear-gradient(175deg,#ffe477,#ffc62c);color:#100d06}
   html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:focus-visible {outline:3px solid #15100b;outline-offset:-6px;color:#100d06}
+  /* The seam follows the end of the opponent's field when either side gains cards. */
+  html[data-site-variant=v3] .arena-table-page .shared-playmat {
+    --mat-gutter:clamp(16px,4vw,62px);
+    --emblem-height:clamp(34px,5vw,62px);
+    padding:0 var(--mat-gutter) 14px;
+  }
+  html[data-site-variant=v3] .arena-table-page .shared-playmat::before {
+    inset:0;transform:none;border:2px solid #171416;border-radius:16px;
+    background:linear-gradient(112deg,#35090950,#70191c30 50%,#23090b65),
+      url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat #652329;
+    background-blend-mode:normal,soft-light;
+    box-shadow:inset 0 0 0 1px #9d48464a,0 4px 0 #130e10,0 10px 18px #0006;
+  }
+  html[data-site-variant=v3] .shared-playmat .player-field.opponent {
+    isolation:isolate;padding-top:12px;padding-bottom:calc(var(--emblem-height) / 2);
+  }
+  html[data-site-variant=v3] .shared-playmat .player-field.opponent::before {
+    content:"";position:absolute;inset:2px calc(2px - var(--mat-gutter)) 0;
+    z-index:-1;pointer-events:none;border-radius:14px 14px 0 0;
+    background:linear-gradient(120deg,#29292be6,#363639d9 50%,#212124e3),
+      url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat #464649;
+    background-blend-mode:normal,luminosity;
+  }
+  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {padding-top:calc(var(--emblem-height) / 2)}
+  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent)::before {
+    inset:0 calc(3px - var(--mat-gutter)) auto;height:var(--emblem-height);transform:translateY(-50%);
+    background:url('/assets/dragon-ball-online-logo.webp') center / auto 100% no-repeat,
+      linear-gradient(90deg,#7a282c,#db4547 38%,#0000 46% 54%,#db4547 62%,#7a282c) center / 100% 2px no-repeat;
+    pointer-events:none;
+  }
   .latest-hub h2 {display:flex;align-items:center;justify-content:center;gap:16px;margin:30px 0 20px;font-size:clamp(26px,3vw,44px);text-align:center}
   .latest-hub h2::before,.latest-hub h2::after {content:'';height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--news-red))}
   .latest-hub h2::after {transform:scaleX(-1)}
@@ -101,7 +146,8 @@
     .latest-track {gap:10px}
     .latest-track .latest-story {flex-basis:100%}
     .latest-arena {grid-template-columns:1fr;gap:10px;margin-top:20px;padding:16px}
-    .latest-arena img {grid-row:1;max-height:200px;object-fit:contain}
+    .latest-arena .mockup-table {grid-row:1}
+    .latest-arena img {max-height:200px;object-fit:contain}
     .latest-tiles,.latest-archive-grid {gap:9px}
     .latest-tiles strong,.latest-tiles small {margin-inline:10px}
     .latest-tiles img {aspect-ratio:2.1}

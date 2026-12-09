@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941">
+  <defs>
+    <path id="gohan" d="M3.1 389.7Q1 375.9 14.7 373.0 L330.3 306.5Q344 303.6 346.2 317.4 L432.8 866.7Q435 880.5 421.1 882.5 L99.5 928.9Q85.6 930.9 83.5 917.1Z"/>
+    <path id="raditz" d="M1314.6 322.5Q1317 308.7 1330.7 311.6 L1656.3 380.6Q1670 383.5 1667.7 397.3 L1580.4 923.9Q1578.1 937.7 1564.3 935.5 L1229.8 883.4Q1216 881.2 1218.4 867.4Z"/>
+    <path id="trunks" d="M870.3 249.1Q873.1 232.3 890.0 234.4 L1306.4 285.2Q1323.3 287.3 1320.8 304.1 L1229.5 906.3Q1227 923.1 1210.1 921.0 L785.9 869.3Q769 867.2 771.8 850.4Z"/>
+    <path id="goku" d="M346.6 290.0Q344.3 273.2 361.2 271.6 L777.8 232.2Q794.7 230.6 797.0 247.4 L880.6 857.5Q882.9 874.3 866.0 875.9 L448.0 914.2Q431.1 915.8 428.8 899.0Z"/>
+    <mask maskUnits="userSpaceOnUse" x="0" y="0" width="1672" height="941" id="outside"><rect width="1672" height="941" fill="#fff"/><g fill="#000"><use href="#gohan"/><use href="#raditz"/><use href="#trunks"/><use href="#goku"/></g></mask>
+    <mask maskUnits="userSpaceOnUse" x="0" y="0" width="1672" height="941" id="behind-fronts"><rect width="1672" height="941" fill="#fff"/><g fill="#000"><use href="#trunks"/><use href="#goku"/></g></mask>
+    <mask maskUnits="userSpaceOnUse" x="0" y="0" width="1672" height="941" id="behind-goku"><rect width="1672" height="941" fill="#fff"/><g fill="#000"><use href="#goku"/></g></mask>
+    <filter id="falloff" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <!-- A soft outside shadow covers the studio rim light. Interior faces stay clear. -->
+  <g mask="url(#outside)" fill="none" stroke="#100e10">
+    <g filter="url(#falloff)" stroke-width="31"><use href="#gohan"/><use href="#raditz"/><use href="#trunks"/><use href="#goku"/></g>
+    <g stroke-width="14"><use href="#gohan"/><use href="#raditz"/><use href="#trunks"/><use href="#goku"/></g>
+  </g>
+  <g fill="none" stroke="#101012" stroke-width="7" stroke-linejoin="round">
+    <g mask="url(#behind-fronts)"><use href="#gohan"/><use href="#raditz"/></g>
+    <use href="#trunks" mask="url(#behind-goku)"/>
+    <use href="#goku"/>
+  </g>
+</svg>

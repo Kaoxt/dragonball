@@ -16,7 +16,7 @@ if (alternate) {
   root.dataset.siteVariant = 'v3';
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = '/news-theme.css?v=20261209-nav-controls';
+  stylesheet.href = '/news-theme.css?v=20261209-playmat-stock';
   document.head.append(stylesheet);
   for (const image of document.querySelectorAll('#site-navigation > a > img.nav-wordmark')) {
     const label = image.parentElement.getAttribute('aria-label')?.toLowerCase();
