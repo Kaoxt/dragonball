@@ -768,5 +768,12 @@
     "after_sha256": "79839d9322e349bed9f3f23983231c79d2963b1974a533431926718181ce19e9",
     "before_file": "tools/card-corrections/v3-gt-op2-super17-print-review/history/5d52439eca46a7bedeaea9f3efb9fcb8e03be279d499a6528d8d1c39c9a686a8.gz",
     "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "59db6b1adcde446815f1beef32359399e0d074519aec3b32a58c3dd926997d23",
+    "after_sha256": "784b73bf10f5fbf0fbc17a948b92e1e9facfaebd9c80570d3689bf054f0de93e",
+    "before_file": "tools/card-corrections/v3-gt-op2-super17-print-review/history/59db6b1adcde446815f1beef32359399e0d074519aec3b32a58c3dd926997d23.gz",
+    "before_encoding": "gzip"
   }
 ]
