@@ -13,7 +13,7 @@
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
   html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {position:relative;border-radius:0;box-shadow:none;background:transparent}
-  html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:24px;width:auto;filter:none;transform:none}
+  html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:19px;width:auto;filter:none;transform:none}
   html[data-site-variant=v3] body .site-header #site-navigation>a:is([aria-current=page],:hover,:focus-visible):has(.nav-wordmark)::after {content:"";position:absolute;bottom:0;left:9px;right:9px;height:4px;background:var(--news-red)}
   html[data-site-variant=v3] body .site-header #site-navigation>a:focus-visible {outline:2px solid #fff;outline-offset:2px}
   html[data-site-variant=v3] body.home-page:not(.news-detail-page)::before {
@@ -200,7 +200,7 @@
     html[data-site-variant=v3] body .site-header nav {flex:1;justify-content:space-evenly}
     html[data-site-variant=v3] body .site-header .brand {padding-right:clamp(8px,1.3vw,20px);border-right:1px solid #686a6e}
     html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {min-height:48px;padding-inline:clamp(4px,calc(2vw - 14px),14px)}
-    html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:clamp(21px,2vw,31px)}
+    html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:clamp(17px,1.6vw,25px)}
   }
   @media(max-width:620px) {
     html[data-site-variant=v3] body.home-page main {padding-inline:12px}
