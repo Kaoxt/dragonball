@@ -1,0 +1,32 @@
+import {personalityCharacter} from './cards/personality-identity.js';
+
+// Presentation aliases only. The deck builder retains its own stacking rules.
+const sharedPortraits = new Map([
+ ['kid trunks', 'trunks'],
+ ['majin vegeta', 'vegeta'],
+ ['super android 17', 'android 17'],
+ ['cell jr. 1', 'cell jr.'],
+ ['cell jr. 2', 'cell jr.']
+]);
+const available = new Set(`
+android-13 android-14 android-15 android-16 android-17 android-18 android-19 android-20 arqua
+baby baby-gohan baby-goten baby-vegeta bee bido bojack broly bujin bulla bulma captain-ginyu
+cell cell-jr chapuchai chi-chi chiaotzu cooler den-goku dende dodoria dr-myuu dr-willow
+elder-kai emperor-pilaf frieza froug garlic-jr general-rilldo giru gohan goku goten gotenks
+grand-kai guldo hercule hercule-goku icarus jeice jewel kabito-kai king-cold king-kai kogu
+korin krillin mai majin-babidi majin-bibidi majin-buu majin-buus-kamikaze-ghost majin-dabura
+majin-pui-pui majin-spopovich majin-yakon maraikoh maron master-roshi mutant-robot nail nappa
+olibu oolong pan paragus piccolo pikkon raditz saibaimen shu shusugoro sigma-force spice sugoro
+supreme-kai tapkar tien torbie trunks turles uub valese vegeta vegito videl vinegar yajirobe
+yamcha zangya
+`.trim().split(/\s+/));
+
+export function portraitCharacter(card) {
+ const character = personalityCharacter(card);
+ return sharedPortraits.get(character) || character;
+}
+
+export function portraitUrl(character) {
+ const slug = character.replace(/[.']/g,'').replace(/ /g,'-');
+ return available.has(slug) ? `/arena/portraits/${slug}.webp` : null;
+}
