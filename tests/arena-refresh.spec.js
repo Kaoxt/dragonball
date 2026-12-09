@@ -5,7 +5,6 @@ test('practice refresh retains the current hand, deck count, counters and turn; 
   await page.getByRole('button', {name:'Try a solo practice table', exact:true}).click();
   await page.getByRole('button', {name:'Start Practice', exact:true}).click();
   await page.locator('.matchup-skip').click();
-  await page.getByRole('button', {name:'Draw', exact:true}).click();
   await page.getByRole('button', {name:'Continue', exact:true}).click();
   await page.locator('#turn-bar').getByRole('button', {name:'Power Up', exact:true}).click();
   const cards = await page.locator('#hand [data-card]').evaluateAll(els => els.map(el => el.dataset.card));

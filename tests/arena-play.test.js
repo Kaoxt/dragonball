@@ -4,7 +4,46 @@ import {catalog} from '../public/cards/catalog.js';
 import {cardPlayPlan} from '../public/card-play.js';
 import {practiceDeck, sampleCards} from '../public/practice-deck.js';
 import {newGame, addPlayer, act, view} from '../public/game.js';
+import {automaticDrawAction} from '../public/arena-turn-flow.js';
+import {logKind} from '../public/arena-battle-log.js';
 const lookup = id => {const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
+test('automatic Draw uses the authoritative step once, resumes partial draws, and waits for choices',()=>{
+ const g=newGame();
+ for(const seat of [0,1]) {addPlayer(g,String(seat),seat?'Bob':'Alice');act(g,seat,{type:'load',deck:practiceDeck(!!seat)});}
+ act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});
+ assert.equal(automaticDrawAction(view(g,1-g.turn),1-g.turn),null);
+ const owner=g.turn;
+ act(g,owner,{type:'draw',count:1});
+ const state=view(g,owner), version=state.version;
+ for(const patch of [{pendingPower:{}},{pendingAttack:{}},{turnResolving:true},{status:'setup'}])
+   assert.equal(automaticDrawAction({...state,...patch},owner),null);
+ const request=automaticDrawAction(state,owner);
+ assert.equal(request.action.expectedVersion,version);
+ assert.equal(automaticDrawAction(state,1-owner,true).owner,owner);
+ act(g,owner,request.action);
+ assert.equal(g.phase,'Planning');assert.equal(g.players[owner].zones.hand.length,3);
+ assert.equal(g.players[owner].zones.deck.length,47);
+ assert.equal(automaticDrawAction(view(g,owner),owner),null);
+ assert.throws(()=>act(g,owner,request.action),/turn changed/);
+ assert.equal(g.players[owner].zones.hand.length,3);
+ assert.deepEqual(view(g,1-owner).players[owner].zones.hand,{count:3});
+ // The last two cards are drawn and survival resolves without a stuck Draw step.
+ g.turnNumber++;g.phase='Draw';g.players[owner].zones.deck.splice(2);
+ act(g,owner,automaticDrawAction(view(g,owner),owner).action);
+ assert.equal(g.players[owner].zones.deck.length,0);
+ assert.equal(g.status,'finished');assert.equal(g.winner,1-owner);
+});
+test('Battle Log labels distinguish public damage, defense, draw and chat',()=>{
+ for(const [message,kind] of [
+  ['used Red Energy Disk for an energy attack. Bob may respond.','attack'],
+  ['blocked with Blue Sliding Dodge.','defense'],['took the hit. 2 life cards applied.','damage'],
+  ['drew 3 cards.','draw'],['raised anger 2 levels.','power'],
+  ['played Empowerment! from hand to Setups.','action'],
+  ['loaded 50 Life Deck cards and 4 MP levels.','setup'],
+  ['Double Power: Kaoxt takes the first turn. Draw three cards in the Draw Step.','setup'],
+  ['rejuvenated the top card.','recovery'],[': I drew an attack.','chat']
+ ])assert.equal(logKind(message),kind);
+});
 const cases = [
  ['saiyan-006-red-lunge-punch','discard'],
  ['saiyan-029-yajirobes-physical-attack','removed'],

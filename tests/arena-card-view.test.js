@@ -25,8 +25,8 @@ function arena() {
     addEventListener(type, fn) {this.handlers[type] = fn;},
     showModal() {this.open = true;}, close() {this.open = false; this.handlers.close?.();},
     getBoundingClientRect:()=>({left:100,top:100,right:300,bottom:300,width:200,height:200}),
-    classList:{toggle(name,value){this[name]=value;},add(){}}, removeAttribute(){}, remove(){}, cloneNode:() => node()});
-  const ids = ['card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target','arena-play-target-destination'];
+    classList:{toggle(name,value){this[name]=value;},add(){},remove(){}}, setAttribute(){}, removeAttribute(){}, remove(){}, cloneNode:() => node()});
+  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target','arena-play-target-destination'];
   const elements = Object.fromEntries(ids.map(id => [id, node()]));
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];

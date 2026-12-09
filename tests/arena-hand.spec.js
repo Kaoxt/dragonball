@@ -82,7 +82,6 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect(page.locator('#arena-play-target')).toBeHidden();
   await expect(cards).toHaveCount(6);
 
-  await page.getByRole('button', {name:'Draw', exact:true}).click();
   await page.getByRole('button', {name:'Continue', exact:true}).click();
   await expect(page.getByRole('button', {name:'Power Up', exact:true})).toBeVisible();
 });

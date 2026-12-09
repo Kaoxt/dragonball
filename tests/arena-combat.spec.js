@@ -48,7 +48,7 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     await guest.locator('#take-hit').click();
     for(const page of pages) await expect(page.locator('#combat-response')).toBeHidden();
     await expect(guest.locator('#hand .card')).toHaveCount(3);
-    await expect(host.locator('#log')).toContainText('Vegeta took the hit from Red Lunge Punch');
+    await expect(host.locator('#log')).toContainText('took the hit from Red Lunge Punch');
     await expect(guest.locator('[data-action=damage]')).toBeEnabled();
     await attack();
     await expect(guest.locator('#combat-response')).toBeVisible();
@@ -60,7 +60,7 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     for(const page of pages) {
       await expect(page.locator('#arena-play-reveal[data-combat=block] #arena-play-reveal-name')).toHaveText('Red Blocking Hand');
       await expect(page.locator('#arena-play-reveal-destination')).toHaveText('Stopped Red Lunge Punch');
-      await expect(page.locator('#log')).toContainText('Vegeta blocked Red Lunge Punch with Red Blocking Hand.');
+      await expect(page.locator('#log')).toContainText('blocked Red Lunge Punch with Red Blocking Hand.');
     }
     await expect(guest.locator('#hand .card')).toHaveCount(2);
   } finally {
