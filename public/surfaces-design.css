@@ -18,17 +18,19 @@
  /* Arena inherits the shared site background instead of its legacy near-black palette. */
  html[data-site-design=v2] body.arena-table-page {--bg:inherit;--page-overlay:inherit}
 
- /* Keep every page's playmat independent of document height and scrolling.
-    The large viewport height stays constant when mobile browser controls toggle,
-    so cover sizing cannot zoom or shift the artwork during a scroll. */
- html[data-site-design=v2] body.arena-page {
-  isolation:isolate;background-image:none;background-attachment:scroll;
+ /* A viewport-sized layer keeps the brushwork steady as page content grows
+    and mobile browser controls collapse. */
+ html:root[data-site-design=v2] body {
+  position:relative;isolation:isolate;background:#262a2d;
  }
- html[data-site-design=v2] body.arena-page::before {
-  content:"";position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:-1;pointer-events:none;
-  background-color:var(--bg);background-image:var(--page-overlay),url('/assets/burnt-orange-playmat.webp');
-  background-size:cover;background-position:center top;background-repeat:no-repeat;background-blend-mode:normal,luminosity;
+ html:root[data-site-design=v2] body::before {
+  content:"";position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:-2;pointer-events:none;
+  background:#262a2d url('/assets/charcoal-brush-landscape.webp') center/cover no-repeat;
   transform:translateZ(0);
+ }
+ html[data-site-design=v2] body.arena-page::after {content:none}
+ @media (orientation:portrait) {
+  html:root[data-site-design=v2] body::before {background-image:url('/assets/charcoal-brush-portrait.webp')}
  }
 
  /* Consistent content surfaces, with the playmat still visible between panels. */
@@ -591,12 +593,7 @@
  }
 }
 
-/* The Legends news page's X-shaped brush texture, without the dotted overlay.
-   Keep one stationary layer so mobile browser chrome cannot rescale it on scroll. */
 @media screen {
- html[data-site-design=v2] body.arena-page{position:relative;isolation:isolate;background:#232426}
- html[data-site-design=v2] body.arena-page::before{z-index:-2;background:#f5f5f5 url('/assets/legends-x-background.webp') center/cover no-repeat;background-blend-mode:normal;filter:brightness(125%) invert(95%)}
- html[data-site-design=v2] body.arena-page::after{content:none}
  /* Compact black actions with a red offset edge; navigation keeps its brush art. */
  html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,#create,#join-form button,#practice,#start-draw-test,#turn-bar .arena-command,#setup-bar .arena-command,.turn-confirm-actions button,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.results-log-heading button,.matchup-skip,.sensei-setup-actions button){
   --button-edge:var(--action-red,#b50d1b);position:var(--action-position,relative);isolation:isolate;background:var(--button-edge);color:#fff;border:0;border-radius:0;box-shadow:none;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);font-weight:700;min-height:40px;padding:11px 20px;max-width:100%;text-align:center;text-shadow:none;transition:transform .16s ease,background-color .16s ease}
