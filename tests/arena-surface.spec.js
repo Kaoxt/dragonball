@@ -30,7 +30,14 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   expect(h.x+h.width).toBeLessThanOrEqual(m.x+m.width+1);
   expect(await mat.evaluate(el=>getComputedStyle(el,'::before').transform)).not.toBe('none');
   expect(await page.locator('.empty-cover').first().evaluate(el=>getComputedStyle(el).borderStyle)).toBe('solid');
+  await expect(page.locator('#hand-title')).toHaveCount(0);
   for(const badge of await page.locator('.player-badge').all()){
+    await expect(badge.locator('.hand-size')).toContainText('Hand:');
+    await expect(badge.locator('.hand-count-icon')).toBeVisible();
+    await expect(badge.locator('.anger-readout')).toContainText('Anger:');
+    const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
+    expect(stats.x-b.x).toBeGreaterThanOrEqual(27);
+    expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(27);
     expect(await badge.evaluate(el=>parseFloat(getComputedStyle(el,'::before').width)-el.clientWidth)).toBeGreaterThanOrEqual(25);
   }
   for(const pointer of await page.locator('#board .scouter-pointer').all()){
@@ -97,7 +104,11 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   };
   let box=await beginDrag(),handBox=await hand.boundingBox();
   expect(box.y+box.height).toBeLessThanOrEqual(handBox.y-12);
-  expect(box.width).toBeLessThanOrEqual(320.1);expect(box.height).toBeLessThanOrEqual(190.1);
+  expect(box.width).toBeLessThanOrEqual(620.1);expect(box.height).toBeLessThanOrEqual(340.1);
+  expect(box.width).toBeGreaterThanOrEqual(Math.min(620,handBox.width)-1);
+  expect(box.height).toBeGreaterThan(viewport.height>420?190:120);
+  expect(box.x).toBeGreaterThanOrEqual(16);expect(box.x+box.width).toBeLessThanOrEqual(viewport.width-15);
+  await expect(target).toHaveText('Play Here');await expect(target.locator('svg')).toBeVisible();
   expect(await target.evaluate(el=>getComputedStyle(el,'::before').animationName)).toBe('play-target-pulse');
   await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:4});await expect(target).toHaveClass(/is-ready/);
   await page.screenshot({path:testInfo.outputPath(`play-target-${viewport.width}.png`)});

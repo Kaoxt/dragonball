@@ -256,7 +256,7 @@ function layoutPlayedCards() {
     const width = table.clientWidth;
     if (!width) continue;
     const dockCard = table.parentElement.querySelector('.arena-dock .pile-cover');
-    const short = Math.min(70, dockCard?.getBoundingClientRect().width || 70, width / 1.4);
+    const short = Math.min(70, dockCard?.offsetWidth || 70, width / 1.4);
     const long = short * 1.4;
     table.dataset.cardWidth = short;
     table.dataset.cardHeight = long;
@@ -361,7 +361,7 @@ function mpReadout(p,owner) {
  return `<div class="mp-readout" aria-label="${esc(p.name)} Main Personality counters"><div class="power-readout">Power <strong>${rating==null?'—':rating.toLocaleString()}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit</button>':''}</div><div class="counter-row">${counterHTML(p,owner,'level','Level')}${counterHTML(p,owner,'stages','Stages above 0')}</div></div>`;
 }
 function badgeStats(p, owner) {
-  return `<span class="badge-stats"><span class="hand-size" id="arena-hand-count-${owner}">Hand: <b>${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</b></span><span class="anger-readout" id="arena-anger-${owner}" title="Anger: ${p.anger}" aria-label="Anger ${p.anger}"><svg class="anger-aura" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 8 11 4 7 5 17 1 15 4 23 12 27 20 23 23 15 19 17 20 7 16 11Z" fill="#e83e4d"/><path d="m12 10-3 9-2-2 1 7 4 2 4-2 1-7-2 2Z" fill="#ffd1bd"/></svg><strong>${p.anger}</strong></span></span>`;
+  return `<span class="badge-stats"><span class="hand-size" id="arena-hand-count-${owner}"><img class="hand-count-icon" src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="" aria-hidden="true">Hand: <b>${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</b></span><span class="anger-readout" id="arena-anger-${owner}" title="Anger: ${p.anger}" aria-label="Anger ${p.anger}"><svg class="anger-aura" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 8 11 4 7 5 17 1 15 4 23 12 27 20 23 23 15 19 17 20 7 16 11Z" fill="#e83e4d"/><path d="m12 10-3 9-2-2 1 7 4 2 4-2 1-7-2 2Z" fill="#ffd1bd"/></svg>Anger: <strong>${p.anger}</strong></span></span>`;
 }
 function fieldHTML(p, owner) {
   if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
@@ -404,7 +404,6 @@ function render() {
   layoutPlayedCards();
   matchup.render(game, seat);
   $('concede').disabled = !playing;
-  $('hand-count').textContent=`· ${p.zones.hand.length}`;
   arenaHand.render(p.zones.hand, seat, cardHTML);
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   battleLog.render(game, seat); renderInspector(); renderPile();
@@ -571,7 +570,6 @@ function cancelCardDrag({keepHandPreview = false, returnToHand = false} = {}) {
 }
 function showPlayTarget(d) {
  const target=$('arena-play-target');
- $('arena-play-target-destination').textContent=(d.combat ? d.combat.label+' · ' : '')+'Moves to '+labels[d.play.to];
  const hand = d.hand || $('hand');
  const topEdge = window.visualViewport?.offsetTop || 0;
  const viewportHeight = window.visualViewport?.height || innerHeight;
@@ -583,13 +581,12 @@ function showPlayTarget(d) {
   handTop = hand.getBoundingClientRect().top;
  }
  const handRect = hand.getBoundingClientRect();
- const width = Math.min(320, viewportWidth - 40, handRect.width * .86);
- const bottom = Math.min(handTop - 18, topEdge + viewportHeight * .72);
- const height = Math.min(190, Math.max(72, bottom - topEdge - 14));
- const left = Math.max(20, Math.min(viewportWidth - width - 20, handRect.left + (handRect.width - width) / 2));
+ const width = Math.min(620, viewportWidth - 32, handRect.width);
+ const bottom = Math.min(handTop - 18, topEdge + viewportHeight * .8);
+ const height = Math.min(340, Math.max(72, bottom - topEdge - 14));
+ const left = Math.max(16, Math.min(viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
  target.style.left = `${left}px`; target.style.top = `${Math.max(topEdge + 12, bottom - height)}px`;
  target.style.width = `${width}px`; target.style.height = `${height}px`;
- target.classList.toggle('is-compact', height < 140);
  target.hidden=false;
  d.targetRect=target.getBoundingClientRect();
 }

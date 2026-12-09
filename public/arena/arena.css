@@ -315,8 +315,7 @@ body.arena-table-page #card-zoom {
   padding: 28px clamp(32px, 5%, 72px) 30px; border: 0; border-radius: 20px 20px 38px 38px;
   background: none;
 }
-/* Tilt the continuous table surface, keeping cards and input geometry stable.
-   One static layer gives depth without repainting the board during hand motion. */
+/* One static surface gives the table depth without repainting during hand motion. */
 .arena-table-page .shared-playmat::before {
   content: ''; position: absolute; inset: -8% 0 4px; z-index: -1; pointer-events: none;
   border: 2px solid #8e4653; border-radius: inherit;
@@ -332,9 +331,6 @@ body.arena-table-page #card-zoom {
 .arena-table-page .shared-playmat > .player-hand::before {
   content: ''; position: absolute; inset: 0 5% auto; height: 1px;
   background: linear-gradient(90deg, transparent, #e3a0aa42, transparent);
-}
-.arena-table-page .shared-playmat .player-hand .section-label {
-  padding: 0 14px; color: #ddc6cb; font-size: 9px; letter-spacing: 1.2px;
 }
 body.arena-table-page .shared-playmat .player-field {
   display: flex; flex-direction: column; position: relative;
@@ -356,7 +352,20 @@ body.arena-table-page .shared-playmat .player-field {
   align-items: end; max-width: 700px; margin: 0 auto; padding: 6px 0; gap: 9px;
 }
 .arena-table-page .shared-playmat .arena-dock [data-zone="mp"] :is(.card, .pile-cover) {max-width: min(112px, 100%)}
-.shared-playmat .opponent .arena-dock :is([data-zone="deck"] .card, [data-zone="discard"] .pile-cover, [data-zone="removed"] .pile-cover) {transform: rotate(180deg)}
+/* Tilt each resting card, leaving its layout slot and drop coordinates stable.
+   Turn only opposing pile faces, so their layered edges still face the viewer. */
+.arena-table-page .shared-playmat .arena-mat :is(.card, .pile-cover),
+.arena-table-page .shared-playmat .free-table .card.rested:hover {
+  transform: perspective(650px) rotateX(20deg) rotate(var(--table-card-turn, 0deg));
+  transform-origin: center;
+  box-shadow: 0 2px 2px #0006;
+}
+.arena-table-page .shared-playmat .arena-dock .card.rested {--table-card-turn: 8deg}
+.arena-table-page .shared-playmat .free-table .card.rested {--table-card-turn: 90deg}
+.arena-table-page .shared-playmat .arena-mat .pile-cover.stacked {box-shadow: 1px 2px 0 #494a4f, 1px 3px 0 #17181b, 2px 5px 0 #414247, 2px 6px 0 #1d1e22, 2px 9px 7px #0008}
+.shared-playmat .opponent .arena-dock :is([data-zone="discard"], [data-zone="removed"]) .pile-cover > :is(img, span) {transform: rotate(180deg)}
+/* Keep the pointer clear of the card's nearer, wider edge after perspective. */
+.shared-playmat .arena-mat .scouter-pointer {transform: translateX(4px)}
 .arena-table-page .shared-playmat .arena-dock .zone-label {font-size: clamp(7px, 2.1vw, 9px); height: 23px; min-height: 23px; margin-bottom: 8px; white-space: nowrap; overflow-wrap: normal; letter-spacing: .2px}
 .arena-table-page .shared-playmat .arena-dock :is(.empty-cover, .starting-slot > .empty.pile-cover) {
   background: #180e1424; border: 1.5px solid #ecd6dd70; border-radius: 6px;
@@ -448,17 +457,11 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 .arena-play-target[hidden]{display:none}
 .arena-play-target>svg{color:#c8ffd9;flex:none;width:25px;height:25px}
 .arena-play-target>strong{font-size:18px;line-height:1.2}
-.arena-play-target>span{font-size:12px}
-.arena-play-target>small{color:#e0f8e8;font-size:10px;line-height:1.3}
-.arena-play-target .arena-play-cancel{margin-top:2px;font-size:10px}
 .arena-play-target.is-ready{border-color:#effff4;background:#23623fac}
 .arena-play-target.is-ready>svg{color:#fff}
-.arena-play-target.is-compact{gap:3px;padding:6px}
-.arena-play-target.is-compact>svg,.arena-play-target.is-compact #arena-play-target-destination{display:none}
 .arena-table-page #hand .card.is-dragging-from-hand{opacity:.25}
 @media(prefers-reduced-motion:reduce){.arena-play-target::before{animation:none;opacity:.7}}
 
-@media(max-height:420px){.arena-play-target{gap:6px;padding:14px}.arena-play-target>svg{width:24px;height:24px}.arena-play-target .arena-play-cancel{margin-top:0}}
 
 /* Large public card reveal; one image, a reading pause, then a short flight. */
 .arena-play-reveal{position:fixed;inset:0;z-index:1100;margin:0;padding:0;border:0;width:100%;height:100%;max-width:none;max-height:none;display:grid;place-items:center;background:transparent;color:#f5f6fa;pointer-events:none}
@@ -752,24 +755,28 @@ body.arena-table-page #arena-turn-confirm{width:min(390px,92vw);padding:24px;bor
 html[data-site-design=v2] body.arena-table-page #arena-turn-confirm [data-confirm-turn]{background:#b50d1b;border-color:#d14a55;color:#fff}
 
 /* Hand and anger stay together inside the player's brush. */
-.shared-playmat .player-badge{max-width:420px;padding-inline:20px}
+.shared-playmat .player-identity{container-type:inline-size;container-name:player-badge}
+.shared-playmat .player-badge{max-width:470px;padding-inline:32px}
 .shared-playmat .badge-stats{display:inline-flex;align-items:center;gap:12px;flex:none;margin-left:auto}
 .shared-playmat .opponent .badge-stats{margin-left:0;margin-right:auto}
-body.arena-table-page .shared-playmat .player-identity .hand-size{font-size:11px;font-weight:700;color:#fff;margin:0;white-space:nowrap}
-.shared-playmat .anger-readout{display:inline-flex;align-items:center;gap:4px;flex:none;color:#fff}
+body.arena-table-page .shared-playmat .player-identity .hand-size{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;color:#fff;margin:0;white-space:nowrap}
+.shared-playmat .hand-count-icon{width:15px;height:21px;object-fit:contain;flex:none;border-radius:2px}
+.shared-playmat .anger-readout{display:inline-flex;align-items:center;gap:4px;flex:none;font-size:11px;font-weight:700;white-space:nowrap;color:#fff}
 .shared-playmat .anger-readout strong{font-size:14px;color:#fff;font-variant-numeric:tabular-nums}
 .anger-aura{width:18px;height:23px;flex:none}
 .arena-table-page .shared-playmat .arena-mat:has(.free-table [data-card]){row-gap:clamp(20px,3vw,32px)}
 .arena-table-page .shared-playmat .arena-dock .life-deck-stack{
-  --deck-depth:7px;
-  box-shadow:0 calc(var(--deck-depth)*.15) 0 #d1d5cd,
-    .3px calc(var(--deck-depth)*.3) 0 #3e4544,
-    .5px calc(var(--deck-depth)*.45) 0 #c9cec8,
-    .7px calc(var(--deck-depth)*.6) 0 #343c3a,
-    1px calc(var(--deck-depth)*.8) 0 #c4cbc4,
-    1px var(--deck-depth) 0 #3b4441,
-    0 calc(var(--deck-depth) + 4px) 9px #0008;
+  --deck-depth:7px;background:none;overflow:visible;
+  box-shadow:.2px calc(var(--deck-depth)*.15) 0 #55565b,
+    .4px calc(var(--deck-depth)*.3) 0 #18191c,
+    .6px calc(var(--deck-depth)*.45) 0 #494a4f,
+    .8px calc(var(--deck-depth)*.6) 0 #17181b,
+    1px calc(var(--deck-depth)*.8) 0 #414247,
+    1.2px var(--deck-depth) 0 #1d1e22,
+    1px calc(var(--deck-depth) + 4px) 9px #000a;
 }
+.arena-table-page .shared-playmat .arena-dock .life-deck-stack::before{content:'';position:absolute;inset:0;border-radius:inherit;background:#10131c url('/assets/dragon-ball-online-card-back.webp?v=burnt-red-1') center/100% 100% no-repeat}
+.shared-playmat .opponent .arena-dock .life-deck-stack::before{transform:rotate(180deg)}
 .arena-table-page .shared-playmat .arena-dock .life-deck-stack.deck-depth-0{--deck-depth:0px}
 .arena-table-page .shared-playmat .arena-dock .life-deck-stack.deck-depth-1{--deck-depth:1px}
 .arena-table-page .shared-playmat .arena-dock .life-deck-stack.deck-depth-2{--deck-depth:2px}
@@ -778,7 +785,13 @@ body.arena-table-page .shared-playmat .player-identity .hand-size{font-size:11px
 .arena-table-page .shared-playmat .arena-dock .life-deck-stack.deck-depth-5{--deck-depth:5px}
 .arena-table-page .shared-playmat .arena-dock .life-deck-stack.deck-depth-6{--deck-depth:6px}
 .arena-table-page .shared-playmat .arena-dock .life-deck-empty{background:#180e1424;border:1.5px solid #ecd6dd70;border-radius:6px;box-shadow:none}
-@media(max-width:360px){.shared-playmat .player-badge{padding-inline:12px;gap:6px}.shared-playmat .badge-stats{gap:8px}.shared-playmat .player-identity .player-name{font-size:12px}}
+@container player-badge (max-width:360px){
+  .shared-playmat .player-badge{display:grid;grid-template-columns:28px minmax(0,1fr);grid-template-areas:'avatar name' 'stats stats';gap:3px 8px;padding-inline:28px}
+  .shared-playmat .opponent .player-badge{grid-template-columns:minmax(0,1fr) 28px;grid-template-areas:'name avatar' 'stats stats'}
+  .shared-playmat .player-avatar{grid-area:avatar}
+  .shared-playmat .player-name{grid-area:name}
+  .shared-playmat .player-badge .badge-stats{grid-area:stats;justify-self:center;margin:0}
+}
 
 /* Card art floats over the dimmed table; Mastery has one centered action. */
 body.arena-table-page #card-zoom.mastery-preview{background:transparent;border:0;box-shadow:none;padding-top:8px}

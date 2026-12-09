@@ -26,7 +26,7 @@ function arena() {
     showModal() {this.open = true;}, close() {this.open = false; this.handlers.close?.();},
     getBoundingClientRect:()=>({left:100,top:100,right:300,bottom:300,width:200,height:200}),
     classList:{toggle(name,value){this[name]=value;},add(){},remove(){}}, setAttribute(){}, removeAttribute(){}, remove(){}, cloneNode:() => node()});
-  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target','arena-play-target-destination'];
+  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target'];
   const elements = Object.fromEntries(ids.map(id => [id, node()]));
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
@@ -240,7 +240,6 @@ test('the play square appears only after a drag, highlights inside, and cancels 
   assert.equal(square.hidden,true,'a tap never opens the square');
   a.events.pointermove({pointerId:1,clientX:50,clientY:420,preventDefault(){}});
   assert.equal(square.hidden,false);assert.equal(square.classList['is-ready'],false);
-  assert.match(a.elements['arena-play-target-destination'].textContent,/Moves to/);
   a.events.pointermove({pointerId:1,clientX:200,clientY:200,preventDefault(){}});
   assert.equal(square.classList['is-ready'],true);
   a.events.pointerup({pointerId:2,clientX:200,clientY:200});
