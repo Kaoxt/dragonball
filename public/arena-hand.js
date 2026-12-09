@@ -11,8 +11,10 @@ export function setupArenaHand(hand) {
     frame = 0;
     const center = position();
     paintedScroll = hand.scrollLeft;
-    centerIndex = Math.round(center);
+    centerIndex = center;
     const peak = previewIndex;
+    hand.toggleAttribute('data-hand-preview', peak >= 0);
+    const degreesPerCard = 7 / Math.max(1, Math.min(3, (slots.length - 1) / 2));
     const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
     hand.toggleAttribute('data-hand-fits', slots.length > 0 && furthestCenter + cardWidth / 2 <= width / 2 + 1);
     // The scroll container clips distant cards. Only promote and paint the
@@ -22,11 +24,10 @@ export function setupArenaHand(hand) {
       const slot = slots[i], near = Math.abs(i - center) <= reach;
       if (slot.hasAttribute('data-hand-near') !== near) slot.toggleAttribute('data-hand-near', near);
       if (!near) continue;
-      const distance = Math.max(-2.6, Math.min(2.6, i - center));
-      const lift = peak < 0 ? 0 : Math.max(0, 1 - Math.abs(i - peak));
-      const turn = (distance * 5 * (1 - lift)).toFixed(2);
-      const y = (12 + Math.abs(distance) * 3.5 - lift * 24).toFixed(2);
-      const transform = `translate3d(0,${y}px,0) rotate(${turn}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
+      const lift = i === peak ? 1 : 0;
+      const turn = lift ? 0 : Math.max(-7, Math.min(7, (i - center) * degreesPerCard));
+      const y = (cardWidth * (lift ? -.08 : .025 + Math.abs(turn) * .005)).toFixed(2);
+      const transform = `translate3d(0,${y}px,0) rotate(${turn.toFixed(2)}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
       const zIndex = String(100 + i + Math.round(lift * slots.length));
       const previous = painted.get(slot);
       if (previous?.transform !== transform) slot.firstElementChild.style.transform = transform;
@@ -53,14 +54,14 @@ export function setupArenaHand(hand) {
   }
 
   function previewAt(clientX) {
-    // A touch stays targeted at its starting card. Use the centers of the
-    // unscaled slots so raising a card cannot change which slot is hit next.
+    // A touch stays targeted at its starting card. Use the left edges of the
+    // unscaled slots so raising a card cannot change which strip is hit next.
     if (originDirty) {
       handLeft = hand.getBoundingClientRect().left + hand.clientLeft;
       originDirty = false;
     }
     const offset = clientX - handLeft - width / 2;
-    const index = stride ? Math.round(position() + offset / stride) : 0;
+    const index = stride ? Math.floor(position() + (offset + cardWidth / 2) / stride) : 0;
     const target = Math.min(slots.length - 1, Math.max(0, index));
     preview(target);
     return slots[target]?.firstElementChild;
@@ -73,7 +74,7 @@ export function setupArenaHand(hand) {
     schedulePaint();
   }
 
-  function measure(index) {
+  function measure(index, centerFan = false) {
     width = hand.clientWidth;
     originDirty = true;
     cardWidth = slots[0]?.offsetWidth || 0;
@@ -81,11 +82,13 @@ export function setupArenaHand(hand) {
     // fractional overlap stride to avoid cumulative drift across a large hand.
     const first = slots[0]?.getBoundingClientRect();
     stride = slots.length > 1 ? slots[1].getBoundingClientRect().left - first.left : 0;
-    centerOn(index);
+    const middle = (slots.length - 1) / 2;
+    const fits = 2 * middle * stride + cardWidth <= width;
+    centerOn(centerFan && fits && slots.length ? middle : index);
   }
 
   new ResizeObserver(() => {
-    if (hand.clientWidth && width !== hand.clientWidth) measure(centerIndex);
+    if (hand.clientWidth && width !== hand.clientWidth) measure(centerIndex, !hand.contains(document.activeElement));
   }).observe(hand);
 
   function scrolling() {
@@ -105,7 +108,7 @@ export function setupArenaHand(hand) {
   hand.addEventListener('pointerdown', () => { originDirty = true; }, {passive: true});
   window.addEventListener('scroll', () => { originDirty = true; }, {passive: true, capture: true});
   hand.addEventListener('pointermove', event => {
-    if (event.pointerType === 'touch' || event.buttons) return;
+    if (event.pointerType !== 'mouse' || event.buttons) return;
     if (event.target.closest('.hand-slot')) previewAt(event.clientX);
     else preview(-1);
   });
@@ -141,6 +144,10 @@ export function setupArenaHand(hand) {
     if (index >= 0) { centerOn(index); preview(index); }
   });
 
+  hand.addEventListener('focusout', event => {
+    if (!hand.contains(event.relatedTarget)) preview(-1);
+  });
+
   function render(cards, owner, cardHTML) {
     const markup = cards.map(card => '<div class="hand-slot">' + cardHTML(card, owner, 'hand') + '</div>').join('')
       || '<p class="empty" aria-label="Your hand is empty"></p>';
@@ -154,8 +161,8 @@ export function setupArenaHand(hand) {
     hand.innerHTML = markup;
     slots = Array.from(hand.querySelectorAll('.hand-slot'));
     const found = anchor ? slots.findIndex(slot => slot.firstElementChild.dataset.card === anchor) : -1;
-    const fallback = anchor ? Math.min(index, slots.length - 1) : Math.floor(slots.length / 2);
-    measure(found < 0 ? Math.max(0, fallback) : found);
+    const fallback = anchor ? Math.min(index, slots.length - 1) : (slots.length - 1) / 2;
+    measure(found < 0 ? Math.max(0, fallback) : found, !focused);
     if (focused && slots.length) {
       const button = slots.find(slot => slot.firstElementChild.dataset.card === focused)?.firstElementChild;
       (button || slots[Math.min(index, slots.length - 1)].firstElementChild).focus({preventScroll: true});
