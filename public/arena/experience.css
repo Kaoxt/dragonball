@@ -128,8 +128,8 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 .results-log .battle-turn{margin:12px 0;font-size:12px;font-weight:700;color:#ffc1cd}
 @media(max-width:600px){
  body.arena-table-page .shared-playmat .player-meta{margin:0;padding:4px 2px;min-height:0}
- body.arena-table-page .shared-playmat .player-badge{gap:7px;padding:2px 10px;width:auto;min-height:0;max-width:100%}
- body.arena-table-page .shared-playmat .player-badge::before{inset:-3px -12px}
+ body.arena-table-page .shared-playmat .player-badge{gap:7px;padding:2px 12px;width:auto;min-height:0;max-width:100%}
+ body.arena-table-page .shared-playmat .player-badge::before{inset:-3px -14px}
  body.arena-table-page .shared-playmat .player-badge .badge-stats{gap:7px}
  body.arena-table-page .shared-playmat .player-badge .player-name{font-size:11px}
  .shared-playmat .character-avatar{width:36px;height:36px}
@@ -143,7 +143,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  .results-heading .character-avatar{width:36px;height:36px;flex-basis:36px}
 }
 @media(max-width:360px){
- body.arena-table-page .shared-playmat .player-badge{gap:6px;padding-inline:6px}
+ body.arena-table-page .shared-playmat .player-badge{gap:6px;padding-inline:12px}
  body.arena-table-page .shared-playmat .player-badge .badge-stats{gap:6px}
  .shared-playmat .character-avatar{width:34px;height:34px}
  body.arena-table-page .shared-playmat .player-badge .hand-count-icon{width:19px;height:27px}
