@@ -6,6 +6,7 @@ import {powerChart} from '../public/personality-power.js';
 import {newGame,addPlayer,act,view,parseDeck} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {alignmentOptions,printedAlignment,firstPlayerRule} from '../public/arena-setup-rules.js';
+import {needsSenseiChoice} from '../public/arena-sensei-setup.js';
 const custom=(rating,alignment)=>({alignment,personalities:[1,2,3].map(level=>({id:`custom-${alignment}-${level}`,level,pur:1,powerLevels:[0,10,20,30,40,rating,rating+1]})),cards:[{id:'test-life',qty:20}]});
 function setup(decks) {
   const g=newGame();
@@ -13,6 +14,37 @@ function setup(decks) {
   act(g,0,{type:'start'});return g;
 }
 function ready(g){for(const seat of [0,1])act(g,seat,{type:'ready'});return g;}
+
+test('Sensei swaps use a fresh setup shuffle, hide outgoing cards and shuffle incoming cards',t=>{
+  const outgoingIds=[];
+  for(const randomValue of [0,1]){
+    const rng=t.mock.method(crypto,'getRandomValues',array=>{array.fill(randomValue);return array;});
+    const deck={...custom(100,'hero'),sensei:{id:'test-sensei'},
+      cards:Array.from({length:20},(_,i)=>({id:'private-'+i,name:'Private Life Card '+i})),
+      senseiDeck:[{id:'side-a',name:'Chosen Sensei Card'},{id:'side-b',name:'Unchosen Sensei Card'}]};
+    const g=setup([deck,custom(100,'villain')]),p=g.players[0];
+    assert.ok(rng.mock.callCount()>=38,'both decks are randomized before the choice');
+    assert.equal(needsSenseiChoice(view(g,0),0),true);
+    const top={...p.zones.deck[0]},beforeUids=new Set(p.zones.deck.map(c=>c.uid));
+    outgoingIds.push(top.id);
+    const beforeSwaps=rng.mock.callCount();
+    act(g,0,{type:'senseiSwap',uids:[p.zones.senseiDeck[0].uid]});
+    assert.equal(p.zones.deck.length,20);assert.equal(p.zones.senseiDeck.length,2);
+    assert.equal(p.zones.deck.some(c=>c.id===top.id),false);
+    assert.ok(p.zones.deck.some(c=>c.id==='side-a'));
+    assert.deepEqual(p.zones.senseiDeck.map(c=>c.id),['side-b',top.id]);
+    assert.ok(rng.mock.callCount()-beforeSwaps>=19,'the resulting Life Deck is shuffled again');
+    assert.ok(p.zones.deck.every(c=>!beforeUids.has(c.uid)),'shuffle renews hidden tracking IDs');
+    const opponent=view(g,1);
+    assert.deepEqual(opponent.players[0].zones.senseiDeck,{count:2});
+    assert.ok(opponent.log.at(-1).text.includes('Chosen Sensei Card'));
+    assert.equal(JSON.stringify(opponent).includes(top.name),false);
+    assert.equal(needsSenseiChoice(view(g,0),0),false);
+    assert.throws(()=>act(g,0,{type:'senseiSwap',uids:[p.zones.senseiDeck[0].uid]}));
+    rng.mock.restore();
+  }
+  assert.notEqual(outgoingIds[0],outgoingIds[1],'fresh random draws can choose different outgoing cards');
+});
 
 test('Double Power overrides alignment at the exact double threshold in either seat',()=>{
   for(const reversed of [false,true]) {

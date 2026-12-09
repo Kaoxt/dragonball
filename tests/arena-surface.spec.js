@@ -150,3 +150,56 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   await full.click();await expect(full).toHaveAttribute('aria-pressed','true');
   await full.click();await expect(full).toHaveAttribute('aria-pressed','false');
 });
+
+test('Sensei setup offers an explicit swap or skip and preserves Piccolo choices',async({page},testInfo)=>{
+  await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');await page.locator('#practice').click();
+  const prepare=async(piccolo=false)=>{
+    const result=await page.evaluate(async piccolo=>{
+      const {newGame,addPlayer,act}=await import('/game.js');
+      const {practiceDeck}=await import('/practice-deck.js');
+      const {catalog}=await import('/cards/catalog.js');
+      const g=newGame();addPlayer(g,'self','Kaoxt');addPlayer(g,'other','Practice opponent');
+      const deck=practiceDeck();
+      deck.senseiDeck=catalog.filter(c=>c.type==='Setup'&&c.style==='Red').slice(0,2).map(c=>({id:c.id}));
+      if(deck.senseiDeck.length<2)deck.senseiDeck=catalog.filter(c=>c.type==='Setup').slice(0,2).map(c=>({id:c.id}));
+      if(piccolo)deck.sensei={id:'kid-buu-125-piccolo-sensei'};
+      act(g,0,{type:'load',deck});act(g,1,{type:'load',deck:practiceDeck(true)});act(g,0,{type:'start'});
+      const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));saved.game=g;saved.seat=0;sessionStorage.setItem(key,JSON.stringify(saved));
+      return {before:g.players[0].zones.deck.map(c=>c.id),side:g.players[0].zones.senseiDeck.map(c=>c.id)};
+    },piccolo);
+    await page.reload();return result;
+  };
+  const before=await prepare(),dialog=page.locator('#sensei-setup');
+  await expect(page.locator('#start-draw-test')).toHaveCount(0);
+  await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
+  await expect(dialog).toBeVisible();await expect(dialog.locator('[data-confirm-sensei]')).toBeDisabled();
+  await expect(page.locator('#sensei-outgoing')).toBeHidden();
+  await dialog.locator('#sensei-setup-cards input').first().check();
+  await expect(dialog.locator('[data-confirm-sensei]')).toBeEnabled();
+  await dialog.screenshot({path:testInfo.outputPath('sensei-setup-mobile.png')});
+  await dialog.getByRole('button',{name:'Swap Selected Cards',exact:true}).click();
+  await expect(dialog).toBeHidden();
+  const swapped=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
+  expect(swapped.zones.deck).toHaveLength(before.before.length);
+  expect(swapped.zones.senseiDeck.map(c=>c.id)).toEqual([before.side[1],before.before[0]]);
+  expect(swapped.senseiSwapped).toBe(true);expect(swapped.ready).toBeFalsy();
+  await expect(page.getByRole('button',{name:'Choose Sensei Cards',exact:true})).toHaveCount(0);
+
+  const skip=await prepare();
+  await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
+  await dialog.getByRole('button',{name:'Skip Swaps & Ready',exact:true}).click();
+  const skipped=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
+  expect(skipped.ready).toBe(true);expect(skipped.zones.deck.map(c=>c.id)).toEqual(skip.before);
+  expect(skipped.zones.senseiDeck.map(c=>c.id)).toEqual(skip.side);
+
+  await prepare(true);await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
+  await expect(page.locator('#sensei-outgoing')).toBeVisible();
+  await dialog.locator('#sensei-setup-cards input').first().check();
+  await expect(dialog.locator('[data-confirm-sensei]')).toBeDisabled();
+  const outgoing=dialog.locator('#sensei-outgoing-cards input').last(),uid=await outgoing.inputValue();
+  await outgoing.check();await expect(dialog.locator('[data-confirm-sensei]')).toBeEnabled();
+  await dialog.getByRole('button',{name:'Swap Selected Cards',exact:true}).click();
+  const chosen=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
+  expect(chosen.zones.senseiDeck.some(c=>c.uid===uid)).toBe(true);
+});

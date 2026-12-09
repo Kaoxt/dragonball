@@ -1,3 +1,4 @@
+import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
 import {setupMatchup} from './arena-matchup.js?v=20261208-coin-flip';
 import {arenaAvatar, DEFAULT_AVATAR} from './arena-identity.js';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
@@ -39,6 +40,7 @@ const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let automaticDrawKey = '', automaticDrawFailed = '';
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
+const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
 const demo = () => practiceDeck();
 function toast(message) { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(toast.timer); toast.timer = setTimeout(() => $('toast').hidden = true, 5500); }
@@ -51,7 +53,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
-  automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close();
+  automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close(); senseiSetup.close();
   matchup.close(true); resetPlayMotion(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
@@ -354,7 +356,7 @@ function setupHTML(p) {
   const first=game.firstPlayer;
   if(first?.method==='rps')return `<div class="first-player-choice"><span>Both players are ready.</span><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
   const options=p.alignmentOptions||[], label=p.alignment?`${p.alignment[0].toUpperCase()+p.alignment.slice(1)}`:'Choose alignment';
-  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>Ready</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
+  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
 }
 function mpReadout(p,owner) {
  const rating=personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
@@ -365,12 +367,12 @@ function badgeStats(p, owner) {
 }
 function fieldHTML(p, owner) {
   if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
-  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta"><div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"><img class="player-avatar" src="${esc(arenaAvatar(p.avatarUrl))}" alt="" referrerpolicy="no-referrer"><strong class="player-name">${esc(p.name)}</strong>${badgeStats(p,owner)}</span></div>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}${owner===seat&&game.status==='setup'&&!p.ready&&!p.senseiSwapped&&p.zones.senseiDeck.length?`<details class="sensei-choices"><summary>Sensei setup swaps</summary>${p.zones.senseiDeck.map(c=>`<label><input type="checkbox" class="sensei-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}${p.piccoloSwapCards?`<p>Piccolo Sensei: choose the same number of Life Deck cards to swap out.</p><div class="piccolo-swap-options">${p.piccoloSwapCards.map(c=>`<label><input type="checkbox" class="piccolo-choice" value="${esc(c.uid)}"> ${esc(c.name)}</label>`).join('')}</div>`:''}<button id="swap-sensei">Reveal & swap selected Sensei cards</button></details>`:''}</section>`;
+  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta"><div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"><img class="player-avatar" src="${esc(arenaAvatar(p.avatarUrl))}" alt="" referrerpolicy="no-referrer"><strong class="player-name">${esc(p.name)}</strong>${badgeStats(p,owner)}</span></div>${mpReadout(p,owner)}</div>${tableHTML(p,owner)}</section>`;
 }
 
 function render() {
   cancelCardDrag();
-  turnConfirmation.sync(game, seat);
+  turnConfirmation.sync(game, seat); senseiSetup.sync();
   const motion = capturePlayMotion(game, seat, cardImage);
   rememberTable(); $('arena-resume').hidden = true;
   $('lobby').hidden = true; $('table').hidden = false;
@@ -398,7 +400,7 @@ function render() {
   $('turn-bar').innerHTML = `<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
   $('setup-bar').innerHTML = setupHTML(p);
   if(game.status==='setup'&&!p.ready)$('setup-bar').insertAdjacentHTML('beforeend',`<label>Advance with<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>10 discards (GT)</option></select></label>`);
-  if(practiceGame&&game.status==='setup'&&!game.firstPlayer)$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
+  if(practiceGame&&game.status==='setup'&&!game.firstPlayer&&!game.players.some((_,i)=>needsSenseiChoice(game,i)))$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
   $('board').innerHTML=fieldHTML(opponent,1-seat)+fieldHTML(p,seat);
   for(const img of $('board').querySelectorAll('.player-avatar'))img.onerror=()=>{img.onerror=null;img.src=DEFAULT_AVATAR;};
   layoutPlayedCards();
@@ -497,7 +499,7 @@ document.addEventListener('click', e => {
   if(e.target.closest('#start-draw-test')) { startDrawTest(); return; }
   if(e.target.closest('[data-edit-power]')) { const value=prompt('Current power from the printed card at your current stage:',game.players[seat].power??''); if(value!==null&&value.trim()!=='')send({type:'power',value:Number(value.replaceAll(',',''))}); return; }
   const pile = e.target.closest('[data-pile]');
-  if (pile) { const [owner, zone] = pile.dataset.pile.split(':'); openPile = { owner: Number(owner), zone }; renderPile(); $('pile-dialog').showModal(); return; }
+  if (pile) { const [owner, zone] = pile.dataset.pile.split(':'); if(+owner===seat&&zone==='senseiDeck'&&needsSenseiChoice(game,seat)){senseiSetup.open();return;} openPile = { owner: Number(owner), zone }; renderPile(); $('pile-dialog').showModal(); return; }
   const preview = e.target.closest('[data-mp-preview]');
   if (preview) {
     const [owner, index] = preview.dataset.mpPreview.split(':').map(Number), c = game.players[owner]?.personalities[index];
@@ -528,10 +530,10 @@ document.addEventListener('click', e => {
     if (next.type === 'turnAction' && (['Discard','Rejuvenation'].includes(game.phase) || game.phase === 'Declare' && next.combat === false)) {
       turnConfirmation.ask(game, seat, next); return;
     }
+    if(next.type==='ready'&&needsSenseiChoice(game,seat)){senseiSetup.open();return;}
     send(next);
   }
   const counter = e.target.closest('[data-counter]'); if (counter) send({ type: 'counter', counter: counter.dataset.counter, delta: Number(counter.dataset.delta) });
-  if (e.target.closest('#swap-sensei')) send({ type: 'senseiSwap', uids: [...document.querySelectorAll('.sensei-choice:checked')].map(x=>x.value),deckUids:[...document.querySelectorAll('.piccolo-choice:checked')].map(x=>x.value) });
   const ca = e.target.closest('[data-card-action]');
   if (ca) {
     const s = getSelected();
