@@ -1,8 +1,12 @@
 import {test, expect} from '@playwright/test';
 
-test.use({viewport:{width:390, height:844}, hasTouch:true, isMobile:true, reducedMotion:'reduce'});
+test.use({viewport:{width:390, height:844}, hasTouch:true, reducedMotion:'reduce'});
 
-test('a finger can preview every card in a visible hand without opening or playing one', async ({page}) => {
+test.beforeEach(async ({page}) => {
+  await page.route('**/assets/cards/**', r => r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484"><rect width="1060" height="1484" fill="#803042"/></svg>'}));
+});
+
+test('a finger can preview every card in a visible hand without opening or playing one', async ({page,browserName}) => {
   await page.goto('/arena/');
   await page.locator('#practice').click();
   await page.locator('#start-draw-test').click();
@@ -15,24 +19,26 @@ test('a finger can preview every card in a visible hand without opening or playi
     const rect = item.getBoundingClientRect();
     return {x:rect.left + rect.width / 2, y:rect.top + rect.height / 2};
   }));
-  const cdp = await page.context().newCDPSession(page);
+  const cdp = browserName === 'chromium' ? await page.context().newCDPSession(page) : null;
   for (const indices of [[0,1,2], [2,1,0]]) {
     for (const [step, i] of indices.entries()) {
-      await cdp.send('Input.dispatchTouchEvent', {type:step ? 'touchMove' : 'touchStart', touchPoints:[centers[i]]});
+      if(cdp) await cdp.send('Input.dispatchTouchEvent', {type:step ? 'touchMove' : 'touchStart', touchPoints:[centers[i]]});
+      else await slots.nth(indices[0]).locator('button').dispatchEvent(step?'pointermove':'pointerdown', {pointerType:'touch',pointerId:7,isPrimary:true,button:0,buttons:1,clientX:centers[i].x,clientY:centers[i].y});
       await expect.poll(() => slots.nth(i).locator('button').evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
       await expect(page.locator('#arena-play-target')).toBeHidden();
     }
-    await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
+    if(cdp) await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
+    else await slots.nth(indices[0]).locator('button').dispatchEvent('pointerup',{pointerType:'touch',pointerId:7,isPrimary:true,button:0,clientX:centers[indices.at(-1)].x,clientY:centers[indices.at(-1)].y});
     await expect(page.locator('#card-zoom')).toBeHidden();
     expect(Math.abs(await hand.evaluate(el => el.scrollLeft) - before)).toBeLessThan(2);
     await expect(slots).toHaveCount(3);
   }
-  await cdp.detach();
+  if(cdp) await cdp.detach();
   await slots.nth(1).locator('button').tap();
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
-test('browsing the hand lifts a card without inspecting or playing it', async ({page}) => {
+test('browsing the hand lifts a card without inspecting or playing it', async ({page,browserName}) => {
   await page.goto('/arena/');
   await page.locator('#practice').click();
   await page.locator('#start-draw-test').click();
@@ -59,13 +65,18 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   const before = await hand.evaluate(el => el.scrollLeft);
   const rect = await cards.nth(2).boundingBox();
   const x = rect.x + rect.width / 2, y = rect.y + rect.height / 2;
-  const cdp = await page.context().newCDPSession(page);
-  await cdp.send('Input.dispatchTouchEvent', {type:'touchStart', touchPoints:[{x,y}]});
-  for (const delta of [16, 40, 70, 100]) {
-    await cdp.send('Input.dispatchTouchEvent', {type:'touchMove', touchPoints:[{x:x-delta,y}]});
+  if(browserName==='chromium') {
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send('Input.dispatchTouchEvent', {type:'touchStart', touchPoints:[{x,y}]});
+    for (const delta of [16, 40, 70, 100]) await cdp.send('Input.dispatchTouchEvent', {type:'touchMove', touchPoints:[{x:x-delta,y}]});
+    await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
+    await cdp.detach();
+  } else {
+    // Firefox's desktop driver has no native Android touch dispatcher. Exercise
+    // the same scrolling geometry with real mouse drag; compact touch logic is
+    // covered above, while Chromium separately checks native touch/momentum.
+    await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x-100,y,{steps:8});await page.mouse.up();
   }
-  await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
-  await cdp.detach();
   await expect.poll(() => hand.evaluate(el => el.scrollLeft)).toBeGreaterThan(before + 35);
   await expect(page.locator('#card-zoom')).toBeHidden();
   await expect(page.locator('#arena-play-target')).toBeHidden();

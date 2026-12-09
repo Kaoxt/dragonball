@@ -1,8 +1,9 @@
 export function setupArenaHand(hand) {
   let slots = [], stride = 0, width = 0, cardWidth = 0, centerIndex = 0, frame = 0, previewIndex = -1, lastMarkup;
+  let handLeft = 0, originDirty = true, scrollTimer = 0;
+  const painted = new WeakMap();
 
   function position() {
-    if (hand.clientWidth !== width) return centerIndex;
     return stride ? Math.max(0, Math.min(slots.length - 1, hand.scrollLeft / stride)) : 0;
   }
 
@@ -13,14 +14,23 @@ export function setupArenaHand(hand) {
     const peak = previewIndex < 0 ? center : previewIndex;
     const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
     hand.toggleAttribute('data-hand-fits', slots.length > 0 && furthestCenter + cardWidth / 2 <= width / 2 + 1);
+    // The scroll container clips distant cards. Only promote and paint the
+    // visible neighborhood, and never restart a transform that hasn't changed.
+    const reach = stride ? Math.ceil((width + cardWidth) / (2 * stride)) + 1 : 1;
     for (let i = 0; i < slots.length; i++) {
+      const slot = slots[i], near = Math.abs(i - center) <= reach;
+      if (slot.hasAttribute('data-hand-near') !== near) slot.toggleAttribute('data-hand-near', near);
+      if (!near) continue;
       const distance = Math.max(-2.6, Math.min(2.6, i - center));
       const lift = Math.max(0, 1 - Math.abs(i - peak));
-      const slot = slots[i];
       const turn = (distance * 5 * (1 - lift)).toFixed(2);
       const y = (Math.abs(distance) * 3.5 - lift * 4).toFixed(2);
-      slot.firstElementChild.style.transform = `translateY(${y}px) rotate(${turn}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
-      slot.style.zIndex = String(100 + Math.round(lift * 100) - Math.min(99, Math.round(Math.abs(i - center) * 8)));
+      const transform = `translate3d(0,${y}px,0) rotate(${turn}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
+      const zIndex = String(100 + Math.round(lift * 100) - Math.round(Math.abs(distance) * 8));
+      const previous = painted.get(slot);
+      if (previous?.transform !== transform) slot.firstElementChild.style.transform = transform;
+      if (previous?.zIndex !== zIndex) slot.style.zIndex = zIndex;
+      painted.set(slot, {transform, zIndex});
     }
   }
 
@@ -44,7 +54,11 @@ export function setupArenaHand(hand) {
   function previewAt(clientX) {
     // A touch stays targeted at its starting card. Use the centers of the
     // unscaled slots so raising a card cannot change which slot is hit next.
-    const offset = clientX - hand.getBoundingClientRect().left - hand.clientLeft - width / 2;
+    if (originDirty) {
+      handLeft = hand.getBoundingClientRect().left + hand.clientLeft;
+      originDirty = false;
+    }
+    const offset = clientX - handLeft - width / 2;
     const index = stride ? Math.round(position() + offset / stride) : 0;
     preview(Math.min(slots.length - 1, Math.max(0, index)));
   }
@@ -58,8 +72,11 @@ export function setupArenaHand(hand) {
 
   function measure(index) {
     width = hand.clientWidth;
+    originDirty = true;
+    cardWidth = slots[0]?.offsetWidth || 0;
+    // offsetLeft stays independent of the raised card's transform. Use the
+    // fractional layout width for the overlap stride to avoid cumulative drift.
     const first = slots[0]?.getBoundingClientRect();
-    cardWidth = first?.width || 0;
     stride = slots.length > 1 ? slots[1].getBoundingClientRect().left - first.left : 0;
     centerOn(index);
   }
@@ -68,7 +85,17 @@ export function setupArenaHand(hand) {
     if (hand.clientWidth && width !== hand.clientWidth) measure(centerIndex);
   }).observe(hand);
 
-  hand.addEventListener('scroll', () => { previewIndex = -1; schedulePaint(); }, {passive: true});
+  function scrolling() {
+    hand.classList.add('is-scrolling');
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(() => hand.classList.remove('is-scrolling'), 140);
+  }
+  hand.addEventListener('scroll', () => { previewIndex = -1; scrolling(); schedulePaint(); }, {passive: true});
+  // Refresh the hit-test origin on entry or document movement, not after each
+  // transform write. Touch previews still update immediately at card boundaries.
+  hand.addEventListener('pointerenter', () => { originDirty = true; }, {passive: true});
+  hand.addEventListener('pointerdown', () => { originDirty = true; }, {passive: true});
+  window.addEventListener('scroll', () => { originDirty = true; }, {passive: true, capture: true});
   hand.addEventListener('pointermove', event => {
     if (event.pointerType === 'touch' || event.buttons) return;
     if (event.target.closest('.hand-slot')) previewAt(event.clientX);
@@ -79,11 +106,15 @@ export function setupArenaHand(hand) {
   });
   hand.addEventListener('wheel', event => {
     if (event.ctrlKey || event.shiftKey || event.deltaX || !event.deltaY || !stride) return;
-    if (event.deltaMode === 0 && Math.abs(event.deltaY) < 24) return;
-    const target = Math.round(position()) + Math.sign(event.deltaY);
-    if (target < 0 || target >= slots.length) return;
+    const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? width : 1);
+    const current = hand.scrollLeft, end = hand.scrollWidth - width;
+    const target = Math.max(0, Math.min(end, current + delta));
+    if (Math.abs(target - current) < .5) return;
     event.preventDefault();
-    centerOn(target);
+    scrolling();
+    previewIndex = -1;
+    hand.scrollLeft = target;
+    schedulePaint();
   }, {passive: false});
 
   hand.addEventListener('keydown', event => {
