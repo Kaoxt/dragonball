@@ -387,7 +387,7 @@ function applyAction(g, seat, a) {
         check(g.turn===seat && a.expectedVersion===g.version,'The turn changed. Choose the current action.');
         check(!g.pendingAttack && !g.pendingPower,'Finish the current card effect first.');
         const previous=g.phase;
-        if(g.phase==='Draw') {const count=3-(g.drawStepTurn===g.turnNumber?g.drawStepCount||0:0);if(count){draw(p,count);g.lastTableEffect={type:'draw',version:g.version+1,owner:seat,count};say('drew '+count+' cards.');}g.drawStepTurn=g.turnNumber;g.drawStepCount=3;g.phase='Planning';}
+        if(g.phase==='Draw') {const count=Math.min(p.zones.deck.length,3-(g.drawStepTurn===g.turnNumber?g.drawStepCount||0:0));if(count){draw(p,count);g.lastTableEffect={type:'draw',version:g.version+1,owner:seat,count};say('drew '+count+' cards.');}g.drawStepTurn=g.turnNumber;g.drawStepCount=3;g.phase='Planning';}
         else if(['Planning','Non-Combat'].includes(g.phase))g.phase='Power Up';
         else if(g.phase==='Power Up'){powerUpStep(g,seat,say);g.phase='Declare';}
         else if(g.phase==='Declare') {check(typeof a.combat==='boolean','Choose Enter Combat or Pass.');g.combatDeclared=a.combat;g.phase=a.combat?'Combat':'Discard';if(!a.combat)g.autoTurn={step:'discard'};}
