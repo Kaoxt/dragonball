@@ -188,7 +188,7 @@ function startDrawTest() {
   }
 
   practiceGame = next; game = view(practiceGame, seat); selected = null; render();
-  $('hand').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  $('hand').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'center' });
 
 }
 function cardHTML(c, owner, zone, onMat = false) {
