@@ -1,8 +1,7 @@
-import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261209-csp-portrait';
-import {setupMatchResults} from './arena-results.js?v=20261209-csp-portrait';
+import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261209-ink-portraits';
+import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
-import {setupMatchup} from './arena-matchup.js?v=20261209-csp-portrait';
-import {arenaAvatar, DEFAULT_AVATAR} from './arena-identity.js';
+import {setupMatchup} from './arena-matchup.js?v=20261209-ink-portraits';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
 import {setupTablePowerChoices} from './arena-powers.js?v=20261206-card-effects';
 import {cardViewImage} from './cards/card-view.js';
@@ -404,7 +403,6 @@ function render() {
   if(practiceGame&&game.status==='setup'&&!game.firstPlayer&&!game.players.some((_,i)=>needsSenseiChoice(game,i)))$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
   $('board').innerHTML=fieldHTML(opponent,1-seat)+fieldHTML(p,seat);
   styleCharacterPortraits($('board'));
-  for(const img of $('board').querySelectorAll('.player-avatar'))img.onerror=()=>{img.onerror=null;img.src=DEFAULT_AVATAR;img.closest('.character-avatar')?.classList.add('character-fallback');};
   layoutPlayedCards();
   matchup.render(game, seat);
   $('concede').disabled = !playing;

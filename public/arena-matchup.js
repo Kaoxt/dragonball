@@ -1,5 +1,4 @@
-import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-csp-portrait';
-import {DEFAULT_AVATAR} from './arena-identity.js';
+import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-ink-portraits';
 export function setupMatchup(imageFor) {
   const dialog = document.createElement('dialog');
   dialog.id = 'arena-matchup';
@@ -37,7 +36,6 @@ export function setupMatchup(imageFor) {
         banner.className = 'matchup-banner ' + (owner === seat ? 'matchup-self' : 'matchup-opponent');
         const portrait = document.createElement('div'); portrait.className = 'matchup-portrait'; portrait.innerHTML = characterHTML(player,imageFor);
         styleCharacterPortraits(portrait);
-        const avatar = portrait.querySelector('img'); avatar.onerror = () => { avatar.onerror = null; avatar.src = DEFAULT_AVATAR; avatar.closest('.character-avatar').classList.add('character-fallback'); };
         const name = document.createElement('strong'); name.textContent = player.name;
         const first = document.createElement('span');
         first.textContent = coin ? (owner === 0 ? 'Heads' : 'Tails') : (owner === game.turn ? 'Going first' : 'Going second');
