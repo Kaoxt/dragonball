@@ -27,7 +27,7 @@ export function setupArenaHand(hand) {
       const turn = (distance * 5 * (1 - lift)).toFixed(2);
       const y = (12 + Math.abs(distance) * 3.5 - lift * 24).toFixed(2);
       const transform = `translate3d(0,${y}px,0) rotate(${turn}deg) scale(${(1 + .16 * lift).toFixed(3)})`;
-      const zIndex = String(100 + Math.round(lift * 100) - Math.round(Math.abs(distance) * 8));
+      const zIndex = String(100 + i + Math.round(lift * slots.length));
       const previous = painted.get(slot);
       if (previous?.transform !== transform) slot.firstElementChild.style.transform = transform;
       if (previous?.zIndex !== zIndex) slot.style.zIndex = zIndex;
@@ -61,7 +61,9 @@ export function setupArenaHand(hand) {
     }
     const offset = clientX - handLeft - width / 2;
     const index = stride ? Math.round(position() + offset / stride) : 0;
-    preview(Math.min(slots.length - 1, Math.max(0, index)));
+    const target = Math.min(slots.length - 1, Math.max(0, index));
+    preview(target);
+    return slots[target]?.firstElementChild;
   }
 
   function centerOn(index) {

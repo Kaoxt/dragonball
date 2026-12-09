@@ -4,5 +4,5 @@ export const powerIcon = '<svg class="power-icon" viewBox="0 0 32 36" aria-hidde
 export function characterHTML(player, imageFor = card => card?.image) {
   const card = player?.personalities?.[player.level-1];
   const src = card && imageFor(card);
-  return `<span class="character-avatar ${src ? '' : 'character-fallback'}" role="img" aria-label="${esc(card?.name || 'Main Personality')}"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span></span>`;
+  return `<span class="character-avatar ${src ? '' : 'character-fallback'}" role="img" aria-label="${esc(card?.name || 'Main Personality')}"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span><b class="character-stage" aria-hidden="true">${esc(player?.stages ?? 0)}</b></span>`;
 }

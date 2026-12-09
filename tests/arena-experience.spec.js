@@ -4,7 +4,7 @@ test.beforeEach(async({page})=>{
  await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
 });
 async function start(page,testInfo) {
- await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();
+ await page.goto('/arena/');await expect(page.locator('#arena-results')).toBeHidden();await page.locator('#practice').click();await page.locator('#start-draw-test').click();
  if(testInfo)await page.locator('#arena-matchup').screenshot({path:testInfo.outputPath('character-intro.png'),animations:'disabled'});
  await page.locator('.matchup-skip').click();await expect(page.locator('#hand .card')).toHaveCount(3);
  await expect(page.locator('#arena-draw-layer')).toBeHidden();
@@ -18,7 +18,7 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
   await expect(side.locator('.player-avatar')).toHaveAttribute('src',/saiyan-(158|173)/);
   await expect(side.locator('.hand-size')).toHaveText(/^\d+$/);await expect(side.locator('.hand-size')).toHaveAttribute('aria-label',/^Hand:/);
   await expect(side.locator('.anger-readout')).toHaveText(/^\d+$/);
-  const c=await card.boundingBox(),r=await readout.boundingBox();expect(Math.abs(c.x+c.width/2-r.x-r.width/2)).toBeLessThan(2);expect(r.y).toBeGreaterThan(c.y+c.height-4);
+  const [c,r]=await side.evaluate(el=>[el.querySelector('.starting-slot[data-zone=mp]>.card'),el.querySelector('.mp-readout')].map(node=>{const r=node.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};}));expect(Math.abs(c.x+c.width/2-r.x-r.width/2)).toBeLessThan(2);expect(r.y).toBeGreaterThan(c.y+c.height-4);
   for(const area of ['mp','mastery','deck','discard','removed','senseiDeck']){
    const surface=side.locator(`.arena-dock [data-zone=${area}]`).locator('.card,.pile-cover').first();
    const ratio=await surface.evaluate(el=>el.offsetWidth/el.offsetHeight);expect(Math.abs(ratio-5/7)).toBeLessThan(.025);
@@ -26,6 +26,7 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
  }
  const scales=await page.locator('#hand .card').evaluateAll(cards=>cards.map(c=>Math.hypot(new DOMMatrix(getComputedStyle(c).transform).a,new DOMMatrix(getComputedStyle(c).transform).b)));
  expect(scales.every(s=>s<=1.001)).toBe(true);
+ const stacking=await page.locator('#hand .hand-slot').evaluateAll(slots=>slots.map(s=>Number(s.style.zIndex)));expect(stacking[2]).toBeGreaterThan(stacking[1]);
  await mat.screenshot({path:testInfo.outputPath(`character-table-${width}.png`),animations:'disabled'});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  const mp=page.locator('.player-field:not(.opponent) [data-zone=mp]>.card');await mp.scrollIntoViewIfNeeded();const rect=await mp.boundingBox();

@@ -23,7 +23,7 @@ export function setupMatchResults(imageFor) {
       list.scrollTop = list.scrollHeight;
       return;
     }
-    dialog.innerHTML = `<div class="results-sparks" aria-hidden="true"></div><header class="results-heading">${characterHTML(winner,imageFor)}<p>${esc(winner.name)}</p><h2 id="match-result-title">${outcome}</h2><span>${esc(game.players[seat].name)} vs ${esc(game.players[1-seat].name)}</span></header>
+    dialog.innerHTML = `<div class="results-sparks" aria-hidden="true"></div><div class="results-heading">${characterHTML(winner,imageFor)}<p>${esc(winner.name)}</p><h2 id="match-result-title">${outcome}</h2><span>${esc(game.players[seat].name)} vs ${esc(game.players[1-seat].name)}</span></div>
       <div class="results-card">${art ? `<img src="${esc(art)}" alt="${esc(card.name)}" draggable="false">` : ''}${page === 'summary' ? `<p>Winning Personality · ${esc(card?.name || winner.name)}</p>` : ''}</div>
       ${page === 'summary' ? `<div class="results-details"><p>${esc(ending?.text || winner.name + ' wins the game.')}</p><dl><div><dt>Turns played</dt><dd>${esc(game.turnNumber)}</dd></div><div><dt>Your turn order</dt><dd>${game.firstPlayer?.winner === seat ? 'First' : game.firstPlayer?.winner === 1-seat ? 'Second' : '—'}</dd></div></dl></div><div class="results-actions"><button type="button" data-results="log">Battle Log</button><button type="button" data-results="close">Return to Table</button></div>` : '<button class="results-proceed" type="button" data-results="summary">Tap to Continue</button>'}`;
   }
@@ -37,7 +37,7 @@ export function setupMatchResults(imageFor) {
     if(page === 'log' || page === 'celebration') { event.preventDefault(); page = 'summary'; paint(); }
   });
   dialog.addEventListener('close', () => {
-    if(returnFocus?.isConnected) returnFocus.focus({preventScroll:true});
+    if(returnFocus?.isConnected && returnFocus.matches(':enabled, a[href], [tabindex]')) returnFocus.focus({preventScroll:true});
     else document.querySelector('[data-show-results]')?.focus({preventScroll:true});
   });
   function open(game,seat,celebrate = false) {

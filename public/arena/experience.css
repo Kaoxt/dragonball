@@ -51,7 +51,7 @@ body.arena-table-page .shared-playmat .player-badge .anger-aura{width:35px;heigh
 body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) .character-art>.player-avatar{position:absolute;top:-20%;left:-2%;display:block;width:148%;height:auto;max-width:none;border:0;border-radius:0;box-shadow:none;object-fit:contain}
 body.arena-table-page .character-fallback .character-art>.player-avatar{inset:0;width:100%;height:100%;object-fit:cover}
 /* Every card rests in the fan; only direct pointer/keyboard selection lifts one. */
-.arena-table-page #hand{height:calc(var(--hand-width)*1.6 + 22px);align-items:flex-end;padding-bottom:18px}
+.arena-table-page #hand{height:calc(var(--hand-width)*1.6 + 22px);align-items:flex-end;padding-bottom:18px;scroll-margin-block-end:calc(88px + env(safe-area-inset-bottom,0px))}
 #hand .hand-slot+.hand-slot{margin-inline-start:calc(var(--hand-width)*-.5)}
 .arena-table-page #hand .card{transform-origin:50% 85%}
 .arena-table-page #hand:has(>.empty){min-height:38px;padding:0}
@@ -95,10 +95,10 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 #arena-results::backdrop{background:#06070deb}
 #arena-results{isolation:isolate;position:fixed}
 .results-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;height:auto;padding:0;border:0;text-align:center}
-.results-heading .character-avatar{width:48px;height:48px}
+.results-heading .character-avatar{width:48px;height:48px;flex:0 0 48px}
 .results-heading p{margin:0;font:700 italic 20px/1.2 'Arena Display',sans-serif;color:#fff;overflow-wrap:anywhere;max-width:70%}
 .results-heading h2{flex-basis:100%;margin:4px 0;font:700 italic clamp(42px,10vw,72px)/1.12 'Arena Display',sans-serif;color:#fff;-webkit-text-stroke:2px #100d16;paint-order:stroke fill;text-shadow:3px 4px #bd253a}
-.results-heading>span{flex-basis:100%;font-size:12px;color:#dccbd1;overflow-wrap:anywhere}
+.results-heading>span:not(.character-avatar){flex-basis:100%;font-size:12px;color:#dccbd1;overflow-wrap:anywhere}
 .results-card{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;margin:18px auto;text-align:center}
 .results-card img{max-width:80%;width:auto;height:auto;max-height:48dvh;object-fit:contain;border-radius:5%;filter:drop-shadow(0 9px 20px #0008)}
 .results-card p{margin:10px 0 0;font-size:12px;color:#efe3e6}
@@ -131,7 +131,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  body.arena-table-page .shared-playmat .player-badge{gap:8px;padding:5px 16px;width:100%;min-height:52px}
  body.arena-table-page .shared-playmat .player-badge::before{inset:-4px -15px}
  body.arena-table-page .shared-playmat .player-badge .badge-stats{gap:8px}
- body.arena-table-page .shared-playmat .player-badge .player-name{font-size:12px;flex:1}
+ body.arena-table-page .shared-playmat .player-badge .player-name{font-size:12px;flex:0 1 auto}
  .shared-playmat .character-avatar{width:36px;height:36px}
  body.arena-table-page .shared-playmat .player-badge .hand-count-icon{width:22px;height:31px}
  body.arena-table-page .shared-playmat .player-badge .anger-aura{width:27px;height:31px}
@@ -140,7 +140,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  .arena-table-page .shared-playmat .arena-dock .mp-readout .power-icon{width:14px;height:17px}
  #arena-matchup .matchup-banner{padding-inline:4%;column-gap:15px}
  #arena-matchup .matchup-banner>span{margin-left:calc(32% + 15px);font-size:10px}
- .results-heading .character-avatar{width:36px;height:36px}
+ .results-heading .character-avatar{width:36px;height:36px;flex-basis:36px}
 }
 @media(max-width:360px){
  body.arena-table-page .shared-playmat .player-badge{gap:6px;padding-inline:12px}
@@ -158,7 +158,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  #arena-matchup:not(.matchup-coin-phase) .matchup-banner>span{margin:0;width:auto}
  #arena-matchup.matchup-coin-phase .matchup-banner{flex-direction:column;gap:9px}
  #arena-matchup.matchup-coin-phase .matchup-banner>strong,#arena-matchup.matchup-coin-phase .matchup-banner>span{max-width:100%}
- body.arena-table-page #arena-results:not(.results-log){display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
+ body.arena-table-page #arena-results[open]:not(.results-log){display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
  #arena-results .results-heading{grid-column:1;align-content:center}
  #arena-results .results-card{grid-column:2;grid-row:1 / span 2;margin:0}
  #arena-results .results-card img{max-height:64dvh;max-width:100%}
@@ -168,3 +168,8 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  #arena-results .results-proceed{margin:0 auto;align-self:center}
 }
 @media(prefers-reduced-motion:reduce){.arena-table-page .is-available::after{animation:none;opacity:.8}.results-sparks::before,.results-sparks::after,.arena-play-reveal-art::after{animation:none!important}}
+
+#arena-matchup .matchup-skip{--action-position:absolute;z-index:5}
+
+.character-stage{display:none}
+.shared-playmat .player-badge .character-stage{display:block;position:absolute;right:-4px;bottom:-5px;min-width:21px;padding:2px 4px;background:#101117;border-bottom:2px solid #e84156;clip-path:polygon(12% 0,100% 0,88% 100%,0 100%);color:#fff;text-align:center;font:700 italic 13px/1 'Arena Display',sans-serif;z-index:2}

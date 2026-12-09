@@ -208,7 +208,7 @@ function zoneHTML(p, owner, zone) {
   if (zone === 'senseiDeck') {
     const top = p.sensei || (!hidden ? data.at(-1) : null), image = top && cardImage(top);
     const cover = top ? image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top.name)}</span>` : count ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : '<span>Empty</span>';
-    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open ${p.sensei && owner === seat && p.senseiPower?.actions.some(a=>!a.reason) && game.status==='playing' && !game.pendingPower && !game.turnResolving ? 'is-available' : ''}" ${p.sensei && game.status==='playing' ? `data-inspect-sensei="${owner}"` : `data-pile="${owner}:senseiDeck"`} aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei and Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
+    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open ${p.sensei && owner === seat && p.availableCards?.includes(`sensei:${p.sensei.uid}`) ? 'is-available' : ''}" ${p.sensei && game.status==='playing' ? `data-inspect-sensei="${owner}"` : `data-pile="${owner}:senseiDeck"`} aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei and Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
   }
   if (!hidden && ['discard', 'removed', 'senseiDeck', 'location'].includes(zone)) {
     const last = data.at(-1), top = last ? {...last, image: cardImage(last)} : null, concealed = top?.faceDown && owner !== seat;
@@ -607,15 +607,16 @@ document.addEventListener('pointerdown',e=>{
  if(e.isPrimary===false || dragging)return;
  // A new physical press is independent of any delayed click from the last swipe.
  suppressClick=false;
- const c=e.target.closest('[data-movable]');if(!c||e.button!==0)return;
+ let c=e.target.closest('[data-movable]');if(!c||e.button!==0)return;
  const hand=c.closest('#hand'), canMove=['playing','setup'].includes(game?.status);
+ const touchHand=hand && (e.pointerType==='touch'||e.pointerType==='pen');
+ if(touchHand)c=arenaHand.previewAt(e.clientX)||c;
  if(!hand&&!canMove)return;
  const [owner,from,uid]=c.dataset.card.split(':');if(+owner!==seat||['mp','mastery','sensei'].includes(from))return;
  const handCard=from==='hand' && game.players[seat].zones.hand.find(card=>card.uid===uid);
  const play=handCard && game.status==='playing' ? cardPlayPlan(handCard) : null;
  const combat=handCard && combatAction(handCard, from);
- const touchHand=hand && (e.pointerType==='touch'||e.pointerType==='pen');
- if(touchHand)arenaHand.previewCard(c);
+
  dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play,combat,
   hand,canMove,touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
 });
