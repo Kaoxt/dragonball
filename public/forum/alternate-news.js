@@ -2,7 +2,7 @@ const art = '/assets/news/alternate/';
 const storyArt = new Map([
   [3, art + 'open-rulebook.webp'],
   [4, '/assets/sets/saiyan-saga-cover-large.webp'],
-  [5, '/assets/news/build-your-next-deck-v3.webp']
+  [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
 
 function storyCard(article, rich, featured) {

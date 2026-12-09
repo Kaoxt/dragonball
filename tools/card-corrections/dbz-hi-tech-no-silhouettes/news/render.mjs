@@ -4,11 +4,11 @@ import {mkdtempSync, readFileSync, rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {projectCard} from './project-card.mjs';
 
 const here = fileURLToPath(new URL('./', import.meta.url));
 const root = resolve(here, '../../../..');
 const original = join(here, 'original-layout.webp');
-const release = JSON.parse(readFileSync(join(here, '../release.json')));
 const output = join(root, 'public/assets/news/build-your-next-deck-v3.webp');
 const digest = path => createHash('sha256').update(readFileSync(path)).digest('hex');
 if (digest(original) !== 'a199465c948c6c515adb4612f740391a8cc75b20df64d28c84f29b68c68ddefd') {
@@ -23,7 +23,6 @@ const placements = [
   ['trunks-199-trunks-the-saiyan', [[873.1,232.3], [1323.3,287.3], [1227.0,923.1], [769.0,867.2]]],
   ['trunks-192-goku', [[344.3,273.2], [794.7,230.6], [882.9,874.3], [431.1,915.8]]],
 ];
-const sourceCorners = [[0,0], [1059,0], [1059,1483], [0,1483]];
 const temp = mkdtempSync(join(tmpdir(), 'dbz-news-'));
 const magick = (...args) => execFileSync('magick', args, {stdio: 'inherit'});
 try {
@@ -31,15 +30,8 @@ try {
   magick('-size', '1060x1484', 'xc:black', '-fill', 'white', '-draw',
     'roundrectangle 3,3 1056,1480 38,38', cornerMask);
   const faces = placements.map(([id, corners]) => {
-    const card = release.cards.find(row => row.id === id);
-    const image = card.exports.find(row => row.field === 'image');
-    const path = join(root, image.after);
-    if (digest(path) !== image.after_sha256) throw new Error('Unexpected card artwork: ' + id);
-    const projection = corners.map((corner, i) => [...sourceCorners[i], ...corner].join(',')).join(' ');
     const face = join(temp, id + '.png');
-    magick(path, cornerMask, '-compose', 'CopyOpacity', '-composite', '-filter', 'Lanczos',
-      '-virtual-pixel', 'transparent', '-define', 'distort:viewport=1672x941+0+0',
-      '-distort', 'Perspective', projection, '+repage', 'PNG32:' + face);
+    projectCard(id, corners, cornerMask, '1672x941', face);
     return face;
   });
 
