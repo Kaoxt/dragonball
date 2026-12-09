@@ -12,7 +12,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   await expect(intro).toContainText('Kaoxt');await expect(intro).toContainText('Practice opponent');
   await expect(intro.locator('img')).toHaveCount(2);
-  expect(await intro.locator('img').first().getAttribute('src')).toContain('default-avatar-dragonball');
+  expect(await intro.locator('img').first().getAttribute('src')).toContain('saiyan-173-vegeta');
   expect(await page.locator('.arena-play-reveal:popover-open').count()).toBe(0);
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
   await page.locator('.matchup-skip').click();await expect(intro).toBeHidden();
@@ -94,7 +94,7 @@ test(`shared coin ${winner?'tails':'heads'} at ${width}px${reduced?' with reduce
       await expect(intro).toBeVisible();await expect(coin).toHaveAttribute('data-face',face);
       await expect(page.getByRole('button',{name:'Rock',exact:true})).toHaveCount(0);
       if(!reduced) {
-        await expect(intro.locator('.matchup-banner span')).toHaveText(seat?['Heads','Tails']:['Tails','Heads']);
+        await expect(intro.locator('.matchup-banner > span')).toHaveText(seat?['Heads','Tails']:['Tails','Heads']);
         await page.clock.runFor(900);await expect(coin).toBeVisible();
         await expect(coin.locator('.coin-rotor')).toHaveClass(/is-flipping/);
         expect(await coin.locator('.coin-rotor').evaluate(el=>getComputedStyle(el).animationName)).toBe('arena-coin-spin');

@@ -590,3 +590,22 @@
   outline-color:#c2c8cd;
  }
 }
+
+/* Manga-style backdrop: a stationary texture under document-flow halftone bands.
+   Scrolling reveals the bands naturally; no scroll listeners or animated filters. */
+@media screen {
+ html[data-site-design=v2] body.arena-page{position:relative;isolation:isolate;background:#303236}
+ html[data-site-design=v2] body.arena-page::before{z-index:-2;background-color:#303236;background-image:linear-gradient(115deg,#2d3034d9,#38393be6),url('/assets/burnt-orange-playmat.webp');background-blend-mode:normal,luminosity}
+ html[data-site-design=v2] body.arena-page::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle,#090a0c75 1.8px,transparent 2.4px) 0 0/21px 21px,repeating-linear-gradient(168deg,transparent 0 690px,#a722385c 691px 695px,#dce0e521 696px 711px,#0d0e1240 712px 715px,transparent 716px 1280px);mask-image:repeating-linear-gradient(168deg,#000 0 280px,#0004 480px,transparent 600px,#000 710px 1000px)}
+ /* Compact black actions with a red offset edge; navigation keeps its brush art. */
+ html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,#create,#join-form button,#practice,#start-draw-test,#turn-bar .arena-command,#setup-bar .arena-command,.turn-confirm-actions button,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.results-log-heading button,.matchup-skip,.sensei-setup-actions button){
+  --button-edge:#d92d45;position:relative;isolation:isolate;background:var(--button-edge);color:#fff;border:0;border-radius:0;box-shadow:none;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);font-weight:700;min-height:40px;padding:11px 20px;max-width:100%;text-align:center;text-shadow:none;transition:transform .16s ease,background-color .16s ease}
+ html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,#create,#join-form button,#practice,#start-draw-test,#turn-bar .arena-command,#setup-bar .arena-command,.turn-confirm-actions button,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.results-log-heading button,.matchup-skip,.sensei-setup-actions button)::before{
+  content:'';position:absolute;inset:0 3px 3px 0;z-index:-1;background:#08090c;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);pointer-events:none}
+ html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,#create,#join-form button,#practice,#start-draw-test,#turn-bar .arena-command,#setup-bar .arena-command,.turn-confirm-actions button,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.results-log-heading button,.matchup-skip,.sensei-setup-actions button):hover:not(:disabled){background:#ff5065;color:#fff;transform:translateY(-1px)}
+ html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,button.read-more,#turn-bar .arena-command,.inspect-actions button,.table-management button,.results-actions button,.results-proceed,.matchup-skip,.sensei-setup-actions button):disabled{background:#52565c;color:#abb0b9;opacity:1;transform:none}
+ html:root[data-site-design=v2] body.arena-page :is(main,dialog) :is(button.primary,a.primary-link,button.read-more,.arena-command,.results-actions button,.results-proceed):focus-visible{outline:2px solid #fff;outline-offset:-4px}
+ html:root[data-site-design=v2] body.home-page .post-actions button.read-more{width:auto;min-width:110px;padding-inline:24px}
+ html:root[data-site-design=v2] body.home-page .post-actions button.read-more::after,
+ html:root[data-site-design=v2] body.home-page .post-actions button.read-more .ui-icon{display:none}
+}

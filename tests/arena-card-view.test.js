@@ -153,7 +153,7 @@ test('opponent Sensei Deck reveals its public Sensei and count without private c
   assert.ok(a.elements['pile-cards'].innerHTML.includes(p.sensei.name));
   assert.doesNotMatch(a.elements['pile-cards'].innerHTML,/Secret Sensei card|secret-id|private-side|private.webp/);
   const dock = vm.runInContext('zoneHTML(game.players[1],1,"senseiDeck")',a.context);
-  assert.match(dock,/data-pile="1:senseiDeck"/);
+  assert.match(dock,/data-inspect-sensei="1"/);
   assert.doesNotMatch(dock,/Secret Sensei card|secret-id|private-side|private.webp/);
 });
 

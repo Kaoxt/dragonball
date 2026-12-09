@@ -40,12 +40,12 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   expect(await page.evaluate(()=>document.fonts.check('20px "DB OCG Personality Numbers"'))).toBe(true);
   await expect(page.locator('[id^=arena-level-]')).toHaveCount(0);
   for(const badge of await page.locator('.player-badge').all()){
-    await expect(badge.locator('.hand-size')).toContainText('Hand:');
+    await expect(badge.locator('.hand-size')).toHaveText(/^\d+$/);
     await expect(badge.locator('.hand-count-icon')).toBeVisible();
-    await expect(badge.locator('.anger-readout')).toContainText('Anger:');
+    await expect(badge.locator('.anger-readout')).toHaveText(/^\d+$/);
     const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
-    expect(stats.x-b.x).toBeGreaterThanOrEqual(27);
-    expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(27);
+    expect(stats.x-b.x).toBeGreaterThanOrEqual(11);
+    expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
     expect(await badge.evaluate(el=>parseFloat(getComputedStyle(el,'::before').width)-el.clientWidth)).toBeGreaterThanOrEqual(25);
   }
   for(const pointer of await page.locator('#board .scouter-pointer').all()){
@@ -139,7 +139,7 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   const preview=page.locator('#card-zoom');await expect(preview).toBeVisible();
   expect(await preview.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
   const button=preview.getByRole('button',{name:'Use Mastery Power',exact:true}),b=await button.boundingBox(),d=await preview.boundingBox();
-  expect(await button.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgb(48, 52, 59)');
+  expect(await button.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgb(82, 86, 92)');
   expect(await button.evaluate(el=>getComputedStyle(el).opacity)).toBe('1');
   expect(b.width).toBeLessThan(d.width-30);expect(Math.abs(b.x+b.width/2-d.x-d.width/2)).toBeLessThan(2);
   await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
