@@ -25,8 +25,8 @@ export function setupSenseiChoice(send, current, cardImage) {
     confirm.disabled = !player || !count || count > player.zones.deck.count ||
       !!player.piccoloSwapCards && count !== chosenOutgoing;
     detail.textContent = player?.piccoloSwapCards
-      ? `${count} Sensei cards selected · ${chosenOutgoing} Life Deck cards selected. Choose equal numbers.`
-      : `${count} selected · ${count} random Life Deck cards will move to your Sensei Deck.`;
+      ? `${count} Sensei ${count === 1 ? 'card' : 'cards'} selected · ${chosenOutgoing} Life Deck ${chosenOutgoing === 1 ? 'card' : 'cards'} selected. Choose equal numbers.`
+      : `${count} selected · ${count} random Life Deck ${count === 1 ? 'card' : 'cards'} will move to your Sensei Deck.`;
   };
   const fill = (root, cards) => {
     root.replaceChildren(...cards.map(card => {
