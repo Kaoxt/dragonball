@@ -129,9 +129,13 @@ class CardTypeReferences(unittest.TestCase):
         dbz_images = {card['id']: next(e for e in card['exports'] if e['field'] == 'image')
                       for card in json.loads((dbz / 'release.json').read_text())['cards']}
 
+        gt_review = ROOT / 'tools/card-corrections/v3-gt-op2-super17-print-review'
+        gt_history = {row['path']: row for row in json.loads((gt_review / 'integration-files.json').read_text())}
+        gt_blanks = {row['id']: row for row in json.loads((gt_review / 'release.json').read_text()) if 'previousHiTechRevision' in row}
+
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue
@@ -242,6 +246,16 @@ class CardTypeReferences(unittest.TestCase):
                     reviewed_image = card['image']
                     image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
                     current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
+                    hi_revision = card.get('gtHiTech', {}).get('revision')
+                    if card['id'] in gt_blanks:
+                        entry = gt_blanks[card['id']]
+                        front = next(img for img in entry['images'] if img['field'] == 'image')
+                        self.assertEqual(reviewed_image, front['after'])
+                        self.assertEqual(current_hash, front['sha256'])
+                        self.assertEqual(hi_revision, entry['edits']['gtHiTech']['revision'])
+                        self.assertEqual(front['protected_pixels_changed'], 0)
+                        reviewed_image, current_hash = front['before'], front['before_sha256']
+                        hi_revision = entry['previousHiTechRevision']
                     if card['id'] in dbz_images:
                         export = dbz_images[card['id']]
                         self.assertEqual(reviewed_image, export['after_url'])
@@ -264,7 +278,7 @@ class CardTypeReferences(unittest.TestCase):
                         self.assertLessEqual(export['changed_bounds'][3], 852, 'Artwork must stay above the power panel.')
                         self.assertTrue(card['gtHiTech']['inherit']['power'])
                         self.assertEqual(card['gtHiTech']['power']['rules'], '')
-                        self.assertEqual(card['gtHiTech']['revision'], batch251_backers[card['id']]['after'])
+                        self.assertEqual(hi_revision, batch251_backers[card['id']]['after'])
                         master = batch251 / 'native' / 'masters' / (card['id'] + '.svg')
                         rules = ET.parse(master).find(".//*[@id='rules']")
                         self.assertIsNotNone(rules)

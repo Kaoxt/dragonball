@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {catalog as before} from './helpers/pre-dbz-hi-tech-backgrounds.js';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-gt-op2-super17.js';
 import {isHiTech, finishForImage} from '../public/card-surface.js';
 import release from '../tools/card-corrections/dbz-hi-tech-no-silhouettes/release.json' with {type: 'json'};
 

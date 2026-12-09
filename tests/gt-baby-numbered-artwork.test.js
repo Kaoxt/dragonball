@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {beforeGTReview as readFileSync} from './helpers/pre-gt-op2-super17.js';
 import test from 'node:test';
 import {catalog as previous151, beforeNumberedBaby151200} from './helpers/pre-numbered-baby-151-200.js';
 import batch151 from '../tools/card-corrections/v3-baby-151-200-reviewed/image-versions.json' with {type:'json'};
