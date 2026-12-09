@@ -20,6 +20,7 @@
 .arena-table-page .shared-playmat .arena-mat{row-gap:12px}
 .arena-table-page .shared-playmat .arena-mat:has(.free-table [data-card]){row-gap:24px}
 .arena-table-page .shared-playmat .free-table{padding-bottom:0}
+.opponent-hand-backs{display:none}
 /* Power belongs beside the character. The stage value sits on the portrait's bar. */
 body.arena-table-page .shared-playmat .player-meta .mp-readout{display:block;margin:2px 0 0;min-width:0;width:auto;max-width:100%;text-align:left}
 body.arena-table-page .shared-playmat .player-meta .power-readout{display:flex;align-items:center;justify-content:flex-start;gap:4px;padding:0;margin:0}
