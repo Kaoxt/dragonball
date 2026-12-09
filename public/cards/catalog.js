@@ -70450,8 +70450,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-158-red-traverse-punch.webp?v=46e3afcfdd0d",
-    "downloadImage": "/assets/cards/downloads/baby-158-red-traverse-punch.webp?v=e1477014723b",
+    "image": "/assets/cards/baby-158-red-traverse-punch.webp?v=5722fc20bbf0",
+    "downloadImage": "/assets/cards/downloads/baby-158-red-traverse-punch.webp?v=efe1e4d8bfbb",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -70677,8 +70677,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-165-saiyan-power-deflection.webp?v=d7a15350230e",
-    "downloadImage": "/assets/cards/downloads/baby-165-saiyan-power-deflection.webp?v=72f897abf5df"
+    "image": "/assets/cards/baby-165-saiyan-power-deflection.webp?v=a238676d4d9e",
+    "downloadImage": "/assets/cards/downloads/baby-165-saiyan-power-deflection.webp?v=d5e808c8a3f9"
   },
   {
     "id": "baby-166-saiyan-spirit-shock",
@@ -70738,8 +70738,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-167-saiyan-strength-drill.webp?v=d62d4e12b539",
-    "downloadImage": "/assets/cards/downloads/baby-167-saiyan-strength-drill.webp?v=9665afabf802"
+    "image": "/assets/cards/baby-167-saiyan-strength-drill.webp?v=6c367d3a7f79",
+    "downloadImage": "/assets/cards/downloads/baby-167-saiyan-strength-drill.webp?v=8891805e82d1"
   },
   {
     "id": "baby-168-shu",
@@ -70835,8 +70835,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-169-shusugoro.webp?v=6ef874b2a8c9",
-    "downloadImage": "/assets/cards/downloads/baby-169-shusugoro.webp?v=2a5a757338d9",
+    "image": "/assets/cards/baby-169-shusugoro.webp?v=e2618baedeb3",
+    "downloadImage": "/assets/cards/downloads/baby-169-shusugoro.webp?v=0b313965b50d",
     "alignment": "Hero",
     "level": 1,
     "pur": 1,
@@ -70904,8 +70904,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-170-sigma-force.webp?v=d479fa0c9fef",
-    "downloadImage": "/assets/cards/downloads/baby-170-sigma-force.webp?v=77b6f507ed59",
+    "image": "/assets/cards/baby-170-sigma-force.webp?v=24ba268eb2a4",
+    "downloadImage": "/assets/cards/downloads/baby-170-sigma-force.webp?v=8b7b4e6f6124",
     "alignment": "Villain",
     "level": 1,
     "pur": 2,
@@ -72194,8 +72194,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-180-black-geezer-patrol.webp?v=7448ba01ea3f",
-    "downloadImage": "/assets/cards/downloads/baby-180-black-geezer-patrol.webp?v=6b8473d4fd33"
+    "image": "/assets/cards/baby-180-black-geezer-patrol.webp?v=70154c5f44ff",
+    "downloadImage": "/assets/cards/downloads/baby-180-black-geezer-patrol.webp?v=305d287ef3a9"
   },
   {
     "id": "baby-181-black-interruption",
@@ -72418,8 +72418,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-187-black-science-mastery.webp?v=3b8d329e3844",
-    "downloadImage": "/assets/cards/downloads/baby-187-black-science-mastery.webp?v=faafe3e2ca13"
+    "image": "/assets/cards/baby-187-black-science-mastery.webp?v=33427fb04c56",
+    "downloadImage": "/assets/cards/downloads/baby-187-black-science-mastery.webp?v=b89182c8a547"
   },
   {
     "id": "baby-188-black-energetic-mastery",
@@ -72567,8 +72567,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-192-blue-clobber.webp?v=1e5e710da869",
-    "downloadImage": "/assets/cards/downloads/baby-192-blue-clobber.webp?v=35b6ec861d9b",
+    "image": "/assets/cards/baby-192-blue-clobber.webp?v=4c37fd9147af",
+    "downloadImage": "/assets/cards/downloads/baby-192-blue-clobber.webp?v=e7b99be116e9",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -72819,8 +72819,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-200-chi-chi-the-grandmother.webp?v=c265e8e76d2c",
-    "downloadImage": "/assets/cards/downloads/baby-200-chi-chi-the-grandmother.webp?v=cd6dcd530add",
+    "image": "/assets/cards/baby-200-chi-chi-the-grandmother.webp?v=4f346b42c1fb",
+    "downloadImage": "/assets/cards/downloads/baby-200-chi-chi-the-grandmother.webp?v=ab30bc0ad163",
     "alignment": "Hero",
     "level": 1,
     "pur": 1,
