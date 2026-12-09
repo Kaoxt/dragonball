@@ -28,6 +28,7 @@
     root.setAttribute('aria-busy', 'true');
     root.textContent = 'Loading…';
     try {
+      if (root.dataset.news === 'true') await import('/navigation-design.js?v=20261115-initial-theme');
       while (next < files.length) {
         for (let attempt = 0; ; attempt++) {
           try { await script(files[next]); break; }

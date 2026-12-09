@@ -4,6 +4,7 @@
   const forumPage=newsPage?null:root.closest('.secondary-page');
   const pagePath=newsPage?'/':'/forums/';
   let version=0;
+  let alternateView;
   // Forum/news links stay in-page, including Back and links that omit the design query.
   root.addEventListener('click',event=>{
     if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
@@ -218,6 +219,7 @@
   async function load(){
     document.getElementById('forum-search-dialog')?.close();
     if($('post-news'))$('post-news').hidden=true;
+    alternateView?.abort();
     const current=++version;
     $('forum-error').textContent='';root.setAttribute('aria-busy','true');
     const [route,query='']=location.hash.slice(1).split('?'),params=new URLSearchParams(query),[view,key]=route.split('/');
@@ -233,7 +235,16 @@
       if(current!==version)return;
       // Keep the old layout stable until the new route is ready to paint.
       applyLayout();document.title=(newsPage?'News':'Forums')+' | Dragon Ball OCG';
-      if(newsPage){if(view==='topic'||view==='archive')topicView(data);else newsView(data);}
+      if(newsPage){
+        if(view==='topic'||view==='archive')topicView(data);
+        else if(document.documentElement?.dataset.siteVariant==='v3'){
+          const {renderAlternateNews}=await import('./alternate-news.js?v=20261209');
+          if(current!==version)return;
+          alternateView=new AbortController();
+          renderAlternateNews(root,data,{archive:view==='all-news',rich,api,signal:alternateView.signal});
+          if($('post-news')){$('post-news').hidden=!data.isAdmin;$('post-news').onclick=()=>newTopic(data);}
+        }else newsView(data);
+      }
       else if(view==='topic')topicView(data);
       else if(view==='member')memberView(data,params);
       else if(!view||view==='section')categoriesView(data);
