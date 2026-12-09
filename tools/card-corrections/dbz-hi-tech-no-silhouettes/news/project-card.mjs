@@ -15,8 +15,12 @@ export function projectCard(id, corners, cornerMask, canvasSize, output) {
   if (createHash('sha256').update(readFileSync(path)).digest('hex') !== image.after_sha256) {
     throw new Error('Unexpected card artwork: ' + id);
   }
+  projectArtwork(path, corners, cornerMask, canvasSize, output);
+}
+
+export function projectArtwork(path, corners, cornerMask, canvasSize, output) {
   const projection = corners.map((corner, i) => [...sourceCorners[i], ...corner].join(',')).join(' ');
-  execFileSync('magick', [path, cornerMask, '-compose', 'CopyOpacity', '-composite', '-filter', 'Lanczos',
+  execFileSync('magick', [path, '-resize', '1060x1484!', cornerMask, '-compose', 'CopyOpacity', '-composite', '-filter', 'Lanczos',
     '-virtual-pixel', 'transparent', '-define', 'distort:viewport=' + canvasSize + '+0+0',
     '-distort', 'Perspective', projection, '+repage', 'PNG32:' + output], {stdio: 'inherit'});
 }

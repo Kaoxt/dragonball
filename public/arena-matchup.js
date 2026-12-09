@@ -1,4 +1,4 @@
-import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-ink-portraits';
+import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-matchup-form';
 export function setupMatchup(imageFor) {
   const dialog = document.createElement('dialog');
   dialog.id = 'arena-matchup';
@@ -34,7 +34,9 @@ export function setupMatchup(imageFor) {
         const player = game.players[owner];
         const banner = document.createElement('div');
         banner.className = 'matchup-banner ' + (owner === seat ? 'matchup-self' : 'matchup-opponent');
-        const portrait = document.createElement('div'); portrait.className = 'matchup-portrait'; portrait.innerHTML = characterHTML(player,imageFor);
+        const portrait = document.createElement('div'); portrait.className = 'matchup-portrait'; portrait.innerHTML = characterHTML(player, imageFor, {
+          preferFormArt: document.documentElement.dataset.siteVariant === 'v3'
+        });
         styleCharacterPortraits(portrait);
         const name = document.createElement('strong'); name.textContent = player.name;
         const first = document.createElement('span');

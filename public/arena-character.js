@@ -34,10 +34,12 @@ function characterPalette(name) {
  let hash=0;for(const c of name)hash=(hash*31+c.charCodeAt(0))>>>0;
  return fallbackColors[hash%fallbackColors.length];
 }
-export function characterHTML(player, imageFor = card => card?.image, {stageId=''} = {}) {
+export function characterHTML(player, imageFor = card => card?.image, {stageId='', preferFormArt=false} = {}) {
  const card = player?.personalities?.[player.level-1];
  const character = portraitCharacter(card);
- const portrait = portraitUrl(character);
+ // Named variants and higher levels can depict a different form of the same character.
+ const useLevelArt = preferFormArt && card && (Number(player.level) > 1 || card.name?.trim().toLowerCase() !== character);
+ const portrait = useLevelArt && card.image ? null : portraitUrl(character);
  const src = portrait || (card && imageFor(card));
  const stages=Math.max(0,Number(player?.stages)||0);
  const maxStages=Math.max(1,Number(card?.maxStages)||10);

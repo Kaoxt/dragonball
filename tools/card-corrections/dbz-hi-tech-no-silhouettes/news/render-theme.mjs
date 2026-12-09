@@ -4,10 +4,13 @@ import {mkdtempSync, readFileSync, rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {projectCard} from './project-card.mjs';
+import {catalog} from '../../../../public/cards/catalog.js';
+import {projectArtwork, projectCard} from './project-card.mjs';
 
 const here = fileURLToPath(new URL('./', import.meta.url));
 const assets = fileURLToPath(new URL('../../../../public/assets/news/alternate/', import.meta.url));
+const publicRoot = fileURLToPath(new URL('../../../../public/', import.meta.url));
+const cardBack = join(publicRoot, 'assets/dragon-ball-online-card-back.webp');
 const layouts = [
   {
     name: 'decks', size: '462x180',
@@ -24,7 +27,21 @@ const layouts = [
     originalHash: '53f5c1c9f547907e1522723605a01ac24c56d5c43469413f515b6da649a98a31',
     light: '0.94',
     // The photographed screen edge cuts across the cards held at the bottom.
-    screen: 'polygon 0,0 656,0 656,440.5 0,422.4',
+    screen: 'polygon 62,30 607,13 611,21 588,439 0,422.4',
+    // The far hand is fanned from right to left. The bezel masks its hidden upper edges.
+    backs: [
+      [[406,-34],[450,-37],[462,58],[415,60]],
+      [[371,-32],[416,-34],[416,60],[370,62]],
+      [[333,-32],[376,-32],[370,62],[324,63]],
+      [[301,-32],[341,-32],[326,63],[279,63]],
+      [[258,-32],[303,-32],[281,63],[234,62]],
+      [[74,71],[136,70],[118,162],[53,162]],
+      [[48,228],[114,227],[95,326],[27,325]],
+    ],
+    personalities: [
+      ['saiyan-174-vegeta', [[302,70],[391,69],[383,166],[292,165]]],
+      ['saiyan-159-goku', [[281,231],[378,232],[368,341],[269,339]]],
+    ],
     faces: [
       ['trunks-194-gohan', [[111.3,365.8],[200.1,349.8],[219.5,497.0],[130.9,512.8]]],
       ['saiyan-183-raditz-lvl-1-ht', [[405.2,354.5],[508.0,376.3],[467.1,522.4],[373.9,499.0]]],
@@ -50,16 +67,30 @@ try {
     const clip = join(temp, 'screen.png');
     magick('-size', layout.size, layout.screen ? 'xc:black' : 'xc:white',
       ...(layout.screen ? ['-fill', 'white', '-draw', layout.screen] : []), clip);
+    const tableLayers = [];
+    for (const [i, corners] of (layout.backs || []).entries()) {
+      const layer = join(temp, 'back-' + i + '.png');
+      projectArtwork(cardBack, corners, cornerMask, layout.size, layer);
+      tableLayers.push(layer);
+    }
+    for (const [id, corners] of layout.personalities || []) {
+      const card = catalog.find(entry => entry.id === id);
+      const layer = join(temp, id + '.png');
+      projectArtwork(join(publicRoot, new URL(card.image, 'https://dragonballocg.com').pathname),
+        corners, cornerMask, layout.size, layer);
+      tableLayers.push(layer);
+    }
     const faces = layout.faces.map(([id, corners]) => {
       const face = join(temp, id + '.png');
       projectCard(id, corners, cornerMask, layout.size, face);
       return face;
     });
     let canvas = original;
-    for (const [i, face] of faces.entries()) {
+    const layers = [...tableLayers, ...faces];
+    for (const [i, face] of layers.entries()) {
       const opacity = join(temp, 'alpha.png');
       magick(face, '-alpha', 'extract', clip, '-compose', 'Multiply', '-composite', opacity);
-      for (const front of faces.slice(i + 1)) {
+      for (const front of (layout.screen ? [] : layers.slice(i + 1))) {
         magick(opacity, '(', front, '-alpha', 'extract', '-morphology', 'Dilate', 'Disk:2', '-negate', ')',
           '-compose', 'Multiply', '-composite', opacity);
       }
