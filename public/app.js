@@ -21,7 +21,7 @@ import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261209-icon';
 import { automaticDrawAction, setupTurnConfirmation } from './arena-turn-flow.js?v=20261209';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261206-card-effects';
-import { setupArenaHand } from './arena-hand.js?v=20261209-character-hud';
+import { setupArenaHand } from './arena-hand.js?v=20261209-pocket-release';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog(catalog, cardImage);
@@ -556,10 +556,10 @@ document.addEventListener('click', e => {
   if (e.target.closest('#move-selected')) { const s = getSelected(), dest = $('destination').value; if (s) send({ type: 'move', from: s.zone, uid: s.c.uid, to: dest === 'deck-bottom' ? 'deck' : dest, bottom: dest === 'deck-bottom',effectSourceUid:$('move-effect-source')?.value||undefined }); }
 });
 let dragging=null, suppressClick=false;
-function cancelCardDrag({keepHandPreview = false, returnToHand = false} = {}) {
+function cancelCardDrag({returnToHand = false} = {}) {
  const d = dragging;
  if (dragging?.browsing || dragging?.ghost) suppressClick=true;
- if (dragging?.touchHand && !keepHandPreview) arenaHand.clearPreview();
+ if (d?.hand) arenaHand.clearPreview();
  dragging?.dropTable?.classList.remove('manual-drop');
  if (dragging?.browsing) dragging.hand.classList.remove('is-panning');
  if (returnToHand && d?.hand && d.ghost && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -603,21 +603,24 @@ function insidePlayTarget(d,x,y) {
  return !!r && x>=r.left && x<=r.right && y>=r.top && y<=r.bottom;
 }
 document.addEventListener('dragstart',e=>{if(e.target.closest('[data-card]'))e.preventDefault();});
+document.addEventListener('contextmenu', e => {
+ if (dragging?.touchHand && dragging.hand.contains(e.target)) e.preventDefault();
+});
 document.addEventListener('pointerdown',e=>{
  if(e.isPrimary===false || dragging)return;
  // A new physical press is independent of any delayed click from the last swipe.
  suppressClick=false;
- let c=e.target.closest('[data-movable]');if(!c||e.button!==0)return;
+ const c=e.target.closest('[data-movable]');if(!c||e.button!==0)return;
  const hand=c.closest('#hand'), canMove=['playing','setup'].includes(game?.status);
  const touchHand=hand && (e.pointerType==='touch'||e.pointerType==='pen');
- if(touchHand)c=arenaHand.previewAt(e.clientX)||c;
+ if(touchHand)arenaHand.previewCard(c);
  if(!hand&&!canMove)return;
  const [owner,from,uid]=c.dataset.card.split(':');if(+owner!==seat||['mp','mastery','sensei'].includes(from))return;
  const handCard=from==='hand' && game.players[seat].zones.hand.find(card=>card.uid===uid);
  const play=handCard && game.status==='playing' ? cardPlayPlan(handCard) : null;
  const combat=handCard && combatAction(handCard, from);
 
- dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play,combat,
+ dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,startTime:e.timeStamp,card:c,pointer:e.pointerId,play,combat,
   hand,canMove,touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
 });
 document.addEventListener('pointermove',e=>{
@@ -638,7 +641,7 @@ document.addEventListener('pointermove',e=>{
  if(!d.canMove || (d.touchHand && !d.ghost && Math.abs(dy)<1.35*Math.abs(dx)))return;
  if(d.hand && game.pendingAttack && !d.combat) return;
  if(!d.ghost){
-  if(d.touchHand)arenaHand.clearPreview();
+  if(d.hand)arenaHand.clearPreview();
   d.ghost=d.card.cloneNode(true);d.ghost.classList.add('drag-ghost');d.ghost.removeAttribute('data-card');document.body.append(d.ghost);
   d.ghost.setAttribute('aria-hidden','true'); d.ghost.tabIndex=-1;
   if(d.hand)d.card.classList.add('is-dragging-from-hand');
@@ -660,11 +663,10 @@ document.addEventListener('pointerup',e=>{
  const table=target?.closest('[data-table]'), z=target?.closest('[data-zone]');
  const rect=table?.getBoundingClientRect();
  const plays = d.play && insidePlayTarget(d,e.clientX,e.clientY);
- cancelCardDrag({keepHandPreview:d.scrub && d.browsing, returnToHand:!!d.play && !plays});if(!d.ghost&&!d.browsing)return;
- if(d.browsing){
-  if(d.scrub)arenaHand.previewAt(e.clientX);
-  return;
- }
+ // A stationary hold is a preview. Only a quick tap should open the inspector.
+ if(d.hand && e.timeStamp - d.startTime >= 300) suppressClick=true;
+ cancelCardDrag({returnToHand:!!d.play && !plays});
+ if(!d.ghost || d.browsing)return;
  const [owner,from,uid]=d.key.split(':');if(+owner!==seat)return;
  if(d.play){if(plays)send(d.combat?.action || {type:'play',uid});return;}
  if(!z||+z.dataset.owner!==seat)return;
