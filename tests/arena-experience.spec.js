@@ -1,6 +1,12 @@
 import {test,expect} from '@playwright/test';
+import {readFileSync} from 'node:fs';
+const productionCsp=readFileSync(new URL('../public/_headers',import.meta.url),'utf8').match(/Content-Security-Policy: (.+)/)[1];
 
 test.beforeEach(async({page})=>{
+ await page.route('**/arena/',async route=>{
+  const response=await route.fetch();
+  await route.fulfill({response,headers:{...response.headers(),'content-security-policy':productionCsp}});
+ });
  await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
 });
 async function start(page,testInfo) {
@@ -39,7 +45,12 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
    const ratio=await surface.evaluate(el=>el.offsetWidth/el.offsetHeight);expect(Math.abs(ratio-5/7)).toBeLessThan(.025);
   }
  }
- const palette=await page.locator('.player-badge .character-avatar').evaluateAll(els=>els.map(el=>el.style.getPropertyValue('--character-color')));expect(palette[0]).not.toBe(palette[1]);
+ const portraits=await page.locator('.player-badge .character-avatar').evaluateAll(els=>els.map(el=>{
+  const image=el.querySelector('img'),art=el.querySelector('.character-art');
+  return {color:getComputedStyle(el).getPropertyValue('--character-color'),splash:getComputedStyle(el,'::before').backgroundImage,ratio:parseFloat(getComputedStyle(image).width)/parseFloat(getComputedStyle(art).width),top:parseFloat(getComputedStyle(image).top)};
+ }));
+ expect(portraits[0].color).not.toBe(portraits[1].color);
+ for(const portrait of portraits){expect(portrait.color).toMatch(/^#[a-f\d]{6}$/i);expect(portrait.splash).toContain('linear-gradient');expect(portrait.ratio).toBeGreaterThan(1.5);expect(portrait.ratio).toBeLessThan(1.7);expect(portrait.top).toBeLessThan(0);}
  const scales=await page.locator('#hand .card').evaluateAll(cards=>cards.map(c=>Math.hypot(new DOMMatrix(getComputedStyle(c).transform).a,new DOMMatrix(getComputedStyle(c).transform).b)));
  expect(scales.every(s=>s<=1.001)).toBe(true);
  const bounds=await page.locator('#hand').evaluate(hand=>{

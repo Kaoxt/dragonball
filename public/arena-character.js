@@ -45,8 +45,20 @@ export function characterHTML(player, imageFor = card => card?.image, {stageId='
  // of the printed scouter and above the Hero/Villain bar; images scale uniformly.
  const width=Number(card?.width)||1060,height=Number(card?.height)||1484;
  const crop=width*.62, cropX=width*.055, cropY=height*.112;
- const style=`--character-color:${color};--character-dark:${dark};--portrait-width:${width/crop*100}%;--portrait-left:${-cropX/crop*100}%;--portrait-top:${-cropY/crop*100}%;--stage-fill:${Math.min(100,stages/10*100)}%`;
+ const properties={'character-color':color,'character-dark':dark,'portrait-width':`${width/crop*100}%`,'portrait-left':`${-cropX/crop*100}%`,'portrait-top':`${-cropY/crop*100}%`,'stage-fill':`${Math.min(100,stages/10*100)}%`};
+ const attributes=Object.entries(properties).map(([name,value])=>`data-${name}="${esc(value)}"`).join(' ');
  const stage = stageId ? `<span class="character-stage" id="${esc(stageId)}" title="${stages} stages above zero" aria-hidden="true"><strong>${stages}</strong><i></i></span>` : '';
  const label = `${card?.name || 'Main Personality'}${stageId ? `, ${stages} stages above zero` : ''}`;
- return `<span class="character-avatar ${src ? '' : 'character-fallback'}" style="${style}" role="img" aria-label="${esc(label)}"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span>${stage}</span>`;
+ return `<span class="character-avatar ${src ? '' : 'character-fallback'}" ${attributes} role="img" aria-label="${esc(label)}"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span>${stage}</span>`;
+}
+
+// Production disallows parsed inline style attributes. Apply the bounded
+// presentation values through CSSOM without weakening the site's CSP.
+export function styleCharacterPortraits(root) {
+ for(const portrait of root.querySelectorAll('.character-avatar')){
+  for(const name of ['character-color','character-dark','portrait-width','portrait-left','portrait-top','stage-fill']){
+   const value=portrait.getAttribute(`data-${name}`)||'';
+   if((name.startsWith('character-')?/^#[a-f\d]{6}$/i:/^-?\d+(?:\.\d+)?%$/).test(value))portrait.style.setProperty(`--${name}`,value);
+  }
+ }
 }
