@@ -87,53 +87,57 @@
   .latest-arena-action span {width:.42em;height:.42em;border:solid currentColor;border-width:.15em .15em 0 0;transform:rotate(45deg);line-height:0;text-indent:-9999px;overflow:hidden}
   html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:hover {--arena-face:linear-gradient(175deg,#ffe477,#ffc62c);color:#100d06}
   html[data-site-variant=v3] .home-page .latest-arena .latest-arena-action:any-link:focus-visible {outline:3px solid #15100b;outline-offset:-6px;color:#100d06}
-  /* The seam follows the end of the opponent's field when either side gains cards. */
-  html[data-site-variant=v3] .arena-table-page .shared-playmat {
-    --mat-gutter:clamp(12px,3.5vw,58px);
-    --emblem-height:clamp(32px,5vw,60px);
-    --rim:clamp(6px,.8vw,11px);
-    border-radius:clamp(14px,2vw,26px);
-    padding:0 var(--mat-gutter) calc(var(--rim) + 5px);
+  /* The two status readouts sit outside the metal rim of the playing surface. */
+  @media (min-width:1001px) {
+    html[data-site-variant=v3] .arena-table-page .workspace {grid-template-columns:minmax(0,1fr) clamp(230px,20vw,320px)}
   }
+  html[data-site-variant=v3] .arena-table-page .shared-playmat {
+    --mat-gutter:clamp(14px,3vw,48px);--emblem-height:clamp(34px,5.2vw,64px);
+    --rim:clamp(7px,.9vw,13px);--hud-row:0px;--own-hud:clamp(44px,5vw,52px);
+    container-type:inline-size;border-radius:clamp(16px,2.3vw,30px);
+    padding:var(--hud-row) var(--mat-gutter) calc(var(--own-hud) + var(--rim) + 2px);
+  }
+  html[data-site-variant=v3] .shared-playmat:has(.opponent .player-identity) {--hud-row:clamp(44px,5vw,52px)}
+  html[data-site-variant=v3] .arena-table-page .shared-playmat:has(#hand .hand-slot) {padding-bottom:calc(var(--own-hud) + var(--rim) + 2px)}
   html[data-site-variant=v3] .arena-table-page .shared-playmat::before {
-    inset:0;transform:none;border:2px solid transparent;border-radius:inherit;
-    background:
-      radial-gradient(ellipse at 48% 62%,transparent 30%,#100a0c99) padding-box,
-      linear-gradient(130deg,#412024dc,#421a1de8 60%,#23181cdb) padding-box,
-      url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat padding-box,
-      linear-gradient(127deg,#d2c7bd,#686568 13%,#29272a 36%,#aaa29f 60%,#3d393b 78%,#c1b6ab) border-box;
-    box-shadow:inset 0 0 0 calc(var(--rim) - 2px) #100f12,inset 0 0 28px 7px #10090ca8,
-      0 0 0 2px #0a090a,1px 4px 0 #252327,1px 8px 12px #0009;
+    inset:var(--hud-row) 0 var(--own-hud);z-index:-2;transform:none;border:2px solid transparent;border-radius:inherit;
+    background:linear-gradient(112deg,#181719,#070709 42%,#181618 84%,#363133) padding-box,
+      linear-gradient(127deg,#eee8de,#777574 16%,#353336 37%,#9f9a92 63%,#393637 81%,#c3bcb2) border-box;
+    box-shadow:inset 0 0 0 2px #101013,0 0 0 2px #090809,1px 4px 0 #302e31,1px 8px 12px #000a;
+  }
+  html[data-site-variant=v3] .shared-playmat::after {
+    content:"";position:absolute;inset:calc(var(--hud-row) + var(--rim)) var(--rim) calc(var(--own-hud) + var(--rim));
+    border-radius:clamp(8px,1.3vw,17px);z-index:-1;pointer-events:none;
+    background:#421d20 url('/assets/news/alternate/oxblood-mat.webp') center bottom / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .shared-playmat .player-field.opponent {
-    isolation:isolate;padding-top:calc(var(--rim) + 5px);padding-bottom:calc(var(--emblem-height) * .47);
+    isolation:isolate;padding-top:var(--rim);padding-bottom:calc(var(--emblem-height) * .47);
   }
   html[data-site-variant=v3] .shared-playmat .player-field.opponent::before {
     content:"";position:absolute;inset:var(--rim) calc(var(--rim) - var(--mat-gutter)) 0;
     z-index:-1;pointer-events:none;border-radius:clamp(8px,1.3vw,17px) clamp(8px,1.3vw,17px) 0 0;
-    background:radial-gradient(ellipse at 52% 76%,transparent 20%,#08080b88),
-      linear-gradient(130deg,#202023ee,#242226eb 52%,#151417e8),
-      url('/assets/crimson-shatter-playmat.webp') center / cover no-repeat #242326;
+    background:url('/assets/news/alternate/board-trim.svg?v=printed') center top 6px / 100% clamp(20px,4cqw,42px) no-repeat,
+      #211f21 url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
   }
-  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {padding-top:calc(var(--emblem-height) * .47)}
-  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent)::before {
-    inset:0 calc(var(--rim) - var(--mat-gutter)) auto;height:var(--emblem-height);transform:translateY(-50%);
-    background:url('/assets/dragon-ball-online-logo.webp') center / auto 85% no-repeat,
-      url('/assets/news/alternate/center-line.svg?v=open-center') center / auto 100% no-repeat,
-      linear-gradient(90deg,#962a2c,#d74a48) left center / calc(50% - var(--emblem-height) * 1.8 + 1px) 2px no-repeat,
-      linear-gradient(90deg,#d74a48,#962a2c) right center / calc(50% - var(--emblem-height) * 1.8 + 1px) 2px no-repeat;
+  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {position:static;padding-top:calc(var(--emblem-height) * .47)}
+  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .player-meta {
+    position:absolute;inset:auto var(--mat-gutter) 2px;display:flex;justify-content:flex-start;
+  }
+  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent)::before {content:none}
+  html[data-site-variant=v3] .shared-playmat .player-field.opponent::after {
+    content:"";position:absolute;inset:auto calc(var(--rim) - var(--mat-gutter)) 0;height:var(--emblem-height);transform:translateY(50%);
+    background:url('/assets/dragon-ball-online-logo.webp') center 26% / auto 79% no-repeat,
+      url('/assets/news/alternate/center-line.svg?v=notch') center / auto 100% no-repeat,
+      linear-gradient(90deg,#80292a,#c23c3a) left center / calc(50% - var(--emblem-height) * 1.8 + 1px) 2px no-repeat,
+      linear-gradient(90deg,#c23c3a,#80292a) right center / calc(50% - var(--emblem-height) * 1.8 + 1px) 2px no-repeat;
     pointer-events:none;
-  }
-  html[data-site-variant=v3] .shared-playmat::after {
-    content:"";position:absolute;inset:var(--rim);pointer-events:none;border-radius:12px;
-    background:url('/assets/news/alternate/board-trim.svg?v=upper-edge') center / 100% 100% no-repeat;
   }
   /* The lower trim follows the hand even when played cards make the board taller. */
   html[data-site-variant=v3] .shared-playmat>.player-hand {isolation:isolate}
   html[data-site-variant=v3] .shared-playmat>.player-hand::before {
     inset:auto calc(var(--rim) - var(--mat-gutter)) 0;
     height:min(100%,clamp(74px,17vw,128px));z-index:-1;pointer-events:none;
-    background:url('/assets/news/alternate/hand-trim.svg') center / 100% 100% no-repeat;
+    background:url('/assets/news/alternate/hand-trim.svg?v=printed') center / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
     width:100%;max-width:none;grid-template-areas:"life discard banished mp . mastery sensei";
@@ -146,8 +150,12 @@
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock .zone-label {order:1;margin:4px 0 0}
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock :is(.starting-slot,.sensei-pile) {padding-top:0}
   html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:2px}
-  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:112px}
-  html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {height:calc(var(--hand-width)*1.64 + 4px);padding-bottom:calc(var(--hand-width)*.10)}
+  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:clamp(54px,10cqw,88px)}
+  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:clamp(66px,14.1cqw,116px)}
+  /* Allow for the 16% zoom about the lower pivot, upward lift, fan rotation and focus ring. */
+  html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {
+    --hand-width:clamp(76px,12cqw,105px);height:calc(var(--hand-width)*1.86 + 6px);padding-bottom:calc(var(--hand-width)*.15);
+  }
   html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.48)}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=discard] {grid-area:discard;--pile-mark:url('/assets/news/alternate/discard-mark.svg')}
@@ -195,24 +203,22 @@
   html[data-site-variant=v3] .shared-playmat .player-badge :is(.hand-size,.anger-readout) {font-size:13px;gap:3px}
   html[data-site-variant=v3] .shared-playmat .player-badge .hand-count-icon {width:15px;height:21px}
   html[data-site-variant=v3] .shared-playmat .player-badge .anger-aura {width:18px;height:21px}
-  html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {
-    display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;
+  html[data-site-variant=v3] .shared-playmat .opponent .player-meta {
+    position:static;display:flex;justify-content:center;align-items:start;
+    min-height:clamp(16px,2.5cqw,28px);margin:0;padding:0;
   }
-  html[data-site-variant=v3] .opponent .player-meta:has(.opponent-hand-backs) .player-identity {grid-area:1/3;min-width:0}
+  html[data-site-variant=v3] .shared-playmat .opponent .player-identity {
+    position:absolute;left:0;right:0;bottom:calc(100% + 5px);justify-content:flex-end;
+  }
   html[data-site-variant=v3] .opponent-hand-backs {
-    grid-area:1/2;justify-self:center;align-self:start;pointer-events:none;
-    display:flex;justify-content:center;align-items:flex-end;height:clamp(20px,2.6vw,32px);overflow:hidden;padding:0 5px 2px;
+    display:flex;justify-content:center;align-items:flex-end;height:clamp(22px,3.9cqw,42px);
+    overflow:hidden;max-width:70%;padding:0 5px 2px;pointer-events:none;
   }
   html[data-site-variant=v3] .opponent-hand-backs i {
-    width:clamp(20px,3.7vw,48px);aspect-ratio:5/7;background:#1b1414 url('/assets/dragon-ball-online-card-back.webp') center/cover;
+    width:clamp(20px,5.2cqw,49px);aspect-ratio:5/7;background:#1b1414 url('/assets/dragon-ball-online-card-back.webp') center/cover;
     border:1px solid #110f10;border-radius:4px;box-shadow:-2px 1px 3px #0009;transform:rotate(180deg);
   }
   html[data-site-variant=v3] .opponent-hand-backs i+i {margin-left:clamp(-17px,-1.3vw,-8px)}
-  @media (max-width:900px) {
-    html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
-    html[data-site-variant=v3] .opponent .player-meta:has(.opponent-hand-backs) .player-identity {grid-column:2}
-    html[data-site-variant=v3] .opponent-hand-backs {grid-column:1;max-width:100%}
-  }
   html[data-site-variant=v3] .arena-table-page #lobby .lobby-panel button.wide {
     width:min(100%,272px);min-height:44px;margin-inline:auto;display:flex;align-items:center;
     justify-content:center;gap:8px;text-align:center;
