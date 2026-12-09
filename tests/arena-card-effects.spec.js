@@ -41,7 +41,7 @@ test('Ally inspector can attack, pays Ally stages, and waits for the opponent',a
 test('Dragon Ball capture choices survive mobile reload and stay private',async({browser,baseURL})=>{
  const run=await clients(browser,baseURL,g=>{g.phase='Planning';g.players[0].zones.dragonballs=[card('saiyan-015-earth-dragon-ball-1')];});const [host,guest]=run.pages;
  try{
-  await host.locator('[data-card*="0:dragonballs:"]').first().click();await host.getByRole('button',{name:'Transfer to opponent',exact:true}).click();
+  await host.locator('[data-card*="0:dragonballs:"]').first().click();await host.getByRole('button',{name:'Transfer to Opponent',exact:true}).click();
   await expect(host.locator('#power-response')).toContainText('Waiting for Bob');await expect(host.locator('#power-response button')).toHaveCount(0);
   await guest.reload();await expect(guest.locator('#power-response')).toContainText('Dragon Ball powers');await guest.getByRole('button',{name:'Use effect',exact:true}).click();
   expect(run.game.players[1].stages).toBe(10);expect(run.game.players[1].zones.hand).toHaveLength(1);expect(run.game.players[0].zones.hand).toHaveLength(0);

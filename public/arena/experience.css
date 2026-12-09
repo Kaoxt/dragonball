@@ -181,3 +181,52 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 .character-stage i{position:absolute;left:5px;right:5px;bottom:2px;height:4px;background:#233136}
 .character-stage i::before{content:'';display:block;width:var(--stage-fill);height:100%;background:var(--character-color)}
 @media(max-width:600px){.shared-playmat .player-badge .character-stage{left:-5px;right:-5px;bottom:-3px;height:12px}.character-stage strong{font-size:11px}}
+
+/* The paper face, ink border and bottom lip are shared by Arena commands.
+   State changes use gold. Navigation and alternate actions use silver. */
+@media screen {
+ html[data-site-design=v2] body.arena-table-page {
+  --command-paper:#efefef;
+  --command-dots:#b2b3b6;
+  --command-ink:#161618;
+ }
+ .arena-table-page :is(
+  #create,#join-form button,#start-draw-test,[data-action="start"],[data-action="flipFirst"],
+  [data-action="ready"],[data-action="turnAction"]:not([data-combat="false"]),[data-action="ascend"],
+  #search-panel [data-action="shuffle"],#deck-form [type="submit"],[data-confirm-sensei],
+  [data-confirm-turn],#inspect .primary,#power-response [type="submit"],#use-endurance,#take-hit,
+  .results-proceed,.matchup-skip
+ ) {
+  --command-paper:#fdb21b;--command-dots:#d28313;
+ }
+ html:root[data-site-design=v2] body.arena-table-page :is(
+  #lobby button,#arena-resume button,.arena-fullscreen-toggle,#table #turn-bar .arena-command,
+  #setup-bar .arena-command,#search-panel [data-action="shuffle"],.table-management button,
+  #deck-form .toolbar button,.sensei-setup-actions button,.turn-confirm-actions button,
+  #inspect button,#power-response button,#combat-response button,#defense-picker button,
+  #close-attack-picker,.matchup-skip,#arena-results button,[data-edit-power]
+ ) {
+  color:var(--command-ink);background-color:var(--command-paper);
+  background-image:
+   linear-gradient(134deg,transparent 7%,#fff2 7% 13%,transparent 13% 82%,#0000000a 82% 88%,transparent 88%),
+   linear-gradient(132deg,transparent,var(--command-paper) 15% 85%,transparent),
+   radial-gradient(circle,var(--command-dots) .7px,transparent 1px);
+  background-size:auto,auto,3px 3px;
+  border:2px solid #131315;border-radius:4px;clip-path:none;
+  box-shadow:inset 0 1px #ffffff8c,0 2px 0 #080809;
+  font-weight:700;line-height:1.2;letter-spacing:0;text-shadow:none;
+  &:hover:not(:disabled) {filter:brightness(1.07)}
+  &:active:not(:disabled) {transform:translateY(1px);box-shadow:inset 0 1px 2px #0003,0 1px 0 #080809}
+  &:focus-visible {outline:2px solid #fff;outline-offset:2px}
+  &:disabled {background:#52565c;color:#e1e3e5;box-shadow:none;opacity:1;filter:none;transform:none}
+ }
+ .arena-table-page :is(.table-management button,.inspect-actions button,.turn-confirm-actions button,
+  .results-actions button,.results-proceed,.matchup-skip,.sensei-setup-actions button,
+  #arena-resume button,#lobby form button,#practice,#power-response button) {
+  min-height:40px;padding:9px 16px;
+ }
+ .arena-table-page #lobby form button {justify-content:center;gap:8px;text-align:center}
+ .arena-table-page #lobby #practice {margin-top:8px}
+ #defense-picker .defense-option :is(small,.defense-option-area) {color:#48494d}
+ #arena-matchup .matchup-skip {position:absolute}
+}
