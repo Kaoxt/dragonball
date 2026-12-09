@@ -30,7 +30,17 @@ for (const viewport of [{width:390,height:844},{width:1120,height:840}]) {
    await page.locator('#defense-close').click();
    await page.locator('#hand').scrollIntoViewIfNeeded();
    await page.screenshot({path:`test-results/arena-defense-${viewport.width}.png`,fullPage:true});
-   await page.locator('#hand .can-defend').click();
+   // The compact fan exposes each card's left strip. Preview and click that
+   // visible part instead of a center point covered by the next card.
+   const blocker=page.locator('#hand .can-defend');
+   const point=await blocker.evaluate(card=>{
+    const slot=card.parentElement,r=slot.getBoundingClientRect();
+    const next=slot.nextElementSibling?.getBoundingClientRect().left ?? r.right;
+    return {x:(r.left+next)/2,y:r.top+r.height/2};
+   });
+   await page.mouse.move(point.x,point.y);
+   await expect.poll(()=>blocker.evaluate(el=>Math.hypot(new DOMMatrix(getComputedStyle(el).transform).a,new DOMMatrix(getComputedStyle(el).transform).b))).toBeGreaterThan(1.1);
+   await page.mouse.click(point.x,point.y);
    await page.getByRole('button',{name:'Block with this card',exact:true}).click();
    await expect(page.locator('#combat-response')).toBeHidden();
    await expect(page.locator('#hand .can-defend')).toHaveCount(0);
