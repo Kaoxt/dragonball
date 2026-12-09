@@ -121,9 +121,12 @@ class CardTypeReferences(unittest.TestCase):
                            if row['key'] == 'image'}
         batch251_backers = {row['id']: row for row in json.loads((batch251 / 'backer-render-versions.json').read_text())}
 
+        extras_index = ROOT / 'tools/card-corrections/v3-baby-301-extras-reviewed/integration-files.json'
+        extras_history = {row['path']: row for row in json.loads(extras_index.read_text())}
+
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue

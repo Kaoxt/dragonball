@@ -1,0 +1,636 @@
+[
+  {
+    "code": "M3",
+    "id": "baby-m3-black-broly-blast",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-m3-black-broly-blast.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/M3.png",
+    "edits": {
+      "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards. Your opponent shuffles their hand into their Life Deck and draws the same number of cards.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-m3-black-broly-blast.webp",
+        "before": "/assets/cards/baby-m3-black-broly-blast.webp?v=edcf359a5fb8",
+        "after": "/assets/cards/baby-m3-black-broly-blast.webp?v=bc342ef640c9",
+        "sha256": "bc342ef640c9ae82a0f59ab68838b70d0fdf5fd167e9b311b5f2d34af601c4fe",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-m3-black-broly-blast.webp",
+        "before": "/assets/cards/downloads/baby-m3-black-broly-blast.webp?v=f914e6fa3e2d",
+        "after": "/assets/cards/downloads/baby-m3-black-broly-blast.webp?v=91f9df29db1e",
+        "sha256": "91f9df29db1eea5513971f2996615e67168f5c27cfeceff10e29424cc938318a",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "M14",
+    "id": "baby-m14-broly",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-m14-broly.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/M14.png",
+    "edits": {
+      "rules": "At the end of Combat, if Broly is your MP and at least 2 of your attacks hit this Combat, advance Broly 1 level.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-m14-broly.webp",
+        "before": "/assets/cards/baby-m14-broly.webp?v=31123a7b35c1",
+        "after": "/assets/cards/baby-m14-broly.webp?v=b9aaf482bdf8",
+        "sha256": "b9aaf482bdf871c25c7d96c7b19e6354997c72c99e1e3ce4993e07963b46316f",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-m14-broly.webp",
+        "before": "/assets/cards/downloads/baby-m14-broly.webp?v=d806c8f5a67d",
+        "after": "/assets/cards/downloads/baby-m14-broly.webp?v=d75b2417e831",
+        "sha256": "d75b2417e8313df110ba0e8778dabd3ce9804c156b8c5bcb051322697c445476",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "M18",
+    "id": "baby-m18-dragon-radar",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-m18-dragon-radar.svg",
+    "art": null,
+    "edits": {
+      "rules": "Limit 1 per deck. Endurance 0. POWER: Search your Life Deck for a Dragon Ball and play it. Banish after use.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-m18-dragon-radar.webp",
+        "before": "/assets/cards/baby-m18-dragon-radar.webp?v=dfc4d57e943f",
+        "after": "/assets/cards/baby-m18-dragon-radar.webp?v=f57a68575dfa",
+        "sha256": "f57a68575dfa48fb33a22be088254e4a738e1d450b953e79bfd13fe258c95a69",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-m18-dragon-radar.webp",
+        "before": "/assets/cards/downloads/baby-m18-dragon-radar.webp?v=9aff26eff54f",
+        "after": "/assets/cards/downloads/baby-m18-dragon-radar.webp?v=a35ef30acdbe",
+        "sha256": "a35ef30acdbecd8cdb254b68bbe3cf3821b9d3d6bb711ab27317533bcee376b7",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "P2",
+    "id": "baby-p2-black-rejection",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-p2-black-rejection.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/P2.png",
+    "edits": {
+      "rules": "Endurance 1. POWER: Your opponent discards 1 card from their Life Deck for each time they used Endurance during your last Attack Phase.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-p2-black-rejection.webp",
+        "before": "/assets/cards/baby-p2-black-rejection.webp?v=1dad1fccf842",
+        "after": "/assets/cards/baby-p2-black-rejection.webp?v=e97c97cc5f3f",
+        "sha256": "e97c97cc5f3f58ec6c2a15ec059db82929dfc05b1421b631709805ea0de1c495",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-p2-black-rejection.webp",
+        "before": "/assets/cards/downloads/baby-p2-black-rejection.webp?v=4691dbafe083",
+        "after": "/assets/cards/downloads/baby-p2-black-rejection.webp?v=5961f8483734",
+        "sha256": "5961f84837340f9d119b06607a8d0d10d9bbc68ac08e0340d0bf56176fc2fcf1",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "P3",
+    "id": "baby-p3-blue-taunt",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-p3-blue-taunt.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/P3.png",
+    "edits": {
+      "rules": "Endurance 1. POWER: Discard a Setup in play.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-p3-blue-taunt.webp",
+        "before": "/assets/cards/baby-p3-blue-taunt.webp?v=ac8498d043a4",
+        "after": "/assets/cards/baby-p3-blue-taunt.webp?v=f5a08262331f",
+        "sha256": "f5a08262331fde215ac5513c3262f18ac0bb0139e1c8d4928d1d99f7f4fd8f6d",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-p3-blue-taunt.webp",
+        "before": "/assets/cards/downloads/baby-p3-blue-taunt.webp?v=3d9b0b2caf1e",
+        "after": "/assets/cards/downloads/baby-p3-blue-taunt.webp?v=c7db33ddb045",
+        "sha256": "c7db33ddb0459ab93fd93e8758c905d2f1269257729a9d148ea52b481b3d62c2",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "P4",
+    "id": "baby-p4-blue-warped-ray",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-p4-blue-warped-ray.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/P4.png",
+    "edits": {
+      "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 10 life cards. HIT: If you have at least 3 Dragon Balls in play, discard up to 3 Allies in play.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording.",
+      "printedCost": 4
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-p4-blue-warped-ray.webp",
+        "before": "/assets/cards/baby-p4-blue-warped-ray.webp?v=8d8fb8d2d944",
+        "after": "/assets/cards/baby-p4-blue-warped-ray.webp?v=d09a0ef8777e",
+        "sha256": "d09a0ef8777ec54ecfebe67c57fe593da798a792eacf6c9c60923bb0a1bb348c",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-p4-blue-warped-ray.webp",
+        "before": "/assets/cards/downloads/baby-p4-blue-warped-ray.webp?v=f06af136bf3f",
+        "after": "/assets/cards/downloads/baby-p4-blue-warped-ray.webp?v=19b366550df4",
+        "sha256": "19b366550df485368a4c4d107cd1f798f8f09ddeba13be94d77a1b9a40f5eae1",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "P5",
+    "id": "baby-p5-orange-needles",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-p5-orange-needles.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/P5.png",
+    "edits": {
+      "rules": "Endurance 2. POWER: Choose 3 Orange cards in your discard pile. If all 3 are Orange Drills, put them on top of your Life Deck. Otherwise, shuffle them into your Life Deck.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-p5-orange-needles.webp",
+        "before": "/assets/cards/baby-p5-orange-needles.webp?v=64dc690d144a",
+        "after": "/assets/cards/baby-p5-orange-needles.webp?v=f0efee6f643b",
+        "sha256": "f0efee6f643bf4393f72d51c546b316368fd6de5e781af291cc550ad4889cb95",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-p5-orange-needles.webp",
+        "before": "/assets/cards/downloads/baby-p5-orange-needles.webp?v=1ca302b92abe",
+        "after": "/assets/cards/downloads/baby-p5-orange-needles.webp?v=5d4715b15eed",
+        "sha256": "5d4715b15eed8a621819a1ecee5b1fc5a8df5c563f0882719d4ab2ec11af3db1",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "P6",
+    "id": "baby-p6-red-foot-lock-drill",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-p6-red-foot-lock-drill.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/P6.png",
+    "edits": {
+      "rules": "Endurance 2. When you stop one of your opponent's physical attacks, they discard 1 card from their Life Deck.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-p6-red-foot-lock-drill.webp",
+        "before": "/assets/cards/baby-p6-red-foot-lock-drill.webp?v=e1fe98bf9319",
+        "after": "/assets/cards/baby-p6-red-foot-lock-drill.webp?v=b7dc64c1d8c0",
+        "sha256": "b7dc64c1d8c0952bb7cc637e880a8723d2d9a296047e692913b65d86c2ebd10b",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-p6-red-foot-lock-drill.webp",
+        "before": "/assets/cards/downloads/baby-p6-red-foot-lock-drill.webp?v=05a01be09069",
+        "after": "/assets/cards/downloads/baby-p6-red-foot-lock-drill.webp?v=4780fe661ebd",
+        "sha256": "4780fe661ebd1fc90a00ce3565b7e099de5cd060794fb9b2550af227dac01b6f",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "Preview1",
+    "id": "baby-pre1-piccolo-s-knowledge-drill",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-pre1-piccolo-s-knowledge-drill.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/Preview1.png",
+    "edits": {
+      "rules": "Endurance 2. When you play this Drill, choose 1 of your Allies. While this Drill and that Ally are in play, you may use that Ally's constant power.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-pre1-piccolo-s-knowledge-drill.webp",
+        "before": "/assets/cards/baby-pre1-piccolo-s-knowledge-drill.webp?v=564f82009732",
+        "after": "/assets/cards/baby-pre1-piccolo-s-knowledge-drill.webp?v=26a43bc47598",
+        "sha256": "26a43bc47598e69f4da32760f70e4cbfaf450ae69fb68e01d594b66511f8f7ed",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-pre1-piccolo-s-knowledge-drill.webp",
+        "before": "/assets/cards/downloads/baby-pre1-piccolo-s-knowledge-drill.webp?v=74ef3bf1acc4",
+        "after": "/assets/cards/downloads/baby-pre1-piccolo-s-knowledge-drill.webp?v=38a78fb78868",
+        "sha256": "38a78fb78868bedde6d176e9517ac3511eca60878f6ae74aca89d79816ac6035",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "Preview2",
+    "id": "baby-pre2-android-18-s-power-beam",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-pre2-android-18-s-power-beam.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/Preview2.png",
+    "edits": {
+      "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 8 life cards and 1 stage. Double all modifiers from other cards that add damage to this attack. Banish after use.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-pre2-android-18-s-power-beam.webp",
+        "before": "/assets/cards/baby-pre2-android-18-s-power-beam.webp?v=64c25ec2e84f",
+        "after": "/assets/cards/baby-pre2-android-18-s-power-beam.webp?v=c59bd84f3870",
+        "sha256": "c59bd84f3870594dbca83195a9a48b5b2ce6c6fdbf387a47cbb5f811d5fc30e8",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-pre2-android-18-s-power-beam.webp",
+        "before": "/assets/cards/downloads/baby-pre2-android-18-s-power-beam.webp?v=050dabd8bc90",
+        "after": "/assets/cards/downloads/baby-pre2-android-18-s-power-beam.webp?v=9ac0b90c51db",
+        "sha256": "9ac0b90c51dbc5ea4f495cbb9eed5614a78aad02e21e7ad8149d602a6dfd5214",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "Preview3",
+    "id": "baby-pre3-nefarious-pact",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-pre3-nefarious-pact.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/Preview3.png",
+    "edits": {
+      "rules": "Villains only. Endurance 2. POWER: Search your Life Deck for up to 2 Allies and play them at 5 stages above 0.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-pre3-nefarious-pact.webp",
+        "before": "/assets/cards/baby-pre3-nefarious-pact.webp?v=1917a2e05aca",
+        "after": "/assets/cards/baby-pre3-nefarious-pact.webp?v=0011c86edc86",
+        "sha256": "0011c86edc86ac4c5a5e4c500bad5428e0d2c99f9b6b101727d4289513cd3bfb",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-pre3-nefarious-pact.webp",
+        "before": "/assets/cards/downloads/baby-pre3-nefarious-pact.webp?v=74f0d2954d45",
+        "after": "/assets/cards/downloads/baby-pre3-nefarious-pact.webp?v=c0797dcb4465",
+        "sha256": "c0797dcb4465b370df52c42d4a215bbd90962150fabefcdfe450b86f88564b63",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "Preview4",
+    "id": "baby-pre4-black-clash",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-pre4-black-clash.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/Preview4.png",
+    "edits": {},
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-pre4-black-clash.webp",
+        "before": "/assets/cards/baby-pre4-black-clash.webp?v=3b78234946fc",
+        "after": "/assets/cards/baby-pre4-black-clash.webp?v=a7be83d3a0ae",
+        "sha256": "a7be83d3a0ae1bf7b764302b8bb629dc153380ed35bcf2277d851c97cc3a9ebf",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-pre4-black-clash.webp",
+        "before": "/assets/cards/downloads/baby-pre4-black-clash.webp?v=b78324fec872",
+        "after": "/assets/cards/downloads/baby-pre4-black-clash.webp?v=f8842a195c64",
+        "sha256": "f8842a195c6498b62f0d878428128c5366d7023ecb0ed284e479e7d136b98b1a",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "Preview5",
+    "id": "baby-pre5-black-smoke-dragon",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-pre5-black-smoke-dragon.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/Preview5.png",
+    "edits": {
+      "rules": "Endurance 0. POWER: Banish all Black Star Dragon Balls in play.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-pre5-black-smoke-dragon.webp",
+        "before": "/assets/cards/baby-pre5-black-smoke-dragon.webp?v=68f6978814ea",
+        "after": "/assets/cards/baby-pre5-black-smoke-dragon.webp?v=635cc64360dc",
+        "sha256": "635cc64360dc4de5ee937ab461157301d81c8479bf7ac003bd8201181c6201cf",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-pre5-black-smoke-dragon.webp",
+        "before": "/assets/cards/downloads/baby-pre5-black-smoke-dragon.webp?v=3b46a40cfa5d",
+        "after": "/assets/cards/downloads/baby-pre5-black-smoke-dragon.webp?v=412ca4bea814",
+        "sha256": "412ca4bea814db50e715943a6c850a1b1f73b6a300469441e3d87cd24a8ef3c9",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "Preview6",
+    "id": "baby-pre6-vegeta-super-saiyan",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-pre6-vegeta-super-saiyan.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/Preview6.png",
+    "edits": {
+      "rules": "Twice per Combat, when you perform an energy or physical attack, you may switch its type. If you do, convert its base life-card damage to stages or its base stage damage to life cards.",
+      "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording."
+    },
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-pre6-vegeta-super-saiyan.webp",
+        "before": "/assets/cards/baby-pre6-vegeta-super-saiyan.webp?v=4facb4146df8",
+        "after": "/assets/cards/baby-pre6-vegeta-super-saiyan.webp?v=3f498d48d3d9",
+        "sha256": "3f498d48d3d92b18d39b5b50da3f0a23d428cc6a1d46e5e2d6ed73d03473a48b",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-pre6-vegeta-super-saiyan.webp",
+        "before": "/assets/cards/downloads/baby-pre6-vegeta-super-saiyan.webp?v=5cdf0f82a053",
+        "after": "/assets/cards/downloads/baby-pre6-vegeta-super-saiyan.webp?v=8119a98f657f",
+        "sha256": "8119a98f657fcd21b43c49f45b0c29d98c7238ac31e6a6af6ba698732b6fe405",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "OP1",
+    "id": "baby-op1-dr-myuu-s-agony",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-op1-dr-myuu-s-agony.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/OP1.png",
+    "edits": {},
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-op1-dr-myuu-s-agony.webp",
+        "before": "/assets/cards/baby-op1-dr-myuu-s-agony.webp?v=80e342245dfe",
+        "after": "/assets/cards/baby-op1-dr-myuu-s-agony.webp?v=d3cfcb1a705d",
+        "sha256": "d3cfcb1a705de8f1c03804c3771a1fa49ac4f7530517136d95814f78659d0ab9",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-op1-dr-myuu-s-agony.webp",
+        "before": "/assets/cards/downloads/baby-op1-dr-myuu-s-agony.webp?v=14183467d52c",
+        "after": "/assets/cards/downloads/baby-op1-dr-myuu-s-agony.webp?v=189eedaa24b8",
+        "sha256": "189eedaa24b8d9487a8e1b9068b3d1e852be986a9e24309b3bf3a70c03b76b6f",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "M7",
+    "id": "baby-m7-blue-accelerated-volley",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-m7-blue-accelerated-volley.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/M7.png",
+    "edits": {},
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-m7-blue-accelerated-volley.webp",
+        "before": "/assets/cards/baby-m7-blue-accelerated-volley.webp?v=89c25ae6a3cf",
+        "after": "/assets/cards/baby-m7-blue-accelerated-volley.webp?v=9c3b43c00ce0",
+        "sha256": "9c3b43c00ce007d41be27474c39a02cd87e0ea3ce400df0afb156ade2a8d3dd4",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp",
+        "before": "/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp?v=fed377009ff9",
+        "after": "/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp?v=da646c839854",
+        "sha256": "da646c839854030c0412170ff748d8f5153dc9685bf913b844998307ce857a2f",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "M22",
+    "id": "baby-m22-orange-lockdown",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-m22-orange-lockdown.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/M22.png",
+    "edits": {},
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-m22-orange-lockdown.webp",
+        "before": "/assets/cards/baby-m22-orange-lockdown.webp?v=940fa6e3292a",
+        "after": "/assets/cards/baby-m22-orange-lockdown.webp?v=0808e0c23451",
+        "sha256": "0808e0c2345172ac794cfe6a5325fb215c4598df2f26d6711af1cce8abdaaa65",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-m22-orange-lockdown.webp",
+        "before": "/assets/cards/downloads/baby-m22-orange-lockdown.webp?v=ae78be594613",
+        "after": "/assets/cards/downloads/baby-m22-orange-lockdown.webp?v=c2593f7af923",
+        "sha256": "c2593f7af923ea57371a61189460cd0b2fd25d708400dc35abf3045969d2a9e4",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  },
+  {
+    "code": "M25",
+    "id": "baby-m25-red-palm-deflection",
+    "master": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-m25-red-palm-deflection.svg",
+    "art": "tools/card-corrections/v3-baby-301-extras-reviewed/native/art/M25.png",
+    "edits": {},
+    "images": [
+      {
+        "field": "image",
+        "path": "public/assets/cards/baby-m25-red-palm-deflection.webp",
+        "before": "/assets/cards/baby-m25-red-palm-deflection.webp?v=0181165d2d93",
+        "after": "/assets/cards/baby-m25-red-palm-deflection.webp?v=0ce634b261a5",
+        "sha256": "0ce634b261a579d127631e501a8d0079b40f9bb501c5b63a26a676c17ec19695",
+        "size": [
+          1060,
+          1484
+        ],
+        "protected_pixels_changed": 0
+      },
+      {
+        "field": "downloadImage",
+        "path": "public/assets/cards/downloads/baby-m25-red-palm-deflection.webp",
+        "before": "/assets/cards/downloads/baby-m25-red-palm-deflection.webp?v=067507416e4b",
+        "after": "/assets/cards/downloads/baby-m25-red-palm-deflection.webp?v=366f3bdb9822",
+        "sha256": "366f3bdb982277464df78d1eda08123127fabb8c881a7b270f9e92495e56f1d1",
+        "size": [
+          2120,
+          2968
+        ],
+        "protected_pixels_changed": 0
+      }
+    ]
+  }
+]

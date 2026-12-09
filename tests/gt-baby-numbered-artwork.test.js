@@ -9,7 +9,8 @@ import batch201 from '../tools/card-corrections/v3-baby-201-250-reviewed/image-v
 import {catalog as previous251, beforeNumberedBaby251300} from './helpers/pre-numbered-baby-251-300.js';
 import batch251 from '../tools/card-corrections/v3-baby-251-300-reviewed/image-versions.json' with {type:'json'};
 import backers251 from '../tools/card-corrections/v3-baby-251-300-reviewed/backer-render-versions.json' with {type:'json'};
-import {catalog as current} from '../public/cards/catalog.js';
+import {catalog as current} from './helpers/pre-baby-301-extras-reviewed.js';
+import './gt-baby-301-extras.test.js';
 import {catalog as beforeReview, beforeNumberedBaby101150} from './helpers/pre-numbered-baby-101-150.js';
 import reviewed from '../tools/card-corrections/v3-baby-101-150-reviewed/image-versions.json' with {type:'json'};
 import {catalog, beforeNumberedBaby051100} from './helpers/pre-numbered-baby-051-100.js';
