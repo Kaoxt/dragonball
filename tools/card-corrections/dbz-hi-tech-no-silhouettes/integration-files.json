@@ -1,0 +1,58 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/public/cards/catalog.js.gz",
+    "before_sha256": "fadfeb03c34e34a4ec2d5ff46cf1e6c98cb079f9b60ed70df687a93ffc60a096",
+    "after_sha256": "bb2d298cae8311ac5d32862a9421f1e77f15f4e04580f830b67ccbcb39c75c86",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/card-surface.js",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/public/card-surface.js.gz",
+    "before_sha256": "b5014a59141c0e14fa7f2c6dd39db1dd983cf9f1f4e73dc7a2f14a0a210e2f12",
+    "after_sha256": "c647e01cd38534b55e3a51bcbcbe8f25f36d7164bf826bc3b64943414efe6981",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "docs/hi-tech-background-portraits.md",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/docs/hi-tech-background-portraits.md.gz",
+    "before_sha256": "05eb6320c185bb96b55213d8541c9ca81646d4229af01468c65a5953ea7d322e",
+    "after_sha256": "5cb021b0fdc9dd56f65874e8fe12d5fee651e87a0be5beb2f94aeb67592644e9",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "AGENTS.md",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/AGENTS.md.gz",
+    "before_sha256": "f96de43644d694ef1b1aeaa54612c49ae5a7b420c1a46086e7776bc116bc1731",
+    "after_sha256": "0c61d5257560bd1344f87998d8bcb50b8c87e3d7fff13aa668347e0c1d1edb4f",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/package.json.gz",
+    "before_sha256": "d3010cce4ba72c7bf27005e45d4d6002c051a2ba4392148fc0656a46aab83a52",
+    "after_sha256": "4911e142f20cc06a4cf55ceb9f6ebe06f14e6e64bbce3c893574b3e0c6e81c4c",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-baby-301-extras-reviewed.js",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/tests/helpers/pre-baby-301-extras-reviewed.js.gz",
+    "before_sha256": "1f8a2f1ed849432395560335573315430ce0af94cd4f5745156ad6aae0102254",
+    "after_sha256": "21fc73b1b01456eeec233fd65f854651b03ee31f0b0aa4298870a99b46ee9321",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/gt-baby-301-extras.test.js",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/tests/gt-baby-301-extras.test.js.gz",
+    "before_sha256": "5192d8381464ed318dc3d0bf423112c9bb9c6ad25459bc55f644aa6479655e69",
+    "after_sha256": "44fa788b12a7adf283c9c169c30b18e2e85714bb607f5b70abb538f5cd295198",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/dbz-hi-tech-no-silhouettes/before/tools/test_card_type_references.py.gz",
+    "before_sha256": "3fbdd5128a0236c854675c3ab49ac1ac5046de4e752374b2ede1e1132aaa5d77",
+    "after_sha256": "59db6b1adcde446815f1beef32359399e0d074519aec3b32a58c3dd926997d23",
+    "before_encoding": "gzip"
+  }
+]

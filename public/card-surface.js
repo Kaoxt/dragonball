@@ -15,6 +15,12 @@ export function usesBrushedFoil(card) {
   return isUltraRare(card) || card?.foilProfile === 'brushed-v3';
 }
 const finishImages = new Map(catalog.filter(card => isHiTech(card) || usesBrushedFoil(card)).flatMap(card => [card.image, card.downloadImage].filter(Boolean).map(source => [source.split('?')[0], card])));
+// Saved deck images retain their original Hi-Tech finish after the DBZ background revision.
+for (const [path, card] of [...finishImages]) {
+  if (path.endsWith('-no-silhouette.webp')) {
+    finishImages.set(path.replace(/-no-silhouette\.webp$/, '.webp'), card);
+  }
+}
 export function finishForImage(source, origin = 'https://dragonballocg.com') {
   if (!source) return null;
   try {

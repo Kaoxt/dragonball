@@ -1,0 +1,2647 @@
+{
+ "source_commit": "077b475d84370b2f6bad09c5a0e3ddc019571a83",
+ "sets": {
+  "Saiyan Saga": 7,
+  "Trunks Saga": 10,
+  "Cell Saga": 10,
+  "World Games Saga": 10,
+  "Majin Buu Saga": 20
+ },
+ "cards": [
+  {
+   "id": "saiyan-179-goku-lvl-1-ht",
+   "set": "Saiyan Saga",
+   "native": "tools/card-templates/v3/saiyan-171-220/saiyan-179-goku-lvl-1-ht.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/saiyan-179-goku-lvl-1-ht.webp",
+     "after": "public/assets/cards/saiyan-179-goku-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "086703c19a0731af538d2ccbf4302839dbb2cfec84cbc41840b5c2b7de991fea",
+     "after_sha256": "e3ec5a4381500ee94d423c5dab2ea3916625b8cec44a3eb37ec7fc82addee94e",
+     "changed_pixels": 231558,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-179-goku-lvl-1-ht-image.png",
+     "before_url": "/assets/cards/saiyan-179-goku-lvl-1-ht.webp?v=086703c19a07",
+     "after_url": "/assets/cards/saiyan-179-goku-lvl-1-ht-no-silhouette.webp?v=e3ec5a438150"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/saiyan-179-goku-lvl-1-ht.webp",
+     "after": "public/assets/cards/downloads/saiyan-179-goku-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "ffd98113c3bba847e1377ee81fb3e49fe3347526874822d3b01d62c7acd91adb",
+     "after_sha256": "f3a4f73daa9294d3b68f291054e0a371fe6acce49fb863800c0b745af3155ee3",
+     "changed_pixels": 936182,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.47513,
+     "centered_source_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-179-goku-lvl-1-ht-downloadImage.png",
+     "before_url": "/assets/cards/downloads/saiyan-179-goku-lvl-1-ht.webp?v=ffd98113c3bb",
+     "after_url": "/assets/cards/downloads/saiyan-179-goku-lvl-1-ht-no-silhouette.webp?v=f3a4f73daa92"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/saiyan-179-goku-lvl-1-ht.svg"
+  },
+  {
+   "id": "saiyan-180-piccolo-lvl-1-ht",
+   "set": "Saiyan Saga",
+   "native": "tools/card-templates/v3/saiyan-171-220/saiyan-180-piccolo-lvl-1-ht.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/saiyan-180-piccolo-lvl-1-ht.webp",
+     "after": "public/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "505ebe9960502e1bd8ac3ea8bceab98c32d0cbca5d1600988d82cb8c47a1683d",
+     "after_sha256": "fe2d955c18410f784dfbde8849ac116404eaeb2729dbe2ff7904bbd957b249fb",
+     "changed_pixels": 272425,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-180-piccolo-lvl-1-ht-image.png",
+     "before_url": "/assets/cards/saiyan-180-piccolo-lvl-1-ht.webp?v=505ebe996050",
+     "after_url": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=fe2d955c1841"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht.webp",
+     "after": "public/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "736376318716f18b27869033fcbfe2abbe8fa21c6a79a73acad28c9180b1877c",
+     "after_sha256": "7b46b9a00fcd0a9f337c1030bd3b4e840f9bc54259f44f181c2068d0b5b46d5b",
+     "changed_pixels": 1098906,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.54423,
+     "centered_source_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-180-piccolo-lvl-1-ht-downloadImage.png",
+     "before_url": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht.webp?v=736376318716",
+     "after_url": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=7b46b9a00fcd"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/saiyan-180-piccolo-lvl-1-ht.svg"
+  },
+  {
+   "id": "saiyan-181-gohan-lvl-1-ht",
+   "set": "Saiyan Saga",
+   "native": "tools/card-templates/v3/saiyan-171-220/saiyan-181-gohan-lvl-1-ht.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/saiyan-181-gohan-lvl-1-ht.webp",
+     "after": "public/assets/cards/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "d74a4c32c328cf0eb4dd325fe38ec5671d0c3c4bf948dfb3fd6172a21bbf1529",
+     "after_sha256": "34d8d9ba8838e0a3bf4dfcea751c3089ce0bd50035ceeb6c9b22869edecad26b",
+     "changed_pixels": 147960,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-181-gohan-lvl-1-ht-image.png",
+     "before_url": "/assets/cards/saiyan-181-gohan-lvl-1-ht.webp?v=d74a4c32c328",
+     "after_url": "/assets/cards/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=34d8d9ba8838"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht.webp",
+     "after": "public/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "aabfc6833ac0b5c80d288184fd5e9716543ba9e7cb5df229d5acd2542bb4fc55",
+     "after_sha256": "97401a9cbae66f789a1437c6765d662396fc76edbed7b3ead5a05d9721dc62b5",
+     "changed_pixels": 598029,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.41536,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-181-gohan-lvl-1-ht-downloadImage.png",
+     "before_url": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht.webp?v=aabfc6833ac0",
+     "after_url": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=97401a9cbae6"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/saiyan-181-gohan-lvl-1-ht.svg"
+  },
+  {
+   "id": "saiyan-182-krillin-lvl-1-ht",
+   "set": "Saiyan Saga",
+   "native": "tools/card-templates/v3/saiyan-171-220/saiyan-182-krillin-lvl-1-ht.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/saiyan-182-krillin-lvl-1-ht.webp",
+     "after": "public/assets/cards/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "47b6274bc49717deb9dca08687a5d2870e3c280d017ef39d0e63a499460deb0b",
+     "after_sha256": "bfb287efd7471ea5992919dce984e64ff4bf27b8cb67a8b3c5cc99017111aa20",
+     "changed_pixels": 155228,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-182-krillin-lvl-1-ht-image.png",
+     "before_url": "/assets/cards/saiyan-182-krillin-lvl-1-ht.webp?v=47b6274bc497",
+     "after_url": "/assets/cards/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=bfb287efd747"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht.webp",
+     "after": "public/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "4b3172524858b2d09fbaddcc9148cc6c9e8c5abb43aee7fc4d8344d0cb02076d",
+     "after_sha256": "43ae3e915a3a6b9778418b65200ed40e0efec275b3a91d5258652350596d7f67",
+     "changed_pixels": 626550,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.47726,
+     "centered_source_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-182-krillin-lvl-1-ht-downloadImage.png",
+     "before_url": "/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht.webp?v=4b3172524858",
+     "after_url": "/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=43ae3e915a3a"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/saiyan-182-krillin-lvl-1-ht.svg"
+  },
+  {
+   "id": "saiyan-183-raditz-lvl-1-ht",
+   "set": "Saiyan Saga",
+   "native": "tools/card-templates/v3/saiyan-171-220/saiyan-183-raditz-lvl-1-ht.svg",
+   "method": "original removal layer",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/saiyan-183-raditz-lvl-1-ht.webp",
+     "after": "public/assets/cards/saiyan-183-raditz-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "d81be07ebe3981e80aa39bd1bd903501815b3addace927789d041f025810a995",
+     "after_sha256": "946104742425050fb3a50385a32ecfa9bd0a4d0d4c62016f5cbb6f21a858ea67",
+     "changed_pixels": 72296,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-183-raditz-lvl-1-ht-image.png",
+     "before_url": "/assets/cards/saiyan-183-raditz-lvl-1-ht.webp?v=d81be07ebe39",
+     "after_url": "/assets/cards/saiyan-183-raditz-lvl-1-ht-no-silhouette.webp?v=946104742425"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/saiyan-183-raditz-lvl-1-ht.webp",
+     "after": "public/assets/cards/downloads/saiyan-183-raditz-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "fb32d10d693294002e083c196055b484a63a1803a4aebae6920e29379f0b13da",
+     "after_sha256": "508089dcc52cccbbb3f509d6c9f21951a8ebd303e6e9c2b075bce6f8336e5132",
+     "changed_pixels": 293506,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.33296,
+     "centered_source_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-183-raditz-lvl-1-ht-downloadImage.png",
+     "before_url": "/assets/cards/downloads/saiyan-183-raditz-lvl-1-ht.webp?v=fb32d10d6932",
+     "after_url": "/assets/cards/downloads/saiyan-183-raditz-lvl-1-ht-no-silhouette.webp?v=508089dcc52c"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/saiyan-183-raditz-lvl-1-ht.svg"
+  },
+  {
+   "id": "saiyan-184-vegeta-lvl-1-ht",
+   "set": "Saiyan Saga",
+   "native": "tools/card-templates/v3/saiyan-171-220/saiyan-184-vegeta-lvl-1-ht.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/saiyan-184-vegeta-lvl-1-ht.webp",
+     "after": "public/assets/cards/saiyan-184-vegeta-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "4e00341dd01a34f08d4f0a20b66748311fdf29e8f68863b7fabdb47d835ca9ee",
+     "after_sha256": "3d69aea3a2de46431cc328c3eae8c70732e42fe86eb0a5010b1285b9b1adbb45",
+     "changed_pixels": 128728,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-184-vegeta-lvl-1-ht-image.png",
+     "before_url": "/assets/cards/saiyan-184-vegeta-lvl-1-ht.webp?v=4e00341dd01a",
+     "after_url": "/assets/cards/saiyan-184-vegeta-lvl-1-ht-no-silhouette.webp?v=3d69aea3a2de"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/saiyan-184-vegeta-lvl-1-ht.webp",
+     "after": "public/assets/cards/downloads/saiyan-184-vegeta-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "ba75f2af3670f3383dd4351ec3c6f788be6d726f6a5603da84f3ef9369211659",
+     "after_sha256": "6b7e62f1ae1aac96e214e3741d64ba9bd7119ae14227b3c53e36ac2aa1de2c5c",
+     "changed_pixels": 520148,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.41284,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-184-vegeta-lvl-1-ht-downloadImage.png",
+     "before_url": "/assets/cards/downloads/saiyan-184-vegeta-lvl-1-ht.webp?v=ba75f2af3670",
+     "after_url": "/assets/cards/downloads/saiyan-184-vegeta-lvl-1-ht-no-silhouette.webp?v=6b7e62f1ae1a"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/saiyan-184-vegeta-lvl-1-ht.svg"
+  },
+  {
+   "id": "saiyan-185-nappa-lvl-1-ht",
+   "set": "Saiyan Saga",
+   "native": "tools/card-templates/v3/saiyan-171-220/saiyan-185-nappa-lvl-1-ht.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/saiyan-185-nappa-lvl-1-ht.webp",
+     "after": "public/assets/cards/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "755d994a4864028e9b7a248f811d7367be225f3bdeeddb4c5707f4fbb6793366",
+     "after_sha256": "b93a3c6e3730babef38915b15a18022a0c01d3f30e55cf10ac9cc6f48b642a88",
+     "changed_pixels": 124693,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-185-nappa-lvl-1-ht-image.png",
+     "before_url": "/assets/cards/saiyan-185-nappa-lvl-1-ht.webp?v=755d994a4864",
+     "after_url": "/assets/cards/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=b93a3c6e3730"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht.webp",
+     "after": "public/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "a64fa8cf0c4d7c90a7704f0766cb6f29bee46868a37180441edb08ede731f109",
+     "after_sha256": "db9ba066b5207730b2bceaf38ebe5dc020338c42e6fbb15e6e1b81491ffedd94",
+     "changed_pixels": 504137,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.46915,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/saiyan-185-nappa-lvl-1-ht-downloadImage.png",
+     "before_url": "/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht.webp?v=a64fa8cf0c4d",
+     "after_url": "/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=db9ba066b520"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/saiyan-185-nappa-lvl-1-ht.svg"
+  },
+  {
+   "id": "trunks-191-frieza-the-master",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-191-frieza-the-master.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-191-frieza-the-master.webp",
+     "after": "public/assets/cards/trunks-191-frieza-the-master-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "5e53348462f9baa1139bc108e3b032109fad15d03152a9feacaa8e838019373a",
+     "after_sha256": "5c06088394d22020146d34276a48ed3502143eb3339e08608cc006e1cac2266a",
+     "changed_pixels": 147811,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-191-frieza-the-master-image.png",
+     "before_url": "/assets/cards/trunks-191-frieza-the-master.webp?v=5e53348462f9",
+     "after_url": "/assets/cards/trunks-191-frieza-the-master-no-silhouette.webp?v=5c06088394d2"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-191-frieza-the-master.webp",
+     "after": "public/assets/cards/downloads/trunks-191-frieza-the-master-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "b4967aa908084b1d6e01317e54a96c586d273003d0b59bd1ff1e6e9ff662bae7",
+     "after_sha256": "204ee8663383b5c5469ed5274fe5f650cde95778ddf325c5d2429c6ef31d037c",
+     "changed_pixels": 596352,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.44361,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-191-frieza-the-master-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-191-frieza-the-master.webp?v=b4967aa90808",
+     "after_url": "/assets/cards/downloads/trunks-191-frieza-the-master-no-silhouette.webp?v=204ee8663383"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-191-frieza-the-master.svg"
+  },
+  {
+   "id": "trunks-192-goku",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-192-goku.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-192-goku.webp",
+     "after": "public/assets/cards/trunks-192-goku-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "6e227ff5eea2f479d1bc984fef4293588022237f712d6a23d13a2217cf25150f",
+     "after_sha256": "c5cee165f6263dd0175937272a82972a3d72585f70389bf8164f3d17f160688e",
+     "changed_pixels": 94997,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-192-goku-image.png",
+     "before_url": "/assets/cards/trunks-192-goku.webp?v=6e227ff5eea2",
+     "after_url": "/assets/cards/trunks-192-goku-no-silhouette.webp?v=c5cee165f626"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-192-goku.webp",
+     "after": "public/assets/cards/downloads/trunks-192-goku-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "868e3c89790636edd046830d9794cd1695423310d29f75f7491e6addb07a99b4",
+     "after_sha256": "5a497d639bba40437de72d2ccc2c08f4dcdf4b7c402787792b7cb8e8a7ddfe6d",
+     "changed_pixels": 383880,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.3485,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-192-goku-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-192-goku.webp?v=868e3c897906",
+     "after_url": "/assets/cards/downloads/trunks-192-goku-no-silhouette.webp?v=5a497d639bba"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-192-goku.svg"
+  },
+  {
+   "id": "trunks-193-piccolo",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-193-piccolo.svg",
+   "method": "original removal layer",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-193-piccolo.webp",
+     "after": "public/assets/cards/trunks-193-piccolo-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "3469b3faf512e15a4942416500759771be4a29b7552e0a9d0a33dda46fbdb1c2",
+     "after_sha256": "fc7d7a7e563dc9c9e847cdd25f6faf92fa97858bc5bf12e41b379cb60214aaef",
+     "changed_pixels": 68203,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-193-piccolo-image.png",
+     "before_url": "/assets/cards/trunks-193-piccolo.webp?v=3469b3faf512",
+     "after_url": "/assets/cards/trunks-193-piccolo-no-silhouette.webp?v=fc7d7a7e563d"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-193-piccolo.webp",
+     "after": "public/assets/cards/downloads/trunks-193-piccolo-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "3ca2522bf05b38cae6c68d149a8bd275c1d8a0f88b580fede60cf285a2888a1a",
+     "after_sha256": "99fdeb361ecdad7027b5ad11c855cc2e9ebd74458b95d19720ad36241aab9745",
+     "changed_pixels": 276597,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.27324,
+     "centered_source_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-193-piccolo-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-193-piccolo.webp?v=3ca2522bf05b",
+     "after_url": "/assets/cards/downloads/trunks-193-piccolo-no-silhouette.webp?v=99fdeb361ecd"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-193-piccolo.svg"
+  },
+  {
+   "id": "trunks-194-gohan",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-194-gohan.svg",
+   "method": "original removal layer",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-194-gohan.webp",
+     "after": "public/assets/cards/trunks-194-gohan-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "d3709c7da15e30530498a6f2e3a2e89562ada8c11791ba9a51616ddb36390a34",
+     "after_sha256": "3a4a63ccf570373a9f41a21ea74e43520269eaf559a3c1e5871f1e4be60e1762",
+     "changed_pixels": 72302,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-194-gohan-image.png",
+     "before_url": "/assets/cards/trunks-194-gohan.webp?v=d3709c7da15e",
+     "after_url": "/assets/cards/trunks-194-gohan-no-silhouette.webp?v=3a4a63ccf570"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-194-gohan.webp",
+     "after": "public/assets/cards/downloads/trunks-194-gohan-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "3eba79d088a389a8c59da5fb45e48fe900d1f362dfff7575d0ffd150d9937235",
+     "after_sha256": "973c0d8e1d7715cabef3fe9c1ff0a40f1e1174bd84be166837df0506e57b67c9",
+     "changed_pixels": 293427,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.3879,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-194-gohan-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-194-gohan.webp?v=3eba79d088a3",
+     "after_url": "/assets/cards/downloads/trunks-194-gohan-no-silhouette.webp?v=973c0d8e1d77"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-194-gohan.svg"
+  },
+  {
+   "id": "trunks-195-vegeta",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-195-vegeta.svg",
+   "method": "localized original paint and protected character contour",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-195-vegeta.webp",
+     "after": "public/assets/cards/trunks-195-vegeta-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "4bc33304f478ebd9245f73ed580bbb0306beef80961984075b64ee09338b1c54",
+     "after_sha256": "50b667164c00fa3b1deb13abd2b3d529d8358bbef2659be68ee261452a2d4d49",
+     "changed_pixels": 96154,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-195-vegeta-image.png",
+     "before_url": "/assets/cards/trunks-195-vegeta.webp?v=4bc33304f478",
+     "after_url": "/assets/cards/trunks-195-vegeta-no-silhouette.webp?v=50b667164c00"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-195-vegeta.webp",
+     "after": "public/assets/cards/downloads/trunks-195-vegeta-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "28ebd3072b516ded6a0bfec6a73835e00879ec9e74819c1906ad396a6f8efc79",
+     "after_sha256": "51926ec6014811985df751a716a17139134efebdcff765cc48bd335ebf08d675",
+     "changed_pixels": 389777,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.33991,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-195-vegeta-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-195-vegeta.webp?v=28ebd3072b51",
+     "after_url": "/assets/cards/downloads/trunks-195-vegeta-no-silhouette.webp?v=51926ec60148"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-195-vegeta.svg"
+  },
+  {
+   "id": "trunks-196-garlic-jr-the-merciless",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-196-garlic-jr-the-merciless.svg",
+   "method": "original removal layer and locally masked background in the later foreground correction",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-196-garlic-jr-the-merciless.webp",
+     "after": "public/assets/cards/trunks-196-garlic-jr-the-merciless-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "b0e2f8c90bedef22f9ea60a4df01f6edf108034366b1ee6965dd636391d039c9",
+     "after_sha256": "24f6713307ad271fbe8b1c4843fbb21dc1dbcc6341727a488ccd3f018820f13c",
+     "changed_pixels": 158256,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-196-garlic-jr-the-merciless-image.png",
+     "before_url": "/assets/cards/trunks-196-garlic-jr-the-merciless.webp?v=b0e2f8c90bed",
+     "after_url": "/assets/cards/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=24f6713307ad"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-196-garlic-jr-the-merciless.webp",
+     "after": "public/assets/cards/downloads/trunks-196-garlic-jr-the-merciless-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "32bbd2f268354f9436ed02515abbe8b9cde65cdcf1f7984f563c0b64ecc9bc27",
+     "after_sha256": "95f27ea1264e9fc76089ec7ba1985badc80d6eaebd5da171646f601fe890292f",
+     "changed_pixels": 646840,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.5435,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-196-garlic-jr-the-merciless-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless.webp?v=32bbd2f26835",
+     "after_url": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=95f27ea1264e"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-196-garlic-jr-the-merciless.svg"
+  },
+  {
+   "id": "trunks-197-spice-the-enchanter",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-197-spice-the-enchanter.svg",
+   "method": "original removal layer",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-197-spice-the-enchanter.webp",
+     "after": "public/assets/cards/trunks-197-spice-the-enchanter-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "90fdf769dfb453ee41f024b970d10088b39564c8c0a27ba60b1246c822a98e50",
+     "after_sha256": "2426d59b369fa11724f645e3aa45ac1b6cd6d75f3f3db7a83a4d7940a4a05228",
+     "changed_pixels": 109913,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-197-spice-the-enchanter-image.png",
+     "before_url": "/assets/cards/trunks-197-spice-the-enchanter.webp?v=90fdf769dfb4",
+     "after_url": "/assets/cards/trunks-197-spice-the-enchanter-no-silhouette.webp?v=2426d59b369f"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-197-spice-the-enchanter.webp",
+     "after": "public/assets/cards/downloads/trunks-197-spice-the-enchanter-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "1ccbdc0edd71f7e8a47c593cd9776ef58e5f65424740080a1a17e2becf423365",
+     "after_sha256": "a548bd7adc139dc351c658fcb75a149893a7b50f60336decac23a616d523e1e6",
+     "changed_pixels": 443803,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.43089,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-197-spice-the-enchanter-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-197-spice-the-enchanter.webp?v=1ccbdc0edd71",
+     "after_url": "/assets/cards/downloads/trunks-197-spice-the-enchanter-no-silhouette.webp?v=a548bd7adc13"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-197-spice-the-enchanter.svg"
+  },
+  {
+   "id": "trunks-198-vinegar-the-battler",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-198-vinegar-the-battler.svg",
+   "method": "original removal layer",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-198-vinegar-the-battler.webp",
+     "after": "public/assets/cards/trunks-198-vinegar-the-battler-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "54ed92b97a2764b75560935c75a22d5cfcf3a0709f26c4be43d3f5be7638567d",
+     "after_sha256": "16cce3da1d15dba12a3f969030b019dfe1435600e58bad20a8b1a13e6597a61d",
+     "changed_pixels": 72138,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-198-vinegar-the-battler-image.png",
+     "before_url": "/assets/cards/trunks-198-vinegar-the-battler.webp?v=54ed92b97a27",
+     "after_url": "/assets/cards/trunks-198-vinegar-the-battler-no-silhouette.webp?v=16cce3da1d15"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-198-vinegar-the-battler.webp",
+     "after": "public/assets/cards/downloads/trunks-198-vinegar-the-battler-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "ec29ba586d826de78f28e538040527f8f472aa8dba7afa9b83853c91133d18d2",
+     "after_sha256": "cc5fc462aa9ff550067d4f8f303e0341778543e9f0ecea51ba216e4dc002d2bf",
+     "changed_pixels": 292234,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.39579,
+     "centered_source_agreement": null,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-198-vinegar-the-battler-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-198-vinegar-the-battler.webp?v=ec29ba586d82",
+     "after_url": "/assets/cards/downloads/trunks-198-vinegar-the-battler-no-silhouette.webp?v=cc5fc462aa9f"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-198-vinegar-the-battler.svg"
+  },
+  {
+   "id": "trunks-199-trunks-the-saiyan",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-199-trunks-the-saiyan.svg",
+   "method": "original removal layer and locally masked background in the later foreground correction",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-199-trunks-the-saiyan.webp",
+     "after": "public/assets/cards/trunks-199-trunks-the-saiyan-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "bd944fe3fd88d86dfdae8644b4576829ddde541f8e987ea89dad529a4e5d2424",
+     "after_sha256": "b80df055e14a76223dc1fc9a56775a6513908631f44ded53afd5e1cd81eac2b8",
+     "changed_pixels": 194550,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-199-trunks-the-saiyan-image.png",
+     "before_url": "/assets/cards/trunks-199-trunks-the-saiyan.webp?v=bd944fe3fd88",
+     "after_url": "/assets/cards/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=b80df055e14a"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-199-trunks-the-saiyan.webp",
+     "after": "public/assets/cards/downloads/trunks-199-trunks-the-saiyan-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "9ed9921471e4cc6a6ac1c89e1d73c840d1a5c3134105a9f7a9e252d96c480918",
+     "after_sha256": "78c03d3be710b41c4f7435efb2120ae95bd24763ec8d077f2bfa9da38457d1ca",
+     "changed_pixels": 799284,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.53948,
+     "centered_source_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-199-trunks-the-saiyan-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-199-trunks-the-saiyan.webp?v=9ed9921471e4",
+     "after_url": "/assets/cards/downloads/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=78c03d3be710"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-199-trunks-the-saiyan.svg"
+  },
+  {
+   "id": "trunks-200-king-cold-galactic-ruler",
+   "set": "Trunks Saga",
+   "native": "tools/card-templates/v3/trunks-156-200-p1-p5/trunks-200-king-cold-galactic-ruler.svg",
+   "method": "original removal layer",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/trunks-200-king-cold-galactic-ruler.webp",
+     "after": "public/assets/cards/trunks-200-king-cold-galactic-ruler-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "6d4c9c18f02f441a5d8949c63a4204e626a68bd4f0deaf761bc1b83b52d5059d",
+     "after_sha256": "3ad0e9d3337ec93586d6fccd82b48e4df41863284f51162de67b2735f8bab716",
+     "changed_pixels": 137621,
+     "changed_outside_allowed": 0,
+     "protected_hq_footprint": true,
+     "display_background_source": "verified full-resolution revision, Lanczos reduction; original display pixels restored outside its interior background footprint",
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-200-king-cold-galactic-ruler-image.png",
+     "before_url": "/assets/cards/trunks-200-king-cold-galactic-ruler.webp?v=6d4c9c18f02f",
+     "after_url": "/assets/cards/trunks-200-king-cold-galactic-ruler-no-silhouette.webp?v=3ad0e9d3337e"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/trunks-200-king-cold-galactic-ruler.webp",
+     "after": "public/assets/cards/downloads/trunks-200-king-cold-galactic-ruler-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "61441233f5e56809d1b63ab2199cb099d021744f52113736d0ef781b85c10d53",
+     "after_sha256": "cec50e2a9ddd2cb875ec1a745ed3720e4966b1fceb9cb2f15cf813d455bf5a3e",
+     "changed_pixels": 556135,
+     "changed_outside_allowed": 0,
+     "native_art_agreement_in_changed_region": 0.43165,
+     "centered_source_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/trunks-200-king-cold-galactic-ruler-downloadImage.png",
+     "before_url": "/assets/cards/downloads/trunks-200-king-cold-galactic-ruler.webp?v=61441233f5e5",
+     "after_url": "/assets/cards/downloads/trunks-200-king-cold-galactic-ruler-no-silhouette.webp?v=cec50e2a9ddd"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/trunks-200-king-cold-galactic-ruler.svg"
+  },
+  {
+   "id": "cell-191-goku-earth-s-hero",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-191-goku-earth-s-hero.svg",
+   "method": "native background and protected foreground",
+   "backing": "goku-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp",
+     "after": "public/assets/cards/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "82fc53f36c2037024969857e504adc3980da031938203c900836ddcd8b0f8268",
+     "after_sha256": "11880c1feea270bea3c8f6916dfb578878c4c678f16656824995dc435b651a28",
+     "changed_pixels": 161711,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-191-goku-earth-s-hero-image.png",
+     "before_url": "/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp?v=82fc53f36c20",
+     "after_url": "/assets/cards/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=11880c1feea2"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "e92b87bc331fc770a478d4abea302e1becafaba5ae83d798aa51d3e82ba9298a",
+     "after_sha256": "81024e92735c7775240f6f2918a1121a635b506079d0608ad239a671bc0a470d",
+     "changed_pixels": 647999,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-191-goku-earth-s-hero-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp?v=e92b87bc331f",
+     "after_url": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=81024e92735c"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-191-goku-earth-s-hero.svg"
+  },
+  {
+   "id": "cell-192-gohan-super-saiyan",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-192-gohan-super-saiyan.svg",
+   "method": "native background and protected foreground",
+   "backing": "gohan-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp",
+     "after": "public/assets/cards/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "dc8374e9901b24a2c52a0239b1fa46d831d4c7bebd899b385b80e9ef73678e1b",
+     "after_sha256": "42e35a93f697c12200fa6dead2d6e52eaa3307c5dc9dbf676b1fb8e40b523c60",
+     "changed_pixels": 79976,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-192-gohan-super-saiyan-image.png",
+     "before_url": "/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp?v=dc8374e9901b",
+     "after_url": "/assets/cards/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=42e35a93f697"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "8eb100e9983f06f8b5f5df28824d5f21b63a0d2f36a411c2756c31776f16596b",
+     "after_sha256": "0e1d19b29ecd1726f1640cfd0bd84c36d3913198924ee830025239e60116b47b",
+     "changed_pixels": 320312,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-192-gohan-super-saiyan-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp?v=8eb100e9983f",
+     "after_url": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=0e1d19b29ecd"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-192-gohan-super-saiyan.svg"
+  },
+  {
+   "id": "cell-193-vegeta-the-last-prince",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-193-vegeta-the-last-prince.svg",
+   "method": "native background and protected foreground",
+   "backing": "vegeta-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp",
+     "after": "public/assets/cards/cell-193-vegeta-the-last-prince-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "84049af567746a15cd56a9dbde399f8023dd9629dd22d70b9856d2fe35bbfd53",
+     "after_sha256": "c15d003f0d3dc72f76d35531e098a4d15b21ff1c2bd1f0caf82a9595458e27a9",
+     "changed_pixels": 139152,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-193-vegeta-the-last-prince-image.png",
+     "before_url": "/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp?v=84049af56774",
+     "after_url": "/assets/cards/cell-193-vegeta-the-last-prince-eye-background-no-silhouette.webp?v=c15d003f0d3d"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "02426e224f0f6051dbc7b3d17831a72a82199e7a64dbf4f50dc59b35e4871457",
+     "after_sha256": "8af3a77703a1de73f70038dbe98d13dc7c0272a9473b8898cdd9ffdc2d106d3b",
+     "changed_pixels": 557087,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-193-vegeta-the-last-prince-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp?v=02426e224f0f",
+     "after_url": "/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background-no-silhouette.webp?v=8af3a77703a1"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-193-vegeta-the-last-prince.svg"
+  },
+  {
+   "id": "cell-194-piccolo-earth-s-protector",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-194-piccolo-earth-s-protector.svg",
+   "method": "native background and protected foreground",
+   "backing": "piccolo.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp",
+     "after": "public/assets/cards/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "d1b1b7ecbc0b4f21c3d554ffc7103456f4b712233181ff9db7ddc46f10b23703",
+     "after_sha256": "2ed0b6469be61e707daea94698b0fa82eb27441ff21dc3ca1152a0d408e01cbc",
+     "changed_pixels": 136770,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-194-piccolo-earth-s-protector-image.png",
+     "before_url": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp?v=d1b1b7ecbc0b",
+     "after_url": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=2ed0b6469be6"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "a48022695b3664ff6a0b7331470615dd3bb4971dbe4f9d41940857d2df4d5b67",
+     "after_sha256": "6f731ef78aa7b43458f643cdca35a8a4ca395b556ef304352ba757b603d0fe3e",
+     "changed_pixels": 548520,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-194-piccolo-earth-s-protector-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp?v=a48022695b36",
+     "after_url": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=6f731ef78aa7"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-194-piccolo-earth-s-protector.svg"
+  },
+  {
+   "id": "cell-195-trunks-time-s-hero",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-195-trunks-time-s-hero.svg",
+   "method": "native background and protected foreground",
+   "backing": "trunks-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp",
+     "after": "public/assets/cards/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "e0287b2525ad3ea9b354e3d75e47b3c58c9a4059652294f5717223340b1f2b75",
+     "after_sha256": "ebfc3d83593623e85acdaa45794a15b2f5ff614391c149bd7d150af442754463",
+     "changed_pixels": 22483,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-195-trunks-time-s-hero-image.png",
+     "before_url": "/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp?v=e0287b2525ad",
+     "after_url": "/assets/cards/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=ebfc3d835936"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "53af418880e5e0e4f5e7c83f0a8bff20408f2e63cb97c8512fc6a1ae40f55f8a",
+     "after_sha256": "27c6977df5c705f44906875dca8e11590d59e84b8c13490cdd5bef8f1ea6c212",
+     "changed_pixels": 90937,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-195-trunks-time-s-hero-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp?v=53af418880e5",
+     "after_url": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=27c6977df5c7"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-195-trunks-time-s-hero.svg"
+  },
+  {
+   "id": "cell-196-android-16-the-fighter",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-196-android-16-the-fighter.svg",
+   "method": "native background and protected foreground",
+   "backing": "android-16.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-196-android-16-the-fighter-eye-background.webp",
+     "after": "public/assets/cards/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "d62cfa359f3cc86734fc65c53164d861c08d0f4ac5ba332d87df574cb2d25933",
+     "after_sha256": "94b5c7415bd61961540de0682059c2c3dee982b4b495f0ab78bfcac0ae4bf312",
+     "changed_pixels": 50197,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-196-android-16-the-fighter-image.png",
+     "before_url": "/assets/cards/cell-196-android-16-the-fighter-eye-background.webp?v=d62cfa359f3c",
+     "after_url": "/assets/cards/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=94b5c7415bd6"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "a62b95ec084fb60b6372682fc5d2fb3d73b845256f30f012a720694506920ec1",
+     "after_sha256": "25ff7d1c9685bd82139cb076ea3c76908e36d385c22f5d82cb5cef495666d441",
+     "changed_pixels": 202480,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-196-android-16-the-fighter-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp?v=a62b95ec084f",
+     "after_url": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=25ff7d1c9685"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-196-android-16-the-fighter.svg"
+  },
+  {
+   "id": "cell-197-android-17-the-destroyer",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-197-android-17-the-destroyer.svg",
+   "method": "native background and protected foreground",
+   "backing": "android-17.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp",
+     "after": "public/assets/cards/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "52b88f747c65766abda6987ca10571a823d242acfca16438587a9d4c490ac566",
+     "after_sha256": "aca516cee5795e6413897a429bbb1c1e3359efeebf613fe65fe58553a59dfb1d",
+     "changed_pixels": 184825,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-197-android-17-the-destroyer-image.png",
+     "before_url": "/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp?v=52b88f747c65",
+     "after_url": "/assets/cards/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=aca516cee579"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "4fcc5fe116cd021a86a2ef3a7672cc4db651bbce7e39361cdeee44c1e8b69434",
+     "after_sha256": "65b11e48e4179010f9d50d3e4568ab215f47b6e0670cc9363086a69954bada4c",
+     "changed_pixels": 740589,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-197-android-17-the-destroyer-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp?v=4fcc5fe116cd",
+     "after_url": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=65b11e48e417"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-197-android-17-the-destroyer.svg"
+  },
+  {
+   "id": "cell-198-android-18-the-smart-one",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-198-android-18-the-smart-one.svg",
+   "method": "native background and protected foreground",
+   "backing": "android-18.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp",
+     "after": "public/assets/cards/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "c026605d8feed8ef984910a59d90c8c1173e8da0cf4346bad00e0704d7717434",
+     "after_sha256": "2fe81fcf9d26afce35426ad0e21d44bddcc86f53e62f2cdfa380debf067077ab",
+     "changed_pixels": 165235,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-198-android-18-the-smart-one-image.png",
+     "before_url": "/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp?v=c026605d8fee",
+     "after_url": "/assets/cards/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=2fe81fcf9d26"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "201ef9f3bdc2d3d7e1d678f27a1fc7ced916c3df6115302cf9ef669343e2ce9e",
+     "after_sha256": "f1ef04f817634931b5f3bba47db89ca8c73030c9ab5555a4743f4e2473c1b5b2",
+     "changed_pixels": 662043,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-198-android-18-the-smart-one-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp?v=201ef9f3bdc2",
+     "after_url": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=f1ef04f81763"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-198-android-18-the-smart-one.svg"
+  },
+  {
+   "id": "cell-199-android-20-the-destructor",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-199-android-20-the-destructor.svg",
+   "method": "native background and protected foreground",
+   "backing": "android-20.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-199-android-20-the-destructor-eye-background.webp",
+     "after": "public/assets/cards/cell-199-android-20-the-destructor-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "cdaefaa24d73b92f1ce54b74421cb09f6bbf9e13c246f79fff888d61d3c96479",
+     "after_sha256": "f40b2aa1c1832754a93e9f8e8d3a4759850a03c37d3d504c2a01b07bf286f659",
+     "changed_pixels": 188521,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-199-android-20-the-destructor-image.png",
+     "before_url": "/assets/cards/cell-199-android-20-the-destructor-eye-background.webp?v=cdaefaa24d73",
+     "after_url": "/assets/cards/cell-199-android-20-the-destructor-eye-background-no-silhouette.webp?v=f40b2aa1c183"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "59ac2fd6a7e7e16da745f42aad47eeb3749560951636d7b539f85fc7a81895bd",
+     "after_sha256": "8c27c7f889509f3bd85e378a8e6031684e452b1f408121edf340863a8152fd8f",
+     "changed_pixels": 755557,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-199-android-20-the-destructor-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp?v=59ac2fd6a7e7",
+     "after_url": "/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background-no-silhouette.webp?v=8c27c7f88950"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-199-android-20-the-destructor.svg"
+  },
+  {
+   "id": "cell-200-cell-the-perfect-warrior",
+   "set": "Cell Saga",
+   "native": "tools/card-corrections/v3-cell-hi-tech-eyes-20261204/native/cell-200-cell-the-perfect-warrior.svg",
+   "method": "native background and protected foreground",
+   "backing": "cell-perfect.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp",
+     "after": "public/assets/cards/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "6ad339e69d26ba99025fa971f6661a4a727b6e193b25d025964830d94f951bd9",
+     "after_sha256": "6defcb884912192d7c9e74cbd10bb6c1e5a115f540ca69c8b2a1f221cfda6eef",
+     "changed_pixels": 158994,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-200-cell-the-perfect-warrior-image.png",
+     "before_url": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp?v=6ad339e69d26",
+     "after_url": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=6defcb884912"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp",
+     "after": "public/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "e05dda943534e28b0a2f6af91060984bdd7b424ee0c664a0b1e9b925f205ba76",
+     "after_sha256": "6c0934540731fbba2d7b81187cf6bc6ef4d1b8964198ff74917940e980538a72",
+     "changed_pixels": 637184,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/cell-200-cell-the-perfect-warrior-downloadImage.png",
+     "before_url": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp?v=e05dda943534",
+     "after_url": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=6c0934540731"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/cell-200-cell-the-perfect-warrior.svg"
+  },
+  {
+   "id": "world-games-165-vegeta",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-165-vegeta.svg",
+   "method": "native background and protected foreground",
+   "backing": "vegeta-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-165-vegeta.webp",
+     "after": "public/assets/cards/world-games-165-vegeta-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "ba2dc6cf78f33d8533b0c9eb0f34131cb675b134a11b44668c061fe8c1744c6f",
+     "after_sha256": "1c0a3148b31761ef2874896be5b34148c71260bb64e47eab87f152d8c065f362",
+     "changed_pixels": 292498,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-165-vegeta-image.png",
+     "before_url": "/assets/cards/world-games-165-vegeta.webp?v=ba2dc6cf78f3",
+     "after_url": "/assets/cards/world-games-165-vegeta-no-silhouette.webp?v=1c0a3148b317"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-165-vegeta.webp",
+     "after": "public/assets/cards/downloads/world-games-165-vegeta-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "146bebf6e6d3ac43654b388082f0162a1e94f4e4256b13a8042fd1ecdaea2665",
+     "after_sha256": "5d3fa5414313ec5f794ea3a6895279110b13712ad08f13007ecce5d98dcbc186",
+     "changed_pixels": 1164173,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-165-vegeta-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-165-vegeta.webp?v=146bebf6e6d3",
+     "after_url": "/assets/cards/downloads/world-games-165-vegeta-no-silhouette.webp?v=5d3fa5414313"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-165-vegeta.svg"
+  },
+  {
+   "id": "world-games-169-gohan",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-169-gohan.svg",
+   "method": "native background and protected foreground",
+   "backing": "gohan-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-169-gohan.webp",
+     "after": "public/assets/cards/world-games-169-gohan-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "ac38562113c91add488cde3debe7209afb3ba8983785fe65fed2435d7c90dc4d",
+     "after_sha256": "88fcd870bb77492e3402c80f26b38c067c1f4a76d0a6ca92c3bb05253b78dfb3",
+     "changed_pixels": 234117,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-169-gohan-image.png",
+     "before_url": "/assets/cards/world-games-169-gohan.webp?v=ac38562113c9",
+     "after_url": "/assets/cards/world-games-169-gohan-no-silhouette.webp?v=88fcd870bb77"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-169-gohan.webp",
+     "after": "public/assets/cards/downloads/world-games-169-gohan-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "347db7fb3c8798ddbcb4496e3f93d81b440d06876786a96644c82bfcb7754d2c",
+     "after_sha256": "01456022040cb4c01e1417264b60bb0223034627b31f13263c8fc2344107c69d",
+     "changed_pixels": 931500,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-169-gohan-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-169-gohan.webp?v=347db7fb3c87",
+     "after_url": "/assets/cards/downloads/world-games-169-gohan-no-silhouette.webp?v=01456022040c"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-169-gohan.svg"
+  },
+  {
+   "id": "world-games-173-goku",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-173-goku.svg",
+   "method": "native background and protected foreground",
+   "backing": "goku-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-173-goku.webp",
+     "after": "public/assets/cards/world-games-173-goku-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "813beffb59fa69cd37e5bef01146a650c7c79fd78a5535fcd9e74b293bb10c4c",
+     "after_sha256": "c182cc41bca3964830748e30370e8fc73587f90c78da40a5cf8ea770b2e71293",
+     "changed_pixels": 287779,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-173-goku-image.png",
+     "before_url": "/assets/cards/world-games-173-goku.webp?v=813beffb59fa",
+     "after_url": "/assets/cards/world-games-173-goku-no-silhouette.webp?v=c182cc41bca3"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-173-goku.webp",
+     "after": "public/assets/cards/downloads/world-games-173-goku-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "2480c4a3c7f52b87dff8deb88dac739b3f0f298502e1cc30ad18e6f9b55d4271",
+     "after_sha256": "8b6b4c81c16c9cf7cc7e9286deb5304985138540f5c1ed3c2dbf174c7429e98b",
+     "changed_pixels": 1148360,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-173-goku-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-173-goku.webp?v=2480c4a3c7f5",
+     "after_url": "/assets/cards/downloads/world-games-173-goku-no-silhouette.webp?v=8b6b4c81c16c"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-173-goku.svg"
+  },
+  {
+   "id": "world-games-177-goten",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-177-goten.svg",
+   "method": "native background and protected foreground",
+   "backing": "goten-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-177-goten.webp",
+     "after": "public/assets/cards/world-games-177-goten-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "b05e739222614c3001d4727818361d2b7d5c431cbd98f77cb1a1a3d8c26c0c7c",
+     "after_sha256": "0ca2f0fc93bc3ff2b07133e4ea40a77aef83963adce215cff34e5fc287231397",
+     "changed_pixels": 272864,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-177-goten-image.png",
+     "before_url": "/assets/cards/world-games-177-goten.webp?v=b05e73922261",
+     "after_url": "/assets/cards/world-games-177-goten-no-silhouette.webp?v=0ca2f0fc93bc"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-177-goten.webp",
+     "after": "public/assets/cards/downloads/world-games-177-goten-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "23c16a0936d092b4fa5a392ab51e822b49be6cef60474826ffcee13016dede2e",
+     "after_sha256": "0b461dbe587c71af42c39a62c938b2dfef35b5fff1d59be0e80527818e5ced3e",
+     "changed_pixels": 1088219,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-177-goten-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-177-goten.webp?v=23c16a0936d0",
+     "after_url": "/assets/cards/downloads/world-games-177-goten-no-silhouette.webp?v=0b461dbe587c"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-177-goten.svg"
+  },
+  {
+   "id": "world-games-181-kid-trunks",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-181-kid-trunks.svg",
+   "method": "native background and protected foreground",
+   "backing": "trunks-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-181-kid-trunks.webp",
+     "after": "public/assets/cards/world-games-181-kid-trunks-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "0f8b0336aca589beedf6e2f7e209c8d337db074bb8a56f53d7e188397d3ada9d",
+     "after_sha256": "5d833e821dd5d9bca5ce21b3c24b82d4397ddc3e06db55599cf1347f9bd65d75",
+     "changed_pixels": 278157,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-181-kid-trunks-image.png",
+     "before_url": "/assets/cards/world-games-181-kid-trunks.webp?v=0f8b0336aca5",
+     "after_url": "/assets/cards/world-games-181-kid-trunks-no-silhouette.webp?v=5d833e821dd5"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-181-kid-trunks.webp",
+     "after": "public/assets/cards/downloads/world-games-181-kid-trunks-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "50f6cd5ba5e0ddf2d0cebbb298793e7d763f20553bca5d516381059e9767adb7",
+     "after_sha256": "63a564435c5b08894daa5a2ef73d96986f174a0dce7e7e71b4f41288a2f8d611",
+     "changed_pixels": 1108407,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-181-kid-trunks-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-181-kid-trunks.webp?v=50f6cd5ba5e0",
+     "after_url": "/assets/cards/downloads/world-games-181-kid-trunks-no-silhouette.webp?v=63a564435c5b"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-181-kid-trunks.svg"
+  },
+  {
+   "id": "world-games-185-maraikoh",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-185-maraikoh.svg",
+   "method": "native background and protected foreground",
+   "backing": "maraikoh.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-185-maraikoh.webp",
+     "after": "public/assets/cards/world-games-185-maraikoh-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "79504d3b33abf94523afdd7555368acc30e0f3c1122ca903bff71898de10c1dc",
+     "after_sha256": "904830ca11c4c854e237445b67764da798bd2738e368589ae409bec3f15fbe73",
+     "changed_pixels": 205463,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-185-maraikoh-image.png",
+     "before_url": "/assets/cards/world-games-185-maraikoh.webp?v=79504d3b33ab",
+     "after_url": "/assets/cards/world-games-185-maraikoh-no-silhouette.webp?v=904830ca11c4"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-185-maraikoh.webp",
+     "after": "public/assets/cards/downloads/world-games-185-maraikoh-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "28bf30e9c61e0bc429a4df178633b68789a74a07b5cc618e57b02b1df496b4c2",
+     "after_sha256": "4dc8a91aabf6000e103d99ef27f79a91976e2af2df01096c11afbe43ec8d98df",
+     "changed_pixels": 816624,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-185-maraikoh-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-185-maraikoh.webp?v=28bf30e9c61e",
+     "after_url": "/assets/cards/downloads/world-games-185-maraikoh-no-silhouette.webp?v=4dc8a91aabf6"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-185-maraikoh.svg"
+  },
+  {
+   "id": "world-games-189-olibu",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-189-olibu.svg",
+   "method": "native background and protected foreground",
+   "backing": "olibu.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-189-olibu.webp",
+     "after": "public/assets/cards/world-games-189-olibu-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "3a03d89f43fb1bee9d117a4e6e5aa7225eaeef99c2f60167d05fdaf5f20321d2",
+     "after_sha256": "8c285c7303629ebfc8eda86f36366826eab9bad2f70074f6c248e9c7ad8dcace",
+     "changed_pixels": 210751,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-189-olibu-image.png",
+     "before_url": "/assets/cards/world-games-189-olibu.webp?v=3a03d89f43fb",
+     "after_url": "/assets/cards/world-games-189-olibu-no-silhouette.webp?v=8c285c730362"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-189-olibu.webp",
+     "after": "public/assets/cards/downloads/world-games-189-olibu-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "2a34307b82f23bf1c91b56ada6a1675cdbd7614b2523075b6fcd9d5fdedf8c48",
+     "after_sha256": "e1657e30495bf6efc1c62a7f740e2e3fe570da6beb9b2c2f54eea51149486cfc",
+     "changed_pixels": 837118,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-189-olibu-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-189-olibu.webp?v=2a34307b82f2",
+     "after_url": "/assets/cards/downloads/world-games-189-olibu-no-silhouette.webp?v=e1657e30495b"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-189-olibu.svg"
+  },
+  {
+   "id": "world-games-193-pikkon",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-193-pikkon.svg",
+   "method": "native background and protected foreground",
+   "backing": "pikkon.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-193-pikkon.webp",
+     "after": "public/assets/cards/world-games-193-pikkon-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "1eb5c814e53e34dac76e8f56425458fdffaf5b4eaf05e935196e7838279029ea",
+     "after_sha256": "bea73f166e997417bc8a8a39f77b970cf4ac521487c9a4ac5a96b1d147627b40",
+     "changed_pixels": 225364,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-193-pikkon-image.png",
+     "before_url": "/assets/cards/world-games-193-pikkon.webp?v=1eb5c814e53e",
+     "after_url": "/assets/cards/world-games-193-pikkon-no-silhouette.webp?v=bea73f166e99"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-193-pikkon.webp",
+     "after": "public/assets/cards/downloads/world-games-193-pikkon-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "0ff37c0af875a03c0d696e270095faa1abafc7c5474227a8485e2b98ce22ca38",
+     "after_sha256": "f16592dabda27a2a322328a610193ca0a1ddacab92d300a0c9ce15d86dd4a2da",
+     "changed_pixels": 895791,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-193-pikkon-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-193-pikkon.webp?v=0ff37c0af875",
+     "after_url": "/assets/cards/downloads/world-games-193-pikkon-no-silhouette.webp?v=f16592dabda2"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-193-pikkon.svg"
+  },
+  {
+   "id": "world-games-197-piccolo",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-197-piccolo.svg",
+   "method": "native background and protected foreground",
+   "backing": "piccolo.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-197-piccolo.webp",
+     "after": "public/assets/cards/world-games-197-piccolo-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "fb63c97b6159231ed0652440a4cda45eeb75dcdc9f62a021d8f0e632d56e4992",
+     "after_sha256": "aead0ba9ff37122f9363477eea0c92af7a43be3f4a5d01499baead0008e19b80",
+     "changed_pixels": 225800,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-197-piccolo-image.png",
+     "before_url": "/assets/cards/world-games-197-piccolo.webp?v=fb63c97b6159",
+     "after_url": "/assets/cards/world-games-197-piccolo-no-silhouette.webp?v=aead0ba9ff37"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-197-piccolo.webp",
+     "after": "public/assets/cards/downloads/world-games-197-piccolo-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "5ad8b0a96dba004df3cd73467c811ae5379bbef6fc550a88cdaeb0ca4a1bdf25",
+     "after_sha256": "8297924b1eeebdf34ac87a319d27856a1e1349f905017ba1fa15fbd9d1500a4f",
+     "changed_pixels": 897807,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-197-piccolo-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-197-piccolo.webp?v=5ad8b0a96dba",
+     "after_url": "/assets/cards/downloads/world-games-197-piccolo-no-silhouette.webp?v=8297924b1eee"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-197-piccolo.svg"
+  },
+  {
+   "id": "world-games-201-videl",
+   "set": "World Games Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/world-games-saga/native/masters/world-games-201-videl.svg",
+   "method": "native background and protected foreground",
+   "backing": "videl.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/world-games-201-videl.webp",
+     "after": "public/assets/cards/world-games-201-videl-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "4069d2da85c8a663d712de49e1654909637832909934518f0c67c5d70e1a405e",
+     "after_sha256": "ecb66b977b92207c408e9ec02ec536c4e663a78f31612e570f0aaa9df364561f",
+     "changed_pixels": 191584,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-201-videl-image.png",
+     "before_url": "/assets/cards/world-games-201-videl.webp?v=4069d2da85c8",
+     "after_url": "/assets/cards/world-games-201-videl-no-silhouette.webp?v=ecb66b977b92"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/world-games-201-videl.webp",
+     "after": "public/assets/cards/downloads/world-games-201-videl-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "4b90716c33ff3a9960966446e241a454a338de7bcf8d19928be05ebf8c09efe9",
+     "after_sha256": "7d58420412e0253d726c755be963d94a55f427985934d509f98a7a7d8ee89701",
+     "changed_pixels": 763763,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/world-games-201-videl-downloadImage.png",
+     "before_url": "/assets/cards/downloads/world-games-201-videl.webp?v=4b90716c33ff",
+     "after_url": "/assets/cards/downloads/world-games-201-videl-no-silhouette.webp?v=7d58420412e0"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/world-games-201-videl.svg"
+  },
+  {
+   "id": "majin-buu-154-gotenks",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-154-gotenks.svg",
+   "method": "native background and protected foreground",
+   "backing": "gotenks-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-154-gotenks.webp",
+     "after": "public/assets/cards/majin-buu-154-gotenks-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "ab197737d87497ec9ea3e42b04f14c45622971119b2f7ff996b2f92adb65b32d",
+     "after_sha256": "40f86fa81902185598a6d4a06f12781123386cbf98768298d5f58d1401c4fead",
+     "changed_pixels": 228191,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-154-gotenks-image.png",
+     "before_url": "/assets/cards/majin-buu-154-gotenks.webp?v=ab197737d874",
+     "after_url": "/assets/cards/majin-buu-154-gotenks-no-silhouette.webp?v=40f86fa81902"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-154-gotenks.webp",
+     "after": "public/assets/cards/downloads/majin-buu-154-gotenks-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "7c39281aae0c0e8c9fd21b3f17606bddb5499fd95dda50ed52cd5a2a3a5c16b6",
+     "after_sha256": "ec8e8ce25769e72f9faf1af490d92f84895376c3340dcf77a4783ef3b593cbb4",
+     "changed_pixels": 908487,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-154-gotenks-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-154-gotenks.webp?v=7c39281aae0c",
+     "after_url": "/assets/cards/downloads/majin-buu-154-gotenks-no-silhouette.webp?v=ec8e8ce25769"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-154-gotenks.svg"
+  },
+  {
+   "id": "majin-buu-155-gotenks-super-saiyan",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-155-gotenks-super-saiyan.svg",
+   "method": "native background and protected foreground",
+   "backing": "gotenks-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-155-gotenks-super-saiyan.webp",
+     "after": "public/assets/cards/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "94cb9202eda918296c94a73e5c746e51fb95cdc8580f87ccd6f925c0448a9c18",
+     "after_sha256": "54d51bd6fffafa7639b4bc776918da47bae22b3cbcf243b222ae307317982e33",
+     "changed_pixels": 167797,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-155-gotenks-super-saiyan-image.png",
+     "before_url": "/assets/cards/majin-buu-155-gotenks-super-saiyan.webp?v=94cb9202eda9",
+     "after_url": "/assets/cards/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=54d51bd6fffa"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan.webp",
+     "after": "public/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "a90f5e6200104021898901a85c86b69ad41fb9548b595adf82e12667ba50c78a",
+     "after_sha256": "466a710ef3508d402fdad5c92eb164a4657d6fd962941ba598967be51be553ae",
+     "changed_pixels": 665216,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-155-gotenks-super-saiyan-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan.webp?v=a90f5e620010",
+     "after_url": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=466a710ef350"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-155-gotenks-super-saiyan.svg"
+  },
+  {
+   "id": "majin-buu-159-goku",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-159-goku.svg",
+   "method": "native background and protected foreground",
+   "backing": "goku-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-159-goku.webp",
+     "after": "public/assets/cards/majin-buu-159-goku-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "25da6654eab4caf965669f46e226e99130fb010ed58ccb2771e4816bb90d5611",
+     "after_sha256": "6f5164b753d7776f64b6c47ad6f7560658fdb3a6c1c8146decdcc0128ee36c1d",
+     "changed_pixels": 272874,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-159-goku-image.png",
+     "before_url": "/assets/cards/majin-buu-159-goku.webp?v=25da6654eab4",
+     "after_url": "/assets/cards/majin-buu-159-goku-no-silhouette.webp?v=6f5164b753d7"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-159-goku.webp",
+     "after": "public/assets/cards/downloads/majin-buu-159-goku-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "698560b16268829ddf9d69d332445904140ba4ae98d588534a1b3049f7b10ef9",
+     "after_sha256": "fcb57634cbfce3d482de68d621f93b0610f0c0f96e6d2c078c84d3c01b9f4d59",
+     "changed_pixels": 1087413,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-159-goku-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-159-goku.webp?v=698560b16268",
+     "after_url": "/assets/cards/downloads/majin-buu-159-goku-no-silhouette.webp?v=fcb57634cbfc"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-159-goku.svg"
+  },
+  {
+   "id": "majin-buu-164-gohan",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-164-gohan.svg",
+   "method": "native background and protected foreground",
+   "backing": "gohan-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-164-gohan.webp",
+     "after": "public/assets/cards/majin-buu-164-gohan-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "216651dfdc31918684b78b4dfb19a2b0f87be95d718edb2144e58be466c0a9db",
+     "after_sha256": "f8a3330090e9f52d0ade496af23bf66ac53a0724050abdbe02246fdf3a2606f7",
+     "changed_pixels": 144533,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-164-gohan-image.png",
+     "before_url": "/assets/cards/majin-buu-164-gohan.webp?v=216651dfdc31",
+     "after_url": "/assets/cards/majin-buu-164-gohan-no-silhouette.webp?v=f8a3330090e9"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-164-gohan.webp",
+     "after": "public/assets/cards/downloads/majin-buu-164-gohan-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "173057a3eea0959eb06add54f4977a1dee660b2e8759b79adf671ad861a7fdf6",
+     "after_sha256": "5943f4176f4f25e0b14dee13df6159bdb6bd2393524d771e92f6a762c01ce7ee",
+     "changed_pixels": 574148,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-164-gohan-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-164-gohan.webp?v=173057a3eea0",
+     "after_url": "/assets/cards/downloads/majin-buu-164-gohan-no-silhouette.webp?v=5943f4176f4f"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-164-gohan.svg"
+  },
+  {
+   "id": "majin-buu-165-gohan",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-165-gohan.svg",
+   "method": "native background and protected foreground",
+   "backing": "gohan-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-165-gohan.webp",
+     "after": "public/assets/cards/majin-buu-165-gohan-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "c08e54099483ea859dcbd3ec5b52843edae0d629c9f23855dd07ed0877f33136",
+     "after_sha256": "2f15e4f5c49e6b4d5beca05ff3536f537ff6693063d6859b18aa97c1714a419f",
+     "changed_pixels": 197357,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-165-gohan-image.png",
+     "before_url": "/assets/cards/majin-buu-165-gohan.webp?v=c08e54099483",
+     "after_url": "/assets/cards/majin-buu-165-gohan-no-silhouette.webp?v=2f15e4f5c49e"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-165-gohan.webp",
+     "after": "public/assets/cards/downloads/majin-buu-165-gohan-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "3fb9150483c41ad65dcd3a62a4973a4bd7777ee7837416b99d6b14f9f119fed8",
+     "after_sha256": "f8ed88243b9bbb18b0c5baf48f4b534869f18fab791dc201530a50b93647e3d5",
+     "changed_pixels": 785004,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-165-gohan-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-165-gohan.webp?v=3fb9150483c4",
+     "after_url": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette.webp?v=f8ed88243b9b"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-165-gohan.svg"
+  },
+  {
+   "id": "majin-buu-169-kid-trunks",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-169-kid-trunks.svg",
+   "method": "native background and protected foreground",
+   "backing": "trunks-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-169-kid-trunks.webp",
+     "after": "public/assets/cards/majin-buu-169-kid-trunks-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "0ffa6170c1a2938ccc3b30512b8fb6f9886f535a7c224b9a0243ae3922313b75",
+     "after_sha256": "d19b81270926f177a7a15c64fc3b22ee46c2e1b91ccae24c392197d1c649dbf6",
+     "changed_pixels": 150995,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-169-kid-trunks-image.png",
+     "before_url": "/assets/cards/majin-buu-169-kid-trunks.webp?v=0ffa6170c1a2",
+     "after_url": "/assets/cards/majin-buu-169-kid-trunks-no-silhouette.webp?v=d19b81270926"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-169-kid-trunks.webp",
+     "after": "public/assets/cards/downloads/majin-buu-169-kid-trunks-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "378f6c90a76ab8b6bd05c309dcd82a66dc4f8da4cfd608e0c5b91bc91bcabda0",
+     "after_sha256": "05e71a06974814f0622b6477650f6be7840ea991f621660820eea92429be91a4",
+     "changed_pixels": 599170,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-169-kid-trunks-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-169-kid-trunks.webp?v=378f6c90a76a",
+     "after_url": "/assets/cards/downloads/majin-buu-169-kid-trunks-no-silhouette.webp?v=05e71a069748"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-169-kid-trunks.svg"
+  },
+  {
+   "id": "majin-buu-170-kid-trunks",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-170-kid-trunks.svg",
+   "method": "native background and protected foreground",
+   "backing": "trunks-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-170-kid-trunks.webp",
+     "after": "public/assets/cards/majin-buu-170-kid-trunks-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "2b9cc4aa2b55cdb743e4d2f4cdec4713b49747222728fd6e2f541a69343c3813",
+     "after_sha256": "eda86350d66890eb2c1fb7a84d015e65f8231fbc6d17f5fd381a131b6a397fa2",
+     "changed_pixels": 211196,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-170-kid-trunks-image.png",
+     "before_url": "/assets/cards/majin-buu-170-kid-trunks.webp?v=2b9cc4aa2b55",
+     "after_url": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette.webp?v=eda86350d668"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-170-kid-trunks.webp",
+     "after": "public/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "6ee1785ddf84725687a2214cff1854d2cfb97f93323f0feedddaf845b93592e4",
+     "after_sha256": "bb73683449acfcde7a1ff9a72bc9465e34a4a04517fa1060869a3b2a2e86a12b",
+     "changed_pixels": 840247,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-170-kid-trunks-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-170-kid-trunks.webp?v=6ee1785ddf84",
+     "after_url": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette.webp?v=bb73683449ac"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-170-kid-trunks.svg"
+  },
+  {
+   "id": "majin-buu-174-goten",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-174-goten.svg",
+   "method": "native background and protected foreground",
+   "backing": "goten-base.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-174-goten.webp",
+     "after": "public/assets/cards/majin-buu-174-goten-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "37d38d00324add8d4b56dce9ed35fbab12a59db2ac4eee9df41ffc4b7df55749",
+     "after_sha256": "73627e9fe8f12b3a5ebb5c7a133756c37c0072847791a6afbc748c7bc03bcf84",
+     "changed_pixels": 178587,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-174-goten-image.png",
+     "before_url": "/assets/cards/majin-buu-174-goten.webp?v=37d38d00324a",
+     "after_url": "/assets/cards/majin-buu-174-goten-no-silhouette.webp?v=73627e9fe8f1"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-174-goten.webp",
+     "after": "public/assets/cards/downloads/majin-buu-174-goten-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "fd48a841f4dae07fae100e294f27303c54c19657a77644326bdf8b3bcabf278e",
+     "after_sha256": "6b2bd1ee0d5ec4e68ea1f517d35c5cec8fa1b8cadffeffd40597173b332166ce",
+     "changed_pixels": 711438,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-174-goten-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-174-goten.webp?v=fd48a841f4da",
+     "after_url": "/assets/cards/downloads/majin-buu-174-goten-no-silhouette.webp?v=6b2bd1ee0d5e"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-174-goten.svg"
+  },
+  {
+   "id": "majin-buu-179-piccolo",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-179-piccolo.svg",
+   "method": "native background and protected foreground",
+   "backing": "piccolo.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-179-piccolo.webp",
+     "after": "public/assets/cards/majin-buu-179-piccolo-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "db8b132b7c2eb217877e4ea89a5d8f6536ad542185b142652d5a493056e01e15",
+     "after_sha256": "82dc9914a18bea576cfbfa17b4bbc55148d1bf0787c5e5b6de5a284fbca6a8dd",
+     "changed_pixels": 109321,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-179-piccolo-image.png",
+     "before_url": "/assets/cards/majin-buu-179-piccolo.webp?v=db8b132b7c2e",
+     "after_url": "/assets/cards/majin-buu-179-piccolo-no-silhouette.webp?v=82dc9914a18b"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-179-piccolo.webp",
+     "after": "public/assets/cards/downloads/majin-buu-179-piccolo-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "9deb48dcec85a2af737c0161afb1b30252d3c2a33fa919d1e53bbc631622afc8",
+     "after_sha256": "ae46d009fd42b5b079190854ecced3369e44b49caf53274ee3bf951f5f67f82e",
+     "changed_pixels": 434673,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-179-piccolo-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-179-piccolo.webp?v=9deb48dcec85",
+     "after_url": "/assets/cards/downloads/majin-buu-179-piccolo-no-silhouette.webp?v=ae46d009fd42"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-179-piccolo.svg"
+  },
+  {
+   "id": "majin-buu-183-majin-dabura",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-183-majin-dabura.svg",
+   "method": "native background and protected foreground",
+   "backing": "dabura.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-183-majin-dabura.webp",
+     "after": "public/assets/cards/majin-buu-183-majin-dabura-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "b5e44ac90ed7e887f3ebc7b522a2d6df5e2797c8060acc3c59ca0e3041969f11",
+     "after_sha256": "13cd5baadce3c38a84369f28802288f4cff39e79d274a74092e9467b39ed23bd",
+     "changed_pixels": 128387,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-183-majin-dabura-image.png",
+     "before_url": "/assets/cards/majin-buu-183-majin-dabura.webp?v=b5e44ac90ed7",
+     "after_url": "/assets/cards/majin-buu-183-majin-dabura-no-silhouette.webp?v=13cd5baadce3"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-183-majin-dabura.webp",
+     "after": "public/assets/cards/downloads/majin-buu-183-majin-dabura-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "82cf13fed5991d57f4b882f2813dcb98d9023c1fee9c4ca5bdde566c54b08a39",
+     "after_sha256": "d4069ded417333391f2ac90f8141705ee34d9a35b7f29067e7291b4300b5dc05",
+     "changed_pixels": 511362,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-183-majin-dabura-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-183-majin-dabura.webp?v=82cf13fed599",
+     "after_url": "/assets/cards/downloads/majin-buu-183-majin-dabura-no-silhouette.webp?v=d4069ded4173"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-183-majin-dabura.svg"
+  },
+  {
+   "id": "majin-buu-187-majin-babidi",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-187-majin-babidi.svg",
+   "method": "native background and protected foreground",
+   "backing": "babidi.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-187-majin-babidi.webp",
+     "after": "public/assets/cards/majin-buu-187-majin-babidi-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "7739f2bf690f5e5ed62fb698c83206dd6a5ee6a17f385668ba3372c073531f8e",
+     "after_sha256": "ae221f0534aa29a44ad4c22c4c19cc140cdf30b36404445ba34a8c58859c6210",
+     "changed_pixels": 142253,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-187-majin-babidi-image.png",
+     "before_url": "/assets/cards/majin-buu-187-majin-babidi.webp?v=7739f2bf690f",
+     "after_url": "/assets/cards/majin-buu-187-majin-babidi-no-silhouette.webp?v=ae221f0534aa"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-187-majin-babidi.webp",
+     "after": "public/assets/cards/downloads/majin-buu-187-majin-babidi-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "960eae73eec223d63a6675498b88153125e0bd5f12e709c9b8599a9c42e316f8",
+     "after_sha256": "374b803033fdd3239dec0e9fbc8db06efe7a597106ced7b7bb8189a71860ceec",
+     "changed_pixels": 562175,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-187-majin-babidi-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-187-majin-babidi.webp?v=960eae73eec2",
+     "after_url": "/assets/cards/downloads/majin-buu-187-majin-babidi-no-silhouette.webp?v=374b803033fd"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-187-majin-babidi.svg"
+  },
+  {
+   "id": "majin-buu-188-majin-babidi",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-188-majin-babidi.svg",
+   "method": "native background and protected foreground",
+   "backing": "babidi.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-188-majin-babidi.webp",
+     "after": "public/assets/cards/majin-buu-188-majin-babidi-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "d3e97377f316bd9bee718c2c7e43b0eba2c08818cafd3abf664d70570e5f1dcf",
+     "after_sha256": "052bdafeabb07845ee8048ea595fc3e56fd7bec37c89dd4cf3f8da89602cb110",
+     "changed_pixels": 62935,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-188-majin-babidi-image.png",
+     "before_url": "/assets/cards/majin-buu-188-majin-babidi.webp?v=d3e97377f316",
+     "after_url": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette.webp?v=052bdafeabb0"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-188-majin-babidi.webp",
+     "after": "public/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "0e73c83e6abbc8c319472f02d359cde2d0bd41628cfbf27144f224d9dc06c4e0",
+     "after_sha256": "9839089ba104eed3f8c2a7bd827c5ca726b8c0ec8a3ca71131242a2166da4254",
+     "changed_pixels": 248339,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-188-majin-babidi-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-188-majin-babidi.webp?v=0e73c83e6abb",
+     "after_url": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette.webp?v=9839089ba104"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-188-majin-babidi.svg"
+  },
+  {
+   "id": "majin-buu-192-majin-vegeta",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-192-majin-vegeta.svg",
+   "method": "native background and protected foreground",
+   "backing": "majin-vegeta.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-192-majin-vegeta.webp",
+     "after": "public/assets/cards/majin-buu-192-majin-vegeta-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "4a8cca0cf89524dfed8c1b87cce860e3a5d2d0fdd684d02685dd9b24f01b410a",
+     "after_sha256": "8d234ce7f3e4edda48bee36d334e4eafb0376f3c2eda355643da87e7560285d3",
+     "changed_pixels": 124457,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-192-majin-vegeta-image.png",
+     "before_url": "/assets/cards/majin-buu-192-majin-vegeta.webp?v=4a8cca0cf895",
+     "after_url": "/assets/cards/majin-buu-192-majin-vegeta-no-silhouette.webp?v=8d234ce7f3e4"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-192-majin-vegeta.webp",
+     "after": "public/assets/cards/downloads/majin-buu-192-majin-vegeta-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "7eadd22dc24daddc7e92b5fc87bff0c3216b8ba3d586bea9a41247df11a67b8b",
+     "after_sha256": "7b321e4373ccc3187c6cecb5f82de382b04d4806c329427a287b1363cc249e5b",
+     "changed_pixels": 493186,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-192-majin-vegeta-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-192-majin-vegeta.webp?v=7eadd22dc24d",
+     "after_url": "/assets/cards/downloads/majin-buu-192-majin-vegeta-no-silhouette.webp?v=7b321e4373cc"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-192-majin-vegeta.svg"
+  },
+  {
+   "id": "majin-buu-193-majin-vegeta",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-193-majin-vegeta.svg",
+   "method": "native background and protected foreground",
+   "backing": "majin-vegeta.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-193-majin-vegeta.webp",
+     "after": "public/assets/cards/majin-buu-193-majin-vegeta-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "fcac9787b283e20674202fcd902fa56b3df57d83331752979fbcf2ac4d27339b",
+     "after_sha256": "fd0864bfd19128d3b0842b1a252182a8ab46299866f0b8791cd2ecb055cefc64",
+     "changed_pixels": 238315,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-193-majin-vegeta-image.png",
+     "before_url": "/assets/cards/majin-buu-193-majin-vegeta.webp?v=fcac9787b283",
+     "after_url": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette.webp?v=fd0864bfd191"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-193-majin-vegeta.webp",
+     "after": "public/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "f01f1040b064e8a3943c329ed0cdc6f5c75cbf36ae3b03e524425246a52acd9a",
+     "after_sha256": "d9c9520d956f61a5516d8bbbe625f2cf2b9062a8f81c1290b6d9250d7d1f1d9b",
+     "changed_pixels": 948215,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-193-majin-vegeta-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-193-majin-vegeta.webp?v=f01f1040b064",
+     "after_url": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette.webp?v=d9c9520d956f"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-193-majin-vegeta.svg"
+  },
+  {
+   "id": "majin-buu-197-majin-buu",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-197-majin-buu.svg",
+   "method": "native background and protected foreground",
+   "backing": "buu-happy.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-197-majin-buu.webp",
+     "after": "public/assets/cards/majin-buu-197-majin-buu-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "db22dc63180bb1ddcf2aed76a1af09423386767d11fa6ef83f32e88b6be4b66d",
+     "after_sha256": "800c28511b220795c809d53c5419aff8f5471e3016bc2abb280d21f54fad9148",
+     "changed_pixels": 175341,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-197-majin-buu-image.png",
+     "before_url": "/assets/cards/majin-buu-197-majin-buu.webp?v=db22dc63180b",
+     "after_url": "/assets/cards/majin-buu-197-majin-buu-no-silhouette.webp?v=800c28511b22"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-197-majin-buu.webp",
+     "after": "public/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "5aa28eb79e9d7b8ffb1f335598e43ea1379d9c6c1e1d86fa6b12860367ee6b5c",
+     "after_sha256": "13d3329e9c3379773ba99ab0906327998a5a42ea8273ae2adc98849d889dffec",
+     "changed_pixels": 697747,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-197-majin-buu-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-197-majin-buu.webp?v=5aa28eb79e9d",
+     "after_url": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette.webp?v=13d3329e9c33"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-197-majin-buu.svg"
+  },
+  {
+   "id": "majin-buu-198-majin-buu",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-198-majin-buu.svg",
+   "method": "native background and protected foreground",
+   "backing": "buu-angry.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-198-majin-buu.webp",
+     "after": "public/assets/cards/majin-buu-198-majin-buu-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "d1120ff0dff16a1315d4e7047c95fc9e26541222bb74241585648d5dd408d94b",
+     "after_sha256": "d81c1f34be5f49bf9ad68b2ccbbe5ce632caecc13906bac75f1b175eb77d6434",
+     "changed_pixels": 118694,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-198-majin-buu-image.png",
+     "before_url": "/assets/cards/majin-buu-198-majin-buu.webp?v=d1120ff0dff1",
+     "after_url": "/assets/cards/majin-buu-198-majin-buu-no-silhouette.webp?v=d81c1f34be5f"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-198-majin-buu.webp",
+     "after": "public/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "9e230d0d2d5ae7207ca57cf831c14eedb385d38bad575b83d283f90c4f34990b",
+     "after_sha256": "cf8b1b0c3dbeabd18a981a843c2f7d08e04f380fb7ccf8f480aeee01513d82cf",
+     "changed_pixels": 469875,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-198-majin-buu-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-198-majin-buu.webp?v=9e230d0d2d5a",
+     "after_url": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette.webp?v=cf8b1b0c3dbe"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-198-majin-buu.svg"
+  },
+  {
+   "id": "majin-buu-199-majin-buu",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-199-majin-buu.svg",
+   "method": "native background and protected foreground",
+   "backing": "buu-angry.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-199-majin-buu.webp",
+     "after": "public/assets/cards/majin-buu-199-majin-buu-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "2bae7cccf419a5945d3e2091f1b82818a118e64f6c09ca66a33d0fcc1db8beba",
+     "after_sha256": "d0bc68f92f9b604e372aa509c47e20a1e1e90ac2e9724c598db656a7bf9afcd3",
+     "changed_pixels": 134135,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-199-majin-buu-image.png",
+     "before_url": "/assets/cards/majin-buu-199-majin-buu.webp?v=2bae7cccf419",
+     "after_url": "/assets/cards/majin-buu-199-majin-buu-no-silhouette.webp?v=d0bc68f92f9b"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-199-majin-buu.webp",
+     "after": "public/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "60a89dbf809c323f5a2b3d92d46bed26b349ff93ce73596c8fbe7903c43ae889",
+     "after_sha256": "b1e060bb9be3205a986e83d91616eb41d62e4117610bb2b224ac5b1385db9249",
+     "changed_pixels": 532181,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-199-majin-buu-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-199-majin-buu.webp?v=60a89dbf809c",
+     "after_url": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette.webp?v=b1e060bb9be3"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-199-majin-buu.svg"
+  },
+  {
+   "id": "majin-buu-200-majin-buu",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-200-majin-buu.svg",
+   "method": "native background and protected foreground",
+   "backing": "buu-happy.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-200-majin-buu.webp",
+     "after": "public/assets/cards/majin-buu-200-majin-buu-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "39cbc12653d1fc6c155d7bbdcbfc4bebf9eada9b05133f5e9fcb27fe6bf1728e",
+     "after_sha256": "8352b16825f71740b4fe276d308d2b90a745ec50625df3baa242da922834ce05",
+     "changed_pixels": 131968,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-200-majin-buu-image.png",
+     "before_url": "/assets/cards/majin-buu-200-majin-buu.webp?v=39cbc12653d1",
+     "after_url": "/assets/cards/majin-buu-200-majin-buu-no-silhouette.webp?v=8352b16825f7"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-200-majin-buu.webp",
+     "after": "public/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "e365bf2ffa6a78d5edb6f1810e30d3d89febc4bdf168498de6269a1e049c463f",
+     "after_sha256": "ea45714ee46bc6817dbeb96c75fe7721fcd74f52515e6ae2a43ed222f3ebc305",
+     "changed_pixels": 524496,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-200-majin-buu-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-200-majin-buu.webp?v=e365bf2ffa6a",
+     "after_url": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette.webp?v=ea45714ee46b"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-200-majin-buu.svg"
+  },
+  {
+   "id": "majin-buu-175-goten",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-175-goten.svg",
+   "method": "native background and protected foreground",
+   "backing": "2e23c0a45d46536d529deb5d3f09932a5ee482fe122b8bdab4f3c82bcb220174.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-175-goten.webp",
+     "after": "public/assets/cards/majin-buu-175-goten-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "82f5ecec00894676fe7bc44e7d42012984b6c89e0296e4bb8b50f110800b33bc",
+     "after_sha256": "ff6b880300ae4557f5238ec1c769ee266d3f4cb13297442569bd3b935c14b515",
+     "changed_pixels": 222119,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-175-goten-image.png",
+     "before_url": "/assets/cards/majin-buu-175-goten.webp?v=82f5ecec0089",
+     "after_url": "/assets/cards/majin-buu-175-goten-no-silhouette.webp?v=ff6b880300ae"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-175-goten.webp",
+     "after": "public/assets/cards/downloads/majin-buu-175-goten-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "4c4b81e945519155892d5043fb3701d22007ade2094218d1128707bae5795e83",
+     "after_sha256": "b1df95a1e845bc61a22673881c5a26eee7017d8824a0e6553d236efe3d0eb24d",
+     "changed_pixels": 883450,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-175-goten-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-175-goten.webp?v=4c4b81e94551",
+     "after_url": "/assets/cards/downloads/majin-buu-175-goten-no-silhouette.webp?v=b1df95a1e845"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-175-goten.svg"
+  },
+  {
+   "id": "majin-buu-160-goku",
+   "set": "Majin Buu Saga",
+   "native": "tools/card-corrections/v3-world-games-majin-buu-hi-tech/majin-buu-saga/native/masters/majin-buu-160-goku.svg",
+   "method": "native background and protected foreground",
+   "backing": "goku-ss.png",
+   "exports": [
+    {
+     "field": "image",
+     "before": "public/assets/cards/majin-buu-160-goku.webp",
+     "after": "public/assets/cards/majin-buu-160-goku-no-silhouette.webp",
+     "size": [
+      1060,
+      1484
+     ],
+     "before_sha256": "01eda243e7fd8c680fb2a133ae3116b1391ad3bd559ae48a189017ec52eaded5",
+     "after_sha256": "d10a4b27d85b51ba2d2a2781c18634662fef732c0887493ae6894aab51c2b929",
+     "changed_pixels": 229278,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "original_display_recipe": "2x lossless master reduced with Lanczos; verified exact before applying the background edit",
+     "permitted_background_native_agreement": 1.0,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-160-goku-image.png",
+     "before_url": "/assets/cards/majin-buu-160-goku.webp?v=01eda243e7fd",
+     "after_url": "/assets/cards/majin-buu-160-goku-no-silhouette.webp?v=d10a4b27d85b"
+    },
+    {
+     "field": "downloadImage",
+     "before": "public/assets/cards/downloads/majin-buu-160-goku.webp",
+     "after": "public/assets/cards/downloads/majin-buu-160-goku-no-silhouette.webp",
+     "size": [
+      2120,
+      2968
+     ],
+     "before_sha256": "dc1739021f7446e0a78388915e41b9b8f2eb6a2f7da99407fe89ac3f15403974",
+     "after_sha256": "e80d3b575d81413cce8694fa7e2b9f8c69d87c8ae489410aeecf8692b30878c8",
+     "changed_pixels": 909483,
+     "changed_outside_allowed": 0,
+     "changed_protected_foreground": 0,
+     "permitted_background_native_agreement": 0.934835,
+     "pixel_mask": "tools/card-corrections/dbz-hi-tech-no-silhouettes/pixel-masks/majin-buu-160-goku-downloadImage.png",
+     "before_url": "/assets/cards/downloads/majin-buu-160-goku.webp?v=dc1739021f74",
+     "after_url": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette.webp?v=e80d3b575d81"
+    }
+   ],
+   "corrected_native": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-160-goku.svg"
+  }
+ ]
+}

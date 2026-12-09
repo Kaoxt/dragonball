@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-dbz-hi-tech-backgrounds.js';
 import {catalog as before} from './helpers/pre-baby-301-extras-reviewed.js';
 import release from '../tools/card-corrections/v3-baby-301-extras-reviewed/release.json' with {type:'json'};
 import review from '../tools/card-corrections/v3-baby-301-extras-reviewed/review.json' with {type:'json'};

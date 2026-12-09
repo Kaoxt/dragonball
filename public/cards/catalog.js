@@ -2739,10 +2739,10 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-179-goku-lvl-1-ht.webp?v=086703c19a07",
+    "image": "/assets/cards/saiyan-179-goku-lvl-1-ht-no-silhouette.webp?v=e3ec5a438150",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-179-goku-lvl-1-ht.webp?v=ffd98113c3bb",
+    "downloadImage": "/assets/cards/downloads/saiyan-179-goku-lvl-1-ht-no-silhouette.webp?v=f3a4f73daa92",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2755,11 +2755,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-180-piccolo-lvl-1-ht.webp?v=505ebe996050",
+    "image": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=fe2d955c1841",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht.webp?v=736376318716",
+    "downloadImage": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=7b46b9a00fcd",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2772,11 +2772,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-181-gohan-lvl-1-ht.webp?v=d74a4c32c328",
+    "image": "/assets/cards/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=34d8d9ba8838",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht.webp?v=aabfc6833ac0",
+    "downloadImage": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=97401a9cbae6",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2789,11 +2789,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-182-krillin-lvl-1-ht.webp?v=47b6274bc497",
+    "image": "/assets/cards/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=bfb287efd747",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht.webp?v=4b3172524858",
+    "downloadImage": "/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=43ae3e915a3a",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2806,11 +2806,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-183-raditz-lvl-1-ht.webp?v=d81be07ebe39",
+    "image": "/assets/cards/saiyan-183-raditz-lvl-1-ht-no-silhouette.webp?v=946104742425",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-183-raditz-lvl-1-ht.webp?v=fb32d10d6932",
+    "downloadImage": "/assets/cards/downloads/saiyan-183-raditz-lvl-1-ht-no-silhouette.webp?v=508089dcc52c",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2823,11 +2823,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-184-vegeta-lvl-1-ht.webp?v=4e00341dd01a",
+    "image": "/assets/cards/saiyan-184-vegeta-lvl-1-ht-no-silhouette.webp?v=3d69aea3a2de",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-184-vegeta-lvl-1-ht.webp?v=ba75f2af3670",
+    "downloadImage": "/assets/cards/downloads/saiyan-184-vegeta-lvl-1-ht-no-silhouette.webp?v=6b7e62f1ae1a",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2840,11 +2840,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-185-nappa-lvl-1-ht.webp?v=755d994a4864",
+    "image": "/assets/cards/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=b93a3c6e3730",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht.webp?v=a64fa8cf0c4d",
+    "downloadImage": "/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=db9ba066b520",
     "templateVersion": 3,
     "level": 1,
     "pur": 2
@@ -10705,11 +10705,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-191-frieza-the-master.webp?v=5e53348462f9",
+    "image": "/assets/cards/trunks-191-frieza-the-master-no-silhouette.webp?v=5c06088394d2",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-191",
-    "downloadImage": "/assets/cards/downloads/trunks-191-frieza-the-master.webp?v=b4967aa90808",
+    "downloadImage": "/assets/cards/downloads/trunks-191-frieza-the-master-no-silhouette.webp?v=204ee8663383",
     "rules": "After each successful physical attack you perform, your opponent banishes the top card of their discard pile.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10738,11 +10738,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-192-goku.webp?v=6e227ff5eea2",
+    "image": "/assets/cards/trunks-192-goku-no-silhouette.webp?v=c5cee165f626",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-192",
-    "downloadImage": "/assets/cards/downloads/trunks-192-goku.webp?v=868e3c897906",
+    "downloadImage": "/assets/cards/downloads/trunks-192-goku-no-silhouette.webp?v=5a497d639bba",
     "rules": "POWER: If Goku takes no damage while defending in Combat, you may raise him to his highest stage at the end of Combat.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10771,11 +10771,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-193-piccolo.webp?v=3469b3faf512",
+    "image": "/assets/cards/trunks-193-piccolo-no-silhouette.webp?v=fc7d7a7e563d",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-193",
-    "downloadImage": "/assets/cards/downloads/trunks-193-piccolo.webp?v=3ca2522bf05b",
+    "downloadImage": "/assets/cards/downloads/trunks-193-piccolo-no-silhouette.webp?v=99fdeb361ecd",
     "rules": "Physical attack. DAMAGE: 6 life cards.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10804,11 +10804,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-194-gohan.webp?v=d3709c7da15e",
+    "image": "/assets/cards/trunks-194-gohan-no-silhouette.webp?v=3a4a63ccf570",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-194",
-    "downloadImage": "/assets/cards/downloads/trunks-194-gohan.webp?v=3eba79d088a3",
+    "downloadImage": "/assets/cards/downloads/trunks-194-gohan-no-silhouette.webp?v=973c0d8e1d77",
     "rules": "Your energy attacks deal +2 life cards.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10837,11 +10837,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-195-vegeta.webp?v=4bc33304f478",
+    "image": "/assets/cards/trunks-195-vegeta-no-silhouette.webp?v=50b667164c00",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-195",
-    "downloadImage": "/assets/cards/downloads/trunks-195-vegeta.webp?v=28ebd3072b51",
+    "downloadImage": "/assets/cards/downloads/trunks-195-vegeta-no-silhouette.webp?v=51926ec60148",
     "rules": "After each successful physical attack you perform, you may place the top card of your discard pile on the bottom of your Life Deck.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10870,11 +10870,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-196-garlic-jr-the-merciless.webp?v=b0e2f8c90bed",
+    "image": "/assets/cards/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=24f6713307ad",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-196",
-    "downloadImage": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless.webp?v=32bbd2f26835",
+    "downloadImage": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=95f27ea1264e",
     "rules": "POWER: When entering Combat as the defender, you may draw the bottom card of your discard pile.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10903,11 +10903,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-197-spice-the-enchanter.webp?v=90fdf769dfb4",
+    "image": "/assets/cards/trunks-197-spice-the-enchanter-no-silhouette.webp?v=2426d59b369f",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-197",
-    "downloadImage": "/assets/cards/downloads/trunks-197-spice-the-enchanter.webp?v=1ccbdc0edd71",
+    "downloadImage": "/assets/cards/downloads/trunks-197-spice-the-enchanter-no-silhouette.webp?v=a548bd7adc13",
     "rules": "Energy attack costing 0 stages. DAMAGE: 6 life cards.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10936,11 +10936,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-198-vinegar-the-battler.webp?v=54ed92b97a27",
+    "image": "/assets/cards/trunks-198-vinegar-the-battler-no-silhouette.webp?v=16cce3da1d15",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-198",
-    "downloadImage": "/assets/cards/downloads/trunks-198-vinegar-the-battler.webp?v=ec29ba586d82",
+    "downloadImage": "/assets/cards/downloads/trunks-198-vinegar-the-battler-no-silhouette.webp?v=cc5fc462aa9f",
     "rules": "Your energy attacks deal +1 stage.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10969,11 +10969,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-199-trunks-the-saiyan.webp?v=bd944fe3fd88",
+    "image": "/assets/cards/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=b80df055e14a",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-199",
-    "downloadImage": "/assets/cards/downloads/trunks-199-trunks-the-saiyan.webp?v=9ed9921471e4",
+    "downloadImage": "/assets/cards/downloads/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=78c03d3be710",
     "rules": "Lower your opponent's anger 1 level each time they perform a successful energy attack against you.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -11002,11 +11002,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-200-king-cold-galactic-ruler.webp?v=6d4c9c18f02f",
+    "image": "/assets/cards/trunks-200-king-cold-galactic-ruler-no-silhouette.webp?v=3ad0e9d3337e",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-200",
-    "downloadImage": "/assets/cards/downloads/trunks-200-king-cold-galactic-ruler.webp?v=61441233f5e5",
+    "downloadImage": "/assets/cards/downloads/trunks-200-king-cold-galactic-ruler-no-silhouette.webp?v=cec50e2a9ddd",
     "rules": "Your anger cannot be lowered.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -16863,8 +16863,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-191-goku-earth-s-hero-eye-background.webp?v=82fc53f36c20",
-    "downloadImage": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background.webp?v=e92b87bc331f"
+    "image": "/assets/cards/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=11880c1feea2",
+    "downloadImage": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=81024e92735c"
   },
   {
     "id": "cell-192-gohan-super-saiyan",
@@ -16897,8 +16897,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-192-gohan-super-saiyan-eye-background.webp?v=dc8374e9901b",
-    "downloadImage": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background.webp?v=8eb100e9983f"
+    "image": "/assets/cards/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=42e35a93f697",
+    "downloadImage": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=0e1d19b29ecd"
   },
   {
     "id": "cell-193-vegeta-the-last-prince",
@@ -16932,8 +16932,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-193-vegeta-the-last-prince-eye-background.webp?v=84049af56774",
-    "downloadImage": "/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background.webp?v=02426e224f0f"
+    "image": "/assets/cards/cell-193-vegeta-the-last-prince-eye-background-no-silhouette.webp?v=c15d003f0d3d",
+    "downloadImage": "/assets/cards/downloads/cell-193-vegeta-the-last-prince-eye-background-no-silhouette.webp?v=8af3a77703a1"
   },
   {
     "id": "cell-194-piccolo-earth-s-protector",
@@ -16967,8 +16967,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background.webp?v=d1b1b7ecbc0b",
-    "downloadImage": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background.webp?v=a48022695b36"
+    "image": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=2ed0b6469be6",
+    "downloadImage": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=6f731ef78aa7"
   },
   {
     "id": "cell-195-trunks-time-s-hero",
@@ -17002,8 +17002,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-195-trunks-time-s-hero-eye-background.webp?v=e0287b2525ad",
-    "downloadImage": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background.webp?v=53af418880e5"
+    "image": "/assets/cards/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=ebfc3d835936",
+    "downloadImage": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=27c6977df5c7"
   },
   {
     "id": "cell-196-android-16-the-fighter",
@@ -17035,8 +17035,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-196-android-16-the-fighter-eye-background.webp?v=d62cfa359f3c",
-    "downloadImage": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background.webp?v=a62b95ec084f"
+    "image": "/assets/cards/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=94b5c7415bd6",
+    "downloadImage": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=25ff7d1c9685"
   },
   {
     "id": "cell-197-android-17-the-destroyer",
@@ -17068,8 +17068,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-197-android-17-the-destroyer-eye-background.webp?v=52b88f747c65",
-    "downloadImage": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background.webp?v=4fcc5fe116cd"
+    "image": "/assets/cards/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=aca516cee579",
+    "downloadImage": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=65b11e48e417"
   },
   {
     "id": "cell-198-android-18-the-smart-one",
@@ -17101,8 +17101,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-198-android-18-the-smart-one-eye-background.webp?v=c026605d8fee",
-    "downloadImage": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background.webp?v=201ef9f3bdc2"
+    "image": "/assets/cards/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=2fe81fcf9d26",
+    "downloadImage": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=f1ef04f81763"
   },
   {
     "id": "cell-199-android-20-the-destructor",
@@ -17134,8 +17134,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-199-android-20-the-destructor-eye-background.webp?v=cdaefaa24d73",
-    "downloadImage": "/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background.webp?v=59ac2fd6a7e7"
+    "image": "/assets/cards/cell-199-android-20-the-destructor-eye-background-no-silhouette.webp?v=f40b2aa1c183",
+    "downloadImage": "/assets/cards/downloads/cell-199-android-20-the-destructor-eye-background-no-silhouette.webp?v=8c27c7f88950"
   },
   {
     "id": "cell-200-cell-the-perfect-warrior",
@@ -17169,8 +17169,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background.webp?v=6ad339e69d26",
-    "downloadImage": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background.webp?v=e05dda943534"
+    "image": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=6defcb884912",
+    "downloadImage": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=6c0934540731"
   },
   {
     "id": "cell-games-001-black-explosion",
@@ -22247,8 +22247,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-165-vegeta.webp?v=ba2dc6cf78f3",
-    "downloadImage": "/assets/cards/downloads/world-games-165-vegeta.webp?v=146bebf6e6d3"
+    "image": "/assets/cards/world-games-165-vegeta-no-silhouette.webp?v=1c0a3148b317",
+    "downloadImage": "/assets/cards/downloads/world-games-165-vegeta-no-silhouette.webp?v=5d3fa5414313"
   },
   {
     "id": "world-games-166-gohan-the-great-saiyaman",
@@ -22382,8 +22382,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-169-gohan.webp?v=ac38562113c9",
-    "downloadImage": "/assets/cards/downloads/world-games-169-gohan.webp?v=347db7fb3c87"
+    "image": "/assets/cards/world-games-169-gohan-no-silhouette.webp?v=88fcd870bb77",
+    "downloadImage": "/assets/cards/downloads/world-games-169-gohan-no-silhouette.webp?v=01456022040c"
   },
   {
     "id": "world-games-170-goku-the-warrior",
@@ -22517,8 +22517,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-173-goku.webp?v=813beffb59fa",
-    "downloadImage": "/assets/cards/downloads/world-games-173-goku.webp?v=2480c4a3c7f5"
+    "image": "/assets/cards/world-games-173-goku-no-silhouette.webp?v=c182cc41bca3",
+    "downloadImage": "/assets/cards/downloads/world-games-173-goku-no-silhouette.webp?v=8b6b4c81c16c"
   },
   {
     "id": "world-games-174-goten-the-playful",
@@ -22649,8 +22649,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-177-goten.webp?v=b05e73922261",
-    "downloadImage": "/assets/cards/downloads/world-games-177-goten.webp?v=23c16a0936d0"
+    "image": "/assets/cards/world-games-177-goten-no-silhouette.webp?v=0ca2f0fc93bc",
+    "downloadImage": "/assets/cards/downloads/world-games-177-goten-no-silhouette.webp?v=0b461dbe587c"
   },
   {
     "id": "world-games-178-kid-trunks-the-junior-champion",
@@ -22781,8 +22781,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-181-kid-trunks.webp?v=0f8b0336aca5",
-    "downloadImage": "/assets/cards/downloads/world-games-181-kid-trunks.webp?v=50f6cd5ba5e0"
+    "image": "/assets/cards/world-games-181-kid-trunks-no-silhouette.webp?v=5d833e821dd5",
+    "downloadImage": "/assets/cards/downloads/world-games-181-kid-trunks-no-silhouette.webp?v=63a564435c5b"
   },
   {
     "id": "world-games-182-maraikoh-the-vicious",
@@ -22916,8 +22916,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/world-games-185-maraikoh.webp?v=79504d3b33ab",
-    "downloadImage": "/assets/cards/downloads/world-games-185-maraikoh.webp?v=28bf30e9c61e"
+    "image": "/assets/cards/world-games-185-maraikoh-no-silhouette.webp?v=904830ca11c4",
+    "downloadImage": "/assets/cards/downloads/world-games-185-maraikoh-no-silhouette.webp?v=4dc8a91aabf6"
   },
   {
     "id": "world-games-186-olibu-the-mythical-hero",
@@ -23051,8 +23051,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-189-olibu.webp?v=3a03d89f43fb",
-    "downloadImage": "/assets/cards/downloads/world-games-189-olibu.webp?v=2a34307b82f2"
+    "image": "/assets/cards/world-games-189-olibu-no-silhouette.webp?v=8c285c730362",
+    "downloadImage": "/assets/cards/downloads/world-games-189-olibu-no-silhouette.webp?v=e1657e30495b"
   },
   {
     "id": "world-games-190-pikkon-the-silent",
@@ -23186,8 +23186,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-193-pikkon.webp?v=1eb5c814e53e",
-    "downloadImage": "/assets/cards/downloads/world-games-193-pikkon.webp?v=0ff37c0af875"
+    "image": "/assets/cards/world-games-193-pikkon-no-silhouette.webp?v=bea73f166e99",
+    "downloadImage": "/assets/cards/downloads/world-games-193-pikkon-no-silhouette.webp?v=f16592dabda2"
   },
   {
     "id": "world-games-194-piccolo-majunior",
@@ -23321,8 +23321,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-197-piccolo.webp?v=fb63c97b6159",
-    "downloadImage": "/assets/cards/downloads/world-games-197-piccolo.webp?v=5ad8b0a96dba"
+    "image": "/assets/cards/world-games-197-piccolo-no-silhouette.webp?v=aead0ba9ff37",
+    "downloadImage": "/assets/cards/downloads/world-games-197-piccolo-no-silhouette.webp?v=8297924b1eee"
   },
   {
     "id": "world-games-198-videl-the-student",
@@ -25024,8 +25024,8 @@ export const catalog = [
     "templateVersion": 3,
     "subset": "Hi-Tech",
     "sourceNumber": "201",
-    "image": "/assets/cards/world-games-201-videl.webp?v=4069d2da85c8",
-    "downloadImage": "/assets/cards/downloads/world-games-201-videl.webp?v=4b90716c33ff",
+    "image": "/assets/cards/world-games-201-videl-no-silhouette.webp?v=ecb66b977b92",
+    "downloadImage": "/assets/cards/downloads/world-games-201-videl-no-silhouette.webp?v=7d58420412e0",
     "level": 1,
     "pur": 1,
     "alignment": "Hero",
@@ -32995,8 +32995,8 @@ export const catalog = [
       5200000,
       0
     ],
-    "image": "/assets/cards/majin-buu-154-gotenks.webp?v=ab197737d874",
-    "downloadImage": "/assets/cards/downloads/majin-buu-154-gotenks.webp?v=7c39281aae0c"
+    "image": "/assets/cards/majin-buu-154-gotenks-no-silhouette.webp?v=40f86fa81902",
+    "downloadImage": "/assets/cards/downloads/majin-buu-154-gotenks-no-silhouette.webp?v=ec8e8ce25769"
   },
   {
     "id": "majin-buu-155-gotenks-super-saiyan",
@@ -33029,8 +33029,8 @@ export const catalog = [
       7100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-155-gotenks-super-saiyan.webp?v=94cb9202eda9",
-    "downloadImage": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan.webp?v=a90f5e620010"
+    "image": "/assets/cards/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=54d51bd6fffa",
+    "downloadImage": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=466a710ef350"
   },
   {
     "id": "majin-buu-156-goku",
@@ -33171,8 +33171,8 @@ export const catalog = [
       1125000,
       0
     ],
-    "image": "/assets/cards/majin-buu-159-goku.webp?v=25da6654eab4",
-    "downloadImage": "/assets/cards/downloads/majin-buu-159-goku.webp?v=698560b16268"
+    "image": "/assets/cards/majin-buu-159-goku-no-silhouette.webp?v=6f5164b753d7",
+    "downloadImage": "/assets/cards/downloads/majin-buu-159-goku-no-silhouette.webp?v=fcb57634cbfc"
   },
   {
     "id": "majin-buu-161-gohan",
@@ -33312,8 +33312,8 @@ export const catalog = [
       825000,
       0
     ],
-    "image": "/assets/cards/majin-buu-164-gohan.webp?v=216651dfdc31",
-    "downloadImage": "/assets/cards/downloads/majin-buu-164-gohan.webp?v=173057a3eea0"
+    "image": "/assets/cards/majin-buu-164-gohan-no-silhouette.webp?v=f8a3330090e9",
+    "downloadImage": "/assets/cards/downloads/majin-buu-164-gohan-no-silhouette.webp?v=5943f4176f4f"
   },
   {
     "id": "majin-buu-165-gohan",
@@ -33350,8 +33350,8 @@ export const catalog = [
       1870000,
       0
     ],
-    "image": "/assets/cards/majin-buu-165-gohan.webp?v=c08e54099483",
-    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan.webp?v=3fb9150483c4"
+    "image": "/assets/cards/majin-buu-165-gohan-no-silhouette.webp?v=2f15e4f5c49e",
+    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette.webp?v=f8ed88243b9b"
   },
   {
     "id": "majin-buu-166-kid-trunks",
@@ -33491,8 +33491,8 @@ export const catalog = [
       640000,
       0
     ],
-    "image": "/assets/cards/majin-buu-169-kid-trunks.webp?v=0ffa6170c1a2",
-    "downloadImage": "/assets/cards/downloads/majin-buu-169-kid-trunks.webp?v=378f6c90a76a"
+    "image": "/assets/cards/majin-buu-169-kid-trunks-no-silhouette.webp?v=d19b81270926",
+    "downloadImage": "/assets/cards/downloads/majin-buu-169-kid-trunks-no-silhouette.webp?v=05e71a069748"
   },
   {
     "id": "majin-buu-170-kid-trunks",
@@ -33529,8 +33529,8 @@ export const catalog = [
       930000,
       0
     ],
-    "image": "/assets/cards/majin-buu-170-kid-trunks.webp?v=2b9cc4aa2b55",
-    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks.webp?v=6ee1785ddf84"
+    "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette.webp?v=eda86350d668",
+    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette.webp?v=bb73683449ac"
   },
   {
     "id": "majin-buu-171-goten",
@@ -33669,8 +33669,8 @@ export const catalog = [
       590000,
       0
     ],
-    "image": "/assets/cards/majin-buu-174-goten.webp?v=37d38d00324a",
-    "downloadImage": "/assets/cards/downloads/majin-buu-174-goten.webp?v=fd48a841f4da"
+    "image": "/assets/cards/majin-buu-174-goten-no-silhouette.webp?v=73627e9fe8f1",
+    "downloadImage": "/assets/cards/downloads/majin-buu-174-goten-no-silhouette.webp?v=6b2bd1ee0d5e"
   },
   {
     "id": "majin-buu-176-piccolo",
@@ -33806,8 +33806,8 @@ export const catalog = [
       800000,
       0
     ],
-    "image": "/assets/cards/majin-buu-179-piccolo.webp?v=db8b132b7c2e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-179-piccolo.webp?v=9deb48dcec85"
+    "image": "/assets/cards/majin-buu-179-piccolo-no-silhouette.webp?v=82dc9914a18b",
+    "downloadImage": "/assets/cards/downloads/majin-buu-179-piccolo-no-silhouette.webp?v=ae46d009fd42"
   },
   {
     "id": "majin-buu-180-majin-dabura",
@@ -33942,8 +33942,8 @@ export const catalog = [
       2010000,
       0
     ],
-    "image": "/assets/cards/majin-buu-183-majin-dabura.webp?v=b5e44ac90ed7",
-    "downloadImage": "/assets/cards/downloads/majin-buu-183-majin-dabura.webp?v=82cf13fed599"
+    "image": "/assets/cards/majin-buu-183-majin-dabura-no-silhouette.webp?v=13cd5baadce3",
+    "downloadImage": "/assets/cards/downloads/majin-buu-183-majin-dabura-no-silhouette.webp?v=d4069ded4173"
   },
   {
     "id": "majin-buu-184-majin-babidi",
@@ -34082,8 +34082,8 @@ export const catalog = [
       220000,
       0
     ],
-    "image": "/assets/cards/majin-buu-187-majin-babidi.webp?v=7739f2bf690f",
-    "downloadImage": "/assets/cards/downloads/majin-buu-187-majin-babidi.webp?v=960eae73eec2"
+    "image": "/assets/cards/majin-buu-187-majin-babidi-no-silhouette.webp?v=ae221f0534aa",
+    "downloadImage": "/assets/cards/downloads/majin-buu-187-majin-babidi-no-silhouette.webp?v=374b803033fd"
   },
   {
     "id": "majin-buu-188-majin-babidi",
@@ -34120,8 +34120,8 @@ export const catalog = [
       365000,
       0
     ],
-    "image": "/assets/cards/majin-buu-188-majin-babidi.webp?v=d3e97377f316",
-    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi.webp?v=0e73c83e6abb"
+    "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette.webp?v=052bdafeabb0",
+    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette.webp?v=9839089ba104"
   },
   {
     "id": "majin-buu-189-majin-vegeta",
@@ -34260,8 +34260,8 @@ export const catalog = [
       1325000,
       0
     ],
-    "image": "/assets/cards/majin-buu-192-majin-vegeta.webp?v=4a8cca0cf895",
-    "downloadImage": "/assets/cards/downloads/majin-buu-192-majin-vegeta.webp?v=7eadd22dc24d"
+    "image": "/assets/cards/majin-buu-192-majin-vegeta-no-silhouette.webp?v=8d234ce7f3e4",
+    "downloadImage": "/assets/cards/downloads/majin-buu-192-majin-vegeta-no-silhouette.webp?v=7b321e4373cc"
   },
   {
     "id": "majin-buu-193-majin-vegeta",
@@ -34298,8 +34298,8 @@ export const catalog = [
       2100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-193-majin-vegeta.webp?v=fcac9787b283",
-    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta.webp?v=f01f1040b064"
+    "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette.webp?v=fd0864bfd191",
+    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette.webp?v=d9c9520d956f"
   },
   {
     "id": "majin-buu-194-majin-buu",
@@ -34438,8 +34438,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-197-majin-buu.webp?v=db22dc63180b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu.webp?v=5aa28eb79e9d"
+    "image": "/assets/cards/majin-buu-197-majin-buu-no-silhouette.webp?v=800c28511b22",
+    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette.webp?v=13d3329e9c33"
   },
   {
     "id": "majin-buu-198-majin-buu",
@@ -34476,8 +34476,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-198-majin-buu.webp?v=d1120ff0dff1",
-    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu.webp?v=9e230d0d2d5a"
+    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette.webp?v=d81c1f34be5f",
+    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette.webp?v=cf8b1b0c3dbe"
   },
   {
     "id": "majin-buu-199-majin-buu",
@@ -34514,8 +34514,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-199-majin-buu.webp?v=2bae7cccf419",
-    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu.webp?v=60a89dbf809c"
+    "image": "/assets/cards/majin-buu-199-majin-buu-no-silhouette.webp?v=d0bc68f92f9b",
+    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette.webp?v=b1e060bb9be3"
   },
   {
     "id": "majin-buu-200-majin-buu",
@@ -34552,8 +34552,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-200-majin-buu.webp?v=39cbc12653d1",
-    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu.webp?v=e365bf2ffa6a"
+    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette.webp?v=8352b16825f7",
+    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette.webp?v=ea45714ee46b"
   },
   {
     "id": "majin-buu-117-kid-trunks",
@@ -34660,8 +34660,8 @@ export const catalog = [
       174,
       175
     ],
-    "image": "/assets/cards/majin-buu-175-goten.webp?v=82f5ecec0089",
-    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten.webp?v=4c4b81e94551"
+    "image": "/assets/cards/majin-buu-175-goten-no-silhouette.webp?v=ff6b880300ae",
+    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten-no-silhouette.webp?v=b1df95a1e845"
   },
   {
     "id": "majin-buu-p1-outburst-drill",
@@ -34942,8 +34942,8 @@ export const catalog = [
       2170000,
       0
     ],
-    "image": "/assets/cards/majin-buu-160-goku.webp?v=01eda243e7fd",
-    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku.webp?v=dc1739021f74"
+    "image": "/assets/cards/majin-buu-160-goku-no-silhouette.webp?v=d10a4b27d85b",
+    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette.webp?v=e80d3b575d81"
   },
   {
     "id": "majin-buu-116-goku-super-saiyan-ascended",

@@ -124,9 +124,14 @@ class CardTypeReferences(unittest.TestCase):
         extras_index = ROOT / 'tools/card-corrections/v3-baby-301-extras-reviewed/integration-files.json'
         extras_history = {row['path']: row for row in json.loads(extras_index.read_text())}
 
+        dbz = ROOT / 'tools/card-corrections/dbz-hi-tech-no-silhouettes'
+        dbz_history = {row['path']: row for row in json.loads((dbz / 'integration-files.json').read_text())}
+        dbz_images = {card['id']: next(e for e in card['exports'] if e['field'] == 'image')
+                      for card in json.loads((dbz / 'release.json').read_text())['cards']}
+
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue
@@ -237,6 +242,18 @@ class CardTypeReferences(unittest.TestCase):
                     reviewed_image = card['image']
                     image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
                     current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
+                    if card['id'] in dbz_images:
+                        export = dbz_images[card['id']]
+                        self.assertEqual(reviewed_image, export['after_url'])
+                        self.assertEqual('public/' + image_path, export['after'])
+                        self.assertEqual(current_hash, export['after_sha256'])
+                        with (ROOT / export['before']).open('rb') as old_image:
+                            current_hash = hashlib.file_digest(old_image, 'sha256').hexdigest()
+                        self.assertEqual(current_hash, export['before_sha256'])
+                        self.assertEqual(export['changed_outside_allowed'], 0)
+                        image_path = export['before'].removeprefix('public/')
+                        reviewed_image = '/' + image_path + '?v=' + current_hash[:12]
+                        self.assertEqual(reviewed_image, export['before_url'])
                     if card['id'] in batch251_images:
                         # Trace the changed artwork back to the image whose blank power was reviewed.
                         export = batch251_images[card['id']]

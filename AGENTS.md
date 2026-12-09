@@ -1,3 +1,7 @@
+## Dragon Ball Z Hi-Tech backgrounds
+
+Use the approved single-character treatment from Majin Buu #197 for Dragon Ball Z Hi-Tech personalities. Remove the rear portrait while preserving the foreground pixels, the painted background outside the edit, and every card component. This direction supersedes the earlier Z eye-background notes below. The GT Hi-Tech rules apply separately. See `docs/hi-tech-background-portraits.md` and `tools/card-corrections/dbz-hi-tech-no-silhouettes/`.
+
 ## Set-selection cover lettering — December 5, 2026
 
 Read `docs/set-cover-art-direction.md` before creating or changing Cards-page
