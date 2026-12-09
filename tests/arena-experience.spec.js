@@ -1,6 +1,28 @@
 import {test,expect} from '@playwright/test';
-import {readFileSync} from 'node:fs';
+import {existsSync,readFileSync} from 'node:fs';
+import {catalog} from '../public/cards/catalog.js';
+import {isPersonality} from '../public/cards/card-types.js';
+import {portraitCharacter,portraitUrl} from '../public/arena-portraits.js';
 const productionCsp=readFileSync(new URL('../public/_headers',import.meta.url),'utf8').match(/Content-Security-Policy: (.+)/)[1];
+
+test('published Main Personalities resolve to shared character artwork', () => {
+ const portraits = new Map();
+ for (const card of catalog.filter(isPersonality)) {
+  const character = portraitCharacter(card);
+  const src = portraitUrl(character);
+  expect(src,card.id).toBeTruthy();
+  portraits.set(character,src);
+ }
+ for (const [character,src] of portraits) {
+  expect(existsSync(new URL('../public'+src,import.meta.url)),character).toBe(true);
+ }
+ const portraitFor = id => portraitUrl(portraitCharacter({id}));
+ for (const id of ['saiyan-158-goku','frieza-125-super-saiyan-goku','baby-ht1-goku-the-victorious']) {
+  expect(portraitFor(id)).toBe('/arena/portraits/goku.webp');
+ }
+ expect(portraitFor('fusion-099-den-goku')).toBe('/arena/portraits/den-goku.webp');
+ expect(portraitFor('unknown-personality')).toBeNull();
+});
 
 test.beforeEach(async({page})=>{
  await page.route('**/arena/',async route=>{
@@ -28,7 +50,9 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
  for(const side of await page.locator('.player-field').all()){
   const card=side.locator('.starting-slot[data-zone=mp]>.card'),readout=side.locator('.mp-readout');
   await expect(card).not.toHaveAttribute('data-movable');await expect(side.locator('[data-zone=mastery]>.card')).not.toHaveAttribute('data-movable');
-  await expect(side.locator('.player-avatar')).toHaveAttribute('src',/saiyan-(158|173)/);
+  const portraitImage = side.locator('.player-avatar');
+  await expect(portraitImage).toHaveAttribute('src',/\/arena\/portraits\/(goku|vegeta)\.webp$/);
+  await portraitImage.evaluate(image=>image.decode());
   await expect(side.locator('.hand-size')).toHaveText(/^\d+$/);await expect(side.locator('.hand-size')).toHaveAttribute('aria-label',/^Hand:/);
   await expect(side.locator('.anger-readout')).toHaveText(/^\d+$/);
   await expect(side.locator('.arena-dock .mp-readout')).toHaveCount(0);
@@ -48,10 +72,10 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
  }
  const portraits=await page.locator('.player-badge .character-avatar').evaluateAll(els=>els.map(el=>{
   const image=el.querySelector('img'),art=el.querySelector('.character-art');
-  return {color:getComputedStyle(el).getPropertyValue('--character-color'),splash:getComputedStyle(el,'::before').backgroundImage,ratio:parseFloat(getComputedStyle(image).width)/parseFloat(getComputedStyle(art).width),top:parseFloat(getComputedStyle(image).top)};
+  return {loaded:image.complete && image.naturalWidth>0, color:getComputedStyle(el).getPropertyValue('--character-color'),splash:getComputedStyle(el,'::before').backgroundImage,ratio:parseFloat(getComputedStyle(image).width)/parseFloat(getComputedStyle(art).width),top:parseFloat(getComputedStyle(image).top)};
  }));
  expect(portraits[0].color).not.toBe(portraits[1].color);
- for(const portrait of portraits){expect(portrait.color).toMatch(/^#[a-f\d]{6}$/i);expect(portrait.splash).toContain('linear-gradient');expect(portrait.ratio).toBeGreaterThan(1.5);expect(portrait.ratio).toBeLessThan(1.7);expect(portrait.top).toBeLessThan(0);}
+ for(const portrait of portraits){expect(portrait.color).toMatch(/^#[a-f\d]{6}$/i);expect(portrait.splash).toContain('linear-gradient');expect(portrait.loaded).toBe(true);expect(portrait.ratio).toBeCloseTo(1);expect(portrait.top).toBe(0);}
  const scales=await page.locator('#hand .card').evaluateAll(cards=>cards.map(c=>Math.hypot(new DOMMatrix(getComputedStyle(c).transform).a,new DOMMatrix(getComputedStyle(c).transform).b)));
  expect(scales.every(s=>s<=1.001)).toBe(true);
  const bounds=await page.locator('#hand').evaluate(hand=>{

@@ -12,7 +12,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   await expect(intro).toContainText('Kaoxt');await expect(intro).toContainText('Practice opponent');
   await expect(intro.locator('img')).toHaveCount(2);
-  expect(await intro.locator('img').first().getAttribute('src')).toContain('saiyan-173-vegeta');
+  await expect(intro.locator('img').first()).toHaveAttribute('src','/arena/portraits/vegeta.webp');
   expect(await page.locator('.arena-play-reveal:popover-open').count()).toBe(0);
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
   await page.locator('.matchup-skip').click();await expect(intro).toBeHidden();
