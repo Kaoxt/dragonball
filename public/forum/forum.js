@@ -107,7 +107,7 @@
     const followCategory=category?`<button type="button" id="follow-category" aria-pressed="${!!d.categoryFollow?.following}" ${!d.canPost?'disabled':''} title="Follow this forum to include its topics in Followed topics"><span data-follow-label>${d.categoryFollow?.following?'Following':'Follow'}</span><span class="forum-follow-count">${d.categoryFollow?.follower_count||0}</span></button>`:'';
     let heading = '<h1>'+esc(title)+'</h1>';
     if (title==='Forums') {
-      heading = document.documentElement.dataset.siteVariant==='v3'
+      heading = document.documentElement?.dataset.siteVariant==='v3'
         ? '<h1 class="page-wordmark"><img src="/assets/news/alternate/headings/forums.svg" width="212" height="60" alt="Forums"></h1>'
         : '<h1 class="forum-accessible-title">Forums</h1><span aria-hidden="true"></span>';
     }
