@@ -1,6 +1,6 @@
 # Dragon Ball GT set covers
 
-The four approved GT covers are published ahead of their card sets. Each uses the silver Dragon Ball GT masthead, “Online Card Game,” and its packaging-inspired set wordmark. Super 17 uses the final corrected silver-masthead artwork.
+The four approved GT covers are published ahead of their card sets. Each uses the shared white OCG masthead, the colors of its original cover and its packaging-inspired set wordmark.
 
 Baby Saga and Super 17 Saga each show their approved cover as soon as one numbered card has `status: "Ready"`, `image`, and `downloadImage`. Super 17 follows Baby Saga in the Dragon Ball GT gallery. The set dropdown lists the Z sagas, Promotional Cards, then the GT releases in release order.
 
@@ -21,6 +21,6 @@ Numbered starter and Hi-Tech cards belong to these checklists. Promos, preview c
 
 Checklist references: [Baby Saga](https://www.tcdb.com/ViewSet.cfm/sid/256256/2004-Score-Dragon-Ball-GT-Baby-Saga), [Super 17 Saga](https://www.tcdb.com/ViewSet.cfm/sid/256260/2004-Score-Dragon-Ball-GT-Super-17-Saga), [Shadow Dragon Saga](https://www.tcdb.com/ViewSet.cfm/sid/256259/2004-ScoreDragonBallGT-ShadowDragonSaga), and [Lost Episodes](https://www.tcdb.com/ViewSet.cfm/sid/256257/2004-Score-Dragon-Ball-GT-Lost-Episodes). The Baby and Shadow Dragon numbered endpoints are also listed by [ccgdb Baby](https://www.ccgdb.com/dragon-ball-z-tcg/baby-saga) and [ccgdb Shadow Dragon](https://www.ccgdb.com/dragon-ball-z-tcg/shadow-dragon-saga).
 
-Exports live in `public/assets/sets/`, at 424×594 and 848×1187, resized proportionally without cropping or redrawing the approved 1060×1484 images. `tools/site-revisions/gt-set-covers-20261205/covers.json` records source identities and export hashes. Existing artwork audit manifests retain their original hashes through the new reversible integration snapshots.
+Exports live in `public/assets/sets/`, at 424×594 and 848×1187, with full-bleed art for the 5:7 directory tiles. `tools/site-revisions/gt-set-covers-20261205/covers.json` records the original December 5 release. Existing artwork audit manifests retain their original hashes through the new reversible integration snapshots.
 
 The release rules are in `public/cards/card-links.js`. The shared renderer in `public/cards/set-directory.js` applies them. `tests/card-pages.test.js` covers first-card and final-card visibility, directory and dropdown order, incomplete exports, duplicate numbers, promos, and aliases.
