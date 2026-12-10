@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="173" height="60" viewBox="0 0 173 60" role="img" aria-label="Arena">
+  <!-- M PLUS 1 Black, native advances, with the section heading's 18-degree shear. -->
+  <defs><g id="type">
+    <path d="M0.223 0 8.593 -27.156H18.637L27.007 0H18.823L13.652 -20.832H13.578L8.407 0ZM6.361 -5.022V-11.16H20.869V-5.022Z"/>
+    <path d="M29.462 0V-27.156H38.837Q45.049 -27.156 48.044 -24.998Q51.038 -22.841 51.038 -18.414Q51.038 -14.062 48.304 -11.755Q45.57 -9.449 40.362 -9.449H33.182V-14.88H39.209Q41.404 -14.88 42.408 -15.643Q43.412 -16.405 43.412 -18.042Q43.412 -19.679 42.408 -20.441Q41.404 -21.204 39.209 -21.204H36.902V0ZM44.714 0 35.824 -12.164H43.71L52.898 0Z"/>
+    <path d="M56.023 0V-27.156H75.739V-21.204H63.463V-16.814H74.995V-11.086H63.463V-5.952H75.739V0Z"/>
+    <path d="M79.868 0V-27.156H87.308L95.418 -12.648H95.492V-27.156H102.932V0H95.492L87.383 -14.508H87.308V0Z"/>
+    <path d="M105.388 0 113.758 -27.156H123.802L132.172 0H123.988L118.817 -20.832H118.742L113.572 0ZM111.526 -5.022V-11.16H126.034V-5.022Z"/>
+  </g></defs>
+  <g transform="translate(19.5) skewX(-18)">
+    <path fill="#ca1033" d="M0 0h10v60H0z"/>
+    <g transform="translate(28.6 46.2)">
+      <use href="#type" transform="translate(5 5)" fill="#000" stroke="#000" stroke-width="1"/>
+      <use href="#type" stroke="#000" stroke-width="5.58" stroke-linejoin="round" fill="#fff" paint-order="stroke fill"/>
+    </g>
+  </g>
+</svg>

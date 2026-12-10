@@ -1,3 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
-  <path d="m0 9 35 28h77l22 9h732l22-9h77l35-28" fill="none" stroke="#b33737" stroke-width="2" stroke-linejoin="bevel" vector-effect="non-scaling-stroke"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 146" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ink">
+      <stop stop-color="#752322" stop-opacity=".7"/>
+      <stop offset=".075" stop-color="#932824"/>
+      <stop offset=".165" stop-color="#cc322a"/>
+      <stop offset=".5" stop-color="#a52b27"/>
+      <stop offset=".88" stop-color="#c1342a"/>
+      <stop offset="1" stop-color="#7c2523"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ink)" d="m0 40 75 70 764 1 49-47h74l38-43v3l-36 44h-73l-49 48-769-2L0 43Z"/>
 </svg>
