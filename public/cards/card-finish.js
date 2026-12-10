@@ -14,7 +14,7 @@ let storage;
 let selectedFinish = 'regular';
 function syncCardFinish() {
   const source = image.getAttribute('src');
-  const card = finishForImage(source, location.origin);
+  const card = finishForImage(source, location.origin, {includePrinted: true});
   controls.hidden = !card;
   if (!card?.foilDownloadImage) return;
   if (card.foilImage && (source === card.image || source === card.foilImage) && !card.image.startsWith('/api/')) {

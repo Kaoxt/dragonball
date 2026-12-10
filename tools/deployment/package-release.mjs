@@ -68,6 +68,7 @@ export async function packageRelease(root, output, sourceCommit, { audit } = {})
   included.set('package.json', Buffer.from(JSON.stringify(pkg, null, 2) + '\n'));
   included.set('src/card-assets-manifest.json', Buffer.from(JSON.stringify(manifest.assets) + '\n'));
   included.set('deployment/card-assets.json', Buffer.from(JSON.stringify(manifest) + '\n'));
+  included.set('public/release-version.json', Buffer.from(JSON.stringify({schema: 1, source: sourceCommit, cardSource: sourceCommit}) + '\n'));
   included.set('.gitignore', Buffer.from('node_modules/\n.wrangler/\n.dev.vars\n.env*\n'));
   included.set('README.md', Buffer.from(`# Dragon Ball production package\n\nGenerated from [${sourceCommit}](https://github.com/Kaoxt/dragonball/commit/${sourceCommit}).\n\nDo not edit this branch directly. Full-resolution images, native SVGs and production evidence remain in the source repository. See \`docs/small-deployments.md\` on the source branch. The private R2 bucket serves original image bytes at unchanged URLs.\n\nCloudflare build command: \`npm ci --include=optional && npm test && npm run check\`. Deploy command: \`npm run deploy\`. Production branch: \`cloudflare-production\`. Disable builds for other branches. Keep \`SKIP_DEPENDENCY_INSTALL=1\`.\n`));
   const bytes = [...included.values()].reduce((sum, b) => sum + b.length, 0);

@@ -1,6 +1,6 @@
 # Set cover art direction
 
-Updated December 5, 2026 from the user's booster-reference corrections.
+Updated December 10, 2026 for the OCG set covers.
 
 These rules apply to the illustrated set-selection covers on the Cards page. They do not change the typography or artwork of individual playable cards.
 
@@ -29,6 +29,6 @@ Early-set titles can remain compact on slim black bars. Later sets retain their 
 
 Use the existing full-color clean anime artwork unless the user selects another source. Cell Games now uses the user's Perfect Cell booster image (1000034231.webp): Cell reaches toward the viewer with a raised index finger and a smirk. This replaces the earlier Goku/Gohan/Vegeta composition. Keep the large set wordmark in the lower part without covering Cell's face. Kid Buu uses the pointing Kid Buu pose from the user's 1000034235.webp booster reference in place of Goku. Keep the already-reviewed Kid Buu cover lettering, masthead, layout and styling; the user specifically requested only the character change.
 
-Keep the Dragon Ball Z logo and the subtitle "Online Card Game". These are flat portrait website covers, with no photographed package, wrapper folds, crimped edges, store background, retail badges, foil guarantees, price or card-count advertising. Preserve clean artwork and readable titles at mobile size. Do not stretch logos or artwork to fit a shared title metric.
+Use the white Dragon Ball Online Card Game masthead with its red star for both Z and GT gallery covers. Center “CARD GAME” under “ONLINE” and omit the flanking dashes. The abstract background uses the original set’s dark, middle and accent colors with broad diagonal ink strokes and subtle halftone. Carry the artwork to all four edges of the 5:7 tile. These are flat portrait website covers, with no photographed package, wrapper folds, crimped edges, store background, retail badges, foil guarantees, price or card-count advertising. Preserve clean artwork and readable titles at mobile size. Do not stretch logos or artwork to fit a shared title metric.
 
 Preserve source references and the individual cover revisions. Earlier release manifests remain historical evidence and must not be rewritten to imply that the former uniform titles are current guidance.

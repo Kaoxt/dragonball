@@ -33,7 +33,7 @@ for (const [path, card] of [...finishImages]) {
     if (printedFoils.has(path)) printedFoils.add(original);
   }
 }
-export function finishForImage(source, origin = 'https://dragonballocg.com') {
+export function finishForImage(source, origin = 'https://dragonballocg.com', {includePrinted = false} = {}) {
   if (!source) return null;
   try {
     const url = new URL(source, origin);
@@ -42,7 +42,9 @@ export function finishForImage(source, origin = 'https://dragonballocg.com') {
       const resolved=gtBackers.resolve(url.searchParams.get('hiTech'),url.searchParams.get('backer'),url.searchParams.get('tokui') || '');
       return {...resolved.card,image:url.pathname+url.search};
     }
-    return finishImages.get(url.pathname.replace(/\.jpg$/, '.webp')) || null;
+    const path = url.pathname.replace(/\.jpg$/, '.webp');
+    if (!includePrinted && printedFoils.has(path)) return null;
+    return finishImages.get(path) || null;
   } catch { return null; }
 }
 
@@ -115,8 +117,7 @@ export function setupCardSurface(image) {
     const source = image.getAttribute('src');
     const origin = globalThis.location?.origin || 'https://dragonballocg.com';
     const card = finishForImage(source, origin);
-    const hasPrintedFinish = card && printedFoils.has(new URL(source, origin).pathname);
-    const foiled = Boolean(card) && selectedFinish === 'foil' && !hasPrintedFinish;
+    const foiled = Boolean(card) && selectedFinish === 'foil';
     brushedFoil = foiled && usesBrushedFoil(card);
     element.dataset.finish = brushedFoil ? 'ultra-rare' : foiled ? 'hi-tech' : 'standard';
     element.dataset.foilMask = card?.id === 'trunks-195-vegeta' ? 'vegeta' : 'personality';

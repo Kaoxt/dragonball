@@ -32,6 +32,14 @@ For a card correction, GitHub still checks the complete source tree and runs the
 
 The first successful full push to `main` after a source-cache miss seeds one shared pack with up to 6 GiB of unique image bytes. Display images take priority, followed by high-resolution downloads. The cache key stays stable across card revisions so unchanged files remain reusable. Git fetches added and revised files by their new object IDs. When a pack is missing or damaged, Git retrieves the source directly. The separate verified audit manifest controls eligibility for site-only checks.
 
+## Publishing an isolated News update
+
+A main push that changes only News images, the News shell, its styles or its renderer can publish while a card audit runs. GitHub starts from the compact package already verified on the public domain. The changed files must match their expected previous versions, and the News modules and community API must be compatible with that package. GitHub runs the News and production tests, dependency audit, Wrangler dry run and the source's CodeQL check before publishing the tested files. A changed baseline, removal, or mixed push uses the regular release process.
+
+The public release-version.json identifies both the site update and the source of its cards. When the existing artwork proof is available, the regular site release handles the push by itself. If the full audit catches up with an isolated release and confirms identical runtime files and card images, GitHub rechecks the existing package. New card bytes or other runtime differences publish in the complete package. The live check compares the expected homepage, changed static files, both changed card export sizes and their rendered card pages with responses from dragonballocg.com. Its GitHub status is **Verified on dragonballocg.com**. A check that sees old or incorrect bytes stays pending until it succeeds or times out.
+
+Report an update as **finished** only after verifying the requested result on its public page. For an interactive change, exercise the changed behavior there. Report an earlier stage as committed, deploying or awaiting live verification. Include the page and what was checked.
+
 ## Image storage
 
 The private R2 bucket is `dragonball-card-assets`, bound as `CARD_ASSETS`. Every original `/assets/cards/...webp` and `/assets/cards/downloads/...webp` URL is preserved. Content-addressed keys use the complete SHA-256 of the exact original bytes. No resizing, recompression or native-source changes occur.

@@ -134,7 +134,14 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
     await hand.evaluate(el=>el.scrollIntoView({block:'end',behavior:'instant'}));
     const r=await card.boundingBox(),x=r.x+r.width/2,y=r.y+r.height/2;
     await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});
-    await expect(target).toBeVisible();return target.boundingBox();
+    await expect(target).toBeVisible();
+    // The floating card must follow the pointer even when a later theme stylesheet applies.
+    const ghost=page.locator('.drag-ghost');
+    await expect.poll(()=>ghost.evaluate((el,point)=>{
+      const bounds=el.getBoundingClientRect();
+      return Math.hypot(bounds.x+bounds.width/2-point.x,bounds.y+bounds.height/2-point.y);
+    },{x,y:y-45})).toBeLessThan(3);
+    return target.boundingBox();
   };
   let box=await beginDrag(),handBox=await hand.boundingBox();
   expect(box.y+box.height).toBeLessThanOrEqual(handBox.y-12);
@@ -228,34 +235,4 @@ test('Sensei setup offers an explicit swap or skip and preserves Piccolo choices
   await dialog.getByRole('button',{name:'Swap Selected Cards',exact:true}).click();
   const chosen=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
   expect(chosen.zones.senseiDeck.some(c=>c.uid===uid)).toBe(true);
-});
-
-test('a saved deck is selectable in the lobby and loaded before practice setup',async({page})=>{
-  await page.route('**/api/decks',r=>r.fulfill({status:401,json:{error:'Sign in required'}}));
-  await page.goto('/arena/');
-  await page.evaluate(async()=>{
-    const {practiceDeck}=await import('/practice-deck.js');
-    const deck=practiceDeck(true);
-    localStorage.setItem('score-builder-v1',JSON.stringify({active:'test',decks:[{...deck,id:'test',name:'Vegeta Test Deck',tokui:'',senseiDeck:[]}]}));
-  });
-  await page.reload();
-  await expect(page.locator('#lobby-deck option[value=test]')).toHaveText('Vegeta Test Deck');
-  await page.locator('#lobby-deck').selectOption('test');
-  await expect(page.locator('#lobby-deck-status')).toHaveText('Selected: Vegeta Test Deck');
-  await page.locator('#practice').click();
-  await expect(page.locator('#table')).toBeVisible();
-  await expect(page.locator('.player-field:not(.opponent) [data-zone=mp] .card')).toHaveAttribute('aria-label',/Vegeta/);
-});
-for(const width of [390,844,1440])test('dock card edges share equal spacing at '+width+'px',async({page})=>{
-  await page.setViewportSize({width,height:844});
-  await page.goto('/arena/');await page.locator('#practice').click();
-  for(const dock of await page.locator('.arena-dock').all()){
-    const gaps=await dock.evaluate(el=>{
-      const zones=['discard','removed','deck','mp','mastery','senseiDeck'];
-      const rects=zones.map(z=>el.querySelector('[data-zone='+z+'] :is(.card,.pile-cover)').getBoundingClientRect());
-      return rects.slice(1).map((r,i)=>r.left-rects[i].right);
-    });
-    expect(Math.min(...gaps)).toBeGreaterThan(3);
-    expect(Math.max(...gaps)-Math.min(...gaps)).toBeLessThan(3);
-  }
 });

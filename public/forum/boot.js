@@ -2,7 +2,12 @@
 (() => {
   const admin = location.pathname.startsWith('/forums/admin');
   const files = admin ? ['media', 'common', 'admin'] : ['media', 'common', 'editor', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
-  const scriptURL = name => '/forum/' + name + '.js?v=' + (name === 'forum' ? '20261210-saiyan-news-banner' : '20261104-navigation-layout');
+  // A News release changes its version once, on the homepage's boot script.
+  const bootURL = document.currentScript?.src;
+  const newsKey = bootURL && document.getElementById('forum-content')?.dataset?.news === 'true'
+    ? new URL(bootURL).searchParams.get('v') : null;
+  const forumKey = encodeURIComponent(newsKey || '20261210-saiyan-news-banner');
+  const scriptURL = name => '/forum/' + name + '.js?v=' + (name === 'forum' ? forumKey : '20261104-navigation-layout');
   // Fetch in parallel, but execute only once each preceding dependency is ready.
   for (const name of files) {
     const preload = document.createElement('link');
@@ -28,7 +33,7 @@
     root.setAttribute('aria-busy', 'true');
     root.textContent = 'Loading…';
     try {
-      if (root.dataset.news === 'true') await import('/navigation-design.js?v=20261210-current-only');
+      if (root.dataset.news === 'true' && !document.documentElement.dataset.siteVariant) await import('/navigation-design.js?v=20261210-current-only');
       while (next < files.length) {
         for (let attempt = 0; ; attempt++) {
           try { await script(files[next]); break; }

@@ -14,12 +14,12 @@ import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261209-character-hud';
 import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261210-rules';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
-import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
-import { setupBattleLog } from './arena-battle-log.js?v=20261209-compact-events';
-import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261210-quiet';
+import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
+import { setupBattleLog } from './arena-battle-log.js?v=20261210-menu';
+import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261210-safari';
 import { automaticDrawAction, setupTurnConfirmation } from './arena-turn-flow.js?v=20261209';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
-import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261206-card-effects';
+import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261210-safari';
 import { setupArenaHand } from './arena-hand.js?v=20261209-close-fan';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
@@ -27,7 +27,8 @@ const battleLog = setupBattleLog(catalog, cardImage);
 const matchup = setupMatchup(cardImage);
 const results = setupMatchResults(cardImage);
 let arenaProfile = null;
-const arenaFullscreen = setupArenaFullscreen(toast, layoutPlayedCards);
+const arenaFullscreen = setupArenaFullscreen(layoutPlayedCards);
+let lastBoardWidth = innerWidth, lastBoardLandscape = innerWidth > innerHeight, boardResizeFrame = 0;
 const arenaAudio = setupArenaAudio($('arena-sound'));
 const arenaHand = setupArenaHand($('hand'));
 const playmat = document.querySelector('.shared-playmat');
@@ -132,7 +133,7 @@ function requestAutomaticDraw(snapshot) {
 }
 async function join(create) {
   let chosen;
-  try { chosen = selectedLobbyDeck(); } catch (e) { return toast(e.message); }
+  try { chosen = selectedLobbyDeck(); if(!chosen)throw Error('Choose your deck in the lobby first.'); } catch (e) { return toast(e.message); }
   const name = $('name').value.trim() || 'Player'; localStorage.setItem('score-name', name);
   let id = $('room-code').value.trim();
   if (!create) { try { id = new URL(id).hash.slice(1); } catch { id = id.replace(/^#/, ''); } if (!/^[a-f0-9]{32}$/.test(id)) return toast('Paste a valid room link or 32-character code.'); }
@@ -369,15 +370,24 @@ function assignDraggedCards(slots, width, height) {
   let index = 0;
   for (const slot of available) slot.card = automatic[index++];
 }
-window.addEventListener('resize',()=>{if(game)layoutPlayedCards();});
+window.addEventListener('resize', () => {
+ const wide = innerWidth > innerHeight;
+ if (innerWidth === lastBoardWidth && wide === lastBoardLandscape) return;
+ lastBoardWidth = innerWidth;
+ lastBoardLandscape = wide;
+ if (game && !boardResizeFrame) boardResizeFrame = requestAnimationFrame(() => {
+  boardResizeFrame = 0;
+  if (game) layoutPlayedCards();
+ });
+});
 function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
 function setupHTML(p) {
-  if(game.status==='waiting')return `${p.loaded?'Deck ready':'Load your deck'}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
+  if(game.status==='waiting')return `${p.loaded?(game.players.length<2?'<span role="status">Waiting for opponent</span>':''):(pendingLobbyLoad?'<span role="status">Loading selected deck…</span>':'<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>')}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
   if(game.status!=='setup')return '';
   const first=game.firstPlayer;
-  if(first?.method==='rps')return `<div class="first-player-choice"><span>Both players are ready.</span><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
+  if(first?.method==='rps')return `<div class="first-player-choice"><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
   const options=p.alignmentOptions||[], label=p.alignment?`${p.alignment[0].toUpperCase()+p.alignment.slice(1)}`:'Choose alignment';
-  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
+  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:''}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}`;
 }
 function mpReadout(p,owner) {
  const rating=p.power??personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
@@ -410,18 +420,15 @@ function render() {
   const motion = capturePlayMotion(game, seat, cardImage);
   rememberTable(); $('arena-resume').hidden = true;
   $('lobby').hidden = true; $('table').hidden = false;
-  $('room-label').hidden = !!practiceGame;
-  $('room-label').textContent = practiceGame ? '' : `PRIVATE TABLE · ${room.slice(0,8)}`;
-  document.body.classList.add('at-table'); $('switch-seat').hidden = !practiceGame; $('copy-invite').hidden = !!practiceGame; $('open-deck').disabled = game.status !== 'waiting';
+  document.body.classList.add('at-table'); $('switch-seat').hidden = !practiceGame; $('copy-invite').hidden = !!practiceGame;
   const p=game.players[seat], opponent=game.players[1-seat], playing=game.status==='playing';
   renderCombat(game, seat, !!practiceGame);renderPowers(game,seat,!!practiceGame);
   const preparing=['waiting','setup'].includes(game.status);
   $('setup-bar').hidden=!preparing;
 
-  $('table-title').textContent = `${p.name} vs ${opponent?.name || '…'}`;
   const active = playing && (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) === seat;
   const blocked = !active || game.pendingAttack || game.pendingPower || game.turnResolving;
-  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : playing ? `${esc(game.players[game.phase==='Combat' ? game.combatActor??game.turn : game.turn].name)}’s turn` : game.status==='setup' ? 'Ready to battle' : 'Prepare your decks';
+  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : playing ? `${esc(game.players[game.phase==='Combat' ? game.combatActor??game.turn : game.turn].name)}’s turn` : '';
   const action = (label,type='turnAction',extra='') => `<button class="arena-command" data-action="${type}" ${extra} ${blocked?'disabled':''}>${label}</button>`;
   let actions = '';
   if (playing) {
@@ -432,8 +439,10 @@ function render() {
     if(game.phase==='Power Up'&&p.advancement==='discard') actions += action('Advance','ascend');
   }
   if(game.status === 'finished') actions = '<button type="button" class="arena-command" data-show-results>Match Results</button>';
-  $('turn-bar').innerHTML = `<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
+  $('turn-bar').hidden=preparing;
+  $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
   $('setup-bar').innerHTML = setupHTML(p);
+  $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   if(game.status==='setup'&&!p.ready)$('setup-bar').insertAdjacentHTML('beforeend',`<label>Advance with<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>10 discards (GT)</option></select></label>`);
   if(practiceGame&&game.status==='setup'&&!game.firstPlayer&&!game.players.some((_,i)=>needsSenseiChoice(game,i)))$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
   $('board').innerHTML=fieldHTML(opponent,1-seat)+fieldHTML(p,seat);
@@ -590,43 +599,66 @@ document.addEventListener('click', e => {
   if (e.target.closest('#move-selected')) { const s = getSelected(), dest = $('destination').value; if (s) send({ type: 'move', from: s.zone, uid: s.c.uid, to: dest === 'deck-bottom' ? 'deck' : dest, bottom: dest === 'deck-bottom',effectSourceUid:$('move-effect-source')?.value||undefined }); }
 });
 let dragging=null, suppressClick=false;
+
+function dragTransform(x, y, scale = 1) {
+ return 'translate3d(' + x + 'px,' + y + 'px,0) translate(-50%,-50%) scale(' + scale + ')';
+}
+
+function scheduleDrag(d) {
+ if (d.frame) return;
+ d.frame = requestAnimationFrame(time => {
+  d.frame = 0;
+  if (dragging !== d) return;
+  d.ghost.style.transform = dragTransform(d.x, d.y);
+  if (d.play) return;
+  // Only keep scheduling frames while an edge can actually scroll the table.
+  const edge = d.y < 65 ? -1 : d.y > innerHeight - 65 ? 1 : 0;
+  const page = document.scrollingElement;
+  if (edge && page && (edge < 0 ? page.scrollTop > 0 : page.scrollTop + page.clientHeight < page.scrollHeight - 1)) {
+   const elapsed = Math.min(32, time - (d.scrollTime || time - 16));
+   window.scrollBy(0, edge * elapsed * .55);
+   d.scrollTime = time;
+   scheduleDrag(d);
+  } else d.scrollTime = 0;
+ });
+}
+
 function cancelCardDrag({returnToHand = false} = {}) {
  const d = dragging;
+ if (d?.frame) cancelAnimationFrame(d.frame);
  if (dragging?.browsing || dragging?.ghost) suppressClick=true;
  if (d?.hand) arenaHand.clearPreview();
  dragging?.dropTable?.classList.remove('manual-drop');
  if (dragging?.browsing) dragging.hand.classList.remove('is-panning');
- if (returnToHand && d?.hand && d.ghost && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+ if (returnToHand && d?.hand && d.ghost?.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const card = d.card.getBoundingClientRect(), ghost = d.ghost;
-  const dx = card.left + card.width / 2 - parseFloat(ghost.style.left);
-  const dy = card.top + card.height / 2 - parseFloat(ghost.style.top);
   const animation = ghost.animate([
-   {translate:'-50% -50%',opacity:.95},
-   {translate:`calc(-50% + ${dx}px) calc(-50% + ${dy}px)`,scale:card.width / ghost.offsetWidth,opacity:0}
+   {transform:dragTransform(d.x, d.y),opacity:.95},
+   {transform:dragTransform(card.left + card.width / 2, card.top + card.height / 2, card.width / ghost.offsetWidth),opacity:0}
   ], {duration:210,easing:'ease-out',fill:'forwards'});
-  animation.finished.catch(()=>{}).finally(()=>{ghost.remove();d.card.classList.remove('is-dragging-from-hand');});
+  animation.finished.catch(()=>{}).finally(()=>{ghost.remove();if(dragging?.card!==d.card)d.card.classList.remove('is-dragging-from-hand');});
  } else { d?.ghost?.remove(); d?.card?.classList.remove('is-dragging-from-hand'); }
  dragging=null;
  $('arena-play-target').hidden=true;
  $('arena-play-target').classList.toggle('is-ready',false);
 }
-function showPlayTarget(d) {
+function showPlayTarget(d, makeRoom = true) {
  const target=$('arena-play-target');
  const hand = d.hand || $('hand');
  const topEdge = window.visualViewport?.offsetTop || 0;
+ const leftEdge = window.visualViewport?.offsetLeft || 0;
  const viewportHeight = window.visualViewport?.height || innerHeight;
  const viewportWidth = window.visualViewport?.width || innerWidth;
- let handTop = hand.getBoundingClientRect().top;
+ let handRect = hand.getBoundingClientRect();
  // A hand scrolled to the top needs room above it for a deliberate drop.
- if (handTop < topEdge + 150) {
-  window.scrollBy(0, handTop - topEdge - Math.min(viewportHeight * .64, viewportHeight - 100));
-  handTop = hand.getBoundingClientRect().top;
+ if (makeRoom && handRect.top < topEdge + 150) {
+  window.scrollBy(0, handRect.top - topEdge - Math.min(viewportHeight * .64, viewportHeight - 100));
+  handRect = hand.getBoundingClientRect();
  }
- const handRect = hand.getBoundingClientRect();
  const width = Math.min(620, viewportWidth - 32, handRect.width);
- const bottom = Math.min(handTop - 18, topEdge + viewportHeight * .8);
+ const bottom = Math.min(handRect.top - 18, topEdge + viewportHeight * .8);
  const height = Math.min(340, Math.max(72, bottom - topEdge - 14));
- const left = Math.max(16, Math.min(viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
+ const left = Math.max(leftEdge + 16, Math.min(leftEdge + viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
  target.style.left = `${left}px`; target.style.top = `${Math.max(topEdge + 12, bottom - height)}px`;
  target.style.width = `${width}px`; target.style.height = `${height}px`;
  target.hidden=false;
@@ -655,6 +687,7 @@ document.addEventListener('pointerdown',e=>{
  const combat=handCard && combatAction(handCard, from);
 
  dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,startTime:e.timeStamp,card:c,pointer:e.pointerId,play,combat,
+  viewportWidth:innerWidth,landscape:innerWidth>innerHeight,
   hand,canMove,touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
 });
 document.addEventListener('pointermove',e=>{
@@ -676,19 +709,27 @@ document.addEventListener('pointermove',e=>{
  if(d.hand && game.pendingAttack && !d.combat) return;
  if(!d.ghost){
   if(d.hand)arenaHand.clearPreview();
-  d.ghost=d.card.cloneNode(true);d.ghost.classList.add('drag-ghost');d.ghost.removeAttribute('data-card');document.body.append(d.ghost);
+  d.ghost=d.card.cloneNode(true);d.ghost.classList.add('drag-ghost');d.ghost.removeAttribute('data-card');
+  // Replace the hand fan's inline transform before the floating copy is visible.
+  d.ghost.style.transform=dragTransform(e.clientX,e.clientY);
   d.ghost.setAttribute('aria-hidden','true'); d.ghost.tabIndex=-1;
+  document.body.append(d.ghost);
   if(d.hand)d.card.classList.add('is-dragging-from-hand');
   if(d.play){
    showPlayTarget(d);
   }else{
    d.dropTable=$('board')?.querySelector('.player-field:not(.opponent) .free-table');
    d.dropTable?.classList.add('manual-drop');
-   const scroll=()=>{if(dragging!==d)return;if(d.y<65)window.scrollBy(0,-9);else if(d.y>innerHeight-65)window.scrollBy(0,9);requestAnimationFrame(scroll);};requestAnimationFrame(scroll);
   }
  }
- d.y=e.clientY;e.preventDefault();d.ghost.style.left=e.clientX+'px';d.ghost.style.top=e.clientY+'px';
- if(d.play)$('arena-play-target').classList.toggle('is-ready',insidePlayTarget(d,e.clientX,e.clientY));
+ d.x=e.clientX;d.y=e.clientY;e.preventDefault();scheduleDrag(d);
+ if (d.play) {
+  const ready = insidePlayTarget(d, d.x, d.y);
+  if (ready !== d.ready) {
+   $('arena-play-target').classList.toggle('is-ready', ready);
+   d.ready = ready;
+  }
+ }
 },{passive:false});
 document.addEventListener('pointerup',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;
@@ -727,12 +768,20 @@ document.addEventListener('pointerup',e=>{
 document.addEventListener('pointercancel',e=>{if(e.pointerId===dragging?.pointer)cancelCardDrag({returnToHand:true});});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dragging){cancelCardDrag({returnToHand:true});e.preventDefault();}});
 window.addEventListener('blur',cancelCardDrag);
-window.addEventListener('resize',cancelCardDrag);
+// Safari can resize its toolbar or keyboard mid-drag without rotating the table.
+function resizeCardDrag() {
+ const d = dragging;
+ if (!d) return;
+ if (!window.visualViewport || innerWidth !== d.viewportWidth || (innerWidth > innerHeight) !== d.landscape) cancelCardDrag();
+ else if (d.ghost && d.play) showPlayTarget(d, false);
+}
+window.addEventListener('resize',resizeCardDrag);
+window.visualViewport?.addEventListener('resize',resizeCardDrag);
 $('room-form').onsubmit = e => { e.preventDefault(); join(true); };
 $('close-attack-picker').onclick=()=>$('attack-picker').close();
 $('join-form').onsubmit = e => { e.preventDefault(); join(false); };
 $('practice').onclick = practice;
-$('switch-seat').onclick = () => { seat = 1 - seat; selected = null; game = view(practiceGame, seat); render(); };
+$('switch-seat').onclick = () => { battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); render(); };
 $('leave').onclick = returnToLobby;
 $('resume-retry').onclick = () => resumeTable(resumeRoomId);
 $('resume-lobby').onclick = returnToLobby;
@@ -759,6 +808,7 @@ function validatedDeck(deck) {
 function selectedLobbyDeck() {
   const key=$('lobby-deck').value;
   if(!key)return null;
+  if(key==='@practice')return validatedDeck(demo());
   if(key==='@imported') {
     if(!lobbyDeck)throw Error('Import your deck again before starting.');
     return validatedDeck(lobbyDeck);
@@ -775,11 +825,12 @@ async function refreshLobbyDecks() {
     const decks=await savedArenaDecks();
     if(request!==lobbyDeckRequest)return;
     lobbyDecks=decks;
-    select.replaceChildren(new Option('Choose after joining / use practice deck',''));
+    select.replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice'));
     for(const deck of decks)select.add(new Option(deck.name||'Untitled deck',deck.id));
     if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
-    if([...select.options].some(o=>o.value===previous))select.value=previous;
-    $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice cards.';
+    if(previous && [...select.options].some(o=>o.value===previous))select.value=previous;
+    else select.value='@practice';
+    $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice deck.';
   } catch {
     if(request===lobbyDeckRequest)$('lobby-deck-status').textContent='Saved decks could not be read. You can still import a deck or practice.';
   }
@@ -787,7 +838,7 @@ async function refreshLobbyDecks() {
 $('lobby-deck').onchange=()=>{
   try {
     const deck=selectedLobbyDeck();
-    $('lobby-deck-status').textContent=deck?'Selected: '+(deck.name||'Imported deck'):'Choose a deck now or after joining.';
+    $('lobby-deck-status').textContent=deck?'Selected: '+(deck.name||'Imported deck'):'Choose your deck before joining.';
   } catch(e) { $('lobby-deck-status').textContent=e.message; }
 };
 async function openDeckEditor(forLobby=false) {
@@ -803,7 +854,6 @@ async function openDeckEditor(forLobby=false) {
   } catch { $('deck-error').textContent='Saved decks could not be read. You can still import a deck file.'; }
   $('builder-saved-decks').disabled=false;
 }
-$('open-deck').onclick=()=>openDeckEditor(false);
 $('lobby-import').onclick=()=>openDeckEditor(true);
 window.addEventListener('focus',()=>{if(!game)refreshLobbyDecks();});
 $('builder-saved-decks').onchange = () => {
@@ -871,4 +921,4 @@ async function loadArenaProfile() {
 }
 loadArenaProfile();refreshLobbyDecks();
 window.addEventListener('dragon:auth-signed-in',()=>{loadArenaProfile();refreshLobbyDecks();});
-window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];$('lobby-deck').replaceChildren(new Option('Choose after joining / use practice deck',''));refreshLobbyDecks();});
+window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];lobbyDeck=null;$('lobby-deck').replaceChildren(new Option('Choose a deck…',''));refreshLobbyDecks();});

@@ -91,7 +91,7 @@ function powerUpStep(g, seat, say) {
   say('powered up: ' + mpStatus(g, seat) + '.' +
     (gains.length ? ' Allies: ' + gains.join('; ') + '.' : '') +
     (gohanBonus ? ' Gohan, the Protector: +1 extra stage per Ally.' : '') +
-    (pur == null ? ' Main Personality PUR is unresolved; adjust manually.' : ''));
+    (pur == null ? (mp.pur === 'X' ? ' Both MPs have printed PUR X. Adjust the MP stages manually.' : ' Main Personality PUR is unresolved; adjust manually.') : ''));
 }
 function normalRejuvenation(g) {
   if (g.rejuvenated || g.combatDeclared) return;
