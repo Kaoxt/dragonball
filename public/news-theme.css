@@ -94,7 +94,7 @@
   .latest-story .mockup-feature {border-bottom:1px solid #09090b}
   .latest-story .mockup-feature img {border:0}
   .latest-panel {
-    --news-dots:url('/assets/news/alternate/news-halftone.svg') var(--dots-anchor,right) top / var(--dots-width,100%) auto no-repeat;
+    --news-dots:url('/assets/news/alternate/news-halftone.svg?v=soft-ink') var(--dots-anchor,right) top / var(--dots-width,100%) auto no-repeat;
     --news-gutter:clamp(24px,6.2%,72px);--corner:clamp(18px,3.3vw,34px);
     --panel-cut:polygon(var(--corner) 0,calc(100% - var(--corner)) 0,100% var(--corner),100% calc(100% - var(--corner)),calc(100% - var(--corner)) 100%,var(--corner) 100%,0 calc(100% - var(--corner)),0 var(--corner));
     position:relative;isolation:isolate;display:grid;min-width:0;
