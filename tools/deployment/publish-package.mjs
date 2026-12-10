@@ -2,6 +2,7 @@ import { appendFile, readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
+import { isDeepStrictEqual } from 'node:util';
 
 const root = resolve(process.argv[2] || '');
 const repository = 'Kaoxt/dragonball';
@@ -64,6 +65,26 @@ await walk(root);
 // Starting at the actual compact parent carries forward identical files. Delete
 // anything absent from the complete new artifact, including retired assets.
 if (previous) entries.unshift(...[...previous.keys()].map(path => ({path, mode:'100644', type:'blob', sha:null})));
+// A News release can reach production before the full audit catches up.
+// Keep that exact package if only the generated provenance would change.
+const provenance = ['README.md', 'deployment/card-assets.json', 'public/release-version.json'];
+if (previous && entries.length && entries.every(entry => entry.sha && provenance.includes(entry.path))) {
+  const readPrevious = path => {
+    try { return JSON.parse(execFileSync('git', ['show', parent+':'+path], {encoding:'utf8', maxBuffer:16*1024*1024, stdio:['ignore','pipe','pipe']})); }
+    catch { return null; }
+  };
+  const live = readPrevious('public/release-version.json');
+  const cards = readPrevious('deployment/card-assets.json');
+  if (live?.schema === 1 && live.source === source && live.cardSource !== source &&
+      /^[0-9a-f]{40}$/.test(live.cardSource) && cards?.schema === 1 && manifest.schema === 1 &&
+      manifest.assets && cards.sourceCommit === live.cardSource && cards.repository === manifest.repository &&
+      isDeepStrictEqual(cards.assets, manifest.assets) && await mainStillMatches() &&
+      (await api('git/ref/heads/cloudflare-production'))?.object.sha === parent) {
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, 'package=' + parent + '\n');
+    console.log('The isolated News package already contains this fully audited release. Rechecking its public URLs.');
+    process.exit(0);
+  }
+}
 let tree = previous ? {sha:parentTree} : undefined;
 for (let offset = 0; offset < entries.length; offset += 48) {
   tree = await api('git/trees', 'POST', {

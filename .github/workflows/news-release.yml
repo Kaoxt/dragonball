@@ -42,8 +42,20 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: production/package-lock.json
+      - name: Identify an already verified artwork snapshot
+        id: artwork
+        working-directory: source
+        run: node tools/deployment/site-release.mjs key
+      - uses: actions/cache/restore@v4
+        id: proof
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/verified-card-audit
+          key: ${{ steps.artwork.outputs.key }}
+          lookup-only: true
       - name: Find the last live-verified production package
         id: base
+        if: steps.proof.outputs.cache-hit != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
