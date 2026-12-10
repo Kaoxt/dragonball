@@ -110,6 +110,7 @@ jobs:
     if: needs.publish.outputs.package != ''
     permissions:
       contents: read
+      checks: read
       statuses: write
     uses: ./.github/workflows/verify-production.yml
     with:

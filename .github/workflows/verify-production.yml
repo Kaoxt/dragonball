@@ -8,12 +8,13 @@ on:
         type: string
 permissions:
   contents: read
+  checks: read
   statuses: write
 jobs:
   verify:
     name: Verify dragonballocg.com
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,6 +40,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Wait for Cloudflare's build of this exact package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PACKAGE: ${{ inputs.package }}
+        run: |
+          for attempt in {1..90}; do
+            result=$(gh api "repos/$GITHUB_REPOSITORY/commits/$PACKAGE/check-runs" --jq '[.check_runs[] | select(.app.slug=="cloudflare-workers-and-pages" and .name=="Workers Builds: dragonball")] | max_by(.id).conclusion // empty')
+            if [[ "$result" == success ]]; then exit 0; fi
+            if [[ -n "$result" ]]; then echo "Cloudflare ended with $result"; exit 1; fi
+            sleep 10
+          done
+          echo 'Timed out waiting for the production Worker build.'
+          exit 1
       - name: Check the release marker, changed files and public pages
         id: checks
         env:
