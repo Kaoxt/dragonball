@@ -84,7 +84,7 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', `${open ? 'Close' : 'Open'} Arena Menu`);
     content.hidden = !open;
-    if (open && !document.getElementById('arena-log-pane').hidden) log.scrollTop = log.scrollHeight;
+    if (open) selectPane(false);
     if (restoreFocus) toggle.focus({preventScroll: true});
   }
 

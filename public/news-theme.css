@@ -117,7 +117,7 @@
   .latest-track::-webkit-scrollbar {display:none}
   .latest-story,.latest-tiles>a {display:flex;min-width:0;flex-direction:column;overflow:hidden;align-items:stretch;position:relative;isolation:isolate;margin:0;background:var(--striped-panel);color:white;text-decoration:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / 9%)}
   .latest-track .latest-story {
-    flex:0 0 100%;scroll-snap-align:start;box-sizing:border-box;padding:0 0 clamp(16px,2.2vw,26px);
+    flex:0 0 100%;scroll-snap-align:start;box-sizing:border-box;padding:0 0 clamp(9px,1.1vw,14px);
     background:#17181c;border:0;border-radius:0;box-shadow:none;
   }
   .latest-story img {display:block;width:100%;height:auto;aspect-ratio:1.72;object-fit:cover;object-position:center;border:0}
@@ -125,8 +125,8 @@
   @media (min-width:900px) and (orientation:landscape), (min-width:1001px) {
     html[data-site-variant=v3] body.home-page:not(.news-detail-page) main {max-width:1520px}
     .latest-panel {
-      --news-gutter:6%;box-sizing:border-box;min-height:min(45.64vw,701px);
-      padding-block:clamp(16px,calc(4.7vw - 24px),48px);align-content:space-between;row-gap:12px;
+      --news-gutter:6%;box-sizing:border-box;min-height:0;
+      padding-block:clamp(14px,1.8vw,26px);align-content:start;row-gap:10px;
     }
     .latest-panel .latest-heading {margin-bottom:0}
     .latest-panel .latest-all-news {margin-top:0}
@@ -135,13 +135,13 @@
     .latest-track .latest-story {
       flex-basis:calc((100% - 2 * var(--story-gap)) / 3);
       /* Scale the reference card to three columns and let longer headlines grow. */
-      min-height:calc((100cqi - 2 * var(--story-gap)) / 3 * 568 / 612);
+      min-height:0;
     }
   }
   .latest-story h3,.latest-tiles strong,.latest-arena h2,.latest-hub h2,.latest-archive-heading h2 {font-family:var(--font-ui),sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.035em;line-height:1.12}
   .latest-story h3 {font-size:clamp(18px,2.1vw,30px);margin:16px 12px}
   .latest-track .latest-story h3 {
-    margin:clamp(12px,1.5vw,22px) clamp(14px,2.5vw,26px) 8px;
+    margin:clamp(8px,1vw,13px) clamp(10px,1.5vw,18px) 5px;
     overflow-wrap:anywhere;
     font:750 clamp(17px,1.7vw,23px)/1.35 var(--font-ui),sans-serif;letter-spacing:.01em;
   }
@@ -160,7 +160,7 @@
   html[data-site-variant=v3] .home-page .latest-carousel button:focus-visible {outline:2px solid #ffc14b;outline-offset:-3px}
   .latest-prev {grid-column:1}
   .latest-next {grid-column:3}
-  .latest-all-news {justify-self:center;margin-top:clamp(16px,3.55vw,54px)}
+  .latest-all-news {justify-self:center;margin-top:clamp(10px,1.8vw,20px)}
   .latest-arena {
     position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);
     align-items:center;gap:clamp(10px,2vw,28px);overflow:hidden;margin:38px auto 0;
@@ -222,13 +222,13 @@
   html[data-site-variant=v3] .arena-table-page .shared-playmat::before {
     inset:0;z-index:-2;transform:none;border:2px solid transparent;border-radius:inherit;
     background:linear-gradient(112deg,#181719,#070709 42%,#181618 84%,#363133) padding-box,
-      linear-gradient(127deg,#eee8de,#777574 16%,#353336 37%,#9f9a92 63%,#393637 81%,#c3bcb2) border-box;
+      linear-gradient(127deg,#3e3b3d,#28262a 16%,#1f1e21 37%,#383539 63%,#242226 81%,#403c3e) border-box;
     box-shadow:1px 8px 12px #0009;
   }
   html[data-site-variant=v3] .shared-playmat::after {
     content:"";position:absolute;inset:var(--rim);
     border-radius:clamp(8px,1.3vw,17px);z-index:-1;pointer-events:none;
-    background:#421d20 url('/assets/news/alternate/oxblood-mat.webp') center bottom / 100% 100% no-repeat;
+    background:linear-gradient(#10060942,#10060942),#351a1d url('/assets/news/alternate/oxblood-mat.webp') center bottom / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .shared-playmat .player-field.opponent {
     isolation:isolate;padding-top:var(--rim);padding-bottom:calc(var(--emblem-height) * .47);
@@ -237,7 +237,7 @@
     content:"";position:absolute;inset:var(--rim) calc(var(--rim) - var(--mat-gutter)) 0;
     z-index:-1;pointer-events:none;border-radius:clamp(8px,1.3vw,17px) clamp(8px,1.3vw,17px) 0 0;
     background:var(--edge-trim) center top / 100% var(--edge-trim-height) no-repeat,
-      #211f21 url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
+      linear-gradient(#08090b35,#08090b35),#1b191b url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {position:static;padding-top:calc(var(--emblem-height) * .47)}
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .player-meta {
@@ -259,9 +259,12 @@
     background:var(--edge-trim) center / 100% 100% no-repeat;transform:scaleY(-1);
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
-    width:100%;max-width:810px;grid-template-areas:"discard banished life mp mastery sensei";
-    grid-template-columns:repeat(3,minmax(0,1fr)) clamp(66px,14.1cqw,116px) repeat(2,minmax(0,1.5fr));
-    gap:clamp(2px,.7vw,10px);padding-block:2px;
+    --dock-gap:clamp(7px,2.5cqw,24px);
+    --dock-card:min(88px,calc((100cqw - 5 * var(--dock-gap)) / 6.3));
+    width:100%;max-width:calc(6.3 * var(--dock-card) + 5 * var(--dock-gap));
+    grid-template-areas:"discard banished life mp mastery sensei";
+    grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr) repeat(2,minmax(0,1fr));
+    gap:var(--dock-gap);padding-block:2px;
   }
   html[data-site-variant=v3] .shared-playmat .arena-mat:not(:has(.free-table [data-card])) {row-gap:0;padding-block:1px}
   html[data-site-variant=v3] .shared-playmat .arena-mat:has(.free-table [data-card]) {row-gap:18px}
@@ -274,8 +277,8 @@
     margin-top:16px;
   }
   html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:2px}
-  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:min(12.5cqw,88px)}
-  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:clamp(66px,14.1cqw,116px)}
+  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:100%}
+  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:100%}
   /* Keep the fan near the dock, with room below for the corner readout and above for previewing. */
   html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {
     --hand-width:clamp(76px,12cqw,105px);
@@ -284,7 +287,7 @@
   }
   html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.58)}
   html[data-site-variant=v3] #hand .hand-slot>.card {transform-origin:50% 35%}
-  html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life;justify-self:end;max-width:min(12.5cqw,88px)}
+  html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life;justify-self:stretch;max-width:100%}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=discard] {grid-area:discard}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=removed] {grid-area:banished}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=mp] {grid-area:mp}
@@ -446,4 +449,37 @@
     .latest-tiles img {aspect-ratio:2.1}
     .latest-archive-grid h3 {margin:10px}
   }
+}
+
+/* Compact account controls: the same black cut-corner face and offset red edge
+   as the News actions. The mobile menu uses the site's striped panels. */
+@media screen {
+ html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
+  background:var(--panel-stripes) #101114;border:1px solid #393a40;border-radius:0;
+ }
+ @media(max-width:899px),(max-width:1200px) and (orientation:portrait){
+  html:root[data-site-variant=v3] body .site-header #site-navigation {
+   background:var(--panel-stripes) #101114;border:1px solid #393a40;border-radius:0;
+  }
+  html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
+   background:transparent;border:0;box-shadow:none;
+  }
+ }
+ html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link),
+ html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):is(:hover,:focus-visible) {
+  --small-cut:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);
+  --small-edge:var(--news-red);--small-face:#060607;
+  display:inline-flex;position:relative;isolation:isolate;align-items:center;justify-content:center;
+  min-width:0;width:auto;min-height:34px;padding:6px 13px 9px 10px;
+  border:0;border-radius:0;box-shadow:none;background:transparent;color:#fff;
+  font:750 12px/1.2 var(--font-ui),sans-serif;text-transform:none;
+ }
+ html:root[data-site-variant=v3] body .site-header #site-navigation #nav-logout {--small-edge:#777b82}
+ html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link)::before {
+  content:"";position:absolute;inset:0 3px 3px 0;z-index:-1;background:var(--small-face);clip-path:var(--small-cut);
+ }
+ html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link)::after {
+  content:"";position:absolute;inset:3px 0 0 3px;z-index:-2;background:var(--small-edge);clip-path:var(--small-cut);
+ }
+ html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):hover {--small-face:#292a30}
 }

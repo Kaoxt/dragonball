@@ -62,7 +62,7 @@ test('the default board overlays its corner badges and keeps raised cards and Li
   const cards = mat.locator('#hand .hand-slot button');
   await expect(page.locator('#arena-matchup')).toBeHidden();
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
-  if (await cards.count() === 0) await page.locator('#switch-seat').click();
+  if (await cards.count() === 0) { await page.locator('#battle-log-toggle').click(); await page.locator('#arena-settings-tab').click(); await page.locator('#switch-seat').click(); }
   await expect(cards).toHaveCount(3);
   await expect(cards.first()).toBeVisible();
   for (const viewport of [{width:1007,height:643}, {width:390,height:844}]) {
@@ -93,7 +93,7 @@ test('the default board overlays its corner badges and keeps raised cards and Li
       expect(side.countGap).toBeGreaterThan(2);
       expect(side.sameRow).toBe(true);
       expect(side.lifeGap).toBeGreaterThanOrEqual(0);
-      expect(side.lifeGap).toBeLessThan(13);
+      expect(side.lifeGap).toBeLessThan(32); // Equal dock spacing replaces the formerly tight MP gap.
     }
     await cards.first().focus();
     for (const [index, key] of ['Home', 'ArrowRight', 'End'].entries()) {
