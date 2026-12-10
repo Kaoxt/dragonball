@@ -7,7 +7,7 @@ const colors = [
  [/gotenks/,'#ffda12','#e39b04'],
  [/gogeta|vegito/,'#168cff','#1445ab'],
  [/baby vegeta|\bbaby\b/,'#e8e8e2','#9292b6'],
- [/goku|den-goku|hercule-goku/,'#ef2937','#a2192c'],
+ [/goku|den-goku|hercule-goku/,'#e91d27','#8a1326'],
  [/vegeta/,'#2685ff','#2657ba'],
  [/piccolo|nail|dende/,'#49d64a','#247c52'],
  [/gohan/,'#b63af4','#6b328e'],

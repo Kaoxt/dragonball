@@ -15,7 +15,7 @@ if (currentTheme) {
   root.dataset.siteVariant = 'v3';
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = '/news-theme.css?v=20261210-current-theme';
+  stylesheet.href = '/news-theme.css?v=20261210-life-ink';
   document.head.append(stylesheet);
   for (const image of document.querySelectorAll('h1.page-wordmark > img')) {
     const title = image.alt.toLowerCase();

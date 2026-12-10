@@ -75,7 +75,10 @@ test('the default board overlays its corner badges and keeps raised cards and Li
         const deck = field.querySelector('[data-zone=deck] .life-deck-stack');
         const pile = deck.getBoundingClientRect();
         const count = field.querySelector('[data-zone=deck] .zone-label').getBoundingClientRect();
+        const personality = field.querySelector('[data-zone=mp] .card').getBoundingClientRect();
         return {
+          lifeGap:personality.left - pile.right,
+          sameRow:pile.top < personality.bottom && personality.top < pile.bottom,
           edgeX:opponent ? bounds.right - badge.right : badge.left - bounds.left,
           edgeY:opponent ? badge.top - bounds.top : bounds.bottom - badge.bottom,
           countGap:opponent ? pile.top - count.bottom : count.top - pile.bottom - parseFloat(getComputedStyle(deck).getPropertyValue('--deck-depth'))
@@ -88,6 +91,9 @@ test('the default board overlays its corner badges and keeps raised cards and Li
       expect(side.edgeY).toBeGreaterThan(0);
       expect(side.edgeY).toBeLessThan(32);
       expect(side.countGap).toBeGreaterThan(2);
+      expect(side.sameRow).toBe(true);
+      expect(side.lifeGap).toBeGreaterThanOrEqual(0);
+      expect(side.lifeGap).toBeLessThan(13);
     }
     await cards.first().focus();
     for (const [index, key] of ['Home', 'ArrowRight', 'End'].entries()) {

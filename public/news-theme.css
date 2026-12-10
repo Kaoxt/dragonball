@@ -259,8 +259,8 @@
     background:var(--edge-trim) center / 100% 100% no-repeat;transform:scaleY(-1);
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
-    width:100%;max-width:810px;grid-template-areas:"discard banished mp life mastery sensei";
-    grid-template-columns:repeat(3,minmax(0,1.5fr)) repeat(3,minmax(0,1fr));
+    width:100%;max-width:810px;grid-template-areas:"discard banished life mp mastery sensei";
+    grid-template-columns:repeat(3,minmax(0,1fr)) clamp(66px,14.1cqw,116px) repeat(2,minmax(0,1.5fr));
     gap:clamp(2px,.7vw,10px);padding-block:2px;
   }
   html[data-site-variant=v3] .shared-playmat .arena-mat:not(:has(.free-table [data-card])) {row-gap:0;padding-block:1px}
@@ -284,7 +284,7 @@
   }
   html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.58)}
   html[data-site-variant=v3] #hand .hand-slot>.card {transform-origin:50% 35%}
-  html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life;justify-self:start;max-width:min(12.5cqw,88px)}
+  html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life;justify-self:end;max-width:min(12.5cqw,88px)}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=discard] {grid-area:discard}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=removed] {grid-area:banished}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=mp] {grid-area:mp}

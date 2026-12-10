@@ -46,15 +46,18 @@ body.arena-table-page .shared-playmat .player-badge :is(.hand-size b,.anger-read
 body.arena-table-page .shared-playmat .player-badge .hand-count-icon{width:23px;height:32px;border-radius:3px;object-fit:contain;filter:drop-shadow(1px 2px 1px #000)}
 body.arena-table-page .shared-playmat .player-badge .anger-aura{width:27px;height:32px}
 .character-avatar{position:relative;display:block;isolation:isolate;width:64px;height:48px;flex:none;grid-area:auto}
+/* The black screen is a separate, wider print behind the torn color patch. */
 .character-avatar::before,.character-avatar::after {
- content:'';position:absolute;pointer-events:none;left:-14%;bottom:0;width:128%;aspect-ratio:144/112;
+ content:'';position:absolute;pointer-events:none;left:-26%;bottom:-4%;width:147%;aspect-ratio:405/258;
 }
 .character-avatar::before {
- z-index:-1;background:linear-gradient(125deg,var(--character-color) 42%,var(--character-dark));
- mask:url('/arena/portrait-paint.svg?v=ink-screen') center/100% 100% no-repeat;
+ z-index:-1;
+ background:linear-gradient(168deg,transparent 48%,#16020f77 100%),
+            linear-gradient(127deg,var(--character-dark),var(--character-color) 23% 55%,var(--character-dark) 90%);
+ mask:url('/arena/portrait-paint.svg?v=legends-ink') center/100% 100% no-repeat;
 }
 .character-avatar::after {
- z-index:-2;transform:translateY(2%);background:url('/arena/portrait-dots.svg?v=ink-screen') center/100% 100% no-repeat;
+ z-index:-2;background:url('/arena/portrait-dots.svg?v=legends-ink') center/100% 100% no-repeat;
 }
 .character-art{display:block;position:absolute;bottom:3px;left:0;width:100%;aspect-ratio:1;overflow:hidden}
 .character-cutout .character-art{mask:linear-gradient(to bottom,#000 94%,transparent 100%)}
