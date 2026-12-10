@@ -49,10 +49,14 @@ test('regular and foil controls resolve the reviewed files, including the five f
   assert.equal(foils.length,8);
   for (const p of foils) {
     const card = current.get(p.id);
-    for (const url of [card.image,card.foilImage,card.downloadImage,card.foilDownloadImage]) {
-      assert.equal(finishForImage(url)?.id, card.id);
+    for (const url of [card.image,card.downloadImage]) assert.equal(finishForImage(url)?.id, card.id);
+    for (const url of [card.foilImage,card.foilDownloadImage]) {
+      assert.equal(finishForImage(url),null,'A finished foil bypasses the animated renderer');
+      assert.equal(finishForImage(url,undefined,{includePrinted:true})?.id,card.id);
     }
-    for (const change of Object.values(p.fields)) assert.equal(finishForImage(change.before)?.id, card.id);
+    for (const change of Object.values(p.fields)) {
+      assert.equal(finishForImage(change.before,undefined,{includePrinted:true})?.id,card.id);
+    }
     assert.equal(finishDownload(card,'regular').href,card.downloadImage);
     assert.equal(finishDownload(card,'foil').href,p.fields.foilDownloadImage.after);
   }
