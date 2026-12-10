@@ -153,7 +153,7 @@ function connect() {
     if (event.data === 'pong') return;
     const data = JSON.parse(event.data);
     if (data.type === 'error') {
-      if (pendingLobbyLoad?.sent) pendingLobbyLoad = null;
+      if (pendingLobbyLoad?.sent) { pendingLobbyLoad = null; if(game)render(); }
       if (game?.phase === 'Draw' && automaticDrawKey) { automaticDrawFailed = automaticDrawKey; render(); }
       return toast(data.error);
     }
@@ -386,7 +386,7 @@ function setupHTML(p) {
   if(game.status!=='setup')return '';
   const first=game.firstPlayer;
   if(first?.method==='rps')return `<div class="first-player-choice"><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
-  const options=p.alignmentOptions||[], label=p.alignment?`${p.alignment[0].toUpperCase()+p.alignment.slice(1)}`:'Choose alignment';
+  const options=p.alignmentOptions||[];
   return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:''}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}`;
 }
 function mpReadout(p,owner) {
@@ -808,7 +808,7 @@ function validatedDeck(deck) {
 function selectedLobbyDeck() {
   const key=$('lobby-deck').value;
   if(!key)return null;
-  if(key==='@practice')return validatedDeck(demo());
+  if(key==='@practice')return validatedDeck({...demo(),name:'Practice Deck'});
   if(key==='@imported') {
     if(!lobbyDeck)throw Error('Import your deck again before starting.');
     return validatedDeck(lobbyDeck);
@@ -921,4 +921,4 @@ async function loadArenaProfile() {
 }
 loadArenaProfile();refreshLobbyDecks();
 window.addEventListener('dragon:auth-signed-in',()=>{loadArenaProfile();refreshLobbyDecks();});
-window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];lobbyDeck=null;$('lobby-deck').replaceChildren(new Option('Choose a deck…',''));refreshLobbyDecks();});
+window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];lobbyDeck=null;$('lobby-deck').replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice',true,true));refreshLobbyDecks();});
