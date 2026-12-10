@@ -73,7 +73,7 @@
     transform:skewX(-18deg);transform-origin:left bottom;max-inline-size:calc(100% - .55em);
     -webkit-text-stroke:.15em #000;paint-order:stroke fill;text-shadow:.134em .134em 0 #000;
   }
-  html[data-site-variant=v3] body.home-page main {max-width:1200px;width:100%;box-sizing:border-box;margin:auto;padding:26px clamp(12px,4vw,52px) 36px}
+  html[data-site-variant=v3] body.home-page main {--home-gutter:clamp(12px,4vw,52px);max-width:1200px;width:100%;box-sizing:border-box;margin:auto;padding:26px var(--home-gutter) 36px}
   html[data-site-variant=v3] .home-page :is(.arena-promo,.home-sidebar) {display:none}
   html[data-site-variant=v3] .home-page .news-layout {display:block}
   html[data-site-variant=v3] .home-page:not(.news-detail-page) .news-feed {width:100%;max-width:none;margin:0;padding:0;border:0;background:none;box-shadow:none}
@@ -94,19 +94,22 @@
   .latest-story .mockup-feature {border-bottom:1px solid #09090b}
   .latest-story .mockup-feature img {border:0}
   .latest-panel {
-    --news-gutter:clamp(24px,5.5vw,52px);--corner:clamp(18px,3.5vw,32px);
+    --news-gutter:clamp(24px,6.2%,72px);--corner:clamp(18px,3.3vw,34px);
     --panel-cut:polygon(var(--corner) 0,calc(100% - var(--corner)) 0,100% var(--corner),100% calc(100% - var(--corner)),calc(100% - var(--corner)) 100%,var(--corner) 100%,0 calc(100% - var(--corner)),0 var(--corner));
-    position:relative;isolation:isolate;display:grid;min-width:0;padding-block:clamp(24px,4vw,46px);
+    position:relative;isolation:isolate;display:grid;min-width:0;
+    margin-inline:calc(clamp(7px,2.1vw,27px) - var(--home-gutter));padding-block:clamp(30px,7.6vw,78px);
     background:#08090b;clip-path:var(--panel-cut);
   }
   .latest-panel::before {
-    content:'';position:absolute;inset:3px 3px 5px;z-index:-1;clip-path:var(--panel-cut);
-    background:
-      linear-gradient(120deg,#26272c 4%,transparent 74%),
-      radial-gradient(circle,rgba(210,213,222,.09) 1px,transparent 1.5px) top right / 8px 8px,
-      linear-gradient(135deg,#28292f,#191a1e);
+    content:'';position:absolute;inset:3px 3px clamp(5px,.85vw,9px);z-index:-2;clip-path:var(--panel-cut);
+    background:linear-gradient(145deg,#303136,#242529 72%);
   }
-  .latest-panel .latest-heading {margin:0 var(--news-gutter) clamp(18px,3vw,30px);text-align:left;line-height:0}
+  .latest-panel::after {
+    content:'';position:absolute;inset:3px 3px clamp(5px,.85vw,9px);z-index:-1;pointer-events:none;clip-path:var(--panel-cut);
+    background:radial-gradient(circle,#9a9ba0 16%,transparent 22%) center / clamp(9px,1.8vw,18px) clamp(9px,1.8vw,18px);
+    mask-image:radial-gradient(ellipse 49% 37% at 100% 0%,#0009,transparent),radial-gradient(ellipse 47% 36% at 0 100%,#0009,transparent);
+  }
+  .latest-panel .latest-heading {margin:0 clamp(18px,5.1%,60px) clamp(20px,5vw,50px);text-align:left;line-height:0}
   .latest-heading img {display:block;width:auto;max-width:100%;height:var(--heading-art-height)}
   .latest-archive-heading a {display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-style:italic;color:white;text-decoration:none}
   .latest-archive-heading a:hover {text-decoration:underline}
@@ -116,16 +119,20 @@
   .latest-story,.latest-tiles>a {display:flex;min-width:0;flex-direction:column;overflow:hidden;align-items:stretch;position:relative;isolation:isolate;margin:0;background:var(--striped-panel);color:white;text-decoration:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / 9%)}
   .latest-track .latest-story {
     flex:0 0 100%;scroll-snap-align:start;box-sizing:border-box;padding:0 0 clamp(16px,2.2vw,26px);
-    background:var(--panel-stripes),linear-gradient(125deg,#24252a,#191a1e);clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%);
+    --story-cut:clamp(16px,3vw,30px);
+    background:#17181c;border-top:clamp(4px,.85vw,9px) solid #68696d;box-shadow:none;
+    clip-path:polygon(0 0,100% 0,100% calc(100% - var(--story-cut)),calc(100% - var(--story-cut)) 100%,0 100%);
   }
   .latest-story img {display:block;width:100%;height:auto;aspect-ratio:1.72;object-fit:cover;object-position:center 50%;border-bottom:1px solid #09090b}
+  .latest-track .latest-story img {aspect-ratio:16/9}
+  .latest-track .latest-story > :first-child {box-shadow:0 3px #515258}
   .latest-story h3,.latest-tiles strong,.latest-arena h2,.latest-hub h2,.latest-archive-heading h2 {font-family:var(--font-ui),sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.035em;line-height:1.12}
   .latest-story h3 {font-size:clamp(18px,2.1vw,30px);margin:16px 12px}
   .latest-track .latest-story h3 {
-    margin:clamp(14px,2vw,23px) clamp(14px,2.3vw,24px) 12px;
+    margin:clamp(16px,2.6vw,26px) clamp(14px,2.5vw,26px) clamp(10px,1.6vw,16px);
     font:750 clamp(17px,1.7vw,23px)/1.35 var(--font-ui),sans-serif;letter-spacing:.01em;
   }
-  .latest-story-meta {display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:auto clamp(14px,2.3vw,24px) 0;color:#c6c7cc;font:650 .79rem/1.25 var(--font-ui),sans-serif;font-variant-numeric:tabular-nums}
+  .latest-story-meta {display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:auto clamp(14px,2.5vw,26px) 0;color:#c6c7cc;font:650 .79rem/1.25 var(--font-ui),sans-serif;font-variant-numeric:tabular-nums}
   .latest-category {padding:5px 9px;background:#0a0a0d;color:#ffc14b}
   .latest-new {display:inline-block;vertical-align:middle;padding:2px 6px;transform:skewX(-10deg);background:var(--news-red);color:white;font:italic 800 .7rem/1 var(--font-ui),sans-serif;text-transform:uppercase}
   .latest-more {position:relative;display:inline-grid;place-items:center;box-sizing:border-box;min-height:44px;padding:8px 24px;clip-path:var(--news-cut);background:var(--news-red);font:italic 700 1rem/1.2 var(--font-ui),sans-serif;color:white}
@@ -140,9 +147,7 @@
   html[data-site-variant=v3] .home-page .latest-carousel button:focus-visible {outline:2px solid #ffc14b;outline-offset:-3px}
   .latest-prev {grid-column:1}
   .latest-next {grid-column:3}
-  .latest-all-news {justify-self:center;margin-top:clamp(24px,4vw,42px)}
-  @media(min-width:685px) {.latest-track .latest-story {flex-basis:calc((100% - 16px)/2)}}
-  @media(min-width:1000px) {.latest-track .latest-story {flex-basis:calc((100% - 32px)/3)}}
+  .latest-all-news {justify-self:center;margin-top:clamp(28px,8vw,80px)}
   .latest-arena {display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:16px;overflow:hidden;margin:38px auto 0;padding:24px clamp(20px,4vw,56px);border-block:2px solid var(--news-red);background:var(--striped-panel)}
   .latest-arena h2 {font-size:clamp(32px,4.4vw,64px);margin:0 0 10px}
   .latest-arena p {color:#e3e5e8;margin:0 0 16px;line-height:1.5}
@@ -152,11 +157,11 @@
     --news-action-offset:4px;--news-action-face:#000;--news-action-edge:#fdb01c;
     --news-cut:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
     position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
-    box-sizing:border-box;width:min(100%,18rem);min-height:52px;padding:9px 22px 13px 18px;
+    box-sizing:border-box;width:min(100%,80vw,18rem);min-height:52px;padding:9px 22px 13px 18px;
     background:transparent;color:#fff;text-decoration:none;text-shadow:none;text-transform:uppercase;
     font:800 1.05rem/1.2 var(--font-ui),sans-serif;
   }
-  html[data-site-variant=v3] .home-page .latest-all-news:any-link {width:min(70%,24rem)}
+  html[data-site-variant=v3] .home-page .latest-all-news:any-link {--news-action-edge:var(--news-red)}
   .news-action-link::before {
     content:'';position:absolute;inset:0 var(--news-action-offset) var(--news-action-offset) 0;
     z-index:-1;background:var(--news-action-face);clip-path:var(--news-cut);
@@ -407,7 +412,7 @@
     .latest-arena-copy p {max-width:36ch;margin:0 auto 16px;line-height:1.45}
   }
   @media(max-width:620px) {
-    html[data-site-variant=v3] body.home-page main {padding-inline:12px}
+    html[data-site-variant=v3] body.home-page main {--home-gutter:12px}
     .latest-tiles,.latest-archive-grid {gap:9px}
     .latest-tiles strong,.latest-tiles small {margin-inline:10px}
     .latest-tiles img {aspect-ratio:2.1}
