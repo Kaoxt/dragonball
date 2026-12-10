@@ -5,6 +5,10 @@ const storyArt = new Map([
   [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
 
+const newsDate = new Intl.DateTimeFormat('en-US', {
+  year:'numeric', month:'2-digit', day:'2-digit', timeZone:'UTC'
+});
+
 function storyCard(article, rich, featured) {
   // The shared post renderer already validates and escapes uploaded image URLs.
   const parsed = document.createElement('template');
@@ -31,10 +35,29 @@ function storyCard(article, rich, featured) {
   } else link.append(image);
   link.append(heading);
   if (featured) {
-    const action = document.createElement('span');
-    action.className = 'latest-read';
-    action.textContent = 'Read More';
-    link.append(action);
+    const meta = document.createElement('div');
+    meta.className = 'latest-story-meta';
+    const published = article.created_at ? new Date(article.created_at) : null;
+    if (published && Number.isFinite(published.getTime())) {
+      const time = document.createElement('time');
+      time.dateTime = published.toISOString();
+      time.textContent = newsDate.format(published) + ' UTC';
+      meta.append(time);
+      const age = Date.now() - published.getTime();
+      if (age >= 0 && age < 7 * 86400000) {
+        const badge = document.createElement('span');
+        badge.className = 'latest-new';
+        badge.textContent = 'New';
+        heading.append(' ', badge);
+      }
+    }
+    if (article.category_name) {
+      const category = document.createElement('span');
+      category.className = 'latest-category';
+      category.textContent = article.category_name;
+      meta.append(category);
+    }
+    if (meta.childElementCount) link.append(meta);
   }
   return link;
 }
@@ -43,7 +66,6 @@ function bindCarousel(carousel, signal) {
   const track = carousel.querySelector('.latest-track');
   const previous = carousel.querySelector('.latest-prev');
   const next = carousel.querySelector('.latest-next');
-  const dots = carousel.querySelector('.latest-dots');
   const cards = [...track.children];
   let stops = [];
   let active = 0;
@@ -51,26 +73,20 @@ function bindCarousel(carousel, signal) {
   function update() {
     active = stops.reduce((nearest, stop, i) =>
       Math.abs(stop - track.scrollLeft) < Math.abs(stops[nearest] - track.scrollLeft) ? i : nearest, 0);
-    [...dots.children].forEach((dot, i) => dot.setAttribute('aria-current', String(i === active)));
+    previous.disabled = active === 0;
+    next.disabled = active >= stops.length - 1;
   }
   function measure() {
     const end = track.scrollWidth - track.clientWidth;
     const first = cards[0]?.offsetLeft || 0;
     const positions = cards.map(card => Math.min(end, card.offsetLeft - first));
     stops = [...new Set(positions)];
-    previous.hidden = next.hidden = dots.hidden = stops.length < 2;
-    dots.replaceChildren(...stops.map((stop, i) => {
-      const dot = document.createElement('button');
-      dot.type = 'button';
-      dot.setAttribute('aria-label', 'Show story group ' + (i + 1));
-      dot.onclick = () => track.scrollTo({left: stop});
-      return dot;
-    }));
+    previous.hidden = next.hidden = stops.length < 2;
     update();
   }
   function step(direction) {
-    const index = (active + direction + stops.length) % stops.length;
-    track.scrollTo({left: stops[index]});
+    const stop = stops[active + direction];
+    if (stop !== undefined) track.scrollTo({left: stop});
   }
   previous.onclick = () => step(-1);
   next.onclick = () => step(1);

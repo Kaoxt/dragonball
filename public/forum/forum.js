@@ -244,7 +244,7 @@
       if(newsPage){
         if(view==='topic'||view==='archive')topicView(data);
         else if(document.documentElement?.dataset.siteVariant==='v3'){
-          const {renderAlternateNews}=await import('./alternate-news.js?v=20261209-booklet');
+          const {renderAlternateNews}=await import('./alternate-news.js?v=20261210-featured-news');
           if(current!==version)return;
           alternateView=new AbortController();
           renderAlternateNews(root,data,{archive:view==='all-news',rich,api,signal:alternateView.signal});
