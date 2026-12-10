@@ -48,7 +48,9 @@ export function attackPower(card, zone) {
   const match = rules.match(/(?:^|[.!?:)]\s*)(?:(focused|unstoppable) )?(physical|energy) attack\b/i)
     || rules.match(/\b(?:you may |may also |to )perform an? (?:(focused|unstoppable) )?(physical|energy) attack\b(?=[^.]*\.\s*DAMAGE:)/i);
   if (!match) return null;
-  const type = match[2].toLowerCase(), focused = /^focused$/i.test(match[1] || '');
+  const type = match[2].toLowerCase();
+  const attackText = rules.split(/\bHIT:/i, 1)[0];
+  const focused = /^focused$/i.test(match[1] || '') || /(?:^|[.!?]\s*)Focused\.(?:\s|$)/i.test(attackText);
   const unstoppable = /^unstoppable$/i.test(match[1] || '') || /(?:^|[.!?]\s*)This attack (?:is unstoppable|cannot be stopped(?: or prevented)?)(?=[.!?]|$)/i.test(rules);
   const label = [focused ? 'Focused' : unstoppable ? 'Unstoppable' : '', type, 'attack'].filter(Boolean).join(' ');
   return {type, focused, unstoppable, label:label[0].toUpperCase()+label.slice(1),

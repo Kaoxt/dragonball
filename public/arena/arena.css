@@ -182,23 +182,20 @@ body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 .arena-table-page #battle-log-toggle,
 .arena-table-page #battle-log-toggle:is(:hover, :focus, :active) {
   position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between;
-  gap: 18px; width: 100%; min-height: 52px; margin: 0; padding: 10px 22px;
-  color: #d8dee2; background: transparent; border: 0; border-radius: 0; box-shadow: none;
+  gap: 12px; width: 100%; min-height: 52px; margin: 0; padding: var(--log-toggle-padding, 4px 12px 4px 20px);
+  color: #f5f5f5; background: var(--log-toggle-surface, var(--site-header-texture, #131417)); border: 0; border-radius: var(--log-toggle-radius, 0); box-shadow: none;
   font-size: 14px; font-weight: 600; text-align: left; transform: none; transition: none;
 }
-.arena-table-page #battle-log-toggle::before {
-  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: var(--v2-brush-fill, #151a1e);
-  -webkit-mask: url('/assets/navigation-title-v2-mask.svg') center / 100% 100% no-repeat;
-  mask: url('/assets/navigation-title-v2-mask.svg') center / 100% 100% no-repeat;
-}
-.arena-table-page #battle-log-toggle:focus-visible {outline: 2px solid #d8dee2; outline-offset: 3px}
+.arena-table-page #battle-log-toggle:focus-visible {outline: 2px solid #fff; outline-offset: 3px}
 @media(min-width:1001px){
   .arena-table-page .workspace{grid-template-columns:minmax(0,1fr) clamp(300px,23vw,360px)}
-  .arena-table-page #battle-log-toggle,
-  .arena-table-page #battle-log-toggle:is(:hover,:focus,:active){padding-inline:28px}
 }
-.battle-log-menu {width: 28px; height: 28px; flex: none; fill: currentColor}
+.battle-log-menu {
+  box-sizing:border-box;flex:none;width:var(--log-disc-size,44px);height:var(--log-disc-size,44px);
+  background:var(--site-header-texture,#09090b);border:2px solid #faf9f4;border-radius:50%;
+  box-shadow:0 0 5px #fffc,0 0 12px #fff5;fill:none;stroke:#fff8d9;stroke-width:1.35;
+}
+.battle-log-menu path {filter:drop-shadow(0 0 1px #ffc135) drop-shadow(0 0 2px #ffab00)}
 .battle-log-menu .menu-close,
 #battle-log-toggle[aria-expanded=true] .menu-open {display: none}
 #battle-log-toggle[aria-expanded=true] .menu-close {display: block}
@@ -271,7 +268,11 @@ body.arena-table-page #card-zoom {
   .arena-table-page .workspace > aside {position: static; max-height: none; overflow: visible}
   .arena-table-page #battle-log {
     position: fixed; z-index: 35; left: max(12px, env(safe-area-inset-left, 0px));
-    bottom: max(12px, env(safe-area-inset-bottom, 0px)); width: 182px;
+    bottom: max(12px, env(safe-area-inset-bottom, 0px)); width: var(--log-disc-size);
+    --log-disc-size:54px;--log-toggle-padding:0;--log-toggle-surface:transparent;--log-toggle-radius:50%;
+  }
+  .arena-table-page #battle-log-label {
+    position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;
   }
   .arena-table-page #battle-log-content {
     position: absolute; left: 0; bottom: calc(100% + 8px); margin: 0;

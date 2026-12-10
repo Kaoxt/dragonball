@@ -16,7 +16,7 @@ elder-kai emperor-pilaf frieza froug garlic-jr general-rilldo giru gohan goku go
 grand-kai guldo haze-shenron hercule hercule-goku icarus jeice jewel kabito-kai king-cold king-kai kogu
 korin krillin mai majin-babidi majin-bibidi majin-buu majin-buus-kamikaze-ghost majin-dabura
 majin-pui-pui majin-spopovich majin-yakon maraikoh maron master-roshi mutant-robot nail nappa naturon-shenron
-olibu oolong pan paragus piccolo pikkon raditz saibaimen shu shusugoro sigma-force spice sugoro
+olibu oolong pan paragus piccolo pikkon raditz rage-shenron saibaimen shu shusugoro sigma-force spice sugoro
 supreme-kai tapkar tien torbie trunks turles uub valese vegeta vegito videl vinegar yajirobe
 yamcha zangya
 `.trim().split(/\s+/));
