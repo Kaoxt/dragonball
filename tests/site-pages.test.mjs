@@ -38,3 +38,17 @@ test('the current page template serves every published card and set with matchin
     assert.ok(body.includes('property="og:image"'), set.name);
   }
 });
+
+test('all thirteen site shells load the current theme before application scripts run',()=>{
+ const pages=['index.html','arena/index.html','cards/index.html','circuit/index.html','decks/index.html','decks/shared.html','forums/index.html','forums/admin/index.html','rulebook/index.html','account/index.html','admin/index.html','mail/index.html','foil-test/index.html'];
+ for(const page of pages){
+  const html=readFileSync(new URL('../public/'+page,import.meta.url),'utf8');
+  assert.match(html,/<html[^>]+data-site-variant="v3"/,page);
+  assert.match(html,/href="\/news-theme\.css\?v=/,page);
+  assert.match(html,/\/navigation\.js\?v=20261210-current-only/,page);
+ }
+ const design=readFileSync(new URL('../public/navigation-design.js',import.meta.url),'utf8');
+ assert.match(design,/dataset\.siteVariant = 'v3'/);
+ assert.match(design,/removeItem\('dragon:alternate-design'\)/);
+ assert.doesNotMatch(design,/Classic Theme|Current Theme|site-theme-picker|localStorage\.getItem/);
+});
