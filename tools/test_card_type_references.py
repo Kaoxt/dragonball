@@ -139,9 +139,12 @@ class CardTypeReferences(unittest.TestCase):
         super17_next_index = ROOT / 'tools/card-corrections/v3-super17-080-129-print-review/integration-files.json'
         super17_next_history = {row['path']: row for row in json.loads(super17_next_index.read_text())}
 
+        super17_final_index = ROOT / 'tools/card-corrections/v3-super17-130-150-print-review/integration-files.json'
+        super17_final_history = {row['path']: row for row in json.loads(super17_final_index.read_text())}
+
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue

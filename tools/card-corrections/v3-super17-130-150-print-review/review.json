@@ -1,0 +1,1172 @@
+[
+  {
+    "code": "130",
+    "id": "super-17-130-orange-juke",
+    "name": "Orange Juke",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24456-n-130-goku",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24456_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-130-orange-juke.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-130-orange-juke.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-130-orange-juke.png",
+    "artSha256": "d745c6c980a11a72eba565cc470b6c834e89c3c39992401d8abff122dca9944e",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-130-orange-juke-print-review.webp",
+        "before": "/assets/cards/super-17-130-orange-juke.webp?v=8e93e7f2130e",
+        "after": "/assets/cards/super-17-130-orange-juke-print-review.webp?v=4b52a742ffd0",
+        "sha256": "4b52a742ffd02e0758c295c381d61ed0ad4351035ae1c34108d754ba0f6afd16",
+        "beforeSHA256": "8e93e7f2130ef4868450e540dd7eca3997951ddbc0bed95a0ccfa509ab0e0f74",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728775,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-130-orange-juke-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-130-orange-juke.webp?v=614d01010d45",
+        "after": "/assets/cards/downloads/super-17-130-orange-juke-print-review.webp?v=8d4e962e1993",
+        "sha256": "8d4e962e1993ac6aa282e098be3ca04846975f8968dd77e15071c4b023e683ad",
+        "beforeSHA256": "614d01010d45c8a2d44319f6cd1a340cb1a7e87690b761750637da0ecb6e70e8",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910259,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 3. Starburst. Stops any attack. Remain 3. For the rest of Combat, a Personality that has used this card may use it again only if you have 4 Orange Drills in play.",
+    "secondPrintSource": "https://dbzexchange.com/products/130-orange-juke",
+    "secondPass": "framing adjusted"
+  },
+  {
+    "code": "131",
+    "id": "super-17-131-orange-power-transmission-drill",
+    "name": "Orange Power Transmission Drill",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24457-n-131",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24457_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-131-orange-power-transmission-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-131-orange-power-transmission-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-131-orange-power-transmission-drill.png",
+    "artSha256": "5df0b9c1821909ed81df692cedceba76c1ed275e065a4f1700a48fa1736f85a6",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-131-orange-power-transmission-drill-print-review.webp",
+        "before": "/assets/cards/super-17-131-orange-power-transmission-drill.webp?v=01f2893793b4",
+        "after": "/assets/cards/super-17-131-orange-power-transmission-drill-print-review.webp?v=ebcd33b8bd5a",
+        "sha256": "ebcd33b8bd5af2d869f84fb9aca1952c3cec28a946dddcafd9113c47eaf12ecf",
+        "beforeSHA256": "01f2893793b47ec93dcfc827c42bae88a996a90e5d830d74eb3beb37ddad481d",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728786,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-131-orange-power-transmission-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-131-orange-power-transmission-drill.webp?v=68e413820b2c",
+        "after": "/assets/cards/downloads/super-17-131-orange-power-transmission-drill-print-review.webp?v=fb74a5c8a809",
+        "sha256": "fb74a5c8a809ed3dfc82c82a7f7314030ed94757ad6778864e4d9ff5a74be2f7",
+        "beforeSHA256": "68e413820b2c5305768b98344308b33b7662e9b59a50f7b7daf02c9a668a6e9b",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910282,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. Your MP gains +1 PUR for each of your other Orange Drills in play.",
+    "secondPrintSource": "https://dbzexchange.com/products/131-orange-power-transmission-drill",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "132",
+    "id": "super-17-132-piccolos-destruction-drill",
+    "name": "Piccolo's Destruction Drill",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24458-n-132-piccolo",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24458_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-132-piccolos-destruction-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-132-piccolos-destruction-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-132-piccolos-destruction-drill.png",
+    "artSha256": "0f92b075633f326c37d2cb661d7de4f4525512aae86484b357e972cb552b63ff",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-132-piccolos-destruction-drill-print-review.webp",
+        "before": "/assets/cards/super-17-132-piccolos-destruction-drill.webp?v=af3a0a28cd74",
+        "after": "/assets/cards/super-17-132-piccolos-destruction-drill-print-review.webp?v=ccd303296f00",
+        "sha256": "ccd303296f004e87fae86b96f2ebaa0da300fa57264205fa097728ac952a820f",
+        "beforeSHA256": "af3a0a28cd74881abf56b38ace6a6cdc6b266f8d3b8a02356498f50a494d1ad8",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 726855,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-132-piccolos-destruction-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-132-piccolos-destruction-drill.webp?v=fd31f9788499",
+        "after": "/assets/cards/downloads/super-17-132-piccolos-destruction-drill-print-review.webp?v=6d73fe5371ee",
+        "sha256": "6d73fe5371ee20abc39606582a03ec29ddb27cffff58d196b265ed5381ed779f",
+        "beforeSHA256": "fd31f9788499da1636b52eda252283f149396c6aefe17ec54c185455ec9dc93c",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2901210,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 1. Your attacks deal +2 life cards.",
+    "secondPrintSource": "https://dbzexchange.com/products/132-piccolos-destruction-drill",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "133",
+    "id": "super-17-133-red-cells-tail-trap",
+    "name": "Red Cell's Tail Trap",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24459-n-133",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24459_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-133-red-cells-tail-trap.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-133-red-cells-tail-trap.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-133-red-cells-tail-trap.png",
+    "artSha256": "8bbaf6bc5695998e3ee8681834405f3c647a433260fd22a8194e2bffb44a488a",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-133-red-cells-tail-trap-print-review.webp",
+        "before": "/assets/cards/super-17-133-red-cells-tail-trap.webp?v=6cfce369a062",
+        "after": "/assets/cards/super-17-133-red-cells-tail-trap-print-review.webp?v=1eda74c3ec5f",
+        "sha256": "1eda74c3ec5f6ffd3ec1b650717c3387d8914f5ebbd8c0cc409b2d2605989219",
+        "beforeSHA256": "6cfce369a0625cc5b068f43ab657bde68dc1308a074ef69ae2454838ab8d943f",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729088,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-133-red-cells-tail-trap-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-133-red-cells-tail-trap.webp?v=f7fdb798b892",
+        "after": "/assets/cards/downloads/super-17-133-red-cells-tail-trap-print-review.webp?v=142c9160757c",
+        "sha256": "142c9160757c1b83153190053b1e7d5037ae63f394cee79f57a1fa7d25f306ab",
+        "beforeSHA256": "f7fdb798b8925176aa7790fa21d81fae9db7505a3f48f51d6790c86510df6b46",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911452,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. Physical attack. DAMAGE: AT +3 stages. Your physical attacks deal +4 stages for the rest of Combat. Banish after use.",
+    "secondPrintSource": "https://dbzexchange.com/products/133-red-cells-tail-trap",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "134",
+    "id": "super-17-134-red-disc-toss",
+    "name": "Red Disc Toss",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24460-n-134-frieza",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24460_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-134-red-disc-toss.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-134-red-disc-toss.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-134-red-disc-toss.png",
+    "artSha256": "e1bd66c756239337fbb36c911170ed43915db5c1e8823a70833dd2cbe5b62def",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-134-red-disc-toss-print-review.webp",
+        "before": "/assets/cards/super-17-134-red-disc-toss.webp?v=8b11e7047015",
+        "after": "/assets/cards/super-17-134-red-disc-toss-print-review.webp?v=d9f00f0b9e14",
+        "sha256": "d9f00f0b9e14cbc693b367e3eec48f19229fbfa02a525e95f9fed3ffd0ced4a8",
+        "beforeSHA256": "8b11e7047015e9f74264636ce2a23b90b7c1ab65b418c7555936db90b878b935",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647523,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-134-red-disc-toss-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-134-red-disc-toss.webp?v=8512a6eb03bf",
+        "after": "/assets/cards/downloads/super-17-134-red-disc-toss-print-review.webp?v=77425ec6704e",
+        "sha256": "77425ec6704e2241407bd387791eb7f8d54c9b1c01ea9c7157101d9ea693fdd8",
+        "beforeSHA256": "8512a6eb03bf07d4780e4eb58fbe3cd0f995912a6e9c42d00e77e81475647d08",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2582662,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 9 life cards. HIT: Skip hand discards during this turn’s Rejuvenation Step.",
+    "backerReview": {
+      "pur": 6,
+      "stages": [
+        4900000,
+        4600000,
+        4300000,
+        4000000,
+        3700000,
+        3400000
+      ]
+    },
+    "secondPrintSource": "https://dbzexchange.com/products/134-red-disc-toss",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "135",
+    "id": "super-17-135-red-gatling-gun",
+    "name": "Red Gatling Gun",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24461-n-135-super-c-17",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24461_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-135-red-gatling-gun.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-135-red-gatling-gun.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-135-red-gatling-gun.png",
+    "artSha256": "5828dba045bde0696e6d4ee9daf952bce0327ffddefd912ae61aa42065193662",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-135-red-gatling-gun-print-review.webp",
+        "before": "/assets/cards/super-17-135-red-gatling-gun.webp?v=f46ba556d40c",
+        "after": "/assets/cards/super-17-135-red-gatling-gun-print-review.webp?v=04f2c0ef5071",
+        "sha256": "04f2c0ef50711e7302fefbe1f1c37fe0b5ba14d19aae7fdde20e7bae63771856",
+        "beforeSHA256": "f46ba556d40cb1f9e6f525cd86f1f7f2e0786524e5eacebeb230a6acf182193f",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647311,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-135-red-gatling-gun-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-135-red-gatling-gun.webp?v=7a2b613d8b88",
+        "after": "/assets/cards/downloads/super-17-135-red-gatling-gun-print-review.webp?v=ad83ad9d6854",
+        "sha256": "ad83ad9d6854dc733b3f56a4182dc7afce784a652a1363fa9f79c63e6b20e5c2",
+        "beforeSHA256": "7a2b613d8b88e557acca6f70156702347157cc14e7108d8f9e44ebb7e5bd9952",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2582567,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. Physical attack. DAMAGE: 10 stages. Discard any number of cards from your hand. Add their Endurance values. This attack also deals that many life cards, to a maximum of 15 life cards added.",
+    "backerReview": {
+      "pur": 4,
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000
+      ]
+    },
+    "secondPrintSource": "https://dbzexchange.com/products/135-red-gatling-gun",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "136",
+    "id": "super-17-136-red-illusion",
+    "name": "Red Illusion",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24462-n-136",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24462_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-136-red-illusion.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-136-red-illusion.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-136-red-illusion.png",
+    "artSha256": "8771722559a44a2a362a69d56451a70018b374f7d55af042a8403264bf75d022",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-136-red-illusion-print-review.webp",
+        "before": "/assets/cards/super-17-136-red-illusion.webp?v=69a043a8e486",
+        "after": "/assets/cards/super-17-136-red-illusion-print-review.webp?v=47d47944542d",
+        "sha256": "47d47944542dfbc50d080cf14c6eb2806bb433d1e67ff41da20e25d88c66ae48",
+        "beforeSHA256": "69a043a8e486647f3e0c8c7ee04f4a5b725744177c7341ef6be6494958f50660",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729088,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-136-red-illusion-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-136-red-illusion.webp?v=8f56cd42d877",
+        "after": "/assets/cards/downloads/super-17-136-red-illusion-print-review.webp?v=753e87f4d6e3",
+        "sha256": "753e87f4d6e322e228af601b2ae013a5a3feed7e4d2ac53802a3336ee5286cfc",
+        "beforeSHA256": "8f56cd42d8773fbc65f76e317e152cfb36979894f8c4dfd4bea76f51cf2b134a",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911452,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 0. Starburst. Stops any attack. If every card in your discard pile is Red, this card gains Remain 1 and you may banish any number of cards from your discard pile.",
+    "secondPrintSource": "https://dbzexchange.com/products/136-red-illusion",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "137",
+    "id": "super-17-137-red-old-friends",
+    "name": "Red Old Friends",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24463-n-137",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24463_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-137-red-old-friends.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-137-red-old-friends.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-137-red-old-friends.png",
+    "artSha256": "4b066d958158d13be0579d8fa35938fe22dd565daf35d167a83372003caa828a",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-137-red-old-friends-print-review.webp",
+        "before": "/assets/cards/super-17-137-red-old-friends.webp?v=f65a4fc7ab1f",
+        "after": "/assets/cards/super-17-137-red-old-friends-print-review.webp?v=95198d10497a",
+        "sha256": "95198d10497a27053d2b2d4f770938519b9f36882e510b28ca9bbdff3fec5319",
+        "beforeSHA256": "f65a4fc7ab1f72b7abdce5a6b1e712428ebfd55223902df75fd15c7ad1864daa",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729089,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-137-red-old-friends-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-137-red-old-friends.webp?v=1f414803aa9c",
+        "after": "/assets/cards/downloads/super-17-137-red-old-friends-print-review.webp?v=e25f70381d27",
+        "sha256": "e25f70381d273a762085f48a8049db5ea36a5fa20a24288721e9b8a996f0a5d2",
+        "beforeSHA256": "1f414803aa9c7a8f2ecbe9474a361f53c4c3531c6b7feef8e96a0aaa17ca6ce5",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911450,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. POWER: You may shuffle 3 Allies you control into their owners’ Life Decks to advance your MP 1 level.",
+    "secondPrintSource": "https://dbzexchange.com/products/137-red-old-friends",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "138",
+    "id": "super-17-138-red-ring-out",
+    "name": "Red Ring-Out",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24464-n-138-goku",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24464_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-138-red-ring-out.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-138-red-ring-out.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-138-red-ring-out.png",
+    "artSha256": "39247a2f3608a072f472effd440a0be9c270c1ee248ea24a53b928f103d7918f",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-138-red-ring-out-print-review.webp",
+        "before": "/assets/cards/super-17-138-red-ring-out.webp?v=e89250e10f0c",
+        "after": "/assets/cards/super-17-138-red-ring-out-print-review.webp?v=2a075ae82d9f",
+        "sha256": "2a075ae82d9fda87ba668ca398e227cadb4de8761fffa9fe78edb059e89f21d8",
+        "beforeSHA256": "e89250e10f0c350e29f122e15bc716bca2e8c00585bffcb12e377ef3254c6e33",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729083,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-138-red-ring-out-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-138-red-ring-out.webp?v=fe3417f8576a",
+        "after": "/assets/cards/downloads/super-17-138-red-ring-out-print-review.webp?v=3ac1f08869b1",
+        "sha256": "3ac1f08869b1354b04cc6f6c876100b73462a1feaa95f970477886cf7c9fcf40",
+        "beforeSHA256": "fe3417f8576a12d3e83e12b3f7e62324187649671ed6120753e35558eace57e2",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911442,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. Physical attack. DAMAGE: 11 stages. The opposing MP has -3 PUR until the end of your next turn.",
+    "secondPrintSource": "https://dbzexchange.com/products/138-red-ring-out",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "139",
+    "id": "super-17-139-saiyan-excitement",
+    "name": "Saiyan Excitement",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24465-n-139",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24465_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-139-saiyan-excitement.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-139-saiyan-excitement.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-139-saiyan-excitement.png",
+    "artSha256": "b14f26345d9e69a4cacf91b2d26a6582f9bebfcecf335adbf57d0381a6482e2d",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-139-saiyan-excitement-print-review.webp",
+        "before": "/assets/cards/super-17-139-saiyan-excitement.webp?v=6d5dc0b3b261",
+        "after": "/assets/cards/super-17-139-saiyan-excitement-print-review.webp?v=207f0f9cfd97",
+        "sha256": "207f0f9cfd971165d9f7af17503e9b226272f21b71e539b1247b55f0a5cba51c",
+        "beforeSHA256": "6d5dc0b3b2615ad2cfcd7efc337f57107630e960ff4cdc2e927d2031d935492c",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728549,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-139-saiyan-excitement-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-139-saiyan-excitement.webp?v=e22509f7193e",
+        "after": "/assets/cards/downloads/super-17-139-saiyan-excitement-print-review.webp?v=eb89c9198f41",
+        "sha256": "eb89c9198f415ccd4656a5545205d3237b00655a4e223f905df4938404b0eb77",
+        "beforeSHA256": "e22509f7193e3d1b1d97fd252b03591d44d3195b107b286b85833fa900d6d4b7",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909351,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Limit 1 per deck. Endurance 2. POWER: Use when entering Combat as the Defender. Your opponent skips their first Attack Phase this turn. Banish after use.",
+    "secondPrintSource": "https://dbzexchange.com/products/139-saiyan-excitement",
+    "secondPass": "framing adjusted"
+  },
+  {
+    "code": "140",
+    "id": "super-17-140-saiyan-soul-explosion",
+    "name": "Saiyan Soul Explosion",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24466-n-140-goku",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24466_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-140-saiyan-soul-explosion.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-140-saiyan-soul-explosion.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-140-saiyan-soul-explosion.png",
+    "artSha256": "9fe9bd61b84f33c0cc0b36a783653faf551e902a7e697f424a2f6129f3b08ce4",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-140-saiyan-soul-explosion-print-review.webp",
+        "before": "/assets/cards/super-17-140-saiyan-soul-explosion.webp?v=9f23e2817a41",
+        "after": "/assets/cards/super-17-140-saiyan-soul-explosion-print-review.webp?v=e9595ced2187",
+        "sha256": "e9595ced21871182fe2009c5c2e6ce15f360e2ddee176903227ce88452c89068",
+        "beforeSHA256": "9f23e2817a413674adc1d43ba22f4c331a45df3d8f89f23d85fbdf25cc640343",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 646414,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-140-saiyan-soul-explosion-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-140-saiyan-soul-explosion.webp?v=0fb917d02fb3",
+        "after": "/assets/cards/downloads/super-17-140-saiyan-soul-explosion-print-review.webp?v=07b9d34042d7",
+        "sha256": "07b9d34042d771cc878cc7aacfa0dfa0504594c6c37a742e3ccc1e7a5712b1ef",
+        "beforeSHA256": "0fb917d02fb30a19b026aff888ea0e6f5b98ea14c67185b2d28a7966d9a41c51",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2579134,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. Energy attack costing 3 stages. DAMAGE: 7 life cards. Your opponent skips their next Attack Phase.",
+    "backerReview": {
+      "pur": 6,
+      "stages": [
+        5600000,
+        5000000,
+        4400000,
+        3800000,
+        3200000,
+        2600000
+      ]
+    },
+    "secondPrintSource": "https://dbzexchange.com/products/140-saiyan-soul-explosion",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "141",
+    "id": "super-17-141-saiyan-spear",
+    "name": "Saiyan Spear",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24467-n-141",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24467_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-141-saiyan-spear.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-141-saiyan-spear.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-141-saiyan-spear.png",
+    "artSha256": "3359ab1eb9183d6d16e91186284bb340273b91e587dc82a763e03cc65f545971",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-141-saiyan-spear-print-review.webp",
+        "before": "/assets/cards/super-17-141-saiyan-spear.webp?v=8a36137865c6",
+        "after": "/assets/cards/super-17-141-saiyan-spear-print-review.webp?v=f609c7baf625",
+        "sha256": "f609c7baf62552619575886526bc705a19672dde830f9c53e31bdc5e1d44f448",
+        "beforeSHA256": "8a36137865c6951553ce34bedc49d302f265523fa51e54ecbe5796ec413118e5",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 646982,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-141-saiyan-spear-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-141-saiyan-spear.webp?v=599406e0c9c7",
+        "after": "/assets/cards/downloads/super-17-141-saiyan-spear-print-review.webp?v=cac6a1830b6b",
+        "sha256": "cac6a1830b6b69173850828421af11a6ebf05767fd1e6fd70f4f44afb570ef3e",
+        "beforeSHA256": "599406e0c9c7f1df331825cab3ff732f9aa89cb2b0a8b67b8ccd82a6dea315d5",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2580585,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +6 stages. Let X be your MP’s level when you use this card. Until the end of your next turn, when your MP advances a level, search your Life Deck for X Drills and play them.",
+    "backerReview": {
+      "pur": 3,
+      "stages": [
+        3200000,
+        3100000,
+        3000000,
+        2900000,
+        2800000,
+        2700000
+      ]
+    },
+    "secondPrintSource": "https://dbzexchange.com/products/141-saiyan-spear",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "142",
+    "id": "super-17-142-saiyan-squeeze",
+    "name": "Saiyan Squeeze",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24468-n-142",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24468_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-142-saiyan-squeeze.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-142-saiyan-squeeze.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-142-saiyan-squeeze.png",
+    "artSha256": "553bd6f379a449f6daef62fa863201588e65efa9b577a48f8543d7b06a3c9390",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-142-saiyan-squeeze-print-review.webp",
+        "before": "/assets/cards/super-17-142-saiyan-squeeze.webp?v=93ec75aafb44",
+        "after": "/assets/cards/super-17-142-saiyan-squeeze-print-review.webp?v=eb0ce0c7f489",
+        "sha256": "eb0ce0c7f4892fc081646213e3da3d14261b03b6d9fd4c508f31c795c0b10dc1",
+        "beforeSHA256": "93ec75aafb444bdf9a84a56297fe65b3dfa0415115d9108a3072032d86a9916c",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728549,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-142-saiyan-squeeze-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-142-saiyan-squeeze.webp?v=d5f7d812ca1d",
+        "after": "/assets/cards/downloads/super-17-142-saiyan-squeeze-print-review.webp?v=b8e08e07608c",
+        "sha256": "b8e08e07608c567da82d7483cc2cd2dc6c881e9fc1076967a7b97b005f5fe68d",
+        "beforeSHA256": "d5f7d812ca1da4c6eaa656efc8c03eea64650e99f68978aba69fd58642f6ff3a",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909350,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. POWER: The opposing MP loses 6 stages, to a minimum of 0.",
+    "secondPrintSource": "https://dbzexchange.com/products/142-saiyan-squeeze",
+    "secondPass": "framing adjusted"
+  },
+  {
+    "code": "143",
+    "id": "super-17-143-saiyan-vegetas-anger-release",
+    "name": "Saiyan Vegeta's Anger Release",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24469-n-143-vegeta",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24469_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-143-saiyan-vegetas-anger-release.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-143-saiyan-vegetas-anger-release.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-143-saiyan-vegetas-anger-release.png",
+    "artSha256": "25f5e00c400b7e4d59ab001b9082f4cec1693ab912029d5639543b18300082f4",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-143-saiyan-vegetas-anger-release-print-review.webp",
+        "before": "/assets/cards/super-17-143-saiyan-vegetas-anger-release.webp?v=b054995bb598",
+        "after": "/assets/cards/super-17-143-saiyan-vegetas-anger-release-print-review.webp?v=0a6dbcc1daf8",
+        "sha256": "0a6dbcc1daf86af27567c61d404c2ec3cf0e659016b84585a8c66aa60aae47eb",
+        "beforeSHA256": "b054995bb598ca41e55e3498172957ff6cae6af0adda1518df09c70fb54d5287",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728548,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-143-saiyan-vegetas-anger-release-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-143-saiyan-vegetas-anger-release.webp?v=ee7c0652767d",
+        "after": "/assets/cards/downloads/super-17-143-saiyan-vegetas-anger-release-print-review.webp?v=a2d48bdbfb4f",
+        "sha256": "a2d48bdbfb4f99bd1215ad1a47dc4facc26f963cd1fa3b6299d8129fa45c324d",
+        "beforeSHA256": "ee7c0652767d1d30fbb1f67fbdf4c8773b2252d1bf0ea0f764a0cd34cc05d231",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909341,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 0. Physical attack. DAMAGE: AT +5 stages. HIT: If you attacked during your previous Attack Phase this Combat, discard a Setup and an Ally in play.",
+    "secondPrintSource": "https://dbzexchange.com/products/143-saiyan-vegetas-anger-release",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "144",
+    "id": "super-17-144-saiyan-vegetas-combination-jab",
+    "name": "Saiyan Vegeta's Combination Jab",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24470-n-144",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24470_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-144-saiyan-vegetas-combination-jab.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-144-saiyan-vegetas-combination-jab.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-144-saiyan-vegetas-combination-jab.png",
+    "artSha256": "6807c51ddb2987cadc7004dbae5dafd4f551861180e579a540c5ec0f5a57eb10",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-144-saiyan-vegetas-combination-jab-print-review.webp",
+        "before": "/assets/cards/super-17-144-saiyan-vegetas-combination-jab.webp?v=84115729cf56",
+        "after": "/assets/cards/super-17-144-saiyan-vegetas-combination-jab-print-review.webp?v=9a5308dcd2d1",
+        "sha256": "9a5308dcd2d1770a2ec1d2c84f9b5045f863ae4fe3b96c612137168ce51641b3",
+        "beforeSHA256": "84115729cf561ff8ea985ba1bad8c551bcaa8fbce5a3d777a05f03b1a744a585",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728549,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-144-saiyan-vegetas-combination-jab-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-144-saiyan-vegetas-combination-jab.webp?v=cabdedd24a25",
+        "after": "/assets/cards/downloads/super-17-144-saiyan-vegetas-combination-jab-print-review.webp?v=3a337da997d5",
+        "sha256": "3a337da997d5d8587c0b772923faf37c23eb89ff380ec46c62629456e0ee99b7",
+        "beforeSHA256": "cabdedd24a25029007b796c6d766f9a55eeb57f835ced2afe3f15c8eda36e45c",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909346,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Saiyan Heritage only. Endurance 2. Physical attack. DAMAGE: AT +5 stages. If your opponent has not used a card during any of their Attack Phases this Combat, double the base damage of your next physical attack this Combat.",
+    "secondPrintSource": "https://dbzexchange.com/products/144-saiyan-vegetas-combination-jab",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "145",
+    "id": "super-17-145-saiyan-vegetas-spinning-strike",
+    "name": "Saiyan Vegeta's Spinning Strike",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24471-n-145",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24471_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-145-saiyan-vegetas-spinning-strike.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-145-saiyan-vegetas-spinning-strike.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-145-saiyan-vegetas-spinning-strike.png",
+    "artSha256": "1fafb9979085c0aa8c627a3157189c5a5df8729e0233ac3518f6f41523bf1aff",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-145-saiyan-vegetas-spinning-strike-print-review.webp",
+        "before": "/assets/cards/super-17-145-saiyan-vegetas-spinning-strike.webp?v=a54ee52f12e9",
+        "after": "/assets/cards/super-17-145-saiyan-vegetas-spinning-strike-print-review.webp?v=5219ebd20790",
+        "sha256": "5219ebd207905f29f8b36aa78b70558c84874d606364fa5ee5602d2d62ed4443",
+        "beforeSHA256": "a54ee52f12e9d4d2f59d3b78f6f4245b4c34321eb490f8b50fb71c9281d851ae",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728550,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-145-saiyan-vegetas-spinning-strike-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-145-saiyan-vegetas-spinning-strike.webp?v=9ab3ccaea40d",
+        "after": "/assets/cards/downloads/super-17-145-saiyan-vegetas-spinning-strike-print-review.webp?v=6710d49a073f",
+        "sha256": "6710d49a073f38842db3454fb6abe701a7dc4e3f22ebfe5f21507be4c2ab3309",
+        "beforeSHA256": "9ab3ccaea40dda1ab3902a90c7fbaa7c2834b094c921fadf5f36e74b050213e1",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909365,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT ×2 stages. Raise your MP to their highest stage. HIT: If your MP is level 3 or higher, all opposing cards with Endurance have -2 Endurance for the rest of Combat.",
+    "secondPrintSource": "https://dbzexchange.com/products/145-saiyan-vegetas-spinning-strike",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "146",
+    "id": "super-17-146-super-android-17-the-completed",
+    "name": "Super Android 17, the Completed",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24472-n-146-super-c-17",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24472_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-146-super-android-17-the-completed.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-146-super-android-17-the-completed.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-146-super-android-17-the-completed.png",
+    "artSha256": "e83fd8e454ee7f2958eb300345a60df0cdf951ffba0dd8a4ef2676113001df62",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-146-super-android-17-the-completed-print-review.webp",
+        "before": "/assets/cards/super-17-146-super-android-17-the-completed.webp?v=59f2562f635f",
+        "after": "/assets/cards/super-17-146-super-android-17-the-completed-print-review.webp?v=6d03ae683f2a",
+        "sha256": "6d03ae683f2add82427a9d7a4887688ce58d7c1bd68062115b6ae6d32faa96b6",
+        "beforeSHA256": "59f2562f635fda65ab2083e8d7e5d6f38bfa1646f050c88e5aee33cb67dea44e",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579562,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-146-super-android-17-the-completed-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-146-super-android-17-the-completed.webp?v=509fe3586aa2",
+        "after": "/assets/cards/downloads/super-17-146-super-android-17-the-completed-print-review.webp?v=28f3a4573304",
+        "sha256": "28f3a4573304a7b8c1a1f3a8f16e8cc6b9503078cd759cde02c1d2551924b84f",
+        "beforeSHA256": "509fe3586aa254a5aa2f7c11df52acf9a0a0bbb935e7b1354a84906c11c69638",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306060,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Super Android 17 is a separate Personality from Android 17. If this is your MP, you may use its lower-level Powers and Constant Powers. Your energy attacks deal +1 life card for each card in your hand.",
+    "stageReview": {
+      "level": 4,
+      "pur": 6,
+      "stages": [
+        13416000,
+        13249000,
+        13082000,
+        12915000,
+        12748000,
+        12581000,
+        12414000,
+        12247000,
+        12080000,
+        11913000,
+        11746000,
+        11579000,
+        11412000,
+        11245000,
+        11078000,
+        10911000,
+        0
+      ]
+    },
+    "secondPrintSource": "https://dbzexchange.com/products/146-super-android-17-the-completed-lv4",
+    "secondPass": "reviewed as drawn"
+  },
+  {
+    "code": "147",
+    "id": "super-17-147-super-android-17s-absorption",
+    "name": "Super Android 17's Absorption",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24473-n-147-super-c-17",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24473_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-147-super-android-17s-absorption.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-147-super-android-17s-absorption.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-147-super-android-17s-absorption.png",
+    "artSha256": "620e291d30f3a78e524d13009a3acacb6d41b2fad9ec25c8386b0e8f849488be",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-147-super-android-17s-absorption-print-review.webp",
+        "before": "/assets/cards/super-17-147-super-android-17s-absorption.webp?v=90559c0d8a6b",
+        "after": "/assets/cards/super-17-147-super-android-17s-absorption-print-review.webp?v=a51777b71100",
+        "sha256": "a51777b7110044ff4bc026561bb0b4f8157e3dd2c811afbea7970f8a90219ca6",
+        "beforeSHA256": "90559c0d8a6bdf289897394e125ae1d6f4dfaa3c203aa855284606aef81b2ca8",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728909,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-147-super-android-17s-absorption-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-147-super-android-17s-absorption.webp?v=44b564f0ce27",
+        "after": "/assets/cards/downloads/super-17-147-super-android-17s-absorption-print-review.webp?v=425bb8419ba4",
+        "sha256": "425bb8419ba4368e2c34549e563192a12aaf6f3b2b5238eab4dbe52c5e6c4e1e",
+        "beforeSHA256": "44b564f0ce274c6b84e2d4a16cb06940609a9182d419967b9d81a782207308fb",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910743,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Limit 1 per deck unless Super Android 17 is your MP. Endurance 0. Starburst. Stops an energy attack. Remain 100. While this card is in play, double the base damage of attacks performed against you.",
+    "secondPrintSource": "https://dbzexchange.com/products/147-super-android-17s-absorption",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "148",
+    "id": "super-17-148-super-android-17s-aerial-defense",
+    "name": "Super Android 17's Aerial Defense",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24474-n-148-super-c-17",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24474_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-148-super-android-17s-aerial-defense.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-148-super-android-17s-aerial-defense.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-148-super-android-17s-aerial-defense.png",
+    "artSha256": "64c78f21880a9dc993b4a2c8cd95b6746d40301ecc0f21fc20a4a5f07a40c2af",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-148-super-android-17s-aerial-defense-print-review.webp",
+        "before": "/assets/cards/super-17-148-super-android-17s-aerial-defense.webp?v=2be3a3fd99b2",
+        "after": "/assets/cards/super-17-148-super-android-17s-aerial-defense-print-review.webp?v=9cc8aa35e87a",
+        "sha256": "9cc8aa35e87a2f6d5c6c937f6fab1d93526c79143123244b450428c8640668c6",
+        "beforeSHA256": "2be3a3fd99b2f13c3e5925ad893604d04c2ddb74995d397f29a8925856bb916a",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728953,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-148-super-android-17s-aerial-defense-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-148-super-android-17s-aerial-defense.webp?v=5b6567d49751",
+        "after": "/assets/cards/downloads/super-17-148-super-android-17s-aerial-defense-print-review.webp?v=f47dcbd1a2f8",
+        "sha256": "f47dcbd1a2f8debed2f8f5d16549d95e3d1d5a1973050508f48b139ac6bf14bc",
+        "beforeSHA256": "5b6567d49751c21d7a19fe592f8c7c9ce1de347488d03130457a4a72ee176c90",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910926,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 2. Starburst. Stops an energy attack. Your next attack this Combat deals +6 life cards. Gain 3 stages.",
+    "secondPrintSource": "https://dbzexchange.com/products/148-super-android-17s-aerial-defense",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "149",
+    "id": "super-17-149-super-android-17s-bear-crash",
+    "name": "Super Android 17's Bear Crash",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24475-n-149",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24475_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-149-super-android-17s-bear-crash.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-149-super-android-17s-bear-crash.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-149-super-android-17s-bear-crash.png",
+    "artSha256": "2a1c75564fbe93e3e5b8c4fb34e30fff80f6920fd992c1cb776a9a12c319f9fb",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-149-super-android-17s-bear-crash-print-review.webp",
+        "before": "/assets/cards/super-17-149-super-android-17s-bear-crash.webp?v=d7bbc6b9ac1c",
+        "after": "/assets/cards/super-17-149-super-android-17s-bear-crash-print-review.webp?v=425d8f9707a6",
+        "sha256": "425d8f9707a658c9fd65a3328c78f65a6219b488c158e2d56618bc893553322c",
+        "beforeSHA256": "d7bbc6b9ac1cc23ff59171c3a350ab4de416e90e24963cea327047130bffed33",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647455,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-149-super-android-17s-bear-crash-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-149-super-android-17s-bear-crash.webp?v=41e80c81701d",
+        "after": "/assets/cards/downloads/super-17-149-super-android-17s-bear-crash-print-review.webp?v=5e2e6d3bd146",
+        "sha256": "5e2e6d3bd146069ec575167b2a4d7c3b8b578aad9db989bb6f429834af42fbd6",
+        "beforeSHA256": "41e80c81701d9aaa0e0287c9b2f9fec8d48cd31c694dfa1aa0a6d31704fec61e",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2582323,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. Stop the next energy attack your opponent performs this Combat.",
+    "backerReview": {
+      "pur": 1,
+      "stages": [
+        5400000,
+        5300000,
+        5200000,
+        5100000,
+        5000000,
+        4900000
+      ]
+    },
+    "secondPrintSource": "https://dbzexchange.com/products/149-super-android-17s-bear-crash",
+    "secondPass": "illustration revised"
+  },
+  {
+    "code": "150",
+    "id": "super-17-150-zarbons-devastation",
+    "name": "Zarbon's Devastation",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24476-n-150",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24476_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-150-zarbons-devastation.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-130-150-print-review/native/masters/super-17-150-zarbons-devastation.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-130-150-print-review/native/art/super-17-150-zarbons-devastation.png",
+    "artSha256": "5cf332b816a49083ee619531925f915e924ee1efa198e3822474cdbfae6d63e2",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-150-zarbons-devastation-print-review.webp",
+        "before": "/assets/cards/super-17-150-zarbons-devastation.webp?v=222da7c630e4",
+        "after": "/assets/cards/super-17-150-zarbons-devastation-print-review.webp?v=865f800d68a1",
+        "sha256": "865f800d68a14474cc30399069894a70500c830e42562dd17b538f395446e8df",
+        "beforeSHA256": "222da7c630e45d54a799466bac5f3c0022d7bc5866afc9b6c19364cd2d9d9855",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728964,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-150-zarbons-devastation-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-150-zarbons-devastation.webp?v=d74ed0c6288c",
+        "after": "/assets/cards/downloads/super-17-150-zarbons-devastation-print-review.webp?v=1745d6a87857",
+        "sha256": "1745d6a878572349aa4c81485607c56779f28aa44ff1aa59380c97810c835246",
+        "beforeSHA256": "d74ed0c6288c708020d7a30ab06979a29bc4a9da47a10625919c2923a17026e0",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910960,
+        "nativeAgreement": 1,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. If used by Zarbon or Dodoria, this attack is unstoppable and its damage cannot be prevented. HIT: Your opponent cannot use their Mastery for the rest of Combat.",
+    "secondPrintSource": "https://dbzexchange.com/products/150-zarbons-devastation",
+    "secondPass": "reviewed as drawn"
+  }
+]
