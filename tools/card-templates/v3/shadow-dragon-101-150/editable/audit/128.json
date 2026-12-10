@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-128-naturon-shenron-the-thief",
+  "number": "128",
+  "svg_sha256": "75ec8995579e7be02f0fee65533b60b3e7790ed865ad2c609f820dca51f32081",
+  "art_sha256": "0decf71bd74899740f89e39181248928b3ebfa6ac42d294ea6e6ef91021472f9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.84,
+  "rules": [
+    {
+      "text": "When your MP Naturon advances to this level, you may",
+      "baseline": 1049.3,
+      "width": 869.0789099999998,
+      "icon_inline": true
+    },
+    {
+      "text": "attach a non-Fusion Villain Ally from your Sensei Deck",
+      "baseline": 1108.3,
+      "width": 805.9128,
+      "icon_inline": false
+    },
+    {
+      "text": "to him. Naturon may use his attached Allies' powers and",
+      "baseline": 1167.3,
+      "width": 836.0007599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "constant powers as his own. After taking life cards of",
+      "baseline": 1226.3,
+      "width": 799.8622799999998,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from an attack, you may have your MP lose 1 level.",
+      "baseline": 1285.3,
+      "width": 876.3375599999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      95.2378,
+      1024.05,
+      35.1146,
+      16.2068
+    ],
+    "capital_visible_bounds": [
+      151.16,
+      1017.74,
+      26.6827,
+      28.812
+    ],
+    "new_visible_bounds": [
+      95.2378,
+      1024.05,
+      35.1146,
+      16.2068
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.007399999999961437,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4d2a964dbe4de2d50eebaf63da4a35ee1e7a9b7439a363cdc7d9d55410ce2232",
+      "sha256": "a79e6ce0d6744b7dd3aa78036b936c1f6031ebb762f2a96aee853db3ea5abc1a",
+      "bytes": 1602462,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fa0b372a1df6fc93ab82a48827362c180957075a5325b190acc1c90368a9af5d",
+      "sha256": "c761a85eac05f7e4f792567dd5cf92d170f9496b47591d371007d035e486e813",
+      "bytes": 5305712,
+      "native_png_pixel_match": true
+    }
+  }
+}

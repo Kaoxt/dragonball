@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-143-red-claw-clasp",
+  "number": "143",
+  "svg_sha256": "ef0838bb66a0eb420c77e36d6300b8b10b63090c5230f4251a9ad0dbec59e5bc",
+  "art_sha256": "dfd131e6df9abe7a7e943431b568e3908f450a6083e5aa4301df5460ec54921a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 605.3179473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. Search your opponent's",
+      "baseline": 1108.3,
+      "width": 713.8320000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for all copies of the attack",
+      "baseline": 1167.3,
+      "width": 645.0360000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "you stopped and banish them.",
+      "baseline": 1226.3,
+      "width": 532.1400000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      651.005,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      701.696,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      651.005,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8f4e09aa81017fb18c761e5aa7beb857e1a1e326c7f6b04670da7010e145fa2d",
+      "sha256": "d6f2c261b3d3ea5d8ebf52a83c30b0d2eec40c3c642c176133254b9d72556c68",
+      "bytes": 1473972,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "82555f908c07d2a549e503cfc95c7ddc3c89382cb64fa563ed0e813c2d86c036",
+      "sha256": "6de02148a784d49d10df3d2948e8f71bf2e0239ef7d30cc6261168524612b551",
+      "bytes": 4537802,
+      "native_png_pixel_match": true
+    }
+  }
+}

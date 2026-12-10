@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-150-red-sneaky-salvo",
+  "number": "150",
+  "svg_sha256": "16a069713d14a52b8957176ba5adb9df42157b86acf50c26d6354700879ae639",
+  "art_sha256": "9b27b83bcb8520dbbbb65e896d0c2f6beb8c5c607d2496a24c82dd4cdb5368d9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Ability. Masked.",
+      "baseline": 1108.3,
+      "width": 677.229,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, when you use",
+      "baseline": 1167.3,
+      "width": 660.912,
+      "icon_inline": false
+    },
+    {
+      "text": "an attack that can Train a card, that",
+      "baseline": 1226.3,
+      "width": 643.713,
+      "icon_inline": false
+    },
+    {
+      "text": "attack is Focused and deals +3 life cards.",
+      "baseline": 1285.3,
+      "width": 736.519,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "32e3c9fb66af47f9eaf4d4c3d72f6c429ce7e3e2a7f69f7c506ee7d22ad887c3",
+      "sha256": "695b8832ab97626785bad564fe25e1d3d16f6ad9bd6d79c65229213659d19f66",
+      "bytes": 1569356,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "85f675ab630e4f965f55ceecc6c91b6488e081bff39c40b4f09d6726db5caf21",
+      "sha256": "0ef071a4b9c1e422735c80c6d2294bdfbc151361795b3c09f57b2b279c4188c3",
+      "bytes": 5065332,
+      "native_png_pixel_match": true
+    }
+  }
+}

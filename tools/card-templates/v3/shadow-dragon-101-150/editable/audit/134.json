@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-134-orange-flanked-jabs",
+  "number": "134",
+  "svg_sha256": "fb2647d8e511634877ce6c6e6f0bdbeb3276be7bffec4afcd9b101b87b6b57d3",
+  "art_sha256": "a27bad86e3a335dc3f1cc30a29ecf74530b392aef066398d13cb1e12757d6cb0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Focused.",
+      "baseline": 1108.3,
+      "width": 576.2890000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Search your Life Deck for 2 Allies",
+      "baseline": 1167.3,
+      "width": 669.4870000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and play them at 7 stages above 0.",
+      "baseline": 1226.3,
+      "width": 616.224,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f319ed4e7f8611f1e0914afe87b114df24c2854035c01f788d6f1223161bf65d",
+      "sha256": "22adf49ebe8c78750087f5180ec589935b04e9d34e356bab5a66528cb5a2a38f",
+      "bytes": 1614238,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "acd3906e303517bd334a6834fe7c57cdb5ea028fe7da11b23a7da08c368d1ab4",
+      "sha256": "747e0ad072f1f222f687ae4eb1446ba144ffd6720b118b69e5f40b091261b20e",
+      "bytes": 5351414,
+      "native_png_pixel_match": true
+    }
+  }
+}

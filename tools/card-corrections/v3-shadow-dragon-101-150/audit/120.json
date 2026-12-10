@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-120-goten",
+  "number": "120",
+  "svg_sha256": "60b990770761765e98e3a7b2980eb39aa32af885a8d388a5c4b33c809ca1eed4",
+  "art_sha256": "f0d639b45a056dc3835ede01fed7931a47f35911bdfecd0903994ba3cadb6129",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "This attack deals +2 stages for each Setup or Drill",
+      "baseline": 1108.3,
+      "width": 884.9889999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "you have in play. If you have Valese in play, it also",
+      "baseline": 1167.3,
+      "width": 889.154,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +2 stages for each Ally you have in play.",
+      "baseline": 1226.3,
+      "width": 818.496,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1288466d7aed54f3c095b0eb7d3342d5c05bebd46f20a84612530d26dbd878a7",
+      "sha256": "76aed8964133fa5095646eab46de3639b1849a5c49cc673a282a9377c19b24ad",
+      "bytes": 1563924,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b6d40905472858de0830c343948fdc06cf8fd00d0e361f52f500560f71459245",
+      "sha256": "93e4384cc112620f955d2bd8fdc16c0e4236d531cf93c9e7acf7bc6094dbd8f3",
+      "bytes": 5093010,
+      "native_png_pixel_match": true
+    }
+  }
+}

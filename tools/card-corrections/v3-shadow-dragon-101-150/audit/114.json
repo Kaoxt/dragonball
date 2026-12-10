@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-114-eis-shenrons-freeze-ray",
+  "number": "114",
+  "svg_sha256": "7db7a6b326f67df608d93170cb0633259fcbfd9c3f335978b1f64be22821b528",
+  "art_sha256": "131067cf0512379073145cf1d9037dc71d34da70da9e4d0daca7737933536c17",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. HIT: If Eis Shenron",
+      "baseline": 1108.3,
+      "width": 723.8770000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "used this attack, your opponent cannot",
+      "baseline": 1167.3,
+      "width": 696.8290000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "use Setups for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 607.6000000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "033501d43f020b9639e770bc2c7a45504845ed74ac526ab3b2ff0d97985a7573",
+      "sha256": "62672eafd74acae48ce6ae7721ddc39fe6ef3c2bd60901ec6ce2b27780f5ad34",
+      "bytes": 1365842,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b7c2d70b7d436e9cad4a5ad4b46973ccb3cea56abe784dcea3d874a3465dd9bc",
+      "sha256": "7b3946a3f34a2eb59695cffcf67091e2c0dac0635f5352fc97e033148c23a4f2",
+      "bytes": 4647052,
+      "native_png_pixel_match": true
+    }
+  }
+}

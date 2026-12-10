@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-106-blue-prepped-wish",
+  "number": "106",
+  "svg_sha256": "e697f95584f96f2856471e5fc4e7a5ac863c2f07d90e8d209f8e860d3c4a51d5",
+  "art_sha256": "edb982012650a153d9d47fc97277a0102450df561fff5dda2ac21102cce1b755",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Search your",
+      "baseline": 1049.3,
+      "width": 595.301,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck for a card",
+      "baseline": 1108.3,
+      "width": 554.4840000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "other than \u201cHuh???\u201d and banish it.",
+      "baseline": 1167.3,
+      "width": 609.903,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "467075675997cff98ede5e15e98dbce8835af35e4861f573efc12107496c0744",
+      "sha256": "33952ed3608b23754bcd171584442e71b900fdf3688f4ba3ad6bc36f0f41b375",
+      "bytes": 1384210,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "026b07035d471f0f0fe94bb55cf5314a62f45f6e2a7d6395c64f9bc0cea191b5",
+      "sha256": "0d1a42233e092c6653220be8a294cde13ee90900d2c370b7607f92d1b740a0af",
+      "bytes": 4786256,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-112-cracked-dragon-ball-3",
+  "number": "112",
+  "svg_sha256": "99efec4c99b0af36addc99a224bac9a08b7804631fb54d2b275c7d7a8642df45",
+  "art_sha256": "928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Draw 3 cards. While you control this",
+      "baseline": 1049.3,
+      "width": 639.4010000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball, your opponent's Setups",
+      "baseline": 1108.3,
+      "width": 637.8820000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "cost 2 additional stages to use.",
+      "baseline": 1167.3,
+      "width": 554.435,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bd9ab19c282afd2fcfc945484e5fe4ce5d9df5fa32bcd65f307be74f1caa21ff",
+      "sha256": "16419d3e15df3afe85a53d58ac659a4d0a03d332ee8abadea0ed4cefe866e4ab",
+      "bytes": 1800970,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1a2151621e84639ff64bdc20c08e188862d37c34ee4d6d295d8296eee6b0b6cb",
+      "sha256": "b9cb7bb8fad87cc7fcf634084ff760449cd0c2624a74f46ff7687ed8168073e3",
+      "bytes": 5170108,
+      "native_png_pixel_match": true
+    }
+  }
+}

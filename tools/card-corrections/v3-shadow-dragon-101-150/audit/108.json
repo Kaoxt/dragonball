@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-108-blue-sewer-tactics",
+  "number": "108",
+  "svg_sha256": "74472296c18ad9b7eb4d9bc3d6c19029023cdb2672d73712c972addb3e63fd3c",
+  "art_sha256": "c8ce33c6e6cc3df80978b1c68f189eb186b55f4b0cac2681a6457e886d2c8cf5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.84,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 722.4438106568417,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Masked. HIT: For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 869.7931199999998,
+      "icon_inline": false
+    },
+    {
+      "text": "your energy attacks cost 2 fewer stages, deal +3 life cards",
+      "baseline": 1167.3,
+      "width": 877.4488799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and go to the bottom of your Life Deck after use.",
+      "baseline": 1226.3,
+      "width": 723.4693199999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Attacks that are banished after use are still banished.",
+      "baseline": 1285.3,
+      "width": 804.2252399999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      373.21,
+      1017.74,
+      33.9689,
+      28.812
+    ],
+    "capital_visible_bounds": [
+      419.069,
+      1017.74,
+      15.1057,
+      28.812
+    ],
+    "new_visible_bounds": [
+      373.21,
+      1017.74,
+      33.9689,
+      28.812
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b34334ab5cc764ebc9c19ac91480d0c4acb20cbd90d66ab313dc78575e911c87",
+      "sha256": "54db21d03ace4505a02d364f55807323c4f20d6553200e8e1055697577a96be1",
+      "bytes": 1536448,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f4350208143f7d0c6601a708a55d0f753e05df1d0a1273ea405b4ccf8f568246",
+      "sha256": "a38bd3363a760bb6da5b5c284933597a843cfa86cc5f7c17d68ae2ac1492b1fd",
+      "bytes": 5087134,
+      "native_png_pixel_match": true
+    }
+  }
+}

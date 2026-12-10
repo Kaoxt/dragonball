@@ -173,7 +173,7 @@ export function gainStages(g, job, seat, n, {
   return after - before;
 }
 
-function levelUp(g, job, seat, {
+export function levelUp(g, job, seat, {
   anger = false,
   gt = false
 } = {}) {

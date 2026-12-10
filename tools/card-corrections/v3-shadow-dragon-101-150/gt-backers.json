@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "set": "shadow-dragon-saga",
+  "backers": [
+    {
+      "id": "shadow-dragon-101-blue-ball-fetch",
+      "number": "101",
+      "name": "Blue Ball Fetch",
+      "characters": [],
+      "style_restriction": "Blue",
+      "pur": 2,
+      "stages": [
+        3000000,
+        2600000,
+        2200000,
+        1800000,
+        1400000,
+        1000000
+      ],
+      "power": "POWER: For each Dragon Ball you control, put 2 cards from your discard pile on the bottom of your Life Deck.",
+      "native_path": "native/backers/shadow-dragon-101-blue-ball-fetch.json",
+      "native_sha256": "9dd0c9bc6715a393620b96ecec977835dfdb856e3de0f97c9e1754c0a807b281"
+    },
+    {
+      "id": "shadow-dragon-114-eis-shenrons-freeze-ray",
+      "number": "114",
+      "name": "Eis Shenron's Freeze Ray",
+      "characters": [
+        "Eis Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 3,
+      "stages": [
+        9000000,
+        8900000,
+        8800000,
+        8700000,
+        8600000,
+        8500000
+      ],
+      "power": "Energy attack costing 3 stages. DAMAGE: 12 life cards. HIT: If Eis Shenron used this attack, your opponent cannot use Setups for the rest of Combat.",
+      "native_path": "native/backers/shadow-dragon-114-eis-shenrons-freeze-ray.json",
+      "native_sha256": "c2d253eaa35dd8057270828aa29e7bbdcdd7ccabeb6af8697c55d4895366a0d2"
+    },
+    {
+      "id": "shadow-dragon-135-orange-focal-point",
+      "number": "135",
+      "name": "Orange Focal Point",
+      "characters": [],
+      "style_restriction": "Orange",
+      "pur": 4,
+      "stages": [
+        11000000,
+        10200000,
+        9400000,
+        8600000,
+        7800000,
+        7000000
+      ],
+      "power": "Energy attack costing 3 stages. DAMAGE: 9 life cards. Empower 5. Focused.",
+      "native_path": "native/backers/shadow-dragon-135-orange-focal-point.json",
+      "native_sha256": "892407e5c73ff928705204f568e2c94a8bfc3bd12cdd89bc8e96e68f8baa3f8f"
+    },
+    {
+      "id": "shadow-dragon-144-red-cooking-drill",
+      "number": "144",
+      "name": "Red Cooking Drill",
+      "characters": [],
+      "style_restriction": "Red",
+      "pur": 1,
+      "stages": [
+        1000000,
+        950000,
+        900000,
+        850000,
+        800000,
+        750000
+      ],
+      "power": "At the beginning of your first Attack Phase in Combat, Train an Ability. Your MP gains +3 PUR.",
+      "native_path": "native/backers/shadow-dragon-144-red-cooking-drill.json",
+      "native_sha256": "f5bd89d1f092cec188d021a2effee9a93f04e65c42b29944fb28c5b4df4b3852"
+    },
+    {
+      "id": "shadow-dragon-146-red-hasty-reaction",
+      "number": "146",
+      "name": "Red Hasty Reaction",
+      "characters": [],
+      "style_restriction": "Red",
+      "pur": 3,
+      "stages": [
+        3000000,
+        2800000,
+        2600000,
+        2400000,
+        2200000,
+        2000000
+      ],
+      "power": "Starburst. Stops an energy attack. Gain 3 stages. Train an Ability.",
+      "native_path": "native/backers/shadow-dragon-146-red-hasty-reaction.json",
+      "native_sha256": "76109c4fa83444f19722844220d3eff4d2a6f05c935d587561464341b3b2cf84"
+    }
+  ]
+}

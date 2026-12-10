@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-119-goku-the-ss4-battler",
+  "number": "119",
+  "svg_sha256": "400cd90a5d2fa4c4a09e141dd171a9ffb2772094e1e6e145e47fe437bf955361",
+  "art_sha256": "edb28d05c6d1db2e8e2cee036b24d5ec136648598a409ca6c1fd376fa0c345da",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 15 life cards. For the rest of",
+      "baseline": 1108.3,
+      "width": 651.7489999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, whenever a card is discarded",
+      "baseline": 1167.3,
+      "width": 680.1690000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your hand, stop any attack during",
+      "baseline": 1226.3,
+      "width": 693.84,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's next Attack Phase.",
+      "baseline": 1285.3,
+      "width": 629.8460000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a3245a0120dffd6a0131b7de3c9640e65de958bff91947caae3a7600f93307b0",
+      "sha256": "06c17183c8d6d77e25359bbf1e121dc4f1aec94b600033f4c99bd40d8f599267",
+      "bytes": 1465696,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "79dbc1ee87a3c8576b8f042a60f676c2747201a3ed979a866e5b20c703135ea9",
+      "sha256": "aa9496be7a72a9d32af79fdca04f4cb2d94438bb20745346dd851bf485aff43d",
+      "bytes": 4846156,
+      "native_png_pixel_match": true
+    }
+  }
+}

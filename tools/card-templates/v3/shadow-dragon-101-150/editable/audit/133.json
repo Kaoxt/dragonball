@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-133-orange-fist-catch",
+  "number": "133",
+  "svg_sha256": "32d9f328dfe10deed39f1275bb65ab4f3f132c1ea0ff18f4f065aed7de9285ff",
+  "art_sha256": "3da24a9a18edf040be7f32df2f6697e208c3ba3398ce2b301f32c1b21f897dc1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst.",
+      "baseline": 1049.3,
+      "width": 420.76300000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "Stops a physical attack. Remain 1.",
+      "baseline": 1108.3,
+      "width": 652.166947368421,
+      "icon_inline": true
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      204.201,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      254.892,
+      1073.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      204.201,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4dbceee9e9c35f423e4b476928d63fbe47c86fe482854e5ba9690d92edc5747f",
+      "sha256": "58562fe2fe33b45e351513a9e554212cd5402b81437be05903384e8b20dbf999",
+      "bytes": 1395588,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "77d448a9b5a264851532dfe7781dc4b8d24038f55de32e85d9e73aea6a73161e",
+      "sha256": "3d3bfde77fb23faa7b984dc0ce7c30b14022c886df70a9258353e2517df12e41",
+      "bytes": 4837790,
+      "native_png_pixel_match": true
+    }
+  }
+}

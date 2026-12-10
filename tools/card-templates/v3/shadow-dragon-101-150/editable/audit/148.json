@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-148-red-kamehameha-crash",
+  "number": "148",
+  "svg_sha256": "9aa5d1cb698fd99a5918540a41ea658fb55564ce858e734c3099c0bf7e6eb60f",
+  "art_sha256": "69ced4b077ad0b889d07da9e1aaf7fea5d87324001cfd48de9a4b774c252046a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.8471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 14 life cards. Train an Ability.",
+      "baseline": 1108.3,
+      "width": 680.61,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: You may discard up to X Drills in play.",
+      "baseline": 1167.3,
+      "width": 747.3480000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "X is the number of cards under your Mastery.",
+      "baseline": 1226.3,
+      "width": 798.3570000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.138,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bdf504ff452020bd7f7d6b6c6bb649f096733c548f620ea89cb4c9acf0152881",
+      "sha256": "d3cd810148d4ec365d0fc2a7c0b7e16d38902203882a593b49b40ef82e087660",
+      "bytes": 1498140,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "56c508a4e135a5c4614f985bea23581e6f4571803c994b0dfb03fe627482b409",
+      "sha256": "b16d3d645a9541c9ffd7f2db28f5f803d8af379e2fd87b71bcc4b1b286ce15ef",
+      "bytes": 4854016,
+      "native_png_pixel_match": true
+    }
+  }
+}

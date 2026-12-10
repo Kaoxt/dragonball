@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-117-gohan-super-saiyan",
+  "number": "117",
+  "svg_sha256": "417304f73ca66bff2b6ce8538708cd901dab729fe4c879e3f567e7d1269c8224",
+  "art_sha256": "9cd6a2ea549a2c871e7048de746b8d037bd959ae317b7509236420c5c635e78f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 0 stages.",
+      "baseline": 1049.3,
+      "width": 614.2731555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. This attack",
+      "baseline": 1108.3,
+      "width": 600.4460000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +1 life card for each card",
+      "baseline": 1167.3,
+      "width": 546.6930000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "in your opponent's discard pile.",
+      "baseline": 1226.3,
+      "width": 555.9050000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.147,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      277.743,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.147,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "38deeb255e886d78e90110c2d2a2b10423721e48c5e8459ca12f3740589adb1d",
+      "sha256": "8117dd2271e1fd3d9df3c21862c561ea3afacc2b029f42e18bb49b7c6922e0c9",
+      "bytes": 1361386,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dc10e9bfff1b0aa1be634cf3b54f4af1a3eae393d04e1630a247634c7e708249",
+      "sha256": "8fefdde6310e0906a4481b67712b21095927cd4dde0a4bf80945906c0c0c22f1",
+      "bytes": 4594396,
+      "native_png_pixel_match": true
+    }
+  }
+}

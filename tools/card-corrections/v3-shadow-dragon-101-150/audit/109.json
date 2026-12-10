@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-109-blue-speedy-escape",
+  "number": "109",
+  "svg_sha256": "e02ae5f893031f9b3b7d8530f4c359efd9f09d7b91394f624309db4a7ff37498",
+  "art_sha256": "4554f94d95d04103683014b429f278f7e96f7df5ea445012efe305a71c97a5e6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 642.635,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, prevent 8 stages and 8 life cards",
+      "baseline": 1108.3,
+      "width": 738.4789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from your opponent's attacks.",
+      "baseline": 1167.3,
+      "width": 733.971,
+      "icon_inline": false
+    },
+    {
+      "text": "Augment a Blue Prepped card. Banish after use.",
+      "baseline": 1226.3,
+      "width": 845.4950000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "700dd8e1d71ad7af2ad183dde983fd64b222c66aa11a3d69dfafaf1cdd200303",
+      "sha256": "b622d18009c296785217630c5ae989fad666cbd844ccfb36d270b8b6425d8fea",
+      "bytes": 1514536,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "54aaa075474acd60953d2c5432822c4a2fddeb982eea39b63a7251ca3ee60386",
+      "sha256": "2001acf5a4b6db3f27eef104392b252bf6b68e7d2dc618ab461cfa2756e04a9b",
+      "bytes": 4896500,
+      "native_png_pixel_match": true
+    }
+  }
+}

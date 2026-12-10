@@ -1,7 +1,7 @@
 import {catalog} from './cards/catalog.js';
 import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js';
 import {compileCard} from './card-rules.js';
-import {validateCardUse, validateCardPlacement, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261209-availability';
+import {validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261209-availability';
 import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261209-availability';
 import {sameDragonBall} from './attack-damage.js';
 const byId = new Map(catalog.map(c => [c.id,c]));
@@ -16,11 +16,15 @@ export function availableCards(game, seat) {
   const actor = (game.combatActor ?? game.turn) === seat;
   const canPay = (card,zone,attack) => {
     const controller = zone === 'allies' ? card : controlledPersonality(game,seat);
-    const stages = controller === player.personalities[player.level-1] ? player.stages : controller?.stages || 0;
+    const isMP = controller === player.personalities[player.level-1];
+    const surcharge = setupUseCost(game,seat,card,zone);
+    const stages = (isMP ? player.stages : controller?.stages || 0) - surcharge;
+    if (stages < 0) return false;
+    const mpStages = isMP ? stages : player.stages;
     if (attack && stages < attackStageCost(game,seat,card,controller,attack.type === 'energy',true)) return false;
     for (const op of compileCard(card).immediate) {
       if (op.optional) continue;
-      if (op.op === 'stages' && op.cost && op.target === 'mp' && player.stages < -op.amount) return false;
+      if (op.op === 'stages' && op.cost && op.target === 'mp' && mpStages < -op.amount) return false;
       if (op.op === 'fixedLifeCost' && player.zones.deck.length <= op.amount) return false;
     }
     return true;

@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-141-rage-shenron-puppeteer",
+  "number": "141",
+  "svg_sha256": "5e99fe0442cabc9ead8d3bb9749e00ad20309c78d532f0149e233a5b55d0f0a4",
+  "art_sha256": "b30e55d1e032c90d8c8fd72881badb91c24d4a65873d42105a2a509fd4d4eeb3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Your opponent banishes the top",
+      "baseline": 1049.3,
+      "width": 711.382,
+      "icon_inline": false
+    },
+    {
+      "text": "3 cards of their Life Deck. For the rest of",
+      "baseline": 1108.3,
+      "width": 721.035,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, prevent 3 stages and 3 life cards",
+      "baseline": 1167.3,
+      "width": 738.087,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from your opponent's attacks.",
+      "baseline": 1226.3,
+      "width": 733.971,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8cf47291942f55e323236c4b4a2a6607ad38cb834750bf64c8ac6a253647d8de",
+      "sha256": "0f8d4352032cd9535d9a0b531c331876e7e44f6b4eab6e675ca208bd9e571df6",
+      "bytes": 1412884,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5a67f0ac2c79e3aa70a755b14cfe61621c9f33d556c684e918729eb19660c40b",
+      "sha256": "944f08d5b12e0932517b823bf62828d7e8e319ff8de2132a6587736bf1af9b1b",
+      "bytes": 4772642,
+      "native_png_pixel_match": true
+    }
+  }
+}

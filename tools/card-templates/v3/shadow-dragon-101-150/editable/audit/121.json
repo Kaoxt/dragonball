@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-121-haze-shenron-polluted",
+  "number": "121",
+  "svg_sha256": "4560286d3001c233f29668b430864b5a2ec58a1b163536e9e572bd91425e9d5f",
+  "art_sha256": "597933ec70be178acbcf1490c9ea7389ed0a631f2e2782eb850c5ebccd7bd0cb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Cards in your Life Deck with Endurance",
+      "baseline": 1049.3,
+      "width": 761.4427500000002,
+      "icon_inline": true
+    },
+    {
+      "text": "gain +1 Endurance. Reduce your opponent's MP's",
+      "baseline": 1108.3,
+      "width": 854.805,
+      "icon_inline": false
+    },
+    {
+      "text": "power rating by 3,000,000, to a minimum of 0.",
+      "baseline": 1167.3,
+      "width": 815.262,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "C",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      149.44,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      216.7,
+      1014.61,
+      19.551,
+      35.084
+    ],
+    "new_visible_bounds": [
+      149.44,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8f522f703205d08142c3ea232a195ede3b70a6f240b16c40fc3f262bd1074af1",
+      "sha256": "e744eae5970600d9bf9d6b588f01d63bbe5c4a76bbb2be3a948741e5447ca080",
+      "bytes": 1570514,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "05b3297771807cf3dd52e144b3d937ee11cb38ec658d5e50672dd4dbec6b6467",
+      "sha256": "8ea8c42e5fdb54f92e93de2928bfdfcd22a277d65f3ed0a59b51c6b68b19fa90",
+      "bytes": 5204388,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-149-red-laughing",
+  "number": "149",
+  "svg_sha256": "5b36bd9829bb98fba168b4b679035888428ba5a2a4ba573bad2993bb82aa3bf4",
+  "art_sha256": "e12a2db271ae66ff7c0bef50e275a6e9a9f896fc500a8a07d99937bf8bda9b75",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 798.161,
+      "icon_inline": false
+    },
+    {
+      "text": "when you capture a Dragon Ball, your next attack",
+      "baseline": 1108.3,
+      "width": 874.846,
+      "icon_inline": false
+    },
+    {
+      "text": "that Combat is unstoppable and cannot capture a",
+      "baseline": 1167.3,
+      "width": 874.993,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball. Banish 4 cards from any discard pile.",
+      "baseline": 1226.3,
+      "width": 883.666,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b504fb7d347a78561e77a34449b8cae8c0f7a9b5c21cab0be1594280e3356d72",
+      "sha256": "7c3355642be656418e6fd7ee7afb07332035f5e62b6fa552d2bc07d943ce9fd2",
+      "bytes": 1498970,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d50c527382e8f5e919a403aaf15f9bf98021c17b6d39e9030874f7f9ff96cf96",
+      "sha256": "40bd7105e07f36c4cfdfb9ccd914f273739812fedc8668fad45ce121598a59e3",
+      "bytes": 4828458,
+      "native_png_pixel_match": true
+    }
+  }
+}

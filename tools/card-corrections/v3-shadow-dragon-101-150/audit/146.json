@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-146-red-hasty-reaction",
+  "number": "146",
+  "svg_sha256": "628f49801d313fd48194f514863e3be7173b383148e962d931b97d81dd14a133",
+  "art_sha256": "b74c2828dd558c207e55399fdaa1654467a0a9c30677cdaecf2a6d53384d6cd4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 627.2209473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. Gain 3 stages. Train an Ability.",
+      "baseline": 1108.3,
+      "width": 807.079,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      690.818,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "023f9527157ff46415a7c604fb047bb875988a3b082700f49375f602364dd52a",
+      "sha256": "fdafb9bb31f8f9aae51fe362197306e475037cfaf3c0f6cec7358c0958059c8d",
+      "bytes": 1484962,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b6a054010faff8dad129445290fa649de54f76b211a38e5dd3e40fbe9ac3069e",
+      "sha256": "8d324663b2f85591cfd2a987eda315996bc58d53d247863501a87a7c326ae67e",
+      "bytes": 4891138,
+      "native_png_pixel_match": true
+    }
+  }
+}

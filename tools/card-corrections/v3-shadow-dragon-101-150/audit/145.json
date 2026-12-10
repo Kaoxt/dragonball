@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-145-red-hasty-cannon",
+  "number": "145",
+  "svg_sha256": "53aec9a9cc02033b775d1ee198d8ffe750c805b94b67120145ac431a5b844181",
+  "art_sha256": "1f5391034fae7d7540238f5b5181d0ad46e09890ae890a655b8dbdf3104fb368",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.8471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Focused. HIT: Discard",
+      "baseline": 1108.3,
+      "width": 784.98,
+      "icon_inline": false
+    },
+    {
+      "text": "up to 2 Setups or Drills in play. Search your",
+      "baseline": 1167.3,
+      "width": 761.509,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck for any copies of the",
+      "baseline": 1226.3,
+      "width": 746.858,
+      "icon_inline": false
+    },
+    {
+      "text": "cards discarded this way and discard them.",
+      "baseline": 1285.3,
+      "width": 776.797,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.138,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "355cb3801dd77a01bde75257b7882f40408999bc936b215317430b8e8c2604a2",
+      "sha256": "3ac56265752dc42c5225ecac5e30a73a6ac2aaa585ad1c317481d91949d0e72c",
+      "bytes": 1587562,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ca0efce9e69bffc122f5c734583dbd46981c6cb0f67225cafda6d2a51410bd51",
+      "sha256": "0c7c5111411426141bf34a06b9782b2e17197394ba2a5f8f71d8cddc2bd3b5be",
+      "bytes": 5095356,
+      "native_png_pixel_match": true
+    }
+  }
+}

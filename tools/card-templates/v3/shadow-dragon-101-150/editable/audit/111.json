@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-111-chi-chi-mother-of-saiyans",
+  "number": "111",
+  "svg_sha256": "b181f325d3421a808944292781bfb33bdd71418d50bdfb2748b1ff5b557eb50e",
+  "art_sha256": "aafb57d6bb1ed31bfe4bfdb870072b78c8353f4a6212b852c0055ea79e32758d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Gain control of 1 of your opponent's",
+      "baseline": 1049.3,
+      "width": 772.3380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Drills in play that isn't a copy of a styled Drill",
+      "baseline": 1108.3,
+      "width": 788.2629999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "you have in play. Stop the next physical attack",
+      "baseline": 1167.3,
+      "width": 828.051,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent performs this Combat.",
+      "baseline": 1226.3,
+      "width": 663.999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9e7cc8426419740e07e9b09dd0580de5c39e008073feb86241d5f08a79eeb0c9",
+      "sha256": "84110f9fd47bf13ec1eaba03c9cdc24c46fb18589cd2bb186c7385cece0d4f6e",
+      "bytes": 1506448,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fc433147bf9f2484d23080e5c3b9e22727c4ec47fdb49f223cf9e8b2ea97b737",
+      "sha256": "e1cd7b65d5fa30f3004e87ed2bd2232576dae568492b9e564a8756b6eba45c2c",
+      "bytes": 4930882,
+      "native_png_pixel_match": true
+    }
+  }
+}

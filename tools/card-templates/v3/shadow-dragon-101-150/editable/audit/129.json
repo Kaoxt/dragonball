@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-129-nouva-shenron-the-speedy",
+  "number": "129",
+  "svg_sha256": "89cdfc30da6974ae6d310aa796384c2a59ae27337cafdf6989b9da6542d8bfbd",
+  "art_sha256": "76bf395100d91de1984c885d395d6719eb51756431f105665863d78266b99e4f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 15 life cards. Focused.",
+      "baseline": 1108.3,
+      "width": 558.453,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: For the rest of Combat, your attacks",
+      "baseline": 1167.3,
+      "width": 725.0040000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +2 life cards for each card remaining",
+      "baseline": 1226.3,
+      "width": 743.085,
+      "icon_inline": false
+    },
+    {
+      "text": "in your hand when you perform that attack.",
+      "baseline": 1285.3,
+      "width": 771.4559999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f1b2c9a9dfa4a104134e80698c46cd6b22e11dd879943c386394ee22679ad307",
+      "sha256": "a3e759c5a976758b3e7b6ccfa8c392bdc6a798f3005605fb988cf33621a9e644",
+      "bytes": 1423582,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "47be7731b113314aec6086d514aa2c0f7efb9db7e58bda171e3974581d566b33",
+      "sha256": "bc1c141900fbce16f28714d808aadf9bec216569fbda8ee446604b2b79556824",
+      "bytes": 4628916,
+      "native_png_pixel_match": true
+    }
+  }
+}

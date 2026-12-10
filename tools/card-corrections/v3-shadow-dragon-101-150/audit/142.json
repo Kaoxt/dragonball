@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-142-rainbow-glistening-shot",
+  "number": "142",
+  "svg_sha256": "80aed25ce01435a44a8683eb795463b07df87728fe0b0139f88d10b904745023",
+  "art_sha256": "d457b1d619bd0cdea321b3bca8593893e501c4f34b31d3ca9a741285fdb1d829",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.2191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. If you have 5 Drills of",
+      "baseline": 1108.3,
+      "width": 772.583,
+      "icon_inline": false
+    },
+    {
+      "text": "different styles in play, name 5 cards other than",
+      "baseline": 1167.3,
+      "width": 855.295,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Balls. Search your opponent's Life Deck",
+      "baseline": 1226.3,
+      "width": 836.3810000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for all copies of those cards and banish them.",
+      "baseline": 1285.3,
+      "width": 812.126,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.023,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.619,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.023,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6ba5c0bde61eaefeec742f88e6996aeb0af61a5cca1449f4e68685f1a57fcc53",
+      "sha256": "a9e73ee7e79c4613c82a5c8203afac0f2a3343edd8d3737d562d9c0c15f310f7",
+      "bytes": 1367946,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b2de6f8674df23044e0a6158ae2034ac7ab970d5a3e396109b3bc2fa34a1dcae",
+      "sha256": "1cf16a5b93a7e1e497f6872d3f8e273b65c6192cb8ba6166170d4ed87802397e",
+      "bytes": 4654456,
+      "native_png_pixel_match": true
+    }
+  }
+}

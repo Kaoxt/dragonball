@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-127-naturon-shenron-body-snatcher",
+  "number": "127",
+  "svg_sha256": "28206381876b73ff664cb2642aafdfd73a75f650b09438abf1f03fc9f8815b3e",
+  "art_sha256": "203a7c6f2258f8a6d66af1cfacc2287df638e25a855081e0f73a2d8cea1b7a78",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.84,
+  "rules": [
+    {
+      "text": "Naturon may use his attached Allies' powers and constant",
+      "baseline": 1049.3,
+      "width": 865.3478399999999,
+      "icon_inline": false
+    },
+    {
+      "text": "powers as his own. POWER: You may discard a card",
+      "baseline": 1108.3,
+      "width": 768.6218399999998,
+      "icon_inline": false
+    },
+    {
+      "text": "from your hand to prevent your opponent from using",
+      "baseline": 1167.3,
+      "width": 784.2214799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "their MP's power. If Naturon is your MP, you may banish",
+      "baseline": 1226.3,
+      "width": 823.1999999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "5 fewer cards from your discard pile to advance 1 level.",
+      "baseline": 1285.3,
+      "width": 826.2869999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ae259f9203c3e3c076b3864ab93db5994d1617ba02cc18fd04848c0fbcfaaf20",
+      "sha256": "310296594441a5e6533ca41cae4f5cda65b21b221aa615b1cda6bf7e07a946b9",
+      "bytes": 1383340,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "46c0b72a68f33e8498f570b63d52819d0cf9de420b78660b7fbfa13650b94acc",
+      "sha256": "12576b9f2ebce42b9946097c0572406a22b8fad80dbffe069e21a1fbf76212d7",
+      "bytes": 4446562,
+      "native_png_pixel_match": true
+    }
+  }
+}

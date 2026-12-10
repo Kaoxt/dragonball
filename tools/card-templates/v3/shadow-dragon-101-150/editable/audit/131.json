@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-131-orange-blurred-kamehameha",
+  "number": "131",
+  "svg_sha256": "c0b36be68c0ef0be073c204610929ec5ed5735f4e330511971ee3361df05e34e",
+  "art_sha256": "b3942535a6027ad55505d9bc01907bb31750915a7b5a9dd4d73dcb48565669fd",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 849.5661555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Empower 5. Focused.",
+      "baseline": 1108.3,
+      "width": 768.32,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Discard up to 3 Setups in play.",
+      "baseline": 1167.3,
+      "width": 615.734,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      394.997,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a6e96043540c194d4284f5a65ee1fc4a57374fc330952ad477dc11ebed743663",
+      "sha256": "3a59eba881e32163dfb9934252863db1e1dbd7e35a7be47f27613d9cbaf5c9db",
+      "bytes": 1468846,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "760d13c5c5805fb709129ed56695e22604d79050a0ff7960552420f7873c617a",
+      "sha256": "bf8442d216690dda3c69ee676267f5e1f7ab4a8c6989d96a11df4ba56341a398",
+      "bytes": 4933436,
+      "native_png_pixel_match": true
+    }
+  }
+}

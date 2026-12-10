@@ -6,20 +6,20 @@ Static effect-text coverage, not a claim of complete rules conformance. Numeric 
 
 | Type | Published cards | Explicit handlers | No unrecognized effect text | Printed exceptions remain |
 | --- | ---: | ---: | ---: | ---: |
-| Physical Combat | 767 | 0 | 274 | 493 |
-| Dragon Ball | 47 | 47 | 47 | 0 |
-| Setup | 316 | 0 | 62 | 254 |
-| Energy Combat | 495 | 0 | 177 | 318 |
-| Main Personality | 591 | 0 | 148 | 443 |
-| Event | 273 | 0 | 30 | 243 |
-| Drill | 259 | 0 | 42 | 217 |
+| Physical Combat | 773 | 0 | 276 | 497 |
+| Dragon Ball | 49 | 49 | 49 | 0 |
+| Setup | 321 | 0 | 63 | 258 |
+| Energy Combat | 504 | 0 | 177 | 327 |
+| Main Personality | 611 | 0 | 150 | 461 |
+| Event | 275 | 0 | 31 | 244 |
+| Drill | 265 | 0 | 42 | 223 |
 | Battleground | 14 | 0 | 1 | 13 |
 | Location | 18 | 0 | 2 | 16 |
 
-All 47 Dragon Balls have explicit handlers reviewed against the published native wording and the supplied Expanded CRD. Capture asks whether to use all or none of the powers; continuous/floating powers transfer or cancel accordingly. Seven played Balls win immediately; seven captured Balls must be retained until the next turn.
+All 49 Dragon Balls have explicit handlers reviewed against the published native wording and the supplied Expanded CRD. Capture asks whether to use all or none of the powers; continuous/floating powers transfer or cancel accordingly. Seven played Balls win immediately; seven captured Balls must be retained until the next turn.
 
 Supported shared operations include anger, stages, fixed/X life costs, draw/recovery, private card search and selection, discard/banishment, common damage/PUR modifiers, successful-attack/block/entry/turn triggers, Empower, Remain, and supported conditional/optional effects. Ally control uses its own stages and power usage limit. Early Saiyan rules and alignments are restored from reviewed native source records without editing card images.
 
 Complex attachments, copied non-Dragon-Ball powers, arbitrary text replacement, sequential multiple attacks, some conditional modifiers/restrictions, and exceptional searches still require table resolution. Static recognition is conservative and does not count these as complete automation. Run `npm run audit:arena-cards` for the per-card exception list; rerun with `-- --write` to refresh this summary.
 
-Validation covers both players, hidden choices/reconnect, duplicate actions, costs, block/HIT timing, card destinations, all 47 Dragon Ball immediate programs, continuous effects, and gameplay regression tests. Browser tests run on desktop and mobile-sized clients.
+Validation covers both players, hidden choices/reconnect, duplicate actions, costs, block/HIT timing, card destinations, all 49 Dragon Ball immediate programs, continuous effects, and gameplay regression tests. Browser tests run on desktop and mobile-sized clients.

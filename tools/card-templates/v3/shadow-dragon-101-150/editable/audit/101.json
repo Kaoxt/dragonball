@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-101-blue-ball-fetch",
+  "number": "101",
+  "svg_sha256": "1bd69a743c23445673f64320f2cc272eb45cd1f727212475bfc01838eb020a5d",
+  "art_sha256": "ac9810db8ad44ce7d1b875bc8eafee8444de4f884173265cab48eeea43c22a06",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For each Dragon",
+      "baseline": 1049.3,
+      "width": 679.9730000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball you control, put 2 cards from your",
+      "baseline": 1108.3,
+      "width": 681.394,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile on the bottom of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 786.8910000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "72f596933f0621ba4d1477d8fbfe0d54ea2cb32fbc16af1ec2df0c643df7bc8b",
+      "sha256": "48934edcc3d1af31c3537df3c5882db2f0ee00b9460944d0bf4205dc9ad978a3",
+      "bytes": 1213952,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3c8058e42d7437bb0ca0af3808cce8e36400d152f2335202db5f1be5e71894f9",
+      "sha256": "486914fe0555d54e84f58991c97543d430b49f4fbf6ec8ea04cf8631c896696b",
+      "bytes": 4350632,
+      "native_png_pixel_match": true
+    }
+  }
+}

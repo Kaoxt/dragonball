@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-140-rage-shenron-electrified",
+  "number": "140",
+  "svg_sha256": "3fba4ef84535deabfe0539e3d109c6ceb8e6b4beff2d3551d524a45b620f6775",
+  "art_sha256": "6dd6140a2b9f2207aab1eafdbbb0c8f829ef17993652d183819b68f904393583",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Your opponent discards the top",
+      "baseline": 1049.3,
+      "width": 705.159,
+      "icon_inline": false
+    },
+    {
+      "text": "3 cards of their Life Deck. Gain 3 stages.",
+      "baseline": 1108.3,
+      "width": 716.7230000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ff9ab7a4b576d46f138c2f8ec82f24b0c34c8f176134a229610c0c93cf68c95f",
+      "sha256": "ca6f40bf64322e880ca0dfa7f7d6e18c5256219d12ba9252dd462d1bbb3bc895",
+      "bytes": 1455878,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d173daca0c4241fe82797a982994176313c1af6454e25365e024670cd1e1a12e",
+      "sha256": "5a866d40997c50b6bb245c5468359734f8c439536b36e17e3a82ffc37e86cf21",
+      "bytes": 4880698,
+      "native_png_pixel_match": true
+    }
+  }
+}

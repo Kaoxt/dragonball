@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-123-hercule-the-grandpa",
+  "number": "123",
+  "svg_sha256": "d14b9d40bc1d3d94ec1db132f5902c3026efb52dff7386f289f3f6242d9dda57",
+  "art_sha256": "de94f1336513e4029271960ef26db20f6128eb3663a9cf1f5ee3755a06ef484b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "At the beginning of your turn, put",
+      "baseline": 1049.3,
+      "width": 652.1727500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "the bottom X cards of your discard",
+      "baseline": 1108.3,
+      "width": 617.2530000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 643.566,
+      "icon_inline": false
+    },
+    {
+      "text": "X is the number of Allies you have in play.",
+      "baseline": 1226.3,
+      "width": 737.5970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      203.879,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      270.131,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      203.879,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "36b4503ee7ccd9e5edca60e6085dfb3662d9b33a3702bfdf55947f394262c347",
+      "sha256": "186108360c092d2ffd7f546a607ce10d171c93960988acfdd9dfd63d62a2accf",
+      "bytes": 1476766,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1c73d18572e6d7335fe11eb7eb6573fb8a237d1b4216394ad2fdd60b6e082008",
+      "sha256": "c9515966c029f7a811851974b44a9030c3c05c6a625352b4c18cb1ecd83e805a",
+      "bytes": 4935252,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-116-giru-robotic-friend",
+  "number": "116",
+  "svg_sha256": "05e1cbe5e7f90081287448d32c688dd879372dc0bf623355585e44613abae46b",
+  "art_sha256": "79670d47733897d20bb9654b479dbbe394760463b16c34762bcd23071a768660",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Search your Life Deck",
+      "baseline": 1049.3,
+      "width": 536.6480000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for a Setup or Drill and play it.",
+      "baseline": 1108.3,
+      "width": 528.0240000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "aacfa625d63729566a598974b3aebe4cc0bbd15e2e193563c71de5a8b06201f5",
+      "sha256": "58ff6dc5381cd299a517bc93191d3c189cceb83b717055e7d366b177800f7df3",
+      "bytes": 1496042,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "315a2eb3a8cdab6fff253e70bfe625483406f105dd689ec921aff8fa4cd8e622",
+      "sha256": "29404d1ec66f500c3db857847540f1349fdd53c6c6f1e4e65929a6efd03a0cbd",
+      "bytes": 4890758,
+      "native_png_pixel_match": true
+    }
+  }
+}

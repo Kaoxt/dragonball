@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-130-omega-shenron-dragon-ball-hungry",
+  "number": "130",
+  "svg_sha256": "99530376f5a2783e12247ab00e7f79d05263b970183c9c1e74f2ddff1d04867f",
+  "art_sha256": "ef624396f7c937a4b0b6a49b55616840813b8c8f11702b07f43fa579bbbaf3c3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 14 life cards and AT stages. Focused.",
+      "baseline": 1108.3,
+      "width": 821.6320000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may banish a Setup or Drill in play.",
+      "baseline": 1167.3,
+      "width": 688.597,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8a27e0dfe6fcc194865eb3ece6fc2b0a6a7db77e841931c7fe5f90c8aeec5fa4",
+      "sha256": "9346165bb86304d41d190e8c42e0190a7816b4360c209228d0f3b268efdbfcfc",
+      "bytes": 1544628,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e7fc0f87798351c834a741ad1c7075dee488a8723cfd8c582edc39f76a515dbe",
+      "sha256": "c1e77c52c1752f695a262e738f5cbac4ac588b75706e74608578accf530e7234",
+      "bytes": 4979590,
+      "native_png_pixel_match": true
+    }
+  }
+}

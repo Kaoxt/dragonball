@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-103-blue-goku-ss4s-forearm-stop",
+  "number": "103",
+  "svg_sha256": "51388675701e1abf7f3a3a5496d8f10b3fb05b899887edeeeab87aa57ccada40",
+  "art_sha256": "0772e812d29bebb51a40cf9048cf213836e8a41445b1c51ede53fa77db375dd2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Prevent 10 stages",
+      "baseline": 1049.3,
+      "width": 796.2219473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "of damage from a physical attack. Remain 1.",
+      "baseline": 1108.3,
+      "width": 785.617,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      563.491,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      614.966,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      563.491,
+      1014.97,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a82e41d39460c541841a496bd7e68fbd5f666c87f31f9782b335d205d30a1526",
+      "sha256": "d0c34cd1cea44359fc28d38cc61b16a40bcb0efe42e593822b1526e273313b5e",
+      "bytes": 1436188,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b2d55dbe291e13f7a927d8aec953ca72887bca92d49bcf7e31c1ba3a66137dad",
+      "sha256": "e33857675d3191fa9df5b39301f406cf6983220b8b1a1a8d550ed2c27cf212f9",
+      "bytes": 4626316,
+      "native_png_pixel_match": true
+    }
+  }
+}

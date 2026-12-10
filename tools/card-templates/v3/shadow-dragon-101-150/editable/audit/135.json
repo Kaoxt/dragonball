@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-135-orange-focal-point",
+  "number": "135",
+  "svg_sha256": "0b973dd96568f01f513e54dc4b5441662128e14457eb7a0e1cb9da60b6bf7918",
+  "art_sha256": "c0f203fb7aa19f0fe338e7445e5bb74a0ed33a4086aa8ebba6dfd3f47700c548",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 856.8671555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. Empower 5. Focused.",
+      "baseline": 1108.3,
+      "width": 761.803,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.199,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.795,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.199,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3cd22bca291d1820f99726056d59c7a965cdec939e0f7f76168bb9c4316f7969",
+      "sha256": "90ffbd241f114d67793cad79e8eee8a14f38bbd1f8a59519f3123e710d4cb787",
+      "bytes": 1454334,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e2701ae4d5c6d67e15ebdd44423e938a3b9150380d2b05aa29556ccaa587e63d",
+      "sha256": "8bfc9b416458a14e24417449e74d3a89e5bd421dd5d38d90ec58681d67a6e7f2",
+      "bytes": 4867830,
+      "native_png_pixel_match": true
+    }
+  }
+}

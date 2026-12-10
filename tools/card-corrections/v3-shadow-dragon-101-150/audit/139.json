@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-139-positive-energy-drill",
+  "number": "139",
+  "svg_sha256": "3de40ae1c9c8fa2632a249aa5402b7712f767918e0a0cca0611e01aa742ae357",
+  "art_sha256": "12a3a888ce835dd8f75ce4c9b5f31b6a73f199173ea58afc795d60f67b9e326f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Your Dragon",
+      "baseline": 1049.3,
+      "width": 528.54075,
+      "icon_inline": true
+    },
+    {
+      "text": "Balls in play cannot be banished.",
+      "baseline": 1108.3,
+      "width": 580.4540000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      509.245,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      576.014,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      509.245,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3a5d1d3d6ef7bce5fb83a81427310b051926e41518f3bf2c57b713f65a3019ec",
+      "sha256": "424f22ee51a0fba2f28b6026bbb3eafaa86e301b0ab3282d2a0f149f800cd020",
+      "bytes": 1588708,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a027f7ac60274c183450cb43114bc1dbf7034924c4436bf783358bd184c009cf",
+      "sha256": "181b6b39f0d6fd7b5e50e2c27a731e492f46a044c777a8dbe936ecf524fdc29f",
+      "bytes": 5193440,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-132-orange-diving-protection",
+  "number": "132",
+  "svg_sha256": "b3b6f4a1512549b238a37294796bff1a315edc018cd6b0c4eb622f21b4cb5b8d",
+  "art_sha256": "aa7098f8b75a4add8a311ebc1834938577e9459e4243c3b4ef9b78c27571ffdb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst.",
+      "baseline": 1049.3,
+      "width": 420.76300000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "Stops any attack. Banish after use.",
+      "baseline": 1108.3,
+      "width": 671.031947368421,
+      "icon_inline": true
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      194.768,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      245.46,
+      1073.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      194.768,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fa594776f7ca7f5a28ea2b4b9190003ae2c003e4e35f06954af0fd1781ac0740",
+      "sha256": "02529e9683adf1d96676ffeb599d5ddabce980679b462df85be8e51c46296943",
+      "bytes": 1662082,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6ccdfe1351ade99aaebd90487ef7753143d35c0426aa6ad10513f5b171e9311d",
+      "sha256": "ff71374e8877f1a5715eaf7af3552f2aa73031b23d5e484180674701d1aeb41d",
+      "bytes": 5611366,
+      "native_png_pixel_match": true
+    }
+  }
+}

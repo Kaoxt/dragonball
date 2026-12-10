@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-124-kabito-kai-young-guardian",
+  "number": "124",
+  "svg_sha256": "ddb818eeb5747369d5338157ab0a4f66d802248819fca8a3a34975a37ef0a214",
+  "art_sha256": "7de964da737a4072b919a7d51f3cbbc601bceefe3e6faeaa90e3cc480794c139",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Starburst. Stops any attack. Your",
+      "baseline": 1049.3,
+      "width": 642.8519473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent discards a card from their hand.",
+      "baseline": 1108.3,
+      "width": 749.5530000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 10,
+    "previous_visible_bounds": [
+      398.302,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      448.994,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      398.302,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bdd7677324328aa98328550e0636860393dff6adac35a4b86900581c03883138",
+      "sha256": "4191b719e717a54dbd492a688a1dd62304a8fc39ac694bba240087ee55e9ddc2",
+      "bytes": 1504324,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "411465c4051d9de3319caf1e9ac4d6ab033ea5fc2899e6850c0ac4895e78765c",
+      "sha256": "8a522f36319d601eb8b0d4d93586afcf0c5418003e57ad273ece1e638982fbfb",
+      "bytes": 5019416,
+      "native_png_pixel_match": true
+    }
+  }
+}

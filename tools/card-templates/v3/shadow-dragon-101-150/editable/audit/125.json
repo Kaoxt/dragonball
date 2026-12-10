@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-125-majuub-the-combatant",
+  "number": "125",
+  "svg_sha256": "4f20d8fc037e47b4b26964736dec2b59e337137d0a2883071e5cc3062943b6a9",
+  "art_sha256": "ba3bee76ba20dde2fb340d6abaf77c3422d32d885a4f57fc77874f3027ad68de",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When you use a Setup, you may",
+      "baseline": 1049.3,
+      "width": 624.43875,
+      "icon_inline": true
+    },
+    {
+      "text": "perform a physical attack during your",
+      "baseline": 1108.3,
+      "width": 673.6030000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "next Attack Phase. DAMAGE: AT +5 stages.",
+      "baseline": 1167.3,
+      "width": 749.259,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      217.611,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      284.184,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      217.611,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "76628edbcd38511aa8d50e78dd94d0911146158cdf4b03aca91387afb1dfbfa6",
+      "sha256": "3ade0737ae749327550b087b9fbabe3561b787d3b98507b7d1768acb8a3aeebe",
+      "bytes": 1456250,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "82c7ef29eff47dda04bc05633edfc401df1574394b7cb51a0505cea9f52c5eda",
+      "sha256": "9977f9ba8e8d7a2180e52a9f8f933acddfacc13c0a9ee0dfb067a2f79cf02543",
+      "bytes": 4668670,
+      "native_png_pixel_match": true
+    }
+  }
+}

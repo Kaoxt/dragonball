@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-115-elder-kai-mentor-of-the-universe",
+  "number": "115",
+  "svg_sha256": "7a154d3f62c1b3cd2a3615fdf3dfee79a394d0186d6a49efaad87e1492e7d26c",
+  "art_sha256": "ee9dfaad11bfaa0e595138bc4d2939854d67c57a7eff715d236aeff62130c4ee",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Raise any Personalities to their",
+      "baseline": 1049.3,
+      "width": 701.6310000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. You may put 3 cards from",
+      "baseline": 1108.3,
+      "width": 718.8789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile or your opponent's discard",
+      "baseline": 1167.3,
+      "width": 783.167,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on top of their owner's Life Deck.",
+      "baseline": 1226.3,
+      "width": 660.52,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "476dcc3863d84037c686689b5ad8dc78e21161073b821379b9770d9ea05626a3",
+      "sha256": "a089ec67ca44f7ca50b99c7f9a53d1325c358103ac2342a554ac6c5d2a995ae0",
+      "bytes": 1452150,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3d0118d57e5116fa11e8a6b367bcfcabd36c3ce114b073c5d226549b0f1eda6c",
+      "sha256": "35c9c774e185e74902f0c085439371192641b26e005c067363332c335c8373b1",
+      "bytes": 4644268,
+      "native_png_pixel_match": true
+    }
+  }
+}

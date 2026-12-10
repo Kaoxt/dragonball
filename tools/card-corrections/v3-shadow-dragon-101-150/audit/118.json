@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-118-gohan-the-father",
+  "number": "118",
+  "svg_sha256": "b8a6bd3719270ff1cb2495a3e56a7335a23154a3f951357d9cffd9e0d072f8af",
+  "art_sha256": "6329e85e5a45c37d48f47f32f0487c0d8148ff19fd088507e0a2fec6191965db",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If this Gohan is an overlaid Ally or part",
+      "baseline": 1049.3,
+      "width": 743.01875,
+      "icon_inline": true
+    },
+    {
+      "text": "of your MP, you may use his lower-level",
+      "baseline": 1108.3,
+      "width": 701.19,
+      "icon_inline": false
+    },
+    {
+      "text": "powers and constant powers. A Level 1",
+      "baseline": 1167.3,
+      "width": 687.47,
+      "icon_inline": false
+    },
+    {
+      "text": "power can be used only once per turn.",
+      "baseline": 1226.3,
+      "width": 677.719,
+      "icon_inline": false
+    },
+    {
+      "text": "Your energy attacks deal +6 life cards.",
+      "baseline": 1285.3,
+      "width": 687.1270000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      158.456,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      226.206,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      158.456,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3c038591230f802c8c51b99b743cae4a7bc5f1e8734bbb9465429d8ff87573bd",
+      "sha256": "d0616d405d2b3db6edce61e242ebaf9fb98484d5b695888bfb0eaa2879517a9d",
+      "bytes": 1562112,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "08f7fe918063f27bdb4cc07bed3735dc88e61323f8ced1dcb798f753a7063150",
+      "sha256": "41cf921c70406a1bce4ca7cc4234543dcafdf2681771e019f8d2967f2ffece7a",
+      "bytes": 5097326,
+      "native_png_pixel_match": true
+    }
+  }
+}

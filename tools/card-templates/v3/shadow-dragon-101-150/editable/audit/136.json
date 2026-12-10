@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-136-orange-horn-toss",
+  "number": "136",
+  "svg_sha256": "55e422c8dfe06b33e46252bd1ed73475b4773fc832098750a4d17d118508bcde",
+  "art_sha256": "e6a56f47dc4fff36fb5161b8e88bc6e7030968ec01072884d8cfb3a25a8af2e0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. Focused. Ability.",
+      "baseline": 1108.3,
+      "width": 706.7760000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack deals +1 stage for each",
+      "baseline": 1167.3,
+      "width": 618.6740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Focused attack in your discard pile.",
+      "baseline": 1226.3,
+      "width": 634.8440000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b43909dd74821ccb93bfecc35c974426caec5340f7735acff9a4c5f1cb615241",
+      "sha256": "d42be087556b5d96fe35b7e4fe20f22ab63c80d2aee684e7e2aec28a5336951f",
+      "bytes": 1540034,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "440273c9553b2fa0ad6c469405519c99435eece89bfe1827c668993e8a679c4a",
+      "sha256": "44a432346190cc1d107b279170d77bb183660f3e56ebb3adee76f5c98c09a353",
+      "bytes": 5096646,
+      "native_png_pixel_match": true
+    }
+  }
+}

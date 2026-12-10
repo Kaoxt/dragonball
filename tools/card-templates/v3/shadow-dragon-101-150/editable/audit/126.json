@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-126-majuub-the-fighter",
+  "number": "126",
+  "svg_sha256": "c00ec54ad0859b19116e2460a837037ab52a4e84698dd1bd393cd8c15161c66a",
+  "art_sha256": "a288963b3b7083e934ac86e9a81c33a038555bb2a9d274868a07bf4ad2abeec3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, your attacks",
+      "baseline": 1108.3,
+      "width": 644.0070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +5 life cards if you used a Setup during",
+      "baseline": 1167.3,
+      "width": 776.16,
+      "icon_inline": false
+    },
+    {
+      "text": "your previous Attack Phase this Combat.",
+      "baseline": 1226.3,
+      "width": 722.946,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a9f35cc5f953cbfdca4d079c0da1f837a20b437dffa44573cae7800bf593cd01",
+      "sha256": "9cc8803d32a0918c68db14e3dbcc7e79497ca0095906a8d1bd253fc471515b1e",
+      "bytes": 1494350,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a4c994262dfe9d34f2dd2c886f1fea57465a6436851e279c223f7100bd95e0f9",
+      "sha256": "6275e929f0e60351c7bb08ab909b8f9b213d26476cf90b7c66ec4fb527f0247a",
+      "bytes": 4797090,
+      "native_png_pixel_match": true
+    }
+  }
+}

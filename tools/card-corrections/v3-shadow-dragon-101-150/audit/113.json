@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-113-cracked-dragon-ball-4",
+  "number": "113",
+  "svg_sha256": "69be2bd56e1fcf12ab06aa8ea1d7d6e3f4531839a3201cc1a82aefabbb9e2c07",
+  "art_sha256": "928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Advance your MP 1 level. While you control",
+      "baseline": 1049.3,
+      "width": 750.141,
+      "icon_inline": false
+    },
+    {
+      "text": "this Dragon Ball, your MP gains +4 PUR.",
+      "baseline": 1108.3,
+      "width": 689.136,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fef4b6382f87f71473e65dcb05a1def1db7187139de9beb4adc4cb3f6f600176",
+      "sha256": "7661ea21a9a9dcdc859e726b9d3a12111c8fead27059445aa4857950c6096438",
+      "bytes": 1800270,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "24d26684f92581ecfe6491519029a9cd2b2db5a1310725309e9dcda3662ff347",
+      "sha256": "64d7cafc48bebe1934fcc01bdad6d50c10668daa2c83081801072b03d0d51592",
+      "bytes": 5176592,
+      "native_png_pixel_match": true
+    }
+  }
+}

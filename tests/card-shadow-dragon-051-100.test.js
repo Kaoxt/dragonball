@@ -2,10 +2,9 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog, previousArray as throughSecondBatch} from './helpers/pre-shadow-dragon-101-150.js';
 import {browserSets, cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {createBackerSystem} from '../public/cards/gt-backers.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {portraitCharacter, portraitUrl} from '../public/arena-portraits.js';
 import {powerChart} from '../public/personality-power.js';
 import {attackPower} from '../public/card-play.js';
@@ -18,6 +17,7 @@ import rulesReview from '../tools/card-corrections/v3-shadow-dragon-051-100/rule
 import backers from '../tools/card-corrections/v3-shadow-dragon-051-100/gt-backers.json' with {type: 'json'};
 import sources from '../tools/card-templates/v3/shadow-dragon-051-100/editable/cards.json' with {type: 'json'};
 
+const codeCardIds = throughSecondBatch('public/decks/code-card-ids.js');
 const setName = 'Shadow Dragon Saga';
 const set = catalog.filter(card => card.set === setName);
 const batch = set.filter(card => Number(card.number) >= 51);

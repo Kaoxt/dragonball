@@ -2,7 +2,7 @@ import { cardData, cardRules, cardName, compileCard } from './card-rules.js';
 import { cardPlayPlan } from './card-play.js?v=20261206-card-effects';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
+import { choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
@@ -18,6 +18,19 @@ export function ballPowers(g,seat) {
 }
 export const ballEffectCount=(g,seat,key)=>ballPowers(g,seat).filter(x=>dragonBallEffects[x.id]?.continuous===key).length;
 export const ballEffect=(g,seat,key)=>ballEffectCount(g,seat,key)>0;
+export function setupUseCost(g,seat,c,zone) {
+  return zone==='noncombat'&&cardData(c).type==='Setup'?2*ballEffectCount(g,1-seat,'opponentSetupCost2'):0;
+}
+function setupCostReason(g,seat,cost) {
+  if(!cost)return '';
+  const p=g.players[seat],actor=controlledPersonality(g,seat);
+  return (actor===mp(p)?p.stages:actor.stages)<cost?'This Setup costs '+cost+' additional power stages to use.':'';
+}
+function paySetupCost(g,job,cost) {
+  if(!cost)return;
+  const seat=job.owner,actor=controlledPersonality(g,seat);
+  gainStages(g,job,seat,-cost,{ally:actor===mp(g.players[seat])?null:actor});
+}
 const namekCount=g=>g.players.flatMap(p=>p.zones.dragonballs).filter(c=>/namek dragon ball/i.test(cardName(c))).length;
 function manualChoice(g,job,key,text) {
   const r=choose(g,job,key,'Resolve this printed effect on the table: '+text,[{value:'resolved',label:'Effect resolved — continue'}]);
@@ -71,6 +84,8 @@ export function takeAllyControl(g,seat,c) {
 export function validateCardPlacement(g,seat,c){for(const op of compileCard(c).immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);}
 export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',preview=false}={}) {
   const p=g.players[seat], program=compileCard(c);
+  const costReason=setupCostReason(g,seat,setupUseCost(g,seat,c,zone));
+  if(costReason)throw new Error(costReason);
   if(!defense&&attackType&&g.combatSequence!==undefined&&p.cardEffects?.forbiddenSequence===g.combatSequence)require(p.cardEffects.forbiddenAttack!==attackType,'This card effect prevents '+attackType+' attacks during this Attack Phase.');
   for(const op of program.immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);
   if(['mp','allies','drills'].includes(zone)||zone==='combat'&&program.remain) {
@@ -90,6 +105,7 @@ export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',previ
 }
 export function markCardUse(g,seat,c,zone) {
   const p=g.players[seat],program=compileCard(c),s=state(p),n=period(g,program.limit),old=s.uses[c.uid];
+  paySetupCost(g,{owner:seat,source:source(c,zone)},setupUseCost(g,seat,c,zone));
   s.uses[c.uid]={period:n,count:old?.period===n?old.count+1:1};
   s.actedSequence=g.combatSequence;c.lastPowerVersion=g.version+1;
 }
@@ -103,6 +119,7 @@ export function cardPowerPlan(g,seat,c,zone) {
   else if(g.phase!=='Combat'||(g.combatActor??g.turn)!==seat)reason='Use during your Attack Phase.';
   const u=g.players[seat].cardEffects?.uses?.[c.uid];
   if(!reason&&['mp','allies','drills'].includes(zone)&&u?.period===period(g,program.limit)&&u.count>=program.uses)reason='Already used this '+program.limit+'.';
+  if(!reason)reason=setupCostReason(g,seat,setupUseCost(g,seat,c,zone));
   if(!reason&&zone==='allies')reason=allyControlPlan(g,seat,c);
   if(active&&!/^(?:Physical|Energy) attack/i.test(program.rules)&&!/(?:^|\. )(?:Focused |Unstoppable )?(?:Physical|Energy) attack/i.test(program.rules))actions.push({key:'card',label:zone==='allies'?'Use Ally power':zone==='noncombat'?'Use Setup':'Use card power',reason,previousUse:c.lastPowerVersion||0});
   if(zone==='allies'&&controlledPersonality(g,seat).uid!==c.uid)actions.push({key:'control',label:'Take control of Combat',reason:allyControlPlan(g,seat,c),previousUse:c.lastPowerVersion||0});
@@ -130,7 +147,7 @@ export function queueCardEffects(g,owner,c,zone,phase='immediate',context={}) {
   if(context.optional&&!ops.length)return;
   if(context.optional)ops.unshift(...structuredClone(program.immediate.filter(x=>x.op==='require')));
   if(context.cleanup)ops.push({op:'cleanup'});
-  if(context.optional){const chosen=ops.splice(0);ops.push({op:'optional',text:'Use '+cardName(c)+' now?',ops:chosen});}
+  if(context.optional){const chosen=ops.splice(0);ops.push({op:'optional',setupUse:zone==='noncombat',text:'Use '+cardName(c)+' now?',ops:chosen});}
   if(ops.length||context.consume)enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner,source:source(c,zone),ops,pc:0,context,consume:!!context.consume});
 }
 export function finishCardUse(g,job) {
@@ -177,8 +194,14 @@ export function runCardEffectJob(g,job) {
     const op=job.ops[job.pc],key='op'+job.pc,seat=['opponent','opponentPerformer'].includes(op.target)?1-job.owner:job.owner;
     if(op.op==='manual'){if(!manualChoice(g,job,key,op.text))return false;note(g,job,'Resolved printed exception on the table.');}
     else if(op.op==='optional') {
-      const r=choose(g,job,key,op.text,[{value:'yes',label:'Use effect'},{value:'no',label:'Skip'}]);if(r===null)return false;
-      if(r[0]==='yes')job.ops.splice(job.pc+1,0,...op.ops);
+      const cost=op.setupUse?setupUseCost(g,job.owner,job.source,job.source.zone):0;
+      if(!setupCostReason(g,job.owner,cost)){
+        const r=choose(g,job,key,op.text,[{value:'yes',label:'Use effect'},{value:'no',label:'Skip'}]);if(r===null)return false;
+        if(r[0]==='yes'){
+          paySetupCost(g,job,cost);
+          job.ops.splice(job.pc+1,0,...op.ops);
+        }
+      }
     } else if(op.op==='conditional'){let yes=condition(g,job.owner,op.condition);if(yes===null){const r=choose(g,job,key,'Does this condition apply? '+op.condition,[{value:'yes',label:'Yes — apply effect'},{value:'no',label:'No'}]);if(r===null)return false;yes=r[0]==='yes';}job.ops.splice(job.pc+1,0,...structuredClone(yes?op.yes:op.no));
     } else if(op.op==='if'||op.op==='require') {
       let yes=condition(g,job.owner,op.condition);
@@ -230,6 +253,8 @@ export function runCardEffectJob(g,job) {
     } else if(op.op==='setStages') {
       const player=g.players[seat],targets=op.all?[mp(player),...player.zones.allies]:[mp(player)];
       for(const c of targets)gainStages(g,job,seat,op.amount-(c===mp(player)?player.stages:c.stages),{ally:c===mp(player)?null:c});
+    } else if(op.op==='levelUp') {
+      if(g.players[seat].level<g.players[seat].personalities.length)levelUp(g,job,seat);
     } else if(op.op==='levelDown') {
       const player=g.players[seat],before=player.level;player.level=Math.max(1,player.level-1);
       if(before!==player.level){player.stages=Math.min(5,mp(player).maxStages||10);player.power=null;if(player.tablePowers)delete player.tablePowers.allyControl;for(const c of [...player.zones.drills])moveForPower(g,job,seat,'drills','discard',c);event(g,job).counters.push({owner:seat,counter:'level',before,after:player.level});}
@@ -368,6 +393,7 @@ export function cardDamageModifiers(g,attack) {
 export function cardPurBonus(g,seat,personality=mp(g.players[seat])) {
   const p=g.players[seat];let value=0;
   for(const c of [...p.zones.drills,...p.zones.dragonballs].filter(c=>!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false))for(const x of compileCard(c).constants){const m=x.text.match(/^(?:Your PUR|Your Main Personality's PUR) is \+(\d+)$/i);if(m&&(!/Main Personality/i.test(x.text)||personality.uid===mp(p).uid))value+=Number(m[1]);}
+  if(personality.uid===mp(p).uid)value+=4*ballEffectCount(g,seat,'mpPur4');
   if(personality.uid===mp(p).uid&&ballEffect(g,seat,'pur3'))value+=3;
   if(personality.uid===mp(p).uid&&ballEffect(g,seat,'namekPur'))value+=namekCount(g);
   return value;

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-147-red-hasty-slam",
+  "number": "147",
+  "svg_sha256": "bc4b3b2c35b9a6d11308e49cf2a009aa87b9b692d17b294e0441bf96dbc2b069",
+  "art_sha256": "7389f761147bbbbba9f5050d12c571555c4cb4c179f9f184c9843ae250ecdd40",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 stages. Ability. Until the beginning of",
+      "baseline": 1108.3,
+      "width": 853.0409999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your next turn, you may skip discarding cards",
+      "baseline": 1167.3,
+      "width": 815.6540000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your hand during any Rejuvenation Step.",
+      "baseline": 1226.3,
+      "width": 812.2240000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "87520b85e48b0e36f82120253b05331fc228bee179dec33f3aea50d2746977f6",
+      "sha256": "c80134955a35e8da15700b25551992c5de420c3bb13692ae08ce7d933e46e14e",
+      "bytes": 1617734,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dfe94bd52156df8c88a27d045ae1459b0b5146a2fbb9646dfc3c9e0500b5e143",
+      "sha256": "46c3aabea41e86d67b82a16a84a1463db003e1b80a5f0b6fcb9604820ee14674",
+      "bytes": 5274088,
+      "native_png_pixel_match": true
+    }
+  }
+}

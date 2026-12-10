@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-107-blue-resurrection-wish",
+  "number": "107",
+  "svg_sha256": "566e8b085a10e0c986012ebe95603a644093dceeb6ce4e23d0fb3616d9ba8132",
+  "art_sha256": "4ade72cc578856dd019c959905e7bde88058e07e34c95ec9bdb86dd645d24f5c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Play an Ally from your",
+      "baseline": 1049.3,
+      "width": 770.084,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile at 5 stages above 0. That Ally may",
+      "baseline": 1108.3,
+      "width": 825.6989999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "be 1 level higher than your MP's current level.",
+      "baseline": 1167.3,
+      "width": 799.631,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "23f497ec6df52db897828d351d849cc9daaa19abd14cac70a01678112c3c3689",
+      "sha256": "4dcfc10e88291137e0a31ff7a191bcca4c014721b1f1732ac119a0f0b236a97e",
+      "bytes": 1539748,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "548ef41a33b1ef15cf6f4dc59a262b83f04506cb647b63d310f907843ec05656",
+      "sha256": "40eef0e376007b1128f4f091c0b43ad60bfbb2061e440f33a18d06b920e95305",
+      "bytes": 5168504,
+      "native_png_pixel_match": true
+    }
+  }
+}

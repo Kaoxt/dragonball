@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-138-orange-waiting-drill",
+  "number": "138",
+  "svg_sha256": "9c80e9cc2b20c44fd9f4a6e1e52bbe7ff4636a03786a8f0ddf9948ead248ad05",
+  "art_sha256": "fdbe07763af67bdf72ad776a9bb4cf30b03b84716747f673c368744877d42246",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. At the beginning of your",
+      "baseline": 1049.3,
+      "width": 733.60575,
+      "icon_inline": true
+    },
+    {
+      "text": "turn and when entering Combat, look at the",
+      "baseline": 1108.3,
+      "width": 767.242,
+      "icon_inline": false
+    },
+    {
+      "text": "top X cards of your Life Deck and put them",
+      "baseline": 1167.3,
+      "width": 756.5600000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "back in any order. X is the number of Allies",
+      "baseline": 1226.3,
+      "width": 760.039,
+      "icon_inline": false
+    },
+    {
+      "text": "you have in play. Your Allies gain +2 PUR.",
+      "baseline": 1285.3,
+      "width": 725.837,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      405.232,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      471.485,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      405.232,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f1f05bf0049b0148fd1781a1af1e9b74f8918de0a6d229ca4ab9ead111d83780",
+      "sha256": "cd068c98c3c76f9e326afcd3a7acbe74a993d68778057b37e076cb37a94e921f",
+      "bytes": 1530932,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ec8b34cc84e504bdd34d4c77cdde413b0c85681ce230bf61db564fde028186b3",
+      "sha256": "c5bba47a9a7d40c3397db207f41f8e708f95a7925bc27a0fca7c4cc51dfde88f",
+      "bytes": 5063604,
+      "native_png_pixel_match": true
+    }
+  }
+}

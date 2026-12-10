@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-110-bulma-vegetas-princess",
+  "number": "110",
+  "svg_sha256": "0c71dbe66cb3e0801fae54eed7737e1431631c00bfcbd7ffb946e55cddd44b4a",
+  "art_sha256": "c87611fd5cb26609c4307025122b69e8ac97469193b10e554989ad59b9e46cea",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Gain control of 1 of your opponent's",
+      "baseline": 1049.3,
+      "width": 772.3380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups. Stop the next energy attack",
+      "baseline": 1108.3,
+      "width": 635.873,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent performs this Combat.",
+      "baseline": 1167.3,
+      "width": 663.999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "972bb754a1716a5cc30820ae9a0dd30cac4e0e094ed2d2631e2fa5daed2e8d16",
+      "sha256": "c42d1dac449928031c1d1404993e85f510a1b82a94cc06077bcd4966c89146ea",
+      "bytes": 1520764,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2bef6678a0ab447045b919e2da7c532f2e821c5ab32f5879ff74eec7ef828ba0",
+      "sha256": "2ef16a452fedfd0a2bd66f479eab98395ae4a953405bcbb9b5b869860fad6aca",
+      "bytes": 5017750,
+      "native_png_pixel_match": true
+    }
+  }
+}
