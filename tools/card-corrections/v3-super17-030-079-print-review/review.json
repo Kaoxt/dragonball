@@ -1,0 +1,2741 @@
+[
+  {
+    "code": "030",
+    "id": "super-17-030-orange-instant-transmission",
+    "parent": null,
+    "name": "Orange Instant Transmission",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24354_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24354-n-30-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 2. POWER: Play any of your level 1 Allies from your discard pile.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-030-orange-instant-transmission.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-030-orange-instant-transmission.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-030-orange-instant-transmission.png",
+    "artSha256": "55a21f247b430db685149742baf932d051e551778810fb9e3043cd48fe2a32d4",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-030-orange-instant-transmission-print-review.webp",
+        "before": "/assets/cards/super-17-030-orange-instant-transmission.webp?v=0a8219a400a3",
+        "after": "/assets/cards/super-17-030-orange-instant-transmission-print-review.webp?v=cb11a3a565f4",
+        "sha256": "cb11a3a565f4cb7b54ab127514e4e24e40f367f51507e4e5822369743d57280e",
+        "beforeSHA256": "0a8219a400a303a5df32583083e5296c9c084075ba1c0ac3f2b3270cd6ccdd65",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728779,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-030-orange-instant-transmission-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-030-orange-instant-transmission.webp?v=adc2bd225c20",
+        "after": "/assets/cards/downloads/super-17-030-orange-instant-transmission-print-review.webp?v=26917469a702",
+        "sha256": "26917469a7024ece30ebf4f597a6db2dde8c906522a51b49ed3598558d39f6bf",
+        "beforeSHA256": "adc2bd225c20c81e81a62f680931bc11f45cf16c34907c103d945e667a6f6db8",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910271,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "SS4 Goku, long black hair and red fur, crouches LEFT with two fingers to his forehead, wrapping his other arm around the slumped dark-haired teenage schoolboy on the RIGHT. Red tail curls at left. Retain simple pale pink wall, low floor, black necktie and white shirt."
+  },
+  {
+    "code": "031",
+    "id": "super-17-031-orange-power-transfer",
+    "parent": null,
+    "name": "Orange Power Transfer",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24355_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24355-n-31",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 2. POWER: Choose any number of your Allies and total their stages above 0. For every 6 stages, discard an opposing Setup or Drill in play. Discard the chosen Allies. Banish after use.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-031-orange-power-transfer.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-031-orange-power-transfer.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-031-orange-power-transfer.png",
+    "artSha256": "6e9817abbd155f8941bd455c3bd88101f57c0ae7fa8bf62754454b3e1a2b0434",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-031-orange-power-transfer-print-review.webp",
+        "before": "/assets/cards/super-17-031-orange-power-transfer.webp?v=679279d77396",
+        "after": "/assets/cards/super-17-031-orange-power-transfer-print-review.webp?v=bd12caf345f2",
+        "sha256": "bd12caf345f2fea3ad0a945cdfb713a8cba026f717f3ebaccfb706e2375a913d",
+        "beforeSHA256": "679279d773965836283c10b6057e14fe519eb39ff8bbf96608fcba488404bde1",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728780,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-031-orange-power-transfer-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-031-orange-power-transfer.webp?v=c9c17e7af7df",
+        "after": "/assets/cards/downloads/super-17-031-orange-power-transfer-print-review.webp?v=3bff5549235b",
+        "sha256": "3bff5549235b6405cb0d1b006ad5e9e4ecc11f628c3a3bd46be8744d54c5ac75",
+        "beforeSHA256": "c9c17e7af7dfd9e934e85869f7b9ac5d93696ea2b95a9f6cbbf5ee6c359c4803",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910267,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Kid Goku is small at lower left, Piccolo large at right reaches down, white cape and green hand. Yellow light outlining both against smoky dark violet backdrop. Match the tilted composition."
+  },
+  {
+    "code": "032",
+    "id": "super-17-032-orange-wish",
+    "parent": null,
+    "name": "Orange Wish",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24356_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24356-n-32-porunga",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. POWER: Play a Drill from your discard pile.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-032-orange-wish.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-032-orange-wish.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-032-orange-wish.png",
+    "artSha256": "8e754147e3b9b4c0572428b160c94724c766e59ed3aefd20bb4898c3731616cb",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-032-orange-wish-print-review.webp",
+        "before": "/assets/cards/super-17-032-orange-wish.webp?v=5e7d36af6b4a",
+        "after": "/assets/cards/super-17-032-orange-wish-print-review.webp?v=07dd8bf5633d",
+        "sha256": "07dd8bf5633d099a50a68a3aea7024681d48ad4db96ce6b00b1ca45c01a8486a",
+        "beforeSHA256": "5e7d36af6b4a07ce8f68bdcd2b96f69b1adb7761bdb09588f1c8855958279242",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728783,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-032-orange-wish-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-032-orange-wish.webp?v=6d07c07a0e53",
+        "after": "/assets/cards/downloads/super-17-032-orange-wish-print-review.webp?v=3e19b441f5e3",
+        "sha256": "3e19b441f5e3b0311c05fb46c9f12a211bdd140e2101bad78a518a229409cd2b",
+        "beforeSHA256": "6d07c07a0e5328d4b13015484d411e95e006080203adc490aecce677d95b8431",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910248,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "The green dragon Shenron lunges toward camera, massive foreshortened fist/claws dominate right, roaring face on the left, nearly black-green background."
+  },
+  {
+    "code": "033",
+    "id": "super-17-033-piccolo",
+    "parent": null,
+    "name": "Piccolo",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24357_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24357-n-33-piccolo",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "When your opponent plays or captures a Dragon Ball, you may use its power after their opportunity to use it, even though they control it.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-033-piccolo.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-033-piccolo.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-033-piccolo.png",
+    "artSha256": "f44d008c117a03c514b605f83ffeb9ac9b4ef6ae83f955c3d511c1d6b682aead",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-033-piccolo-print-review.webp",
+        "before": "/assets/cards/super-17-033-piccolo.webp?v=7f1cf9ebcd40",
+        "after": "/assets/cards/super-17-033-piccolo-print-review.webp?v=9b90e42d54d4",
+        "sha256": "9b90e42d54d4279f8562ac9c1ee97ccac2ab5935368f5eefb9006a06ab5a6113",
+        "beforeSHA256": "7f1cf9ebcd405fe0212f76d40d80f40e16d38605861c5ff75428780feaaa7e83",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579536,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-033-piccolo-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-033-piccolo.webp?v=767710095fd1",
+        "after": "/assets/cards/downloads/super-17-033-piccolo-print-review.webp?v=31d25999c3f6",
+        "sha256": "31d25999c3f6fd8068c9373528b7bf88d05c0ae5608dac74424c40371ffdac69",
+        "beforeSHA256": "767710095fd19b8085b281d6f1268a4b1520d3627ec42cbc380fb49cf13f08eb",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305990,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Piccolo stands frontally with chin slightly down, arms and fists hanging low, broad angular white cape, white scarf, dark gi, turquoise waist sash, green face and pink segmented muscles against near-black/violet."
+  },
+  {
+    "code": "034",
+    "id": "super-17-034-red-cells-rush-down",
+    "parent": null,
+    "name": "Red Cell's Rush Down",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24358_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24358-n-34-cell-forme-parfaite",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 11 stages. The next time this turn a Dragon Ball would be discarded from your Life Deck, you may play it instead.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-034-red-cells-rush-down.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-034-red-cells-rush-down.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-034-red-cells-rush-down.png",
+    "artSha256": "8eeb34163825fa0ed2bc01378b7b4b5b948d6533768b25d24c9da8f8b81b2ec8",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-034-red-cells-rush-down-print-review.webp",
+        "before": "/assets/cards/super-17-034-red-cells-rush-down.webp?v=0ec755233360",
+        "after": "/assets/cards/super-17-034-red-cells-rush-down-print-review.webp?v=818b99c9d07a",
+        "sha256": "818b99c9d07a7f0519140f6041097e9c26950aab478f91b442fdba84d49fd04a",
+        "beforeSHA256": "0ec755233360e310bf1b0d0429b7bf44ca308881824f38be0154ce3756d7c1f8",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729082,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-034-red-cells-rush-down-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-034-red-cells-rush-down.webp?v=1c6594b925e2",
+        "after": "/assets/cards/downloads/super-17-034-red-cells-rush-down-print-review.webp?v=cf6732b6e381",
+        "sha256": "cf6732b6e381be443b60ce0062cf3938678eaff087b36540164cf6bcc62d332a",
+        "beforeSHA256": "1c6594b925e27d792c79b790c612b1a653b23b35dfc442ac75160e2d70a3689f",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911407,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Perfect Cell is shown from the rear-right, full extended arms horizontal toward the small WHITE-blue orb at extreme left, dark black space with narrow cyan light streaks."
+  },
+  {
+    "code": "035",
+    "id": "super-17-035-red-cells-sneaky-attack",
+    "parent": null,
+    "name": "Red Cell's Sneaky Attack",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24359_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24359-n-35-cell-forme-parfaite",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 9 life cards. Empower 3. If the bottom 3 cards of your discard pile are Red Style, discard up to 5 Allies in play.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-035-red-cells-sneaky-attack.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-035-red-cells-sneaky-attack.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-035-red-cells-sneaky-attack.png",
+    "artSha256": "489236973e82826be5d25a0a15580d1c67aa1104abc4b4897063f4d04807ae8e",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-035-red-cells-sneaky-attack-print-review.webp",
+        "before": "/assets/cards/super-17-035-red-cells-sneaky-attack.webp?v=9083ee7d63f3",
+        "after": "/assets/cards/super-17-035-red-cells-sneaky-attack-print-review.webp?v=dda3b9b6b776",
+        "sha256": "dda3b9b6b776b16b84e254dec4ea40e315a80bd1cf7877b0eb5dd0dfb3a0df42",
+        "beforeSHA256": "9083ee7d63f3fa9e82932caa6bc245771abf92a60498573051f0389345389125",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729059,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-035-red-cells-sneaky-attack-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-035-red-cells-sneaky-attack.webp?v=78bdeac1389a",
+        "after": "/assets/cards/downloads/super-17-035-red-cells-sneaky-attack-print-review.webp?v=3cb452a5564e",
+        "sha256": "3cb452a5564e93d9f910d3a8e045cc15d00543b588ed130eb7e1b17f1fa8c415",
+        "beforeSHA256": "78bdeac1389a255527fc6ca54622f1928fbc4803cf55b21caa3754d6d771e91f",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911394,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Perfect Cell seen dead center looking down between two huge open pale hands foreshortened toward the viewer. Golden-white backlight, face partly lost in shadow."
+  },
+  {
+    "code": "036",
+    "id": "super-17-036-red-cracked-balls",
+    "parent": null,
+    "name": "Red Cracked Balls",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24360_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24360-n-36",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 0. POWER: If the number of Dragon Balls you control equals or exceeds the opposing MP's PUR, advance your MP one level.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-036-red-cracked-balls.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-036-red-cracked-balls.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-036-red-cracked-balls.png",
+    "artSha256": "d1780cba6373bc968b0d266ecfe99846c5b426301833ef52a135388da17e5eec",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-036-red-cracked-balls-print-review.webp",
+        "before": "/assets/cards/super-17-036-red-cracked-balls.webp?v=403df83525cc",
+        "after": "/assets/cards/super-17-036-red-cracked-balls-print-review.webp?v=a78bc882c6d8",
+        "sha256": "a78bc882c6d86b9f432bf9667525bf2a86e9617cb20a9109941a8dc40371ef06",
+        "beforeSHA256": "403df83525ccb0b7ddf5183d6127168070532311ddb457c4829e30bfc8f2c1a5",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 720914,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-036-red-cracked-balls-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-036-red-cracked-balls.webp?v=0bf3169d6881",
+        "after": "/assets/cards/downloads/super-17-036-red-cracked-balls-print-review.webp?v=210c4a32bd60",
+        "sha256": "210c4a32bd60b703e8196f13101a5d6188116b72f065bf6e3d568e3759edddda",
+        "beforeSHA256": "0bf3169d6881aba08d98d09bcc3d312bef0ee3ae2a27b680f034f552defbc3b7",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2869885,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Seven glowing orange Dragon Balls float overlapping against soft flat purplish rocks. Exact arrangement and scales, including partial orbs along upper edge. Keep natural red star marks."
+  },
+  {
+    "code": "037",
+    "id": "super-17-037-red-face-snap",
+    "parent": null,
+    "name": "Red Face Snap",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24361_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24361-n-37",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 12 stages. HIT: If the bottom 4 cards of your discard pile are Red Style, you may immediately play an Event without a Starburst from your discard pile.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-037-red-face-snap.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-037-red-face-snap.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-037-red-face-snap.png",
+    "artSha256": "d30a576c88cc9eb3ad8e7c0ec988f173a0a4c371a7523657e3a8a93e3b8c7371",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-037-red-face-snap-print-review.webp",
+        "before": "/assets/cards/super-17-037-red-face-snap.webp?v=a6d43fb05bf5",
+        "after": "/assets/cards/super-17-037-red-face-snap-print-review.webp?v=1e5277d8ea71",
+        "sha256": "1e5277d8ea71f4b1fe5e2bedad82be1c72533573a7554ec106a63836107f96f3",
+        "beforeSHA256": "a6d43fb05bf5b4638d18503dd8d839ff3ccbe447f8c5c8fefd0d3457df5064be",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728906,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-037-red-face-snap-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-037-red-face-snap.webp?v=b38788896c02",
+        "after": "/assets/cards/downloads/super-17-037-red-face-snap-print-review.webp?v=556259f6ef08",
+        "sha256": "556259f6ef08700ea231156ca7906489dda2f4b4da46624c84dd3d962a867579",
+        "beforeSHA256": "b38788896c0213923b98429f0dc2370a781b9bb906f052b7497a05de2ebd8497",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910797,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Android 17's jeans and shoe extend horizontally from left toward the very close pink-red SS4 torso at right. Extreme foreshortening, cropped heads and plain cyan sky. Do not pull the camera back."
+  },
+  {
+    "code": "038",
+    "id": "super-17-038-red-holdup",
+    "parent": null,
+    "name": "Red Holdup",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24362_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24362-n-38",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: 9 stages. Empower 4. For the rest of Combat, when you play or capture a Dragon Ball, you may use its power twice. You cannot draw cards from the second use. Banish after use.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-038-red-holdup.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-038-red-holdup.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-038-red-holdup.png",
+    "artSha256": "be80a7e57c60514e7a6ca56267763114f2816ea4664b3982ee0755aba7a6714f",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-038-red-holdup-print-review.webp",
+        "before": "/assets/cards/super-17-038-red-holdup.webp?v=9c3efa4775a8",
+        "after": "/assets/cards/super-17-038-red-holdup-print-review.webp?v=72a7109b1f60",
+        "sha256": "72a7109b1f6003a822ee65adbb2a8f61d65558ed1d857ba262d0a30a91e0c4a2",
+        "beforeSHA256": "9c3efa4775a8d0a754f94fc5c782329da0f0b45f20c7c9a801904d9d9ef5aeb3",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729086,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-038-red-holdup-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-038-red-holdup.webp?v=14565295e642",
+        "after": "/assets/cards/downloads/super-17-038-red-holdup-print-review.webp?v=e3b566301c6b",
+        "sha256": "e3b566301c6bf8b773cd859550cd4e9ace9fba468c7b32de70e4b653c5569ebb",
+        "beforeSHA256": "14565295e642ba583e31385c5f78402b002cc49944d8089e4adf1adf4be4030a",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911426,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Dr Gero, with orange sleeves and black RR cap, is being held or struck at the moustache by the small blue-and-white mechanical forearm on the right. Close frontal view, reddish rocks."
+  },
+  {
+    "code": "039",
+    "id": "super-17-039-red-invasion",
+    "parent": null,
+    "name": "Red Invasion",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24363_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24363-n-39",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 0. POWER: Capture a Dragon Ball. If used by the Ginyu Force, capture all Dragon Balls your opponent controls.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-039-red-invasion.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-039-red-invasion.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-039-red-invasion.png",
+    "artSha256": "37c74f8a4f116f6c899d4ced2d8ce3c3c04e349f9242653fcb1d9850cdc9ecb2",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-039-red-invasion-print-review.webp",
+        "before": "/assets/cards/super-17-039-red-invasion.webp?v=24fd45e56a26",
+        "after": "/assets/cards/super-17-039-red-invasion-print-review.webp?v=1ed15c36a3cc",
+        "sha256": "1ed15c36a3cc14bdb6f78d7a9fc56116f8011e1da6a9bd15b5f991b67a464b46",
+        "beforeSHA256": "24fd45e56a2661569761ba9df3888df9cb8107683dd88b84aff9968be9899ae2",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729088,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-039-red-invasion-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-039-red-invasion.webp?v=8f46edbcc665",
+        "after": "/assets/cards/downloads/super-17-039-red-invasion-print-review.webp?v=bdc77bcdb3ca",
+        "sha256": "bdc77bcdb3ca25608543c4f000c6e4f0c828cc4bc3de61025b8b8b68897630b2",
+        "beforeSHA256": "8f46edbcc665d06ee03d352a3b625de67f974142b59eca53e9fbe844c2c24ad7",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911444,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Ginyu Force members fly toward camera above cloudless blue. Closest orange-haired Recoome on left and small green Guldo at center right. Preserve the number, relative positions, and downward foreshortening of fighters."
+  },
+  {
+    "code": "040",
+    "id": "super-17-040-red-remorse",
+    "parent": null,
+    "name": "Red Remorse",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24364_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24364-n-40",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 0. POWER: For each Dragon Ball you control, you may discard an opposing Setup or Drill in play.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-040-red-remorse.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-040-red-remorse.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-040-red-remorse.png",
+    "artSha256": "2f88e0d4839446a7fcceb6a8900fe5783d33bdf269595ff52147d0fcb9606aa5",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-040-red-remorse-print-review.webp",
+        "before": "/assets/cards/super-17-040-red-remorse.webp?v=ec59f971f7b5",
+        "after": "/assets/cards/super-17-040-red-remorse-print-review.webp?v=76a785015c69",
+        "sha256": "76a785015c69639230e8ac90378be1ef509f3d3885c7950d9e238e40a896a24f",
+        "beforeSHA256": "ec59f971f7b5006b368a4cc44146243bfcffe2b22f97108f7f804dba61650a52",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729089,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-040-red-remorse-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-040-red-remorse.webp?v=8e12e2831f5e",
+        "after": "/assets/cards/downloads/super-17-040-red-remorse-print-review.webp?v=1d719a3d09ce",
+        "sha256": "1d719a3d09ce6cb4e1642eb08f5035327bc89a03b78eb8006daab53b0e18845c",
+        "beforeSHA256": "8e12e2831f5e255fe5bb10ffdb36c8bceac1a99e4b517d542476c2cee7529de3",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911431,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Close-up two pale fingers at left holding the slim red-tipped triangular object angled up-left, in front of the pale pink walled building and its small tower at right. Preserve blue sky and clouds."
+  },
+  {
+    "code": "041",
+    "id": "super-17-041-red-special-beam-cannon",
+    "parent": null,
+    "name": "Red Special Beam Cannon",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24365_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24365-n-41-cell-forme-parfaite",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 11 life cards. Empower 4. If you control at least 3 Dragon Balls or have 3 cards in hand, search your Life Deck for a card with “Red Cell's” in its title and put it in your hand. Banish after use.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-041-red-special-beam-cannon.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-041-red-special-beam-cannon.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-041-red-special-beam-cannon.png",
+    "artSha256": "fc2c941df9da6bb1bf43ef99f6e2a6f9793b734d9af03eeaca13ffad7f7c1147",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-041-red-special-beam-cannon-print-review.webp",
+        "before": "/assets/cards/super-17-041-red-special-beam-cannon.webp?v=7620eccf676b",
+        "after": "/assets/cards/super-17-041-red-special-beam-cannon-print-review.webp?v=381538b7f728",
+        "sha256": "381538b7f728dafe3796413f42549e6a8e7f5692a32a4365a82defd90a15b4e2",
+        "beforeSHA256": "7620eccf676b44f6d7afb7a33a329ee103f0195d6804439edc11e5a8abb4a268",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729084,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-041-red-special-beam-cannon-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-041-red-special-beam-cannon.webp?v=1b9ca982911f",
+        "after": "/assets/cards/downloads/super-17-041-red-special-beam-cannon-print-review.webp?v=1af34acd365b",
+        "sha256": "1af34acd365b153bbede2a06b28a8ed62049b9915ed76de8644011afe6821964",
+        "beforeSHA256": "1b9ca982911f58b02d1f15b474b71976d99a2aea5013293885b8419144a5d465",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911432,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Cell close up with bared teeth at upper left and an open palm lifting a LARGE glaring round white-yellow energy globe on right. ARM crosses bottom, dark field. It is not a straight beam."
+  },
+  {
+    "code": "042",
+    "id": "super-17-042-resignation",
+    "parent": null,
+    "name": "Resignation",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24366_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24366-n-42-trunks",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. POWER: Banish the top card of your opponent's Life Deck.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-042-resignation.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-042-resignation.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-042-resignation.png",
+    "artSha256": "c9f1f5a8c1ccf3146ca83e31ef89321f8d5de0f4121c67935fc5e7b15457ee48",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-042-resignation-print-review.webp",
+        "before": "/assets/cards/super-17-042-resignation.webp?v=3122b24ea7c9",
+        "after": "/assets/cards/super-17-042-resignation-print-review.webp?v=12ef4527e60f",
+        "sha256": "12ef4527e60f4437c91bb86fc11e81459d1d126972c01da6649c1263a6fa9202",
+        "beforeSHA256": "3122b24ea7c9e0b6846314be43fd0bd59887e07a1cfaf380bc6e8cdcac477ed1",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728962,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-042-resignation-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-042-resignation.webp?v=7996cfdb5ee7",
+        "after": "/assets/cards/downloads/super-17-042-resignation-print-review.webp?v=6f8a4eb63160",
+        "sha256": "6f8a4eb631607b916d80a55558389e4ee674086618e35c620a4606268d42cc1d",
+        "beforeSHA256": "7996cfdb5ee779839b4ff8c677cbef78f484d477b4d57de549973143a594c7d6",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910962,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "High view of a long table and seated people in dark suits around it, Trunks in tan at the far end, potted palm left. Match muted white walls and the printed grouping and seated gestures."
+  },
+  {
+    "code": "043",
+    "id": "super-17-043-saiyan-brawn",
+    "parent": null,
+    "name": "Saiyan Brawn",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24367_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24367-n-43-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. HIT: If your MP is level 3 or higher, discard a number of Setups or Drills in play equal to the AT result.",
+    "nativeArt": null,
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-043-saiyan-brawn.webp",
+        "before": "/assets/cards/super-17-043-saiyan-brawn.webp?v=e246f7bbd0c2",
+        "after": "/assets/cards/super-17-043-saiyan-brawn.webp?v=e246f7bbd0c2",
+        "sha256": "e246f7bbd0c2c91d6e2a2943dede3a6f34f152ebf067d54530d0f9cb4067e687",
+        "beforeSHA256": "e246f7bbd0c2c91d6e2a2943dede3a6f34f152ebf067d54530d0f9cb4067e687",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 0,
+        "changedOutsideArtwork": 0
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-043-saiyan-brawn.webp",
+        "before": "/assets/cards/downloads/super-17-043-saiyan-brawn.webp?v=f27304a33996",
+        "after": "/assets/cards/downloads/super-17-043-saiyan-brawn.webp?v=f27304a33996",
+        "sha256": "f27304a3399676995a495d4c63fb9ad873fc1c2820be73c6e397c43460836dfa",
+        "beforeSHA256": "f27304a3399676995a495d4c63fb9ad873fc1c2820be73c6e397c43460836dfa",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 0,
+        "changedOutsideArtwork": 0
+      }
+    },
+    "artwork": "Retained approved Saiyan Brawn artwork."
+  },
+  {
+    "code": "044",
+    "id": "super-17-044-saiyan-energy-palm",
+    "parent": null,
+    "name": "Saiyan Energy Palm",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24368_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24368-n-44-vegeta",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Saiyan Heritage only. Endurance 1. Energy attack costing 5 stages. DAMAGE: 10 life cards. If your opponent has not used a card in their Attack Phase this Combat or your MP is level 3 or higher, search your Life Deck for a card with “Saiyan Vegeta's” in its title and put it in your hand.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-044-saiyan-energy-palm.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-044-saiyan-energy-palm.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-044-saiyan-energy-palm.png",
+    "artSha256": "cdf399f214ace9a6744cf82f9ab81cc4f38d53bf6d6cf488e4c9fea23fde8d5f",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-044-saiyan-energy-palm-print-review.webp",
+        "before": "/assets/cards/super-17-044-saiyan-energy-palm.webp?v=e497dc39e84e",
+        "after": "/assets/cards/super-17-044-saiyan-energy-palm-print-review.webp?v=13e73d3ee292",
+        "sha256": "13e73d3ee29244aee90a1c5a30fba2f19923814c3e5d74306395f1ed61094a4a",
+        "beforeSHA256": "e497dc39e84e2c1412152c41583296828ffe56f62cfe6655a4b88fca98a94042",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728551,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-044-saiyan-energy-palm-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-044-saiyan-energy-palm.webp?v=30851acfce98",
+        "after": "/assets/cards/downloads/super-17-044-saiyan-energy-palm-print-review.webp?v=f174efe5eb03",
+        "sha256": "f174efe5eb03e51ab090f16ab003c85270163b7c3d992a0ccab8728aaf46de86",
+        "beforeSHA256": "30851acfce98f3696a8133e20a8771afb794dac0a482ac7f12aec6049863f085",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909366,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Stern short dark-haired Gohan at right looks left. Bright golden energy and palm fill the lower left, diagonal yellow shafts cross him. Red shirt and dark teal jacket. Preserve close crop."
+  },
+  {
+    "code": "045",
+    "id": "super-17-045-saiyan-energy-rush",
+    "parent": null,
+    "name": "Saiyan Energy Rush",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24369_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24369-n-45-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 2. POWER: Raise your MP to their highest power stage. You may discard an opposing Ally in play.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-045-saiyan-energy-rush.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-045-saiyan-energy-rush.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-045-saiyan-energy-rush.png",
+    "artSha256": "9644c11f15d031b6f77b22ace6a6cefe01f9c1a143d75c6e785e3ee1cbc47a41",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-045-saiyan-energy-rush-print-review.webp",
+        "before": "/assets/cards/super-17-045-saiyan-energy-rush.webp?v=aefe1ba33f33",
+        "after": "/assets/cards/super-17-045-saiyan-energy-rush-print-review.webp?v=ad432989b392",
+        "sha256": "ad432989b392ca7a1366a82855fd97084e62cf5b6bd565cee1368fa9bb8b6084",
+        "beforeSHA256": "aefe1ba33f33f328d04090e66f3cae473cbf86d6995b0bb92cc129c97a0ab562",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728549,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-045-saiyan-energy-rush-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-045-saiyan-energy-rush.webp?v=50c1d469cecf",
+        "after": "/assets/cards/downloads/super-17-045-saiyan-energy-rush-print-review.webp?v=212f5de502b3",
+        "sha256": "212f5de502b3623af6a35d531e9d0a8b7b94e5c4e17f1dfc4f75961c2238b42a",
+        "beforeSHA256": "50c1d469cecf3791a66c51d2eca10d16933c03cdf12f8a497d2bc16931d48ebc",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909363,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Back of pink Majin Buu at lower left, small black-haired kid Goku facing camera center, yellow shafts and rock fragments rise around him. Match frightened expression, arms and bright blue-white energy."
+  },
+  {
+    "code": "046",
+    "id": "super-17-046-saiyan-finisher",
+    "parent": null,
+    "name": "Saiyan Finisher",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24370_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24370-n-46-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. Empower 3. If your opponent's MP is a Villain and your opponent has not used a card during an Attack Phase this Combat, triple this attack's base damage.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-046-saiyan-finisher.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-046-saiyan-finisher.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-046-saiyan-finisher.png",
+    "artSha256": "368d2e3909e5b53cb9ffda4a44ae642798b8f270a7df7f133c5b4a07090676da",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-046-saiyan-finisher-print-review.webp",
+        "before": "/assets/cards/super-17-046-saiyan-finisher.webp?v=0842aff81f2f",
+        "after": "/assets/cards/super-17-046-saiyan-finisher-print-review.webp?v=9d8ca11ba668",
+        "sha256": "9d8ca11ba668d8065e2a52b963712b6ae299b6556fa1720f723ca6c3c8fa8790",
+        "beforeSHA256": "0842aff81f2f5cd83e9a867489f392aa03e0cfef028bf72a4f4faab8ea6d047c",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728537,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-046-saiyan-finisher-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-046-saiyan-finisher.webp?v=d106a7a6f48a",
+        "after": "/assets/cards/downloads/super-17-046-saiyan-finisher-print-review.webp?v=a51873da4e05",
+        "sha256": "a51873da4e05ba9f8290948ba26aed80a197314da6e92a9b31d1ed2e44b93c57",
+        "beforeSHA256": "d106a7a6f48ade511f67db17e08e959ca2158142a60f28d62aebdbac69fbb944",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909328,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Extreme shadow close-up, red and black SS4 Goku grimace fills right, clenched fist left, razor-sharp white gleams amid near-black background. Do not make a wide fighting stance."
+  },
+  {
+    "code": "047",
+    "id": "super-17-047-saiyan-flying-reflection",
+    "parent": null,
+    "name": "Saiyan Flying Reflection",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24371_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24371-n-47-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Starburst. Stops an energy attack. For the rest of Combat, whenever your opponent skips an Attack Phase, they discard the top 2 cards of their Life Deck.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-047-saiyan-flying-reflection.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-047-saiyan-flying-reflection.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-047-saiyan-flying-reflection.png",
+    "artSha256": "450fae583330d32306275e36873e4926d68b71418b9c30f152a5249b5ca588eb",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-047-saiyan-flying-reflection-print-review.webp",
+        "before": "/assets/cards/super-17-047-saiyan-flying-reflection.webp?v=44c9ecb4673e",
+        "after": "/assets/cards/super-17-047-saiyan-flying-reflection-print-review.webp?v=ec3f76ffa1b8",
+        "sha256": "ec3f76ffa1b8114343bdada45d42057aa9312a9e9d41c66fe72a288435eb044c",
+        "beforeSHA256": "44c9ecb4673e647379a994c2fa7e381e3093cbf17e1cacee6dd2dbb9ae182cf4",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 727800,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-047-saiyan-flying-reflection-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-047-saiyan-flying-reflection.webp?v=a7dc2e44a7cd",
+        "after": "/assets/cards/downloads/super-17-047-saiyan-flying-reflection-print-review.webp?v=a819f6dd4b24",
+        "sha256": "a819f6dd4b24672261d20829292ebe1749a171743f2484e7a05ced5eb00a7e44",
+        "beforeSHA256": "a7dc2e44a7cdc33db8a3a5d9e0c9943965266785e097edc0f400993f4806158b",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2907223,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Golden-haired Super Saiyan flying directly toward the viewer, head bent and bared teeth, forearm/fist at the right with white flash, orange-red speed background. Orange and navy gi."
+  },
+  {
+    "code": "048",
+    "id": "super-17-048-saiyan-leverage",
+    "parent": null,
+    "name": "Saiyan Leverage",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24372_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24372-n-48",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Starburst. Stops a physical attack. If you performed a successful Saiyan Heritage only attack during your previous Attack Phase, search your Life Deck for Saiyan Gut Hammer and put it in your hand.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-048-saiyan-leverage.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-048-saiyan-leverage.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-048-saiyan-leverage.png",
+    "artSha256": "ccf76d66cc150a3c0916a06a11c7749e6a4a85106d7beba4f6e4c600504a7c51",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-048-saiyan-leverage-print-review.webp",
+        "before": "/assets/cards/super-17-048-saiyan-leverage.webp?v=81be2f629c44",
+        "after": "/assets/cards/super-17-048-saiyan-leverage-print-review.webp?v=9807abc271d2",
+        "sha256": "9807abc271d2c63741c4c00fb7850d72dbf1de2c17ac84df9b0b25514e39546e",
+        "beforeSHA256": "81be2f629c442147eda673c4ffcdf20efddf018409d60a8f5c989e01ee172aba",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728531,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-048-saiyan-leverage-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-048-saiyan-leverage.webp?v=773e899f8829",
+        "after": "/assets/cards/downloads/super-17-048-saiyan-leverage-print-review.webp?v=b209af4a0426",
+        "sha256": "b209af4a04261b05c19d7c2c869145b1afa27fb98fe7804ea8070d989ced2192",
+        "beforeSHA256": "773e899f8829cabf538bc50229115954ad5cf5f88aaf1f65b96b988c8edc7b5d",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909329,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Dark figure at left facing rightward, golden-haired boy on lower right staring up, triangular yellow/orange energy light between. Maintain their overlap, expressions and tight close-up."
+  },
+  {
+    "code": "049",
+    "id": "super-17-049-saiyan-running-burst",
+    "parent": null,
+    "name": "Saiyan Running Burst",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24373_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24373-n-49-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Saiyan Heritage only. Endurance 1. Energy attack costing 12 stages. DAMAGE: 20 life cards. This costs 2 fewer stages for each level above 1 of the Personality performing it.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-049-saiyan-running-burst.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-049-saiyan-running-burst.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-049-saiyan-running-burst.png",
+    "artSha256": "7effcd1bfd9e5fd68a10b1d1f997dff1f124ca96091fc07fc276971814593bed",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-049-saiyan-running-burst-print-review.webp",
+        "before": "/assets/cards/super-17-049-saiyan-running-burst.webp?v=3b0237ad47af",
+        "after": "/assets/cards/super-17-049-saiyan-running-burst-print-review.webp?v=a1cbf9d09b22",
+        "sha256": "a1cbf9d09b2264e995a5d93ac4470b63541e44026f1f676cf2e1af687ceabd2d",
+        "beforeSHA256": "3b0237ad47afd69716c46783204fc110816f6b296599375d57af9cc35301be98",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728549,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-049-saiyan-running-burst-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-049-saiyan-running-burst.webp?v=8f1badf5c47b",
+        "after": "/assets/cards/downloads/super-17-049-saiyan-running-burst-print-review.webp?v=1657840a7f87",
+        "sha256": "1657840a7f877da2d0c32a664c6b0978c2b8d55a1ee695b6787868a271e00291",
+        "beforeSHA256": "8f1badf5c47b8c09097e3915fe76259445c4da4e4f3482c6d81f5d6b90101f0c",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909361,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Small golden-haired boy sprinting SIDEWAYS through two crossed blue-white light streaks, body angled to LEFT, orange sash and dark trousers, black-blue sky, rocky ground. Not jogging in a landscape."
+  },
+  {
+    "code": "050",
+    "id": "super-17-050-saiyan-summoning",
+    "parent": null,
+    "name": "Saiyan Summoning",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24374_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24374-n-50",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. POWER: During one of your Attack Phases this Combat, you may Ascend as if it were your Power Up Step. When you do, capture a Dragon Ball.",
+    "baseMaster": "tools/card-templates/v3/super-17-001-050/editable/native/masters/super-17-050-saiyan-summoning.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-050-saiyan-summoning.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-050-saiyan-summoning.png",
+    "artSha256": "1f09528d84aea023a9d3562591f12fb410be74a1ca4740df630af908287bc0a1",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-050-saiyan-summoning-print-review.webp",
+        "before": "/assets/cards/super-17-050-saiyan-summoning.webp?v=93c3ae23a5f6",
+        "after": "/assets/cards/super-17-050-saiyan-summoning-print-review.webp?v=5000581e65b8",
+        "sha256": "5000581e65b82d8af98bff91451254087d46c66c340ecc1ac08f56916e999217",
+        "beforeSHA256": "93c3ae23a5f661cbe51befee7e2592b68c3d211d0319d9db0fc71f55da492f68",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728483,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-050-saiyan-summoning-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-050-saiyan-summoning.webp?v=3464a954bf33",
+        "after": "/assets/cards/downloads/super-17-050-saiyan-summoning-print-review.webp?v=9b7939353616",
+        "sha256": "9b793935361659a2f85f146966fed30b9b66e9cc84a6ab921383d26e41b3e3c0",
+        "beforeSHA256": "3464a954bf330073016273be8f0f702d44958b6922bfaf0d1a15dabac1fdbb4e",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2908742,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Overhead shot of family forming an open ring around seven orange Dragon Balls on a small purple cloth, standing on pale lavender paving with long shadows. Same heads, clothing, people and placement. No table or chairs."
+  },
+  {
+    "code": "051",
+    "id": "super-17-051-shocked",
+    "parent": null,
+    "name": "Shocked",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24375_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24375-n-51-gohan",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 2. POWER: Banish any opposing cards still in play because of Remain. Your opponent cannot use Remain until the end of their next turn. Their cards with Remain are still banished after use.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-051-shocked.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-051-shocked.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-051-shocked.png",
+    "artSha256": "6e1a180b135824ef9824dddb678faa2187d2bb0c2f86d5506e532d3878025865",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-051-shocked-print-review.webp",
+        "before": "/assets/cards/super-17-051-shocked.webp?v=c48d47bc6551",
+        "after": "/assets/cards/super-17-051-shocked-print-review.webp?v=a600edc91f1b",
+        "sha256": "a600edc91f1b43681b403a1d5095c0255f2e2639270d17e847bf6225ab8734c7",
+        "beforeSHA256": "c48d47bc65516460795a4a2fc19b0f7979583d8e8c1fb698ea3b25af89410038",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728963,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-051-shocked-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-051-shocked.webp?v=ee3aa6989b68",
+        "after": "/assets/cards/downloads/super-17-051-shocked-print-review.webp?v=bc7756290c17",
+        "sha256": "bc7756290c171d7bfda49e3db927107a2e04a7dd050de260f29611f0a1fbbdd9",
+        "beforeSHA256": "ee3aa6989b6878c115056ec20002cd08c609f0d9354df1bd7ef9b72162ad2351",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910973,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Full white-gold blast across center-left, surprised black-haired young man's open mouth upper right, raised hand near right edge; bright yellow and aqua light. Retain extreme diagonal and obscured torso."
+  },
+  {
+    "code": "052",
+    "id": "super-17-052-vegeta-the-saiyan",
+    "parent": null,
+    "name": "Vegeta, the Saiyan",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24376_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24376-n-52-vegeta",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Physical attack. DAMAGE: AT +5 stages. For the rest of Combat, your attacks deal +2 life cards. Attacks from your Vegeta Named cards deal +4 life cards instead.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-052-vegeta-the-saiyan.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-052-vegeta-the-saiyan.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-052-vegeta-the-saiyan.png",
+    "artSha256": "a6f4454946abe4a05268dd796aea82ac0907c28f2b58ff1e1a2578fc8967bed1",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-052-vegeta-the-saiyan-print-review.webp",
+        "before": "/assets/cards/super-17-052-vegeta-the-saiyan.webp?v=b7800004ab92",
+        "after": "/assets/cards/super-17-052-vegeta-the-saiyan-print-review.webp?v=bca1a46e77e6",
+        "sha256": "bca1a46e77e6aa815f95b29183dbc17d7806d21906b18007a1322c23fe63e7db",
+        "beforeSHA256": "b7800004ab92dec71ef183d10349a074613ad38ec04d7fee72740bc6f681d0a8",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579713,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-052-vegeta-the-saiyan-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-052-vegeta-the-saiyan.webp?v=223c79f6a3aa",
+        "after": "/assets/cards/downloads/super-17-052-vegeta-the-saiyan-print-review.webp?v=163762ec6e1f",
+        "sha256": "163762ec6e1f8b8690a629169dcf8ce9b1df85620fa6cd35f4d892ded809a832",
+        "beforeSHA256": "223c79f6a3aa38dad22cfcf3ee19948d86b687cce9a40ef0ed91315ed43abd13",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305394,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Black-haired adult Vegeta looks back over his right shoulder, shown mostly from behind in a sleeveless black top and black glove, arm low. Background ceiling and pale blue wall."
+  },
+  {
+    "code": "053",
+    "id": "super-17-053-aerial-elusion",
+    "parent": null,
+    "name": "Aerial Elusion",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24377_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24377-n-53-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Starburst. Stops any attack. For the rest of Combat, your opponent’s attacks deal their life card damage as stages until the Personality taking damage reaches 0 stages.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-053-aerial-elusion.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-053-aerial-elusion.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-053-aerial-elusion.png",
+    "artSha256": "6deff58d9993b5c1b4048432864d145aba5074f022580f937021ab416d17502a",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-053-aerial-elusion-print-review.webp",
+        "before": "/assets/cards/super-17-053-aerial-elusion.webp?v=57c1d60a47f4",
+        "after": "/assets/cards/super-17-053-aerial-elusion-print-review.webp?v=6338ab9a1096",
+        "sha256": "6338ab9a1096cad76702ed85799e91d855e36b48aac44d9f6a6ceff0d58e44bd",
+        "beforeSHA256": "57c1d60a47f4cd1c97f7b226f9a04b57de1dbe2b75d05d260c6c39db44dfc976",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728964,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-053-aerial-elusion-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-053-aerial-elusion.webp?v=f250ed783528",
+        "after": "/assets/cards/downloads/super-17-053-aerial-elusion-print-review.webp?v=9e23b9671b93",
+        "sha256": "9e23b9671b93eb20b6c87af6703c963038c46276c2eb6a4fa0c1ede7215f1b7c",
+        "beforeSHA256": "f250ed783528425a56a5a722280ed33417922b527b1673b5c86fddf64c6711c0",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910969,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Young black-haired Goku lunges out of a black tunnel with radial white dashes and foreshortened fist, body compact and face scrunched, matching overhead view."
+  },
+  {
+    "code": "054",
+    "id": "super-17-054-android-17-empowered",
+    "parent": null,
+    "name": "Android 17, Empowered",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24378_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24378-n-54-c-17",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "When entering Combat, search your Life Deck for an Android 17 Named card and put it in your hand. When you use another Android 17 Named card, shuffle an Android 17 Named card from your discard pile into your Life Deck.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-054-android-17-empowered.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-054-android-17-empowered.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-054-android-17-empowered.png",
+    "artSha256": "05eb96955453df5e6c53384245526bbc8e947634b969f88c7926b6047ed04fcb",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-054-android-17-empowered-print-review.webp",
+        "before": "/assets/cards/super-17-054-android-17-empowered.webp?v=78a74d39ed86",
+        "after": "/assets/cards/super-17-054-android-17-empowered-print-review.webp?v=47054755a482",
+        "sha256": "47054755a4821f50083cc11e1b80579bc2b5ce9d291ec8b5b5f63591e870f123",
+        "beforeSHA256": "78a74d39ed863bb9c4d6066e0a7ee7887a5d141af20835201b773586422af997",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579388,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-054-android-17-empowered-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-054-android-17-empowered.webp?v=ad33dccfb8ff",
+        "after": "/assets/cards/downloads/super-17-054-android-17-empowered-print-review.webp?v=ba67b065d757",
+        "sha256": "ba67b065d757e82c9697a03d3f93ca37ddc6c33258c473dac516e4885deab8eb",
+        "beforeSHA256": "ad33dccfb8ff3d1669a17547ef9a55d149974a8a33bfaabfe6703e124e2d3066",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305850,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Android 17 stands exactly FRONT-ON, FULL BODY, arms straight down, feet apart, long tan coat, orange neckerchief, green socks and shoes, fitted blue jeans, orange aura against nearly BLACK. Full feet and head, no profile."
+  },
+  {
+    "code": "054b",
+    "id": "super-17-054-android-17-empowered-black-shirt",
+    "parent": "super-17-054-android-17-empowered",
+    "name": "Android 17, Empowered",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24379_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24379-n-54-c-17",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "When entering Combat, search your Life Deck for an Android 17 Named card and put it in your hand. When you use another Android 17 Named card, shuffle an Android 17 Named card from your discard pile into your Life Deck.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-054-android-17-empowered-black-shirt.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-054-android-17-empowered-black-shirt.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-054-android-17-empowered-black-shirt.png",
+    "artSha256": "d56aca8f468f3052c8e1ae14aae7e6a84307926e768eff3ef4b2fe845826907e",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-054-android-17-empowered-black-shirt-print-review.webp",
+        "before": "/assets/cards/super-17-054-android-17-empowered-black-shirt.webp?v=ec7d4bda7211",
+        "after": "/assets/cards/super-17-054-android-17-empowered-black-shirt-print-review.webp?v=9c84cd334f0d",
+        "sha256": "9c84cd334f0d4c809f0e439f6e5953255d26f865e56dfe1bddc3ee770953ec26",
+        "beforeSHA256": "ec7d4bda72110763e8fbcc1e4b7e7c890518073671d9d4e7ca1af3a75fa478c5",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579742,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-054-android-17-empowered-black-shirt-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-054-android-17-empowered-black-shirt.webp?v=012474d76f3c",
+        "after": "/assets/cards/downloads/super-17-054-android-17-empowered-black-shirt-print-review.webp?v=da196c4329c6",
+        "sha256": "da196c4329c662586eb438336724170151ed72f709c7d4088320bb0376469058",
+        "beforeSHA256": "012474d76f3cb1b3bc8a8a2cdf45efffea4909353aa14fff2f6a566095df6ab3",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306356,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Android 17 stands exactly FRONT-ON, FULL BODY, arms down, feet apart, black short-sleeve shirt over light undersleeves, orange scarf, blue jeans, green socks and shoes. Golden aura on near-black. No tan coat."
+  },
+  {
+    "code": "055",
+    "id": "super-17-055-android-17-the-redesigned",
+    "parent": null,
+    "name": "Android 17, the Redesigned",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24380_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24380-n-55-c-17",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 4 stages. DAMAGE: 13 life cards. Banish 3 cards from your opponent’s discard pile. If stopped, search your Life Deck for an Android 17 Named card and put it in your hand.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-055-android-17-the-redesigned.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-055-android-17-the-redesigned.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-055-android-17-the-redesigned.png",
+    "artSha256": "d9b96085994f6518f1653c8cd372f2005baf293018b374e95cca8252a8d53709",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-055-android-17-the-redesigned-print-review.webp",
+        "before": "/assets/cards/super-17-055-android-17-the-redesigned.webp?v=e6d69250ba00",
+        "after": "/assets/cards/super-17-055-android-17-the-redesigned-print-review.webp?v=ee1a7fcff578",
+        "sha256": "ee1a7fcff57892f708fe00d7c5b77e95b4a50fd25c82bb3d2a33c42dc6b4e343",
+        "beforeSHA256": "e6d69250ba00ac727d7d056ce1d7f4010c28b40482fe373a41297cceee4f8e88",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579554,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-055-android-17-the-redesigned-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-055-android-17-the-redesigned.webp?v=a1ebb5097e93",
+        "after": "/assets/cards/downloads/super-17-055-android-17-the-redesigned-print-review.webp?v=2779d7405bfb",
+        "sha256": "2779d7405bfb7f056979d3a6962120ced2675f392557806f2d3bad5e99863f3d",
+        "beforeSHA256": "a1ebb5097e93b421ed1a4a20374f02bcf021419a327be28206ac08e569687882",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306133,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Front portrait of Android 17 in TAN coat and red-orange scarf, bobbed black center-parted hair, eyes focused down, one clenched fist raised at right beside shoulder. Pale yellow grid window behind."
+  },
+  {
+    "code": "055b",
+    "id": "super-17-055-android-17-the-redesigned-black-shirt",
+    "parent": "super-17-055-android-17-the-redesigned",
+    "name": "Android 17, the Redesigned",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24381_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24381-n-55-c-17",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 4 stages. DAMAGE: 13 life cards. Banish 3 cards from your opponent’s discard pile. If stopped, search your Life Deck for an Android 17 Named card and put it in your hand.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-055-android-17-the-redesigned-black-shirt.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-055-android-17-the-redesigned-black-shirt.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-055-android-17-the-redesigned-black-shirt.png",
+    "artSha256": "8e3965a249df00d1117213a347f49894853a7f854036c789307036ffde35b5cc",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-055-android-17-the-redesigned-black-shirt-print-review.webp",
+        "before": "/assets/cards/super-17-055-android-17-the-redesigned-black-shirt.webp?v=cf6fdb3d9b8e",
+        "after": "/assets/cards/super-17-055-android-17-the-redesigned-black-shirt-print-review.webp?v=f18d9ed56497",
+        "sha256": "f18d9ed564979cd99123af95aa33e639a6787c6e2f0f1fc75bbc544749adf447",
+        "beforeSHA256": "cf6fdb3d9b8e9e1c657631f895ec67539814165aec2c46771ad805f046ac2f57",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579670,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-055-android-17-the-redesigned-black-shirt-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-055-android-17-the-redesigned-black-shirt.webp?v=24ee25f176e0",
+        "after": "/assets/cards/downloads/super-17-055-android-17-the-redesigned-black-shirt-print-review.webp?v=4819e63b0d6f",
+        "sha256": "4819e63b0d6fd1d757297d47d7f1a8bc3e1691f2007509fb1b77a8011411003a",
+        "beforeSHA256": "24ee25f176e0a7f11d7a3fd09f13161c7021dcef2443eef66fa4292da2a35e44",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305923,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Black-shirt Android 17 shown three-quarter, head turned and looking down-left, red scarf and dark short sleeves; hot orange flames fill foreground and background. Do not add an outstretched hand."
+  },
+  {
+    "code": "056",
+    "id": "super-17-056-android-18-the-vengeful",
+    "parent": null,
+    "name": "Android 18, the Vengeful",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24382_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24382-n-56-c-18",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Your opponent cannot discard your Android 18 Named cards in play. Attacks from your Android 18 Named cards deal +7 life cards.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-056-android-18-the-vengeful.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-056-android-18-the-vengeful.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-056-android-18-the-vengeful.png",
+    "artSha256": "354ab9e993f45167bbca0f1850dd2df86b08b74827a78a95ba2bbc3220626b4a",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-056-android-18-the-vengeful-print-review.webp",
+        "before": "/assets/cards/super-17-056-android-18-the-vengeful.webp?v=d0d18b86989d",
+        "after": "/assets/cards/super-17-056-android-18-the-vengeful-print-review.webp?v=47827a1e7352",
+        "sha256": "47827a1e7352038a587b43c2bc77060c2ba4b6befc38a5f4ed8d10fcd8cbb6bf",
+        "beforeSHA256": "d0d18b86989d422cc32f594c3df67c66c16cb91b863a67741a15f8538e137e1c",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579726,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-056-android-18-the-vengeful-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-056-android-18-the-vengeful.webp?v=6b38c6cbacbf",
+        "after": "/assets/cards/downloads/super-17-056-android-18-the-vengeful-print-review.webp?v=7c1dc3027592",
+        "sha256": "7c1dc302759284be988b33eca968ed9d2f57acdbaed069a9a6712a6f4b86d160",
+        "beforeSHA256": "6b38c6cbacbff1ac434e09e8c23172f995123fec9f54c6688d2715b521689def",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305969,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Android 18 wearing lilac shirt and purple trousers, front-facing with one arm raised almost straight up above her head, open mouth in furious shout, broken brown cliff behind. Keep the face frontal."
+  },
+  {
+    "code": "057",
+    "id": "super-17-057-android-18-the-wife",
+    "parent": null,
+    "name": "Android 18, the Wife",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24383_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24383-n-57-c-18",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 4 stages. DAMAGE: 8 life cards and 2 stages. For the rest of Combat, your opponent cannot discard your Android 18 Named cards in play. If stopped, your next energy attack this Combat gains Remain 1 or Remain +1.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-057-android-18-the-wife.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-057-android-18-the-wife.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-057-android-18-the-wife.png",
+    "artSha256": "8099cc4e37ba28a637ee17b88231fb430ada4c94c79709b88ce748cc84d5d304",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-057-android-18-the-wife-print-review.webp",
+        "before": "/assets/cards/super-17-057-android-18-the-wife.webp?v=9f8f2fa3aa77",
+        "after": "/assets/cards/super-17-057-android-18-the-wife-print-review.webp?v=90e9728f5f21",
+        "sha256": "90e9728f5f214a17caa543f60354b20680a3aa765c226fdd3dbcc52438c0fc8f",
+        "beforeSHA256": "9f8f2fa3aa771e3ad748fc467a50b16ad49f11fe47da4e6bc9b5c9d5e7fb6b80",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579522,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-057-android-18-the-wife-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-057-android-18-the-wife.webp?v=fcea6ac6d460",
+        "after": "/assets/cards/downloads/super-17-057-android-18-the-wife-print-review.webp?v=f82245de58d0",
+        "sha256": "f82245de58d05fa9e4cc07379c20edd2a9237162c7d34a34cda71c5aebde8a30",
+        "beforeSHA256": "fcea6ac6d460045b410efd8a3169f129d2a51bb534f1d0c3cdc8094af9abf8b9",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306388,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Android 18 short blonde hair looks sharply up to viewer's right, bruised cheek, pale blue eyes, rose pink shirt, rocky tan background. Match overhead camera and tense mouth."
+  },
+  {
+    "code": "058",
+    "id": "super-17-058-android-20-android-leader",
+    "parent": null,
+    "name": "Android 20, Android Leader",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24384_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24384-n-58-c-20",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Your Allies with “Android” or “17” in their title may take control of Combat even when your MP is 2 or more stages above 0. Twice per Combat, when you use a Setup in your Attack Phase, your opponent skips their next Attack Phase.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-058-android-20-android-leader.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-058-android-20-android-leader.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-058-android-20-android-leader.png",
+    "artSha256": "0411c8d668b42621189002e204df8db9a8795045ee12c6aaf26d0fde8e83072d",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-058-android-20-android-leader-print-review.webp",
+        "before": "/assets/cards/super-17-058-android-20-android-leader.webp?v=27b63795ba14",
+        "after": "/assets/cards/super-17-058-android-20-android-leader-print-review.webp?v=312051d04009",
+        "sha256": "312051d04009f5d5bdd47072bf4d86feaff0cda58012aa18e2733b74c82c2973",
+        "beforeSHA256": "27b63795ba1446f90bc8a503435162a02c9f1869fa56e22e9f9b7a518a60afd1",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579486,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-058-android-20-android-leader-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-058-android-20-android-leader.webp?v=88a7258fc322",
+        "after": "/assets/cards/downloads/super-17-058-android-20-android-leader-print-review.webp?v=348c0e95855e",
+        "sha256": "348c0e95855eb3f53c132d97404d6d88adf6cdd94bdb0dc6b5e8612b910bb31e",
+        "beforeSHA256": "88a7258fc3229f427a4ec91d8cec96ace7197edefe7f043f0c23de939a4382d1",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305699,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "EXTREME symmetrical close-up of Android 20/Dr Gero's furious eyes, angular nose and white moustache filling the frame. Cropped black hat brim across top, dark red warm shadows. No hand or torso."
+  },
+  {
+    "code": "059",
+    "id": "super-17-059-android-20-the-genius",
+    "parent": null,
+    "name": "Android 20, the Genius",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24385_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24385-n-59-c-20",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Once per Combat, you may search your Life Deck for an Ally with “Android” or “17” in its title and play it. Once per Combat, when you use a Setup in your Attack Phase, your opponent skips their next Attack Phase.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-059-android-20-the-genius.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-059-android-20-the-genius.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-059-android-20-the-genius.png",
+    "artSha256": "b7c5e76b912b9664e4d30f82f46a422c3f8acf180b6a68edc2632056f20a3c47",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-059-android-20-the-genius-print-review.webp",
+        "before": "/assets/cards/super-17-059-android-20-the-genius.webp?v=3aba31707a81",
+        "after": "/assets/cards/super-17-059-android-20-the-genius-print-review.webp?v=7f55ccb414a5",
+        "sha256": "7f55ccb414a5adbbc0bc725bd7c75c2faa5be1dc0d8e48ae05a1486a461c8a38",
+        "beforeSHA256": "3aba31707a81707ae82bcea4a9b96a8322c8543a09d05390178aee5dd601ea45",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579719,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-059-android-20-the-genius-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-059-android-20-the-genius.webp?v=44c88f5fa89c",
+        "after": "/assets/cards/downloads/super-17-059-android-20-the-genius-print-review.webp?v=61fda30b8f6c",
+        "sha256": "61fda30b8f6c002a6c1f190bdf584a45b1b5d24e2ea704018cd85b72d7c98a1f",
+        "beforeSHA256": "44c88f5fa89cac8a87a039e4250903d5dab8d1c3717a088d00a180e361824ee4",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305882,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Dr Gero looks UP, mouth open, white moustache, tall RR black cap, orange sleeves, black vest, broad red belt. Low angle against clear bright cyan sky. Preserve hands and foreshortened torso."
+  },
+  {
+    "code": "060",
+    "id": "super-17-060-black-flinch",
+    "parent": null,
+    "name": "Black Flinch",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24386_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24386-n-60-super-oob",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. POWER: For each Dragon Ball you control, your opponent discards the top card of their Life Deck. They cannot perform an attack in their next Attack Phase.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-060-black-flinch.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-060-black-flinch.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-060-black-flinch.png",
+    "artSha256": "0f2cb926cbe57bde56ded1fd553dd9bba5a576c881afad7a05707be7994e5f79",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-060-black-flinch-print-review.webp",
+        "before": "/assets/cards/super-17-060-black-flinch.webp?v=5de53083a63e",
+        "after": "/assets/cards/super-17-060-black-flinch-print-review.webp?v=d9f1bd17f889",
+        "sha256": "d9f1bd17f889a73c627d8ac6b87dc3503b66c4a49a4741effc2d256b5cf21930",
+        "beforeSHA256": "5de53083a63e4cdcfe84d0202c5376a214c77e3afbf1e13b32c2a81f9bf27130",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647417,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-060-black-flinch-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-060-black-flinch.webp?v=97b3f3762e5c",
+        "after": "/assets/cards/downloads/super-17-060-black-flinch-print-review.webp?v=048f1c2d614a",
+        "sha256": "048f1c2d614abe85ed00ec1ff7fd8e8b8c21bc42db619c3c4d18d9686b11222f",
+        "beforeSHA256": "97b3f3762e5c63918d1d2b9679ce145b9bc5b869ee6485af20ed434fc2632eb6",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2581657,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Uub in tight LEFT-facing profile; teeth clenched, magenta starburst precisely over eye emitting horizontal fuchsia lightning, mottled purple backdrop. Orange-black shoulder visible at lower right. Remove printed stage chart entirely."
+  },
+  {
+    "code": "061",
+    "id": "super-17-061-blue-agile-evasion",
+    "parent": null,
+    "name": "Blue Agile Evasion",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24387_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24387-n-61-goten",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 0. Starburst. Prevent 9 life cards of damage from an energy attack. If you control at least 3 Dragon Balls, search the top 5 cards of your Life Deck for a Starburst card and put it in your hand. Shuffle your Life Deck.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-061-blue-agile-evasion.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-061-blue-agile-evasion.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-061-blue-agile-evasion.png",
+    "artSha256": "51ba756cc795d85666df225e527fccff3630f2fbea4f58fe58881fd91698ef4e",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-061-blue-agile-evasion-print-review.webp",
+        "before": "/assets/cards/super-17-061-blue-agile-evasion.webp?v=c31cdb21a254",
+        "after": "/assets/cards/super-17-061-blue-agile-evasion-print-review.webp?v=23e90078d26e",
+        "sha256": "23e90078d26eaec2af79ee87a4f1ae76452796021ebf9f062822df444fb965b7",
+        "beforeSHA256": "c31cdb21a254f4e0587409be3dad384dc895b5078452756ee5e88ed7be9a132e",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729135,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-061-blue-agile-evasion-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-061-blue-agile-evasion.webp?v=af1fd74cb86b",
+        "after": "/assets/cards/downloads/super-17-061-blue-agile-evasion-print-review.webp?v=63735f9cb585",
+        "sha256": "63735f9cb585fdbbc21302da87437b421001095e11a4142d06c7a1dcfbe3caec",
+        "beforeSHA256": "af1fd74cb86b668a3206d8eca776f5d2598872012aafa6b69cd5d2eb07f4464b",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911643,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Dark-haired young man in light long sleeves leans backward in space among large pink-white beams; enormous elliptical blast crosses lower left foreground and smaller magenta missiles pass to right. Match angle and distance."
+  },
+  {
+    "code": "062",
+    "id": "super-17-062-blue-android-18s-abuse",
+    "parent": null,
+    "name": "Blue Android 18's Abuse",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24388_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24388-n-62",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 0. POWER: Search your Life Deck for 2 Starburst cards and put them in your hand. Banish after use.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-062-blue-android-18s-abuse.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-062-blue-android-18s-abuse.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-062-blue-android-18s-abuse.png",
+    "artSha256": "9031cc37aeb21f39fc0fe3a5b4a76e8fc2c78a23345436407660996144bc9226",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-062-blue-android-18s-abuse-print-review.webp",
+        "before": "/assets/cards/super-17-062-blue-android-18s-abuse.webp?v=c6651a0c1c5c",
+        "after": "/assets/cards/super-17-062-blue-android-18s-abuse-print-review.webp?v=cceacf614c0d",
+        "sha256": "cceacf614c0dd2a109b5a1ae9ab9ef0f0acb1a3a7c7f011b06ae0a7a76834360",
+        "beforeSHA256": "c6651a0c1c5cf0c672868be0615225f9ddb14ecfe67f51e24c8aac644c177c7a",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729135,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-062-blue-android-18s-abuse-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-062-blue-android-18s-abuse.webp?v=cbe6ea78df8e",
+        "after": "/assets/cards/downloads/super-17-062-blue-android-18s-abuse-print-review.webp?v=1fe187b12e4b",
+        "sha256": "1fe187b12e4bd725c4ca388879a727fc7c56d904f2af72211bb51c23125a29c6",
+        "beforeSHA256": "cbe6ea78df8ed322656ae1b032d15e0bc3bf87bf9b522bab140b8e569974acf4",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911641,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Group portrait under blue sky, Android 18 in red top centered among numerous spectators and Dragon Ball characters. Keep arrangement and costume colors from the reference. No invented city or single hero close-up."
+  },
+  {
+    "code": "063",
+    "id": "super-17-063-blue-android-18s-last-stand",
+    "parent": null,
+    "name": "Blue Android 18's Last Stand",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24389_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24389-n-63",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 10 life cards. Empower 4. Choose one. This attack deals +1 life card for each Blue Setup or Drill you have in play, or reveal the top card of your Life Deck and play it if it is a Setup. Return it to the top otherwise.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-063-blue-android-18s-last-stand.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-063-blue-android-18s-last-stand.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-063-blue-android-18s-last-stand.png",
+    "artSha256": "c912499dd9b650ad0712017b7edabde35887ba1422fa654e6a721fe7231d83db",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-063-blue-android-18s-last-stand-print-review.webp",
+        "before": "/assets/cards/super-17-063-blue-android-18s-last-stand.webp?v=a61d275d2247",
+        "after": "/assets/cards/super-17-063-blue-android-18s-last-stand-print-review.webp?v=306326d48aee",
+        "sha256": "306326d48aee223bf8ec2264231af687addfb9aeeaf2b64cb594bc86c59081d5",
+        "beforeSHA256": "a61d275d2247c904d8e0b7c376301a122a2d9b85c0cc0ecb6978e596865d9ac2",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729133,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-063-blue-android-18s-last-stand-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-063-blue-android-18s-last-stand.webp?v=3b3f67b327b2",
+        "after": "/assets/cards/downloads/super-17-063-blue-android-18s-last-stand-print-review.webp?v=70ed45fa25e6",
+        "sha256": "70ed45fa25e68dadb6876baa1c65b72891c8ed9de5beaaae0d63830a45bbb631",
+        "beforeSHA256": "3b3f67b327b2d73862bf8dbf31e401e1d63c4c22db7838e7a751be32500e9c64",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911644,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Android 18 in lavender combat outfit centered, feet wide apart on broken rocks, one hand up, white foreground attack dominates far left; two smaller figures and terrain in the far background. Match wide framing."
+  },
+  {
+    "code": "064",
+    "id": "super-17-064-blue-forearm-stoppage",
+    "parent": null,
+    "name": "Blue Forearm Stoppage",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24390_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24390-n-64",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 1. Starburst. Prevent all stage damage from a physical attack. For the rest of Combat, your energy attacks deal +4 life cards.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-064-blue-forearm-stoppage.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-064-blue-forearm-stoppage.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-064-blue-forearm-stoppage.png",
+    "artSha256": "58e922455281523273069dc2c1ca9445a32c41bd2fc901237597d84842cfd17f",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-064-blue-forearm-stoppage-print-review.webp",
+        "before": "/assets/cards/super-17-064-blue-forearm-stoppage.webp?v=907bc367ad0a",
+        "after": "/assets/cards/super-17-064-blue-forearm-stoppage-print-review.webp?v=b3d9439267b2",
+        "sha256": "b3d9439267b27a42ac14d97f725ffc69ff23d9001cf303c17f419ed94c26dfb0",
+        "beforeSHA256": "907bc367ad0aa8777933b655cc5ee92b629c0d827b204b777e941d995d5f5d53",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729133,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-064-blue-forearm-stoppage-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-064-blue-forearm-stoppage.webp?v=8645e33a19fb",
+        "after": "/assets/cards/downloads/super-17-064-blue-forearm-stoppage-print-review.webp?v=c877ff08d053",
+        "sha256": "c877ff08d05384e10c53f87d1460122e5ded8bca36cec29812d14f3e7f529d97",
+        "beforeSHA256": "8645e33a19fb0346baa1ad14bc5e76230c7bbf92980e840fbb2af43ed2d7a5ac",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911633,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Android 17 at left, gloved forearm stopping the opponent, opponent's large dark boot/leg lunges across foreground right. Cyan speed background. Preserve extreme perspective and action."
+  },
+  {
+    "code": "065",
+    "id": "super-17-065-blue-imprisonment-drill",
+    "parent": null,
+    "name": "Blue Imprisonment Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24391_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24391-n-65-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 0. Prevent 2 stages of damage from each opposing physical attack and 2 life cards of damage from each opposing energy attack.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-065-blue-imprisonment-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-065-blue-imprisonment-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-065-blue-imprisonment-drill.png",
+    "artSha256": "5da335204a557b6e16b26f8e7c0d77aa6f33878b8aa4b69d8bd03e9596425311",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-065-blue-imprisonment-drill-print-review.webp",
+        "before": "/assets/cards/super-17-065-blue-imprisonment-drill.webp?v=8a057b1c1de1",
+        "after": "/assets/cards/super-17-065-blue-imprisonment-drill-print-review.webp?v=4fc31696666e",
+        "sha256": "4fc31696666e80d8daae85d4c75fc7ba68ab24c8f129e3bbd55287a543f8f9c0",
+        "beforeSHA256": "8a057b1c1de12c899cb4b16f9b74db9933c3dc4e2bcd1f014a780f7d8d478c09",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729079,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-065-blue-imprisonment-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-065-blue-imprisonment-drill.webp?v=4e032cf68a25",
+        "after": "/assets/cards/downloads/super-17-065-blue-imprisonment-drill-print-review.webp?v=4bd24e599c1c",
+        "sha256": "4bd24e599c1c0c8b0a91998ea7c776e9c3253f032d00f24e849fd07df0dfc979",
+        "beforeSHA256": "4e032cf68a2548b2c8d045c5e078180bb3a7f02664a317c383bb67a5ba00ded8",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911469,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Enormous red robot face dead center in darkness, two round yellow-orange lenses and black side mechanisms, huge white splashes on both sides, tiny dark-haired child seen from behind at bottom. No moon or open landscape."
+  },
+  {
+    "code": "066",
+    "id": "super-17-066-bulla-the-interested",
+    "parent": null,
+    "name": "Bulla, the Interested",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24392_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24392-n-66-bura",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "POWER: If you have Bulma and Vegeta in play, discard one of your opponent’s Drills in play.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-066-bulla-the-interested.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-066-bulla-the-interested.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-066-bulla-the-interested.png",
+    "artSha256": "e1f43bf34c198e704fd97df2238e341eba358f89aa7b90c15b42111f737e5710",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-066-bulla-the-interested-print-review.webp",
+        "before": "/assets/cards/super-17-066-bulla-the-interested.webp?v=f62283fc4695",
+        "after": "/assets/cards/super-17-066-bulla-the-interested-print-review.webp?v=d5934b001611",
+        "sha256": "d5934b00161117a0f22b555219c424871436f7d1d14a78f1f666f3e6b2d0a3ef",
+        "beforeSHA256": "f62283fc4695dd566ccb98e083250189fbae239ad9f83cb2b6ea11a1e7d8cd24",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579736,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-066-bulla-the-interested-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-066-bulla-the-interested.webp?v=f816713d2d7b",
+        "after": "/assets/cards/downloads/super-17-066-bulla-the-interested-print-review.webp?v=e22e06412f3f",
+        "sha256": "e22e06412f3f237948ea3b9bdd35c858447dc783589d0de18b7ab88e5aaebb90",
+        "beforeSHA256": "f816713d2d7be062350a3b3f1d9ffd18a80aa6d777c80f8b725c41ef8445e066",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305986,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Bulla in profile looking right with a confident smile, long aqua hair, red headband, fingers in red glove curled thoughtfully under her chin, muted green backdrop."
+  },
+  {
+    "code": "067",
+    "id": "super-17-067-bulma-the-scientist",
+    "parent": null,
+    "name": "Bulma, the Scientist",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24393_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24393-n-67-bulma",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "POWER: If you have Bulla and Vegeta in play, discard one of your opponent’s Setups in play.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-067-bulma-the-scientist.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-067-bulma-the-scientist.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-067-bulma-the-scientist.png",
+    "artSha256": "7076d77fca4ec3c19fa53e43d8a3a1a7ccd0eb1f84eb82416ec62297d3b528ab",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-067-bulma-the-scientist-print-review.webp",
+        "before": "/assets/cards/super-17-067-bulma-the-scientist.webp?v=b90162fd9792",
+        "after": "/assets/cards/super-17-067-bulma-the-scientist-print-review.webp?v=f6f00551c577",
+        "sha256": "f6f00551c5773058d6a97f94b6392f520eb4ad5496ab586498500112fca02256",
+        "beforeSHA256": "b90162fd9792e4a82a1d9d704e486a60cca9a573ab7a8dccbac7b5c09f6b9e8f",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579683,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-067-bulma-the-scientist-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-067-bulma-the-scientist.webp?v=8d34fb89d181",
+        "after": "/assets/cards/downloads/super-17-067-bulma-the-scientist-print-review.webp?v=cfd9aa07e4e4",
+        "sha256": "cfd9aa07e4e4bdfce45c2059a55a241da6654e7b7903e7e44e7c1245ffb7bfe3",
+        "beforeSHA256": "8d34fb89d1819c695bf7e0096619b2f8d4d6ad251f980ffe28a6e8d1b50e04da",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305175,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Bulma short green hair, winking with left eye closed and other looking down, turned left with mischievous smile, gold triangular earring, red turtleneck and white bead necklace. Plain blue/lavender backdrop."
+  },
+  {
+    "code": "068",
+    "id": "super-17-068-cell-overloaded",
+    "parent": null,
+    "name": "Cell, Overloaded",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24394_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24394-n-68-cell-forme-parfaite",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 3 stages. DAMAGE: 12 life cards. For the rest of Combat, attacks from your other Cell Named cards deal +6 life cards. The next attack you perform this Combat from a Cell Named card gains Remain 1.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-068-cell-overloaded.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-068-cell-overloaded.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-068-cell-overloaded.png",
+    "artSha256": "4678333eac862dadc9b61723a8c2c892e939798ffe9728c5c7b9368e7fede174",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-068-cell-overloaded-print-review.webp",
+        "before": "/assets/cards/super-17-068-cell-overloaded.webp?v=f9cf42d9e061",
+        "after": "/assets/cards/super-17-068-cell-overloaded-print-review.webp?v=229c7ee503a1",
+        "sha256": "229c7ee503a1909aa09f09ec043e7f1233ad9a7b559f6b6bba9c76e5bfaae089",
+        "beforeSHA256": "f9cf42d9e0613b3427d3647f6bc837d87778be2675c68016b8c0a1ef94dab9fa",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579604,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-068-cell-overloaded-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-068-cell-overloaded.webp?v=068a59e80f25",
+        "after": "/assets/cards/downloads/super-17-068-cell-overloaded-print-review.webp?v=a4a3dd0db827",
+        "sha256": "a4a3dd0db8273063b1a9c8d802615cdadccbe1d660db0d669519c44cf03bebe0",
+        "beforeSHA256": "068a59e80f25edc0ccf4feee4b11eaed7e170fb62c4de354f4ffd6504b038927",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305795,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Perfect Cell facing camera front, rendered largely as black silhouette, white-blue lightning tracery encircling torso and lower body, saturated violet/red glow behind."
+  },
+  {
+    "code": "069",
+    "id": "super-17-069-cell-resident-of-hfil",
+    "parent": null,
+    "name": "Cell, Resident of HFIL",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24395_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24395-n-69-cell-forme-parfaite",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. For the rest of Combat, attacks from your Cell Named cards deal +4 life cards. Cards with Endurance in your Life Deck gain +1 Endurance for the rest of Combat.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-069-cell-resident-of-hfil.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-069-cell-resident-of-hfil.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-069-cell-resident-of-hfil.png",
+    "artSha256": "73f4ddce24d7059a7a4968aefee46d328f9304f7b739383217824f099cc1a8db",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-069-cell-resident-of-hfil-print-review.webp",
+        "before": "/assets/cards/super-17-069-cell-resident-of-hfil.webp?v=1ebf9dc17876",
+        "after": "/assets/cards/super-17-069-cell-resident-of-hfil-print-review.webp?v=f38975d61eaf",
+        "sha256": "f38975d61eaf83a9f9c6a29e1d07c0c36e70fc274318eef77e03291e827d6fbd",
+        "beforeSHA256": "1ebf9dc178769c83f97d5a73330b79b4d18ace3fec6dc0d1e632104b884d6e87",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579586,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-069-cell-resident-of-hfil-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-069-cell-resident-of-hfil.webp?v=efd62b8abefd",
+        "after": "/assets/cards/downloads/super-17-069-cell-resident-of-hfil-print-review.webp?v=182b48230f5f",
+        "sha256": "182b48230f5fee7e29a347dfd75b15d4487b9e722ad70a99560ff5c6c88ed196",
+        "beforeSHA256": "efd62b8abefd34c3965e843df45987e9ce9671806a59c56232b3d8aba39fbc18",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305673,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Cell standing sternly frontal in dark shadow; white and pale lavender diagonal energy bands cross the chest, face and legs in multiple directions. Protect the tall black-green crown and the low dark gaze."
+  },
+  {
+    "code": "070",
+    "id": "super-17-070-chi-chi-the-defender",
+    "parent": null,
+    "name": "Chi-Chi, the Defender",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24396_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24396-n-70-chichi",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Chi-Chi may use this power without taking control of Combat. When entering Combat, if you have Gohan or Goten in play, draw the bottom card of your discard pile.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-070-chi-chi-the-defender.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-070-chi-chi-the-defender.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-070-chi-chi-the-defender.png",
+    "artSha256": "513d29c7691a031f89257fa09f964e85a6324c6d4d54ee4ba4e273766ee95f00",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-070-chi-chi-the-defender-print-review.webp",
+        "before": "/assets/cards/super-17-070-chi-chi-the-defender.webp?v=70ee1f83accd",
+        "after": "/assets/cards/super-17-070-chi-chi-the-defender-print-review.webp?v=1bab6b69249a",
+        "sha256": "1bab6b69249a1ea069b6ce503e43819dabad292be3bfd0a10f26a2846c194f95",
+        "beforeSHA256": "70ee1f83accd4aa15c034f8d1fbd3fc4c52b6a9b1469821c19d8552937305f95",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579686,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-070-chi-chi-the-defender-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-070-chi-chi-the-defender.webp?v=9a14e32a134e",
+        "after": "/assets/cards/downloads/super-17-070-chi-chi-the-defender-print-review.webp?v=c1d8b69589ca",
+        "sha256": "c1d8b69589ca99f5806132e317f5009b7c7ae46a098767c6c30018555773e376",
+        "beforeSHA256": "9a14e32a134e6f750d96a65b7e4beb2dc89c154745e6075070c3e2d3e231e99d",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306318,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Young Chi-Chi with bowl-shaped black hair and flat gray headband, arms crossed in front, cream glove cuffs, red top, stubborn expression and blue/brown background, dead-front camera."
+  },
+  {
+    "code": "071",
+    "id": "super-17-071-dende-guardian",
+    "parent": null,
+    "name": "Dende, Guardian",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24397_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24397-n-71-dende",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "POWER: Move the bottom 4 cards of your discard pile to the bottom of your Life Deck.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-071-dende-guardian.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-071-dende-guardian.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-071-dende-guardian.png",
+    "artSha256": "d3cc0b0f6985a0b221f47ae6dbc46cfba1765cea6c2fab05ddfa32ac942d9e92",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-071-dende-guardian-print-review.webp",
+        "before": "/assets/cards/super-17-071-dende-guardian.webp?v=34736f42f3d4",
+        "after": "/assets/cards/super-17-071-dende-guardian-print-review.webp?v=37fd04790105",
+        "sha256": "37fd047901051a3db29da51a7e7dfa74fb0f1fef3412c925b0b8882f0f862c08",
+        "beforeSHA256": "34736f42f3d435cfc5d6f526c3e19cb90d9db08f052679c46973d1a58d944c6d",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579285,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-071-dende-guardian-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-071-dende-guardian.webp?v=d6408c2a90d6",
+        "after": "/assets/cards/downloads/super-17-071-dende-guardian-print-review.webp?v=1bcbc10bf00a",
+        "sha256": "1bcbc10bf00a950b0417d17a43629b5801ad98faaa5289fe0cdde4ea4475b444",
+        "beforeSHA256": "d6408c2a90d6b29a24be108ae7857a726dc4224641cec4c2e7251be9c85cc789",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2304800,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Dende in three-quarter view looking left/up with both green fists held tightly in front of his chest, white robe and scarf and violet sash. Pale violet-blue sky, no architecture."
+  },
+  {
+    "code": "072",
+    "id": "super-17-072-frieza-resurrected",
+    "parent": null,
+    "name": "Frieza, Resurrected",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24398_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24398-n-72-frieza",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 2 stages. DAMAGE: 11 life cards and 3 stages. For the rest of Combat, whenever you perform an attack with a Frieza Named card, your opponent discards 2 cards from their hand.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-072-frieza-resurrected.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-072-frieza-resurrected.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-072-frieza-resurrected.png",
+    "artSha256": "b6bce7d3c97c7429ea5ecf722ad13e23d1f6159e8d80d34ab8abe5c32e68a4bc",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-072-frieza-resurrected-print-review.webp",
+        "before": "/assets/cards/super-17-072-frieza-resurrected.webp?v=bdd9f7748aa0",
+        "after": "/assets/cards/super-17-072-frieza-resurrected-print-review.webp?v=d82115dbf895",
+        "sha256": "d82115dbf8957ac662a7ddc99eda91a9a828efa6c931a067ccbc37034f556b3c",
+        "beforeSHA256": "bdd9f7748aa0e5d786dd60ea47ca96e442b10e41719e2d24bf5c42ea4be30e69",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579671,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-072-frieza-resurrected-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-072-frieza-resurrected.webp?v=efeb3e07f38b",
+        "after": "/assets/cards/downloads/super-17-072-frieza-resurrected-print-review.webp?v=38a1b5a66361",
+        "sha256": "38a1b5a6636145b22196983e6e38ceea8910c6ea5d9b7837bc563c6e3ef7c8a6",
+        "beforeSHA256": "efeb3e07f38bad61bff87d8168cbf5f897cb987a6279513c40a110901fcc09cd",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306074,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Frieza front/three-quarter face, pale blue-white skin lit against black field, purple head dome; corners of mouth up, slight tilt and sly downward gaze. Crop below collarbones."
+  },
+  {
+    "code": "073",
+    "id": "super-17-073-frieza-the-maniacal",
+    "parent": null,
+    "name": "Frieza, the Maniacal",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24399_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24399-n-73-frieza",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards and 3 stages. For the rest of Combat, after you use a Frieza Named card to attack, put it on top of your Life Deck if it would be discarded or banished.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-073-frieza-the-maniacal.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-073-frieza-the-maniacal.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-073-frieza-the-maniacal.png",
+    "artSha256": "74d5e3c7dab75463fd3761461201fcf33c9b3f17118358c8d5fa562a764afc4b",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-073-frieza-the-maniacal-print-review.webp",
+        "before": "/assets/cards/super-17-073-frieza-the-maniacal.webp?v=5e2750e5fb87",
+        "after": "/assets/cards/super-17-073-frieza-the-maniacal-print-review.webp?v=ae4bbfa50d97",
+        "sha256": "ae4bbfa50d9741e1f9879a583687c7471673a9a5ea59cf1c3be3fbc891954491",
+        "beforeSHA256": "5e2750e5fb87ceb4c174828c49301a467cfdc07b13fc21bb8a05681336f1b022",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579234,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-073-frieza-the-maniacal-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-073-frieza-the-maniacal.webp?v=5644c3af2beb",
+        "after": "/assets/cards/downloads/super-17-073-frieza-the-maniacal-print-review.webp?v=17e30ba289ab",
+        "sha256": "17e30ba289abb25389c43936a8bec185de1ee7ad7e27ca004a1ac71d152d5859",
+        "beforeSHA256": "5644c3af2bebab048c7992276b62676ff92f874605981ffb9d1b78e591db2f10",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305520,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Sleek Frieza body almost entirely BLACK shadow, crown partially lit silver-white, thin luminous pink rays crossing diagonally at chest and waist, dark teal background. Face and limbs obscure in print."
+  },
+  {
+    "code": "074",
+    "id": "super-17-074-general-rilldo-the-assaulter",
+    "parent": null,
+    "name": "General Rilldo, the Assaulter",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24400_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24400-n-74-rild",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Once per Combat, when your energy attack deals at least 5 life cards of damage, you may search your Life Deck for a Setup and play it when HIT effects resolve.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-074-general-rilldo-the-assaulter.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-074-general-rilldo-the-assaulter.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-074-general-rilldo-the-assaulter.png",
+    "artSha256": "1ecf4fe95aed75e258d18361a3d1ddb07cd02e61b69739065bf95cd7661de6b9",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-074-general-rilldo-the-assaulter-print-review.webp",
+        "before": "/assets/cards/super-17-074-general-rilldo-the-assaulter.webp?v=e4ef5df688f4",
+        "after": "/assets/cards/super-17-074-general-rilldo-the-assaulter-print-review.webp?v=8a0e8179e2bb",
+        "sha256": "8a0e8179e2bb26d62279ff2ca14f796acd810912d81219cbba7a1f12950bbb64",
+        "beforeSHA256": "e4ef5df688f4ea93d9964311a9ea029bdf2093a78364afa501c8cc25a0dee331",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579669,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-074-general-rilldo-the-assaulter-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-074-general-rilldo-the-assaulter.webp?v=0d33fb7ea565",
+        "after": "/assets/cards/downloads/super-17-074-general-rilldo-the-assaulter-print-review.webp?v=7eca09e81975",
+        "sha256": "7eca09e81975a1e9d768cd89bfc52780e87aec36aa95a71eabfdcce1e87ba11e",
+        "beforeSHA256": "0d33fb7ea5655d655aa07350a78b254945e249171494424f92afb3e19678d850",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305768,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "General Rilldo in tight close-up, massive orange ridged helmet, teal squared face with open mouth and bared teeth, silver angular frame and cyan light below. Face turned slightly right."
+  },
+  {
+    "code": "075",
+    "id": "super-17-075-goku-the-heroic-fighter",
+    "parent": null,
+    "name": "Goku, the Heroic Fighter",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24401_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24401-n-75-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "If the opposing MP is a Villain, twice per Combat you may triple any AT value on an attack you perform.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-075-goku-the-heroic-fighter.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-075-goku-the-heroic-fighter.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-075-goku-the-heroic-fighter.png",
+    "artSha256": "74303d57c89fa94c229898bdd42486caeb8c3e26be9de5490993f0004034b910",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-075-goku-the-heroic-fighter-print-review.webp",
+        "before": "/assets/cards/super-17-075-goku-the-heroic-fighter.webp?v=abe6d65a3fe0",
+        "after": "/assets/cards/super-17-075-goku-the-heroic-fighter-print-review.webp?v=38fffa3ae284",
+        "sha256": "38fffa3ae284a8a37cd169db3ed5cc6be0fbe8326daaad6da6d77f9f29e56dd6",
+        "beforeSHA256": "abe6d65a3fe038748f384760039e5b8bd2e7936a706269d25f21e1874984e248",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579481,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-075-goku-the-heroic-fighter-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-075-goku-the-heroic-fighter.webp?v=0a6be1de35d3",
+        "after": "/assets/cards/downloads/super-17-075-goku-the-heroic-fighter-print-review.webp?v=79ed4232f05a",
+        "sha256": "79ed4232f05a40df54499f4977eed81b13029c235fa1ea17a7ba644f8a595898",
+        "beforeSHA256": "0a6be1de35d369f96a8a4e79b82003e0e970bb5d4bb5eeb1844d87bb05c5d29f",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306083,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "SS4 Goku lunging diagonally toward viewer, both fists clenched, red fur, long black spiky hair, orange trousers and blue belt. Knees bent, silhouette rimmed white against nearly black."
+  },
+  {
+    "code": "076",
+    "id": "super-17-076-traffic-jam",
+    "parent": null,
+    "name": "Traffic Jam",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24402_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24402-n-76",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 0. POWER: For the rest of the turn, your opponent cannot redirect damage, play Allies, have their Allies take control of Combat, or use their Allies’ Powers or Constant Powers.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-076-traffic-jam.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-076-traffic-jam.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-076-traffic-jam.png",
+    "artSha256": "749619296fbd9fda976d0db481754d87a16fc2c97ad7ca8fba8d4bef07ff6dd8",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-076-traffic-jam-print-review.webp",
+        "before": "/assets/cards/super-17-076-traffic-jam.webp?v=757a0af353ae",
+        "after": "/assets/cards/super-17-076-traffic-jam-print-review.webp?v=9249e96f70af",
+        "sha256": "9249e96f70af924d71e9fb38a0dabb4886029dec4ea8342525a222dd010830b1",
+        "beforeSHA256": "757a0af353aee342c016c875d3bc575b06abb3d95630da8a2b7ab9309665e058",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728959,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-076-traffic-jam-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-076-traffic-jam.webp?v=d6d57253b84c",
+        "after": "/assets/cards/downloads/super-17-076-traffic-jam-print-review.webp?v=62803eea6771",
+        "sha256": "62803eea67712be0f14fc60b1ef063fd06abb6247ac4535da6d5881e782c5b43",
+        "beforeSHA256": "d6d57253b84c7d03a190e46fcdec50001e3b9ffcf5cc66c982b9aee0f819bf2d",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910958,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Three people crowded in a vehicle/dashboard close shot: short-haired blonde woman left turned LEFT, pink-hatted pink-clad woman center leaning in, dark-haired mustachioed man in white shirt and tie facing front with open mouth at right."
+  },
+  {
+    "code": "077",
+    "id": "super-17-077-gokus-realization",
+    "parent": null,
+    "name": "Goku's Realization",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24403_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24403-n-77-goku",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Endurance 2. POWER: When entering Combat as the Defender, you may draw 3 of the bottom 5 cards of your discard pile instead of rearranging the top 6 cards of your Life Deck and drawing 3 cards.",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-077-gokus-realization.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-077-gokus-realization.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-077-gokus-realization.png",
+    "artSha256": "68b034709ffe8af8415f2d5c0932f098360869f7404054abdaeffa2cec5a250a",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-077-gokus-realization-print-review.webp",
+        "before": "/assets/cards/super-17-077-gokus-realization.webp?v=32f5af9172ef",
+        "after": "/assets/cards/super-17-077-gokus-realization-print-review.webp?v=94ac959d3022",
+        "sha256": "94ac959d30229702dd8d322f6f6c0f7f8ca05b25e8b68daae79d76589059b81f",
+        "beforeSHA256": "32f5af9172efdc865ad085877c23ab7ce553a3971bc26462d7c826aef3cf9d64",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728931,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-077-gokus-realization-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-077-gokus-realization.webp?v=85b758f5314d",
+        "after": "/assets/cards/downloads/super-17-077-gokus-realization-print-review.webp?v=b2acf83d5d47",
+        "sha256": "b2acf83d5d472f0dc1b134927236589a6e8abfb1f0d4c31fa0670c430b6e0fb4",
+        "beforeSHA256": "85b758f5314df8dc8271e5642aecf2a3f8347ddd7e7a6ad437eb4f45351bddb4",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910846,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Black-haired kid Goku looking UP to small brilliant blue-white orb upper LEFT, face tilted in wonder/alarm, blue sleeveless gi, fist/arm at lower right, dark blue night sky with rays. No moon disk or seated pose."
+  },
+  {
+    "code": "078",
+    "id": "super-17-078-goten-super-saiyan",
+    "parent": null,
+    "name": "Goten, Super Saiyan",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24404_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24404-n-78-goten",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. If you have Valese in play, you may banish a Setup or Drill in play.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-078-goten-super-saiyan.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-078-goten-super-saiyan.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-078-goten-super-saiyan.png",
+    "artSha256": "0b92d04d3faad9f06a1539d789acc038e68c22b1d277a614186b1f98f7964907",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-078-goten-super-saiyan-print-review.webp",
+        "before": "/assets/cards/super-17-078-goten-super-saiyan.webp?v=31a33b37886e",
+        "after": "/assets/cards/super-17-078-goten-super-saiyan-print-review.webp?v=2c7474d5f0ed",
+        "sha256": "2c7474d5f0ed54e31077e7afd29eee0e64be8b468b3402e743bee8984448d4fb",
+        "beforeSHA256": "31a33b37886e25a3eb1a04b22464178ecb73a41f737d17fcb7ce0c42df4cd016",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579723,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-078-goten-super-saiyan-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-078-goten-super-saiyan.webp?v=d109f7dfa6da",
+        "after": "/assets/cards/downloads/super-17-078-goten-super-saiyan-print-review.webp?v=093b404260e9",
+        "sha256": "093b404260e9a43f06d87a96749c4c7291c94d81384815c85389c8b1cd672e78",
+        "beforeSHA256": "d109f7dfa6dab8a6137b6b5716715832d8eb1d690c6b00d23cb32ffd095eb35e",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306174,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Golden-haired Goten charging diagonally with a raised bent fist, white shirt over dark teal sleeves, gray trousers, orange-brown speed lines. Keep hair swept left and the tense face."
+  },
+  {
+    "code": "079",
+    "id": "super-17-079-majuub-papayaman",
+    "parent": null,
+    "name": "Majuub, Papayaman",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24405_carte.jpg",
+    "sourcePage": "https://www.dbzcollection.fr/carte/24405-n-79-super-oob",
+    "printedFields": "Checked against Score printing and Expanded CRD. No gameplay edits.",
+    "rules": "Your attacks deal +5 stages if you performed an attack of a different type in your previous Attack Phase this Combat.",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-079-majuub-papayaman.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-030-079-print-review/native/masters/super-17-079-majuub-papayaman.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-030-079-print-review/native/art/super-17-079-majuub-papayaman.png",
+    "artSha256": "2e2455c2f5bda95196e34b8cd6bc055c5925aaa3d1fc64fbf58352704df8946c",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-079-majuub-papayaman-print-review.webp",
+        "before": "/assets/cards/super-17-079-majuub-papayaman.webp?v=e259e0d57570",
+        "after": "/assets/cards/super-17-079-majuub-papayaman-print-review.webp?v=699301b429e6",
+        "sha256": "699301b429e6fa6daf0a09622b3b1d6234ac1aef1a91e37267435c7d999329d7",
+        "beforeSHA256": "e259e0d57570766a0ff99057d1b4ee0fa806a923108ae561449a17c011766c98",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579641,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-079-majuub-papayaman-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-079-majuub-papayaman.webp?v=665bc751000b",
+        "after": "/assets/cards/downloads/super-17-079-majuub-papayaman-print-review.webp?v=6a34ea1a291b",
+        "sha256": "6a34ea1a291b7c07fd779283848f91d73d0f2afadac84034133013db3bdeca2d",
+        "beforeSHA256": "665bc751000bb37d0b6a19bfc083a3d290d2534796c60ba5638d1c8eec1ca2d3",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305911,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "artwork": "Papayaman shown from upper chest up, green helmet marked P with yellow crest, yellow face covering and black eye band, deep green uniform, round yellow button, side glance toward right, mottled pastel background."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "a45213e6c90628e7db3ab9775535e9f6175858c83e589eb82d1abaf9c8e64204",
+    "after_sha256": "a58b43267d17bbb3aa412c20e481a86d68437ab261f757059690d02274b650d7",
+    "before_file": "tools/card-corrections/v3-super17-030-079-print-review/history/a45213e6c90628e7db3ab9775535e9f6175858c83e589eb82d1abaf9c8e64204.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/super-17-051-100-artwork-variants.json",
+    "before_sha256": "63bc9be33e750667e15aa57a163cd3a8dff1f453f0a36f9827d012d5e5318331",
+    "after_sha256": "2d3e78337b41ff29601642a15486612b2a650982c77387fec7b9ab393dcddd10",
+    "before_file": "tools/card-corrections/v3-super17-030-079-print-review/history/63bc9be33e750667e15aa57a163cd3a8dff1f453f0a36f9827d012d5e5318331.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "784b73bf10f5fbf0fbc17a948b92e1e9facfaebd9c80570d3689bf054f0de93e",
+    "after_sha256": "a9c6e5fb0ffab69e7942eb1150d06a21b7ed804de800950e883c1462486f48e5",
+    "before_file": "tools/card-corrections/v3-super17-030-079-print-review/history/784b73bf10f5fbf0fbc17a948b92e1e9facfaebd9c80570d3689bf054f0de93e.gz",
+    "before_encoding": "gzip"
+  }
+]
