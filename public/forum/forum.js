@@ -1,6 +1,9 @@
 (() => {
   const {esc,api,date,author,flags,rows,submit,stat}=window.DragonForum,$=id=>document.getElementById(id),root=$('forum-content');
   const newsPage=root.dataset.news==='true';
+  const forumURL = document.currentScript?.src;
+  const newsKey = newsPage && forumURL ? new URL(forumURL).searchParams.get('v') : null;
+  const newsModule = './alternate-news.js?v=' + encodeURIComponent(newsKey || '20261210-saiyan-news-banner');
   const forumPage=newsPage?null:root.closest('.secondary-page');
   const pagePath=newsPage?'/':'/forums/';
   let version=0;
@@ -244,7 +247,7 @@
       if(newsPage){
         if(view==='topic'||view==='archive')topicView(data);
         else if(document.documentElement?.dataset.siteVariant==='v3'){
-          const {renderAlternateNews}=await import('./alternate-news.js?v=20261210-saiyan-news-banner');
+          const {renderAlternateNews}=await import(newsModule);
           if(current!==version)return;
           alternateView=new AbortController();
           renderAlternateNews(root,data,{archive:view==='all-news',rich,date,api,signal:alternateView.signal});
