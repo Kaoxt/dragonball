@@ -14,12 +14,12 @@ import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261209-character-hud';
 import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261209-character-hud';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
-import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261205-pocket-effects';
+import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261209-compact-events';
-import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261209-icon';
+import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261210-safari';
 import { automaticDrawAction, setupTurnConfirmation } from './arena-turn-flow.js?v=20261209';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
-import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261206-card-effects';
+import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261210-safari';
 import { setupArenaHand } from './arena-hand.js?v=20261209-close-fan';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
@@ -27,7 +27,8 @@ const battleLog = setupBattleLog(catalog, cardImage);
 const matchup = setupMatchup(cardImage);
 const results = setupMatchResults(cardImage);
 let arenaProfile = null;
-const arenaFullscreen = setupArenaFullscreen(toast, layoutPlayedCards);
+const arenaFullscreen = setupArenaFullscreen(layoutPlayedCards);
+let lastBoardWidth = innerWidth, lastBoardLandscape = innerWidth > innerHeight, boardResizeFrame = 0;
 const arenaAudio = setupArenaAudio($('arena-sound'));
 const arenaHand = setupArenaHand($('hand'));
 const playmat = document.querySelector('.shared-playmat');
@@ -347,7 +348,16 @@ function assignDraggedCards(slots, width, height) {
   let index = 0;
   for (const slot of available) slot.card = automatic[index++];
 }
-window.addEventListener('resize',()=>{if(game)layoutPlayedCards();});
+window.addEventListener('resize', () => {
+ const wide = innerWidth > innerHeight;
+ if (innerWidth === lastBoardWidth && wide === lastBoardLandscape) return;
+ lastBoardWidth = innerWidth;
+ lastBoardLandscape = wide;
+ if (game && !boardResizeFrame) boardResizeFrame = requestAnimationFrame(() => {
+  boardResizeFrame = 0;
+  if (game) layoutPlayedCards();
+ });
+});
 function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
 function setupHTML(p) {
   if(game.status==='waiting')return `${p.loaded?'Deck ready':'Load your deck'}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
@@ -568,43 +578,66 @@ document.addEventListener('click', e => {
   if (e.target.closest('#move-selected')) { const s = getSelected(), dest = $('destination').value; if (s) send({ type: 'move', from: s.zone, uid: s.c.uid, to: dest === 'deck-bottom' ? 'deck' : dest, bottom: dest === 'deck-bottom',effectSourceUid:$('move-effect-source')?.value||undefined }); }
 });
 let dragging=null, suppressClick=false;
+
+function dragTransform(x, y, scale = 1) {
+ return 'translate3d(' + x + 'px,' + y + 'px,0) translate(-50%,-50%) scale(' + scale + ')';
+}
+
+function scheduleDrag(d) {
+ if (d.frame) return;
+ d.frame = requestAnimationFrame(time => {
+  d.frame = 0;
+  if (dragging !== d) return;
+  d.ghost.style.transform = dragTransform(d.x, d.y);
+  if (d.play) return;
+  // Only keep scheduling frames while an edge can actually scroll the table.
+  const edge = d.y < 65 ? -1 : d.y > innerHeight - 65 ? 1 : 0;
+  const page = document.scrollingElement;
+  if (edge && page && (edge < 0 ? page.scrollTop > 0 : page.scrollTop + page.clientHeight < page.scrollHeight - 1)) {
+   const elapsed = Math.min(32, time - (d.scrollTime || time - 16));
+   window.scrollBy(0, edge * elapsed * .55);
+   d.scrollTime = time;
+   scheduleDrag(d);
+  } else d.scrollTime = 0;
+ });
+}
+
 function cancelCardDrag({returnToHand = false} = {}) {
  const d = dragging;
+ if (d?.frame) cancelAnimationFrame(d.frame);
  if (dragging?.browsing || dragging?.ghost) suppressClick=true;
  if (d?.hand) arenaHand.clearPreview();
  dragging?.dropTable?.classList.remove('manual-drop');
  if (dragging?.browsing) dragging.hand.classList.remove('is-panning');
- if (returnToHand && d?.hand && d.ghost && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+ if (returnToHand && d?.hand && d.ghost?.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const card = d.card.getBoundingClientRect(), ghost = d.ghost;
-  const dx = card.left + card.width / 2 - parseFloat(ghost.style.left);
-  const dy = card.top + card.height / 2 - parseFloat(ghost.style.top);
   const animation = ghost.animate([
-   {translate:'-50% -50%',opacity:.95},
-   {translate:`calc(-50% + ${dx}px) calc(-50% + ${dy}px)`,scale:card.width / ghost.offsetWidth,opacity:0}
+   {transform:dragTransform(d.x, d.y),opacity:.95},
+   {transform:dragTransform(card.left + card.width / 2, card.top + card.height / 2, card.width / ghost.offsetWidth),opacity:0}
   ], {duration:210,easing:'ease-out',fill:'forwards'});
-  animation.finished.catch(()=>{}).finally(()=>{ghost.remove();d.card.classList.remove('is-dragging-from-hand');});
+  animation.finished.catch(()=>{}).finally(()=>{ghost.remove();if(dragging?.card!==d.card)d.card.classList.remove('is-dragging-from-hand');});
  } else { d?.ghost?.remove(); d?.card?.classList.remove('is-dragging-from-hand'); }
  dragging=null;
  $('arena-play-target').hidden=true;
  $('arena-play-target').classList.toggle('is-ready',false);
 }
-function showPlayTarget(d) {
+function showPlayTarget(d, makeRoom = true) {
  const target=$('arena-play-target');
  const hand = d.hand || $('hand');
  const topEdge = window.visualViewport?.offsetTop || 0;
+ const leftEdge = window.visualViewport?.offsetLeft || 0;
  const viewportHeight = window.visualViewport?.height || innerHeight;
  const viewportWidth = window.visualViewport?.width || innerWidth;
- let handTop = hand.getBoundingClientRect().top;
+ let handRect = hand.getBoundingClientRect();
  // A hand scrolled to the top needs room above it for a deliberate drop.
- if (handTop < topEdge + 150) {
-  window.scrollBy(0, handTop - topEdge - Math.min(viewportHeight * .64, viewportHeight - 100));
-  handTop = hand.getBoundingClientRect().top;
+ if (makeRoom && handRect.top < topEdge + 150) {
+  window.scrollBy(0, handRect.top - topEdge - Math.min(viewportHeight * .64, viewportHeight - 100));
+  handRect = hand.getBoundingClientRect();
  }
- const handRect = hand.getBoundingClientRect();
  const width = Math.min(620, viewportWidth - 32, handRect.width);
- const bottom = Math.min(handTop - 18, topEdge + viewportHeight * .8);
+ const bottom = Math.min(handRect.top - 18, topEdge + viewportHeight * .8);
  const height = Math.min(340, Math.max(72, bottom - topEdge - 14));
- const left = Math.max(16, Math.min(viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
+ const left = Math.max(leftEdge + 16, Math.min(leftEdge + viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
  target.style.left = `${left}px`; target.style.top = `${Math.max(topEdge + 12, bottom - height)}px`;
  target.style.width = `${width}px`; target.style.height = `${height}px`;
  target.hidden=false;
@@ -633,6 +666,7 @@ document.addEventListener('pointerdown',e=>{
  const combat=handCard && combatAction(handCard, from);
 
  dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,startTime:e.timeStamp,card:c,pointer:e.pointerId,play,combat,
+  viewportWidth:innerWidth,landscape:innerWidth>innerHeight,
   hand,canMove,touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
 });
 document.addEventListener('pointermove',e=>{
@@ -654,19 +688,27 @@ document.addEventListener('pointermove',e=>{
  if(d.hand && game.pendingAttack && !d.combat) return;
  if(!d.ghost){
   if(d.hand)arenaHand.clearPreview();
-  d.ghost=d.card.cloneNode(true);d.ghost.classList.add('drag-ghost');d.ghost.removeAttribute('data-card');document.body.append(d.ghost);
+  d.ghost=d.card.cloneNode(true);d.ghost.classList.add('drag-ghost');d.ghost.removeAttribute('data-card');
+  // Replace the hand fan's inline transform before the floating copy is visible.
+  d.ghost.style.transform=dragTransform(e.clientX,e.clientY);
   d.ghost.setAttribute('aria-hidden','true'); d.ghost.tabIndex=-1;
+  document.body.append(d.ghost);
   if(d.hand)d.card.classList.add('is-dragging-from-hand');
   if(d.play){
    showPlayTarget(d);
   }else{
    d.dropTable=$('board')?.querySelector('.player-field:not(.opponent) .free-table');
    d.dropTable?.classList.add('manual-drop');
-   const scroll=()=>{if(dragging!==d)return;if(d.y<65)window.scrollBy(0,-9);else if(d.y>innerHeight-65)window.scrollBy(0,9);requestAnimationFrame(scroll);};requestAnimationFrame(scroll);
   }
  }
- d.y=e.clientY;e.preventDefault();d.ghost.style.left=e.clientX+'px';d.ghost.style.top=e.clientY+'px';
- if(d.play)$('arena-play-target').classList.toggle('is-ready',insidePlayTarget(d,e.clientX,e.clientY));
+ d.x=e.clientX;d.y=e.clientY;e.preventDefault();scheduleDrag(d);
+ if (d.play) {
+  const ready = insidePlayTarget(d, d.x, d.y);
+  if (ready !== d.ready) {
+   $('arena-play-target').classList.toggle('is-ready', ready);
+   d.ready = ready;
+  }
+ }
 },{passive:false});
 document.addEventListener('pointerup',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;
@@ -705,7 +747,15 @@ document.addEventListener('pointerup',e=>{
 document.addEventListener('pointercancel',e=>{if(e.pointerId===dragging?.pointer)cancelCardDrag({returnToHand:true});});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dragging){cancelCardDrag({returnToHand:true});e.preventDefault();}});
 window.addEventListener('blur',cancelCardDrag);
-window.addEventListener('resize',cancelCardDrag);
+// Safari can resize its toolbar or keyboard mid-drag without rotating the table.
+function resizeCardDrag() {
+ const d = dragging;
+ if (!d) return;
+ if (!window.visualViewport || innerWidth !== d.viewportWidth || (innerWidth > innerHeight) !== d.landscape) cancelCardDrag();
+ else if (d.ghost && d.play) showPlayTarget(d, false);
+}
+window.addEventListener('resize',resizeCardDrag);
+window.visualViewport?.addEventListener('resize',resizeCardDrag);
 $('room-form').onsubmit = e => { e.preventDefault(); join(true); };
 $('close-attack-picker').onclick=()=>$('attack-picker').close();
 $('join-form').onsubmit = e => { e.preventDefault(); join(false); };

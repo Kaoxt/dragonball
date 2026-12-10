@@ -78,7 +78,7 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 .arena-table-page :is(.card,.pile-open).is-available::after{content:'';position:absolute;inset:-3px;border:2px solid #ff5268;border-radius:6%;box-shadow:0 0 8px #fa264999,inset 0 0 5px #ff8b9a77;pointer-events:none;z-index:4;animation:available-card-pulse 1.7s ease-in-out infinite}
 .arena-table-page .pile-open.is-available::after{transform:perspective(1000px) rotateX(12deg)}
 @keyframes available-card-pulse{0%,100%{opacity:.25}50%{opacity:.95}}
-.arena-table-page .drag-ghost{transform:rotate(0deg)!important}
+.arena-table-page .drag-ghost{transform-origin:center;transition:none}
 .arena-table-page .drag-ghost::after{display:none}
 /* Card art enters upright, then settles into its destination with no title banner. */
 .arena-play-reveal[data-combat]{background:radial-gradient(ellipse,#090b1320,#08090dbb)}

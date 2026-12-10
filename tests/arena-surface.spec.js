@@ -134,7 +134,14 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
     await hand.evaluate(el=>el.scrollIntoView({block:'end',behavior:'instant'}));
     const r=await card.boundingBox(),x=r.x+r.width/2,y=r.y+r.height/2;
     await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});
-    await expect(target).toBeVisible();return target.boundingBox();
+    await expect(target).toBeVisible();
+    // The floating card must follow the pointer even when a later theme stylesheet applies.
+    const ghost=page.locator('.drag-ghost');
+    await expect.poll(()=>ghost.evaluate((el,point)=>{
+      const bounds=el.getBoundingClientRect();
+      return Math.hypot(bounds.x+bounds.width/2-point.x,bounds.y+bounds.height/2-point.y);
+    },{x,y:y-45})).toBeLessThan(3);
+    return target.boundingBox();
   };
   let box=await beginDrag(),handBox=await hand.boundingBox();
   expect(box.y+box.height).toBeLessThanOrEqual(handBox.y-12);
