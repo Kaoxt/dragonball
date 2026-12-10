@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-073-red-traverse-jab",
+  "number": "73",
+  "svg_sha256": "f6f188737167dc706cfd9de8f0003ec1ee7eb1cbc3b1aa90cb405908ffb2a83b",
+  "art_sha256": "52d35a350065f8c9daf3ec233d23dddf6249450c27f7d932696423194cb8495a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 stages. Focused.",
+      "baseline": 1108.3,
+      "width": 510.8740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Train an Ability. Augment a Secret card.",
+      "baseline": 1167.3,
+      "width": 706.0899999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0d4b7822a9ed1f455a98112fd69c63f62e20748e315d626ba29ef81b4f74ef65",
+      "sha256": "fe2a2bf77b21aa46b18d79e5a020adc05b47f9c056b16bb28d606669f9bcd772",
+      "bytes": 1410130,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d5bbe4dbcb4d1d6dc31742b076e26b42efab8faf51e7fa701e459cef6d0fdbf5",
+      "sha256": "ebcba5fa2387b6a95583cc4c9f06aef56d4ae373a8f8953490e77744b9bad742",
+      "bytes": 4395040,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-055-orange-ki-gift",
+  "number": "55",
+  "svg_sha256": "d7aa63a75766f36eba9998da07259c5d20bab4c19cfad425d8135a88b92f25f7",
+  "art_sha256": "43990080caee4def91b40550efe5af21ea9b96f0ddf5334f8eaeff9c74f093fc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Raise 1 of your",
+      "baseline": 1049.3,
+      "width": 645.82,
+      "icon_inline": false
+    },
+    {
+      "text": "Personalities to its highest stage.",
+      "baseline": 1108.3,
+      "width": 595.595,
+      "icon_inline": false
+    },
+    {
+      "text": "You may Augment a Power card.",
+      "baseline": 1167.3,
+      "width": 574.4760000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6b02774eeb4cb25f4196eeda2f370ae0a05e859bdd025285866df04f93917ab7",
+      "sha256": "dbb53e7ca30576ddf5ce769e17ca5210a113bee2f2eefde75cde2e64daccbc9b",
+      "bytes": 1785016,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c31cbd9a3eab64c62c5060aba4bc98262fd3e470f47926093ae14b593878688d",
+      "sha256": "1dda559f9726fe05494eeda6f90990b0a7cc3afdc1f38a865ea6e789876a17c2",
+      "bytes": 5709406,
+      "native_png_pixel_match": true
+    }
+  }
+}

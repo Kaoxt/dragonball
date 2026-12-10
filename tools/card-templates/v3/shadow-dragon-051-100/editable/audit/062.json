@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-062-pans-chuck",
+  "number": "62",
+  "svg_sha256": "fc0f48be36b661ee2bed314de16d4d1c3cacaffa24e8b675088f6723ef6d3ff7",
+  "art_sha256": "7612e9b08702a68fb219c8c3765178815f1afabe6aa3d5569323e404e98823e0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: If your MP has no Ally",
+      "baseline": 1049.3,
+      "width": 758.3240000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attached, attach 1 of your Allies in play to",
+      "baseline": 1108.3,
+      "width": 732.746,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP. While attached, your energy attacks",
+      "baseline": 1167.3,
+      "width": 805.1190000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +X life cards. X is that Ally's PUR.",
+      "baseline": 1226.3,
+      "width": 667.3309999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8db01a4ebbe845423aa4736305d4f438878228be6bbb58d484a534763ee0ee4b",
+      "sha256": "55e1808572168113ad5f26be4675429dacb3b6270fc5eac2dd72c032c2e61b75",
+      "bytes": 1467812,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2e84fc056916f71d511f9505ff0377398c446513276cfef75df6ae6a0b333984",
+      "sha256": "fffa0cd8e1fdc8181302f8142ab031b60b85d649ee985d95f42355e68eb531be",
+      "bytes": 4907822,
+      "native_png_pixel_match": true
+    }
+  }
+}

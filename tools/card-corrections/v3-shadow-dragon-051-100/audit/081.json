@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-081-saiyan-monkey-outrage",
+  "number": "81",
+  "svg_sha256": "cec2a4655c3ece89ec9c6264d97118093649945ca3703c9f866a1db911a503b0",
+  "art_sha256": "851ea7cc5d412d358060ccce288dd00aec1c127d3b3211ee0eb4ad4083678e83",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 1. Saiyan Heritage only. Energy attack",
+      "baseline": 1049.3,
+      "width": 884.073749322105,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 14 life cards. Masked.",
+      "baseline": 1108.3,
+      "width": 826.58688,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: You may Shift a Saiyan Physical Combat card",
+      "baseline": 1167.3,
+      "width": 846.5788799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and you may banish any number of Physical Combat",
+      "baseline": 1226.3,
+      "width": 887.0803199999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your opponent's discard pile.",
+      "baseline": 1285.3,
+      "width": 690.50016,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 30,
+    "previous_visible_bounds": [
+      682.326,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      734.738,
+      1015.69,
+      17.2637,
+      32.928
+    ],
+    "new_visible_bounds": [
+      682.326,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a7fc7791f241684bb834306ce4db64ed5f90419f11034f4ffdb1cbcab3239ff3",
+      "sha256": "f110df3ec022fbfe5192eecf8d53bd6434a71a1155dd219c2567e92edb89e845",
+      "bytes": 1165540,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a6d2d5b3bade6a5d2dcae4bd7d4d3e5eb1342a04dcc51d568c7939d99546b94f",
+      "sha256": "24c043ec164cd21cdfb637660048d2f155045fdd0423056c7388d8f81d5c2746",
+      "bytes": 3750220,
+      "native_png_pixel_match": true
+    }
+  }
+}

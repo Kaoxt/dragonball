@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-056-orange-lightning-shock",
+  "number": "56",
+  "svg_sha256": "efc25141bcc292c43a5dbd7f73bad620754e153c14828a8a708739b9b6c88328",
+  "art_sha256": "15f4159287cd2adcc4b517e2364cb7d8454c46f503aef0867034cb03525029c4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Use immediately after you",
+      "baseline": 1049.3,
+      "width": 847.21,
+      "icon_inline": false
+    },
+    {
+      "text": "use a HIT effect. Discard up to 3 Drills in play.",
+      "baseline": 1108.3,
+      "width": 804.5310000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3a178008547f0e29fb03500543c256b10cea722b98a6fd6ab6183672cb6a3b9d",
+      "sha256": "39cf9c31b35eee1287481c9f2adf0a9f7928542c1bf1189f00a0a15d18e558ee",
+      "bytes": 1452100,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "668723a8bb1f8cc0679d5ccb9b5a25e0708231ef6bad372d3c01013584f00105",
+      "sha256": "460c1dc0e7663159955c70a8f0b4883fcddff357ff65b90fc572c783c7cc7bb0",
+      "bytes": 4672244,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-085-saiyan-side-attack",
+  "number": "85",
+  "svg_sha256": "a27e916e2553c9ba615a35e86cd1163615c130c5b7c269eac60d4bb3dd251bf7",
+  "art_sha256": "28ff11d502bf2a1fc9b3a2ee7be02d96f4ef89ff135d2c460a96d72231420b3a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 551.359829322105,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +7 stages. If you put this card into your",
+      "baseline": 1108.3,
+      "width": 879.78912,
+      "icon_inline": false
+    },
+    {
+      "text": "hand by Shifting, your opponent's MP loses 5 stages.",
+      "baseline": 1167.3,
+      "width": 889.6675199999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Focused. If you have Shifted a card this Combat,",
+      "baseline": 1226.3,
+      "width": 822.40032,
+      "icon_inline": false
+    },
+    {
+      "text": "you may discard up to 2 Setups or Drills in play.",
+      "baseline": 1285.3,
+      "width": 806.9712,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      480.078,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      532.442,
+      1015.64,
+      18.9101,
+      32.975
+    ],
+    "new_visible_bounds": [
+      480.078,
+      1015.66,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": -0.026499999999941792,
+    "center_error": -0.003500000000030923,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c7fbff340690c5f12d7852dce060d96e36d78d12949631e3a70fbdbdc195b040",
+      "sha256": "b22dd6025a0a86f9cabf377cabe14d00426a3e520334c7e630ecdc1bdc1dfc93",
+      "bytes": 1561868,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f289ff572a0b626e44485d2f55b4eb2351f02f83342ccb53357446f4037fa091",
+      "sha256": "a7bdd2ecfca9f10e4cfaff746643cec2eb31852cf8b30d1ccf4c6f07284e254f",
+      "bytes": 5118076,
+      "native_png_pixel_match": true
+    }
+  }
+}

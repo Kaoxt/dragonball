@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-099-black-strength-drain",
+  "number": "99",
+  "svg_sha256": "a0a74094652dc38d45883ecb4f6778756513450dfc3aad7c1588056b8836070d",
+  "art_sha256": "598e659181fe178c0099d0e37ac8ff4aba12262b6cfb55688cf92ee81ffe8775",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 789.88,
+      "icon_inline": false
+    },
+    {
+      "text": "each of your opponent's Personalities in play",
+      "baseline": 1108.3,
+      "width": 797.3280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "gets -2,000,000 power rating, to a minimum of 0.",
+      "baseline": 1167.3,
+      "width": 866.4669999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e5eec04c1261f12ad8d29ad1f0256be6bdaf863a2ce7ef8d723d742c4f2d7036",
+      "sha256": "7d47cd445d1a515d1b9303bfd360435f15f9586be0818c50ecb4aa9c63e2a21a",
+      "bytes": 1005402,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e82cd35da895ce06d614ffda5be56e2d73614492911b5c26159fff314b065a56",
+      "sha256": "44c2d91a0ad39582fdd89b0d200c7404d96b96d001cc97c7fe04e7cd7f92521b",
+      "bytes": 3350156,
+      "native_png_pixel_match": true
+    }
+  }
+}

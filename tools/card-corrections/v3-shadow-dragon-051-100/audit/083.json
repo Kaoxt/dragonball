@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-083-saiyan-overwhelming-defense",
+  "number": "83",
+  "svg_sha256": "c37ede1155b282a131f5db85c5c23285b9162a37c7c90c899e224a60a5b418a6",
+  "art_sha256": "73a36e649ccf61f231888512c618a69b09b3a7a9ccdff06d40c6db30cfb7fadb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Starburst. Stops",
+      "baseline": 1049.3,
+      "width": 581.2099473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "an energy attack. You may Shift",
+      "baseline": 1108.3,
+      "width": 567.7140000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "a Distress card. Train an Ability.",
+      "baseline": 1167.3,
+      "width": 568.7920000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      670.262,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      720.953,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      670.262,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "19a49707e9e812d72c8bae51f34fe452eb89e8f40c11ade4a54500d662b09d58",
+      "sha256": "80213d404d910c15a554c66ae17158ff9bbc3051b7bc71144f083f53f2679b41",
+      "bytes": 1472418,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "66d194f123e92d551e1f8899e27b3cfb57ce88e743f3a99704ae0cd2fc86148a",
+      "sha256": "a9bfbd47c8f3afc4b3ae0718098019a52f99d8f54eb53d5fa9be125eb6ee2dd7",
+      "bytes": 4712362,
+      "native_png_pixel_match": true
+    }
+  }
+}

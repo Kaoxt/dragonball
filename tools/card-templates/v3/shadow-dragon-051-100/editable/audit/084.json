@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-084-saiyan-power-boot",
+  "number": "84",
+  "svg_sha256": "f58df24c82d3dd60429701f15442c940b047e1ffe9e5d73931bbd60af0b76f05",
+  "art_sha256": "77b6003ff03fbef452c5adfc01da465e8266f1d17e4c03b431dce43a01a41ec9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.88,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack. DAMAGE: AT +7 stages.",
+      "baseline": 1049.3,
+      "width": 868.6560568785961,
+      "icon_inline": true
+    },
+    {
+      "text": "If you put this card into your hand by Shifting, you may",
+      "baseline": 1108.3,
+      "width": 853.9916,
+      "icon_inline": false
+    },
+    {
+      "text": "discard an Ally in play. You may Shift a Crush card.",
+      "baseline": 1167.3,
+      "width": 792.28688,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, your Saiyan energy attacks",
+      "baseline": 1226.3,
+      "width": 796.642,
+      "icon_inline": false
+    },
+    {
+      "text": "cost 3 fewer stages, to a minimum of 0.",
+      "baseline": 1285.3,
+      "width": 617.60776,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      302.575,
+      1017.06,
+      35.5865,
+      30.184
+    ],
+    "capital_visible_bounds": [
+      350.575,
+      1017.01,
+      17.3342,
+      30.2271
+    ],
+    "new_visible_bounds": [
+      302.575,
+      1017.03,
+      35.5865,
+      30.184
+    ],
+    "vertical_shift": -0.028450000000020736,
+    "center_error": -0.0015499999999519787,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f83703ec1c26524d9410f35d985c2fa7f773f3d2d43612134a5ba6500c3e0254",
+      "sha256": "2f45a5ce1c60d46ba82c98974b0f87c5b3de57a8363509cf4841cd5a81e37483",
+      "bytes": 1520586,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6866529b7d35e6c5ecf082d9e0391f7b7121a0b3d6d7dd1e1a8014ddd521e3a1",
+      "sha256": "4f0e4267bdce406361ad239498a5a0ddbb7c6ff5d3beafb52fea14a2122b76c4",
+      "bytes": 4959002,
+      "native_png_pixel_match": true
+    }
+  }
+}

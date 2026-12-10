@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-094-black-brace",
+  "number": "94",
+  "svg_sha256": "73ef1bdab9e7167ccfb8c9da3cbc8028baaa32593e265575fa21b874e9cdc6b4",
+  "art_sha256": "4f8ff656cd67c3bcf06600b4247f091456f00062280bf045909961bad001ff7e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, your attacks with",
+      "baseline": 1108.3,
+      "width": 730.7370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "\"discard\" or \"remove\" in their original",
+      "baseline": 1167.3,
+      "width": 673.9460000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "text box deal +4 stages. Banish after use.",
+      "baseline": 1226.3,
+      "width": 737.7439999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "03b43b9a9c781642b4160cbe90a026f09e255f1d8ee3164ec53d0e244d7a3023",
+      "sha256": "ab9f0b5446cc904019caf42a8858175c32762cc61e1a65dd9ae52c778989ee0d",
+      "bytes": 1341260,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ccc6c5935538215eca7b6b94c252d00f36a221530e468943df9b01b71650fed9",
+      "sha256": "c19822cc3392bc7be65e1706db3906317dc7c99de308669c779df248fa1243c5",
+      "bytes": 4238760,
+      "native_png_pixel_match": true
+    }
+  }
+}

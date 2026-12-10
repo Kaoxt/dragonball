@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-066-red-happy-times",
+  "number": "66",
+  "svg_sha256": "40595613b399b04a891a0e2b9b66e0a3a4642c43389544c651199ebc911d1829",
+  "art_sha256": "1914a459655a7577651c3f31ae0eccb0036ab16cefbf0a5ec17fc4c296b78780",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Your opponent",
+      "baseline": 1049.3,
+      "width": 647.9760000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot use Setups for the rest of Combat.",
+      "baseline": 1108.3,
+      "width": 740.243,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3befb9fe4ca053404d6969d98c9e07b4312d28cae6848789312be83a347b6e5b",
+      "sha256": "acc92feb9feae26b787afdca16ec8085b7f4acf8ff1e2c275fe6829e457a734f",
+      "bytes": 1741642,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0e3e4c085e4387e9c21af4af1ee723c3c9468ae609c568050914a8c5bfe1a59d",
+      "sha256": "c1e693097849fc1361b97f880a6f9da912a4ba51ed2774b77e31d4278db141ff",
+      "bytes": 5761172,
+      "native_png_pixel_match": true
+    }
+  }
+}

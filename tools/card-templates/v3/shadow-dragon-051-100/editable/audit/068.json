@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-068-red-positive-energy-clash",
+  "number": "68",
+  "svg_sha256": "8b08d17c4f53c1cc23feeb03110e32c34637abbad9638a7329118f2e0d0a8221",
+  "art_sha256": "b575f087fd4b9c0d91109fb78d9d36722effdaceb759f9a4b0bc1d5e0bd9bebb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops",
+      "baseline": 1049.3,
+      "width": 581.9449473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "any attack. Ability. For the rest of",
+      "baseline": 1108.3,
+      "width": 596.379,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, double the Empower on each",
+      "baseline": 1167.3,
+      "width": 666.4000000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack you perform. Banish after use.",
+      "baseline": 1226.3,
+      "width": 666.057,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      670.629,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      721.321,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      670.629,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b10c2386e1f8cce97f3812057101ea5a2b639419be6b486a804f8bd1af0dfa26",
+      "sha256": "f7df87558ee45ab9bc12873f6362eda8fa1aa3b3085f4fd104cb33037d69a474",
+      "bytes": 1355212,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ec499567b792daf079fc1f808a484fa9a0156e4929a5b39138284d5b18d8fa8e",
+      "sha256": "7c0cb74eef782e845c26ab4634d51d345d66b9ec711dbd924b9e395eee855fbd",
+      "bytes": 4397526,
+      "native_png_pixel_match": true
+    }
+  }
+}

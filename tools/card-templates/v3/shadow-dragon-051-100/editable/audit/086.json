@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-086-saiyan-sparring-snag",
+  "number": "86",
+  "svg_sha256": "83a849f10df8fb0eee422dd7afa260ec8b12a57f269be1f45fe9877dd3775a81",
+  "art_sha256": "b38eeeb2a39a45016d0a66efd8da261fc43267b01eff101a2f7c1740a12813b4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 605.3179473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. Your Saiyan attacks",
+      "baseline": 1108.3,
+      "width": 651.6510000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +2 life cards for the rest of Combat.",
+      "baseline": 1167.3,
+      "width": 718.438,
+      "icon_inline": false
+    },
+    {
+      "text": "You may Shift a Fallback card.",
+      "baseline": 1226.3,
+      "width": 538.1670000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      651.005,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      701.696,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      651.005,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4d12c874407322aefe6056df206ac84b9cdeee8fb2f6bc79c42c68ee3f54c2cd",
+      "sha256": "7b278ee0cf35fd503c6e3143f8c6136d4878efe10db38639439a6ac5fa558d6c",
+      "bytes": 1631598,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "39d6aedd0499a77b46331029d94d99b214fe52eec66807474849ff3bc19c6ee2",
+      "sha256": "6af44812bfec39490776a9ca7148e6c65eec9a5675f55ab0ec4ea5c4581feb2b",
+      "bytes": 5332980,
+      "native_png_pixel_match": true
+    }
+  }
+}

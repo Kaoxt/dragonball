@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-092-big-bang-kamehameha",
+  "number": "92",
+  "svg_sha256": "6e029e11366a0b8df5d50cae2b6622dd54f3a1d39c8050cfdec21abf4599f25e",
+  "art_sha256": "4a542dc1dd4fb1d64420a9ce046bb5ea2491fb60297152aed2e63ef16cae9ab8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1001555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 7 stages. DAMAGE: 20 life cards.",
+      "baseline": 1108.3,
+      "width": 708.4910000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If a Fusion Personality uses this attack,",
+      "baseline": 1167.3,
+      "width": 701.6800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "it is unstoppable and deals +5 life cards.",
+      "baseline": 1226.3,
+      "width": 716.429,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.884,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8798efe028918d1eb4e260d90460db08563a323c65a42e4cd024869e2b6fc660",
+      "sha256": "14e503ad10d8483374b22fed6c1cac2b2589e5c124a02b953b3b851751543de4",
+      "bytes": 1303312,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a88ab904f7ff9a6d8f1d930b056de405669d55f8671ff5c27c81586157b8e384",
+      "sha256": "40c164ea8f1a52e31b86e8f2688a2b717fee4b905b51467cbed48363ddc0dc55",
+      "bytes": 4181676,
+      "native_png_pixel_match": true
+    }
+  }
+}

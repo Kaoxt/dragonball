@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-100-blue-airborne-snap",
+  "number": "100",
+  "svg_sha256": "dae8259ff0d43032215a93bf4990396a68164d0871d227f7b23e2cd76a10ae6a",
+  "art_sha256": "d256c2ddae9aaef9d4971b85c3a332459704fa66c61c12baaba77b7ea8c1dae8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. Augment a Blue Ball card.",
+      "baseline": 1108.3,
+      "width": 866.614,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack deals +1 stage for each",
+      "baseline": 1167.3,
+      "width": 618.6740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card you control with \"Ball\" in its title.",
+      "baseline": 1226.3,
+      "width": 676.347,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7cd910ec4930c22f793e55498403e90261a090ee07f577bd85e25bc96ddd19fb",
+      "sha256": "02e5c52d2119f869fef6172a2c6f929ecb45e1bad71da25c9ef0d229b774a064",
+      "bytes": 1362446,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "01689c066f92376d0db8cfe06383d90abd4239bd8ce919516b27f48a56b7cc7f",
+      "sha256": "0386060343897ae0966ccb29e7cf172663a1dfe2930e86d13c4389b300eeca5b",
+      "bytes": 4344182,
+      "native_png_pixel_match": true
+    }
+  }
+}

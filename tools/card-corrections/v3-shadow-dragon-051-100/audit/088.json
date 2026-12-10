@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-088-saiyan-warped-kamehameha",
+  "number": "88",
+  "svg_sha256": "1597b3de409ca7e2d16f3bf9055d72379aca34667fef52626e7ea46039246d7c",
+  "art_sha256": "6266b1c1d70de353c9537d382b043d2bc655458a7548a52c3e3e28ed178317c7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Endurance 2. Saiyan Heritage only. Energy attack",
+      "baseline": 1049.3,
+      "width": 854.1796631003507,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 647.6643600000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If this card is put into your hand by Shifting, banish",
+      "baseline": 1167.3,
+      "width": 833.25872,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 2 cards of your opponent's Life Deck.",
+      "baseline": 1226.3,
+      "width": 730.7468,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower 4. You may Shift a Saiyan Setup or Drill.",
+      "baseline": 1285.3,
+      "width": 804.7681600000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 30,
+    "previous_visible_bounds": [
+      679.43,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      729.657,
+      1016.37,
+      16.5444,
+      31.556
+    ],
+    "new_visible_bounds": [
+      679.43,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e65ad7766ba251cbc6681eb4fecf799853e6f4709653061d89cb76a238af3e2a",
+      "sha256": "cdab035bbfb6ac50d6d927712281124821c462ba1652436afcf4c8e46c339daa",
+      "bytes": 1450754,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6b14daba4bd95889b7ed9eb3d2507e87c3dbf7aabab786be084d1a700ad56ef9",
+      "sha256": "1712a35e160f7e74076a247c69b0d0451925ddb0ce7006dd826fa7aa157ff310",
+      "bytes": 4782916,
+      "native_png_pixel_match": true
+    }
+  }
+}

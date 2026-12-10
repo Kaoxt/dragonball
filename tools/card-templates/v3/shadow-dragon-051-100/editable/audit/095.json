@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-095-black-negative-ki-drill",
+  "number": "95",
+  "svg_sha256": "13fe39adb61c6ce36a1d68a2cdb9161720cd17467ec48ee5f25d752b961990df",
+  "art_sha256": "5e62a68630e413c4e6fe59f074f7e1fc960ae985163a8446a0728c1487aaa1a5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When you would",
+      "baseline": 1049.3,
+      "width": 598.3167500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "discard one of your opponent's Setups,",
+      "baseline": 1108.3,
+      "width": 690.8020000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Drills, or Allies in play, banish it instead.",
+      "baseline": 1167.3,
+      "width": 707.6089999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      474.455,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      541.028,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      474.455,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "83cfb1776467d109d55a65ae9a83e6d7d0b43cf298f1061ccfb416c0ebe1fc84",
+      "sha256": "a32be483908df7e801f47e168c3587c88e7e9ac08767c1b2a2ede5e4a70ed18c",
+      "bytes": 1114154,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6f05771bd7a5fb7c38d2e5d0074a4c685b9e46cd0a24308659be17b945e3b507",
+      "sha256": "514d02659ae73f614fb6b1c0216b73823e09a18a59b17bcdf3eeecdcf68ec9d5",
+      "bytes": 3831318,
+      "native_png_pixel_match": true
+    }
+  }
+}

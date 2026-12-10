@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-098-black-sticky-drill",
+  "number": "98",
+  "svg_sha256": "a0c660010e8aa221cb6cfbd2c187413cd2d0b299dd7d0654cfedced0eb21e6dd",
+  "art_sha256": "314dd71384c35eae0734b18dc3ed30f7d9ac468359b96f880fb5d61013c3456a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. When you use",
+      "baseline": 1049.3,
+      "width": 555.3927500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "a Setup, your opponent discards",
+      "baseline": 1108.3,
+      "width": 573.153,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 2 cards of their Life Deck.",
+      "baseline": 1167.3,
+      "width": 593.2920000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      494.912,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      561.486,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      494.912,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0125fe419ef9d7fd7e0890793920806f6a526e9d7c9607e0c188415d1069784d",
+      "sha256": "36b63982f0a9888baf2130d0fad26e379e8a582e7fe033548dbbe0add21d955b",
+      "bytes": 1563148,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b1a5d7dc602dc46ee9ddc0f1d84ed36b0139fc70c414754dc6525b0fcb70763f",
+      "sha256": "520762b1cf13b64a4e54216b1c67aace1f8172ebe55df95c3597d8d6c23c0082",
+      "bytes": 5247732,
+      "native_png_pixel_match": true
+    }
+  }
+}

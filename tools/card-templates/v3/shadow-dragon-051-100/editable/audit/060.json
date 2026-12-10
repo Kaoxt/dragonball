@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-060-orange-southpaw",
+  "number": "60",
+  "svg_sha256": "4e6f77fb19bd015734e226929fe0c74f6fd0cd7c25f4cf6c7f37622d049341e1",
+  "art_sha256": "ec31fecceaf72e0f5149f67f5ac04b9a6c39428a979879255d0997a373ec51c0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 701.778,
+      "icon_inline": false
+    },
+    {
+      "text": "Focused. Empower 3. Train an Ability.",
+      "baseline": 1167.3,
+      "width": 666.547,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "986e42368d2810d346ea6c62d76c0febb8ac963599a3945e6774e185670afa75",
+      "sha256": "934a2bde6ea59a0bb4f9e3c5efd9bdd4b1043f2f81a025f2779dcc1786c01378",
+      "bytes": 1404666,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3b1819702f49f95fec9ec05edb2fe12895acfbbd34035d98ba189de0a3f976f4",
+      "sha256": "e3664529d5f5a94973beba839a5d846adfdfa484a581ddb2cd58452f40ebd23c",
+      "bytes": 4557362,
+      "native_png_pixel_match": true
+    }
+  }
+}

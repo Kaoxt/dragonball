@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-067-red-kai-advice",
+  "number": "67",
+  "svg_sha256": "ad6541e552592bd5bdd1e06eac0c7f13634f7e188117c40f75b5adcc95ea5e68",
+  "art_sha256": "87d4601021542a1913f17b85cab7f989ec8311d455b78462a480fbc14c036e96",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 4. POWER: Ability. Banish up to 6 cards",
+      "baseline": 1049.3,
+      "width": 885.087,
+      "icon_inline": false
+    },
+    {
+      "text": "from your opponent's discard pile. For the rest",
+      "baseline": 1108.3,
+      "width": 825.2579999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, whenever you Train an Ability, your",
+      "baseline": 1167.3,
+      "width": 829.7169999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent discards the top card of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 881.8039999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e15cc62db723a664aea3613bad27b2e9a2bbf4f27d1c749c4c0e7c7de1c09715",
+      "sha256": "cf3ccbe8a62fc60ea6e55396f9892e33cffbfb39e982a50dabfe2128c901aed2",
+      "bytes": 1303804,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "db8e6e14c51c53cfbceaae36ab61d714a1e69e380a11f774c4aa113a3344dbb9",
+      "sha256": "4bcc653682adf6d95695a4c609b54fd2ba551a0cd8c003f46cc4c6812d8f1679",
+      "bytes": 4160742,
+      "native_png_pixel_match": true
+    }
+  }
+}

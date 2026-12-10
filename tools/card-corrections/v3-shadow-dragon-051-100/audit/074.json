@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-074-saiyan-aerial-slide",
+  "number": "74",
+  "svg_sha256": "2669028909bba0865455705e19a9489b507a9b34253b9aeeab9d05b5d213f245",
+  "art_sha256": "cba214b6c9b2c2bebacabab1e4f7f76f2c733b2be9ed90b9c1c520b625848ed4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 627.2209473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. You may banish any number",
+      "baseline": 1108.3,
+      "width": 769.3000000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of cards from your Sensei Deck. For every",
+      "baseline": 1167.3,
+      "width": 746.2700000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "2 cards banished this way, your opponent",
+      "baseline": 1226.3,
+      "width": 739.6550000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top card of their Life Deck.",
+      "baseline": 1285.3,
+      "width": 705.355,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      690.818,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7cf79e85dc2010a96f34c429031ef8772b28e437ae4a1efd5e9f7f6a2c3967f1",
+      "sha256": "b7b4c99bc6efba1346aaada9fe5150367dc383a018834d37fdac1b1eea364b6e",
+      "bytes": 1369898,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "14eec8ef6eab71725194ce5c82aeb84eb021de49fa245c6acea44ad797a71638",
+      "sha256": "5911bca6db0ac18e60eb71117fd7e7cacf1e97031bb301e9b2a5c1625fce25b4",
+      "bytes": 4402930,
+      "native_png_pixel_match": true
+    }
+  }
+}

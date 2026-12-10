@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "set": "shadow-dragon-saga",
+  "backers": [
+    {
+      "id": "shadow-dragon-062-pans-chuck",
+      "number": "62",
+      "name": "Pan's Chuck",
+      "characters": [
+        "Pan"
+      ],
+      "style_restriction": null,
+      "pur": 7,
+      "stages": [
+        1800000,
+        1700000,
+        1600000,
+        1500000,
+        1400000,
+        1300000
+      ],
+      "power": "POWER: If your MP has no Ally attached, attach 1 of your Allies in play to your MP. While attached, your energy attacks deal +X life cards. X is that Ally's PUR.",
+      "native_path": "native/backers/shadow-dragon-062-pans-chuck.json",
+      "native_sha256": "34b4bcbecc105da4057aca82998307ed10e15872ffd1d5e491dac1ccbadd910a"
+    },
+    {
+      "id": "shadow-dragon-090-super-saiyan-trunks-attack-drill",
+      "number": "90",
+      "name": "Super Saiyan Trunks' Attack Drill",
+      "characters": [
+        "Trunks"
+      ],
+      "style_restriction": null,
+      "pur": 3,
+      "stages": [
+        1000000,
+        2000000,
+        3000000,
+        4000000,
+        5000000,
+        6000000
+      ],
+      "power": "Your attacks deal +2 life cards. If Trunks is your MP, prevent 2 life cards of damage from your opponent's attacks.",
+      "native_path": "native/backers/shadow-dragon-090-super-saiyan-trunks-attack-drill.json",
+      "native_sha256": "69ad6dc6be8502f0afe88bf1f0a71b4e4ad50cc0f7f6819dfe580938fa973f4c"
+    },
+    {
+      "id": "shadow-dragon-091-vegeta-ss4s-high-kick",
+      "number": "91",
+      "name": "Vegeta SS4's High Kick",
+      "characters": [
+        "Vegeta"
+      ],
+      "style_restriction": null,
+      "pur": 7,
+      "stages": [
+        7700000,
+        7400000,
+        7100000,
+        6800000,
+        6500000,
+        6200000
+      ],
+      "power": "Physical attack. DAMAGE: AT +5 stages. If Vegeta uses this attack, gain 3 stages. HIT: Choose up to 2 of your opponent's Setups or Drills in play. Your opponent cannot use those cards for the rest of Combat.",
+      "native_path": "native/backers/shadow-dragon-091-vegeta-ss4s-high-kick.json",
+      "native_sha256": "3c7d487d14297b0f4f662a375f1608accaab77e6a8ce7645a775ca1180c50e7d"
+    }
+  ]
+}

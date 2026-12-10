@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-058-orange-pans-kamehameha",
+  "number": "58",
+  "svg_sha256": "2ed18cb26bc6ed02a2a590a936aab193460868bc9db8775f621fe4adb5b6a871",
+  "art_sha256": "ff782d6c27e464d34eba87f897974c6f77dd24de310fb856f845f3489c7bad4e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Focused.",
+      "baseline": 1108.3,
+      "width": 559.1390000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ability. HIT: Shuffle up to 5 cards from",
+      "baseline": 1167.3,
+      "width": 676.69,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 651.9449999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.668,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "821a118654de3d9f57912c22711e7657115b8da8086d53da70ac4e7292490f1d",
+      "sha256": "bc0d7c3d609028eecaeecbd46d33d3dee66d3563675c1cbb2a819d4c42d201f0",
+      "bytes": 1363478,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2e87363605223699418fc016142ffadc9849954c5c9161a3f85c0000d82a15dd",
+      "sha256": "c22315b914e620445297c41976e9d117dbad23134a0acc09f12e42ff52123812",
+      "bytes": 4547096,
+      "native_png_pixel_match": true
+    }
+  }
+}

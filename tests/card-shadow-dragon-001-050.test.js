@@ -1,11 +1,9 @@
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {verifyShadowDragonArt} from './helpers/verify-shadow-dragon-art.js';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog, previousArray as throughFirstBatch} from './helpers/pre-shadow-dragon-051-100.js';
 import {browserSets, cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {createBackerSystem} from '../public/cards/gt-backers.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {powerChart} from '../public/personality-power.js';
 import {catalog as priorCatalog, previousArray} from './helpers/pre-shadow-dragon-001-050.js';
 import additions from '../tools/card-corrections/v3-shadow-dragon-001-050/site/catalog-additions.json' with {type: 'json'};
@@ -13,9 +11,9 @@ import assets from '../tools/card-corrections/v3-shadow-dragon-001-050/site/asse
 import printReview from '../tools/card-corrections/v3-shadow-dragon-001-050/print-review.json' with {type: 'json'};
 import sources from '../tools/card-templates/v3/shadow-dragon-001-050/editable/cards.json' with {type: 'json'};
 
+const codeCardIds = throughFirstBatch('public/decks/code-card-ids.js');
 const setName = 'Shadow Dragon Saga';
 const batch = catalog.filter(card => card.set === setName);
-const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 
 test('Shadow Dragon #1–50 append their supplied catalog rows and permanent deck IDs in order', () => {
   const ids = additions.map(card => card.id);
@@ -38,34 +36,11 @@ test('Shadow Dragon #1–50 append their supplied catalog rows and permanent dec
 });
 
 test('all Shadow Dragon display fronts, downloads and editable artwork agree with the print review', () => {
-  const files = new Map(assets.map(file => [file.source, file]));
-  assert.equal(assets.length, 100);
-  assert.equal(files.size, 100);
-  assert.equal(sources.length, 50);
-  assert.equal(printReview.length, 50);
-  for (const [index, card] of batch.entries()) {
-    const source = sources[index];
-    const print = printReview[index];
-    const audit = JSON.parse(readFileSync('tools/card-corrections/v3-shadow-dragon-001-050/' + print.export_proof));
-    assert.equal(source.id, card.id);
-    assert.equal(audit.id, card.id);
-    assert.equal(print.title, card.name);
-    const root = 'tools/card-templates/v3/shadow-dragon-001-050/editable/';
-    assert.equal(digest(readFileSync(root + source.svg)), audit.svg_sha256, card.id);
-    assert.equal(digest(readFileSync(root + source.artwork_path)), audit.art_sha256, card.id);
-    for (const [field, scale, reviewed] of [['image', 1, print.display_sha256], ['downloadImage', 2, print.download_sha256]]) {
-      const [path, version] = card[field].split('?v=');
-      const asset = files.get('public' + path);
-      assert.equal('/' + asset.destination, path);
-      assert.equal(asset.sha256, reviewed);
-      assert.equal(version, reviewed.slice(0, 12));
-      const bytes = readFileSync(asset.source);
-      assert.equal(digest(bytes), reviewed, card.id);
-      assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
-      const packed = bytes.readUInt32LE(21);
-      assert.deepEqual([1 + (packed & 16383), 1 + ((packed >>> 14) & 16383)], [1060 * scale, 1484 * scale]);
-    }
-  }
+  verifyShadowDragonArt({
+    batch, assets, sources, printReview,
+    reviewRoot: 'tools/card-corrections/v3-shadow-dragon-001-050',
+    editableRoot: 'tools/card-templates/v3/shadow-dragon-001-050/editable'
+  });
 });
 
 test('Shadow Dragon keeps the printed stage slots, Named and Styled Backers, and Expanded CRD entries', () => {

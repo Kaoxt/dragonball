@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-059-orange-reckless-assault",
+  "number": "59",
+  "svg_sha256": "659081a1247a2e7342e3a4464f7f454862ed7ecc0ef169abc026e118efa8073a",
+  "art_sha256": "824eea26d1c2164ec2ea87188b892423ecb7d9ef2990720b1a8907097534a7c0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 783.6294631003506,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Focused. For the rest of",
+      "baseline": 1108.3,
+      "width": 756.2170000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, when a card you used would go to the",
+      "baseline": 1167.3,
+      "width": 757.7948000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile, you may banish 4 cards from your",
+      "baseline": 1226.3,
+      "width": 768.1632,
+      "icon_inline": false
+    },
+    {
+      "text": "Sensei Deck to put it on top of your Life Deck instead.",
+      "baseline": 1285.3,
+      "width": 872.61356,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      354.515,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      404.743,
+      1016.37,
+      16.5444,
+      31.556
+    ],
+    "new_visible_bounds": [
+      354.515,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "877f28b7d97ce7388d719cfec4129596c82fcc721e133a85976d4dad47199eb9",
+      "sha256": "67d66ad6cdfcc6f675bc94c7f0b068a28995d8099cabb2bb751695736b1988f6",
+      "bytes": 1437104,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "54fde7524d1ba81ee78c8cc35ebdfd28840581b898a2c158c7c6234b815a8db6",
+      "sha256": "2b3ecca35998fccd3d65f797fac835a82d23490950d78596894ed98f20084957",
+      "bytes": 4592958,
+      "native_png_pixel_match": true
+    }
+  }
+}

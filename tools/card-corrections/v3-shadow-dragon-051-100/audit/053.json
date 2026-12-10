@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-053-orange-foreshadowing",
+  "number": "53",
+  "svg_sha256": "be4c40b1aa34c4278963fbf6bc29da820ad9dbd68634b220c0c2ec0510065cfa",
+  "art_sha256": "e362ee170a9b8ebcc5825fd6821746f52243b7dd5a9b4c6a84dbe11cc763727a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Shuffle up to 4 Allies",
+      "baseline": 1049.3,
+      "width": 746.76,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile into your Life Deck.",
+      "baseline": 1108.3,
+      "width": 746.9559999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "87696a966c68fc02185f9454eed4d3454d5bf57d6c53b97542fbfeb78e3b2103",
+      "sha256": "6647695b3dc2afc15c6f3ce908a0a78c004e2ac4a07fe73f5cc5d96f4ce8f6d4",
+      "bytes": 1461986,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3b186078b7da5d4a67e931cbd767638c050e2dda535998e9c20d436c2eac2816",
+      "sha256": "fd056579eeb80c7648780ac59bf2459c1916bcc4f9e6f0f0d3e669105b376252",
+      "bytes": 4801428,
+      "native_png_pixel_match": true
+    }
+  }
+}

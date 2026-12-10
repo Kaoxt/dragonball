@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-054-orange-hurricane-kick",
+  "number": "54",
+  "svg_sha256": "1990edf274320e63a486745144f58c7c2d0021eb0fcd59801631270d2ec3d1fe",
+  "art_sha256": "b25e28cf576c88c7193b24cb43ff9fce63c3c56c022c8ea71b5ceb6551617492",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. For the rest",
+      "baseline": 1108.3,
+      "width": 623.5250000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, whenever one of your",
+      "baseline": 1167.3,
+      "width": 587.5100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Focused attacks hits, discard 1 of your",
+      "baseline": 1226.3,
+      "width": 684.579,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Setups or Drills in play.",
+      "baseline": 1285.3,
+      "width": 612.0590000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8aa5f7a77537af393829a57d4691af3646f6ba870175336a95e6d0b270fb5d36",
+      "sha256": "7566d9cfddc7f719fea939ebad7296ad3bbf4d99444b9eb8f41e487e801992d2",
+      "bytes": 1513460,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "80b889e691d97edb8357a93516d01698c269ba7368db957bfe0b3c2e6e46d5bc",
+      "sha256": "b52853c62790c8b7f10a6a2716d1cb984d4b88543bddedcc874a73e0bf72fde1",
+      "bytes": 4860146,
+      "native_png_pixel_match": true
+    }
+  }
+}

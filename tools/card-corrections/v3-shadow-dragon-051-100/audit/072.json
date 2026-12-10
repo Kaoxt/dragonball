@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-072-red-sword-tip",
+  "number": "72",
+  "svg_sha256": "135d027f49ad3a2b7dd263694beaa7f23c80c5409d73f44b4aad8acdf796cb32",
+  "art_sha256": "8301dd804697ef96ebd814dd80a9718354f5acde068303afbebdf03ab59b1391",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 stages. Ability. Discard",
+      "baseline": 1108.3,
+      "width": 604.2190000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "an Ally in play. Banish after use.",
+      "baseline": 1167.3,
+      "width": 567.665,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ae59ede826cd246a838146c02366e4b882c4ead67932bc59581662a53834d56a",
+      "sha256": "22e999544f95d952d1c8352e1d8f5e08c1c87ed008ed6bf7d96d6eaa995fbd0a",
+      "bytes": 1548492,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "edb0a87a74525c3e8c610e3dec41c01f3ecc6728a9c3e03d8899692fb755c3a2",
+      "sha256": "66a2856ddca0de0bc018e04e0a154c453f8d2a1b8f5aa6eff0a8c26def185786",
+      "bytes": 5134106,
+      "native_png_pixel_match": true
+    }
+  }
+}

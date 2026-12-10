@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-077-saiyan-fallback",
+  "number": "77",
+  "svg_sha256": "3e9f835fc9e0810ab4daf0876b0d183f9ab99b15923582f392bbedf41d587d73",
+  "art_sha256": "9c83fdbfeaa145f0960ca78ac2a50bfad186033b4f73cce7767b77d3932b3bd6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 613.5989473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. You may banish up",
+      "baseline": 1108.3,
+      "width": 628.964,
+      "icon_inline": false
+    },
+    {
+      "text": "to 6 cards from your Sensei Deck.",
+      "baseline": 1167.3,
+      "width": 598.8290000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent's MP loses 1 stage for each card",
+      "baseline": 1226.3,
+      "width": 832.02,
+      "icon_inline": false
+    },
+    {
+      "text": "banished this way, to a minimum of 0 stages.",
+      "baseline": 1285.3,
+      "width": 801.1009999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      705.837,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "06440d67c65a92b576133742603b50b76437ece6bf067b5cd28fb4156571a732",
+      "sha256": "1e5809bc66c6bcdae1cf207a6baab103513278fcc171a272f92ec15db507540c",
+      "bytes": 1506462,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c4c1e9e8421c6658cb56b90315cbc6dcde0a41f27abfa4b919b22fda2343a620",
+      "sha256": "212c26fc5d0aea7afabd1567065aa5de43deb4ba702d2daaabe4adb15c186229",
+      "bytes": 4956076,
+      "native_png_pixel_match": true
+    }
+  }
+}

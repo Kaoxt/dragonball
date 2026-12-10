@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-091-vegeta-ss4s-high-kick",
+  "number": "91",
+  "svg_sha256": "49e61bf1da7d350e7ef50150595a4df55065948438dd51cfe7ac711cc3682d3f",
+  "art_sha256": "2884278b836972f61fb85433332c478cac5ff1cd3665904a7366ebd47776099d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. If Vegeta uses this",
+      "baseline": 1108.3,
+      "width": 744.702,
+      "icon_inline": false
+    },
+    {
+      "text": "attack, gain 3 stages. HIT: Choose up to 2 of your",
+      "baseline": 1167.3,
+      "width": 870.0439999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Setups or Drills in play. Your opponent",
+      "baseline": 1226.3,
+      "width": 880.971,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot use those cards for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 828.982,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8b2ca2284adad75c67b50936d6b85875d651c485c2a60a9eb2730b3cd43e7d15",
+      "sha256": "d031f4d759b8d7b09cfe4e1b424deca13d32e9ae8d8ca960eaf745d2b1d0d0ba",
+      "bytes": 1398960,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "49ebdb7bfc24cb289b2ea538737bcfcb6b31827a1ca7e83b793ad0278518b5d9",
+      "sha256": "b0659cf02f3f2e20685afef1f19839cee0af06f3a2ed6eb88f53e05ffffce9f7",
+      "bytes": 4694826,
+      "native_png_pixel_match": true
+    }
+  }
+}

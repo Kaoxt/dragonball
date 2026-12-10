@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-061-orange-superior-dash",
+  "number": "61",
+  "svg_sha256": "1823c1f026a87ca7a227caa6f3b768fb6ccaec20f3f746a0ad4624eb81a99618",
+  "art_sha256": "28992f4637615658cc023dc40043a2043fab4d700cc9033ddab9b83b9d6d9af4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 634.7669473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 677.4250000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Focused attacks deal +4 life cards.",
+      "baseline": 1167.3,
+      "width": 712.754,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      643.9,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      694.591,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      643.9,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b13f475edc8a989ba3eb56e0e5a03e5cb5553d3d0d89e8aa6ffb18983a6297d2",
+      "sha256": "c726f8683695309e01168ad29f8d29602cc26791ff749dc8aeccc2050d1d627b",
+      "bytes": 1488622,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "61e0a621d793474f977c718643923e5ae672aa1c308cf5367520230827887d43",
+      "sha256": "6d56471d9e37e13b047ec3700709950783190961224380e0b6d21d50a7586309",
+      "bytes": 4892116,
+      "native_png_pixel_match": true
+    }
+  }
+}

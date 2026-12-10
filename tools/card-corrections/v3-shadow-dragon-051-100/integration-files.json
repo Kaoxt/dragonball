@@ -1,0 +1,86 @@
+[
+  {
+    "path": "docs/arena-card-effects-audit.md",
+    "before_sha256": "da88635c2f0863d82261ace462af4a36ddcebc1ee5c1191664a997175ae7db78",
+    "after_sha256": "cb5aa9b1d68dc27318c836b8593139eaafdc14068a1e24d8a6f41fcae69c171c",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/da88635c2f0863d82261ace462af4a36ddcebc1ee5c1191664a997175ae7db78.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "package.json",
+    "before_sha256": "65736e3ad3c90149efbab3db4c7b5a338b83dd3f9272214537586fa14ded56bc",
+    "after_sha256": "661b0dae4b11b26bf13c6c0724c3cf5a57b4d59f30105ffdb7f587e29b17dc3e",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/65736e3ad3c90149efbab3db4c7b5a338b83dd3f9272214537586fa14ded56bc.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/arena-portraits.js",
+    "before_sha256": "12d162a2a118bed93929456daf402f88d3e04c676b2b0f7bc9f34c9c1e7ac5af",
+    "after_sha256": "4fc9385715c131ebdab6848444fa798632f9750164733690044d6de709616669",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/12d162a2a118bed93929456daf402f88d3e04c676b2b0f7bc9f34c9c1e7ac5af.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/card-play.js",
+    "before_sha256": "85d3621a19ad26efa349f1196b17d39ccf7275504e171449bf8a594ba3248732",
+    "after_sha256": "5869a0da5216e6da2f717f308eb68f893e58bd3742ae9524ae5c938354201767",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/85d3621a19ad26efa349f1196b17d39ccf7275504e171449bf8a594ba3248732.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "15526b82008ed6b98a31235975ecf0d250f9bb7159316a085cfe8661658e308b",
+    "after_sha256": "779271de35c76e81f968fd45fd8e873b8ddf6bedb7e29861dcad7ebb310c7d93",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/15526b82008ed6b98a31235975ecf0d250f9bb7159316a085cfe8661658e308b.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "dcd327e54fd069f9af25e377db927c5869849a179536e4dd7cfae586e3fa742b",
+    "after_sha256": "97e945c52155cfd9cee6e389bfd0681ab1551cedee16ecccff47bbcf4848c72c",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/dcd327e54fd069f9af25e377db927c5869849a179536e4dd7cfae586e3fa742b.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_sha256": "1a60aa813f15eb77b4c5bb898d37c399b4eb0ada0529390ac7d645aeca411bb5",
+    "after_sha256": "fb9828587ebd63ee7a645b4d36f7fbbc7d6085287a1dfbd795c338ec408afc20",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/1a60aa813f15eb77b4c5bb898d37c399b4eb0ada0529390ac7d645aeca411bb5.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-shadow-dragon-001-050.test.js",
+    "before_sha256": "ee0d91c91d4e7c5c956fbaff30cdafdd6598af989b1f68169f641dbda17908a1",
+    "after_sha256": "a1aecd5888c535623ee662f9c669fb8e8b0698aa6fbb515296cf50d4423344e7",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/ee0d91c91d4e7c5c956fbaff30cdafdd6598af989b1f68169f641dbda17908a1.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-shadow-dragon-001-050.js",
+    "before_sha256": "830e317ab2438a36b0d50141637a73dc7e3766769eb785ee82cb9d8aed0768a2",
+    "after_sha256": "a5bd9d22459c9ad17790f1ee9ca148a8bb4af03ed89b6841489cde4d7b1b3290",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/830e317ab2438a36b0d50141637a73dc7e3766769eb785ee82cb9d8aed0768a2.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "b4f83e4dc52a15f1d3dae84a38e262fce88ac64604218f936f4bf74a974c43bc",
+    "after_sha256": "cd9294588e05618fe6d0577e99b22a398526c296e3fd611702a6f487437c2eed",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/b4f83e4dc52a15f1d3dae84a38e262fce88ac64604218f936f4bf74a974c43bc.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_sha256": "68359ab567c304562ca8339b77530e04c22461455969f13aee0a47e134f51364",
+    "after_sha256": "35fd293edfccc04925f135a430aaebabc958fff821f2f921532778575a6aaa01",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/68359ab567c304562ca8339b77530e04c22461455969f13aee0a47e134f51364.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "65a0a09de8d997841255cee2ef5e5ea49e71c68cfe02d4f74390adabc6881aeb",
+    "after_sha256": "9e74ee7c1dddd33594280eb9c65c89e6aa559e63b3ff1847d682b6de9c7da1bc",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-051-100/history/65a0a09de8d997841255cee2ef5e5ea49e71c68cfe02d4f74390adabc6881aeb.gz",
+    "before_encoding": "gzip"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-082-saiyan-overhead-pound",
+  "number": "82",
+  "svg_sha256": "cd8843488b95aa7148f9034aa863f047cd58b230999a895a044997a376c693af",
+  "art_sha256": "fdbcc34592de7431466f94b7bbbd50e72d29ada6d60bb1e9e4125034192d2b26",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +7 stages. Masked.",
+      "baseline": 1108.3,
+      "width": 557.767,
+      "icon_inline": false
+    },
+    {
+      "text": "If stopped, end all floating effects that",
+      "baseline": 1167.3,
+      "width": 682.374,
+      "icon_inline": false
+    },
+    {
+      "text": "stop your attacks this Combat. HIT: You",
+      "baseline": 1226.3,
+      "width": 704.081,
+      "icon_inline": false
+    },
+    {
+      "text": "may Shift a Saiyan Energy Combat card.",
+      "baseline": 1285.3,
+      "width": 708.442,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1bb4032ffdce43170e7eb7d703bfb74eeb7828b63c0a449901c8b9cdcf62af69",
+      "sha256": "6995e75cec0f5e28fee5e3a6da574058a7d706f335a0a4a1696c80c467f2bd14",
+      "bytes": 1551634,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8792fd501cc92b89bfa94cbcc0c6da4290d264b74c90c18dd82b3aa5d3f77252",
+      "sha256": "9589ecd91bf4d14598ffde6bd32f63a710a01f016af0c67d30db30e66782d2b9",
+      "bytes": 4922518,
+      "native_png_pixel_match": true
+    }
+  }
+}

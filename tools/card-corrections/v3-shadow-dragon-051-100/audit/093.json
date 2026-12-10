@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-093-black-blueprints-drill",
+  "number": "93",
+  "svg_sha256": "76850674791950d1156f052407716710718604c8040a7ade909d3d9eddc83e24",
+  "art_sha256": "966b64d749cf4f3306fdebd02534e5705a373417bd2893e0874361a744b85ae6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. At the beginning of",
+      "baseline": 1049.3,
+      "width": 643.64175,
+      "icon_inline": true
+    },
+    {
+      "text": "your turn, Train an Ability. For each card",
+      "baseline": 1108.3,
+      "width": 718.4870000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "under your Mastery, your opponent's",
+      "baseline": 1167.3,
+      "width": 649.0050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "MP gets -1 PUR for the rest of the turn.",
+      "baseline": 1226.3,
+      "width": 674.7300000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      450.543,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      516.795,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      450.543,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "28fe9d8550021f199f814c986a9303b9a9dec46ec631c05d3d27068880ec93c9",
+      "sha256": "302830311bdfe57211fb0843c041f8d2daa4c7aed2fc7aac516207f1d15fb550",
+      "bytes": 1595792,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "030a3c512aac3784bf22327697727dc8d1e3aeb9a165e2582d4f8137876e995c",
+      "sha256": "481288fc3c99579ab3e03045d456d6d696ac5c3a18cf893b149e63e11e6d328c",
+      "bytes": 5191016,
+      "native_png_pixel_match": true
+    }
+  }
+}

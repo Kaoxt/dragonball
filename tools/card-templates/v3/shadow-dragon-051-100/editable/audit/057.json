@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-057-orange-nouva-break",
+  "number": "57",
+  "svg_sha256": "71a1ecffed612d7a608e4c0afa301c45eb37d362092fb389dc0e2ffedc594adc",
+  "art_sha256": "2c1cf8e4918b9ae19d0b4caaa1a489e6024a9816c8f7c6320371b470942c4c91",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Focused. HIT: Banish",
+      "baseline": 1108.3,
+      "width": 784.49,
+      "icon_inline": false
+    },
+    {
+      "text": "1 of your opponent's Setups or Drills in play.",
+      "baseline": 1167.3,
+      "width": 771.799,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4e0ba4b1a7aa7c280269f6005c2db3daac4fd7d2aa3555c3b53cbacd196d4cb1",
+      "sha256": "7f7cb5599c7bea1ecb2f1d74c39a6677d2f8dd5378e7d43c84493a7ddde6f32b",
+      "bytes": 1365566,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8814caedab3bf7d70ba4e1e20308d7876c8fb530f917ccbb54598513e5f0ca17",
+      "sha256": "3f7689e7b25e3696d26978101784da88c1eaff9f0a83c267259b8cd5d64e4147",
+      "bytes": 4543274,
+      "native_png_pixel_match": true
+    }
+  }
+}

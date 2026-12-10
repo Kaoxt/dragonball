@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-076-saiyan-cocky-deflection",
+  "number": "76",
+  "svg_sha256": "2771dc1112c886add00bdf96305301e4747a5fbc16b4d0496e3a5680b3749d07",
+  "art_sha256": "cac3f73eeea9ae5025f292d2739ca527894c3ef90052ee16d5178b3aaa18a822",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 612.8639473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. You may Shift a Snag card.",
+      "baseline": 1108.3,
+      "width": 770.2800000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Put the bottom 2 cards of your discard",
+      "baseline": 1167.3,
+      "width": 684.187,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 643.566,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      654.778,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      705.469,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      654.778,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "edace6a5fa31b0406080a382fc848d7f21b156450d7a622102b51da0a836baf3",
+      "sha256": "689e3a5f8f08d467d55b3dc9a5f20e7c52de8e1cf821d5b5e6714caf31b00f07",
+      "bytes": 1388948,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "56f28b2b22408446dd5f07b3a5968bce512e941654b3f52807665bc9a0fd5aa4",
+      "sha256": "b5268b9d888aa1277e7ae8320a43dc6d92bb652cf8b2ac3c3949b442b455c9ce",
+      "bytes": 4461518,
+      "native_png_pixel_match": true
+    }
+  }
+}

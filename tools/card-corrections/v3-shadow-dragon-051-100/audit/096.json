@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-096-black-round-throw",
+  "number": "96",
+  "svg_sha256": "c1ba175b949687755f4568d0aef19566f012192dce242c38624127a5cbcc60e9",
+  "art_sha256": "37ecdec580d4a7588a936a3fe7eb87e765cbd001758587745c61d0a81afb9076",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.88,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 879.263576878596,
+      "icon_inline": true
+    },
+    {
+      "text": "Masked. HIT: For the rest of Combat, your opponent",
+      "baseline": 1108.3,
+      "width": 801.47144,
+      "icon_inline": false
+    },
+    {
+      "text": "must discard a card from their hand as an additional",
+      "baseline": 1167.3,
+      "width": 821.26352,
+      "icon_inline": false
+    },
+    {
+      "text": "cost to use a Physical Combat card, Energy Combat",
+      "baseline": 1226.3,
+      "width": 802.1613600000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card, Event, or Setup without a Starburst.",
+      "baseline": 1285.3,
+      "width": 646.5412799999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      304.558,
+      1017.06,
+      35.5865,
+      30.184
+    ],
+    "capital_visible_bounds": [
+      352.559,
+      1017.01,
+      17.3342,
+      30.2271
+    ],
+    "new_visible_bounds": [
+      304.558,
+      1017.03,
+      35.5865,
+      30.184
+    ],
+    "vertical_shift": -0.028450000000020736,
+    "center_error": -0.0015499999999519787,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dc98d92ba387668aed9fcc42ef8a5c3cda9462d397c5d19eada32614ac144785",
+      "sha256": "5adb49ba4a2b2512cc50aa98687c6c9b8a1c37bf546af992643fceb7fabebe36",
+      "bytes": 1490854,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "210b2a9614144c75f3067b25c62da1a03856f26fedb23d6573a84ee0e77a337c",
+      "sha256": "b47ebd7082fb1bc830ae94dd9ab8a8948a42551f22a93a1d35e0506c9ad2b04b",
+      "bytes": 4921208,
+      "native_png_pixel_match": true
+    }
+  }
+}

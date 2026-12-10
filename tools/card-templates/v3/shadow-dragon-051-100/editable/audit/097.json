@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-097-black-shadow-domination",
+  "number": "97",
+  "svg_sha256": "ed05b41826213bddead6af6a282a30fef769f0fe8b514064e794946ad399b3de",
+  "art_sha256": "e9403e0872b614310c34db1745898c1d5977bc7cfc11cf6891cbbc1132f11495",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Your opponent",
+      "baseline": 1049.3,
+      "width": 647.9760000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 3 cards of their Life Deck.",
+      "baseline": 1108.3,
+      "width": 756.7070000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "50e57c087111751d345fd762b8f7a435383cb8ebd94a6d3f0f32452ca62a803c",
+      "sha256": "7d4ad4a2b683f885d3a25a3c68d0840ebc29e8284004b5944614679d37ae523e",
+      "bytes": 1303026,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5156a8efe857fde5bcd82da2085cd0ba7de327b4072555dc888d1a82960ab53d",
+      "sha256": "6b069354dded3f13117921f0a563f1e478a7a845021374dd0db3b2d2cf37f846",
+      "bytes": 4318444,
+      "native_png_pixel_match": true
+    }
+  }
+}

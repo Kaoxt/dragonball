@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-064-red-blutz-waves",
+  "number": "64",
+  "svg_sha256": "efa21f97a1ee5897de2d2e141a4b45688a2d09921a639f489a5ae5e092a0174b",
+  "art_sha256": "f4a7a5d692d4ce7aead52289e2ea5cf8b3df799f8c6ac554b4493333ed0ba46c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: If your MP is at its",
+      "baseline": 1049.3,
+      "width": 698.2009999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage and has not gained a",
+      "baseline": 1108.3,
+      "width": 618.4780000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "level this turn, advance your MP 1 level.",
+      "baseline": 1167.3,
+      "width": 695.1629999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ac3cf1e9594850856d272817cf8e788f78ea5ca7bca4cd3f170b35fadea5b50b",
+      "sha256": "0c1c23c0df2d6f6e581a056617a9687a5ae539d7a9a91be83c06cc70f401ea18",
+      "bytes": 1407176,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5d2a1930927fe37084803a09a8259bc037249f95ee41913b78e30a1667632b90",
+      "sha256": "0bc33510895fd00fb5d6620f0945a3c82ad75c04d2c0aff03897813e1caf312c",
+      "bytes": 4487714,
+      "native_png_pixel_match": true
+    }
+  }
+}

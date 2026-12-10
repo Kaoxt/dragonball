@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-065-red-cannon-breaker",
+  "number": "65",
+  "svg_sha256": "c6df5e3a2255a7fe2efa2c3db8a1fa3f24f0075b9af764110c2fe0ad367af132",
+  "art_sha256": "3087eac845a4c8ebea4965ada5cb125abb9a9db42dabc4e6cd11d741e0c8f624",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 stages. Ability. Masked.",
+      "baseline": 1108.3,
+      "width": 614.1660000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: You may discard up to X Setups in play.",
+      "baseline": 1167.3,
+      "width": 778.1690000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "X is the number of cards under your Mastery.",
+      "baseline": 1226.3,
+      "width": 798.3570000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c6edfe256d8354b0ba9c855e3c5874c95dd801a36f3d57d3f3f94d9b626bc287",
+      "sha256": "66aa9873d48c1d4cc7396fcdfd2dd264e50b4f4394af4e64440811d92e4e49d0",
+      "bytes": 1632840,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "75481d0eb79827c9334ca5703745baab9a4fd80c239624e1bf803cfc3a5f3ee7",
+      "sha256": "ffe0de71a34cb6f444a4237b77d757afa1af6a0324e179fa8ba323d1928f4cc7",
+      "bytes": 5168352,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-079-saiyan-journey",
+  "number": "79",
+  "svg_sha256": "6516a771faa9a89233771fb69b1a48174233d7b40b06fc442c22eea64c6c38bc",
+  "art_sha256": "938dba7f50fd3ba74295ef5901323d9d641cb902322df455ca8220be3d37032f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Augment a Quest card.",
+      "baseline": 1049.3,
+      "width": 789.8799999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Put the bottom 3 cards of your discard pile on",
+      "baseline": 1108.3,
+      "width": 811.538,
+      "icon_inline": false
+    },
+    {
+      "text": "the bottom of your Life Deck. Train an Ability.",
+      "baseline": 1167.3,
+      "width": 805.6090000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0694760b69836f1f6e187117cc61c6e90f2acf53bada79c943957d1c734f1255",
+      "sha256": "b0f48be4e0bf84fe3cd6627887d3e0360c34124a0143133eb9bdefcdb215e29d",
+      "bytes": 1759560,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "80a3b751eb368686b295da43a4633629a3897941e77a232c3b3c3d76ebcd2f3d",
+      "sha256": "d50858b61c52dda3132a7ee3e6b828c2df3fcce821abb6ce0e701bb0d00ce69e",
+      "bytes": 5760138,
+      "native_png_pixel_match": true
+    }
+  }
+}

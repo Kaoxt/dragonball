@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-087-saiyan-victory",
+  "number": "87",
+  "svg_sha256": "89759cbd925c397b7909fc50282156f593bd0748376bfec81ab8d7e49132d560",
+  "art_sha256": "c329b1c0849c66b1a3ecb6b76409f1e28eff7de2e58520fb1e147510ecd2720e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Focused Format only.",
+      "baseline": 1049.3,
+      "width": 622.5450000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: For the rest of Combat, when a card",
+      "baseline": 1108.3,
+      "width": 783.363,
+      "icon_inline": false
+    },
+    {
+      "text": "would be discarded from your hand and",
+      "baseline": 1167.3,
+      "width": 702.7090000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the top card of your discard pile is a Setup,",
+      "baseline": 1226.3,
+      "width": 762.9789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "play that Setup before discarding the card.",
+      "baseline": 1285.3,
+      "width": 760.7740000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bf85b3962e599de98162d5f793648e99d8393cd8ede7e1d1efdda8c04fc7e0d6",
+      "sha256": "5f22bbc144d19fc1cd20b8217297cf3035c6b2de87078f6e503f7c7ae826d970",
+      "bytes": 1341842,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "df267508a3f3bbcecb13773221d0fda6ec35ba4012d5d38b17cd8bc3f8fd54e2",
+      "sha256": "bbbd45adef7fbe8d020b152b7ca491de8c85a4f76dc275a2521fa749793b67c3",
+      "bytes": 4387414,
+      "native_png_pixel_match": true
+    }
+  }
+}

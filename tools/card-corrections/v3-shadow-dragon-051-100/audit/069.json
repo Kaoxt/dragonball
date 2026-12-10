@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-069-red-shattering-winds",
+  "number": "69",
+  "svg_sha256": "3423c31721c0095db3988b3b6beee1c193a9e1d2fc3600a36c873db437ccbbc2",
+  "art_sha256": "ae9fb39f9b3589f795cf3f6c4adf0e1583d28c106e99d3accf0ca7b0332ff147",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards. Focused.",
+      "baseline": 1108.3,
+      "width": 544.586,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower 4. HIT: You may shuffle up",
+      "baseline": 1167.3,
+      "width": 641.1650000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "to 3 Dragon Balls you control into their",
+      "baseline": 1226.3,
+      "width": 681.4920000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "owners' Life Decks. Banish after use.",
+      "baseline": 1285.3,
+      "width": 656.943,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.668,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "70301b92f3c1e47645a9236e123f94363936da5c0f8757d1f094edd296f189c0",
+      "sha256": "a59a888bdd8fae7a09d3ddea0930acbf925b8f8aac57d254ccd45efaa93e9538",
+      "bytes": 1565370,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "05f1033d39c97dcb5eef19086b8fc2c1245ebdba6e0c2e3f10efb928cab6506c",
+      "sha256": "205475b38ffea682e5a0952c5064388d293e17fc11b10d99d440abad120a3ebd",
+      "bytes": 5001372,
+      "native_png_pixel_match": true
+    }
+  }
+}

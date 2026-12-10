@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-075-saiyan-arrival-drill",
+  "number": "75",
+  "svg_sha256": "763cf842a623a3dd5f58a4642d16f296713238573fb585de01531dbdf001c628",
+  "art_sha256": "c949093f827e703d4a0261c6118648e83ca6c30ba448c7cca6ac97bba77e94d4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Your Saiyan",
+      "baseline": 1049.3,
+      "width": 520.30875,
+      "icon_inline": true
+    },
+    {
+      "text": "attacks deal +4 stages.",
+      "baseline": 1108.3,
+      "width": 415.91200000000003,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      512.528,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      579.297,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      512.528,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "181e29d2d6992a7bcb1e9bace79a559c931330bd2df0a2f993b82c282437f0d0",
+      "sha256": "e28f02c82712f5c87eccdf457fe6abd3936ebbc8c70626e0a8ef1f879fd23f47",
+      "bytes": 1466664,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "adf1ccc7578253f2a9562eb4228a0bbf0a76f17029e42b403836354176914237",
+      "sha256": "33d8bfc18d99af659617119c2337c2d8cb158db270506df0c20b6de873baff3c",
+      "bytes": 4972898,
+      "native_png_pixel_match": true
+    }
+  }
+}
