@@ -1,0 +1,16 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "a58b43267d17bbb3aa412c20e481a86d68437ab261f757059690d02274b650d7",
+    "after_sha256": "664f7590c16a57103f32691bb0ad48ae2fea5a04dd05b167e5ae4c5502e8680c",
+    "before_file": "tools/card-corrections/v3-super17-080-129-print-review/history/a58b43267d17bbb3aa412c20e481a86d68437ab261f757059690d02274b650d7.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "a9c6e5fb0ffab69e7942eb1150d06a21b7ed804de800950e883c1462486f48e5",
+    "after_sha256": "60b776a2a2761a37017015569bf1b3a908b3beb2a32a7d6aaf1eab5d599a3319",
+    "before_file": "tools/card-corrections/v3-super17-080-129-print-review/history/a9c6e5fb0ffab69e7942eb1150d06a21b7ed804de800950e883c1462486f48e5.gz",
+    "before_encoding": "gzip"
+  }
+]

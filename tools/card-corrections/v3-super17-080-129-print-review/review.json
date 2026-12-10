@@ -1,0 +1,2958 @@
+[
+  {
+    "code": "080",
+    "id": "super-17-080-maron",
+    "parent": null,
+    "name": "Maron",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24406_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-080-maron.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-080-maron.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-080-maron.png",
+    "artSha256": "6073acc477bf5269d101fe826c41fca6fe3ec0418fe8a5185be29b1a7d3ddfbe",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-080-maron-print-review.webp",
+        "before": "/assets/cards/super-17-080-maron.webp?v=210dd22241ef",
+        "after": "/assets/cards/super-17-080-maron-print-review.webp?v=0b06748188b2",
+        "sha256": "0b06748188b20d47005736c42b9029f5538fae1c943df6b50ac8ba089df26090",
+        "beforeSHA256": "210dd22241efd3df27b4d24154e8094d1d96f494b97ba97cf8de1dffae99b2ce",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579707,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-080-maron-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-080-maron.webp?v=19d2ced68ee3",
+        "after": "/assets/cards/downloads/super-17-080-maron-print-review.webp?v=b661679b4c38",
+        "sha256": "b661679b4c38c97c1dd36dc98e04cd7ca06d70d5d20229baf450f572f49f0f1c",
+        "beforeSHA256": "19d2ced68ee374030c96f27d3062f8e344730f64ae24a6a54f42c115c4255300",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305715,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24406-n-80-malone",
+    "artworkReference": "Maron, a small blond girl with low twin pigtails, wears a rounded bright pink hat with red band, a white collared long-sleeve shirt and magenta pinafore. Waist-up angled right, running hands closed, friendly surprised open mouth. Glassy pale cyan wall and midnight blue edge.",
+    "rules": "POWER: If you have Android 18 or Krillin in play, you may search your Life Deck for an Android 18 or Krillin Named card and put it in your hand.",
+    "stageReview": {
+      "pur": 1,
+      "stages": [
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "code": "081",
+    "id": "super-17-081-orange-blinding-drill",
+    "parent": null,
+    "name": "Orange Blinding Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24407_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-081-orange-blinding-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-081-orange-blinding-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-081-orange-blinding-drill.png",
+    "artSha256": "c31f0b97894c782c4bbe638ffc89ed3701de54667746d2949de96b7ecbd18fbb",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-081-orange-blinding-drill-print-review.webp",
+        "before": "/assets/cards/super-17-081-orange-blinding-drill.webp?v=970da4d61b1f",
+        "after": "/assets/cards/super-17-081-orange-blinding-drill-print-review.webp?v=25792bc5a6d9",
+        "sha256": "25792bc5a6d99d0c16ce889abba16c1116aa5f99debf56d1c81fc2fd61b87374",
+        "beforeSHA256": "970da4d61b1f94f0018b159b4dcd9162b80ee28bae92ca2a0446675e5c3890f2",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728787,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-081-orange-blinding-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-081-orange-blinding-drill.webp?v=4851dbbf18a0",
+        "after": "/assets/cards/downloads/super-17-081-orange-blinding-drill-print-review.webp?v=cd56991d1763",
+        "sha256": "cd56991d17638447654a30fa2104e8ea5c7e42c9d1c72db0008d968f56743411",
+        "beforeSHA256": "4851dbbf18a0e2fb43f794017a42de1667fd7d622f657207047d01462ab5b738",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910264,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24407-n-81-cell-forme-parfaite",
+    "artworkReference": "Extreme frontal nearly monochrome white and dark indigo close-up. The spotted armored face is screaming, both hands rise to the sides of its head with long spread fingers. Abrupt overexposed white flash and dark scratched shadows. Match the exact hands, expression and contrast.",
+    "rules": "Endurance 1. After your opponent takes damage from your first successful energy attack each Combat, they discard one of their Setups in play."
+  },
+  {
+    "code": "082",
+    "id": "super-17-082-orange-infernal-efflux",
+    "parent": null,
+    "name": "Orange Infernal Efflux",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24408_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-082-orange-infernal-efflux.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-082-orange-infernal-efflux.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-082-orange-infernal-efflux.png",
+    "artSha256": "50efe04033ff19db7b1d11a04592159e155d9515ba8bb3595baca54d993134bd",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-082-orange-infernal-efflux-print-review.webp",
+        "before": "/assets/cards/super-17-082-orange-infernal-efflux.webp?v=cb3fb6fcb92e",
+        "after": "/assets/cards/super-17-082-orange-infernal-efflux-print-review.webp?v=d4e8dc91f9ec",
+        "sha256": "d4e8dc91f9ecca93a24f3f37dfa9f110006a1181b52d00e951dde7ec1c3d3540",
+        "beforeSHA256": "cb3fb6fcb92e195d3c306d14d563fd0725d2985df75e84d1cda68cac5ef828ce",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728784,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-082-orange-infernal-efflux-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-082-orange-infernal-efflux.webp?v=92483a29c466",
+        "after": "/assets/cards/downloads/super-17-082-orange-infernal-efflux-print-review.webp?v=f5b685b5db28",
+        "sha256": "f5b685b5db282934962500b3672512c7d62c3b457118e2066c0ff7a198d84fd6",
+        "beforeSHA256": "92483a29c4664f95e2d9aa12e90d4d7a07e1b472943e16456895a1e54408bcf9",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910282,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24408-n-82-c-17",
+    "artworkReference": "Waist-up Android 17 facing forward, head thrown back and shouting, red bandanna, black short sleeves over long WHITE sleeves, both fists clenched low and OUT at his sides. Blue jeans, belt, dark black-violet swirling background. The fists do not have fire.",
+    "rules": "Endurance 1. POWER: If you have at least 4 Allies or Orange Drills in play, search your Life Deck for a card with “Orange Android 17’s” in its title and put it in your hand. Your Setups, Drills and Allies cannot be discarded for the rest of Combat."
+  },
+  {
+    "code": "083",
+    "id": "super-17-083-orange-lifting-barrage",
+    "parent": null,
+    "name": "Orange Lifting Barrage",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24409_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-083-orange-lifting-barrage.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-083-orange-lifting-barrage.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-083-orange-lifting-barrage.png",
+    "artSha256": "95240b76399751c8ba74ae0276b232834e337a83993b88b5e668f46eac4d64b9",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-083-orange-lifting-barrage-print-review.webp",
+        "before": "/assets/cards/super-17-083-orange-lifting-barrage.webp?v=65c98df00466",
+        "after": "/assets/cards/super-17-083-orange-lifting-barrage-print-review.webp?v=f7fa3354dd93",
+        "sha256": "f7fa3354dd93c2d5dea0eeb63e0d4b53c6cf267d90e0da8f09abfa59accd7732",
+        "beforeSHA256": "65c98df00466db91480fd72bdce0cf7c505e5bb35605768bc5db76e0028ec108",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647153,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-083-orange-lifting-barrage-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-083-orange-lifting-barrage.webp?v=da803e786056",
+        "after": "/assets/cards/downloads/super-17-083-orange-lifting-barrage-print-review.webp?v=349e91cd0571",
+        "sha256": "349e91cd057169f556bf24fc7ab42a4f0294bacc6af0ebc825caf87723877000",
+        "beforeSHA256": "da803e786056eef5960432f07504292fa62afc7116adc6cd3c191736eff4daf5",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2581374,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24409-n-83",
+    "artworkReference": "Full figure Android 17 standing at bottom center holds a dark-clad limp male opponent over his head with BOTH arms, body crossing the blue sky, legs bending left. White and ocher ruined city behind. Remove the upper-right numerical panel and draw the obscured sky.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, when your opponent uses a card with Remain, that card loses its Remain and the next Combat card you use this Combat gains that Remain.",
+    "backerReview": {
+      "pur": 7,
+      "stages": [
+        3200000,
+        3000000,
+        2800000,
+        2600000,
+        2400000,
+        2200000
+      ],
+      "style": "Orange",
+      "characters": []
+    }
+  },
+  {
+    "code": "084",
+    "id": "super-17-084-orange-proximity-drill",
+    "parent": null,
+    "name": "Orange Proximity Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24410_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-084-orange-proximity-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-084-orange-proximity-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-084-orange-proximity-drill.png",
+    "artSha256": "b6a6a1bf2ef25490f342ea633ed00bede130684f29111f8c2953d0e77602d0d7",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-084-orange-proximity-drill-print-review.webp",
+        "before": "/assets/cards/super-17-084-orange-proximity-drill.webp?v=6f4a2335cb11",
+        "after": "/assets/cards/super-17-084-orange-proximity-drill-print-review.webp?v=0840f3b94eae",
+        "sha256": "0840f3b94eae5ea6e30336ef01a363c7fb0c7796278c8ba2739098b37c5760f5",
+        "beforeSHA256": "6f4a2335cb11f8d6900524e4cfee75f2f438c72bf915586c15041f2ef901a292",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728788,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-084-orange-proximity-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-084-orange-proximity-drill.webp?v=e2dd8873a1db",
+        "after": "/assets/cards/downloads/super-17-084-orange-proximity-drill-print-review.webp?v=30c130eac85d",
+        "sha256": "30c130eac85d1a9cd609523f29bc773afb50a051b33a684c1d08c2b3aa2a00f9",
+        "beforeSHA256": "e2dd8873a1dbc09716ae0e1158deb8cdb09d92f49110049c2ac7bb4023aae591",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910283,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24410-n-84-goku",
+    "artworkReference": "Very small golden-haired child at upper right firing diagonally down-left. Enormous rounded pale cyan energy mass dominates left and bottom, its edge lit by thin aqua streaks, near-black surrounding field. Preserve scale and large empty energy area.",
+    "rules": "Endurance 1. When your MP performs an energy attack, you may pay 6 additional stages with that MP to make your opponent discard a card from their hand to defend against that attack."
+  },
+  {
+    "code": "085",
+    "id": "super-17-085-orange-risky-attack",
+    "parent": null,
+    "name": "Orange Risky Attack",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24411_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-085-orange-risky-attack.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-085-orange-risky-attack.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-085-orange-risky-attack.png",
+    "artSha256": "c21ea43e68a65767cc1dd923b8087b1f23d1e0351801a677b691ab7ba9feb86b",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-085-orange-risky-attack-print-review.webp",
+        "before": "/assets/cards/super-17-085-orange-risky-attack.webp?v=e8b5bfd74908",
+        "after": "/assets/cards/super-17-085-orange-risky-attack-print-review.webp?v=8d8d2b3cd626",
+        "sha256": "8d8d2b3cd626ab89b95521f9dc12d3d1d99a2894d3870060c361135bf5eb59c6",
+        "beforeSHA256": "e8b5bfd749088541cf380eb79a947436d102bdbf58286f731e468861de7a2978",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647202,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-085-orange-risky-attack-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-085-orange-risky-attack.webp?v=7af3ce725b38",
+        "after": "/assets/cards/downloads/super-17-085-orange-risky-attack-print-review.webp?v=798bf6f2415d",
+        "sha256": "798bf6f2415d3924f194eddc80114d6cc462d8b4c033b73db3051f711f7d070d",
+        "beforeSHA256": "7af3ce725b3828d3d247359099670d09a64b2fac47d5d4061f7c2f7a1bacbeec",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2581321,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24411-n-85-goten",
+    "artworkReference": "Dark-haired boy in a white long-sleeve shirt at left grimaces, arms straight across the scene into a huge bright flat golden energy disk on the RIGHT; golden beams and warm dark background. Restore light behind the numeric panel.",
+    "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 9 life cards. Empower 3. HIT: You may play a Drill from your discard pile and gain 3 stages.",
+    "backerReview": {
+      "pur": 4,
+      "stages": [
+        6120000,
+        5900000,
+        5680000,
+        5460000,
+        5240000,
+        5120000
+      ],
+      "style": "Orange",
+      "characters": []
+    }
+  },
+  {
+    "code": "086",
+    "id": "super-17-086-outrage-drill",
+    "parent": null,
+    "name": "Outrage Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24412_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-086-outrage-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-086-outrage-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-086-outrage-drill.png",
+    "artSha256": "64373b2c33073ac3626678e54b1c23afddaea8cdc0cd4c641d2617bcc7d58c82",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-086-outrage-drill-print-review.webp",
+        "before": "/assets/cards/super-17-086-outrage-drill.webp?v=8868ae5bb685",
+        "after": "/assets/cards/super-17-086-outrage-drill-print-review.webp?v=1a47d27afd9d",
+        "sha256": "1a47d27afd9df0a0d07bc98e1110c8a43abac18f6450425ea61ea2e8c89d1c80",
+        "beforeSHA256": "8868ae5bb685a2dd3e050cda8a3f7b8da861dba63e55637c41e8c19b4e54c25e",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728960,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-086-outrage-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-086-outrage-drill.webp?v=6b073de25ea5",
+        "after": "/assets/cards/downloads/super-17-086-outrage-drill-print-review.webp?v=dfdd5bf5e53a",
+        "sha256": "dfdd5bf5e53a407d6cae89c0b825c68abb604a0b886d26fe6da12b46cfc5d76d",
+        "beforeSHA256": "6b073de25ea5a55d7989395d4c77406c5edd9e1f18a5bb9770d7f7544eef0db5",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910967,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24412-n-86-gohan",
+    "artworkReference": "Cool indigo and white monochrome muscular fighter at RIGHT, facing left screaming, strong forehead and jaw. Giant white energy light at left and across arm, nearly black edges. Retain this graphic extreme contrast and placement.",
+    "rules": "Endurance 1. Your physical attacks against a Villain deal +4 stages."
+  },
+  {
+    "code": "087",
+    "id": "super-17-087-pan-juvenile-saiyan",
+    "parent": null,
+    "name": "Pan, Juvenile Saiyan",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24413_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-087-pan-juvenile-saiyan.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-087-pan-juvenile-saiyan.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-087-pan-juvenile-saiyan.png",
+    "artSha256": "180b61e2f01b5373dd48e88833eeba7db8409a8778b7e6ea96bf7adff210b91f",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-087-pan-juvenile-saiyan-print-review.webp",
+        "before": "/assets/cards/super-17-087-pan-juvenile-saiyan.webp?v=5a1ffbbe8e04",
+        "after": "/assets/cards/super-17-087-pan-juvenile-saiyan-print-review.webp?v=29331330fb9b",
+        "sha256": "29331330fb9b333cb621491555c13ca906725af1d9a7b59a9dad50303ac3ea09",
+        "beforeSHA256": "5a1ffbbe8e0411474af845e25bd4e59367287dc06593c9b5cc48998af4669b25",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579721,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-087-pan-juvenile-saiyan-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-087-pan-juvenile-saiyan.webp?v=29b4345a3803",
+        "after": "/assets/cards/downloads/super-17-087-pan-juvenile-saiyan-print-review.webp?v=28a3deff4f42",
+        "sha256": "28a3deff4f42ca090f1713e3f245fce4d98d1c54aa79367f4e9fb458e3f5f6a1",
+        "beforeSHA256": "29b4345a3803dffe595319ad979872db15377c92ab38ffdcd3d3819bc338d47e",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305664,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24413-n-87-pan",
+    "artworkReference": "Pan flies toward the viewer in perspective, black chin-length hair and bangs, red cropped short sleeve shirt, loose light lavender trousers, purple gloves and boots, one knee raised. Front-facing smile, plain bright blue sky. Match printed pose.",
+    "rules": "Energy attack costing 3 stages. DAMAGE: 9 stages. HIT: Stop the next energy attack your opponent performs this Combat.",
+    "stageReview": {
+      "pur": 5,
+      "stages": [
+        1200000,
+        1170000,
+        1140000,
+        1110000,
+        1080000,
+        1050000,
+        1020000,
+        990000,
+        960000,
+        930000,
+        900000,
+        870000,
+        840000,
+        810000,
+        780000,
+        750000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "088",
+    "id": "super-17-088-piccolo-earths-guardian",
+    "parent": null,
+    "name": "Piccolo, Earth's Guardian",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24414_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-088-piccolo-earths-guardian.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-088-piccolo-earths-guardian.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-088-piccolo-earths-guardian.png",
+    "artSha256": "c2a2849136539ffafa2a39049e3f65023a79866574e114b0015fe6c869200614",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-088-piccolo-earths-guardian-print-review.webp",
+        "before": "/assets/cards/super-17-088-piccolo-earths-guardian.webp?v=c968fe23e31d",
+        "after": "/assets/cards/super-17-088-piccolo-earths-guardian-print-review.webp?v=a0c3a0eab59c",
+        "sha256": "a0c3a0eab59cf46ee5d135070f1a5ed0b110901f39f7d7ee1be238709ce636db",
+        "beforeSHA256": "c968fe23e31dc939c85077aa1ad01f9e988685f26ee660a3d2418ebbf4287908",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579500,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-088-piccolo-earths-guardian-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-088-piccolo-earths-guardian.webp?v=8d676a89e9ef",
+        "after": "/assets/cards/downloads/super-17-088-piccolo-earths-guardian-print-review.webp?v=1feb8f241aa0",
+        "sha256": "1feb8f241aa03935f0e0f258386ce3a77133a74dea094b0020714395002b7693",
+        "beforeSHA256": "8d676a89e9efc30b46a5f730ababe486106023bc5ffec52c339d0252e9fb3450",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305193,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24414-n-88-piccolo",
+    "artworkReference": "Piccolo is upright in three-quarter view from below, head tilted slightly back to left, broad cape/wrapped scarf and folded shadows in yellow-orange and crimson lighting. Keep the warm red/orange wash over his face and clothing. Dark background.",
+    "rules": "Your opponent plays with their hand face up. When they play or capture a Dragon Ball, you may use its power after their opportunity to use it.",
+    "stageReview": {
+      "pur": 5,
+      "stages": [
+        3900000,
+        3800000,
+        3700000,
+        3600000,
+        3500000,
+        3400000,
+        3300000,
+        3200000,
+        3100000,
+        3000000,
+        2900000,
+        2800000,
+        2700000,
+        2600000,
+        2500000,
+        2400000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "089",
+    "id": "super-17-089-piccolo-synced",
+    "parent": null,
+    "name": "Piccolo, Synced",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24415_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-089-piccolo-synced.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-089-piccolo-synced.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-089-piccolo-synced.png",
+    "artSha256": "f688f26c4c6746192addeb4d60e9fc39ac6ad5ea55fea180693f410674508918",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-089-piccolo-synced-print-review.webp",
+        "before": "/assets/cards/super-17-089-piccolo-synced.webp?v=11e79e33c660",
+        "after": "/assets/cards/super-17-089-piccolo-synced-print-review.webp?v=4038a7c1f80d",
+        "sha256": "4038a7c1f80d536f28cd0806702e95b456edc6d454f18b0b8dc2298874a5bdac",
+        "beforeSHA256": "11e79e33c660185db73167978e42b29c14fc1be80b591457fe0b8d76f2451004",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579740,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-089-piccolo-synced-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-089-piccolo-synced.webp?v=c0557ed140ad",
+        "after": "/assets/cards/downloads/super-17-089-piccolo-synced-print-review.webp?v=4cbbdc2fed0a",
+        "sha256": "4cbbdc2fed0a5dd052499a910b79ec1e5f91a0bc4bccc9dd04442bb65105f58c",
+        "beforeSHA256": "c0557ed140ad01a2258b286a68dfd42b16d8e3c491775cb7353832203dec787a",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305922,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24415-n-89-piccolo",
+    "artworkReference": "Piccolo seen from a low tilted angle. Green raised fist close to upper left, head upper right above a broad billowing WHITE scarf and cape. Black gi, turquoise sash and segmented pink-green arm lower right. Black field, orange-red glow behind head.",
+    "rules": "Your opponent plays with their hand face up. When they play or capture a Dragon Ball, you may use its power after their opportunity to use it. Your attacks gain “HIT: Cards in your Life Deck gain +2 Endurance for the rest of Combat.”",
+    "stageReview": {
+      "pur": 6,
+      "stages": [
+        4750000,
+        4550000,
+        4350000,
+        4150000,
+        3950000,
+        3750000,
+        3550000,
+        3350000,
+        3150000,
+        2950000,
+        2750000,
+        2550000,
+        2350000,
+        2150000,
+        1950000,
+        1750000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "090",
+    "id": "super-17-090-red-cells-evil-plans",
+    "parent": null,
+    "name": "Red Cell's Evil Plans",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24416_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-090-red-cells-evil-plans.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-090-red-cells-evil-plans.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-090-red-cells-evil-plans.png",
+    "artSha256": "67ce149775bb04b4410b145d8c25798792e7f75c7baf4bd1f98deaf7c0aedad2",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-090-red-cells-evil-plans-print-review.webp",
+        "before": "/assets/cards/super-17-090-red-cells-evil-plans.webp?v=f7ff177abbf1",
+        "after": "/assets/cards/super-17-090-red-cells-evil-plans-print-review.webp?v=a38abfc33624",
+        "sha256": "a38abfc33624a68d4c6d33fc0ef30f225438823862dab6134e76eb65c0e8c368",
+        "beforeSHA256": "f7ff177abbf1a7fe06f40e82a39ea4d60e76fddb604ba8a9b7d0fe22b82334db",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729084,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-090-red-cells-evil-plans-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-090-red-cells-evil-plans.webp?v=24fad97b4895",
+        "after": "/assets/cards/downloads/super-17-090-red-cells-evil-plans-print-review.webp?v=21da82d01728",
+        "sha256": "21da82d01728ee5771aa0c7182ff40d1db62aa99a7fe1c996f82333b09d9c589",
+        "beforeSHA256": "24fad97b489593eb8d2749562c0ff50332b20979c040bbfe97b7bd54c0998610",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911416,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24416-n-90",
+    "artworkReference": "Frieza on left looks down with arms crossed and smirk, Perfect Cell at right leans in. White and pale blue jagged ice crystals rise in foreground between their bodies; nearly black background. Preserve their relative heights and angles.",
+    "rules": "Endurance 1. POWER: If you declared a Tokui-Waza, search your Life Deck for a Dragon Ball and play it. For the rest of Combat, each opposing Personality has -1 PUR per Dragon Ball you control. Use Red Cell’s Evil Plans only once per turn. Banish after use."
+  },
+  {
+    "code": "091",
+    "id": "super-17-091-red-colossal-drill",
+    "parent": null,
+    "name": "Red Colossal Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24417_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-091-red-colossal-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-091-red-colossal-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-091-red-colossal-drill.png",
+    "artSha256": "4a1b4af5e734edabccbd7c3719f4867d8356b113f52774e9204b1e92a00d48ce",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-091-red-colossal-drill-print-review.webp",
+        "before": "/assets/cards/super-17-091-red-colossal-drill.webp?v=99adbd6b5803",
+        "after": "/assets/cards/super-17-091-red-colossal-drill-print-review.webp?v=6cb170468f16",
+        "sha256": "6cb170468f16b8d9cd9540b6e172cb8e4cdfae76515f6f22c2a1683292deb040",
+        "beforeSHA256": "99adbd6b5803419e0f75841484b3a324647c80ebf16ab856468c9f63ec75562a",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729086,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-091-red-colossal-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-091-red-colossal-drill.webp?v=381ae2f7cf16",
+        "after": "/assets/cards/downloads/super-17-091-red-colossal-drill-print-review.webp?v=a57e4129f47c",
+        "sha256": "a57e4129f47c84765aa682d1bb8de3da6a5a7053bf662adb31643106698ba66e",
+        "beforeSHA256": "381ae2f7cf16827175c997270d77ab5af4efcbb3f3f8d9f98bbce1c57013d580",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911446,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24417-n-91",
+    "artworkReference": "Muscular orange-tan figure hunched forward in a black spiked beast-like head covering, small bright orange eyes, short muzzle, three muted spikes at right. A bare bent arm crosses the foreground. Lavender-gray wall with green corner.",
+    "rules": "Endurance 2. Your Red Style attacks deal +3 life cards."
+  },
+  {
+    "code": "092",
+    "id": "super-17-092-red-essence-eruption-drill",
+    "parent": null,
+    "name": "Red Essence Eruption Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24418_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-092-red-essence-eruption-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-092-red-essence-eruption-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-092-red-essence-eruption-drill.png",
+    "artSha256": "72146d3989b290f829a38e4950d07b431c3dcb315f425e8ad8cb6bfc2575dead",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-092-red-essence-eruption-drill-print-review.webp",
+        "before": "/assets/cards/super-17-092-red-essence-eruption-drill.webp?v=0e66012b98f2",
+        "after": "/assets/cards/super-17-092-red-essence-eruption-drill-print-review.webp?v=b96b476c266d",
+        "sha256": "b96b476c266dae61d02a46943abd20c4bd10c749d75cae7be20c86b8d29479ea",
+        "beforeSHA256": "0e66012b98f2e190ba56ca05324a1ea9b428aeeab7491adecb3ba0c19ed655b1",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647598,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-092-red-essence-eruption-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-092-red-essence-eruption-drill.webp?v=f496add7fce6",
+        "after": "/assets/cards/downloads/super-17-092-red-essence-eruption-drill-print-review.webp?v=e94565437cf8",
+        "sha256": "e94565437cf89b0b743f4166e517154176ecb04381f3da0bd4629e144313cc71",
+        "beforeSHA256": "f496add7fce6f1baa450b9e2566b4ba31ec92319461f97dac3916cdbbc833265",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2582881,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24418-n-92-pan",
+    "artworkReference": "Pan throws her head back with mouth wide open, arms extended to either side; small full torso centered low in red shirt, belt and purple pants, blue-white vertical power pillars against black. Rebuild the upper right dark beyond numeric overlay.",
+    "rules": "Endurance 1. While your MP’s PUR is greater than the opposing MP’s PUR, your Dragon Balls cannot be captured through damage.",
+    "backerReview": {
+      "pur": 2,
+      "stages": [
+        4500000,
+        4450000,
+        4400000,
+        4350000,
+        4300000,
+        4250000
+      ],
+      "style": "Red",
+      "characters": []
+    }
+  },
+  {
+    "code": "093",
+    "id": "super-17-093-saiyan-electric-aura-drill",
+    "parent": null,
+    "name": "Saiyan Electric Aura Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24419_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-093-saiyan-electric-aura-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-093-saiyan-electric-aura-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-093-saiyan-electric-aura-drill.png",
+    "artSha256": "2eb9b4d68abcd30320a0babb0529d29df5d61a892374ca6ec6fcd9aa3b271377",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-093-saiyan-electric-aura-drill-print-review.webp",
+        "before": "/assets/cards/super-17-093-saiyan-electric-aura-drill.webp?v=232370075f36",
+        "after": "/assets/cards/super-17-093-saiyan-electric-aura-drill-print-review.webp?v=e711dee3e9a0",
+        "sha256": "e711dee3e9a09d75d2ffdc0807bcce20ddfbdd3721b7e2f0e3d9b33890111bb3",
+        "beforeSHA256": "232370075f36686838c9d896d43c19b794e2868be397ac5473547878d26c344e",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647138,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-093-saiyan-electric-aura-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-093-saiyan-electric-aura-drill.webp?v=93a2e7c6515e",
+        "after": "/assets/cards/downloads/super-17-093-saiyan-electric-aura-drill-print-review.webp?v=55271dacea4d",
+        "sha256": "55271dacea4d0c6c22adeac27c88a82f2818bc72cf6e086cbcbbbcab97d7c656",
+        "beforeSHA256": "93a2e7c6515ea9488a2109cc4ce7183622b3167d4a98c8e7e9a28b33fad6c901",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2580779,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24419-n-93-goku",
+    "artworkReference": "Small black-haired kid Goku with scuffed lavender torn gi, leaning forward with gritted teeth, right arm raised at far right bent, other fist at left. Soaring energy, light yellow and violet behind. Preserve original tight close-up and remove green numerical overlay.",
+    "rules": "Endurance 2. When you Ascend, you may banish 4 fewer cards from your discard pile.",
+    "rulingCheck": "The expanded ruling limits the four-card reduction to Ascending.",
+    "backerReview": {
+      "pur": 2,
+      "stages": [
+        8500000,
+        8000000,
+        7500000,
+        7000000,
+        6500000,
+        6000000
+      ],
+      "style": "Saiyan",
+      "characters": []
+    }
+  },
+  {
+    "code": "094",
+    "id": "super-17-094-saiyan-gut-hammer",
+    "parent": null,
+    "name": "Saiyan Gut Hammer",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24420_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-094-saiyan-gut-hammer.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-094-saiyan-gut-hammer.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-094-saiyan-gut-hammer.png",
+    "artSha256": "8935f6e4f16cd7375d5cb3a9f1ced28f164b67045942f418f0767eea9b52f7ef",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-094-saiyan-gut-hammer-print-review.webp",
+        "before": "/assets/cards/super-17-094-saiyan-gut-hammer.webp?v=c6de9f927bbe",
+        "after": "/assets/cards/super-17-094-saiyan-gut-hammer-print-review.webp?v=3e2ac32a884b",
+        "sha256": "3e2ac32a884b972bd553708759d8f04e60fb2fd752975cef5fecef050da977d9",
+        "beforeSHA256": "c6de9f927bbe4ad2f0cf2b89a2f9eccdeeca24addb66caf210fe20902e656536",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728551,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-094-saiyan-gut-hammer-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-094-saiyan-gut-hammer.webp?v=d1bd13707154",
+        "after": "/assets/cards/downloads/super-17-094-saiyan-gut-hammer-print-review.webp?v=e1320b7d1143",
+        "sha256": "e1320b7d114310e7983f510886610667eac970aa3232f7bdb7b8798863c0e2cc",
+        "beforeSHA256": "d1bd13707154531a16b1659ae0e324ae9ea271513537ea49405978cf06d6056a",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2909368,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24420-n-94",
+    "artworkReference": "Golden-haired child grimaces toward lower left, driving forward, cropped fist bent at lower right, bright hair silhouette right. Large shadowy green-black/yellow figure fills left, fiery orange-red backdrop. Preserve foreshortening and angles.",
+    "rules": "Saiyan Heritage only. Endurance 0. Physical attack. DAMAGE: AT +4 stages. HIT: Banish one of your opponent’s Setups or Drills in play."
+  },
+  {
+    "code": "095",
+    "id": "super-17-095-super-android-17",
+    "parent": null,
+    "name": "Super Android 17",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24421_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-095-super-android-17.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-095-super-android-17.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-095-super-android-17.png",
+    "artSha256": "dbc99559e34ab8c4a4e63b17e9fd54ba708757dade596c4dbb206451abaf404a",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-095-super-android-17-print-review.webp",
+        "before": "/assets/cards/super-17-095-super-android-17.webp?v=32d64b263def",
+        "after": "/assets/cards/super-17-095-super-android-17-print-review.webp?v=35befce5ca96",
+        "sha256": "35befce5ca96dc4c22add246e37756868a3d5dbeb81b2003d43404e27355829e",
+        "beforeSHA256": "32d64b263def2732240b8473f6d18bf914d8f0d1937d3ac2a76f62b8d3664c4a",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579255,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-095-super-android-17-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-095-super-android-17.webp?v=e5d525e73fea",
+        "after": "/assets/cards/downloads/super-17-095-super-android-17-print-review.webp?v=a6d0e4132ca7",
+        "sha256": "a6d0e4132ca78818ca6ad13b66c8fb900b3b4c2a507aa9ad5c8331c9b6196f67",
+        "beforeSHA256": "e5d525e73fea5aaf0786123deb18cc1b5e7ae884a0915a873b41ccc01ca315cc",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305054,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24421-n-95-super-c-17",
+    "artworkReference": "Straight frontal close portrait of Super Android 17, long black hair pulled back with two long strands bordering forehead, narrow icy eyes look forward, stern shut mouth, red neckerchief/bow behind right, black shirt, orange-red shadows in black background.",
+    "rules": "Super Android 17 is a separate Personality from Android 17. Using Endurance against an energy attack does not banish the card. After you take damage from an energy attack, banish 7 cards from your discard pile to advance your MP 1 level.",
+    "rulingCheck": "The expanded ruling specifies seven cards from the discard pile and disallows chaining powers through level advancement during Combat.",
+    "stageReview": {
+      "pur": 3,
+      "stages": [
+        5400000,
+        5300000,
+        5200000,
+        5100000,
+        5000000,
+        4900000,
+        4800000,
+        4700000,
+        4600000,
+        4500000,
+        4400000,
+        4300000,
+        4200000,
+        4100000,
+        4000000,
+        3900000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "096",
+    "id": "super-17-096-super-android-17-the-mighty",
+    "parent": null,
+    "name": "Super Android 17, the Mighty",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24422_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-096-super-android-17-the-mighty.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-096-super-android-17-the-mighty.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-096-super-android-17-the-mighty.png",
+    "artSha256": "cf8905d3e54e6abb8070feccbd20be9ae131b7b534bb5e45df38c64dd4ad35bd",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-096-super-android-17-the-mighty-print-review.webp",
+        "before": "/assets/cards/super-17-096-super-android-17-the-mighty.webp?v=01675d8279ad",
+        "after": "/assets/cards/super-17-096-super-android-17-the-mighty-print-review.webp?v=25309e46d660",
+        "sha256": "25309e46d66047870070cc9f4bd7403c9ed5876d3470b7138a59ddea35da9513",
+        "beforeSHA256": "01675d8279ad0ab7b0976ffe42787424b8a9a2378a80f37468a32297fce2c3d2",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579543,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-096-super-android-17-the-mighty-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-096-super-android-17-the-mighty.webp?v=537e9aa227dc",
+        "after": "/assets/cards/downloads/super-17-096-super-android-17-the-mighty-print-review.webp?v=62a8c8fc2dba",
+        "sha256": "62a8c8fc2dbaa70820e0d396fb3aef6df055e0413ce1fdd5a7e8ed6bf332acaa",
+        "beforeSHA256": "537e9aa227dcf696a963ba4c6b0bc598b2b715f8f872eef6cf191fe2fb17725b",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305259,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24422-n-96-super-c-17",
+    "artworkReference": "Super Android 17 in flight laughs toward camera, head thrust forward, long black hair swept up, bright orange scarf blowing up to right, black glove and gold wristband crossing chest in left foreground. Cyan sky. Preserve his diagonally tilted shoulders.",
+    "rules": "Super Android 17 is a separate Personality from Android 17. If this is your MP, you may use its lower-level Powers and Constant Powers. Your cards cost X fewer stages, where X is your MP’s level.",
+    "rulingCheck": "Super Android 17 cannot chain his powers through his ability or a level advance during Combat.",
+    "stageReview": {
+      "pur": 5,
+      "stages": [
+        10744000,
+        10577000,
+        10410000,
+        10243000,
+        10076000,
+        9909000,
+        9742000,
+        9575000,
+        9408000,
+        9241000,
+        9074000,
+        8907000,
+        8740000,
+        8573000,
+        8406000,
+        8259000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "097",
+    "id": "super-17-097-super-android-17-the-wicked",
+    "parent": null,
+    "name": "Super Android 17, the Wicked",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24423_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-097-super-android-17-the-wicked.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-097-super-android-17-the-wicked.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-097-super-android-17-the-wicked.png",
+    "artSha256": "2b1861a2e3cd3b79d7ec46c21c384bd835eb5ea02628c8e26daf61f72d9cfa89",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-097-super-android-17-the-wicked-print-review.webp",
+        "before": "/assets/cards/super-17-097-super-android-17-the-wicked.webp?v=f4218b95f92a",
+        "after": "/assets/cards/super-17-097-super-android-17-the-wicked-print-review.webp?v=541e33f22dfb",
+        "sha256": "541e33f22dfbf1c0b4c7783174f2f2695ca77664ee76ae760888a3be00a62575",
+        "beforeSHA256": "f4218b95f92aa66eba04c203fe1d4493af5e6750711964ded054e0f068b4957b",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579525,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-097-super-android-17-the-wicked-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-097-super-android-17-the-wicked.webp?v=8305cbda0039",
+        "after": "/assets/cards/downloads/super-17-097-super-android-17-the-wicked-print-review.webp?v=8907c764d438",
+        "sha256": "8907c764d438ae6e2877d546a8991094b344f2844a51fb1efee04039f9c6d68b",
+        "beforeSHA256": "8305cbda0039a8d41d7d4dcfc769d819723d61096d34e620d9f41c27ef563ec2",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2304921,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24423-n-97-super-c-17",
+    "artworkReference": "High-angle, foreshortened Super Android 17, head bowed looking down, long loose black hair crosses his face, torso diagonally right, dark shirt, gold detailed belt, pale blue jeans visible lower left. Dim green background.",
+    "rules": "Super Android 17 is a separate Personality from Android 17. If this is your MP, you may use its level 1 Power or Constant Power. Your attacks deal +3 stages.",
+    "rulingCheck": "Super Android 17 cannot chain his powers through his ability or a level advance during Combat.",
+    "stageReview": {
+      "pur": 4,
+      "stages": [
+        8072000,
+        7905000,
+        7738000,
+        7571000,
+        7404000,
+        7237000,
+        7070000,
+        6903000,
+        6736000,
+        6569000,
+        6402000,
+        6235000,
+        6068000,
+        5901000,
+        5734000,
+        5567000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "098",
+    "id": "super-17-098-super-android-17s-dark-ki",
+    "parent": null,
+    "name": "Super Android 17's Dark Ki",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24424_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-098-super-android-17s-dark-ki.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-098-super-android-17s-dark-ki.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-098-super-android-17s-dark-ki.png",
+    "artSha256": "35cf0cffea7f1be161410fc490818476a9566ea0fa1842229a0ce358846b6cf1",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-098-super-android-17s-dark-ki-print-review.webp",
+        "before": "/assets/cards/super-17-098-super-android-17s-dark-ki.webp?v=4c9ab808c4fb",
+        "after": "/assets/cards/super-17-098-super-android-17s-dark-ki-print-review.webp?v=244ff2e0cd2e",
+        "sha256": "244ff2e0cd2eda1056adb698e1be25695783da7685c88e81e840dfff25c15c6c",
+        "beforeSHA256": "4c9ab808c4fbc7e863dfa8f9a7b5158330f624a7cfabf8453b791bfaac3be2ee",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647231,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-098-super-android-17s-dark-ki-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-098-super-android-17s-dark-ki.webp?v=ea4789d2d307",
+        "after": "/assets/cards/downloads/super-17-098-super-android-17s-dark-ki-print-review.webp?v=4d0563a95e35",
+        "sha256": "4d0563a95e35894bf5eb70b0dc8db2e77886776127c291626028003530e818e6",
+        "beforeSHA256": "ea4789d2d307f0a9bd41860e53bd807ba34f5b0b965f8fa8d639f0b011e79617",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2582148,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24424-n-98-super-c-17",
+    "artworkReference": "Super Android 17 stands wide-legged frontal in lavender-blue torn jeans against clear cyan sky, arms aimed at the camera. Large perfect circular black orb edged WHITE with red lightning in its center blocks his lower chest and hands. Rebuild sky behind stage overlay.",
+    "rules": "Endurance 3. Energy attack costing 4 stages. DAMAGE: 12 life cards.",
+    "backerReview": {
+      "pur": 6,
+      "stages": [
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000,
+        3000000
+      ],
+      "style": "",
+      "characters": [
+        "Super Android 17"
+      ]
+    }
+  },
+  {
+    "code": "099",
+    "id": "super-17-099-super-android-17s-overwhelming-assault",
+    "parent": null,
+    "name": "Super Android 17's Overwhelming Assault",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24425_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-051-100/editable/native/masters/super-17-099-super-android-17s-overwhelming-assault.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-099-super-android-17s-overwhelming-assault.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-099-super-android-17s-overwhelming-assault.png",
+    "artSha256": "a1bb95dea74572593962d54944b006692c4c4b141e1dc27ce8e2dfa26250c111",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-099-super-android-17s-overwhelming-assault-print-review.webp",
+        "before": "/assets/cards/super-17-099-super-android-17s-overwhelming-assault.webp?v=02969df0ae0e",
+        "after": "/assets/cards/super-17-099-super-android-17s-overwhelming-assault-print-review.webp?v=e0d01b8ce6f8",
+        "sha256": "e0d01b8ce6f81f6107ee4f3539f68914fba5f867939a607e7efae54366da6b13",
+        "beforeSHA256": "02969df0ae0e4439dc494a1ff5cadd907013c04434ca32852ce615b3cd63373f",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647559,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-099-super-android-17s-overwhelming-assault-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-099-super-android-17s-overwhelming-assault.webp?v=b7d66455ecbb",
+        "after": "/assets/cards/downloads/super-17-099-super-android-17s-overwhelming-assault-print-review.webp?v=388b40e573ae",
+        "sha256": "388b40e573aebf37fed96bedc6802a06a0b3ba0a15a8c1aefa493e97c520e334",
+        "beforeSHA256": "b7d66455ecbb9daf7011b33a2536063f371ebe0b0b58f04321379cb6497f2c0c",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2582268,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24425-n-99-super-c-17",
+    "artworkReference": "High wide shot, black-haired Android 17 small and airborne near upper middle, diagonal yellow-white laser spokes converge at his hands then flare OUT to lower foreground; orange rocky ground beneath. Restore scene under upper right stage overlay.",
+    "rules": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 7 life cards. Empower 4. For the rest of Combat, when you use Empower on an attack, keep the text that follows its Empower.",
+    "backerReview": {
+      "pur": 4,
+      "stages": [
+        10000000,
+        9500000,
+        9000000,
+        8500000,
+        8000000,
+        7500000
+      ],
+      "style": "",
+      "characters": [
+        "Super Android 17"
+      ]
+    }
+  },
+  {
+    "code": "100",
+    "id": "super-17-100-trunks-battle-worn",
+    "parent": null,
+    "name": "Trunks, Battle Worn",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24426_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-100-trunks-battle-worn.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-100-trunks-battle-worn.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-100-trunks-battle-worn.png",
+    "artSha256": "667574f209e10e0bb00fffe8fe7350fc14482f85f0dce3548939cc4fea054278",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-100-trunks-battle-worn-print-review.webp",
+        "before": "/assets/cards/super-17-100-trunks-battle-worn.webp?v=7f79c7bd2dfc",
+        "after": "/assets/cards/super-17-100-trunks-battle-worn-print-review.webp?v=32a815bfd358",
+        "sha256": "32a815bfd3586652adf7164c6dcb3131df7b65cb1d2d1db1557fc64dd1ad6c41",
+        "beforeSHA256": "7f79c7bd2dfc30d598be5b5937b63b0716fc312d5e4eb4e9452f6a092a0e5b82",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579688,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-100-trunks-battle-worn-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-100-trunks-battle-worn.webp?v=f85cf118331c",
+        "after": "/assets/cards/downloads/super-17-100-trunks-battle-worn-print-review.webp?v=754c272da386",
+        "sha256": "754c272da3869e6f92e00aac407c67b863d81606ad794d7265d8ed6cd83d8ec2",
+        "beforeSHA256": "f85cf118331c2ecc0bf937ab67efa999084927471f49f098a777c60b0ff2dabc",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2306251,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24426-n-100-trunks",
+    "artworkReference": "Golden-haired Super Saiyan Trunks clambers up through rough brown rock. Bent forward, left hand reaching high gripping rock at upper left, right forearm low, gray-black shirt and light trousers, blue scarf. Preserve overhead angle and furrowed face.",
+    "rules": "Stops an energy attack. For the rest of Combat, your opponent’s energy attacks cost +3 stages.",
+    "rulingCheck": "The CRD entry headed Hercule’s Crescent Punch is for the title on #25. #100 is Trunks, Battle Worn.",
+    "stageReview": {
+      "pur": 5,
+      "stages": [
+        2430000,
+        2330000,
+        2230000,
+        2130000,
+        2030000,
+        1930000,
+        1830000,
+        1730000,
+        1630000,
+        1530000,
+        1430000,
+        1330000,
+        1230000,
+        1130000,
+        1030000,
+        930000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "101",
+    "id": "super-17-101-vegeta-combat-ready",
+    "parent": null,
+    "name": "Vegeta, Combat Ready",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24427_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-101-vegeta-combat-ready.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-101-vegeta-combat-ready.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-101-vegeta-combat-ready.png",
+    "artSha256": "d54dad23bfc654a1135146f790b28659b99b49b7914bc2c1aeb16987b9baf593",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-101-vegeta-combat-ready-print-review.webp",
+        "before": "/assets/cards/super-17-101-vegeta-combat-ready.webp?v=43798cce5942",
+        "after": "/assets/cards/super-17-101-vegeta-combat-ready-print-review.webp?v=a667032e866a",
+        "sha256": "a667032e866a6fe295d2fde4c09951a385dbf2e3270897cc770ab91938ed3663",
+        "beforeSHA256": "43798cce5942ba5370ad2f845b94d67d7e7a12b5045646a371e4ae354a02d37a",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579675,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-101-vegeta-combat-ready-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-101-vegeta-combat-ready.webp?v=f8095d287640",
+        "after": "/assets/cards/downloads/super-17-101-vegeta-combat-ready-print-review.webp?v=5d6aff3a4171",
+        "sha256": "5d6aff3a4171421d01c44e05e7511d926f7a56f74bc6827586b9ba6ddd3d7375",
+        "beforeSHA256": "f8095d287640e2d6d21cb7bc2f66ed23fd6e21f5b63340a3e942250cbf28388f",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305526,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24427-n-101-vegeta",
+    "artworkReference": "Bruised black-haired Vegeta from waist up, facing three-quarters left, eyes narrowed, mouth open showing teeth, torn BLACK sleeveless top, bare pink scuffed arms. Light blue sky, light mauve rock left. Retain rough cuts and bruises.",
+    "rules": "Once per Combat, when you attack with a Vegeta Named card, you may discard a card from your hand or one of your Setups or Drills in play to double that attack’s base damage.",
+    "stageReview": {
+      "pur": 4,
+      "stages": [
+        6700000,
+        6600000,
+        6500000,
+        6400000,
+        6300000,
+        6200000,
+        6100000,
+        6000000,
+        5900000,
+        5800000,
+        5700000,
+        5600000,
+        5500000,
+        5400000,
+        5300000,
+        5200000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "102",
+    "id": "super-17-102-vegeta-saiyan-enraged",
+    "parent": null,
+    "name": "Vegeta, Saiyan Enraged",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24428_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-102-vegeta-saiyan-enraged.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-102-vegeta-saiyan-enraged.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-102-vegeta-saiyan-enraged.png",
+    "artSha256": "db808e5f767645d497d09a14ba2c522f56701b3effd432ceaf729541ef1bfb7f",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-102-vegeta-saiyan-enraged-print-review.webp",
+        "before": "/assets/cards/super-17-102-vegeta-saiyan-enraged.webp?v=4ba4c8543c84",
+        "after": "/assets/cards/super-17-102-vegeta-saiyan-enraged-print-review.webp?v=2f26e3ea673e",
+        "sha256": "2f26e3ea673e4e71d3c610f6567dff8beb34c9e4a88360b0923337c98bcd83be",
+        "beforeSHA256": "4ba4c8543c84b1dab0ce4e859282913e7cfee436deb1b6f0438ff7d6079e5202",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579570,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-102-vegeta-saiyan-enraged-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-102-vegeta-saiyan-enraged.webp?v=7e1a941bd3b1",
+        "after": "/assets/cards/downloads/super-17-102-vegeta-saiyan-enraged-print-review.webp?v=baf7e58dad4a",
+        "sha256": "baf7e58dad4ad58be6205b95de926cd27e58eb01dc075e766dcfa2be820e0e85",
+        "beforeSHA256": "7e1a941bd3b1b55696bc7327bdc6d1179193556ca7519edcc7f8410ceed9e7db",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305817,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24428-n-102-vegeta",
+    "artworkReference": "Head-on yelling close-up of golden-haired Super Saiyan Vegeta; face center, mouth wide open and teeth visible; vertical yellow energy ribbons obscure his body and face, green-black darkness at bottom. Keep fierce expression and fierce yellow-green light.",
+    "rules": "Energy attack costing 4 stages. DAMAGE: 12 life cards. Search your Life Deck for a Vegeta Named card and put it in your hand.",
+    "stageReview": {
+      "pur": 5,
+      "stages": [
+        8000000,
+        7900000,
+        7800000,
+        7700000,
+        7600000,
+        7500000,
+        7400000,
+        7300000,
+        7200000,
+        7100000,
+        7000000,
+        6900000,
+        6800000,
+        6700000,
+        6600000,
+        6500000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "103",
+    "id": "super-17-103-videl-super-hero",
+    "parent": null,
+    "name": "Videl, Super Hero",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24429_carte.jpg",
+    "baseMaster": "tools/card-corrections/v3-gt-personality-placement/site/super-17-103-videl-super-hero.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-103-videl-super-hero.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-103-videl-super-hero.png",
+    "artSha256": "12edf87b24ee88d9395bfb5b58de7d3ec47dea291893ac0a31704dc7030bcb1a",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-103-videl-super-hero-print-review.webp",
+        "before": "/assets/cards/super-17-103-videl-super-hero.webp?v=ba5cda2eb6e9",
+        "after": "/assets/cards/super-17-103-videl-super-hero-print-review.webp?v=67cebcd0bb73",
+        "sha256": "67cebcd0bb73f09d84edb4a10c4d7f3fdab1abe2ac5ceaae2246b00f5141172d",
+        "beforeSHA256": "ba5cda2eb6e90acc3ecfda6f9d6ee6cabdb7ae5d5c463d90858468926abfc087",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 579521,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-103-videl-super-hero-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-103-videl-super-hero.webp?v=6f6e0fdc930e",
+        "after": "/assets/cards/downloads/super-17-103-videl-super-hero-print-review.webp?v=71d38bae7189",
+        "sha256": "71d38bae7189eaff5255a19dadfcddba7db580326b419823051e80d21eb362c4",
+        "beforeSHA256": "6f6e0fdc930eb362922ec40bfcfeff69790ba3bad16dedc96cad26d72c82934b",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2305966,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24429-n-103-great-saiyaman-2",
+    "artworkReference": "Helmeted Great Saiyaman 2 Videl, shoulders and head in three-quarter view facing up-left with mouth open. White helmet orange top, red and white ear pods, transparent navy visor, green tunic, black neck. Cyan sky, no flying fist.",
+    "rules": "POWER: If you have Gohan in play, your opponent discards the top 5 cards of their Life Deck.",
+    "stageReview": {
+      "pur": 4,
+      "stages": [
+        300000,
+        299000,
+        298000,
+        297000,
+        296000,
+        295000,
+        294000,
+        293000,
+        292000,
+        291000,
+        290000,
+        289000,
+        288000,
+        287000,
+        286000,
+        285000,
+        0
+      ]
+    }
+  },
+  {
+    "code": "104",
+    "id": "super-17-104-villainous-carnage",
+    "parent": null,
+    "name": "Villainous Carnage",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24430_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-104-villainous-carnage.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-104-villainous-carnage.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-104-villainous-carnage.png",
+    "artSha256": "ed3de0bef4ae2970477c4c43e216ba9a4543afae9cac743d323257b93fbe881c",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-104-villainous-carnage-print-review.webp",
+        "before": "/assets/cards/super-17-104-villainous-carnage.webp?v=27fb88362fb8",
+        "after": "/assets/cards/super-17-104-villainous-carnage-print-review.webp?v=016936795eb2",
+        "sha256": "016936795eb2a599c380e0b24484bed0518e5c014f764e288bdc991529d57957",
+        "beforeSHA256": "27fb88362fb87387e94abf349d0efbf938e3cdccda210035d74d9556555542aa",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728964,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-104-villainous-carnage-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-104-villainous-carnage.webp?v=c4a37aab5821",
+        "after": "/assets/cards/downloads/super-17-104-villainous-carnage-print-review.webp?v=352984a4c0a6",
+        "sha256": "352984a4c0a64cadae38558957b0d02026f2d7212e79e5f46a928b65575ec09e",
+        "beforeSHA256": "c4a37aab58214f3e3edd5d74d60368cef6101e9c1ce8e4dde951872e5ae8164e",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910966,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24430-n-104",
+    "artworkReference": "Android 19 at upper left in rounded yellow and black hat, extending bare palm toward the right, white face; Majin Pui Pui cropped in the foreground lower right, hard black-and-white head. Pink and white vertical light columns. Preserve who is facing whom.",
+    "rules": "Villains only. Endurance 1. Energy attack costing 4 stages. DAMAGE: 10 life cards. Empower 5. Your opponent’s Personality powers cannot affect this attack. If used by Android 19 or Majin Pui Pui, banish 2 opposing Setups or Drills in play."
+  },
+  {
+    "code": "105",
+    "id": "super-17-105-android-rocket-crush",
+    "parent": null,
+    "name": "Android Rocket Crush",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24431_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-105-android-rocket-crush.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-105-android-rocket-crush.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-105-android-rocket-crush.png",
+    "artSha256": "58c89f16f7ae6b717372bd403b3841851306d6b2b3753c47c0f787cfe948d511",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-105-android-rocket-crush-print-review.webp",
+        "before": "/assets/cards/super-17-105-android-rocket-crush.webp?v=8e0e7929d0b4",
+        "after": "/assets/cards/super-17-105-android-rocket-crush-print-review.webp?v=6898a66f1822",
+        "sha256": "6898a66f1822d3c2839ea5944695221ff822d2daf0c231ca947c78164ed35856",
+        "beforeSHA256": "8e0e7929d0b4e6b3f366fdebfd494429d8ce3cf58fd257cd8afeb113d9fbb0db",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728964,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-105-android-rocket-crush-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-105-android-rocket-crush.webp?v=be85dcba1380",
+        "after": "/assets/cards/downloads/super-17-105-android-rocket-crush-print-review.webp?v=0628ba7a2de9",
+        "sha256": "0628ba7a2de9ec7b417de5cd5dcee4e8557c2d858799ef25c29971242aefb157",
+        "beforeSHA256": "be85dcba13800bdc27e79a88d075d651ce4daa2f907d351f773c67a90c18f557",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910969,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24431-n-105-sergent-metallique",
+    "artworkReference": "Huge black cylindrical rocket/fist rushes down-left toward the camera, foreground left. Orange explosion on rim, purple and green figures in upper right distance, jagged debris and white speed lines across turquoise background. Match figure count and silhouette.",
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +6 stages. For the rest of Combat, each of your opponent’s damage-prevention effects other than Endurance prevents 5 fewer stages and 5 fewer life cards of damage."
+  },
+  {
+    "code": "106",
+    "id": "super-17-106-black-fallback",
+    "parent": null,
+    "name": "Black Fallback",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24432_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-106-black-fallback.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-106-black-fallback.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-106-black-fallback.png",
+    "artSha256": "3998d011fbb89c6398bba7dc7a17dd7e24ba4d0a9d950557f491d81aa34b6ce0",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-106-black-fallback-print-review.webp",
+        "before": "/assets/cards/super-17-106-black-fallback.webp?v=a708b90bc4be",
+        "after": "/assets/cards/super-17-106-black-fallback-print-review.webp?v=69401e7bedc3",
+        "sha256": "69401e7bedc3f5a760dbba3bd595c1912c738631147d81d994f2934a74d83f65",
+        "beforeSHA256": "a708b90bc4bebdb6d99fe0c4d7e23a4a289842707fb5a285eb7e975dd66477f3",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728770,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-106-black-fallback-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-106-black-fallback.webp?v=7f0d9a2794a0",
+        "after": "/assets/cards/downloads/super-17-106-black-fallback-print-review.webp?v=173cdc51aecc",
+        "sha256": "173cdc51aecc041d4a4c66a5088cc54f03f23be4695c87406cba16dedec52617",
+        "beforeSHA256": "7f0d9a2794a0d28f2338cc318418f4faad9bf6c3c0c4ee2c2ecf05d2716b5b8b",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910269,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24432-n-106",
+    "artworkReference": "Android 17 at right kicks left horizontally, one knee bent, red scarf and black shirt over white sleeves, light blue jeans and green socks. Cropped black-clad opponent's rising leg and pink forearm at LEFT. Cyan sky with thin speed lines.",
+    "rules": "Endurance 0. Starburst. Stops any attack. Banish the top 4 cards of your opponent’s discard pile. Banish after use."
+  },
+  {
+    "code": "107",
+    "id": "super-17-107-black-good-bye",
+    "parent": null,
+    "name": "Black Good-Bye",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24433_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-107-black-good-bye.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-107-black-good-bye.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-107-black-good-bye.png",
+    "artSha256": "b982f497cd8f08e74e0521f7f94c3bc11c0e92938de094afcef04b00042cdf1c",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-107-black-good-bye-print-review.webp",
+        "before": "/assets/cards/super-17-107-black-good-bye.webp?v=c3e315f53653",
+        "after": "/assets/cards/super-17-107-black-good-bye-print-review.webp?v=dae993c223b8",
+        "sha256": "dae993c223b88c1432b7621ffcdfc49aae471fae569900058d906375b3892e4c",
+        "beforeSHA256": "c3e315f536536401a982d363dbb66eeb09a86b591386cbc9e600a2b96281a18d",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728767,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-107-black-good-bye-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-107-black-good-bye.webp?v=8c7883882620",
+        "after": "/assets/cards/downloads/super-17-107-black-good-bye-print-review.webp?v=92cf4d11e90b",
+        "sha256": "92cf4d11e90b1f79050cefad4bd3428c36f2c5f6357e1486c245019fce5082d0",
+        "beforeSHA256": "8c78838826209fab392226e5f4befba7d4693736498f3f7d0460cc5fb4e73e8b",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910271,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24433-n-107",
+    "artworkReference": "Blonde Android 18 in PINK blouse crouches over mustached unconscious Krillin, pressing hands to his green suit, brows furrowed. Krillin's head at lower left, dark moustache, eyes closed. Gray rubble behind them. Keep compassionate urgent pose and camera angle.",
+    "rules": "Endurance 1. POWER: Look at the bottom 6 cards of your Life Deck. Set aside up to 3 of them. Shuffle your Life Deck, then place the set-aside cards on top in any order. Your opponent discards a card from their hand."
+  },
+  {
+    "code": "108",
+    "id": "super-17-108-black-gripe",
+    "parent": null,
+    "name": "Black Gripe",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24434_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-108-black-gripe.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-108-black-gripe.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-108-black-gripe.png",
+    "artSha256": "50140457dbee2a84c6efd66bd993659bb8ced430f78f96408c081234e27438bc",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-108-black-gripe-print-review.webp",
+        "before": "/assets/cards/super-17-108-black-gripe.webp?v=28030f66d309",
+        "after": "/assets/cards/super-17-108-black-gripe-print-review.webp?v=1ac87d1ff456",
+        "sha256": "1ac87d1ff456a21520a2d317f3559e61ee5f4f02870868dbe230317c807649eb",
+        "beforeSHA256": "28030f66d3095ad6af0a64ef086d2a9886198afa83661a522af1cfe970ac5097",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728770,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-108-black-gripe-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-108-black-gripe.webp?v=2773b75188db",
+        "after": "/assets/cards/downloads/super-17-108-black-gripe-print-review.webp?v=44deab9123ac",
+        "sha256": "44deab9123acd9d2ab93a533cd1bf034d1f552343704a18fa86fc1b112328c43",
+        "beforeSHA256": "2773b75188dbb7aead537ca10b4c187d3bd51e174e3c286c59992b87dc098a4d",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910274,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24434-n-108",
+    "artworkReference": "Teal-haired Bulma looms over the camera at center foreground, angry gaze, mouth open, orange top and pearl necklace, hair parted. Small pale blue-skinned elderly man at back right in red-orange trousers, looking forward. Dim dark blue indoor room.",
+    "rules": "Endurance 0. POWER: Gain 5 stages. For the rest of Combat, when a Black card you use discards or banishes cards from your opponent’s hand, they discard the top 2 cards of their Life Deck and you gain 2 stages."
+  },
+  {
+    "code": "109",
+    "id": "super-17-109-black-hidden-drill",
+    "parent": null,
+    "name": "Black Hidden Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24435_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-109-black-hidden-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-109-black-hidden-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-109-black-hidden-drill.png",
+    "artSha256": "21582248caedad20d0eb2a240aff6c2c4b58a2eb87bc8a93127e9742fdf727c9",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-109-black-hidden-drill-print-review.webp",
+        "before": "/assets/cards/super-17-109-black-hidden-drill.webp?v=7e747db93e22",
+        "after": "/assets/cards/super-17-109-black-hidden-drill-print-review.webp?v=78db72fda435",
+        "sha256": "78db72fda435641e75c4b9bf60c9991401f01eb127945986bb8a4ffc842c734c",
+        "beforeSHA256": "7e747db93e22c6f18af016524bb70b74c12b62290e0c01240f5276198ede80d5",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728770,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-109-black-hidden-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-109-black-hidden-drill.webp?v=8e19d3c6b2c5",
+        "after": "/assets/cards/downloads/super-17-109-black-hidden-drill-print-review.webp?v=8b8a2c7c90c6",
+        "sha256": "8b8a2c7c90c6b21674b4b7f1efd07748dec19eaacc4385f600e6ad81387e00e3",
+        "beforeSHA256": "8e19d3c6b2c5a37ce9ba7993d04168260c6fbb5c1b2729f5e0bd623679eaa244",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910271,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24435-n-109",
+    "artworkReference": "A SINGLE glowing orange one-star Dragon Ball fills the center of a very dark red-black woodland scene, red star visible near middle, shining white reflection at upper left and right edge, silhouetted dark grass blades in front of its lower edge.",
+    "rules": "Endurance 1. Your opponent cannot capture your Dragon Balls if, earlier this turn, you discarded or banished a card from their Life Deck with an effect other than damage."
+  },
+  {
+    "code": "110",
+    "id": "super-17-110-black-morbid-cuisine-drill",
+    "parent": null,
+    "name": "Black Morbid Cuisine Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24436_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-110-black-morbid-cuisine-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-110-black-morbid-cuisine-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-110-black-morbid-cuisine-drill.png",
+    "artSha256": "ca3f750a0c1be746980886e5d8e2b103d29f42fc1fe12ef4081872c764281b58",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-110-black-morbid-cuisine-drill-print-review.webp",
+        "before": "/assets/cards/super-17-110-black-morbid-cuisine-drill.webp?v=bedbe2d929a1",
+        "after": "/assets/cards/super-17-110-black-morbid-cuisine-drill-print-review.webp?v=4db3e18aeaa3",
+        "sha256": "4db3e18aeaa393a742ef77d85609c4bcd600040f0b7c3e3f60c8687a0b3ed397",
+        "beforeSHA256": "bedbe2d929a19570228b3969265177293366338224724adebc8cc49bfcce8afe",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728770,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-110-black-morbid-cuisine-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-110-black-morbid-cuisine-drill.webp?v=194fae66269a",
+        "after": "/assets/cards/downloads/super-17-110-black-morbid-cuisine-drill-print-review.webp?v=07789b67754c",
+        "sha256": "07789b67754c937a522ec0fff61f744b5fbe7ad90278764970d6417c9aeb9a59",
+        "beforeSHA256": "194fae66269a11adc64a3cb67531a75d4a660d598d446997cb0797f63c29ec5d",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910276,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24436-n-110",
+    "artworkReference": "Looking straight down at a pale blue circular rimmed bowl of red soup, with six small white skulls floating across the red liquid as on the print. Pinkish table, handle on the left. Keep round geometry and relative skull positions.",
+    "rules": "Endurance 2. At the end of each player’s turn, that player discards cards from the top of their Life Deck equal to their MP’s PUR."
+  },
+  {
+    "code": "111",
+    "id": "super-17-111-black-tickle-drill",
+    "parent": null,
+    "name": "Black Tickle Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24437_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-111-black-tickle-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-111-black-tickle-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-111-black-tickle-drill.png",
+    "artSha256": "c7754522367f7782d2c6e4369a644fa44960a779434e21e6838405e14dbf6663",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-111-black-tickle-drill-print-review.webp",
+        "before": "/assets/cards/super-17-111-black-tickle-drill.webp?v=c20ad0a98d4d",
+        "after": "/assets/cards/super-17-111-black-tickle-drill-print-review.webp?v=3846b4be6eda",
+        "sha256": "3846b4be6eda7cde40ee7a5ea1a9c772d3e1cef7ed3a7e4fd3786999b27e96ba",
+        "beforeSHA256": "c20ad0a98d4d48459dfacb5cf6985c00e7d5d20802d67bf1b9094b901ee69063",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728770,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-111-black-tickle-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-111-black-tickle-drill.webp?v=07b341c96eab",
+        "after": "/assets/cards/downloads/super-17-111-black-tickle-drill-print-review.webp?v=551d90e5539d",
+        "sha256": "551d90e5539d89f873163aae3a99cf3be43cb05bab4680fbef3d503dd11e19b6",
+        "beforeSHA256": "07b341c96eab3f6c3578f28f60e9c610a039b2b74dfcb8cc4ea0b9948a468ad2",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910278,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24437-n-111",
+    "artworkReference": "Little black-haired Goku against blue sky, mouth agape with teeth clenched, hands gripping both sides of torso near ribs, eyes squeezed shut. Teal-blue gi, raised knee, brown monkey tail curls right. Small full body centered, foreshortened.",
+    "rules": "Endurance 1. When another Black card you use discards or banishes cards from your opponent’s Life Deck, they discard 1 additional card from the top of that deck."
+  },
+  {
+    "code": "112",
+    "id": "super-17-112-blue-android-18s-grieving",
+    "parent": null,
+    "name": "Blue Android 18's Grieving",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24438_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-112-blue-android-18s-grieving.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-112-blue-android-18s-grieving.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-112-blue-android-18s-grieving.png",
+    "artSha256": "95ecf81725737a05923d73ca5f03bb400059e842b846e48b15b6fc84eb73a9e1",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-112-blue-android-18s-grieving-print-review.webp",
+        "before": "/assets/cards/super-17-112-blue-android-18s-grieving.webp?v=706291a57c97",
+        "after": "/assets/cards/super-17-112-blue-android-18s-grieving-print-review.webp?v=b73cb2c0d6ec",
+        "sha256": "b73cb2c0d6eca44e5bcbc78750bac2c768c61067375618a97485d7d4a40ac9d0",
+        "beforeSHA256": "706291a57c97dffd04f6930705c1dbbc2967e7cba6f96884459d633080376f17",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729133,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-112-blue-android-18s-grieving-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-112-blue-android-18s-grieving.webp?v=3780a41d2cb0",
+        "after": "/assets/cards/downloads/super-17-112-blue-android-18s-grieving-print-review.webp?v=017a53438300",
+        "sha256": "017a53438300c63016ad28422b55312a2c9c413a0b44cf49b7bb68ed4244745e",
+        "beforeSHA256": "3780a41d2cb056f41d333aed228b87d6663912a42fc17ec4fce6cfc19fe0e786",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911632,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24438-n-112",
+    "artworkReference": "Android 18 in foreground left in side profile facing RIGHT, blunt blonde bob, gold earring, jaw clenched, dark purple top with white collar. Blond girl Maron in pink hat and magenta pinafore behind her to right with head down. Tight two-person profile.",
+    "rules": "Endurance 1. POWER: Your Blue attacks deal +4 life cards for the rest of Combat."
+  },
+  {
+    "code": "113",
+    "id": "super-17-113-blue-defensive-posture",
+    "parent": null,
+    "name": "Blue Defensive Posture",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24439_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-113-blue-defensive-posture.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-113-blue-defensive-posture.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-113-blue-defensive-posture.png",
+    "artSha256": "24672b111b96392645402a6b83867232d3f8960ceaf3e946b3051a4a5e479347",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-113-blue-defensive-posture-print-review.webp",
+        "before": "/assets/cards/super-17-113-blue-defensive-posture.webp?v=c604e7298bee",
+        "after": "/assets/cards/super-17-113-blue-defensive-posture-print-review.webp?v=6915cbdc81ad",
+        "sha256": "6915cbdc81ade3ce96b226486f9e0731d5a3590cc732b104acade8041b5d7b8c",
+        "beforeSHA256": "c604e7298beecba52b6e8e71bf003b6b669e5bd9736e04b861e54939379bcc7b",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729135,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-113-blue-defensive-posture-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-113-blue-defensive-posture.webp?v=d57120b286d5",
+        "after": "/assets/cards/downloads/super-17-113-blue-defensive-posture-print-review.webp?v=e36eb4013080",
+        "sha256": "e36eb4013080d5299aa037ef9de8e4fc6afc1f5b7930c99b54babfd6a2fba5c2",
+        "beforeSHA256": "d57120b286d50bcace765123281b44a972ba9a3db003c853ad9cd11cc56c2d6d",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911643,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24439-n-113-goku",
+    "artworkReference": "Kid Goku midair centered, left fist low, other hand's fingers raised against forehead, black spiky hair, sleeveless blue gi, orange pants, pale sash and brown tail curving to upper right. Violet cloud layers. Original calm focused expression.",
+    "rules": "Endurance 0. POWER: For the rest of Combat, prevent 8 stages and 8 life cards of damage from each opposing attack. When you prevent all damage from an attack this Combat, you may play a Setup or Drill from your hand. Banish after use."
+  },
+  {
+    "code": "114",
+    "id": "super-17-114-blue-restriction",
+    "parent": null,
+    "name": "Blue Restriction",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24440_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-114-blue-restriction.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-114-blue-restriction.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-114-blue-restriction.png",
+    "artSha256": "79b1d37bd0e3738e484a9b1bf37e11349a22bfd05292b52fc8d24b7e002634b9",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-114-blue-restriction-print-review.webp",
+        "before": "/assets/cards/super-17-114-blue-restriction.webp?v=07845b4d53f6",
+        "after": "/assets/cards/super-17-114-blue-restriction-print-review.webp?v=3473781673d9",
+        "sha256": "3473781673d996be9891230f82014ec080ae4af736484417aeeaeff3b5761fd5",
+        "beforeSHA256": "07845b4d53f64d1e02f8bc0a2e455a2e69e0f9feac14f1d416d3243e6437a07d",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729125,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-114-blue-restriction-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-114-blue-restriction.webp?v=7b222328e950",
+        "after": "/assets/cards/downloads/super-17-114-blue-restriction-print-review.webp?v=9e51b79cc4ce",
+        "sha256": "9e51b79cc4ce27024e08c4effa4ee251a8c2f9937b735b725e932efda062c2b9",
+        "beforeSHA256": "7b222328e9509789231d1b4e1c29507602684f142b97498eb89e8b3b97b4be87",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911631,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24440-n-114-goku",
+    "artworkReference": "Black-haired boy centered, wearing pale blue/white top and orange pants, bracing with bent knees, mouth open in alarm, caught in wide horizontal diagonal translucent white wind streaks. Dark rocky grounds and purple-white glow at bottom right.",
+    "rules": "Endurance 0. POWER: For the rest of Combat, prevent 8 stages and 8 life cards of damage from each opposing attack. Your opponent cannot capture your Dragon Balls this Combat. Banish after use."
+  },
+  {
+    "code": "115",
+    "id": "super-17-115-blue-safeguard",
+    "parent": null,
+    "name": "Blue Safeguard",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24441_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-115-blue-safeguard.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-115-blue-safeguard.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-115-blue-safeguard.png",
+    "artSha256": "3feab52ab09620c1b72be36c3af60542ea09304dcc044e3f65cdbd001976e028",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-115-blue-safeguard-print-review.webp",
+        "before": "/assets/cards/super-17-115-blue-safeguard.webp?v=7317fc28409c",
+        "after": "/assets/cards/super-17-115-blue-safeguard-print-review.webp?v=ec1965e23ab1",
+        "sha256": "ec1965e23ab11db8d5caa270be8760484fa32fd3e3b7f2003a08ea9191fb29bc",
+        "beforeSHA256": "7317fc28409c803493ade1a29e95bcee035fb6254f347f319ec76fe8abd135fe",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729136,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-115-blue-safeguard-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-115-blue-safeguard.webp?v=b40f36362860",
+        "after": "/assets/cards/downloads/super-17-115-blue-safeguard-print-review.webp?v=70afc1532499",
+        "sha256": "70afc153249911a2414d3d854db281bc69e5d08df5b175391ee0817167b873c6",
+        "beforeSHA256": "b40f363628606cef19da5ccbd060af99fcd3fc4457ab7f644c656aae25b6ff20",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911639,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24441-n-115-goku",
+    "artworkReference": "Young black-haired Goku in profile at RIGHT, arms protecting him, purple/white shirt and yellow pants, facing and partly obscured by huge sweeping pink-white blast on left, black at right. Tight horizontal composition and strong pink lighting.",
+    "rules": "Endurance 0. Starburst. Prevent 8 stages or 8 life cards of damage from an attack. Remain 1."
+  },
+  {
+    "code": "116",
+    "id": "super-17-116-blue-scattershot-drill",
+    "parent": null,
+    "name": "Blue Scattershot Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24442_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-116-blue-scattershot-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-116-blue-scattershot-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-116-blue-scattershot-drill.png",
+    "artSha256": "725224178be946645bf2a6c912c652ee5c3544ebf31275e2fe5a2c58c0e48115",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-116-blue-scattershot-drill-print-review.webp",
+        "before": "/assets/cards/super-17-116-blue-scattershot-drill.webp?v=d25c9c5798b4",
+        "after": "/assets/cards/super-17-116-blue-scattershot-drill-print-review.webp?v=06be9261a2f9",
+        "sha256": "06be9261a2f91f689c30000f139d264e6322ea1c903f7d67e24df21cbc1f9984",
+        "beforeSHA256": "d25c9c5798b4782e1025ec9da5f25d20d8178296dc79dc24d19700dc2e9e8608",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729126,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-116-blue-scattershot-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-116-blue-scattershot-drill.webp?v=a9324b1473a9",
+        "after": "/assets/cards/downloads/super-17-116-blue-scattershot-drill-print-review.webp?v=d1611c36965f",
+        "sha256": "d1611c36965f36a57abd93a90db096ba3f2adbbdd59abcc77145d0bc1ccd1a31",
+        "beforeSHA256": "a9324b1473a95bf5a4bdd524c7faa68a5c21b92d1a26404d2c4802d737bfad77",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911599,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24442-n-116-super-c-17",
+    "artworkReference": "Super Android 17 hovers small in upper center of twilight blue sky above dark mountain ridges, both hands glow white near hips. Numerous parallel white energy shots descend and splay toward the lower corners. Preserve perspective and quiet dark palette.",
+    "rules": "Endurance 1. Your energy attacks deal +4 life cards."
+  },
+  {
+    "code": "117",
+    "id": "super-17-117-blue-searching",
+    "parent": null,
+    "name": "Blue Searching",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24443_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-117-blue-searching.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-117-blue-searching.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-117-blue-searching.png",
+    "artSha256": "ef8d08e0cc2cfcc9ef87ad9896db06a7fec6d3b44650547df3834f9aa0d9dd8b",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-117-blue-searching-print-review.webp",
+        "before": "/assets/cards/super-17-117-blue-searching.webp?v=e37a60a9aa9d",
+        "after": "/assets/cards/super-17-117-blue-searching-print-review.webp?v=217b90567364",
+        "sha256": "217b90567364eef42e1f6d9338810ba9444f6cfa4458e66c9d137bfa531ce8b6",
+        "beforeSHA256": "e37a60a9aa9d72b578f6a7884c32ad2ef63307fc24df99e98bb61961bc78482f",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 729134,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-117-blue-searching-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-117-blue-searching.webp?v=5f6c2f7663f7",
+        "after": "/assets/cards/downloads/super-17-117-blue-searching-print-review.webp?v=2814aa3fba23",
+        "sha256": "2814aa3fba232229d3356ba41301f5011e89bc08bfddc4d1534c3ddd46b5f645",
+        "beforeSHA256": "5f6c2f7663f742b1dd963b30588bb54a20579e5e16fcf0e332b449492d961aba",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2911643,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24443-n-117-pan",
+    "artworkReference": "Pan in close-up at right, laughing with eyes shut, wearing orange bandana/red shirt, holds a one-star Dragon Ball at left with both hands among bright green grass blades. Match the ball size, star, fingers and warm highlights.",
+    "rules": "Endurance 1. POWER: Discard the top card of your Life Deck. If it is a Setup, Drill or Dragon Ball, play it."
+  },
+  {
+    "code": "118",
+    "id": "super-17-118-blue-soul-alignment",
+    "parent": null,
+    "name": "Blue Soul Alignment",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24444_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-118-blue-soul-alignment.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-118-blue-soul-alignment.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-118-blue-soul-alignment.png",
+    "artSha256": "6eb35619d1c984aa517c9667208ef123eb812d98f068fa16a7d5ac4c7c11dcd3",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-118-blue-soul-alignment-print-review.webp",
+        "before": "/assets/cards/super-17-118-blue-soul-alignment.webp?v=dc7f4baf16db",
+        "after": "/assets/cards/super-17-118-blue-soul-alignment-print-review.webp?v=ffcf4a30f4a0",
+        "sha256": "ffcf4a30f4a06a3f5dfcbb650c70c12617e0b3f2c428343d4f04fa35f3ab239e",
+        "beforeSHA256": "dc7f4baf16db0dd2fcb413c815c459fd16362876476c4930ba6f411b55eae41a",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647598,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-118-blue-soul-alignment-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-118-blue-soul-alignment.webp?v=10b30466f21a",
+        "after": "/assets/cards/downloads/super-17-118-blue-soul-alignment-print-review.webp?v=ed603defe54a",
+        "sha256": "ed603defe54a2db5bd1415048e7a781b003b33bc5552ff9e5ee1edfa8265890d",
+        "beforeSHA256": "10b30466f21afff5142a75f4fa157930a4bac9cd8df4754ac9c7c5681662131d",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2583094,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24444-n-118-piccolo",
+    "artworkReference": "Piccolo in a white scarf at lower left raises two green hands. Jagged red-orange energy surrounds both palms and lights his pink segmented arms against the dark backdrop.",
+    "rules": "Endurance 1. Your MP gains +1 PUR for each Blue Setup you have in play.",
+    "backerReview": {
+      "pur": 4,
+      "stages": [
+        6000000,
+        5900000,
+        5800000,
+        5700000,
+        5600000,
+        5500000
+      ],
+      "style": "Blue",
+      "characters": []
+    }
+  },
+  {
+    "code": "119",
+    "id": "super-17-119-chi-chis-broom-bustle",
+    "parent": null,
+    "name": "Chi-Chi's Broom Bustle",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24445_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-119-chi-chis-broom-bustle.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-119-chi-chis-broom-bustle.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-119-chi-chis-broom-bustle.png",
+    "artSha256": "2bdf46be0050fefd59533819a7f7e46802e522572733f784260dd6d78ab10d52",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-119-chi-chis-broom-bustle-print-review.webp",
+        "before": "/assets/cards/super-17-119-chi-chis-broom-bustle.webp?v=50ecdd7ba18a",
+        "after": "/assets/cards/super-17-119-chi-chis-broom-bustle-print-review.webp?v=f7a922ec7b40",
+        "sha256": "f7a922ec7b40597ab4b682c92d73fd47dca09489614240a56154b0a6e8b1e3c0",
+        "beforeSHA256": "50ecdd7ba18ac4c94074ef654fc19319c878137201c2a1e2f6923a04a2d70987",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728964,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-119-chi-chis-broom-bustle-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-119-chi-chis-broom-bustle.webp?v=6ec282ecb36c",
+        "after": "/assets/cards/downloads/super-17-119-chi-chis-broom-bustle-print-review.webp?v=de75ce67fcd2",
+        "sha256": "de75ce67fcd2401370a206ae46189e393a0a6b56ab8a4238e1d7fb973cec12f7",
+        "beforeSHA256": "6ec282ecb36cc534d7aee461e0306367862c7045f017311d1660176a0c847aff",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910961,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24445-n-119-chi-chi",
+    "artworkReference": "Close-up Chi-Chi's intense face is visible center, seen past several very large round brown ends of a bundle of broom bristles aimed at the camera, with dark starburst centers and foreshortened shafts. Preserve extreme perspective, eyes and exact spacing.",
+    "rules": "Heroes only. Endurance 0. Physical attack. DAMAGE: 7 stages. Against a Villain, this attack gains Remain 1 and deals +5 life cards. If Chi-Chi uses it, shuffle it into your Life Deck after its final use of Remain."
+  },
+  {
+    "code": "120",
+    "id": "super-17-120-city-rampage",
+    "parent": null,
+    "name": "City Rampage",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24446_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-120-city-rampage.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-120-city-rampage.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-120-city-rampage.png",
+    "artSha256": "05160f1e2df341e57284a4a0176bc2461f5aca7375df7ff16a9b85491dd7ec98",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-120-city-rampage-print-review.webp",
+        "before": "/assets/cards/super-17-120-city-rampage.webp?v=ab71c5893937",
+        "after": "/assets/cards/super-17-120-city-rampage-print-review.webp?v=719437c89a08",
+        "sha256": "719437c89a088e4e9f35606bf9d89a6965dac62951208f34750af94dd4090b74",
+        "beforeSHA256": "ab71c5893937db3fd6c9b8f29098c8fb1af0b6f42215de45881bc9b0fd4c0727",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728960,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-120-city-rampage-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-120-city-rampage.webp?v=a8d971554ac0",
+        "after": "/assets/cards/downloads/super-17-120-city-rampage-print-review.webp?v=537b7b4b27df",
+        "sha256": "537b7b4b27df81afdf392d5032e3ffaec3fe93ad1a2c0b639f4bfaa2524093b7",
+        "beforeSHA256": "a8d971554ac0bb30cb69d38e639f06256d1326922ff4bd877ac1580e9a1515ad",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910954,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24446-n-120-saibaiman",
+    "artworkReference": "Green Saibaimen swarming over a bright rounded red car in a futuristic street, one running atop the roof and another crouched on the windshield, several smaller ones at left, pale rounded white and violet buildings behind. Low front three-quarter angle.",
+    "rules": "Endurance 0. POWER: Pay 2 stages. Discard a Drill in play. If Saibaimen uses this card, attacks your Saibaimen perform deal +10 stages for the rest of Combat. Banish after use."
+  },
+  {
+    "code": "121",
+    "id": "super-17-121-final-breath",
+    "parent": null,
+    "name": "Final Breath",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24447_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-121-final-breath.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-121-final-breath.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-121-final-breath.png",
+    "artSha256": "fdec4d146436f88ee2a8419de9e84bc2a58bdf97ab66a487305764b9afa1898c",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-121-final-breath-print-review.webp",
+        "before": "/assets/cards/super-17-121-final-breath.webp?v=b4da04c3af97",
+        "after": "/assets/cards/super-17-121-final-breath-print-review.webp?v=8b7ce01cd473",
+        "sha256": "8b7ce01cd47322d7673c058ae101e1229dcfb7b81f424c5982a54f8a2aad9d70",
+        "beforeSHA256": "b4da04c3af97d829569b58d46d7e50bab2302c95c5f23af6ac109c5d22dd90cc",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728958,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-121-final-breath-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-121-final-breath.webp?v=d49a45e59369",
+        "after": "/assets/cards/downloads/super-17-121-final-breath-print-review.webp?v=7fe92086aeba",
+        "sha256": "7fe92086aeba5caa31d2ddc5af23fcb37329cbb36db07194dc89940c71fc383b",
+        "beforeSHA256": "d49a45e593690042828e22d343b1f18762882730b24878f5b90248c70529c5f0",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910953,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24447-n-121-goku",
+    "artworkReference": "Super Saiyan 4 Goku lies exhausted on his back among shattered brown rocks, head at upper LEFT, muscular red-furred arms splayed to the sides, chest visible, yellow trousers extending down right. Eyes shut. Retain unusual reclined viewpoint.",
+    "rules": "Limit 1 per deck. Endurance 0. POWER: Use when you would lose the game. Delay your opponent’s victory until the start of your next turn, then check the victory conditions again. Banish after use."
+  },
+  {
+    "code": "122",
+    "id": "super-17-122-flight-drill",
+    "parent": null,
+    "name": "Flight Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24448_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-122-flight-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-122-flight-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-122-flight-drill.png",
+    "artSha256": "97eb6fe1a60aaaca7521b66c7110bcd8c614c97c4b9700ef81b2d34801b6d7ab",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-122-flight-drill-print-review.webp",
+        "before": "/assets/cards/super-17-122-flight-drill.webp?v=bb581ae63fb0",
+        "after": "/assets/cards/super-17-122-flight-drill-print-review.webp?v=d5a5995fda25",
+        "sha256": "d5a5995fda25ba5d63a4fcfa3fba68c4160bff548372df62de9b2c87a7132961",
+        "beforeSHA256": "bb581ae63fb0a579f4c3cd61867c5c55ac29766a8e3fcc01c71571c7da59352a",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728964,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-122-flight-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-122-flight-drill.webp?v=788bf1ca80c7",
+        "after": "/assets/cards/downloads/super-17-122-flight-drill-print-review.webp?v=e50622a4c731",
+        "sha256": "e50622a4c7311076d899a58bad64bd04717d553a4426ac640948f4f9df538ab4",
+        "beforeSHA256": "788bf1ca80c7a84cfcca17bc6abc8f84740246c8b5d2a4d1b8df4ec76f2770f3",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910963,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24448-n-122",
+    "artworkReference": "Two airborne figures stacked vertically, helmeted green-clad Great Saiyaman on top with red cape billowing right; smaller dark-haired partner below in red/magenta flying clothes bent knees, against clear blue sky. Keep stacked pose and camera distance.",
+    "rules": "Endurance 2. Your MP gains +2 PUR. When entering Combat, you may shuffle a card with Empower from your hand into your Life Deck. Your attacks then deal extra life cards equal to its total Empower for the rest of Combat.",
+    "rulingCheck": "The Empower bonus uses the total Empower value on the card shuffled back."
+  },
+  {
+    "code": "123",
+    "id": "super-17-123-gokus-sacrificial-restraint",
+    "parent": null,
+    "name": "Goku's Sacrificial Restraint",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24449_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-123-gokus-sacrificial-restraint.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-123-gokus-sacrificial-restraint.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-123-gokus-sacrificial-restraint.png",
+    "artSha256": "199006ce84a5d29a30eaa53e1f7f062b15422435062b11149fe044e9a5fdec4b",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-123-gokus-sacrificial-restraint-print-review.webp",
+        "before": "/assets/cards/super-17-123-gokus-sacrificial-restraint.webp?v=1e06f0da6e81",
+        "after": "/assets/cards/super-17-123-gokus-sacrificial-restraint-print-review.webp?v=143ae7438060",
+        "sha256": "143ae743806099ee840dc2a2af9fad63c998594e7fd2b7e9bea8de7a695e62a5",
+        "beforeSHA256": "1e06f0da6e81f81abe5e98299d25ec4b45e6b3a889c6b1a596e7ffd6d1e37e1b",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728957,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-123-gokus-sacrificial-restraint-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-123-gokus-sacrificial-restraint.webp?v=076c94eb1546",
+        "after": "/assets/cards/downloads/super-17-123-gokus-sacrificial-restraint-print-review.webp?v=0fc80ffa681e",
+        "sha256": "0fc80ffa681ebdca12a6a23b4512504133fcea7c12c7e7030e7d2c0d471b1653",
+        "beforeSHA256": "076c94eb15469b8fda746096cd73ae7ba55943c27d4b80efa42087f207c70b60",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910935,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24449-n-123",
+    "artworkReference": "Super Saiyan 4 Goku with red fur and a curved tail restrains Super Android 17 from behind, gripping him around his torso while 17 arches backward. Bright pale cyan aura on black background, orange scarf, gold arm cuffs and large foreshortened white gloved hands lower right.",
+    "rules": "Endurance 2. Physical attack. DAMAGE: AT +6 stages. HIT: You may discard up to 6 cards from the top of your Life Deck. Your opponent discards the same number from the top of theirs."
+  },
+  {
+    "code": "124",
+    "id": "super-17-124-massive-destruction",
+    "parent": null,
+    "name": "Massive Destruction",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24450_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-124-massive-destruction.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-124-massive-destruction.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-124-massive-destruction.png",
+    "artSha256": "71d8bfde037dea68612aa5c553acea9fafd80265bba36f90ec80ed02fe21c005",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-124-massive-destruction-print-review.webp",
+        "before": "/assets/cards/super-17-124-massive-destruction.webp?v=167083ed92dc",
+        "after": "/assets/cards/super-17-124-massive-destruction-print-review.webp?v=441dc1ebeaa2",
+        "sha256": "441dc1ebeaa2ed5804e380fe891caeb73c6db1344df6ecd8cc5ac03da83dd55d",
+        "beforeSHA256": "167083ed92dcb39b84faffd923b4841228b8774dda44d9c2b3d723485810d811",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728962,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-124-massive-destruction-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-124-massive-destruction.webp?v=f569179b416d",
+        "after": "/assets/cards/downloads/super-17-124-massive-destruction-print-review.webp?v=55e596326db7",
+        "sha256": "55e596326db70532c2d38716b82c26b6c614ec79b74d281aee28d4d86fa97ae7",
+        "beforeSHA256": "f569179b416d2d1751a7addd81a0ee1da0ac83277c576591dfe10ed4a67b2b7c",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910967,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24450-n-124-nappa",
+    "artworkReference": "Nappa small, upright centered in dark Saiyan armor with tan shoulder plates in a huge vertical shaft of white light. Floating white angular slabs, black negative space, extreme low-angle view, one knee bent. Preserve small figure and stark light.",
+    "rules": "Endurance 0. POWER: Pay 2 stages. Discard a Setup in play. If Nappa uses this card, banish up to 3 opposing Setups or Allies in play. Banish after use."
+  },
+  {
+    "code": "125",
+    "id": "super-17-125-orange-amazing-rescue",
+    "parent": null,
+    "name": "Orange Amazing Rescue",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24451_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-125-orange-amazing-rescue.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-125-orange-amazing-rescue.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-125-orange-amazing-rescue.png",
+    "artSha256": "239f866a507c3a168065f4754c40b3c89665df5ab654be967cd9d3ff7d57969b",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-125-orange-amazing-rescue-print-review.webp",
+        "before": "/assets/cards/super-17-125-orange-amazing-rescue.webp?v=7dfc18468a91",
+        "after": "/assets/cards/super-17-125-orange-amazing-rescue-print-review.webp?v=17cb4f08fe7d",
+        "sha256": "17cb4f08fe7da515d42e49eceb8c94c3b1d2d2f82d19cc707f56f0ff4e52839a",
+        "beforeSHA256": "7dfc18468a91fa9f0fa44af093a0e62f9c91f3c5043e55c3946eb25401d95315",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 647442,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-125-orange-amazing-rescue-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-125-orange-amazing-rescue.webp?v=5cc4f262f317",
+        "after": "/assets/cards/downloads/super-17-125-orange-amazing-rescue-print-review.webp?v=c3209ea392a9",
+        "sha256": "c3209ea392a9c3ac3c70a6ab01431decd35e1c9c4326b818832490bf8bd35da9",
+        "beforeSHA256": "5cc4f262f3176c4977894979ab6cbc06c55547d2cfb4efcbb41bef04518ce393",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2581748,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24451-n-125",
+    "artworkReference": "Super Saiyan Vegeta folds forward as he supports/slings a black-haired smaller fighter in dark green-teal trousers, horizontal white-booted leg extending to RIGHT, arms wrapping from left; upper figure's spiky blond hair against dark red background. Match the grouped tangled pose. Omit numbers.",
+    "rules": "Endurance 2. POWER: Play an Ally of any level from your discard pile.",
+    "backerReview": {
+      "pur": 1,
+      "stages": [
+        10000000,
+        9000000,
+        8000000,
+        7000000,
+        6000000,
+        5000000
+      ],
+      "style": "Orange",
+      "characters": []
+    }
+  },
+  {
+    "code": "126",
+    "id": "super-17-126-orange-android-17s-electric-shot",
+    "parent": null,
+    "name": "Orange Android 17's Electric Shot",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24452_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-126-orange-android-17s-electric-shot.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-126-orange-android-17s-electric-shot.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-126-orange-android-17s-electric-shot.png",
+    "artSha256": "bfa1dd26514c94d6e73c7536ef9a9819e05085b22715512988f3e1566311c3b1",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-126-orange-android-17s-electric-shot-print-review.webp",
+        "before": "/assets/cards/super-17-126-orange-android-17s-electric-shot.webp?v=860399e66d39",
+        "after": "/assets/cards/super-17-126-orange-android-17s-electric-shot-print-review.webp?v=d4fc52f0fd2a",
+        "sha256": "d4fc52f0fd2a3e0c24348bb59c9231ae25bd9a606e46bd2378580e5acc2cf7f7",
+        "beforeSHA256": "860399e66d39ae5ce86053432a4968367d0215269d9bc92e093173b21286c075",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728787,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-126-orange-android-17s-electric-shot-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-126-orange-android-17s-electric-shot.webp?v=df0f5d3329fc",
+        "after": "/assets/cards/downloads/super-17-126-orange-android-17s-electric-shot-print-review.webp?v=2e48fc472bac",
+        "sha256": "2e48fc472bacd1e574e0acdf3ead7a3cd70efafbcde32652a2f1bd060b774f22",
+        "beforeSHA256": "df0f5d3329fcf7f484a8a350c11f35240ff4eaa726905636e1103a0b09b1759a",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910281,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24452-n-126-c-17",
+    "artworkReference": "Foreshortened Android 17 against blue sky, shooting a very large WHITE-hot circular ball with a pink rim toward the camera. Black long curved energy arcs frame the figure behind the sphere. Orb mainly conceals chest, legs extend down-left.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 10 life cards. Empower 3. HIT: Search your Life Deck for 2 different Orange Drills and play them. Banish after use."
+  },
+  {
+    "code": "127",
+    "id": "super-17-127-orange-android-17s-personal-touch",
+    "parent": null,
+    "name": "Orange Android 17's Personal Touch",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24453_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-127-orange-android-17s-personal-touch.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-127-orange-android-17s-personal-touch.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-127-orange-android-17s-personal-touch.png",
+    "artSha256": "3154f87ad091eac35770c4e469306908b5f0166125abcce6ea4fce59372293ea",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-127-orange-android-17s-personal-touch-print-review.webp",
+        "before": "/assets/cards/super-17-127-orange-android-17s-personal-touch.webp?v=c59cfa45a01b",
+        "after": "/assets/cards/super-17-127-orange-android-17s-personal-touch-print-review.webp?v=53509af5b3bd",
+        "sha256": "53509af5b3bd49e9488152239f593c79ac928a4f4e08c1194c8ee44bb6d731c2",
+        "beforeSHA256": "c59cfa45a01be9abf9bd36d5fc42dc3a465b961db06adf5e5cc9dbc2e240531c",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728781,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-127-orange-android-17s-personal-touch-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-127-orange-android-17s-personal-touch.webp?v=ff89e2bf0842",
+        "after": "/assets/cards/downloads/super-17-127-orange-android-17s-personal-touch-print-review.webp?v=cbd799d2f205",
+        "sha256": "cbd799d2f205c0911842271a404942db3332d64b1871d2cb843f4af020289d7c",
+        "beforeSHA256": "ff89e2bf08426bdfb8a440113534eda5b82f2c7cd9e9a52b27eb7764b98d3a5c",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910279,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24453-n-127",
+    "artworkReference": "Android 17 stands at right in light overcoat and lavender trousers, one arm reaches left at much smaller recoiling figure at left, magenta and white electricity around them. Vertical white and green city architecture through blue night haze. Low-angle shot.",
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 10 life cards. You may pay any number of stages. For each stage paid, the opposing MP immediately loses 1 stage, to a minimum of 0, and this Personality gains 1 stage at the end of Combat."
+  },
+  {
+    "code": "128",
+    "id": "super-17-128-orange-conference-drill",
+    "parent": null,
+    "name": "Orange Conference Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24454_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-128-orange-conference-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-128-orange-conference-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-128-orange-conference-drill.png",
+    "artSha256": "9ae590aabe4df3cb0ad8d13b332fc43f077e008315b87b45f96a2f477527dc5c",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-128-orange-conference-drill-print-review.webp",
+        "before": "/assets/cards/super-17-128-orange-conference-drill.webp?v=f50993d37eff",
+        "after": "/assets/cards/super-17-128-orange-conference-drill-print-review.webp?v=c0bf64697014",
+        "sha256": "c0bf64697014ea153a6bb907d053d8c9587a7f782e7e1d89760bc202e3b64b21",
+        "beforeSHA256": "f50993d37effe2c7783520763d0da250981007543b351f54cfd9730cf56e5528",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728785,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-128-orange-conference-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-128-orange-conference-drill.webp?v=c438b2c660fd",
+        "after": "/assets/cards/downloads/super-17-128-orange-conference-drill-print-review.webp?v=c26c49cf8f9a",
+        "sha256": "c26c49cf8f9aefa3f1d2b4e209813c01b78a38a8968da98bb6eccf5da8819a1d",
+        "beforeSHA256": "c438b2c660fdd42cc211e4df599029263577dfa1ad5c1199cf6c9d8d1b6b868f",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910274,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24454-n-128",
+    "artworkReference": "Four smiling characters lean toward viewer: purple-haired Trunks center in black top, blue scarf; black-haired Goku low left, Pan with orange hat low right; black-haired man back left and white-shirted body behind the central group at right. Retain this group photo and close framing.",
+    "rules": "Endurance 3. Once per turn during your Attack Phase, you may discard one of your Allies in play to search your Life Deck for an Ally and play it at 3 stages above 0."
+  },
+  {
+    "code": "129",
+    "id": "super-17-129-orange-dual-aura-drill",
+    "parent": null,
+    "name": "Orange Dual Aura Drill",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24455_carte.jpg",
+    "baseMaster": "tools/card-templates/v3/super-17-101-150/editable/native/masters/super-17-129-orange-dual-aura-drill.svg",
+    "nativeMaster": "tools/card-corrections/v3-super17-080-129-print-review/native/masters/super-17-129-orange-dual-aura-drill.svg",
+    "nativeArt": "tools/card-corrections/v3-super17-080-129-print-review/native/art/super-17-129-orange-dual-aura-drill.png",
+    "artSha256": "3449fd444921ee693c78636f3c912fa3245129f315d2e20e0ae77e90aa75d9ec",
+    "exports": {
+      "image": {
+        "path": "public/assets/cards/super-17-129-orange-dual-aura-drill-print-review.webp",
+        "before": "/assets/cards/super-17-129-orange-dual-aura-drill.webp?v=e756a51c5cde",
+        "after": "/assets/cards/super-17-129-orange-dual-aura-drill-print-review.webp?v=ac31e2bd6f82",
+        "sha256": "ac31e2bd6f8241798dec835d38fb5ca3c2ad085ce491b0062ae118468c7fbede",
+        "beforeSHA256": "e756a51c5cde9163402a5a2388f12052c1309cb1f1d2bdab7954c41cd57c5f47",
+        "width": 1060,
+        "height": 1484,
+        "changedPixels": 728788,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          14,
+          146,
+          1047,
+          852
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-129-orange-dual-aura-drill-print-review.webp",
+        "before": "/assets/cards/downloads/super-17-129-orange-dual-aura-drill.webp?v=95950dd7a917",
+        "after": "/assets/cards/downloads/super-17-129-orange-dual-aura-drill-print-review.webp?v=418481bf1db7",
+        "sha256": "418481bf1db7208150607cfac0136cfb0504f0afbb231123c0c10b5bf6de3299",
+        "beforeSHA256": "95950dd7a9172d7ad557f5c50502843e3d50eaa0ccaa3023d75edb2d9e421653",
+        "width": 2120,
+        "height": 2968,
+        "changedPixels": 2910281,
+        "nativeAgreement": 1.0,
+        "changedOutsideArtwork": 0,
+        "bounds": [
+          29,
+          292,
+          2093,
+          1703
+        ]
+      }
+    },
+    "sourcePage": "https://www.dbzcollection.fr/carte/24455-n-129",
+    "artworkReference": "Two muscular figures facing forward side by side, smaller at left, taller at right, bright white-and-black high-contrast silhouettes with facial and armor/clothing lines, each surrounded by a jagged blue-white aura on black. Retain printed poses and different heights.",
+    "rules": "Endurance 1. At the end of your Rejuvenation Step, if your hand is empty, you may immediately play a Drill from your discard pile."
+  }
+]
