@@ -197,7 +197,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 @media(max-width:600px){.shared-playmat .player-badge .character-stage{height:10px;bottom:-2px}.character-stage strong{font-size:14px;bottom:3px}.character-stage i{padding:2px 3px}}
 
 /* The paper face, ink border and bottom lip are shared by Arena commands.
-   State changes use gold. Navigation and alternate actions use silver. */
+   State changes use the current red. Navigation and alternate actions use silver. */
 @media screen {
  html[data-site-design=v2] body.arena-table-page {
   --command-paper:#efefef;
@@ -211,7 +211,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
   [data-confirm-turn],#inspect .primary,#power-response [type="submit"],#use-endurance,#take-hit,
   .results-proceed,.matchup-skip
  ) {
-  --command-paper:#fdb21b;--command-dots:#d28313;
+  --command-paper:#ca1033;--command-dots:#890a23;--command-ink:#fff;
  }
  html:root[data-site-design=v2] body.arena-table-page :is(
   #lobby button,#arena-resume button,.arena-fullscreen-toggle,#table #turn-bar .arena-command,
@@ -243,4 +243,60 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  .arena-table-page #lobby #practice {margin-top:8px}
  #defense-picker .defense-option :is(small,.defense-option-area) {color:#48494d}
  #arena-matchup .matchup-skip {position:absolute}
+}
+
+/* Arena lobby and battle log use the same current-theme surfaces and brush icons. */
+@media screen {
+ .arena-table-page .lobby-deck-picker{margin:12px 0 18px;padding:10px 0;border-block:1px solid #ffffff16}
+ .arena-table-page .lobby-deck-picker label{margin:0 0 6px}
+ .arena-table-page .lobby-deck-picker select{width:100%;min-width:0;min-height:42px;margin:5px 0 0}
+ .arena-table-page .lobby-deck-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+ .arena-table-page .lobby-deck-actions #lobby-import{min-height:36px;padding:7px 12px;margin:0;font-size:12px}
+ .arena-table-page .lobby-deck-actions a{font-size:12px;color:#eee;text-decoration:underline;text-underline-offset:3px}
+ .arena-table-page .lobby-deck-picker #lobby-deck-status{font-size:12px;line-height:1.4;margin:8px 0 0}
+ html[data-site-variant=v3] .arena-table-page #battle-log-toggle{
+   --log-toggle-surface:var(--site-header-texture,#131417);--log-toggle-radius:0;
+   min-height:44px;font-weight:750
+ }
+ html[data-site-variant=v3] .arena-table-page .battle-log-menu{
+   display:grid;place-items:center;box-sizing:border-box;background:var(--site-header-texture,#09090b);
+   border:1px solid #737479;border-radius:0;box-shadow:none;color:#e5e6e8
+ }
+ .arena-table-page .battle-log-menu::before{
+   content:"";width:28px;height:28px;background:currentColor;
+   --log-menu-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M3%207.6%208%207.1%207.4%206.7%2016.3%207.1%2015.8%206.5%2026.2%207.4%2024.3%208.1%2029%208.7%2026.7%209.4%2028.6%2010.4%2021.8%2010.8%2022.4%2011.3%2014.3%2010.8%2011.1%2011.4%2011.4%2010.8%203.7%2011.1%205.4%2010.3%202%209.8%204.3%209.1%202.6%208.7Z%20M8.2%208.5%2012.2%208.2%2010.5%208.8%208%209Z%20M4.2%2020.7%2010.2%2020.1%209.5%2019.6%2018%2020.2%2023.8%2019.7%2023.2%2020.4%2029.2%2020.7%2027.2%2021.5%2029.8%2022.1%2026.5%2022.7%2027.2%2023.3%2020.8%2023.4%2021.4%2024%2013.8%2023.6%2014.2%2024.1%205%2023.7%206.4%2023%202.2%2022.5%204.2%2021.8%202.7%2021.5Z%20M20.4%2021.4%2025.3%2021.2%2023.8%2021.7%2020.2%2021.9Z%22%2F%3E%3C%2Fsvg%3E");
+   mask:var(--log-menu-shape) center/contain no-repeat;
+   -webkit-mask:var(--log-menu-shape) center/contain no-repeat;
+ }
+ .arena-table-page #battle-log-toggle[aria-expanded=true] .battle-log-menu::before{--log-menu-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20transform%3D%22rotate(45%2016%2016)%22%20d%3D%22M3%2014.7%208%2014.1%207.4%2013.7%2016.3%2014.1%2015.8%2013.5%2026.2%2014.4%2024.3%2015.1%2029%2015.7%2026.7%2016.4%2028.6%2017.4%2021.8%2017.8%2022.4%2018.3%2014.3%2017.8%2011.1%2018.4%2011.4%2017.8%203.7%2018.1%205.4%2017.3%202%2016.8%204.3%2016.1%202.6%2015.7Z%20M6.8%2015.6%2010.2%2015.2%209%2015.9%206.6%2016.2Z%20M22.5%2016.5%2026%2016%2024.7%2016.8%2022.4%2017Z%22%2F%3E%3Cpath%20fill-rule%3D%22evenodd%22%20transform%3D%22rotate(-45%2016%2016)%22%20d%3D%22M3%2014.7%208%2014.1%207.4%2013.7%2016.3%2014.1%2015.8%2013.5%2026.2%2014.4%2024.3%2015.1%2029%2015.7%2026.7%2016.4%2028.6%2017.4%2021.8%2017.8%2022.4%2018.3%2014.3%2017.8%2011.1%2018.4%2011.4%2017.8%203.7%2018.1%205.4%2017.3%202%2016.8%204.3%2016.1%202.6%2015.7Z%20M6.8%2015.6%2010.2%2015.2%209%2015.9%206.6%2016.2Z%20M22.5%2016.5%2026%2016%2024.7%2016.8%2022.4%2017Z%22%2F%3E%3C%2Fsvg%3E")}
+ html[data-site-variant=v3] .arena-table-page #battle-log-content{
+   background:var(--striped-panel,#16171a);border:1px solid #55565b;border-radius:0;
+   padding:8px;gap:6px;box-shadow:0 8px 24px #0008;
+ }
+ .arena-table-page .battle-log-panel-title{
+   padding:5px 7px 7px;border-bottom:2px solid var(--news-red,#ca1033);
+   color:white;font-size:13px;font-weight:800;line-height:1.2;
+ }
+ html[data-site-variant=v3] .arena-table-page #log .battle-entry{
+   border-radius:0;background:#121316b8;border-left:2px solid var(--news-red,#ca1033);
+   border-bottom:1px solid #ffffff16;margin:0;padding:7px 6px;gap:7px;
+ }
+ html[data-site-variant=v3] .arena-table-page #log .battle-opponent{background:#282a2eb8;border-left-color:#969ba4}
+ html[data-site-variant=v3] .arena-table-page #log .battle-system{background:#222327b8;border-left-color:#62656b}
+ html[data-site-variant=v3] .arena-table-page #log .battle-entry-icon{width:22px;min-height:22px;font-size:16px;color:#ec6480}
+ html[data-site-variant=v3] .arena-table-page #log .battle-opponent .battle-entry-icon{color:#c7cbd2}
+ html[data-site-variant=v3] .arena-table-page #log .battle-system .battle-entry-icon{color:#b8bac2}
+ html[data-site-variant=v3] .arena-table-page #log .battle-entry-heading{gap:3px 6px;margin-bottom:2px}
+ html[data-site-variant=v3] .arena-table-page #log .battle-entry-heading>strong{font-size:12px}
+ html[data-site-variant=v3] .arena-table-page #log .battle-entry p{line-height:1.35}
+ html[data-site-variant=v3] .arena-table-page #battle-log #chat-form{gap:6px}
+ html[data-site-variant=v3] .arena-table-page #battle-log #chat{background:#121316;border:1px solid #56585d;border-radius:3px;color:#fff}
+ html[data-site-variant=v3] .arena-table-page #battle-log #chat-form button{
+   color:#fff;background:var(--news-red,#ca1033);border:1px solid #eb4864;border-radius:3px;min-height:40px;min-width:40px;box-shadow:none;
+ }
+ @media(max-width:1000px){
+   html[data-site-variant=v3] .arena-table-page #battle-log-toggle{--log-toggle-surface:transparent;--log-toggle-padding:0}
+   html[data-site-variant=v3] .arena-table-page #battle-log{--log-disc-size:48px}
+   html[data-site-variant=v3] .arena-table-page #battle-log #log{max-height:min(38dvh,300px)}
+ }
 }
