@@ -5,12 +5,12 @@ import {cardRules,compileCard} from './card-rules.js';
 import {cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand} from './card-effects.js?v=20261209-availability';
 import {personalityPur, activateTablePower, powerPlan, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261209-availability';
 import { attackPower, cardPlayPlan, combatCardName, combatCardsIn, defensePower } from './card-play.js?v=20261206-card-effects';
-import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261206-card-effects';
+import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261210-rules';
 import {gtBackers} from './cards/gt-backers.js';
 import { assertDeckEligible, assertPersonalityCharacters } from './decks/eligibility.js';
 import { powerChart } from './personality-power.js';
 import { catalog } from './cards/catalog.js';
-import {personalityMetadata, currentPersonalityStack} from './cards/personality-identity.js';
+import {personalityMetadata, personalityCharacter, currentPersonalityStack} from './cards/personality-identity.js';
 const catalogById = new Map(catalog.map(c => [c.id, c]));
 export const ZONES = ['deck', 'hand', 'combat', 'noncombat', 'drills', 'allies', 'dragonballs', 'location', 'discard', 'removed', 'senseiDeck'];
 export const PHASES = ['Draw', 'Planning', 'Power Up', 'Declare', 'Combat', 'Discard', 'Rejuvenation'];
@@ -63,20 +63,35 @@ export function parseDeck(input, {backers = gtBackers} = {}) {
   return { alignment:deckAlignment({personalities},input.alignment), personalities, cards, mastery, sensei, senseiDeck, tokui, warnings, backer:backing?{id:backing.id,name:backing.name,image:backing.image}:null };
 }
 function powerUpStep(g, seat, say) {
- const p=g.players[seat];
-        const mp = p.personalities[p.level - 1];
-        let pur = mp.pur;
-        if (pur === 'X') {
-          const opponent = g.players[1 - seat];
-          const opposingMP = opponent.personalities[opponent.level - 1];
-          pur = opposingMP.backerId ? opposingMP.pur : catalogById.get(opposingMP.id)?.pur ?? opposingMP.pur;
-        }
-        p.power = null;
-        const printedGain = pur === 'X' ? 0 : pur;
-        p.stages = Math.min(mp.maxStages, p.stages + (personalityPur(g,seat,mp)??printedGain) + (p.tokui ? 1 : 0));
-        for (const ally of p.zones.allies) ally.stages = Math.min(ally.maxStages, ally.stages + (personalityPur(g,seat,ally)??0));
-        const note = pur === 'X' ? 'Both MPs have printed PUR X. Adjust the MP stages manually.' : 'Adjust card exceptions manually.';
-        say(`powered up: ${mpStatus(g,seat)}. Allies increased by their PUR. ${note}`);
+  const p = g.players[seat], mp = p.personalities[p.level - 1];
+  // Persist the mandatory step so either phase path, reconnect or replay cannot
+  // apply the same turn's power-up twice. Explicit manual corrections remain.
+  if (g.phase === 'Power Up') {
+    check(g.turn === seat, 'Only the active player powers up during the Power-Up Step.');
+    if (g.powerUpTurn === g.turnNumber) return;
+    g.powerUpTurn = g.turnNumber;
+  }
+  p.power = null;
+  const pur = personalityPur(g, seat, mp);
+  p.stages = Math.min(mp.maxStages, Math.max(0, p.stages + (pur ?? 0) + (p.tokui ? 1 : 0)));
+  const printed = catalogById.get(mp.id);
+  const gohanBonus = printed?.set === 'World Games Saga' && Number(printed.number) === 167 &&
+    !mp.faceDown && mp.blankTurn !== g.turnNumber &&
+    p.zones.allies.some(c => !c.faceDown && personalityCharacter(c) === 'videl') ? 1 : 0;
+  const gains = [];
+  for (const ally of p.zones.allies) {
+    const before = ally.stages, rating = personalityPur(g, seat, ally);
+    if (rating == null) {
+      gains.push(combatCardName(ally) + ': unresolved PUR; adjust manually');
+      continue;
+    }
+    ally.stages = Math.min(ally.maxStages, Math.max(0, before + rating + gohanBonus));
+    gains.push(combatCardName(ally) + ': +' + (ally.stages - before) + ' stages (' + ally.stages + '/' + ally.maxStages + ')');
+  }
+  say('powered up: ' + mpStatus(g, seat) + '.' +
+    (gains.length ? ' Allies: ' + gains.join('; ') + '.' : '') +
+    (gohanBonus ? ' Gohan, the Protector: +1 extra stage per Ally.' : '') +
+    (pur == null ? ' Main Personality PUR is unresolved; adjust manually.' : ''));
 }
 function normalRejuvenation(g) {
   if (g.rejuvenated || g.combatDeclared) return;
@@ -195,7 +210,7 @@ function continueDamage(g, seat, attack, say) {
     p.zones.deck.shift();p.zones[destination].push(card);r.remaining--;r.dealt++;
     if(r.banish)recordBanishedDamage(g,attack,1);
     if (endurance && r.remaining > 0) {
-      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance,zone:destination};
+      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance,zone:destination,retain:destination!=='removed'&&retainsEnduranceCard(g,seat,attack)};
       attack.version=g.version+1;
       return;
     }
@@ -212,7 +227,7 @@ function answerAttack(g, seat, action, say) {
     const e=attack.endurance, source=g.players[seat].zones[e.zone || 'discard'], index=source.findIndex(c=>c.uid===e.uid);
     check(index>=0,'The revealed Endurance card is no longer in your discard pile.');
     if (action.choice==='endurance') {
-      if (e.zone !== 'removed') {
+      if (e.zone !== 'removed' && !e.retain) {
         const [card]=source.splice(index,1);g.players[seat].zones.removed.push(card);
       }
       const saved=Math.min(e.value,attack.resolution.remaining);
@@ -398,7 +413,7 @@ function applyAction(g, seat, a) {
         if(g.phase!==previous)phasePowerTriggers(g,previous);
         break;
       }
-      case 'phase': { check(g.turn === seat, 'Only the active player advances steps.'); if(g.phase==='Rejuvenation'){endTurnPowers(g);cardEndTurnPowers(g);drainPowers(g);if(g.pendingPower){g.resumePhase={seat};break;}}const previousPhase=g.phase;delete g.effectSource; if (g.phase === 'Declare') { check(typeof a.combat === 'boolean', 'Choose declare or skip Combat.'); g.combatDeclared = a.combat; g.phase = a.combat ? 'Combat' : 'Discard'; } else if (g.phase === 'Rejuvenation') { g.turn = 1-g.turn; g.turnNumber++; g.phase = 'Draw'; g.combatDeclared = false; g.rejuvenated = false; } else g.phase = PHASES[PHASES.indexOf(g.phase === 'Non-Combat' ? 'Planning' : g.phase)+1]; log(g, `Turn ${g.turnNumber} · ${g.players[g.turn].name} · ${g.phase} Step.`); phasePowerTriggers(g,previousPhase); break; }
+      case 'phase': { check(g.turn === seat, 'Only the active player advances steps.'); if(g.phase==='Rejuvenation'){endTurnPowers(g);cardEndTurnPowers(g);drainPowers(g);if(g.pendingPower){g.resumePhase={seat};break;}}const previousPhase=g.phase;delete g.effectSource; if (g.phase === 'Power Up') { powerUpStep(g,seat,say); g.phase='Declare'; } else if (g.phase === 'Declare') { check(typeof a.combat === 'boolean', 'Choose declare or skip Combat.'); g.combatDeclared = a.combat; g.phase = a.combat ? 'Combat' : 'Discard'; } else if (g.phase === 'Rejuvenation') { g.turn = 1-g.turn; g.turnNumber++; g.phase = 'Draw'; g.combatDeclared = false; g.rejuvenated = false; } else g.phase = PHASES[PHASES.indexOf(g.phase === 'Non-Combat' ? 'Planning' : g.phase)+1]; log(g, `Turn ${g.turnNumber} · ${g.players[g.turn].name} · ${g.phase} Step.`); phasePowerTriggers(g,previousPhase); break; }
       case 'concede': for(const key of ['pendingAttack','pendingPower','cardResponse','powerDefense','resumePhase','autoTurn'])delete g[key];g.powerQueue=[]; g.status = 'finished'; g.winner = 1-seat; say('conceded the game.'); break;
       default: throw new Error('Unknown action.');
     }

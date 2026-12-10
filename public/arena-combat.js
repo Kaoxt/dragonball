@@ -1,6 +1,6 @@
 import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-card-effects';
 
-import { damageLabel } from './attack-damage.js?v=20261206-card-effects';
+import { damageLabel } from './attack-damage.js?v=20261210-rules';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
@@ -70,14 +70,14 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       ? `${attack.endurance?.name} · Endurance ${attack.endurance?.value} · ${attack.resolution.remaining} life cards remaining`
       : attack.label + (estimate && !estimate.reason ? ' · ' + damageLabel(estimate) : attack.damage ? ' · ' + attack.damage : '');
     $('combat-response-detail').textContent = description;
-    $('combat-response-note').textContent = attack.resolution ? (attack.endurance?.zone === 'removed' ? 'This card is already banished. Choose whether to use its Endurance.' : 'Banish this revealed card to prevent damage, or keep it in your discard pile.')
+    $('combat-response-note').textContent = attack.resolution ? (attack.endurance?.zone === 'removed' ? 'This card is already banished. Choose whether to use its Endurance.' : attack.endurance?.retain ? 'Use this card’s Endurance without banishing it, or continue damage.' : 'Banish this revealed card to prevent damage, or keep it in your discard pile.')
       : estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : 'Choose a block or take the hit. Damage resolves automatically.');
     $('choose-defense').hidden = !!attack.resolution;
     $('take-hit').hidden = !!attack.resolution;
     $('take-hit').textContent = estimate?.reason ? 'Resolve on the Table' : 'Take the Hit';
     $('use-endurance').hidden = !attack.resolution;
     $('skip-endurance').hidden = !attack.resolution;
-    $('skip-endurance').textContent = attack.endurance?.zone === 'removed' ? 'Continue Damage' : 'Keep in Discard';
+    $('skip-endurance').textContent = attack.endurance?.zone === 'removed' || attack.endurance?.retain ? 'Continue Damage' : 'Keep in Discard';
     $('use-endurance').textContent = `Use Endurance ${attack.endurance?.value || ''}`;
     if (newChoice) {
       $('combat-response-status').textContent = heading;

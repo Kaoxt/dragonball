@@ -216,3 +216,22 @@ test('practice drawing three before Continue does not draw another opening hand'
  const g=playing();act(g,0,{type:'draw',count:3});act(g,0,{type:'turnAction',expectedVersion:g.version});
  assert.equal(g.players[0].zones.hand.length,3);assert.equal(g.phase,'Planning');
 });
+
+test('all Allies power up once at their own PUR on either step path; Undo restores stages',()=>{
+ for(const type of ['turnAction','phase']){
+  const g=playing(),p=g.players[0],opponent=g.players[1];
+  g.phase='Power Up';p.tokui='Red';p.stages=1;
+  p.zones.allies=[{uid:'ally-a',id:'ally-a',name:'A',pur:2,stages:1,maxStages:10},{uid:'ally-b',id:'ally-b',name:'B',pur:4,stages:9,maxStages:10}];
+  opponent.zones.allies=[{uid:'ally-c',id:'ally-c',name:'C',pur:3,stages:1,maxStages:10}];
+  const step=()=>act(g,0,{type,expectedVersion:g.version});
+  act(g,0,{type:'powerUp'});assert.deepEqual(p.zones.allies.map(c=>c.stages),[3,10]);assert.equal(p.stages,4);
+  step();assert.equal(g.phase,'Declare');assert.deepEqual(p.zones.allies.map(c=>c.stages),[3,10]);assert.equal(opponent.zones.allies[0].stages,1);
+  assert.deepEqual(view(g,1).players[0].zones.allies.map(c=>c.stages),[3,10]);
+  act(g,0,{type:'undo'});assert.equal(g.phase,'Power Up');
+  step();assert.deepEqual(g.players[0].zones.allies.map(c=>c.stages),[3,10]);
+ }
+ const g=playing();g.phase='Power Up';g.players[0].zones.allies=[{uid:'ally',id:'ally',name:'Ally',pur:2,stages:1,maxStages:10}];
+ assert.throws(()=>act(g,1,{type:'powerUp'}),/active player/);
+ act(g,0,{type:'phase'});assert.equal(g.players[0].zones.allies[0].stages,3);
+ act(g,0,{type:'undo'});assert.equal(g.players[0].zones.allies[0].stages,1);
+});

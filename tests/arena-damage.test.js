@@ -5,7 +5,7 @@ import {catalog} from '../public/cards/catalog.js';
 import {newGame,addPlayer,act,view} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {attackPower,defensePower} from '../public/card-play.js';
-import {attackTable,attackDamage} from '../public/attack-damage.js';
+import {attackTable,attackDamage,enduranceValue} from '../public/attack-damage.js';
 const lookup=id=>{const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
 const copy=id=>({...lookup(id),uid:crypto.randomUUID(),faceDown:false});
 function table(vegeta=false) {
@@ -239,3 +239,22 @@ test('prevention requiring an untracked choice remains explicit and is ignored b
  defend(g,'cell-001-blue-sliding-dodge');assert.equal(g.lastDamage.life,0);
 });
 
+
+test('Endurance recognizes GT values, Z keyword clauses and variable X, not grants to other cards',()=>{
+ const p=table().players[1];p.tokui='Red';p.anger=3;
+ assert.equal(enduranceValue({id:'custom-e',endurance:2},p),2);
+ assert.equal(enduranceValue({id:'custom-e',rules:'Limit 1 per deck. Endurance: 2. Physical attack.'},p),2);
+ assert.equal(enduranceValue({id:'custom-e',rules:'Endurance X. X is your anger.'},p),3);
+ assert.equal(enduranceValue({id:'custom-e',rules:'Your cards gain Endurance 1.'},p),0);
+ p.tokui='';assert.equal(enduranceValue({id:'custom-e',endurance:2},p),0);
+ p.tokui='Red';p.mastery=null;assert.equal(enduranceValue({id:'custom-e',endurance:2},p),0);
+});
+test('Super Android 17 uses Endurance against energy damage without banishing the card',()=>{
+ const g=table(),p=g.players[1],super17=catalog.find(c=>c.set==='Super 17 Saga'&&Number(c.number)===95);
+ assert.ok(super17);p.personalities[0]={...p.personalities[0],...super17,uid:'s17',maxStages:10};p.tokui='Red';
+ p.zones.deck.unshift(copy('cell-games-034-black-double-attack-drill'));
+ attack(g,'frieza-005-red-energy-disk');act(g,1,reply(g,'take'));
+ assert.equal(g.pendingAttack.endurance.retain,true);
+ act(g,1,reply(g,'endurance'));assert.equal(g.lastDamage.prevented,2);
+ assert.equal(p.zones.removed.length,0);assert.equal(p.zones.discard.length,4);
+});
