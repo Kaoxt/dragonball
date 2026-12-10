@@ -1,0 +1,74 @@
+name: Verify production URLs
+on:
+  workflow_call:
+    inputs:
+      package:
+        description: Exact commit on the compact production branch
+        required: true
+        type: string
+permissions:
+  contents: read
+  statuses: write
+jobs:
+  verify:
+    name: Verify dragonballocg.com
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          filter: blob:none
+          sparse-checkout: tools/deployment
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          path: production
+          ref: ${{ inputs.package }}
+          fetch-depth: 16
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /public/release-version.json
+            /public/cards/
+            /src/card-pages.js
+            /deployment/card-assets.json
+            /package.json
+            /package-lock.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the release marker, changed files and public pages
+        id: checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=''
+          while read -r candidate; do
+            if ! git -C production cat-file -e "$candidate:public/release-version.json" 2>/dev/null; then
+              base="$candidate"
+              break
+            fi
+            if gh api "repos/$GITHUB_REPOSITORY/commits/$candidate/status" --jq '.statuses[] | select(.context=="Verified on dragonballocg.com" and .state=="success") | .id' | grep -q .; then
+              base="$candidate"
+              break
+            fi
+          done < <(git -C production rev-list --first-parent HEAD^)
+          node source/tools/deployment/verify-live.mjs production "$base"
+      - name: Exercise the live News carousel and archive
+        if: steps.checks.outputs.news == 'true'
+        working-directory: production
+        run: |
+          npm ci --ignore-scripts --include=dev
+          node ../source/tools/deployment/verify-live.mjs . --news-browser
+      - name: Record the live verification on the exact package
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PACKAGE: ${{ inputs.package }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$PACKAGE" -f state=success \
+            -f context='Verified on dragonballocg.com' -f description='Public pages and release files verified' \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
