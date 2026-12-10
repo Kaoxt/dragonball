@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-034-fusion",
+  "number": "34",
+  "svg_sha256": "37c38865ffdd5bc8f78337e3fbf533258847f1f1f03867a8317fa0f73e1d0805",
+  "art_sha256": "ff3b84a98a8237434209d0a374cf781c78e79cc9d0a057e3a978d0750dc50771",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.72,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: If Goku and Vegeta are in play under your",
+      "baseline": 1049.3,
+      "width": 807.6650399999999,
+      "icon_inline": false
+    },
+    {
+      "text": "control and one is your MP, you may banish both to Fuse into Gogeta.",
+      "baseline": 1108.3,
+      "width": 876.1435199999997,
+      "icon_inline": false
+    },
+    {
+      "text": "Play him at full from your Sensei Deck as your MP and attach this",
+      "baseline": 1167.3,
+      "width": 829.67976,
+      "icon_inline": false
+    },
+    {
+      "text": "card to him. When this card leaves play, return Gogeta to your",
+      "baseline": 1226.3,
+      "width": 792.2476800000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Sensei Deck and return Goku and Vegeta to play at 5 stages above 0.",
+      "baseline": 1285.3,
+      "width": 876.0376799999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d756a343633a7bb5553283362e84a75658dfe277654e71e2badb2cbadf3415d1",
+      "sha256": "38e6404b35b58613e67093a22c3531420baa225e728f671edcfc7c1eaf16e233",
+      "bytes": 1369946,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9e6877445096c91d874d0ec25e47aa205bbda563adf2cec93aef73321c215194",
+      "sha256": "1dd0e20024bb47d741edec453a4b437e543b1ab1e83c94635e5137b3b6494429",
+      "bytes": 4653740,
+      "native_png_pixel_match": true
+    }
+  }
+}

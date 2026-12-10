@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-007-black-debris-tactics",
+  "number": "7",
+  "svg_sha256": "57cd1b714956812de60d12c8e9556051305c0ea94b8cc0f483d00ce1e5d15376",
+  "art_sha256": "394fda3471c50d759e30e8c77901aeb0160f47bb580230cf1a6512974901ccfe",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 612.8639473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. For the rest of Combat, when a",
+      "baseline": 1108.3,
+      "width": 840.105,
+      "icon_inline": false
+    },
+    {
+      "text": "Masked attack of yours makes your opponent",
+      "baseline": 1167.3,
+      "width": 810.264,
+      "icon_inline": false
+    },
+    {
+      "text": "discard cards from their hand or banish cards",
+      "baseline": 1226.3,
+      "width": 816.8299999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "from their discard pile, double that amount.",
+      "baseline": 1285.3,
+      "width": 772.9259999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      654.778,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      705.469,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      654.778,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5def55771ce8b3eb4354287e5c49d04933cae5a08e047677a0c966c83e9f1272",
+      "sha256": "066d20b738d39937e4fbc2f065068e7ab3ebfaea2e0280a969a411acffb8a5a0",
+      "bytes": 1348390,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6dffc11cfbbd310c5df4c9660625918602261b990b60e11e568e19f90ffc7aa7",
+      "sha256": "0545df7e90148443d2df316ce10bf6152c3b6bd20cc7fd79dc760fbc6eac2324",
+      "bytes": 4304326,
+      "native_png_pixel_match": true
+    }
+  }
+}

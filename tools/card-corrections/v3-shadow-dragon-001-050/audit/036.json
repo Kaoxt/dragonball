@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-036-gokus-return",
+  "number": "36",
+  "svg_sha256": "5a4b84f1ff839db91a4ab4427a00c8991673f10f5d5873b9d5733560ea624c02",
+  "art_sha256": "3d0b1fddc527be803f8467c08c1a760bb1f551f71f752411084b4eb864ca9b10",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Put the",
+      "baseline": 1049.3,
+      "width": 507.59100000000007,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom 4 cards of your discard pile",
+      "baseline": 1108.3,
+      "width": 624.4560000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "on the bottom of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 569.4780000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b6696fe90e582d9d0f3eca3f5d9d384b9da7f6cf4ab7468f298517152873d12b",
+      "sha256": "ebee1a50b26b656a73d2d1645a8ca5767f4a5e30c56ab70b6123b964cf2f6bfd",
+      "bytes": 1351780,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "09b975401092261e2c75044b2a768062c0433f37aab7a1a2f52eb26ddf00c3ca",
+      "sha256": "482f6964b9738152d42e9350c6efc93eadfe016a2165dfc92bf8e106cbf9cd20",
+      "bytes": 4631446,
+      "native_png_pixel_match": true
+    }
+  }
+}

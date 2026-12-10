@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-027-blue-tail-throw",
+  "number": "27",
+  "svg_sha256": "2a2dcb3c0e6aaef7e0ae4b68bad1523c590d0e44cef34f98fa7db72a80c1da5c",
+  "art_sha256": "5da8569a7cc9ccc828156a108584dd4027c2f0d4b41b466b9c933dd249e8c90b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Augment an Escape card.",
+      "baseline": 1108.3,
+      "width": 867.251,
+      "icon_inline": false
+    },
+    {
+      "text": "Put the bottom 2 cards of your discard",
+      "baseline": 1167.3,
+      "width": 684.187,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 643.566,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8472787c4aeda8803819363ea376935ba7f01298f5ccf653fe7a0e96425cc124",
+      "sha256": "c1663ad6e5be96b7688504fa1c60e87733d86513f0769f703008dc6f95654272",
+      "bytes": 1394838,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0eb07d7ecf7dd5ffc972954fee95e462ec03450b583bfd40fd9ea4655ae0ec0e",
+      "sha256": "d7899ad606c29321e8ab74ad2110d85bbab7b78947cefa232b505c6900999eda",
+      "bytes": 4506222,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261209-availability';
 import {cardRules,compileCard} from './card-rules.js';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {cardDamageModifiers,ballEffect} from './card-effects.js?v=20261209-availability';
+import {cardDamageModifiers,ballEffect,ballEffectCount} from './card-effects.js?v=20261209-availability';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -23,8 +23,15 @@ export function attackTable(attacker, defender) {
   const band = n => [0, 1, 350000, 1300000, 2400000, 3550000, 4750000, 6000000, 7300000].filter(min => n >= min).length - 1;
   return Math.min(8, Math.max(0, band(attacker) - band(defender) + 1));
 }
-function rating(p, card) {
-  if (card === mp(p)) return personalityPower(p) ?? current(card)?.powerStages?.slice().reverse()[p.stages];
+export function mainPowerRating(g, seat) {
+  const p = g.players[seat];
+  const base = personalityPower(p) ?? current(mp(p))?.powerStages?.slice().reverse()[p.stages] ?? null;
+  if (typeof base !== 'number') return base;
+  return Math.max(0, base - 2000000 * ballEffectCount(g, 1-seat, 'opponentPowerMinus2000000'));
+}
+function rating(g, seat, card) {
+  const p = g.players[seat];
+  if (card === mp(p)) return mainPowerRating(g,seat);
   return powerChart(card)?.[card.stages] ?? current(card)?.powerStages?.slice().reverse()[card.stages] ?? null;
 }
 function attacker(g, attack) {
@@ -151,7 +158,7 @@ function resolveDamageText(g,attack,printed) {
 }
 function baseDamage(g, attack, card) {
   const p = g.players[attack.owner], q = g.players[1-attack.owner];
-  let at = attackTable(rating(p,attacker(g,attack)),rating(q,controlledPersonality(g,1-attack.owner)));
+  let at = attackTable(rating(g,attack.owner,attacker(g,attack)),rating(g,1-attack.owner,controlledPersonality(g,1-attack.owner)));
   if (at != null && attack.type === 'physical') {
     if (attacker(g,attack)?.id === 'majin-buu-193-majin-vegeta') at += 2;
     if (mp(q)?.id === 'majin-buu-193-majin-vegeta') at = clamp(at - 2);

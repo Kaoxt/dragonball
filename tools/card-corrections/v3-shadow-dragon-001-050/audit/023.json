@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-023-blue-nifty-slide",
+  "number": "23",
+  "svg_sha256": "04234312b8f0a9b8f64d0b4822c7132e22abac44c17d5937700733b2c132c9fb",
+  "art_sha256": "87f494496817f3a803f666ce0dbb3ac3371ad71c1ec60dbd866969809ecbe340",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. POWER: Prevent",
+      "baseline": 1049.3,
+      "width": 708.7360000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "10 life cards of damage from an",
+      "baseline": 1108.3,
+      "width": 559.6290000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attack. You may banish up",
+      "baseline": 1167.3,
+      "width": 602.945,
+      "icon_inline": false
+    },
+    {
+      "text": "to 2 of your opponent's Drills in play.",
+      "baseline": 1226.3,
+      "width": 646.5060000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a073fe837f2275b9aa1b3b410b2555f4541d2d9396beba8ba20e113847488e32",
+      "sha256": "d964643149eb9ab095ff0755d5c8f42d309ff4a830af838fe33a32cab1e0bb1a",
+      "bytes": 1376902,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ec2153e91e8b40983aa18458cd70da0980d4a776fcbd5f7718b48c05a2135a0d",
+      "sha256": "3d29ac7ac24fdda6ecf619239feb586d66473c17e9b5441ffe512a0b4db964e9",
+      "bytes": 4597366,
+      "native_png_pixel_match": true
+    }
+  }
+}

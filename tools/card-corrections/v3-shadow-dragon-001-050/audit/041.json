@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-041-nouva-shenrons-targeting",
+  "number": "41",
+  "svg_sha256": "a1ab70ac597190a05523fc640365a40537beb733e837c907c52c99c51435e8e0",
+  "art_sha256": "660178b4a7d2f052c48acfcb4156b27ff1a55bf13e7cf345d2ae1a39d82c6e07",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: Use when you",
+      "baseline": 1049.3,
+      "width": 632.884,
+      "icon_inline": false
+    },
+    {
+      "text": "perform an energy attack. That attack",
+      "baseline": 1108.3,
+      "width": 682.8640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "is Focused and deals +6 life cards.",
+      "baseline": 1167.3,
+      "width": 611.4220000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c6c34c55fb65aa512402102aaf2934c6ca401c4c5c445d12ea570ec8b2a63e76",
+      "sha256": "d6a464ca57059d78384d7ce6c4632c5bfff09816c09cab4df91a37347ee54e28",
+      "bytes": 1501382,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "12606440170c2e804bafe7640b3827822467d918e792f7ba99647d7521d02c60",
+      "sha256": "2c2b5b898bc94caf58047722ba9673f9adcfe3a5b7a3c692df1074a2fa5073e1",
+      "bytes": 5042668,
+      "native_png_pixel_match": true
+    }
+  }
+}

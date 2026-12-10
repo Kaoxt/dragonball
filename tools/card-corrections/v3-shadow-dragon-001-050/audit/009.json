@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-009-black-distress",
+  "number": "9",
+  "svg_sha256": "18ae28fb1f0df8b5cae752fafd8631980ec5439eb019c82daa91c85d34878ed7",
+  "art_sha256": "e7e947da504106090fa28c80286f889d27784c2e2fb3ae91d1903ab1d0e50938",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Shuffle 5 Masked attacks",
+      "baseline": 1049.3,
+      "width": 835.8910000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile into your Life Deck.",
+      "baseline": 1108.3,
+      "width": 746.9559999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "af90230a9da0b1480ca980e0a98d9ff7627714ac8fe9bbd23429794bee9681cd",
+      "sha256": "1a9000670dbcb7226db3f7d8fc9cc265eea1499c9220cf2bed726f00dbd253dc",
+      "bytes": 1229722,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a3fb93bb8d0198146f8086744da68fc776328f654be2cbf98b020638f05859ba",
+      "sha256": "01171f07914c8cdedbd66d73c8681dfb20215f28ee4f595d6a7c8fb4301107c8",
+      "bytes": 3993860,
+      "native_png_pixel_match": true
+    }
+  }
+}

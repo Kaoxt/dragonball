@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-046-omega-shenrons-gut-crush",
+  "number": "46",
+  "svg_sha256": "e464c7acec183709d68e3f5215bf3df52c6b34ce85afbe02af2af8093d563aa3",
+  "art_sha256": "8e6a3410e715685ac640fa36ef5f7ed5a292e6f2fbb5f58530d51eaf2844c9c3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Discard 1 of your",
+      "baseline": 1108.3,
+      "width": 711.333,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Allies in play. HIT: If Omega Shenron",
+      "baseline": 1167.3,
+      "width": 842.996,
+      "icon_inline": false
+    },
+    {
+      "text": "used this attack, you may banish up to 2 Allies.",
+      "baseline": 1226.3,
+      "width": 833.2449999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "303512b260bf4dc7f92dc20393fce4bdca3163e6a3b3455a3b07abf06e038a5c",
+      "sha256": "b02091573bf056bef4643bed8331be9b082f627d1493b2d1dd4cebeb6fa0d1d5",
+      "bytes": 1470188,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2eb3b98c3e63e4b8ade2b7b19c25d3e7842b4b1a558ce6c9fc016ccfb545136d",
+      "sha256": "2cb37038d148ddef5c1e9619801b49d6db93dc882b8fd393ca10c06c48e7ff82",
+      "bytes": 4850052,
+      "native_png_pixel_match": true
+    }
+  }
+}

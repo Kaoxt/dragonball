@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-031-cracked-dragon-ball-2",
+  "number": "31",
+  "svg_sha256": "06222843d0fca9a5e832aa19037edb09fb8ca6141f5a5dab97fbd642ee69f487",
+  "art_sha256": "928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Set your opponent's MP to 2 stages above 0.",
+      "baseline": 1049.3,
+      "width": 778.7570000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "While you control this Dragon Ball,",
+      "baseline": 1108.3,
+      "width": 607.1590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's MP gets -2,000,000",
+      "baseline": 1167.3,
+      "width": 633.1290000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "power rating, to a minimum of 0.",
+      "baseline": 1226.3,
+      "width": 577.9060000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2ed18e9680b12aa9c67c32ba9a6194a53f63d882eadc6fe6e53ea02cae208231",
+      "sha256": "19038864ce64c630fb29179cfa157dd91f27a205ff08b4966e17502668a2259e",
+      "bytes": 1798944,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4f6b29c170461670fe52253ca1558badc39b3081b82b5cc769d94d1606b60345",
+      "sha256": "ae8346d48f09e41f1374b1af631c859eeae341185bfc81b06ed013d3b717a6ba",
+      "bytes": 5140956,
+      "native_png_pixel_match": true
+    }
+  }
+}

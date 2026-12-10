@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-019-blue-bolt-barrage",
+  "number": "19",
+  "svg_sha256": "ae61b5b44b65851a884d3a09505e32ab7564ae6a54f943e05832179d633994f4",
+  "art_sha256": "f8b2b55ca92d0d71ab4a45aeeb9489f087f41b865b3315e8b657921d9f5ba3fc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. Empower 3.",
+      "baseline": 1108.3,
+      "width": 592.116,
+      "icon_inline": false
+    },
+    {
+      "text": "Augment a Blue Abuse card. Train an Ability.",
+      "baseline": 1167.3,
+      "width": 785.421,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c7e25f15b2760f469c0f6786bf8c822546686969697dbc8a728d67b100a8169f",
+      "sha256": "696b5caba5e740b7c99409db22bb80b3ce3f9bc7cd50405b2044fc94ae9d1731",
+      "bytes": 1479468,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2b8587da6ce97d576ad9a9691050c20a4b03f4d783f71b4bd2e07dcf0adf5541",
+      "sha256": "b2a56a763afad4c45a5893d2cf3d566a64b229c03b115c906b33b74adb3b96a6",
+      "bytes": 4999180,
+      "native_png_pixel_match": true
+    }
+  }
+}

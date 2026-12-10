@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-035-gokus-obscure-jabs",
+  "number": "35",
+  "svg_sha256": "5407448d86c200105b09df27c470a70be76e8baf722f367090db63b83793d6a3",
+  "art_sha256": "7f79d219afa2dccc228b1527d7628aab580a3953bed1f1ea33b5565343c72d19",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. You may search your",
+      "baseline": 1108.3,
+      "width": 791.0070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck for a Physical Combat card,",
+      "baseline": 1167.3,
+      "width": 869.505,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy Combat card, or Event and banish it.",
+      "baseline": 1226.3,
+      "width": 775.817,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c41507a018759eaf1a51e4a1743e8e5348b8b6602ec39de5b30ffb53af37e76a",
+      "sha256": "a856e1e745874e0f16da12defeea4e19f87b1fa4e8f6ad9bc87f79596af614b8",
+      "bytes": 1668894,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d3201806b23426bd002924175a2a6da5f7e483b2dc56587929dee2d6ea0b8419",
+      "sha256": "cfde45efc19ebf11675c375dea81392b2aa1a998a60bc321f2d088840bba9244",
+      "bytes": 5576118,
+      "native_png_pixel_match": true
+    }
+  }
+}

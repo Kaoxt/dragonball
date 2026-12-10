@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-017-blue-abuse-wish",
+  "number": "17",
+  "svg_sha256": "cdf4dfc32930c21cc34acb430e27ff826ab8513530f634ac5ada407bbea2f090",
+  "art_sha256": "498ea51e5aaf64c499ed9b449c63cec319ff7b99e53d64565402df85617020b3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 634.354,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, banish life cards of damage",
+      "baseline": 1108.3,
+      "width": 648.8580000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your energy attacks instead of",
+      "baseline": 1167.3,
+      "width": 641.263,
+      "icon_inline": false
+    },
+    {
+      "text": "discarding them. Your Blue Style attacks",
+      "baseline": 1226.3,
+      "width": 721.5250000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +3 life cards for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 718.34,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dfdc2143d801da6843dd3a7da19abcca695d80348e5c2580cf830448ce90f7e4",
+      "sha256": "3167493d890e0b49d88434b7db3efe38e0e0688fdecb052308bf65ef3c180064",
+      "bytes": 1481934,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4c60bd245507ecd28758c6a8a7ca4edb5f7552815efbd2a350cb9f7cf78cf2d1",
+      "sha256": "eac69d93edaf4d6fceb1bbac781b097c69f74cdbe9d9d7f93d2866baf863138f",
+      "bytes": 4853260,
+      "native_png_pixel_match": true
+    }
+  }
+}

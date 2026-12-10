@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-037-gokus-surprise-charge",
+  "number": "37",
+  "svg_sha256": "97a39c02d458f845d2efece73fcefdb7c6a22d1220b1bc24542e85924306c8b9",
+  "art_sha256": "04b56ce99163b40639313fd94130cbbf51b08056ec3f2a08d200c9c8123efa5f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Discard any cards",
+      "baseline": 1108.3,
+      "width": 736.666,
+      "icon_inline": false
+    },
+    {
+      "text": "that are in play because of Remain.",
+      "baseline": 1167.3,
+      "width": 626.514,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3e07a4daf6f86d2b7224013e007d53200a33dff652063b40330771ba019db7c7",
+      "sha256": "97a9ca7857aa41c616b0c2ac0725ec1130307d44b8ccddfbc4dc4b8b9db1d734",
+      "bytes": 1404632,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "83f88b13897705f1041079337bf213fb178bc3d4658dd7ec31ee4671af61121c",
+      "sha256": "bb7ec8a16511c8d9242192e9c6940e370cdb04d0b207635cb24d5d40e544a59b",
+      "bytes": 4536328,
+      "native_png_pixel_match": true
+    }
+  }
+}

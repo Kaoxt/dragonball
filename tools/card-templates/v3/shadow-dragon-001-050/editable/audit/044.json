@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-044-omega-shenrons-blitz",
+  "number": "44",
+  "svg_sha256": "19239fb83b329b4c49c5ca2510d727c9857fa4b8247bb267fc4e63b0cd414c50",
+  "art_sha256": "5fab751ad6ec1dd8114dce416317c77ea98b2911f9fd084ac98e44abb697437a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 798.161,
+      "icon_inline": false
+    },
+    {
+      "text": "your Focused attacks deal +4 life cards",
+      "baseline": 1108.3,
+      "width": 701.827,
+      "icon_inline": false
+    },
+    {
+      "text": "and gain \"HIT: Capture a Dragon Ball.\"",
+      "baseline": 1167.3,
+      "width": 669.8790000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1075ca784b414ee340cf6651f8bb1a546baa33a2f17b67b363b36fe7520a4c6d",
+      "sha256": "e8287a8c7fad7c1302324602efda1092f1c33ccdb28fd54662c7cc21d96373eb",
+      "bytes": 1408274,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "75e943374fb4ff792b02bb3647e06983c1b1167d4a7c0b76b27146d9bbc136bf",
+      "sha256": "bf8fe946990799191ebf55e53cc5c1def9300f136d9f678bd0e8a4b03943744c",
+      "bytes": 4676830,
+      "native_png_pixel_match": true
+    }
+  }
+}

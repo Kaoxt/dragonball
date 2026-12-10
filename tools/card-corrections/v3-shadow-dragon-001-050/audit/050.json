@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-050-orange-eagle-dodge",
+  "number": "50",
+  "svg_sha256": "210baf1afa5bac20e075b2797a24e18c1c1feff8243c60d368551f6125806b68",
+  "art_sha256": "beba8a3d258336ab283e84bd0bee4e72682db33c74a5c2b8a4ce9623b91fc01c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "You may Shift a Toss card. Banish after use.",
+      "baseline": 1108.3,
+      "width": 784.588,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d0c7539ebaa0033b064c3966061fb2c26a97f7f85bff65265a22bb72f57f40ce",
+      "sha256": "7fbde51ae3028a65882d02303e0bc870dd474cf943f0d395c11b5e4c1bccdc99",
+      "bytes": 1499220,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "631960a4c6a82b19e5ae11105fec26790bea03492d167958b18a1568df01c2cf",
+      "sha256": "751c0df0f7ed9238bea9fe0a3109179192358cd803b045dd2af2b8dd80aa9fc9",
+      "bytes": 4942380,
+      "native_png_pixel_match": true
+    }
+  }
+}

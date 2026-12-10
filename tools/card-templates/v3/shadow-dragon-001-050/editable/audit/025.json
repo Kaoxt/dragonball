@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-025-blue-rabbit-jump",
+  "number": "25",
+  "svg_sha256": "bb992b4b4cd2cee546b3b8cad4bbab80b42846260e4c71e4245bb9514301da69",
+  "art_sha256": "e87115a8d30d1303479036fc228bd6580be5593c9125fb2ef3e9dc85816d0289",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Starburst. POWER: Prevent",
+      "baseline": 1049.3,
+      "width": 716.2819999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "11 life cards of damage from an",
+      "baseline": 1108.3,
+      "width": 551.3480000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attack. Look at the top 7 cards",
+      "baseline": 1167.3,
+      "width": 676.494,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck and rearrange them.",
+      "baseline": 1226.3,
+      "width": 675.416,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ed6079a53f8b89962592137efe6cc1e708cfaa86ad15f6ec560f095625dc5613",
+      "sha256": "8c7b4e1ed867b2438bf5a2b54ec0c236396c083b3c77ae33101c95dba8b19ba4",
+      "bytes": 1374914,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5e8cd1d52d16e8fd1748b796a0816d2139c76a5e967beecbf2e158e8aa90d9aa",
+      "sha256": "2feda2d460b134ff8d728f7d90685bc7415859ee09dccb21b779b551fb36054d",
+      "bytes": 4581702,
+      "native_png_pixel_match": true
+    }
+  }
+}

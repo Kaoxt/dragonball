@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-013-black-sentimental-vision",
+  "number": "13",
+  "svg_sha256": "b3c62ca2692aa60eecc856035cb179fa43b0dd0fdc95fadda5511acd81852810",
+  "art_sha256": "cd996c92054e60ebd66d116150f27ddf545ef4bccfbcbc926a9f13264cb85ed9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 641.802,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, when you use a card that",
+      "baseline": 1108.3,
+      "width": 602.406,
+      "icon_inline": false
+    },
+    {
+      "text": "discards cards from your opponent's",
+      "baseline": 1167.3,
+      "width": 654.4440000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck, discard 2 additional cards.",
+      "baseline": 1226.3,
+      "width": 658.609,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "05ce1010b80adbe4f500ab6cf030df6152a3593d40715c9a2fb62ef3e6bc47c1",
+      "sha256": "a387d46d85f2f5b4741cd3b72d87d0aa52329554d08b0cb985eca6df658d6d5c",
+      "bytes": 1443756,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c886341a1edb0a955480f16cd2c38e5490818280e667c5831b8aa6d556d418c4",
+      "sha256": "30d9ece5fd9fb37c6397649150768259beff9cec6b9b6509d689d8481556f7ef",
+      "bytes": 4754296,
+      "native_png_pixel_match": true
+    }
+  }
+}

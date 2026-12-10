@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-022-blue-gokus-wish",
+  "number": "22",
+  "svg_sha256": "e90ccbcc381b6394a21c3e03bca1b2182ae86583160f38dc745704a9e2a3d7d5",
+  "art_sha256": "4af6d8f93e1bc86745122bf12f4ce29a2ae28dcae9777699f914084f4733bf3c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard 1 of your",
+      "baseline": 1049.3,
+      "width": 676.102,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Setups or Drills in play.",
+      "baseline": 1108.3,
+      "width": 612.0590000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "be033e4056b90c318dfb1d1335b003d698898d2a2416d3bd60b2c50e6cc7a213",
+      "sha256": "7cc0656450f2f9c5179d9570ca20f9e14e020078d7216a902ee4fe1cd728c3bb",
+      "bytes": 1572234,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f0f0628a94894a884e428045d3e2173364f8edbb2fa0707c07280c85e59bb3df",
+      "sha256": "3dbaafc13673bbd6a92612075045a37269c65d2c990853781d903246e46a3b40",
+      "bytes": 5252368,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-047-orange-berate",
+  "number": "47",
+  "svg_sha256": "3a44965afe9e4648f21962d4a4765280918cb3666b8cb9a77011e77110513cd2",
+  "art_sha256": "29ce81a0c0f98b9a1c3bec7c64a3921d1d09d95d7d9fb45eca136a555348836f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 789.88,
+      "icon_inline": false
+    },
+    {
+      "text": "your Focused attacks deal +5 stages and your",
+      "baseline": 1108.3,
+      "width": 816.6829999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "non-Masked physical attacks are Focused.",
+      "baseline": 1167.3,
+      "width": 758.3240000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7c979310761a2f917238c58f3451704e8873b2ec66fdc0f53f0f5acf95eb3a48",
+      "sha256": "2dd8133e4c7ae227d837761795b39760e29e19bc1f9f3339a1eb4ea2ec71c85d",
+      "bytes": 1562496,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ea9f93432bf11d63bf9582ccc304e9960ce2b1c904617b56631ed098bce14c74",
+      "sha256": "cdc476ec9c53f8046d8fc8c939848b965fa9ee935373acd4f4674cfac96ff968",
+      "bytes": 5096396,
+      "native_png_pixel_match": true
+    }
+  }
+}

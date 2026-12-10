@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-015-black-sinister-strike",
+  "number": "15",
+  "svg_sha256": "ef23be6161383fcf758bec599c569fc0ca655b9890dca34e688332ac84d73900",
+  "art_sha256": "3f203a74725d5a00fbdf0ff210ca74e76b016e6e50a583f9beacd7e36b30402f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. Masked. Ability.",
+      "baseline": 1108.3,
+      "width": 692.027,
+      "icon_inline": false
+    },
+    {
+      "text": "You may Shift a Throw card. HIT: Your",
+      "baseline": 1167.3,
+      "width": 674.142,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent cannot use Personality powers",
+      "baseline": 1226.3,
+      "width": 724.8080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "or Constant Powers for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 760.725,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a06e3cb11900392b53c47688414a4e3fb97ced60d4f312d86435b7aff753e11a",
+      "sha256": "19c047353dfee6d5aed1309a7f29fff50f35bee5c84652975a197eacf32e946a",
+      "bytes": 1514700,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8e2bc2299bd0118ec579036d4fbc71730aae2007d3912e124b4e2fd17cefb6fc",
+      "sha256": "cb3940c5d2367a2aa36e49c50544ddfa0bf975e034f1d3cad6248b51e1737cbd",
+      "bytes": 5116072,
+      "native_png_pixel_match": true
+    }
+  }
+}

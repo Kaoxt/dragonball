@@ -20,7 +20,7 @@ function take(g){act(g,1-g.pendingAttack.owner,{type:'respond',choice:'take',att
 function use(g,c,from='noncombat',seat=0){act(g,seat,{type:'usePower',key:'card',from,uid:c.uid,previousUse:c.lastPowerVersion||0});}
 
 test('one-player lobby and empty table serialize without exposing tokens',()=>{const g=newGame();addPlayer(g,'secret','Alice');assert.ok(!JSON.stringify(view(g,0)).includes('secret'));});
-test('all 45 published Dragon Balls have reviewed explicit effect programs',()=>{const balls=catalog.filter(c=>c.type==='Dragon Ball');assert.equal(balls.length,45);for(const c of balls){assert.ok(dragonBallEffects[c.id],c.id);assert.equal(compileCard(c).warnings.length,0);}});
+test('all published Dragon Balls have reviewed explicit effect programs',()=>{const balls=catalog.filter(c=>c.type==='Dragon Ball');assert.equal(balls.length,47);for(const c of balls){assert.ok(dragonBallEffects[c.id],c.id);assert.equal(compileCard(c).warnings.length,0);}});
 test('an attack applies immediate anger, waits for a block, and discards only after resolving',()=>{const g=game(),c=play(g,red);assert.equal(g.players[0].anger,1);assert.equal(g.players[0].zones.combat[0].uid,c.uid);assert.equal(g.players[1].zones.deck.length,40);const block=add(g,'frieza-p9-red-blocking-hand','hand',1);act(g,1,{type:'respond',choice:'card',from:'hand',uid:block.uid,attackVersion:g.pendingAttack.version});assert.equal(g.lastDamage.life,0);assert.equal(g.players[0].zones.discard.at(-1).id,red);assert.equal(g.players[1].anger,2,'block secondary anger');});
 test('HIT anger resolves only after an unblocked attack and survives response undo',()=>{for(const blocked of [false,true]){const g=game();play(g,'cell-games-003-black-preparation');assert.equal(g.players[0].anger,0);const response={type:'respond',attackVersion:g.pendingAttack.version,choice:'take'};if(blocked){const c=add(g,'cell-001-blue-sliding-dodge','hand',1);Object.assign(response,{choice:'card',from:'hand',uid:c.uid});}act(g,1,response);assert.equal(g.players[0].anger,blocked?0:1);act(g,1,{type:'undo'});assert.equal(g.players[0].anger,0);assert.ok(g.pendingAttack);}});
 test('defense secondary deck discard completes before damage and does not use Endurance',()=>{const g=game();g.players[1].stages=0;play(g,'saiyan-007-red-reverse-punch');const before=g.players[0].zones.deck.length,c=add(g,'cell-games-027-saiyan-knee-block','hand',1);act(g,1,{type:'respond',choice:'card',from:'hand',uid:c.uid,attackVersion:g.pendingAttack.version});assert.equal(g.players[0].zones.deck.length,before-2);assert.equal(g.lastDamage.life,1);});
@@ -113,4 +113,58 @@ test('conceding during a block search ends the game without resuming damage',()=
  act(g,1,{type:'concede'});assert.equal(g.status,'finished');assert.equal(g.winner,0);
  assert.equal(g.pendingAttack,undefined);assert.equal(g.pendingPower,undefined);assert.equal(g.cardResponse,undefined);assert.equal(g.lastDamage,undefined);
  assert.throws(()=>act(g,1,{type:'undo'}));
+});
+
+test('Cracked Dragon Ball 1 raises a chosen MP or Ally on either side and adds stage damage to each attack',()=>{
+  for(const owner of [0,1])for(const zone of ['mp','allies']){
+    const g=game();
+    g.phase='Planning';
+    const players=g.players;
+    for(const player of players)player.stages=7;
+    const allies=players.map((_,seat)=>add(g,'saiyan-171-raditz','allies',seat));
+    const hidden=add(g,'saiyan-171-raditz','allies',1);
+    hidden.faceDown=true;
+    const mp=players[owner].personalities[0];
+    const target=zone==='mp'?mp:allies[owner];
+    const ball=play(g,'shadow-dragon-030-cracked-dragon-ball-1');
+    assert.equal(g.pendingPower.seat,0);
+    assert.deepEqual(new Set(g.pendingPower.options.map(o=>o.value)),new Set([...players.map(p=>p.personalities[0].uid),...allies.map(c=>c.uid)]));
+    answer(g,[target.uid]);
+    assert.equal(zone==='mp'?players[owner].stages:target.stages,target.maxStages);
+    for(const [type,damage,stages,life] of [['physical','2 stages',6,0],['energy','3 life cards',4,3]]){
+      const attack={owner:0,type,damage,from:'hand',cardId:red};
+      assert.equal(attackDamage(g,attack).stages,stages);
+      assert.equal(attackDamage(g,attack).life,life);
+      assert.equal(attackDamage(g,{...attack,owner:1}).stages,stages-4);
+    }
+    act(g,0,{type:'giveDragonBall',uid:ball.uid});
+    answer(g,['no']);
+    assert.equal(attackDamage(g,{owner:0,type:'energy',damage:'3 life cards',cardId:red}).stages,0);
+    assert.equal(attackDamage(g,{owner:1,type:'energy',damage:'3 life cards',cardId:red}).stages,0);
+  }
+});
+
+test('Cracked Dragon Ball 2 sets opposing MP stages and modifies its rating in the attack table and both views',()=>{
+  const g=game();
+  g.phase='Planning';
+  for(const p of g.players){
+    p.personalities[0]={uid:crypto.randomUUID(),id:'practice-rated-fighter',name:'Fighter',maxStages:3,powerLevels:[0,500000,3000000,5000000]};
+    p.stages=3;
+  }
+  const attack={owner:0,type:'physical',damage:'AT stages',cardId:red};
+  const ball=play(g,'shadow-dragon-031-cracked-dragon-ball-2');
+  assert.equal(g.players[1].stages,2);
+  assert.deepEqual(view(g,0).players.map(p=>p.power),[5000000,1000000]);
+  assert.equal(view(g,1).players[1].power,1000000);
+  const first=attackDamage(g,attack);
+  assert.deepEqual([first.stages,first.life],[2,3]);
+  g.players[1].stages=1;
+  assert.equal(view(g,1).players[1].power,0);
+  g.players[1].stages=2;
+  act(g,0,{type:'giveDragonBall',uid:ball.uid});
+  answer(g,['yes']);
+  assert.deepEqual(view(g,0).players.map(p=>p.power),[1000000,3000000]);
+  const captured=attackDamage(g,{...attack,owner:1});
+  assert.deepEqual([captured.stages,captured.life],[2,1]);
+  assert.deepEqual(g.players[0].personalities[0].powerLevels,[0,500000,3000000,5000000]);
 });

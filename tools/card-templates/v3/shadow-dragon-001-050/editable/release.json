@@ -1,0 +1,29 @@
+{
+  "set": "Shadow Dragon Saga",
+  "series": "Dragon Ball GT",
+  "templateVersion": 3,
+  "numberRange": [
+    1,
+    50
+  ],
+  "cardCount": 50,
+  "exports": 100,
+  "gtBackers": 13,
+  "personalities": [
+    38,
+    39
+  ],
+  "dragonBalls": [
+    30,
+    31
+  ],
+  "setSlug": "shadow-dragon-saga",
+  "assetManifest": "site/asset-files.json",
+  "catalogAdditions": "site/catalog-additions.json",
+  "review": "print-review.json",
+  "errata": [
+    10,
+    17,
+    34
+  ]
+}

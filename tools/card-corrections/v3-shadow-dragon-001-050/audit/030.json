@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-030-cracked-dragon-ball-1",
+  "number": "30",
+  "svg_sha256": "91b0be90360eb080e61d400615707cd76e00a2f35c70ecdb1454ee26611013d0",
+  "art_sha256": "928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Raise a Personality in play to its",
+      "baseline": 1049.3,
+      "width": 567.9590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. While you control this",
+      "baseline": 1108.3,
+      "width": 647.388,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball, your attacks deal +4 stages.",
+      "baseline": 1167.3,
+      "width": 727.405,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "951f593460fa710e2de390ecaf0f5ba3cd028286ab9174f17def45cc67f94f27",
+      "sha256": "b0eb259ea721fe5570fe08f1378eb8fae66eacfa097d7a6f2af024c5d0676bde",
+      "bytes": 1799466,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5447be3de5fe6e5c5efe8c7bb53d9ef0e5c2339f31cdee2af14cc32746db5c84",
+      "sha256": "62a385465ea5b148a03223e30a9b69094e39d43e71aa19f66658db201e455ed3",
+      "bytes": 5162080,
+      "native_png_pixel_match": true
+    }
+  }
+}

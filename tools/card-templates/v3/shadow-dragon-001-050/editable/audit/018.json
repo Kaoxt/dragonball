@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-018-blue-bear-block",
+  "number": "18",
+  "svg_sha256": "a4d5c0288922ae98c122d3fd234b5a42584e32cee66baa73f5f738e068aec13b",
+  "art_sha256": "11acb9564ea6cce250a6759ab259293bc2f990c78848a8bc4f51d0d82f3e62cb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. POWER: Prevent 9 stages",
+      "baseline": 1049.3,
+      "width": 869.113,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from a physical attack. You may",
+      "baseline": 1108.3,
+      "width": 771.211,
+      "icon_inline": false
+    },
+    {
+      "text": "banish up to 2 of your opponent's Setups in play.",
+      "baseline": 1167.3,
+      "width": 859.1659999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d5b5751eeb5af3315f7ec5519f11eb6ace9294f2ae4707aae0cac9750319a0d4",
+      "sha256": "54323ae8b95b92744ec7246aaf0caf49072bab924d8c9e8342db1b297dad27ce",
+      "bytes": 1421882,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "51c01f1e89a09365e8163ad122896dde0bbfacd497f9c40f227139f89a5465cb",
+      "sha256": "da542e716397e960175cfcacde82d860c9a7f36dd7fd99117a26df9471ebcad7",
+      "bytes": 4713940,
+      "native_png_pixel_match": true
+    }
+  }
+}

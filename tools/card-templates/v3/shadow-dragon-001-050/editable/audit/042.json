@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-042-oceanus-shenrons-tornado-clash",
+  "number": "42",
+  "svg_sha256": "854c670e97cd0b44871c5d778105ee3c834786cb49fa5844a42d27e071b5bd9f",
+  "art_sha256": "353a0ecc6c7696dcb604792400e60a68af32ccb004a545833a004f506db18023",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Choose a player.",
+      "baseline": 1049.3,
+      "width": 675.22,
+      "icon_inline": false
+    },
+    {
+      "text": "Discard 2 cards from their Life Deck. You may",
+      "baseline": 1108.3,
+      "width": 814.135,
+      "icon_inline": false
+    },
+    {
+      "text": "play any Freestyle Drills among those cards.",
+      "baseline": 1167.3,
+      "width": 786.0580000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c1b7b00a7afe6cd90b6d2dee820fdd4102a9f95d155d25189e73099f182c0a25",
+      "sha256": "01b2abcddbcccd32f63d91e69ba356595ce1f2e0496fec29ec3ebc2f4f984c5c",
+      "bytes": 1453532,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "296c143c2e649bc2bf6bde71f02592e31c69c5269bb811806a857e9aa4064b9c",
+      "sha256": "5b8eb418d35790bf64babf6955cacc6c7db8dd46bd7a697f15e84c61974329c8",
+      "bytes": 4896286,
+      "native_png_pixel_match": true
+    }
+  }
+}

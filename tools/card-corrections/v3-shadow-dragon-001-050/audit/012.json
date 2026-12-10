@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-012-black-metal-munching",
+  "number": "12",
+  "svg_sha256": "d0bbc34ce0a4e8f625ee551860f4d37d3bf3623538b94c8f1093569647c90c5c",
+  "art_sha256": "8209093c195ccfe3e35991b5a4edbc20992fd7ac9ccb97e2242d8c28ca87b193",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard a card from",
+      "baseline": 1049.3,
+      "width": 733.628,
+      "icon_inline": false
+    },
+    {
+      "text": "your hand to double the cost of all your",
+      "baseline": 1108.3,
+      "width": 694.3789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's cards for the rest of Combat.",
+      "baseline": 1167.3,
+      "width": 718.879,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d02a309540b707f83dd4ec8bf9db97e86fadf0e2ec0123fd451c69dca8b71e61",
+      "sha256": "9bfa548acb14d1402336577d711311c23dbdb9e6c0d4d1fca680449aace6e04a",
+      "bytes": 1368706,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b02de0d81c39b08f3e57e7a61d84e756ea6a2ace7a513ff862248fec96b70c0c",
+      "sha256": "44e57f4e96cacd887886410a545edfd5092ef18c7b42839b0ec45087faefa25d",
+      "bytes": 4403760,
+      "native_png_pixel_match": true
+    }
+  }
+}

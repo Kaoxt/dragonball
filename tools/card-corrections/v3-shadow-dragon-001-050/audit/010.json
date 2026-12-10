@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-010-black-faultless-defense",
+  "number": "10",
+  "svg_sha256": "d88875720cfa703b4cf645275a131fb2a8ba06d42c83e6e414d152ea28475207",
+  "art_sha256": "7d2ced87fe07dab2daec1dc0fec6829e728461555d3e4001221eefa7f8c0aadb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Until the end of your next turn, your opponent",
+      "baseline": 1108.3,
+      "width": 808.157,
+      "icon_inline": false
+    },
+    {
+      "text": "must banish 5 additional cards from their",
+      "baseline": 1167.3,
+      "width": 735.294,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile to Ascend. Banish after use.",
+      "baseline": 1226.3,
+      "width": 715.547,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3803d4db7034e7eb9e24c8b245c101c15e0cbac432842ab853e9823d08702b7e",
+      "sha256": "b79ecacef9a3cc86f688308ad935fbc24879285de9c7869229b5f920c6d4c021",
+      "bytes": 1526222,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b4d46784b620923ff71de9b788d23ed95bf9ccbf0214346a7681b9a826513533",
+      "sha256": "2f712145490d58073ba8673d6c2c099a1eac61c728187a6f129991134b2bc343",
+      "bytes": 5034966,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-045-omega-shenrons-eye-laser",
+  "number": "45",
+  "svg_sha256": "8aa9a43a864a369819ef9f806be46b502830692bdc922c8a3d5f9c0b13150f65",
+  "art_sha256": "9d850ba083b5d978f7f2fce22e5e19d24118b94a95e51e47134e286429ada739",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1001555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 10 life cards.",
+      "baseline": 1108.3,
+      "width": 702.464,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish a card in your opponent's discard pile.",
+      "baseline": 1167.3,
+      "width": 807.569,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.884,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.289,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "47f1f9c7add57705791f9a0554ecceab9b87a1a25b877bc9c9859ea5563fbd5e",
+      "sha256": "3622229dea9c152031f57985e668b0794bd8a229e55fc5de65f6daaa407259c0",
+      "bytes": 1361420,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b0ca8753510bc3096953f2c54939c51526a37659305b56a7f464a83af589181e",
+      "sha256": "39438cd25824d1036cd08ae174c9b0f3a103105fa153acdba5cf9b9f615ed494",
+      "bytes": 4575082,
+      "native_png_pixel_match": true
+    }
+  }
+}

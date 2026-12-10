@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-008-black-distracting-kamehameha",
+  "number": "8",
+  "svg_sha256": "b67aa0b396ad225fead41f02dfdee48db6d729ff09fbb40843d5bec70af35d4f",
+  "art_sha256": "052ead36ab9c78e7e5b3376f61c716df9a2e95a6b993a1ad7d6389ed6b9d2c45",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. Empower 6.",
+      "baseline": 1108.3,
+      "width": 592.312,
+      "icon_inline": false
+    },
+    {
+      "text": "The next Masked attack you perform this",
+      "baseline": 1167.3,
+      "width": 729.3650000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat is Focused and deals +4 life cards.",
+      "baseline": 1226.3,
+      "width": 758.765,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.668,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0085038941e8d674151d101ef7d4fa4ee7ede86c992f6abd6a1255913d9ce3ea",
+      "sha256": "2322ed769626b63de1bcb3b1f58d001f7941c75131e1f99eb3a2c4cae74b956f",
+      "bytes": 993702,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b0a8146bd88f9e5fa9cf3aac5a4f5aae624faa3a04b010cafd1789edee9bfc93",
+      "sha256": "331cf11399409db688a6056d9033e20aea22f8df1a22eb95df595ce61c84ddc1",
+      "bytes": 3151336,
+      "native_png_pixel_match": true
+    }
+  }
+}

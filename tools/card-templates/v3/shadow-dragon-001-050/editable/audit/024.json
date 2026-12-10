@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-024-blue-perfect-body-drill",
+  "number": "24",
+  "svg_sha256": "60fa4b795a96287a8804dab46c9e1d5b7650bd8063e8f8063f630013d558e28b",
+  "art_sha256": "cc0a90a751816e122c54ea787060f8393f34f96bb1552e230c55389e4f781b20",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Cards with Endurance",
+      "baseline": 1049.3,
+      "width": 698.17875,
+      "icon_inline": true
+    },
+    {
+      "text": "in your Life Deck gain +1 Endurance.",
+      "baseline": 1108.3,
+      "width": 638.8620000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "C",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      424.254,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      491.514,
+      1014.61,
+      19.551,
+      35.084
+    ],
+    "new_visible_bounds": [
+      424.254,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1283429dcb9e6ddb7a99e6b8f114bca9164c3d7273400d8766d4a7483139279d",
+      "sha256": "bbadea92812765ca0e71b5a273bd5a72e80b8eae02294f19ee58e400192c85c8",
+      "bytes": 1417922,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "75595cf4ecaf822d9e50a4cb233c230d3d24a99542a79ab687b4de843636e2c0",
+      "sha256": "d71e03c870d544323ab549f7a7020dbf7e8c8545f6688624a2e08cba0122e89f",
+      "bytes": 4772374,
+      "native_png_pixel_match": true
+    }
+  }
+}

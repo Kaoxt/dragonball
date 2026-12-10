@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-014-black-shout",
+  "number": "14",
+  "svg_sha256": "6d6e4443d725c91cbe9397cbef632ff7101972f69215bbfbe3f2e990e6ec8785",
+  "art_sha256": "94bb0b2d3122282f1a2184885d73e1999f9c657389faa6c8c16695bea8ec7bd3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 634.354,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your opponent plays with their",
+      "baseline": 1108.3,
+      "width": 697.5640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "hand revealed. Banish life cards of damage",
+      "baseline": 1167.3,
+      "width": 767.781,
+      "icon_inline": false
+    },
+    {
+      "text": "from your Masked attacks instead of",
+      "baseline": 1226.3,
+      "width": 652.484,
+      "icon_inline": false
+    },
+    {
+      "text": "discarding them for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 701.0920000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bfb9ae5aaca2ed6725fed12ae46215aa8e0ead15dc39bbfa909f11cd5d44fc10",
+      "sha256": "d9f144b878b0a3048ea16ba6d55c4c55c638dcf07549f0ce8b14e6c7249a1ec8",
+      "bytes": 1371928,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8e6d465ba293b5ea837b8f604d5f8a2640e32fb3f157713d6688ced1d4fa88de",
+      "sha256": "3534f87abd4d0879fa8002b37217889a7580d541202507a0a6d8bedab982318f",
+      "bytes": 4310612,
+      "native_png_pixel_match": true
+    }
+  }
+}

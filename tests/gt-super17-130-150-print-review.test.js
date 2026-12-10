@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-shadow-dragon-001-050.js';
 import {catalog as previousCatalog} from './helpers/pre-super17-130-150.js';
 import review from '../tools/card-corrections/v3-super17-130-150-print-review/review.json' with {type: 'json'};
 

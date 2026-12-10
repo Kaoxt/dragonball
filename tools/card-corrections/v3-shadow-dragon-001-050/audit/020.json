@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-020-blue-cumbersome-weight-drill",
+  "number": "20",
+  "svg_sha256": "9ff3b16c1e6a2767cdb2c48485aed75bdc10d7e9a793698c08cb0405e68df402",
+  "art_sha256": "65470c637ab2eed2b5186aa94e440e9cc3c966415424a28b16a4ad854d054ef7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. At the beginning of",
+      "baseline": 1049.3,
+      "width": 644.47475,
+      "icon_inline": true
+    },
+    {
+      "text": "your opponent's turn, you may banish 4",
+      "baseline": 1108.3,
+      "width": 700.455,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your Sensei Deck to prevent",
+      "baseline": 1167.3,
+      "width": 704.424,
+      "icon_inline": false
+    },
+    {
+      "text": "their MP from advancing levels that turn.",
+      "baseline": 1226.3,
+      "width": 723.9749999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      450.959,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      517.211,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      450.959,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ba326d7f62427d01c75dbc95611a88f2984d3a2ae1d7a87443d68231f3c2d490",
+      "sha256": "072faddd29427999de4ff0da641fcfa9e4fcfa2063f058018cfd514c43832615",
+      "bytes": 1275832,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "37968f5d807666e1fffc66f08db40d82357cd0c3bf042bdce4d8aff45727082e",
+      "sha256": "4535d900fa0a0d9aaf68771aa99758ada962014e61d6f8269a042109ac82cec1",
+      "bytes": 4134990,
+      "native_png_pixel_match": true
+    }
+  }
+}

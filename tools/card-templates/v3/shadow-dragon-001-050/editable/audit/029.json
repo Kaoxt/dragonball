@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-029-blue-wrist-reflection",
+  "number": "29",
+  "svg_sha256": "426c94ea539d34cb50bb74298c7700ce3015db17078ccd8024ae57282dc6e0a9",
+  "art_sha256": "42e94a05d85d7268ac9f9f28821dc6712ce8e4f550bb43d88e76cde5033491ab",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. POWER: Prevent",
+      "baseline": 1049.3,
+      "width": 708.7360000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "8 life cards of damage from an energy attack.",
+      "baseline": 1108.3,
+      "width": 813.9390000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may search your discard pile for a card that",
+      "baseline": 1167.3,
+      "width": 858.137,
+      "icon_inline": false
+    },
+    {
+      "text": "Augments and put it on top of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 799.0920000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "743c777f106eb76051bc294241f77f71390718a553b1177b978a33a8376636dc",
+      "sha256": "5abadb9eef7d8fab67399d584a9c65e1cb70bf0fe3de86a457f9d462997294ef",
+      "bytes": 1361870,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "05f2f3d51e3342e8b9283dce059a93d63ea0c313513c41c8392ce36cce6c2e46",
+      "sha256": "f14a2653bd3e090eb2eac1049383cc62719138879ecbec8c6b1efbd0e9a24799",
+      "bytes": 4298704,
+      "native_png_pixel_match": true
+    }
+  }
+}

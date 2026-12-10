@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-049-orange-dragon-summoning-drill",
+  "number": "49",
+  "svg_sha256": "cb36afe74affac531b627626e47a2ed2c01de2dc01e54546b481f22d94dac4e8",
+  "art_sha256": "27aa6dddfaeea7264742cbdb8a4fa6913e8ee84043c4515a7f813d6a663012c4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. When entering Combat,",
+      "baseline": 1049.3,
+      "width": 722.38475,
+      "icon_inline": true
+    },
+    {
+      "text": "you may discard one of your Setups",
+      "baseline": 1108.3,
+      "width": 635.0400000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "or Drills in play to shuffle a Dragon",
+      "baseline": 1167.3,
+      "width": 612.9410000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball in play into its owner's Life Deck.",
+      "baseline": 1226.3,
+      "width": 660.912,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      411.575,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      478.148,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      411.575,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ce46d8ca9d8b7462ab7efc0426bca03ca405e16d09e4c08de5a01f393b0b62e2",
+      "sha256": "8e38363b323c71e554f834f8d31a68f446411558041397212ed8badb38ed34cc",
+      "bytes": 1261806,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4b82d4901d2ff52941b99581a98e1f22930097449e17425c9c814c35e3780e95",
+      "sha256": "7ded7103078ab29a6e2ca37850031e00e23b96ba3ac57fd625f303e26584636a",
+      "bytes": 4094190,
+      "native_png_pixel_match": true
+    }
+  }
+}

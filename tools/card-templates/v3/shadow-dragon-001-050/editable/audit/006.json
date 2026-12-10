@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-006-black-cyclone-wall",
+  "number": "6",
+  "svg_sha256": "f1887f600bbc0672ba9496f20125c41ad8bf3e17431f872ee67dc6ef6b9e2821",
+  "art_sha256": "cd10b3766e82a449ebf526cb65bb4979547ddac51516f490be02de84d62faf6f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops",
+      "baseline": 1049.3,
+      "width": 573.6639473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "a physical attack. Discard up to 2",
+      "baseline": 1108.3,
+      "width": 592.2139999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of your opponent's Setups in play.",
+      "baseline": 1167.3,
+      "width": 600.3480000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      666.489,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      717.18,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      666.489,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "254b59dc41fba359b8bf722204f286a1643b7509f64c1fa78e03f962c72e11c7",
+      "sha256": "f53745b9ad0aff1ba0c4db876c64662ab512f3686769daf0aed01564219e33ca",
+      "bytes": 1468716,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "23a41627a6cf6189b972d2d3c6dccee6bb1b02c8034e34580076edb289ca0691",
+      "sha256": "80abedb260b46c5d2557eb02072cc95894711bda134b3ddbe9a3c4055093758a",
+      "bytes": 4776394,
+      "native_png_pixel_match": true
+    }
+  }
+}

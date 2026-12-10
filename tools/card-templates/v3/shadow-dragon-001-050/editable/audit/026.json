@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-026-blue-rapid-fire-berserk",
+  "number": "26",
+  "svg_sha256": "071eb746d60c2ca24420225f2e71587bcdd7bc7044147ed4fac010967907601c",
+  "art_sha256": "5fce6e763f73362eedf924a14b428dabc98184e87161eefa644ee00039303051",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.9331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 701.778,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower 4. Augment a Mad Dash card.",
+      "baseline": 1167.3,
+      "width": 687.96,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      555.301,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b17f6d58552d3292c67399126878eec8a55ef7f6554266d2b090550df2a0d4a6",
+      "sha256": "6b56a56f2f4a2dcb17739fa0f8f7a19816c27de86695cb855e5d8a773035ec93",
+      "bytes": 1404824,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "202b083a55bf6505a866eff4b5065823f8135ceefb464fd984b43d12aa1b8913",
+      "sha256": "007043a5ea44e70d57671101658dd4a5f9d1c95e318b82d395e11326a8097b11",
+      "bytes": 4673208,
+      "native_png_pixel_match": true
+    }
+  }
+}

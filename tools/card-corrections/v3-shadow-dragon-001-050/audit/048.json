@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-048-orange-death-ray",
+  "number": "48",
+  "svg_sha256": "3273e5990c94f8eeb692bc127440c3c4ff2b6ce31db14aacf696b58ea7fff088",
+  "art_sha256": "3d271ad923802ac2c38d763ce6d0dceba5f054aefd046d60eb1638051155fc41",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 701.778,
+      "icon_inline": false
+    },
+    {
+      "text": "Focused. HIT: For the rest of Combat,",
+      "baseline": 1167.3,
+      "width": 659.099,
+      "icon_inline": false
+    },
+    {
+      "text": "your non-Masked attacks are Focused.",
+      "baseline": 1226.3,
+      "width": 689.626,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "42c87c3520be96555ed97444feedeeb42cd152f288a08bb92b00b97de3832b16",
+      "sha256": "61461d5ad868583592ec693186fea67180b8416a7f4137b147651443dde96cc6",
+      "bytes": 1579434,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7ab8c445eb7c2e66b00df662f70e790a46b03a5ddac698d54fc2530058838265",
+      "sha256": "715ea51207246379ea336a57f74633059586c0437b65ceef2d04c66390d743c9",
+      "bytes": 5221164,
+      "native_png_pixel_match": true
+    }
+  }
+}

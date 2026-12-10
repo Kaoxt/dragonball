@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-004-black-burdened-block",
+  "number": "4",
+  "svg_sha256": "57d43e22392dd57670d5aa436b169390fb552c3aa9d45754bf2fb486438206e4",
+  "art_sha256": "4d606ac233b9f353f87aa54cef53a2f18e1de4d854175f1fcf1d65a0d6b8b5ab",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 627.2209473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. The next non-Focused",
+      "baseline": 1108.3,
+      "width": 664.1950000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "attack you perform this Combat",
+      "baseline": 1167.3,
+      "width": 565.8520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "is Masked and deals +4 life cards.",
+      "baseline": 1226.3,
+      "width": 598.8290000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      690.818,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "98562b3ad2dd4fe166d427f81fe69bd9eb6bdd23c2d672fc1fe6497535596232",
+      "sha256": "54c1c82fc0342e18e539592896432343d661f466ae686c94db1abffef30e7cd5",
+      "bytes": 1449244,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fe165d528730660fb88a97bab2713223c3fbbc13961f5d697e3b288a085bb92b",
+      "sha256": "e6c85a3660d8a76d4663af623b35ed0c89d7cb9ddfd17889ae6a3c830c050b2c",
+      "bytes": 4678856,
+      "native_png_pixel_match": true
+    }
+  }
+}

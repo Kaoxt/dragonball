@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-040-nouva-shenrons-entrance-drill",
+  "number": "40",
+  "svg_sha256": "91482e3977cdc7dd2ee2aa4610debcf5e855c3a0b44110aa3854946e7ad60712",
+  "art_sha256": "26b086c438a676b89ed454b3c1a1369ed6c7c151ed1a9d37f33237cb9b2b1c8b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. When entering Combat,",
+      "baseline": 1049.3,
+      "width": 722.38475,
+      "icon_inline": true
+    },
+    {
+      "text": "you may put the bottom card of your",
+      "baseline": 1108.3,
+      "width": 648.1229999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile on top of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 650.72,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      411.575,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      478.148,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      411.575,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "edfb0dd27863775b5dae112ba2ff952e3cf5de2736ecef50f1e616587e806449",
+      "sha256": "5603c46ae776d3ec04ad61c298e1c4f4d35a667501a9c5e0056e5b211e559da3",
+      "bytes": 1530032,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ab951a8e3856d545a327a825497d60bf183e1f35ba1d5b2beca0d8dafe80e0db",
+      "sha256": "31c878ad6abee3b50f2f338d8fceaabe7545e9eca4a5b6b4978c43db759b2bf2",
+      "bytes": 5182836,
+      "native_png_pixel_match": true
+    }
+  }
+}

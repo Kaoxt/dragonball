@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-021-blue-front-gun",
+  "number": "21",
+  "svg_sha256": "574d00ce051402032d19d366e8d163483c9669f3a7b11a2accf0ad11a4ab92ed",
+  "art_sha256": "1c3c9f8b34f018bedeb3fd0c1a4807813b08ff6c92484ade5f77d5dc94bd0322",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Masked. Ability. For the",
+      "baseline": 1108.3,
+      "width": 804.2370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "rest of Combat, when you Augment a card, your",
+      "baseline": 1167.3,
+      "width": 842.457,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent discards 2 cards from their Life Deck",
+      "baseline": 1226.3,
+      "width": 836.2830000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each card you put into play that way.",
+      "baseline": 1285.3,
+      "width": 719.271,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "04f17769bd8766f936612f89de2bb4321fb6550c5962a7d6c6c05f25ec135517",
+      "sha256": "8ae529443db275e393b250b339ab240c526787a8918c03026ba55b504289c205",
+      "bytes": 1444740,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bf292ebd6b1c4215ac2928b09da00dc27f3074957add19df0f84daf1cf33a8ba",
+      "sha256": "ec8b5b1dccf14af9efa49174ef99dbe772295f6b126e91b4b4a5317d0d97c7b9",
+      "bytes": 4794964,
+      "native_png_pixel_match": true
+    }
+  }
+}

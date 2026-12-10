@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-016-black-whirlwind",
+  "number": "16",
+  "svg_sha256": "8731bf3558320fb682f9ea8ddaf6c323ebbc3c5ab318c6eda659debeb0d3deea",
+  "art_sha256": "a60ee4404167543a4d5cae31bef4273cd06537f2b4cc0b6edefb083b97e54dda",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops",
+      "baseline": 1049.3,
+      "width": 581.9449473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "any attack. If you did not use this",
+      "baseline": 1108.3,
+      "width": 592.3610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card as a backer, banish it after use.",
+      "baseline": 1167.3,
+      "width": 653.5130000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      670.629,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      721.321,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      670.629,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d0137816ee20648031650a0b643a67226d371ac03c45b739765f6cbb90cea033",
+      "sha256": "d74393dc1b0c42a5edec4222e651ecb0f3164a80998ab25465261d9e2c3d2be8",
+      "bytes": 1427418,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6ad8682d35aceedce4515832289a5f9d4b84b9aa6cb3523f455b6441ba96260e",
+      "sha256": "469aa71df5ce5d63f97c548aa662a171e2b83711e11a1dfa662edb3e43778867",
+      "bytes": 4844196,
+      "native_png_pixel_match": true
+    }
+  }
+}

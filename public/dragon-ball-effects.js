@@ -53,6 +53,8 @@ export const dragonBallEffects={
  'baby-113-black-star-dragon-ball-4':entry([discard('Setup',1),discard('Drill',1),discard('Ally',1),mill(3)]),
  'baby-184-black-star-dragon-ball-5':entry([{op:'move',target:'opponent',chooser:'opponent',from:'hand',to:'discard',choose:true,amount:2},{op:'banishSubtype'}]),
  'baby-185-black-star-dragon-ball-6':entry([{op:'supportMatch'},draw(1)]),
- 'baby-186-black-star-dragon-ball-7':entry([{op:'copyBall'}])
+ 'baby-186-black-star-dragon-ball-7':entry([{op:'copyBall'}]),
+ 'shadow-dragon-030-cracked-dragon-ball-1':entry([{op:'stages',target:'anyPersonality',full:true}],{continuous:'attackStages4'}),
+ 'shadow-dragon-031-cracked-dragon-ball-2':entry([{op:'setStages',target:'opponent',amount:2}],{continuous:'opponentPowerMinus2000000'})
 };
 export function dragonBallKey(name) {return name.replace(/^(?:Alt\.?|Alternate) /i,'').toLowerCase();}

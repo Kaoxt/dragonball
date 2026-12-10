@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-003-black-blutz-burst",
+  "number": "3",
+  "svg_sha256": "dab23985932d8e19f6f16a125ee5f80b2c649bc5eafe57b3072700616b220993",
+  "art_sha256": "9e20a2df7c479e1c05afc09b41f76c85a49a305847d8ac6d82e6a6278107b1dc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Banish 5",
+      "baseline": 1049.3,
+      "width": 539.784,
+      "icon_inline": false
+    },
+    {
+      "text": "Masked attacks from your discard",
+      "baseline": 1108.3,
+      "width": 607.8450000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile to advance your MP 1 level.",
+      "baseline": 1167.3,
+      "width": 549.633,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6fcba756a9eb1e96e73c50edc28bf41acb2cf975126b528ddc1406a7662857eb",
+      "sha256": "8c4a0a2107d757e34c6db06f9ac974886bc50e6d7c4f06032b353f0dd26813ee",
+      "bytes": 1486256,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "64fac2b6425609d9d89d0d6ed8645fc336d54ee646df386f50d7c7301f511b75",
+      "sha256": "a2d1f75610f971b605924cf7aa9d088a284c124d75d9bca6f9dd7eb93cac15ae",
+      "bytes": 4874364,
+      "native_png_pixel_match": true
+    }
+  }
+}

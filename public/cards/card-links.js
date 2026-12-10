@@ -11,6 +11,7 @@ const covers = Object.fromEntries([
 // Keep the published booster-cover file shared with older cached pages.
 covers['androids-saga'] = covers['android-saga'];
 const logos = {
+  'shadow-dragon-saga':'/assets/sets/shadow-dragon-saga-emblem.svg?v=cd7ad46cc620',
   'kid-buu-saga':'/assets/sets/kid-buu-saga-logo.png?v=20261205-approved-banner',
   'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem',
   'babidi-saga':'/assets/sets/babidi-saga-logo-brushed-gold.png?v=20261125-shadow-border',
@@ -49,7 +50,7 @@ const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, inde
 const gtReleases = {
   'baby-saga': {cover:'baby-saga', cards:301, showAfterFirstCard:true, banner:'/assets/sets/baby-saga-logo.png?v=c940697397dc'},
   'super-17-saga': {cover:'super-17-saga', cards:154, showAfterFirstCard:true, banner:'/assets/sets/super-17-saga-logo.webp?v=d084cc77dc65'},
-  'shadow-dragon-saga': {cover:'shadow-dragon-saga', cards:292},
+  'shadow-dragon-saga': {cover:'shadow-dragon-saga', cards:292, showAfterFirstCard:true},
   'lost-episodes-saga': {cover:'lost-episodes-saga', cards:154}
 };
 const gtReleaseOrder = new Map(Object.keys(gtReleases).map((slug, index) => [slug, index]));

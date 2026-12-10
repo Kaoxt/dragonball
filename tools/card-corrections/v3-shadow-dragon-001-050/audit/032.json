@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-032-eis-shenrons-blue-ball",
+  "number": "32",
+  "svg_sha256": "42681691d8db18a262bb41119ee00e93b3c1c4f59c629660454bd3e8cce67c83",
+  "art_sha256": "bdc77292daf5291c4f0279367de67da04f39c809eb7dc98c17cad20b074c88d7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: The next attack you",
+      "baseline": 1049.3,
+      "width": 735.735,
+      "icon_inline": false
+    },
+    {
+      "text": "perform this Combat deals +3 life cards",
+      "baseline": 1108.3,
+      "width": 701.876,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Dragon Ball you have in play.",
+      "baseline": 1167.3,
+      "width": 667.8210000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e4bf5f63fa15054f6c5eba14e250854b8f5e4aaa0eff1b2040207c8564613d01",
+      "sha256": "5d361473aba854215ee0a4170761c2b5f4f163bb227354dfc4ed567ec8258b27",
+      "bytes": 1370038,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3ee6130413fab9d01ceba9ee14146f1d2df7869a4773ed34d997a5a364515ade",
+      "sha256": "daaf6d79a197fd0a690baf19496e44eac9d3e9195ad23aa8d84c02d6d4091c12",
+      "bytes": 4710342,
+      "native_png_pixel_match": true
+    }
+  }
+}

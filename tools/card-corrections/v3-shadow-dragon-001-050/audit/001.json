@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-001-black-absorption",
+  "number": "1",
+  "svg_sha256": "ecdbf85b9eb8ab363679f81c73bbbd0d0593880a82a3e0e313dff5876416996e",
+  "art_sha256": "dcca424ce696456efc5c47b5d90c894d4b35b176dd4ec82e7ce4e7358288d141",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: Attach 1 of your",
+      "baseline": 1049.3,
+      "width": 665.665,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Allies in play to your MP.",
+      "baseline": 1108.3,
+      "width": 634.403,
+      "icon_inline": false
+    },
+    {
+      "text": "While attached, you may use its power as",
+      "baseline": 1167.3,
+      "width": 737.009,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP's power. Discard the Ally when",
+      "baseline": 1226.3,
+      "width": 691.537,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP is at 0 stages. Banish after use.",
+      "baseline": 1285.3,
+      "width": 709.7650000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "17bfea143589cf5cfbab4997148a784eea5364ef68f03f4d541ced99dd5ef097",
+      "sha256": "5668f9fcaf717f6e8c279da9f070a6b23c5e9a9a2968446912c0eea564efb9aa",
+      "bytes": 1305416,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "42794156c330f27c9a17b3f1b0229a9436598df735f961624195d8d76e103ff7",
+      "sha256": "27377f617b2648b002039319fa3317c76c0ce95c4741d2749254871b7c90954a",
+      "bytes": 4354346,
+      "native_png_pixel_match": true
+    }
+  }
+}

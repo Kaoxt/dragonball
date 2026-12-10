@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-039-naturon-shenron",
+  "number": "39",
+  "svg_sha256": "43dbd5edbc527e7f76d4f978db1c2b86fda917c4322246265537be3868904b72",
+  "art_sha256": "40a308a1efce8308ad81ab85ed72f2baea29cbc59a7b665c950bd19d7568a7fa",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Use the power of any",
+      "baseline": 1049.3,
+      "width": 520.9190000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ally in play without a Starburst.",
+      "baseline": 1108.3,
+      "width": 556.542,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f731552b8c0917c3a4d28d9e4aafc531d91cd392b70ca0f34bac35b43eb0cb96",
+      "sha256": "978147006145796dec1e1f80c4ca8c246cf7ed1666039d977cde63b3bf7ac9cf",
+      "bytes": 1511662,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b52199b984449b2e2c26def7e2d221a3bc050d8a398c776854e4951ac6a74bbc",
+      "sha256": "f7ae58e9fa91efc7ced70ae71ec7dbf45e332f4390de8f7240480e8fa7e28460",
+      "bytes": 5028208,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "set": "shadow-dragon-saga",
+  "backers": [
+    {
+      "id": "shadow-dragon-011-black-hockey-check",
+      "number": "11",
+      "name": "Black Hockey Check",
+      "characters": [],
+      "style_restriction": "Black",
+      "pur": 4,
+      "stages": [
+        9000000,
+        8000000,
+        7000000,
+        6000000,
+        5000000,
+        4000000
+      ],
+      "power": "Physical attack. DAMAGE: AT +6 stages. Masked. You may shuffle a Dragon Ball your opponent controls into its owner's Life Deck.",
+      "native_path": "native/backers/shadow-dragon-011-black-hockey-check.json",
+      "native_sha256": "b1fe2778af7eb479af6005074539adfdf7401b077a31a3cf6268f869bbc7a13d"
+    },
+    {
+      "id": "shadow-dragon-016-black-whirlwind",
+      "number": "16",
+      "name": "Black Whirlwind",
+      "characters": [],
+      "style_restriction": "Black",
+      "pur": 4,
+      "stages": [
+        1000000,
+        950000,
+        900000,
+        850000,
+        800000,
+        750000
+      ],
+      "power": "Starburst. Stops any attack. If you did not use this card as a backer, banish it after use.",
+      "native_path": "native/backers/shadow-dragon-016-black-whirlwind.json",
+      "native_sha256": "9a32e233417c002c5771733121024b69988defb64641f1d0d0707a3668f252c0"
+    },
+    {
+      "id": "shadow-dragon-032-eis-shenrons-blue-ball",
+      "number": "32",
+      "name": "Eis Shenron's Blue Ball",
+      "characters": [
+        "Eis Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 6,
+      "stages": [
+        7350000,
+        6900000,
+        6450000,
+        6000000,
+        5550000,
+        5100000
+      ],
+      "power": "POWER: The next attack you perform this Combat deals +3 life cards for each Dragon Ball you have in play.",
+      "native_path": "native/backers/shadow-dragon-032-eis-shenrons-blue-ball.json",
+      "native_sha256": "66b11972bcdb5c5a3dc2d878a78347f4321a58232b3b9dd201f339e3367f1449"
+    },
+    {
+      "id": "shadow-dragon-033-eis-shenrons-whirligig",
+      "number": "33",
+      "name": "Eis Shenron's Whirligig",
+      "characters": [
+        "Eis Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 6,
+      "stages": [
+        3500000,
+        3500000,
+        3500000,
+        3500000,
+        3500000,
+        3500000
+      ],
+      "power": "Physical attack. DAMAGE: 9 stages. HIT: Your opponent banishes a card from their hand.",
+      "native_path": "native/backers/shadow-dragon-033-eis-shenrons-whirligig.json",
+      "native_sha256": "0d60aa07dacae2b4e859be86e06f4bb7e1b2bff44964fa8a1c3d29c7961e0a74"
+    },
+    {
+      "id": "shadow-dragon-035-gokus-obscure-jabs",
+      "number": "35",
+      "name": "Goku's Obscure Jabs",
+      "characters": [
+        "Goku"
+      ],
+      "style_restriction": null,
+      "pur": 6,
+      "stages": [
+        5800000,
+        5200000,
+        4600000,
+        4000000,
+        3400000,
+        2800000
+      ],
+      "power": "Physical attack. DAMAGE: AT +4 stages. You may search your opponent's Life Deck for a Physical Combat card, Energy Combat card, or Event and banish it.",
+      "native_path": "native/backers/shadow-dragon-035-gokus-obscure-jabs.json",
+      "native_sha256": "876f788b4d9cbc5b1a774585ee9acd831c2f9aee2af25c49a77d8abfa48684eb"
+    },
+    {
+      "id": "shadow-dragon-036-gokus-return",
+      "number": "36",
+      "name": "Goku's Return",
+      "characters": [
+        "Goku"
+      ],
+      "style_restriction": null,
+      "pur": 3,
+      "stages": [
+        11350000,
+        10600000,
+        9850000,
+        9100000,
+        8350000,
+        7500000
+      ],
+      "power": "POWER: Put the bottom 4 cards of your discard pile on the bottom of your Life Deck.",
+      "native_path": "native/backers/shadow-dragon-036-gokus-return.json",
+      "native_sha256": "d240ed514b9d160ff815030ab1807889005848bc9117b77cec1032b0be3bdb0c"
+    },
+    {
+      "id": "shadow-dragon-040-nouva-shenrons-entrance-drill",
+      "number": "40",
+      "name": "Nouva Shenron's Entrance Drill",
+      "characters": [
+        "Nouva Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 5,
+      "stages": [
+        5000000,
+        4999000,
+        4998000,
+        4997000,
+        4996000,
+        4995000
+      ],
+      "power": "When entering Combat, you may put the bottom card of your discard pile on top of your Life Deck.",
+      "native_path": "native/backers/shadow-dragon-040-nouva-shenrons-entrance-drill.json",
+      "native_sha256": "75c209b41a77361dd6c09466684622935e6918a46971c1812c6fe6205062dd27"
+    },
+    {
+      "id": "shadow-dragon-041-nouva-shenrons-targeting",
+      "number": "41",
+      "name": "Nouva Shenron's Targeting",
+      "characters": [
+        "Nouva Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 6,
+      "stages": [
+        11300000,
+        10700000,
+        10100000,
+        9500000,
+        8900000,
+        8300000
+      ],
+      "power": "POWER: Use when you perform an energy attack. That attack is Focused and deals +6 life cards.",
+      "native_path": "native/backers/shadow-dragon-041-nouva-shenrons-targeting.json",
+      "native_sha256": "1fa167dce872c0cad2443906800bce89c52e919de7ac02f062294eb4211934a0"
+    },
+    {
+      "id": "shadow-dragon-042-oceanus-shenrons-tornado-clash",
+      "number": "42",
+      "name": "Oceanus Shenron's Tornado Clash",
+      "characters": [
+        "Oceanus Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 6,
+      "stages": [
+        8000000,
+        7455000,
+        6910000,
+        6365000,
+        5820000,
+        5275000
+      ],
+      "power": "POWER: Choose a player. Discard 2 cards from their Life Deck. You may play any Freestyle Drills among those cards.",
+      "native_path": "native/backers/shadow-dragon-042-oceanus-shenrons-tornado-clash.json",
+      "native_sha256": "b1825327060e5b6975eacce0c495547c534b883a6950919d51f3385df12e2b40"
+    },
+    {
+      "id": "shadow-dragon-043-oceanus-shenrons-wind-wall",
+      "number": "43",
+      "name": "Oceanus Shenron's Wind Wall",
+      "characters": [
+        "Oceanus Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 2,
+      "stages": [
+        8550000,
+        8000000,
+        7450000,
+        6900000,
+        6350000,
+        5800000
+      ],
+      "power": "Starburst. Stops any attack. You may put up to 3 Masked attacks from your discard pile on the bottom of your Life Deck. If you did not use this card as a backer, banish it after use.",
+      "native_path": "native/backers/shadow-dragon-043-oceanus-shenrons-wind-wall.json",
+      "native_sha256": "e080fbc074d365da00f5974d1c094e5b5d2ac535ba9af7a911779a1788c741d2"
+    },
+    {
+      "id": "shadow-dragon-044-omega-shenrons-blitz",
+      "number": "44",
+      "name": "Omega Shenron's Blitz",
+      "characters": [
+        "Omega Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 7,
+      "stages": [
+        7700000,
+        7000000,
+        6300000,
+        5600000,
+        4900000,
+        4200000
+      ],
+      "power": "POWER: For the rest of Combat, your Focused attacks deal +4 life cards and gain \"HIT: Capture a Dragon Ball.\"",
+      "native_path": "native/backers/shadow-dragon-044-omega-shenrons-blitz.json",
+      "native_sha256": "d3f274203380e7cb4c23cd4387c0f957df869a1e78ec8c4ac2b734249afcf43b"
+    },
+    {
+      "id": "shadow-dragon-045-omega-shenrons-eye-laser",
+      "number": "45",
+      "name": "Omega Shenron's Eye Laser",
+      "characters": [
+        "Omega Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 7,
+      "stages": [
+        6500000,
+        6400000,
+        10000000,
+        6200000,
+        11000000,
+        11500000
+      ],
+      "power": "Energy attack costing 2 stages. DAMAGE: 10 life cards. Banish a card in your opponent's discard pile.",
+      "native_path": "native/backers/shadow-dragon-045-omega-shenrons-eye-laser.json",
+      "native_sha256": "462d37ed6424eec2ad6047af4f5eaa20c63df122b336cf06e455a615a24ef945"
+    },
+    {
+      "id": "shadow-dragon-046-omega-shenrons-gut-crush",
+      "number": "46",
+      "name": "Omega Shenron's Gut Crush",
+      "characters": [
+        "Omega Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 2,
+      "stages": [
+        11500000,
+        11350000,
+        11200000,
+        11050000,
+        10900000,
+        10750000
+      ],
+      "power": "Physical attack. DAMAGE: AT +4 stages. Discard 1 of your opponent's Allies in play. HIT: If Omega Shenron used this attack, you may banish up to 2 Allies.",
+      "native_path": "native/backers/shadow-dragon-046-omega-shenrons-gut-crush.json",
+      "native_sha256": "a7f2a6f9c29cc64119ff0317ca8816863000f3f7e604591a2b7d50ab748bca91"
+    }
+  ]
+}

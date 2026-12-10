@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-002-black-accelerated-escape",
+  "number": "2",
+  "svg_sha256": "253cb4e249bd7b96ea4afc8d600cc23e741d14419549c5770524a110ca875b70",
+  "art_sha256": "7c0cbf1e8768a15c98f2d9779d32135ab471e7559c2060596f29337110964a79",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, your Masked",
+      "baseline": 1108.3,
+      "width": 642.3900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks deal +3 life cards. Banish after use.",
+      "baseline": 1167.3,
+      "width": 773.171,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "27217d27e3f5a9afd290d6d1e55bfc216b63cf096a556070b2823463d150a28d",
+      "sha256": "b512073b33e950663c21052893c792f8c8632c1e25809b9a2b832dd80d0429b3",
+      "bytes": 1508044,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "722f5fbc66eb8663f6c8bdc08d1c8c20c9950f565721784276d838ba304963a4",
+      "sha256": "c84e665801682f7d36c8de3d4dae2a27ac8caf162b577838797e0aab1af45aca",
+      "bytes": 4829200,
+      "native_png_pixel_match": true
+    }
+  }
+}

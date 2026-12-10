@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-043-oceanus-shenrons-wind-wall",
+  "number": "43",
+  "svg_sha256": "b1cdf76cdef87fe8098dc2f5503d33fe3ebb06de5dc4a2c7c34217a084386b13",
+  "art_sha256": "d0f7e8f7007b83b95eac1585f6b236303b3b6cc1c02a28cb8f02db57a7e6a274",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "You may put up to 3 Masked attacks",
+      "baseline": 1108.3,
+      "width": 640.038,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile on the bottom of",
+      "baseline": 1167.3,
+      "width": 695.8489999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck. If you did not use this",
+      "baseline": 1226.3,
+      "width": 657.8740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card as a backer, banish it after use.",
+      "baseline": 1285.3,
+      "width": 653.5130000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a17675cc4925ee57877c37b1b28b117e7b920e514bbab16cf3927b8be1e46bd5",
+      "sha256": "00355d82228f33c29ab9facaf64983992a013b19925d325495e0b253a16dc4b0",
+      "bytes": 1486492,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "46caef4e05aa6a2a1a6a9fd767aca00848d7eab70be37312a5aa7fd3cd4529e4",
+      "sha256": "2c4aa3fd44bce4fda6e3ce2ffd1605c1319cfab329685f8520bd1c727a5ead71",
+      "bytes": 4877664,
+      "native_png_pixel_match": true
+    }
+  }
+}

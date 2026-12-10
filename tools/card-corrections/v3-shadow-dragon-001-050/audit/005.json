@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-005-black-crow-kick",
+  "number": "5",
+  "svg_sha256": "d8ea7182ca32e59dd343343c87415676550322c91a93bf3de49fae737f1c9d8c",
+  "art_sha256": "daea9b982d5f72b1ce60146f33d74e29a48f48e84b17da4c954b595308d81d41",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.7811555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 7 stages. Masked.",
+      "baseline": 1108.3,
+      "width": 479.95500000000004,
+      "icon_inline": false
+    },
+    {
+      "text": "Your MP gains 8 stages.",
+      "baseline": 1167.3,
+      "width": 419.7340000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.742,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.289,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.742,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "91fe718dc25c3eecf8967e543e18523107484339adf1fa03e6a2645160836904",
+      "sha256": "1e0c8b996839f672656bdaf47fd952d03f440c17d1d4b74c0bbb3bd1b524e4dd",
+      "bytes": 1478698,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "38df9799a97be14863ff46f8c9cd845a7cf4fd925ee0a4237df34978fe29c759",
+      "sha256": "74fbd0db2cc436757eac2a6355057831b686791461991a5136c561adde2d91e9",
+      "bytes": 4746458,
+      "native_png_pixel_match": true
+    }
+  }
+}
