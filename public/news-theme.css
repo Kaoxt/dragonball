@@ -7,6 +7,8 @@
   html[data-site-variant=v3] {
     --news-red: #ca1033;
     --news-line: #68717b;
+    --panel-stripes: repeating-linear-gradient(135deg, transparent 0 3px, rgb(255 255 255 / 6%) 3.5px 4.5px, transparent 5px);
+    --striped-panel: var(--panel-stripes) rgb(0 0 0 / 58%);
     --heading-art-height:clamp(38.4px,5.96vw,74px);
     --news-cut: polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
   }
@@ -26,6 +28,37 @@
     background-color:#1c1e22;
     background-blend-mode:luminosity;
     filter:brightness(.67);
+  }
+  /* Paint behind the content so text, artwork and controls retain full contrast. */
+  html[data-site-variant=v3] body.deck-builder #deck-panel,
+  html:root[data-site-variant=v3] body.arena-page :is(
+    .builder-topbar, .deck-tile, .lobby-panel, .side-panel, .table-management, .turn-bar, .setup-bar,
+    .account-card, .account-card.account-auth-card, .set-search,
+    .filters, .collection-progress, .admin-panel, .mail-workspace, .mail-panel,
+    .chapter-nav, .chapter, .table-scroll, .pat-calculator,
+    .issue-results, .issue-card:not(.forum-list-heading), .forum-navigation-row, .forum-topic-heading, .forum-post
+  ) {
+    background:var(--striped-panel);
+    border:1px solid rgb(255 255 255 / 9%);border-radius:0;box-shadow:none;
+  }
+  /* The original filter and sign-in frames each paint two opaque corner pieces. */
+  html:root[data-site-variant=v3] body.arena-page :is(.filters,.account-auth-card)::before,
+  html:root[data-site-variant=v3] body.arena-page :is(.filters,.account-auth-card)::after {content:none}
+
+  html[data-site-variant=v3] body.arena-page .forum-shell :is(.forum-section-title,.forum-post-author,.forum-post-bar)::before {
+    background:rgb(0 0 0 / 28%);clip-path:none;
+  }
+  html[data-site-variant=v3] body.arena-page .forum-shell :is(.issue-row,.forum-category):is(:hover,:focus-within) {
+    background-color:rgb(255 255 255 / 5%);
+  }
+
+  /* Nested rules tables share the chapter's stripe layer, including through data cells. */
+  html[data-site-variant=v3] body.rulebook-page .manual .chapter :is(.attack-reference,.pat-calculator,.table-scroll) {
+    background:rgb(0 0 0 / 16%);border-radius:0;box-shadow:none;
+  }
+  html[data-site-variant=v3] body.rulebook-page .manual .attack-reference .pat-table,
+  html[data-site-variant=v3] body.rulebook-page .manual .attack-reference .pat-table tr:nth-child(n) td:not(.selected-damage) {
+    background:transparent;
   }
   html[data-site-variant=v3] .circuit-page main {max-width:1100px;min-height:55vh;margin:36px auto;padding:clamp(18px,4vw,52px)}
   html[data-site-variant=v3] .circuit-page h1 {margin:0 0 22px;padding-bottom:12px;border-bottom:2px solid var(--news-red);line-height:1}
@@ -69,8 +102,7 @@
   .latest-carousel {display:grid;grid-template-columns:40px minmax(0,1fr) 40px;gap:0 clamp(6px,1.2vw,14px);align-items:center}
   .latest-track {grid-column:2;grid-row:1;display:flex;position:relative;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
   .latest-track::-webkit-scrollbar {display:none}
-  .latest-story,.latest-tiles>a {display:flex;min-width:0;flex-direction:column;overflow:hidden;align-items:stretch;position:relative;isolation:isolate;margin:0;background:#09090b;color:white;text-decoration:none;clip-path:var(--news-cut)}
-  .latest-story::before,.latest-tiles>a::before {content:'';position:absolute;inset:1px;z-index:-1;background:linear-gradient(135deg,#25292d,#121418);clip-path:var(--news-cut)}
+  .latest-story,.latest-tiles>a {display:flex;min-width:0;flex-direction:column;overflow:hidden;align-items:stretch;position:relative;isolation:isolate;margin:0;background:var(--striped-panel);color:white;text-decoration:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / 9%)}
   .latest-track .latest-story {flex:0 0 calc((100% - 16px)/2);align-items:center;scroll-snap-align:start;text-align:center;padding:1px 1px 18px;box-sizing:border-box}
   .latest-story img {display:block;width:100%;height:auto;aspect-ratio:1.72;object-fit:cover;object-position:center 50%;border-bottom:1px solid #09090b}
   .latest-story h3,.latest-tiles strong,.latest-arena h2,.latest-hub h2,.latest-archive-heading h2 {font-family:var(--font-ui),sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.035em;line-height:1.12}
@@ -81,8 +113,8 @@
     content:'';position:absolute;inset:0 var(--news-action-offset,3px) var(--news-action-offset,3px) 0;
     z-index:-1;background:var(--news-action-face,#101114);clip-path:var(--news-cut);
   }
-  .latest-story:hover,.latest-tiles>a:hover {color:white;background:#c2c6ca}
-  .latest-story:focus-visible,.latest-tiles>a:focus-visible {background:#fff;outline:0}
+  .latest-story:hover,.latest-tiles>a:hover {color:white;background-color:rgb(0 0 0 / 40%);box-shadow:inset 0 0 0 1px #75787d}
+  .latest-story:focus-visible,.latest-tiles>a:focus-visible {outline:2px solid white;outline-offset:-2px}
   .latest-story:focus-visible h3,.latest-tiles>a:focus-visible strong {text-decoration:underline}
   .latest-story:is(:focus-visible,:hover) .latest-read::before {background:#292a30}
   html[data-site-variant=v3] .home-page .latest-carousel :is(.latest-prev,.latest-next) {grid-row:1;display:grid;place-items:center;width:100%;height:52px;min-width:0;padding:0;border:1px solid var(--news-line);border-radius:0;background:#14171ae6;box-shadow:none;color:white;font:700 34px/1 sans-serif}
@@ -92,7 +124,7 @@
   html[data-site-variant=v3] .home-page .latest-dots button {display:grid;place-items:center;width:26px;height:40px;min-width:0;min-height:0;background:none;box-shadow:none;border:0;padding:0}
   .latest-dots button::before {content:'';background:#686f79;border-radius:50%;width:9px;height:9px}
   .latest-dots button[aria-current=true]::before {background:var(--news-red)}
-  .latest-arena {display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:16px;overflow:hidden;margin:38px auto 0;padding:24px clamp(20px,4vw,56px);border-block:2px solid var(--news-red);background:linear-gradient(110deg,#09090bee,#0c0c10aa),url('/assets/charcoal-brush-landscape.webp') center/cover}
+  .latest-arena {display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:16px;overflow:hidden;margin:38px auto 0;padding:24px clamp(20px,4vw,56px);border-block:2px solid var(--news-red);background:var(--striped-panel)}
   .latest-arena h2 {font-size:clamp(32px,4.4vw,64px);margin:0 0 10px}
   .latest-arena p {color:#e3e5e8;margin:0 0 16px;line-height:1.5}
   .latest-arena-art {min-width:0}
@@ -338,7 +370,7 @@
   @media(max-width:800px) {
     .latest-arena {
       grid-template-columns:minmax(0,1fr);gap:0;padding:0;margin-top:24px;
-      background:#101113;text-align:center;
+      text-align:center;
     }
     .latest-arena-art {
       grid-row:1;display:grid;justify-items:center;
