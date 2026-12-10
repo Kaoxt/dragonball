@@ -16,8 +16,21 @@ if (alternate) {
   root.dataset.siteVariant = 'v3';
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = '/news-theme.css?v=20261209-corner-readouts';
+  stylesheet.href = '/news-theme.css?v=20261209-traced-mat';
   document.head.append(stylesheet);
+  const cards = document.querySelector('#site-navigation > a[aria-label="Cards"]');
+  if (cards) {
+    const circuit = document.createElement('a');
+    circuit.href = '/circuit/';
+    circuit.setAttribute('aria-label', 'Circuit');
+    if (location.pathname.replace(/\/$/, '') === '/circuit') circuit.setAttribute('aria-current', 'page');
+    const wordmark = document.createElement('img');
+    wordmark.className = 'nav-wordmark';
+    wordmark.src = '/assets/news/alternate/navigation/circuit.svg';
+    wordmark.alt = '';
+    circuit.append(wordmark);
+    cards.after(circuit);
+  }
   for (const image of document.querySelectorAll('#site-navigation > a > img.nav-wordmark')) {
     const label = image.parentElement.getAttribute('aria-label')?.toLowerCase();
     if (['news', 'arena', 'cards', 'decks', 'forums', 'rules'].includes(label)) {
