@@ -16,8 +16,16 @@ if (alternate) {
   root.dataset.siteVariant = 'v3';
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = '/news-theme.css?v=20261209-traced-mat';
+  stylesheet.href = '/news-theme.css?v=20261209-news-headings';
   document.head.append(stylesheet);
+  for (const image of document.querySelectorAll('h1.page-wordmark > img')) {
+    const title = image.alt.toLowerCase();
+    if (['arena', 'cards', 'circuit', 'decks', 'email', 'rules'].includes(title)) {
+      image.src = '/assets/news/alternate/headings/' + title + '.svg';
+      image.removeAttribute('width');
+      image.removeAttribute('height');
+    }
+  }
   const cards = document.querySelector('#site-navigation > a[aria-label="Cards"]');
   if (cards) {
     const circuit = document.createElement('a');

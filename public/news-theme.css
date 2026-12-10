@@ -1,8 +1,13 @@
 /* Opt-in layer over the existing site surfaces. */
+@font-face {
+  font-family:"M PLUS 1 Heading";font-style:normal;font-weight:900;font-display:swap;
+  src:url('/assets/fonts/mplus-1-black.woff2') format('woff2');
+}
 @media screen {
   html[data-site-variant=v3] {
     --news-red: #ca1033;
     --news-line: #68717b;
+    --heading-art-height:clamp(38.4px,5.96vw,74px);
     --news-cut: polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
   }
   html[data-site-variant=v3] body .site-header {
@@ -22,7 +27,17 @@
   }
   html[data-site-variant=v3] .circuit-page main {max-width:1100px;min-height:55vh;margin:36px auto;padding:clamp(18px,4vw,52px)}
   html[data-site-variant=v3] .circuit-page h1 {margin:0 0 22px;padding-bottom:12px;border-bottom:2px solid var(--news-red);line-height:1}
-  html[data-site-variant=v3] .circuit-page h1 img {width:clamp(145px,18vw,210px);height:auto}
+  html[data-site-variant=v3] body :is(main,#manual-top) h1.page-wordmark img {
+    display:block;width:auto;max-width:100%;height:var(--heading-art-height);max-height:none;object-fit:contain;filter:none;
+  }
+  /* Variable page titles use the same 900-weight face, 18° shear, outline and shadow as the vector titles. */
+  html[data-site-variant=v3] body :is(main,#deck-access) :is(h1:not(.page-wordmark,.sr-only,.forum-accessible-title),
+    .latest-archive-heading h2,.forum-topic-name,.forum-profile-head h2,#forum-content>.issue-card:first-child>h2:first-child) {
+    font-family:"M PLUS 1 Heading",sans-serif;font-style:normal;font-weight:900;font-synthesis:none;
+    color:white;text-transform:uppercase;letter-spacing:0;overflow-wrap:anywhere;
+    transform:skewX(-18deg);transform-origin:left bottom;max-inline-size:calc(100% - .55em);
+    -webkit-text-stroke:.15em #000;paint-order:stroke fill;text-shadow:.134em .134em 0 #000;
+  }
   html[data-site-variant=v3] body.home-page main {max-width:1200px;width:100%;box-sizing:border-box;margin:auto;padding:26px clamp(12px,4vw,52px) 36px}
   html[data-site-variant=v3] .home-page :is(.arena-promo,.home-sidebar) {display:none}
   html[data-site-variant=v3] .home-page .news-layout {display:block}
@@ -47,7 +62,7 @@
   .latest-story .mockup-feature img {border:0}
   .latest-heading {text-align:center;margin:0 0 clamp(20px,3vw,34px)}
   .latest-heading h2 {margin:0;line-height:0}
-  .latest-heading h2 img {display:inline-block;width:auto;max-width:96%;height:clamp(38.4px,5.96vw,74px)}
+  .latest-heading h2 img {display:inline-block;width:auto;max-width:96%;height:var(--heading-art-height)}
   .latest-heading a,.latest-archive-heading a {display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-style:italic;color:white;text-decoration:none}
   .latest-heading a span {font:800 1.5em/1 sans-serif}
   .latest-heading a:hover,.latest-archive-heading a:hover {text-decoration:underline}
@@ -287,6 +302,8 @@
   .latest-hub h2::after {transform:scaleX(-1)}
   .latest-tiles,.latest-archive-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .latest-tiles>a {padding:1px 1px 16px}
+  .latest-tiles .news-forums-art {display:block}
+  .latest-tiles .news-forums-art img {display:block;object-position:right center}
   .latest-tiles img {width:100%;height:auto;aspect-ratio:2.8;object-fit:cover}
   .latest-tiles strong {font-size:clamp(18px,2.3vw,30px);margin:12px 16px 3px}
   .latest-tiles small {font-size:clamp(13px,1.4vw,16px);color:#d5d7da;margin:0 16px;line-height:1.4}

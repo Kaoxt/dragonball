@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="60" viewBox="0 0 162 60" role="img" aria-label="Email">
+  <!-- M PLUS 1 Black, native advances, with the section heading's 18-degree shear. -->
+  <defs><g id="type">
+    <path d="M2.232 0V-27.156H21.948V-21.204H9.672V-16.814H21.204V-11.086H9.672V-5.952H21.948V0Z"/>
+    <path d="M26.077 0V-27.156H35.303L40.176 -12.648H40.25L45.124 -27.156H54.349V0H46.909V-15.624H46.835L43.561 -5.766H36.865L33.592 -15.624H33.517V0Z"/>
+    <path d="M56.804 0 65.174 -27.156H75.218L83.588 0H75.404L70.234 -20.832H70.159L64.988 0ZM62.942 -5.022V-11.16H77.45V-5.022Z"/>
+    <path d="M86.267 0V-27.156H94.079V0Z"/>
+    <path d="M98.766 0V-27.156H106.392V-6.324H119.226V0Z"/>
+  </g></defs>
+  <g transform="translate(19.5) skewX(-18)">
+    <path fill="#ca1033" d="M0 0h10v60H0z"/>
+    <g transform="translate(28.6 46.2)">
+      <use href="#type" transform="translate(5 5)" fill="#000" stroke="#000" stroke-width="1"/>
+      <use href="#type" stroke="#000" stroke-width="5.58" stroke-linejoin="round" fill="#fff" paint-order="stroke fill"/>
+    </g>
+  </g>
+</svg>
