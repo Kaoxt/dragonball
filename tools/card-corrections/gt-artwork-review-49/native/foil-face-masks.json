@@ -1,0 +1,73 @@
+{
+  "baby-253-saiyan-ground-slide": {
+    "space": "art window, normalized",
+    "ellipses_cx_cy_rx_ry": [
+      [
+        0.723,
+        0.294,
+        0.145,
+        0.205
+      ],
+      [
+        0.614,
+        0.767,
+        0.091,
+        0.113
+      ]
+    ],
+    "falloff": "smoothstep from 0.83 to 1.55 radii",
+    "maximum_regular_mix": 0.94
+  },
+  "baby-296-trunks": {
+    "space": "art window, normalized",
+    "ellipses_cx_cy_rx_ry": [
+      [
+        0.405,
+        0.201,
+        0.119,
+        0.157
+      ]
+    ],
+    "falloff": "smoothstep from 0.83 to 1.55 radii",
+    "maximum_regular_mix": 0.94
+  },
+  "baby-op13-run-like-a-madman": {
+    "space": "art window, normalized",
+    "ellipses_cx_cy_rx_ry": [
+      [
+        0.655,
+        0.324,
+        0.195,
+        0.319
+      ]
+    ],
+    "falloff": "smoothstep from 0.83 to 1.55 radii",
+    "maximum_regular_mix": 0.94
+  },
+  "baby-op16-triple-whammy": {
+    "space": "art window, normalized",
+    "ellipses_cx_cy_rx_ry": [
+      [
+        0.58,
+        0.18,
+        0.133,
+        0.168
+      ]
+    ],
+    "falloff": "smoothstep from 0.83 to 1.55 radii",
+    "maximum_regular_mix": 0.94
+  },
+  "super-17-op30-super-android-17-s-ki-focus": {
+    "space": "art window, normalized",
+    "ellipses_cx_cy_rx_ry": [
+      [
+        0.559,
+        0.197,
+        0.128,
+        0.164
+      ]
+    ],
+    "falloff": "smoothstep from 0.83 to 1.55 radii",
+    "maximum_regular_mix": 0.94
+  }
+}

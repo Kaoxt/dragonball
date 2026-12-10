@@ -2091,5 +2091,8 @@ export const codeCardIds = [
   "shadow-dragon-147-red-hasty-slam",
   "shadow-dragon-148-red-kamehameha-crash",
   "shadow-dragon-149-red-laughing",
-  "shadow-dragon-150-red-sneaky-salvo"
+  "shadow-dragon-150-red-sneaky-salvo",
+  "super-17-p1-super-android-17-s-straight-shot",
+  "super-17-op17-energy-preparation",
+  "super-17-op30-super-android-17-s-ki-focus"
 ];

@@ -44,7 +44,7 @@ def indexed(rows, key):
     require(len(rows) == len(result), "Duplicate record in artwork history")
     return result
 
-def inspect_images(old, new, info, scale):
+def inspect_images(old, new, info, scale, foil_mask=None):
     from PIL import Image, ImageChops
     from io import BytesIO
     require(len(new) == info["bytes"] and digest(new) == info["sha256"] and digest(old) == info["previous"], "Image checksum differs")
@@ -61,6 +61,79 @@ def inspect_images(old, new, info, scale):
         require(left >= 14*scale and top >= 146*scale and right <= 1047*scale and bottom <= 852*scale, "Pixels changed outside the illustration")
         count = dims[0]*dims[1] - changed.histogram()[0]
         require(count == info["changedPixels"] and info["changedOutsideIllustration"] == 0, "Incorrect changed-pixel count")
+        if foil_mask:
+            from PIL import ImageDraw
+            require(foil_mask["space"] == "art window, normalized" and
+                    foil_mask["falloff"] == "smoothstep from 0.83 to 1.55 radii", "Unknown foil mask geometry")
+            support = Image.new("L", dims)
+            draw = ImageDraw.Draw(support)
+            for cx, cy, rx, ry in foil_mask["ellipses_cx_cy_rx_ry"]:
+                # Include edge samples when rasterizing the normalized falloff at either resolution.
+                x, y = (14 + cx * 1033) * scale, (146 + cy * 706) * scale
+                w, h = rx * 1.55 * 1033 * scale + 2, ry * 1.55 * 706 * scale + 2
+                draw.ellipse((x-w, y-h, x+w, y+h), fill=255)
+            require(not ImageChops.subtract(changed, support).getbbox(), "Changed pixels outside the foil mask")
+
+
+def verify_image_patch(package):
+    """Audit a reviewed catalog-image-patch handoff against its retained original exports."""
+    root = Path(__file__).resolve().parents[2]
+    package = Path(package).resolve()
+    read = lambda path: json.loads((package / path).read_bytes())
+    patches = indexed(read("site/catalog-image-patch.json"), "id")
+    proof = read("verification.json")
+    cards = indexed(proof["cards"], "id")
+    assets = indexed(read("site/asset-files.json"), "source")
+    masks = read("native/foil-face-masks.json")
+    require(cards.keys() == patches.keys(), "Review and catalog patch IDs differ")
+    require(proof["summary"] == {"cards": len(cards), "exported_files": len(assets),
+            "outside_allowed_area_changed_pixels": 0}, "Incorrect review totals")
+    catalog = indexed(decode((root / CATALOG).read_bytes(), CATALOG), "id")
+    sizes = {"image": 1, "foilImage": 1, "downloadImage": 2, "foilDownloadImage": 2}
+    checked_paths = set()
+    for card_id, patch in patches.items():
+        card, review = catalog[card_id], cards[card_id]
+        fields = patch["fields"]
+        require(fields.keys() == review["asset_checks"].keys(), card_id + ": inconsistent fields")
+        require(bool("image" in fields) == bool("downloadImage" in fields) and
+                bool("foilImage" in fields) == bool("foilDownloadImage" in fields), card_id + ": missing size")
+        require(masks.get(card_id) == review.get("editable_foil_mask"), card_id + ": inconsistent foil mask")
+        for key, correction in fields.items():
+            try:
+                evidence = review["asset_checks"][key]
+                source = evidence["source"]
+                asset = assets[source]
+                old_url, new_url = correction["before"], correction["after"]
+                before, after = correction["before_sha256"], correction["after_sha256"]
+                for url, checksum in [(old_url, before), (new_url, after)]:
+                    require(re.fullmatch(r"/assets/cards/(?:downloads/)?(?:foil/)?[a-zA-Z0-9_-]+\.webp\?v=[a-f0-9]{12}", url)
+                            and re.fullmatch(r"[a-f0-9]{64}", checksum) and url.endswith("?v=" + checksum[:12]), "Invalid versioned asset")
+                require(card[key] == new_url and source == "public" + new_url.split("?")[0] and
+                        source == "public/" + asset["destination"] and source not in checked_paths, "Incorrect live asset mapping")
+                require((asset["id"], asset["field"], asset["sha256"]) == (card_id, key, after) and
+                        (evidence["prior_sha256"], evidence["sha256"]) == (before, after), "Conflicting asset evidence")
+                info = {"bytes": asset["bytes"], "previous": before, "sha256": after, "width": evidence["width"],
+                        "height": evidence["height"], "bounds": evidence["bounds"], "changedPixels": evidence["changed_pixels"],
+                        "changedOutsideIllustration": evidence["pixels_changed_outside_allowed_area"]}
+                old = (root / ("public" + old_url.split("?")[0])).read_bytes()
+                inspect_images(old, (root / source).read_bytes(), info, sizes[key], masks.get(card_id))
+                checked_paths.add(source)
+            except (ValueError, KeyError, OSError) as error:
+                raise ValueError(f"{card_id} {key}: {error}") from error
+        if review.get("master"):
+            master = package / review["master"]
+            art = package / review["illustration"]
+            require(master.is_relative_to(package / "native") and art.is_file(), card_id + ": native source missing")
+            if review.get("art_sha256"):
+                require(digest(art.read_bytes()) == review["art_sha256"], card_id + ": artwork checksum differs")
+            for el in ET.parse(master).iter():
+                href = el.get(XLINK) or el.get("href")
+                if href and not href.startswith(("#", "data:")):
+                    linked = (master.parent / href).resolve()
+                    require(linked.is_relative_to(package / "native") and linked.is_file(), card_id + ": missing " + href)
+    require(checked_paths == assets.keys(), "Unused or missing image exports")
+    print(f"Verified {len(cards)} card IDs, {len(assets)} lossless exports, {len(masks)} foil masks and all linked native assets.")
+
 
 def normalize_master(data, path, illustration=None):
     root = ET.fromstring(data)
@@ -211,6 +284,10 @@ def verify_batch(before, after, audit_path, output):
     Path(output).write_text(json.dumps({"count":len(added),"assets":current_entries}))
 
 if __name__=="__main__":
-    try:verify_batch(*sys.argv[1:])
+    try:
+        if len(sys.argv) == 3 and sys.argv[1] == "--image-patch":
+            verify_image_patch(sys.argv[2])
+        else:
+            verify_batch(*sys.argv[1:])
     except (OSError,ValueError,TypeError,KeyError,IndexError,ImportError,ET.ParseError,subprocess.CalledProcessError) as error:
         print(str(error), file=sys.stderr);sys.exit(1)

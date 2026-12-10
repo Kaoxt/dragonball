@@ -1,0 +1,93 @@
+[
+  {
+    "path": "package.json",
+    "before_sha256": "b409f6e92b3e8c8887a1013265a35ce8f2a9e12c9d0e4927565abc37f59ede9c",
+    "after_sha256": "75499ec50d3959f41669a43ba7763f18759da402c2ec1b69b87ed71e9a19f18e",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/b409f6e92b3e8c8887a1013265a35ce8f2a9e12c9d0e4927565abc37f59ede9c.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/card-motion.js",
+    "before_sha256": "6b15530709073523ba2d4a0e5308e1dc0e3faaa982e3289d0cd1a2f98b44170e",
+    "after_sha256": "c8414a352bce0dba2dc45b740e880e0fbfc49bc476608a57e1e88edda23e2c30",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/6b15530709073523ba2d4a0e5308e1dc0e3faaa982e3289d0cd1a2f98b44170e.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/card-surface.js",
+    "before_sha256": "c647e01cd38534b55e3a51bcbcbe8f25f36d7164bf826bc3b64943414efe6981",
+    "after_sha256": "491dd4aa355c8ddcc05f17998e93df9988e24d546345cebe006249d2f2aa00a6",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/c647e01cd38534b55e3a51bcbcbe8f25f36d7164bf826bc3b64943414efe6981.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/card-finish.js",
+    "before_sha256": "9424c805d5f603e526e381352a4a911e39ba39614c75b89f03292bb065ca582d",
+    "after_sha256": "14939d2df08c1b463cf716a17a98745414b6d46b6e0cca06b1c0e22556ddafa4",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/9424c805d5f603e526e381352a4a911e39ba39614c75b89f03292bb065ca582d.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "9b5691bba8be3c830822b935aff6bd6fcb10135b330e446f14d72365c4aa1e88",
+    "after_sha256": "7641c47684fb4013e084f6c1592a374002fa456b6c7c8af509dc17be72baaafd",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/9b5691bba8be3c830822b935aff6bd6fcb10135b330e446f14d72365c4aa1e88.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_sha256": "21d4e602f9e98692b60fede4e2e4afa7136be199a00f69d6fa794c013aaf2f1b",
+    "after_sha256": "56a83f801c2992428e7de4483f3104e57ccd34cb71f9434e83cb68cf71e88964",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/21d4e602f9e98692b60fede4e2e4afa7136be199a00f69d6fa794c013aaf2f1b.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_sha256": "c6ae892a068f7256f3f6f0a6bbfc81ff4034fe88d6cd68812f9e239cd1597ace",
+    "after_sha256": "aeb1a0ae5da98d6b0bbb2e5a1b041314c2441bf79d4210f2ce10dbdee14abb1a",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/c6ae892a068f7256f3f6f0a6bbfc81ff4034fe88d6cd68812f9e239cd1597ace.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/card-shadow-dragon-101-150.test.js",
+    "before_sha256": "6fc79a791ecd366180b063452fc6a305941f6512e596ecb64fadaa6b4276e1cf",
+    "after_sha256": "0cdd0b9c351c0e629340f1f9e1e2a5b347fae4052be6a0d7e4d3021634dd22d7",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/6fc79a791ecd366180b063452fc6a305941f6512e596ecb64fadaa6b4276e1cf.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/helpers/pre-shadow-dragon-101-150.js",
+    "before_sha256": "f260ef73061c8a0cdf6311b50e202668bad60f66242a352405db3c8c4b22a9ec",
+    "after_sha256": "cf93e330dc22cbbdf09e6b9c2efe1e09fcd36af9c091b601a4b11b1379949450",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/f260ef73061c8a0cdf6311b50e202668bad60f66242a352405db3c8c4b22a9ec.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_sha256": "ee96b2b6a1ae848fc9b7b54419b7eb1e2ee9067fb17dcfafc5c96bd732767685",
+    "after_sha256": "db293be62291fb7152910d874f4aa67b875551eef00258938455e7dc177eba10",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/ee96b2b6a1ae848fc9b7b54419b7eb1e2ee9067fb17dcfafc5c96bd732767685.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_sha256": "66605259aa338f68c44ec38634ed9ee4c316114078912fd01a392eedf9ff1cb7",
+    "after_sha256": "233ae63e2055b66cacfc6d4dcecf685a8517cdfb20201907204c542ee94d0bad",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/66605259aa338f68c44ec38634ed9ee4c316114078912fd01a392eedf9ff1cb7.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/deployment/check-artwork-batch.py",
+    "before_sha256": "19d0cbeaa139bf37d79ea3b5b0f0c81ac3a89172c039fe22cafb6b3dbc17f945",
+    "after_sha256": "0ebaf9b4f3cdfe0cbd4216a8a420041bd9fc23ad498029fa1a80d7a287315b57",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/19d0cbeaa139bf37d79ea3b5b0f0c81ac3a89172c039fe22cafb6b3dbc17f945.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "512bf6399157c7a5a7db2b7e8c47029fd86aa9e0e2831f575d267f332546f77a",
+    "after_sha256": "46e4ec393c79dc20821a66ec8947e619db8e79d582f66b3baffca80f9a47a054",
+    "before_file": "tools/card-corrections/gt-artwork-review-49/history/512bf6399157c7a5a7db2b7e8c47029fd86aa9e0e2831f575d267f332546f77a.gz",
+    "before_encoding": "gzip"
+  }
+]
