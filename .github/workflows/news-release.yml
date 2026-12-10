@@ -32,16 +32,11 @@ jobs:
             tools/deployment
             tests
           persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          path: production
-          ref: cloudflare-production
-          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: production/package-lock.json
+          cache-dependency-path: source/package-lock.json
       - name: Identify an already verified artwork snapshot
         id: artwork
         working-directory: source
@@ -53,6 +48,12 @@ jobs:
           path: ${{ runner.temp }}/verified-card-audit
           key: ${{ steps.artwork.outputs.key }}
           lookup-only: true
+      - uses: actions/checkout@v4
+        if: steps.proof.outputs.cache-hit != 'true'
+        with:
+          path: production
+          ref: cloudflare-production
+          persist-credentials: false
       - name: Find the last live-verified production package
         id: base
         if: steps.proof.outputs.cache-hit != 'true'
