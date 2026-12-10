@@ -2,10 +2,9 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readPriorFile as readFileSync} from './helpers/pre-gt-published-art.js';
 import test from 'node:test';
-import {catalog} from './helpers/pre-gt-hi-tech-poses.js';
+import {catalog, publishedArray} from './helpers/pre-gt-hi-tech-poses.js';
 import {cardPath, catalogRoute, browserSets} from '../public/cards/card-links.js';
 import {createBackerSystem} from '../public/cards/gt-backers.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {snapshot} from '../public/decks/store.js';
 import {powerChart} from '../public/personality-power.js';
 import {renderGTComposite} from '../src/gt-composite.js';
@@ -18,6 +17,7 @@ const release = json(evidence + '/release.json');
 const supplied = json('tools/card-templates/v3/super-17-101-150/finished/site/catalog-additions.json');
 const byId = new Map(catalog.map(card => [card.id, card]));
 const currentSet = catalog.filter(card => card.set === 'Super 17 Saga');
+const codeCardIds = publishedArray('public/decks/code-card-ids.js');
 const fields = {image: 'image', download: 'downloadImage'};
 
 test('150 set numbers have one route each, and prior deck IDs retain their positions', () => {
