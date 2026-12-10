@@ -244,10 +244,10 @@
       if(newsPage){
         if(view==='topic'||view==='archive')topicView(data);
         else if(document.documentElement?.dataset.siteVariant==='v3'){
-          const {renderAlternateNews}=await import('./alternate-news.js?v=20261210-featured-news');
+          const {renderAlternateNews}=await import('./alternate-news.js?v=20261210-story-layout');
           if(current!==version)return;
           alternateView=new AbortController();
-          renderAlternateNews(root,data,{archive:view==='all-news',rich,api,signal:alternateView.signal});
+          renderAlternateNews(root,data,{archive:view==='all-news',rich,date,api,signal:alternateView.signal});
           if($('post-news')){$('post-news').hidden=!data.isAdmin;$('post-news').onclick=()=>newTopic(data);}
         }else newsView(data);
       }

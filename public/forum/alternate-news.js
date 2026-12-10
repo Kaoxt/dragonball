@@ -1,15 +1,11 @@
 const art = '/assets/news/alternate/';
 const storyArt = new Map([
-  [3, art + 'rules-of-play.webp'],
-  [4, '/assets/sets/saiyan-saga-cover-large.webp'],
+  [3, art + 'closed-rulebook.webp'],
+  [4, art + 'goku-raditz.webp'],
   [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
 
-const newsDate = new Intl.DateTimeFormat('en-US', {
-  year:'numeric', month:'2-digit', day:'2-digit', timeZone:'UTC'
-});
-
-function storyCard(article, rich, featured) {
+function storyCard(article, {rich, date}, featured) {
   // The shared post renderer already validates and escapes uploaded image URLs.
   const parsed = document.createElement('template');
   parsed.innerHTML = rich(article.body);
@@ -41,7 +37,7 @@ function storyCard(article, rich, featured) {
     if (published && Number.isFinite(published.getTime())) {
       const time = document.createElement('time');
       time.dateTime = published.toISOString();
-      time.textContent = newsDate.format(published) + ' UTC';
+      time.textContent = date(article.created_at);
       meta.append(time);
       const age = Date.now() - published.getTime();
       if (age >= 0 && age < 7 * 86400000) {
@@ -51,11 +47,11 @@ function storyCard(article, rich, featured) {
         heading.append(' ', badge);
       }
     }
-    if (article.category_name) {
-      const category = document.createElement('span');
-      category.className = 'latest-category';
-      category.textContent = article.category_name;
-      meta.append(category);
+    if (article.author) {
+      const author = document.createElement('span');
+      author.className = 'latest-author';
+      author.textContent = article.author;
+      meta.append(author);
     }
     if (meta.childElementCount) link.append(meta);
   }
@@ -97,11 +93,11 @@ function bindCarousel(carousel, signal) {
   measure();
 }
 
-export function renderAlternateNews(root, data, {archive, rich, api, signal}) {
+export function renderAlternateNews(root, data, {archive, rich, date, api, signal}) {
   if (!archive) {
     root.replaceChildren(document.getElementById('alternate-news-home').content.cloneNode(true));
     const track = root.querySelector('.latest-track');
-    track.append(...data.articles.map(article => storyCard(article, rich, true)));
+    track.append(...data.articles.map(article => storyCard(article, {rich, date}, true)));
     if (!track.children.length) track.textContent = 'No news posts yet.';
     bindCarousel(root.querySelector('.latest-carousel'), signal);
     return;
@@ -117,7 +113,7 @@ export function renderAlternateNews(root, data, {archive, rich, api, signal}) {
     for (const article of batch.articles) {
       if (seen.has(article.id)) continue;
       seen.add(article.id);
-      grid.append(storyCard(article, rich, false));
+      grid.append(storyCard(article, {rich, date}, false));
     }
     page = batch.page;
     more.hidden = !batch.hasMore;
