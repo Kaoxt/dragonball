@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 import {execFileSync, spawnSync} from 'node:child_process';
 const publisher=fileURLToPath(new URL('../tools/deployment/publish-package.mjs',import.meta.url));
 
-async function fixture(t, {mismatch=false,advance=false,race=false,compact=false}={}) {
+async function fixture(t, {mismatch=false,advance=false,race=false,compact=false,newsPackage=''}={}) {
   const root=await mkdtemp(join(tmpdir(),'publish-package-'));
   t.after(()=>rm(root,{recursive:true,force:true}));
   const repo=join(root,'repo'),artifact=join(root,'artifact'),requests=join(root,'requests.json');
@@ -23,10 +23,21 @@ async function fixture(t, {mismatch=false,advance=false,race=false,compact=false
   await writeFile(join(artifact,'source.txt'),'unchanged source bytes');
   await writeFile(join(artifact,'deployment','card-assets.json'),JSON.stringify({repository:'Kaoxt/dragonball',sourceCommit:mismatch?'f'.repeat(40):source}));
   let parent='a'.repeat(40);
-  if (compact) {
+  if (compact || newsPackage) {
     git('switch','--orphan','production');
     await writeFile(join(repo,'source.txt'),'unchanged source bytes');
-    await writeFile(join(repo,'retired.css'),'removed');
+    if (!newsPackage) await writeFile(join(repo,'retired.css'),'removed');
+    else {
+      const old='f'.repeat(40), assets={'/assets/cards/front.webp':{sha256:'1'.repeat(64)}};
+      for (const [directory,cardSource] of [[repo,old],[artifact,source]]) {
+        await mkdir(join(directory,'deployment'),{recursive:true});
+        await mkdir(join(directory,'public'),{recursive:true});
+        const bytes=newsPackage==='different' && directory===repo ? {} : assets;
+        await writeFile(join(directory,'deployment/card-assets.json'),JSON.stringify({schema:1,repository:'Kaoxt/dragonball',sourceCommit:cardSource,assets:bytes}));
+        await writeFile(join(directory,'public/release-version.json'),JSON.stringify({schema:1,source,cardSource}));
+        await writeFile(join(directory,'README.md'),'generated from '+cardSource);
+      }
+    }
     git('add','.');git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','Old compact package');
     parent=git('rev-parse','HEAD');
   }
@@ -131,4 +142,16 @@ test('incremental publishing reuses identical files and removes retired paths', 
   assert.equal(tree.base_tree,'b'.repeat(40));
   assert.deepEqual(tree.tree.map(entry=>entry.path),['retired.css','deployment/card-assets.json']);
   assert.equal(tree.tree[0].sha,null);
+});
+
+test('a full audit reuses an identical News package without another Cloudflare build',async t=>{
+  const {result,calls}=await fixture(t,{newsPackage:'same'});
+  assert.equal(result.status,0,result.stderr);
+  assert.match(result.stdout,/already contains this fully audited release/);
+  assert.ok(!calls.some(call=>call.path==='git/trees'||call.method==='PATCH'));
+});
+test('a changed card manifest still publishes after an isolated News release',async t=>{
+  const {result,calls}=await fixture(t,{newsPackage:'different'});
+  assert.equal(result.status,0,result.stderr);
+  assert.ok(calls.some(call=>call.method==='PATCH'));
 });
