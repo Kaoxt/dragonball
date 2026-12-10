@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-154-red-uber-uppercut",
+  "number": "154",
+  "svg_sha256": "aa53ffe5bf65684f24e9a0add305b1f3a0d45eca9708e9670929578bc996ae9d",
+  "art_sha256": "42153c20d3d80314d49936b5b72d595d58072e726b8c178663ca6bb4563dbbd6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 stages. Ability.",
+      "baseline": 1108.3,
+      "width": 465.89200000000005,
+      "icon_inline": false
+    },
+    {
+      "text": "Train an Ability. Banish after use.",
+      "baseline": 1167.3,
+      "width": 591.038,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b93d82f1cd377805a1d38d58e91312135775a643996690365ff6e72676fd8f2a",
+      "sha256": "b63998b8a7c684e49303494ceeb4fc3a0ee754609578b8f4111ef1b7f4de6e3e",
+      "bytes": 1544592,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1d87831e3d27e23071bb3303532a2dc86fcb46392796264a1d602588623e2187",
+      "sha256": "c72a7fe48b7d781233813cddb0169ff0a10eb9580a62c43e8257e3b05bad1cee",
+      "bytes": 5067500,
+      "native_png_pixel_match": true
+    }
+  }
+}

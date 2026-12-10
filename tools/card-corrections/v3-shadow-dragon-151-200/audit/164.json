@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-164-the-end-of-the-world",
+  "number": "164",
+  "svg_sha256": "cd31ea743546ab284f0f7f7d0e51ccacf210a8f268707673d3af16706f4e38e9",
+  "art_sha256": "8878e902c116550c4995f631466a270c651425e19fafb60c9cbd233e32a2f3d8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 4. POWER: If you have",
+      "baseline": 1049.3,
+      "width": 587.363,
+      "icon_inline": false
+    },
+    {
+      "text": "at least 4 cards of each of the 5 Martial",
+      "baseline": 1108.3,
+      "width": 696.535,
+      "icon_inline": false
+    },
+    {
+      "text": "Arts styles in play, you win the game.",
+      "baseline": 1167.3,
+      "width": 660.569,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6528f4e71f91861622cdc533d29977a82c63fc0586140f8a4bae52f76f7e1761",
+      "sha256": "77a1442c78f50e20cbde6b7923194676cecc568d91ccfce93e09a629cc05e227",
+      "bytes": 1506148,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0d01b5e6fe1d48c18ec668ab204e07fa56a245c3b85549686891aa485955fec7",
+      "sha256": "389c64c682c9576119233e6c8fbf73364451b1857cff77d70b1843f90d2a84c3",
+      "bytes": 5015012,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-165-vegeta-super-saiyan-4",
+  "number": "165",
+  "svg_sha256": "f25e2b87e27c48f983e7477f739be9d992dd03b13dc412b58dbeefa0926f2ed2",
+  "art_sha256": "29cc78c24e91afdb83080af61be040251728f00e3cfa6a94e218dca8daa91e13",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 566.5287831003507,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. If you performed a successful",
+      "baseline": 1108.3,
+      "width": 856.0241200000002,
+      "icon_inline": false
+    },
+    {
+      "text": "physical attack in your previous Attack Phase this",
+      "baseline": 1167.3,
+      "width": 821.7633200000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your opponent cannot use Freestyle Combat",
+      "baseline": 1226.3,
+      "width": 863.91312,
+      "icon_inline": false
+    },
+    {
+      "text": "cards or Freestyle Setups for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 798.8176,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      246.957,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      297.184,
+      1016.37,
+      16.5444,
+      31.556
+    ],
+    "new_visible_bounds": [
+      246.957,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "23d32fb6dd5d78fb31d6e57baabe53d2fa98890ed9e9f25fe8d427c1a91b2f2d",
+      "sha256": "1f156c4f8634a3add51269f10612b1dc9acf0db1b85f1f2ad2ed07314020bd6c",
+      "bytes": 1438444,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "815ecdbf71673ec5c9054a68dfca632e2edd0377fa38ee92eae460026e4afb35",
+      "sha256": "f95a097e31b8f1fcb4b522155aa6e5b7ad8db5577115f3598a8c03a7115463df",
+      "bytes": 4540244,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-187-cracked-dragon-ball-6",
+  "number": "187",
+  "svg_sha256": "9a3366eeeb463d9a0dd177c50af5fa98f30930bbec7e0dbd49696edb161300fc",
+  "art_sha256": "928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Raise any of your Personalities to their",
+      "baseline": 1049.3,
+      "width": 690.1160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. While you control this",
+      "baseline": 1108.3,
+      "width": 647.388,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball, once per turn you may play a",
+      "baseline": 1167.3,
+      "width": 736.225,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat card during your Attack Phase.",
+      "baseline": 1226.3,
+      "width": 780.423,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1911b8c63d9e01e3254885b70461bedd854dea08d55195c784e5f9ecb73f26f9",
+      "sha256": "86d61b9b3130f41746bcd9ecf65836b908926973cba9b824ea6fab1b1c5718bd",
+      "bytes": 1801922,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "38420cac4ea24e0153984e9e965033890bb2fe9a23fdd0205840083caf0d5654",
+      "sha256": "af08cbcc39f8d385d1daa95dd2f946dae60c32c189e0038d424518b8d3d72bd8",
+      "bytes": 5134402,
+      "native_png_pixel_match": true
+    }
+  }
+}

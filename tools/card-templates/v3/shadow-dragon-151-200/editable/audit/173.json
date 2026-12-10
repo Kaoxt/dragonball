@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-173-black-rapid-aggression",
+  "number": "173",
+  "svg_sha256": "2cb5fed6a61eb45b7fd11cd29a895ac0985ef0c00e80f10eb1d419755a626ac9",
+  "art_sha256": "7f8679f201a06fec3e23757f30f28565f29e2f21a9c1344ecd381fc5cadd5272",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 stages. Masked. HIT: Discard",
+      "baseline": 1108.3,
+      "width": 785.127,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 6 cards of your opponent's Life Deck.",
+      "baseline": 1167.3,
+      "width": 794.3879999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "You may play any Setups discarded this way.",
+      "baseline": 1226.3,
+      "width": 799.0429999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "695363ff256ba65776622b7aecfdae3f8729816063fe222d6eb49aeecb9e6ce5",
+      "sha256": "b362630002655b260cb231dbc58d33f8d9f0d026bd8cc92a18787a45fa5e22e9",
+      "bytes": 1552548,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "376d1c1f3d237ab4fd79c6df46c73939427285257ca6b1966d2380dee99ab030",
+      "sha256": "36f8d6de9871a69dc997b63460168fd4c655501905848627cf2334ac89eac5df",
+      "bytes": 4938046,
+      "native_png_pixel_match": true
+    }
+  }
+}

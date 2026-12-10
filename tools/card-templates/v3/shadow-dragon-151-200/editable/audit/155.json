@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-155-red-uncontrollable-salvo",
+  "number": "155",
+  "svg_sha256": "8e50eb5f6e7ba82591b3d60813e594a62be3ea87df1b72dc64d076a4ec4644fc",
+  "art_sha256": "cb2bff2c1ed475373dc915b7469cbae498dd48bdbe97b60ea606d7551b46f1e0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 18 life cards. Ability. Remain 1.",
+      "baseline": 1108.3,
+      "width": 698.25,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "46742a2b718d46d1db7dc9ea4f2a3b78b716da0e8e2fafa4292d1c0a25df13fe",
+      "sha256": "0595b07f7beb0b77b202be2aba69cf003766bd3f21c70546ab8d483bfa5415f4",
+      "bytes": 1464738,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1a80b3c225d0f23b0918d7117dad3d8aeae6045c95d771f890764abdcc4c53a0",
+      "sha256": "1ca82c9a9f31957464a3184dfc7a95d011d04752c50baa95114d853794daac61",
+      "bytes": 4584294,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-153-red-torso-splatter",
+  "number": "153",
+  "svg_sha256": "e01d3635fe2aa726c4211848db734b7238f29fe18b35081c881cd3b34c3099e6",
+  "art_sha256": "59a5026f7f18ec5fab552bd50ca5b4f6b1d9885f12722f876dc6d1e9281b2493",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. Ability. Masked.",
+      "baseline": 1108.3,
+      "width": 676.494,
+      "icon_inline": false
+    },
+    {
+      "text": "Train an Ability. Banish after use.",
+      "baseline": 1167.3,
+      "width": 591.038,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1246d85c6dcbf8738e0457c32f367a391c94436005dbf5560c1bfa7188368804",
+      "sha256": "eada259f998b6377561ee4102e810688fa0f231bbfeeb1ee132914a3804f081d",
+      "bytes": 1547564,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6599f936d4abbd6e3a9d1bdf40e45e54a81b079fa3a2a9b74412f3c15b6cb455",
+      "sha256": "7fcb37a3d094c24684ff85465a4c9a9eee52ad0aea80069ae7746ac811aaaaae",
+      "bytes": 4910076,
+      "native_png_pixel_match": true
+    }
+  }
+}

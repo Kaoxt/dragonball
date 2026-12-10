@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-183-blue-grieving-wish",
+  "number": "183",
+  "svg_sha256": "b589b6c4be960e1a79e911e161280352754c5c43d212a66b161ae01cf3a640e7",
+  "art_sha256": "0bd0615911770050f54090d399de3e0593e7f8aeb88417bae65924682b8e0ee4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Draw",
+      "baseline": 1049.3,
+      "width": 472.40900000000005,
+      "icon_inline": false
+    },
+    {
+      "text": "a card. Banish after use.",
+      "baseline": 1108.3,
+      "width": 434.72800000000007,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2acd9460a1650780fc9163cd80fa8e2987c23122b996ac68954640c1b2483e50",
+      "sha256": "ca841bc2d846f611ee4718f4b0d7642dc68863a740a132eb49307dffce377148",
+      "bytes": 1562334,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "68b82ef40d0e5257a88322e581276254d1e929c95f254fd7cda2702606d91210",
+      "sha256": "e1428c125c2fbb93d2b7659e4813806ce4f7e33b327c59a5d37abcc12d17f2ae",
+      "bytes": 5247844,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-195-ki-depletion",
+  "number": "195",
+  "svg_sha256": "421af303487bd50058c16ef649fef97568474e2c3fe549b8cce601c235426661",
+  "art_sha256": "346ffe63d138ee0bf6e09db113396d8b5c65199e74634b8d02d532f6b4244314",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Lower an MP",
+      "baseline": 1049.3,
+      "width": 612.402,
+      "icon_inline": false
+    },
+    {
+      "text": "of your choice 1 level if it is at level",
+      "baseline": 1108.3,
+      "width": 623.231,
+      "icon_inline": false
+    },
+    {
+      "text": "2 or higher. Banish after use.",
+      "baseline": 1167.3,
+      "width": 514.2550000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c16722e3050b87b71c5d9f0b7c4d2c6d38a4d40eafb47fd80993c7f481b37a67",
+      "sha256": "04e9babb6bca094274c2ed26c126dc8d5f3ca93158a91d24331e9ca4c63266c3",
+      "bytes": 1496094,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "17eebdb52a2fa4256da3054966a9f787435c7d6ab319f88dc7ab014b202071af",
+      "sha256": "76dbd74607f062db604acefab36b8065b6fcaf8a0854de17f37dcdc59c328524",
+      "bytes": 4904538,
+      "native_png_pixel_match": true
+    }
+  }
+}

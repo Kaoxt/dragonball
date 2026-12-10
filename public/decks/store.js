@@ -1,7 +1,7 @@
 import {gtBackers} from '../cards/gt-backers.js';
 import {isPersonality} from '../cards/card-types.js';
 import {personalityMetadata, currentPersonalityStack, samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
-import {deckAdditionError} from './eligibility.js';
+import {deckAdditionError, requiresFusion} from './eligibility.js';
 
 export const STORAGE_KEY = 'score-builder-v1';
 export function createDeck() {
@@ -47,8 +47,9 @@ export function selectBacker(deck, card, backers = gtBackers) {
   deck.backer = canonical ? snapshot(canonical) : null;
 }
 export function addCard(deck, card, destination = 'auto') {
+  if (destination === 'auto' && requiresFusion(card)) destination = 'senseiDeck';
   if (destination === 'auto') destination = isPersonality(card) ? 'personalities' : card.type === 'Mastery' ? 'mastery' : card.type === 'Sensei' ? 'sensei' : 'cards';
-  const error = deckAdditionError(card, destination, deck.tokui);
+  const error = deckAdditionError(card, destination, deck.tokui, deck);
   if (error) throw new Error(error);
   const c = snapshot(card);
   if(destination==='personalities'){

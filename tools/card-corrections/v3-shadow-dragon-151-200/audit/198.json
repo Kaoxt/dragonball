@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-198-oceanus-shenron-mask-unveiled",
+  "number": "198",
+  "svg_sha256": "c587fa96398ac9d75535431b63665b14ffbaa99ab0685776d3a45cec19061452",
+  "art_sha256": "41a6a9c1342b6da3676c45c03f17c0dc0324a8be152b4fd6a048a3692e22f3c6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 591.160469322105,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 16 life cards. You may put up to 3 Masked",
+      "baseline": 1108.3,
+      "width": 857.58624,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks from your discard pile on top of your",
+      "baseline": 1167.3,
+      "width": 763.3180799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. For the rest of Combat, your Masked",
+      "baseline": 1226.3,
+      "width": 795.3052799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks are Focused and deal +6 life cards.",
+      "baseline": 1285.3,
+      "width": 734.2944000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      234.672,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      287.084,
+      1015.69,
+      17.2637,
+      32.928
+    ],
+    "new_visible_bounds": [
+      234.672,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "80c02de64df574253274166c6a36ccba47ac9821c4d13363d18eb7bbf984d398",
+      "sha256": "ba5279ab89fe45b8df6f72f92a1566633626d3f4f3091ef307f1383d6d042825",
+      "bytes": 1407350,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "85d2819875fb7c0fdce0d0b07c785ebd475f6b4c8bb6ba9d1fa630ae600e3081",
+      "sha256": "275f37db38b373bc255f7003b92cba4d63c948d66288c4f57a8c8ec94c789d8b",
+      "bytes": 4609696,
+      "native_png_pixel_match": true
+    }
+  }
+}

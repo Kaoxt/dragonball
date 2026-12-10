@@ -217,7 +217,7 @@ export function damageTraits(g, attack) {
   const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
   const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
-  const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/.test(constants);
+  const noEndurance=unpreventable || /Your opponent cannot use Endurance against this attack/i.test(rules) || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/.test(constants);
   const banish=masteryBanishesDamage(g,attack)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
   return {unpreventable,unreducible,noEndurance,banish};
 }
@@ -225,7 +225,8 @@ function reductionPlan(g, attack, defense) {
   const p=g.players[1-attack.owner], reductions=[];
   if (damageTraits(g,attack).unreducible) return reductions;
   for (const {card,zone} of passiveCards(p,g,1-attack.owner)) {
-    if (zone === 'mastery') continue; // Audited Mastery prevention is handled below.
+    // Registered prevention below also handles powers copied from other Dragon Balls.
+    if (zone === 'mastery' || card.id === 'shadow-dragon-186-cracked-dragon-ball-5') continue;
     if (!automaticReduction(card,zone)) continue;
     const text=printedRules(card);
     if (!typeMatches(text,attack)) continue;
@@ -246,6 +247,8 @@ function reductionPlan(g, attack, defense) {
     if (/for each Dragon Ball you control/i.test(text)) terms=terms.map(t=>({...t,value:t.value*p.zones.dragonballs.length}));
     for(const term of terms)reductions.push({mode:cap?'to':'by',modifier,value:term.value,unit:term.unit.startsWith('life')?'life':'stages',name:current(card)?.name});
   }
+  const cracked = ballEffectCount(g,1-attack.owner,'crackedPrevention');
+  if (cracked && !attack.focused) reductions.push({mode:'by', unit:'stages', value:2*cracked, name:'Cracked Dragon Ball 5'});
   reductions.push(...tablePrevention(g,attack));
   if(defense?.outcome==='reduced')reductions.push(...(defense.reductions||[defense.reduction]).map(r=>({...r,name:defense.label})));
   return reductions;
@@ -292,6 +295,7 @@ export function enduranceValue(card, player, game=null, seat=null) {
     else if (/X (?:=|is) your (?:current )?anger/i.test(rules))value=player.anger;
     else if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules))value=clamp((game?personalityPur(game,seat,mp(player)):Number(mp(player).pur))-1);
   }
+  if (game && value === 0 && ballEffect(game,seat,'crackedPrevention')) return 1;
   return Number.isFinite(value)?value:0;
 }
 export const isDragonBall = card => current(card)?.type === 'Dragon Ball';

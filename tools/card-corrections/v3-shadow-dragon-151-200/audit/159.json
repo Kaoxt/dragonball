@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-159-saiyan-energy-crush",
+  "number": "159",
+  "svg_sha256": "fb4674cb918d877ca5859bae7c3263be50afbb6f615f49b4837b50460af8a94e",
+  "art_sha256": "732a231b6ddc3a030ac6dca8fef64c9a6c8afa86fa6ebb898c0a278f036acb48",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Shift a Hammer.",
+      "baseline": 1108.3,
+      "width": 675.5140000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish 1 of your opponent's Allies in play.",
+      "baseline": 1167.3,
+      "width": 728.4340000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0527a2ee6901813ca25beb62d6422e470ccdb6201f80eae09c099efa1ade1f9b",
+      "sha256": "95d26ca89e9b469915eec9d5c540b60c91202461df3b53939452098f4f01b950",
+      "bytes": 1354254,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2c40e97f6ae2b76813b88853aed5eecc9c88f5d3858b988f4da03ae937347d34",
+      "sha256": "8b61c67d750826d209bd2e0d103100d46f72adbbbedd98a6769df7d55661c3ee",
+      "bytes": 4381310,
+      "native_png_pixel_match": true
+    }
+  }
+}

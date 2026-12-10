@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-186-cracked-dragon-ball-5",
+  "number": "186",
+  "svg_sha256": "0a5438b28a6099aecda3e75377525be7c91447eea32a0a67f7fd3a20fd9a4d46",
+  "art_sha256": "928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Draw 2 cards. While you control this Dragon",
+      "baseline": 1049.3,
+      "width": 775.523,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball, prevent 2 stages of damage from your",
+      "baseline": 1108.3,
+      "width": 766.507,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's attacks. Cards in your Life Deck",
+      "baseline": 1167.3,
+      "width": 771.3580000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "with no Endurance or Endurance 0 gain",
+      "baseline": 1226.3,
+      "width": 693.7909999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance 1 while you control this Dragon Ball.",
+      "baseline": 1285.3,
+      "width": 826.875,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "71f2e2e889bd1548bc66571fb5c53a5ff447ddc3de102b18f0e76fffe6fc0275",
+      "sha256": "4d6b0722cf452e4d1a043a463d05c7ebc97efc20a6b65ceb866fe2d183b2a281",
+      "bytes": 1798642,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5aa93da582d3f8ebf2ba8b512defa80b38b360dcb93b0787813567c1d5785fcd",
+      "sha256": "5b848859dbf45f1e0e204e00a1c47a82b0601c053d962adc25cd5ae054b60843",
+      "bytes": 5096176,
+      "native_png_pixel_match": true
+    }
+  }
+}

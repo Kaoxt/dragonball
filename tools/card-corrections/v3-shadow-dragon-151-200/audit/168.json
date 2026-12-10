@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-168-black-desperation-break",
+  "number": "168",
+  "svg_sha256": "dc0774d559f2006e1127b2deb26f2d040929a51c170d938dde9042fbc1b8b2e4",
+  "art_sha256": "3a062380b7e8f13670410dd9857016d60d7b97bc2e2c24a3414ecfccbac8dc56",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 7 life cards. Masked. You may Augment",
+      "baseline": 1108.3,
+      "width": 857.7940000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Domination card. Shuffle up to 2 Black Style",
+      "baseline": 1167.3,
+      "width": 807.4219999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your discard pile into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 857.7450000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "daa38bb843ef00478f7de6f3afc9cae96ddd087480559e88536c3a6b7122bc6c",
+      "sha256": "97eaa843ef66b29ce984794fefa55cf8b31d96655ecdf51f9737e9dec8d1f911",
+      "bytes": 1280764,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5b4f9b923401b3976529c50acf543b78b841fd522544608ddbe7032801523e95",
+      "sha256": "0ff729578f721c38801aee6b010b0f34b40664dbdc32803fab442b16b7042417",
+      "bytes": 4039330,
+      "native_png_pixel_match": true
+    }
+  }
+}

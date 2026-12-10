@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-158-saiyan-discovery",
+  "number": "158",
+  "svg_sha256": "a9c2202a2190f83c257a5d38737b5955ddc36f8aad40deb71c22ead8d49e97fe",
+  "art_sha256": "9c9bd6a576a5efb6d90c7b064cda01d440291ea1de2dacee4500c370a41f04ae",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 2. If this card is",
+      "baseline": 1049.3,
+      "width": 774.7389999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Shifted to your hand, play any Saiyan Drills in",
+      "baseline": 1108.3,
+      "width": 800.023,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile. POWER: Shuffle up to 5 Saiyan",
+      "baseline": 1167.3,
+      "width": 851.5219999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks that can Shift a card into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 862.2529999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1c944335626583d92606642030c4f172326e2d19a1d6a13d31fe168d2d63c963",
+      "sha256": "c42a31c8e639334a515d6888800420db8a2037cf119e66c3354e60571844fc50",
+      "bytes": 1524790,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dc760ba5b291eea463bde600978a2b94e92e2ff4292b86c5cf027a198966cb19",
+      "sha256": "df2f35acdd5680b451e4b3aa8e66cbc2d2c61575e792ac97821462cac0f1dc61",
+      "bytes": 4981402,
+      "native_png_pixel_match": true
+    }
+  }
+}

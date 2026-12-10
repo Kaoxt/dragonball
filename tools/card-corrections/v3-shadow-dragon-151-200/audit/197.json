@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-197-nouva-shenrons-nouva-star",
+  "number": "197",
+  "svg_sha256": "fb551ff81e53af488edf8a6820f6b0d9d7e5e58d5d40bdc5addfdbb7052bc147",
+  "art_sha256": "4eddf635f10251387eb937ff80493b744139304b548490fa6e9819d33797b8a2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 14 life cards. If your MP is",
+      "baseline": 1108.3,
+      "width": 616.91,
+      "icon_inline": false
+    },
+    {
+      "text": "at least level 3, for the rest of Combat,",
+      "baseline": 1167.3,
+      "width": 682.0310000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "banish life cards of damage from your attacks.",
+      "baseline": 1226.3,
+      "width": 834.7149999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "24f811f11e28fe06d2f99df8c522bd0abc5a4b303d42af82d40d9f9c05152987",
+      "sha256": "319f81ca8b2b5b59c81a3c0b60d72473749c1997a6444affe135ea7a6134b6c2",
+      "bytes": 1529564,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "afabbac71c6d1969c6d91b241cec3c07c6802aaf4851527fcb09bf6fc16864c4",
+      "sha256": "3d350441aabf32956e185c601de94753c271cf6d1c8b0edc19d538e7f607171f",
+      "bytes": 5094778,
+      "native_png_pixel_match": true
+    }
+  }
+}

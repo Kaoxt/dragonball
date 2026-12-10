@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-166-vegeta-ss4s-straight-shot",
+  "number": "166",
+  "svg_sha256": "3cc4f84728bec0f08d26ef4d2c61e6c70477024609b2405f2699c0921fa70a01",
+  "art_sha256": "c79d20175d7fc2cddde13744aedbbe21c33b1d2d3e928e17069a6711b755c0cf",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 3.",
+      "baseline": 1049.3,
+      "width": 615.685,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1108.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. Shuffle a random",
+      "baseline": 1167.3,
+      "width": 702.6600000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card from your opponent's hand into their",
+      "baseline": 1226.3,
+      "width": 740.2920000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. Your opponent draws a card.",
+      "baseline": 1285.3,
+      "width": 697.9069999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1074.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7db31de5b651c0f4d85c48b915f6c8b0fe17fec070cae7ca51ccd3004e684596",
+      "sha256": "75e690767e72b01a395e3724fb9a47194d479cb289ea9c81382c0f7d8c200e72",
+      "bytes": 1357922,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1c701136b1ef7c2e19c274b3a76e5a7696c629a13286bdd96f48a0c34f2993d0",
+      "sha256": "2aa78117abed0ad4ba5bcc25450e2a8f598d46bcafb5e791b953808925270b67",
+      "bytes": 4477294,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,9 +1,10 @@
 // Explicit identities audited against the published catalog and supplied Expanded CRD.
-const action = (key, when, label, limit = '') => ({
+const action = (key, when, label, limit = '', ops) => ({
   key,
   when,
   label,
-  limit
+  limit,
+  ...(ops ? {ops} : {})
 });
 const rows = [
   ['trunks-144-red-style-mastery', [action('red-trunks', 'attack', 'Raise anger', 'combat')]],
@@ -64,10 +65,29 @@ const rows = [
   ['baby-229-red-rush-mastery', []],
   ['baby-230-red-blazing-mastery', []],
   ['baby-238-saiyan-blitz-mastery', []],
-  ['baby-239-saiyan-supreme-mastery', []]
+  ['baby-239-saiyan-supreme-mastery', []],
+  ['shadow-dragon-167-black-concealed-mastery', [],
+    'Freestyle attacks gain Masked when played. Resolve the Masked keyword at the table. The Arena applies the bonus damage and HIT effect.'],
+  ['shadow-dragon-175-black-smoke-dragon-sensei', [
+    action('black-smoke-dragon', 'attack', 'Banish 10 opposing discards', 'game', [
+      {op:'move', target:'opponent', from:'discard', to:'removed', amount:10, choose:true}
+    ])]],
+  ['shadow-dragon-177-blue-amplified-mastery', [],
+    'The Arena adds 3 PUR to your MP. Use the table search to resolve the printed Augment choice.'],
+  ['shadow-dragon-190-eternal-dragon-sensei', [
+    action('eternal-dragon', 'planning', 'Play up to two discarded Allies', 'game', [
+      {op:'search', from:'discard', to:'play', filter:'Allies', amount:1, optional:true},
+      {op:'search', from:'discard', to:'play', filter:'Allies', amount:1, optional:true}
+    ])]],
+  ['shadow-dragon-191-giru-sensei', [
+    action('giru-sensei', 'attack', 'Play a Dragon Ball from hand', 'game', [
+      {op:'search', from:'hand', to:'play', filter:'Dragon Ball', amount:1}
+    ])], 'Focused Format only. Use once per game during your Attack Phase.'],
+  ['shadow-dragon-194-kabito-kai-sensei', []],
+  ['shadow-dragon-200-omega-shenron-sensei', []]
 ];
-export const tablePowerRegistry = Object.freeze(Object.fromEntries(rows.map(([id, actions]) => [id, Object
+export const tablePowerRegistry = Object.freeze(Object.fromEntries(rows.map(([id, actions, note]) => [id, Object
   .freeze({
-    actions
+    actions, ...(note ? {note} : {})
   })
 ])));

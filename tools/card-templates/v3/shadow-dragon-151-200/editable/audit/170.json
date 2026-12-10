@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-170-black-focal-point",
+  "number": "170",
+  "svg_sha256": "82575d9b5db701c01d108df9114054d2cfd01969f8e2c4f34dcad2f53d7be247",
+  "art_sha256": "4ae86b0b024d4fe76d64442eb0d843de00de47d01d84ce881b750184838fb001",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 857.7001555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 life cards. Masked. HIT: Discard",
+      "baseline": 1108.3,
+      "width": 833.392,
+      "icon_inline": false
+    },
+    {
+      "text": "2 random cards from your opponent's hand.",
+      "baseline": 1167.3,
+      "width": 776.3560000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.616,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.211,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.616,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e87f1beb94f8f767d33519248df6654fa0c0c19b22515f7e0e84058de5ba94a6",
+      "sha256": "7e41efa171a969227c109b2f3b714d3f5d1407de9fd70099140d2d1571c27ccb",
+      "bytes": 1488510,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "823610b74d032f8b85e3593240ad53347e2f9cdee7b8acfdef894c87df2ecf7e",
+      "sha256": "8d38535e1ddbc61c29c72f780c62ecdd5a56d227bc081b75afcb014442af1a3d",
+      "bytes": 4989972,
+      "native_png_pixel_match": true
+    }
+  }
+}

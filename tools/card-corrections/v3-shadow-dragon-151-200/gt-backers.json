@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "set": "shadow-dragon-saga",
+  "backers": [
+    {
+      "id": "shadow-dragon-166-vegeta-ss4s-straight-shot",
+      "number": "166",
+      "name": "Vegeta SS4's Straight Shot",
+      "characters": [
+        "Vegeta"
+      ],
+      "style_restriction": null,
+      "pur": 5,
+      "stages": [
+        3800000,
+        3900000,
+        4000000,
+        4100000,
+        4200000,
+        4300000
+      ],
+      "power": "Saiyan Heritage only. Energy attack costing 3 stages. DAMAGE: 12 life cards. Shuffle a random card from your opponent's hand into their Life Deck. Your opponent draws a card.",
+      "native_path": "native/backers/shadow-dragon-166-vegeta-ss4s-straight-shot.json",
+      "native_sha256": "de294967523276f9f639f96812886cd528997a1a3b58f42335b0bad6104f5a08"
+    },
+    {
+      "id": "shadow-dragon-182-blue-familiar-kamehameha",
+      "number": "182",
+      "name": "Blue Familiar Kamehameha",
+      "characters": [],
+      "style_restriction": "Blue",
+      "pur": 4,
+      "stages": [
+        6000000,
+        5800000,
+        5600000,
+        5400000,
+        5200000,
+        5000000
+      ],
+      "power": "Energy attack costing 3 stages. DAMAGE: 12 life cards. You may Shift a Kamehameha card.",
+      "native_path": "native/backers/shadow-dragon-182-blue-familiar-kamehameha.json",
+      "native_sha256": "80780ef5720dd22a4c084a08715185b299cf762eb89b2b25c3e127474bcf185b"
+    },
+    {
+      "id": "shadow-dragon-197-nouva-shenrons-nouva-star",
+      "number": "197",
+      "name": "Nouva Shenron's Nouva Star",
+      "characters": [
+        "Nouva Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 7,
+      "stages": [
+        6000000,
+        5600000,
+        5200000,
+        4800000,
+        4400000,
+        4000000
+      ],
+      "power": "Energy attack costing 4 stages. DAMAGE: 14 life cards. If your MP is at least level 3, for the rest of Combat, banish life cards of damage from your attacks.",
+      "native_path": "native/backers/shadow-dragon-197-nouva-shenrons-nouva-star.json",
+      "native_sha256": "afa71ac07272805cd07312c49cac7c95b7e755a53a05828aa61ad3976d702fa4"
+    },
+    {
+      "id": "shadow-dragon-199-oceanus-shenrons-whirlwind-gale",
+      "number": "199",
+      "name": "Oceanus Shenron's Whirlwind Gale",
+      "characters": [
+        "Oceanus Shenron"
+      ],
+      "style_restriction": null,
+      "pur": 7,
+      "stages": [
+        1600000,
+        1500000,
+        1400000,
+        1300000,
+        1200000,
+        1100000
+      ],
+      "power": "Energy attack costing 3 stages. DAMAGE: 13 life cards. Your next Masked attack this Combat deals +6 life cards. After use, put it on top of your Life Deck instead of discarding or banishing it.",
+      "native_path": "native/backers/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.json",
+      "native_sha256": "67f39f931a010b59b910da3cc7ac59670c6bd600ac5854998b1e0e9eb98ba7be"
+    }
+  ]
+}

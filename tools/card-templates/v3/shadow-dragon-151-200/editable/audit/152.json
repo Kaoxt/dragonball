@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-152-red-torso-protection",
+  "number": "152",
+  "svg_sha256": "61a0ec83ae7eda0a2400e7a1cc1e6f022d3ecdde3bb2c63448470bbd3a2ab56c",
+  "art_sha256": "ab5d25f3116812b972a087e729372bd754e6b9c130a2d1bac0c31e14976f0b88",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Put the top card of your discard pile on",
+      "baseline": 1108.3,
+      "width": 691.341,
+      "icon_inline": false
+    },
+    {
+      "text": "top of your Life Deck. Banish after use.",
+      "baseline": 1167.3,
+      "width": 691.2920000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4a5c9176c18e4fd3abf5faaf440fe00ff55ae39f024f2af1af7fb1a56971559f",
+      "sha256": "1f5281f7f098de80f4a97e07dc6fbecc1e651a420759abeb8c86ec04ad35ac06",
+      "bytes": 1463660,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a4cef0b916c4772ab2b908801563cfd04590fca35b49a3c399632544adcc1630",
+      "sha256": "270135b77ee8097a7740d8c77c27fb2ff2019a8f46de677abe11baa23db280db",
+      "bytes": 4831130,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -132,10 +132,10 @@ function attack(g, id = red, seat = 0) {
 const styledAttack = (style, type, damage) => catalog.find(c => c.style === style && attackPower(c, 'hand')
   ?.type === type && attackPower(c, 'hand').damage === damage).id;
 
-test('all 44 published Mastery/Sensei identities are explicitly audited', () => {
+test('all 51 published Mastery/Sensei identities are explicitly audited', () => {
   assert.deepEqual(Object.keys(tablePowerRegistry).sort(), catalog.filter(c => ['Mastery', 'Sensei']
     .includes(c.type)).map(c => c.id).sort());
-  assert.equal(Object.keys(tablePowerRegistry).length, 44);
+  assert.equal(Object.keys(tablePowerRegistry).length, 51);
 });
 test('constant-only and blank cards have no fake activation', () => {
   const g = game();
@@ -1005,3 +1005,42 @@ test('Trunks Orange does not give a non-Orange Ally its MP-only bonus',()=>{
 });
 
 test('legacy saved Red activations keep their once-per-Combat limit',()=>{const g=game();const m=mastery(g,'trunks-144-red-style-mastery');m.usedCombatTurn=g.turnNumber;m.lastPowerVersion=12;g.players[0].zones.discard=[card(red)];assert.throws(()=>use(g),/Already used this Combat/);g.turnNumber++;use(g);assert.equal(g.players[0].anger,2);});
+
+test('the Shadow Dragon Senseis enforce the printed target, alignment and once-per-game limits', () => {
+  const g = game(), p = g.players[0], q = g.players[1];
+  q.zones.discard = Array.from({length:12}, () => card(red));
+  g.combatActor = 0;
+  sensei(g,'shadow-dragon-175-black-smoke-dragon-sensei');
+  use(g,0,'sensei:black-smoke-dragon');
+  choose(g,g.pendingPower.options.slice(0,10).map(o => o.value));
+  assert.equal(q.zones.discard.length,2);
+  assert.equal(q.zones.removed.length,10);
+  g.combatActor = 0;
+  assert.throws(() => use(g,0,'sensei:black-smoke-dragon'),/used/i);
+  g.phase = 'Planning'; g.turn = 0; p.alignment = 'villain';
+  sensei(g,'shadow-dragon-190-eternal-dragon-sensei');
+  assert.throws(() => use(g,0,'sensei:eternal-dragon'),/Hero/);
+  p.alignment = 'hero'; p.zones.discard = [card('saiyan-170-raditz')];
+  use(g,0,'sensei:eternal-dragon');
+  choose(g,[g.pendingPower.options[0].value]);
+  if (g.pendingPower) choose(g,[]);
+  assert.equal(p.zones.allies.length,1);
+});
+
+test('the new Mastery damage and Sensei PUR use the active controller and current alignment', async () => {
+  const {personalityPur} = await import('../public/table-powers.js');
+  const g = game(), p = g.players[0], q = g.players[1];
+  const baseline = personalityPur(g,0);
+  mastery(g,'shadow-dragon-177-blue-amplified-mastery');
+  assert.equal(personalityPur(g,0),baseline+3);
+  sensei(g,'shadow-dragon-200-omega-shenron-sensei',1);
+  q.alignment='villain';
+  assert.equal(personalityPur(g,0),baseline+1);
+  q.alignment='hero';
+  assert.equal(personalityPur(g,0),baseline+3);
+  mastery(g,'shadow-dragon-167-black-concealed-mastery');
+  const attack = {owner:0,from:'hand',cardId:'shadow-dragon-151-red-torso-crash',type:'physical',damage:'8 stages'};
+  assert.equal(tableDamageModifiers(g,attack).life,3);
+  p.masteryDisabledTurn = g.turnNumber;
+  assert.equal(tableDamageModifiers(g,attack).life,0);
+});

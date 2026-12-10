@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-156-saiyan-aegis",
+  "number": "156",
+  "svg_sha256": "475e262904f4e45c3a9d77b28610f20aae5845f9ef36aafe3e6e5f2896893134",
+  "art_sha256": "b056dd2f0f9d42db218cee8dfad31fdcbefe5cbade7331978e73524f0bf529ec",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, you may use a card's",
+      "baseline": 1108.3,
+      "width": 792.134,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance without banishing it. Banish after use.",
+      "baseline": 1167.3,
+      "width": 873.376,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4eaf876f10ccaaab72b863186ca4fa924d1b7fe3c75a867f5979a609bed7d168",
+      "sha256": "24a5cfdba4451581fb838c010f3509ffe48579ad2c4530b17e592ba04b88fbc8",
+      "bytes": 1436118,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c80fd59aa6ab0e0b0e70493096072468dfe9f2e9d718b160639679bd6675316e",
+      "sha256": "cc2105d314c2d2a267faa131d48f7915f004f29d8d571f4b912cb3dc5ddcf8a5",
+      "bytes": 4701048,
+      "native_png_pixel_match": true
+    }
+  }
+}

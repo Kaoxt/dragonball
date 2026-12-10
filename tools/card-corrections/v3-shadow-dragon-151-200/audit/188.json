@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-188-cracked-dragon-ball-7",
+  "number": "188",
+  "svg_sha256": "1714b90afecd02506e9ca56caa03b17c8028570546f999bd261797481470138e",
+  "art_sha256": "928b2215c93100bb4c076cfd58ed7058195506e50b154e1370ec245cbe3d53a4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.88,
+  "rules": [
+    {
+      "text": "You may play this Dragon Ball during your Attack Phase.",
+      "baseline": 1049.3,
+      "width": 875.0341599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Put 3 cards from your discard pile on top of your",
+      "baseline": 1108.3,
+      "width": 757.10096,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. While you control this Dragon Ball, at the end",
+      "baseline": 1167.3,
+      "width": 863.56424,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Rejuvenation Step, if your opponent has at least",
+      "baseline": 1226.3,
+      "width": 868.0487199999999,
+      "icon_inline": false
+    },
+    {
+      "text": "2 cards in hand, they discard a card from their hand.",
+      "baseline": 1285.3,
+      "width": 821.09104,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "02462e4d25cfbd4cc19811fdace1ddaf54ece418108bdea64f64a7b19d197f99",
+      "sha256": "4bf8df4898934e77dd09bcabdc449e42b34aaaab2cbd12d387c55ef2172eec9e",
+      "bytes": 1856076,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8d561088a7c7188e0bdf54636a82d3b1510b18ce8d5c64ef4eb5d76a8b446010",
+      "sha256": "b008dc917fcf63d3b0335a2768acb266d4f9563c9437cee792138586a7960d89",
+      "bytes": 5117144,
+      "native_png_pixel_match": true
+    }
+  }
+}

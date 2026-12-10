@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-192-gogeta-super-saiyan-4",
+  "number": "192",
+  "svg_sha256": "af7ab7bb4d53020a1eadda3a20f2eb0d6b039b72bb33fe2fa318b1567a47707e",
+  "art_sha256": "a6783f14f942dd81ad1148834c2e829358d6c88ded4da354a8937a5ac5ff1145",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "This card must start the game in your Sensei Deck.",
+      "baseline": 1049.3,
+      "width": 832.6276,
+      "icon_inline": false
+    },
+    {
+      "text": "You cannot swap it out at the beginning of the game.",
+      "baseline": 1108.3,
+      "width": 859.54036,
+      "icon_inline": false
+    },
+    {
+      "text": "Only FUSION! can play this card. Physical attack.",
+      "baseline": 1167.3,
+      "width": 840.1147031003508,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 3 life cards and AT +8 stages. Your",
+      "baseline": 1226.3,
+      "width": 718.6202800000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent cannot use Endurance against this attack.",
+      "baseline": 1285.3,
+      "width": 852.82344,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 27,
+    "previous_visible_bounds": [
+      638.226,
+      1134.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      688.409,
+      1134.33,
+      18.1222,
+      31.6011
+    ],
+    "new_visible_bounds": [
+      638.226,
+      1134.35,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": -0.01745000000005348,
+    "center_error": -0.002549999999928332,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b8201a72f9033975b3e1ad783da52f1ff800fdcfc4910472e01e8b390d5e80e0",
+      "sha256": "e74f44ee5c31992c76bf53a9ebf5c2f94955131aee660f6d181fdb957b41f040",
+      "bytes": 1453448,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5442d75059f474769cfd2833f128f8209f2090d246a0f2aac02c46ab993bfa4b",
+      "sha256": "e4d14268a176f7d794503051e77f493ecbae7d44d18aea3ea133d6f95717ed1d",
+      "bytes": 4590928,
+      "native_png_pixel_match": true
+    }
+  }
+}
