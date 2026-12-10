@@ -94,20 +94,20 @@
   .latest-story .mockup-feature {border-bottom:1px solid #09090b}
   .latest-story .mockup-feature img {border:0}
   .latest-panel {
+    --news-dots:url('/assets/news/alternate/news-halftone.svg') var(--dots-anchor,right) top / var(--dots-width,100%) auto no-repeat;
     --news-gutter:clamp(24px,6.2%,72px);--corner:clamp(18px,3.3vw,34px);
     --panel-cut:polygon(var(--corner) 0,calc(100% - var(--corner)) 0,100% var(--corner),100% calc(100% - var(--corner)),calc(100% - var(--corner)) 100%,var(--corner) 100%,0 calc(100% - var(--corner)),0 var(--corner));
     position:relative;isolation:isolate;display:grid;min-width:0;
     margin-inline:calc(clamp(7px,2.1vw,27px) - var(--home-gutter));padding-block:clamp(30px,7.6vw,78px);
     background:#08090b;clip-path:var(--panel-cut);
   }
-  .latest-panel::before {
-    content:'';position:absolute;inset:3px 3px clamp(5px,.85vw,9px);z-index:-2;clip-path:var(--panel-cut);
-    background:linear-gradient(145deg,#303136,#242529 72%);
+  .latest-panel::before,.latest-panel::after {
+    content:'';position:absolute;inset:3px 3px clamp(5px,.85vw,9px);pointer-events:none;clip-path:var(--panel-cut);
   }
-  .latest-panel::after {
-    content:'';position:absolute;inset:3px 3px clamp(5px,.85vw,9px);z-index:-1;pointer-events:none;clip-path:var(--panel-cut);
-    background:radial-gradient(circle,#9a9ba0 16%,transparent 22%) center / clamp(9px,1.8vw,18px) clamp(9px,1.8vw,18px);
-    mask-image:radial-gradient(ellipse 49% 37% at 100% 0%,#0009,transparent),radial-gradient(ellipse 47% 36% at 0 100%,#0009,transparent);
+  .latest-panel::before {z-index:-2;background:var(--news-dots),linear-gradient(145deg,#303136,#242529 72%)}
+  .latest-panel::after {z-index:-1;background:var(--news-dots);transform:rotate(180deg)}
+  @media (max-width:620px) {
+    .latest-panel {--dots-width:122%;--dots-anchor:36%}
   }
   .latest-panel .latest-heading {margin:0 clamp(18px,5.1%,60px) clamp(20px,5vw,50px);text-align:left;line-height:0}
   .latest-heading img {display:block;width:auto;max-width:100%;height:var(--heading-art-height)}
