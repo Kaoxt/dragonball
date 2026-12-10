@@ -55065,8 +55065,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-051-orange-blurred-movement.webp?v=29736f2a7c4d",
-    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement.webp?v=5219b893197c"
+    "image": "/assets/cards/baby-051-orange-blurred-movement-art-review.webp?v=2d9b92158bee",
+    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement-art-review.webp?v=0ebb5748f320"
   },
   {
     "id": "baby-052-orange-distortion",
@@ -62524,8 +62524,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-101-baby-gohan.webp?v=919a23938822",
-    "downloadImage": "/assets/cards/downloads/baby-101-baby-gohan.webp?v=fde3a36d3baf",
+    "image": "/assets/cards/baby-101-baby-gohan-art-review.webp?v=57c1694cb33e",
+    "downloadImage": "/assets/cards/downloads/baby-101-baby-gohan-art-review.webp?v=1b0970e2ec45",
     "alignment": "Villain",
     "level": 1,
     "pur": 4,
@@ -66215,8 +66215,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-121-blue-power-boost.webp?v=5886482b6583",
-    "downloadImage": "/assets/cards/downloads/baby-121-blue-power-boost.webp?v=ad7ddb1c8888"
+    "image": "/assets/cards/baby-121-blue-power-boost-art-review.webp?v=d7a62d448749",
+    "downloadImage": "/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp?v=0af777ae222d"
   },
   {
     "id": "baby-122-blue-prepped-attack",
@@ -69307,8 +69307,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-133-gohan.webp?v=355273ca18f4",
-    "downloadImage": "/assets/cards/downloads/baby-133-gohan.webp?v=d69c37cf6a8b",
+    "image": "/assets/cards/baby-133-gohan-art-review.webp?v=0fe608cb4c62",
+    "downloadImage": "/assets/cards/downloads/baby-133-gohan-art-review.webp?v=bc04a21e724c",
     "alignment": "Hero",
     "level": 1,
     "pur": 4,
@@ -70980,8 +70980,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-171-sugoro.webp?v=82a7f2367f77",
-    "downloadImage": "/assets/cards/downloads/baby-171-sugoro.webp?v=25fcb00ebd24",
+    "image": "/assets/cards/baby-171-sugoro-art-review.webp?v=b1634c3cf345",
+    "downloadImage": "/assets/cards/downloads/baby-171-sugoro-art-review.webp?v=24ca43c2c733",
     "alignment": "Hero",
     "level": 1,
     "pur": 1,
@@ -71848,8 +71848,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-174-vegeta.webp?v=2337d0a70b79",
-    "downloadImage": "/assets/cards/downloads/baby-174-vegeta.webp?v=f4683e0db1ad",
+    "image": "/assets/cards/baby-174-vegeta-art-review.webp?v=72ae8bcb24cd",
+    "downloadImage": "/assets/cards/downloads/baby-174-vegeta-art-review.webp?v=4565c0c581be",
     "alignment": "Hero",
     "level": 1,
     "pur": 3,
@@ -72819,8 +72819,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-200-chi-chi-the-grandmother.webp?v=4f346b42c1fb",
-    "downloadImage": "/assets/cards/downloads/baby-200-chi-chi-the-grandmother.webp?v=ab30bc0ad163",
+    "image": "/assets/cards/baby-200-chi-chi-the-grandmother-art-review.webp?v=6692a592eb78",
+    "downloadImage": "/assets/cards/downloads/baby-200-chi-chi-the-grandmother-art-review.webp?v=aaca7f01ace6",
     "alignment": "Hero",
     "level": 1,
     "pur": 1,
@@ -77106,9 +77106,9 @@ export const catalog = [
       }
     },
     "image": "/assets/cards/baby-253-saiyan-ground-slide.webp?v=dada705bdf1e",
-    "foilImage": "/assets/cards/foil/baby-253-saiyan-ground-slide-foil.webp?v=c90953176bb5",
+    "foilImage": "/assets/cards/foil/baby-253-saiyan-ground-slide-foil-art-review.webp?v=a88368b23492",
     "downloadImage": "/assets/cards/downloads/baby-253-saiyan-ground-slide.webp?v=d051c62cb693",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-253-saiyan-ground-slide-foil.webp?v=c0390acfccdb",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-253-saiyan-ground-slide-foil-art-review.webp?v=cab377629fcb",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-253_Saiyan_Ground_Slide.jpg?v=1781351784"
   },
   {
@@ -77374,8 +77374,8 @@ export const catalog = [
       5300000,
       5400000
     ],
-    "image": "/assets/cards/baby-257-baby-vegeta.webp?v=6ca8e27aae8a",
-    "downloadImage": "/assets/cards/downloads/baby-257-baby-vegeta.webp?v=091899ced9a1",
+    "image": "/assets/cards/baby-257-baby-vegeta-art-review.webp?v=58072561d379",
+    "downloadImage": "/assets/cards/downloads/baby-257-baby-vegeta-art-review.webp?v=3363265a8c52",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-257_Baby_Vegeta_Lv._1.jpg?v=1781351784"
   },
   {
@@ -77446,8 +77446,8 @@ export const catalog = [
       8100000,
       8300000
     ],
-    "image": "/assets/cards/baby-258-baby-vegeta.webp?v=2051cfa42f18",
-    "downloadImage": "/assets/cards/downloads/baby-258-baby-vegeta.webp?v=7656aeb907a5",
+    "image": "/assets/cards/baby-258-baby-vegeta-art-review.webp?v=1d0b5b18d1fa",
+    "downloadImage": "/assets/cards/downloads/baby-258-baby-vegeta-art-review.webp?v=59de05f46585",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-258_Baby_Vegeta_Lv._2.jpg?v=1781351783"
   },
   {
@@ -82215,9 +82215,9 @@ export const catalog = [
       "revision": "daa1b3f48d71ccca"
     },
     "image": "/assets/cards/baby-296-trunks.webp?v=7b9d9d8137bf",
-    "foilImage": "/assets/cards/foil/baby-296-trunks-foil.webp?v=b29eadfda739",
+    "foilImage": "/assets/cards/foil/baby-296-trunks-foil-art-review.webp?v=42871679c196",
     "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=090e3a52ec04",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil.webp?v=de043f24481c"
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil-art-review.webp?v=ccd82923befc"
   },
   {
     "id": "baby-297-trunks-teen-saiyan",
@@ -82393,10 +82393,10 @@ export const catalog = [
       },
       "revision": "a46afd9bd5b09576"
     },
-    "image": "/assets/cards/baby-297-trunks-teen-saiyan.webp?v=a28e0620fec6",
-    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil.webp?v=5ce71e15ce7e",
-    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan.webp?v=99c15edf34e2",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil.webp?v=32cf50b9de7b"
+    "image": "/assets/cards/baby-297-trunks-teen-saiyan-art-review.webp?v=342c8279680c",
+    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=96bd809db29e",
+    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan-art-review.webp?v=4c31772b6e99",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=d8f986b0030b"
   },
   {
     "id": "baby-298-trunks",
@@ -83194,8 +83194,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball OCG wording.",
-    "image": "/assets/cards/baby-m2-baited.webp?v=c2f3258570af",
-    "downloadImage": "/assets/cards/downloads/baby-m2-baited.webp?v=7797bb14c8fb",
+    "image": "/assets/cards/baby-m2-baited-art-review.webp?v=eb340dfe720b",
+    "downloadImage": "/assets/cards/downloads/baby-m2-baited-art-review.webp?v=9f85924ca684",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22622_carte.jpg"
   },
@@ -83312,8 +83312,8 @@ export const catalog = [
         "modifier": 3
       }
     },
-    "image": "/assets/cards/baby-m6-black-torture-hold.webp?v=e245a77d4220",
-    "downloadImage": "/assets/cards/downloads/baby-m6-black-torture-hold.webp?v=dbd6b29d3650",
+    "image": "/assets/cards/baby-m6-black-torture-hold-art-review.webp?v=76b08b82d3ad",
+    "downloadImage": "/assets/cards/downloads/baby-m6-black-torture-hold-art-review.webp?v=f5ebc84a3352",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22629_carte.jpg"
   },
@@ -83373,8 +83373,8 @@ export const catalog = [
         "value": 8
       }
     },
-    "image": "/assets/cards/baby-m8-blue-bone-crusher.webp?v=11f8a211ffef",
-    "downloadImage": "/assets/cards/downloads/baby-m8-blue-bone-crusher.webp?v=bb82055ab91f",
+    "image": "/assets/cards/baby-m8-blue-bone-crusher-art-review.webp?v=988b940d155e",
+    "downloadImage": "/assets/cards/downloads/baby-m8-blue-bone-crusher-art-review.webp?v=56da1732ce23",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22634_carte.jpg"
   },
@@ -83398,8 +83398,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball OCG wording.",
-    "image": "/assets/cards/baby-m9-blue-careen.webp?v=4a1d3895ffd5",
-    "downloadImage": "/assets/cards/downloads/baby-m9-blue-careen.webp?v=b4ed92f96496",
+    "image": "/assets/cards/baby-m9-blue-careen-art-review.webp?v=214b5c1ad8a5",
+    "downloadImage": "/assets/cards/downloads/baby-m9-blue-careen-art-review.webp?v=683709917338",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22636_carte.jpg"
   },
@@ -83485,8 +83485,8 @@ export const catalog = [
         "modifier": 6
       }
     },
-    "image": "/assets/cards/baby-m11-broly.webp?v=0d8d3cf6543b",
-    "downloadImage": "/assets/cards/downloads/baby-m11-broly.webp?v=640da677acc2",
+    "image": "/assets/cards/baby-m11-broly-art-review.webp?v=7912e0f90bee",
+    "downloadImage": "/assets/cards/downloads/baby-m11-broly-art-review.webp?v=b3fb3e67495a",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22643_carte.jpg"
   },
@@ -83544,8 +83544,8 @@ export const catalog = [
       "life_cards": 15,
       "stages": null
     },
-    "image": "/assets/cards/baby-m12-broly.webp?v=71f1c5eeba62",
-    "downloadImage": "/assets/cards/downloads/baby-m12-broly.webp?v=cd7016f2b051",
+    "image": "/assets/cards/baby-m12-broly-art-review.webp?v=0520fc3e41dc",
+    "downloadImage": "/assets/cards/downloads/baby-m12-broly-art-review.webp?v=3483125035a8",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22644_carte.jpg"
   },
@@ -83752,8 +83752,8 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/baby-m16-broly-s-dashing-punch.webp?v=cf8a6a33790f",
-    "downloadImage": "/assets/cards/downloads/baby-m16-broly-s-dashing-punch.webp?v=c901f5eb658a",
+    "image": "/assets/cards/baby-m16-broly-s-dashing-punch-art-review.webp?v=368735538a90",
+    "downloadImage": "/assets/cards/downloads/baby-m16-broly-s-dashing-punch-art-review.webp?v=9e31e060022d",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22651_carte.jpg"
   },
@@ -83777,8 +83777,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball OCG wording.",
-    "image": "/assets/cards/baby-m17-crazy-ritual.webp?v=9ad4e1305e84",
-    "downloadImage": "/assets/cards/downloads/baby-m17-crazy-ritual.webp?v=002e57f48afd",
+    "image": "/assets/cards/baby-m17-crazy-ritual-art-review.webp?v=86646918cf37",
+    "downloadImage": "/assets/cards/downloads/baby-m17-crazy-ritual-art-review.webp?v=97cc61f49448",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22652_carte.jpg"
   },
@@ -83888,8 +83888,8 @@ export const catalog = [
       "life_cards": 10,
       "stages": null
     },
-    "image": "/assets/cards/baby-m20-krillin.webp?v=7a17ba305008",
-    "downloadImage": "/assets/cards/downloads/baby-m20-krillin.webp?v=b71a417da451",
+    "image": "/assets/cards/baby-m20-krillin-art-review.webp?v=32de39911b7d",
+    "downloadImage": "/assets/cards/downloads/baby-m20-krillin-art-review.webp?v=4884ace701b3",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22657_carte.jpg"
   },
@@ -83917,8 +83917,8 @@ export const catalog = [
       "life_cards": 8,
       "stages": null
     },
-    "image": "/assets/cards/baby-m21-orange-energy-toss.webp?v=6479cc4ae4b8",
-    "downloadImage": "/assets/cards/downloads/baby-m21-orange-energy-toss.webp?v=6e2aac2e478b",
+    "image": "/assets/cards/baby-m21-orange-energy-toss-art-review.webp?v=cc63ef97842f",
+    "downloadImage": "/assets/cards/downloads/baby-m21-orange-energy-toss-art-review.webp?v=1a4a92259e55",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22658_carte.jpg"
   },
@@ -83974,8 +83974,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball OCG wording.",
-    "image": "/assets/cards/baby-m23-orange-shift.webp?v=463a6d8c16c9",
-    "downloadImage": "/assets/cards/downloads/baby-m23-orange-shift.webp?v=385dc7cd745c",
+    "image": "/assets/cards/baby-m23-orange-shift-art-review.webp?v=da05ca275be0",
+    "downloadImage": "/assets/cards/downloads/baby-m23-orange-shift-art-review.webp?v=f4de7709f344",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22660_carte.jpg"
   },
@@ -84003,8 +84003,8 @@ export const catalog = [
       "life_cards": 11,
       "stages": null
     },
-    "image": "/assets/cards/baby-m24-orange-soul-exertion.webp?v=e6e28017b0fb",
-    "downloadImage": "/assets/cards/downloads/baby-m24-orange-soul-exertion.webp?v=347c86783f0c",
+    "image": "/assets/cards/baby-m24-orange-soul-exertion-art-review.webp?v=73e6a475d317",
+    "downloadImage": "/assets/cards/downloads/baby-m24-orange-soul-exertion-art-review.webp?v=15ad252aa6e2",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22661_carte.jpg"
   },
@@ -84060,8 +84060,8 @@ export const catalog = [
         "value": 8
       }
     },
-    "image": "/assets/cards/baby-m26-red-pummel.webp?v=dda7257b10e2",
-    "downloadImage": "/assets/cards/downloads/baby-m26-red-pummel.webp?v=f8271c1f0035",
+    "image": "/assets/cards/baby-m26-red-pummel-art-review.webp?v=413c8d644f8a",
+    "downloadImage": "/assets/cards/downloads/baby-m26-red-pummel-art-review.webp?v=797837660a72",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://static.zbindr.io/cards/dbz-gt/broly-second-coming/M26.jpg"
   },
@@ -84092,8 +84092,8 @@ export const catalog = [
         "value": 9
       }
     },
-    "image": "/assets/cards/baby-m27-red-throwdown.webp?v=52d1025b68d0",
-    "downloadImage": "/assets/cards/downloads/baby-m27-red-throwdown.webp?v=3e0672af5911",
+    "image": "/assets/cards/baby-m27-red-throwdown-art-review.webp?v=16902a5458de",
+    "downloadImage": "/assets/cards/downloads/baby-m27-red-throwdown-art-review.webp?v=a4f84bacccbe",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22664_carte.jpg"
   },
@@ -84121,8 +84121,8 @@ export const catalog = [
       "life_cards": 9,
       "stages": null
     },
-    "image": "/assets/cards/baby-m28-red-uncontrolled-salvo.webp?v=2abbe9de25dd",
-    "downloadImage": "/assets/cards/downloads/baby-m28-red-uncontrolled-salvo.webp?v=0fa6056843b0",
+    "image": "/assets/cards/baby-m28-red-uncontrolled-salvo-art-review.webp?v=e8d27b6fb137",
+    "downloadImage": "/assets/cards/downloads/baby-m28-red-uncontrolled-salvo-art-review.webp?v=cf689f2e4618",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22665_carte.jpg"
   },
@@ -84153,8 +84153,8 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/baby-m29-saiyan-broly-charge.webp?v=9ece6c83d012",
-    "downloadImage": "/assets/cards/downloads/baby-m29-saiyan-broly-charge.webp?v=5122d4fbd10a",
+    "image": "/assets/cards/baby-m29-saiyan-broly-charge-art-review.webp?v=b0f0b4b07b64",
+    "downloadImage": "/assets/cards/downloads/baby-m29-saiyan-broly-charge-art-review.webp?v=6e30b89d248c",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22666_carte.jpg"
   },
@@ -84247,8 +84247,8 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/baby-m32-saiyan-head-crush.webp?v=2b2e69c603e9",
-    "downloadImage": "/assets/cards/downloads/baby-m32-saiyan-head-crush.webp?v=3efd2b98512b",
+    "image": "/assets/cards/baby-m32-saiyan-head-crush-art-review.webp?v=0fb34d3ded4e",
+    "downloadImage": "/assets/cards/downloads/baby-m32-saiyan-head-crush-art-review.webp?v=8a1865bd43ce",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22669_carte.jpg"
   },
@@ -84280,8 +84280,8 @@ export const catalog = [
       }
     },
     "restriction": "Saiyan Heritage only.",
-    "image": "/assets/cards/baby-m33-saiyan-nose-clip.webp?v=342495b8b46b",
-    "downloadImage": "/assets/cards/downloads/baby-m33-saiyan-nose-clip.webp?v=715d471e7582",
+    "image": "/assets/cards/baby-m33-saiyan-nose-clip-art-review.webp?v=f65a073892b9",
+    "downloadImage": "/assets/cards/downloads/baby-m33-saiyan-nose-clip-art-review.webp?v=bbf09705fade",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22670_carte.jpg"
   },
@@ -84309,8 +84309,8 @@ export const catalog = [
       "life_cards": 10,
       "stages": null
     },
-    "image": "/assets/cards/baby-m34-sinister-onslaught.webp?v=c470eea18351",
-    "downloadImage": "/assets/cards/downloads/baby-m34-sinister-onslaught.webp?v=ae18efed1de8",
+    "image": "/assets/cards/baby-m34-sinister-onslaught-art-review.webp?v=acbe79eee3c3",
+    "downloadImage": "/assets/cards/downloads/baby-m34-sinister-onslaught-art-review.webp?v=34797e7a209d",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22671_carte.jpg"
   },
@@ -84363,8 +84363,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball OCG wording.",
-    "image": "/assets/cards/baby-m36-unexpected-arrival.webp?v=c17719106f9b",
-    "downloadImage": "/assets/cards/downloads/baby-m36-unexpected-arrival.webp?v=000038ad5b45",
+    "image": "/assets/cards/baby-m36-unexpected-arrival-art-review.webp?v=5fb3eb5b6ca2",
+    "downloadImage": "/assets/cards/downloads/baby-m36-unexpected-arrival-art-review.webp?v=4a5e35a5f7ad",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22673_carte.jpg"
   },
@@ -86761,10 +86761,10 @@ export const catalog = [
       },
       "life_cards": null
     },
-    "image": "/assets/cards/baby-op8-red-neck-breaker.webp?v=08b2df08f161",
-    "foilImage": "/assets/cards/foil/baby-op8-red-neck-breaker-foil.webp?v=9ad6ddcdd079",
-    "downloadImage": "/assets/cards/downloads/baby-op8-red-neck-breaker.webp?v=f44dc500c08b",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil.webp?v=cbb13542b4d1",
+    "image": "/assets/cards/baby-op8-red-neck-breaker-art-review.webp?v=102bde587a4d",
+    "foilImage": "/assets/cards/foil/baby-op8-red-neck-breaker-foil-art-review.webp?v=66f93f1ef616",
+    "downloadImage": "/assets/cards/downloads/baby-op8-red-neck-breaker-art-review.webp?v=984c0fcf9958",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil-art-review.webp?v=98b49327abde",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op8-red-neck-breaker-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op08-red-neck-breaker_OP08_Red_Neck_Breaker.jpg?v=1795702286",
@@ -86898,10 +86898,10 @@ export const catalog = [
       },
       "life_cards": null
     },
-    "image": "/assets/cards/baby-op11-saiyan-side-crash.webp?v=8ef24dd26247",
-    "foilImage": "/assets/cards/foil/baby-op11-saiyan-side-crash-foil.webp?v=dcf299df49e8",
-    "downloadImage": "/assets/cards/downloads/baby-op11-saiyan-side-crash.webp?v=081c752b8a23",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil.webp?v=a7b67b9e923d",
+    "image": "/assets/cards/baby-op11-saiyan-side-crash-art-review.webp?v=f8173d0175c6",
+    "foilImage": "/assets/cards/foil/baby-op11-saiyan-side-crash-foil-art-review.webp?v=7b80f1004fb9",
+    "downloadImage": "/assets/cards/downloads/baby-op11-saiyan-side-crash-art-review.webp?v=56817159212f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil-art-review.webp?v=831d024dff0b",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op11-saiyan-side-crash-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op11-saiyan-side-crash_OP11_Saiyan_Side_Crash.jpg?v=1795702286",
@@ -86962,9 +86962,9 @@ export const catalog = [
       "unlessMainPersonality": "Hercule"
     },
     "image": "/assets/cards/baby-op13-run-like-a-madman.webp?v=d05150078124",
-    "foilImage": "/assets/cards/foil/baby-op13-run-like-a-madman-foil.webp?v=a68a89c6acd6",
+    "foilImage": "/assets/cards/foil/baby-op13-run-like-a-madman-foil-art-review.webp?v=b6c5aa43bbb8",
     "downloadImage": "/assets/cards/downloads/baby-op13-run-like-a-madman.webp?v=03b9980d6016",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil.webp?v=8307489da72c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil-art-review.webp?v=bc78f6f51ca4",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op13-run-like-a-madman-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op13-run-like-a-madman_OP13_Run_Like_a_Madman.jpg?v=1795702287",
@@ -87062,9 +87062,9 @@ export const catalog = [
       "life_cards": 10
     },
     "image": "/assets/cards/baby-op16-triple-whammy.webp?v=da6f225a2064",
-    "foilImage": "/assets/cards/foil/baby-op16-triple-whammy-foil.webp?v=854e53d38230",
+    "foilImage": "/assets/cards/foil/baby-op16-triple-whammy-foil-art-review.webp?v=e315ea01bdf2",
     "downloadImage": "/assets/cards/downloads/baby-op16-triple-whammy.webp?v=3035577b4a36",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op16-triple-whammy-foil.webp?v=ab2807f427af",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op16-triple-whammy-foil-art-review.webp?v=e3a0e979c270",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op16-triple-whammy-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op16-triple-whammy_OP16_Triple_Whammy.jpg?v=1795702287",
@@ -92277,8 +92277,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-021-death-of-a-soul-mate.webp?v=a7c95b3a6d8f",
-    "downloadImage": "/assets/cards/downloads/super-17-021-death-of-a-soul-mate.webp?v=b05c1556a89b",
+    "image": "/assets/cards/super-17-021-death-of-a-soul-mate-art-review.webp?v=51e921bad7a9",
+    "downloadImage": "/assets/cards/downloads/super-17-021-death-of-a-soul-mate-art-review.webp?v=d02edfd622ca",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -92536,8 +92536,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-028-orange-android-17s-palm-blast.webp?v=8cdf1515099b",
-    "downloadImage": "/assets/cards/downloads/super-17-028-orange-android-17s-palm-blast.webp?v=8628c26e36fc",
+    "image": "/assets/cards/super-17-028-orange-android-17s-palm-blast-art-review.webp?v=568211f2d01e",
+    "downloadImage": "/assets/cards/downloads/super-17-028-orange-android-17s-palm-blast-art-review.webp?v=e6c4f67c63fe",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -92825,8 +92825,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-036-red-cracked-balls-print-review.webp?v=a78bc882c6d8",
-    "downloadImage": "/assets/cards/downloads/super-17-036-red-cracked-balls-print-review.webp?v=210c4a32bd60",
+    "image": "/assets/cards/super-17-036-red-cracked-balls-stars-reviewed.webp?v=f6e37d5100f7",
+    "downloadImage": "/assets/cards/downloads/super-17-036-red-cracked-balls-stars-reviewed.webp?v=d1fe294ae026",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -92952,8 +92952,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-040-red-remorse-print-review.webp?v=76a785015c69",
-    "downloadImage": "/assets/cards/downloads/super-17-040-red-remorse-print-review.webp?v=1d719a3d09ce",
+    "image": "/assets/cards/super-17-040-red-remorse-print-review-art-review.webp?v=f78bbc1fb6b7",
+    "downloadImage": "/assets/cards/downloads/super-17-040-red-remorse-print-review-art-review.webp?v=226412767114",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93041,8 +93041,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-043-saiyan-brawn.webp?v=e246f7bbd0c2",
-    "downloadImage": "/assets/cards/downloads/super-17-043-saiyan-brawn.webp?v=f27304a33996",
+    "image": "/assets/cards/super-17-043-saiyan-brawn-art-review.webp?v=0d9860806c38",
+    "downloadImage": "/assets/cards/downloads/super-17-043-saiyan-brawn-art-review.webp?v=3eef52c90161",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -93793,8 +93793,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-059-android-20-the-genius-print-review.webp?v=7f55ccb414a5",
-    "downloadImage": "/assets/cards/downloads/super-17-059-android-20-the-genius-print-review.webp?v=61fda30b8f6c",
+    "image": "/assets/cards/super-17-059-android-20-the-genius-print-review-art-review.webp?v=aab874a945e8",
+    "downloadImage": "/assets/cards/downloads/super-17-059-android-20-the-genius-print-review-art-review.webp?v=0e1cc48207f7",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -102759,8 +102759,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/super-17-111-black-tickle-drill-print-review.webp?v=3846b4be6eda",
-    "downloadImage": "/assets/cards/downloads/super-17-111-black-tickle-drill-print-review.webp?v=551d90e5539d",
+    "image": "/assets/cards/super-17-111-black-tickle-drill-print-review-art-review.webp?v=81fc52e9de74",
+    "downloadImage": "/assets/cards/downloads/super-17-111-black-tickle-drill-print-review-art-review.webp?v=d58134a51697",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -124915,8 +124915,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-074-saiyan-aerial-slide.webp?v=b7b4c99bc6ef",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide.webp?v=5911bca6db0a",
+    "image": "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=1a0cb92674a8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=a16f76be89de",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -125128,8 +125128,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-081-saiyan-monkey-outrage.webp?v=f110df3ec022",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-081-saiyan-monkey-outrage.webp?v=24c043ec164c",
+    "image": "/assets/cards/shadow-dragon-081-saiyan-monkey-outrage-art-review.webp?v=57d1e5dc4746",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-081-saiyan-monkey-outrage-art-review.webp?v=ef04a9dd328b",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -131003,8 +131003,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-126-majuub-the-fighter.webp?v=9cc8803d32a0",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-126-majuub-the-fighter.webp?v=6275e929f0e6",
+    "image": "/assets/cards/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=c087aaef4c59",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=e978b7a8cb83",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -134188,5 +134188,113 @@ export const catalog = [
       "life_cards": 10,
       "stages": null
     }
+  },
+  {
+    "id": "super-17-p1-super-android-17-s-straight-shot",
+    "number": "P1",
+    "name": "Super Android 17's Straight Shot",
+    "set": "Super 17 Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "status": "Ready",
+    "image": "/assets/cards/super-17-p1-super-android-17-s-straight-shot-art-review.webp?v=2b810775537e",
+    "downloadImage": "/assets/cards/downloads/super-17-p1-super-android-17-s-straight-shot-art-review.webp?v=e67341152633",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 12 life cards. If you control at least 3 Setups or Drills in total, put this card on top of your Life Deck.",
+    "endurance": 2,
+    "printedCost": 4,
+    "source": "https://www.dbzcollection.fr/carte/24487-p1-super-c-17",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24487_carte.jpg",
+    "sourceNumber": "P1",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "subset": "Super 17 Saga Promos",
+    "promoCategory": "Super 17 Saga Promos",
+    "attackPanel": {
+      "life_cards": 12,
+      "stages": null
+    }
+  },
+  {
+    "id": "super-17-op17-energy-preparation",
+    "number": "OP17",
+    "name": "Energy Preparation",
+    "set": "Super 17 Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "status": "Ready",
+    "image": "/assets/cards/super-17-op17-energy-preparation-art-review.webp?v=ce0f4984cce0",
+    "downloadImage": "/assets/cards/downloads/super-17-op17-energy-preparation-art-review.webp?v=4b479dcb9f6c",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. POWER: Gain 10 stages. Your next energy attack this Combat deals +4 life cards.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://www.dragonball.center/catalogo/objeto/123197/card-op17",
+    "sourceScan": "https://www.dragonball.center/files/module_dbc/objetos/41/vvql136651.jpg",
+    "sourceNumber": "OP17",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "subset": "Organized Play Tournament Promos",
+    "promoCategory": "Organized Play Tournament Promos"
+  },
+  {
+    "id": "super-17-op30-super-android-17-s-ki-focus",
+    "number": "OP30",
+    "name": "Super Android 17's Ki Focus",
+    "set": "Super 17 Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Uber Rare",
+    "rarityStars": 7,
+    "status": "Ready",
+    "image": "/assets/cards/super-17-op30-super-android-17-s-ki-focus.webp?v=33a56e08d511",
+    "downloadImage": "/assets/cards/downloads/super-17-op30-super-android-17-s-ki-focus.webp?v=072703ad027d",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Limit 1 per deck. Endurance 2. Energy attack costing 7 stages. DAMAGE: 4 stages and 10 life cards. Your next attack this Combat gains Remain 1 if it has no Remain. Banish after use.",
+    "endurance": 2,
+    "printedCost": 7,
+    "source": "https://www.dragonball.center/catalogo/objeto/123225/card-op30",
+    "sourceScan": "https://www.dragonball.center/files/module_dbc/objetos/130/sorb136664.jpg",
+    "sourceNumber": "OP30",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        "The Expanded CRD gives Ki Focus a one-copy deck limit and banishes it after use."
+      ]
+    },
+    "subset": "Organized Play Tournament Promos",
+    "promoCategory": "Organized Play Tournament Promos",
+    "banishAfterUse": true,
+    "foilCapable": true,
+    "deckLimit": 1,
+    "attackPanel": {
+      "life_cards": 10,
+      "stages": {
+        "base": "fixed",
+        "value": 4
+      }
+    },
+    "foilImage": "/assets/cards/foil/super-17-op30-super-android-17-s-ki-focus-foil-art-review.webp?v=d9f9e41d8d4c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/super-17-op30-super-android-17-s-ki-focus-foil-art-review.webp?v=a99ffd93eca5"
   }
 ];

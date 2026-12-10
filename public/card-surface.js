@@ -12,16 +12,28 @@ export function isUltraRare(card) {
   return /^ultra[\s-]+rare$/i.test(card?.rarity?.trim() || '');
 }
 export function usesBrushedFoil(card) {
-  return isUltraRare(card) || card?.foilProfile === 'brushed-v3';
+  return isUltraRare(card) || card?.foilProfile === 'brushed-v3' || Boolean(card?.foilCapable && card.foilImage);
 }
-const finishImages = new Map(catalog.filter(card => isHiTech(card) || usesBrushedFoil(card)).flatMap(card => [card.image, card.downloadImage].filter(Boolean).map(source => [source.split('?')[0], card])));
-// Saved deck images retain their original Hi-Tech finish after the DBZ background revision.
-for (const [path, card] of [...finishImages]) {
-  if (path.endsWith('-no-silhouette.webp')) {
-    finishImages.set(path.replace(/-no-silhouette\.webp$/, '.webp'), card);
+const finishImages = new Map();
+const printedFoils = new Set();
+for (const card of catalog) {
+  if (!(card.foilImage || isHiTech(card) || usesBrushedFoil(card))) continue;
+  for (const source of [card.image, card.downloadImage, card.foilImage, card.foilDownloadImage]) {
+    if (source) finishImages.set(source.split('?')[0], card);
+  }
+  for (const foil of [card.foilImage, card.foilDownloadImage]) {
+    if (foil) printedFoils.add(foil.split('?')[0]);
   }
 }
-export function finishForImage(source, origin = 'https://dragonballocg.com') {
+// Older saved decks may still refer to the original published image.
+for (const [path, card] of [...finishImages]) {
+  const original = path.replace(/-(?:no-silhouette|art-review)\.webp$/, '.webp');
+  if (original !== path && !finishImages.has(original)) {
+    finishImages.set(original, card);
+    if (printedFoils.has(path)) printedFoils.add(original);
+  }
+}
+export function finishForImage(source, origin = 'https://dragonballocg.com', {includePrinted = false} = {}) {
   if (!source) return null;
   try {
     const url = new URL(source, origin);
@@ -30,7 +42,9 @@ export function finishForImage(source, origin = 'https://dragonballocg.com') {
       const resolved=gtBackers.resolve(url.searchParams.get('hiTech'),url.searchParams.get('backer'),url.searchParams.get('tokui') || '');
       return {...resolved.card,image:url.pathname+url.search};
     }
-    return finishImages.get(url.pathname.replace(/\.jpg$/, '.webp')) || null;
+    const path = url.pathname.replace(/\.jpg$/, '.webp');
+    if (!includePrinted && printedFoils.has(path)) return null;
+    return finishImages.get(path) || null;
   } catch { return null; }
 }
 
@@ -101,7 +115,8 @@ export function setupCardSurface(image) {
   observer?.observe(element);
   function refresh() {
     const source = image.getAttribute('src');
-    const card = finishForImage(source, globalThis.location?.origin || 'https://dragonballocg.com');
+    const origin = globalThis.location?.origin || 'https://dragonballocg.com';
+    const card = finishForImage(source, origin);
     const foiled = Boolean(card) && selectedFinish === 'foil';
     brushedFoil = foiled && usesBrushedFoil(card);
     element.dataset.finish = brushedFoil ? 'ultra-rare' : foiled ? 'hi-tech' : 'standard';

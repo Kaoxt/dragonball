@@ -1,7 +1,7 @@
 const art = '/assets/news/alternate/';
 const storyArt = new Map([
   [3, art + 'closed-rulebook.webp'],
-  [4, art + 'goku-raditz.webp'],
+  [4, art + 'goku-raditz.webp?v=c2b4529be0f9'],
   [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
 
@@ -14,7 +14,8 @@ function storyCard(article, {rich, date}, featured) {
   image.alt = '';
   image.decoding = 'async';
   image.loading = featured ? 'eager' : 'lazy';
-  image.src = upload?.getAttribute('src') || storyArt.get(article.id) || '/assets/dragon-ball-online-card-back.webp';
+  // The approved Saiyan Saga news banner takes precedence over older post uploads for this story only.
+  image.src = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) || storyArt.get(article.id) || '/assets/dragon-ball-online-card-back.webp';
   const link = document.createElement('a');
   link.className = 'latest-story';
   link.href = '#topic/' + article.id;
