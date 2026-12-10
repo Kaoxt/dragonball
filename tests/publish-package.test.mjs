@@ -3,11 +3,14 @@ import assert from 'node:assert/strict';
 import {mkdtemp, mkdir, writeFile, readFile, rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
+import {changes} from '../tools/deployment/news-release.mjs';
+import {verify} from '../tools/deployment/verify-live.mjs';
+import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {execFileSync, spawnSync} from 'node:child_process';
 const publisher=fileURLToPath(new URL('../tools/deployment/publish-package.mjs',import.meta.url));
 
-async function fixture(t, {mismatch=false,advance=false}={}) {
+async function fixture(t, {mismatch=false,advance=false,race=false,compact=false}={}) {
   const root=await mkdtemp(join(tmpdir(),'publish-package-'));
   t.after(()=>rm(root,{recursive:true,force:true}));
   const repo=join(root,'repo'),artifact=join(root,'artifact'),requests=join(root,'requests.json');
@@ -19,24 +22,32 @@ async function fixture(t, {mismatch=false,advance=false}={}) {
   const source=git('rev-parse','HEAD'),blob=git('rev-parse','HEAD:nested/card image.txt');
   await writeFile(join(artifact,'source.txt'),'unchanged source bytes');
   await writeFile(join(artifact,'deployment','card-assets.json'),JSON.stringify({repository:'Kaoxt/dragonball',sourceCommit:mismatch?'f'.repeat(40):source}));
+  let parent='a'.repeat(40);
+  if (compact) {
+    git('switch','--orphan','production');
+    await writeFile(join(repo,'source.txt'),'unchanged source bytes');
+    await writeFile(join(repo,'retired.css'),'removed');
+    git('add','.');git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','Old compact package');
+    parent=git('rev-parse','HEAD');
+  }
   const preload=join(root,'mock-api.mjs');
   await writeFile(preload, `
 import {writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-const calls=[];let mainReads=0;
+const calls=[];let mainReads=0,productionReads=0,updates=0;
 globalThis.fetch=async (url,options)=>{
  const path=new URL(url).pathname.replace('/repos/Kaoxt/dragonball/','');
  const body=options.body?JSON.parse(options.body):null;
  calls.push({path,method:options.method,body});writeFileSync(${JSON.stringify(requests)},JSON.stringify(calls));
  let result;
  if(path==='git/ref/heads/main')result={object:{sha:${JSON.stringify(advance)}&&++mainReads>1?'e'.repeat(40):${JSON.stringify(source)}}};
- else if(path==='git/ref/heads/cloudflare-production')result={object:{sha:'a'.repeat(40)}};
- else if(path==='git/commits/'+'a'.repeat(40))result={tree:{sha:'b'.repeat(40)}};
+ else if(path==='git/ref/heads/cloudflare-production')result={object:{sha:${JSON.stringify(race)}&&++productionReads>1?'e'.repeat(40):${JSON.stringify(parent)}}};
+ else if(path==='git/commits/'+${JSON.stringify(parent)})result={tree:{sha:'b'.repeat(40)}};
  else if(path==='git/blobs'&&options.method==='POST'){
   const bytes=Buffer.from(body.content,'base64');result={sha:createHash('sha1').update('blob '+bytes.length+'\\0').update(bytes).digest('hex')};
  }else if(path==='git/trees'&&options.method==='POST')result={sha:'c'.repeat(40)};
  else if(path==='git/commits'&&options.method==='POST')result={sha:'d'.repeat(40)};
- else if(path==='git/refs/heads/cloudflare-production'&&options.method==='PATCH')result={object:{sha:body.sha}};
+ else if(path==='git/refs/heads/cloudflare-production'&&options.method==='PATCH'){if(${JSON.stringify(race)}&&++updates===1)return new Response('{}',{status:422}); result={object:{sha:body.sha}};}
  else throw new Error('Unexpected GitHub API request: '+options.method+' '+path);
  return new Response(JSON.stringify(result),{status:200});
 };
@@ -67,4 +78,57 @@ test('a newer source during packaging prevents the production branch update',asy
   const {result,calls}=await fixture(t,{advance:true});
   assert.equal(result.status,0,result.stderr);assert.match(result.stdout,/superseded/);
   assert.equal(calls.some(c=>c.method==='PATCH'),false);
+});
+
+test('a concurrent News push preserves its history when the full release follows', async t => {
+  const {result,calls} = await fixture(t,{race:true});
+  assert.equal(result.status,0,result.stderr);
+  assert.deepEqual(calls.filter(c=>c.path==='git/commits').map(c=>c.body.parents),[['a'.repeat(40)],['e'.repeat(40)]]);
+  assert.ok(calls.filter(c=>c.method==='PATCH').every(c=>c.body.force===false));
+});
+
+test('only an isolated presentation change on a matching production baseline can publish early', async t => {
+  const root = await mkdtemp(join(tmpdir(),'news-baseline-'));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  const git = (...args) => execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
+  const save = msg => {git('add','.'); git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm',msg);return git('rev-parse','HEAD');};
+  await mkdir(join(root,'public','forum'),{recursive:true});
+  await mkdir(join(root,'public','assets','cards'),{recursive:true});
+  await writeFile(join(root,'public','index.html'),'old home');
+  await writeFile(join(root,'public','forum','common.js'),'old API');
+  git('init','-q');
+  const live=save('live');
+  await writeFile(join(root,'public','assets','cards','card.webp'),'new front');
+  const artwork=save('pending artwork');
+  await writeFile(join(root,'public','index.html'),'new home');
+  const news=save('News alone');
+  assert.deepEqual(changes(artwork,news,live,root).map(f=>f.path),['public/index.html']);
+  assert.deepEqual(changes(live,news,live,root),[], 'a mixed push stays together');
+  assert.deepEqual(changes(artwork,news,news,root),[], 'preimage drift defers to the full release');
+  await writeFile(join(root,'public','forum','common.js'),'changed API');
+  const api=save('changed dependencies');
+  await writeFile(join(root,'public','home.css'),'article {}');
+  assert.deepEqual(changes(api,save('more news'),news,root),[], 'unshipped News dependencies stay together');
+});
+
+test('a 200 response alone does not prove a changed file or rendered page is live',async()=>{
+  const bytes=Buffer.from('approved');
+  const sha256=createHash('sha256').update(bytes).digest('hex');
+  const oid=createHash('sha1').update('blob 8\0').update(bytes).digest('hex');
+  const get=value=>async()=>new Response(value,{status:200});
+  await verify({url:'/example.webp',sha256},get(bytes));
+  await verify({url:'/',oid},get(bytes));
+  await assert.rejects(verify({url:'/example.webp',sha256},get('older')),/different bytes/);
+  await assert.rejects(verify({url:'/',oid},get('stale page')),/different bytes/);
+  await assert.rejects(verify({url:'/missing',removed:true},get(bytes)),/still resolves/);
+  await assert.rejects(verify({url:'/api/forum?view=news',news:true},get('{}')),/articles/);
+});
+
+test('incremental publishing reuses identical files and removes retired paths', async t => {
+  const {result,calls}=await fixture(t,{compact:true});
+  assert.equal(result.status,0,result.stderr);
+  const tree=calls.find(call=>call.path==='git/trees').body;
+  assert.equal(tree.base_tree,'b'.repeat(40));
+  assert.deepEqual(tree.tree.map(entry=>entry.path),['retired.css','deployment/card-assets.json']);
+  assert.equal(tree.tree[0].sha,null);
 });
