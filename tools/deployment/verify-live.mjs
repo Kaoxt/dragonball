@@ -11,7 +11,6 @@ const marker = '/release-version.json';
 const hash = (bytes, algorithm) => createHash(algorithm).update(bytes).digest('hex');
 const blob = bytes => hash(Buffer.concat([Buffer.from('blob '+bytes.length+'\0'), bytes]), 'sha1');
 const git = (root, ...args) => execFileSync('git', args, {cwd:root, maxBuffer:32*1024*1024}).toString();
-const assetPath = url => new URL(url, origin).pathname;
 
 export async function plan(root, previous) {
   const full = path => resolve(root, path);
@@ -49,7 +48,16 @@ export async function plan(root, previous) {
   const assets = {fetch: async () => new Response(shell, {headers:{'content-type':'text/html'}})};
   const routes = new Set(['/cards/']);
   for (const card of catalog) {
-    if ([card.image,card.downloadImage].some(value => value && changed.has(assetPath(value)))) routes.add(cardPath(card));
+    for (const address of [card.image, card.downloadImage].filter(Boolean)) {
+      const url = new URL(address, origin);
+      if (url.origin !== origin || !changed.has(url.pathname)) continue;
+      routes.add(cardPath(card));
+      if (url.search) {
+        const versioned = url.pathname + url.search;
+        checks.delete(url.pathname);
+        checks.set(versioned, {url:versioned, sha256:manifest.assets[url.pathname].sha256});
+      }
+    }
   }
   for (const url of routes) {
     const page = await cardPage(new Request(origin+url), assets);
@@ -93,6 +101,8 @@ async function newsInBrowser(root) {
     const checked = new Set();
     for (const route of ['/', '/#all-news']) {
       await page.goto(origin+route);
+      const heading = route === '/' ? 'Latest News' : 'All News';
+      await page.getByRole('heading', {name:heading, exact:true}).waitFor({state:'visible'});
       if (!articles.length) continue;
       const stories = page.locator('a[href^="#topic/"] img');
       await stories.first().waitFor({state:'visible'});
