@@ -1,0 +1,2114 @@
+{
+  "cards": [
+    {
+      "id": "baby-051-orange-blurred-movement",
+      "artist_brief": "The energy orb reads as a translucent pink disc against a flat palm. Add a brighter core and reflected pink planes on fingers, cuff and shirt.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-051_Orange_Blurred_Movement.jpg?v=1781351749",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-051-orange-blurred-movement-art-review.webp",
+          "sha256": "2d9b92158bee0e6922f0b6c010401665b11334a1ad7e8bdce8351642e885f61c",
+          "prior_sha256": "29736f2a7c4d68bb93afe3096ff93cd60f4edc23fe7d2f4d39fb6d32c5e3f56c",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728666,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-051-orange-blurred-movement-art-review.webp",
+          "sha256": "0ebb5748f320b74ae54afa76572aa6dd0380e18778f57291d2f8ffb85401ac5a",
+          "prior_sha256": "5219b893197c8ecf644f4b6d0bf25bd5f78b690877dff14be21bdab5a6c9e1bf",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910035,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-051-orange-blurred-movement.svg",
+      "illustration": "native/art/baby-051-orange-blurred-movement.png",
+      "art_sha256": "7b54e37e46ceb252200a9da412e54be51efe7f20464f8ea0e1d6008144139adf"
+    },
+    {
+      "id": "baby-101-baby-gohan",
+      "artist_brief": "Gohan's teal sleeves, fists and hair masses read flatter than the Kid Buu reference. Strengthen directional shadow under the fringe, collar and bent elbows.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-101_Baby_Gohan_Lv._1.jpg?v=1781351749",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-101-baby-gohan-art-review.webp",
+          "sha256": "57c1694cb33e06d359dc1fb539adb8ae5055a49dea10f46dd4c043b0e0f3595f",
+          "prior_sha256": "919a2393882201183da2e4f168329babd2bf32aefee5b9927ab991307e6ac374",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 579212,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-101-baby-gohan-art-review.webp",
+          "sha256": "1b0970e2ec45d747819f21e2547d9c868d1d5ba51732064f7c79400dd1b92e07",
+          "prior_sha256": "fde3a36d3baf32a87a153126326c49d8fa21c405dba1ee007f5af123a79b1807",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2305081,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-101-baby-gohan.svg",
+      "illustration": "native/art/baby-101-baby-gohan.png",
+      "art_sha256": "85b621df328a6c8f91c36be0871981fdc3122b517821eb651c2dd1388de6bf01"
+    },
+    {
+      "id": "baby-121-blue-power-boost",
+      "artist_brief": "The original pose is close, but the blue rays, outlines and facial features retain visible scan grain and soft edges. Re-ink the figure and separate the light bands cleanly.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-121_Blue_Power_Boost.jpg?v=1781351750",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-121-blue-power-boost-art-review.webp",
+          "sha256": "d7a62d448749ccbc2ee4bf4ddca8aec00f3682c002172316485f55f35b021137",
+          "prior_sha256": "5886482b65838e09d210231ac043edecfc8e7d9a52ae2159541e85970a95552c",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728340,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp",
+          "sha256": "0af777ae222d2c5f3e797334cdd1b3f1c8f49ae8125b52fee398c8a9f5da9af8",
+          "prior_sha256": "ad7ddb1c88889906c0fa0e2ad0203956ba22a895cec8bf471cbcf2973c504109",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2908795,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-121-blue-power-boost.svg",
+      "illustration": "native/art/baby-121-blue-power-boost.png",
+      "art_sha256": "f0b3e9b8b17aa575804f3cb4a920806257d12fc880317819c3cc954d0d901fbd"
+    },
+    {
+      "id": "baby-133-gohan",
+      "artist_brief": "Gohan's print has deep shadow across his face and foreshortened hands. Refine the eye sockets, finger joints and cuff folds while preserving that directional shadow.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-133_Gohan_Lv._1.jpg?v=1781351750",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-133-gohan-art-review.webp",
+          "sha256": "0fe608cb4c62f891848940155d0eade3c0156a01ab198367cec9de82df02d634",
+          "prior_sha256": "355273ca18f433deac11f7c5e26a6ef296d2635253287148d1d1057e8de1cc61",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 578768,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-133-gohan-art-review.webp",
+          "sha256": "bc04a21e724c8fff3d56c7eb071747cb26254114983b679f7526e38edaecb7f8",
+          "prior_sha256": "d69c37cf6a8b50dd86323b4e0ee1aea7dfa9bdafe30e969a6c90d2c70e3c2054",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2304422,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-133-gohan.svg",
+      "illustration": "native/art/baby-133-gohan.png",
+      "art_sha256": "121c5ab1353211659b7779ed439b10ae18564cdd52870f0f83f5f5789153ecae"
+    },
+    {
+      "id": "baby-171-sugoro",
+      "artist_brief": "Sugoro's small figure reads clearly, but the coat and trousers lose most of their volume at card size. Add selective shadow shapes under the lapels and at the knees.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-171_Sugoro_Lv._1.jpg?v=1781351750",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-171-sugoro-art-review.webp",
+          "sha256": "b1634c3cf345cb2b4e503b1ed24a9c897a88144d3cdb2dc727a91750764d7aa9",
+          "prior_sha256": "82a7f2367f77fb98f610b07383288c6f8b110e22e7f5a80167d326db623102ae",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 570396,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-171-sugoro-art-review.webp",
+          "sha256": "24ca43c2c73396257930323582d432f7863a1f95a255c1ae6291f2baabc46da0",
+          "prior_sha256": "25fcb00ebd240d3c7d0425f71ac5b27a040699b369213ee6f28110ffef071cc2",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2260970,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-171-sugoro.svg",
+      "illustration": "native/art/baby-171-sugoro.png",
+      "art_sha256": "d8bd606e93a9e52c33245009d2eab61efc9950718f2a7d3f8ed4edfafea03c9a"
+    },
+    {
+      "id": "baby-174-vegeta",
+      "artist_brief": "Vegeta's cheek, jaw and neck are broad uninterrupted skin tones. Preserve the moustache and smirk while restoring the under-brow and jaw shadow.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-174_Vegeta_Lv._1.jpg?v=1781351750",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-174-vegeta-art-review.webp",
+          "sha256": "72ae8bcb24cd5710f0c4a8aa6cb6b930df4dc523df35422700aebd87cbf10827",
+          "prior_sha256": "2337d0a70b79d72bd077c45906879abc591d0ccb10d9de5c8e4077925f80983a",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 577802,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-174-vegeta-art-review.webp",
+          "sha256": "4565c0c581be577c5a40b27e9a07a3ae163167f51380807f16ff106b4b38c660",
+          "prior_sha256": "f4683e0db1ad4f04f6a0e25e4b123fd95a2432d9c44871f655a5ac903097b416",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2301640,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-174-vegeta.svg",
+      "illustration": "native/art/baby-174-vegeta.png",
+      "art_sha256": "30cb792fe369fba6e202f6a39ac14435c7867b65fbbe4d4ad2156ba3542e3533"
+    },
+    {
+      "id": "baby-200-chi-chi-the-grandmother",
+      "artist_brief": "Chi-Chi's face has almost no cel-shadow separating cheek, ear and jaw. Keep the calm expression and give the head the same light direction as the tunic.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-200_Chi-Chi_the_Grandmother_Lv._1.jpg?v=1781351783",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-200-chi-chi-the-grandmother-art-review.webp",
+          "sha256": "6692a592eb78bef58400a3b03f4c7a7c5715de959171003d71dff886fa525e96",
+          "prior_sha256": "4f346b42c1fb3091ec82d824888883fcaf55142a730e517de7675b44a9d3a798",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 578786,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-200-chi-chi-the-grandmother-art-review.webp",
+          "sha256": "aaca7f01ace6872443fc562ea733f0027491803c7862ad0283341fab8d13f5da",
+          "prior_sha256": "ab30bc0ad16368c49793bb7c5b188b2f25d55484b6ca8d528d66c38131105633",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2303690,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-200-chi-chi-the-grandmother.svg",
+      "illustration": "native/art/baby-200-chi-chi-the-grandmother.png",
+      "art_sha256": "c36da122ec0e975a6ed3af9659bbf96b1c034f8179a0ccb6cb9cd47f1631fdd2"
+    },
+    {
+      "id": "baby-253-saiyan-ground-slide",
+      "artist_brief": "The foil highlight washes out the airborne fighter's hair and face. Move the brightest band away from the eyes and retain the impact on the ground.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-253_Saiyan_Ground_Slide.jpg?v=1781351784",
+      "asset_checks": {
+        "foilImage": {
+          "source": "public/assets/cards/foil/baby-253-saiyan-ground-slide-foil-art-review.webp",
+          "sha256": "a88368b234926c4fc7bb019d0d0182caddbf953f850c40c8b3312b957884cb9c",
+          "prior_sha256": "c90953176bb514ce9010bb9aa23a7cf50ef33e85006e1d07b8eb84968fb18605",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 202936,
+          "bounds": [
+            512,
+            146,
+            986,
+            809
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/baby-253-saiyan-ground-slide-foil-art-review.webp",
+          "sha256": "cab377629fcbf71984f0ea7a4b5b89897a3adce00b42d9e7ba95faab682a9cb7",
+          "prior_sha256": "c0390acfccdb3fbdf9159a77ade36260aaf619ca260cf8e7b9d44b88d880e119",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 811900,
+          "bounds": [
+            1023,
+            292,
+            1973,
+            1618
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "editable_foil_mask": {
+        "space": "art window, normalized",
+        "ellipses_cx_cy_rx_ry": [
+          [
+            0.723,
+            0.294,
+            0.145,
+            0.205
+          ],
+          [
+            0.614,
+            0.767,
+            0.091,
+            0.113
+          ]
+        ],
+        "falloff": "smoothstep from 0.83 to 1.55 radii",
+        "maximum_regular_mix": 0.94
+      }
+    },
+    {
+      "id": "baby-257-baby-vegeta",
+      "artist_brief": "The thin facial markings in the print become long, saturated red lines through the forehead and cheek. Match their extent and bring back the compact silhouette of the blast.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-257_Baby_Vegeta_Lv._1.jpg?v=1781351784",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-257-baby-vegeta-art-review.webp",
+          "sha256": "58072561d37946e036f3ca362257f3b3e832fb3ecf07f650287f13d2ff451194",
+          "prior_sha256": "6ca8e27aae8ac4ef3fb42610fca6358ff9264cf709e1f724b7992905ceb8bc5c",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 579593,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-257-baby-vegeta-art-review.webp",
+          "sha256": "3363265a8c52637089fc8c6e39e4e2c7e4d6b20281580b5bd6d06915ddbff802",
+          "prior_sha256": "091899ced9a1e2347126d392dbcd1a0f24de3516976f1f1504c3de2036a4b6bd",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2305358,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-257-baby-vegeta.svg",
+      "illustration": "native/art/baby-257-baby-vegeta.png",
+      "art_sha256": "5b850c40d03ef83d0894a261b1b40a3c7fb22b3ddceef419d701d1946152f5c8"
+    },
+    {
+      "id": "baby-258-baby-vegeta",
+      "artist_brief": "Baby Vegeta's white hair takes on a heavy lavender cast and the eyes and grin read differently. Re-anchor the brow and smile to the original close-up.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-258_Baby_Vegeta_Lv._2.jpg?v=1781351783",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-258-baby-vegeta-art-review.webp",
+          "sha256": "1d0b5b18d1fa3f03c7d691b3e2770f936df694d524f049a9c25881d49f25d7a9",
+          "prior_sha256": "2051cfa42f18a19e6e44cf0e5cdef0b2a74a644503ad64f0b02e6bc3f9d18409",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 579731,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-258-baby-vegeta-art-review.webp",
+          "sha256": "59de05f46585c4d963310ac3c5379d535c14d9b2d17ee7250a7338dc2a271f3a",
+          "prior_sha256": "7656aeb907a520f61bccf5221a6899edab347347fccfd63c0554b371bc86e3ff",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2306019,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-258-baby-vegeta.svg",
+      "illustration": "native/art/baby-258-baby-vegeta.png",
+      "art_sha256": "bcfbd3471ee2c71560d516ead28e82d6bff688a8f1442dc07dca14ede0f0b486"
+    },
+    {
+      "id": "baby-296-trunks",
+      "artist_brief": "The foil pass brightens Trunks's fringe and face together. Mask the face so the brow and eyes stay distinct beneath the bangs.",
+      "original_print": "https://retrodbzccg.com/wp-content/uploads/2014/11/296-Trunks-Lv.-1-HT.jpg",
+      "asset_checks": {
+        "foilImage": {
+          "source": "public/assets/cards/foil/baby-296-trunks-foil-art-review.webp",
+          "sha256": "42871679c1961b57210413fd39a2e0d4bc1cd6c3740d3347e4f4d13341571927",
+          "prior_sha256": "b29eadfda739151517524d021b4e57a8405e537d3cfecbabb94e3d413032b6cf",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 92099,
+          "bounds": [
+            248,
+            146,
+            619,
+            455
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/baby-296-trunks-foil-art-review.webp",
+          "sha256": "ccd82923befcd54d540a90dc318900cec7e12806660f40595ae6c08f96048f61",
+          "prior_sha256": "de043f24481c92c7a4ad848866d2f5303d49719579a2a117f0e0892bb26de718",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 368054,
+          "bounds": [
+            496,
+            292,
+            1239,
+            910
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "editable_foil_mask": {
+        "space": "art window, normalized",
+        "ellipses_cx_cy_rx_ry": [
+          [
+            0.405,
+            0.201,
+            0.119,
+            0.157
+          ]
+        ],
+        "falloff": "smoothstep from 0.83 to 1.55 radii",
+        "maximum_regular_mix": 0.94
+      }
+    },
+    {
+      "id": "baby-297-trunks-teen-saiyan",
+      "artist_brief": "Trunks's turn and foreshortening differ from the print. Reposition the near shoulder, fist and lead knee around the original flight direction.",
+      "original_print": "https://retrodbzccg.com/wp-content/uploads/2014/11/297-Trunks-Teen-Saiyan-Lv.-2.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-297-trunks-teen-saiyan-art-review.webp",
+          "sha256": "342c8279680c11462bcd3ec532a87350dce434a7d71416cf081cace018eee7f3",
+          "prior_sha256": "a28e0620fec67650aa186b1beec619bcf5d03d77c9f8cef370b95816b3332674",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 227895,
+          "bounds": [
+            136,
+            146,
+            697,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilImage": {
+          "source": "public/assets/cards/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp",
+          "sha256": "96bd809db29ea831f8399d07c6dd2998f3bd48ffc425c3ce726dd01cb9ebe2ac",
+          "prior_sha256": "5ce71e15ce7e89f6df899c47a2d5b5fde208692350c31f43e8543fe4503aee84",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 218463,
+          "bounds": [
+            136,
+            146,
+            690,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-297-trunks-teen-saiyan-art-review.webp",
+          "sha256": "4c31772b6e99c3c55f968d02dc81e979da7df10b69d389919e88b20e1b274ac2",
+          "prior_sha256": "99c15edf34e2ac4f89fb22bf1d72b53310fceab2db5afbc7ed213bf38a1b3832",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 902622,
+          "bounds": [
+            255,
+            292,
+            1380,
+            1704
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp",
+          "sha256": "d8f986b0030b291cddadc5d3d96c9413c9012e3771692ad56c99b8c26c1375e8",
+          "prior_sha256": "32cf50b9de7b93af41e5138987caa3b67ffef9b77d05a03cf3c190938f156551",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 865028,
+          "bounds": [
+            255,
+            292,
+            1378,
+            1704
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-297-trunks-teen-saiyan.svg",
+      "illustration": "native/art/baby-297-trunks-teen-saiyan.png",
+      "art_sha256": "cd8e616ad0da47bc95c13cf5c7f3615f22ebcb6a991d711f85fed87625b06160"
+    },
+    {
+      "id": "baby-m2-baited",
+      "artist_brief": "The orange glow and fine muscle highlights cover almost the entire torso. Recover the large cel-shadow groups and the original framing of the raised arms.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22622_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m2-baited-art-review.webp",
+          "sha256": "eb340dfe720b051a607eeb08cb8c3c376f7aa8b637098b6c4213768d7704f7b8",
+          "prior_sha256": "c2f3258570af6a62db645efe0da1a05acde200b53ca7f03da41c92eb4bdd73f2",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728962,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m2-baited-art-review.webp",
+          "sha256": "9f85924ca684bd13fab4e06d616fe7ef94aa595755043bb0b7c4b19ed0465f23",
+          "prior_sha256": "7797bb14c8fbfd7e108857973563cc4924577cd130aa9501e1c4b3abc0550f91",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910897,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m2-baited.svg",
+      "illustration": "native/art/baby-m2-baited.png",
+      "art_sha256": "2a7a3f8c5abe1ad15dfa485bf5deab08c432b982776740872bdd14fcf789f274"
+    },
+    {
+      "id": "baby-m6-black-torture-hold",
+      "artist_brief": "Broly carries the other figure horizontally across his shoulders in the redraw. The print shows the legs rising behind Broly's head and his hands gripping differently. Rebuild the hold from those silhouettes.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22629_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m6-black-torture-hold-art-review.webp",
+          "sha256": "76b08b82d3ad8c879b03bcb341bc11a9f80900f11dac4e236fc4f3de9eab8f32",
+          "prior_sha256": "e245a77d42206b4580526861f9779515d1763a5da369ebe8d7b2d5f0a7241999",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728769,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m6-black-torture-hold-art-review.webp",
+          "sha256": "f5ebc84a3352b3b8fd1fce9be493fd24acb5c5ba1cc0b5737d0d93fa63098b7f",
+          "prior_sha256": "dbd6b29d36501c81ae6811164a09226d2f904fdb5dcd01c5b039e724e8070a60",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910272,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m6-black-torture-hold.svg",
+      "illustration": "native/art/baby-m6-black-torture-hold.png",
+      "art_sha256": "11eb675d29ef483e6ddd316fd72881e01c9b8e970b37778b316a64d04c4b52b1"
+    },
+    {
+      "id": "baby-m8-blue-bone-crusher",
+      "artist_brief": "In the print the restrained fighter's head hangs back in Broly's grip. The redraw curls him inward against Broly's chest. Rebuild the head orientation and both points of contact.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22634_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m8-blue-bone-crusher-art-review.webp",
+          "sha256": "988b940d155e9f1b19986ecca15bdea561cb98b85facbba4ec5c8e6175d438e4",
+          "prior_sha256": "11f8a211ffef73bc6f8d9265658c423d5392bb594109e1f7420be59645d3fe11",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 729127,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m8-blue-bone-crusher-art-review.webp",
+          "sha256": "56da1732ce23bfe93bbd7ee0c232e457a4673c71d4618c750178e96e1c14582c",
+          "prior_sha256": "bb82055ab91f044f77c7cb857e3f8cd20bdf5b2a9112b549ad26260a17c1e52f",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2911584,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m8-blue-bone-crusher.svg",
+      "illustration": "native/art/baby-m8-blue-bone-crusher.png",
+      "art_sha256": "ca66cd198cae55f081c95cf34c91247ea1177951f040292362cc546289c96b33"
+    },
+    {
+      "id": "baby-m9-blue-careen",
+      "artist_brief": "The foreground fighter's turn, leg and strike line have changed relative to Broly. Match the silhouettes and point of impact from the print.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22636_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m9-blue-careen-art-review.webp",
+          "sha256": "214b5c1ad8a51259a16f005377fb1ba6ff78815a2fb848beed48c7eb50101bac",
+          "prior_sha256": "4a1d3895ffd566ccb0d26bc143cbd0ba251011b18d01e98fc85ceb15984136d4",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 729133,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m9-blue-careen-art-review.webp",
+          "sha256": "6837099173389076ffb2c187175d86b72e7151d879f0c3f4ca845e52441e64f6",
+          "prior_sha256": "b4ed92f964963f68409931013b8966454f342cc96891c9b7fe558af6728586e3",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2911640,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m9-blue-careen.svg",
+      "illustration": "native/art/baby-m9-blue-careen.png",
+      "art_sha256": "f6f9437d737301705b8380fb7e29faf71f2626938541ee7a36129eb0559f349b"
+    },
+    {
+      "id": "baby-m11-broly",
+      "artist_brief": "Broly's fist projects toward the viewer in the print. The redo rests it against his waist, flattening the foreshortening. Restore the fist and elbow angle.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22643_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m11-broly-art-review.webp",
+          "sha256": "7912e0f90bee56f98686a94c25e36855635cb815121c5b9aec5b3e218dea1ec5",
+          "prior_sha256": "0d8d3cf6543b1b1e8853a75129d5f17422f835efe6f526e0573592a67482dc97",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 573699,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m11-broly-art-review.webp",
+          "sha256": "b3fb3e67495a4994d4138c079f25b61a4246d4ab4ce8a66cf8ff6b3604c219a3",
+          "prior_sha256": "640da677acc2b09f9dad1a802e68e9b064b165d24ffb96b92c745259d6b38c1e",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2284924,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m11-broly.svg",
+      "illustration": "native/art/baby-m11-broly.png",
+      "art_sha256": "bbf2f704b23c88ab8033fd98154f8d1fbee0f480dd456f986b0d14670cd39544"
+    },
+    {
+      "id": "baby-m12-broly",
+      "artist_brief": "The print shows Broly grinning down at the viewer with battle marks on his chest and forehead. The redraw lifts his chin and removes the damage. Restore the look and low-angle framing.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22644_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m12-broly-art-review.webp",
+          "sha256": "0520fc3e41dcaa13cff3d46ff9ccc2791caf852a2f53d7f3d6c4bbc8c63972df",
+          "prior_sha256": "71f1c5eeba627f6768f23fa1739a7634d406f090df59065bf6eacf3f821c4323",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 573572,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m12-broly-art-review.webp",
+          "sha256": "3483125035a83961133ed92f2c9349e92800642a6a561dbb4b0de967e3538c60",
+          "prior_sha256": "cd7016f2b051d01975247a812f160d4ee30ea30b74dfe05d5328af9d6571b735",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2284937,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m12-broly.svg",
+      "illustration": "native/art/baby-m12-broly.png",
+      "art_sha256": "7490c13f57fafc915b8c49c5aeafdfe31d057910e8873da98187cc2ae85e0a28"
+    },
+    {
+      "id": "baby-m16-broly-s-dashing-punch",
+      "artist_brief": "The redraw leaves open space between Broly's extended hand and the target. Match the print's reach and impact silhouette before refining the motion streaks.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22651_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m16-broly-s-dashing-punch-art-review.webp",
+          "sha256": "368735538a9047bd850cf12fe285a24b65aa9860f4bcc440e224004b2e088397",
+          "prior_sha256": "cf8a6a33790fdd4198d151aed908a8db4b4e20a390faad7b8c3985247bfa02a7",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728962,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m16-broly-s-dashing-punch-art-review.webp",
+          "sha256": "9e31e060022dac66dddc9838c66cc87a20e436060b16a10309bf0418335da3e4",
+          "prior_sha256": "c901f5eb658a2651db4c80bd4fa8c488d9c3b0e020a52e2fad429bf347d98642",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910950,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m16-broly-s-dashing-punch.svg",
+      "illustration": "native/art/baby-m16-broly-s-dashing-punch.png",
+      "art_sha256": "015b7e0dda56e6da0234d7955ee7f1cb685e2d36e19d0e73c0637bead977d53f"
+    },
+    {
+      "id": "baby-m17-crazy-ritual",
+      "artist_brief": "The print shows a face behind a rounded, reflective red surface. The redraw turns the shape into a red creature with round eyes. Recover the face, open mouth and reflection from the print.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22652_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m17-crazy-ritual-art-review.webp",
+          "sha256": "86646918cf3765478d164c8c7f0ebe1332cdb32ae850694405c5d68695fb5a98",
+          "prior_sha256": "9ad4e1305e8419d164a7450021c49caa833f13b7d2729dcc8285524c35f2bc2f",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728960,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m17-crazy-ritual-art-review.webp",
+          "sha256": "97cc61f49448b07c54be5820155b359c095cffe9e1b43d7ee14f1b1db1330e57",
+          "prior_sha256": "002e57f48afdf3cdc5c023de4666c2901d64480af32af2576e295276fdb493d9",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910960,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m17-crazy-ritual.svg",
+      "illustration": "native/art/baby-m17-crazy-ritual.png",
+      "art_sha256": "260e8439df6dcfbd15fc6af21e815a253002a3c6881d90b91bb22d53518efabb"
+    },
+    {
+      "id": "baby-m20-krillin",
+      "artist_brief": "The redraw pulls the cape out by its edges. Compare the print's open lifted arms and airborne posture. Restore the hands and leg length.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22657_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m20-krillin-art-review.webp",
+          "sha256": "32de39911b7d4b7e8a027de05af69c344c72fe76aaf97ce76601b9e816bee1df",
+          "prior_sha256": "7a17ba30500824736c38836acb26f3b5f78ec5113f78d1f513792e17b6c30eb4",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 573810,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m20-krillin-art-review.webp",
+          "sha256": "4884ace701b31e44a82e29031fab32da7b220bb43c01989e0a137cbf732d3045",
+          "prior_sha256": "b71a417da4517642cb52087e730c02968205d066e489233ded4f556b4a2199b4",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2285340,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m20-krillin.svg",
+      "illustration": "native/art/baby-m20-krillin.png",
+      "art_sha256": "5ae245438d0becc87d9ee29d9e4c6b79a0cc9fde5ab33c67407fd64b9f0df938"
+    },
+    {
+      "id": "baby-m21-orange-energy-toss",
+      "artist_brief": "Trunks looks up toward the lifted hand in the print. The redraw turns his face sideways. Restore the upward gaze and the angled arm and leg.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22658_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m21-orange-energy-toss-art-review.webp",
+          "sha256": "cc63ef97842f4ee6135904e5c1de8135dd1e452b9efb07c83ca7c188e816a178",
+          "prior_sha256": "6479cc4ae4b815cd74815acacaa4237de6e369f7f8cfd656fcea5a322e10b9bf",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728788,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m21-orange-energy-toss-art-review.webp",
+          "sha256": "1a4a92259e552afcb0da729df6a0b3458adf1a09fd5eb80e7b4f12b37a6be0f9",
+          "prior_sha256": "6e2aac2e478b8af5d18d8cceb8b36b6f743368ea62326d0a137a9e74a76ee662",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910277,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m21-orange-energy-toss.svg",
+      "illustration": "native/art/baby-m21-orange-energy-toss.png",
+      "art_sha256": "c448cbcbe1196e90e00aa04e70ade8cbc9e731085d57a7989a85a6b46c7454b4"
+    },
+    {
+      "id": "baby-m23-orange-shift",
+      "artist_brief": "Broly's open hand dominates the foreground and the two smaller fighters are spread apart. Re-establish the print's overlap and which arm meets the strike.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22660_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m23-orange-shift-art-review.webp",
+          "sha256": "da05ca275be0d422b863f92a328226ce4ba667f76c3fafd3d22c105a5fd5f05c",
+          "prior_sha256": "463a6d8c16c9b180f523b8a961ea801b2f5a1d19525ea0aefa21a8e6cde7f9d3",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728775,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m23-orange-shift-art-review.webp",
+          "sha256": "f4de7709f344d69d14c8f6b1a90a3ab794d60440fc4fc0378ffe7ba34249b153",
+          "prior_sha256": "385dc7cd745c8ab9d3f6e477885a88a4f2d17d4137c29a40293cd674286b7129",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910258,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m23-orange-shift.svg",
+      "illustration": "native/art/baby-m23-orange-shift.png",
+      "art_sha256": "b3e13c155de02bb857f1c8115410ac031b2fb6d62710999cf6c611731446be4f"
+    },
+    {
+      "id": "baby-m24-orange-soul-exertion",
+      "artist_brief": "The print shows the fighter braced with one leg raised and his arms thrust out. The redo places him on both knees. Restore the leg positions and reaching hands.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22661_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m24-orange-soul-exertion-art-review.webp",
+          "sha256": "73e6a475d317ddbdf729cddab7445ab87dfd63d01cd0ef821ec03bda556c4c95",
+          "prior_sha256": "e6e28017b0fb8c0146dbe8f14b4ab4a2e70091171b4b97691a5b6ef1d7e85218",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728777,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m24-orange-soul-exertion-art-review.webp",
+          "sha256": "15ad252aa6e2fec863bf47bb583ef75a74183649c961ef7a00899152113235df",
+          "prior_sha256": "347c86783f0cf83be314e46c56ef5113979bd47d0052409dcf692afb6929471a",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910268,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m24-orange-soul-exertion.svg",
+      "illustration": "native/art/baby-m24-orange-soul-exertion.png",
+      "art_sha256": "945688189eb37440f24e2e3f90d73bb3e3802a8640ed55af754bca124c51d2cd"
+    },
+    {
+      "id": "baby-m26-red-pummel",
+      "artist_brief": "The fighters are rearranged across the rocks. Restore Broly's inverted, braced pose and the struck fighter's silhouette from the print.",
+      "original_print": "https://static.zbindr.io/cards/dbz-gt/broly-second-coming/M26.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m26-red-pummel-art-review.webp",
+          "sha256": "413c8d644f8a9561d4168086b753e92e89110b88fa95e7996ff13cc1e065421a",
+          "prior_sha256": "dda7257b10e2eee518f2c52b245dae33c36dfd8324f2d09d751d04ae75f9f0d5",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 729069,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m26-red-pummel-art-review.webp",
+          "sha256": "797837660a7220d8b8685326067fbf3fe4a659f59ad09d7350072f013a2c2e8a",
+          "prior_sha256": "f8271c1f0035714cf400fb0f2806d0b1d057445ea6a080adc516b92f6d871690",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2911408,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m26-red-pummel.svg",
+      "illustration": "native/art/baby-m26-red-pummel.png",
+      "art_sha256": "f7425df482c4a2e69fd1fd73650b43d3313b6a6659e35ec8423a1db6dfa3fa0f"
+    },
+    {
+      "id": "baby-m27-red-throwdown",
+      "artist_brief": "Broly lifts one boot in the print. The redraw plants both feet in a wide stance. Restore the shift in weight beneath the child on his shoulder.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22664_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m27-red-throwdown-art-review.webp",
+          "sha256": "16902a5458dee50aafc300e0553dd7b801e56b1cfcb035fe52fbd3d6bc6a3dc7",
+          "prior_sha256": "52d1025b68d041e34fce4466fe9d4ac19202b57d88e73a369eb4d11e0e61a267",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 729056,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m27-red-throwdown-art-review.webp",
+          "sha256": "a4f84bacccbe4616e90d1b134c061e63c457a04fe5d498f19fc847321541744a",
+          "prior_sha256": "3e0672af5911db8254dcdc734496ebc788980ffc39713fb32bf258daa1d6d637",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2911320,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m27-red-throwdown.svg",
+      "illustration": "native/art/baby-m27-red-throwdown.png",
+      "art_sha256": "661a362d245fd34598f98ba913cd2f8e58b7f1e94cd942d76f6064cd2cf9d0df"
+    },
+    {
+      "id": "baby-m28-red-uncontrolled-salvo",
+      "artist_brief": "The foreground fighter's green outfit has a red cape and round chest fastener in the print. Restore these details and the dark radial background.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22665_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m28-red-uncontrolled-salvo-art-review.webp",
+          "sha256": "e8d27b6fb137645d20b9111f218f9cd4847824803d4161c8988d343b0a5171b1",
+          "prior_sha256": "2abbe9de25dd6547e572aff1a6fe0c9ccfd46e6654bb2a1d7170ab6a53a503a4",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 729072,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m28-red-uncontrolled-salvo-art-review.webp",
+          "sha256": "cf689f2e4618f476302be4241d47ca5f5c44e43a8022ffdb14d55109a98d6040",
+          "prior_sha256": "0fa6056843b0fd3d8f072bd5f21614b86a2b4f9f19d78c76ede79a6165d5c6d9",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2909744,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m28-red-uncontrolled-salvo.svg",
+      "illustration": "native/art/baby-m28-red-uncontrolled-salvo.png",
+      "art_sha256": "84cbeab94ae6dcb56177e381fd21ca77477ea8b27ebc82a4efc7fa5d8afb6700"
+    },
+    {
+      "id": "baby-m29-saiyan-broly-charge",
+      "artist_brief": "Broly advances toward the viewer with one fist enlarged. The print uses a wider stance and outstretched arm. Restore the asymmetry.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22666_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m29-saiyan-broly-charge-art-review.webp",
+          "sha256": "b0f0b4b07b6413fe7dd4ecc9c9e52b33229c9cbb161bbd4740f7bc6773a7b6b4",
+          "prior_sha256": "9ece6c83d0128244bb9f513f027c4d8646a01d3b38aa5f7b444b0586b0bcb546",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728550,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m29-saiyan-broly-charge-art-review.webp",
+          "sha256": "6e30b89d248c4efb791c147f4b25a35a1508911c5186056e16dbf2edde7e8ea7",
+          "prior_sha256": "5122d4fbd10aba1409a6b70727c4ebcf91bd6bcf5dd922c78538d7298ac01c81",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2909321,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m29-saiyan-broly-charge.svg",
+      "illustration": "native/art/baby-m29-saiyan-broly-charge.png",
+      "art_sha256": "7ab5c5542ee0d7f3516dbd46c424784d5e51ed6c698219a4b219a30907249dc3"
+    },
+    {
+      "id": "baby-m32-saiyan-head-crush",
+      "artist_brief": "The head-crush grip and the victim's placement shift against an enlarged canyon. Match the distance and angle between the braced hand, head and rock surface.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22669_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m32-saiyan-head-crush-art-review.webp",
+          "sha256": "0fb34d3ded4e8b1d0553e6ca751c4e4dedd12ddf47ea3fe4a15772e17a9e1049",
+          "prior_sha256": "2b2e69c603e9d1bf2120572cd5a20e15bb1f2a5acc96b59e1c0ca44d3fafb726",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728549,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m32-saiyan-head-crush-art-review.webp",
+          "sha256": "8a1865bd43ce8a094720451afa8ade11dc92a67bd21677c6e442806cb4883497",
+          "prior_sha256": "3efd2b98512b56e3519e9cbc95b66daf1e7c3b692a82e78710ec6f05579a5338",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2909364,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m32-saiyan-head-crush.svg",
+      "illustration": "native/art/baby-m32-saiyan-head-crush.png",
+      "art_sha256": "e0f0f9ae110a89345ea3f0f2f2f90331549ffe3c01cb3e38d0e2831f1b7313a6"
+    },
+    {
+      "id": "baby-m33-saiyan-nose-clip",
+      "artist_brief": "The small fighter braces against the creature at left in the print. The redo places a standing child on the tip of a differently shaped snout. Restore the figure's pose, teeth and point of contact.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22670_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m33-saiyan-nose-clip-art-review.webp",
+          "sha256": "f65a073892b96d69bcd1dea63cbf4a6089bc1ed32cc19c65741789b46ad1f1b3",
+          "prior_sha256": "342495b8b46bd359df7b7be2afcf0d47841a784ca45364cbdb257ce13787450b",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728540,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m33-saiyan-nose-clip-art-review.webp",
+          "sha256": "bbf09705fade247edd3735292b79f1643922cbf8f0bdbaf86d433a3a6b6c1e58",
+          "prior_sha256": "715d471e75827db4d50038ed4a06f4d3adb123facd2c5fcf0905ee79a5534313",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2908165,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m33-saiyan-nose-clip.svg",
+      "illustration": "native/art/baby-m33-saiyan-nose-clip.png",
+      "art_sha256": "e5c689ff11ab87c35e32a8c3ef4665386948130284d05c7d657d91db761f92c9"
+    },
+    {
+      "id": "baby-m34-sinister-onslaught",
+      "artist_brief": "Broly's pointing hand is in approximately the right place. The redraw loses the circular energy boundary around it, changes his clenched expression and turns his hair green. Restore those source details.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22671_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m34-sinister-onslaught-art-review.webp",
+          "sha256": "acbe79eee3c3b3b8be8b399ae11fe8b50b8422a421820794ed9f8151a0f64fb2",
+          "prior_sha256": "c470eea183514d4ac4737766642e632d012a44d0b0f1a7cff986d22a1173e303",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728963,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m34-sinister-onslaught-art-review.webp",
+          "sha256": "34797e7a209dbec57ed6484ddfe6fd7d72ecf12497cf388a51e8e421c7aa3bcc",
+          "prior_sha256": "ae18efed1de8199675e6a40af5d632ef1e7bf8d26b0794734f8847c76bd5d6dc",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910906,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m34-sinister-onslaught.svg",
+      "illustration": "native/art/baby-m34-sinister-onslaught.png",
+      "art_sha256": "1a822021237ee48e380cd8fb856efb676838033de10ef2928f58a2d2ed08fd38"
+    },
+    {
+      "id": "baby-m36-unexpected-arrival",
+      "artist_brief": "Two narrow lines descend to red and gold shapes at the left edge of the printed splash. The redraw shows Krillin and Piccolo swimming there. Recover the foreground silhouette from the print.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/363/h3000_22673_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-m36-unexpected-arrival-art-review.webp",
+          "sha256": "5fb3eb5b6ca20af0d035d93fd90acde51f93c34dc22e29e8e660aebdf1546b1c",
+          "prior_sha256": "c17719106f9b8932acfe2596814e1ab5da9b691dc5538d2460dcb4539b041394",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728906,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-m36-unexpected-arrival-art-review.webp",
+          "sha256": "4a5e35a5f7adafe8c671f7827dc4c6f3abc7eef259ac95dc470216211f7a5a15",
+          "prior_sha256": "000038ad5b45939ca337b75485e318fa2f1aea6219252b9208f81021b915163b",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910857,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-m36-unexpected-arrival.svg",
+      "illustration": "native/art/baby-m36-unexpected-arrival.png",
+      "art_sha256": "5a856a6755777cbfd87c3b8b10dd369def955af9af890420f7ff6a59023b2e8a"
+    },
+    {
+      "id": "baby-op8-red-neck-breaker",
+      "artist_brief": "The redraw emphasizes a large open hand on a red leg. The print emphasizes the extended boot and the impact below. Restore the visible combat contact.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op08-red-neck-breaker_OP08_Red_Neck_Breaker.jpg?v=1795702286",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-op8-red-neck-breaker-art-review.webp",
+          "sha256": "102bde587a4d47446889a8136b1616c4f12d5b38c93cd79d722104e1bd2f36ae",
+          "prior_sha256": "08b2df08f16185eba045bc7185975160d8a46ee7c159581561d6e6419d5b3fb7",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 729087,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilImage": {
+          "source": "public/assets/cards/foil/baby-op8-red-neck-breaker-foil-art-review.webp",
+          "sha256": "66f93f1ef61640933e14a35a0f199b68405ed9ccf2da8d2d1b1dd1f60cc3de13",
+          "prior_sha256": "9ad6ddcdd079c7e2fe0c8279a51b5e0a05efee743010479ca97565222d30978c",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 672516,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-op8-red-neck-breaker-art-review.webp",
+          "sha256": "984c0fcf9958eebceed5b5d45435c05dc8e16cfa54cf01d18faa3e0bc3d78ac3",
+          "prior_sha256": "f44dc500c08b6f24bcc16670add61f7add8ee39f2b95c6e96afdd2234a224a1f",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2911430,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil-art-review.webp",
+          "sha256": "98b49327abded95e1e3beffadbe90977ca0321757ac4b94665b11a6316dffada",
+          "prior_sha256": "cbb13542b4d1449a675ceb548d2e3dacca600aaef755b952f6d0671d731734b5",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2682688,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-op8-red-neck-breaker.svg",
+      "illustration": "native/art/baby-op8-red-neck-breaker.png",
+      "art_sha256": "c52e6e56dad4cb6a0f580d6198f9f729496a0449e0087bd15856228399a8226c"
+    },
+    {
+      "id": "baby-op11-saiyan-side-crash",
+      "artist_brief": "The clenched-fist and crossed-arm exchange becomes a large boot across Goku's chest. Trace both fighters' limbs to the print and restore the original block.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op11-saiyan-side-crash_OP11_Saiyan_Side_Crash.jpg?v=1795702286",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/baby-op11-saiyan-side-crash-art-review.webp",
+          "sha256": "f8173d0175c6cae1175334312f6110a2170d045a0352122cb532f8e96e06da87",
+          "prior_sha256": "8ef24dd262471917203fbb86a654affe9f473fc32e8deb8efe9e3d16bda7221d",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728402,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilImage": {
+          "source": "public/assets/cards/foil/baby-op11-saiyan-side-crash-foil-art-review.webp",
+          "sha256": "7b80f1004fb9995779e9fe2284bfef187f462bfb4bbfcdd2ca7d804115e6d123",
+          "prior_sha256": "dcf299df49e8e1c8366c6f60e4cfee1ce0337cca2b8c422867ed2c9652b5b259",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 709996,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/baby-op11-saiyan-side-crash-art-review.webp",
+          "sha256": "56817159212fd3b7a9a81d33be0ab03c4e6e4fb9d9449d09bbe57c052dcc8c6e",
+          "prior_sha256": "081c752b8a232c35e5011caf3c4019c0194cc368471c2abed40f018d5d534576",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2908723,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil-art-review.webp",
+          "sha256": "831d024dff0b6a2239a314d9269d9182c58020210d39370e522658325f54c80f",
+          "prior_sha256": "a7b67b9e923d819b5c057d717dafcc5edab441c6a02bfc5df7c05a651d4cb91e",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2836778,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/baby-op11-saiyan-side-crash.svg",
+      "illustration": "native/art/baby-op11-saiyan-side-crash.png",
+      "art_sha256": "92a28ceca225d954f7d8fe60e8d4a360f3e59d7503c54f0d4ae69eb5122d5ed2"
+    },
+    {
+      "id": "baby-op13-run-like-a-madman",
+      "artist_brief": "The foil overexposes Hercule's central face, including his eyes and mouth. Keep the metallic reflection on the gold costume and background.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op13-run-like-a-madman_OP13_Run_Like_a_Madman.jpg?v=1795702287",
+      "asset_checks": {
+        "foilImage": {
+          "source": "public/assets/cards/foil/baby-op13-run-like-a-madman-foil-art-review.webp",
+          "sha256": "b6c5aa43bbb88653b3b527fd4f4d3c10bcbca113b622e2263995283975b651f3",
+          "prior_sha256": "a68a89c6acd6dbe575f68987d04505ef94f7977746bbc6807eb46ece95ccb50e",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 284162,
+          "bounds": [
+            388,
+            146,
+            996,
+            718
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil-art-review.webp",
+          "sha256": "bc78f6f51ca4cda9ca14960c23b188a6eb240cde3b52f8d163e808c7ba221cc0",
+          "prior_sha256": "8307489da72c591a5625fe619f9a85e36987b200b9abf8fde75d5ff26c38b05d",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 1135727,
+          "bounds": [
+            777,
+            292,
+            1992,
+            1435
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "editable_foil_mask": {
+        "space": "art window, normalized",
+        "ellipses_cx_cy_rx_ry": [
+          [
+            0.655,
+            0.324,
+            0.195,
+            0.319
+          ]
+        ],
+        "falloff": "smoothstep from 0.83 to 1.55 radii",
+        "maximum_regular_mix": 0.94
+      }
+    },
+    {
+      "id": "baby-op16-triple-whammy",
+      "artist_brief": "The foil highlight crosses Trunks's face at the top and merges it with his hair. Keep the white highlight within the energy trails.",
+      "original_print": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op16-triple-whammy_OP16_Triple_Whammy.jpg?v=1795702287",
+      "asset_checks": {
+        "foilImage": {
+          "source": "public/assets/cards/foil/baby-op16-triple-whammy-foil-art-review.webp",
+          "sha256": "e315ea01bdf2fad2d4748bb8813880f01cdc4025944f0d120d72eaff19991bdf",
+          "prior_sha256": "854e53d382301de641ccf78b98460e5ba60f2c92841ead2aaf6575c8eb7edbcc",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 104601,
+          "bounds": [
+            406,
+            146,
+            820,
+            452
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/baby-op16-triple-whammy-foil-art-review.webp",
+          "sha256": "e3a0e979c27068d781c78b9877108b27d6e9dda351879b9e4d603687f3f34aa3",
+          "prior_sha256": "ab2807f427af3cca5708164d4f263e93a448a71af553533ff115d4d5ed149a13",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 418110,
+          "bounds": [
+            811,
+            292,
+            1639,
+            903
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "editable_foil_mask": {
+        "space": "art window, normalized",
+        "ellipses_cx_cy_rx_ry": [
+          [
+            0.58,
+            0.18,
+            0.133,
+            0.168
+          ]
+        ],
+        "falloff": "smoothstep from 0.83 to 1.55 radii",
+        "maximum_regular_mix": 0.94
+      }
+    },
+    {
+      "id": "super-17-021-death-of-a-soul-mate",
+      "artist_brief": "The broken glass around the fallen figure and Android 18 is missing. Restore the source debris around the outstretched hand so the setting reads correctly.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24345_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-021-death-of-a-soul-mate-art-review.webp",
+          "sha256": "51e921bad7a9c2f51f63ee4c0320ef1f91e2d3fd21ee7a763daf8fe70c524283",
+          "prior_sha256": "a7c95b3a6d8f3fed6d060dcbf36be25751b83701d9e4accdac76dece869fbf8b",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728920,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-021-death-of-a-soul-mate-art-review.webp",
+          "sha256": "d02edfd622cab2954f4f5d14da19cf8636c40d58472acc3da261aef5a8729318",
+          "prior_sha256": "b05c1556a89bc94d8137cba4296dd495ea75e85ad88f1db7c981f8a0725bd72f",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910842,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-021-death-of-a-soul-mate.svg",
+      "illustration": "native/art/super-17-021-death-of-a-soul-mate.png",
+      "art_sha256": "cb4f02c5761dafc405a329da2767603163c75d88164438634217956aef8408c7"
+    },
+    {
+      "id": "super-17-028-orange-android-17s-palm-blast",
+      "artist_brief": "The enlarged pink orb reads separately from Android 17's hand. Restore the finger silhouette and carry the light into the palm, sleeve and cheek.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24352_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-028-orange-android-17s-palm-blast-art-review.webp",
+          "sha256": "568211f2d01e8756a4bd791469145409ccdfb583ae5143fe5e0346b933074423",
+          "prior_sha256": "8cdf1515099b1a78e2d91c2f9cd507a1a97fcb00f95503c3578dae52759cd6e4",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728774,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-028-orange-android-17s-palm-blast-art-review.webp",
+          "sha256": "e6c4f67c63fed7e6b16d2ee3ab45a8d2bb229a6de10bca41faab454de0070667",
+          "prior_sha256": "8628c26e36fc530b353a81e46f657a6223bef77e3709a2e10b995af0b62ac591",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910252,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-028-orange-android-17s-palm-blast.svg",
+      "illustration": "native/art/super-17-028-orange-android-17s-palm-blast.png",
+      "art_sha256": "849c37eae990b7d8af4827b495e406babdc03553a68d9be621022179dcf256fb"
+    },
+    {
+      "id": "super-17-036-red-cracked-balls",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24360_carte.jpg",
+      "master": "native/masters/super-17-036-red-cracked-balls.svg",
+      "illustration": "native/art/super-17-036-red-cracked-balls.png",
+      "artist_brief": "Removed the 28 duplicate SVG stars over the painted print-based artwork. Retained the seven original illustrated balls and their visible markings.",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-036-red-cracked-balls-stars-reviewed.webp",
+          "sha256": "f6e37d5100f708baad96a2a6446ece7fb51d9fd125d99c5d5253bd1674859572",
+          "prior_sha256": "a78bc882c6d86b9f432bf9667525bf2a86e9617cb20a9109941a8dc40371ef06",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 13272,
+          "bounds": [
+            147,
+            277,
+            869,
+            749
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-036-red-cracked-balls-stars-reviewed.webp",
+          "sha256": "d1fe294ae0268d0afb52b674650aae0d971a1b4725f16cdbc098bea8430813ad",
+          "prior_sha256": "210c4a32bd60b703e8196f13101a5d6188116b72f065bf6e3d568e3759edddda",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 49233,
+          "bounds": [
+            294,
+            554,
+            1738,
+            1499
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      }
+    },
+    {
+      "id": "super-17-040-red-remorse",
+      "artist_brief": "The print overlays a large translucent dark shape across the roof and stairs. The redraw removes it, leaving the hand and building alone. Restore the overlay using the print.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24364_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-040-red-remorse-print-review-art-review.webp",
+          "sha256": "f78bbc1fb6b79480be43181e5c4c6a5db3fadce6369e30005d03395e059a1f20",
+          "prior_sha256": "76a785015c69639230e8ac90378be1ef509f3d3885c7950d9e238e40a896a24f",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 729052,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-040-red-remorse-print-review-art-review.webp",
+          "sha256": "226412767114aa13310f21eb615de28f577173353433dd8849997f7a0485532d",
+          "prior_sha256": "1d719a3d09ce6cb4e1642eb08f5035327bc89a03b78eb8006daab53b0e18845c",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2911300,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-040-red-remorse.svg",
+      "illustration": "native/art/super-17-040-red-remorse.png",
+      "art_sha256": "6b9c3a1d947e24ab470c522292fd35f881b06a170939dee5947ad34c7e605ae8"
+    },
+    {
+      "id": "super-17-043-saiyan-brawn",
+      "artist_brief": "The oversized fist pushes much of the attacking face beyond the right edge. Recover the visible eye and open mouth so the attack retains its expression.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24367_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-043-saiyan-brawn-art-review.webp",
+          "sha256": "0d9860806c388011f9642cd26c33e869ab196ccf7f8b68238caeaf027c215de8",
+          "prior_sha256": "e246f7bbd0c2c91d6e2a2943dede3a6f34f152ebf067d54530d0f9cb4067e687",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728551,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-043-saiyan-brawn-art-review.webp",
+          "sha256": "3eef52c9016150ff552513e7ecdfec2acfd6b6338d79dfed38e9ee6f835b3c60",
+          "prior_sha256": "f27304a3399676995a495d4c63fb9ad873fc1c2820be73c6e397c43460836dfa",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2909359,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-043-saiyan-brawn.svg",
+      "illustration": "native/art/super-17-043-saiyan-brawn.png",
+      "art_sha256": "b3cb3ebf2f249a4647ccd4d7553dc2bb40426b15bb1df8de9e622459c0c7a8cc"
+    },
+    {
+      "id": "super-17-059-android-20-the-genius",
+      "artist_brief": "Dr. Gero's pale sleeves have broad flat areas. Use the pleats, cuff and underarm shadows from the print to restore the low-angle portrait's depth.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24385_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-059-android-20-the-genius-print-review-art-review.webp",
+          "sha256": "aab874a945e832d5df26fcd3d546e0ba34b13482d2e0458d148cd6b4ea4eaf18",
+          "prior_sha256": "7f55ccb414a5adbbc0bc725bd7c75c2faa5be1dc0d8e48ae05a1486a461c8a38",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 578730,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-059-android-20-the-genius-print-review-art-review.webp",
+          "sha256": "0e1cc48207f78b6445b8a899cc4b4306196b48543837b0e4a14010e2f2e2cb85",
+          "prior_sha256": "61fda30b8f6c002a6c1f190bdf584a45b1b5d24e2ea704018cd85b72d7c98a1f",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2304415,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-059-android-20-the-genius.svg",
+      "illustration": "native/art/super-17-059-android-20-the-genius.png",
+      "art_sha256": "55680c0032f1142d0b3248d05f1d4976c5895e859e5c9edc6a19d7a1dd5c9186"
+    },
+    {
+      "id": "super-17-111-black-tickle-drill",
+      "artist_brief": "The hands tickling Goku belong in the scene. Provide a clearer break between their wrists and his hair so the hands read as coming from behind him.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24437_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-111-black-tickle-drill-print-review-art-review.webp",
+          "sha256": "81fc52e9de74769c9bd25032a9f54d507cd9b684f22f3e4d1afa011bce92fd2a",
+          "prior_sha256": "3846b4be6eda7cde40ee7a5ea1a9c772d3e1cef7ed3a7e4fd3786999b27e96ba",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728767,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-111-black-tickle-drill-print-review-art-review.webp",
+          "sha256": "d58134a5169714543ee1ee9200e2a03e6b3d4f16ddab0f4011b0ad0d0f69015d",
+          "prior_sha256": "551d90e5539d89f873163aae3a99cf3be43cb05bab4680fbef3d503dd11e19b6",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2910225,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-111-black-tickle-drill.svg",
+      "illustration": "native/art/super-17-111-black-tickle-drill.png",
+      "art_sha256": "ec43fa62d4b919c0d6960bc3cbcbe981989bfb45081674079e53c0e4ec593802"
+    },
+    {
+      "id": "super-17-op17-energy-preparation",
+      "artist_brief": "Gohan's foreshortened hands and jacket read flat against the cyan background. Preserve the palm angle and add volume around the finger bases and overlapping cuffs.",
+      "original_print": "https://www.dragonball.center/files/module_dbc/objetos/41/vvql136651.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-op17-energy-preparation-art-review.webp",
+          "sha256": "ce0f4984cce08b447610861d98f3f6893ae4e6a8093f14acb3c959bc3021af8b",
+          "prior_sha256": "26a0102208c265151434e9ac7eda9a6efca6fed4f1da5e834c0382c625467e1c",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728478,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-op17-energy-preparation-art-review.webp",
+          "sha256": "4b479dcb9f6ce26ab8073beebdb6d909aac37ef45914cca3b99baf1d94dce9dc",
+          "prior_sha256": "dbaf9649d1aa23571964e236797f6f9c3a43f6bbda997e016844882412f5b7ff",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2909264,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-op17-energy-preparation.svg",
+      "illustration": "native/art/super-17-op17-energy-preparation.png",
+      "art_sha256": "0c2099c29e853f7057750b44d0b81ab7d482e1a6e44378b304f31820db9b3f43"
+    },
+    {
+      "id": "super-17-op30-super-android-17-s-ki-focus",
+      "artist_brief": "The foil streak crosses Android 17's eye and palm simultaneously. Reduce the eye-area highlight so his gaze reads behind the glove.",
+      "original_print": "https://www.dragonball.center/files/module_dbc/objetos/130/sorb136664.jpg",
+      "asset_checks": {
+        "foilImage": {
+          "source": "public/assets/cards/foil/super-17-op30-super-android-17-s-ki-focus-foil-art-review.webp",
+          "sha256": "d9f9e41d8d4c71a92529451724a73a0d7f7d6fcb97392fa8a00d84550d27e92c",
+          "prior_sha256": "83494f9dbb19236471f0f52bdddcb5cf58979bc103b12f0762392fe9a60bab8c",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 102024,
+          "bounds": [
+            393,
+            146,
+            792,
+            461
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "foilDownloadImage": {
+          "source": "public/assets/cards/downloads/foil/super-17-op30-super-android-17-s-ki-focus-foil-art-review.webp",
+          "sha256": "a99ffd93eca524f31bc6be09a9207bce565ab623c1ad9c6a633bfaabe5f0d6a3",
+          "prior_sha256": "6cb995dd05d22efc2dbf990eddd78129d1887e7ebfc08387e8a9f24cd6328316",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 408008,
+          "bounds": [
+            786,
+            292,
+            1583,
+            920
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "editable_foil_mask": {
+        "space": "art window, normalized",
+        "ellipses_cx_cy_rx_ry": [
+          [
+            0.559,
+            0.197,
+            0.128,
+            0.164
+          ]
+        ],
+        "falloff": "smoothstep from 0.83 to 1.55 radii",
+        "maximum_regular_mix": 0.94
+      }
+    },
+    {
+      "id": "super-17-p1-super-android-17-s-straight-shot",
+      "artist_brief": "The beam has become a uniform white strip. Restore its broken core and tapered discharge at the palm, and give the fingers the same light source.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/380/h3000_24487_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/super-17-p1-super-android-17-s-straight-shot-art-review.webp",
+          "sha256": "2b810775537ea6b5a1d5e4372214ca224ae3f2ef1b4f78d8184473b15538a364",
+          "prior_sha256": "3038c81778513993c0d63170503ba8bdb0756367c6fea014429b9c73222b349c",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728616,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/super-17-p1-super-android-17-s-straight-shot-art-review.webp",
+          "sha256": "e67341152633413e590aa18c28ca11291a2a91ce7152e33bbca60462e52abd66",
+          "prior_sha256": "b85ca186a01bafe85e43376ce9cbc1ac7d69b5b39978bed1c689de686100f280",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2909759,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/super-17-p1-super-android-17-s-straight-shot.svg",
+      "illustration": "native/art/super-17-p1-super-android-17-s-straight-shot.png",
+      "art_sha256": "123cc2313e21393be1e6f01d7af7758c47f659ef95aa0a6f7797512d18772805"
+    },
+    {
+      "id": "shadow-dragon-074-saiyan-aerial-slide",
+      "artist_brief": "The distant fighter's silhouette, Goku's knee and the surrounding debris have changed. Match the original positions and recover the darker debris framing the two figures.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/383/h3000_24920_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp",
+          "sha256": "1a0cb92674a8f3549a8072ab3d03b9d42de7d2885c80968d7cb2287ab1bf8eaf",
+          "prior_sha256": "b7b4c99bc6efba1346aaada9fe5150367dc383a018834d37fdac1b1eea364b6e",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728551,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp",
+          "sha256": "a16f76be89de3d2986784f9cc52c863e96c0fa4853d942bf390acd6c064d863c",
+          "prior_sha256": "5911bca6db0ac18e60eb71117fd7e7cacf1e97031bb301e9b2a5c1625fce25b4",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2909365,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/shadow-dragon-074-saiyan-aerial-slide.svg",
+      "illustration": "native/art/shadow-dragon-074-saiyan-aerial-slide.png",
+      "art_sha256": "d585fbb86bdaf57439b596cebbed6323b6be3eb6bed75f34f96ebcae5d3ecc77"
+    },
+    {
+      "id": "shadow-dragon-081-saiyan-monkey-outrage",
+      "artist_brief": "The printed ape is strongly silhouetted around the beam. The modern figure is evenly pink, weakening the mouth, chest and beam contact. Restore the directional lighting.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/383/h3000_24927_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/shadow-dragon-081-saiyan-monkey-outrage-art-review.webp",
+          "sha256": "57d1e5dc4746062d80a87650fb46908884f8fa10768bf4e2de22960524eafddf",
+          "prior_sha256": "f110df3ec022fbfe5192eecf8d53bd6434a71a1155dd219c2567e92edb89e845",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 728473,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/shadow-dragon-081-saiyan-monkey-outrage-art-review.webp",
+          "sha256": "ef04a9dd328be1d5313df497b5ff212f78732fc328f318b6f8bb2efbbec01917",
+          "prior_sha256": "24c043ec164cd21cdfb637660048d2f155045fdd0423056c7388d8f81d5c2746",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 2908584,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/shadow-dragon-081-saiyan-monkey-outrage.svg",
+      "illustration": "native/art/shadow-dragon-081-saiyan-monkey-outrage.png",
+      "art_sha256": "3099381033a7873ef92ea66d61352622e2bdd65b1a660197039364b4db2accd0"
+    },
+    {
+      "id": "shadow-dragon-126-majuub-the-fighter",
+      "artist_brief": "The print has a small face between Majuub's legs. The redraw substitutes isolated M-shaped strokes in the same space. Restore the background figure from the print.",
+      "original_print": "https://www.dbzcollection.fr/cartes/92/383/h3000_25410_carte.jpg",
+      "asset_checks": {
+        "image": {
+          "source": "public/assets/cards/shadow-dragon-126-majuub-the-fighter-art-review.webp",
+          "sha256": "c087aaef4c5921568a63d4f01bd9d94db58f2fa712fd9d2cc6f229f42e736229",
+          "prior_sha256": "9cc8803d32a0918c68db14e3dbcc7e79497ca0095906a8d1bd253fc471515b1e",
+          "width": 1060,
+          "height": 1484,
+          "changed_pixels": 483582,
+          "bounds": [
+            14,
+            146,
+            1047,
+            852
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        },
+        "downloadImage": {
+          "source": "public/assets/cards/downloads/shadow-dragon-126-majuub-the-fighter-art-review.webp",
+          "sha256": "e978b7a8cb83002bd1d9101cac102a44545438b1b4f8b88231be6b5ac59e1895",
+          "prior_sha256": "6275e929f0e60351c7bb08ab909b8f9b213d26476cf90b7c66ec4fb527f0247a",
+          "width": 2120,
+          "height": 2968,
+          "changed_pixels": 1940341,
+          "bounds": [
+            29,
+            292,
+            2093,
+            1703
+          ],
+          "pixels_changed_outside_allowed_area": 0
+        }
+      },
+      "master": "native/masters/shadow-dragon-126-majuub-the-fighter.svg",
+      "illustration": "native/art/shadow-dragon-126-majuub-the-fighter.png",
+      "art_sha256": "ae3a8675e1fdba0d5c4f5f7800a6971948bcd52ede6e2c9daaa72ad81f909d7e"
+    }
+  ],
+  "summary": {
+    "cards": 49,
+    "exported_files": 104,
+    "outside_allowed_area_changed_pixels": 0
+  }
+}

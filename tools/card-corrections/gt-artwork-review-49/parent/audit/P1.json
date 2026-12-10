@@ -1,0 +1,94 @@
+{
+  "id": "super-17-p1-super-android-17-s-straight-shot",
+  "number": "P1",
+  "svg_sha256": "3a1d7b199ba15e3309625a55f442cb8a378bd7d9f40fdc861321d7477e8844ad",
+  "art_sha256": "d3c609968e9299d7714b2b2fc9dfeb886dfef925c783d89be83c20aa41a698ce",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 703.9830000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you control at least 3 Setups or Drills in",
+      "baseline": 1167.3,
+      "width": 732.795,
+      "icon_inline": false
+    },
+    {
+      "text": "total, put this card on top of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 771.113,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6606736621178ca312b629ba36e91e5091cef270ab80dae9a696336e3291e36f",
+      "sha256": "3038c81778513993c0d63170503ba8bdb0756367c6fea014429b9c73222b349c",
+      "bytes": 1243638,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9499eb21f2d46f7c6c9736ef118c197b5e074c52f765ceb6b1d060519aa70fe2",
+      "sha256": "b85ca186a01bafe85e43376ce9cbc1ac7d69b5b39978bed1c689de686100f280",
+      "bytes": 4220454,
+      "native_png_pixel_match": true
+    }
+  }
+}

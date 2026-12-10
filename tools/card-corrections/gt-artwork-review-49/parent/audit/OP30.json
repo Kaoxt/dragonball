@@ -1,0 +1,114 @@
+{
+  "id": "super-17-op30-super-android-17-s-ki-focus",
+  "number": "OP30",
+  "svg_sha256": "7cc49e60f1dfe94f31a5fa2bc82bc34c23bd52b195d73c10bbf2507ddd4373c2",
+  "art_sha256": "4e8b666c454e5ce9b0214fc5f8abe7b919b0ed81441477e42596c35f64e49d63",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 843.5391555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 7 stages. DAMAGE: 4 stages and",
+      "baseline": 1108.3,
+      "width": 704.7180000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "10 life cards. Your next attack this Combat gains",
+      "baseline": 1167.3,
+      "width": 859.313,
+      "icon_inline": false
+    },
+    {
+      "text": "Remain 1 if it has no Remain. Banish after use.",
+      "baseline": 1226.3,
+      "width": 816.8300000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 25,
+    "previous_visible_bounds": [
+      650.008,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      704.604,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      650.008,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7106c849b9e344f8eb49ec813cba4e8f16012bef179d63580f8dbac787e3bf78",
+      "sha256": "33a56e08d511d9cd57fed5ced35ce7cf267066f280b7003a265622a7728a09a0",
+      "bytes": 1335300,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "37118d74ee3a7dee0ab635e429b1ce77bfd77a53d2911b5665cd2b0dd74541c9",
+      "sha256": "072703ad027db73fd8c83a1259a31744fa9e7e4465ea86e3c131f06762e47674",
+      "bytes": 4219794,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1593472,
+      "sha256": "83494f9dbb19236471f0f52bdddcb5cf58979bc103b12f0762392fe9a60bab8c",
+      "decoded_rgb_sha256": "3a888f841ddccbc21d7d113d7e7eaef791401367929d6d6a829c91e4ba5a2a03",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1173823,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5101482,
+      "sha256": "6cb995dd05d22efc2dbf990eddd78129d1887e7ebfc08387e8a9f24cd6328316",
+      "decoded_rgb_sha256": "032caf02bc985f45d59902dd8c6325744eddf4a89c784626494ba8cebc88ccca",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4686043,
+      "protected_pixels": 1458739
+    }
+  }
+}

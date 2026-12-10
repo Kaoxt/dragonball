@@ -1,0 +1,110 @@
+[
+  {
+    "id": "super-17-p1-super-android-17-s-straight-shot",
+    "number": "P1",
+    "name": "Super Android 17's Straight Shot",
+    "set": "Super 17 Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "status": "Ready",
+    "image": "/assets/cards/super-17-p1-super-android-17-s-straight-shot.webp?v=3038c8177851",
+    "downloadImage": "/assets/cards/downloads/super-17-p1-super-android-17-s-straight-shot.webp?v=b85ca186a01b",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. Energy attack costing 4 stages. DAMAGE: 12 life cards. If you control at least 3 Setups or Drills in total, put this card on top of your Life Deck.",
+    "endurance": 2,
+    "printedCost": 4,
+    "source": "https://www.dbzcollection.fr/carte/24487-p1-super-c-17",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/380/h3000_24487_carte.jpg",
+    "sourceNumber": "P1",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "subset": "Super 17 Saga Promos",
+    "promoCategory": "Super 17 Saga Promos",
+    "attackPanel": {
+      "life_cards": 12,
+      "stages": null
+    }
+  },
+  {
+    "id": "super-17-op17-energy-preparation",
+    "number": "OP17",
+    "name": "Energy Preparation",
+    "set": "Super 17 Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "status": "Ready",
+    "image": "/assets/cards/super-17-op17-energy-preparation.webp?v=26a0102208c2",
+    "downloadImage": "/assets/cards/downloads/super-17-op17-energy-preparation.webp?v=dbaf9649d1aa",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. POWER: Gain 10 stages. Your next energy attack this Combat deals +4 life cards.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://www.dragonball.center/catalogo/objeto/123197/card-op17",
+    "sourceScan": "https://www.dragonball.center/files/module_dbc/objetos/41/vvql136651.jpg",
+    "sourceNumber": "OP17",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "subset": "Organized Play Tournament Promos",
+    "promoCategory": "Organized Play Tournament Promos"
+  },
+  {
+    "id": "super-17-op30-super-android-17-s-ki-focus",
+    "number": "OP30",
+    "name": "Super Android 17's Ki Focus",
+    "set": "Super 17 Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Energy Combat",
+    "rarity": "Uber Rare",
+    "rarityStars": 7,
+    "status": "Ready",
+    "image": "/assets/cards/super-17-op30-super-android-17-s-ki-focus.webp?v=33a56e08d511",
+    "downloadImage": "/assets/cards/downloads/super-17-op30-super-android-17-s-ki-focus.webp?v=072703ad027d",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Limit 1 per deck. Endurance 2. Energy attack costing 7 stages. DAMAGE: 4 stages and 10 life cards. Your next attack this Combat gains Remain 1 if it has no Remain. Banish after use.",
+    "endurance": 2,
+    "printedCost": 7,
+    "source": "https://www.dragonball.center/catalogo/objeto/123225/card-op30",
+    "sourceScan": "https://www.dragonball.center/files/module_dbc/objetos/130/sorb136664.jpg",
+    "sourceNumber": "OP30",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        "The Expanded CRD gives Ki Focus a one-copy deck limit and banishes it after use."
+      ]
+    },
+    "subset": "Organized Play Tournament Promos",
+    "promoCategory": "Organized Play Tournament Promos",
+    "banishAfterUse": true,
+    "foilCapable": true,
+    "deckLimit": 1,
+    "attackPanel": {
+      "life_cards": 10,
+      "stages": {
+        "base": "fixed",
+        "value": 4
+      }
+    },
+    "foilImage": "/assets/cards/foil/super-17-op30-super-android-17-s-ki-focus-foil.webp?v=83494f9dbb19",
+    "foilDownloadImage": "/assets/cards/downloads/foil/super-17-op30-super-android-17-s-ki-focus-foil.webp?v=6cb995dd05d2"
+  }
+]

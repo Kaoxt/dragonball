@@ -1,0 +1,54 @@
+{
+  "id": "super-17-op17-energy-preparation",
+  "number": "OP17",
+  "svg_sha256": "9ec3c1e539aeb64f80f4e8425eec7b83e3846f925cbce49a1c6b4d1c55234fdb",
+  "art_sha256": "20217b75c92dd106f5c8bc4f54139be43c0b13710b2edec219e605e5e64d31e9",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Gain 10 stages. Your next",
+      "baseline": 1049.3,
+      "width": 833.6370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attack this Combat deals +4 life cards.",
+      "baseline": 1108.3,
+      "width": 818.888,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f677fb125e43462cc200b23b2493df0284bf8483cb27523fc41c5517e3664c5b",
+      "sha256": "26a0102208c265151434e9ac7eda9a6efca6fed4f1da5e834c0382c625467e1c",
+      "bytes": 1183272,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d0609139bb0f36a9487d64288877a13dcd7109824e96c6ce0a9a0db438e4fb48",
+      "sha256": "dbaf9649d1aa23571964e236797f6f9c3a43f6bbda997e016844882412f5b7ff",
+      "bytes": 3735134,
+      "native_png_pixel_match": true
+    }
+  }
+}
