@@ -5,6 +5,27 @@ test.beforeEach(async({page})=>{
   await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
 });
 
+for(const width of [390,1440])test(`only the current navigation link is underlined at ${width}px`,async({page})=>{
+  await page.setViewportSize({width,height:844});
+  await page.goto('/arena/');
+  const nav=page.locator('#site-navigation');
+  const underlines=()=>nav.locator('a:has(>.nav-wordmark)').evaluateAll(links=>links
+    .filter(link=>getComputedStyle(link,'::after').content!=='none')
+    .map(link=>link.getAttribute('aria-label')));
+  if(width===390)await page.locator('#nav-toggle').click();
+  const cards=nav.getByRole('link',{name:'Cards',exact:true});
+  await cards.hover();
+  await cards.focus();
+  await expect.poll(underlines).toEqual(['Arena']);
+  await cards.press('Enter');
+  await page.waitForURL('**/cards/',{waitUntil:'load'});
+  await expect(nav.locator('a[aria-label=Circuit]')).toHaveCount(1);
+  await expect(nav.locator('[aria-current=page]')).toHaveAttribute('aria-label','Cards');
+  if(width===390)await page.locator('#nav-toggle').click();
+  await nav.getByRole('link',{name:'Circuit',exact:true}).focus();
+  await expect.poll(underlines).toEqual(['Cards']);
+});
+
 for(const viewport of [{width:320,height:740},{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
 test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,async({page},testInfo)=>{
   await page.setViewportSize(viewport);
@@ -13,7 +34,10 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   await page.locator('#start-draw-test').click();await page.clock.runFor(700);
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   for(const banner of await intro.locator('.matchup-banner').all()){
-    expect(await banner.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('navigation-title-v2-mask.svg');
+    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').maskImage)).toContain('navigation-title-v2-mask.svg');
+    const avatar=banner.locator('.character-avatar');
+    expect(await avatar.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('portrait-paint.svg');
+    expect(await avatar.evaluate(el=>getComputedStyle(el,'::after').backgroundImage)).toContain('portrait-dots.svg');
   }
   await intro.screenshot({path:testInfo.outputPath(`matchup-brush-${viewport.width}.png`),animations:'disabled'});
   for(const name of await intro.locator('.matchup-banner strong').all()){
@@ -28,7 +52,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   expect(h.y+h.height).toBeLessThan(m.y+m.height);
   expect(h.x).toBeGreaterThanOrEqual(m.x);
   expect(h.x+h.width).toBeLessThanOrEqual(m.x+m.width+1);
-  expect(await mat.evaluate(el=>getComputedStyle(el,'::before').transform)).not.toBe('none');
+  expect(await mat.evaluate(el=>getComputedStyle(el,'::after').backgroundImage)).toContain('oxblood-mat.webp');
   expect(await page.locator('.empty-cover').first().evaluate(el=>getComputedStyle(el).borderStyle)).toBe('solid');
   await expect(page.locator('#hand-title')).toHaveCount(0);
   await expect(page.locator('.arena-dock .zone-label')).toHaveCount(6);
@@ -46,7 +70,8 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
     expect(stats.x-b.x).toBeGreaterThanOrEqual(11);
     expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
-    expect(await badge.evaluate(el=>parseFloat(getComputedStyle(el,'::before').width)-el.clientWidth)).toBeGreaterThanOrEqual(25);
+    const ink=await badge.evaluate(el=>{const brush=getComputedStyle(el,'::before');return [brush.left,brush.right];});
+    expect(ink).toEqual(['-5px','-5px']);
   }
   for(const pointer of await page.locator('#board .scouter-pointer').all()){
     expect(await pointer.evaluate(el=>el.getBoundingClientRect().left>el.closest('.card').getBoundingClientRect().right)).toBe(true);

@@ -1,10 +1,11 @@
-/* Opt-in layer over the existing site surfaces. */
+/* Current site theme over the shared base surfaces. */
 @font-face {
   font-family:"M PLUS 1 Heading";font-style:normal;font-weight:900;font-display:swap;
   src:url('/assets/fonts/mplus-1-black.woff2') format('woff2');
 }
 @media screen {
   html[data-site-variant=v3] {
+    --site-header-texture:linear-gradient(105deg,#050507f0,#0d0e10e8),url('/assets/legends-x-background.webp') center/cover;
     --news-red: #ca1033;
     --news-line: #68717b;
     --panel-stripes: repeating-linear-gradient(135deg, transparent 0 3px, rgb(255 255 255 / 6%) 3.5px 4.5px, transparent 5px);
@@ -14,14 +15,14 @@
   }
   html[data-site-variant=v3] body .site-header {
     width:100%; max-width:none; margin:0 auto; border-radius:0;
-    background:linear-gradient(105deg,#050507f0,#0d0e10e8),url('/assets/legends-x-background.webp') center/cover;
+    background:var(--site-header-texture);
     border-bottom:1px solid #33363b;
   }
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
   html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {position:relative;border-radius:0;box-shadow:none;background:transparent}
   html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:19px;width:auto;filter:none;transform:none}
-  html[data-site-variant=v3] body .site-header #site-navigation>a:is([aria-current=page],:hover,:focus-visible):has(.nav-wordmark)::after {content:"";position:absolute;bottom:0;left:9px;right:9px;height:4px;background:var(--news-red)}
+  html[data-site-variant=v3] body .site-header #site-navigation>a[aria-current=page]:has(.nav-wordmark)::after {content:"";position:absolute;bottom:0;left:9px;right:9px;height:4px;background:var(--news-red)}
   html[data-site-variant=v3] body .site-header #site-navigation>a:focus-visible {outline:2px solid #fff;outline-offset:2px}
   /* Tint the shared portrait and landscape brushwork with the News charcoal. */
   html:root[data-site-variant=v3] body::before {
@@ -378,8 +379,6 @@
   html[data-site-variant=v3] #arena-matchup .matchup-banner .character-avatar {
     width:min(100%,165px,24dvh);height:auto;aspect-ratio:1;max-height:100%;
   }
-  html[data-site-variant=v3] #arena-matchup .matchup-banner .character-avatar::before,
-  html[data-site-variant=v3] #arena-matchup .matchup-banner .character-avatar::after {display:none}
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
     grid-column:1;grid-row:1;align-self:end;max-width:100%;margin:0;
     font-size:clamp(18px,3.8vw,38px);line-height:1.07;color:#fff;letter-spacing:-.025em;

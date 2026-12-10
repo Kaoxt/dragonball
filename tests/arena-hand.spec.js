@@ -52,8 +52,9 @@ test('a finger can preview every card in a visible hand without opening or playi
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
-test('the alternate board overlays its corner badges and keeps raised cards and Life Deck counts clear', async ({page}) => {
-  await page.goto('/arena/?design=v3');
+test('the default board overlays its corner badges and keeps raised cards and Life Deck counts clear', async ({page}) => {
+  await page.goto('/arena/');
+  await expect(page.locator('html')).toHaveAttribute('data-site-variant', 'v3');
   await page.locator('#practice').click();
   await page.locator('#start-draw-test').click();
   await page.locator('.matchup-skip').click();
@@ -108,9 +109,9 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await page.locator('.matchup-skip').click();
   const hand = page.locator('#hand'), cards = hand.locator('button');
   const height = await hand.evaluate(el => el.clientHeight);
-  await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));for(let i=0;i<4;i++)act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));});
+  await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));for(let i=0;i<10;i++)act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));});
   await page.reload();
-  await expect(cards).toHaveCount(15);
+  await expect(cards).toHaveCount(33);
   expect(await hand.evaluate(el => el.clientHeight)).toBe(height);
   await cards.nth(1).focus();
   await page.keyboard.press('ArrowRight');
@@ -143,7 +144,7 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect.poll(() => hand.evaluate(el => el.scrollLeft)).toBeGreaterThan(before + 35);
   await expect(page.locator('#card-zoom')).toBeHidden();
   await expect(page.locator('#arena-play-target')).toBeHidden();
-  await expect(cards).toHaveCount(15);
+  await expect(cards).toHaveCount(33);
 
   await page.getByRole('button', {name:'Continue', exact:true}).click();
   await expect(page.getByRole('button', {name:'Power Up', exact:true})).toBeVisible();
