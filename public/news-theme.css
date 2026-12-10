@@ -112,7 +112,8 @@
   html[data-site-variant=v3] .arena-table-page .shared-playmat {
     --mat-gutter:clamp(14px,3vw,48px);--emblem-height:clamp(35px,11cqw,108px);
     --rim:clamp(7px,.9vw,13px);--hud-edge:calc(var(--rim) + clamp(6px,1vw,12px));
-    --preview-lift:32px;
+    --edge-trim:url('/assets/news/alternate/board-trim.svg?v=mirrored');
+    --edge-trim-height:clamp(24px,7cqw,66px);
     container-type:inline-size;border-radius:clamp(16px,2.3vw,30px);
     padding:0 var(--mat-gutter) calc(var(--rim) + 2px);
   }
@@ -134,7 +135,7 @@
   html[data-site-variant=v3] .shared-playmat .player-field.opponent::before {
     content:"";position:absolute;inset:var(--rim) calc(var(--rim) - var(--mat-gutter)) 0;
     z-index:-1;pointer-events:none;border-radius:clamp(8px,1.3vw,17px) clamp(8px,1.3vw,17px) 0 0;
-    background:url('/assets/news/alternate/board-trim.svg?v=mat-trace') center top / 100% 12cqw no-repeat,
+    background:var(--edge-trim) center top / 100% var(--edge-trim-height) no-repeat,
       #211f21 url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {position:static;padding-top:calc(var(--emblem-height) * .47)}
@@ -149,16 +150,16 @@
       url('/assets/news/alternate/center-line.svg?v=mat-trace') center / 100% 100% no-repeat;
     pointer-events:none;
   }
-  /* The lower trim follows the hand even when played cards make the board taller. */
-  html[data-site-variant=v3] .shared-playmat>.player-hand {isolation:isolate}
+  /* Mirror the same artwork at equal insets from the two ends of the mat. */
+  html[data-site-variant=v3] .shared-playmat>.player-hand {isolation:isolate;margin-top:0;padding-top:0}
   html[data-site-variant=v3] .shared-playmat>.player-hand::before {
-    inset:auto calc(var(--rim) - var(--mat-gutter)) 0;
-    height:auto;aspect-ratio:1000/146;z-index:-1;pointer-events:none;
-    background:url('/assets/news/alternate/hand-trim.svg?v=mat-trace') center / 100% 100% no-repeat;
+    inset:auto calc(var(--rim) - var(--mat-gutter)) -2px;
+    height:var(--edge-trim-height);z-index:-1;pointer-events:none;
+    background:var(--edge-trim) center / 100% 100% no-repeat;transform:scaleY(-1);
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
-    width:100%;max-width:none;grid-template-areas:"life discard banished mp . mastery sensei";
-    grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.5fr) repeat(3,minmax(0,1fr));
+    width:100%;max-width:810px;grid-template-areas:"discard banished mp life mastery sensei";
+    grid-template-columns:repeat(3,minmax(0,1.5fr)) repeat(3,minmax(0,1fr));
     gap:clamp(2px,.7vw,10px);padding-block:2px;
   }
   html[data-site-variant=v3] .shared-playmat .arena-mat:not(:has(.free-table [data-card])) {row-gap:0;padding-block:1px}
@@ -172,33 +173,25 @@
     margin-top:16px;
   }
   html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:2px}
-  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:clamp(54px,10cqw,88px)}
+  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:min(12.5cqw,88px)}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:clamp(66px,14.1cqw,116px)}
-  /* Allow for the 16% zoom about the lower pivot, upward lift, fan rotation and focus ring. */
+  /* Keep the fan near the dock, with room below for the corner readout and above for previewing. */
   html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {
-    --hand-width:clamp(76px,12cqw,105px);height:calc(var(--hand-width)*1.86 + 6px + var(--preview-lift));padding-bottom:calc(var(--hand-width)*.15);
+    --hand-width:clamp(76px,12cqw,105px);
+    --hand-foot:calc(clamp(47px,5cqw + 7px,56px) + var(--hand-width) * .19);
+    height:calc(var(--hand-width) * 1.4 + 13px + var(--hand-foot));padding-bottom:var(--hand-foot);
   }
-  html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.48)}
-  html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life}
-  html[data-site-variant=v3] .arena-dock>.zone[data-zone=discard] {grid-area:discard;--pile-mark:url('/assets/news/alternate/discard-mark.svg')}
-  html[data-site-variant=v3] .arena-dock>.zone[data-zone=removed] {grid-area:banished;--pile-mark:url('/assets/news/alternate/banished-mark.svg')}
+  html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.58)}
+  html[data-site-variant=v3] #hand .hand-slot>.card {transform-origin:50% 35%}
+  html[data-site-variant=v3] .arena-dock>.zone[data-zone=deck] {grid-area:life;justify-self:start;max-width:min(12.5cqw,88px)}
+  html[data-site-variant=v3] .arena-dock>.zone[data-zone=discard] {grid-area:discard}
+  html[data-site-variant=v3] .arena-dock>.zone[data-zone=removed] {grid-area:banished}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=mp] {grid-area:mp}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=mastery] {grid-area:mastery}
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=senseiDeck] {grid-area:sensei}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.empty-cover,.starting-slot>.empty.pile-cover,.life-deck-empty) {
     background:linear-gradient(145deg,#45424754,#17141877);border:1.5px solid #bcb3af;border-radius:6%;
     box-shadow:inset 0 0 0 1px #111a,0 1px 2px #0008;
-  }
-  html[data-site-variant=v3] .arena-dock>.zone:is([data-zone=discard],[data-zone=removed]) .empty-cover {
-    position:relative;display:grid;place-items:center;
-  }
-  html[data-site-variant=v3] .arena-dock>.zone:is([data-zone=discard],[data-zone=removed]) .empty-cover::before {
-    content:"";position:absolute;width:48%;aspect-ratio:1;background:#d1c9c5;
-    mask:var(--pile-mark) center/contain no-repeat;
-  }
-  html[data-site-variant=v3] .arena-dock>.zone:is([data-zone=discard],[data-zone=removed]):has(.pile-cover:not(.empty-cover)) .zone-label::before {
-    content:"";display:inline-block;vertical-align:-.08em;width:.95em;height:.95em;margin-right:.18em;
-    background:#efebe9;mask:var(--pile-mark) center/contain no-repeat;
   }
   html[data-site-variant=v3] .arena-dock>.zone[data-zone=mastery]>.empty.pile-cover {
     display:grid;align-content:center;justify-items:center;gap:3px;
@@ -237,14 +230,26 @@
     z-index:2;justify-content:flex-end;pointer-events:none;
   }
   html[data-site-variant=v3] .opponent-hand-backs {
-    display:flex;justify-content:center;align-items:flex-end;height:clamp(22px,3.9cqw,42px);
-    overflow:hidden;max-width:70%;padding:0 5px 2px;pointer-events:none;
+    --back-width:clamp(38px,7cqw,56px);--fan-step:0;
+    display:flex;justify-content:center;align-items:center;
+    padding:7px 4px 5px;pointer-events:none;
   }
   html[data-site-variant=v3] .opponent-hand-backs i {
-    width:clamp(20px,5.2cqw,49px);aspect-ratio:5/7;background:#1b1414 url('/assets/dragon-ball-online-card-back.webp') center/cover;
-    border:1px solid #110f10;border-radius:4px;box-shadow:-2px 1px 3px #0009;transform:rotate(180deg);
+    flex:0 0 auto;width:var(--back-width);aspect-ratio:5/7;
+    background:#1b1414 url('/assets/dragon-ball-online-card-back.webp') center/100% 100%;
+    border:1px solid #110f10;border-radius:5%;box-shadow:0 2px 3px #0009;
+    transform:translateY(calc(max(var(--fan-step),-1 * var(--fan-step)) * -1px)) rotate(calc(180deg - var(--fan-step) * 3deg));
   }
-  html[data-site-variant=v3] .opponent-hand-backs i+i {margin-left:clamp(-17px,-1.3vw,-8px)}
+  html[data-site-variant=v3] .opponent-hand-backs i+i {margin-left:calc(var(--back-width) * -.58)}
+  .opponent-hand-backs [data-step="-3"] {--fan-step:-3}
+  .opponent-hand-backs [data-step="-2"] {--fan-step:-2}
+  .opponent-hand-backs [data-step="-1"] {--fan-step:-1}
+  .opponent-hand-backs [data-step="1"] {--fan-step:1}
+  .opponent-hand-backs [data-step="2"] {--fan-step:2}
+  .opponent-hand-backs [data-step="3"] {--fan-step:3}
+  @container (max-width:580px) {
+    html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {padding-top:30px}
+  }
   html[data-site-variant=v3] .arena-table-page #lobby .lobby-panel button.wide {
     width:min(100%,272px);min-height:44px;margin-inline:auto;display:flex;align-items:center;
     justify-content:center;gap:8px;text-align:center;

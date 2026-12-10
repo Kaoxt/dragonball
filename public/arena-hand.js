@@ -2,6 +2,7 @@ export function setupArenaHand(hand) {
   let slots = [], stride = 0, width = 0, cardWidth = 0, centerIndex = 0, frame = 0, previewIndex = -1, lastMarkup;
   let handLeft = 0, originDirty = true, scrollTimer = 0, paintedScroll = -1;
   const painted = new WeakMap();
+  const alternate = () => document.documentElement.dataset.siteVariant === 'v3';
 
   function position() {
     return stride ? Math.max(0, Math.min(slots.length - 1, hand.scrollLeft / stride)) : 0;
@@ -13,6 +14,7 @@ export function setupArenaHand(hand) {
     paintedScroll = hand.scrollLeft;
     centerIndex = center;
     const peak = previewIndex;
+    const compactFan = alternate();
     hand.toggleAttribute('data-hand-preview', peak >= 0);
     const degreesPerCard = 7 / Math.max(1, Math.min(3, (slots.length - 1) / 2));
     const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
@@ -26,11 +28,11 @@ export function setupArenaHand(hand) {
       if (!near) continue;
       const lift = i === peak ? 1 : 0;
       const turn = lift ? 0 : Math.max(-7, Math.min(7, (i - center) * degreesPerCard));
-      let y = (cardWidth * (lift ? -.08 : .025 + Math.abs(turn) * .005)).toFixed(2) + 'px';
+      const restingOffset = compactFan ? .015 + Math.abs(turn) * .003 : .025 + Math.abs(turn) * .005;
+      const y = (lift && compactFan ? -1 : cardWidth * (lift ? -.08 : restingOffset)).toFixed(2) + 'px';
       const scale = 1 + .16 * lift;
       let x = '0';
-      if (lift && document.documentElement.dataset.siteVariant === 'v3') {
-        y = `calc(${y} - var(--preview-lift, 0px))`;
+      if (lift && compactFan) {
         // Pull a partially visible preview inside the scrollport without moving the slots under the finger.
         const slotCenter = width / 2 + (i - center) * stride;
         const inset = cardWidth * scale / 2 + 3;
@@ -77,10 +79,12 @@ export function setupArenaHand(hand) {
     return slots[target]?.firstElementChild;
   }
 
-  function centerOn(index) {
-    centerIndex = index;
+  function centerOn(index, centerFan = false) {
+    // Keep a complete, visible fan centered while browsing its cards.
+    const fits = slots.length > 0 && cardWidth + (slots.length - 1) * stride <= width;
+    centerIndex = fits && (centerFan || alternate()) ? (slots.length - 1) / 2 : index;
     previewIndex = -1;
-    hand.scrollLeft = index * stride;
+    hand.scrollLeft = Math.max(0, centerIndex) * stride;
     schedulePaint();
   }
 
@@ -92,9 +96,7 @@ export function setupArenaHand(hand) {
     // fractional overlap stride to avoid cumulative drift across a large hand.
     const first = slots[0]?.getBoundingClientRect();
     stride = slots.length > 1 ? slots[1].getBoundingClientRect().left - first.left : 0;
-    const middle = (slots.length - 1) / 2;
-    const fits = 2 * middle * stride + cardWidth <= width;
-    centerOn(centerFan && fits && slots.length ? middle : index);
+    centerOn(index, centerFan);
   }
 
   new ResizeObserver(() => {
