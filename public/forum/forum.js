@@ -244,7 +244,7 @@
       if(newsPage){
         if(view==='topic'||view==='archive')topicView(data);
         else if(document.documentElement?.dataset.siteVariant==='v3'){
-          const {renderAlternateNews}=await import('./alternate-news.js?v=20261210-story-layout');
+          const {renderAlternateNews}=await import('./alternate-news.js?v=20261210-saiyan-news-banner');
           if(current!==version)return;
           alternateView=new AbortController();
           renderAlternateNews(root,data,{archive:view==='all-news',rich,date,api,signal:alternateView.signal});

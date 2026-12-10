@@ -32,7 +32,8 @@ export function setupArenaFullscreen(notify, layoutTable) {
   }
 
   function explainExpandedView() {
-    if (expanded && !nativeElement()) notify('Arena expanded. Your browser keeps its controls visible.');
+    // Expanded mode needs no site toast. Native browser safety notices cannot be suppressed.
+    if (expanded && !nativeElement()) showExpanded(true);
   }
 
   async function toggle() {
