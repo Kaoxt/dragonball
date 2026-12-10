@@ -17,7 +17,7 @@ export function createBackerSystem(cards) {
   function eligible(card, backer, tokui) {
     const hi = current(card), backing = current(backer), h = hi?.gtHiTech, b = backing?.gtBacker;
     if (!h?.verified || !b?.verified || hi.banned || backing.banned || !isPersonality(hi)) return false;
-    if (!h.character || !Array.isArray(b.characters) || typeof b.style !== 'string') return false;
+    if (!h.character || !Array.isArray(b.characters) || (b.style !== null && typeof b.style !== 'string')) return false;
     // Named and styled requirements are cumulative; neither is an alternative.
     if (!b.characters.length && !b.style) return false;
     if (b.characters.length && !b.characters.map(key).includes(key(h.character))) return false;

@@ -16,7 +16,8 @@ export function ballPowers(g,seat) {
   if(!p)return [];
   return p.zones.dragonballs.filter(c=>!c.faceDown&&c.ballPowerActive!==false).flatMap(c=>[{card:c,id:c.id},...(p.cardEffects?.copiedBalls||[]).filter(x=>x.sourceUid===c.uid).map(x=>({card:c,id:x.cardId}))]);
 }
-export const ballEffect=(g,seat,key)=>ballPowers(g,seat).some(x=>dragonBallEffects[x.id]?.continuous===key);
+export const ballEffectCount=(g,seat,key)=>ballPowers(g,seat).filter(x=>dragonBallEffects[x.id]?.continuous===key).length;
+export const ballEffect=(g,seat,key)=>ballEffectCount(g,seat,key)>0;
 const namekCount=g=>g.players.flatMap(p=>p.zones.dragonballs).filter(c=>/namek dragon ball/i.test(cardName(c))).length;
 function manualChoice(g,job,key,text) {
   const r=choose(g,job,key,'Resolve this printed effect on the table: '+text,[{value:'resolved',label:'Effect resolved — continue'}]);
@@ -195,10 +196,22 @@ export function runCardEffectJob(g,job) {
     else if(op.op==='stages') {
       let target=['performer','opponentPerformer'].includes(op.target)?controlledPersonality(g,seat):mp(g.players[seat]);
       if(op.cost)require((target===mp(g.players[seat])?g.players[seat].stages:target.stages)>=-op.amount,'Not enough power stages to pay this cost.');
-      if(['ownPersonality','opponentPersonality'].includes(op.target)) {
-        const owner=op.target==='opponentPersonality'?1-job.owner:job.owner;
-        const r=pick(g,job,key,'Choose a Personality.',[mp(g.players[owner]),...g.players[owner].zones.allies]);if(r===null)return false;target=r[0];
-        if(target)gainStages(g,job,owner,op.amount||0,{full:op.full,ally:target===mp(g.players[owner])?null:target});
+      if(['ownPersonality','opponentPersonality','anyPersonality'].includes(op.target)) {
+        const owners=op.target==='anyPersonality'?[job.owner,1-job.owner]:[op.target==='opponentPersonality'?1-job.owner:job.owner];
+        const candidates=owners.flatMap(owner=>{
+          const player=g.players[owner];
+          const allies=player.zones.allies.filter(card=>!card.faceDown);
+          return [mp(player),...allies].map(card=>({owner,card}));
+        });
+        const options=candidates.map(({owner,card})=>{
+          const [option]=cardOptions([card]);
+          if(owners.length>1)option.label=g.players[owner].name+' — '+option.label;
+          return option;
+        });
+        const selection=choose(g,job,key,'Choose a Personality.',options);
+        if(selection===null)return false;
+        const chosen=candidates.find(({card})=>card.uid===selection[0]);
+        if(chosen)gainStages(g,job,chosen.owner,op.amount||0,{full:op.full,ally:chosen.card===mp(g.players[chosen.owner])?null:chosen.card});
       } else gainStages(g,job,seat,op.amount||0,{full:op.full,ally:target===mp(g.players[seat])?null:target});
     } else if(op.op==='move') {if(!performMove(g,job,op,key))return false;}
     else if(op.op==='search') {
@@ -347,6 +360,8 @@ export function cardDamageModifiers(g,attack) {
   const active=mods.filter(x=>(x.duration==='turn'?x.turn===g.turnNumber:x.combat===(g.combatId??g.turnNumber))&&(!x.attackType||x.attackType===attack.type)&&(!x.next||x.afterAttack!==(attack.effectId||attack.version)));
   const out={stages:0,life:attack.empower||0,notes:attack.empower?['Empower +'+attack.empower+' life cards']:[]};
   if(attack.type==='physical'&&ballEffect(g,attack.owner,'physical3')){out.stages+=3;out.notes.push('Alternate Dende Dragon Ball 2: +3 stages');}
+  const crackedStages=4*ballEffectCount(g,attack.owner,'attackStages4');
+  if(crackedStages){out.stages+=crackedStages;out.notes.push('Cracked Dragon Ball 1: +'+crackedStages+' stages');}
   for(const x of active){out[x.unit]+=x.amount;out.notes.push(x.sourceName+': +'+x.amount+' '+x.unit);}
   return out;
 }

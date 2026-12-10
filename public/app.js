@@ -358,7 +358,7 @@ function setupHTML(p) {
   return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
 }
 function mpReadout(p,owner) {
- const rating=personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
+ const rating=p.power??personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
  return `<div class="mp-readout" aria-label="${esc(p.name)} Main Personality counters"><div class="power-readout" aria-label="Power">${powerIcon}<strong>${rating==null?'—':rating.toLocaleString()}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit</button>':''}</div></div>`;
 }
 function badgeStats(p, owner) {
