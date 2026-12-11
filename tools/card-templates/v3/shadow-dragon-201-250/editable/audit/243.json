@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-243-paparrapa",
+  "number": "243",
+  "svg_sha256": "7045e0ded2955e59195ccd8ae5483625f7a29fad86a09368d13964361e946ed5",
+  "art_sha256": "dc3e968f0a1313176df42d65a8f2532e863e7660a837ab0866c3f60ccbb1d553",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless you declared a Black",
+      "baseline": 1049.3,
+      "width": 783.5100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza. Endurance 0. POWER: Discard",
+      "baseline": 1108.3,
+      "width": 756.56,
+      "icon_inline": false
+    },
+    {
+      "text": "all Allies in play. Banish after use.",
+      "baseline": 1167.3,
+      "width": 597.8,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "41de7a254e6a1b436eff0cc7cb094bb9cac246b53eeab87d86303ccc029a5688",
+      "sha256": "26a818486540c94986225c53a0b2f47a111ece53340f75ff1fa8d48faf78cfc0",
+      "bytes": 1407788,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e4f1ea1e121da4cd9c7a1b38c05b9417bf7d29d44b5de407b622a313ecdf964e",
+      "sha256": "d3eca9a9468373ee4403eff0073eb5c0198822c2da6c3f274149b4598bf9f282",
+      "bytes": 4557658,
+      "native_png_pixel_match": true
+    }
+  }
+}

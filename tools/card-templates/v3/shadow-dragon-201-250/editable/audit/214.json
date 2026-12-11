@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-214-red-chopstick-fu",
+  "number": "214",
+  "svg_sha256": "4c5c93df6396849d178f74a41f2b18a9f1fc0a3a1b6a794a6ece53665ba01d66",
+  "art_sha256": "1463ea5f3b288cf23e7d1481cfdc62fa5e0936b301515d5378105c1ca6c6c855",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard your hand.",
+      "baseline": 1049.3,
+      "width": 714.518,
+      "icon_inline": false
+    },
+    {
+      "text": "Draw the same number of cards from the",
+      "baseline": 1108.3,
+      "width": 729.6100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom of your discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 802.424,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8ae3a44450855d394e927aea22dba4ff38b808c25d36984bbed6f0cedf1cb543",
+      "sha256": "84194d66a4241f078579785f60c61c8056d479e5303d6364b33595909056d9b8",
+      "bytes": 1426042,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "11b9d6b072b818395be502ae3c022abe48863262dc0e647871812a82d3de7128",
+      "sha256": "790acd6f5af8eec60003064d898848e11368315c40144d36c4be16c0e9c7da0b",
+      "bytes": 4411606,
+      "native_png_pixel_match": true
+    }
+  }
+}

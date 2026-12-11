@@ -14,6 +14,13 @@ export function createBackerSystem(cards) {
   const current = card => byId.get(typeof card === 'string' ? card : card?.id);
   const isHiTech = card => !!current(card)?.gtHiTech;
   const needsBacker = deck => (deck?.personalities || []).some(isHiTech);
+  function supportsSixthLevel(deck, candidate) {
+    const printedLevelSix = value => {
+      const card = current(value);
+      return card?.game === 'Dragon Ball GT' && isPersonality(card) && card.level === 6;
+    };
+    return needsBacker(deck) || isHiTech(candidate) || printedLevelSix(candidate) || (deck.personalities || []).some(printedLevelSix);
+  }
   function eligible(card, backer, tokui) {
     const hi = current(card), backing = current(backer), h = hi?.gtHiTech, b = backing?.gtBacker;
     if (!h?.verified || !b?.verified || hi.banned || backing.banned || !isPersonality(hi)) return false;
@@ -89,6 +96,6 @@ export function createBackerSystem(cards) {
     return {...resolved.card, image:imageURL(card, deck.backer, deck.tokui), downloadImage:imageURL(card, deck.backer, deck.tokui, true),
       pur:resolved.pur,rules:resolved.power.rules,backerId:resolved.backer.id};
   }
-  return {current,isHiTech,needsBacker,eligible,resolve,choices,validateDeck,imageURL,preview};
+  return {current,isHiTech,needsBacker,supportsSixthLevel,eligible,resolve,choices,validateDeck,imageURL,preview};
 }
 export const gtBackers = createBackerSystem(catalog);

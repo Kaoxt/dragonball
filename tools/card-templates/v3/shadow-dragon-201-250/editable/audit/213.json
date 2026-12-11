@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-213-rage-shenron-the-huge",
+  "number": "213",
+  "svg_sha256": "9a0aa801518facf157fdc9a937f2a6e014f65088d9664efac693d5293b8eddfe",
+  "art_sha256": "4484897d0901a464bf3bc4af5573928545decd43d69e04eb16697a3ece3b6d24",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If Rage Shenron is your MP, you",
+      "baseline": 1049.3,
+      "width": 619.88175,
+      "icon_inline": true
+    },
+    {
+      "text": "may use any of his lower-level powers.",
+      "baseline": 1108.3,
+      "width": 693.4480000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      220.49,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      288.24,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      220.49,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dc2007a6a76fd44c926872bf4721ae8731c45924f051e8d52750070d0a8b752f",
+      "sha256": "9cec4c99dbac5ec0a34a8625a4c3d9a969ef79f203507d73d11ed06a76c3b9c3",
+      "bytes": 1415132,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "388cf5bacaf854d5afa0cd8ba8c853296717f42d2fced838462a86ac28700b99",
+      "sha256": "189caaa316af9d3c3f837a171501a2d8553737b0675e50cdaea18fdac00db8f3",
+      "bytes": 4687836,
+      "native_png_pixel_match": true
+    }
+  }
+}

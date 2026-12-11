@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-202-orange-ambush-drill",
+  "number": "202",
+  "svg_sha256": "ea6d6cd0fda8b88ce2dddf6750bde887bea2815b8a8b6a6649accb6e500bbcba",
+  "art_sha256": "cc49edc9880283ceeffe09f89e285a3546f1a378dd58b6ce656e0af9ff76ddb9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When entering Combat, you",
+      "baseline": 1049.3,
+      "width": 788.92675,
+      "icon_inline": true
+    },
+    {
+      "text": "may banish this Drill to perform an attack as if",
+      "baseline": 1108.3,
+      "width": 826.679,
+      "icon_inline": false
+    },
+    {
+      "text": "it were your Attack Phase. Your opponent may",
+      "baseline": 1167.3,
+      "width": 823.6410000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "defend. This does not use an Attack Phase.",
+      "baseline": 1226.3,
+      "width": 764.4490000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      370.869,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      437.442,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      370.869,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7dd171a1f4eebb9929031255677cb78a680553688d99cd9396b36503e185b2af",
+      "sha256": "130e6f960c3304e27603726cbc0b9bdfe1e9d8f01669cc5d1739a91754c0f847",
+      "bytes": 1344398,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "293413f2b39b4e64c27c3b640bd96e9963f5e03e9eb3e0b154320415382cdd32",
+      "sha256": "d8011c177e4051d1b55a1a1cbc528cfcf3aa5b07fec2268b00f1c4568a9bb6dc",
+      "bytes": 4222206,
+      "native_png_pixel_match": true
+    }
+  }
+}

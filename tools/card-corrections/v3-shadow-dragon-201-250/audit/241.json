@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-241-moment-of-distress",
+  "number": "241",
+  "svg_sha256": "d0328907d727f6fb9d80cf1e31b8a0932e05043417eeb0493aa8ebdd921f3538",
+  "art_sha256": "b451988e6be41b6809fed5bb98566e7acf0876c677cf068545454318c8be932e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless you declared a",
+      "baseline": 1049.3,
+      "width": 675.3180000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Tokui-Waza. Endurance 1. POWER: All",
+      "baseline": 1108.3,
+      "width": 785.9599999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "players reveal their hands and discard all",
+      "baseline": 1167.3,
+      "width": 736.274,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy Combat cards revealed. Banish after use.",
+      "baseline": 1226.3,
+      "width": 866.222,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6b7a687c739442a864df2aa9200d7faccbefd3531cf86e5e779179a5bc41ab6c",
+      "sha256": "5e43a8501301c562649506c274cffe08c95c849feb86d29132d8bc7390d5441d",
+      "bytes": 1308670,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0e2d8394883c2890dc3567f931df5f4ebaebf23f3dbd66dfc77832f56b308b29",
+      "sha256": "37b09679488b4fb4d664996a29b3f1d0978f5dd80840dba60055f80378ac93da",
+      "bytes": 4132644,
+      "native_png_pixel_match": true
+    }
+  }
+}

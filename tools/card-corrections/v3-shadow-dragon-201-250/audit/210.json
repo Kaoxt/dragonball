@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-210-orange-training-drill",
+  "number": "210",
+  "svg_sha256": "f546ec64a0aa1cd812f5a75178ec78886f81c401b6c43d5e36cb3e7075b0cf0a",
+  "art_sha256": "5381329269377ce14e7f9272da02dc7ee011a7bd19883443cc3311a7617227f9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. When your MP advances",
+      "baseline": 1049.3,
+      "width": 738.8487500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "or loses a level, discard no Drills other",
+      "baseline": 1108.3,
+      "width": 679.2870000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "than this Drill and Orange Focusing Drill.",
+      "baseline": 1167.3,
+      "width": 708.7850000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      402.939,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      469.513,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      402.939,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e4c32c8e04d772aefb0d5faeeb08df253059b181e87a11b4bbbf630356e1a3a2",
+      "sha256": "c9e122bd8fd61c45040927c6d08ce1784a3e808e5484dbffbc619e97468bafec",
+      "bytes": 1576298,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a806347fffc32300e18b8f7d52e5ec40784374e1e296c65204f043db7a55df75",
+      "sha256": "a010d2403c15cf99c0128c6a65b9b8857a57ad591aa60fc4dc10355715536d70",
+      "bytes": 5205950,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -3720,6 +3720,87 @@
         4317
       ],
       "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "shadow-dragon-205-orange-breakout",
+      "rules": "Endurance 0. When your opponent plays an Event, if you declared a Tokui-Waza, cancel and discard that Event. Find the first playable Non-Combat card or Ally closest to the top of your discard pile and play it. Banish after use.",
+      "reason": "Orange Breakout searches from the top of the discard pile for the first playable Setup, Drill or Ally. The printed Event-cancellation condition and the CRD banishment remain in effect.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-201-250/editable/print-references/205.jpg",
+      "source_sha256": "c9d4eb83e9b5a1e924c4448fc74064b0c0239e3939f06d6e50d4707bdf28d4b0",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-201-250/audit/205.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        3171,
+        3172,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "shadow-dragon-208-orange-pinpoint-mastery",
+      "rules": "Put your Focused attacks from Combat cards on the bottom of your Life Deck after use if they are not banished. Cards that stop all physical attacks or all energy attacks cannot stop your Focused attacks.",
+      "reason": "Orange Pinpoint Mastery applies to Focused attacks from the Combat family: Physical Combat, Energy Combat or Events. Banishment takes precedence over the bottom-of-deck replacement. The defense restriction covers cards that stop all physical or all energy attacks.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-201-250/editable/print-references/208.jpg",
+      "source_sha256": "2b7dc0505878414335cb085692c72dcf436aeba23a804c62abe3fb6a2c507b3e",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-201-250/audit/208.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        4219,
+        4220
+      ],
+      "status": "resolved-broad-combat-family"
+    },
+    {
+      "id": "shadow-dragon-224-saiyan-face-attack",
+      "rules": "Endurance 2. Physical attack. DAMAGE: AT +6 stages. You may Shift a Saiyan Power card. HIT: You may play any Non-Combat cards among the top 5 cards of your discard pile. Banish after use.",
+      "reason": "On a successful Saiyan Face Attack the player may play any Setups or Drills among their top five discards. The CRD adds banishment by title. The printed card number is 224.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-201-250/editable/print-references/224.jpg",
+      "source_sha256": "0331970e7e679e3b09af8a637ae78ee16ed92d4abbfa25880d48b36ebae0f82b",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-201-250/audit/224.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        3601,
+        3602,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "shadow-dragon-231-saiyan-tactical-mastery",
+      "rules": "When you Shift a card, you may discard 1 of your Saiyan Style Non-Combat cards in play instead of discarding a card from your hand. When you Shift a card, your other Saiyan attacks deal +3 stages for the rest of Combat.",
+      "reason": "Saiyan Tactical Mastery allows one Saiyan Style Setup or Drill in play to replace the discard from hand when Shifting. The CRD restricts the replacement to Saiyan Style and adds three stages to the other Saiyan attacks for the rest of Combat.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-201-250/editable/print-references/231.jpg",
+      "source_sha256": "8295c84f7327ac871948a9a3efeb2e31069d15de9db08023f4904ab5b426aaee",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-201-250/audit/231.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        3692,
+        3693,
+        3694,
+        3695,
+        3698,
+        3699,
+        3700,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "shadow-dragon-236-vegetas-battlefield-destruction",
+      "rules": "Endurance 1. POWER: Discard any number of cards from your hand. For each card discarded to pay this cost, discard 1 Non-Combat card in play.",
+      "reason": "The cost on the Vegeta print is any number of cards from hand. For each card paid, discard one Setup or Drill in play.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-201-250/editable/print-references/236.jpg",
+      "source_sha256": "328d7a49f8f7347a76f0cd023bbaff8f59f63362a72410bc484e6070359a6c57",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-201-250/audit/236.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
     }
   ]
 }

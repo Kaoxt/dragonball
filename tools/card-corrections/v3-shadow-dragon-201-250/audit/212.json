@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-212-pans-chasing-drill",
+  "number": "212",
+  "svg_sha256": "3f6811de3c7aac34ad21c28c36ab70b65b05e72eda0dd20e02b98833cc10368a",
+  "art_sha256": "34a3d2819ebdd96b013d29ad352e898c6bcb049f626fbbeb4cf94932de1539d8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Your attacks deal +2 stages.",
+      "baseline": 1049.3,
+      "width": 815.23975,
+      "icon_inline": true
+    },
+    {
+      "text": "When you capture a Dragon Ball, draw a card.",
+      "baseline": 1108.3,
+      "width": 807.03,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      365.111,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      431.881,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      365.111,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "97f726aa61e7be0cc6f8b4545a5bad862f2017d6acfb835b68caae01f1c10fef",
+      "sha256": "485dd2d7d2bc34262437f0d885c6f6b5f7afa66a6345a2b38d06836df12062d5",
+      "bytes": 1484786,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e8ee718927633c3d5650cb84e0a76331bffb015b408f7f09af300ec1ee3d200f",
+      "sha256": "3a3640bb69a1185ed88a809d0c97d28574083d12ebd0749c443d8dc63caf0443",
+      "bytes": 4954502,
+      "native_png_pixel_match": true
+    }
+  }
+}

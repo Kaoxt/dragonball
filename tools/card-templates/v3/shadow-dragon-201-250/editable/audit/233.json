@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-233-trunks-flying-kick",
+  "number": "233",
+  "svg_sha256": "8858af937c6ab163fed0f5a83225c215552579949331baad769da95e1ec7dd31",
+  "art_sha256": "6103cbcb6f89ba2420cade8d47750bd8d174459ae40b633e50570d1f83f4ac04",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 4. Physical attack.",
+      "baseline": 1049.3,
+      "width": 584.1331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. Gain 3 stages.",
+      "baseline": 1108.3,
+      "width": 663.1170000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may Shift a Trunks card.",
+      "baseline": 1167.3,
+      "width": 513.0790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If played from your hand, banish after use.",
+      "baseline": 1226.3,
+      "width": 756.315,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.918,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      537.465,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.918,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5fbe5c18cb8d870a63e304b7370489806c069ba7bee7658eb8f0b8d63dbc6bad",
+      "sha256": "a7f1f0812a07b57ff0efb0ad8d12bbdb8de07d2b8e92c9d0cd13b8479e187784",
+      "bytes": 1393516,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a9565be7790a64be436e29523612aa72d2879a8cf48cc37b74ec7df91fadb9cd",
+      "sha256": "0722a1d3906e7a2e21c9287e35a965a111cd977429444cd1e7e3c5a1e8272d72",
+      "bytes": 4507978,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -34,6 +34,9 @@ export async function cardPage(request, assets) {
     : `${route.set || (route.kind === 'directory' ? 'Card sets' : 'All cards')} | Dragon Ball OCG`;
   html = html.replace(/<title>.*?<\/title>/, `<title>${escapeHTML(title)}</title>`);
   html = html.replace('<select id="set"><option value="">All sets</option></select>', `<select id="set"><option value=""${!set?' selected':''}>All sets</option>${sets.map(item => `<option value="${escapeHTML(item.name)}"${item.name===selectedSet?' selected':''}>${escapeHTML(item.name)}</option>`).join('')}</select>`);
+  if (set?.slug === 'saiyan-saga') {
+    html = html.replace(/(<img id="collection-logo" [^>]*?) hidden>/, '$1>');
+  }
   if (set?.gtBanner) {
     html = html.replace('id="collection-logo-gt" alt="" hidden', `id="collection-logo-gt" alt="${escapeHTML(set.name)}" src="${escapeHTML(set.gtBanner)}"`);
   }
@@ -47,7 +50,8 @@ export async function cardPage(request, assets) {
       : set?.name === PROMOTIONAL_SET ? `Browse ${set.count} promotional cards by category, including Movie 7, in the Dragon Ball OCG card database.`
       : set?.comingSoon ? `${set.name} cards are coming soon to the Dragon Ball OCG card database.`
       : set ? `Browse ${set.count} ${set.name} cards in the Dragon Ball OCG card database.` : 'Browse Dragon Ball OCG sets and cards, view artwork, and download cards.';
-    const image = new URL(card?.image || set?.image || '/assets/dragon-ball-online-logo.webp', url).href;
+    const setImage = set?.slug === 'saiyan-saga' ? '/assets/sets/saiyan-saga-battle-banner.webp?v=22ab060603b3' : set?.image;
+    const image = new URL(card?.image || setImage || '/assets/dragon-ball-online-logo.webp', url).href;
     html = html.replace('</head>', `<link rel="canonical" href="${escapeHTML(canonical)}"><meta name="description" content="${escapeHTML(description)}"><meta property="og:type" content="website"><meta property="og:title" content="${escapeHTML(title)}"><meta property="og:description" content="${escapeHTML(description)}"><meta property="og:url" content="${escapeHTML(canonical)}"><meta property="og:image" content="${escapeHTML(image)}"><meta property="og:image:alt" content="${escapeHTML(card?.name || route.set || 'Dragon Ball OCG')}"><meta name="twitter:card" content="summary_large_image"></head>`);
   } else {
     html = html.replace('</head>', '<meta name="robots" content="noindex"></head>');

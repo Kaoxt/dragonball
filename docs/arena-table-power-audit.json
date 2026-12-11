@@ -597,6 +597,42 @@
       "actions": [],
       "notes": "Printed activated, constant, and/or triggered effects implemented.",
       "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-208-orange-pinpoint-mastery",
+      "name": "Orange Pinpoint Mastery",
+      "set": "Shadow Dragon Saga",
+      "rules": "Put your Focused attacks from Combat cards on the bottom of your Life Deck after use if they are not banished. Cards that stop all physical attacks or all energy attacks cannot stop your Focused attacks.",
+      "actions": [],
+      "notes": "Printed constant effect implemented.",
+      "source": "tools/card-corrections/v3-shadow-dragon-201-250/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-219-red-mentor-mastery",
+      "name": "Red Mentor Mastery",
+      "set": "Shadow Dragon Saga",
+      "rules": "At the beginning of the game, you may discard up to 5 Red Style cards with different titles from your Sensei Deck. Your Red Style attacks deal +2 life cards for each card under this Mastery.",
+      "actions": [],
+      "notes": "At game start choose up to five differently titled Red Style cards from the Sensei Deck to discard. Count cards under the Mastery at the table for the Red Style attack bonus.",
+      "source": "tools/card-corrections/v3-shadow-dragon-201-250/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-231-saiyan-tactical-mastery",
+      "name": "Saiyan Tactical Mastery",
+      "set": "Shadow Dragon Saga",
+      "rules": "When you Shift a card, you may discard 1 of your Saiyan Style Non-Combat cards in play instead of discarding a card from your hand. When you Shift a card, your other Saiyan attacks deal +3 stages for the rest of Combat.",
+      "actions": [],
+      "notes": "Resolve Shifting at the table. You may substitute one of your Saiyan Style Setups or Drills in play for the discard from hand. Your other Saiyan attacks gain 3 stages for the rest of Combat after each Shift.",
+      "source": "tools/card-corrections/v3-shadow-dragon-201-250/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-234-vegeta-sensei",
+      "name": "Vegeta Sensei",
+      "set": "Shadow Dragon Saga",
+      "rules": "When you banish cards from your discard pile to advance a level, you may banish 4 fewer cards.",
+      "actions": [],
+      "notes": "Printed constant effect implemented.",
+      "source": "tools/card-corrections/v3-shadow-dragon-201-250/site/catalog-additions.json"
     }
   ]
 }

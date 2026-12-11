@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-248-goku",
+  "number": "248",
+  "svg_sha256": "731519b271e8fa62c51326ebd918d49496a93083e551c28d1d8ce66b9535b060",
+  "art_sha256": "8ebe5e2ab53640f9f94885d279b930bc0a56f394ed8683fc9d24416309f00a5f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If Goku is your MP and you discard",
+      "baseline": 1049.3,
+      "width": 672.6057500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "a card from your hand to a card",
+      "baseline": 1108.3,
+      "width": 562.667,
+      "icon_inline": false
+    },
+    {
+      "text": "effect or cost, advance Goku 1 level.",
+      "baseline": 1167.3,
+      "width": 640.7729999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      194.128,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      261.878,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      194.128,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9caf00e00d25e2a1f892f2c8967e155a86fddd14432915116546cdd2bfa98a6a",
+      "sha256": "f65322bcd3507cd066d1fdfa622e39b5d16975e710b2f403816958bdc8cf9739",
+      "bytes": 1463376,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a8b1035862e7cc54944c5bcf844aabe6a21a222acfacfc11bd0017447e2d7c9a",
+      "sha256": "544e730ed455bbb0c75c48997478c55034bba250a12d9bcb3ba2ccce4cc4c9ba",
+      "bytes": 4757182,
+      "native_png_pixel_match": true
+    }
+  }
+}

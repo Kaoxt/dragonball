@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-204-orange-attack-steal",
+  "number": "204",
+  "svg_sha256": "9b66c559f68417d9507507bb2f5414411ef224267d84b1b43b165e5e51cc6a82",
+  "art_sha256": "6f1d66d039251a8cbb60f41d74b2f75adc66319d9008e1f65c8f44b1d541a41f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 635.501947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. During one of your",
+      "baseline": 1108.3,
+      "width": 594.9580000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phases this Combat, you may",
+      "baseline": 1167.3,
+      "width": 647.29,
+      "icon_inline": false
+    },
+    {
+      "text": "perform that exact energy attack",
+      "baseline": 1226.3,
+      "width": 594.4680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "without using your opponent's card.",
+      "baseline": 1285.3,
+      "width": 637.3430000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      644.267,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      694.959,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      644.267,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "830de33e1ff997f35f753b9d860405318ecd3d5e1e0277f8bfe2c5193854e182",
+      "sha256": "4b3fb5853de7cb6f0ed78b3ea0cb36ad1b1656222b231f20605579fbf2d79e73",
+      "bytes": 1429296,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4f61baef0b0305e738849b1ef1f52b46ab08a5039487fef4e277ec7c76595a4b",
+      "sha256": "bf5766d36056927ee836c91b7e3e6eb74be4b378fd534073ad1cf415ebdc7631",
+      "bytes": 4717888,
+      "native_png_pixel_match": true
+    }
+  }
+}

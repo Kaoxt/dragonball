@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-249-goku-the-champion",
+  "number": "249",
+  "svg_sha256": "836b35c51d17bff4b37ebb3967d3b824cd7906c1f7aa12eaa53d3aed9c1d0234",
+  "art_sha256": "218c160e6ab6590d3cfaadb179ff15f51226020f76ea15f70116a282e97bf40c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, when a card is",
+      "baseline": 1108.3,
+      "width": 676.543,
+      "icon_inline": false
+    },
+    {
+      "text": "discarded from your hand, your opponent",
+      "baseline": 1167.3,
+      "width": 735.6860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 2 cards of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 756.8050000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "423b1b91c1dddb2300472703db7e38786122a65799157f057838c55ff49ca387",
+      "sha256": "c2c452d5fbb562faf11b6a1b2627423b29cbc863dbb39e1362a4eabdf22cd24f",
+      "bytes": 1192832,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4a2ce93984f2424b17b46cbe501054a07977b75f203e56b20d7ffbafa6f59216",
+      "sha256": "c1199f8045ff55263a85ff25cbbad42951e98ca88fe933ce39aef24d9e57e136",
+      "bytes": 3663378,
+      "native_png_pixel_match": true
+    }
+  }
+}

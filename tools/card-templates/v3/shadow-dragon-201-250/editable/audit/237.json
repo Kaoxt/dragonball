@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-237-brutal-knock-back",
+  "number": "237",
+  "svg_sha256": "b5ff70c95e7a826dcce12199925dc64981080300eabccf2cdeb8d113d52425cc",
+  "art_sha256": "4a3607cb2bdc9c8fe123caaac4eb90fd5afbe791a987f9bb77ffad8bcdb261d8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless you declared",
+      "baseline": 1049.3,
+      "width": 643.6640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Blue Tokui-Waza. Endurance 1.",
+      "baseline": 1108.3,
+      "width": 573.8879999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: All players reveal their hands",
+      "baseline": 1167.3,
+      "width": 666.89,
+      "icon_inline": false
+    },
+    {
+      "text": "and discard all Physical Combat",
+      "baseline": 1226.3,
+      "width": 565.705,
+      "icon_inline": false
+    },
+    {
+      "text": "cards revealed. Banish after use.",
+      "baseline": 1285.3,
+      "width": 588.2939999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f6556b059da98bc506aa16c1c9a5df5dc70a95347f288b3ac1bbd557a86fe3be",
+      "sha256": "cbf8156df896162395b9499109d47069527183c4c94352e37b839a5178c1fa9c",
+      "bytes": 1464572,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e58518e600891e45a69c2631eefb3087ede244ac7948316feaa26632bbc15cb8",
+      "sha256": "b1ad527db95d18d4af3d06054d2c86a8111e648351bdc1b2602fc3ccb50e28f6",
+      "bytes": 4715898,
+      "native_png_pixel_match": true
+    }
+  }
+}

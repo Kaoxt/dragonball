@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-230-saiyan-tactical-drill",
+  "number": "230",
+  "svg_sha256": "142d9ac2a996d2ce176983839270270be4b2b410390d5d5462115dd45373611e",
+  "art_sha256": "ce1a51960046a920d8d30c8c55a72ee3b97c33fdc7979013baba6b48e6f61e8a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When this Drill is discarded",
+      "baseline": 1049.3,
+      "width": 784.8107499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "from play, banish your opponent's",
+      "baseline": 1108.3,
+      "width": 603.239,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile. Your MP gains +2 PUR.",
+      "baseline": 1167.3,
+      "width": 619.3110000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      372.927,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      439.5,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      372.927,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "06d4f7d7cc2873fdc21a41cdc5ca6a2cc033f1c1d43f5b311ec463d9df18156d",
+      "sha256": "89e21d6dbfd5c00e81d99473b13113076e125946988d52336a0290fbd26965b1",
+      "bytes": 1339942,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c488c53ddbb7d01403b0215abb60f99985fd85b86a20d6263ab90bb12d0af260",
+      "sha256": "b53da0f9fdb36dff01704dd2331b2ba2eef28f9f6b219bf3130d37fb7edef7f5",
+      "bytes": 4423768,
+      "native_png_pixel_match": true
+    }
+  }
+}

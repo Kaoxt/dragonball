@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-245-eis-shenron",
+  "number": "245",
+  "svg_sha256": "1642eeb1282790f156333bf2b3b854e1d97d3b4e3631857aa0ae9b69084bafea",
+  "art_sha256": "28ef733c0c1677ad0a4da5e886d5327cfa16a2632401e384a425f0f8dc9cab3b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 807.961,
+      "icon_inline": false
+    },
+    {
+      "text": "when one of your Setups is discarded from play,",
+      "baseline": 1167.3,
+      "width": 854.315,
+      "icon_inline": false
+    },
+    {
+      "text": "put it on the bottom of your Life Deck instead.",
+      "baseline": 1226.3,
+      "width": 814.086,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6a59ef68e14b183fa65a738495b634aff9512b230eb444235628def29788dc2c",
+      "sha256": "73a39347be4a565ffba85228c213f0f81c219ea2bf38fefa3f7e5575927c7225",
+      "bytes": 1451846,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "04e9e61cedae5719e095c84b1776a7d204bb682e525e510a8808903b0fb2f5c7",
+      "sha256": "6c3aab82e21d6414e53778aad174e178d759b33881970d34117ffe6df218b577",
+      "bytes": 4713064,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -18,6 +18,7 @@
 .collection-brand #collection-logo-fusion,
 .collection-brand #collection-logo-kid-buu,
 .collection-brand #collection-logo-gt{mix-blend-mode:normal}
+.collection-brand #collection-logo{max-height:clamp(56px,8vw,80px);mix-blend-mode:normal}
 /* Match Cell's taller artwork to the other saga logos without shifting the header. */
 .collection-brand #collection-logo-cell{aspect-ratio:2277/724;box-sizing:border-box;padding-left:10%}
 .collection-brand h2{margin:0;color:#fff;font-size:clamp(14px,2vw,22px)}

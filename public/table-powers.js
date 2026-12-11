@@ -876,6 +876,14 @@ function runPower(g, job) {
       note(g, job, name(chosen[0]) + ' controls Combat until your next Attack Phase.');
       break;
     }
+    case 'red-mentor-start': {
+      const eligible = p.zones.senseiDeck.filter(card => style(card) === 'Red');
+      const selected = pick(g, job, 'cards', 'Discard up to five Red Style cards with different titles from your Sensei Deck.', eligible,
+        {min:0, max:5, distinctNames:true});
+      if (selected === null) return false;
+      for (const card of selected) moveForPower(g, job, seat, 'senseiDeck', 'discard', card);
+      break;
+    }
     case 'orange-technique': {
       const chosen = pick(g, job, 'drill', 'Search for an Orange Drill to start the game.', p.zones.deck
         .filter(c => isType(c, 'Drill') && style(c) === 'Orange'), {
@@ -933,12 +941,15 @@ function runPower(g, job) {
       break;
     }
     case 'gt-advance': {
-      const chosen = pick(g, job, 'cost', 'Choose 10 discards to advance your MP.', p.zones.discard, {
-        min: 10,
-        max: 10
-      });
+      let cost = 10;
+      if (activeSensei(g, seat) === 'shadow-dragon-234-vegeta-sensei') {
+        const reduced = p.zones.discard.length < 10 || yesNo(g, job, 'vegeta-discount', 'Use Vegeta Sensei to banish six cards instead of ten?');
+        if (reduced === null) return false;
+        if (reduced) cost = 6;
+      }
+      const chosen = pick(g, job, 'cost', 'Choose ' + cost + ' discards to advance your MP.', p.zones.discard, {min:cost, max:cost});
       if (chosen === null) return false;
-      require(chosen.length === 10, 'Ten discards are required.');
+      require(chosen.length === cost, 'Choose the required number of discards.');
       for (const c of chosen) moveForPower(g, job, seat, 'discard', has(g, seat,
         'baby-239-saiyan-supreme-mastery') && style(c) === 'Saiyan' ? 'deck' : 'removed', c, {
         bottom: true
@@ -1075,6 +1086,7 @@ export function prepareAttackPowers(g, seat, attack, c) {
   g.attacksThisCombat ||= {};
   attack.firstAgainst = g.attacksThisCombat[1 - seat] !== (g.combatId ?? g.turnNumber);
   g.attacksThisCombat[1 - seat] = g.combatId ?? g.turnNumber;
+  if (has(g, seat, 'shadow-dragon-208-orange-pinpoint-mastery')) attack.orangePinpoint = true;
   attack.performerUid = controlledPersonality(g, seat)?.uid;
   enqueuePower(g, {
     key: 'attack-setup',
@@ -1314,6 +1326,9 @@ export function beginGamePowers(g) {
       if (!g.firstPlayer) { p.level = 2; p.stages = Math.min(5, maximum(mp(p))); }
       state(p).noMppv = true;
     }
+    if (has(g, seat, 'shadow-dragon-219-red-mentor-mastery')) {
+      enqueuePower(g, {key:'red-mentor-start', owner:seat, source:source(g, seat)});
+    }
     if (has(g, seat, 'baby-221-orange-technique-mastery')) enqueuePower(g, {
       key: 'orange-technique',
       owner: seat,
@@ -1353,8 +1368,9 @@ export function advanceWithDiscard(g, seat) {
   const p = g.players[seat];
   require(g.turn === seat && g.phase === 'Power Up' && p.advancement === 'discard',
     'Use discard advancement in your Power Up Step.');
-  require(p.level < p.personalities.length && p.zones.discard.length >= 10 && readState(p).ascendedTurn !== g
-    .turnNumber, 'You need 10 discards, an available MP level, and an unused advancement this turn.');
+  const cost = activeSensei(g, seat) === 'shadow-dragon-234-vegeta-sensei' ? 6 : 10;
+  require(p.level < p.personalities.length && p.zones.discard.length >= cost && readState(p).ascendedTurn !== g
+    .turnNumber, 'You need ' + cost + ' discards, an available MP level, and an unused advancement this turn.');
   enqueuePower(g, {
     key: 'gt-advance',
     owner: seat,

@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-235-vegeta-ss4-king-of-saiyans",
+  "number": "235",
+  "svg_sha256": "5ceedaa0d7aab731b319b762f1fa8d787bdb9a2160c53bcbf4ab1286d147ac99",
+  "art_sha256": "620c0eefb0e78113b54d045dcf04f49e5d0a2b7dd5eab7a285a1390b0b1b7dd6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "HIT: On your attacks, if you have 2 or",
+      "baseline": 1049.3,
+      "width": 721.55675,
+      "icon_inline": true
+    },
+    {
+      "text": "fewer cards in hand, you may end Combat.",
+      "baseline": 1108.3,
+      "width": 754.5999999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your attacks deal +5 life cards.",
+      "baseline": 1167.3,
+      "width": 554.4350000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "H",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      168.908,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      236.658,
+      1015.0,
+      19.208,
+      34.3
+    ],
+    "new_visible_bounds": [
+      168.908,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b603edea4825ddece4a8078526425ea00156e7dc42428b886c5e475803d8ad37",
+      "sha256": "9c59f255886b174fea75d159ca5079309bc734acbe928980c6f8be095b90fa37",
+      "bytes": 1517798,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "aadd0bfff4e00c4792d06b0df6b0395d6d3a99e52c70e9d588a2b21cb3d8358d",
+      "sha256": "4dad3e423b4dea4b322e0c889c8d897bcdbda655d171b088d2214b1138b70191",
+      "bytes": 4929864,
+      "native_png_pixel_match": true
+    }
+  }
+}

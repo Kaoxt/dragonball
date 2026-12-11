@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-244-universe-spirit-bomb",
+  "number": "244",
+  "svg_sha256": "bd818fe963781661ef7393dc2b9383c82e6d703c61da45d4208f115fc8fcfdb9",
+  "art_sha256": "4937b4f9888b8fe6edc7fa4128fbd9cdf79738c4e4cc3b297f978f66f6220562",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.88,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 200 stages.",
+      "baseline": 1049.3,
+      "width": 786.6418168785962,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 85 life cards. No effect can modify this attack's",
+      "baseline": 1108.3,
+      "width": 887.3664800000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cost or prevent you from paying it. Any number of your",
+      "baseline": 1167.3,
+      "width": 856.92376,
+      "icon_inline": false
+    },
+    {
+      "text": "Personalities in play may help pay the cost. This attack",
+      "baseline": 1226.3,
+      "width": 863.6936000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot be stopped. Its damage cannot be prevented.",
+      "baseline": 1285.3,
+      "width": 822.0827999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.582,
+      1017.06,
+      35.5865,
+      30.184
+    ],
+    "capital_visible_bounds": [
+      391.626,
+      1017.06,
+      15.825,
+      30.184
+    ],
+    "new_visible_bounds": [
+      343.582,
+      1017.06,
+      35.5865,
+      30.184
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "931f8716d840bae1978778c8b5ac7d31e69b05360c316177707222efad96abcf",
+      "sha256": "a06c5b770f154d4af0ef63e27d0fcbe6721e952e29c96d40cddd5fdfbf31e1b7",
+      "bytes": 1258918,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "62c1f144e43e8e81596ccef2e60c18e8d520637c1589e723174b1cb84243f5b7",
+      "sha256": "bc4d4d11edc17312f224e6c44ede28af5dbff7bc0c036ccacef781c69162f273",
+      "bytes": 3790252,
+      "native_png_pixel_match": true
+    }
+  }
+}

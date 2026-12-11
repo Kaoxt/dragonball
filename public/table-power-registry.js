@@ -84,7 +84,13 @@ const rows = [
       {op:'search', from:'hand', to:'play', filter:'Dragon Ball', amount:1}
     ])], 'Focused Format only. Use once per game during your Attack Phase.'],
   ['shadow-dragon-194-kabito-kai-sensei', []],
-  ['shadow-dragon-200-omega-shenron-sensei', []]
+  ['shadow-dragon-200-omega-shenron-sensei', []],
+  ['shadow-dragon-208-orange-pinpoint-mastery', []],
+  ['shadow-dragon-219-red-mentor-mastery', [],
+    'At game start choose up to five differently titled Red Style cards from the Sensei Deck to discard. Count cards under the Mastery at the table for the Red Style attack bonus.'],
+  ['shadow-dragon-231-saiyan-tactical-mastery', [],
+    'Resolve Shifting at the table. You may substitute one of your Saiyan Style Setups or Drills in play for the discard from hand. Your other Saiyan attacks gain 3 stages for the rest of Combat after each Shift.'],
+  ['shadow-dragon-234-vegeta-sensei', []]
 ];
 export const tablePowerRegistry = Object.freeze(Object.fromEntries(rows.map(([id, actions, note]) => [id, Object
   .freeze({

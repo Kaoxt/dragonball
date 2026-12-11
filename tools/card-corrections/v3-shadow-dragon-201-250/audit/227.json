@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-227-saiyan-launched-attack",
+  "number": "227",
+  "svg_sha256": "8e7b2de0608d6237c13f0f0f76a816f41eb61761fdd68e7405f2d0924276a205",
+  "art_sha256": "c48ebb736a34473bd693b4a4205ac953eba53c380fa23f15a4e47ba9bdc832d0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 616.518,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +6 stages.",
+      "baseline": 1108.3,
+      "width": 752.7471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Masked. Ability. HIT: If your opponent",
+      "baseline": 1167.3,
+      "width": 660.912,
+      "icon_inline": false
+    },
+    {
+      "text": "has not used a card in their Attack",
+      "baseline": 1226.3,
+      "width": 612.3040000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Phase this Combat, end Combat.",
+      "baseline": 1285.3,
+      "width": 571.4870000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.91,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.457,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.91,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6b9d51020e745db79a6000d296147a124d3cafa3c43ff3b4aef434180622c7eb",
+      "sha256": "50a78192340d86822bd0c6622477e01205e699c71138b8a9cf0c05759cb1a370",
+      "bytes": 1552482,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bfe66470c36fc2b63c4802665e07a11d5b7df8cd59a1120b3866637143f72e23",
+      "sha256": "3f7b399bd868af55cf39d9f85c9d0b5b7265093a94565050c837af3bab2f0752",
+      "bytes": 4910250,
+      "native_png_pixel_match": true
+    }
+  }
+}

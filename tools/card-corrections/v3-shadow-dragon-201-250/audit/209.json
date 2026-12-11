@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-209-orange-posture-drill",
+  "number": "209",
+  "svg_sha256": "4eb7a56aa37dcacab26ba9feadf8ade96cbe8e6ef05478fd867cb1c63d7d11c8",
+  "art_sha256": "a5c99b5550c47035ddb23ecd57223810471659a4832ebb04732df04f98a8f634",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When you pay a card's stage",
+      "baseline": 1049.3,
+      "width": 808.77175,
+      "icon_inline": true
+    },
+    {
+      "text": "cost, you may banish any number of cards",
+      "baseline": 1108.3,
+      "width": 752.297,
+      "icon_inline": false
+    },
+    {
+      "text": "from your Sensei Deck. Raise or lower that cost",
+      "baseline": 1167.3,
+      "width": 843.5349999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "by 1 stage for each card banished this way.",
+      "baseline": 1226.3,
+      "width": 765.625,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      360.677,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      427.25,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      360.677,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0f2e7f1bfc010254d6007466f71a25e3ec90407d04be56495ae759737d88518c",
+      "sha256": "f833670cc2b55e23f4f897411f2aab6b2525014c09c891a098b29a02fd2c16bc",
+      "bytes": 1369032,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1eb1add4ac9c1d82cb2446b5220e62e3cfdce4690743915da8e581a2513d53b5",
+      "sha256": "80db5f48780b229a037bff815c9a832f32264062f9a840b73afd3226fb5d2b8f",
+      "bytes": 4455684,
+      "native_png_pixel_match": true
+    }
+  }
+}

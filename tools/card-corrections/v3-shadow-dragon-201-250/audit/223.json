@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-223-saiyan-blutz-abuse",
+  "number": "223",
+  "svg_sha256": "7f221d383148b1443e4458c98072f4c2c32c7393210e4027b64ee1b22b417895",
+  "art_sha256": "284a2f497c9671910551cbdbe73bdbbfbd7e39953b824ac1d49fab3a19d67d65",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 2. Play and use when your MP advances",
+      "baseline": 1049.3,
+      "width": 865.3008,
+      "icon_inline": false
+    },
+    {
+      "text": "a level. If your MP's power has no Remain, it gains",
+      "baseline": 1108.3,
+      "width": 846.2966399999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Remain 1 for the rest of Combat or until your",
+      "baseline": 1167.3,
+      "width": 752.4988799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "MP advances or loses another level. This does",
+      "baseline": 1226.3,
+      "width": 783.4511999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "not affect constant powers. Banish after use.",
+      "baseline": 1285.3,
+      "width": 773.5728,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "090cef4fd2979ceccfc6210cb00fdeaa850af0009f6aeb69b6cfa8bd6090a7d6",
+      "sha256": "84bfcd58dbe60e0b6a62f3e0ba1144397ce78ba60efc1dea1f4fb83d0b9be52f",
+      "bytes": 1558576,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b72c557b66025fc64f84a134535c903075fbcabc8f77bd351321f071bdc73a47",
+      "sha256": "117c3c1f976484735d2a107c5a698b08c3870ed5511cf72dab7d1b44048d9c81",
+      "bytes": 5050812,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-234-vegeta-sensei",
+  "number": "234",
+  "svg_sha256": "95c150a7dad93b82fbecdc3e64ad9c43b04c3f0eeee2065dbf42309b9e46ef3f",
+  "art_sha256": "a9fcef38df1e531aaab4f7f286bb689e4500c87c8d2dc80df65425598736ee67",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When you banish cards",
+      "baseline": 1049.3,
+      "width": 477.5857500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "from your discard pile to",
+      "baseline": 1108.3,
+      "width": 438.30500000000006,
+      "icon_inline": false
+    },
+    {
+      "text": "advance a level, you may",
+      "baseline": 1167.3,
+      "width": 447.3210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "banish 4 fewer cards.",
+      "baseline": 1226.3,
+      "width": 386.6590000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      140.574,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3df6323a664daf06829c0806b8cf8b756c715af4d6a1d5a80c30c4d887154f1a",
+      "sha256": "733e655111fcbb2f451d1af3db65768b4cb79d5f5438b608a6c4b567cd8c0ebf",
+      "bytes": 1379076,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "548b32c016b1d367281765b3eed9e26cc43401b7fa891a21ee99e93fe7c2b560",
+      "sha256": "0c69948a2c322a1218824f133c375537a49ffdec0d8976a0011a707f6b4447e6",
+      "bytes": 4064640,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-240-maniacal-blinding-slash",
+  "number": "240",
+  "svg_sha256": "906a381f0aa0472c377eda870b99426c414505146d86f6efbc2d0b33c533c280",
+  "art_sha256": "00a7d2a2c9a58f7f62ec9dfebac69645a6cf078f613fbf5b574a5d0d0b413a4f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless you declared an Orange",
+      "baseline": 1049.3,
+      "width": 832.804,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza. Endurance 1. Physical attack.",
+      "baseline": 1108.3,
+      "width": 806.2501555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Discard all your",
+      "baseline": 1167.3,
+      "width": 693.693,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Drills in play. Banish after use.",
+      "baseline": 1226.3,
+      "width": 744.8489999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 22,
+    "previous_visible_bounds": [
+      594.467,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      649.013,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      594.467,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b8e2f599d96d126ee09213509d444e4bbdf2f4063f4d26be327dfa702d2ca71e",
+      "sha256": "de374cc5836f9fc561f56f81829ea0b3845ae68c8ee1f58181f71ce47c5ca5d4",
+      "bytes": 1330474,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "453a7c7b0fbc508dcd94875b20a354f6f5131d4f26f6cbb26b3944c291d66763",
+      "sha256": "fa0c3fe8f13bc7c72716ee961775bbcc24f73ac14167b67eb611a3d5b0c65e7f",
+      "bytes": 4233286,
+      "native_png_pixel_match": true
+    }
+  }
+}

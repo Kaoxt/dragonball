@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-201-omega-shenron-leader-of-dragons",
+  "number": "201",
+  "svg_sha256": "09e25056123ca3c63a9e8a5092c22f1fcd6915452932beefc538843e78b7719b",
+  "art_sha256": "bc13963afa9cda453acf69c98827f13ecd0d84181b8d14040119faceaaeae14c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your Focused attacks gain Remain 1 or",
+      "baseline": 1049.3,
+      "width": 751.10375,
+      "icon_inline": true
+    },
+    {
+      "text": "Remain +1. If they would be banished after use,",
+      "baseline": 1108.3,
+      "width": 832.951,
+      "icon_inline": false
+    },
+    {
+      "text": "put them on the bottom of your Life Deck instead.",
+      "baseline": 1167.3,
+      "width": 879.6970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      154.134,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      220.904,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      154.134,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ddb5a25d8b1563954aa859a1f9fac83f9aede11a1cc75a2c6d58baa8bb09d981",
+      "sha256": "32d4282004f5ed51266f17cda50cc1af75afcdd88918fb19539c68f9f96a8b0c",
+      "bytes": 1546792,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "933b8be9a6c13546b1cd4183577e31993c4cb212a0fa3b5cd8b138825df2f20f",
+      "sha256": "f43fdca588ef46cd61b3626db0a6a949fbc8382a6a7861243eaaff9ae7c4f066",
+      "bytes": 5119806,
+      "native_png_pixel_match": true
+    }
+  }
+}

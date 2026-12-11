@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-236-vegetas-battlefield-destruction",
+  "number": "236",
+  "svg_sha256": "43fcafa414e14037a010e2ba49b6cc6b78a4720fb7017d9e60c0341b5a40746f",
+  "art_sha256": "40fd184acf60e87cc755912c0fdf0ca34a04b57ddcc9da3580deb28f27a48416",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard any number of",
+      "baseline": 1049.3,
+      "width": 782.432,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your hand. For each card discarded to",
+      "baseline": 1108.3,
+      "width": 881.118,
+      "icon_inline": false
+    },
+    {
+      "text": "pay this cost, discard 1 Non-Combat card in play.",
+      "baseline": 1167.3,
+      "width": 864.654,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5ed73799272ef798d820ad1064777687c5cf262f518a98268cee673cee50a356",
+      "sha256": "2d957afeb21284650c8baba3e7f8cd9fd43861b35e46e58be40bbab052be93ee",
+      "bytes": 1165328,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "11be73dfa0665b922e023ec816faf4fca3573750d5d557a5e0ea505d648506e1",
+      "sha256": "bed4532301317c812cb1be1e57d4a09b55d5af9428430d7c371c6f68a7aadd48",
+      "bytes": 3723176,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -24,7 +24,14 @@ test('standard art, private backs, and external custom art never acquire a rarit
 
 test('all catalog Ultra Rares use their catalog identity and the appropriate masks', () => {
   const cards = catalog.filter(isUltraRare);
-  assert.equal(cards.length, 41);
+  assert.equal(cards.length, 49);
+  const shadowDragons = cards.filter(card => card.set === 'Shadow Dragon Saga');
+  assert.deepEqual(shadowDragons.map(card => card.number), ['237','238','239','240','241','242','243','244']);
+  for (const card of shadowDragons) {
+    for (const url of [card.foilImage, card.foilDownloadImage]) {
+      assert.equal(finishForImage(url, undefined, {includePrinted:true})?.id, card.id);
+    }
+  }
   assert.deepEqual(cards.filter(c=>c.set==='Baby Saga').map(c=>c.number), ['246','247','248','249','250','251','252','253']);
   assert.deepEqual(cards.filter(c=>c.set==='Kid Buu Saga').map(c=>c.number), ['124','125']);
   assert.deepEqual(cards.filter(c => c.set === 'Fusion Saga').map(c => c.number), ['124','125']);
@@ -39,7 +46,7 @@ test('all catalog Ultra Rares use their catalog identity and the appropriate mas
     const mask = new URL('../public'+ultraRareMask(card),import.meta.url);
     assert.ok(existsSync(mask), card.id);
     assert.match(readFileSync(mask,'utf8'), /fill="black"/, 'rules panel protected');
-    if (['World Games Saga','Cell Games Saga','Babidi Saga','Majin Buu Saga','Fusion Saga','Kid Buu Saga','Baby Saga'].includes(card.set)) {
+    if (['World Games Saga','Cell Games Saga','Babidi Saga','Majin Buu Saga','Fusion Saga','Kid Buu Saga','Baby Saga','Shadow Dragon Saga'].includes(card.set)) {
       assert.equal(ultraRareMask(card), '/card-effects/ultra-rare/generic-v3.svg');
     } else {
       assert.match(readFileSync(mask,'utf8'), /fill="#0d0d0d"/, 'character protection');

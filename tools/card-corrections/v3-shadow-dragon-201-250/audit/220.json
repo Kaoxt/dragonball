@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-220-red-redirect",
+  "number": "220",
+  "svg_sha256": "eeb089e2037b091c47fd5c372f2c5e7eaebbb606e88b10400c79b6ebabc323e7",
+  "art_sha256": "93fead7dd9bda7141a570c68e6c103a7ff3caf4c6a31478e683daf7aed3f50bd",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Use as a",
+      "baseline": 1049.3,
+      "width": 630.650947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "defense against a stoppable energy attack.",
+      "baseline": 1108.3,
+      "width": 770.3779999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent performs that attack",
+      "baseline": 1167.3,
+      "width": 640.8710000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "against themselves. They may defend",
+      "baseline": 1226.3,
+      "width": 673.26,
+      "icon_inline": false
+    },
+    {
+      "text": "against it during the current Attack Phase.",
+      "baseline": 1285.3,
+      "width": 756.2660000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "U",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      646.619,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      697.997,
+      1015.0,
+      19.453,
+      34.692
+    ],
+    "new_visible_bounds": [
+      646.619,
+      1015.2,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0.1959999999999127,
+    "center_error": 0.004000000000132786,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0a1c9bcb84ccc98cd5f499c1404439fa50f8272ce864801f3a0daa9d181fa785",
+      "sha256": "347a88b3e135b772a46651c7eb524eda4162d54fc439d414855ecdcefc2c2826",
+      "bytes": 1512534,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "12f6d9749ffb31d0a3c8e9007a13b08fdfdb3edf47e8dc801fdf3b978a64ec54",
+      "sha256": "096f28a2f5c10c57c0ba8cfcdf3e7d6989eed9679ca3107ad2da5dca42634c59",
+      "bytes": 4654718,
+      "native_png_pixel_match": true
+    }
+  }
+}

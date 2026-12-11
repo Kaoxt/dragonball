@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-225-saiyan-fortitude",
+  "number": "225",
+  "svg_sha256": "b7214852fb2b27c2dbba2c29e6f6e1f82ad4ad02db93bb7cc7a224ec8962d0f1",
+  "art_sha256": "22de11ccc3781894c11bc7968c96a61c3d60a93a1d5519c2c7a335874584cc50",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When your opponent",
+      "baseline": 1049.3,
+      "width": 607.404,
+      "icon_inline": false
+    },
+    {
+      "text": "plays an Event, cancel and discard it.",
+      "baseline": 1108.3,
+      "width": 661.1080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If your opponent has more cards in their",
+      "baseline": 1167.3,
+      "width": 714.9590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile than you do in yours, you may",
+      "baseline": 1226.3,
+      "width": 747.152,
+      "icon_inline": false
+    },
+    {
+      "text": "advance your MP 1 level. Banish after use.",
+      "baseline": 1285.3,
+      "width": 741.174,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7625a313cfb64f17109339f91dcb52cb610e9330794cd622e601c0ad6b6d0c8e",
+      "sha256": "6cc4fd76ed9d481ca6306010c941bf015e6c749d03180940a4d1694b2d24355c",
+      "bytes": 1404920,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bb2f7995c6a4a40b3b61f6dd21cf424ae7c86ee990ffd0ef1de5c031eb2c27df",
+      "sha256": "91ffb7e569a0c97e886cc693d5bf394dc49d43bf94d0efca132b3b5374717cf3",
+      "bytes": 4491074,
+      "native_png_pixel_match": true
+    }
+  }
+}
