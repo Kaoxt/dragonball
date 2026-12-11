@@ -1,0 +1,2314 @@
+[
+  {
+    "id": "baby-120-blue-plea",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-120-blue-plea.webp",
+        "sha256": "75980772032ca90830814c489d476713a98cdd118fc8a3081dbe736e87e28a3b",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-120-blue-plea.webp",
+        "sha256": "902169d42b62e839e6f8f7c8463cce2e0912241d13cc63387e64873742ac9816",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/baby-120-blue-plea.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "baby-121-blue-power-boost",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-121-blue-power-boost-art-review.webp",
+        "sha256": "f06e1800d11bd45e1f5fdf28f0fb0ea38c051e8d82589fd3ad5b8d0e647f21a9",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp",
+        "sha256": "440cf23feafb58da5bfd700b5903fcc7cf03f7b0a4c4e489989a71986d84af14",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/baby-121-blue-power-boost.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "baby-125-bulma-the-mom",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-125-bulma-the-mom.webp",
+        "sha256": "15c27eb26381c88df11a3eaaa864a57cb8e3d62792bbd7d9db511d9b90a03a1f",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-125-bulma-the-mom.webp",
+        "sha256": "5db8664030b35bcf82ca80dfe1524e80a14efe62c30ba29f6730f66e157b622e",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/baby-125-bulma-the-mom.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "baby-278-baby",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-278-baby.webp",
+        "sha256": "037e5d941713b196cfd57099a1dd443f28b6ef158dc3bc7e5b0ebba05d473e58",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-278-baby-foil.webp",
+        "sha256": "2a29d4a2630bd12520f1c2458120a91f81f9624a54a0f3532e7da3066f5b9afe",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-278-baby.webp",
+        "sha256": "bc592608a661d8777d93b141eec4f6454960629ed69b4f6f012c09d1c94aec86",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-278-baby-foil.webp",
+        "sha256": "5fc9a209284f7c30277091227e75474a971cd32ab559954c29ce5435ad4176b9",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-278-baby.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-279-baby",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-279-baby.webp",
+        "sha256": "2d0db8b48bc5b4b50ab9dba93f8e1a4895013b7dded14d622864236de029c950",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-279-baby-foil.webp",
+        "sha256": "0ce8b04a61c4a13afb29ee2ee31fd3d9febe251b3af1cfdb16273eef3948d45e",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-279-baby.webp",
+        "sha256": "085e58c0b45d1ef5e8b383824ae341174f11c8b96488e7ec21d39a56fcf9b1b1",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-279-baby-foil.webp",
+        "sha256": "8e571bec710632845ad8248bc392d592a12abc6f912fecd6ff6ea0a2bc098492",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-279-baby.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-280-baby",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-280-baby.webp",
+        "sha256": "a229e185f4d8de4954234d81aa13921fe4b251bbabbbb38e0d709dfeb266634a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-280-baby-foil.webp",
+        "sha256": "d20fd9e6b5f65a28635f54552cc6b5b381928839e15a080d62364f4b13160eab",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-280-baby.webp",
+        "sha256": "2dd49639c510d7a29116c2136c414a790c424d0aa21256eac2388014532efe70",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-280-baby-foil.webp",
+        "sha256": "4d28d9bfabc07d323dff0edf4d8dfb67957b517a6bfed8698847a9de0bea1c05",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-280-baby.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-281-baby-vegeta",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-281-baby-vegeta.webp",
+        "sha256": "2272c385263e79b5d89f50701279b07687d8b84381f74be77a52ffa930354346",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-281-baby-vegeta-foil.webp",
+        "sha256": "a657f6802e1e3b3ce9d9e2f1e238d1533e4f952f2b6ee3d77c82657ee3fd56ec",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-281-baby-vegeta.webp",
+        "sha256": "41a8c00f7b934a06149d5dabadb0cce04cb0119c1c16ce12d7a70111a06d0e0b",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp",
+        "sha256": "2bc6d0fd2656cf8aaba11366c7df251174cae1404435885a702f7dc1180866f0",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/baby-281-baby-vegeta.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "baby-282-baby-vegeta",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-282-baby-vegeta.webp",
+        "sha256": "3e6cae1d067fb87768269aa5b9f8b3b8560b039feaa8ca14ae4360c30ecccd84",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-282-baby-vegeta-foil.webp",
+        "sha256": "18fbb0d93695f960a7a0dd35d4c7faefd96fe0caa969a2fee50939357007a365",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-282-baby-vegeta.webp",
+        "sha256": "d97b986584475119de3609fd49825a8538b88ab0f1de9a9517af815439cbbe95",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp",
+        "sha256": "0e99afd2dc823c3f3fe3a94f60aa9840a5bb6fd772677bea396f73b420b741b0",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-282-baby-vegeta.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-283-baby-vegeta",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-283-baby-vegeta.webp",
+        "sha256": "6617ee91dc2b6fab87de1c1ed4973e08c5d07dda721216467a57824d85b8872a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-283-baby-vegeta-foil.webp",
+        "sha256": "b906b866cd1b8e152ad61db531ab87d21ea612bf0c65d2f04f1aac110796e914",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-283-baby-vegeta.webp",
+        "sha256": "6f34f32a5c5a78e4094dec2c8fc8ffc7b81c2161d97a89c31cb7e69298c983c2",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp",
+        "sha256": "f216bc78aab3ab737da291a324e8b2f09c7d9df38110d5b8a3874ba522188bdc",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-283-baby-vegeta.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-284-dr-myuu",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-284-dr-myuu.webp",
+        "sha256": "14439d516a9658be640d7aea0b4c5e4256595065199401e3f9eb38d5c4c6f2b5",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-284-dr-myuu-foil.webp",
+        "sha256": "796844cc74b8181adaff6b1261cd965553450b08d20e032ac102a207998acf79",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-284-dr-myuu.webp",
+        "sha256": "2f9c8ee949594ec452eecc36826bb9d049cf0a2b4d2920d1ead35203399a6e0e",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp",
+        "sha256": "0b6f07c0f28ea831d740d9b1c3231867fb9349234edf6f31ac1ca9fbbec857cd",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/baby-284-dr-myuu.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "baby-285-dr-myuu",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-285-dr-myuu.webp",
+        "sha256": "6babb65cb4426fbf7d7e8dc25b30d6978fbe0b64d58fc9bd3a2796ee378e1b44",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-285-dr-myuu-foil.webp",
+        "sha256": "03defaac2885da6d666c63e5b838ecb9600ded3d0e6eed22cce7894dfd8be9ff",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-285-dr-myuu.webp",
+        "sha256": "9f9e34d13a3476cba4149bb912e62947a4f19cebd70985c015d41b2de0f4b463",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp",
+        "sha256": "9fd3e8389034777f68642a3fc56b83e773b9eb075a85170343afef358ad6b73e",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-285-dr-myuu.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-286-dr-myuu",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-286-dr-myuu.webp",
+        "sha256": "9e08340ca5ca3d9226bef05ad0d578156fb8c7b3479f18a58302351fe8a27764",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-286-dr-myuu-foil.webp",
+        "sha256": "c5cbdc97974132d5a85b752dae76cb5132e1c1f16b1af90d96a65fd114f71b12",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-286-dr-myuu.webp",
+        "sha256": "c7e80e46c68b8572327d19b91c8f2f25ec79067c832c4cb27c230f01435a355f",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp",
+        "sha256": "04bf632b0707183c662b0f3849a46500bdec8c2d1df57f0beea41c83c6f5fc62",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-286-dr-myuu.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-287-general-rilldo",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-287-general-rilldo.webp",
+        "sha256": "2dfff27b2a8e4face22564d81f47a16fdca3c11c04ee9672a375d405dd263d2b",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-287-general-rilldo-foil.webp",
+        "sha256": "7821104a141dd3ea760dc21b6d7419f8c8b491f91aff038baa57e583806f55a1",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-287-general-rilldo.webp",
+        "sha256": "d6aa2853778c4bc59e227747cfdf327e87c5d5423cd970b90113515b877c4441",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp",
+        "sha256": "c54fdfbfce115c3555d2e46a4a4e78d927b6df0ad68c284cd5582b92226507ae",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-287-general-rilldo.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-288-general-rilldo",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-288-general-rilldo.webp",
+        "sha256": "76c4cf97ffb1e81c84acc498ef07988c145f63c3ccc61643945febe508aaefe4",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-288-general-rilldo-foil.webp",
+        "sha256": "bab4d6a2d2029e3fe04ff6e4029f9c4f84115073033006d70e0454323ab125b8",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-288-general-rilldo.webp",
+        "sha256": "440095f8156643f4ea00703673ecbf75951925bce3f401f14a5b9ca3a17adc95",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp",
+        "sha256": "17be488cb78f55892538c0d5e591016bddec1c28177723bacfb418a3ec15540c",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-288-general-rilldo.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-289-general-rilldo",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-289-general-rilldo.webp",
+        "sha256": "b49156624856abfd295c4b1df44ea8561250e05fbb065c5ed916aee1ec9a34d2",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-289-general-rilldo-foil.webp",
+        "sha256": "cbad8a08d53f87198c6034fbf705e0271fef5be82bf53db1225bf52057a81702",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-289-general-rilldo.webp",
+        "sha256": "3cf0c1450c501b82e0eed443efa4894e3310e466029a95d3b45648cfb61eb9da",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp",
+        "sha256": "e2d9062e751cb4cf601d17b88248c2a0cd8d7bf4c858be16a28aecf372d4ae62",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-289-general-rilldo.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-290-goku",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-290-goku.webp",
+        "sha256": "69b63ff120a1bb090cd6029c136fe62ae4c1796dbc906834ba9bf288b4fee5ec",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-290-goku-foil.webp",
+        "sha256": "2838be5c3b67d6d6276deaf906b649e406bbe2cf01a355ea1f50254542bbb9f6",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-290-goku.webp",
+        "sha256": "8ddc8b90716b2fe7fe7f5c25741e224a0e41c3a229028acb861b714698c98236",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-290-goku-foil.webp",
+        "sha256": "dda3ebf3ac14d26b25582139908dd421ac9679601116ad68b2b2e8d5a7d91c21",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-290-goku.svg",
+    "sourceRelease": "GT-Hi-Tech-Four-Portrait-Corrections-Rev2-Codex.zip"
+  },
+  {
+    "id": "baby-291-goku-energized",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-291-goku-energized.webp",
+        "sha256": "26a4a96cc900d5e66e14c82687af53cdf77978b433d0b49b8a1ac5311290a2e6",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-291-goku-energized-foil.webp",
+        "sha256": "6fc1ec708f1c77b86512182c67bff17f0afffefe06f7c09441c700fbf4bee332",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-291-goku-energized.webp",
+        "sha256": "eb17693b59a57c689613388d8112e942952513891043db21bcebc1c333107397",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp",
+        "sha256": "03f5cc933172fff73434e84485f7a4cb10b8ae1986782309ac94559256181eff",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-291-goku-energized.svg",
+    "sourceRelease": "GT-Hi-Tech-Four-Portrait-Corrections-Rev2-Codex.zip"
+  },
+  {
+    "id": "baby-292-goku-earth-s-protector",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-292-goku-earth-s-protector.webp",
+        "sha256": "beab9eda8a66b7fb40d0cbbf4be4a255711f4e1ca8da756e36b9437e4e74da5b",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp",
+        "sha256": "65ccda9f519559dd5a28390b926c70c6d530cc26aa70af808eeaac528b9361dd",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-292-goku-earth-s-protector.webp",
+        "sha256": "a44940c2164e1fb9aec0ea41625a06fe88579e120e2d712f695cd8b60ab6e32e",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp",
+        "sha256": "1612d049deacca8c9fb02ca47db86bbaa06042a9e613192f81e26c5f98ce8766",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-292-goku-earth-s-protector.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-293-pan",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-293-pan.webp",
+        "sha256": "804e567bf2432849c6d8d54c4a773a7f3b23fb9ff731c20f2a53fcfb6ab1a328",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-293-pan-foil.webp",
+        "sha256": "3e830c61683b56fef59bd8fbe28bb2066586235974f3281ce662e59afc10749c",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-293-pan.webp",
+        "sha256": "a4b1d921c00f1be4d0b36d12b269e2defbcc4c6b3f7fb8a64b272cc6626c0e74",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-293-pan-foil.webp",
+        "sha256": "004f36c835e7e6693950db0edb3e62b30d0e2e75290e3384f88c6bb976a138fb",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-293-pan.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-294-pan-the-agile",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-294-pan-the-agile.webp",
+        "sha256": "88ed52990b506a900c0feecdc5036bfebea321f743b4223569d981ce84df2c01",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-294-pan-the-agile-foil.webp",
+        "sha256": "784ad9b08fbabf736a8453e93338f7f12a92614077fa5334c8fac7f221e6fa50",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-294-pan-the-agile.webp",
+        "sha256": "bbbfe5680c236d201c145ba181f8ea1d13cb7afa0118be9bae64adb954b0f579",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp",
+        "sha256": "f06b47607663bea328ff9d704e1afc71b32d8e70f6b717a416c0b741308c6717",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-294-pan-the-agile.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-295-pan-the-vivacious",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-295-pan-the-vivacious.webp",
+        "sha256": "18b128692ad5615a51ee0ce97f9333823fd50fe8e1e4e613bf23ebc7e64121ed",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp",
+        "sha256": "b968516b4ea1a2197fbefddb73df3ec87adb4297f2c51181952fe103b58eace1",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-295-pan-the-vivacious.webp",
+        "sha256": "b9e73ca3613f060acae510f7723362541dd864e094e600b3f7a95ef2f283c731",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp",
+        "sha256": "de8f4218b35d758cef90550b391459f40462fff5d20d4f13c5c57e5544748050",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-295-pan-the-vivacious.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-296-trunks",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-296-trunks.webp",
+        "sha256": "c89bdc0007d0e048a59e0496fbbdf8b2ea6afd7bca620cde442f6fc438bc47c9",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-296-trunks-foil-art-review.webp",
+        "sha256": "faf062b40325ce6b5d091a9d93b44ccfa70e9e17c75bd65f5459acb555db4b0d",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-296-trunks.webp",
+        "sha256": "78ca959b5d43571603c75867f72881de0dfb991b753e27c50e90e2f5b79ad17e",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-296-trunks-foil-art-review.webp",
+        "sha256": "e87de646f7f5364d197743e3b852ac85653b074f924489c1273e6c1145617499",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-296-trunks.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-297-trunks-teen-saiyan",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-297-trunks-teen-saiyan-art-review.webp",
+        "sha256": "eb6302967ee3a5f7b6c1b84f649c05c2703fefc6fee2c7cccb2a4e1048021d0b",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp",
+        "sha256": "74544e44020ea9526665de5d1290ff4c1632f13db97db82c87ae6f3beb59e8fa",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-297-trunks-teen-saiyan-art-review.webp",
+        "sha256": "7ddcc57f7eb2f15c82beb4f9fb2520bf20e62a61270846c9310227fd49f715f4",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp",
+        "sha256": "5a5aa0a1d8f30af9f65beec863d8cac278cbace1dadf09c5adf18f987212a3ef",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-297-trunks-teen-saiyan.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-298-trunks",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-298-trunks.webp",
+        "sha256": "99c7cebe21c7cdf791919990a8e807c077bf2c9b643f07d031475e942fb9f71f",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-298-trunks-foil.webp",
+        "sha256": "73073fce93d0fd8e35db7a788edf8db6a0bdc2c7d7ec056d3040da5de62fd6c7",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-298-trunks.webp",
+        "sha256": "a8f079d77ac3716bb5172779916e0530bd1eadb8896b479f5abf00c5b20dffd6",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-298-trunks-foil.webp",
+        "sha256": "751f9ee2227d0223cdcd6c6aded508af130d588da3e6d7bba5857910eb99a283",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-298-trunks.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-299-uub",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-299-uub.webp",
+        "sha256": "470ee05bf827cd254dc85d3aab45f3bbc38a79492ee91e266fd540a704990b73",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-299-uub-foil.webp",
+        "sha256": "ea678abc47646f5dc1b5d5fc4dd94cfc1d1700e3e9b05179dab416ab950ca741",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-299-uub.webp",
+        "sha256": "0d775252fe4f62a3162faeb8e72700b5d226009009aabca6c37e015c4d673e40",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-299-uub-foil.webp",
+        "sha256": "8e956ffba23a514aba79225a1d75a55ff6c1545ffd1c3d39bc55bc5d9851295c",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-299-uub.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "baby-300-majuub",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-300-majuub.webp",
+        "sha256": "0ac3b14b91efcebf3de0f5a33076f52fed7f6b255472bfcd4338b3ad21712f5b",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-300-majuub-foil.webp",
+        "sha256": "3781fcd45278cbc151a8c249fdc65a5db65f6816e9270886a884385e2145fa49",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-300-majuub.webp",
+        "sha256": "6731c084ae81e98264e40a6148fb4d13522105ff3f41285c7d48eeaf06e1b485",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-300-majuub-foil.webp",
+        "sha256": "0663b01043ba88777a92a8f7327d59af668c53a8b107fe78e9c8dbd6424e1c9c",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-300-majuub.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-301-majuub",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-301-majuub.webp",
+        "sha256": "b59a969bf3799f715bc31c368ad5a537122ce25b12ec3b23e8bed7ba89bed731",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-301-majuub-foil.webp",
+        "sha256": "b3c1c09e637b58fde1b8e3d463d44f9eaa94a7f4cbb41a65092a311e460d76d1",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-301-majuub.webp",
+        "sha256": "c662f3e490026c94763c9c1e1da12ec24ea1811663224efcb4e4c8cb160b88e6",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-301-majuub-foil.webp",
+        "sha256": "d41d7457ac3d079ece9c5fd9928e6eb52e0125a5203b5dd6aafece63dcaa418d",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-301-majuub.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-f1-broly",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-f1-broly.webp",
+        "sha256": "da905db2695f56450a2dbb54ea58f55a6a83400d81605fac611ab213bdb0e26d",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-f1-broly-foil.webp",
+        "sha256": "23d30ca9dc1c0ad56530e0f4ffe49f0135449da8737cb86cf08d9fc12921337a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-f1-broly.webp",
+        "sha256": "c1eb06d3d368b6d953f897b4dd7a01ed0d71c7293c5a2e8c42d3fde585d2c8cf",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-f1-broly-foil.webp",
+        "sha256": "85f39abe1404e02aeac5ec4311cf1afdaaa565143f36e15893a7cab5f97490cf",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-f1-broly.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-ht1-goku-the-victorious",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-ht1-goku-the-victorious.webp",
+        "sha256": "e0fee5ad972dbfc67ca5542204efb7a671f4c02c5b2239c0e7dd422f661fdf46",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-ht1-goku-the-victorious-foil.webp",
+        "sha256": "c671ce62537f060896559dc071f4a43dea2de3e0f9d87a61dcdd7b6fe1c50b19",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-ht1-goku-the-victorious.webp",
+        "sha256": "95d1d809fa1761ff0415900279e0de806900f47f4d8da638c9a45a995b235d1f",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-ht1-goku-the-victorious-foil.webp",
+        "sha256": "336dfcfe3c6d82533351b9e2b4797ce91486f1bb38666d82e30863ae42d115b1",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/baby-ht1-goku-the-victorious.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "baby-ht2-baby-vegeta-the-maniacal",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp",
+        "sha256": "1425cee481a5e2f5ce9b3c02907428ba95306fff163413c12479596bad9e693a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+        "sha256": "263859bb2ddea2e6515e57c7c1cc65236dc5240494b6fe7d6bdf66b16c09af2e",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp",
+        "sha256": "b9c7147a8bb2ee8677f1efaa9641ce39c5f63167504787f714f34d15356a6ca0",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp",
+        "sha256": "db1b9df96449cbdc56301df1f2a2962c32d04fb68f254ecc1fbed5fda452be02",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-ht2-baby-vegeta-the-maniacal.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "baby-ht3-super-android-17",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/baby-ht3-super-android-17.webp",
+        "sha256": "82e33816766289a01382b1add56b354f9804866701dd809c348a28d37da75e8c",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/baby-ht3-super-android-17-foil.webp",
+        "sha256": "805104319d04be422b32ee2ca655bece794b09462775077b215619591b80d1bf",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/baby-ht3-super-android-17.webp",
+        "sha256": "4c8290177b2573d649f772a0bbd3bc4fbb2de284becdc3958fbb162229ece779",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/baby-ht3-super-android-17-foil.webp",
+        "sha256": "b5cf2a8165d3afb99247670e128277dfea587c2f0ce5dd33cbc0fccce2d4f886",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/baby/native/masters/baby-ht3-super-android-17.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "super-17-066-bulla-the-interested",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/super-17-066-bulla-the-interested-print-review.webp",
+        "sha256": "98bcf7b838116a83792cd30b267187631e592d2600729df6cac60b35d0dd06d1",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-066-bulla-the-interested-print-review.webp",
+        "sha256": "0304872ef8f798397900ebb9a847cd2b4f951d1a96ae2f0a597bd3e331f74ad1",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/super-17-066-bulla-the-interested.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "super-17-p5-goku-the-martial-artist",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/super-17-p5-goku-the-martial-artist.webp",
+        "sha256": "9ccc30a39fde9cebcf17ea1d9199d6e62ee3256fe6d18ff2506fc9b1e28b17cb",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/super-17-p5-goku-the-martial-artist.webp",
+        "sha256": "f6a81dcf09af791b494d1f805761e867e8c002bc5b39acac4013abca3734fdee",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/super-17-p5-goku-the-martial-artist.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-074-saiyan-aerial-slide",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp",
+        "sha256": "3a02276e1bbba014d73c050c01b6203babf52b92f1aca53ddf05ddd0afc0fac2",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp",
+        "sha256": "342c2c3050c5fd8d42f76bb8a3259440ff32dfaac44739b195213fa99a3e6581",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-074-saiyan-aerial-slide.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-229-saiyan-rush-down-drill",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-229-saiyan-rush-down-drill.webp",
+        "sha256": "8821c343c8b7fbc79eac51c286936aef28bd8cd903c32f37b0c87b8d2797b24e",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-229-saiyan-rush-down-drill.webp",
+        "sha256": "09ab10f97ffd6647fadb12dfb04e6c30dd48a96a54834a3b97fca49af075c474",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-229-saiyan-rush-down-drill.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-244-universe-spirit-bomb",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-244-universe-spirit-bomb.webp",
+        "sha256": "7dbe78c71f24f1db5850cb0714d35f62a9f1b705c82494d2277138434ee55147",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp",
+        "sha256": "33ecb8b4cecb093f2ca51beb0300728a1f31ee442b5d83560a1b9fdfdaa4454a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-244-universe-spirit-bomb.webp",
+        "sha256": "f0ebffb37a9748c43b4a8a42291ca0341feb1fbe8a0e05308d1ad38135ae5ebf",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp",
+        "sha256": "d2b0877b282973172b3577e31493a0073ee3e3f22fc56950408fa1b704419921",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-244-universe-spirit-bomb.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-249-goku-the-champion",
+    "hiTech": false,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-249-goku-the-champion.webp",
+        "sha256": "f0038ea292a106411c3cba8bd3659c646f859d8be199fdb107bb029f29cd65df",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-249-goku-the-champion.webp",
+        "sha256": "485a5a0ab0b47a1060fd15c7ccaf3b07f7fd7c7a02c1308dc7d786c88735fe1e",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-249-goku-the-champion.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-269-eis-shenron",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-269-eis-shenron.webp",
+        "sha256": "ec11d4a251f686e069e1d05829e2cfd9042b232acbe2ee175f057193a3694aba",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-269-eis-shenron.webp",
+        "sha256": "3f5e9debfe11e457194137cd915a983647b8ced1afcd7fce8dfce959b3380f89",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-269-eis-shenron.webp",
+        "sha256": "fbfd7d19f1794f72f46226a75bdb4ab1ad6ce84cacd8e13ed7eec2e7902ab8b7",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-269-eis-shenron.webp",
+        "sha256": "c04a768ab3e593898025e9c9026869e8617568640900ec50ea1b8e8c2ee75534",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-269-eis-shenron.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-270-eis-shenron-the-villainous",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-270-eis-shenron-the-villainous.webp",
+        "sha256": "633081d3c9b94fc7f798dd942074429e729dc4892c0598bed443b41e8868fc47",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-270-eis-shenron-the-villainous.webp",
+        "sha256": "29f6922967a4a3dbf8eaec356ad2c6ce71019ceed4353ea34a8303ee60f63193",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-270-eis-shenron-the-villainous.webp",
+        "sha256": "1f300f30b1d76c7fc6319cd686aa7bf79887671447ec8855c36bf84b7ba8d31d",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-270-eis-shenron-the-villainous.webp",
+        "sha256": "1c81d88a8bc73e0bd768da210e149110f5f83412ad1b229a41aafc34eb248181",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-270-eis-shenron-the-villainous.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-271-eis-shenron-betrayer",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-271-eis-shenron-betrayer.webp",
+        "sha256": "e9fb6a8eec1fe65ed7e8670533dcb6d680e2cd2bd225287c24f906132ebbed00",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-271-eis-shenron-betrayer.webp",
+        "sha256": "5e9d846af3081314f562b0c81adea507cd76c483015cd5755e8b86f73dc63b4a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-271-eis-shenron-betrayer.webp",
+        "sha256": "e0f3758b99d286f5fe85d71d2fe1f48a5be6f935ca30ca052b623984006db369",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-271-eis-shenron-betrayer.webp",
+        "sha256": "68d83f1bf466b824d4f2f53cad451f19b617aca56a21217be14aff2826248b24",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-271-eis-shenron-betrayer.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-272-goku",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-272-goku.webp",
+        "sha256": "e6ca15c73694931de516bcab8329c7539ab8c7a4e41d9b632c13f6b90f33f112",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-272-goku-foil.webp",
+        "sha256": "17be932ba556c651b4b546452d3e2c499cd2d18f7f596af4bb53793f587eb190",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-272-goku.webp",
+        "sha256": "59846f91a07c2c91b0da6e816be268451084e39476593b00e0dbc6d7d9f2d1fd",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-272-goku-foil.webp",
+        "sha256": "367626886e08efa14ec03c3d1a2ab7da95dd16829235cd384719debfa271e158",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-272-goku.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-273-goku-child-warrior",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-273-goku-child-warrior.webp",
+        "sha256": "c0f9d040fbe91efda1ca633271aefedcf2cb0743551e89d13325be58a97886f8",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-273-goku-child-warrior.webp",
+        "sha256": "c10cf4159cb166cba6c273df51e0275459a4fa3ce005b4e81e2acfdbcb211f56",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-273-goku-child-warrior.webp",
+        "sha256": "a48547bc759e05fbea8622e46e39174f5e72e4c23e2abb43fe203e4e37e98992",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-273-goku-child-warrior.webp",
+        "sha256": "4771c64f61889dc189550ef5903a102f29d925341ec11258e70aa1a8da3a9a80",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-273-goku-child-warrior.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-274-goku-ss4-protector",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-274-goku-ss4-protector.webp",
+        "sha256": "989f2bf823acc8133381d967a89754fc97a9a394e3ec3afb48ee40ac026df161",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-274-goku-ss4-protector.webp",
+        "sha256": "81ef18d2654c661327fb6f912e29da0ccdc0d795fa8cfd107a8562eaf6795264",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-274-goku-ss4-protector.webp",
+        "sha256": "96e9efbdb2b1acb6d519e11a86eeffef788d574ce0b5ccdeac597dc5fc4c67ca",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-274-goku-ss4-protector.webp",
+        "sha256": "f1bc06412d48ab1153cc05c675576075eed1ad830da6d3667e9ba5e19cf06ea1",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-274-goku-ss4-protector.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-275-nouva-shenron",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-275-nouva-shenron.webp",
+        "sha256": "8aefd69a554ff6e57505e1887b50e336f2559950313c5d40ba8fcbadc46c76c6",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-275-nouva-shenron.webp",
+        "sha256": "969de212b859e7759062fcf10b3d2c1d8782c7254facc5a22c243554464a3425",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-275-nouva-shenron.webp",
+        "sha256": "000f037261ee5e915dfd0447ec3563825fd80cdbd5be529e6d6d94ed682d93b9",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-275-nouva-shenron.webp",
+        "sha256": "25751893401ee2afcf189646252264e9cb0c0f0847afeed02114ed9dfcf0fbbe",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-275-nouva-shenron.svg",
+    "sourceRelease": "GT-Hi-Tech-Four-Portrait-Corrections-Rev2-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-276-nouva-shenron-the-furnace",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-276-nouva-shenron-the-furnace.webp",
+        "sha256": "b3d6b511d6cd50f677de8076ad1f0ef664e9b773c5854d08bc47b63122b2a2f4",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-276-nouva-shenron-the-furnace.webp",
+        "sha256": "937bb7a63553b7e7e4da453c4e2ecaa219e65d6c896ddb699836ac01650a46bf",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-276-nouva-shenron-the-furnace.webp",
+        "sha256": "1893e93444ca0764598d5ca5521b160bc07a189088efa7725f83ff00886c5bc6",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-276-nouva-shenron-the-furnace.webp",
+        "sha256": "3afd166ee623f35a0a1e02b50b819e8e258884fb591ddbef32c1e45a88caafe2",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-276-nouva-shenron-the-furnace.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-277-nouva-shenron-the-red",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-277-nouva-shenron-the-red.webp",
+        "sha256": "f57270048590f3ef375790538f859b7257b9148edb0463666b15cbb5f9c159df",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-277-nouva-shenron-the-red.webp",
+        "sha256": "5a8a4ca1001b3132c71a1f145cf0bec078f7eebdc37cde47ef9a9d12dd927c60",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-277-nouva-shenron-the-red.webp",
+        "sha256": "309b872f618f05ac649341388af130afb1f6b991d22cf93745ad0693f077eb1a",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-277-nouva-shenron-the-red.webp",
+        "sha256": "f1af348ca35919dbfe58026d4559069961ca965aff3a52f8a37ef9669f19473a",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-277-nouva-shenron-the-red.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-278-oceanus-shenron",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-278-oceanus-shenron.webp",
+        "sha256": "37c64993283974cf248c79bbf014c93f421b47b9cd0e972fcaf6b5c079582258",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-278-oceanus-shenron.webp",
+        "sha256": "8db0c6270f385cefb47d528e3b67f58a547765ac6658b6ad2b4e6d536cb9d166",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-278-oceanus-shenron.webp",
+        "sha256": "33c8f6f03b65b8623be7eb452f6aeba76289c8549440b5329f1f41043b33092d",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-278-oceanus-shenron.webp",
+        "sha256": "89479f889481413596a143407db1533204227cf6fc54e3ad5b01d68b069143b8",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-278-oceanus-shenron.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-279-oceanus-shenron-of-the-ocean",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+        "sha256": "da3d597abe60b22a358842bd53d71070e4d54af191858d4d93ba3c841ecc595a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+        "sha256": "43ec8dc132e7fdba175e3c41179dec11c23abe67d68637667beb8c1543cb3165",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+        "sha256": "75acb4aea26a9b6f437778c0f304bf1aacd2b3e1df89cb77618a5485700d2c96",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+        "sha256": "7d59266f9a21ab2b6adf84b4e2b35956409d3a486f025b9da72e8022042ca16d",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-279-oceanus-shenron-of-the-ocean.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-280-oceanus-shenron-of-the-wind",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-280-oceanus-shenron-of-the-wind.webp",
+        "sha256": "4361c5efd5478d75b8196ab00ac11941046cb135d977738aeea2877775291c98",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp",
+        "sha256": "f815f6e440a3b6a77b05a2a82bee0965af1874658ac9f1bd5111a03a63fded3a",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-280-oceanus-shenron-of-the-wind.webp",
+        "sha256": "5c498df7df087443f15c8b41ab59130175933445cdb6ceec0ad84e590cd597ec",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp",
+        "sha256": "32c640aff0591a88e00bee2a8733fa1658f99fd9577c622e603547c9a4a8dcc0",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-280-oceanus-shenron-of-the-wind.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-281-omega-shenron",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-281-omega-shenron.webp",
+        "sha256": "cad8a1a572716ceb9505c906c8232061e694370f783815e9d871c8e391c6eb50",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-281-omega-shenron.webp",
+        "sha256": "c65cc250f77757b8fbe05fbd821d1b65b8f2cf1fc8d63cdb4b89032097e576fa",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-281-omega-shenron.webp",
+        "sha256": "257f3458db13e70b6d9d49b9efaa13feecd01835f630fa12883a22d7081724ba",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-281-omega-shenron.webp",
+        "sha256": "29e189dff1dbc8e75a9d4c9d59ced906abb9030e8d31f7fa026e607ab779b45b",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-281-omega-shenron.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-282-omega-shenron-the-negative",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-282-omega-shenron-the-negative.webp",
+        "sha256": "a5d49db4b1cfc14f7b284863ed053238a29543c664ec36ae973348059d334750",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-282-omega-shenron-the-negative.webp",
+        "sha256": "9b6bcb3294dfaff13b11375d5ee843ec00f17fa065b3407d512e6b4042b1a9a9",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-282-omega-shenron-the-negative.webp",
+        "sha256": "ecf5a329964b59385ef6eb3401f4b174e8f8cd8c05b22c67f4322538586be344",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-282-omega-shenron-the-negative.webp",
+        "sha256": "1db6b05cbd64d896a9c31592f90238f966d5f8896e29e86ae64892b84886212a",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-282-omega-shenron-the-negative.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-283-omega-shenron-the-despised",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-283-omega-shenron-the-despised.webp",
+        "sha256": "c26bd56203fc9877bbbb5b7865794816c0353ec89d6ef5c5bbaee2688aad1e42",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-283-omega-shenron-the-despised.webp",
+        "sha256": "177e027b4868478e58c342b086339c6ee0a7bd84c8a8233a3a5ceef9f0fd069d",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-283-omega-shenron-the-despised.webp",
+        "sha256": "5ec86ac05eaf27c6b7e52d7a643447cf8836a6ce39a61c2c93bd5a40fa788f14",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-283-omega-shenron-the-despised.webp",
+        "sha256": "1964f4accda88cd3428790e6285e7d38fa6366908599fd5fb88082d930a61130",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-283-omega-shenron-the-despised.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-284-pan",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-284-pan.webp",
+        "sha256": "7090c9e8e87f791fbda887cf0713aae38d24142b5fcf8a82db8f4ce2d087de48",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-284-pan.webp",
+        "sha256": "a1393e042946577e0e6bdabda47ae5e9f7b9c049bdbe825e17a77a4a8cfd7fde",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-284-pan.webp",
+        "sha256": "2cfe3b76457f2137f21df29a4e9bb2f96a044b67053c756d95e15fa86c71e6e9",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-284-pan.webp",
+        "sha256": "1e1cd307454a4d863474b0377501afa1f428692dc7447f2b17088892357466eb",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-284-pan.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-285-pan-youthful-saiyan",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-285-pan-youthful-saiyan.webp",
+        "sha256": "1b87b5a9e2c95c44a9b9f503f7ae66a10f7d125e412729418a5ec3570a44c55c",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-285-pan-youthful-saiyan.webp",
+        "sha256": "a4ea459b6dfda579a540640fc4fa1153dc91f1e7e8451f65536ca40c0449398f",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-285-pan-youthful-saiyan.webp",
+        "sha256": "94c606448dfe11c07c88d520384786b35c0778c99e6d320cf4ccd186b9fea16b",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-285-pan-youthful-saiyan.webp",
+        "sha256": "ccabb112c38b0de5356ada6ce3476fe112f35b1a3bebfef6434bcc23bbda713b",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-285-pan-youthful-saiyan.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-286-pan-the-apprentice",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-286-pan-the-apprentice.webp",
+        "sha256": "82c3d75fa7c793a1fac69f6b5f4ca2fc9b74ceb187b6c02b7d2db15e49bb7aff",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-286-pan-the-apprentice.webp",
+        "sha256": "833b4de7140c7060db549895a8696668f107a366d20624447c434d179aba56d4",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-286-pan-the-apprentice.webp",
+        "sha256": "82998afc8939ccf097c9e0a1ac8350d7b20faba2b34e338fe668381dbddb4d91",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-286-pan-the-apprentice.webp",
+        "sha256": "50365665d83c87d3ddcc3fe0b62437c8c5b0289d050a932f4e4053020e723cf9",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-286-pan-the-apprentice.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-287-trunks",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-287-trunks.webp",
+        "sha256": "b57ed44750f485ff50b2ab6ae2e896adc0967ee7cc1bfb6a5024cfef1e7aa898",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-287-trunks.webp",
+        "sha256": "8bde74657ab18a7840fbd8d8dcfbb9ba6dead0c2a5c44e2641e98008ce9dacd9",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-287-trunks.webp",
+        "sha256": "e2ff0f003629a13ab4f3a0cfa3d82500dfe68c537a808905b682c944e5793e1a",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-287-trunks.webp",
+        "sha256": "ee63aec46c60e0c6b44308b108e62cb957a032357b8a79a345f65e3a6d7d036d",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-287-trunks.svg",
+    "sourceRelease": "Dragon-Ball-Hi-Tech-Framing-and-Goku-273-Original-Aura-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-288-trunks-capsule-corp-president",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-288-trunks-capsule-corp-president.webp",
+        "sha256": "2661219c6d80ac13a5f653b20c01da7f67fcdc5490a29e714b8871ff71453f15",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-288-trunks-capsule-corp-president.webp",
+        "sha256": "b09f1e92c6f99e1a1a9942d650bd229563a5ba0b993854f985369df31f26b62b",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-288-trunks-capsule-corp-president.webp",
+        "sha256": "fc4aa307985eba8affef73a8769170272fec46685231a829b970077e2093c647",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-288-trunks-capsule-corp-president.webp",
+        "sha256": "5ea10df9c6de372657e5746c032906289baab4a4d0f19400ce2e7b7640568148",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-288-trunks-capsule-corp-president.svg",
+    "sourceRelease": "GT-Hi-Tech-Four-Portrait-Corrections-Rev2-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-289-trunks-saiyan-thinker",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-289-trunks-saiyan-thinker.webp",
+        "sha256": "0f221f93c9df9b3165853450a100e53ac7f4aa359ce428c7e8c6807a0b9db5df",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-289-trunks-saiyan-thinker.webp",
+        "sha256": "0d53a25c47b39ee3223f1a0b4b7df3d811b9557662c3611d56e3acbcaf50de0f",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-289-trunks-saiyan-thinker.webp",
+        "sha256": "4f35a0efb6fe7d5e7a6c71bf49077029baf78172595baa82ef4de38728e823f1",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-289-trunks-saiyan-thinker.webp",
+        "sha256": "92bca27b6789444ef3a0a6b928daf58669dc25e3b55de7df83c3fb0eb5185de0",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/artwork-corrections/masters/shadow-dragon-289-trunks-saiyan-thinker.svg",
+    "sourceRelease": "GT-16-Artwork-Corrections-Codex-v2.zip"
+  },
+  {
+    "id": "shadow-dragon-290-vegeta",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-290-vegeta.webp",
+        "sha256": "64efe25adcc688fb1059b457664007ffcee5ef73ed660b05f1c9cb86da0a0edb",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-290-vegeta.webp",
+        "sha256": "844fa8e1816d5ad504afef84d0cd18eed11152f21f57f5af2a580664c781ab14",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-290-vegeta.webp",
+        "sha256": "f236ec623dc94986644e81163e038a192e2b74bf0a7cd903c5e93e1c0f59e747",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-290-vegeta.webp",
+        "sha256": "b6dbf836da82a422aee2b2790bd37b0bec75bd93c189feba56187b9a537450b2",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-290-vegeta.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-291-vegeta-saiyan-prince",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-291-vegeta-saiyan-prince.webp",
+        "sha256": "61e0acfdf138aad95121a6b5caa9a8689375d5065c2c42d7b69018775f30d8cf",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-291-vegeta-saiyan-prince.webp",
+        "sha256": "d1c51aed13ac17472f74e1468e0249725d5cf85a1d154b448a3655338fe32a77",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-291-vegeta-saiyan-prince.webp",
+        "sha256": "ffc385749144237350f94632e789f4ca85fe6629cf5bc0001f236442af049c6d",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-291-vegeta-saiyan-prince.webp",
+        "sha256": "d23e9fec1a10e2de3ed1edfd8696faa84b32fb95bc988a6252abc8477c48aa13",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-291-vegeta-saiyan-prince.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  },
+  {
+    "id": "shadow-dragon-292-vegeta-experienced-warrior",
+    "hiTech": true,
+    "versions": {
+      "image": {
+        "path": "public/assets/cards/shadow-dragon-292-vegeta-experienced-warrior.webp",
+        "sha256": "916bd0f72f407318c97bf1f426bd548d2586312604b98dad611f9662b076adb5",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "foilImage": {
+        "path": "public/assets/cards/foil/shadow-dragon-292-vegeta-experienced-warrior.webp",
+        "sha256": "32ec8ecc9eefe5175912f5c3b93a9c9dacd042abca0e2aae0ace04ed41ce0a42",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "downloadImage": {
+        "path": "public/assets/cards/downloads/shadow-dragon-292-vegeta-experienced-warrior.webp",
+        "sha256": "a94b8369d1371c5b9cddf50a92d489a6ab9ba362dcbc2ad775746c74758b21d0",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      },
+      "foilDownloadImage": {
+        "path": "public/assets/cards/downloads/foil/shadow-dragon-292-vegeta-experienced-warrior.webp",
+        "sha256": "66f4f9ce556c6552fea9e7470985f986c5107804f98752d1dd25afabae2d3583",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "editableFront": "editable/hi-tech/shadow-dragon/native/masters/shadow-dragon-292-vegeta-experienced-warrior.svg",
+    "sourceRelease": "GT-Hi-Tech-52-Ink-and-Centering-Codex.zip"
+  }
+]

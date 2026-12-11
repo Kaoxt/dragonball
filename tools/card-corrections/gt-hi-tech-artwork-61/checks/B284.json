@@ -1,0 +1,55 @@
+{
+  "card": "baby-284-dr-myuu",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/baby-284-dr-myuu.webp",
+      "before": "bed7727aadc144369777d465f8d03dc1be1e1f1fb7b120b70aa30e39e9f01033",
+      "after": "14439d516a9658be640d7aea0b4c5e4256595065199401e3f9eb38d5c4c6f2b5",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/baby-284-dr-myuu-foil.webp",
+      "before": "b8c8fc5fcb54102d53999674105dc8cf288880dfe9270693de9e4fce3c06ad18",
+      "after": "796844cc74b8181adaff6b1261cd965553450b08d20e032ac102a207998acf79",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/baby-284-dr-myuu.webp",
+      "before": "f1af128993d48d525233e4bd3017a5c9f06a7658f1014f0ead04076c3df67b26",
+      "after": "2f9c8ee949594ec452eecc36826bb9d049cf0a2b4d2920d1ead35203399a6e0e",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp",
+      "before": "f448669f62163a8f283fa076c78833c0349eb465b69343084a387ff3a257b6c8",
+      "after": "0b6f07c0f28ea831d740d9b1c3231867fb9349234edf6f31ac1ca9fbbec857cd",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.723,
+      "changed_art_pixels": 269655,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 1.063,
+      "changed_art_pixels": 1076638,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

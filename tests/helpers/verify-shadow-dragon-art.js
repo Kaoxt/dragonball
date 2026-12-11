@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 
-export function verifyShadowDragonArt({batch, assets, sources, printReview, reviewRoot, editableRoot}) {
+export function verifyShadowDragonArt({batch, assets, sources, printReview, reviewRoot, editableRoot, readAsset = readFileSync}) {
   const files = new Map(assets.map(file => [file.source, file]));
   assert.equal(assets.length, 100);
   assert.equal(files.size, 100);
@@ -25,7 +25,7 @@ export function verifyShadowDragonArt({batch, assets, sources, printReview, revi
       assert.equal('/' + asset.destination, path);
       assert.equal(asset.sha256, reviewed);
       assert.equal(version, reviewed.slice(0, 12));
-      const bytes = readFileSync(asset.source);
+      const bytes = readAsset(asset.source);
       assert.equal(digest(bytes), reviewed, card.id);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       const packed = bytes.readUInt32LE(21);

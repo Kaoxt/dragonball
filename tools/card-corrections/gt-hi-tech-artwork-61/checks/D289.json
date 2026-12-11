@@ -1,0 +1,55 @@
+{
+  "card": "shadow-dragon-289-trunks-saiyan-thinker",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-289-trunks-saiyan-thinker.webp",
+      "before": "cd684de21e405904e5cc6a54d6b5927b6725326ec274b5ef8fe43ba2603e92e1",
+      "after": "0f221f93c9df9b3165853450a100e53ac7f4aa359ce428c7e8c6807a0b9db5df",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/shadow-dragon-289-trunks-saiyan-thinker.webp",
+      "before": "55e24b1c84299e751cc4f13a0a6f0d792c9b80604730167f991d58ac81458123",
+      "after": "0d53a25c47b39ee3223f1a0b4b7df3d811b9557662c3611d56e3acbcaf50de0f",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-289-trunks-saiyan-thinker.webp",
+      "before": "8859bad096882a6158b39b5c4b013600bc968e30eb3796cc96ef6007268a6e1e",
+      "after": "4f35a0efb6fe7d5e7a6c71bf49077029baf78172595baa82ef4de38728e823f1",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/shadow-dragon-289-trunks-saiyan-thinker.webp",
+      "before": "41b9095130cb3a17326df07cc0a4f5520e2d7874cc00f3eb5695b5a1c2089be0",
+      "after": "92bca27b6789444ef3a0a6b928daf58669dc25e3b55de7df83c3fb0eb5185de0",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 1.414,
+      "changed_art_pixels": 269314,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 1.79,
+      "changed_art_pixels": 1076954,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

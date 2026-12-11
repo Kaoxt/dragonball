@@ -1,0 +1,55 @@
+{
+  "card": "shadow-dragon-244-universe-spirit-bomb",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-244-universe-spirit-bomb.webp",
+      "before": "82739a3abee08c91a9bcd6cabcc4a59c9582e36e283fdcdbce3f97ad43b1847f",
+      "after": "7dbe78c71f24f1db5850cb0714d35f62a9f1b705c82494d2277138434ee55147",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp",
+      "before": "cad5e20a6442a8a8c808abe7cbebb441f8f4a7d07c4b1fbfa57fb0530419b751",
+      "after": "33ecb8b4cecb093f2ca51beb0300728a1f31ee442b5d83560a1b9fdfdaa4454a",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-244-universe-spirit-bomb.webp",
+      "before": "d263a74ae58dbc46c50d3a3471f2aad55896814486c40585cf215c3bd54c7bd7",
+      "after": "f0ebffb37a9748c43b4a8a42291ca0341feb1fbe8a0e05308d1ad38135ae5ebf",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp",
+      "before": "1a25a97956b747c2b5197d3fd7a50ef2f39a5c0956aa12ae58aa60e8fcf78439",
+      "after": "d2b0877b282973172b3577e31493a0073ee3e3f22fc56950408fa1b704419921",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 728958,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 2910949,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

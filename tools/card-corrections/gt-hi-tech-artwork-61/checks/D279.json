@@ -1,0 +1,55 @@
+{
+  "card": "shadow-dragon-279-oceanus-shenron-of-the-ocean",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+      "before": "43c491604aec0af66256aee0eb0dbb8529b997f7e85fdc564337d8b9ec8bab28",
+      "after": "da3d597abe60b22a358842bd53d71070e4d54af191858d4d93ba3c841ecc595a",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+      "before": "e1cd6cb5cb2154c49477b93f741371488cd4f1a6dcb3d2bf4cda43c91d9d3635",
+      "after": "43ec8dc132e7fdba175e3c41179dec11c23abe67d68637667beb8c1543cb3165",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+      "before": "5e46de9ee6aea5041c2905837ea9909392a1b748b6526c5f35e8a9b84d2e6528",
+      "after": "75acb4aea26a9b6f437778c0f304bf1aacd2b3e1df89cb77618a5485700d2c96",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp",
+      "before": "16a7f7c1bd25d2c4dd10b21872936b3bc5b85d1b18d6175f257274d5aa501314",
+      "after": "7d59266f9a21ab2b6adf84b4e2b35956409d3a486f025b9da72e8022042ca16d",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 1.398,
+      "changed_art_pixels": 454280,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 1.599,
+      "changed_art_pixels": 1817346,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

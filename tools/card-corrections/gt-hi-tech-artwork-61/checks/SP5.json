@@ -1,0 +1,35 @@
+{
+  "card": "super-17-p5-goku-the-martial-artist",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/super-17-p5-goku-the-martial-artist.webp",
+      "before": "28ec03aa7c24cee9f88126b9954787fa1246be0d33fbf3e8b09b430df11bcd55",
+      "after": "9ccc30a39fde9cebcf17ea1d9199d6e62ee3256fe6d18ff2506fc9b1e28b17cb",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/super-17-p5-goku-the-martial-artist.webp",
+      "before": "f6e2efeb0a2307c5297c218eee31a4f136ffb10f1e43dabd4b86e59e37553235",
+      "after": "f6a81dcf09af791b494d1f805761e867e8c002bc5b39acac4013abca3734fdee",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "changed_art_pixels": 124674,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "changed_art_pixels": 479228,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

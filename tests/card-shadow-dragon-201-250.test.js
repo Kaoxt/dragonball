@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+import {catalog, previousArray as beforeArtwork, beforeGtHiTechArtwork} from './helpers/pre-gt-hi-tech-artwork-61.js';
+const codeCardIds = beforeArtwork('public/decks/code-card-ids.js');
 import {browserSets, cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import {personalityCharacter} from '../public/cards/personality-identity.js';
@@ -54,7 +54,7 @@ test('100 regular exports and all 16 brushed-foil exports match the supplied art
     return {title:card.name, export_proof:proofPath, display_sha256:proof.exports.image.sha256, download_sha256:proof.exports.download.sha256};
   });
   assert.deepEqual(release.retained_print_illustrations,[244,249]);
-  verifyShadowDragonArt({batch, assets:assets.filter(a => !a.source.includes('/foil/')), sources, printReview:comparisons, reviewRoot, editableRoot});
+  verifyShadowDragonArt({batch, assets:assets.filter(a => !a.source.includes('/foil/')), sources, printReview:comparisons, reviewRoot, editableRoot, readAsset:beforeGtHiTechArtwork});
   const foil = read(reviewRoot + '/foil/finish-audit.json');
   assert.deepEqual(foil,read(editableRoot + '/foil/finish-audit.json'));
   assert.deepEqual(foil.cards.map(c => Number(c.number)),[237,238,239,240,241,242,243,244]);
@@ -68,7 +68,7 @@ test('100 regular exports and all 16 brushed-foil exports match the supplied art
       const asset = assets.find(a => a.destination === path.slice(1));
       assert.equal(asset.sha256,proof.sha256);
       assert.equal(revision,proof.sha256.slice(0,12));
-      const bytes = readFileSync(asset.source);
+      const bytes = beforeGtHiTechArtwork(asset.source);
       assert.equal(hash(bytes),proof.sha256);
       assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');
       const dims = bytes.readUInt32LE(21);

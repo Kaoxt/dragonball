@@ -142,6 +142,10 @@ class CardTypeReferences(unittest.TestCase):
         super17_final_index = ROOT / 'tools/card-corrections/v3-super17-130-150-print-review/integration-files.json'
         super17_final_history = {row['path']: row for row in json.loads(super17_final_index.read_text())}
 
+        hi_tech_batch = ROOT / 'tools/card-corrections/gt-hi-tech-artwork-61'
+        hi_tech_history = {row['path']: row for row in json.loads((hi_tech_batch / 'integration-files.json').read_text())}
+        hi_tech_fronts = {row['id']: row for row in json.loads((hi_tech_batch / 'site/export-audit.json').read_text())}
+
         shadow_fifth_index = ROOT / 'tools/card-corrections/v3-shadow-dragon-201-250/integration-files.json'
         shadow_fifth_history = {row['path']: row for row in json.loads(shadow_fifth_index.read_text())}
 
@@ -166,7 +170,7 @@ class CardTypeReferences(unittest.TestCase):
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue
@@ -278,6 +282,27 @@ class CardTypeReferences(unittest.TestCase):
                     image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
                     current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
                     hi_revision = card.get('gtHiTech', {}).get('revision')
+                    if card['id'] in hi_tech_fronts:
+                        front = hi_tech_fronts[card['id']]
+                        proof = front['versions']['image']
+                        self.assertTrue(front['hiTech'] and card['gtHiTech']['inherit']['power'])
+                        self.assertEqual(card['gtHiTech']['power']['rules'], '')
+                        self.assertEqual((proof['path'], proof['sha256']), ('public/' + image_path, current_hash))
+                        self.assertEqual(reviewed_image, '/' + image_path + '?v=' + current_hash[:12])
+                        prior = hi_tech_history.get(proof['path'])
+                        if prior:
+                            self.assertEqual(current_hash, prior['after_sha256'])
+                            current_hash = hashlib.sha256((ROOT / prior['before_file']).read_bytes()).hexdigest()
+                            self.assertEqual(current_hash, prior['before_sha256'])
+                            reviewed_image = '/' + image_path + '?v=' + current_hash[:12]
+                        else:
+                            # A new, intentionally blank printed panel inherits the selected Backer's power.
+                            self.assertEqual(card['set'], 'Shadow Dragon Saga')
+                            rules = ET.parse(hi_tech_batch / front['editableFront']).find(".//*[@id='rules']")
+                            self.assertIsNotNone(rules)
+                            self.assertEqual(len(rules), 0)
+                            self.assertFalse((rules.text or '').strip())
+                            image_reviews[card['id']] = reviewed_image
                     if card['id'] in gt_art_patches:
                         export = gt_art_patches[card['id']]
                         evidence = gt_art_checks[card['id']]

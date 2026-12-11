@@ -66187,8 +66187,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-120-blue-plea.webp?v=de01252683a7",
-    "downloadImage": "/assets/cards/downloads/baby-120-blue-plea.webp?v=f26bde66529c"
+    "image": "/assets/cards/baby-120-blue-plea.webp?v=75980772032c",
+    "downloadImage": "/assets/cards/downloads/baby-120-blue-plea.webp?v=902169d42b62"
   },
   {
     "id": "baby-121-blue-power-boost",
@@ -66215,8 +66215,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-121-blue-power-boost-art-review.webp?v=d7a62d448749",
-    "downloadImage": "/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp?v=0af777ae222d"
+    "image": "/assets/cards/baby-121-blue-power-boost-art-review.webp?v=f06e1800d11b",
+    "downloadImage": "/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp?v=440cf23feafb"
   },
   {
     "id": "baby-122-blue-prepped-attack",
@@ -66372,8 +66372,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-125-bulma-the-mom.webp?v=8c1f6133325f",
-    "downloadImage": "/assets/cards/downloads/baby-125-bulma-the-mom.webp?v=3647553da416",
+    "image": "/assets/cards/baby-125-bulma-the-mom.webp?v=15c27eb26381",
+    "downloadImage": "/assets/cards/downloads/baby-125-bulma-the-mom.webp?v=5db8664030b3",
     "alignment": "Hero",
     "level": 1,
     "pur": 1,
@@ -78905,10 +78905,10 @@ export const catalog = [
       },
       "revision": "84220313cd39ab76"
     },
-    "image": "/assets/cards/baby-278-baby.webp?v=e3ce19327cdd",
-    "foilImage": "/assets/cards/foil/baby-278-baby-foil.webp?v=06679053d82c",
-    "downloadImage": "/assets/cards/downloads/baby-278-baby.webp?v=4693df93e684",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-278-baby-foil.webp?v=0bf1bede9726",
+    "image": "/assets/cards/baby-278-baby.webp?v=037e5d941713",
+    "foilImage": "/assets/cards/foil/baby-278-baby-foil.webp?v=2a29d4a2630b",
+    "downloadImage": "/assets/cards/downloads/baby-278-baby.webp?v=bc592608a661",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-278-baby-foil.webp?v=5fc9a209284f",
     "attackPanel": {
       "life_cards": 7,
       "stages": null
@@ -79099,10 +79099,10 @@ export const catalog = [
       },
       "revision": "62cec9330c78e6c6"
     },
-    "image": "/assets/cards/baby-279-baby.webp?v=3e4267b32323",
-    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=fb37c6d56eb8",
-    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=4a8c045f135c",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=4855f6692d61"
+    "image": "/assets/cards/baby-279-baby.webp?v=2d0db8b48bc5",
+    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=0ce8b04a61c4",
+    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=085e58c0b45d",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=8e571bec7106"
   },
   {
     "id": "baby-280-baby",
@@ -79285,10 +79285,10 @@ export const catalog = [
       },
       "revision": "b526a36cc453eaee"
     },
-    "image": "/assets/cards/baby-280-baby.webp?v=6e247f512c26",
-    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=e20d731eb52d",
-    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=272f994fa199",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=3ee4fa61e9ea"
+    "image": "/assets/cards/baby-280-baby.webp?v=a229e185f4d8",
+    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=d20fd9e6b5f6",
+    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=2dd49639c510",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=4d28d9bfabc0"
   },
   {
     "id": "baby-281-baby-vegeta",
@@ -79464,10 +79464,10 @@ export const catalog = [
       },
       "revision": "0dbaf9070efe7a2c"
     },
-    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=4c77f7b8ba66",
-    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=00e0585308b6",
-    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=324c5fcde6e1",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=32d71aa2ad7f"
+    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=2272c385263e",
+    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=a657f6802e1e",
+    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=41a8c00f7b93",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=2bc6d0fd2656"
   },
   {
     "id": "baby-282-baby-vegeta",
@@ -79652,10 +79652,10 @@ export const catalog = [
       },
       "revision": "2942d5556ce0f805"
     },
-    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=5cc3366af356",
-    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=4c6d443ccefc",
-    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=3276642b9405",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=e026bdbbfb95",
+    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=3e6cae1d067f",
+    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=18fbb0d93695",
+    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=d97b98658447",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=0e99afd2dc82",
     "attackPanel": {
       "life_cards": 10,
       "stages": null
@@ -79842,10 +79842,10 @@ export const catalog = [
       },
       "revision": "ec07e47f524d7f6f"
     },
-    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=818c8553bf04",
-    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=cde2959abd53",
-    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=2dff25350e51",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=90dc3307f92e"
+    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=6617ee91dc2b",
+    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=b906b866cd1b",
+    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=6f34f32a5c5a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=f216bc78aab3"
   },
   {
     "id": "baby-284-dr-myuu",
@@ -80028,10 +80028,10 @@ export const catalog = [
       },
       "revision": "1ec669665bcbd79e"
     },
-    "image": "/assets/cards/baby-284-dr-myuu.webp?v=682ff9f4c9b7",
-    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=5113bfdd0c4f",
-    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=8bf785596f20",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=0ccd2f38d7a5"
+    "image": "/assets/cards/baby-284-dr-myuu.webp?v=14439d516a96",
+    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=796844cc74b8",
+    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=2f9c8ee94959",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=0b6f07c0f28e"
   },
   {
     "id": "baby-285-dr-myuu",
@@ -80207,10 +80207,10 @@ export const catalog = [
       },
       "revision": "3cbe42b427371ae4"
     },
-    "image": "/assets/cards/baby-285-dr-myuu.webp?v=44de74acf9d9",
-    "foilImage": "/assets/cards/foil/baby-285-dr-myuu-foil.webp?v=27b173ca9afe",
-    "downloadImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=e86b66cc20ca",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp?v=5bf80f6d2b78"
+    "image": "/assets/cards/baby-285-dr-myuu.webp?v=6babb65cb442",
+    "foilImage": "/assets/cards/foil/baby-285-dr-myuu-foil.webp?v=03defaac2885",
+    "downloadImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=9f9e34d13a34",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp?v=9fd3e8389034"
   },
   {
     "id": "baby-286-dr-myuu",
@@ -80393,10 +80393,10 @@ export const catalog = [
       },
       "revision": "da5c85a304c6dd6b"
     },
-    "image": "/assets/cards/baby-286-dr-myuu.webp?v=f246639c957c",
-    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=d5b398201351",
-    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=b00e269387ab",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=fc1393a94b3b"
+    "image": "/assets/cards/baby-286-dr-myuu.webp?v=9e08340ca5ca",
+    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=c5cbdc979741",
+    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=c7e80e46c68b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=04bf632b0707"
   },
   {
     "id": "baby-287-general-rilldo",
@@ -80576,10 +80576,10 @@ export const catalog = [
       },
       "revision": "91bdb77271452d1e"
     },
-    "image": "/assets/cards/baby-287-general-rilldo.webp?v=053c3aaf19d9",
-    "foilImage": "/assets/cards/foil/baby-287-general-rilldo-foil.webp?v=04bc97b80428",
-    "downloadImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=cca74062b390",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp?v=89f1a13a22fe"
+    "image": "/assets/cards/baby-287-general-rilldo.webp?v=2dfff27b2a8e",
+    "foilImage": "/assets/cards/foil/baby-287-general-rilldo-foil.webp?v=7821104a141d",
+    "downloadImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=d6aa2853778c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp?v=c54fdfbfce11"
   },
   {
     "id": "baby-288-general-rilldo",
@@ -80762,10 +80762,10 @@ export const catalog = [
       },
       "revision": "3fa13e66e812ece1"
     },
-    "image": "/assets/cards/baby-288-general-rilldo.webp?v=20d9c7a9db80",
-    "foilImage": "/assets/cards/foil/baby-288-general-rilldo-foil.webp?v=5cdff7bfd013",
-    "downloadImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=a2c540009861",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp?v=7faca20809ff"
+    "image": "/assets/cards/baby-288-general-rilldo.webp?v=76c4cf97ffb1",
+    "foilImage": "/assets/cards/foil/baby-288-general-rilldo-foil.webp?v=bab4d6a2d202",
+    "downloadImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=440095f81566",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp?v=17be488cb78f"
   },
   {
     "id": "baby-289-general-rilldo",
@@ -80941,10 +80941,10 @@ export const catalog = [
       },
       "revision": "49020b7d1022e8b4"
     },
-    "image": "/assets/cards/baby-289-general-rilldo.webp?v=a0c7153aa695",
-    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=79fe223cc6e8",
-    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=0a99935cd166",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=6b70296fccec"
+    "image": "/assets/cards/baby-289-general-rilldo.webp?v=b49156624856",
+    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=cbad8a08d53f",
+    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=3cf0c1450c50",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=e2d9062e751c"
   },
   {
     "id": "baby-290-goku",
@@ -81123,10 +81123,10 @@ export const catalog = [
       },
       "revision": "d0a921b595505bed"
     },
-    "image": "/assets/cards/baby-290-goku.webp?v=6b3b9675dc2e",
-    "foilImage": "/assets/cards/foil/baby-290-goku-foil.webp?v=207a97085004",
-    "downloadImage": "/assets/cards/downloads/baby-290-goku.webp?v=36f0b1a16f8c",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-290-goku-foil.webp?v=2bff61e99b7e"
+    "image": "/assets/cards/baby-290-goku.webp?v=69b63ff120a1",
+    "foilImage": "/assets/cards/foil/baby-290-goku-foil.webp?v=2838be5c3b67",
+    "downloadImage": "/assets/cards/downloads/baby-290-goku.webp?v=8ddc8b90716b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-290-goku-foil.webp?v=dda3ebf3ac14"
   },
   {
     "id": "baby-291-goku-energized",
@@ -81306,10 +81306,10 @@ export const catalog = [
       },
       "revision": "d6f8fba9a792ee25"
     },
-    "image": "/assets/cards/baby-291-goku-energized.webp?v=daa4a11fdf55",
-    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=f5e9cfcebbac",
-    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=2e27dcb7fe49",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=a45cb355c2bf"
+    "image": "/assets/cards/baby-291-goku-energized.webp?v=26a4a96cc900",
+    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=6fc1ec708f1c",
+    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=eb17693b59a5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=03f5cc933172"
   },
   {
     "id": "baby-292-goku-earth-s-protector",
@@ -81489,10 +81489,10 @@ export const catalog = [
       },
       "revision": "892e5a44f39639ce"
     },
-    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=356fa17b2d5e",
-    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=cff6a42356d6",
-    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=030842d0259a",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=c180e59afb78"
+    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=beab9eda8a66",
+    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=65ccda9f5195",
+    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=a44940c2164e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=1612d049deac"
   },
   {
     "id": "baby-293-pan",
@@ -81673,10 +81673,10 @@ export const catalog = [
       },
       "revision": "250bae2878365f49"
     },
-    "image": "/assets/cards/baby-293-pan.webp?v=7d798b9864b8",
-    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=66d3ba322ec4",
-    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=e509ac4cbea2",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=d3b2a53902ac"
+    "image": "/assets/cards/baby-293-pan.webp?v=804e567bf243",
+    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=3e830c61683b",
+    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=a4b1d921c00f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=004f36c835e7"
   },
   {
     "id": "baby-294-pan-the-agile",
@@ -81852,10 +81852,10 @@ export const catalog = [
       },
       "revision": "19275e33fa9dfc3b"
     },
-    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=e782cfef8767",
-    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=55c648e9b3f9",
-    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=7f648ae652ef",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=a4e4127a937b"
+    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=88ed52990b50",
+    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=784ad9b08fba",
+    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=bbbfe5680c23",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=f06b47607663"
   },
   {
     "id": "baby-295-pan-the-vivacious",
@@ -82035,10 +82035,10 @@ export const catalog = [
       },
       "revision": "ce5207a2ce6721f7"
     },
-    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=c0a01388e3fd",
-    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=45263d33c66c",
-    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=feb24fb3e7fd",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=27abf9c4ce92"
+    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=18b128692ad5",
+    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=b968516b4ea1",
+    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=b9e73ca3613f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=de8f4218b35d"
   },
   {
     "id": "baby-296-trunks",
@@ -82214,10 +82214,10 @@ export const catalog = [
       },
       "revision": "daa1b3f48d71ccca"
     },
-    "image": "/assets/cards/baby-296-trunks.webp?v=7b9d9d8137bf",
-    "foilImage": "/assets/cards/foil/baby-296-trunks-foil-art-review.webp?v=42871679c196",
-    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=090e3a52ec04",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil-art-review.webp?v=ccd82923befc"
+    "image": "/assets/cards/baby-296-trunks.webp?v=c89bdc0007d0",
+    "foilImage": "/assets/cards/foil/baby-296-trunks-foil-art-review.webp?v=faf062b40325",
+    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=78ca959b5d43",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil-art-review.webp?v=e87de646f7f5"
   },
   {
     "id": "baby-297-trunks-teen-saiyan",
@@ -82393,10 +82393,10 @@ export const catalog = [
       },
       "revision": "a46afd9bd5b09576"
     },
-    "image": "/assets/cards/baby-297-trunks-teen-saiyan-art-review.webp?v=342c8279680c",
-    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=96bd809db29e",
-    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan-art-review.webp?v=4c31772b6e99",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=d8f986b0030b"
+    "image": "/assets/cards/baby-297-trunks-teen-saiyan-art-review.webp?v=eb6302967ee3",
+    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=74544e44020e",
+    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan-art-review.webp?v=7ddcc57f7eb2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=5a5aa0a1d8f3"
   },
   {
     "id": "baby-298-trunks",
@@ -82584,10 +82584,10 @@ export const catalog = [
       },
       "revision": "3de92508f1e4cccd"
     },
-    "image": "/assets/cards/baby-298-trunks.webp?v=4e7350652be1",
-    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=1ca91368dfbe",
-    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=80f89fec94f4",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=257fa288c593",
+    "image": "/assets/cards/baby-298-trunks.webp?v=99c7cebe21c7",
+    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=73073fce93d0",
+    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=a8f079d77ac3",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=751f9ee2227d",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -82774,10 +82774,10 @@ export const catalog = [
       },
       "revision": "5cdb7318ee08e882"
     },
-    "image": "/assets/cards/baby-299-uub.webp?v=5235e9b16754",
-    "foilImage": "/assets/cards/foil/baby-299-uub-foil.webp?v=3a7072975e95",
-    "downloadImage": "/assets/cards/downloads/baby-299-uub.webp?v=4f577b04a630",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-299-uub-foil.webp?v=835e7885e729"
+    "image": "/assets/cards/baby-299-uub.webp?v=470ee05bf827",
+    "foilImage": "/assets/cards/foil/baby-299-uub-foil.webp?v=ea678abc4764",
+    "downloadImage": "/assets/cards/downloads/baby-299-uub.webp?v=0d775252fe4f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-299-uub-foil.webp?v=8e956ffba23a"
   },
   {
     "id": "baby-300-majuub",
@@ -82958,10 +82958,10 @@ export const catalog = [
       },
       "revision": "63f7e9337cc5537f"
     },
-    "image": "/assets/cards/baby-300-majuub.webp?v=e630792497b1",
-    "foilImage": "/assets/cards/foil/baby-300-majuub-foil.webp?v=6143766af0f1",
-    "downloadImage": "/assets/cards/downloads/baby-300-majuub.webp?v=5bddf661dfc2",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-300-majuub-foil.webp?v=8165dade8414"
+    "image": "/assets/cards/baby-300-majuub.webp?v=0ac3b14b91ef",
+    "foilImage": "/assets/cards/foil/baby-300-majuub-foil.webp?v=3781fcd45278",
+    "downloadImage": "/assets/cards/downloads/baby-300-majuub.webp?v=6731c084ae81",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-300-majuub-foil.webp?v=0663b01043ba"
   },
   {
     "id": "baby-301-majuub",
@@ -83144,10 +83144,10 @@ export const catalog = [
       },
       "revision": "a2692b3be185c1f8"
     },
-    "image": "/assets/cards/baby-301-majuub.webp?v=c2f8871575be",
-    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=7d9ccbda1abf",
-    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=d6201325169b",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=d0ef607220de"
+    "image": "/assets/cards/baby-301-majuub.webp?v=b59a969bf379",
+    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=b3c1c09e637b",
+    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=c662f3e49002",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=d41d7457ac3d"
   },
   {
     "id": "baby-m1-a-simple-wish",
@@ -87251,10 +87251,10 @@ export const catalog = [
       },
       "revision": "292f29f7e6a67854"
     },
-    "image": "/assets/cards/baby-ht1-goku-the-victorious.webp?v=dc52c4cd549e",
-    "foilImage": "/assets/cards/foil/baby-ht1-goku-the-victorious-foil.webp?v=f9a5eefb5a3b",
-    "downloadImage": "/assets/cards/downloads/baby-ht1-goku-the-victorious.webp?v=c06119a70c24",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht1-goku-the-victorious-foil.webp?v=0509f267991d",
+    "image": "/assets/cards/baby-ht1-goku-the-victorious.webp?v=e0fee5ad972d",
+    "foilImage": "/assets/cards/foil/baby-ht1-goku-the-victorious-foil.webp?v=c671ce62537f",
+    "downloadImage": "/assets/cards/downloads/baby-ht1-goku-the-victorious.webp?v=95d1d809fa17",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht1-goku-the-victorious-foil.webp?v=336dfcfe3c6d",
     "promoCategory": "Hi-Tech Promos",
     "source": "https://dbzoutpost.com/products/gt-misc-promo-ht1-goku-the-victorious-lv-5-high-tech-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-miscellaneous-ht1-goku-the-victorious-lv-5-ht_HT1_Goku_the_Victorious_Lv._5_HT.jpg?v=1795705436",
@@ -87441,10 +87441,10 @@ export const catalog = [
       },
       "revision": "8a2f8bd0199fd1c5"
     },
-    "image": "/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp?v=a49361cf4327",
-    "foilImage": "/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=e039117f631c",
-    "downloadImage": "/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp?v=3ab11cd2a1f0",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=835fb63faeca",
+    "image": "/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp?v=1425cee481a5",
+    "foilImage": "/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=263859bb2dde",
+    "downloadImage": "/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp?v=b9c7147a8bb2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=db1b9df96449",
     "promoCategory": "Hi-Tech Promos",
     "source": "https://dbzoutpost.com/products/gt-misc-promo-ht2-baby-vegeta-the-maniacal-lv-5-high-tech-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-miscellaneous-ht2-baby-vegeta-the-maniacal-lv-5-ht_HT2_Baby_Vegeta_the_Maniacal_Lv._5_HT.jpg?v=1795705436",
@@ -87631,10 +87631,10 @@ export const catalog = [
       },
       "revision": "7ed2711d38e15397"
     },
-    "image": "/assets/cards/baby-ht3-super-android-17.webp?v=80e41cead6ab",
-    "foilImage": "/assets/cards/foil/baby-ht3-super-android-17-foil.webp?v=68c4928b3860",
-    "downloadImage": "/assets/cards/downloads/baby-ht3-super-android-17.webp?v=d3de84d3041e",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht3-super-android-17-foil.webp?v=629a1dc669e1",
+    "image": "/assets/cards/baby-ht3-super-android-17.webp?v=82e338167662",
+    "foilImage": "/assets/cards/foil/baby-ht3-super-android-17-foil.webp?v=805104319d04",
+    "downloadImage": "/assets/cards/downloads/baby-ht3-super-android-17.webp?v=4c8290177b25",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht3-super-android-17-foil.webp?v=b5cf2a8165d3",
     "promoCategory": "Hi-Tech Promos",
     "source": "https://dbzoutpost.com/products/gt-misc-promo-ht3-super-android-17-lv-1-high-tech-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-miscellaneous-ht3-super-android-17-lv-1-ht_HT3_Super_Android_17_Lv._1_HT.jpg?v=1795705436",
@@ -87754,10 +87754,10 @@ export const catalog = [
       3600000,
       3650000
     ],
-    "image": "/assets/cards/baby-f1-broly.webp?v=44859296ccb9",
-    "foilImage": "/assets/cards/foil/baby-f1-broly-foil.webp?v=acd8226cab65",
-    "downloadImage": "/assets/cards/downloads/baby-f1-broly.webp?v=febbeac37823",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-f1-broly-foil.webp?v=ae8599d5a1df",
+    "image": "/assets/cards/baby-f1-broly.webp?v=da905db2695f",
+    "foilImage": "/assets/cards/foil/baby-f1-broly-foil.webp?v=23d30ca9dc1c",
+    "downloadImage": "/assets/cards/downloads/baby-f1-broly.webp?v=c1eb06d3d368",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-f1-broly-foil.webp?v=85f39abe1404",
     "promoCategory": "Broly: The Second Coming",
     "source": "https://dbzoutpost.com/products/gt-misc-promo-f1-broly-lv-2-high-tech-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-miscellaneous-f1-broly-lv-2-ht_F1_Broly_Lv._2_HT.jpg?v=1796387376",
@@ -95064,8 +95064,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/super-17-066-bulla-the-interested-print-review.webp?v=d5934b001611",
-    "downloadImage": "/assets/cards/downloads/super-17-066-bulla-the-interested-print-review.webp?v=e22e06412f3f",
+    "image": "/assets/cards/super-17-066-bulla-the-interested-print-review.webp?v=98bcf7b83811",
+    "downloadImage": "/assets/cards/downloads/super-17-066-bulla-the-interested-print-review.webp?v=0304872ef8f7",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -124915,8 +124915,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=1a0cb92674a8",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=a16f76be89de",
+    "image": "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=3a02276e1bbb",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=342c2c3050c5",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -143725,8 +143725,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-229-saiyan-rush-down-drill.webp?v=1b434d80865c",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-229-saiyan-rush-down-drill.webp?v=6fea1be681b0",
+    "image": "/assets/cards/shadow-dragon-229-saiyan-rush-down-drill.webp?v=8821c343c8b7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-229-saiyan-rush-down-drill.webp?v=09ab10f97ffd",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -146184,8 +146184,8 @@ export const catalog = [
     "rarity": "Ultra Rare",
     "rarityStars": 6,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-244-universe-spirit-bomb.webp?v=a06c5b770f15",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-244-universe-spirit-bomb.webp?v=bc4d4d11edc1",
+    "image": "/assets/cards/shadow-dragon-244-universe-spirit-bomb.webp?v=7dbe78c71f24",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-244-universe-spirit-bomb.webp?v=f0ebffb37a97",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -146204,8 +146204,8 @@ export const catalog = [
       "life_cards": 85,
       "stages": null
     },
-    "foilImage": "/assets/cards/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp?v=423d6201c6ce",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp?v=a670a1a51e88"
+    "foilImage": "/assets/cards/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp?v=33ecb8b4cecb",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp?v=d2b0877b2829"
   },
   {
     "id": "shadow-dragon-245-eis-shenron",
@@ -146506,8 +146506,8 @@ export const catalog = [
     "rarity": "Fixed",
     "rarityStars": 4,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-249-goku-the-champion.webp?v=c2c452d5fbb5",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-249-goku-the-champion.webp?v=c1199f8045ff",
+    "image": "/assets/cards/shadow-dragon-249-goku-the-champion.webp?v=f0038ea292a1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-249-goku-the-champion.webp?v=485a5a0ab0b4",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -146645,5 +146645,5621 @@ export const catalog = [
       "life_cards": 13,
       "stages": null
     }
+  },
+  {
+    "id": "super-17-p5-goku-the-martial-artist",
+    "number": "P5",
+    "name": "Goku, the Martial Artist",
+    "set": "Super 17 Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "status": "Ready",
+    "image": "/assets/cards/super-17-p5-goku-the-martial-artist.webp?v=9ccc30a39fde",
+    "downloadImage": "/assets/cards/downloads/super-17-p5-goku-the-martial-artist.webp?v=f6a81dcf09af",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Physical attack. DAMAGE: AT +4 stages. If this attack is stopped, you may play a Drill from your discard pile.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dragonball.center/catalogo/objeto/24089/card-p5",
+    "sourceScan": "https://www.dragonball.center/files/module_dbc/objetos/122/vmnn136732.jpg",
+    "sourceNumber": "P5",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 3,
+    "personalityName": "Goku",
+    "powerStages": [
+      3000000,
+      2980000,
+      2960000,
+      2940000,
+      2920000,
+      2900000,
+      2880000,
+      2860000,
+      2840000,
+      2820000,
+      2800000,
+      2780000,
+      2760000,
+      2740000,
+      2720000,
+      2700000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2700000,
+      2720000,
+      2740000,
+      2760000,
+      2780000,
+      2800000,
+      2820000,
+      2840000,
+      2860000,
+      2880000,
+      2900000,
+      2920000,
+      2940000,
+      2960000,
+      2980000,
+      3000000
+    ],
+    "subset": "Super 17 Saga Promos",
+    "promoCategory": "Super 17 Saga Promos",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 4
+      }
+    }
+  },
+  {
+    "id": "shadow-dragon-269-eis-shenron",
+    "name": "Eis Shenron",
+    "number": "269",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25674-n-269",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25674_carte.jpg",
+    "sourceNumber": "269",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 1,
+    "pur": null,
+    "personalityName": "Eis Shenron",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      3300000,
+      3120000,
+      2940000,
+      2760000,
+      2580000,
+      2400000,
+      2220000,
+      2040000,
+      1860000,
+      1680000,
+      1500000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1500000,
+      1680000,
+      1860000,
+      2040000,
+      2220000,
+      2400000,
+      2580000,
+      2760000,
+      2940000,
+      3120000,
+      3300000,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "Once per Combat during your Attack Phase, you may play a Setup from your hand that cannot prevent damage.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Eis Shenron",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        3300000,
+        3120000,
+        2940000,
+        2760000,
+        2580000,
+        2400000,
+        2220000,
+        2040000,
+        1860000,
+        1680000,
+        1500000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Once per Combat during your Attack Phase, you may play a Setup from your hand that cannot prevent damage."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "9524abb9d9bed00b"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-269-eis-shenron.webp?v=ec11d4a251f6",
+    "foilImage": "/assets/cards/foil/shadow-dragon-269-eis-shenron.webp?v=3f5e9debfe11",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-269-eis-shenron.webp?v=fbfd7d19f179",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-269-eis-shenron.webp?v=c04a768ab3e5"
+  },
+  {
+    "id": "shadow-dragon-270-eis-shenron-the-villainous",
+    "name": "Eis Shenron, the Villainous",
+    "number": "270",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25675-n-270",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25675_carte.jpg",
+    "sourceNumber": "270",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 2,
+    "pur": null,
+    "personalityName": "Eis Shenron",
+    "powerStages": [
+      null,
+      5880000,
+      5760000,
+      5640000,
+      5520000,
+      5400000,
+      5280000,
+      5160000,
+      5040000,
+      4920000,
+      4800000,
+      4680000,
+      4560000,
+      4440000,
+      4320000,
+      4200000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      4200000,
+      4320000,
+      4440000,
+      4560000,
+      4680000,
+      4800000,
+      4920000,
+      5040000,
+      5160000,
+      5280000,
+      5400000,
+      5520000,
+      5640000,
+      5760000,
+      5880000,
+      null
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Eis Shenron",
+      "stages": [
+        null,
+        5880000,
+        5760000,
+        5640000,
+        5520000,
+        5400000,
+        5280000,
+        5160000,
+        5040000,
+        4920000,
+        4800000,
+        4680000,
+        4560000,
+        4440000,
+        4320000,
+        4200000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0
+        ],
+        "pur": true,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "ac8d233985f45919"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-270-eis-shenron-the-villainous.webp?v=633081d3c9b9",
+    "foilImage": "/assets/cards/foil/shadow-dragon-270-eis-shenron-the-villainous.webp?v=29f6922967a4",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-270-eis-shenron-the-villainous.webp?v=1f300f30b1d7",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-270-eis-shenron-the-villainous.webp?v=1c81d88a8bc7"
+  },
+  {
+    "id": "shadow-dragon-271-eis-shenron-betrayer",
+    "name": "Eis Shenron, Betrayer",
+    "number": "271",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25676-n-271",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25676_carte.jpg",
+    "sourceNumber": "271",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 3,
+    "pur": 6,
+    "personalityName": "Eis Shenron",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      6720000,
+      6640000,
+      6560000,
+      6480000,
+      6400000,
+      6320000,
+      6240000,
+      6160000,
+      6080000,
+      6000000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      6000000,
+      6080000,
+      6160000,
+      6240000,
+      6320000,
+      6400000,
+      6480000,
+      6560000,
+      6640000,
+      6720000,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Eis Shenron",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        6720000,
+        6640000,
+        6560000,
+        6480000,
+        6400000,
+        6320000,
+        6240000,
+        6160000,
+        6080000,
+        6000000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "pur": 6,
+      "revision": "b96c666644e5611a"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-271-eis-shenron-betrayer.webp?v=e9fb6a8eec1f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-271-eis-shenron-betrayer.webp?v=5e9d846af308",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-271-eis-shenron-betrayer.webp?v=e0f3758b99d2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-271-eis-shenron-betrayer.webp?v=68d83f1bf466"
+  },
+  {
+    "id": "shadow-dragon-272-goku",
+    "name": "Goku",
+    "number": "272",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25677-n-272",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25677_carte.jpg",
+    "sourceNumber": "272",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 3,
+    "personalityName": "Goku",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      5100000,
+      4900000,
+      4700000,
+      4500000,
+      4100000,
+      3900000,
+      3700000,
+      3500000,
+      3300000,
+      3100000,
+      2900000,
+      2700000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2700000,
+      2900000,
+      3100000,
+      3300000,
+      3500000,
+      3700000,
+      3900000,
+      4100000,
+      4500000,
+      4700000,
+      4900000,
+      5100000,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Goku",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        5100000,
+        4900000,
+        4700000,
+        4500000,
+        4100000,
+        3900000,
+        3700000,
+        3500000,
+        3300000,
+        3100000,
+        2900000,
+        2700000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "pur": 3,
+      "revision": "177597bf6378f5a6"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-272-goku.webp?v=e6ca15c73694",
+    "foilImage": "/assets/cards/foil/shadow-dragon-272-goku-foil.webp?v=17be932ba556",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-272-goku.webp?v=59846f91a07c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-272-goku-foil.webp?v=367626886e08"
+  },
+  {
+    "id": "shadow-dragon-273-goku-child-warrior",
+    "name": "Goku, Child Warrior",
+    "number": "273",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": 0,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25678-n-273",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25678_carte.jpg",
+    "sourceNumber": "273",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 2,
+    "pur": null,
+    "personalityName": "Goku",
+    "powerStages": [
+      null,
+      7280000,
+      null,
+      6840000,
+      null,
+      null,
+      6180000,
+      5960000,
+      5740000,
+      5520000,
+      5300000,
+      5080000,
+      4860000,
+      4640000,
+      4420000,
+      4200000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      4200000,
+      4420000,
+      4640000,
+      4860000,
+      5080000,
+      5300000,
+      5520000,
+      5740000,
+      5960000,
+      6180000,
+      null,
+      null,
+      6840000,
+      null,
+      7280000,
+      null
+    ],
+    "rules": "Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, when a card is discarded from your hand, you may capture a Dragon Ball. You may capture a Dragon Ball this way once per Combat.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 4
+      }
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Goku",
+      "stages": [
+        null,
+        7280000,
+        null,
+        6840000,
+        null,
+        null,
+        6180000,
+        5960000,
+        5740000,
+        5520000,
+        5300000,
+        5080000,
+        4860000,
+        4640000,
+        4420000,
+        4200000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: AT +4 stages. For the rest of Combat, when a card is discarded from your hand, you may capture a Dragon Ball. You may capture a Dragon Ball this way once per Combat.",
+        "attack": "physical",
+        "cost": 0,
+        "damage": {
+          "base": "AT",
+          "modifier": 4
+        }
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "e0ca8a8ff4348a49"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-273-goku-child-warrior.webp?v=c0f9d040fbe9",
+    "foilImage": "/assets/cards/foil/shadow-dragon-273-goku-child-warrior.webp?v=c10cf4159cb1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-273-goku-child-warrior.webp?v=a48547bc759e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-273-goku-child-warrior.webp?v=4771c64f6188"
+  },
+  {
+    "id": "shadow-dragon-274-goku-ss4-protector",
+    "name": "Goku, SS4 Protector",
+    "number": "274",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25679-n-274",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25679_carte.jpg",
+    "sourceNumber": "274",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 3,
+    "pur": null,
+    "personalityName": "Goku",
+    "powerStages": [
+      11200000,
+      10880000,
+      10560000,
+      10240000,
+      9920000,
+      9600000,
+      9280000,
+      8960000,
+      8640000,
+      8320000,
+      8000000,
+      7680000,
+      7360000,
+      7040000,
+      6720000,
+      6400000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      6400000,
+      6720000,
+      7040000,
+      7360000,
+      7680000,
+      8000000,
+      8320000,
+      8640000,
+      8960000,
+      9280000,
+      9600000,
+      9920000,
+      10240000,
+      10560000,
+      10880000,
+      11200000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Goku",
+      "stages": [
+        11200000,
+        10880000,
+        10560000,
+        10240000,
+        9920000,
+        9600000,
+        9280000,
+        8960000,
+        8640000,
+        8320000,
+        8000000,
+        7680000,
+        7360000,
+        7040000,
+        6720000,
+        6400000,
+        0
+      ],
+      "inherit": {
+        "stages": [],
+        "pur": true,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "b69740aad563eb8b"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-274-goku-ss4-protector.webp?v=989f2bf823ac",
+    "foilImage": "/assets/cards/foil/shadow-dragon-274-goku-ss4-protector.webp?v=81ef18d2654c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-274-goku-ss4-protector.webp?v=96e9efbdb2b1",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-274-goku-ss4-protector.webp?v=f1bc06412d48"
+  },
+  {
+    "id": "shadow-dragon-275-nouva-shenron",
+    "name": "Nouva Shenron",
+    "number": "275",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25680-n-275",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25680_carte.jpg",
+    "sourceNumber": "275",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 1,
+    "pur": 3,
+    "personalityName": "Nouva Shenron",
+    "powerStages": [
+      7000000,
+      6760000,
+      6520000,
+      6280000,
+      6040000,
+      5800000,
+      5560000,
+      5320000,
+      5080000,
+      4840000,
+      4600000,
+      4360000,
+      4120000,
+      3880000,
+      3640000,
+      3400000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      3400000,
+      3640000,
+      3880000,
+      4120000,
+      4360000,
+      4600000,
+      4840000,
+      5080000,
+      5320000,
+      5560000,
+      5800000,
+      6040000,
+      6280000,
+      6520000,
+      6760000,
+      7000000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Nouva Shenron",
+      "stages": [
+        7000000,
+        6760000,
+        6520000,
+        6280000,
+        6040000,
+        5800000,
+        5560000,
+        5320000,
+        5080000,
+        4840000,
+        4600000,
+        4360000,
+        4120000,
+        3880000,
+        3640000,
+        3400000,
+        0
+      ],
+      "inherit": {
+        "stages": [],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "pur": 3,
+      "revision": "4e427e9f611922cc"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-275-nouva-shenron.webp?v=8aefd69a554f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-275-nouva-shenron.webp?v=969de212b859",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-275-nouva-shenron.webp?v=000f037261ee",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-275-nouva-shenron.webp?v=25751893401e"
+  },
+  {
+    "id": "shadow-dragon-276-nouva-shenron-the-furnace",
+    "name": "Nouva Shenron, the Furnace",
+    "number": "276",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": 0,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25681-n-276",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25681_carte.jpg",
+    "sourceNumber": "276",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 2,
+    "pur": null,
+    "personalityName": "Nouva Shenron",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      7060000,
+      6820000,
+      6580000,
+      6340000,
+      6100000,
+      5860000,
+      5620000,
+      5380000,
+      5140000,
+      4900000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      4900000,
+      5140000,
+      5380000,
+      5620000,
+      5860000,
+      6100000,
+      6340000,
+      6580000,
+      6820000,
+      7060000,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "Physical attack. DAMAGE: 2 life cards and AT +4 stages. For the rest of Combat, your opponent cannot banish cards from your discard pile.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 2,
+      "stages": {
+        "base": "AT",
+        "modifier": 4
+      }
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Nouva Shenron",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7060000,
+        6820000,
+        6580000,
+        6340000,
+        6100000,
+        5860000,
+        5620000,
+        5380000,
+        5140000,
+        4900000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: 2 life cards and AT +4 stages. For the rest of Combat, your opponent cannot banish cards from your discard pile.",
+        "attack": "physical",
+        "cost": 0,
+        "damage": {
+          "life_cards": 2,
+          "stages": {
+            "base": "AT",
+            "modifier": 4
+          }
+        }
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "d2dba55ef6749391"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=b3d6b511d6cd",
+    "foilImage": "/assets/cards/foil/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=937bb7a63553",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=1893e93444ca",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=3afd166ee623"
+  },
+  {
+    "id": "shadow-dragon-277-nouva-shenron-the-red",
+    "name": "Nouva Shenron, the Red",
+    "number": "277",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25682-n-277",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25682_carte.jpg",
+    "sourceNumber": "277",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 3,
+    "pur": null,
+    "personalityName": "Nouva Shenron",
+    "powerStages": [
+      11200000,
+      10890000,
+      10580000,
+      10270000,
+      9960000,
+      9650000,
+      9340000,
+      9030000,
+      8720000,
+      8410000,
+      8100000,
+      7790000,
+      7480000,
+      7170000,
+      6860000,
+      6550000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      6550000,
+      6860000,
+      7170000,
+      7480000,
+      7790000,
+      8100000,
+      8410000,
+      8720000,
+      9030000,
+      9340000,
+      9650000,
+      9960000,
+      10270000,
+      10580000,
+      10890000,
+      11200000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Nouva Shenron",
+      "stages": [
+        11200000,
+        10890000,
+        10580000,
+        10270000,
+        9960000,
+        9650000,
+        9340000,
+        9030000,
+        8720000,
+        8410000,
+        8100000,
+        7790000,
+        7480000,
+        7170000,
+        6860000,
+        6550000,
+        0
+      ],
+      "inherit": {
+        "stages": [],
+        "pur": true,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "eaaeab5a05c8ca72"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-277-nouva-shenron-the-red.webp?v=f57270048590",
+    "foilImage": "/assets/cards/foil/shadow-dragon-277-nouva-shenron-the-red.webp?v=5a8a4ca1001b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-277-nouva-shenron-the-red.webp?v=309b872f618f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-277-nouva-shenron-the-red.webp?v=f1af348ca359"
+  },
+  {
+    "id": "shadow-dragon-278-oceanus-shenron",
+    "name": "Oceanus Shenron",
+    "number": "278",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25683-n-278",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25683_carte.jpg",
+    "sourceNumber": "278",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 1,
+    "pur": null,
+    "personalityName": "Oceanus Shenron",
+    "powerStages": [
+      null,
+      3460000,
+      null,
+      null,
+      3040000,
+      null,
+      2760000,
+      2620000,
+      2480000,
+      2340000,
+      2200000,
+      2060000,
+      1920000,
+      1780000,
+      1640000,
+      1500000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1500000,
+      1640000,
+      1780000,
+      1920000,
+      2060000,
+      2200000,
+      2340000,
+      2480000,
+      2620000,
+      2760000,
+      null,
+      3040000,
+      null,
+      null,
+      3460000,
+      null
+    ],
+    "rules": "Your Masked attacks deal +2 life cards. At the beginning of your turn, put the bottom 2 Masked attacks from your discard pile on the bottom of your Life Deck.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Oceanus Shenron",
+      "stages": [
+        null,
+        3460000,
+        null,
+        null,
+        3040000,
+        null,
+        2760000,
+        2620000,
+        2480000,
+        2340000,
+        2200000,
+        2060000,
+        1920000,
+        1780000,
+        1640000,
+        1500000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Your Masked attacks deal +2 life cards. At the beginning of your turn, put the bottom 2 Masked attacks from your discard pile on the bottom of your Life Deck."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "701b376b0a4e6fb3"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-278-oceanus-shenron.webp?v=37c649932839",
+    "foilImage": "/assets/cards/foil/shadow-dragon-278-oceanus-shenron.webp?v=8db0c6270f38",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-278-oceanus-shenron.webp?v=33c8f6f03b65",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-278-oceanus-shenron.webp?v=89479f889481"
+  },
+  {
+    "id": "shadow-dragon-279-oceanus-shenron-of-the-ocean",
+    "name": "Oceanus Shenron, of the Ocean",
+    "number": "279",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25684-n-279",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25684_carte.jpg",
+    "sourceNumber": "279",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 2,
+    "pur": 5,
+    "personalityName": "Oceanus Shenron",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      5100000,
+      4950000,
+      4800000,
+      4650000,
+      4500000,
+      4350000,
+      4200000,
+      4050000,
+      3900000,
+      3750000,
+      3600000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      3600000,
+      3750000,
+      3900000,
+      4050000,
+      4200000,
+      4350000,
+      4500000,
+      4650000,
+      4800000,
+      4950000,
+      5100000,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Oceanus Shenron",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        5100000,
+        4950000,
+        4800000,
+        4650000,
+        4500000,
+        4350000,
+        4200000,
+        4050000,
+        3900000,
+        3750000,
+        3600000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 282
+        }
+      },
+      "pur": 5,
+      "revision": "3f764ce2c657ec51"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=da3d597abe60",
+    "foilImage": "/assets/cards/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=43ec8dc132e7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=75acb4aea26a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=7d59266f9a21"
+  },
+  {
+    "id": "shadow-dragon-280-oceanus-shenron-of-the-wind",
+    "name": "Oceanus Shenron, of the Wind",
+    "number": "280",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25685-n-280",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25685_carte.jpg",
+    "sourceNumber": "280",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 3,
+    "pur": null,
+    "personalityName": "Oceanus Shenron",
+    "powerStages": [
+      8500000,
+      8300000,
+      8100000,
+      7900000,
+      7700000,
+      7500000,
+      7300000,
+      7100000,
+      6900000,
+      6700000,
+      6500000,
+      6300000,
+      6100000,
+      5900000,
+      5700000,
+      5500000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      5500000,
+      5700000,
+      5900000,
+      6100000,
+      6300000,
+      6500000,
+      6700000,
+      6900000,
+      7100000,
+      7300000,
+      7500000,
+      7700000,
+      7900000,
+      8100000,
+      8300000,
+      8500000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Oceanus Shenron",
+      "stages": [
+        8500000,
+        8300000,
+        8100000,
+        7900000,
+        7700000,
+        7500000,
+        7300000,
+        7100000,
+        6900000,
+        6700000,
+        6500000,
+        6300000,
+        6100000,
+        5900000,
+        5700000,
+        5500000,
+        0
+      ],
+      "inherit": {
+        "stages": [],
+        "pur": true,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 282
+        }
+      },
+      "revision": "b7743f4c89e8591b"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=4361c5efd547",
+    "foilImage": "/assets/cards/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=f815f6e440a3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=5c498df7df08",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=32c640aff059"
+  },
+  {
+    "id": "shadow-dragon-281-omega-shenron",
+    "name": "Omega Shenron",
+    "number": "281",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": 3,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25686-n-281",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25686_carte.jpg",
+    "sourceNumber": "281",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 1,
+    "pur": null,
+    "personalityName": "Omega Shenron",
+    "powerStages": [
+      8000000,
+      7708000,
+      null,
+      7124000,
+      null,
+      null,
+      6248000,
+      5956000,
+      5664000,
+      5372000,
+      5080000,
+      4788000,
+      4496000,
+      4204000,
+      3912000,
+      3620000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      3620000,
+      3912000,
+      4204000,
+      4496000,
+      4788000,
+      5080000,
+      5372000,
+      5664000,
+      5956000,
+      6248000,
+      null,
+      null,
+      7124000,
+      null,
+      7708000,
+      8000000
+    ],
+    "rules": "Focused. Energy attack costing 3 stages. DAMAGE: 10 life cards. At the end of Combat, if your opponent's MP is at 0 stages and Omega Shenron is your MP, advance your MP 1 level.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 10,
+      "stages": null
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Omega Shenron",
+      "stages": [
+        8000000,
+        7708000,
+        null,
+        7124000,
+        null,
+        null,
+        6248000,
+        5956000,
+        5664000,
+        5372000,
+        5080000,
+        4788000,
+        4496000,
+        4204000,
+        3912000,
+        3620000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          2,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Focused. Energy attack costing 3 stages. DAMAGE: 10 life cards. At the end of Combat, if your opponent's MP is at 0 stages and Omega Shenron is your MP, advance your MP 1 level.",
+        "attack": "energy",
+        "cost": 3,
+        "damage": 10
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "a404a340d79e6cd4"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-281-omega-shenron.webp?v=cad8a1a57271",
+    "foilImage": "/assets/cards/foil/shadow-dragon-281-omega-shenron.webp?v=c65cc250f777",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-281-omega-shenron.webp?v=257f3458db13",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-281-omega-shenron.webp?v=29e189dff1db"
+  },
+  {
+    "id": "shadow-dragon-282-omega-shenron-the-negative",
+    "name": "Omega Shenron, the Negative",
+    "number": "282",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25687-n-282",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25687_carte.jpg",
+    "sourceNumber": "282",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 2,
+    "pur": 4,
+    "personalityName": "Omega Shenron",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      7500000,
+      7300000,
+      7100000,
+      6900000,
+      6700000,
+      6500000,
+      6300000,
+      6100000,
+      5900000,
+      5700000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      5700000,
+      5900000,
+      6100000,
+      6300000,
+      6500000,
+      6700000,
+      6900000,
+      7100000,
+      7300000,
+      7500000,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Omega Shenron",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7500000,
+        7300000,
+        7100000,
+        6900000,
+        6700000,
+        6500000,
+        6300000,
+        6100000,
+        5900000,
+        5700000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "pur": 4,
+      "revision": "80fb55d3b90aca42"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-282-omega-shenron-the-negative.webp?v=a5d49db4b1cf",
+    "foilImage": "/assets/cards/foil/shadow-dragon-282-omega-shenron-the-negative.webp?v=9b6bcb3294df",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-282-omega-shenron-the-negative.webp?v=ecf5a329964b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-282-omega-shenron-the-negative.webp?v=1db6b05cbd64"
+  },
+  {
+    "id": "shadow-dragon-283-omega-shenron-the-despised",
+    "name": "Omega Shenron, the Despised",
+    "number": "283",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25688-n-283",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25688_carte.jpg",
+    "sourceNumber": "283",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Villain",
+    "level": 3,
+    "pur": null,
+    "personalityName": "Omega Shenron",
+    "powerStages": [
+      11400000,
+      11170000,
+      10940000,
+      10710000,
+      10480000,
+      10250000,
+      10020000,
+      9790000,
+      9560000,
+      9330000,
+      9100000,
+      8870000,
+      8640000,
+      8410000,
+      8180000,
+      7950000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      7950000,
+      8180000,
+      8410000,
+      8640000,
+      8870000,
+      9100000,
+      9330000,
+      9560000,
+      9790000,
+      10020000,
+      10250000,
+      10480000,
+      10710000,
+      10940000,
+      11170000,
+      11400000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Omega Shenron",
+      "stages": [
+        11400000,
+        11170000,
+        10940000,
+        10710000,
+        10480000,
+        10250000,
+        10020000,
+        9790000,
+        9560000,
+        9330000,
+        9100000,
+        8870000,
+        8640000,
+        8410000,
+        8180000,
+        7950000,
+        0
+      ],
+      "inherit": {
+        "stages": [],
+        "pur": true,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "972d283f61315a0b"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-283-omega-shenron-the-despised.webp?v=c26bd56203fc",
+    "foilImage": "/assets/cards/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=177e027b4868",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-283-omega-shenron-the-despised.webp?v=5ec86ac05eaf",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=1964f4accda8"
+  },
+  {
+    "id": "shadow-dragon-284-pan",
+    "name": "Pan",
+    "number": "284",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": 3,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25689-n-284",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25689_carte.jpg",
+    "sourceNumber": "284",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 1,
+    "pur": null,
+    "personalityName": "Pan",
+    "powerStages": [
+      null,
+      null,
+      null,
+      1400000,
+      1350000,
+      1300000,
+      1250000,
+      1150000,
+      1100000,
+      1050000,
+      1000000,
+      950000,
+      900000,
+      850000,
+      800000,
+      750000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      750000,
+      800000,
+      850000,
+      900000,
+      950000,
+      1000000,
+      1050000,
+      1100000,
+      1150000,
+      1250000,
+      1300000,
+      1350000,
+      1400000,
+      null,
+      null,
+      null
+    ],
+    "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. Banish 2 cards from your opponent's discard pile. For the rest of Combat, your attacks deal +3 stages.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 10,
+      "stages": null
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Pan",
+      "stages": [
+        null,
+        null,
+        null,
+        1400000,
+        1350000,
+        1300000,
+        1250000,
+        1150000,
+        1100000,
+        1050000,
+        1000000,
+        950000,
+        900000,
+        850000,
+        800000,
+        750000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. Banish 2 cards from your opponent's discard pile. For the rest of Combat, your attacks deal +3 stages.",
+        "attack": "energy",
+        "cost": 3,
+        "damage": 10
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "b8e4363a381bc837"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-284-pan.webp?v=7090c9e8e87f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-284-pan.webp?v=a1393e042946",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-284-pan.webp?v=2cfe3b76457f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-284-pan.webp?v=1e1cd307454a"
+  },
+  {
+    "id": "shadow-dragon-285-pan-youthful-saiyan",
+    "name": "Pan, Youthful Saiyan",
+    "number": "285",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": 4,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25690-n-285",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25690_carte.jpg",
+    "sourceNumber": "285",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 2,
+    "pur": null,
+    "personalityName": "Pan",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      2200000,
+      2126000,
+      2052000,
+      1978000,
+      1904000,
+      1830000,
+      1756000,
+      1682000,
+      1608000,
+      1534000,
+      1460000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1460000,
+      1534000,
+      1608000,
+      1682000,
+      1756000,
+      1830000,
+      1904000,
+      1978000,
+      2052000,
+      2126000,
+      2200000,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "Energy attack costing 4 stages. DAMAGE: 13 life cards. For the rest of Combat, when you take one or more cards out of your discard pile because of a card effect, Pan gains 3 stages.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 13,
+      "stages": null
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Pan",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        2200000,
+        2126000,
+        2052000,
+        1978000,
+        1904000,
+        1830000,
+        1756000,
+        1682000,
+        1608000,
+        1534000,
+        1460000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Energy attack costing 4 stages. DAMAGE: 13 life cards. For the rest of Combat, when you take one or more cards out of your discard pile because of a card effect, Pan gains 3 stages.",
+        "attack": "energy",
+        "cost": 4,
+        "damage": 13
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "c599498e3f6c65a0"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-285-pan-youthful-saiyan.webp?v=1b87b5a9e2c9",
+    "foilImage": "/assets/cards/foil/shadow-dragon-285-pan-youthful-saiyan.webp?v=a4ea459b6dfd",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-285-pan-youthful-saiyan.webp?v=94c606448dfe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-285-pan-youthful-saiyan.webp?v=ccabb112c38b"
+  },
+  {
+    "id": "shadow-dragon-286-pan-the-apprentice",
+    "name": "Pan, the Apprentice",
+    "number": "286",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25691-n-286",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25691_carte.jpg",
+    "sourceNumber": "286",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 3,
+    "pur": null,
+    "personalityName": "Pan",
+    "powerStages": [
+      3650000,
+      3578000,
+      3506000,
+      3434000,
+      3362000,
+      3290000,
+      3218000,
+      3146000,
+      3074000,
+      3002000,
+      2930000,
+      2858000,
+      2786000,
+      2714000,
+      2642000,
+      2570000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2570000,
+      2642000,
+      2714000,
+      2786000,
+      2858000,
+      2930000,
+      3002000,
+      3074000,
+      3146000,
+      3218000,
+      3290000,
+      3362000,
+      3434000,
+      3506000,
+      3578000,
+      3650000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Pan",
+      "stages": [
+        3650000,
+        3578000,
+        3506000,
+        3434000,
+        3362000,
+        3290000,
+        3218000,
+        3146000,
+        3074000,
+        3002000,
+        2930000,
+        2858000,
+        2786000,
+        2714000,
+        2642000,
+        2570000,
+        0
+      ],
+      "inherit": {
+        "stages": [],
+        "pur": true,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "a492089a758a24de"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-286-pan-the-apprentice.webp?v=82c3d75fa7c7",
+    "foilImage": "/assets/cards/foil/shadow-dragon-286-pan-the-apprentice.webp?v=833b4de7140c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-286-pan-the-apprentice.webp?v=82998afc8939",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-286-pan-the-apprentice.webp?v=50365665d83c"
+  },
+  {
+    "id": "shadow-dragon-287-trunks",
+    "name": "Trunks",
+    "number": "287",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25692-n-287",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25692_carte.jpg",
+    "sourceNumber": "287",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 2,
+    "personalityName": "Trunks",
+    "powerStages": [
+      2000000,
+      1938000,
+      1876000,
+      null,
+      null,
+      null,
+      1628000,
+      1566000,
+      1504000,
+      1442000,
+      1380000,
+      1318000,
+      1256000,
+      1194000,
+      1132000,
+      1070000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1070000,
+      1132000,
+      1194000,
+      1256000,
+      1318000,
+      1380000,
+      1442000,
+      1504000,
+      1566000,
+      1628000,
+      null,
+      null,
+      null,
+      1876000,
+      1938000,
+      2000000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Trunks",
+      "stages": [
+        2000000,
+        1938000,
+        1876000,
+        null,
+        null,
+        null,
+        1628000,
+        1566000,
+        1504000,
+        1442000,
+        1380000,
+        1318000,
+        1256000,
+        1194000,
+        1132000,
+        1070000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          3,
+          4,
+          5
+        ],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "pur": 2,
+      "revision": "88e498fb7a1e53d4"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-287-trunks.webp?v=b57ed44750f4",
+    "foilImage": "/assets/cards/foil/shadow-dragon-287-trunks.webp?v=8bde74657ab1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-287-trunks.webp?v=e2ff0f003629",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-287-trunks.webp?v=ee63aec46c60"
+  },
+  {
+    "id": "shadow-dragon-288-trunks-capsule-corp-president",
+    "name": "Trunks, Capsule Corp President",
+    "number": "288",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25693-n-288",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25693_carte.jpg",
+    "sourceNumber": "288",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 2,
+    "pur": 4,
+    "personalityName": "Trunks",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      3210000,
+      3100000,
+      2990000,
+      2880000,
+      2770000,
+      2660000,
+      2550000,
+      2440000,
+      2330000,
+      2220000,
+      2110000,
+      2000000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2000000,
+      2110000,
+      2220000,
+      2330000,
+      2440000,
+      2550000,
+      2660000,
+      2770000,
+      2880000,
+      2990000,
+      3100000,
+      3210000,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Trunks",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        3210000,
+        3100000,
+        2990000,
+        2880000,
+        2770000,
+        2660000,
+        2550000,
+        2440000,
+        2330000,
+        2220000,
+        2110000,
+        2000000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "pur": 4,
+      "revision": "d85a69c50bfb82d2"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-288-trunks-capsule-corp-president.webp?v=2661219c6d80",
+    "foilImage": "/assets/cards/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=b09f1e92c6f9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-288-trunks-capsule-corp-president.webp?v=fc4aa307985e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=5ea10df9c6de"
+  },
+  {
+    "id": "shadow-dragon-289-trunks-saiyan-thinker",
+    "name": "Trunks, Saiyan Thinker",
+    "number": "289",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25694-n-289",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25694_carte.jpg",
+    "sourceNumber": "289",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 3,
+    "pur": null,
+    "personalityName": "Trunks",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      3640000,
+      3580000,
+      3520000,
+      3460000,
+      3400000,
+      3340000,
+      3280000,
+      3220000,
+      3160000,
+      3100000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      3100000,
+      3160000,
+      3220000,
+      3280000,
+      3340000,
+      3400000,
+      3460000,
+      3520000,
+      3580000,
+      3640000,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "Capture a Dragon Ball. Choose up to 3 Dragon Balls you have in play. Those Dragon Balls cannot be captured for the rest of Combat.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Trunks",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        3640000,
+        3580000,
+        3520000,
+        3460000,
+        3400000,
+        3340000,
+        3280000,
+        3220000,
+        3160000,
+        3100000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Capture a Dragon Ball. Choose up to 3 Dragon Balls you have in play. Those Dragon Balls cannot be captured for the rest of Combat."
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "3edaddb16a514e85"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-289-trunks-saiyan-thinker.webp?v=0f221f93c9df",
+    "foilImage": "/assets/cards/foil/shadow-dragon-289-trunks-saiyan-thinker.webp?v=0d53a25c47b3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-289-trunks-saiyan-thinker.webp?v=4f35a0efb6fe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-289-trunks-saiyan-thinker.webp?v=92bca27b6789"
+  },
+  {
+    "id": "shadow-dragon-290-vegeta",
+    "name": "Vegeta",
+    "number": "290",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25695-n-290",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25695_carte.jpg",
+    "sourceNumber": "290",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 3,
+    "personalityName": "Vegeta",
+    "powerStages": [
+      4000000,
+      3900000,
+      3800000,
+      3700000,
+      3600000,
+      3500000,
+      3400000,
+      3300000,
+      3200000,
+      3100000,
+      3000000,
+      2900000,
+      2800000,
+      2700000,
+      2600000,
+      2500000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2500000,
+      2600000,
+      2700000,
+      2800000,
+      2900000,
+      3000000,
+      3100000,
+      3200000,
+      3300000,
+      3400000,
+      3500000,
+      3600000,
+      3700000,
+      3800000,
+      3900000,
+      4000000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Vegeta",
+      "stages": [
+        4000000,
+        3900000,
+        3800000,
+        3700000,
+        3600000,
+        3500000,
+        3400000,
+        3300000,
+        3200000,
+        3100000,
+        3000000,
+        2900000,
+        2800000,
+        2700000,
+        2600000,
+        2500000,
+        0
+      ],
+      "inherit": {
+        "stages": [],
+        "pur": false,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "pur": 3,
+      "revision": "11e4996b060714db"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-290-vegeta.webp?v=64efe25adcc6",
+    "foilImage": "/assets/cards/foil/shadow-dragon-290-vegeta.webp?v=844fa8e1816d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-290-vegeta.webp?v=f236ec623dc9",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-290-vegeta.webp?v=b6dbf836da82"
+  },
+  {
+    "id": "shadow-dragon-291-vegeta-saiyan-prince",
+    "name": "Vegeta, Saiyan Prince",
+    "number": "291",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": null,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25696-n-291",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25696_carte.jpg",
+    "sourceNumber": "291",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 2,
+    "pur": null,
+    "personalityName": "Vegeta",
+    "powerStages": [
+      6700000,
+      null,
+      6500000,
+      6400000,
+      null,
+      6200000,
+      6100000,
+      6000000,
+      5900000,
+      5800000,
+      5700000,
+      5600000,
+      5500000,
+      5400000,
+      5300000,
+      5200000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      5200000,
+      5300000,
+      5400000,
+      5500000,
+      5600000,
+      5700000,
+      5800000,
+      5900000,
+      6000000,
+      6100000,
+      6200000,
+      null,
+      6400000,
+      6500000,
+      null,
+      6700000
+    ],
+    "rules": "",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Vegeta",
+      "stages": [
+        6700000,
+        null,
+        6500000,
+        6400000,
+        null,
+        6200000,
+        6100000,
+        6000000,
+        5900000,
+        5800000,
+        5700000,
+        5600000,
+        5500000,
+        5400000,
+        5300000,
+        5200000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          1,
+          4
+        ],
+        "pur": true,
+        "power": true
+      },
+      "power": {
+        "rules": ""
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "43862559cfc7eaf7"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-291-vegeta-saiyan-prince.webp?v=61e0acfdf138",
+    "foilImage": "/assets/cards/foil/shadow-dragon-291-vegeta-saiyan-prince.webp?v=d1c51aed13ac",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-291-vegeta-saiyan-prince.webp?v=ffc385749144",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-291-vegeta-saiyan-prince.webp?v=d23e9fec1a10"
+  },
+  {
+    "id": "shadow-dragon-292-vegeta-experienced-warrior",
+    "name": "Vegeta, Experienced Warrior",
+    "number": "292",
+    "set": "Shadow Dragon Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Hi-Tech",
+    "rarityStars": 4,
+    "status": "Ready",
+    "printedCost": 0,
+    "endurance": null,
+    "source": "https://www.dbzcollection.fr/carte/25697-n-292",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/383/h3000_25697_carte.jpg",
+    "sourceNumber": "292",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "alignment": "Hero",
+    "level": 3,
+    "pur": null,
+    "personalityName": "Vegeta",
+    "powerStages": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      8080000,
+      7760000,
+      7440000,
+      7120000,
+      6800000,
+      6480000,
+      6160000,
+      5840000,
+      5520000,
+      5200000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      5200000,
+      5520000,
+      5840000,
+      6160000,
+      6480000,
+      6800000,
+      7120000,
+      7440000,
+      7760000,
+      8080000,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rules": "Physical attack. DAMAGE: AT +6 stages. HIT: If your opponent has not used a card in their Attack Phase this Combat, banish the top 9 cards of their discard pile.",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 6
+      }
+    },
+    "gtHiTech": {
+      "verified": true,
+      "character": "Vegeta",
+      "stages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8080000,
+        7760000,
+        7440000,
+        7120000,
+        6800000,
+        6480000,
+        6160000,
+        5840000,
+        5520000,
+        5200000,
+        0
+      ],
+      "inherit": {
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pur": true,
+        "power": false
+      },
+      "power": {
+        "rules": "Physical attack. DAMAGE: AT +6 stages. HIT: If your opponent has not used a card in their Attack Phase this Combat, banish the top 9 cards of their discard pile.",
+        "attack": "physical",
+        "cost": 0,
+        "damage": {
+          "base": "AT",
+          "modifier": 6
+        }
+      },
+      "render": {
+        "stageSlots": [
+          {
+            "x": 821,
+            "y": 153.06470588235294,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 194.59411764705882,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 236.1235294117647,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 277.6529411764706,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 319.1823529411765,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 360.71176470588233,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 402.24117647058824,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 443.77058823529416,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 485.3,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 526.8294117647059,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 568.3588235294118,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 609.8882352941177,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 651.4176470588236,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 692.9470588235295,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 734.4764705882354,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 776.0058823529413,
+            "width": 210,
+            "height": 27.4
+          },
+          {
+            "x": 821,
+            "y": 817.5352941176471,
+            "width": 210,
+            "height": 27.4
+          }
+        ],
+        "pur": {
+          "x": 53,
+          "y": 874.5,
+          "width": 114,
+          "height": 68
+        },
+        "power": {
+          "x": 78,
+          "y": 1016,
+          "width": 903,
+          "height": 279
+        }
+      },
+      "revision": "95e2e6f50967baf5"
+    },
+    "foilProfile": "brushed-v3",
+    "allyEligible": false,
+    "image": "/assets/cards/shadow-dragon-292-vegeta-experienced-warrior.webp?v=916bd0f72f40",
+    "foilImage": "/assets/cards/foil/shadow-dragon-292-vegeta-experienced-warrior.webp?v=32ec8ecc9eef",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-292-vegeta-experienced-warrior.webp?v=a94b8369d137",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-292-vegeta-experienced-warrior.webp?v=66f4f9ce556c"
   }
 ];

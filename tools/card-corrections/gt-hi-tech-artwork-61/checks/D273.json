@@ -1,0 +1,67 @@
+{
+  "card": "shadow-dragon-273-goku-child-warrior",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-273-goku-child-warrior.webp",
+      "before": "3002ec89fe3d9ed839b3d4329798b5d84030aaefc69bbfc2e32d870dfa45ff30",
+      "after": "c0f9d040fbe91efda1ca633271aefedcf2cb0743551e89d13325be58a97886f8",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/shadow-dragon-273-goku-child-warrior.webp",
+      "before": "d14bd352abf347f08ffa4702288ec3a335234247218c30f58da0c0fb911013c0",
+      "after": "c10cf4159cb166cba6c273df51e0275459a4fa3ce005b4e81e2acfdbcb211f56",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-273-goku-child-warrior.webp",
+      "before": "f3eadafed7a171cc4b966bb4798029ab136c430b8ed057f3b1e46ea421a616d0",
+      "after": "a48547bc759e05fbea8622e46e39174f5e72e4c23e2abb43fe203e4e37e98992",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/shadow-dragon-273-goku-child-warrior.webp",
+      "before": "0df53516f635405ba5736ae82975eeee0126dea4884379fe4861cdadcc93553a",
+      "after": "4771c64f61889dc189550ef5903a102f29d925341ec11258e70aa1a8da3a9a80",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "changed_garment_pixels": 54385,
+      "changed_pixels_outside_garment_mask": 0,
+      "changed_pixels_outside_art": 0,
+      "bounds": [
+        163,
+        565,
+        630,
+        851
+      ]
+    },
+    {
+      "scale": 2,
+      "changed_garment_pixels": 217346,
+      "changed_pixels_outside_garment_mask": 0,
+      "changed_pixels_outside_art": 0,
+      "bounds": [
+        326,
+        1131,
+        1260,
+        1703
+      ]
+    }
+  ]
+}

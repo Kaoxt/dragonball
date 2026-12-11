@@ -1,0 +1,37 @@
+{
+  "card": "super-17-066-bulla-the-interested",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/super-17-066-bulla-the-interested-print-review.webp",
+      "before": "d5934b00161117a0f22b555219c424871436f7d1d14a78f1f666f3e6b2d0a3ef",
+      "after": "98bcf7b838116a83792cd30b267187631e592d2600729df6cac60b35d0dd06d1",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/super-17-066-bulla-the-interested-print-review.webp",
+      "before": "e22e06412f3f237948ea3b9bdd35c858447dc783589d0de18b7ab88e5aaebb90",
+      "after": "0304872ef8f798397900ebb9a847cd2b4f951d1a96ae2f0a597bd3e331f74ad1",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 204640,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 812406,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

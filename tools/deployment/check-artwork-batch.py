@@ -75,11 +75,23 @@ def inspect_images(old, new, info, scale, foil_mask=None):
             require(not ImageChops.subtract(changed, support).getbbox(), "Changed pixels outside the foil mask")
 
 
-def verify_image_patch(package):
+def verify_image_patch(package, revision=None):
     """Audit a reviewed catalog-image-patch handoff against its retained original exports."""
     root = Path(__file__).resolve().parents[2]
     package = Path(package).resolve()
     read = lambda path: json.loads((package / path).read_bytes())
+    history = indexed(json.loads(Path(revision).read_bytes()), "path") if revision else {}
+    def source_bytes(path):
+        data = (root / path).read_bytes()
+        if path in history:
+            import gzip
+            row = history[path]
+            require(digest(data) == row["after_sha256"], "Incorrect subsequent revision for " + path)
+            data = (root / row["before_file"]).read_bytes()
+            if row["before_encoding"] == "gzip":
+                data = gzip.decompress(data)
+            require(digest(data) == row["before_sha256"], "Incorrect previous revision for " + path)
+        return data
     patches = indexed(read("site/catalog-image-patch.json"), "id")
     proof = read("verification.json")
     cards = indexed(proof["cards"], "id")
@@ -88,7 +100,7 @@ def verify_image_patch(package):
     require(cards.keys() == patches.keys(), "Review and catalog patch IDs differ")
     require(proof["summary"] == {"cards": len(cards), "exported_files": len(assets),
             "outside_allowed_area_changed_pixels": 0}, "Incorrect review totals")
-    catalog = indexed(decode((root / CATALOG).read_bytes(), CATALOG), "id")
+    catalog = indexed(decode(source_bytes(CATALOG), CATALOG), "id")
     sizes = {"image": 1, "foilImage": 1, "downloadImage": 2, "foilDownloadImage": 2}
     checked_paths = set()
     for card_id, patch in patches.items():
@@ -115,8 +127,8 @@ def verify_image_patch(package):
                 info = {"bytes": asset["bytes"], "previous": before, "sha256": after, "width": evidence["width"],
                         "height": evidence["height"], "bounds": evidence["bounds"], "changedPixels": evidence["changed_pixels"],
                         "changedOutsideIllustration": evidence["pixels_changed_outside_allowed_area"]}
-                old = (root / ("public" + old_url.split("?")[0])).read_bytes()
-                inspect_images(old, (root / source).read_bytes(), info, sizes[key], masks.get(card_id))
+                old = source_bytes("public" + old_url.split("?")[0])
+                inspect_images(old, source_bytes(source), info, sizes[key], masks.get(card_id))
                 checked_paths.add(source)
             except (ValueError, KeyError, OSError) as error:
                 raise ValueError(f"{card_id} {key}: {error}") from error
@@ -285,7 +297,12 @@ def verify_batch(before, after, audit_path, output):
 
 if __name__=="__main__":
     try:
-        if len(sys.argv) == 3 and sys.argv[1] == "--image-patch":
+        if len(sys.argv) == 3 and sys.argv[1] == "--reviewed-exports":
+            from reviewed_exports import verify_reviewed_exports
+            verify_reviewed_exports(Path(__file__).resolve().parents[2], sys.argv[2])
+        elif len(sys.argv) == 5 and sys.argv[1] == "--image-patch" and sys.argv[3] == "--before":
+            verify_image_patch(sys.argv[2], sys.argv[4])
+        elif len(sys.argv) == 3 and sys.argv[1] == "--image-patch":
             verify_image_patch(sys.argv[2])
         else:
             verify_batch(*sys.argv[1:])

@@ -1,0 +1,37 @@
+{
+  "card": "baby-121-blue-power-boost",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/baby-121-blue-power-boost-art-review.webp",
+      "before": "d7a62d448749ccbc2ee4bf4ddca8aec00f3682c002172316485f55f35b021137",
+      "after": "f06e1800d11bd45e1f5fdf28f0fb0ea38c051e8d82589fd3ad5b8d0e647f21a9",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp",
+      "before": "0af777ae222d2c5f3e797334cdd1b3f1c8f49ae8125b52fee398c8a9f5da9af8",
+      "after": "440cf23feafb58da5bfd700b5903fcc7cf03f7b0a4c4e489989a71986d84af14",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 573156,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 2295569,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

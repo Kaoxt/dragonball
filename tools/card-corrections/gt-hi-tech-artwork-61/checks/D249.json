@@ -1,0 +1,37 @@
+{
+  "card": "shadow-dragon-249-goku-the-champion",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-249-goku-the-champion.webp",
+      "before": "b1a8c94f2f5d0dec56e9c7333121be704b43391214596642541c14b8816b098c",
+      "after": "f0038ea292a106411c3cba8bd3659c646f859d8be199fdb107bb029f29cd65df",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-249-goku-the-champion.webp",
+      "before": "77fbaf356b3cbe0a8c3c23d54e6bd780747e5382875008cb773ffc8ae1ed5dfc",
+      "after": "485a5a0ab0b47a1060fd15c7ccaf3b07f7fd7c7a02c1308dc7d786c88735fe1e",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 561627,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 2243514,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}
