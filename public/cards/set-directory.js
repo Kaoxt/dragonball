@@ -1,12 +1,19 @@
 // Shared by the Worker and browser so set links are usable before JavaScript loads.
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
+const framedCovers = new Map([
+  'trunks-saga', 'fusion-saga', 'kid-buu-saga', 'baby-saga',
+  'super-17-saga', 'shadow-dragon-saga', 'lost-episodes-saga'
+].map(slug => [`/assets/sets/${slug}-cover.webp`, `/assets/sets/framed/${slug}-cover.webp`]));
+
 function setTileHTML(set, eager) {
-  const image = set.cover || set.image;
+  const framed = set.cover && framedCovers.get(set.cover.split('?')[0]);
+  const image = framed || set.cover || set.image;
+  const height = set.cover ? (framed ? 445 : 594) : 724;
   const cover = set.cover ? ' set-tile-cover' : ' set-tile-logo';
   const sizes = '(max-width:650px) 46vw, (max-width:1050px) 23vw, 260px';
-  const responsive = set.cover ? ` srcset="${escapeHTML(set.cover)} 424w, ${escapeHTML(set.cover.replace('-cover.webp','-cover-large.webp'))} 848w" sizes="${sizes}"` : '';
-  const artwork = image ? `<img src="${escapeHTML(image)}"${responsive} alt="" width="${set.cover?424:2277}" height="${set.cover?594:724}" loading="${eager?'eager':'lazy'}" decoding="async">` : `<span class="set-tile-label">${escapeHTML(set.name)}</span>`;
+  const responsive = set.cover ? ` srcset="${escapeHTML(image)} 424w, ${escapeHTML(image.replace('-cover.webp','-cover-large.webp'))} 848w" sizes="${sizes}"` : '';
+  const artwork = image ? `<img src="${escapeHTML(image)}"${responsive} alt="" width="${set.cover?424:2277}" height="${height}" loading="${eager?'eager':'lazy'}" decoding="async">` : `<span class="set-tile-label">${escapeHTML(set.name)}</span>`;
   const count = set.comingSoon ? 'Coming soon' : `${set.count} cards`;
   return `<a class="set-tile" href="${escapeHTML(set.path)}" aria-label="${escapeHTML(set.name)}, ${count}"><span class="set-tile-art${cover}">${artwork}</span><h3>${escapeHTML(set.name)}</h3><p>${count}</p></a>`;
 }
