@@ -103,3 +103,19 @@ test('Saiyan Discovery and the FUSION-only Gogeta keep their printed restriction
   assert.throws(() => assertDeckEligible({...deck,cards:[...deck.cards,discovery]}),/one per deck/);
   assert.throws(() => assertDeckEligible({...deck,personalities:[gogeta]}),/Sensei Deck/);
 });
+
+test('the five GT family references match their original prints, reviewed faces and Expanded CRD', () => {
+  const records = read('docs/card-type-audit-2026-10-25.json').reviewed_references;
+  const rulings = read(reviewRoot + '/rules-review.json');
+  for (const n of [163,165,172,178,187]) {
+    const card = numbered(n);
+    const documented = records.find(entry => entry.id === card.id);
+    assert.equal(documented.rules,card.rules);
+    assert.equal(documented.crd_sha256,rulings.sha256);
+    const print = prints.find(p => p.number === card.number);
+    assert.equal(documented.source_sha256,print.sha256);
+    assert.equal(hash(readFileSync(documented.source_scan)),print.sha256);
+    assert.equal(read(documented.native_rules_audit).rules.map(row => row.text).join(' '),card.rules);
+    assert.equal(documented.status,[165,178].includes(n) ? 'resolved-broad-combat-family' : 'resolved-broad-non-combat-family');
+  }
+});

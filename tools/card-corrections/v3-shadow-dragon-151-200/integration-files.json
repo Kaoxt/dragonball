@@ -14,6 +14,13 @@
     "before_encoding": "gzip"
   },
   {
+    "path": "docs/card-type-audit-2026-10-25.json",
+    "before_sha256": "44557fe95d5de2e550f4e0a1dae227ccc3e30e21f50ee40153d2a1658df8931f",
+    "after_sha256": "adcc42e6a43ae35eda248746e3205ef86c8215cfce93bcfe3797fd4ac4cbb4d6",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-151-200/history/44557fe95d5de2e550f4e0a1dae227ccc3e30e21f50ee40153d2a1658df8931f.gz",
+    "before_encoding": "gzip"
+  },
+  {
     "path": "package.json",
     "before_sha256": "75499ec50d3959f41669a43ba7763f18759da402c2ec1b69b87ed71e9a19f18e",
     "after_sha256": "c709a7b3c86c1dd561dce5dfea220b7343f5a10b688f9351c05a9ebb57eeb1c2",

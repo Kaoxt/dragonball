@@ -3650,6 +3650,76 @@
       "reason": "The printed GT Combat card reference applies to the broad Combat family (Physical Combat, Energy Combat and the standalone Combat type now called Event). It does not restrict the gained Remain to Event cards. The source scan matches the supplied wording and both native power components; preserve the supplied exports.",
       "source_scan": "tools/card-corrections/v3-super-17-051-100/original-083.jpg",
       "status": "resolved-broad-combat-family"
+    },
+    {
+      "id": "shadow-dragon-163-saiyan-transformation-technique",
+      "rules": "Endurance 1. POWER: Discard 3 of your Non-Combat cards in play to advance your MP 1 level.",
+      "reason": "The original cost is three Non-Combat cards in play. The controller may discard any combination of three Setups and Drills to advance one level.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-151-200/editable/print-references/163.jpg",
+      "source_sha256": "8ecf9c2d53034a98ab89041dd168e9990789b929aff943c3985e5fdcc838a405",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-151-200/audit/163.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "shadow-dragon-165-vegeta-super-saiyan-4",
+      "rules": "Energy attack costing 4 stages. DAMAGE: 13 life cards. If you performed a successful physical attack in your previous Attack Phase this Combat, your opponent cannot use Freestyle Combat cards or Freestyle Setups for the rest of Combat.",
+      "reason": "The Vegeta print separately names Freestyle Combat cards and Freestyle Setups. The former covers Freestyle Physical Combat, Energy Combat and Event cards. The successful physical attack must have occurred in the previous Attack Phase of this Combat.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-151-200/editable/print-references/165.jpg",
+      "source_sha256": "b62260b7581579949cf483c711db8de00fc5dd93dfff19995c31807bccfcf2e1",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-151-200/audit/165.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        4219,
+        4220
+      ],
+      "status": "resolved-broad-combat-family"
+    },
+    {
+      "id": "shadow-dragon-172-black-power-concussion",
+      "rules": "Endurance 0. Physical attack. DAMAGE: AT +4 stages. Masked. HIT: Banish 1 of your opponent's Non-Combat cards or Allies in play.",
+      "reason": "The printed HIT removes one opposing Non-Combat card or Ally in play. A Setup, a Drill or an Ally can therefore be the single target.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-151-200/editable/print-references/172.jpg",
+      "source_sha256": "220c132a42e3642676267ec428e20625ea2facfc3f9cd482027203b0ddaa431c",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-151-200/audit/172.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "shadow-dragon-178-blue-blurred-images-drill",
+      "rules": "Endurance 0. Your opponent's Combat card effects cannot discard your Setups.",
+      "reason": "The protected cards on the print are Setups. An opposing Physical Combat, Energy Combat or Event card effect cannot discard them.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-151-200/editable/print-references/178.jpg",
+      "source_sha256": "b94e0818abcfa6d6d922ad03ac4985851ba5f4d5906d100157d57a11c530d64f",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-151-200/audit/178.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        4219,
+        4220
+      ],
+      "status": "resolved-broad-combat-family"
+    },
+    {
+      "id": "shadow-dragon-187-cracked-dragon-ball-6",
+      "rules": "Raise any of your Personalities to their highest stage. While you control this Dragon Ball, once per turn you may play a Non-Combat card during your Attack Phase.",
+      "reason": "The printed permission covers a Setup or Drill during the controller’s Attack Phase, once per turn while controlling this Dragon Ball. This permission does not name other permanent card types.",
+      "source_scan": "tools/card-templates/v3/shadow-dragon-151-200/editable/print-references/187.jpg",
+      "source_sha256": "e90c8cca85a5949dbd1aaba6b46051a69b0e53c8d732db5aa3d64d01af476737",
+      "native_rules_audit": "tools/card-corrections/v3-shadow-dragon-151-200/audit/187.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
     }
   ]
 }
