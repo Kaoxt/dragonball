@@ -99,6 +99,7 @@ export function catalogSets(catalog) {
 export const PROMOTIONAL_SET = 'Promotional Cards';
 export function promoCategory(card) {
   if (card.promoCategory) return card.promoCategory;
+  if (card.subset === 'Villain Invasion') return card.subset;
   const subset = subsetCollections[card.set];
   if (subset?.group === 'promos-subsets') return subset.category || card.set;
   if (/^PR\d+$/i.test(card.number)) {

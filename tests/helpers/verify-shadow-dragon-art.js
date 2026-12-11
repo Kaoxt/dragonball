@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
+import {beforeShadowDragonEmblem} from './pre-shadow-dragon-complete-emblem.js';
 
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 
-export function verifyShadowDragonArt({batch, assets, sources, printReview, reviewRoot, editableRoot, readAsset = readFileSync}) {
+export function verifyShadowDragonArt({batch, assets, sources, printReview, reviewRoot, editableRoot, readAsset = beforeShadowDragonEmblem}) {
   const files = new Map(assets.map(file => [file.source, file]));
   assert.equal(assets.length, 100);
   assert.equal(files.size, 100);

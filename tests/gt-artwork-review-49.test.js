@@ -67,6 +67,6 @@ test('regular and foil controls resolve the reviewed files, including the five f
 
 test('the batch audit verifies both sizes, all changed pixels and the editable layers for all 49 cards', () => {
   const output = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
-    ['tools/deployment/check-artwork-batch.py','--image-patch',directory,'--before','tools/card-corrections/gt-hi-tech-artwork-61/integration-files.json'], {cwd:root,encoding:'utf8'});
+    ['tools/deployment/check-artwork-batch.py','--image-patch',directory,'--before','tools/card-corrections/shadow-dragon-complete-emblem/integration-files.json','--before','tools/card-corrections/gt-hi-tech-artwork-61/integration-files.json'], {cwd:root,encoding:'utf8'});
   assert.match(output,/Verified 49 card IDs, 104 lossless exports, 5 foil masks/);
 });

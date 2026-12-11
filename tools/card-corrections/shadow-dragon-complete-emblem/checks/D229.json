@@ -1,0 +1,37 @@
+{
+  "card": "shadow-dragon-229-saiyan-rush-down-drill",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-229-saiyan-rush-down-drill.webp",
+      "before": "8b6dd1f9f94503267a7ee514fb5bb3387f60a66592c5b42bc061d52c3a936610",
+      "after": "8821c343c8b7fbc79eac51c286936aef28bd8cd903c32f37b0c87b8d2797b24e",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-229-saiyan-rush-down-drill.webp",
+      "before": "1814d18a4aa18091bec2810af0cc63b601f897c5a907c4390b5c1c7eb431f6e0",
+      "after": "09ab10f97ffd6647fadb12dfb04e6c30dd48a96a54834a3b97fca49af075c474",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 158170,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 630964,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

@@ -1,0 +1,1787 @@
+[
+  {
+    "id": "shadow-dragon-001-black-absorption",
+    "image": "/assets/cards/shadow-dragon-001-black-absorption.webp?v=c84b4cf0a1fe",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-001-black-absorption.webp?v=8a0cc91f691f"
+  },
+  {
+    "id": "shadow-dragon-002-black-accelerated-escape",
+    "image": "/assets/cards/shadow-dragon-002-black-accelerated-escape.webp?v=89f59f629283",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-002-black-accelerated-escape.webp?v=d4622adb5e2e"
+  },
+  {
+    "id": "shadow-dragon-003-black-blutz-burst",
+    "image": "/assets/cards/shadow-dragon-003-black-blutz-burst.webp?v=608814c6a733",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-003-black-blutz-burst.webp?v=981d65ffca85"
+  },
+  {
+    "id": "shadow-dragon-004-black-burdened-block",
+    "image": "/assets/cards/shadow-dragon-004-black-burdened-block.webp?v=6dc6ab38571a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-004-black-burdened-block.webp?v=cc52cde52cc8"
+  },
+  {
+    "id": "shadow-dragon-005-black-crow-kick",
+    "image": "/assets/cards/shadow-dragon-005-black-crow-kick.webp?v=ad174e8fb340",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-005-black-crow-kick.webp?v=129b0ac358ce"
+  },
+  {
+    "id": "shadow-dragon-006-black-cyclone-wall",
+    "image": "/assets/cards/shadow-dragon-006-black-cyclone-wall.webp?v=974d1ef85e18",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-006-black-cyclone-wall.webp?v=0e58592462fc"
+  },
+  {
+    "id": "shadow-dragon-007-black-debris-tactics",
+    "image": "/assets/cards/shadow-dragon-007-black-debris-tactics.webp?v=df08ca2a1376",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-007-black-debris-tactics.webp?v=5c2845445ef8"
+  },
+  {
+    "id": "shadow-dragon-008-black-distracting-kamehameha",
+    "image": "/assets/cards/shadow-dragon-008-black-distracting-kamehameha.webp?v=7f54be272b61",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-008-black-distracting-kamehameha.webp?v=0cccde9cb141"
+  },
+  {
+    "id": "shadow-dragon-009-black-distress",
+    "image": "/assets/cards/shadow-dragon-009-black-distress.webp?v=778e0eda25d3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-009-black-distress.webp?v=a5fbb5efc04e"
+  },
+  {
+    "id": "shadow-dragon-010-black-faultless-defense",
+    "image": "/assets/cards/shadow-dragon-010-black-faultless-defense.webp?v=05b19138a283",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-010-black-faultless-defense.webp?v=ac4c2fe78d8d"
+  },
+  {
+    "id": "shadow-dragon-011-black-hockey-check",
+    "image": "/assets/cards/shadow-dragon-011-black-hockey-check.webp?v=3f50bbb5a355",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-011-black-hockey-check.webp?v=ec7e232575f9"
+  },
+  {
+    "id": "shadow-dragon-012-black-metal-munching",
+    "image": "/assets/cards/shadow-dragon-012-black-metal-munching.webp?v=beb5aef22a0d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-012-black-metal-munching.webp?v=0d7e34382339"
+  },
+  {
+    "id": "shadow-dragon-013-black-sentimental-vision",
+    "image": "/assets/cards/shadow-dragon-013-black-sentimental-vision.webp?v=169d20a5cb3e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-013-black-sentimental-vision.webp?v=dac8b305a327"
+  },
+  {
+    "id": "shadow-dragon-014-black-shout",
+    "image": "/assets/cards/shadow-dragon-014-black-shout.webp?v=8e48705167cc",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-014-black-shout.webp?v=603aa6210370"
+  },
+  {
+    "id": "shadow-dragon-015-black-sinister-strike",
+    "image": "/assets/cards/shadow-dragon-015-black-sinister-strike.webp?v=022e7c97e20a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-015-black-sinister-strike.webp?v=42267cd23959"
+  },
+  {
+    "id": "shadow-dragon-016-black-whirlwind",
+    "image": "/assets/cards/shadow-dragon-016-black-whirlwind.webp?v=63df7e5c1f55",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-016-black-whirlwind.webp?v=1615ef99a60c"
+  },
+  {
+    "id": "shadow-dragon-017-blue-abuse-wish",
+    "image": "/assets/cards/shadow-dragon-017-blue-abuse-wish.webp?v=f54c9e1c2d2f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-017-blue-abuse-wish.webp?v=d44b2d5b941c"
+  },
+  {
+    "id": "shadow-dragon-018-blue-bear-block",
+    "image": "/assets/cards/shadow-dragon-018-blue-bear-block.webp?v=9692da6f3f1a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-018-blue-bear-block.webp?v=51140875d512"
+  },
+  {
+    "id": "shadow-dragon-019-blue-bolt-barrage",
+    "image": "/assets/cards/shadow-dragon-019-blue-bolt-barrage.webp?v=31603f81cc83",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-019-blue-bolt-barrage.webp?v=14a1d9906bac"
+  },
+  {
+    "id": "shadow-dragon-020-blue-cumbersome-weight-drill",
+    "image": "/assets/cards/shadow-dragon-020-blue-cumbersome-weight-drill.webp?v=27829a1aa5c1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-020-blue-cumbersome-weight-drill.webp?v=4b78c37101ff"
+  },
+  {
+    "id": "shadow-dragon-021-blue-front-gun",
+    "image": "/assets/cards/shadow-dragon-021-blue-front-gun.webp?v=c0ef0af4b30c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-021-blue-front-gun.webp?v=cda7409be56b"
+  },
+  {
+    "id": "shadow-dragon-022-blue-gokus-wish",
+    "image": "/assets/cards/shadow-dragon-022-blue-gokus-wish.webp?v=d8e062ca3818",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-022-blue-gokus-wish.webp?v=f8e7d0d01f5d"
+  },
+  {
+    "id": "shadow-dragon-023-blue-nifty-slide",
+    "image": "/assets/cards/shadow-dragon-023-blue-nifty-slide.webp?v=9d108219da62",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-023-blue-nifty-slide.webp?v=b2076aae254e"
+  },
+  {
+    "id": "shadow-dragon-024-blue-perfect-body-drill",
+    "image": "/assets/cards/shadow-dragon-024-blue-perfect-body-drill.webp?v=d1dd4f4dde31",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-024-blue-perfect-body-drill.webp?v=5c1171e3d386"
+  },
+  {
+    "id": "shadow-dragon-025-blue-rabbit-jump",
+    "image": "/assets/cards/shadow-dragon-025-blue-rabbit-jump.webp?v=05ec8efa999c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-025-blue-rabbit-jump.webp?v=d6c26f918a35"
+  },
+  {
+    "id": "shadow-dragon-026-blue-rapid-fire-berserk",
+    "image": "/assets/cards/shadow-dragon-026-blue-rapid-fire-berserk.webp?v=25b6291535a2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-026-blue-rapid-fire-berserk.webp?v=b605566db3ee"
+  },
+  {
+    "id": "shadow-dragon-027-blue-tail-throw",
+    "image": "/assets/cards/shadow-dragon-027-blue-tail-throw.webp?v=ac9025922bd2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-027-blue-tail-throw.webp?v=8b9f96916322"
+  },
+  {
+    "id": "shadow-dragon-028-blue-weeping",
+    "image": "/assets/cards/shadow-dragon-028-blue-weeping.webp?v=9bda2fe051ac",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-028-blue-weeping.webp?v=44ee3f422150"
+  },
+  {
+    "id": "shadow-dragon-029-blue-wrist-reflection",
+    "image": "/assets/cards/shadow-dragon-029-blue-wrist-reflection.webp?v=9c56a751aac8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-029-blue-wrist-reflection.webp?v=e6fd3bef5e8c"
+  },
+  {
+    "id": "shadow-dragon-030-cracked-dragon-ball-1",
+    "image": "/assets/cards/shadow-dragon-030-cracked-dragon-ball-1.webp?v=27469422182f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-030-cracked-dragon-ball-1.webp?v=31a96c213f0a"
+  },
+  {
+    "id": "shadow-dragon-031-cracked-dragon-ball-2",
+    "image": "/assets/cards/shadow-dragon-031-cracked-dragon-ball-2.webp?v=561de5bf4c73",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-031-cracked-dragon-ball-2.webp?v=17a4c4f1a2fb"
+  },
+  {
+    "id": "shadow-dragon-032-eis-shenrons-blue-ball",
+    "image": "/assets/cards/shadow-dragon-032-eis-shenrons-blue-ball.webp?v=67af817738b3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-032-eis-shenrons-blue-ball.webp?v=5bc7dda62118"
+  },
+  {
+    "id": "shadow-dragon-033-eis-shenrons-whirligig",
+    "image": "/assets/cards/shadow-dragon-033-eis-shenrons-whirligig.webp?v=e5e042839df1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-033-eis-shenrons-whirligig.webp?v=a8ecbc3f4b82"
+  },
+  {
+    "id": "shadow-dragon-034-fusion",
+    "image": "/assets/cards/shadow-dragon-034-fusion.webp?v=4af18dd4440a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-034-fusion.webp?v=0ef3806a552d"
+  },
+  {
+    "id": "shadow-dragon-035-gokus-obscure-jabs",
+    "image": "/assets/cards/shadow-dragon-035-gokus-obscure-jabs.webp?v=66e1008a5e0b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-035-gokus-obscure-jabs.webp?v=7406f6f5d0fc"
+  },
+  {
+    "id": "shadow-dragon-036-gokus-return",
+    "image": "/assets/cards/shadow-dragon-036-gokus-return.webp?v=016114363aad",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-036-gokus-return.webp?v=984d5d73620f"
+  },
+  {
+    "id": "shadow-dragon-037-gokus-surprise-charge",
+    "image": "/assets/cards/shadow-dragon-037-gokus-surprise-charge.webp?v=1240b1b0f5a9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-037-gokus-surprise-charge.webp?v=5193d92e9389"
+  },
+  {
+    "id": "shadow-dragon-038-haze-shenron",
+    "image": "/assets/cards/shadow-dragon-038-haze-shenron.webp?v=8bac4322bd5d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-038-haze-shenron.webp?v=a35a147a5fcc"
+  },
+  {
+    "id": "shadow-dragon-039-naturon-shenron",
+    "image": "/assets/cards/shadow-dragon-039-naturon-shenron.webp?v=10e80ceca725",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-039-naturon-shenron.webp?v=9ef7ff11263f"
+  },
+  {
+    "id": "shadow-dragon-040-nouva-shenrons-entrance-drill",
+    "image": "/assets/cards/shadow-dragon-040-nouva-shenrons-entrance-drill.webp?v=c6d11cec5c92",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-040-nouva-shenrons-entrance-drill.webp?v=12cbde5737c4"
+  },
+  {
+    "id": "shadow-dragon-041-nouva-shenrons-targeting",
+    "image": "/assets/cards/shadow-dragon-041-nouva-shenrons-targeting.webp?v=78c8b6831e3c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-041-nouva-shenrons-targeting.webp?v=627594f91dd4"
+  },
+  {
+    "id": "shadow-dragon-042-oceanus-shenrons-tornado-clash",
+    "image": "/assets/cards/shadow-dragon-042-oceanus-shenrons-tornado-clash.webp?v=5141769b79f5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-042-oceanus-shenrons-tornado-clash.webp?v=104d02fcbfd0"
+  },
+  {
+    "id": "shadow-dragon-043-oceanus-shenrons-wind-wall",
+    "image": "/assets/cards/shadow-dragon-043-oceanus-shenrons-wind-wall.webp?v=3e61f6cf7e71",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-043-oceanus-shenrons-wind-wall.webp?v=a13ccfa1b4b5"
+  },
+  {
+    "id": "shadow-dragon-044-omega-shenrons-blitz",
+    "image": "/assets/cards/shadow-dragon-044-omega-shenrons-blitz.webp?v=598e711892ed",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-044-omega-shenrons-blitz.webp?v=d476e74199c6"
+  },
+  {
+    "id": "shadow-dragon-045-omega-shenrons-eye-laser",
+    "image": "/assets/cards/shadow-dragon-045-omega-shenrons-eye-laser.webp?v=bf22ea2d18b9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-045-omega-shenrons-eye-laser.webp?v=ff812e2711d1"
+  },
+  {
+    "id": "shadow-dragon-046-omega-shenrons-gut-crush",
+    "image": "/assets/cards/shadow-dragon-046-omega-shenrons-gut-crush.webp?v=9fbdbdf22053",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-046-omega-shenrons-gut-crush.webp?v=0f78d15e8a5e"
+  },
+  {
+    "id": "shadow-dragon-047-orange-berate",
+    "image": "/assets/cards/shadow-dragon-047-orange-berate.webp?v=9febce377fdd",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-047-orange-berate.webp?v=9f7396cd19d0"
+  },
+  {
+    "id": "shadow-dragon-048-orange-death-ray",
+    "image": "/assets/cards/shadow-dragon-048-orange-death-ray.webp?v=b1439db89432",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-048-orange-death-ray.webp?v=040a91504e53"
+  },
+  {
+    "id": "shadow-dragon-049-orange-dragon-summoning-drill",
+    "image": "/assets/cards/shadow-dragon-049-orange-dragon-summoning-drill.webp?v=15a946cf67c4",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-049-orange-dragon-summoning-drill.webp?v=a115f29308a4"
+  },
+  {
+    "id": "shadow-dragon-050-orange-eagle-dodge",
+    "image": "/assets/cards/shadow-dragon-050-orange-eagle-dodge.webp?v=e888ee9e7707",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-050-orange-eagle-dodge.webp?v=2fae60162584"
+  },
+  {
+    "id": "shadow-dragon-051-orange-fatality-drill",
+    "image": "/assets/cards/shadow-dragon-051-orange-fatality-drill.webp?v=3aae6d894b1a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-051-orange-fatality-drill.webp?v=74cd045d6592"
+  },
+  {
+    "id": "shadow-dragon-052-orange-firm-stance",
+    "image": "/assets/cards/shadow-dragon-052-orange-firm-stance.webp?v=79d76f8fec42",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-052-orange-firm-stance.webp?v=e3c4064ce7f0"
+  },
+  {
+    "id": "shadow-dragon-053-orange-foreshadowing",
+    "image": "/assets/cards/shadow-dragon-053-orange-foreshadowing.webp?v=cf9085aa76aa",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-053-orange-foreshadowing.webp?v=cf9060716a74"
+  },
+  {
+    "id": "shadow-dragon-054-orange-hurricane-kick",
+    "image": "/assets/cards/shadow-dragon-054-orange-hurricane-kick.webp?v=9e442e7584fd",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-054-orange-hurricane-kick.webp?v=4219543d44f0"
+  },
+  {
+    "id": "shadow-dragon-055-orange-ki-gift",
+    "image": "/assets/cards/shadow-dragon-055-orange-ki-gift.webp?v=9491baa261c2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-055-orange-ki-gift.webp?v=286e8294c0d1"
+  },
+  {
+    "id": "shadow-dragon-056-orange-lightning-shock",
+    "image": "/assets/cards/shadow-dragon-056-orange-lightning-shock.webp?v=f7cf2d8c65f6",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-056-orange-lightning-shock.webp?v=51b26a1cd6ac"
+  },
+  {
+    "id": "shadow-dragon-057-orange-nouva-break",
+    "image": "/assets/cards/shadow-dragon-057-orange-nouva-break.webp?v=36c450f8728b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-057-orange-nouva-break.webp?v=53ed3531d22f"
+  },
+  {
+    "id": "shadow-dragon-058-orange-pans-kamehameha",
+    "image": "/assets/cards/shadow-dragon-058-orange-pans-kamehameha.webp?v=6fb3a2df14a3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-058-orange-pans-kamehameha.webp?v=d28e52ed66a0"
+  },
+  {
+    "id": "shadow-dragon-059-orange-reckless-assault",
+    "image": "/assets/cards/shadow-dragon-059-orange-reckless-assault.webp?v=3b24463ded06",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-059-orange-reckless-assault.webp?v=e8df5918a657"
+  },
+  {
+    "id": "shadow-dragon-060-orange-southpaw",
+    "image": "/assets/cards/shadow-dragon-060-orange-southpaw.webp?v=b683aa99e38e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-060-orange-southpaw.webp?v=51b2636ce1a1"
+  },
+  {
+    "id": "shadow-dragon-061-orange-superior-dash",
+    "image": "/assets/cards/shadow-dragon-061-orange-superior-dash.webp?v=06accc1ccf01",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-061-orange-superior-dash.webp?v=94d0c42d3d5f"
+  },
+  {
+    "id": "shadow-dragon-062-pans-chuck",
+    "image": "/assets/cards/shadow-dragon-062-pans-chuck.webp?v=0035dde98603",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-062-pans-chuck.webp?v=e4f6d15d6697"
+  },
+  {
+    "id": "shadow-dragon-063-rage-shenron",
+    "image": "/assets/cards/shadow-dragon-063-rage-shenron.webp?v=790761123f89",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-063-rage-shenron.webp?v=164e890a3c0e"
+  },
+  {
+    "id": "shadow-dragon-064-red-blutz-waves",
+    "image": "/assets/cards/shadow-dragon-064-red-blutz-waves.webp?v=ff4c01b70499",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-064-red-blutz-waves.webp?v=e654abc8ceee"
+  },
+  {
+    "id": "shadow-dragon-065-red-cannon-breaker",
+    "image": "/assets/cards/shadow-dragon-065-red-cannon-breaker.webp?v=14cf4404af65",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-065-red-cannon-breaker.webp?v=ce7a68e007dd"
+  },
+  {
+    "id": "shadow-dragon-066-red-happy-times",
+    "image": "/assets/cards/shadow-dragon-066-red-happy-times.webp?v=b0aca9210a5b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-066-red-happy-times.webp?v=aadddd0382b1"
+  },
+  {
+    "id": "shadow-dragon-067-red-kai-advice",
+    "image": "/assets/cards/shadow-dragon-067-red-kai-advice.webp?v=894e64cd3bd8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-067-red-kai-advice.webp?v=54911f13516c"
+  },
+  {
+    "id": "shadow-dragon-068-red-positive-energy-clash",
+    "image": "/assets/cards/shadow-dragon-068-red-positive-energy-clash.webp?v=76a92fb73fd8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-068-red-positive-energy-clash.webp?v=7b8b27387bd1"
+  },
+  {
+    "id": "shadow-dragon-069-red-shattering-winds",
+    "image": "/assets/cards/shadow-dragon-069-red-shattering-winds.webp?v=0de69f500c85",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-069-red-shattering-winds.webp?v=2f47706d2176"
+  },
+  {
+    "id": "shadow-dragon-070-red-shirk",
+    "image": "/assets/cards/shadow-dragon-070-red-shirk.webp?v=355fc20692a5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-070-red-shirk.webp?v=1c1a6eaabfe1"
+  },
+  {
+    "id": "shadow-dragon-071-red-sneaky-drop",
+    "image": "/assets/cards/shadow-dragon-071-red-sneaky-drop.webp?v=4bbac3d9889b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-071-red-sneaky-drop.webp?v=30f8c5f4685c"
+  },
+  {
+    "id": "shadow-dragon-072-red-sword-tip",
+    "image": "/assets/cards/shadow-dragon-072-red-sword-tip.webp?v=da417dc12da9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-072-red-sword-tip.webp?v=bb9c17b32e51"
+  },
+  {
+    "id": "shadow-dragon-073-red-traverse-jab",
+    "image": "/assets/cards/shadow-dragon-073-red-traverse-jab.webp?v=e75789d6ea35",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-073-red-traverse-jab.webp?v=fe4a9be53c10"
+  },
+  {
+    "id": "shadow-dragon-074-saiyan-aerial-slide",
+    "image": "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=3a02276e1bbb",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=342c2c3050c5"
+  },
+  {
+    "id": "shadow-dragon-075-saiyan-arrival-drill",
+    "image": "/assets/cards/shadow-dragon-075-saiyan-arrival-drill.webp?v=540f28df4069",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-075-saiyan-arrival-drill.webp?v=6d9798213bdb"
+  },
+  {
+    "id": "shadow-dragon-076-saiyan-cocky-deflection",
+    "image": "/assets/cards/shadow-dragon-076-saiyan-cocky-deflection.webp?v=4c2b160c8049",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-076-saiyan-cocky-deflection.webp?v=69b2fb5e1661"
+  },
+  {
+    "id": "shadow-dragon-077-saiyan-fallback",
+    "image": "/assets/cards/shadow-dragon-077-saiyan-fallback.webp?v=08b03c4079d6",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-077-saiyan-fallback.webp?v=d9a6cfeb3581"
+  },
+  {
+    "id": "shadow-dragon-078-saiyan-gallic-gun",
+    "image": "/assets/cards/shadow-dragon-078-saiyan-gallic-gun.webp?v=b4aba9fc8000",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-078-saiyan-gallic-gun.webp?v=319c9195f775"
+  },
+  {
+    "id": "shadow-dragon-079-saiyan-journey",
+    "image": "/assets/cards/shadow-dragon-079-saiyan-journey.webp?v=37a1ddbf9d56",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-079-saiyan-journey.webp?v=324c7f25cf06"
+  },
+  {
+    "id": "shadow-dragon-080-saiyan-monkey-grip",
+    "image": "/assets/cards/shadow-dragon-080-saiyan-monkey-grip.webp?v=627a2545f4a8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-080-saiyan-monkey-grip.webp?v=9d42c38780d8"
+  },
+  {
+    "id": "shadow-dragon-081-saiyan-monkey-outrage",
+    "image": "/assets/cards/shadow-dragon-081-saiyan-monkey-outrage-art-review.webp?v=821fe5ef7d67",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-081-saiyan-monkey-outrage-art-review.webp?v=3ebf34342866"
+  },
+  {
+    "id": "shadow-dragon-082-saiyan-overhead-pound",
+    "image": "/assets/cards/shadow-dragon-082-saiyan-overhead-pound.webp?v=ea420996aa7f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-082-saiyan-overhead-pound.webp?v=51ee8b0c5f89"
+  },
+  {
+    "id": "shadow-dragon-083-saiyan-overwhelming-defense",
+    "image": "/assets/cards/shadow-dragon-083-saiyan-overwhelming-defense.webp?v=4f35a44a8591",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-083-saiyan-overwhelming-defense.webp?v=f17a0f04b57b"
+  },
+  {
+    "id": "shadow-dragon-084-saiyan-power-boot",
+    "image": "/assets/cards/shadow-dragon-084-saiyan-power-boot.webp?v=69fc788e78e3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-084-saiyan-power-boot.webp?v=e4a191d62e22"
+  },
+  {
+    "id": "shadow-dragon-085-saiyan-side-attack",
+    "image": "/assets/cards/shadow-dragon-085-saiyan-side-attack.webp?v=db6b2ed2acda",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-085-saiyan-side-attack.webp?v=c484319f833c"
+  },
+  {
+    "id": "shadow-dragon-086-saiyan-sparring-snag",
+    "image": "/assets/cards/shadow-dragon-086-saiyan-sparring-snag.webp?v=8c4511980e34",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-086-saiyan-sparring-snag.webp?v=003a58ed43b0"
+  },
+  {
+    "id": "shadow-dragon-087-saiyan-victory",
+    "image": "/assets/cards/shadow-dragon-087-saiyan-victory.webp?v=dbbe5d1f37aa",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-087-saiyan-victory.webp?v=05fa56a72cdb"
+  },
+  {
+    "id": "shadow-dragon-088-saiyan-warped-kamehameha",
+    "image": "/assets/cards/shadow-dragon-088-saiyan-warped-kamehameha.webp?v=354028045a5c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-088-saiyan-warped-kamehameha.webp?v=dd34e95dedf3"
+  },
+  {
+    "id": "shadow-dragon-089-sharpshooter-drill",
+    "image": "/assets/cards/shadow-dragon-089-sharpshooter-drill.webp?v=96d824015d65",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-089-sharpshooter-drill.webp?v=9c803b4bd789"
+  },
+  {
+    "id": "shadow-dragon-090-super-saiyan-trunks-attack-drill",
+    "image": "/assets/cards/shadow-dragon-090-super-saiyan-trunks-attack-drill.webp?v=94c01ab01e39",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-090-super-saiyan-trunks-attack-drill.webp?v=8e5a17b7f7de"
+  },
+  {
+    "id": "shadow-dragon-091-vegeta-ss4s-high-kick",
+    "image": "/assets/cards/shadow-dragon-091-vegeta-ss4s-high-kick.webp?v=c200b1053857",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-091-vegeta-ss4s-high-kick.webp?v=b04cdb634bfd"
+  },
+  {
+    "id": "shadow-dragon-092-big-bang-kamehameha",
+    "image": "/assets/cards/shadow-dragon-092-big-bang-kamehameha.webp?v=de6d6516653a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-092-big-bang-kamehameha.webp?v=cc47c4c5cb1b"
+  },
+  {
+    "id": "shadow-dragon-093-black-blueprints-drill",
+    "image": "/assets/cards/shadow-dragon-093-black-blueprints-drill.webp?v=289d9ac376a0",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-093-black-blueprints-drill.webp?v=1b43c25f80d0"
+  },
+  {
+    "id": "shadow-dragon-094-black-brace",
+    "image": "/assets/cards/shadow-dragon-094-black-brace.webp?v=e324102536c3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-094-black-brace.webp?v=5a50b2e8fd1b"
+  },
+  {
+    "id": "shadow-dragon-095-black-negative-ki-drill",
+    "image": "/assets/cards/shadow-dragon-095-black-negative-ki-drill.webp?v=99a077a732dc",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-095-black-negative-ki-drill.webp?v=eb51027f4abf"
+  },
+  {
+    "id": "shadow-dragon-096-black-round-throw",
+    "image": "/assets/cards/shadow-dragon-096-black-round-throw.webp?v=56191a94d684",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-096-black-round-throw.webp?v=efd931a355de"
+  },
+  {
+    "id": "shadow-dragon-097-black-shadow-domination",
+    "image": "/assets/cards/shadow-dragon-097-black-shadow-domination.webp?v=8e3ee88ae10e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-097-black-shadow-domination.webp?v=30abedba9f3b"
+  },
+  {
+    "id": "shadow-dragon-098-black-sticky-drill",
+    "image": "/assets/cards/shadow-dragon-098-black-sticky-drill.webp?v=09ef6e42cd2e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-098-black-sticky-drill.webp?v=f47b8a2d4a69"
+  },
+  {
+    "id": "shadow-dragon-099-black-strength-drain",
+    "image": "/assets/cards/shadow-dragon-099-black-strength-drain.webp?v=9529e5648fad",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-099-black-strength-drain.webp?v=44cf69689256"
+  },
+  {
+    "id": "shadow-dragon-100-blue-airborne-snap",
+    "image": "/assets/cards/shadow-dragon-100-blue-airborne-snap.webp?v=fc814949be96",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-100-blue-airborne-snap.webp?v=09badbf75f85"
+  },
+  {
+    "id": "shadow-dragon-101-blue-ball-fetch",
+    "image": "/assets/cards/shadow-dragon-101-blue-ball-fetch.webp?v=723e5b2a7bfc",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-101-blue-ball-fetch.webp?v=feed4a54f22d"
+  },
+  {
+    "id": "shadow-dragon-102-blue-explosion-drill",
+    "image": "/assets/cards/shadow-dragon-102-blue-explosion-drill.webp?v=57c40d29da80",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-102-blue-explosion-drill.webp?v=aeef0df82fff"
+  },
+  {
+    "id": "shadow-dragon-103-blue-goku-ss4s-forearm-stop",
+    "image": "/assets/cards/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp?v=b2b470df3933",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp?v=f08a4c75e71c"
+  },
+  {
+    "id": "shadow-dragon-104-blue-hiding-drill",
+    "image": "/assets/cards/shadow-dragon-104-blue-hiding-drill.webp?v=a59a6140e13d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-104-blue-hiding-drill.webp?v=f0ba3685b162"
+  },
+  {
+    "id": "shadow-dragon-105-blue-lurch",
+    "image": "/assets/cards/shadow-dragon-105-blue-lurch.webp?v=c079ae9f34aa",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-105-blue-lurch.webp?v=0563509e16cb"
+  },
+  {
+    "id": "shadow-dragon-106-blue-prepped-wish",
+    "image": "/assets/cards/shadow-dragon-106-blue-prepped-wish.webp?v=899dd1f8fd45",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-106-blue-prepped-wish.webp?v=b50f50164149"
+  },
+  {
+    "id": "shadow-dragon-107-blue-resurrection-wish",
+    "image": "/assets/cards/shadow-dragon-107-blue-resurrection-wish.webp?v=32ee37d0ee5d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-107-blue-resurrection-wish.webp?v=65dc5695c798"
+  },
+  {
+    "id": "shadow-dragon-108-blue-sewer-tactics",
+    "image": "/assets/cards/shadow-dragon-108-blue-sewer-tactics.webp?v=ca831bcf9fec",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-108-blue-sewer-tactics.webp?v=fc0f1fa2403e"
+  },
+  {
+    "id": "shadow-dragon-109-blue-speedy-escape",
+    "image": "/assets/cards/shadow-dragon-109-blue-speedy-escape.webp?v=b7ffd1bb4aeb",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-109-blue-speedy-escape.webp?v=9cce28a2fa4f"
+  },
+  {
+    "id": "shadow-dragon-110-bulma-vegetas-princess",
+    "image": "/assets/cards/shadow-dragon-110-bulma-vegetas-princess.webp?v=51bc088660ed",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-110-bulma-vegetas-princess.webp?v=886e65d815a5"
+  },
+  {
+    "id": "shadow-dragon-111-chi-chi-mother-of-saiyans",
+    "image": "/assets/cards/shadow-dragon-111-chi-chi-mother-of-saiyans.webp?v=81bf530a8a77",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-111-chi-chi-mother-of-saiyans.webp?v=fd96024ab4e8"
+  },
+  {
+    "id": "shadow-dragon-112-cracked-dragon-ball-3",
+    "image": "/assets/cards/shadow-dragon-112-cracked-dragon-ball-3.webp?v=2eaf413d0bee",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-112-cracked-dragon-ball-3.webp?v=616e6fb4169a"
+  },
+  {
+    "id": "shadow-dragon-113-cracked-dragon-ball-4",
+    "image": "/assets/cards/shadow-dragon-113-cracked-dragon-ball-4.webp?v=c5a87f98969d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-113-cracked-dragon-ball-4.webp?v=716bd78fd518"
+  },
+  {
+    "id": "shadow-dragon-114-eis-shenrons-freeze-ray",
+    "image": "/assets/cards/shadow-dragon-114-eis-shenrons-freeze-ray.webp?v=83685a32afc1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-114-eis-shenrons-freeze-ray.webp?v=3f1a79287c24"
+  },
+  {
+    "id": "shadow-dragon-115-elder-kai-mentor-of-the-universe",
+    "image": "/assets/cards/shadow-dragon-115-elder-kai-mentor-of-the-universe.webp?v=d99881462c5e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-115-elder-kai-mentor-of-the-universe.webp?v=b04ac7cc3774"
+  },
+  {
+    "id": "shadow-dragon-116-giru-robotic-friend",
+    "image": "/assets/cards/shadow-dragon-116-giru-robotic-friend.webp?v=14fb96b6048f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-116-giru-robotic-friend.webp?v=c93e0e4b6233"
+  },
+  {
+    "id": "shadow-dragon-117-gohan-super-saiyan",
+    "image": "/assets/cards/shadow-dragon-117-gohan-super-saiyan.webp?v=3f9aa433e293",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-117-gohan-super-saiyan.webp?v=cb995e8b02b7"
+  },
+  {
+    "id": "shadow-dragon-118-gohan-the-father",
+    "image": "/assets/cards/shadow-dragon-118-gohan-the-father.webp?v=157f3a116a81",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-118-gohan-the-father.webp?v=f441bbb10d63"
+  },
+  {
+    "id": "shadow-dragon-119-goku-the-ss4-battler",
+    "image": "/assets/cards/shadow-dragon-119-goku-the-ss4-battler.webp?v=6429ae9f0988",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-119-goku-the-ss4-battler.webp?v=360df10eb0c8"
+  },
+  {
+    "id": "shadow-dragon-120-goten",
+    "image": "/assets/cards/shadow-dragon-120-goten.webp?v=f36ce4c4d655",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-120-goten.webp?v=469d5d1f79cb"
+  },
+  {
+    "id": "shadow-dragon-121-haze-shenron-polluted",
+    "image": "/assets/cards/shadow-dragon-121-haze-shenron-polluted.webp?v=95a44a95c16d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-121-haze-shenron-polluted.webp?v=0c5d52b721d2"
+  },
+  {
+    "id": "shadow-dragon-122-haze-shenron-the-desecrator",
+    "image": "/assets/cards/shadow-dragon-122-haze-shenron-the-desecrator.webp?v=4957254420f5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-122-haze-shenron-the-desecrator.webp?v=57f10ca95a5c"
+  },
+  {
+    "id": "shadow-dragon-123-hercule-the-grandpa",
+    "image": "/assets/cards/shadow-dragon-123-hercule-the-grandpa.webp?v=05bcc404a031",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-123-hercule-the-grandpa.webp?v=095ac36d3e7d"
+  },
+  {
+    "id": "shadow-dragon-124-kabito-kai-young-guardian",
+    "image": "/assets/cards/shadow-dragon-124-kabito-kai-young-guardian.webp?v=e3cedc85f5a7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-124-kabito-kai-young-guardian.webp?v=458a8566f839"
+  },
+  {
+    "id": "shadow-dragon-125-majuub-the-combatant",
+    "image": "/assets/cards/shadow-dragon-125-majuub-the-combatant.webp?v=d7aa3c88b452",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-125-majuub-the-combatant.webp?v=510d1e4132ee"
+  },
+  {
+    "id": "shadow-dragon-126-majuub-the-fighter",
+    "image": "/assets/cards/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=55125733b04c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=52c6a584c371"
+  },
+  {
+    "id": "shadow-dragon-127-naturon-shenron-body-snatcher",
+    "image": "/assets/cards/shadow-dragon-127-naturon-shenron-body-snatcher.webp?v=12313c194d5d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-127-naturon-shenron-body-snatcher.webp?v=fe7a1092b96d"
+  },
+  {
+    "id": "shadow-dragon-128-naturon-shenron-the-thief",
+    "image": "/assets/cards/shadow-dragon-128-naturon-shenron-the-thief.webp?v=56492a186ae3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-128-naturon-shenron-the-thief.webp?v=02df152efdd5"
+  },
+  {
+    "id": "shadow-dragon-129-nouva-shenron-the-speedy",
+    "image": "/assets/cards/shadow-dragon-129-nouva-shenron-the-speedy.webp?v=91e68a91fc0f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-129-nouva-shenron-the-speedy.webp?v=20c9f8de9fa5"
+  },
+  {
+    "id": "shadow-dragon-130-omega-shenron-dragon-ball-hungry",
+    "image": "/assets/cards/shadow-dragon-130-omega-shenron-dragon-ball-hungry.webp?v=c1e021164b9c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-130-omega-shenron-dragon-ball-hungry.webp?v=337bfbad4709"
+  },
+  {
+    "id": "shadow-dragon-131-orange-blurred-kamehameha",
+    "image": "/assets/cards/shadow-dragon-131-orange-blurred-kamehameha.webp?v=e92f57f14aa5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-131-orange-blurred-kamehameha.webp?v=1b29a9bf1985"
+  },
+  {
+    "id": "shadow-dragon-132-orange-diving-protection",
+    "image": "/assets/cards/shadow-dragon-132-orange-diving-protection.webp?v=1d7dd736bca5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-132-orange-diving-protection.webp?v=6d9d21e8d4da"
+  },
+  {
+    "id": "shadow-dragon-133-orange-fist-catch",
+    "image": "/assets/cards/shadow-dragon-133-orange-fist-catch.webp?v=fd24c3702d67",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-133-orange-fist-catch.webp?v=0bc9ce182a65"
+  },
+  {
+    "id": "shadow-dragon-134-orange-flanked-jabs",
+    "image": "/assets/cards/shadow-dragon-134-orange-flanked-jabs.webp?v=62702254cff7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-134-orange-flanked-jabs.webp?v=192e415131de"
+  },
+  {
+    "id": "shadow-dragon-135-orange-focal-point",
+    "image": "/assets/cards/shadow-dragon-135-orange-focal-point.webp?v=72561548788d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-135-orange-focal-point.webp?v=09556dd1e5ee"
+  },
+  {
+    "id": "shadow-dragon-136-orange-horn-toss",
+    "image": "/assets/cards/shadow-dragon-136-orange-horn-toss.webp?v=6d6aacbf35ab",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-136-orange-horn-toss.webp?v=49d90e9441f3"
+  },
+  {
+    "id": "shadow-dragon-137-orange-outrage-drill",
+    "image": "/assets/cards/shadow-dragon-137-orange-outrage-drill.webp?v=de4548295176",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-137-orange-outrage-drill.webp?v=a56e21c884bf"
+  },
+  {
+    "id": "shadow-dragon-138-orange-waiting-drill",
+    "image": "/assets/cards/shadow-dragon-138-orange-waiting-drill.webp?v=84102d5ec633",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-138-orange-waiting-drill.webp?v=c4236c6d86d8"
+  },
+  {
+    "id": "shadow-dragon-139-positive-energy-drill",
+    "image": "/assets/cards/shadow-dragon-139-positive-energy-drill.webp?v=51e20f3eab5d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-139-positive-energy-drill.webp?v=b8b14c1e4324"
+  },
+  {
+    "id": "shadow-dragon-140-rage-shenron-electrified",
+    "image": "/assets/cards/shadow-dragon-140-rage-shenron-electrified.webp?v=a5e9578cb62e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-140-rage-shenron-electrified.webp?v=167bec9ac394"
+  },
+  {
+    "id": "shadow-dragon-141-rage-shenron-puppeteer",
+    "image": "/assets/cards/shadow-dragon-141-rage-shenron-puppeteer.webp?v=3f7899e2fcdd",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-141-rage-shenron-puppeteer.webp?v=cacdf8f19478"
+  },
+  {
+    "id": "shadow-dragon-142-rainbow-glistening-shot",
+    "image": "/assets/cards/shadow-dragon-142-rainbow-glistening-shot.webp?v=719f97dba184",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-142-rainbow-glistening-shot.webp?v=8f9ae5d32381"
+  },
+  {
+    "id": "shadow-dragon-143-red-claw-clasp",
+    "image": "/assets/cards/shadow-dragon-143-red-claw-clasp.webp?v=7fe27a4680d2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-143-red-claw-clasp.webp?v=a8e5c1d70aa8"
+  },
+  {
+    "id": "shadow-dragon-144-red-cooking-drill",
+    "image": "/assets/cards/shadow-dragon-144-red-cooking-drill.webp?v=87d6e66f1b7c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-144-red-cooking-drill.webp?v=4000cc9c2343"
+  },
+  {
+    "id": "shadow-dragon-145-red-hasty-cannon",
+    "image": "/assets/cards/shadow-dragon-145-red-hasty-cannon.webp?v=968ca8894e40",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-145-red-hasty-cannon.webp?v=9be88ec5bbaf"
+  },
+  {
+    "id": "shadow-dragon-146-red-hasty-reaction",
+    "image": "/assets/cards/shadow-dragon-146-red-hasty-reaction.webp?v=e4094edd5c3f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-146-red-hasty-reaction.webp?v=117dcb954fda"
+  },
+  {
+    "id": "shadow-dragon-147-red-hasty-slam",
+    "image": "/assets/cards/shadow-dragon-147-red-hasty-slam.webp?v=223cb81bee6b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-147-red-hasty-slam.webp?v=55cd82355d31"
+  },
+  {
+    "id": "shadow-dragon-148-red-kamehameha-crash",
+    "image": "/assets/cards/shadow-dragon-148-red-kamehameha-crash.webp?v=a024fac9ce78",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-148-red-kamehameha-crash.webp?v=aca820fbf10f"
+  },
+  {
+    "id": "shadow-dragon-149-red-laughing",
+    "image": "/assets/cards/shadow-dragon-149-red-laughing.webp?v=acb1dd94b1e7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-149-red-laughing.webp?v=550a2439bf4d"
+  },
+  {
+    "id": "shadow-dragon-150-red-sneaky-salvo",
+    "image": "/assets/cards/shadow-dragon-150-red-sneaky-salvo.webp?v=cb2f5eefec50",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-150-red-sneaky-salvo.webp?v=129a2078f7eb"
+  },
+  {
+    "id": "shadow-dragon-151-red-torso-crash",
+    "image": "/assets/cards/shadow-dragon-151-red-torso-crash.webp?v=da3fe63ccf8e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-151-red-torso-crash.webp?v=fa84015df11c"
+  },
+  {
+    "id": "shadow-dragon-152-red-torso-protection",
+    "image": "/assets/cards/shadow-dragon-152-red-torso-protection.webp?v=bff16ba95ae4",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-152-red-torso-protection.webp?v=f3ed1a050da1"
+  },
+  {
+    "id": "shadow-dragon-153-red-torso-splatter",
+    "image": "/assets/cards/shadow-dragon-153-red-torso-splatter.webp?v=41c3355cbbdb",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-153-red-torso-splatter.webp?v=f836941f0043"
+  },
+  {
+    "id": "shadow-dragon-154-red-uber-uppercut",
+    "image": "/assets/cards/shadow-dragon-154-red-uber-uppercut.webp?v=8d3f013f8284",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-154-red-uber-uppercut.webp?v=eb865cde9f8b"
+  },
+  {
+    "id": "shadow-dragon-155-red-uncontrollable-salvo",
+    "image": "/assets/cards/shadow-dragon-155-red-uncontrollable-salvo.webp?v=1139555503d5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-155-red-uncontrollable-salvo.webp?v=d030a4219c97"
+  },
+  {
+    "id": "shadow-dragon-156-saiyan-aegis",
+    "image": "/assets/cards/shadow-dragon-156-saiyan-aegis.webp?v=09736278aaff",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-156-saiyan-aegis.webp?v=9eeb500a6b4b"
+  },
+  {
+    "id": "shadow-dragon-157-saiyan-charging-shock",
+    "image": "/assets/cards/shadow-dragon-157-saiyan-charging-shock.webp?v=973a1d9274d3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-157-saiyan-charging-shock.webp?v=aa68ccb78fbe"
+  },
+  {
+    "id": "shadow-dragon-158-saiyan-discovery",
+    "image": "/assets/cards/shadow-dragon-158-saiyan-discovery.webp?v=1167e1982e49",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-158-saiyan-discovery.webp?v=3c8ca6c564fd"
+  },
+  {
+    "id": "shadow-dragon-159-saiyan-energy-crush",
+    "image": "/assets/cards/shadow-dragon-159-saiyan-energy-crush.webp?v=a52b7c89e5e0",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-159-saiyan-energy-crush.webp?v=bcad905ec373"
+  },
+  {
+    "id": "shadow-dragon-160-saiyan-invisible-hammer",
+    "image": "/assets/cards/shadow-dragon-160-saiyan-invisible-hammer.webp?v=3ad237a4c6d8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-160-saiyan-invisible-hammer.webp?v=f2e0a560ae5b"
+  },
+  {
+    "id": "shadow-dragon-161-saiyan-ki-rupture",
+    "image": "/assets/cards/shadow-dragon-161-saiyan-ki-rupture.webp?v=02e5649ec3a8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-161-saiyan-ki-rupture.webp?v=d30204680733"
+  },
+  {
+    "id": "shadow-dragon-162-saiyan-overhead-cover",
+    "image": "/assets/cards/shadow-dragon-162-saiyan-overhead-cover.webp?v=c75b1c1a6afb",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-162-saiyan-overhead-cover.webp?v=d029d83ed1b5"
+  },
+  {
+    "id": "shadow-dragon-163-saiyan-transformation-technique",
+    "image": "/assets/cards/shadow-dragon-163-saiyan-transformation-technique.webp?v=44dc6bc4f4e9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-163-saiyan-transformation-technique.webp?v=58133a0e8e72"
+  },
+  {
+    "id": "shadow-dragon-164-the-end-of-the-world",
+    "image": "/assets/cards/shadow-dragon-164-the-end-of-the-world.webp?v=725c6529f12d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-164-the-end-of-the-world.webp?v=8d6f4163700f"
+  },
+  {
+    "id": "shadow-dragon-165-vegeta-super-saiyan-4",
+    "image": "/assets/cards/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=fb7adfec3e18",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=2f94ee751b6d"
+  },
+  {
+    "id": "shadow-dragon-166-vegeta-ss4s-straight-shot",
+    "image": "/assets/cards/shadow-dragon-166-vegeta-ss4s-straight-shot.webp?v=5f1bea8258c5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-166-vegeta-ss4s-straight-shot.webp?v=5e9968d2663e"
+  },
+  {
+    "id": "shadow-dragon-167-black-concealed-mastery",
+    "image": "/assets/cards/shadow-dragon-167-black-concealed-mastery.webp?v=a3ce613ba2e7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-167-black-concealed-mastery.webp?v=3a701c866bdf"
+  },
+  {
+    "id": "shadow-dragon-168-black-desperation-break",
+    "image": "/assets/cards/shadow-dragon-168-black-desperation-break.webp?v=37edb26d18ac",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-168-black-desperation-break.webp?v=4dfb846ddb8a"
+  },
+  {
+    "id": "shadow-dragon-169-black-evil-glare",
+    "image": "/assets/cards/shadow-dragon-169-black-evil-glare.webp?v=3df2ef2f01e2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-169-black-evil-glare.webp?v=44f97fd5117d"
+  },
+  {
+    "id": "shadow-dragon-170-black-focal-point",
+    "image": "/assets/cards/shadow-dragon-170-black-focal-point.webp?v=d1b89b12cdc7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-170-black-focal-point.webp?v=7660894bcb31"
+  },
+  {
+    "id": "shadow-dragon-171-black-power-abduction-drill",
+    "image": "/assets/cards/shadow-dragon-171-black-power-abduction-drill.webp?v=6288123c3323",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-171-black-power-abduction-drill.webp?v=d7b1866450c8"
+  },
+  {
+    "id": "shadow-dragon-172-black-power-concussion",
+    "image": "/assets/cards/shadow-dragon-172-black-power-concussion.webp?v=78273b0b33d9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-172-black-power-concussion.webp?v=d9847b1e1049"
+  },
+  {
+    "id": "shadow-dragon-173-black-rapid-aggression",
+    "image": "/assets/cards/shadow-dragon-173-black-rapid-aggression.webp?v=4b492b716797",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-173-black-rapid-aggression.webp?v=902521401c4d"
+  },
+  {
+    "id": "shadow-dragon-174-black-resourceful-drill",
+    "image": "/assets/cards/shadow-dragon-174-black-resourceful-drill.webp?v=73e7ab6b1a23",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-174-black-resourceful-drill.webp?v=f9e74a2ea700"
+  },
+  {
+    "id": "shadow-dragon-175-black-smoke-dragon-sensei",
+    "image": "/assets/cards/shadow-dragon-175-black-smoke-dragon-sensei.webp?v=b8b3a9f01a2c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-175-black-smoke-dragon-sensei.webp?v=ad81db927008"
+  },
+  {
+    "id": "shadow-dragon-176-black-tunneling-technique",
+    "image": "/assets/cards/shadow-dragon-176-black-tunneling-technique.webp?v=795b1b5a6fe4",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-176-black-tunneling-technique.webp?v=c2650abf44e1"
+  },
+  {
+    "id": "shadow-dragon-177-blue-amplified-mastery",
+    "image": "/assets/cards/shadow-dragon-177-blue-amplified-mastery.webp?v=9f4876bc6c99",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-177-blue-amplified-mastery.webp?v=1beb23b2cdde"
+  },
+  {
+    "id": "shadow-dragon-178-blue-blurred-images-drill",
+    "image": "/assets/cards/shadow-dragon-178-blue-blurred-images-drill.webp?v=87b999d42d20",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-178-blue-blurred-images-drill.webp?v=14f55772afc3"
+  },
+  {
+    "id": "shadow-dragon-179-blue-body-breakdown",
+    "image": "/assets/cards/shadow-dragon-179-blue-body-breakdown.webp?v=2d601f4f3d85",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-179-blue-body-breakdown.webp?v=361450252315"
+  },
+  {
+    "id": "shadow-dragon-180-blue-buried-boost-drill",
+    "image": "/assets/cards/shadow-dragon-180-blue-buried-boost-drill.webp?v=6e819f480df3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-180-blue-buried-boost-drill.webp?v=d1f6b36bff09"
+  },
+  {
+    "id": "shadow-dragon-181-blue-dragon-hammer",
+    "image": "/assets/cards/shadow-dragon-181-blue-dragon-hammer.webp?v=e7031ef7a57a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-181-blue-dragon-hammer.webp?v=b29bb3e95117"
+  },
+  {
+    "id": "shadow-dragon-182-blue-familiar-kamehameha",
+    "image": "/assets/cards/shadow-dragon-182-blue-familiar-kamehameha.webp?v=4d1266ec32d9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-182-blue-familiar-kamehameha.webp?v=31b4a3dc511b"
+  },
+  {
+    "id": "shadow-dragon-183-blue-grieving-wish",
+    "image": "/assets/cards/shadow-dragon-183-blue-grieving-wish.webp?v=9f18a6ab1262",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-183-blue-grieving-wish.webp?v=78175c9b349b"
+  },
+  {
+    "id": "shadow-dragon-184-blue-mad-dash",
+    "image": "/assets/cards/shadow-dragon-184-blue-mad-dash.webp?v=07a782f19a73",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-184-blue-mad-dash.webp?v=a41e83b6705f"
+  },
+  {
+    "id": "shadow-dragon-185-blue-underwear-wish",
+    "image": "/assets/cards/shadow-dragon-185-blue-underwear-wish.webp?v=6d9ad585fca8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-185-blue-underwear-wish.webp?v=7ebbd59a102a"
+  },
+  {
+    "id": "shadow-dragon-186-cracked-dragon-ball-5",
+    "image": "/assets/cards/shadow-dragon-186-cracked-dragon-ball-5.webp?v=8a1d73cff97b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-186-cracked-dragon-ball-5.webp?v=618e0d71f480"
+  },
+  {
+    "id": "shadow-dragon-187-cracked-dragon-ball-6",
+    "image": "/assets/cards/shadow-dragon-187-cracked-dragon-ball-6.webp?v=ff9abcc477ec",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-187-cracked-dragon-ball-6.webp?v=8538e3001eb3"
+  },
+  {
+    "id": "shadow-dragon-188-cracked-dragon-ball-7",
+    "image": "/assets/cards/shadow-dragon-188-cracked-dragon-ball-7.webp?v=d7352dc9f37b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-188-cracked-dragon-ball-7.webp?v=128bf9a0878b"
+  },
+  {
+    "id": "shadow-dragon-189-eis-shenron-the-backstabber",
+    "image": "/assets/cards/shadow-dragon-189-eis-shenron-the-backstabber.webp?v=a9b4b1c37a98",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-189-eis-shenron-the-backstabber.webp?v=0b91b6f4b0ed"
+  },
+  {
+    "id": "shadow-dragon-190-eternal-dragon-sensei",
+    "image": "/assets/cards/shadow-dragon-190-eternal-dragon-sensei.webp?v=abb214535a72",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-190-eternal-dragon-sensei.webp?v=10dfc85bc9de"
+  },
+  {
+    "id": "shadow-dragon-191-giru-sensei",
+    "image": "/assets/cards/shadow-dragon-191-giru-sensei.webp?v=59ea9aac0a07",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-191-giru-sensei.webp?v=7eb15ef8f4ea"
+  },
+  {
+    "id": "shadow-dragon-192-gogeta-super-saiyan-4",
+    "image": "/assets/cards/shadow-dragon-192-gogeta-super-saiyan-4.webp?v=578897960103",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-192-gogeta-super-saiyan-4.webp?v=658a92d095e8"
+  },
+  {
+    "id": "shadow-dragon-193-goku-super-saiyan-4",
+    "image": "/assets/cards/shadow-dragon-193-goku-super-saiyan-4.webp?v=71ee2c37e6f3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-193-goku-super-saiyan-4.webp?v=9de3b28bbe37"
+  },
+  {
+    "id": "shadow-dragon-194-kabito-kai-sensei",
+    "image": "/assets/cards/shadow-dragon-194-kabito-kai-sensei.webp?v=fb944283b59e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-194-kabito-kai-sensei.webp?v=60ffd41c8f45"
+  },
+  {
+    "id": "shadow-dragon-195-ki-depletion",
+    "image": "/assets/cards/shadow-dragon-195-ki-depletion.webp?v=a016bff0743a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-195-ki-depletion.webp?v=3e20bc65803c"
+  },
+  {
+    "id": "shadow-dragon-196-nouva-shenron-noble-fighter",
+    "image": "/assets/cards/shadow-dragon-196-nouva-shenron-noble-fighter.webp?v=02161a215591",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-196-nouva-shenron-noble-fighter.webp?v=44aa62bf5962"
+  },
+  {
+    "id": "shadow-dragon-197-nouva-shenrons-nouva-star",
+    "image": "/assets/cards/shadow-dragon-197-nouva-shenrons-nouva-star.webp?v=51d84bcff169",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-197-nouva-shenrons-nouva-star.webp?v=ee914b355095"
+  },
+  {
+    "id": "shadow-dragon-198-oceanus-shenron-mask-unveiled",
+    "image": "/assets/cards/shadow-dragon-198-oceanus-shenron-mask-unveiled.webp?v=c2d7d765a361",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-198-oceanus-shenron-mask-unveiled.webp?v=dc35108090d1"
+  },
+  {
+    "id": "shadow-dragon-199-oceanus-shenrons-whirlwind-gale",
+    "image": "/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=413088de7310",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=8732b23752b6"
+  },
+  {
+    "id": "shadow-dragon-200-omega-shenron-sensei",
+    "image": "/assets/cards/shadow-dragon-200-omega-shenron-sensei.webp?v=9b7c8fa40ad0",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-200-omega-shenron-sensei.webp?v=ea07c0a3c883"
+  },
+  {
+    "id": "shadow-dragon-201-omega-shenron-leader-of-dragons",
+    "image": "/assets/cards/shadow-dragon-201-omega-shenron-leader-of-dragons.webp?v=2d7cf03ebe0f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-201-omega-shenron-leader-of-dragons.webp?v=f5f0dd7cb602"
+  },
+  {
+    "id": "shadow-dragon-202-orange-ambush-drill",
+    "image": "/assets/cards/shadow-dragon-202-orange-ambush-drill.webp?v=7463cbee2aa1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-202-orange-ambush-drill.webp?v=80f91eb60a14"
+  },
+  {
+    "id": "shadow-dragon-203-orange-approaching-darkness",
+    "image": "/assets/cards/shadow-dragon-203-orange-approaching-darkness.webp?v=5ac2da885ac6",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-203-orange-approaching-darkness.webp?v=c06a174e978c"
+  },
+  {
+    "id": "shadow-dragon-204-orange-attack-steal",
+    "image": "/assets/cards/shadow-dragon-204-orange-attack-steal.webp?v=5298d85224eb",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-204-orange-attack-steal.webp?v=f387c97769e8"
+  },
+  {
+    "id": "shadow-dragon-205-orange-breakout",
+    "image": "/assets/cards/shadow-dragon-205-orange-breakout.webp?v=068fbed6a0e1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-205-orange-breakout.webp?v=4373fbe49518"
+  },
+  {
+    "id": "shadow-dragon-206-orange-defensive-drill",
+    "image": "/assets/cards/shadow-dragon-206-orange-defensive-drill.webp?v=30ae74cb3b07",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-206-orange-defensive-drill.webp?v=912ccb4be909"
+  },
+  {
+    "id": "shadow-dragon-207-orange-gravity-training",
+    "image": "/assets/cards/shadow-dragon-207-orange-gravity-training.webp?v=6ee9dfaf7b9f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-207-orange-gravity-training.webp?v=bb25f22ca6e9"
+  },
+  {
+    "id": "shadow-dragon-208-orange-pinpoint-mastery",
+    "image": "/assets/cards/shadow-dragon-208-orange-pinpoint-mastery.webp?v=e98b96c4e298",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-208-orange-pinpoint-mastery.webp?v=d622fc57252e"
+  },
+  {
+    "id": "shadow-dragon-209-orange-posture-drill",
+    "image": "/assets/cards/shadow-dragon-209-orange-posture-drill.webp?v=4eea6f481a75",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-209-orange-posture-drill.webp?v=be7d963600f6"
+  },
+  {
+    "id": "shadow-dragon-210-orange-training-drill",
+    "image": "/assets/cards/shadow-dragon-210-orange-training-drill.webp?v=a3eb8dacc6de",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-210-orange-training-drill.webp?v=a02fe3ad1855"
+  },
+  {
+    "id": "shadow-dragon-211-pan-the-egotistical",
+    "image": "/assets/cards/shadow-dragon-211-pan-the-egotistical.webp?v=e554f58a0275",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-211-pan-the-egotistical.webp?v=b3495ac64d1e"
+  },
+  {
+    "id": "shadow-dragon-212-pans-chasing-drill",
+    "image": "/assets/cards/shadow-dragon-212-pans-chasing-drill.webp?v=b620e48b239a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-212-pans-chasing-drill.webp?v=8bd80a801c50"
+  },
+  {
+    "id": "shadow-dragon-213-rage-shenron-the-huge",
+    "image": "/assets/cards/shadow-dragon-213-rage-shenron-the-huge.webp?v=1e33cd17c5dc",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-213-rage-shenron-the-huge.webp?v=80b5d946b891"
+  },
+  {
+    "id": "shadow-dragon-214-red-chopstick-fu",
+    "image": "/assets/cards/shadow-dragon-214-red-chopstick-fu.webp?v=c66f165caced",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-214-red-chopstick-fu.webp?v=7d0f81c3b422"
+  },
+  {
+    "id": "shadow-dragon-215-red-dragon-booster",
+    "image": "/assets/cards/shadow-dragon-215-red-dragon-booster.webp?v=aa5db526fd0d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-215-red-dragon-booster.webp?v=e94aed98459b"
+  },
+  {
+    "id": "shadow-dragon-216-red-energy-resonation",
+    "image": "/assets/cards/shadow-dragon-216-red-energy-resonation.webp?v=54f01f299a63",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-216-red-energy-resonation.webp?v=c334b07a3d78"
+  },
+  {
+    "id": "shadow-dragon-217-red-exercise-drill",
+    "image": "/assets/cards/shadow-dragon-217-red-exercise-drill.webp?v=93b685d87e00",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-217-red-exercise-drill.webp?v=c28cc6f4cbc2"
+  },
+  {
+    "id": "shadow-dragon-218-red-king-kais-observation",
+    "image": "/assets/cards/shadow-dragon-218-red-king-kais-observation.webp?v=48cb680b67c5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-218-red-king-kais-observation.webp?v=d914739aedb4"
+  },
+  {
+    "id": "shadow-dragon-219-red-mentor-mastery",
+    "image": "/assets/cards/shadow-dragon-219-red-mentor-mastery.webp?v=613eeef71703",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-219-red-mentor-mastery.webp?v=79e3f2f2c3ef"
+  },
+  {
+    "id": "shadow-dragon-220-red-redirect",
+    "image": "/assets/cards/shadow-dragon-220-red-redirect.webp?v=67361310d50b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-220-red-redirect.webp?v=9d826cb850e2"
+  },
+  {
+    "id": "shadow-dragon-221-red-secret-methods",
+    "image": "/assets/cards/shadow-dragon-221-red-secret-methods.webp?v=64780540a945",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-221-red-secret-methods.webp?v=8389529a433e"
+  },
+  {
+    "id": "shadow-dragon-222-red-wishing-drill",
+    "image": "/assets/cards/shadow-dragon-222-red-wishing-drill.webp?v=628960f632df",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-222-red-wishing-drill.webp?v=47baef1e8794"
+  },
+  {
+    "id": "shadow-dragon-223-saiyan-blutz-abuse",
+    "image": "/assets/cards/shadow-dragon-223-saiyan-blutz-abuse.webp?v=5b62244d44f5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-223-saiyan-blutz-abuse.webp?v=5350bc911385"
+  },
+  {
+    "id": "shadow-dragon-224-saiyan-face-attack",
+    "image": "/assets/cards/shadow-dragon-224-saiyan-face-attack.webp?v=07bf6e842ace",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-224-saiyan-face-attack.webp?v=6e39927ec1a7"
+  },
+  {
+    "id": "shadow-dragon-225-saiyan-fortitude",
+    "image": "/assets/cards/shadow-dragon-225-saiyan-fortitude.webp?v=909fa2f793ed",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-225-saiyan-fortitude.webp?v=3e40a46f7cca"
+  },
+  {
+    "id": "shadow-dragon-226-saiyan-glaring-drill",
+    "image": "/assets/cards/shadow-dragon-226-saiyan-glaring-drill.webp?v=5993065cdc09",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-226-saiyan-glaring-drill.webp?v=e62fa024966b"
+  },
+  {
+    "id": "shadow-dragon-227-saiyan-launched-attack",
+    "image": "/assets/cards/shadow-dragon-227-saiyan-launched-attack.webp?v=dbde49cb2bf1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-227-saiyan-launched-attack.webp?v=89b829a476d6"
+  },
+  {
+    "id": "shadow-dragon-228-saiyan-outcry-drill",
+    "image": "/assets/cards/shadow-dragon-228-saiyan-outcry-drill.webp?v=1ab03c8f1d50",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-228-saiyan-outcry-drill.webp?v=43d3edc0a347"
+  },
+  {
+    "id": "shadow-dragon-229-saiyan-rush-down-drill",
+    "image": "/assets/cards/shadow-dragon-229-saiyan-rush-down-drill.webp?v=8821c343c8b7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-229-saiyan-rush-down-drill.webp?v=09ab10f97ffd"
+  },
+  {
+    "id": "shadow-dragon-230-saiyan-tactical-drill",
+    "image": "/assets/cards/shadow-dragon-230-saiyan-tactical-drill.webp?v=a53c795cdfbe",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-230-saiyan-tactical-drill.webp?v=2b9846dcf49f"
+  },
+  {
+    "id": "shadow-dragon-231-saiyan-tactical-mastery",
+    "image": "/assets/cards/shadow-dragon-231-saiyan-tactical-mastery.webp?v=e74c09a22334",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-231-saiyan-tactical-mastery.webp?v=4dd53171a584"
+  },
+  {
+    "id": "shadow-dragon-232-the-true-face-of-evil",
+    "image": "/assets/cards/shadow-dragon-232-the-true-face-of-evil.webp?v=9e56b9f42295",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-232-the-true-face-of-evil.webp?v=a0dbfa151957"
+  },
+  {
+    "id": "shadow-dragon-233-trunks-flying-kick",
+    "image": "/assets/cards/shadow-dragon-233-trunks-flying-kick.webp?v=59fc8ff66c40",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-233-trunks-flying-kick.webp?v=3ca735e4bc68"
+  },
+  {
+    "id": "shadow-dragon-234-vegeta-sensei",
+    "image": "/assets/cards/shadow-dragon-234-vegeta-sensei.webp?v=619d0c201617",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-234-vegeta-sensei.webp?v=85c2a3093294"
+  },
+  {
+    "id": "shadow-dragon-235-vegeta-ss4-king-of-saiyans",
+    "image": "/assets/cards/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp?v=d284a2d90e7a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp?v=3d6b70855bac"
+  },
+  {
+    "id": "shadow-dragon-236-vegetas-battlefield-destruction",
+    "image": "/assets/cards/shadow-dragon-236-vegetas-battlefield-destruction.webp?v=b41fd789e942",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-236-vegetas-battlefield-destruction.webp?v=c545dbeb99ef"
+  },
+  {
+    "id": "shadow-dragon-237-brutal-knock-back",
+    "image": "/assets/cards/shadow-dragon-237-brutal-knock-back.webp?v=babb11d3acbd",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-237-brutal-knock-back.webp?v=aa34afc71ed4",
+    "foilImage": "/assets/cards/foil/shadow-dragon-237-brutal-knock-back-foil.webp?v=dbb78632e967",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-237-brutal-knock-back-foil.webp?v=e9601dd17c55"
+  },
+  {
+    "id": "shadow-dragon-238-goku-the-invincible-ss4",
+    "image": "/assets/cards/shadow-dragon-238-goku-the-invincible-ss4.webp?v=2f49be8b1498",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-238-goku-the-invincible-ss4.webp?v=15c78bd0e1a8",
+    "foilImage": "/assets/cards/foil/shadow-dragon-238-goku-the-invincible-ss4-foil.webp?v=85356eb7d05d",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-238-goku-the-invincible-ss4-foil.webp?v=d0fabf9e881f"
+  },
+  {
+    "id": "shadow-dragon-239-majin-destruction",
+    "image": "/assets/cards/shadow-dragon-239-majin-destruction.webp?v=67955c31bc68",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-239-majin-destruction.webp?v=53553374de6f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-239-majin-destruction-foil.webp?v=4f989ca9afe5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-239-majin-destruction-foil.webp?v=2a7641005998"
+  },
+  {
+    "id": "shadow-dragon-240-maniacal-blinding-slash",
+    "image": "/assets/cards/shadow-dragon-240-maniacal-blinding-slash.webp?v=77881738db9e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-240-maniacal-blinding-slash.webp?v=73490b6f9fdd",
+    "foilImage": "/assets/cards/foil/shadow-dragon-240-maniacal-blinding-slash-foil.webp?v=1666ccd120c7",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-240-maniacal-blinding-slash-foil.webp?v=58a7224a2a8a"
+  },
+  {
+    "id": "shadow-dragon-241-moment-of-distress",
+    "image": "/assets/cards/shadow-dragon-241-moment-of-distress.webp?v=3855bf77b1ae",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-241-moment-of-distress.webp?v=1069d5dda64e",
+    "foilImage": "/assets/cards/foil/shadow-dragon-241-moment-of-distress-foil.webp?v=31c2195ec82f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-241-moment-of-distress-foil.webp?v=bce842b33079"
+  },
+  {
+    "id": "shadow-dragon-242-omega-shenron-unstoppable",
+    "image": "/assets/cards/shadow-dragon-242-omega-shenron-unstoppable.webp?v=e3fd9cf74e1d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-242-omega-shenron-unstoppable.webp?v=bed3c57452c6",
+    "foilImage": "/assets/cards/foil/shadow-dragon-242-omega-shenron-unstoppable-foil.webp?v=b7174cc1e1a5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-242-omega-shenron-unstoppable-foil.webp?v=2671d710d68f"
+  },
+  {
+    "id": "shadow-dragon-243-paparrapa",
+    "image": "/assets/cards/shadow-dragon-243-paparrapa.webp?v=c92153d0c0ad",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-243-paparrapa.webp?v=de9ec60c49fd",
+    "foilImage": "/assets/cards/foil/shadow-dragon-243-paparrapa-foil.webp?v=0b755c511aa1",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-243-paparrapa-foil.webp?v=6f840563cad1"
+  },
+  {
+    "id": "shadow-dragon-244-universe-spirit-bomb",
+    "image": "/assets/cards/shadow-dragon-244-universe-spirit-bomb.webp?v=7dbe78c71f24",
+    "foilImage": "/assets/cards/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp?v=33ecb8b4cecb",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-244-universe-spirit-bomb.webp?v=f0ebffb37a97",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-244-universe-spirit-bomb-foil.webp?v=d2b0877b2829"
+  },
+  {
+    "id": "shadow-dragon-245-eis-shenron",
+    "image": "/assets/cards/shadow-dragon-245-eis-shenron.webp?v=ee241c1b133d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-245-eis-shenron.webp?v=10360b42fcf2"
+  },
+  {
+    "id": "shadow-dragon-246-eis-shenron-the-sneaky",
+    "image": "/assets/cards/shadow-dragon-246-eis-shenron-the-sneaky.webp?v=71dab1faeb52",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-246-eis-shenron-the-sneaky.webp?v=fa605322f75e"
+  },
+  {
+    "id": "shadow-dragon-247-eis-shenron-the-devious",
+    "image": "/assets/cards/shadow-dragon-247-eis-shenron-the-devious.webp?v=47faa33bc24b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-247-eis-shenron-the-devious.webp?v=e43f49de2952"
+  },
+  {
+    "id": "shadow-dragon-248-goku",
+    "image": "/assets/cards/shadow-dragon-248-goku.webp?v=33739f188dd0",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-248-goku.webp?v=49ec2ad461f0"
+  },
+  {
+    "id": "shadow-dragon-249-goku-the-champion",
+    "image": "/assets/cards/shadow-dragon-249-goku-the-champion.webp?v=f0038ea292a1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-249-goku-the-champion.webp?v=485a5a0ab0b4"
+  },
+  {
+    "id": "shadow-dragon-250-goku-the-strategist",
+    "image": "/assets/cards/shadow-dragon-250-goku-the-strategist.webp?v=3e3c0907bd94",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-250-goku-the-strategist.webp?v=7882eaf13f52"
+  },
+  {
+    "id": "shadow-dragon-251-nouva-shenron",
+    "image": "/assets/cards/shadow-dragon-251-nouva-shenron.webp?v=b0a4831887a1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-251-nouva-shenron.webp?v=f65a11a8391f"
+  },
+  {
+    "id": "shadow-dragon-252-nouva-shenron-hes-on-fire",
+    "image": "/assets/cards/shadow-dragon-252-nouva-shenron-hes-on-fire.webp?v=d512b21dff0f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-252-nouva-shenron-hes-on-fire.webp?v=4726056fffce"
+  },
+  {
+    "id": "shadow-dragon-253-nouva-shenron-the-solar",
+    "image": "/assets/cards/shadow-dragon-253-nouva-shenron-the-solar.webp?v=53d7663f42c8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-253-nouva-shenron-the-solar.webp?v=a0a1d442f2c4"
+  },
+  {
+    "id": "shadow-dragon-254-oceanus-shenron",
+    "image": "/assets/cards/shadow-dragon-254-oceanus-shenron.webp?v=9be3556982b5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-254-oceanus-shenron.webp?v=bfc202eb506e"
+  },
+  {
+    "id": "shadow-dragon-255-oceanus-shenron-the-shifty",
+    "image": "/assets/cards/shadow-dragon-255-oceanus-shenron-the-shifty.webp?v=c18151fae3d6",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-255-oceanus-shenron-the-shifty.webp?v=876fe2bf35a0"
+  },
+  {
+    "id": "shadow-dragon-256-oceanus-shenron-blurred",
+    "image": "/assets/cards/shadow-dragon-256-oceanus-shenron-blurred.webp?v=49b9407670b4",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-256-oceanus-shenron-blurred.webp?v=44a60e32b004"
+  },
+  {
+    "id": "shadow-dragon-257-omega-shenron",
+    "image": "/assets/cards/shadow-dragon-257-omega-shenron.webp?v=74ab718f320f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-257-omega-shenron.webp?v=0439d6590b5e"
+  },
+  {
+    "id": "shadow-dragon-258-omega-shenron-the-beefy",
+    "image": "/assets/cards/shadow-dragon-258-omega-shenron-the-beefy.webp?v=dec19e42e605",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-258-omega-shenron-the-beefy.webp?v=d39be3e5ce5e"
+  },
+  {
+    "id": "shadow-dragon-259-omega-shenron-pure-evil",
+    "image": "/assets/cards/shadow-dragon-259-omega-shenron-pure-evil.webp?v=7e2e9fc402f3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-259-omega-shenron-pure-evil.webp?v=30e3d5793d46"
+  },
+  {
+    "id": "shadow-dragon-260-pan",
+    "image": "/assets/cards/shadow-dragon-260-pan.webp?v=243c0e23cad2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-260-pan.webp?v=8010d7533fcb"
+  },
+  {
+    "id": "shadow-dragon-261-pan-the-kid",
+    "image": "/assets/cards/shadow-dragon-261-pan-the-kid.webp?v=6fd0b11a08d2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-261-pan-the-kid.webp?v=839333470478"
+  },
+  {
+    "id": "shadow-dragon-262-pan-the-positive",
+    "image": "/assets/cards/shadow-dragon-262-pan-the-positive.webp?v=70b78276513d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-262-pan-the-positive.webp?v=ff22b671bde6"
+  },
+  {
+    "id": "shadow-dragon-263-trunks",
+    "image": "/assets/cards/shadow-dragon-263-trunks.webp?v=0f0a260c9410",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-263-trunks.webp?v=99d04f1fcf04"
+  },
+  {
+    "id": "shadow-dragon-264-trunks-teenager",
+    "image": "/assets/cards/shadow-dragon-264-trunks-teenager.webp?v=b57eac6c0b6e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-264-trunks-teenager.webp?v=67880c629ab7"
+  },
+  {
+    "id": "shadow-dragon-265-trunks-the-questing",
+    "image": "/assets/cards/shadow-dragon-265-trunks-the-questing.webp?v=f215600e4a77",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-265-trunks-the-questing.webp?v=5e26ee6f1204"
+  },
+  {
+    "id": "shadow-dragon-266-vegeta",
+    "image": "/assets/cards/shadow-dragon-266-vegeta.webp?v=31c75e308247",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-266-vegeta.webp?v=98e67b39be54"
+  },
+  {
+    "id": "shadow-dragon-267-vegeta-the-rash-ss",
+    "image": "/assets/cards/shadow-dragon-267-vegeta-the-rash-ss.webp?v=d10ba449d049",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-267-vegeta-the-rash-ss.webp?v=fe8de6301787"
+  },
+  {
+    "id": "shadow-dragon-268-vegeta-golden-oozaru",
+    "image": "/assets/cards/shadow-dragon-268-vegeta-golden-oozaru.webp?v=dd77b72e71f2",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-268-vegeta-golden-oozaru.webp?v=06650e977796"
+  },
+  {
+    "id": "shadow-dragon-269-eis-shenron",
+    "image": "/assets/cards/shadow-dragon-269-eis-shenron.webp?v=ec11d4a251f6",
+    "foilImage": "/assets/cards/foil/shadow-dragon-269-eis-shenron.webp?v=3f5e9debfe11",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-269-eis-shenron.webp?v=fbfd7d19f179",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-269-eis-shenron.webp?v=c04a768ab3e5"
+  },
+  {
+    "id": "shadow-dragon-270-eis-shenron-the-villainous",
+    "image": "/assets/cards/shadow-dragon-270-eis-shenron-the-villainous.webp?v=633081d3c9b9",
+    "foilImage": "/assets/cards/foil/shadow-dragon-270-eis-shenron-the-villainous.webp?v=29f6922967a4",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-270-eis-shenron-the-villainous.webp?v=1f300f30b1d7",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-270-eis-shenron-the-villainous.webp?v=1c81d88a8bc7"
+  },
+  {
+    "id": "shadow-dragon-271-eis-shenron-betrayer",
+    "image": "/assets/cards/shadow-dragon-271-eis-shenron-betrayer.webp?v=e9fb6a8eec1f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-271-eis-shenron-betrayer.webp?v=5e9d846af308",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-271-eis-shenron-betrayer.webp?v=e0f3758b99d2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-271-eis-shenron-betrayer.webp?v=68d83f1bf466"
+  },
+  {
+    "id": "shadow-dragon-272-goku",
+    "image": "/assets/cards/shadow-dragon-272-goku.webp?v=e6ca15c73694",
+    "foilImage": "/assets/cards/foil/shadow-dragon-272-goku-foil.webp?v=17be932ba556",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-272-goku.webp?v=59846f91a07c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-272-goku-foil.webp?v=367626886e08"
+  },
+  {
+    "id": "shadow-dragon-273-goku-child-warrior",
+    "image": "/assets/cards/shadow-dragon-273-goku-child-warrior.webp?v=c0f9d040fbe9",
+    "foilImage": "/assets/cards/foil/shadow-dragon-273-goku-child-warrior.webp?v=c10cf4159cb1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-273-goku-child-warrior.webp?v=a48547bc759e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-273-goku-child-warrior.webp?v=4771c64f6188"
+  },
+  {
+    "id": "shadow-dragon-274-goku-ss4-protector",
+    "image": "/assets/cards/shadow-dragon-274-goku-ss4-protector.webp?v=989f2bf823ac",
+    "foilImage": "/assets/cards/foil/shadow-dragon-274-goku-ss4-protector.webp?v=81ef18d2654c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-274-goku-ss4-protector.webp?v=96e9efbdb2b1",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-274-goku-ss4-protector.webp?v=f1bc06412d48"
+  },
+  {
+    "id": "shadow-dragon-275-nouva-shenron",
+    "image": "/assets/cards/shadow-dragon-275-nouva-shenron.webp?v=8aefd69a554f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-275-nouva-shenron.webp?v=969de212b859",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-275-nouva-shenron.webp?v=000f037261ee",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-275-nouva-shenron.webp?v=25751893401e"
+  },
+  {
+    "id": "shadow-dragon-276-nouva-shenron-the-furnace",
+    "image": "/assets/cards/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=b3d6b511d6cd",
+    "foilImage": "/assets/cards/foil/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=937bb7a63553",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=1893e93444ca",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-276-nouva-shenron-the-furnace.webp?v=3afd166ee623"
+  },
+  {
+    "id": "shadow-dragon-277-nouva-shenron-the-red",
+    "image": "/assets/cards/shadow-dragon-277-nouva-shenron-the-red.webp?v=f57270048590",
+    "foilImage": "/assets/cards/foil/shadow-dragon-277-nouva-shenron-the-red.webp?v=5a8a4ca1001b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-277-nouva-shenron-the-red.webp?v=309b872f618f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-277-nouva-shenron-the-red.webp?v=f1af348ca359"
+  },
+  {
+    "id": "shadow-dragon-278-oceanus-shenron",
+    "image": "/assets/cards/shadow-dragon-278-oceanus-shenron.webp?v=37c649932839",
+    "foilImage": "/assets/cards/foil/shadow-dragon-278-oceanus-shenron.webp?v=8db0c6270f38",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-278-oceanus-shenron.webp?v=33c8f6f03b65",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-278-oceanus-shenron.webp?v=89479f889481"
+  },
+  {
+    "id": "shadow-dragon-279-oceanus-shenron-of-the-ocean",
+    "image": "/assets/cards/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=da3d597abe60",
+    "foilImage": "/assets/cards/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=43ec8dc132e7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=75acb4aea26a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=7d59266f9a21"
+  },
+  {
+    "id": "shadow-dragon-280-oceanus-shenron-of-the-wind",
+    "image": "/assets/cards/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=4361c5efd547",
+    "foilImage": "/assets/cards/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=f815f6e440a3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=5c498df7df08",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=32c640aff059"
+  },
+  {
+    "id": "shadow-dragon-281-omega-shenron",
+    "image": "/assets/cards/shadow-dragon-281-omega-shenron.webp?v=cad8a1a57271",
+    "foilImage": "/assets/cards/foil/shadow-dragon-281-omega-shenron.webp?v=c65cc250f777",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-281-omega-shenron.webp?v=257f3458db13",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-281-omega-shenron.webp?v=29e189dff1db"
+  },
+  {
+    "id": "shadow-dragon-282-omega-shenron-the-negative",
+    "image": "/assets/cards/shadow-dragon-282-omega-shenron-the-negative.webp?v=a5d49db4b1cf",
+    "foilImage": "/assets/cards/foil/shadow-dragon-282-omega-shenron-the-negative.webp?v=9b6bcb3294df",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-282-omega-shenron-the-negative.webp?v=ecf5a329964b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-282-omega-shenron-the-negative.webp?v=1db6b05cbd64"
+  },
+  {
+    "id": "shadow-dragon-283-omega-shenron-the-despised",
+    "image": "/assets/cards/shadow-dragon-283-omega-shenron-the-despised.webp?v=c26bd56203fc",
+    "foilImage": "/assets/cards/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=177e027b4868",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-283-omega-shenron-the-despised.webp?v=5ec86ac05eaf",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=1964f4accda8"
+  },
+  {
+    "id": "shadow-dragon-284-pan",
+    "image": "/assets/cards/shadow-dragon-284-pan.webp?v=7090c9e8e87f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-284-pan.webp?v=a1393e042946",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-284-pan.webp?v=2cfe3b76457f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-284-pan.webp?v=1e1cd307454a"
+  },
+  {
+    "id": "shadow-dragon-285-pan-youthful-saiyan",
+    "image": "/assets/cards/shadow-dragon-285-pan-youthful-saiyan.webp?v=1b87b5a9e2c9",
+    "foilImage": "/assets/cards/foil/shadow-dragon-285-pan-youthful-saiyan.webp?v=a4ea459b6dfd",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-285-pan-youthful-saiyan.webp?v=94c606448dfe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-285-pan-youthful-saiyan.webp?v=ccabb112c38b"
+  },
+  {
+    "id": "shadow-dragon-286-pan-the-apprentice",
+    "image": "/assets/cards/shadow-dragon-286-pan-the-apprentice.webp?v=82c3d75fa7c7",
+    "foilImage": "/assets/cards/foil/shadow-dragon-286-pan-the-apprentice.webp?v=833b4de7140c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-286-pan-the-apprentice.webp?v=82998afc8939",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-286-pan-the-apprentice.webp?v=50365665d83c"
+  },
+  {
+    "id": "shadow-dragon-287-trunks",
+    "image": "/assets/cards/shadow-dragon-287-trunks.webp?v=b57ed44750f4",
+    "foilImage": "/assets/cards/foil/shadow-dragon-287-trunks.webp?v=8bde74657ab1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-287-trunks.webp?v=e2ff0f003629",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-287-trunks.webp?v=ee63aec46c60"
+  },
+  {
+    "id": "shadow-dragon-288-trunks-capsule-corp-president",
+    "image": "/assets/cards/shadow-dragon-288-trunks-capsule-corp-president.webp?v=2661219c6d80",
+    "foilImage": "/assets/cards/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=b09f1e92c6f9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-288-trunks-capsule-corp-president.webp?v=fc4aa307985e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=5ea10df9c6de"
+  },
+  {
+    "id": "shadow-dragon-289-trunks-saiyan-thinker",
+    "image": "/assets/cards/shadow-dragon-289-trunks-saiyan-thinker.webp?v=0f221f93c9df",
+    "foilImage": "/assets/cards/foil/shadow-dragon-289-trunks-saiyan-thinker.webp?v=0d53a25c47b3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-289-trunks-saiyan-thinker.webp?v=4f35a0efb6fe",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-289-trunks-saiyan-thinker.webp?v=92bca27b6789"
+  },
+  {
+    "id": "shadow-dragon-290-vegeta",
+    "image": "/assets/cards/shadow-dragon-290-vegeta.webp?v=64efe25adcc6",
+    "foilImage": "/assets/cards/foil/shadow-dragon-290-vegeta.webp?v=844fa8e1816d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-290-vegeta.webp?v=f236ec623dc9",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-290-vegeta.webp?v=b6dbf836da82"
+  },
+  {
+    "id": "shadow-dragon-291-vegeta-saiyan-prince",
+    "image": "/assets/cards/shadow-dragon-291-vegeta-saiyan-prince.webp?v=61e0acfdf138",
+    "foilImage": "/assets/cards/foil/shadow-dragon-291-vegeta-saiyan-prince.webp?v=d1c51aed13ac",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-291-vegeta-saiyan-prince.webp?v=ffc385749144",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-291-vegeta-saiyan-prince.webp?v=d23e9fec1a10"
+  },
+  {
+    "id": "shadow-dragon-292-vegeta-experienced-warrior",
+    "image": "/assets/cards/shadow-dragon-292-vegeta-experienced-warrior.webp?v=916bd0f72f40",
+    "foilImage": "/assets/cards/foil/shadow-dragon-292-vegeta-experienced-warrior.webp?v=32ec8ecc9eef",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-292-vegeta-experienced-warrior.webp?v=a94b8369d137",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-292-vegeta-experienced-warrior.webp?v=66f4f9ce556c"
+  },
+  {
+    "id": "shadow-dragon-vi1-captain-ginyu",
+    "image": "/assets/cards/shadow-dragon-vi1-captain-ginyu.webp?v=3918e8049af9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi1-captain-ginyu.webp?v=8f1834de5b0a"
+  },
+  {
+    "id": "shadow-dragon-vi2-captain-ginyu-the-leader",
+    "image": "/assets/cards/shadow-dragon-vi2-captain-ginyu-the-leader.webp?v=9d5c3f1ebd92",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi2-captain-ginyu-the-leader.webp?v=e7a495120d4c"
+  },
+  {
+    "id": "shadow-dragon-vi3-captain-ginyu-the-head-honcho",
+    "image": "/assets/cards/shadow-dragon-vi3-captain-ginyu-the-head-honcho.webp?v=077ab9826fb8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi3-captain-ginyu-the-head-honcho.webp?v=31d8c00662c7"
+  },
+  {
+    "id": "shadow-dragon-vi4-captain-ginyu-the-bigwig",
+    "image": "/assets/cards/shadow-dragon-vi4-captain-ginyu-the-bigwig.webp?v=5d1e639e43dc",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi4-captain-ginyu-the-bigwig.webp?v=c32e623276d2"
+  },
+  {
+    "id": "shadow-dragon-vi5-dodoria",
+    "image": "/assets/cards/shadow-dragon-vi5-dodoria.webp?v=7bfd2ee8b578",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi5-dodoria.webp?v=344245d16b22"
+  },
+  {
+    "id": "shadow-dragon-vi6-dodoria-the-bulging",
+    "image": "/assets/cards/shadow-dragon-vi6-dodoria-the-bulging.webp?v=19d13e0eaad1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi6-dodoria-the-bulging.webp?v=7d34b5102403"
+  },
+  {
+    "id": "shadow-dragon-vi7-dodoria-the-bulky",
+    "image": "/assets/cards/shadow-dragon-vi7-dodoria-the-bulky.webp?v=a9464908ab33",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi7-dodoria-the-bulky.webp?v=bcbcba93a2f8"
+  },
+  {
+    "id": "shadow-dragon-vi8-dodoria-the-brawny",
+    "image": "/assets/cards/shadow-dragon-vi8-dodoria-the-brawny.webp?v=7a673f6a2164",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi8-dodoria-the-brawny.webp?v=496360ace5c0"
+  },
+  {
+    "id": "baby-120-blue-plea",
+    "image": "/assets/cards/baby-120-blue-plea.webp?v=75980772032c",
+    "downloadImage": "/assets/cards/downloads/baby-120-blue-plea.webp?v=902169d42b62"
+  },
+  {
+    "id": "baby-121-blue-power-boost",
+    "image": "/assets/cards/baby-121-blue-power-boost-art-review.webp?v=f06e1800d11b",
+    "downloadImage": "/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp?v=440cf23feafb"
+  },
+  {
+    "id": "baby-125-bulma-the-mom",
+    "image": "/assets/cards/baby-125-bulma-the-mom.webp?v=15c27eb26381",
+    "downloadImage": "/assets/cards/downloads/baby-125-bulma-the-mom.webp?v=5db8664030b3"
+  },
+  {
+    "id": "baby-278-baby",
+    "image": "/assets/cards/baby-278-baby.webp?v=037e5d941713",
+    "foilImage": "/assets/cards/foil/baby-278-baby-foil.webp?v=2a29d4a2630b",
+    "downloadImage": "/assets/cards/downloads/baby-278-baby.webp?v=bc592608a661",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-278-baby-foil.webp?v=5fc9a209284f"
+  },
+  {
+    "id": "baby-279-baby",
+    "image": "/assets/cards/baby-279-baby.webp?v=2d0db8b48bc5",
+    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=0ce8b04a61c4",
+    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=085e58c0b45d",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=8e571bec7106"
+  },
+  {
+    "id": "baby-280-baby",
+    "image": "/assets/cards/baby-280-baby.webp?v=a229e185f4d8",
+    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=d20fd9e6b5f6",
+    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=2dd49639c510",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=4d28d9bfabc0"
+  },
+  {
+    "id": "baby-281-baby-vegeta",
+    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=2272c385263e",
+    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=a657f6802e1e",
+    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=41a8c00f7b93",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=2bc6d0fd2656"
+  },
+  {
+    "id": "baby-282-baby-vegeta",
+    "image": "/assets/cards/baby-282-baby-vegeta.webp?v=3e6cae1d067f",
+    "foilImage": "/assets/cards/foil/baby-282-baby-vegeta-foil.webp?v=18fbb0d93695",
+    "downloadImage": "/assets/cards/downloads/baby-282-baby-vegeta.webp?v=d97b98658447",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-282-baby-vegeta-foil.webp?v=0e99afd2dc82"
+  },
+  {
+    "id": "baby-283-baby-vegeta",
+    "image": "/assets/cards/baby-283-baby-vegeta.webp?v=6617ee91dc2b",
+    "foilImage": "/assets/cards/foil/baby-283-baby-vegeta-foil.webp?v=b906b866cd1b",
+    "downloadImage": "/assets/cards/downloads/baby-283-baby-vegeta.webp?v=6f34f32a5c5a",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-283-baby-vegeta-foil.webp?v=f216bc78aab3"
+  },
+  {
+    "id": "baby-284-dr-myuu",
+    "image": "/assets/cards/baby-284-dr-myuu.webp?v=14439d516a96",
+    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=796844cc74b8",
+    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=2f9c8ee94959",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=0b6f07c0f28e"
+  },
+  {
+    "id": "baby-285-dr-myuu",
+    "image": "/assets/cards/baby-285-dr-myuu.webp?v=6babb65cb442",
+    "foilImage": "/assets/cards/foil/baby-285-dr-myuu-foil.webp?v=03defaac2885",
+    "downloadImage": "/assets/cards/downloads/baby-285-dr-myuu.webp?v=9f9e34d13a34",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-285-dr-myuu-foil.webp?v=9fd3e8389034"
+  },
+  {
+    "id": "baby-286-dr-myuu",
+    "image": "/assets/cards/baby-286-dr-myuu.webp?v=9e08340ca5ca",
+    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=c5cbdc979741",
+    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=c7e80e46c68b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=04bf632b0707"
+  },
+  {
+    "id": "baby-287-general-rilldo",
+    "image": "/assets/cards/baby-287-general-rilldo.webp?v=2dfff27b2a8e",
+    "foilImage": "/assets/cards/foil/baby-287-general-rilldo-foil.webp?v=7821104a141d",
+    "downloadImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=d6aa2853778c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp?v=c54fdfbfce11"
+  },
+  {
+    "id": "baby-288-general-rilldo",
+    "image": "/assets/cards/baby-288-general-rilldo.webp?v=76c4cf97ffb1",
+    "foilImage": "/assets/cards/foil/baby-288-general-rilldo-foil.webp?v=bab4d6a2d202",
+    "downloadImage": "/assets/cards/downloads/baby-288-general-rilldo.webp?v=440095f81566",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-288-general-rilldo-foil.webp?v=17be488cb78f"
+  },
+  {
+    "id": "baby-289-general-rilldo",
+    "image": "/assets/cards/baby-289-general-rilldo.webp?v=b49156624856",
+    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=cbad8a08d53f",
+    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=3cf0c1450c50",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=e2d9062e751c"
+  },
+  {
+    "id": "baby-290-goku",
+    "image": "/assets/cards/baby-290-goku.webp?v=69b63ff120a1",
+    "foilImage": "/assets/cards/foil/baby-290-goku-foil.webp?v=2838be5c3b67",
+    "downloadImage": "/assets/cards/downloads/baby-290-goku.webp?v=8ddc8b90716b",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-290-goku-foil.webp?v=dda3ebf3ac14"
+  },
+  {
+    "id": "baby-291-goku-energized",
+    "image": "/assets/cards/baby-291-goku-energized.webp?v=26a4a96cc900",
+    "foilImage": "/assets/cards/foil/baby-291-goku-energized-foil.webp?v=6fc1ec708f1c",
+    "downloadImage": "/assets/cards/downloads/baby-291-goku-energized.webp?v=eb17693b59a5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-291-goku-energized-foil.webp?v=03f5cc933172"
+  },
+  {
+    "id": "baby-292-goku-earth-s-protector",
+    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=beab9eda8a66",
+    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=65ccda9f5195",
+    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=a44940c2164e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=1612d049deac"
+  },
+  {
+    "id": "baby-293-pan",
+    "image": "/assets/cards/baby-293-pan.webp?v=804e567bf243",
+    "foilImage": "/assets/cards/foil/baby-293-pan-foil.webp?v=3e830c61683b",
+    "downloadImage": "/assets/cards/downloads/baby-293-pan.webp?v=a4b1d921c00f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-293-pan-foil.webp?v=004f36c835e7"
+  },
+  {
+    "id": "baby-294-pan-the-agile",
+    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=88ed52990b50",
+    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=784ad9b08fba",
+    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=bbbfe5680c23",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=f06b47607663"
+  },
+  {
+    "id": "baby-295-pan-the-vivacious",
+    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=18b128692ad5",
+    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=b968516b4ea1",
+    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=b9e73ca3613f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=de8f4218b35d"
+  },
+  {
+    "id": "baby-296-trunks",
+    "image": "/assets/cards/baby-296-trunks.webp?v=c89bdc0007d0",
+    "foilImage": "/assets/cards/foil/baby-296-trunks-foil-art-review.webp?v=faf062b40325",
+    "downloadImage": "/assets/cards/downloads/baby-296-trunks.webp?v=78ca959b5d43",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-296-trunks-foil-art-review.webp?v=e87de646f7f5"
+  },
+  {
+    "id": "baby-297-trunks-teen-saiyan",
+    "image": "/assets/cards/baby-297-trunks-teen-saiyan-art-review.webp?v=eb6302967ee3",
+    "foilImage": "/assets/cards/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=74544e44020e",
+    "downloadImage": "/assets/cards/downloads/baby-297-trunks-teen-saiyan-art-review.webp?v=7ddcc57f7eb2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-297-trunks-teen-saiyan-foil-art-review.webp?v=5a5aa0a1d8f3"
+  },
+  {
+    "id": "baby-298-trunks",
+    "image": "/assets/cards/baby-298-trunks.webp?v=99c7cebe21c7",
+    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=73073fce93d0",
+    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=a8f079d77ac3",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=751f9ee2227d"
+  },
+  {
+    "id": "baby-299-uub",
+    "image": "/assets/cards/baby-299-uub.webp?v=470ee05bf827",
+    "foilImage": "/assets/cards/foil/baby-299-uub-foil.webp?v=ea678abc4764",
+    "downloadImage": "/assets/cards/downloads/baby-299-uub.webp?v=0d775252fe4f",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-299-uub-foil.webp?v=8e956ffba23a"
+  },
+  {
+    "id": "baby-300-majuub",
+    "image": "/assets/cards/baby-300-majuub.webp?v=0ac3b14b91ef",
+    "foilImage": "/assets/cards/foil/baby-300-majuub-foil.webp?v=3781fcd45278",
+    "downloadImage": "/assets/cards/downloads/baby-300-majuub.webp?v=6731c084ae81",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-300-majuub-foil.webp?v=0663b01043ba"
+  },
+  {
+    "id": "baby-301-majuub",
+    "image": "/assets/cards/baby-301-majuub.webp?v=b59a969bf379",
+    "foilImage": "/assets/cards/foil/baby-301-majuub-foil.webp?v=b3c1c09e637b",
+    "downloadImage": "/assets/cards/downloads/baby-301-majuub.webp?v=c662f3e49002",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-301-majuub-foil.webp?v=d41d7457ac3d"
+  },
+  {
+    "id": "baby-f1-broly",
+    "image": "/assets/cards/baby-f1-broly.webp?v=da905db2695f",
+    "foilImage": "/assets/cards/foil/baby-f1-broly-foil.webp?v=23d30ca9dc1c",
+    "downloadImage": "/assets/cards/downloads/baby-f1-broly.webp?v=c1eb06d3d368",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-f1-broly-foil.webp?v=85f39abe1404"
+  },
+  {
+    "id": "baby-ht1-goku-the-victorious",
+    "image": "/assets/cards/baby-ht1-goku-the-victorious.webp?v=e0fee5ad972d",
+    "foilImage": "/assets/cards/foil/baby-ht1-goku-the-victorious-foil.webp?v=c671ce62537f",
+    "downloadImage": "/assets/cards/downloads/baby-ht1-goku-the-victorious.webp?v=95d1d809fa17",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht1-goku-the-victorious-foil.webp?v=336dfcfe3c6d"
+  },
+  {
+    "id": "baby-ht2-baby-vegeta-the-maniacal",
+    "image": "/assets/cards/baby-ht2-baby-vegeta-the-maniacal.webp?v=1425cee481a5",
+    "foilImage": "/assets/cards/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=263859bb2dde",
+    "downloadImage": "/assets/cards/downloads/baby-ht2-baby-vegeta-the-maniacal.webp?v=b9c7147a8bb2",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht2-baby-vegeta-the-maniacal-foil.webp?v=db1b9df96449"
+  },
+  {
+    "id": "baby-ht3-super-android-17",
+    "image": "/assets/cards/baby-ht3-super-android-17.webp?v=82e338167662",
+    "foilImage": "/assets/cards/foil/baby-ht3-super-android-17-foil.webp?v=805104319d04",
+    "downloadImage": "/assets/cards/downloads/baby-ht3-super-android-17.webp?v=4c8290177b25",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-ht3-super-android-17-foil.webp?v=b5cf2a8165d3"
+  },
+  {
+    "id": "super-17-066-bulla-the-interested",
+    "image": "/assets/cards/super-17-066-bulla-the-interested-print-review.webp?v=98bcf7b83811",
+    "downloadImage": "/assets/cards/downloads/super-17-066-bulla-the-interested-print-review.webp?v=0304872ef8f7"
+  },
+  {
+    "id": "super-17-p5-goku-the-martial-artist",
+    "image": "/assets/cards/super-17-p5-goku-the-martial-artist.webp?v=9ccc30a39fde",
+    "downloadImage": "/assets/cards/downloads/super-17-p5-goku-the-martial-artist.webp?v=f6a81dcf09af"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "card": "baby-125-bulma-the-mom",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/baby-125-bulma-the-mom.webp",
+      "before": "8c1f6133325f503ee5dfeb4331df809e39b4154d23c1eb9fece7b0a32f8b7973",
+      "after": "15c27eb26381c88df11a3eaaa864a57cb8e3d62792bbd7d9db511d9b90a03a1f",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/baby-125-bulma-the-mom.webp",
+      "before": "3647553da416c31b671659c44ab4c045fa733d4ac2b1c7e59c58b351c65debce",
+      "after": "5db8664030b35bcf82ca80dfe1524e80a14efe62c30ba29f6730f66e157b622e",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 1.433,
+      "changed_art_pixels": 221621,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 1.602,
+      "changed_art_pixels": 882779,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

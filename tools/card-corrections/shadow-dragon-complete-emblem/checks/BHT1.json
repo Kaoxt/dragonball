@@ -1,0 +1,55 @@
+{
+  "card": "baby-ht1-goku-the-victorious",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/baby-ht1-goku-the-victorious.webp",
+      "before": "1dbb70089c1341f20a0d2a3f755c153c445ebac58e630b4ce93e91216500d1ca",
+      "after": "e0fee5ad972dbfc67ca5542204efb7a671f4c02c5b2239c0e7dd422f661fdf46",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/baby-ht1-goku-the-victorious-foil.webp",
+      "before": "b899aa6ac69e8c06e0972e169a925b5190cc7014b39a495a91d2c62894846c18",
+      "after": "c671ce62537f060896559dc071f4a43dea2de3e0f9d87a61dcdd7b6fe1c50b19",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/baby-ht1-goku-the-victorious.webp",
+      "before": "5daee8c158dd54d7b499bb6ec4580bb31063ea6e42cb2b545024cdd15c12bd57",
+      "after": "95d1d809fa1761ff0415900279e0de806900f47f4d8da638c9a45a995b235d1f",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/baby-ht1-goku-the-victorious-foil.webp",
+      "before": "3934603113cdaa00b606cd13ad46de20ade220469c16d7b3ca00eab3b021ed9e",
+      "after": "336dfcfe3c6d82533351b9e2b4797ce91486f1bb38666d82e30863ae42d115b1",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.796,
+      "changed_art_pixels": 31772,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 1.125,
+      "changed_art_pixels": 127232,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

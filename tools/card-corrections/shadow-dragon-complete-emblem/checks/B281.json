@@ -1,0 +1,55 @@
+{
+  "card": "baby-281-baby-vegeta",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/baby-281-baby-vegeta.webp",
+      "before": "cedf20c0368e2e5ecf082e73eb271f4ce97315e03045c3ab9eebe2faaaeb60bd",
+      "after": "2272c385263e79b5d89f50701279b07687d8b84381f74be77a52ffa930354346",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/baby-281-baby-vegeta-foil.webp",
+      "before": "1dd4e34096273f4cd39acf4bd81470e917650172eb305edfdafbe8ecc5ea541c",
+      "after": "a657f6802e1e3b3ce9d9e2f1e238d1533e4f952f2b6ee3d77c82657ee3fd56ec",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/baby-281-baby-vegeta.webp",
+      "before": "ecde0fbe7bd678bb198ca64562d181b496249591a13f20fc1b9d072a7a23bcb1",
+      "after": "41a8c00f7b934a06149d5dabadb0cce04cb0119c1c16ce12d7a70111a06d0e0b",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp",
+      "before": "c9b4d0d012ebd29fd006716c280ef38c5e2793efc78a1fb827319ce81f444433",
+      "after": "2bc6d0fd2656cf8aaba11366c7df251174cae1404435885a702f7dc1180866f0",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.884,
+      "changed_art_pixels": 122610,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 1.343,
+      "changed_art_pixels": 490485,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

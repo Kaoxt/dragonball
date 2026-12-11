@@ -1,0 +1,37 @@
+{
+  "card": "shadow-dragon-074-saiyan-aerial-slide",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp",
+      "before": "7d8a56916d8ea314d702865a2aad09c94e02e48a3556b27130574f0c04666368",
+      "after": "3a02276e1bbba014d73c050c01b6203babf52b92f1aca53ddf05ddd0afc0fac2",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp",
+      "before": "e4b41205adc778ffadcba647a18ed10482404252d6bbe8cb8827ecf631444cab",
+      "after": "342c2c3050c5fd8d42f76bb8a3259440ff32dfaac44739b195213fa99a3e6581",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 728549,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 2909359,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

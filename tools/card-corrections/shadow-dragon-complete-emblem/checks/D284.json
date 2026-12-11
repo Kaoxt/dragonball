@@ -1,0 +1,55 @@
+{
+  "card": "shadow-dragon-284-pan",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/shadow-dragon-284-pan.webp",
+      "before": "cb2f1b75764c316e646514464aab8f955b359b937ab14cbfbbd60de9aa29febf",
+      "after": "7090c9e8e87f791fbda887cf0713aae38d24142b5fcf8a82db8f4ce2d087de48",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "foilImage": {
+      "path": "public/assets/cards/foil/shadow-dragon-284-pan.webp",
+      "before": "116edcb04b042e8074108b7718c72e65a92d9904d8a4d3b2273ac3dd87c676a0",
+      "after": "a1393e042946577e0e6bdabda47ae5e9f7b9c049bdbe825e17a77a4a8cfd7fde",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/shadow-dragon-284-pan.webp",
+      "before": "9941672c1e8424842bee56b2b816cd663404fb80b46160548cb04ce834437edb",
+      "after": "2cfe3b76457f2137f21df29a4e9bb2f96a044b67053c756d95e15fa86c71e6e9",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    },
+    "foilDownloadImage": {
+      "path": "public/assets/cards/downloads/foil/shadow-dragon-284-pan.webp",
+      "before": "86aaf333605eadf8dac5b571173d70db0821c0206f671df40c1b30cab44d9e36",
+      "after": "1e1cd307454a4d863474b0377501afa1f428692dc7447f2b17088892357466eb",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 1.048,
+      "changed_art_pixels": 319741,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 1.488,
+      "changed_art_pixels": 1279018,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}

@@ -75,15 +75,17 @@ def inspect_images(old, new, info, scale, foil_mask=None):
             require(not ImageChops.subtract(changed, support).getbbox(), "Changed pixels outside the foil mask")
 
 
-def verify_image_patch(package, revision=None):
+def verify_image_patch(package, revisions=()):
     """Audit a reviewed catalog-image-patch handoff against its retained original exports."""
     root = Path(__file__).resolve().parents[2]
     package = Path(package).resolve()
     read = lambda path: json.loads((package / path).read_bytes())
-    history = indexed(json.loads(Path(revision).read_bytes()), "path") if revision else {}
+    histories = [indexed(json.loads(Path(file).read_bytes()), "path") for file in revisions]
     def source_bytes(path):
         data = (root / path).read_bytes()
-        if path in history:
+        for history in histories:
+            if path not in history:
+                continue
             import gzip
             row = history[path]
             require(digest(data) == row["after_sha256"], "Incorrect subsequent revision for " + path)
@@ -300,10 +302,10 @@ if __name__=="__main__":
         if len(sys.argv) == 3 and sys.argv[1] == "--reviewed-exports":
             from reviewed_exports import verify_reviewed_exports
             verify_reviewed_exports(Path(__file__).resolve().parents[2], sys.argv[2])
-        elif len(sys.argv) == 5 and sys.argv[1] == "--image-patch" and sys.argv[3] == "--before":
-            verify_image_patch(sys.argv[2], sys.argv[4])
-        elif len(sys.argv) == 3 and sys.argv[1] == "--image-patch":
-            verify_image_patch(sys.argv[2])
+        elif len(sys.argv) >= 3 and sys.argv[1] == "--image-patch":
+            options = sys.argv[3:]
+            require(len(options) % 2 == 0 and all(key == "--before" for key in options[::2]), "Expected --before REVISION for each subsequent release")
+            verify_image_patch(sys.argv[2], options[1::2])
         else:
             verify_batch(*sys.argv[1:])
     except (OSError,ValueError,TypeError,KeyError,IndexError,ImportError,ET.ParseError,subprocess.CalledProcessError) as error:

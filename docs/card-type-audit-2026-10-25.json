@@ -3801,6 +3801,26 @@
         4317
       ],
       "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "shadow-dragon-268-vegeta-golden-oozaru",
+      "rules": "Physical attack. DAMAGE: AT +5 stages. For the rest of Combat, your Freestyle Combat cards gain “Saiyan Heritage only.” Your attacks deal +2 life cards for each attack you performed before them this Combat.",
+      "reason": "The printed power gives the Saiyan Heritage restriction to Freestyle Physical Combat, Energy Combat and Event cards for the rest of Combat. The damage bonus applies to attacks performed earlier in the same Combat.",
+      "source_scan": "tools/card-corrections/shadow-dragon-complete-emblem/print-references/268.jpg",
+      "source_sha256": "ae255d5c31e82826c66301578e88886b48d07ee74d6b7dd8e12adaf662c9c393",
+      "native_rules_audit": "tools/card-corrections/shadow-dragon-complete-emblem/print-references/268.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        1331,
+        1332,
+        1333,
+        4219,
+        4220,
+        4357,
+        4358,
+        4359
+      ],
+      "status": "resolved-broad-combat-family"
     }
   ]
 }

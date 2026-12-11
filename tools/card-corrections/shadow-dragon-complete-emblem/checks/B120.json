@@ -1,0 +1,37 @@
+{
+  "card": "baby-120-blue-plea",
+  "versions": {
+    "image": {
+      "path": "public/assets/cards/baby-120-blue-plea.webp",
+      "before": "de01252683a74b1ecd1d94104a6bdcc448c5638044e4f6eb2f0a0000afab72e1",
+      "after": "75980772032ca90830814c489d476713a98cdd118fc8a3081dbe736e87e28a3b",
+      "dimensions": [
+        1060,
+        1484
+      ]
+    },
+    "downloadImage": {
+      "path": "public/assets/cards/downloads/baby-120-blue-plea.webp",
+      "before": "f26bde66529c5198739f4dfa96ce0ae2d4ce0099dca514b7076ddd57b6a3cbf7",
+      "after": "902169d42b62e839e6f8f7c8463cce2e0912241d13cc63387e64873742ac9816",
+      "dimensions": [
+        2120,
+        2968
+      ]
+    }
+  },
+  "verification": [
+    {
+      "scale": 1,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 611439,
+      "changed_pixels_outside_art": 0
+    },
+    {
+      "scale": 2,
+      "old_render_MAE_in_art_window": 0.0,
+      "changed_art_pixels": 2447717,
+      "changed_pixels_outside_art": 0
+    }
+  ]
+}
