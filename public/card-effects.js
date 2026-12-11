@@ -2,7 +2,7 @@ import { cardData, cardRules, cardName, compileCard } from './card-rules.js';
 import { cardPlayPlan } from './card-play.js?v=20261206-card-effects';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
+import { activeMastery, activeSensei, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
@@ -18,6 +18,22 @@ export function ballPowers(g,seat) {
 }
 export const ballEffectCount=(g,seat,key)=>ballPowers(g,seat).filter(x=>dragonBallEffects[x.id]?.continuous===key).length;
 export const ballEffect=(g,seat,key)=>ballEffectCount(g,seat,key)>0;
+export function attackPhasePlacement(g,seat,card) {
+  if (g.phase !== 'Combat') return null;
+  if (card.id === 'shadow-dragon-188-cracked-dragon-ball-7') return 'printed';
+  if (['Setup','Drill','Non-Combat','Non-Combat Drill'].includes(cardData(card).type) && ballEffect(g,seat,'attackPhaseNonCombat')) return 'cracked-ball-6';
+  return null;
+}
+export function canPlaceInAttackPhase(g,seat,permission) {
+  return !!permission && !g.pendingAttack && (g.combatActor ?? g.turn) === seat &&
+    (permission === 'printed' || g.players[seat].cardEffects?.nonCombatPlacementTurn !== g.turnNumber);
+}
+export function useAttackPhasePlacement(g,seat,permission) {
+  if (permission === 'cracked-ball-6') state(g.players[seat]).nonCombatPlacementTurn = g.turnNumber;
+  g.combatStarted = true;
+  g.combatPasses = 0;
+  enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:seat, source:{name:'Attack Phase'}, ops:[], context:{}, consume:true});
+}
 export function setupUseCost(g,seat,c,zone) {
   return zone==='noncombat'&&cardData(c).type==='Setup'?2*ballEffectCount(g,1-seat,'opponentSetupCost2'):0;
 }
@@ -214,7 +230,7 @@ export function runCardEffectJob(g,job) {
     else if(op.op==='angerCount'){const owner=op.countTarget==='opponent'?1-job.owner:job.owner;const cards=g.players[owner].zones[op.zone].filter(c=>!op.name||cardName(c).toLowerCase()===op.name.toLowerCase());changeAnger(g,job,job.owner,op.amount*cards.length);}
     else if(op.op==='anger')changeAnger(g,job,seat,op.amount);
     else if(op.op==='angerSet')changeAnger(g,job,seat,op.amount-g.players[seat].anger);
-    else if(op.op==='draw')drawCards(g,job,job.owner,op.until?Math.max(0,op.until-p.zones.hand.length):op.amount,!!op.bottom);
+    else if(op.op==='draw')drawCards(g,job,seat,op.until?Math.max(0,op.until-g.players[seat].zones.hand.length):op.amount,!!op.bottom);
     else if(op.op==='stageChoice'){const r=choose(g,job,key,'How many stages?',Array.from({length:op.amount+1},(_,i)=>({value:String(i),label:String(i)})));if(r===null)return false;gainStages(g,job,job.owner,Number(r[0]));}
     else if(op.op==='stages') {
       let target=['performer','opponentPerformer'].includes(op.target)?controlledPersonality(g,seat):mp(g.players[seat]);
@@ -330,6 +346,15 @@ export function afterCardAttack(g,attack,blocked) {
   if(!blocked){queuePassiveTriggers(g,seat,'afterHit',attack);if((attack.resolution?.stages||0)+(attack.resolution?.dealt||0)>0)queuePassiveTriggers(g,1-seat,'afterDamaged',attack);}
   else queuePassiveTriggers(g,1-seat,'afterBlock',attack);
   const program=compileCard(c),ops=blocked?[]:structuredClone(program.hit).filter(op=>attack.empowerIndex===undefined||op.index<attack.empowerIndex);
+  if (ops.length && concealedMaskedAttack(g,attack)) {
+    const hit = ops.splice(0);
+    ops.push({op:'optional', text:'Use this Masked attack’s HIT effect?', ops:[...hit, {
+      op:'conditional', condition:'your opponent has 1 or more cards in their hand', no:[], yes:[
+        {op:'move', target:'opponent', from:'hand', to:'discard', random:true, amount:1},
+        {op:'draw', target:'opponent', amount:1}
+      ]
+    }]});
+  }
   ops.push({op:'cleanup'});
   enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,attack.from),ops,context:{blocked,empowered:attack.empowered,empowerIndex:attack.empowerIndex,empowerOffset:attack.empowerOffset}});
   const player=g.players[seat];if(player.cardEffects)player.cardEffects.modifiers=player.cardEffects.modifiers.filter(x=>!x.next||x.attackType&&x.attackType!==attack.type||x.afterAttack===(attack.effectId||attack.version));
@@ -362,6 +387,13 @@ export function cardPhaseTriggers(g,previous) {
   if(phase==='Draw'&&previous!=='Draw'&&g.players[g.turn].dragonBallVictoryPending)checkDragonBallVictory(g,g.turn);
   const which=phase==='Combat'&&previous!=='Combat'?'entry':phase==='Draw'&&previous!=='Draw'?'turnStart':phase==='Rejuvenation'&&previous!=='Rejuvenation'?'rejuvenation':previous==='Combat'&&phase!=='Combat'?'endCombat':null;
   if(!which)return;
+  if (which === 'turnStart' && activeSensei(g,g.turn) === 'shadow-dragon-194-kabito-kai-sensei') {
+    const player = g.players[g.turn];
+    if (player.zones.discard.length) enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn,
+      source:source(player.sensei,'sensei'), context:{}, ops:[{op:'optional',
+        text:'Put your bottom discard on the bottom of your Life Deck?',
+        ops:[{op:'move',target:'self',from:'discard',to:'deck',edge:'bottom',bottom:true,amount:1}]}]});
+  }
   if(which==='endCombat')for(const owner of [0,1])for(const c of [...g.players[owner].zones.combat])if(compileCard(c).remain)finishCardUse(g,{owner,source:source(c,'combat'),context:{forceCleanup:true}});
   if(which==='entry'){const defender=g.players[1-g.turn];for(const c of defender.zones.dragonballs){const f=defender.cardEffects?.floating?.[c.uid];if(f?.skipCombat){delete f.skipCombat;g.phase='Discard';delete g.combatActor;g.powerQueue=[];delete g.pendingPower;note(g,{owner:1-g.turn,source:source(c,'dragonballs')},'Skipped the declared Combat.');return;}}}
   for(const seat of [g.turn,1-g.turn]) {
@@ -393,6 +425,10 @@ export function cardDamageModifiers(g,attack) {
 export function cardPurBonus(g,seat,personality=mp(g.players[seat])) {
   const p=g.players[seat];let value=0;
   for(const c of [...p.zones.drills,...p.zones.dragonballs].filter(c=>!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false))for(const x of compileCard(c).constants){const m=x.text.match(/^(?:Your PUR|Your Main Personality's PUR) is \+(\d+)$/i);if(m&&(!/Main Personality/i.test(x.text)||personality.uid===mp(p).uid))value+=Number(m[1]);}
+  if (personality.uid === mp(p).uid && activeMastery(g,seat) === 'shadow-dragon-177-blue-amplified-mastery') value += 3;
+  const opponent = g.players[1-seat];
+  if (activeSensei(g,1-seat) === 'shadow-dragon-200-omega-shenron-sensei' &&
+      String(opponent.alignment || cardData(mp(opponent)).alignment).toLowerCase() === 'villain') value -= 2;
   if(personality.uid===mp(p).uid)value+=4*ballEffectCount(g,seat,'mpPur4');
   if(personality.uid===mp(p).uid&&ballEffect(g,seat,'pur3'))value+=3;
   if(personality.uid===mp(p).uid&&ballEffect(g,seat,'namekPur'))value+=namekCount(g);
@@ -415,6 +451,13 @@ export function queuePassiveTriggers(g,seat,phase,attack) {
 export function cardEndTurnPowers(g) {
   if(g.cardEndTurn===g.turnNumber)return;
   g.cardEndTurn=g.turnNumber;
+  for (const {card,id} of ballPowers(g,g.turn)) {
+    if (dragonBallEffects[id]?.continuous !== 'rejuvenationDiscard') continue;
+    enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn, source:source(card,'dragonballs'), context:{},
+      ops:[{op:'conditional', condition:'your opponent has 2 or more cards in their hand', no:[], yes:[
+        {op:'move',target:'opponent',chooser:'opponent',from:'hand',to:'discard',choose:true,amount:1}
+      ]}]});
+  }
   for(const owner of [g.turn,1-g.turn]) {
     const p=g.players[owner];
     for(const {c,zone} of [{c:mp(p),zone:'mp'},...p.zones.noncombat.map(c=>({c,zone:'noncombat'})),...p.zones.drills.map(c=>({c,zone:'drills'})),...p.zones.dragonballs.map(c=>({c,zone:'dragonballs'}))])if(c&&!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false){const ops=compileCard(c).endTurn;if(zone==='noncombat'&&ops.length)queueCardEffects(g,owner,c,zone,'endTurn',{optional:true,cleanup:true});else queueCardEffects(g,owner,c,zone,'endTurn');}

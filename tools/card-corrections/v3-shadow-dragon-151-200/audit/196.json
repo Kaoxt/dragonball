@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-196-nouva-shenron-noble-fighter",
+  "number": "196",
+  "svg_sha256": "4e5a61fd99a50e729c3fd016e73b20085d04ace3176a3b60dfbb8aaf46e6804a",
+  "art_sha256": "c19778b087fe8c5ca44d7c3f5758bab3a25e9aee7f6357333421ce9fdbb8f8f6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When you draw cards or put cards in your",
+      "baseline": 1049.3,
+      "width": 807.20875,
+      "icon_inline": true
+    },
+    {
+      "text": "hand from other card effects, your opponent",
+      "baseline": 1108.3,
+      "width": 792.1339999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 6 cards of their Life Deck.",
+      "baseline": 1167.3,
+      "width": 756.903,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      126.082,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      192.656,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      126.082,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0e461e1afd6eafedf84a842e30ddd7094b034afa92fee9af95ddd2c62779e929",
+      "sha256": "e9930fde97d667230ad5e992c452b1f2787ab7f7be6c630db701d5e7cac38085",
+      "bytes": 1516942,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "88cf6dd37d74696b18e0ad67399c0a7c9245a255831bbdd0c30715058032404f",
+      "sha256": "8a0d7ced14b441ad55b4478387470a7c305e8daf2a3e12649370ecf55616b8eb",
+      "bytes": 4990588,
+      "native_png_pixel_match": true
+    }
+  }
+}

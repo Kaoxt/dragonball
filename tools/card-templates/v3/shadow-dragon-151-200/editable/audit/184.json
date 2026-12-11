@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-184-blue-mad-dash",
+  "number": "184",
+  "svg_sha256": "d9cf899fc5beba3059f98c164748bbcd4357a42714932e3898ff67da56adeac6",
+  "art_sha256": "547ef50885362959bafbae5ad81fad6fd81114372e68396c676d9117f4a4d86c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 642.635,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, prevent 10 stages and 10 life cards",
+      "baseline": 1108.3,
+      "width": 767.5849999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from your opponent's attacks.",
+      "baseline": 1167.3,
+      "width": 733.971,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c2db46bc5d03959846d17277c9dda0241b58c5429bb8826c180fc060ebda67dc",
+      "sha256": "b938c776c16dd65d25d27e2520df24918606bfb7be973631fc604cca44055a81",
+      "bytes": 1390062,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ca6a663e3d17ddeb4562d1b89129c61d5299ea0bf0512770ad5368d14b6ce28c",
+      "sha256": "19b8aa371988798c0d173550dc60d54355e6025bca3116d752a9de8353b79feb",
+      "bytes": 4573848,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-162-saiyan-overhead-cover",
+  "number": "162",
+  "svg_sha256": "0d8cd409a2389829d16c9772c2fd02bdfcaadadd355db2006341a2382d9244a6",
+  "art_sha256": "a5f7ce5d8c52db1c4f0d6ecd780abe7452ebab7903c48aca3ff5d1b0ac6d792b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 616.518,
+      "icon_inline": false
+    },
+    {
+      "text": "Starburst. Stops any attack. Your next",
+      "baseline": 1108.3,
+      "width": 731.688947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "attack this Combat deals +1 stage for each",
+      "baseline": 1167.3,
+      "width": 755.188,
+      "icon_inline": false
+    },
+    {
+      "text": "stage your MP is above 0. Banish after use.",
+      "baseline": 1226.3,
+      "width": 761.509,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 10,
+    "previous_visible_bounds": [
+      354.163,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      404.854,
+      1073.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      354.163,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9c28e0f093dcc342be78b3e4d472742efc51454cc8ae05132ece99ec468a4623",
+      "sha256": "4d12b8de00c680b3da44bd7cdacc8d198f428efbfe4dc6095964ebf11ca7f67a",
+      "bytes": 1284214,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c79066ebb9308533f82c9d17393772bfcf7662c6daca190fdd4e053961a56d92",
+      "sha256": "35a3c244d80e3770061a992866423e5f501622bd29b996a66a5b08b7e530f500",
+      "bytes": 4047822,
+      "native_png_pixel_match": true
+    }
+  }
+}

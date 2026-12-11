@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-167-black-concealed-mastery",
+  "number": "167",
+  "svg_sha256": "85d95dcdd15251fa2fadfd00eb763ef747ccbc008cee9bb58adb20e1fce9eee0",
+  "art_sha256": "ecb7e156ed3a7ea9236de42d4a0efec55ece2c259ab8e43836b722149beb1b4f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your Freestyle attacks gain Masked.",
+      "baseline": 1049.3,
+      "width": 710.23775,
+      "icon_inline": true
+    },
+    {
+      "text": "Your Masked attacks deal +3 life cards.",
+      "baseline": 1108.3,
+      "width": 698.152,
+      "icon_inline": false
+    },
+    {
+      "text": "When you use a HIT effect on a Masked attack, if",
+      "baseline": 1167.3,
+      "width": 862.3509999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent has a card in hand, they discard",
+      "baseline": 1226.3,
+      "width": 834.029,
+      "icon_inline": false
+    },
+    {
+      "text": "a random card from their hand and draw a card.",
+      "baseline": 1285.3,
+      "width": 852.5509999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      175.165,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      241.935,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      175.165,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3818e0293dcb5dcd08c3ccc8305365c843ce965265a95ce5af520db563567a83",
+      "sha256": "a8a29137ab08d7e376393698c1171c91c55a767a6e8e56ad8872f3b70f320bb3",
+      "bytes": 1204486,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9d84628c48b2b497cb9f330b484f14459f0d7bb67c8acc465c039cdff69d9c94",
+      "sha256": "d351fb8bb212c2a84a94214503169606d93990722ccb12894658af775284496b",
+      "bytes": 3583946,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-180-blue-buried-boost-drill",
+  "number": "180",
+  "svg_sha256": "5acdba99b6528164ee8fbb5d88f0149a0ee325aeef84e761475f78f5e8a43c7a",
+  "art_sha256": "ee76c391f949bc87102a2ac82afd6bb93d28777e8d7ab21c1af3c04187102c64",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When you Augment a card, your",
+      "baseline": 1049.3,
+      "width": 872.9617499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent discards the top card of their Life Deck",
+      "baseline": 1108.3,
+      "width": 870.877,
+      "icon_inline": false
+    },
+    {
+      "text": "for each card you played for that Augment.",
+      "baseline": 1167.3,
+      "width": 763.224,
+      "icon_inline": false
+    },
+    {
+      "text": "You may have 2 copies of this Drill in play.",
+      "baseline": 1226.3,
+      "width": 747.838,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      336.387,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      402.961,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      336.387,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bda3206868a468c32ca0a8143469bc0121a989e3f25c1f0107a9ba1ae2c4427c",
+      "sha256": "c941e86d877e863a271f9dd84863689666ceffc9fd329ac2f4dffa4a2fdc21f6",
+      "bytes": 1425516,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3611dc676ae10552cfd38fcff9c2e7ca2f46f0f765af0179c40b491095261430",
+      "sha256": "e2de885bdc15bd630653a94aa9a4e4a613a3d66c2c335a808a48375de2eb3138",
+      "bytes": 4603234,
+      "native_png_pixel_match": true
+    }
+  }
+}

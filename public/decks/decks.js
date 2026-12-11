@@ -121,7 +121,7 @@ function changed(){
 function add(c){try{addCard(deck,c,$('destination').value);changed();message(`Added ${c.name}`);$('preview-status').textContent=`Added ${c.name}`;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
 function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');$('preview-rules').textContent=shown.rules||'';$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
 function updatePreviewEligibility(){
- const error=deckAdditionError(previewCard,$('destination').value,deck.tokui);
+ const error=deckAdditionError(previewCard,$('destination').value,deck.tokui,deck);
  $('preview-add').disabled=Boolean(error);
  $('preview-status').textContent=error;
 }
@@ -132,7 +132,7 @@ function renderCounts(){
  document.querySelectorAll('.remove-card').forEach(b=>{b.disabled=!removalTarget(deck,{id:b.dataset.id},destination);});
  document.querySelectorAll('.add-card').forEach(button=>{
   const card=catalogById.get(button.dataset.id);
-  const error=deckAdditionError(card,destination,deck.tokui);
+  const error=deckAdditionError(card,destination,deck.tokui,deck);
   const copies=totalFor(card.id);
   button.disabled=Boolean(error);
   button.title=error;

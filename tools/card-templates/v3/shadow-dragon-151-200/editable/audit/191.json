@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-191-giru-sensei",
+  "number": "191",
+  "svg_sha256": "17d0d9fc98f31f7ec2375c8e440961f4d03bc8b2a401581224c7d5677efaa369",
+  "art_sha256": "6808d8c440d8f910d0151fe32f85357b231cbc134202ef4243605ff3f890725a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Focused Format only.",
+      "baseline": 1049.3,
+      "width": 381.2200000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Once per game,",
+      "baseline": 1108.3,
+      "width": 422.28200000000004,
+      "icon_inline": false
+    },
+    {
+      "text": "you may play a Dragon",
+      "baseline": 1167.3,
+      "width": 401.9960000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball from your hand",
+      "baseline": 1226.3,
+      "width": 347.606,
+      "icon_inline": false
+    },
+    {
+      "text": "during your Attack Phase.",
+      "baseline": 1285.3,
+      "width": 459.66900000000004,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4ed1f66f03b34771e6e89f2e968be99a25b73b72c4ac1201fd6e8b3f6f83ed26",
+      "sha256": "29a7f28ca98f949c23e88189b0350e6059b55a7ec7805b0f8add7b04dcc5a07c",
+      "bytes": 1521992,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9e91d691e6abbdc30d558a73e0b21c4e21bbe82ed7419f3e9773d8da67ba8d8d",
+      "sha256": "308f89bb1f1ab05477720b815cc7055e20fd39e7a429f9f2bbe5acf1676c3ad2",
+      "bytes": 4722656,
+      "native_png_pixel_match": true
+    }
+  }
+}

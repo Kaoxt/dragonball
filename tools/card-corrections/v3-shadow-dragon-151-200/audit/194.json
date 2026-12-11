@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-194-kabito-kai-sensei",
+  "number": "194",
+  "svg_sha256": "420dfd6ac552ea9b4dbfa527056244a2c54c28029451725c1d2cddac1310060b",
+  "art_sha256": "b79fd1aca841dd9ab359708013d0e6222f7471edb24e1f8bdbe10f2fda070fba",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "At the beginning of your",
+      "baseline": 1049.3,
+      "width": 490.17875000000004,
+      "icon_inline": true
+    },
+    {
+      "text": "turn, you may put the bottom",
+      "baseline": 1108.3,
+      "width": 515.5780000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card of your discard pile on",
+      "baseline": 1167.3,
+      "width": 487.59900000000016,
+      "icon_inline": false
+    },
+    {
+      "text": "the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 516.1170000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      140.252,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "94d8006d50d8262a35bb2aaa679b2b2b18eb020048a9a07d24b7563bc472d4d8",
+      "sha256": "9ff4765cc0c94be8577c22da13ec8cdcc0ac56c452b91a7f0fdfa253d365fb42",
+      "bytes": 1451512,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fe1ee19c3dfd4fbfb47bb1c4e384b3daa06887973776476ad2978dc89844e94f",
+      "sha256": "e26f2e9983545378bb9f1d348168527dbfd75a696664af34a71c06d3fc1546f0",
+      "bytes": 4346846,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-200-omega-shenron-sensei",
+  "number": "200",
+  "svg_sha256": "e99b6aeb3c43d7dc838e7ce3bb8f857f44a3a08e1a43ee00ddd54a5a606de6fd",
+  "art_sha256": "62e5fc17e3d01839de821dd5a018244f9cce08d2504e50c638f996ea8f8e662c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If your MP is a Villain,",
+      "baseline": 1049.3,
+      "width": 442.99175,
+      "icon_inline": true
+    },
+    {
+      "text": "all your opponent's",
+      "baseline": 1108.3,
+      "width": 337.26700000000005,
+      "icon_inline": false
+    },
+    {
+      "text": "Personalities get -2 PUR.",
+      "baseline": 1167.3,
+      "width": 437.7170000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      141.75,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "131f2c1185201b02db876e963ff3ed8870cf973e8c0e5e137bfb40246ee5844e",
+      "sha256": "212926f538de1f1b9fa2abaffa51d3727f60da0e45a1cbd32dbd24373486cc21",
+      "bytes": 1433296,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3319650f21ad9ae0f0bfe9fbdfdccece464ad41381e0b5f0c9c108bcdfad1b1a",
+      "sha256": "00a40b135a02889e69c49a43decff1bb2edffe7342dae8e0c0ef7bb855edbdec",
+      "bytes": 4348518,
+      "native_png_pixel_match": true
+    }
+  }
+}

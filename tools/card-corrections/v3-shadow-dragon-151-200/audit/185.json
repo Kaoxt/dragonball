@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-185-blue-underwear-wish",
+  "number": "185",
+  "svg_sha256": "87b808aa7f75fe1886e857e3cd4c4322f35d2a7edca390bd956e64f978d6ded5",
+  "art_sha256": "98ae71bafd5cb7ea39c5a787fa10890148cd5ffe7500960e614b10d0d1c6f140",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Your opponent",
+      "baseline": 1049.3,
+      "width": 640.4300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 3 cards of their Life Deck.",
+      "baseline": 1108.3,
+      "width": 756.7070000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "01b0bccf6a82910de3682a01c66eed13c15a5b70744ea5dac95ed705ccc72c92",
+      "sha256": "cddc4981f09a892440d2f3a18a0a5a8b6b91584b0ec646ef2363215c5497ae37",
+      "bytes": 1372410,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ac77ac67f7ac6c91c12a885668cea6f65800fce145ee2c7cea0b137ed3d958cb",
+      "sha256": "06c65e8f772e31ed4f1e173aa6f212002e9b0333d3340631686f1b15da0636b2",
+      "bytes": 4475716,
+      "native_png_pixel_match": true
+    }
+  }
+}

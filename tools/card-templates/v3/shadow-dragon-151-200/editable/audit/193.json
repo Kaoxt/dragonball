@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-193-goku-super-saiyan-4",
+  "number": "193",
+  "svg_sha256": "1427c6b4488e84700b7f7b487667385033ec747230d6f98644eadcbb68ff349f",
+  "art_sha256": "56b3a63e522c03195dc1b865833b1455d8edd24761ced0e74c73d6883fba9933",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 15 stages.",
+      "baseline": 1049.3,
+      "width": 688.8021555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "Search your Life Deck for a card with Shift",
+      "baseline": 1108.3,
+      "width": 753.0809999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "in its text box and put it in your hand.",
+      "baseline": 1167.3,
+      "width": 662.2350000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      185.883,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      240.429,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      185.883,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6c21ba00c0f0b3b58be48bddb964d8bf66b312d262f26b4903a0e2dd4fbc528a",
+      "sha256": "c5eeb113220943807b3ed30f34ea6d5d9f176515d434bf05ebf8746906c62c91",
+      "bytes": 1471304,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "33a12b97a2576ff842889802c367c841703c5a4e72d0f3730ce0ca782726be0a",
+      "sha256": "0c82e7b61705699d3748eac6cdd4b39b17574258ad3cc60a5502f872cadfb66d",
+      "bytes": 4674346,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-174-black-resourceful-drill",
+  "number": "174",
+  "svg_sha256": "43d0c51bf794e8137ca0c1b073c0718519c4d466d8f05f0cb1b24283c6927c63",
+  "art_sha256": "7eb768b5043b7a081a6c2a9554762e6cb062ce671363081f135602ab84a3a674",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When entering Combat, you may",
+      "baseline": 1049.3,
+      "width": 874.38275,
+      "icon_inline": true
+    },
+    {
+      "text": "banish 4 cards from your Sensei Deck to have",
+      "baseline": 1108.3,
+      "width": 814.527,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP gain 6 stages. If you do, your Masked",
+      "baseline": 1167.3,
+      "width": 804.2370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks cost 0 stages for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 797.0339999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      327.54,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      394.113,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      327.54,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "069eea6f2481b656b2ecfd90f4d540366912b52cc6425560a9443d6fae87c8e2",
+      "sha256": "39d01c03b9310abb5c53526215451246ba8980313432e9fe8f95a77033b43a3b",
+      "bytes": 1436686,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c0c5b7261424c84eb4801590d7560570edf5044970020d0942e60cce9149da85",
+      "sha256": "6115c214fcd66c13373a25e437be23fcda1526ff83b2314bb0f70c888331425c",
+      "bytes": 4905210,
+      "native_png_pixel_match": true
+    }
+  }
+}

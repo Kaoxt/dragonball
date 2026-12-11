@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-151-red-torso-crash",
+  "number": "151",
+  "svg_sha256": "fe9209d14aa917c53c45d7538efe2ecb1e6b7e648df04b336d7f6ad145418a2c",
+  "art_sha256": "799b506ea561f2fc9b720ad36875122b4814193d4b6997da305eca6ad6b1b3b9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 stages. Ability. Masked.",
+      "baseline": 1108.3,
+      "width": 614.4110000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Banish the bottom 3 cards of your",
+      "baseline": 1167.3,
+      "width": 682.4229999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck and capture a Dragon Ball.",
+      "baseline": 1226.3,
+      "width": 847.7000000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d2a0fedbe7f17ac377ffef2f4275c6d088f96a410d36a6a323ae0f0312bca62a",
+      "sha256": "c7a89453c3bf13029c972d32ad9142ea39a00358801121b0770f8573b17d050c",
+      "bytes": 1540548,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2eedbe31fe1488cdac814e97bc1661f94aa7902173b5318d5cfe1b8529fbf3f3",
+      "sha256": "eeec68645c0871917827e8d25aafebc7cccfef820c4a6ff827460d20e115289c",
+      "bytes": 4952008,
+      "native_png_pixel_match": true
+    }
+  }
+}

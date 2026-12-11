@@ -2,12 +2,12 @@ import {availableCards} from './arena-availability.js?v=20261209-character-hud';
 import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayerRule, publicFirstPlayer} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {arenaAvatar} from './arena-identity.js';
 import {cardRules,compileCard} from './card-rules.js';
-import {cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand} from './card-effects.js?v=20261209-availability';
+import {attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand} from './card-effects.js?v=20261209-availability';
 import {personalityPur, activateTablePower, powerPlan, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261209-availability';
 import { attackPower, cardPlayPlan, combatCardName, combatCardsIn, defensePower } from './card-play.js?v=20261206-card-effects';
 import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261210-rules';
 import {gtBackers} from './cards/gt-backers.js';
-import { assertDeckEligible, assertPersonalityCharacters } from './decks/eligibility.js';
+import { assertDeckEligible, assertPersonalityCharacters, requiresFusion } from './decks/eligibility.js';
 import { powerChart } from './personality-power.js';
 import { catalog } from './cards/catalog.js';
 import {personalityMetadata, personalityCharacter, currentPersonalityStack} from './cards/personality-identity.js';
@@ -362,7 +362,7 @@ function applyAction(g, seat, a) {
       case 'rejuvenate': check(g.turn===seat&&g.phase==='Rejuvenation'&&!g.combatDeclared&&!g.rejuvenated,'Rejuvenation is already resolved or unavailable.'); normalRejuvenation(g); break;
       case 'shuffle': shuffle(p.zones.deck); g.lastShuffle = {version:g.version+1, owners:[seat]}; p.searching = false; say('shuffled their Life Deck.'); break;
       case 'search': p.searching = true; say('is searching their Life Deck; shuffle when finished.'); break;
-      case 'senseiSwap': { check(g.status === 'setup' && !p.ready && !p.senseiSwapped, 'Sensei swaps happen before you finish setup.'); const ids = a.uids; check(Array.isArray(ids) && ids.length > 0 && ids.length <= p.zones.deck.length && new Set(ids).size === ids.length, 'Select distinct Sensei cards to swap.'); const cards = ids.map(id => p.zones.senseiDeck.find(c => c.uid === id)); check(cards.every(Boolean), 'Sensei card not found.'); let outgoing; if(activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'){check(Array.isArray(a.deckUids)&&a.deckUids.length===cards.length&&new Set(a.deckUids).size===cards.length,'Choose an equal number of Life Deck cards for Piccolo Sensei.');outgoing=a.deckUids.map(uid=>p.zones.deck.find(c=>c.uid===uid));check(outgoing.every(Boolean),'Choose Life Deck cards currently in your deck.');p.zones.deck=p.zones.deck.filter(c=>!a.deckUids.includes(c.uid));}else outgoing=p.zones.deck.splice(0,cards.length);p.zones.senseiDeck = p.zones.senseiDeck.filter(c => !ids.includes(c.uid)); p.zones.senseiDeck.push(...outgoing); p.zones.deck.push(...cards); shuffle(p.zones.deck); g.lastShuffle = {version:g.version+1, owners:[seat]}; p.senseiSwapped = true; say(`revealed Sensei choices: ${cards.map(c => c.name).join(', ')}; swapped ${cards.length} ${activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'?'chosen':'top'} Life Deck cards and shuffled.`); break; }
+      case 'senseiSwap': { check(g.status === 'setup' && !p.ready && !p.senseiSwapped, 'Sensei swaps happen before you finish setup.'); const ids = a.uids; check(Array.isArray(ids) && ids.length > 0 && ids.length <= p.zones.deck.length && new Set(ids).size === ids.length, 'Select distinct Sensei cards to swap.'); const cards = ids.map(id => p.zones.senseiDeck.find(c => c.uid === id)); check(cards.every(Boolean), 'Sensei card not found.'); check(!cards.some(requiresFusion), 'Gogeta, Super Saiyan 4 cannot be swapped out at the beginning of the game.'); let outgoing; if(activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'){check(Array.isArray(a.deckUids)&&a.deckUids.length===cards.length&&new Set(a.deckUids).size===cards.length,'Choose an equal number of Life Deck cards for Piccolo Sensei.');outgoing=a.deckUids.map(uid=>p.zones.deck.find(c=>c.uid===uid));check(outgoing.every(Boolean),'Choose Life Deck cards currently in your deck.');p.zones.deck=p.zones.deck.filter(c=>!a.deckUids.includes(c.uid));}else outgoing=p.zones.deck.splice(0,cards.length);p.zones.senseiDeck = p.zones.senseiDeck.filter(c => !ids.includes(c.uid)); p.zones.senseiDeck.push(...outgoing); p.zones.deck.push(...cards); shuffle(p.zones.deck); g.lastShuffle = {version:g.version+1, owners:[seat]}; p.senseiSwapped = true; say(`revealed Sensei choices: ${cards.map(c => c.name).join(', ')}; swapped ${cards.length} ${activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'?'chosen':'top'} Life Deck cards and shuffled.`); break; }
       case 'counter': { check(['stages','level'].includes(a.counter) && [-1,1].includes(a.delta), 'Invalid counter.'); const max = a.counter === 'level' ? p.personalities.length : a.counter === 'anger' ? (activeMastery(g,1-seat)==='trunks-149-blue-style-mastery'?6:5) : p.personalities[p.level - 1].maxStages; const min = a.counter === 'level' ? 1 : 0; p[a.counter] = Math.max(min, Math.min(max, p[a.counter] + a.delta)); if (['level','stages'].includes(a.counter)) p.power = null; if (a.counter === 'level') p.stages = Math.min(p.stages, p.personalities[p.level - 1].maxStages); say(['level','stages'].includes(a.counter)?`set ${mpStatus(g,seat)} (manual).`:`set ${a.counter} to ${p[a.counter]} (manual).`); break; }
       case 'powerUp': powerUpStep(g,seat,say); break;
       case 'respond': answerAttack(g, seat, a, say); break;
@@ -378,7 +378,9 @@ function applyAction(g, seat, a) {
         check(a.type === 'play' || ['combat','noncombat'].includes(from), 'Choose a played card or Setup.');
         const c = p.zones[from]?.find(card => card.uid === a.uid), plan = cardPlayPlan(c);
         check(c && plan && (a.type === 'play' || plan.resolve), 'Use manual movement for this card.');
-        const power = g.phase === 'Combat' && (from === 'hand' || from === 'noncombat') && attackPower(c, from);
+        const permission = a.type === 'play' && attackPhasePlacement(g,seat,c);
+        if (permission) check(canPlaceInAttackPhase(g,seat,permission),'Use this permission in your Attack Phase within its printed limit.');
+        const power = !permission && g.phase === 'Combat' && (from === 'hand' || from === 'noncombat') && attackPower(c, from);
         if (power) { declareAttack(g, seat, a, from, c, power, say); break; }
         if(a.type==='resolve'&&from==='noncombat'){activateCardPower(g,seat,{...a,key:'card',previousUse:c.lastPowerVersion||0});break;}
         const isEffect=a.type==='play'&&['Physical Combat','Energy Combat','Event','Combat'].includes(catalogById.get(c.id)?.type);
@@ -392,6 +394,7 @@ function applyAction(g, seat, a) {
         if(to==='dragonballs')dragonBallPlayed(g,seat,c);
         if(['allies','noncombat','drills'].includes(to))queuePassiveTriggers(g,seat,'onPlay',{playedCard:c});
         if(to==='noncombat'&&/When you (?:place|play) this card in play/i.test(cardRules(c)))queueCardEffects(g,seat,c,to,'immediate',{cleanup:true});
+        if (permission && g.status === 'playing') useAttackPhasePlacement(g,seat,permission);
         g.lastPlay = {version:g.version+1, owner:seat, uid:c.uid, from, to};
         g.effectSource={uid:c.uid,id:c.id,name:c.name,owner:seat,version:g.version+1};
         break;

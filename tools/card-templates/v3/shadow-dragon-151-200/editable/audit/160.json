@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-160-saiyan-invisible-hammer",
+  "number": "160",
+  "svg_sha256": "ecb2fb67d213950f60414e5022bd32fbb9859cfac2be766cebea64b7987c26a4",
+  "art_sha256": "c063804c35cb9a2871836a80941559a09238712037083822ce942a3ddd3e385a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 889.5223831003507,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +7 stages. Masked. You may Shift a",
+      "baseline": 1108.3,
+      "width": 776.9537999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Kamehameha card. HIT: Discard 1 of your",
+      "baseline": 1167.3,
+      "width": 789.3958799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Drills in play for each attack you have",
+      "baseline": 1226.3,
+      "width": 806.2558000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "performed this Combat, including this attack.",
+      "baseline": 1285.3,
+      "width": 740.57424,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 30,
+    "previous_visible_bounds": [
+      663.088,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      713.271,
+      1016.33,
+      18.1222,
+      31.6011
+    ],
+    "new_visible_bounds": [
+      663.088,
+      1016.35,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": -0.017449999999826105,
+    "center_error": -0.0025500000001557055,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2f6686e58f4d2e6f7bd771deb0db687983055eb8f991e2bc12207aaa9d360ad0",
+      "sha256": "f5701cff560753d4ba3490025682342f479c9d4ed25d5c2d13682c5b5d374d00",
+      "bytes": 1503130,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6f69aaf2b5be9d456160399bf9c1e62f194536b3fb85f98f1ca5e838415e8f80",
+      "sha256": "ea654dae2f9423d563e0c5fccac6df8484b5bf171a38fb25740abc747a26ca39",
+      "bytes": 4969058,
+      "native_png_pixel_match": true
+    }
+  }
+}

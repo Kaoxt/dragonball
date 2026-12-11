@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-163-saiyan-transformation-technique",
+  "number": "163",
+  "svg_sha256": "c9ae6b3ff3c490027088a2efbd20570d85ff03d53cca35fd01d309680399a53b",
+  "art_sha256": "2aa501c8a51e1660db7c282f3b0b10155d584f9e713af1ce3de1a7581eece753",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard",
+      "baseline": 1049.3,
+      "width": 516.3620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "3 of your Non-Combat cards in",
+      "baseline": 1108.3,
+      "width": 540.7640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "play to advance your MP 1 level.",
+      "baseline": 1167.3,
+      "width": 560.1190000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "65fbf2eb1e902f18d6dc7e3251b019f7bf3046c167be388e264bbfe29efc78fc",
+      "sha256": "57a384614f0ad4846e8968db7209a2dfbde72c88f1df25f390ab3753373f85c0",
+      "bytes": 1499206,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "567941f36d55d00ec0e3185f3af6d86845ad3d5d5f471370ee57313389371e16",
+      "sha256": "48217e1d380d1c2522dfc0efacf5f641754e8addd34d04bf11122c799a553827",
+      "bytes": 4859846,
+      "native_png_pixel_match": true
+    }
+  }
+}

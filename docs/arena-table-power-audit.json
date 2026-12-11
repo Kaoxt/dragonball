@@ -513,6 +513,90 @@
       "rules": "Your MP starts at level 2. When you banish cards from your discard pile to advance a level, put the Saiyan Style cards on the bottom of your Life Deck instead. You cannot win by MPPV. Vegeta cannot use Kid Buu #122 as his level 2.",
       "actions": [],
       "notes": "Starts at level 2, prevents MPPV, rejects Kid Buu #122 Vegeta. Choose 10-discards advancement in setup for GT advancement."
+    },
+    {
+      "id": "shadow-dragon-167-black-concealed-mastery",
+      "name": "Black Concealed Mastery",
+      "set": "Shadow Dragon Saga",
+      "rules": "Your Freestyle attacks gain Masked. Your Masked attacks deal +3 life cards. When you use a HIT effect on a Masked attack, if your opponent has a card in hand, they discard a random card from their hand and draw a card.",
+      "actions": [],
+      "notes": "Freestyle attacks gain Masked when played. Resolve the Masked keyword at the table. The Arena applies the bonus damage and HIT effect.",
+      "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-175-black-smoke-dragon-sensei",
+      "name": "Black Smoke Dragon Sensei",
+      "set": "Shadow Dragon Saga",
+      "rules": "POWER: Once per game during your Attack Phase, banish 10 cards from your opponent's discard pile.",
+      "actions": [
+        {
+          "key": "black-smoke-dragon",
+          "when": "attack",
+          "label": "Banish 10 opposing discards",
+          "limit": "game"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented.",
+      "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-177-blue-amplified-mastery",
+      "name": "Blue Amplified Mastery",
+      "set": "Shadow Dragon Saga",
+      "rules": "When you Augment a Setup in play, you may search your Life Deck instead of your discard pile. If you do, you may name a card you do not have in play and Augment it instead of the original Setup. Your MP gains +3 PUR.",
+      "actions": [],
+      "notes": "The Arena adds 3 PUR to your MP. Use the table search to resolve the printed Augment choice.",
+      "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-190-eternal-dragon-sensei",
+      "name": "Eternal Dragon Sensei",
+      "set": "Shadow Dragon Saga",
+      "rules": "POWER: If your MP is a Hero, once per game during your Non-Combat Step, you may play up to 2 Allies from your discard pile.",
+      "actions": [
+        {
+          "key": "eternal-dragon",
+          "when": "planning",
+          "label": "Play up to two discarded Allies",
+          "limit": "game"
+        }
+      ],
+      "notes": "Printed activated, constant, and/or triggered effects implemented.",
+      "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-191-giru-sensei",
+      "name": "Giru Sensei",
+      "set": "Shadow Dragon Saga",
+      "rules": "Focused Format only. POWER: Once per game, you may play a Dragon Ball from your hand during your Attack Phase.",
+      "actions": [
+        {
+          "key": "giru-sensei",
+          "when": "attack",
+          "label": "Play a Dragon Ball from hand",
+          "limit": "game"
+        }
+      ],
+      "notes": "Focused Format only. Use once per game during your Attack Phase.",
+      "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-194-kabito-kai-sensei",
+      "name": "Kabito Kai Sensei",
+      "set": "Shadow Dragon Saga",
+      "rules": "At the beginning of your turn, you may put the bottom card of your discard pile on the bottom of your Life Deck.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented.",
+      "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
+    },
+    {
+      "id": "shadow-dragon-200-omega-shenron-sensei",
+      "name": "Omega Shenron Sensei",
+      "set": "Shadow Dragon Saga",
+      "rules": "If your MP is a Villain, all your opponent's Personalities get -2 PUR.",
+      "actions": [],
+      "notes": "Printed activated, constant, and/or triggered effects implemented.",
+      "source": "tools/card-corrections/v3-shadow-dragon-151-200/site/catalog-additions.json"
     }
   ]
 }

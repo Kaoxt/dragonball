@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-169-black-evil-glare",
+  "number": "169",
+  "svg_sha256": "ebf401a16cc2c26da0c01be3cd1acf6137e68275c4e2b91fb8029979844fcf15",
+  "art_sha256": "4d1165087fe5d1e322512251708d1b474d96dde7078b1d8ddea290a6ee685c12",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When your opponent plays an",
+      "baseline": 1049.3,
+      "width": 765.723,
+      "icon_inline": false
+    },
+    {
+      "text": "Event, if you declared a Tokui-Waza, cancel",
+      "baseline": 1108.3,
+      "width": 775.9639999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and discard that Event. Your opponent discards",
+      "baseline": 1167.3,
+      "width": 844.4659999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "a card from their hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 720.9369999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bf3d1f1a2d03c6babd7e01f021c4f5eab42d5b4cda2cb588d16f0937443fb87d",
+      "sha256": "485ec54f76be3aa7b1d9479c621dd9d0307c2cde6661241edff91b462ab3f568",
+      "bytes": 1303088,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "49960c5925273cd12c87986a87dd131505eb7252faf4fd24fcdfd97bd5b07ab7",
+      "sha256": "d1e68aafbc5679a2ba01398752d6e3b36d371bb96e40829691337beccb3d2ee5",
+      "bytes": 4235962,
+      "native_png_pixel_match": true
+    }
+  }
+}

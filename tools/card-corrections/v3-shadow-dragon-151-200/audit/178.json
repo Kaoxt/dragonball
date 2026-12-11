@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-178-blue-blurred-images-drill",
+  "number": "178",
+  "svg_sha256": "d099febdede7ff62d5c0c7e3e0572dd7d8c88355fc01fa94387a0635d3427dce",
+  "art_sha256": "8d25ad83807947d7891a857d3613aeba865ae5e3b8eb8b59ca3405e3008f4411",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Your opponent's Combat",
+      "baseline": 1049.3,
+      "width": 742.67075,
+      "icon_inline": true
+    },
+    {
+      "text": "card effects cannot discard your Setups.",
+      "baseline": 1108.3,
+      "width": 726.3270000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      401.812,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      468.582,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      401.812,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "74f2811172d0d0fff0ab708d5465bcd76143525f5b57254930164b34912e6885",
+      "sha256": "55955173dceb9261b2ce4388012e935f88f3490524db4eb1f4b1339c41421e36",
+      "bytes": 1660886,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9aa5e40733cf12c4d0f4eb1844061bfa35a0da62e35647bbf0fd085ab53cec35",
+      "sha256": "7d98ae96943e38e72608b151e92f79433832261270867d9c9b3f65abd32dcb49",
+      "bytes": 5503498,
+      "native_png_pixel_match": true
+    }
+  }
+}

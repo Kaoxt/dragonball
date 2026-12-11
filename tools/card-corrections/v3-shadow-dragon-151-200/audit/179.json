@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-179-blue-body-breakdown",
+  "number": "179",
+  "svg_sha256": "cf75721a2a9e87af99e8c891e805ce9f5192a6c470ec0766f7424ba760bfeb38",
+  "art_sha256": "0d2af745070f1d6807575485cbc5d1c9cd44155b9bb9f026ac0b39734409fb2e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When your opponent plays an",
+      "baseline": 1049.3,
+      "width": 765.723,
+      "icon_inline": false
+    },
+    {
+      "text": "Event, if you declared a Tokui-Waza, cancel",
+      "baseline": 1108.3,
+      "width": 775.9639999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and discard that Event. Capture a Dragon Ball",
+      "baseline": 1167.3,
+      "width": 804.629,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent controls. Banish after use.",
+      "baseline": 1226.3,
+      "width": 735.7349999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "be9ee3b8745a718ed76178dfd1d515092c7292ebe55f914298cd3660fcbac419",
+      "sha256": "36fe91252b602e9eb9a7002d78e035240c694cba200dab699533ede83b502ab9",
+      "bytes": 1379964,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0712714c22667c630eb6b4a635a06213da8c40ff2a853b90681682a36378a550",
+      "sha256": "9056a335d5f12447b75f387ecfcee0d5874b209f666ebc4733092cc51e1284ea",
+      "bytes": 4558180,
+      "native_png_pixel_match": true
+    }
+  }
+}

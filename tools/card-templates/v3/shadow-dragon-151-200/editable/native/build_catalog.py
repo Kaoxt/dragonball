@@ -1,0 +1,63 @@
+"""Construct catalog entries and verify the exported card front assets."""
+from pathlib import Path
+from hashlib import sha256
+import csv
+import json
+import re
+
+ROOT=Path(__file__).resolve().parents[1]
+def read(path):return json.loads(path.read_text(encoding='utf-8'))
+def write(path,data):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    temp=path.with_suffix('.part')
+    temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    temp.replace(path)
+def fingerprint(value):
+    return sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()[:16]
+
+def attack(card):
+    if card['power_icon']!='attack':return None,None
+    return card['attack_panel'],dict(attack=card['attack_kind'],cost=card['printed_cost'],damage=card['attack_damage'])
+
+def ready_images(card):
+    proof=read(ROOT/'audit'/(card['code']+'.json'))
+    urls={}
+    files=[]
+    for key,field,folder in [('image','image','assets/cards'),('download','downloadImage','assets/cards/downloads')]:
+        src=ROOT/card[key]
+        digest=sha256(src.read_bytes()).hexdigest()
+        assert digest==proof['exports'][key]['sha256']
+        relative=f'{folder}/{src.name}'
+        urls[field]='/'+relative+'?v='+digest[:12]
+        files.append({'source':card[key],'destination':relative,'sha256':digest})
+    return urls,files
+
+def row(c,review):
+    panel,info=attack(c)
+    result=dict(id=c['id'],number=c['number'],name=c['name'],set=c['set'],game=c['game'],
+                style=c['style'],type='Main Personality' if c['level'] else c['category'].title(),
+                rarity=c['rarity'],rarityStars=c['rarity_stars'],status='Ready',
+                image=None,downloadImage=None,width=1060,height=1484,templateVersion=3,
+                rules=c['modern_rules'],endurance=c['endurance'],printedCost=c['printed_cost'],
+                source=c['reference_page'],sourceScan=c['reference'],sourceNumber=c['number'],
+                crdReview=dict(source=review['document'],sha256=review['sha256'],
+                               card_specific_clarifications=c.get('rulings',[])))
+    if c['level']:
+        result.update(alignment=c['category'].title(),level=c['level'],pur=c['pur'],personalityName=c['character'],
+                      powerStages=c['stages'],powerLevels=c['stages'][::-1])
+    if 'sensei_deck_size' in c:result['senseiDeckSize']=c['sensei_deck_size']
+    if 'dragon_ball_number' in c:result['dragonBallNumber']=c['dragon_ball_number']
+    if c['restriction']:result['restriction']=c['restriction']
+    for key in ['starburst','empower','remain']:
+        if key in c:result[key]=c[key]
+    if 'cost_modifier' in c:result['costModifier']=c['cost_modifier']
+    if panel:result['attackPanel']=panel
+    if 'backer' in c:
+        b=c['backer'];native=read(ROOT/'native/backers'/(c['id']+'.json'))
+        assert [x['text'] for x in native['stages']]==[f'{v:,}' for v in b['stages']]
+        assert native['pur']['text']==str(b['pur']) and native['power']['text']==b['power']
+        config=dict(verified=True,characters=b['characters'],style=b['style_restriction'],pur=b['pur'],
+                    stages=b['stages'],power={'rules':b['power'],**(info or {})},originalEndurance=c['endurance'],native=native)
+        config['revision']=fingerprint(config)
+        result['gtBacker']=config
+    return result

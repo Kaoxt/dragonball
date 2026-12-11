@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-172-black-power-concussion",
+  "number": "172",
+  "svg_sha256": "37dfd59320f234679fddbe5b4cf90ced935405107888e45521fe897faf5d57ee",
+  "art_sha256": "e8088f59fe55267ea5fab579ce0c8442e44ede5ed53d6d496f910b944d1378b4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Masked.",
+      "baseline": 1108.3,
+      "width": 561.5400000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Banish 1 of your opponent's",
+      "baseline": 1167.3,
+      "width": 565.3130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat cards or Allies in play.",
+      "baseline": 1226.3,
+      "width": 622.594,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "623d175c9e72fe0aa94c2a4acfc82c90b58269ac40731c2e6040c5da0d91d980",
+      "sha256": "03fd0950560e93cce064c93f806cd5d53dffe3d857c1df3bcf5dfe75350e9ec3",
+      "bytes": 1444648,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "914f4b1b89022b9cd30cef5ca24ed31ac01183e66df0671adf9d816c086467ec",
+      "sha256": "25fc73f738e95195a6d7ffc0262c87a4c14f109da60206bcac310ae7e317a7ba",
+      "bytes": 4702956,
+      "native_png_pixel_match": true
+    }
+  }
+}

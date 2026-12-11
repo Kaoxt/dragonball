@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-181-blue-dragon-hammer",
+  "number": "181",
+  "svg_sha256": "21092ed691134ed4d31f05379050b17c1ebbfcfa47886f7b7bd6453fd2b85145",
+  "art_sha256": "8bf13b1cfb223ffe438b7e947557bd8b3bfbe779f98481bfaed7d632e95afeba",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Focused.",
+      "baseline": 1108.3,
+      "width": 574.0840000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ability. HIT: Augment a Blue Wish card.",
+      "baseline": 1167.3,
+      "width": 687.47,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "036f3007a214d1f365120a292c2cbe05542cc4a1f435160ab02a2a73f154e6c1",
+      "sha256": "0c2157827b6be541f1de304e2c244b008fc6f7cc4c6f0830011b98aaa95071b5",
+      "bytes": 1564708,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a75599f889175b40534b977c1ac20583273e39d5b026b9ea1900fbbd9c7bf2c7",
+      "sha256": "f3fe25b2322a1ff31951a6fd2042ec2f2d998b7b70d176cea106980ec26c9e39",
+      "bytes": 5129840,
+      "native_png_pixel_match": true
+    }
+  }
+}

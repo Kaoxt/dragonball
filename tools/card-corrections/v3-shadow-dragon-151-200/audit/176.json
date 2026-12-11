@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-176-black-tunneling-technique",
+  "number": "176",
+  "svg_sha256": "9838e1467aba3e1a4a62597610d1cbec58889715811b97e8b731e0099b9f2853",
+  "art_sha256": "54845a901a24847b7ce5493f735f85c5775a3a27283e6f690998ef6f5a19f369",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 7 life cards.",
+      "baseline": 1108.3,
+      "width": 686.196,
+      "icon_inline": false
+    },
+    {
+      "text": "Masked. Ability. You may banish up to 6",
+      "baseline": 1167.3,
+      "width": 698.789,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your opponent's discard pile.",
+      "baseline": 1226.3,
+      "width": 719.2710000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b5abc525c89dd70fe8098e70ac77f4254ff04d015a6bf1d90a9cf83d1f2021e8",
+      "sha256": "4ce06d81f4efbda170ddbd4a3b5cd2529d802b7d90014187dc7817186f407fde",
+      "bytes": 1423548,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8f260346519541325d5c773d651b03fde09ab0ab942442c9af57ac86304b8b2a",
+      "sha256": "844a7e030c1ad0dd29838df94174bf83ab7413eda08a039fc2f6fc061c2db214",
+      "bytes": 4638988,
+      "native_png_pixel_match": true
+    }
+  }
+}

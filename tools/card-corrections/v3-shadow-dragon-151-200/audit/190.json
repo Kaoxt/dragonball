@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-190-eternal-dragon-sensei",
+  "number": "190",
+  "svg_sha256": "609e97de541e87780749938a29d3d634420188230fc4a90e3a6a313b23e7d8a4",
+  "art_sha256": "4b2b429eebf801ad59249fde3695fc0ba937fba87a1c982af7ef7643a6f0dd37",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: If your MP is a",
+      "baseline": 1049.3,
+      "width": 395.185,
+      "icon_inline": false
+    },
+    {
+      "text": "Hero, once per game during",
+      "baseline": 1108.3,
+      "width": 489.069,
+      "icon_inline": false
+    },
+    {
+      "text": "your Non-Combat Step,",
+      "baseline": 1167.3,
+      "width": 409.78700000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "you may play up to 2 Allies",
+      "baseline": 1226.3,
+      "width": 471.1350000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile.",
+      "baseline": 1285.3,
+      "width": 403.515,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9ee57a93e4400e9674436c456045b45efcde77950424a4f196fc879c64c0954e",
+      "sha256": "222ef9ed15b2b73ad55bd556863a71f0972c38a524e23be4692f5b80f17679f2",
+      "bytes": 1551790,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9389aff0fcd9a2eafd88b22e22b784cd3551c9bdec97d16594e5b108755a1718",
+      "sha256": "c233b1c49af21f4932f5763c610dbb9f8d69f828e52d58302f71aaf471fa0707",
+      "bytes": 4931260,
+      "native_png_pixel_match": true
+    }
+  }
+}

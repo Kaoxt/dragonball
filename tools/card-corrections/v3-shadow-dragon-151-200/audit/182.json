@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-182-blue-familiar-kamehameha",
+  "number": "182",
+  "svg_sha256": "069b490a06e2789c87cb2217c9b8bf0ff5bd489668559514e2621bc8063e28a5",
+  "art_sha256": "a23162aebbaa82960aaae7b91a238423fbe3220928b59e60e03c6cce031a1bb8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 701.631,
+      "icon_inline": false
+    },
+    {
+      "text": "You may Shift a Kamehameha card.",
+      "baseline": 1167.3,
+      "width": 630.5810000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8bc7032a4b0f80ecbc8b05b56806e06ce4bde69e843fb5e5b0536b4a4ce039af",
+      "sha256": "528156cfc0adf447b374a3a8b97c792aa454bac10d4c95a1507cb16f1358e58f",
+      "bytes": 1367720,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2e1664b89f2a6da53580b375ed1ae057db1eea17cba53d575b2624fab2312b9a",
+      "sha256": "aee908c9b2aa4f8cb0761bb8f9d56a80ac938f7ea6f3e177af1d3c93b04e3078",
+      "bytes": 4484170,
+      "native_png_pixel_match": true
+    }
+  }
+}

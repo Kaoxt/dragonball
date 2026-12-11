@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-161-saiyan-ki-rupture",
+  "number": "161",
+  "svg_sha256": "54ac7823b4e500d62b6f7d1bc2a311086de693ba93b99a208d9283dc07d21c3b",
+  "art_sha256": "85091c71768aab6c88047b1c0d409c8b5a751d03e0212cf0c537ff8b0038f834",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Raise your MP to its",
+      "baseline": 1049.3,
+      "width": 736.9110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "highest stage. For the rest of Combat, when",
+      "baseline": 1108.3,
+      "width": 775.327,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP is at its highest level, your attacks",
+      "baseline": 1167.3,
+      "width": 763.126,
+      "icon_inline": false
+    },
+    {
+      "text": "with cards that Shift are unstoppable.",
+      "baseline": 1226.3,
+      "width": 671.5450000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "329ac9aeaee3f5c20671af3ab6309ead47b96048b174a0f2661da1383e34479a",
+      "sha256": "bb09a89b9aac4e2e5801aa4647034dbbce39658a3613fd322ebb6266251a1720",
+      "bytes": 1476568,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0a8899a7c351d9483d4975e85f5990b566eede11ead7ebd1898fc3be5dd03cfb",
+      "sha256": "9087298bf9e99fa4003d96d39ca157a425fc0d32da0b204f9fda3358c3ca73cf",
+      "bytes": 4732208,
+      "native_png_pixel_match": true
+    }
+  }
+}

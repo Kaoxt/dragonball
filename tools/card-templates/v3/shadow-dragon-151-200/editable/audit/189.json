@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-189-eis-shenron-the-backstabber",
+  "number": "189",
+  "svg_sha256": "52a06d88e5eeb0104c42fb93db46246169859fc0c076fa40ed8d57e0a42b4528",
+  "art_sha256": "4aaa8c14948023831a71219463b2e5a5d4729520a38ed4386491585e02306f67",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 17 life cards. For the rest of",
+      "baseline": 1108.3,
+      "width": 650.1809999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your other Styled energy attacks",
+      "baseline": 1167.3,
+      "width": 738.6260000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "without Remain gain Remain 1.",
+      "baseline": 1226.3,
+      "width": 538.902,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9e1e59b65350403ff922bb72ce7a583f22ab599fbc239d5cf4b2bb2c39f8323f",
+      "sha256": "cf7c988b04a5e33d801fd43ee72aa6924d22156f26de236154bfc95deb318a19",
+      "bytes": 1485498,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "47efacfe9ae75399296b44b742b74110781473a6470cdfad140142d098682574",
+      "sha256": "2de482a64bd6ec1bf2a0646dffe640829a35a4b95d790cf3f51c0d6aafe2d91d",
+      "bytes": 4770710,
+      "native_png_pixel_match": true
+    }
+  }
+}

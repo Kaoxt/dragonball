@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-177-blue-amplified-mastery",
+  "number": "177",
+  "svg_sha256": "5bd0603cc40afa51906ebe6b4ef1d675ae27a017b2b667e8236eb2b22846ef00",
+  "art_sha256": "d8c4709ce731c8e4da82fba46077190cfe84e1d7b238fac74fc182fd724ea614",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When you Augment a Setup in play, you",
+      "baseline": 1049.3,
+      "width": 760.26675,
+      "icon_inline": true
+    },
+    {
+      "text": "may search your Life Deck instead of your",
+      "baseline": 1108.3,
+      "width": 750.9250000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile. If you do, you may name a card",
+      "baseline": 1167.3,
+      "width": 781.6970000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you do not have in play and Augment it instead",
+      "baseline": 1226.3,
+      "width": 828.051,
+      "icon_inline": false
+    },
+    {
+      "text": "of the original Setup. Your MP gains +3 PUR.",
+      "baseline": 1285.3,
+      "width": 770.623,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      150.298,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      216.871,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      150.298,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fdf9b267284e7e9807bd77cc7bc507b7efdf46fe7ed8566a5ddd950e3eedd92f",
+      "sha256": "51092ddf5665c2aa5f43fdc773579b8f19efa85481728da6a0a643d1af94a0f2",
+      "bytes": 1428148,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fd9f251b073c6beb7ce2d9186fdc42375b0b506fe10a0ed0b220e0dcdccd61ef",
+      "sha256": "4f5c534f2a368e2edbda669b5e86fcb9ece7ef0cb1f2b3e4504510f25fc82faa",
+      "bytes": 4583368,
+      "native_png_pixel_match": true
+    }
+  }
+}

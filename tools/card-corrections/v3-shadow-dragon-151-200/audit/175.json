@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-175-black-smoke-dragon-sensei",
+  "number": "175",
+  "svg_sha256": "d18acb8ed56e24c23fef8124dae528c53bebcda75da0300a05cb5ecf7e367582",
+  "art_sha256": "5709299d1c26fb79c74c9d91733d7bfbf30335128db05c5d9159b171a63e21ee",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Once per game",
+      "baseline": 1049.3,
+      "width": 411.9430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "during your Attack Phase,",
+      "baseline": 1108.3,
+      "width": 459.081,
+      "icon_inline": false
+    },
+    {
+      "text": "banish 10 cards from your",
+      "baseline": 1167.3,
+      "width": 460.06100000000004,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's discard pile.",
+      "baseline": 1226.3,
+      "width": 423.50700000000006,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e035862a37443e74cb5a573f23b1981ea4351bb8bc37784cae952d39919e1acf",
+      "sha256": "11971b70e5442e6c667243a2f24fba2434c03f2d05137af9fd7e123da7ace61c",
+      "bytes": 1408276,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a3886e5f6d86006dc73563cfcea9d74b521daaae1b1165f52c6c16704af2fe63",
+      "sha256": "132cb7abeb23753c7e384f4cfe0a77dd1513222cff2cc0a8571d7ac34253265c",
+      "bytes": 4143956,
+      "native_png_pixel_match": true
+    }
+  }
+}
