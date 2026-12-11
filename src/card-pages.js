@@ -34,6 +34,9 @@ export async function cardPage(request, assets) {
     : `${route.set || (route.kind === 'directory' ? 'Card sets' : 'All cards')} | Dragon Ball OCG`;
   html = html.replace(/<title>.*?<\/title>/, `<title>${escapeHTML(title)}</title>`);
   html = html.replace('<select id="set"><option value="">All sets</option></select>', `<select id="set"><option value=""${!set?' selected':''}>All sets</option>${sets.map(item => `<option value="${escapeHTML(item.name)}"${item.name===selectedSet?' selected':''}>${escapeHTML(item.name)}</option>`).join('')}</select>`);
+  if (set?.slug === 'saiyan-saga') {
+    html = html.replace(/(<img id="collection-logo" [^>]*?) hidden>/, '$1>');
+  }
   if (set?.gtBanner) {
     html = html.replace('id="collection-logo-gt" alt="" hidden', `id="collection-logo-gt" alt="${escapeHTML(set.name)}" src="${escapeHTML(set.gtBanner)}"`);
   }

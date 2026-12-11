@@ -16,7 +16,7 @@ const logos = {
   'fusion-saga':'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem',
   'babidi-saga':'/assets/sets/babidi-saga-logo-brushed-gold.png?v=20261125-shadow-border',
   'majin-buu-saga':'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af',
-  'saiyan-saga':'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners',
+  'saiyan-saga':'/assets/sets/saiyan-saga-battle-banner.webp',
   'frieza-saga':'/assets/sets/frieza-saga-logo-brushed-green.webp?v=20261026-set-banners',
   'trunks-saga':'/assets/sets/trunks-saga-logo-brushed-purple.webp?v=20261026-set-banners',
   'androids-saga':'/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids',
