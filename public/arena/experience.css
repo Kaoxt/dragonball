@@ -203,6 +203,8 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
   --command-paper:#efefef;
   --command-dots:#b2b3b6;
   --command-ink:#161618;
+  --command-glint:#fff2;
+  --command-shadow:inset 0 1px #ffffff8c,0 2px 0 #080809;
  }
  .arena-table-page :is(
   #create,#join-form button,#start-draw-test,[data-action="start"],[data-action="flipFirst"],
@@ -212,22 +214,25 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
   .results-proceed,.matchup-skip
  ) {
   --command-paper:#ca1033;--command-dots:#890a23;--command-ink:#fff;
+  /* Keep the red textured face, without a contrasting white top rim. */
+  --command-glint:#ffffff0e;
+  --command-shadow:0 2px 0 #080809;
  }
  html:root[data-site-design=v2] body.arena-table-page :is(
-  #lobby button,#arena-resume button,.arena-fullscreen-toggle,#table #turn-bar .arena-command,
+  #lobby button,#arena-resume button,#table #turn-bar .arena-command,
   #setup-bar .arena-command,#search-panel [data-action="shuffle"],.table-management button,
   #deck-form .toolbar button,.sensei-setup-actions button,.turn-confirm-actions button,
   #inspect button,#power-response button,#combat-response button,#defense-picker button,
   #close-attack-picker,.matchup-skip,#arena-results button,[data-edit-power]
- ) {
+ ):not(.arena-fullscreen-toggle) {
   color:var(--command-ink);background-color:var(--command-paper);
   background-image:
-   linear-gradient(134deg,transparent 7%,#fff2 7% 13%,transparent 13% 82%,#0000000a 82% 88%,transparent 88%),
+   linear-gradient(134deg,transparent 7%,var(--command-glint) 7% 13%,transparent 13% 82%,#0000000a 82% 88%,transparent 88%),
    linear-gradient(132deg,transparent,var(--command-paper) 15% 85%,transparent),
    radial-gradient(circle,var(--command-dots) .7px,transparent 1px);
   background-size:auto,auto,3px 3px;
   border:2px solid #131315;border-radius:4px;clip-path:none;
-  box-shadow:inset 0 1px #ffffff8c,0 2px 0 #080809;
+  box-shadow:var(--command-shadow);
   font-weight:700;line-height:1.2;letter-spacing:0;text-shadow:none;
   &:hover:not(:disabled) {filter:brightness(1.07)}
   &:active:not(:disabled) {transform:translateY(1px);box-shadow:inset 0 1px 2px #0003,0 1px 0 #080809}
@@ -270,28 +275,40 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  }
  html:root[data-site-variant=v3] body.arena-table-page .turn-bar #setup-bar button{min-height:34px;padding:6px 11px;font-size:12px}
  html:root[data-site-variant=v3] body.arena-table-page #setup-bar select{min-height:34px;padding:5px 22px 5px 8px;font-size:12px}
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle {
-   --screen-edge:var(--news-red,#ca1033);--screen-cut:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
-   position:relative;isolation:isolate;background:none;border:0;box-shadow:none;border-radius:0;color:#fff;
-   min-height:38px;padding:7px 11px 10px 8px;filter:none;
+ /* Fullscreen is a separate News-style cut-corner control, never a paper button.
+    Clip the whole face and put the icon above the decorative layer. */
+ html:root[data-site-variant=v3] body.arena-table-page :is(#lobby,#table) .arena-fullscreen-toggle,
+ html:root[data-site-variant=v3] body.arena-table-page :is(#lobby,#table) .arena-fullscreen-toggle:hover:not(:disabled) {
+   --screen-edge:var(--news-red,#ca1033);
+   --screen-cut:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
+   position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;
+   background:var(--screen-edge);background-image:none;border:0;box-shadow:none;border-radius:0;
+   clip-path:var(--screen-cut);color:#fff;min-height:38px;padding:7px 11px 10px 8px;filter:none;
+   text-shadow:none;transform:none;gap:6px;
  }
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar>.arena-fullscreen-toggle{
-   width:40px;height:40px;min-width:40px;min-height:40px;padding:0
+ html:root[data-site-variant=v3] body.arena-table-page #table .turn-bar>.arena-fullscreen-toggle,
+ html:root[data-site-variant=v3] body.arena-table-page #table .turn-bar>.arena-fullscreen-toggle:hover:not(:disabled){
+   width:40px;height:40px;min-width:40px;min-height:40px;padding:0;gap:0;
  }
  html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle::before{
-   content:"";position:absolute;inset:0 3px 3px 0;z-index:-1;background:#08090a;mask:none;clip-path:var(--screen-cut);width:auto;height:auto
+   content:"";position:absolute;inset:0 3px 3px 0;z-index:-1;background:#08090a;
+   -webkit-mask:none;mask:none;clip-path:var(--screen-cut);width:auto;height:auto;pointer-events:none;
  }
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle::after{
-   content:"";position:absolute;inset:3px 0 0 3px;z-index:-2;background:var(--screen-edge);clip-path:var(--screen-cut)
+ html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle::after{content:none}
+ html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle .fullscreen-icon{
+   position:relative;z-index:1;color:#fff;stroke:#fff;stroke-width:1.8;flex:none;
  }
+ html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle .fullscreen-label{color:#fff}
  html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle:hover::before{background:#292a30}
+ html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle:focus-visible{outline:2px solid #fff;outline-offset:-4px}
  html[data-site-variant=v3] .arena-table-page #battle-log-toggle{
    --log-toggle-surface:var(--site-header-texture,#131417);--log-toggle-radius:0;
    min-height:44px;font-weight:750
  }
  html[data-site-variant=v3] .arena-table-page .battle-log-menu{
    display:grid;place-items:center;box-sizing:border-box;background:var(--site-header-texture,#09090b);
-   border:1px solid #515257;border-radius:0;box-shadow:none;color:#e5e6e8
+   border:2px solid #faf9f4;border-radius:50%;
+   box-shadow:0 0 5px #fffc,0 0 12px #fff5;color:#fff8d9
  }
  .arena-table-page .battle-log-menu::before{
    content:"";width:28px;height:28px;background:currentColor;--log-menu-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M3%207.6%208%207.1%207.4%206.7%2016.3%207.1%2015.8%206.5%2026.2%207.4%2024.3%208.1%2029%208.7%2026.7%209.4%2028.6%2010.4%2021.8%2010.8%2022.4%2011.3%2014.3%2010.8%2011.1%2011.4%2011.4%2010.8%203.7%2011.1%205.4%2010.3%202%209.8%204.3%209.1%202.6%208.7Z%20M8.2%208.5%2012.2%208.2%2010.5%208.8%208%209Z%20M4.2%2020.7%2010.2%2020.1%209.5%2019.6%2018%2020.2%2023.8%2019.7%2023.2%2020.4%2029.2%2020.7%2027.2%2021.5%2029.8%2022.1%2026.5%2022.7%2027.2%2023.3%2020.8%2023.4%2021.4%2024%2013.8%2023.6%2014.2%2024.1%205%2023.7%206.4%2023%202.2%2022.5%204.2%2021.8%202.7%2021.5Z%20M20.4%2021.4%2025.3%2021.2%2023.8%2021.7%2020.2%2021.9Z%22%2F%3E%3C%2Fsvg%3E");
@@ -335,8 +352,8 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
    color:#fff;background:var(--news-red,#ca1033);border:1px solid #eb4864;border-radius:3px;min-height:40px;min-width:40px;box-shadow:none
  }
  @media(max-width:1000px){
-   html[data-site-variant=v3] .arena-table-page #battle-log-toggle{--log-toggle-surface:transparent;--log-toggle-padding:0}
-   html[data-site-variant=v3] .arena-table-page #battle-log{--log-disc-size:46px}
+   html[data-site-variant=v3] .arena-table-page #battle-log-toggle{--log-toggle-surface:transparent;--log-toggle-padding:0;--log-toggle-radius:50%}
+   html[data-site-variant=v3] .arena-table-page #battle-log{--log-disc-size:54px}
    html[data-site-variant=v3] .arena-table-page #battle-log #log{max-height:min(38dvh,300px)}
  }
 }

@@ -308,10 +308,18 @@
     content:"Mastery";color:#e8e5e1;font:600 clamp(8px,.9vw,12px)/1 sans-serif;
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
-    box-sizing:border-box;width:max-content;max-width:min(92cqw,360px);
+    --badge-tail:clamp(20px,4cqw,34px);
+    box-sizing:border-box;width:max-content;max-width:min(92cqw,360px,calc(100cqw - var(--badge-tail)));
     padding:2px clamp(12px,2cqw,22px);gap:clamp(10px,2cqw,24px);
   }
-  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {inset:-2px -5px}
+  /* The angled brush extends past the final anger counter, toward the table's
+     center. Keep its portrait-side anchor and the HUD content unchanged. */
+  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {
+    inset:-2px calc(-1 * var(--badge-tail)) -2px -5px;
+  }
+  html[data-site-variant=v3] .shared-playmat .opponent .player-meta .player-badge::before {
+    inset:-2px -5px -2px calc(-1 * var(--badge-tail));
+  }
   html[data-site-variant=v3] .shared-playmat .player-badge button {pointer-events:auto}
   html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {width:clamp(34px,3.6vw,45px);height:clamp(28px,2.8vw,36px)}
   html[data-site-variant=v3] .shared-playmat .player-badge .character-stage {height:9px;bottom:-1px}
