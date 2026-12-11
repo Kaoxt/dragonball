@@ -117,6 +117,9 @@ test(`shared coin ${winner?'tails':'heads'} at ${width}px${reduced?' with reduce
     }
     await pages[0].reload();await expect(pages[0].locator('#table')).toBeVisible();
     await expect(pages[0].locator('#arena-matchup')).toBeHidden();expect(g.firstPlayer).toEqual(result);expect(g.turn).toBe(winner);
+    await pages[0].locator('#battle-log-toggle').click();
+    await pages[0].locator('#arena-settings-tab').click();
+    await expect(pages[0].locator('#arena-settings-pane')).toBeVisible();
     pages[0].once('dialog',d=>d.accept());await pages[0].getByRole('button',{name:'Concede',exact:true}).click();
     for(const page of pages)await expect(page.locator('#turn-bar')).toContainText('Opponent wins');
     expect(errors).toEqual([]);

@@ -236,3 +236,47 @@ test('Sensei setup offers an explicit swap or skip and preserves Piccolo choices
   const chosen=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
   expect(chosen.zones.senseiDeck.some(c=>c.uid===uid)).toBe(true);
 });
+
+test('lobby selects a saved deck before setup; menu contains settings instead of table controls',async({page})=>{
+  await page.route('**/api/decks',r=>r.fulfill({status:401,json:{error:'Sign in required'}}));
+  await page.goto('/arena/');
+  await page.evaluate(async()=>{
+    const {practiceDeck}=await import('/practice-deck.js');
+    localStorage.setItem('score-builder-v1',JSON.stringify({active:'test',decks:[{...practiceDeck(true),id:'test',name:'Vegeta Test Deck',tokui:'',senseiDeck:[]}]}));
+  });
+  await page.reload();
+  await expect(page.locator('#lobby-deck option[value=test]')).toHaveText('Vegeta Test Deck');
+  await page.locator('#lobby-deck').selectOption('test');
+  await expect(page.locator('#lobby-deck-status')).toHaveText('Selected: Vegeta Test Deck');
+  await page.locator('#practice').click();
+  await expect(page.locator('#table')).toBeVisible();
+  await expect(page.locator('.player-field:not(.opponent) [data-zone=mp] .card')).toHaveAttribute('aria-label',/Vegeta/);
+  await expect(page.locator('#table-title,#open-deck')).toHaveCount(0);
+  await expect(page.locator('.turn-bar #setup-bar [data-action=ready]')).toBeVisible();
+  await expect(page.locator('.turn-bar #start-draw-test')).toBeVisible();
+  await expect(page.locator('.turn-bar')).not.toContainText('Ready to battle');
+  await expect(page.locator('#arena-sound')).toBeHidden();
+  await page.locator('#battle-log-toggle').click();
+  await expect(page.locator('#arena-log-pane')).toBeVisible();
+  await page.locator('#arena-settings-tab').click();
+  await expect(page.locator('#arena-settings-pane')).toBeVisible();
+  await expect(page.locator('#arena-log-pane')).toBeHidden();
+  await expect(page.locator('#arena-sound')).toBeVisible();
+  await expect(page.locator('#leave')).toBeVisible();
+  await expect(page.locator('#battle-log-toggle')).toHaveAttribute('aria-expanded','true');
+  await page.locator('#battle-log-toggle').click();
+  await expect(page.locator('#arena-settings-pane')).toBeHidden();
+});
+for(const width of [390,844,1440])test('all six dock cards use consistent spacing at '+width+'px',async({page})=>{
+  await page.setViewportSize({width,height:844});
+  await page.goto('/arena/');await page.locator('#practice').click();
+  for(const dock of await page.locator('.arena-dock').all()){
+    const gaps=await dock.evaluate(el=>{
+      const zones=['discard','removed','deck','mp','mastery','senseiDeck'];
+      const rects=zones.map(z=>el.querySelector('[data-zone='+z+'] :is(.card,.pile-cover)').getBoundingClientRect());
+      return rects.slice(1).map((r,i)=>r.left-rects[i].right);
+    });
+    expect(Math.min(...gaps)).toBeGreaterThan(3);
+    expect(Math.max(...gaps)-Math.min(...gaps)).toBeLessThan(3);
+  }
+});

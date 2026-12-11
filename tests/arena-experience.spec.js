@@ -117,7 +117,8 @@ test('legal cards pulse, used Mastery stops, upright plays have no visible capti
 });
 for(const win of [true,false])test(`match ${win?'victory':'defeat'} opens celebration then results and Battle Log`,async({page},testInfo)=>{
  await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce'});await start(page);
- if(win)await page.locator('#switch-seat').click();
+ if(win){await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();await page.locator('#switch-seat').click();}
+ await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();
  page.once('dialog',d=>d.accept());await page.locator('#concede').click();
  // In practice the currently selected seat is the conceding player; switch to
  // the winning seat in the saved state to exercise the winner's live view too.
