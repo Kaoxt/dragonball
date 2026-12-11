@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-247-eis-shenron-the-devious",
+  "number": "247",
+  "svg_sha256": "f9bed92ff3da1e571402a42ddad27a73e0696735b949ee0ef8f4538885715dbe",
+  "art_sha256": "d8df5a86be698b14223170cb08bead2f63157302c44fd28bbdf9c423f418c76d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "As an action in your Attack Phase,",
+      "baseline": 1049.3,
+      "width": 672.11575,
+      "icon_inline": true
+    },
+    {
+      "text": "you may discard 1 of your Setups in play",
+      "baseline": 1108.3,
+      "width": 711.039,
+      "icon_inline": false
+    },
+    {
+      "text": "to perform a Blue Style energy attack",
+      "baseline": 1167.3,
+      "width": 664.195,
+      "icon_inline": false
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 12 life cards.",
+      "baseline": 1226.3,
+      "width": 701.631,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      194.262,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      260.514,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      194.262,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ee220df186fd1f020950373f1e567f963adbe15676573c7f30fe8da176249beb",
+      "sha256": "c9da6674e05be1fdfe801fb4526cdc9868902c103ab85f666d0fab2fbc5482be",
+      "bytes": 1391272,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c3bf37b2d0af77974bf551f58feae86528b1099d5f7a93d3fade239757c9c19b",
+      "sha256": "37fa79d64edcca8dc4df2b613d459cad6a6aa13c55f60242934a7b7e1b35326b",
+      "bytes": 4535508,
+      "native_png_pixel_match": true
+    }
+  }
+}

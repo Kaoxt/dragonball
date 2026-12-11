@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-222-red-wishing-drill",
+  "number": "222",
+  "svg_sha256": "d7682a5810d1deafeb590ee2acd53afcb11f17c0f929300bad502e1cf99abb48",
+  "art_sha256": "acc261fef930c294769343bb4d1bd40f62e6af108f8f9e00f28d7d1b8b594134",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When entering Combat, if you",
+      "baseline": 1049.3,
+      "width": 832.3407499999998,
+      "icon_inline": true
+    },
+    {
+      "text": "control 2 or fewer Dragon Balls, you may search",
+      "baseline": 1108.3,
+      "width": 852.012,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for a Dragon Ball and play it.",
+      "baseline": 1167.3,
+      "width": 765.7230000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      357.443,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      424.016,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      357.443,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cd19c7f90202dcf9a0084e9d22970c3b0be4218828425e2b616165a1b92ae225",
+      "sha256": "50cbfbca0a09173a90fb6ecd3270a2c65ff1b24384a32a1b60f3490408ac7f40",
+      "bytes": 1432896,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "407370b12784c89fd4853226d4fcc514c6782a3b3753c9d43c3c7e0c26f7b730",
+      "sha256": "85e6de0b9732c4709790c6c9e7a4f8de9fc0aab6dceedf80663ddb6017bb953f",
+      "bytes": 4620854,
+      "native_png_pixel_match": true
+    }
+  }
+}

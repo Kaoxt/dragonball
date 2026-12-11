@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-246-eis-shenron-the-sneaky",
+  "number": "246",
+  "svg_sha256": "0539506750f14c74dbc9862d67af08b72eed7dc72bf93897ebd0373648219752",
+  "art_sha256": "8bca2b0eaaa3169d6277f79962c818768a0cf49077129573d1b5024ef78c0404",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 807.2259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "when one of your Styled energy attacks",
+      "baseline": 1167.3,
+      "width": 704.032,
+      "icon_inline": false
+    },
+    {
+      "text": "is successful, your opponent cannot",
+      "baseline": 1226.3,
+      "width": 643.2230000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "attack you during their next Attack Phase.",
+      "baseline": 1285.3,
+      "width": 751.856,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "25a890e562f3668b1ec2362075feeb4b8e84c889784d64dc1314e50623c44bb1",
+      "sha256": "a0212daf64d7e4250a5f4c7024e5cd1521bf55f7885c28ba6ff8bf06ef33498d",
+      "bytes": 1408850,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6afceadb64ae1bc9d68fd78d01c1143015567b03ad0d742fa44e18af55168f0b",
+      "sha256": "adcf93579dcc88438a3cb4f4626eb675229f1e860938f3ede23f4412c89a8774",
+      "bytes": 4601354,
+      "native_png_pixel_match": true
+    }
+  }
+}

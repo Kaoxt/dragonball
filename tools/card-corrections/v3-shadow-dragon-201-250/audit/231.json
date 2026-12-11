@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-231-saiyan-tactical-mastery",
+  "number": "231",
+  "svg_sha256": "d9f61b4042ed40e08acfbfd01ad5e02c78384011b2f8ee1f50b30e2748996bb6",
+  "art_sha256": "37194fb2e218d006bb6377133a5071ab90f1235aba6d1df2c7a4304cd6348422",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When you Shift a card, you may discard 1",
+      "baseline": 1049.3,
+      "width": 790.84275,
+      "icon_inline": true
+    },
+    {
+      "text": "of your Saiyan Style Non-Combat cards in play",
+      "baseline": 1108.3,
+      "width": 820.946,
+      "icon_inline": false
+    },
+    {
+      "text": "instead of discarding a card from your hand.",
+      "baseline": 1167.3,
+      "width": 791.154,
+      "icon_inline": false
+    },
+    {
+      "text": "When you Shift a card, your other Saiyan",
+      "baseline": 1226.3,
+      "width": 722.1130000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks deal +3 stages for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 815.5559999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      134.961,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      201.534,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      134.961,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c20b4627a6b1114f233cf784e5bcd27c0222d76b13493b2c552935103ea72baa",
+      "sha256": "17e4807fdf9f69943d3b8e8ff02e844820635063a1a93abbd7441b548f2bf780",
+      "bytes": 1409840,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e969a8d02289be4a472cd569bc7d2ed45bb5242c59e793b532991bc8b31cc875",
+      "sha256": "a70f514075ce540118a099ef9ec5fb879f45a014e28a8fbb157e5a267aced6f7",
+      "bytes": 4276892,
+      "native_png_pixel_match": true
+    }
+  }
+}

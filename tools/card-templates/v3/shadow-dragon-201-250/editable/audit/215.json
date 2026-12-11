@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-215-red-dragon-booster",
+  "number": "215",
+  "svg_sha256": "dc30a019661c78ae46866a556c50de7f04a5fcfab8f198a40fce641eecf8ff5f",
+  "art_sha256": "af82e248f5c6eceed45638f18dad1adc6923e7664f7fd2d0ba1f608f33286a1a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: Train",
+      "baseline": 1049.3,
+      "width": 482.062,
+      "icon_inline": false
+    },
+    {
+      "text": "an Ability. Train an Ability.",
+      "baseline": 1108.3,
+      "width": 466.0880000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dbf4692d2c00fe7bb1ad768505cef61b9ee8c9c9aadae62cca9399ce578955dd",
+      "sha256": "8a66c8ded81251c0f576ccbdebda176f1a0742fffbbeb1e7633024a86883ced6",
+      "bytes": 1496414,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4537bacb3915cb231048dca53eb4385bfee55f9254f285871a04732967b22a32",
+      "sha256": "40f7604147bee68dd78e286c005ea87be1162cd1de1c6baf9af1d5c43eb2167e",
+      "bytes": 4795836,
+      "native_png_pixel_match": true
+    }
+  }
+}

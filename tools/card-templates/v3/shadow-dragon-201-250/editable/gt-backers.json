@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "set": "shadow-dragon-saga",
+  "backers": [
+    {
+      "id": "shadow-dragon-203-orange-approaching-darkness",
+      "number": "203",
+      "name": "Orange Approaching Darkness",
+      "characters": [],
+      "style_restriction": "Orange",
+      "pur": 4,
+      "stages": [
+        6000000,
+        3560000,
+        5200000,
+        4960000,
+        1470000,
+        4354000
+      ],
+      "power": "POWER: For the rest of Combat, your Focused attacks are Masked. Train an Ability.",
+      "native_path": "native/backers/shadow-dragon-203-orange-approaching-darkness.json",
+      "native_sha256": "7a73d9c95a32b10ae63c65b11be7e1fd14e08503d60931a3e17ee302ac310f31"
+    },
+    {
+      "id": "shadow-dragon-212-pans-chasing-drill",
+      "number": "212",
+      "name": "Pan's Chasing Drill",
+      "characters": [
+        "Pan"
+      ],
+      "style_restriction": null,
+      "pur": 5,
+      "stages": [
+        3800000,
+        3700000,
+        3600000,
+        3500000,
+        3400000,
+        3300000
+      ],
+      "power": "Your attacks deal +2 stages. When you capture a Dragon Ball, draw a card.",
+      "native_path": "native/backers/shadow-dragon-212-pans-chasing-drill.json",
+      "native_sha256": "a4dee3a52d845739435a437a83a78b08884ff81c885cf3a33f909d546308baff"
+    },
+    {
+      "id": "shadow-dragon-224-saiyan-face-attack",
+      "number": "224",
+      "name": "Saiyan Face Attack",
+      "characters": [],
+      "style_restriction": "Saiyan",
+      "pur": 4,
+      "stages": [
+        8000000,
+        7500000,
+        7000000,
+        6500000,
+        6000000,
+        5500000
+      ],
+      "power": "Physical attack. DAMAGE: AT +6 stages. You may Shift a Saiyan Power card. HIT: You may play any Non-Combat cards among the top 5 cards of your discard pile. Banish after use.",
+      "native_path": "native/backers/shadow-dragon-224-saiyan-face-attack.json",
+      "native_sha256": "9376d86aead3b1c8823ec9925c12ad0f66367f3fd96b99cb5498b728f821b815"
+    },
+    {
+      "id": "shadow-dragon-233-trunks-flying-kick",
+      "number": "233",
+      "name": "Trunks' Flying Kick",
+      "characters": [
+        "Trunks"
+      ],
+      "style_restriction": null,
+      "pur": 7,
+      "stages": [
+        6000000,
+        5960000,
+        5920000,
+        5880000,
+        5840000,
+        5800000
+      ],
+      "power": "Physical attack. DAMAGE: AT +6 stages. Gain 3 stages. You may Shift a Trunks card. If played from your hand, banish after use.",
+      "native_path": "native/backers/shadow-dragon-233-trunks-flying-kick.json",
+      "native_sha256": "c0104513248b8b62e8c41d53d02ef48b54eca6df6c32fd8105a8a1248a6ee98e"
+    },
+    {
+      "id": "shadow-dragon-236-vegetas-battlefield-destruction",
+      "number": "236",
+      "name": "Vegeta's Battlefield Destruction",
+      "characters": [
+        "Vegeta"
+      ],
+      "style_restriction": null,
+      "pur": 6,
+      "stages": [
+        12000000,
+        11860000,
+        11720000,
+        11580000,
+        11440000,
+        11300000
+      ],
+      "power": "POWER: Discard any number of cards from your hand. For each card discarded to pay this cost, discard 1 Non-Combat card in play.",
+      "native_path": "native/backers/shadow-dragon-236-vegetas-battlefield-destruction.json",
+      "native_sha256": "44c32a76e4b6890e91e1726dd1fde1e3e2866173cb8651b8f53e2af366f7e582"
+    }
+  ]
+}

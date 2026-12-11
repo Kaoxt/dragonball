@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-242-omega-shenron-unstoppable",
+  "number": "242",
+  "svg_sha256": "f3370e0c8dd1fe0973bf9ed1572b1b3a97d08c097fe3a7a4ef45c8444553e83a",
+  "art_sha256": "82c4589a3fda6ab91b508f8f6cae0a1b6a1a014f61d4b2a16471c63605e1067c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 25 life cards. Your opponent",
+      "baseline": 1108.3,
+      "width": 665.3710000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards down to 2 cards in hand.",
+      "baseline": 1167.3,
+      "width": 597.3100000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a3499d2eaaed0a1343a099760e66dfac57691793808c8dbb4cd814ed5ee5f360",
+      "sha256": "52107f54aa61f530495bfbfd67955b068824153e3e1f52883320b7ffffcf4f49",
+      "bytes": 1554764,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "eefaaf4eb90fc536480c24461343add94c9a413a6abc10ff1c9db1e56a317ef3",
+      "sha256": "01ed15313a0ce08d512b7f07ca32b79de80aab3101a5ddab5fbcd16811181969",
+      "bytes": 5049784,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-207-orange-gravity-training",
+  "number": "207",
+  "svg_sha256": "a1285f2c7001a2470c9866d22504ba2d1b0f42f5ecc9b298a0a4b2e0feab87c3",
+  "art_sha256": "53a3b4a021e1b6a0d31fb52eeed2980f36ecc6eb2241e6a7b29b384f8d3b1976",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Immediately after your MP",
+      "baseline": 1049.3,
+      "width": 700.7,
+      "icon_inline": false
+    },
+    {
+      "text": "advances 1 or more levels, you may play",
+      "baseline": 1108.3,
+      "width": 713.4399999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "all Orange Drills in your discard pile that",
+      "baseline": 1167.3,
+      "width": 710.206,
+      "icon_inline": false
+    },
+    {
+      "text": "were not in play before your MP advanced.",
+      "baseline": 1226.3,
+      "width": 753.0810000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1ccf6be469209ccd6440fcf4871dbf80e6fef4dad3f129dd7d6392b4741c20a5",
+      "sha256": "4b81fa40ba3f80687cc5c7f80756df4a08849687ee53c713a374f9463691d6c8",
+      "bytes": 1342282,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "91121bbece83b61d47ce0e1791463ea068a145c2dd6f1e52c1f07fb5a27b1c26",
+      "sha256": "2bd47611382bade750fe23323e04215891322e9cab5e7eded244611cfd19e381",
+      "bytes": 4278556,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-238-goku-the-invincible-ss4",
+  "number": "238",
+  "svg_sha256": "3ddcda5d6ee290feebac26be498ca0615af6fc4949be2c3f9d47ddf5b596622e",
+  "art_sha256": "b0d7b22e9e80733c069b9d9e9cc13fcf2265e2e6519c4036c7fa10abfed89a18",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 25 life cards. Draw 4 cards.",
+      "baseline": 1108.3,
+      "width": 652.5820000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fb3b5c5cfc097509a41a969f16e196c4cc9f7acd3308773399ac5426d36b7d2f",
+      "sha256": "498d5643a539f44396a7050a01f2a03cba021c9533c4a6e7468034a71340110e",
+      "bytes": 1472056,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "29f7c77fc0544584af3e6dca1e3f4b62209b153c0522001fe4ef1bceab16636d",
+      "sha256": "750a741764839d6197df5358b70b310622c84394146deca61e266a957fa323bf",
+      "bytes": 4655568,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-239-majin-destruction",
+  "number": "239",
+  "svg_sha256": "a101eac57483bc98d6ea7691c44ddb1263df8c2ea73c2ff9e7d3aec13e0273dc",
+  "art_sha256": "7bd50a9d815d6e5c75acf448ef02fdec12877e20e0c94582547afb3180df7164",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck unless you declared",
+      "baseline": 1049.3,
+      "width": 643.6640000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Red Tokui-Waza. Endurance 1.",
+      "baseline": 1108.3,
+      "width": 563.5979999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1167.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Discard all your",
+      "baseline": 1226.3,
+      "width": 676.543,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Setups in play. Banish after use.",
+      "baseline": 1285.3,
+      "width": 775.6700000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1133.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1133.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1133.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b5ed84ba9641ee753282e82f8bb832a8c686f828394b69c37094d3acdad0b66d",
+      "sha256": "19619888222fd4ca821659664fd16c6b8ab15838a236587d5b927123a1c6917c",
+      "bytes": 1380442,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "af7b8da2ceca5b534c8d500935468ab07adadc9fefa0954de5a0e0491cd5b4fe",
+      "sha256": "8cd4d9dae98109b37b1df5674560953ac6639cf32036f1260e072425b09c5d3d",
+      "bytes": 4323614,
+      "native_png_pixel_match": true
+    }
+  }
+}

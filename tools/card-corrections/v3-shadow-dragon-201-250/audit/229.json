@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-229-saiyan-rush-down-drill",
+  "number": "229",
+  "svg_sha256": "1fdf2ff136e527d1cc272e6fde54330d7d8ebaf0e9e8d203307fe7851b286bbe",
+  "art_sha256": "9139bf9d1b5d7489ee12c3607d4781c58784da30342c60fe621557bb0b545dd5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. The first card you use",
+      "baseline": 1049.3,
+      "width": 699.45275,
+      "icon_inline": true
+    },
+    {
+      "text": "each Combat gains \u201cSaiyan Heritage only.\u201d",
+      "baseline": 1108.3,
+      "width": 756.4130000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "When you Shift a card, put the card you",
+      "baseline": 1167.3,
+      "width": 698.5930000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 712.8030000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "T",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      423.617,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      490.387,
+      1015.0,
+      20.58,
+      34.3
+    ],
+    "new_visible_bounds": [
+      423.617,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "40cec3fb71dd941c0aad59f0882b7397d3f01e6ae5509274b0afd586f420c05f",
+      "sha256": "1b434d80865c06d8cb11eb878900263a1b9716cec2d64267f87d9fc3e4d72192",
+      "bytes": 1296724,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3390b6782e1ae1c7860ed6f06bd0398ae7175eff54cb375e898f11be43c4f051",
+      "sha256": "6fea1be681b092366bdb52380012c781e0289dcab570832e9a1303427d3d0dc7",
+      "bytes": 4203942,
+      "native_png_pixel_match": true
+    }
+  }
+}

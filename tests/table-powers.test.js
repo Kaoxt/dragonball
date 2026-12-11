@@ -1,3 +1,4 @@
+import {finishCardUse} from '../public/card-effects.js';
 import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {attackDamage} from '../public/attack-damage.js';
 import {readFileSync} from 'node:fs';
@@ -24,6 +25,7 @@ import {
   tablePowerRegistry
 } from '../public/table-power-registry.js';
 import {
+  beginGamePowers,
   activeMastery,
   tableDamageModifiers,
   controlledPersonality,
@@ -132,10 +134,10 @@ function attack(g, id = red, seat = 0) {
 const styledAttack = (style, type, damage) => catalog.find(c => c.style === style && attackPower(c, 'hand')
   ?.type === type && attackPower(c, 'hand').damage === damage).id;
 
-test('all 51 published Mastery/Sensei identities are explicitly audited', () => {
+test('all 55 published Mastery/Sensei identities are explicitly audited', () => {
   assert.deepEqual(Object.keys(tablePowerRegistry).sort(), catalog.filter(c => ['Mastery', 'Sensei']
     .includes(c.type)).map(c => c.id).sort());
-  assert.equal(Object.keys(tablePowerRegistry).length, 51);
+  assert.equal(Object.keys(tablePowerRegistry).length, 55);
 });
 test('constant-only and blank cards have no fake activation', () => {
   const g = game();
@@ -1043,4 +1045,47 @@ test('the new Mastery damage and Sensei PUR use the active controller and curren
   assert.equal(tableDamageModifiers(g,attack).life,3);
   p.masteryDisabledTurn = g.turnNumber;
   assert.equal(tableDamageModifiers(g,attack).life,0);
+});
+
+test('Red Mentor Mastery offers only differently titled Red Style cards from its owner’s Sensei Deck at setup', () => {
+  const g=game(), p=g.players[0];
+  mastery(g,'shadow-dragon-219-red-mentor-mastery');
+  const first=card(red), duplicate=card(red), second=card('shadow-dragon-215-red-dragon-booster'), offStyle=card(blue);
+  p.zones.senseiDeck=[first,duplicate,second,offStyle];
+  beginGamePowers(g);
+  assert.deepEqual(g.pendingPower.options.map(option => option.value),[first.uid,duplicate.uid,second.uid]);
+  assert.throws(() => choose(g,[first.uid,duplicate.uid]),/different|distinct|title|name/i);
+  choose(g,[first.uid,second.uid]);
+  assert.deepEqual(p.zones.senseiDeck.map(c => c.id),[duplicate.id,offStyle.id]);
+  assert.deepEqual(p.zones.discard.map(c => c.id),[first.id,second.id]);
+});
+
+test('Vegeta Sensei permits six discards and retains the choice to pay ten', () => {
+  for (const cost of [6,10]) {
+    const g=game(), p=g.players[0];
+    sensei(g,'shadow-dragon-234-vegeta-sensei');
+    g.phase='Power Up'; g.turn=0; p.advancement='discard';
+    p.zones.discard=Array.from({length:10},() => card(red));
+    act(g,0,{type:'ascend'});
+    choose(g,[cost===6?'yes':'no']);
+    assert.equal(g.pendingPower.min,cost);
+    assert.equal(g.pendingPower.max,cost);
+    choose(g,p.zones.discard.slice(0,cost).map(c => c.uid));
+    assert.equal(p.level,2);
+    assert.equal(p.zones.removed.length,cost);
+  }
+});
+
+test('Orange Pinpoint returns a Focused Combat card to the bottom and respects banishment', () => {
+  const g=game(), p=g.players[0];
+  mastery(g,'shadow-dragon-208-orange-pinpoint-mastery');
+  const block=catalog.find(c => /^Stops? all (?:physical|energy) attacks\b/im.test(c.rules || ''));
+  assert.ok(block);
+  const type=/stops? all physical/i.test(block.rules) ? 'physical':'energy';
+  assert.equal(defensePower(block,'hand',{type,focused:true,orangePinpoint:true}).outcome,'effect');
+  for (const id of [red,'shadow-dragon-241-moment-of-distress']) {
+    const c=card(id);p.zones.combat=[c];
+    finishCardUse(g,{owner:0,source:{...c,zone:'combat'},context:{pinpoint:true}});
+    assert.equal((id===red?p.zones.deck:p.zones.removed).at(-1).id,id);
+  }
 });

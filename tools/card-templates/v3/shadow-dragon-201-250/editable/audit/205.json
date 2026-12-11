@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-205-orange-breakout",
+  "number": "205",
+  "svg_sha256": "ed06c7dc7d95ed642baa385daf7117a8b2655cc6f93f0e58aebb8441210cd63a",
+  "art_sha256": "44430bb87a93024e83314046b523dc89c5111354680427d6a8cfbd5021862046",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When your opponent plays an",
+      "baseline": 1049.3,
+      "width": 765.723,
+      "icon_inline": false
+    },
+    {
+      "text": "Event, if you declared a Tokui-Waza, cancel",
+      "baseline": 1108.3,
+      "width": 775.9639999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and discard that Event. Find the first playable",
+      "baseline": 1167.3,
+      "width": 809.529,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat card or Ally closest to the top of",
+      "baseline": 1226.3,
+      "width": 798.651,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile and play it. Banish after use.",
+      "baseline": 1285.3,
+      "width": 814.576,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "23d649a8e7a847ae6df2af02ca1037e0fc7ffffd9a79e7e00d7b4ec73c7ca698",
+      "sha256": "94a6f4e99294863ce78bfc62dd8914b8e8053e1e47db3d3d21fa1900ce3e5e1e",
+      "bytes": 1420078,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0fff89147a52634b9aae665449a9a91cd5a8cb6749b1e4af454d86f85ac8c7a5",
+      "sha256": "12200cf0d5203ce2b94f3c5dab4a59c945b12a17d24f4c09051be240a060155b",
+      "bytes": 4401808,
+      "native_png_pixel_match": true
+    }
+  }
+}

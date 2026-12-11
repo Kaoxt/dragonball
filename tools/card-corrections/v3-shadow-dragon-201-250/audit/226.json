@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-226-saiyan-glaring-drill",
+  "number": "226",
+  "svg_sha256": "877554d4bf872160fd0c5aff56726a0a32c0c58d1a321cf6777954e9bb5813f6",
+  "art_sha256": "ac98dc40246ccb8aed6431936cc42a4c9ab09d1e9fd6845bbc4db6e7732788fa",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. If the first attack",
+      "baseline": 1049.3,
+      "width": 605.51975,
+      "icon_inline": true
+    },
+    {
+      "text": "you perform during Combat has",
+      "baseline": 1108.3,
+      "width": 561.0500000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "\u201cSaiyan Heritage only,\u201d draw a card.",
+      "baseline": 1167.3,
+      "width": 640.9200000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      462.131,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      529.881,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      462.131,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bb63b41a8ce8da1a551459896da7ca811a4e49b316bf696515659a636f31eab1",
+      "sha256": "5dc0d16c68d5947e7a94fc5ebf67d1d5f72df8ae4c21d22dd9e8cb944ceb7518",
+      "bytes": 998160,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8d4afcab9a5d6b0684c3c91429cfcbebfbab1870ca54207c76727cbb024f92c6",
+      "sha256": "309e5f57531fd5fe3c5939d0df51196c4cf635aeb78885d8e520feccaa5e95bf",
+      "bytes": 3245598,
+      "native_png_pixel_match": true
+    }
+  }
+}

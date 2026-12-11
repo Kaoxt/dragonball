@@ -86,6 +86,9 @@ export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {
   // Requirements before the stop (costs, heritage or a previous hit) need a
   // player ruling. A later optional effect does not make an ordinary block conditional.
   const prerequisite = stop ? rules.slice(0, stop.index + stop[0].length).replace(/(?:Sensei Deck only|Limit [^.]+)\./gi,'') : '';
+  if (attack.focused && attack.orangePinpoint && stop && /\bstops? all (?:physical|energy) attacks\b/i.test(rules)) {
+    return {outcome:'effect', label:'Defensive power', rules};
+  }
   const conditional = /\b(?:only|to use|to stop|instead)\b/i.test(prerequisite) ||
     (attack.unstoppable && /if [^.!?]*can stop unstoppable/i.test(rules));
   if(/\b(?:instead|or)\b[\s\S]*?(?:pay|lose|discard|banish)/i.test(prerequisite))return {outcome:'manual',label:'Choose the printed defensive mode',rules,conditional:true};

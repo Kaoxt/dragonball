@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-228-saiyan-outcry-drill",
+  "number": "228",
+  "svg_sha256": "56ab015020d452dd6bb0722e6c4bc639325be2ddf9e2b26bd2273f4f2904d8cf",
+  "art_sha256": "1832419f4283926fe1a0c7080201ddb0a0ef32289577fcf39229e8d46bd021a9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. At the beginning",
+      "baseline": 1049.3,
+      "width": 597.58175,
+      "icon_inline": true
+    },
+    {
+      "text": "of your opponent's turn, if your",
+      "baseline": 1108.3,
+      "width": 550.3680000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "hand is empty, draw 2 cards.",
+      "baseline": 1167.3,
+      "width": 512.0500000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      473.867,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      540.119,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      473.867,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3838ca6633ab658c692e41119c29f131a2dc359f8d094c7ee9ab03dbcd9d6807",
+      "sha256": "25efb2ea1e3b267d6648385d8db47c31c9ec4e41b9c5ccddae934fd082bc9bff",
+      "bytes": 1414366,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2eb3fe0b046d4375a4dcfebd70d4a99803939cc8d2974f90ad4e3178f96f2e5b",
+      "sha256": "fb251b22c22136e29bea58c7ea79240f910b9f80cedc40adddf7749f01f31067",
+      "bytes": 4656022,
+      "native_png_pixel_match": true
+    }
+  }
+}

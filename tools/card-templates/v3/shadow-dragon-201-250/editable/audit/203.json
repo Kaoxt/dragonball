@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-203-orange-approaching-darkness",
+  "number": "203",
+  "svg_sha256": "e3d1045075fa5313571a704e4553b318f6a263ec0f22523b7b8432fa47b3854c",
+  "art_sha256": "b65e210cde5aab8c70228a10c5bd4668f531a528d446c800fdd13fbed9a7c97c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: For the rest",
+      "baseline": 1049.3,
+      "width": 595.7420000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, your Focused attacks",
+      "baseline": 1108.3,
+      "width": 585.844,
+      "icon_inline": false
+    },
+    {
+      "text": "are Masked. Train an Ability.",
+      "baseline": 1167.3,
+      "width": 503.37700000000007,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d12853f6cc2fb7fb711fdb020fc06386c580bdb5d34241a4f9737a50da496a3c",
+      "sha256": "e31b4b212e260c8206f1d797c4963fe7592124ce3e204a01de57f18031c4b9f1",
+      "bytes": 1262602,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7d299fc64f132bde3eceb277ccd5ce5271499cfefbc6bbfaef7096b16e1118bb",
+      "sha256": "08f3c74aa32822aed7d02fd38a0ae9aa1512227af111e17351c655285188943b",
+      "bytes": 4127444,
+      "native_png_pixel_match": true
+    }
+  }
+}

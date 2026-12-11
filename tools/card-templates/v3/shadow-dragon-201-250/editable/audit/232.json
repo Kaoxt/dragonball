@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-232-the-true-face-of-evil",
+  "number": "232",
+  "svg_sha256": "547e497a5fcda609cee424616fa4de9a6049e5b7d2ad38956c7381cabe423b71",
+  "art_sha256": "e5c5b40e1db158bfdc56fab46ed0e44990ad180afac5e2bf5110f365f6a31f08",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. HIT: Banish a",
+      "baseline": 1108.3,
+      "width": 631.6590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball in play. Banish after use.",
+      "baseline": 1167.3,
+      "width": 650.671,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c29cdd46914b84dd3e7548c681b2fa9d85b91235abfb7773d244752071c9a25f",
+      "sha256": "720ea8798743038ebc7917af852cd5a4352ef7d26e3178b0b7e32a43d5b85f61",
+      "bytes": 1096630,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "914ff34f8dacde96975fd3e5f331e0bb16117b609d3b04d3e94423a32625c227",
+      "sha256": "890a1438e816f20a5c518dea4bc9fce60e782130f0821012f34c9af7257762ad",
+      "bytes": 3692600,
+      "native_png_pixel_match": true
+    }
+  }
+}

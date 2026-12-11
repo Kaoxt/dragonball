@@ -64,7 +64,7 @@ export function addCard(deck, card, destination = 'auto') {
   if((destination==='cards'||addsStarting)&&deckSize(deck)>=deckLimit(deck))throw new Error(`Deck limit is ${deckLimit(deck)} cards including Main Personality levels, Mastery and Sensei. Remove a card first.`);
   if (destination === 'personalities') {
     const index = c.level ? c.level - 1 : deck.personalities.findIndex(x=>!x);
-    if (index < 0 || index > (gtBackers.isHiTech(card) || gtBackers.needsBacker(deck) ? 5 : 4)) throw new Error('No compatible personality slot is available. Remove a level first.');
+    if (index < 0 || index > (gtBackers.supportsSixthLevel(deck, card) ? 5 : 4)) throw new Error('No compatible personality slot is available. Remove a level first.');
     if (deck.personalities[index]) throw new Error(`Level ${index+1} is filled. Remove it before adding a different personality.`);
     deck.personalities[index] = c;
   } else if (destination === 'mastery' || destination === 'sensei') {

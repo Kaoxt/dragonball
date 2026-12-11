@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-208-orange-pinpoint-mastery",
+  "number": "208",
+  "svg_sha256": "7ac6f22e41b07f0bb607a42627df440872c379636b90d9266b3d92fa19b25510",
+  "art_sha256": "480cb6a842b81de4b82657f708c29b6a2850a43e10e6ab0753cfd7244358b473",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Put your Focused attacks from Combat",
+      "baseline": 1049.3,
+      "width": 758.79675,
+      "icon_inline": true
+    },
+    {
+      "text": "cards on the bottom of your Life Deck after",
+      "baseline": 1108.3,
+      "width": 767.095,
+      "icon_inline": false
+    },
+    {
+      "text": "use if they are not banished. Cards that stop",
+      "baseline": 1167.3,
+      "width": 787.626,
+      "icon_inline": false
+    },
+    {
+      "text": "all physical attacks or all energy attacks",
+      "baseline": 1226.3,
+      "width": 724.0730000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot stop your Focused attacks.",
+      "baseline": 1285.3,
+      "width": 615.6850000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      150.567,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      218.268,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      150.567,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.022399999999834108,
+    "center_error": 0.002399999999852298,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "aa40ec19e1a0caa9c6b596b7568b5379324a7154966862594cd3d1868cef8f76",
+      "sha256": "85d2fb2cc802ecaa92e3eb8beb19cfb3c13012dfe0eea6d9d9893fff41e12859",
+      "bytes": 1379464,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4a6585d7b114b0a18a9c0ddece7ea6d4240771aaa52e2af6fa436aabf8e92f69",
+      "sha256": "c824e73149fa58f87afb57aa083bb941cdeede7135b8fed5c2991c3020375fad",
+      "bytes": 4113008,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-250-goku-the-strategist",
+  "number": "250",
+  "svg_sha256": "73a28f4770215029525bbfd7b8b3f2088c44f12faf4c70c51ee6b3cb359c2f73",
+  "art_sha256": "9c68ef5398974d0334cb1ef3d623c9ec5b637ce89ca6c2c962c73b9ea0aa4005",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.88,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 541.8970968785962,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. You may Shift a",
+      "baseline": 1108.3,
+      "width": 594.45232,
+      "icon_inline": false
+    },
+    {
+      "text": "Kamehameha card. For the rest of Combat, when a card",
+      "baseline": 1167.3,
+      "width": 870.72216,
+      "icon_inline": false
+    },
+    {
+      "text": "is discarded from your hand, put the bottom 2 cards",
+      "baseline": 1226.3,
+      "width": 812.9413599999998,
+      "icon_inline": false
+    },
+    {
+      "text": "of your discard pile on the bottom of your Life Deck.",
+      "baseline": 1285.3,
+      "width": 812.1652,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      259.241,
+      1017.06,
+      35.5865,
+      30.184
+    ],
+    "capital_visible_bounds": [
+      307.285,
+      1017.06,
+      15.825,
+      30.184
+    ],
+    "new_visible_bounds": [
+      259.241,
+      1017.06,
+      35.5865,
+      30.184
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "18836d6950101b8429590f743d72f1cd340d287e3e710e82b7824643d0f47fbe",
+      "sha256": "f003951314375d9d1c330969b3df6304fe543cfaf8c4bd06ec23781c4001cbee",
+      "bytes": 1438836,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1bbdd07d13cc6f66b76686a5a2c75ca1afd843f89e2d294dbcdcf36412481c56",
+      "sha256": "4b3be5ac7ce792ed637002925d68c5d46a2dbc4bb7cf10703c0fa065a94a52a3",
+      "bytes": 4572362,
+      "native_png_pixel_match": true
+    }
+  }
+}

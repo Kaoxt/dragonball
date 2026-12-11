@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-211-pan-the-egotistical",
+  "number": "211",
+  "svg_sha256": "f9dcafb2affe1837804108aa7018ac3ef5fedce9d7776bb8dc8e5ee6b8ea7cce",
+  "art_sha256": "0feadca8d8a72da6da7eb0b2dc3582bfa43fdb88b20379608a98573a76763246",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 7 life cards. This attack",
+      "baseline": 1108.3,
+      "width": 584.2760000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +4 life cards for each card under",
+      "baseline": 1167.3,
+      "width": 689.3320000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Mastery. If the bottom card of your",
+      "baseline": 1226.3,
+      "width": 708.148,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile can Train a card, draw it.",
+      "baseline": 1285.3,
+      "width": 663.215,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7cc0d61c7c6f14774adc4219c1b50e4306b2c728c24814c16c073f7fceedbe59",
+      "sha256": "baf21f2a7bddfaeb26cc5aa30fd53decaf74b713e9e374de5727fc013651bcb3",
+      "bytes": 1449478,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "595f9ca02a087bdbc10f5da33dd0e64741527612bc3728aa5ca14e4b98218a0f",
+      "sha256": "d1514b2b51146fbeaff76d2049295ba858e6e2d62b5585427b3db2584fac3477",
+      "bytes": 4519856,
+      "native_png_pixel_match": true
+    }
+  }
+}

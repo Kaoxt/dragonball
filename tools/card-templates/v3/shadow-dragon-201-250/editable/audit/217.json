@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-217-red-exercise-drill",
+  "number": "217",
+  "svg_sha256": "40c8a1ffcce1678e539faa14544fbe57167cf18cdb10104cf184df5669bc03bd",
+  "art_sha256": "381521790324ed8550df588753b78c40035abf3a908c3df604f4a5b04648dc17",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When you Train an Ability,",
+      "baseline": 1049.3,
+      "width": 763.49575,
+      "icon_inline": true
+    },
+    {
+      "text": "your MP gains 3 stages and your next",
+      "baseline": 1108.3,
+      "width": 660.2750000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack that Combat is Masked. The bottom",
+      "baseline": 1167.3,
+      "width": 750.7779999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "card of your discard pile gains Ability.",
+      "baseline": 1226.3,
+      "width": 673.162,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      383.473,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      450.047,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      383.473,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e8e75f3f39cbedf4a1600ba516bdc721fc503620027a486794019b770ef617d2",
+      "sha256": "833937ae2251606b919aba2bf5faa4282d00a79906f2acfebc90c7e90af6c21f",
+      "bytes": 1457246,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ccb3a0528da69ff2bdecc3478e3122fca01711ae571a469b775ce7b9c8d94e28",
+      "sha256": "77c30948157ad0b4e4192b68ccf58122df11a2dfb357fa8aa22ffb0986e957f1",
+      "bytes": 4505726,
+      "native_png_pixel_match": true
+    }
+  }
+}

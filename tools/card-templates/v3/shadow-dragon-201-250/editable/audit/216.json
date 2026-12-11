@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-216-red-energy-resonation",
+  "number": "216",
+  "svg_sha256": "c34c1d15e12f683f1708c5bb433e08bd34d0defa0b0a51d6b26b08a05b0e522b",
+  "art_sha256": "f124d0c380ac75dc09fcc27f30a20cc45dfadaa87f4941bc1900f8d0cd6373bd",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When your opponent",
+      "baseline": 1049.3,
+      "width": 607.404,
+      "icon_inline": false
+    },
+    {
+      "text": "plays an Event, cancel and discard it.",
+      "baseline": 1108.3,
+      "width": 661.1080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Draw a card. Banish after use.",
+      "baseline": 1167.3,
+      "width": 535.619,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "873f3e6e621448bdb2cc23d6e240239805f9e6c2bdf6132512131839203305ae",
+      "sha256": "0149c0f45f71db9921111700081146627d63437b175d943557be556bcf7558be",
+      "bytes": 1535166,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "917b4c9be2b1fbd5c794a8f9030ef593fe2f25e76a4ec0663adfc391255c2bbb",
+      "sha256": "87a7a29ed9f224c02704d9f15d4a048282dfbbd03b9196f59b3ef300c0255506",
+      "bytes": 4712948,
+      "native_png_pixel_match": true
+    }
+  }
+}

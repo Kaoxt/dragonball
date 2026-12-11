@@ -33,7 +33,7 @@ export async function decksRequest(request,env,{backers=gtBackers}={}){
    if(d.visibility!==undefined&&!['private','public'].includes(d.visibility))throw new IssueError('Invalid deck visibility.');
    d.visibility=d.visibility||'private';
    try {
-    if(d.personalities.length===6&&!backers.needsBacker(d))throw new Error('Six levels require a GT Main Personality stack.');
+    if(d.personalities.length===6&&!backers.supportsSixthLevel(d))throw new Error('Six levels require a GT Main Personality stack.');
     const backer=backers.validateDeck(d);
     // Save only canonical backer identity. Never retain caller-supplied mechanics or image markup.
     d.backer=backer?{id:backer.id,name:backer.name,image:backer.image,type:backer.type,number:backer.number,set:backer.set}:null;

@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-218-red-king-kais-observation",
+  "number": "218",
+  "svg_sha256": "d25040fc49af0b538d49f47e34c6ca623d5f4b406b3562e014c936d8be5bbdbf",
+  "art_sha256": "593c26b670ac31d6b6ae44e6ffab36c6dc137177f562f17ce9277a0721173179",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Ability. POWER: Search",
+      "baseline": 1049.3,
+      "width": 638.176,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for a Red Drill",
+      "baseline": 1108.3,
+      "width": 505.1410000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and play it. Banish after use.",
+      "baseline": 1167.3,
+      "width": 507.19900000000007,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "be2e259f945bfa1a66bcc4930b09d428c56387a6ce54823ca43ce322c6e500c1",
+      "sha256": "1a26cbf022ae42df3256f1ccc0060a0cb320706d3d39daa97b05ef05d7ca9d36",
+      "bytes": 1326896,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5637de83d92442921e86b514e80955012f3b15b459afb2c34cb32a13ece63684",
+      "sha256": "b7af0b2af492a82cc401027fd79fe230da03715ec6b01a3bff91eb275bebc1d7",
+      "bytes": 4063570,
+      "native_png_pixel_match": true
+    }
+  }
+}

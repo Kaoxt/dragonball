@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-206-orange-defensive-drill",
+  "number": "206",
+  "svg_sha256": "294036fe5e0e87ab2fe1f3b78787aa49ca62fd1585de4bc13cacaaf199a1bfed",
+  "art_sha256": "a0adf8d63a3949f7f9bdf9c9a2a213db33fab139b749e6affedfad2c1e0dfad1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Once per Combat,",
+      "baseline": 1049.3,
+      "width": 794.359947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "stops one of your opponent's attacks.",
+      "baseline": 1108.3,
+      "width": 670.3689999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "O",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      564.825,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      615.86,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      564.825,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f3de4b6a2219fe46ebdbec534a5025917d48abe4380f0471140bb1ad295ab660",
+      "sha256": "cb90c47d02f54ef155eb6d038b2fa27bc928f4604a5c16b8fd5aef04fed4dc17",
+      "bytes": 1403782,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4e3ab90cb7ce0364ad8c641ca2d30d5c50b8b174e4a5f68b4f5d4958dea36994",
+      "sha256": "2995172b895cfdd6d2b87fc3cd7f9fa7106a37b903338c3214941d0766c691a5",
+      "bytes": 4471752,
+      "native_png_pixel_match": true
+    }
+  }
+}

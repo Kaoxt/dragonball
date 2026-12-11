@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-221-red-secret-methods",
+  "number": "221",
+  "svg_sha256": "0a0931d8b99773358ff3807fdfc53d47df733d1c23e223602201155851adf246",
+  "art_sha256": "8ff1846ab51a514cf3bd55d12d251d40deb426955de0cedf040fb67aff95d8b4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Put an attack",
+      "baseline": 1049.3,
+      "width": 619.1150000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "that can Train a card from your discard",
+      "baseline": 1108.3,
+      "width": 700.749,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your hand. Banish after use.",
+      "baseline": 1167.3,
+      "width": 652.1410000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "27273ceb6107da34c9fdae671108cfb632289bd754c25c4f01c3fe7807185617",
+      "sha256": "e239bffcfe392c08a29cd87e072613cbf60397f190b336476157d1e7751540b8",
+      "bytes": 1474706,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8a895e687f56a7bcc7e1546b2e6910d7f78f0b64776b2989bfeed920e739aa6a",
+      "sha256": "441351cb4c0ac1f376a95547e17c89890813bcebb89a97a9b7e7c324817eb4e8",
+      "bytes": 4568866,
+      "native_png_pixel_match": true
+    }
+  }
+}

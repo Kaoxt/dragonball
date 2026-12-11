@@ -176,7 +176,11 @@ export function finishCardUse(g,job) {
   if(job.context.empowered&&/Banish after use/i.test(cardRules(c).slice(job.context.empowerOffset||0)))to='discard';
   const destination=program.afterUse&&!(job.context.blocked&&program.afterUse.scope==='hit')&&(!job.context.empowered||program.afterUse.index<(job.context.empowerIndex??Infinity))?program.afterUse:null;
   if(destination)to=destination.to;
-  moveForPower(g,job,job.owner,zone,to,c,{bottom:!!destination?.bottom});if(destination?.shuffle)shuffle(g,job.owner);
+  const bottomForPinpoint = job.context.pinpoint && zone === 'combat' && to !== 'removed' &&
+    ['Physical Combat','Energy Combat','Event'].includes(cardData(c).type);
+  if (bottomForPinpoint) to = 'deck';
+  moveForPower(g,job,job.owner,zone,to,c,{bottom:bottomForPinpoint || !!destination?.bottom});
+  if(destination?.shuffle && !bottomForPinpoint)shuffle(g,job.owner);
   if(g.lastPlay?.uid===c.uid&&g.lastPlay.version===g.version+1)g.lastPlay.to=to;
 }
 function targetsForMove(g,job,op) {
@@ -356,7 +360,7 @@ export function afterCardAttack(g,attack,blocked) {
     }]});
   }
   ops.push({op:'cleanup'});
-  enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,attack.from),ops,context:{blocked,empowered:attack.empowered,empowerIndex:attack.empowerIndex,empowerOffset:attack.empowerOffset}});
+  enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,attack.from),ops,context:{blocked,pinpoint:!!(attack.focused && attack.orangePinpoint),empowered:attack.empowered,empowerIndex:attack.empowerIndex,empowerOffset:attack.empowerOffset}});
   const player=g.players[seat];if(player.cardEffects)player.cardEffects.modifiers=player.cardEffects.modifiers.filter(x=>!x.next||x.attackType&&x.attackType!==attack.type||x.afterAttack===(attack.effectId||attack.version));
   if(g.endCombatAfterAttack){g.phase='Discard';delete g.combatActor;delete g.endCombatAfterAttack;}
 }
