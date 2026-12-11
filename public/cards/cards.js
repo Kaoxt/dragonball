@@ -1,8 +1,8 @@
 import {cardViewImage} from './card-view.js';
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
-import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261210-shadow-dragon';
-import {setDirectoryHTML} from './set-directory.js?v=20261210-series-art';
+import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261210-c3c59555';
+import {setDirectoryHTML} from './set-directory.js?v=20261210-character-framing';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
 const collections=browserSets(catalog);
@@ -65,7 +65,7 @@ const collectionBranding = {
  'kid buu saga': {image:'/assets/sets/kid-buu-saga-logo.png?v=20261205-approved-banner', name:'Kid Buu Saga', element:'collection-logo-kid-buu'},
  'fusion saga': {image:'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem', name:'Fusion Saga', element:'collection-logo-fusion'},
  'majin buu saga': {image:'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af', name:'Majin Buu Saga', element:'collection-logo-majin-buu'},
- 'saiyan saga': {image:'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners', name:'Saiyan Saga', element:'collection-logo'},
+ 'saiyan saga': {image:'/assets/sets/saiyan-saga-cobalt-banner.webp?v=c3c59555adb3', name:'Saiyan Saga', element:'collection-logo'},
  'frieza saga': {image:'/assets/sets/frieza-saga-logo-brushed-green.webp?v=20261026-set-banners', name:'Frieza Saga', element:'collection-logo-frieza'},
  'trunks saga': {image:'/assets/sets/trunks-saga-logo-brushed-purple.webp?v=20261026-set-banners', name:'Trunks Saga', element:'collection-logo-trunks'},
  'androids saga': {image:'/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids', name:'Androids Saga', element:'collection-logo-android'},
