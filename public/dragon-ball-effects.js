@@ -57,6 +57,9 @@ export const dragonBallEffects={
  'shadow-dragon-030-cracked-dragon-ball-1':entry([{op:'stages',target:'anyPersonality',full:true}],{continuous:'attackStages4'}),
  'shadow-dragon-031-cracked-dragon-ball-2':entry([{op:'setStages',target:'opponent',amount:2}],{continuous:'opponentPowerMinus2000000'}),
  'shadow-dragon-112-cracked-dragon-ball-3':entry([draw(3)],{continuous:'opponentSetupCost2'}),
- 'shadow-dragon-113-cracked-dragon-ball-4':entry([{op:'levelUp'}],{continuous:'mpPur4'})
+ 'shadow-dragon-113-cracked-dragon-ball-4':entry([{op:'levelUp'}],{continuous:'mpPur4'}),
+ 'shadow-dragon-186-cracked-dragon-ball-5':entry([draw(2)],{continuous:'crackedPrevention'}),
+ 'shadow-dragon-187-cracked-dragon-ball-6':entry([{...full,target:'ownPersonality'}],{continuous:'attackPhaseNonCombat'}),
+ 'shadow-dragon-188-cracked-dragon-ball-7':entry([select(3,'deck',{ordered:true})],{continuous:'rejuvenationDiscard'})
 };
 export function dragonBallKey(name) {return name.replace(/^(?:Alt\.?|Alternate) /i,'').toLowerCase();}

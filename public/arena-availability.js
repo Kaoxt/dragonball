@@ -1,7 +1,7 @@
 import {catalog} from './cards/catalog.js';
 import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js';
 import {compileCard} from './card-rules.js';
-import {validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261209-availability';
+import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261209-availability';
 import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261209-availability';
 import {sameDragonBall} from './attack-damage.js';
 const byId = new Map(catalog.map(c => [c.id,c]));
@@ -47,7 +47,8 @@ export function availableCards(game, seat) {
     if (!plan) continue;
     const permanent = ['allies','noncombat','drills','dragonballs','location'].includes(plan.to);
     if (permanent) {
-      if (game.turn !== seat || !['Planning','Non-Combat'].includes(game.phase)) continue;
+      const planning = game.turn === seat && ['Planning','Non-Combat'].includes(game.phase);
+      if (!planning && !canPlaceInAttackPhase(game,seat,attackPhasePlacement(game,seat,card))) continue;
       if (plan.to === 'dragonballs' && game.players.some(p => p.zones.dragonballs.some(c => sameDragonBall(c,card)))) continue;
       if (attempt(() => { validateTablePlay(game,seat,card,plan.to); validateCardPlacement(game,seat,card); })) add('hand',card);
     }

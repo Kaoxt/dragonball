@@ -57,7 +57,16 @@ export function assertTokuiRestrictions(deck, tokui = deck.tokui) {
   }
 }
 
-export function deckAdditionError(card, destination, tokui) {
+const discovery = 'shadow-dragon-158-saiyan-discovery';
+export const requiresFusion = card => card?.id === 'shadow-dragon-192-gogeta-super-saiyan-4';
+function discoveryCopies(deck) {
+  return [...(deck.cards || []), ...(deck.senseiDeck || [])].reduce((n, card) =>
+    n + (card?.id === discovery ? Number(card.qty ?? 1) : 0), 0);
+}
+
+export function deckAdditionError(card, destination, tokui, deck) {
+  if (requiresFusion(card) && !['auto','senseiDeck'].includes(destination)) return 'Gogeta, Super Saiyan 4 must start in the Sensei Deck.';
+  if (deck && card?.id === discovery && discoveryCopies(deck) >= 1) return 'Saiyan Discovery is limited to one per deck.';
   const banned=banReason(card);
   if(banned)return banned;
   if(destination==='personalities'&&!isPersonality(card))return 'Only Personality cards can go in the starting stack.';
@@ -76,6 +85,8 @@ export function assertNoBannedCards(deck) {
 }
 
 export function assertDeckEligible(deck) {
+  if ([...(deck.personalities || []), ...(deck.cards || [])].some(requiresFusion)) throw new Error('Gogeta, Super Saiyan 4 must start in the Sensei Deck.');
+  if (discoveryCopies(deck) > 1) throw new Error('Saiyan Discovery is limited to one per deck.');
   assertNoBannedCards(deck);
   assertNoHiTechAllies(deck);
   assertTokuiRestrictions(deck);

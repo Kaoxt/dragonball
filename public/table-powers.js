@@ -1,4 +1,5 @@
 import {cardRules} from './card-rules.js';
+import {requiresFusion} from './decks/eligibility.js';
 import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261209-availability';
 import {
   catalog
@@ -382,6 +383,12 @@ export function powerPlan(g, seat, zone = 'mastery') {
     else if (a.when === 'rejuvenation' && g.phase !== 'Rejuvenation') reason = 'Use during Rejuvenation.';
     else if (a.when === 'combat' && (g.phase !== 'Combat' || g.pendingAttack || currentActor(g) !== seat))
       reason = 'Use during Combat outside an opponent’s Attack Phase.';
+    if (!reason && a.key === 'black-smoke-dragon' && !g.players[1-seat].zones.discard.length)
+      reason = 'Your opponent’s discard pile is empty.';
+    if (!reason && a.key === 'eternal-dragon' && String(p.alignment || data(mp(p)).alignment).toLowerCase() !== 'hero')
+      reason = 'Your MP must be a Hero.';
+    if (!reason && a.key === 'giru-sensei' && !p.zones.hand.some(card => isType(card,'Dragon Ball')))
+      reason = 'You need a Dragon Ball in hand.';
     if (!reason && a.key === 'red-trunks' && !p.zones.discard.length) reason =
       'Your discard pile is empty.';
     if (!reason && ['blue-cell', 'black-cell'].includes(a.key) && !p.zones.hand.length) reason =
@@ -409,10 +416,10 @@ export function powerPlan(g, seat, zone = 'mastery') {
     gain = top && style(top) === 'Red' ? 2 : 1;
   return {
     actions,
-    note: entry.actions.length ? 'Choose a power. Its effects and choices resolve automatically.' : c.id ===
+    note: entry.note || (entry.actions.length ? 'Choose a power. Its effects and choices resolve automatically.' : c.id ===
       'majin-buu-138-elder-kai-sensei' ?
       'This Sensei has no printed power. Its Sensei Deck capacity still applies.' :
-      'This card’s constant and triggered effects apply automatically.',
+      'This card’s constant and triggered effects apply automatically.'),
     ...(red ? {
       ...actions[0],
       costUid: top?.uid,
@@ -438,6 +445,7 @@ export function activateTablePower(g, seat, a) {
     owner: seat,
     source: source(g, seat, zone),
     limit: power.limit,
+    ...(power.ops ? {ops:structuredClone(power.ops)} : {}),
     consume: power.when === 'attack',
     context: {
       attackVersion: g.pendingAttack?.version
@@ -521,6 +529,11 @@ function runPower(g, job) {
     if (r === null) return false;
     job.done.confirm = true;
     if (r[0] === 'no') return true;
+  }
+  if (job.ops) {
+    if (!runCardEffectJob(g,job)) return false;
+    markUse(g,job);
+    return true;
   }
   const hasKey = key => job.key === key;
   switch (job.key) {
@@ -955,6 +968,11 @@ export function personalityPur(g,seat,c=controlledPersonality(g,seat)) {
  if(value==='X'){const other=mp(g.players[1-seat]);value=other.backerId?other.pur:data(other).pur??other.pur;}
  return value!==null&&value!==undefined&&Number.isFinite(Number(value))?Number(value)+(has(g,seat,'baby-220-orange-aura-mastery')?2:0)+cardPurBonus(g,seat,c):null;
 }
+export function concealedMaskedAttack(g, attack) {
+  if (!has(g,attack.owner,'shadow-dragon-167-black-concealed-mastery')) return false;
+  const card = data({id:attack.cardId});
+  return card.style === 'Freestyle' || /(?:^|[.!?]\s+)(?:Ability\.\s+)?Masked(?:[.!?]| (?:physical|energy) attack)/i.test(card.rules || '');
+}
 export function tableDamageModifiers(g, attack) {
   const seat = attack.owner,
     p = g.players[seat],
@@ -987,6 +1005,7 @@ export function tableDamageModifiers(g, attack) {
   if (id === 'baby-229-red-rush-mastery' && s === 'Red') stages += p.zones.hand.length;
   if (id === 'baby-230-red-blazing-mastery' && s === 'Red') life += p.zones.dragonballs.length;
   if (id === 'baby-238-saiyan-blitz-mastery' && s === 'Saiyan') stages += 2;
+  if (concealedMaskedAttack(g,attack)) life += 3;
   return {
     stages,
     life,
@@ -1352,6 +1371,7 @@ export function validateTablePlay(g, seat, c, to) {
   if (to === 'dragonballs') require(!has(g, seat, 'baby-229-red-rush-mastery'),
     'Red Rush Mastery prevents playing Dragon Balls.');
   if (to === 'allies') {
+    require(!requiresFusion(c), 'Only FUSION! can play Gogeta, Super Saiyan 4.');
     const level = personalityMetadata(c).level || 1;
     require(level <= p.level || has(g, seat, 'baby-220-orange-aura-mastery'),
       'This Ally is above your MP’s level.');

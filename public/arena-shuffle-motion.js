@@ -54,6 +54,7 @@ export function animateDeckShuffle(game, sound) {
     pile.classList.add('is-shuffling');
     for (let layer = 0; layer < 3; layer++) {
       const card = document.createElement('img');
+      if (!card.animate) { finish(owner); break; }
       card.className = 'arena-shuffle-card'; card.src = cardBack;
       card.alt = ''; card.draggable = false; card.setAttribute('aria-hidden','true');
       pile.append(card); state.cards.push(card);

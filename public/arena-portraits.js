@@ -12,11 +12,11 @@ const available = new Set(`
 android-13 android-14 android-15 android-16 android-17 android-18 android-19 android-20 arqua
 baby baby-gohan baby-goten baby-vegeta bee bido bojack broly bujin bulla bulma captain-ginyu
 cell cell-jr chapuchai chi-chi chiaotzu cooler den-goku dende dodoria dr-myuu dr-willow
-elder-kai emperor-pilaf frieza froug garlic-jr general-rilldo giru gohan goku goten gotenks
+eis-shenron elder-kai emperor-pilaf frieza froug garlic-jr general-rilldo giru gogeta gohan goku goten gotenks
 grand-kai guldo haze-shenron hercule hercule-goku icarus jeice jewel kabito-kai king-cold king-kai kogu
 korin krillin mai majin-babidi majin-bibidi majin-buu majin-buus-kamikaze-ghost majin-dabura
 majin-pui-pui majin-spopovich majin-yakon maraikoh maron master-roshi mutant-robot nail nappa naturon-shenron nouva-shenron
-olibu omega-shenron oolong pan paragus piccolo pikkon raditz rage-shenron saibaimen shu shusugoro sigma-force spice sugoro
+oceanus-shenron olibu omega-shenron oolong pan paragus piccolo pikkon raditz rage-shenron saibaimen shu shusugoro sigma-force spice sugoro
 supreme-kai tapkar tien torbie trunks turles uub valese vegeta vegito videl vinegar yajirobe
 yamcha zangya
 `.trim().split(/\s+/));

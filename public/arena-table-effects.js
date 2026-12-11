@@ -9,6 +9,22 @@ const arrivalDuration = 255, flipDuration = 240, landingDuration = 280;
 const normalHold = 800, artworkWait = 4000;
 const draws = new Set();
 let lastVersion = -1, viewingSeat = -1, centerJob, noticeTimer;
+let viewportFrame = 0;
+
+function visibleViewport() {
+  const view = globalThis.visualViewport;
+  return {left:view?.offsetLeft || 0, top:view?.offsetTop || 0, width:view?.width || innerWidth, height:view?.height || innerHeight};
+}
+
+function resizeDraw() {
+  if (!centerJob?.recenter || viewportFrame) return;
+  viewportFrame = requestAnimationFrame(() => {
+    viewportFrame = 0;
+    centerJob?.recenter?.();
+  });
+}
+globalThis.addEventListener?.('resize', resizeDraw);
+globalThis.visualViewport?.addEventListener('resize', resizeDraw);
 
 function hideNotice() {
   clearTimeout(noticeTimer);
@@ -107,12 +123,12 @@ function drawArtwork(card) {
 
 // Project offscreen deck/hand positions onto the nearest visible edge. The
 // board stays where the player scrolled, including when watching the other seat.
-function endpoint(rect, w, towardHand, mine) {
+function endpoint(rect, w, towardHand, mine, view) {
   const limit = (value, size, margin) => Math.min(size - margin, Math.max(margin, value));
   return {
-    x: limit(rect ? rect.left + rect.width / 2 : innerWidth / 2, innerWidth, w / 2 + 2),
-    y: limit(rect ? rect.top + rect.height / 2 : towardHand === mine ? innerHeight : 0,
-      innerHeight, w * .7 + 2),
+    x: view.left + limit(rect ? rect.left + rect.width / 2 - view.left : view.width / 2, view.width, w / 2 + 2),
+    y: view.top + limit(rect ? rect.top + rect.height / 2 - view.top : towardHand === mine ? view.height : 0,
+      view.height, w * .7 + 2),
     width:w
   };
 }
@@ -132,18 +148,24 @@ function flyCard(state, job) {
   const handCard = job.uid && ownHandCard(state.owner, job.uid);
   if (state.mine && !handCard) { finishCard(state, job); return; }
   const angle = handCard?.dataset.orientation === 'sideways' ? -90 : 0;
-  const width = Math.min(state.mine ? 300 : 176, innerWidth * .60, innerHeight * .46);
-  const center = {x:innerWidth / 2, y:innerHeight * (state.mine ? .48 : .40), width};
-  const start = endpoint(deckRect, deckRect?.width || 56, false, state.mine);
   const ghost = document.createElement('div'), turn = document.createElement('div');
   ghost.className = 'arena-draw-card'; turn.className = 'arena-draw-turn';
   const reverse = document.createElement('img');
   reverse.className = 'arena-draw-back'; reverse.alt = ''; reverse.src = back;
   turn.append(reverse); ghost.append(turn);
-  ghost.style.width = width + 'px'; job.ghost = ghost;
+  job.ghost = ghost;
   byId('arena-draw-layer').append(ghost);
-  const started = performance.now(), centered = transform(center, width, angle);
-  ghost.style.transform = centered;
+  let width, center, centered;
+  job.recenter = () => {
+    const view = visibleViewport();
+    width = Math.min(state.mine ? 300 : 176, view.width * .60, view.height * .46);
+    center = {x:view.left + view.width / 2, y:view.top + view.height * (state.mine ? .48 : .40), width};
+    centered = transform(center, width, angle);
+    ghost.style.width = width + 'px';
+    ghost.style.transform = centered;
+  };
+  job.recenter();
+  const started = performance.now(), start = endpoint(deckRect, deckRect?.width || 56, false, state.mine, visibleViewport());
   ghost.animate([
     {transform:transform(start, width, -5)},
     {transform:transform({...center, width:width * 1.025}, width, angle + 2), offset:.82},
@@ -154,7 +176,7 @@ function flyCard(state, job) {
     if (centerJob !== job) return;
     const target = state.mine ? ownHandCard(state.owner, job.uid) : byId('arena-hand-count-' + state.owner);
     const rect = target?.getBoundingClientRect();
-    const end = endpoint(rect, state.mine ? rect?.width || 56 : 21, true, state.mine);
+    const end = endpoint(rect, state.mine ? rect?.width || 56 : 21, true, state.mine, visibleViewport());
     // A large hand can scroll past this card. Land at the visible edge of its fan.
     if (state.mine && rect) {
       const fan = byId('hand').getBoundingClientRect();
