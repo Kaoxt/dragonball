@@ -1,3 +1,32 @@
+# Permanent project-wide production policy — December 11, 2026
+
+Apply these defaults to Dragon Ball OCG website, Arena, cards, banners and portrait work. A later explicit user instruction or a more specific approved card reference takes precedence within its scope. Preserve all historical guidance and audit evidence below.
+
+## Masked editing is the default for existing artwork
+
+- For localized changes (face, eyes, hands, costume color, aura, background detail, silhouette removal, logo or border), edit only the requested region. Start from the latest approved lossless master, not an older scan or regenerated copy.
+- Prefer deterministic SVG/layer editing, color adjustment, compositing or retouching when sufficient. For generative repairs, use an explicit region mask with the original image as reference; verify the selected tool's mask semantics. Do not send the whole card for unrestricted regeneration.
+- Preserve original pose, expression, anatomy, clothing, colors, linework, background and composition outside the approved region. Include only necessary edge blending in the authorized mask. No AI judder, malformed hands, double lines, invented texture or unnecessary sharpening.
+- A generative mask is not a guarantee of pixel identity. Composite the edited patch back onto the original lossless master using the approved mask; copy original pixels outside it exactly. Verify dimensions, decoded RGBA equality outside the mask (zero changed pixels), visual seams and actual requested correction. If verification fails, do not publish. Never claim exact preservation without a pixel comparison.
+- For a logo, number, typography, frame or layout correction, edit native SVG/vector elements rather than asking an image model to redraw text or UI. For each existing display and download export, preserve unrelated pixels independently; do not globally rerender or recompress a localized repair. Leave unaffected files byte-identical.
+- Retain the before image, mask, approved patch, final lossless master, source provenance and verification report. Store large release bundles and editable assets in the established Google Drive workflow; keep required repository source references and audit manifests intact.
+- If explicit masking is unavailable, use a localized crop/patch workflow with deterministic masked compositing and verification, or hold the edit. Do not silently substitute full-image regeneration. Full artwork generation is for new artwork or explicitly requested replacements/redesigns.
+- This policy governs tools and agents; it does not imply the ChatGPT image interface exposes a pixel-mask control. Use a mask-capable editor/API or local image processing where needed.
+
+## Card production and release
+
+- Use the latest approved V3 native templates and existing set-specific assets. Generate illustration art separately from card text, symbols and frames. Match original Score pose, costume, expression, palette and set background, including GT X-style backgrounds where printed; do not impose generic AI texture. Standard artwork master target is 2066 × 1412 px where applicable; retain approved exceptions and native card/export dimensions.
+- Keep Z Hi-Tech single-character/no-rear-silhouette treatment and GT-specific approved Hi-Tech styling separate. Preserve approved alternate artworks, exact set emblems, printed card data, CRD corrections and append-only deck IDs.
+- Review each new or corrected card for (1) original artwork fidelity, (2) clean anatomy/linework and correct color, (3) framing/background and set emblem, (4) native typography and accurate gameplay data, (5) lossless exports and protected pixels. Record unresolved discrepancies; do not publish unverified cards.
+- Package editable sources, final images, changed-card manifest and verification evidence together where practical. Use the established Drive-to-Codex release process; audit changed cards and affected shared dependencies rather than rerunning the entire catalog for routine additions. Run broader checks for shared template, schema or engine changes. Verify actual deployment before claiming it is live.
+
+## Website and Arena development
+
+- Keep the established GitHub/Cloudflare deployment workflow and current approved site theme. Make narrowly scoped changes; preserve unrelated features and avoid restoring rejected design revisions.
+- Test desktop/mobile layouts and Chrome/Firefox (including Android where relevant). Preserve accessibility, responsive hand/board layouts and performance.
+- Arena gameplay must follow the rulebook and verified card data. Prefer deterministic automatic effects, damage, eligible-block highlighting and passive reductions; test both players, edge cases and state transitions. Never invent unresolved rules.
+- Run relevant tests and security checks before deployment; report actual results, limitations and any unverified work. Never embed API keys, credentials or private Drive tokens in code or release packages.
+
 ## Dragon Ball Z Hi-Tech backgrounds
 
 Use the approved single-character treatment from Majin Buu #197 for Dragon Ball Z Hi-Tech personalities. Remove the rear portrait while preserving the foreground pixels, the painted background outside the edit, and every card component. This direction supersedes the earlier Z eye-background notes below. The GT Hi-Tech rules apply separately. See `docs/hi-tech-background-portraits.md` and `tools/card-corrections/dbz-hi-tech-no-silhouettes/`.
