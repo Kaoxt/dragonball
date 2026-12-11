@@ -50,8 +50,7 @@ export async function cardPage(request, assets) {
       : set?.name === PROMOTIONAL_SET ? `Browse ${set.count} promotional cards by category, including Movie 7, in the Dragon Ball OCG card database.`
       : set?.comingSoon ? `${set.name} cards are coming soon to the Dragon Ball OCG card database.`
       : set ? `Browse ${set.count} ${set.name} cards in the Dragon Ball OCG card database.` : 'Browse Dragon Ball OCG sets and cards, view artwork, and download cards.';
-    const setImage = set?.slug === 'saiyan-saga' ? '/assets/sets/saiyan-saga-cobalt-banner.webp?v=c3c59555adb3' : set?.image;
-    const image = new URL(card?.image || setImage || '/assets/dragon-ball-online-logo.webp', url).href;
+    const image = new URL(card?.image || set?.image || '/assets/dragon-ball-online-logo.webp', url).href;
     html = html.replace('</head>', `<link rel="canonical" href="${escapeHTML(canonical)}"><meta name="description" content="${escapeHTML(description)}"><meta property="og:type" content="website"><meta property="og:title" content="${escapeHTML(title)}"><meta property="og:description" content="${escapeHTML(description)}"><meta property="og:url" content="${escapeHTML(canonical)}"><meta property="og:image" content="${escapeHTML(image)}"><meta property="og:image:alt" content="${escapeHTML(card?.name || route.set || 'Dragon Ball OCG')}"><meta name="twitter:card" content="summary_large_image"></head>`);
   } else {
     html = html.replace('</head>', '<meta name="robots" content="noindex"></head>');
