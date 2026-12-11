@@ -84,8 +84,10 @@ export function createBackerSystem(cards) {
   }
   function imageURL(card, backer, tokui = '', download = false) {
     const resolved = resolve(card, backer, tokui);
+    const front = download ? resolved.card.downloadImage : resolved.card.image;
+    const imageRevision = front.split('?v=')[1] || '';
     const query = new URLSearchParams({hiTech:resolved.card.id,backer:resolved.backer.id,tokui,
-      v:[GT_RENDERER_VERSION,resolved.card.gtHiTech.revision,resolved.backer.gtBacker.revision].join('.'),
+      v:[GT_RENDERER_VERSION,resolved.card.gtHiTech.revision,resolved.backer.gtBacker.revision,imageRevision].filter(Boolean).join('.'),
       size:download?'download':'display'});
     return '/api/cards/gt-composite?' + query;
   }
