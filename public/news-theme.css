@@ -221,7 +221,8 @@
   html[data-site-variant=v3] .arena-table-page .shared-playmat:has(#hand .hand-slot) {padding-bottom:calc(var(--rim) + 2px)}
   html[data-site-variant=v3] .arena-table-page .shared-playmat::before {
     inset:0;z-index:-2;transform:none;border:2px solid transparent;border-radius:inherit;
-    background:linear-gradient(112deg,#181719,#070709 42%,#181618 84%,#363133) padding-box,
+    background:radial-gradient(ellipse farthest-corner,transparent 80%,#070709d9) border-box,
+      linear-gradient(112deg,#181719,#070709 42%,#181618 84%,#363133) padding-box,
       linear-gradient(127deg,#3e3b3d,#28262a 16%,#1f1e21 37%,#383539 63%,#242226 81%,#403c3e) border-box;
     box-shadow:1px 8px 12px #0009;
   }
