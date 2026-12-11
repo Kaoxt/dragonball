@@ -15,15 +15,26 @@ function storyCard(article, {rich, date}, featured) {
   image.decoding = 'async';
   image.loading = featured ? 'eager' : 'lazy';
   // The approved Saiyan Saga news banner takes precedence over older post uploads for this story only.
-  image.src = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) || storyArt.get(article.id) || '/assets/dragon-ball-online-card-back.webp';
+  const source = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) || storyArt.get(article.id) || '/assets/dragon-ball-online-card-back.webp';
+  const sourcePath = new URL(source, document.baseURI).pathname;
+  const deckMockup = sourcePath === '/assets/news/build-your-next-deck-v3.webp' ||
+    sourcePath === '/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89';
+  if (deckMockup || sourcePath === art + 'goku-raditz.webp') {
+    const name = deckMockup ? 'build-your-next-deck' : 'goku-raditz';
+    const candidates = [320, 480, 640, 960].map(width => `${art}${name}-${width}.webp ${width}w`);
+    candidates.push(`${source} ${deckMockup ? 1672 : 1440}w`);
+    // The carousel shows three tiles on wide screens and one on narrow screens.
+    image.sizes = featured
+      ? '(min-width: 1001px) min(405px, 27vw), (min-width: 900px) and (orientation: landscape) 27vw, min(640px, 85vw)'
+      : 'auto, min(700px, 47vw)';
+    image.srcset = candidates.join(', ');
+  }
+  image.src = source;
   const link = document.createElement('a');
   link.className = 'latest-story';
   link.href = '#topic/' + article.id;
   const heading = document.createElement('h3');
   heading.textContent = article.title;
-  const sourcePath = new URL(image.src).pathname;
-  const deckMockup = sourcePath === '/assets/news/build-your-next-deck-v3.webp' ||
-    sourcePath === '/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89';
   if (deckMockup) {
     const picture = document.createElement('picture');
     picture.className = 'news-mockup mockup-feature';
