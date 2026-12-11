@@ -126,6 +126,13 @@
     "before_encoding": "gzip"
   },
   {
+    "path": "tests/card-surface.test.js",
+    "before_sha256": "3bb501f8664a4c6c7765af05bc5146e901644786e41988c270e5094c1a1fd082",
+    "after_sha256": "8fb6a3d42d79494a85e80f756d5a971856f1c57b3e13c528beb1de80685d1296",
+    "before_file": "tools/card-corrections/v3-shadow-dragon-201-250/history/3bb501f8664a4c6c7765af05bc5146e901644786e41988c270e5094c1a1fd082.gz",
+    "before_encoding": "gzip"
+  },
+  {
     "path": "tests/helpers/pre-shadow-dragon-151-200.js",
     "before_sha256": "de8d2abaca7d5d4bac606f266f195381d5c84e0e5790a83e585292ce1759d046",
     "after_sha256": "c9cd2b8034f5967f3ec5fac20bd62ccd240dcfaa2bc8e2f27c289f2055b71fe9",
