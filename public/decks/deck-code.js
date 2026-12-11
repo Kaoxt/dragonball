@@ -37,7 +37,7 @@ export async function decodeDeck(code,catalog){
  if(result.personalities.some(c=>c&&!isPersonality(c))||(result.mastery&&result.mastery.type!=='Mastery')||(result.sensei&&result.sensei.type!=='Sensei'))throw invalid();
  assertDeckEligible(result);
  const backers=createBackerSystem(catalog);
- if(personalities.length===6&&!backers.needsBacker(result))throw invalid();
+ if(personalities.length===6&&!backers.supportsSixthLevel(result))throw invalid();
  backers.validateDeck(result);
  return result;
 }

@@ -443,7 +443,7 @@ function render() {
   $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
   $('setup-bar').innerHTML = setupHTML(p);
   $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
-  if(game.status==='setup'&&!p.ready)$('setup-bar').insertAdjacentHTML('beforeend',`<label>Advance with<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>10 discards (GT)</option></select></label>`);
+  if(game.status==='setup'&&!p.ready)$('setup-bar').insertAdjacentHTML('beforeend',`<label>Advance with<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>${p.sensei?.id==='shadow-dragon-234-vegeta-sensei'?'6 or 10 discards (GT)':'10 discards (GT)'}</option></select></label>`);
   if(practiceGame&&game.status==='setup'&&!game.firstPlayer&&!game.players.some((_,i)=>needsSenseiChoice(game,i)))$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
   $('board').innerHTML=fieldHTML(opponent,1-seat)+fieldHTML(p,seat);
   styleCharacterPortraits($('board'));

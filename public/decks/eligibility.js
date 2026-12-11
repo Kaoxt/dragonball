@@ -48,7 +48,35 @@ function tokuiRestriction(card, zone, tokui) {
   return style ? `${current.name} cannot be in the ${zone === 'senseiDeck' ? 'Sensei Deck' : 'Life Deck'} with a declared ${style} Tokui-Waza.` : '';
 }
 
+const tokuiCopyExceptions = new Map([
+  ['shadow-dragon-237-brutal-knock-back', 'Blue'],
+  ['shadow-dragon-239-majin-destruction', 'Red'],
+  ['shadow-dragon-240-maniacal-blinding-slash', 'Orange'],
+  ['shadow-dragon-241-moment-of-distress', 'Saiyan'],
+  ['shadow-dragon-243-paparrapa', 'Black']
+]);
+
+function tokuiCopyLimit(deck, tokui, addition) {
+  const counts = new Map();
+  for (const zone of allyZones) {
+    for (const card of deck[zone] || []) {
+      if (tokuiCopyExceptions.has(card.id)) counts.set(card.id, (counts.get(card.id) || 0) + Number(card.qty ?? 1));
+    }
+  }
+  if (addition) counts.set(addition.id, (counts.get(addition.id) || 0) + 1);
+  for (const [id, count] of counts) {
+    if (addition && id !== addition.id) continue;
+    const style = tokuiCopyExceptions.get(id);
+    if (count > 1 && style && style.toLowerCase() !== String(tokui || '').trim().toLowerCase()) {
+      return byId.get(id).name + ' is limited to one per deck unless you declare a ' + style + ' Tokui-Waza.';
+    }
+  }
+  return '';
+}
+
 export function assertTokuiRestrictions(deck, tokui = deck.tokui) {
+  const limit = tokuiCopyLimit(deck, tokui);
+  if (limit) throw new Error(limit);
   for (const zone of allyZones) {
     for (const card of deck[zone] || []) {
       const reason = tokuiRestriction(card, zone, tokui);
@@ -66,6 +94,10 @@ function discoveryCopies(deck) {
 
 export function deckAdditionError(card, destination, tokui, deck) {
   if (requiresFusion(card) && !['auto','senseiDeck'].includes(destination)) return 'Gogeta, Super Saiyan 4 must start in the Sensei Deck.';
+  if (deck && tokuiCopyExceptions.has(card?.id) && ['auto','cards','senseiDeck'].includes(destination)) {
+    const limit = tokuiCopyLimit(deck, tokui, card);
+    if (limit) return limit;
+  }
   if (deck && card?.id === discovery && discoveryCopies(deck) >= 1) return 'Saiyan Discovery is limited to one per deck.';
   const banned=banReason(card);
   if(banned)return banned;

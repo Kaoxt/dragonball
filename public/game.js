@@ -35,7 +35,7 @@ function card(v) { check(v && typeof v === 'object', 'Invalid card.'); const id 
 function expand(items, max = 90) { check(Array.isArray(items) && items.length <= max, 'Invalid card list.'); const result = []; for (const item of items) { const qty = Number(item.qty ?? 1); check(Number.isInteger(qty) && qty > 0 && qty <= max && result.length + qty <= max, 'Invalid quantity or too many cards.'); for (let i = 0; i < qty; i++) result.push(card(item)); } return result; }
 export function parseDeck(input, {backers = gtBackers} = {}) {
   check(input && Array.isArray(input.personalities), 'Supply 3–5 Main Personality cards in level order.');
-  check(input.personalities.length >= 3 && input.personalities.length <= (backers.needsBacker(input)?6:5), 'Use consecutive Main Personality levels: at least three, up to five (six for GT).');
+  check(input.personalities.length >= 3 && input.personalities.length <= (backers.supportsSixthLevel(input)?6:5), 'Use consecutive Main Personality levels: at least three, up to five (six for GT).');
   assertDeckEligible(input);
   assertPersonalityCharacters(input);
   const backing = backers.validateDeck(input,{required:true});
