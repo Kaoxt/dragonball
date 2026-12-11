@@ -10,6 +10,7 @@
     --news-line: #68717b;
     --panel-stripes: repeating-linear-gradient(135deg, transparent 0 3px, rgb(255 255 255 / 6%) 3.5px 4.5px, transparent 5px);
     --striped-panel: var(--panel-stripes) rgb(0 0 0 / 58%);
+    --account-menu-surface: var(--panel-stripes) rgb(0 0 0 / 85%);
     --forum-row-gloss: radial-gradient(ellipse at 90% 100%, rgb(255 255 255 / 16%), transparent 60%);
     --heading-art-height:clamp(38.4px,5.96vw,74px);
     --news-cut: polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
@@ -492,12 +493,12 @@
    as the News actions. The mobile menu uses the site's striped panels. */
 @media screen {
  html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
-  background:var(--striped-panel);border:1px solid #393a40;border-radius:0;
+  background:var(--account-menu-surface);border:1px solid #393a40;border-radius:0;
   -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
  }
  @media(max-width:899px),(max-width:1200px) and (orientation:portrait){
   html:root[data-site-variant=v3] body .site-header #site-navigation {
-   background:var(--striped-panel);border:1px solid #393a40;border-radius:0;
+   background:var(--account-menu-surface);border:1px solid #393a40;border-radius:0;
    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
   }
   html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
