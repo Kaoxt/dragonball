@@ -217,7 +217,7 @@ export function damageTraits(g, attack) {
   const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
   const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
-  const noEndurance=unpreventable || /Your opponent cannot use Endurance against this attack/i.test(rules) || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/.test(constants);
+  const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/i.test(constants) || /(?:Your opponent|The defending player) (?:cannot|may not) use Endurance|Damage(?: from this attack)? cannot be prevented (?:by|with) Endurance/i.test(rules);
   const banish=masteryBanishesDamage(g,attack)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
   return {unpreventable,unreducible,noEndurance,banish};
 }
@@ -286,17 +286,27 @@ export function attackDamage(g, attack, defense) {
 
 export function enduranceValue(card, player, game=null, seat=null) {
   if (!player.tokui || !player.mastery || /You cannot use Endurance/i.test(printedRules(mp(player)))) return 0;
-  const rules=printedRules(card), printed=Number(current(card)?.endurance);
+  const rules=printedRules(card), raw=current(card)?.endurance ?? card?.endurance;
+  const printed=raw==null||raw===''?NaN:Number(raw);
+  // Only the printed keyword, not rules granting Endurance to other cards.
+  const keyword=rules.match(/(?:^|[.\n]\s*)Endurance\s*:?\s*(\d+|X)\b/i)?.[1];
   const ballEndurance=game&&ballEffect(game,seat,'endurance1capture7')&&current(card)?.style&&current(card).style!=='Freestyle'&&!/Endurance/i.test(rules)&&!(printed>0);
   if(ballEndurance)return 1;
-  let value=Number.isFinite(printed)?printed:Number(rules.match(/\bENDURANCE\s+(\d+)/i)?.[1]||0);
-  if (/Endurance X/i.test(rules)) {
+  let value=Number.isFinite(printed)&&printed>0?printed:Number(keyword||0);
+  if (String(raw).toUpperCase()==='X'||keyword?.toUpperCase()==='X') {
     if (/X (?:=|is) (?:the number of )?Dragon Balls you control/i.test(rules))value=player.zones.dragonballs.length;
     else if (/X (?:=|is) your (?:current )?anger/i.test(rules))value=player.anger;
     else if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules))value=clamp((game?personalityPur(game,seat,mp(player)):Number(mp(player).pur))-1);
   }
   if (game && value === 0 && ballEffect(game,seat,'crackedPrevention')) return 1;
-  return Number.isFinite(value)?value:0;
+  return Number.isFinite(value)?Math.max(0,Math.floor(value)):0;
+}
+// Expanded CRD: Super Android 17 #95 can spend Endurance against energy attacks
+// without banishing the revealed card. Independent attack banishment still applies.
+export function retainsEnduranceCard(g,seat,attack) {
+  const card=mp(g.players[seat]), data=current(card);
+  return attack.type==='energy' && !card?.faceDown && card?.blankTurn!==g.turnNumber &&
+    data?.set==='Super 17 Saga' && Number(data.number)===95;
 }
 export const isDragonBall = card => current(card)?.type === 'Dragon Ball';
 export const sameDragonBall = (a,b) => isDragonBall(a) && isDragonBall(b) && dragonBallKey(current(a)?.name||'')===dragonBallKey(current(b)?.name||'');

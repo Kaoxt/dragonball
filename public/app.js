@@ -9,13 +9,13 @@ import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck } from './practice-deck.js?v=20261208-first-player';
 import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=20261206-card-effects';
-import { setupCombatResponse } from './arena-combat.js?v=20261209-action-buttons';
+import { setupCombatResponse } from './arena-combat.js?v=20261210-rules';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261209-character-hud';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261209-character-hud';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261210-rules';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
-import { setupBattleLog } from './arena-battle-log.js?v=20261209-compact-events';
+import { setupBattleLog } from './arena-battle-log.js?v=20261210-menu';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261210-safari';
 import { automaticDrawAction, setupTurnConfirmation } from './arena-turn-flow.js?v=20261209';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
@@ -41,6 +41,7 @@ const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), c
 const renderPowers = setupTablePowerChoices(send, () => $('switch-seat').click(), cardImage);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
+let lobbyDeck = null, pendingLobbyLoad = null, editingLobbyDeck = false;
 let automaticDrawKey = '', automaticDrawFailed = '';
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
 const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
@@ -66,7 +67,7 @@ function returnToLobby() {
   arenaFullscreen.close();
   battleLog.close(); renderCombat(null, seat, false);renderPowers(null,seat,false);
   resumeAttempt++; intentional = true; disconnect(); clearArenaSession();
-  room = ''; game = practiceGame = null; selected = openPile = null;
+  room = ''; game = practiceGame = null; selected = openPile = null; pendingLobbyLoad = null;
   history.replaceState(null, '', location.pathname + location.search);
   $('arena-resume').hidden = $('table').hidden = true; $('lobby').hidden = false;
   $('search-panel').hidden = true;
@@ -131,6 +132,8 @@ function requestAutomaticDraw(snapshot) {
   });
 }
 async function join(create) {
+  let chosen;
+  try { chosen = selectedLobbyDeck(); if(!chosen)throw Error('Choose your deck in the lobby first.'); } catch (e) { return toast(e.message); }
   const name = $('name').value.trim() || 'Player'; localStorage.setItem('score-name', name);
   let id = $('room-code').value.trim();
   if (!create) { try { id = new URL(id).hash.slice(1); } catch { id = id.replace(/^#/, ''); } if (!/^[a-f0-9]{32}$/.test(id)) return toast('Paste a valid room link or 32-character code.'); }
@@ -138,7 +141,9 @@ async function join(create) {
   try {
     const res = await (window.DragonNetwork?.fetch || fetch)(create ? '/api/rooms' : `/api/room/${id}/join`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name }) });
     const data = await res.json(); if (!res.ok) throw new Error(data.error || 'Unable to join.');
-    resumeAttempt++; disconnect(); room = data.id; seat = data.seat; location.hash = room; practiceGame = null; intentional = false; rememberTable(); connect();
+    resumeAttempt++; disconnect(); room = data.id; seat = data.seat; location.hash = room; practiceGame = null; intentional = false;
+    pendingLobbyLoad = chosen ? {room, deck:chosen, sent:false} : null;
+    rememberTable(); connect();
   } catch (e) { toast(e.message); } finally { button.disabled = false; }
 }
 function connect() {
@@ -148,13 +153,24 @@ function connect() {
     if (event.data === 'pong') return;
     const data = JSON.parse(event.data);
     if (data.type === 'error') {
+      if (pendingLobbyLoad?.sent) { pendingLobbyLoad = null; if(game)render(); }
       if (game?.phase === 'Draw' && automaticDrawKey) { automaticDrawFailed = automaticDrawKey; render(); }
       return toast(data.error);
     }
-    if (data.type === 'state') { connected = true; seat = data.seat; game = data.game; status('● Connected'); render(); }
+    if (data.type === 'state') {
+      connected = true; seat = data.seat; game = data.game; status('● Connected'); render();
+      if (pendingLobbyLoad?.room === room) {
+        if (game.players[seat].loaded || game.status !== 'waiting') pendingLobbyLoad = null;
+        else if (!pendingLobbyLoad.sent) {
+          pendingLobbyLoad.sent = true;
+          if (!send({type:'load',deck:pendingLobbyLoad.deck})) pendingLobbyLoad.sent = false;
+        }
+      }
+    }
   };
   socket.onclose = event => {
     connected = false;
+    if (pendingLobbyLoad?.room === room) pendingLobbyLoad.sent = false;
     automaticDrawKey = automaticDrawFailed = '';
     if (intentional) return;
     if (event.code === 4001 || event.code === 4000) {
@@ -170,10 +186,16 @@ function connect() {
 }
 setInterval(() => { if (socket?.readyState === WebSocket.OPEN) socket.send('ping'); }, 30000);
 function practice() {
-  resumeAttempt++; intentional = true; disconnect(); room = ''; location.hash = ''; seat = 0;
-  practiceGame = newGame(); addPlayer(practiceGame, 'practice-a', arenaProfile?.displayName || arenaProfile?.username || $('name').value || 'You', arenaProfile?.avatarUrl); addPlayer(practiceGame, 'practice-b', 'Practice opponent');
-  act(practiceGame, 0, { type: 'load', deck: demo() }); act(practiceGame, 1, { type: 'load', deck: practiceDeck(true) }); act(practiceGame, 0, { type: 'start' });
-  game = view(practiceGame, seat); selected = null; status('Solo practice · both seats'); render();
+  // Validate before leaving the lobby; a bad saved deck must not create a broken table.
+  const next = newGame();
+  try {
+    const deck = selectedLobbyDeck() || demo();
+    addPlayer(next, 'practice-a', arenaProfile?.displayName || arenaProfile?.username || $('name').value || 'You', arenaProfile?.avatarUrl);
+    addPlayer(next, 'practice-b', 'Practice opponent');
+    act(next, 0, {type:'load',deck}); act(next, 1, {type:'load',deck:practiceDeck(true)}); act(next, 0, {type:'start'});
+  } catch (e) { return toast(e.message); }
+  resumeAttempt++; intentional = true; disconnect(); room = ''; location.hash = ''; seat = 0; pendingLobbyLoad = null;
+  practiceGame = next; game = view(practiceGame, seat); selected = null; status('Solo practice · both seats'); render();
 }
 // Arena snapshots retain the catalog ID even when they omit the printed type.
 const landscapeCardIds = new Set(catalog
@@ -360,12 +382,12 @@ window.addEventListener('resize', () => {
 });
 function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
 function setupHTML(p) {
-  if(game.status==='waiting')return `${p.loaded?'Deck ready':'Load your deck'}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
+  if(game.status==='waiting')return `${p.loaded?(game.players.length<2?'<span role="status">Waiting for opponent</span>':''):(pendingLobbyLoad?'<span role="status">Loading selected deck…</span>':'<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>')}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
   if(game.status!=='setup')return '';
   const first=game.firstPlayer;
-  if(first?.method==='rps')return `<div class="first-player-choice"><span>Both players are ready.</span><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
-  const options=p.alignmentOptions||[], label=p.alignment?`${p.alignment[0].toUpperCase()+p.alignment.slice(1)}`:'Choose alignment';
-  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:`<span>${esc(label)}</span>`}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}<span class="setup-start-note">First player is determined automatically.</span>`;
+  if(first?.method==='rps')return `<div class="first-player-choice"><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
+  const options=p.alignmentOptions||[];
+  return `${options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:''}${p.ready?'<span>Ready · Waiting for opponent</span>':`<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Ready'}</button>`}`;
 }
 function mpReadout(p,owner) {
  const rating=p.power??personalityPower(p), known=!!powerChart(p.personalities[p.level-1]);
@@ -398,18 +420,15 @@ function render() {
   const motion = capturePlayMotion(game, seat, cardImage);
   rememberTable(); $('arena-resume').hidden = true;
   $('lobby').hidden = true; $('table').hidden = false;
-  $('room-label').hidden = !!practiceGame;
-  $('room-label').textContent = practiceGame ? '' : `PRIVATE TABLE · ${room.slice(0,8)}`;
-  document.body.classList.add('at-table'); $('switch-seat').hidden = !practiceGame; $('copy-invite').hidden = !!practiceGame; $('open-deck').disabled = game.status !== 'waiting';
+  document.body.classList.add('at-table'); $('switch-seat').hidden = !practiceGame; $('copy-invite').hidden = !!practiceGame;
   const p=game.players[seat], opponent=game.players[1-seat], playing=game.status==='playing';
   renderCombat(game, seat, !!practiceGame);renderPowers(game,seat,!!practiceGame);
   const preparing=['waiting','setup'].includes(game.status);
   $('setup-bar').hidden=!preparing;
 
-  $('table-title').textContent = `${p.name} vs ${opponent?.name || '…'}`;
   const active = playing && (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) === seat;
   const blocked = !active || game.pendingAttack || game.pendingPower || game.turnResolving;
-  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : playing ? `${esc(game.players[game.phase==='Combat' ? game.combatActor??game.turn : game.turn].name)}’s turn` : game.status==='setup' ? 'Ready to battle' : 'Prepare your decks';
+  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : playing ? `${esc(game.players[game.phase==='Combat' ? game.combatActor??game.turn : game.turn].name)}’s turn` : '';
   const action = (label,type='turnAction',extra='') => `<button class="arena-command" data-action="${type}" ${extra} ${blocked?'disabled':''}>${label}</button>`;
   let actions = '';
   if (playing) {
@@ -420,8 +439,10 @@ function render() {
     if(game.phase==='Power Up'&&p.advancement==='discard') actions += action('Advance','ascend');
   }
   if(game.status === 'finished') actions = '<button type="button" class="arena-command" data-show-results>Match Results</button>';
-  $('turn-bar').innerHTML = `<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
+  $('turn-bar').hidden=preparing;
+  $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
   $('setup-bar').innerHTML = setupHTML(p);
+  $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   if(game.status==='setup'&&!p.ready)$('setup-bar').insertAdjacentHTML('beforeend',`<label>Advance with<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>10 discards (GT)</option></select></label>`);
   if(practiceGame&&game.status==='setup'&&!game.firstPlayer&&!game.players.some((_,i)=>needsSenseiChoice(game,i)))$('setup-bar').insertAdjacentHTML('beforeend','<button id="start-draw-test" class="arena-command">Start Practice</button>');
   $('board').innerHTML=fieldHTML(opponent,1-seat)+fieldHTML(p,seat);
@@ -760,20 +781,81 @@ $('room-form').onsubmit = e => { e.preventDefault(); join(true); };
 $('close-attack-picker').onclick=()=>$('attack-picker').close();
 $('join-form').onsubmit = e => { e.preventDefault(); join(false); };
 $('practice').onclick = practice;
-$('switch-seat').onclick = () => { seat = 1 - seat; selected = null; game = view(practiceGame, seat); render(); };
+$('switch-seat').onclick = () => { battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); render(); };
 $('leave').onclick = returnToLobby;
 $('resume-retry').onclick = () => resumeTable(resumeRoomId);
 $('resume-lobby').onclick = returnToLobby;
 $('copy-invite').onclick = async () => { try { await navigator.clipboard.writeText(`${location.origin}/arena/#${room}`); toast('Invite copied. Share it with your opponent.'); } catch { toast(`Room code: ${room}`); } };
 let availableBuilderDecks=[];
-$('open-deck').onclick = async () => {
-  $('deck-error').textContent = '';
+let lobbyDecks = [], lobbyDeckRequest = 0;
+async function savedArenaDecks() {
+  try {
+    const response=await (window.DragonNetwork?.fetch || fetch)('/api/decks',{credentials:'same-origin',cache:'no-store'});
+    if(response.status===401)return readDecks().decks;
+    const result=await response.json();
+    if(!response.ok || !Array.isArray(result.data?.decks))throw Error(result.error || 'Unable to read decks.');
+    return result.data.decks;
+  } catch (error) {
+    // Offline guest decks are still available even if the remote endpoint is unavailable.
+    try { const local=readDecks().decks;if(local.length)return local; } catch {}
+    throw error;
+  }
+}
+function validatedDeck(deck) {
+  const scratch = newGame(); addPlayer(scratch, 'validate', 'Player'); act(scratch, 0, {type:'load',deck});
+  return deck;
+}
+function selectedLobbyDeck() {
+  const key=$('lobby-deck').value;
+  if(!key)return null;
+  if(key==='@practice')return validatedDeck({...demo(),name:'Practice Deck'});
+  if(key==='@imported') {
+    if(!lobbyDeck)throw Error('Import your deck again before starting.');
+    return validatedDeck(lobbyDeck);
+  }
+  const deck=lobbyDecks.find(d=>d.id===key);
+  if(!deck)throw Error('Choose a saved deck again.');
+  const last=deck.personalities.findLastIndex(Boolean);
+  if(last<2||deck.personalities.slice(0,last+1).some(c=>!c))throw Error('Complete consecutive Main Personality levels in the deck builder first.');
+  return validatedDeck(exportDeck(deck));
+}
+async function refreshLobbyDecks() {
+  const request=++lobbyDeckRequest, select=$('lobby-deck'), previous=select.value;
+  try {
+    const decks=await savedArenaDecks();
+    if(request!==lobbyDeckRequest)return;
+    lobbyDecks=decks;
+    select.replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice'));
+    for(const deck of decks)select.add(new Option(deck.name||'Untitled deck',deck.id));
+    if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
+    if(previous && [...select.options].some(o=>o.value===previous))select.value=previous;
+    else select.value='@practice';
+    $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice deck.';
+  } catch {
+    if(request===lobbyDeckRequest)$('lobby-deck-status').textContent='Saved decks could not be read. You can still import a deck or practice.';
+  }
+}
+$('lobby-deck').onchange=()=>{
+  try {
+    const deck=selectedLobbyDeck();
+    $('lobby-deck-status').textContent=deck?'Selected: '+(deck.name||'Imported deck'):'Choose your deck before joining.';
+  } catch(e) { $('lobby-deck-status').textContent=e.message; }
+};
+async function openDeckEditor(forLobby=false) {
+  editingLobbyDeck=forLobby;
+  $('deck-dialog-title').textContent=forLobby?'Choose your deck':'Load your deck';
+  $('submit-deck').textContent=forLobby?'Use This Deck':'Load Deck';
+  $('deck-error').textContent='';
   $('builder-saved-decks').replaceChildren(new Option('Choose a deck…',''));
   availableBuilderDecks=[];$('builder-saved-decks').disabled=true;$('deck-dialog').showModal();
-  try {const response=await (window.DragonNetwork?.fetch || fetch)('/api/decks',{credentials:'same-origin',cache:'no-store'});if(response.status===401)availableBuilderDecks=readDecks().decks;else{const result=await response.json();if(!response.ok)throw Error(result.error);availableBuilderDecks=result.data.decks;}for(const d of availableBuilderDecks)$('builder-saved-decks').add(new Option(d.name||'Untitled deck',d.id)); }
-  catch { $('deck-error').textContent = 'Saved decks could not be read. You can still import a deck file.'; }
+  try {
+    availableBuilderDecks=await savedArenaDecks();
+    for(const d of availableBuilderDecks)$('builder-saved-decks').add(new Option(d.name||'Untitled deck',d.id));
+  } catch { $('deck-error').textContent='Saved decks could not be read. You can still import a deck file.'; }
   $('builder-saved-decks').disabled=false;
-};
+}
+$('lobby-import').onclick=()=>openDeckEditor(true);
+window.addEventListener('focus',()=>{if(!game)refreshLobbyDecks();});
 $('builder-saved-decks').onchange = () => {
   try { const d=availableBuilderDecks.find(d=>d.id===$('builder-saved-decks').value); if(!d)return;
     const last=d.personalities.findLastIndex(Boolean);
@@ -798,8 +880,15 @@ $('deck-form').onsubmit = e => {
   e.preventDefault(); try {
     const deck = deckInput();
     // Validate locally too so errors stay next to the editor.
-    const scratch = newGame(); addPlayer(scratch, 'validate', 'Player'); act(scratch, 0, { type: 'load', deck });
-    send({ type: 'load', deck }); $('deck-dialog').close();
+    validatedDeck(deck);
+    if(editingLobbyDeck) {
+      lobbyDeck=deck;
+      const select=$('lobby-deck');
+      for(const option of [...select.options])if(option.value==='@imported')option.remove();
+      select.add(new Option(deck.name||'Imported deck','@imported')); select.value='@imported';
+      $('lobby-deck-status').textContent='Selected: '+(deck.name||'Imported deck');
+    } else if(!send({type:'load',deck}))return;
+    $('deck-dialog').close();
   } catch (e) { $('deck-error').textContent = e.message; }
 };
 $('deck-file').onchange = async e => { const f = e.target.files[0]; if (!f) return; if (f.size > 48000) return toast('Deck file must be under 48 KB.'); $('deck-text').value = await f.text(); };
@@ -830,5 +919,6 @@ async function loadArenaProfile() {
     if(arenaProfile&&!game)$('name').value=arenaProfile.displayName || arenaProfile.username;
   } catch { /* Guest tables remain available offline. */ }
 }
-loadArenaProfile();
-window.addEventListener('dragon:auth-signed-in',loadArenaProfile);
+loadArenaProfile();refreshLobbyDecks();
+window.addEventListener('dragon:auth-signed-in',()=>{loadArenaProfile();refreshLobbyDecks();});
+window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];lobbyDeck=null;$('lobby-deck').replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice',true,true));refreshLobbyDecks();});
