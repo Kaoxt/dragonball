@@ -1,6 +1,6 @@
 const art = '/assets/news/alternate/';
 const storyArt = new Map([
-  [3, art + 'closed-rulebook.webp'],
+  [3, art + 'closed-rulebook.webp?v=a6d187af8de5'],
   [4, art + 'goku-raditz.webp?v=c2b4529be0f9'],
   [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
