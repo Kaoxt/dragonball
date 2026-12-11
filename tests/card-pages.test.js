@@ -82,7 +82,7 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   const body=await response.text();
   assert.equal(response.status,200);
   assert.ok(body.includes('id="set-directory" aria-labelledby'));
-  assert.ok(body.includes('<h2 id="set-series-z">Dragon Ball Z</h2>'));
+  assert.match(body, /<h2 id="set-series-z"><img [^>]*src="\/assets\/sets\/dragon-ball-z\.svg" alt="Dragon Ball Z"[^>]*><\/h2>/);
   assert.ok(body.includes('id="card-browser" hidden'));
   assert.ok(body.includes('action="/cards/all/" method="get"'));
   assert.ok(body.includes('id="set-search-query" name="query"'));
@@ -120,14 +120,14 @@ test('completed GT sets get their own gallery while Kid Buu GT previews stay wit
   const preview = {set:'Kid Buu Saga', subset:'GT Preview', number:'PR1'};
   const releases = [...gtChecklist('Baby Saga',301), preview, ...gtChecklist('Super 17 Saga',154)];
   const zOnly = setDirectoryHTML(browserSets([preview]));
-  assert.match(zOnly, /<h2 id="set-series-z">Dragon Ball Z<\/h2>/);
+  assert.match(zOnly, /<h2 id="set-series-z"><img [^>]*alt="Dragon Ball Z"[^>]*><\/h2>/);
   assert.doesNotMatch(zOnly, /id="set-series-gt"/);
   const directory = setDirectoryHTML(browserSets(releases));
   const [z, gt] = directory.split('<section class="set-series" aria-labelledby="set-series-gt">');
   assert.match(z, /href="\/cards\/kid-buu-saga\/"/);
   assert.match(z, /href="\/cards\/promotional-cards\/"/);
   assert.doesNotMatch(z, /href="\/cards\/baby-saga\/"/);
-  assert.match(gt, /<h2 id="set-series-gt">Dragon Ball GT<\/h2>/);
+  assert.match(gt, /<h2 id="set-series-gt"><img [^>]*src="\/assets\/sets\/dragon-ball-gt\.webp" alt="Dragon Ball GT"[^>]*><\/h2>/);
   assert.match(gt, /href="\/cards\/baby-saga\/" aria-label="Baby Saga, 301 cards"/);
   assert.match(gt, /baby-saga-cover.webp\?v=20261205-gt-covers 424w, \/assets\/sets\/baby-saga-cover-large.webp\?v=20261205-gt-covers 848w/);
   assert.match(gt, /href="\/cards\/super-17-saga\/"/);
