@@ -13,13 +13,17 @@ function setTileHTML(set, eager) {
 
 export function setDirectoryHTML(sets) {
   const sections = [];
-  for (const [id, title] of [['z', 'Dragon Ball Z'], ['gt', 'Dragon Ball GT']]) {
+  for (const [id, title, logo, width, height] of [
+    ['z', 'Dragon Ball Z', 'dragon-ball-z.svg', 400, 102],
+    ['gt', 'Dragon Ball GT', 'dragon-ball-gt.webp', 480, 218]
+  ]) {
     const members = sets.filter(set => set.directoryReady !== false && (set.series || 'Dragon Ball Z') === title);
     if (!members.length) continue;
     const first = sections.length === 0;
     const browse = first ? '<a class="browse-all-cards" href="/cards/all/">Browse all cards <span aria-hidden="true">→</span></a>' : '';
     const tiles = members.map((set, i) => setTileHTML(set, first && i < 3)).join('');
-    sections.push(`<section class="set-series" aria-labelledby="set-series-${id}"><div class="set-directory-heading"><h2 id="set-series-${id}">${title}</h2>${browse}</div><div class="set-grid">${tiles}</div></section>`);
+    const seriesLogo = `<img class="set-series-logo" src="/assets/sets/${logo}" alt="${title}" width="${width}" height="${height}">`;
+    sections.push(`<section class="set-series" aria-labelledby="set-series-${id}"><div class="set-directory-heading"><h2 id="set-series-${id}">${seriesLogo}</h2>${browse}</div><div class="set-grid">${tiles}</div></section>`);
   }
   return sections.join('');
 }
