@@ -95,8 +95,8 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
   for (const slug of illustratedSets) {
     const coverSlug = slug === 'androids-saga' ? 'android-saga' : slug;
     const tile = body.match(new RegExp(`<a class="set-tile" href="/cards/${slug}/"[^>]*>.*?</a>`))?.[0];
-    assert.ok(tile?.includes(`/assets/sets/${coverSlug}-cover.webp`), slug);
-    assert.ok(tile.includes(`/assets/sets/${coverSlug}-cover-large.webp`), slug);
+    assert.ok(tile?.includes(`/assets/sets/square/${coverSlug}-cover.webp`), slug);
+    assert.ok(tile.includes(`/assets/sets/square/${coverSlug}-cover-large.webp`), slug);
   }
   assert.equal(catalogRoute('/cards/',catalog).kind,'directory');
   const legacy=await cardPage(new Request('https://dragonballocg.com/cards/?query=goku&page=2'),assets);
@@ -129,7 +129,7 @@ test('completed GT sets get their own gallery while Kid Buu GT previews stay wit
   assert.doesNotMatch(z, /href="\/cards\/baby-saga\/"/);
   assert.match(gt, /<h2 id="set-series-gt"><img [^>]*src="\/assets\/sets\/dragon-ball-gt\.webp" alt="Dragon Ball GT"[^>]*><\/h2>/);
   assert.match(gt, /href="\/cards\/baby-saga\/" aria-label="Baby Saga, 301 cards"/);
-  assert.match(gt, /baby-saga-cover.webp\?v=20261205-gt-covers 424w, \/assets\/sets\/baby-saga-cover-large.webp\?v=20261205-gt-covers 848w/);
+  assert.match(gt, /\/assets\/sets\/square\/baby-saga-cover\.webp 424w, \/assets\/sets\/square\/baby-saga-cover-large\.webp 848w/);
   assert.match(gt, /href="\/cards\/super-17-saga\/"/);
   assert.doesNotMatch(gt, /href="\/cards\/kid-buu-saga\/"/);
   assert.equal(directory.match(/class="browse-all-cards"/g)?.length, 1);
@@ -150,9 +150,9 @@ test('Shadow Dragon and Lost Episodes preserve their covers and release threshol
     assert.equal(cardFromPath(cardPath(partial[0]),partial), partial[0]);
     const directory = setDirectoryHTML(browserSets(complete));
     assert.ok(directory.includes(`href="${path}"`), name);
-    assert.ok(directory.includes(`/assets/sets/${slug}-cover.webp?v=20261205-gt-covers`), name);
+    assert.ok(directory.includes(`/assets/sets/square/${slug}-cover.webp`), name);
     for (const suffix of ['','-large']) {
-      const bytes = readFileSync(new URL(`../public/assets/sets/${slug}-cover${suffix}.webp`,import.meta.url));
+      const bytes = readFileSync(new URL(`../public/assets/sets/square/${slug}-cover${suffix}.webp`,import.meta.url));
       assert.equal(bytes.toString('ascii',8,12),'WEBP');
     }
   }
@@ -207,7 +207,7 @@ test('Baby, Super 17 and Shadow Dragon show their covers in GT release order fro
     const count = catalog.filter(card=>card.set===name).length;
     assert.ok(tiles[position].includes(`href="/cards/${slug}/" aria-label="${name}, ${count} cards"`));
     for (const suffix of ['', '-large']) {
-      const path = `/assets/sets/${slug}-cover${suffix}.webp`;
+      const path = `/assets/sets/square/${slug}-cover${suffix}.webp`;
       assert.ok(tiles[position].includes(path));
       assert.equal(readFileSync(new URL('../public'+path,import.meta.url)).toString('ascii',8,12),'WEBP');
     }

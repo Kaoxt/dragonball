@@ -2,7 +2,7 @@ import {cardViewImage} from './card-view.js';
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
 import {cardPath,setPath,catalogRoute,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from './card-links.js?v=20261210-reference-rim';
-import {setDirectoryHTML} from './set-directory.js?v=20261210-series-art';
+import {setDirectoryHTML} from './set-directory.js?v=20261210-square-art';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
 const collections=browserSets(catalog);
