@@ -70,8 +70,13 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
     expect(stats.x-b.x).toBeGreaterThanOrEqual(11);
     expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
-    const ink=await badge.evaluate(el=>{const brush=getComputedStyle(el,'::before');return [brush.left,brush.right];});
-    expect(ink).toEqual(['-5px','-5px']);
+    const ink=await badge.evaluate(el=>{
+      const brush=getComputedStyle(el,'::before'),opponent=el.closest('.player-field').classList.contains('opponent');
+      return {outer:parseFloat(opponent?brush.right:brush.left),tail:parseFloat(opponent?brush.left:brush.right)};
+    });
+    expect(ink.outer).toBe(-5);
+    expect(ink.tail).toBeLessThanOrEqual(-20);
+    expect(ink.tail).toBeGreaterThanOrEqual(-34);
   }
   for(const pointer of await page.locator('#board .scouter-pointer').all()){
     expect(await pointer.evaluate(el=>el.getBoundingClientRect().left>el.closest('.card').getBoundingClientRect().right)).toBe(true);

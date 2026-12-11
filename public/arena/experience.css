@@ -277,7 +277,8 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  html:root[data-site-variant=v3] body.arena-table-page #setup-bar select{min-height:34px;padding:5px 22px 5px 8px;font-size:12px}
  /* Fullscreen is a separate News-style cut-corner control, never a paper button.
     Clip the whole face and put the icon above the decorative layer. */
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle {
+ html:root[data-site-variant=v3] body.arena-table-page :is(#lobby,#table) .arena-fullscreen-toggle,
+ html:root[data-site-variant=v3] body.arena-table-page :is(#lobby,#table) .arena-fullscreen-toggle:hover:not(:disabled) {
    --screen-edge:var(--news-red,#ca1033);
    --screen-cut:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
    position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;
@@ -285,7 +286,8 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
    clip-path:var(--screen-cut);color:#fff;min-height:38px;padding:7px 11px 10px 8px;filter:none;
    text-shadow:none;transform:none;gap:6px;
  }
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar>.arena-fullscreen-toggle{
+ html:root[data-site-variant=v3] body.arena-table-page #table .turn-bar>.arena-fullscreen-toggle,
+ html:root[data-site-variant=v3] body.arena-table-page #table .turn-bar>.arena-fullscreen-toggle:hover:not(:disabled){
    width:40px;height:40px;min-width:40px;min-height:40px;padding:0;gap:0;
  }
  html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle::before{
