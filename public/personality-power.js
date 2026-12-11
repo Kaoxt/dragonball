@@ -1227,6 +1227,7 @@ export function powerChart(card) {
  const valid=Array.isArray(imported)&&imported.length>=2&&imported.length<=21&&imported[0]===0&&imported.every(n=>Number.isSafeInteger(n)&&n>=0&&n<=999999999);
  // A resolved GT chart includes the selected Backer; a static base chart cannot replace it.
  if(card.backerId&&valid)return imported;
+ if(card.gtHiTech)return null;
  const known=charts[card.id] || charts[asset];
  return known || (valid?imported:null);
 }

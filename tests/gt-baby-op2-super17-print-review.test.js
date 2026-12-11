@@ -1,8 +1,7 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from './helpers/pre-super17-030-079.js';
+import {catalog, beforeSuper17Review as readFileSync} from './helpers/pre-super17-030-079.js';
 import {catalog as previous} from './helpers/pre-gt-op2-super17.js';
 import release from '../tools/card-corrections/v3-gt-op2-super17-print-review/release.json' with {type:'json'};
 import review from '../tools/card-corrections/v3-gt-op2-super17-print-review/review.json' with {type:'json'};

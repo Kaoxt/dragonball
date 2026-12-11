@@ -940,7 +940,7 @@
   {
     "path": "public/personality-power.js",
     "before_sha256": "fd4073fa8c7f3f21d57ecf6639e3041f7b36f41da00a55a83bfdfdf2cd1be665",
-    "after_sha256": "de109f18fe723267cf5b43a6fed25bca7f40dfa178e94b44a5ddf9c42932fc75",
+    "after_sha256": "17d0fde1f424052e5ad137076e407edf0b220d270f00e288cbafbc9f4097f311",
     "before_file": "tools/card-corrections/gt-hi-tech-artwork-61/history/fd4073fa8c7f3f21d57ecf6639e3041f7b36f41da00a55a83bfdfdf2cd1be665.gz",
     "before_encoding": "gzip"
   },
@@ -963,6 +963,13 @@
     "before_sha256": "44fa788b12a7adf283c9c169c30b18e2e85714bb607f5b70abb538f5cd295198",
     "after_sha256": "d41e78029264af4f1ae5d6b5fde8f6cfd036ca3d664dc16f9c9589b8e0efab43",
     "before_file": "tools/card-corrections/gt-hi-tech-artwork-61/history/44fa788b12a7adf283c9c169c30b18e2e85714bb607f5b70abb538f5cd295198.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/gt-baby-op2-super17-print-review.test.js",
+    "before_sha256": "54cc69fc263afc444c8c6eebfb956a2b420f6f411d5c618bdf8d39ebd1f695f8",
+    "after_sha256": "868454a2203fc056a62fe7f8884a999b6e7c86a45e1545ee2a669d141527c04c",
+    "before_file": "tools/card-corrections/gt-hi-tech-artwork-61/history/54cc69fc263afc444c8c6eebfb956a2b420f6f411d5c618bdf8d39ebd1f695f8.gz",
     "before_encoding": "gzip"
   },
   {

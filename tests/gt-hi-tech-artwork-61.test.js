@@ -56,12 +56,14 @@ test('eligible reviewed Hi-Techs render with each compatible printed Backer', ()
   const fronts = hiTechs.filter(card => card.gtHiTech);
   const backers = catalog.filter(card => card.gtBacker);
   for (const card of fronts) {
+    assert.equal(powerChart(card),null,card.id);
     let count = 0;
     for (const backer of backers) {
       const tokui = backer.gtBacker.style || '';
       if (!gtBackers.eligible(card,backer,tokui)) continue;
       const resolved = gtBackers.resolve(card,backer,tokui);
       assert.equal(resolved.card.id,card.id);
+      assert.deepEqual(powerChart({...card,backerId:backer.id,powerLevels:resolved.powerLevels}),resolved.powerLevels);
       assert.match(renderGTComposite(resolved,'data:image/webp;base64,AAAA'),/<svg/);
       for (const [download,asset] of [[false,card.image],[true,card.downloadImage]]) {
         const url = new URL(gtBackers.imageURL(card,backer,tokui,download),'https://dragonballocg.com');
