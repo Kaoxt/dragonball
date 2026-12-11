@@ -280,3 +280,38 @@ for(const width of [390,844,1440])test('all six dock cards use consistent spacin
     expect(Math.max(...gaps)-Math.min(...gaps)).toBeLessThan(3);
   }
 });
+
+for(const viewport of [{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
+test('clean red controls, distinct fullscreen face, glowing menu and mirrored brush tails at '+viewport.width+'px',async({page},testInfo)=>{
+ await page.setViewportSize(viewport);await page.emulateMedia({reducedMotion:'reduce'});
+ await page.goto('/arena/');
+ await page.locator('#practice').click();
+ const start=page.locator('#start-draw-test');
+ await expect(start).toBeVisible();
+ const red=await start.evaluate(el=>{
+   const c=getComputedStyle(el);return {color:c.backgroundColor,shadow:c.boxShadow,border:c.borderTopColor};
+ });
+ expect(red.color).toBe('rgb(202, 16, 51)');
+ expect(red.shadow).not.toContain('inset');
+ expect(red.border).toBe('rgb(19, 19, 21)');
+ const full=page.locator('#table .arena-fullscreen-toggle');
+ const face=await full.evaluate(el=>{
+   const c=getComputedStyle(el),icon=getComputedStyle(el.querySelector('.fullscreen-icon')),before=getComputedStyle(el,'::before');
+   const b=el.getBoundingClientRect(),i=el.querySelector('.fullscreen-icon').getBoundingClientRect();
+   return {background:c.backgroundColor,image:c.backgroundImage,clip:c.clipPath,shadow:c.boxShadow,stroke:icon.stroke,face:before.backgroundColor,x:Math.abs(b.x+b.width/2-i.x-i.width/2),y:Math.abs(b.y+b.height/2-i.y-i.height/2)};
+ });
+ expect(face.background).toBe('rgb(202, 16, 51)');expect(face.image).toBe('none');expect(face.clip).toContain('polygon(');
+ expect(face.shadow).toBe('none');expect(face.stroke).toBe('rgb(255, 255, 255)');expect(face.face).toBe('rgb(8, 9, 10)');
+ expect(face.x).toBeLessThan(1);expect(face.y).toBeLessThan(1);
+ const tails=await page.locator('.player-badge').evaluateAll(badges=>badges.map(el=>{
+   const c=getComputedStyle(el,'::before'),opponent=el.closest('.player-field').classList.contains('opponent');
+   return {outer:parseFloat(opponent?c.right:c.left),inner:parseFloat(opponent?c.left:c.right),mask:c.maskImage};
+ }));
+ for(const tail of tails){expect(tail.outer).toBe(-5);expect(tail.inner).toBeLessThanOrEqual(-20);expect(tail.mask).toContain('navigation-title-v2-mask.svg');}
+ const menu=page.locator('#battle-log-toggle .battle-log-menu');
+ const menuStyle=()=>menu.evaluate(el=>({radius:getComputedStyle(el).borderTopLeftRadius,shadow:getComputedStyle(el).boxShadow,mask:getComputedStyle(el,'::before').maskImage,width:el.offsetWidth,height:el.offsetHeight}));
+ const closed=await menuStyle();expect(closed.radius).toBe('50%');expect(closed.shadow).not.toBe('none');expect(closed.mask).toContain('data:image/svg+xml');expect(closed.width).toBe(closed.height);
+ await page.locator('#battle-log-toggle').click();const opened=await menuStyle();expect(opened.radius).toBe('50%');expect(opened.shadow).toBe(closed.shadow);expect(opened.mask).not.toBe(closed.mask);
+ await page.locator('#battle-log-toggle').click();
+ await page.screenshot({path:testInfo.outputPath('arena-polished-controls-'+viewport.width+'.png'),animations:'disabled'});
+});
