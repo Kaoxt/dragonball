@@ -203,7 +203,7 @@ html[data-theme=light] .forum-shell { --forum-post-link: #4f46e5; }
 .forum-shell .forum-search-toggle{display:grid;place-items:center;flex:0 0 40px;min-height:40px;padding:8px;background:transparent;border:0}
 .forum-list-heading{margin:0 0 20px;padding:24px}
 .forum-list-title-row{display:flex;justify-content:space-between;align-items:center;gap:20px}
-.forum-list-heading h1{margin:0;font-size:24px!important;line-height:1.25!important;letter-spacing:-.025em;overflow-wrap:anywhere}
+.forum-list-heading :is(h1,h2){margin:0;font-size:24px!important;line-height:1.25!important;letter-spacing:-.025em;overflow-wrap:anywhere}
 .forum-list-heading>p{margin:12px 0 0;font-size:14px}
 .forum-shell .forum-start-topic{flex-shrink:0;min-height:44px;padding:10px 20px;border-radius:999px;background:#f4f4f6;border-color:#f4f4f6;color:#151518;font-size:14px}
 .forum-shell .forum-start-topic:hover:not(:disabled){background:#dddde2;border-color:#dddde2}
@@ -225,7 +225,7 @@ html[data-theme=light] .forum-shell { --forum-post-link: #4f46e5; }
 .forum-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 html[data-theme=light] #forum-search-dialog{--search-field:#f5f6fa;--search-text:#20212b;--search-muted:#606272;--search-line:#d8dae4;--search-focus:#8b8e9c;--search-hover:#e5e7ed;color-scheme:light;background:#fff;color:#20212b;border-color:#d8dae4}
 html[data-theme=light] .forum-shell #follow-category[aria-pressed=true]{color:#4f46e5}
-@media(max-width:600px){.forum-list-heading{padding:18px}.forum-list-title-row{align-items:flex-start;flex-wrap:wrap;gap:16px}.forum-list-heading h1{font-size:22px!important}.forum-shell .forum-start-topic{margin-left:auto}.forum-navigation-row{padding:8px 12px}.forum-page .secondary-page-content{padding-top:20px!important}#forum-search-dialog{padding:18px;margin-top:70px}.forum-search-fields{flex-wrap:wrap;border-radius:16px;padding:8px 12px}.forum-search-fields label:first-child{flex-basis:100%}.forum-search-fields label:nth-child(2){flex:1;max-width:none;border-left:0;padding-left:0}.forum-search-fields select{max-width:100%}}
+@media(max-width:600px){.forum-list-heading{padding:18px}.forum-list-title-row{align-items:flex-start;flex-wrap:wrap;gap:16px}.forum-list-heading :is(h1,h2){font-size:22px!important}.forum-shell .forum-start-topic{margin-left:auto}.forum-navigation-row{padding:8px 12px}.forum-page .secondary-page-content{padding-top:20px!important}#forum-search-dialog{padding:18px;margin-top:70px}.forum-search-fields{flex-wrap:wrap;border-radius:16px;padding:8px 12px}.forum-search-fields label:first-child{flex-basis:100%}.forum-search-fields label:nth-child(2){flex:1;max-width:none;border-left:0;padding-left:0}.forum-search-fields select{max-width:100%}}
 
 /* Round each painted corner while letting post action menus extend outside the card. */
 .forum-post{--forum-post-radius:12px;--forum-post-inner-radius:calc(var(--forum-post-radius) - 1px);border-radius:var(--forum-post-radius);overflow:visible}

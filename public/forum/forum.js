@@ -5,6 +5,7 @@
   const newsKey = newsPage && forumURL ? new URL(forumURL).searchParams.get('v') : null;
   const newsModule = './alternate-news.js?v=' + encodeURIComponent(newsKey || '20261210-saiyan-news-banner');
   const forumPage=newsPage?null:root.closest('.secondary-page');
+  const pageActions=$('forum-page-actions');
   const pagePath=newsPage?'/':'/forums/';
   let version=0;
   let alternateView;
@@ -105,23 +106,22 @@
       dialog.showModal();dialog.querySelector('input').focus();
     });
   }
-  function forumHeader(d,category=null,title='Forums',description=''){
-    const newTopic=`<button id="new-topic" class="forum-start-topic" ${!d.authenticated?'hidden':''} ${canWrite(d)&&(!category||!category.archived&&(!category.read_only||d.isAdmin))?'':'disabled'}>New Topic</button>`;
+  function newTopicButton(d,category){
+    return `<button id="new-topic" class="forum-start-topic" ${!d.authenticated?'hidden':''} ${canWrite(d)&&(!category||!category.archived&&(!category.read_only||d.isAdmin))?'':'disabled'}>New Topic</button>`;
+  }
+  function forumHeader(d,category,title,description){
+    const newTopic=newTopicButton(d,category);
     const followCategory=category?`<button type="button" id="follow-category" aria-pressed="${!!d.categoryFollow?.following}" ${!d.canPost?'disabled':''} title="Follow this forum to include its topics in Followed topics"><span data-follow-label>${d.categoryFollow?.following?'Following':'Follow'}</span><span class="forum-follow-count">${d.categoryFollow?.follower_count||0}</span></button>`:'';
-    let heading = '<h1>'+esc(title)+'</h1>';
-    if (title==='Forums') {
-      heading = document.documentElement?.dataset.siteVariant==='v3'
-        ? '<h1 class="page-wordmark"><img src="/assets/news/alternate/headings/forums.svg" width="212" height="60" alt="Forums"></h1>'
-        : '<h1 class="forum-accessible-title">Forums</h1><span aria-hidden="true"></span>';
-    }
-    return `<header class="issue-card forum-list-heading"><div class="forum-list-title-row">${heading}${category?followCategory:newTopic}</div>${description?`<p>${esc(description)}</p>`:''}${category?`<div class="forum-category-follow-row">${newTopic}</div>`:''}</header>`;
+    return `<header class="issue-card forum-list-heading"><div class="forum-list-title-row"><h2>${esc(title)}</h2>${category?followCategory:newTopic}</div>${description?`<p>${esc(description)}</p>`:''}${category?`<div class="forum-category-follow-row">${newTopic}</div>`:''}</header>`;
   }
   const memberStatistics=d=>`<section class="issue-results forum-member-statistics" aria-labelledby="member-statistics-heading"><div class="forum-section-title"><h2 id="member-statistics-heading">Member Statistics</h2></div><div class="forum-member-statistics-body"><dl class="forum-community-totals">${[['members','Total Members'],['topics','Topics'],['posts','Posts']].map(([key,label])=>`<div><dt>${label}</dt><dd>${(Number(d.stats?.[key])||0).toLocaleString()}</dd></div>`).join('')}</dl><div class="forum-newest-member">${d.newestMember?`<a class="forum-newest-avatar" href="#member/${encodeURIComponent(d.newestMember.member_id)}" aria-label="${esc(d.newestMember.author)}">${window.DragonIssueMedia.avatar(d.newestMember.author,d.newestMember.avatar_url,d.newestMember.avatar_color)}</a><div><p class="forum-newest-label">Newest Member</p><a class="forum-newest-name" href="#member/${encodeURIComponent(d.newestMember.member_id)}">${esc(d.newestMember.author)}</a><p class="issue-note">Joined <time datetime="${esc(d.newestMember.created_at)}">${date(d.newestMember.created_at)}</time></p></div>`:'<p class="issue-note">No members yet.</p>'}</div></div></section>`;
   const categoryRow=c=>`<article class="forum-category"><div class="forum-category-icon" aria-hidden="true"><img src="/favicon.svg?v=20261029-optical-star" width="36" height="36" alt=""></div><div class="forum-category-main"><h3><a href="#list?category=${c.id}">${esc(c.name)}</a>${c.archived?' <span class="issue-badge">Archived</span>':''}</h3><p>${esc(c.description)}</p></div><div class="forum-category-count"><strong>${c.topic_count+c.reply_count}</strong><span>posts</span></div>${c.latest_id?`<div class="forum-latest forum-category-activity"><a href="#topic/${c.latest_id}" title="${esc(c.latest_title)}">${esc(c.latest_title)}</a><span>${date(c.latest_at)}</span></div>`:'<span class="issue-note forum-category-activity">No discussions yet</span>'}</article>`;
   function categoriesView(d){
     const groups=d.section?[d.section]:(d.sections||[{id:1,name:'Dragon Ball OCG'}]);
     if(d.section)document.title=d.section.name+' | Forums | Dragon Ball OCG';
-    root.innerHTML=`${forumNavigation(d)}${forumHeader(d,null,d.section?.name||'Forums',d.section?.description||'')}${d.authenticated&&note(d)?`<p class="issue-note">${note(d)}</p>`:''}<div id="forum-list" class="forum-sections">${groups.map(section=>{
+    const heading=d.section||!pageActions?forumHeader(d,null,d.section?.name||'Forums',d.section?.description):'';
+    if(!d.section&&pageActions)pageActions.innerHTML=newTopicButton(d);
+    root.innerHTML=`${forumNavigation(d)}${heading}${d.authenticated&&note(d)?`<p class="issue-note">${note(d)}</p>`:''}<div id="forum-list" class="forum-sections">${groups.map(section=>{
       const forums=d.categories.filter(c=>(c.section_id||1)===section.id);
       return `<section class="issue-results forum-group" aria-label="${esc(section.name)}">${d.section?'':`<div class="forum-section-title"><h2><a class="forum-section-link" href="#section/${section.id}">${esc(section.name)}</a></h2>${section.description?`<p class="forum-section-description">${esc(section.description)}</p>`:''}</div>`}${forums.map(categoryRow).join('')||'<p class="forum-section-empty issue-note">No forums in this section yet.</p>'}</section>`;
     }).join('')}</div>${d.section?'':memberStatistics(d)}`;
@@ -230,6 +230,7 @@
   }
   async function load(){
     document.getElementById('forum-search-dialog')?.close();
+    if(pageActions)pageActions.textContent='';
     if($('post-news'))$('post-news').hidden=true;
     alternateView?.abort();
     const current=++version;
