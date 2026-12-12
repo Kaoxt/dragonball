@@ -1,7 +1,9 @@
 import {revisionReader} from './read-card-revision.js';
 import history from '../../tools/card-corrections/shadow-dragon-complete-emblem/integration-files.json' with {type: 'json'};
 
-export const beforeShadowDragonEmblem = revisionReader(history);
+import {beforePortraitGatefold} from './pre-portrait-gatefold.js';
+
+export const beforeShadowDragonEmblem = revisionReader(history, beforePortraitGatefold);
 
 export function previousArray(path) {
   const source = beforeShadowDragonEmblem(new URL('../../' + path, import.meta.url)).toString();

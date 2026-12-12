@@ -27,10 +27,13 @@ for (const card of catalog) {
 }
 // Older saved decks may still refer to the original published image.
 for (const [path, card] of [...finishImages]) {
-  const original = path.replace(/-(?:no-silhouette|art-review)\.webp$/, '.webp');
-  if (original !== path && !finishImages.has(original)) {
-    finishImages.set(original, card);
+  let previous = path;
+  while (true) {
+    const original = previous.replace(/-(?:no-silhouette|art-review)\.webp$/, '.webp');
+    if (original === previous) break;
+    if (!finishImages.has(original)) finishImages.set(original, card);
     if (printedFoils.has(path)) printedFoils.add(original);
+    previous = original;
   }
 }
 export function finishForImage(source, origin = 'https://dragonballocg.com', {includePrinted = false} = {}) {
