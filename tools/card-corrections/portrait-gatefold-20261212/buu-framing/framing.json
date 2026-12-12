@@ -1,0 +1,141 @@
+{
+  "previousCommit": "8dd9946b7e698693f43b3592c3d314e1b2019964",
+  "artWindow": [
+    0,
+    146,
+    813,
+    852
+  ],
+  "cards": [
+    {
+      "id": "majin-buu-198-majin-buu",
+      "number": 198,
+      "scale": 1.14,
+      "beforePlacement": {
+        "x": 10.0,
+        "y": 166.0,
+        "width": 798.0,
+        "height": 601.0
+      },
+      "afterPlacement": {
+        "x": -43,
+        "y": 156,
+        "width": 909.72,
+        "height": 685.14
+      },
+      "nativeMaster": "editable/masters/majin-buu-198-majin-buu.svg",
+      "portraitPixels": "Original linked transparent PNG",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=ffb8b79ed417",
+          "after": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=44dfa2bd6bf2",
+          "beforeSHA256": "ffb8b79ed417da0a9487d916090dab53539e0c31dcf4073d013644d39a796c5c",
+          "sha256": "44dfa2bd6bf212d03af71b1007ff0e0f97197df18515785feb7e6f021b891255",
+          "size": [
+            1060,
+            1484
+          ],
+          "changedPixels": 342265,
+          "bounds": [
+            0,
+            156,
+            813,
+            841
+          ],
+          "outsideArtWindow": 0,
+          "mask": "verification/masks/198-image.png",
+          "maskSHA256": "854fc0868053fd2dc8253adae73a9cfe36092e2a8173874f8e7b248d72f582c2"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=741a49eedec6",
+          "after": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=a69c167dbb33",
+          "beforeSHA256": "741a49eedec65e2a71f47199f736009276036ac3c3fefc4b8b9383b285918b10",
+          "sha256": "a69c167dbb335c7cad6aa46c1a6ba784cf9f02ccb1ba1f70458d7a04d98550f7",
+          "size": [
+            2120,
+            2968
+          ],
+          "changedPixels": 1359287,
+          "bounds": [
+            0,
+            313,
+            1626,
+            1682
+          ],
+          "outsideArtWindow": 0,
+          "mask": "verification/masks/198-downloadImage.png",
+          "maskSHA256": "a35920fe554dda5b2a9304ab759828418f69224b8a9bfcebd64848a67cecee3e"
+        }
+      ]
+    },
+    {
+      "id": "majin-buu-200-majin-buu",
+      "number": 200,
+      "scale": 1.15,
+      "beforePlacement": {
+        "x": -50.0,
+        "y": 208.0,
+        "width": 944.0,
+        "height": 681.0
+      },
+      "afterPlacement": {
+        "x": -126,
+        "y": 86,
+        "width": 1085.6,
+        "height": 783.15
+      },
+      "nativeMaster": "editable/masters/majin-buu-200-majin-buu.svg",
+      "portraitPixels": "Original linked transparent PNG",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=f2f9abf14a2c",
+          "after": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=e713711e3538",
+          "beforeSHA256": "f2f9abf14a2c17d2b9f2919641b9d0e6f36b3b65b3b5b90c0d706d5118b53f0c",
+          "sha256": "e713711e35387577d27a4dfdaceea626885be3fc0b4f32b759a7c767851af10e",
+          "size": [
+            1060,
+            1484
+          ],
+          "changedPixels": 472113,
+          "bounds": [
+            0,
+            146,
+            813,
+            852
+          ],
+          "outsideArtWindow": 0,
+          "mask": "verification/masks/200-image.png",
+          "maskSHA256": "066e339f8164397bd43f59d8a33fbe94a4f16f8bba3fac844cf07cec64599d58"
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=d1144d2f2e51",
+          "after": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=91680ce65e0b",
+          "beforeSHA256": "d1144d2f2e517cc9aa95a5a05a40ec7afff78e946c808e5bfc033fcfa5502291",
+          "sha256": "91680ce65e0bef47f073a7dbe15dee9b3c4ce5adc065a26434f17d1587ec12d2",
+          "size": [
+            2120,
+            2968
+          ],
+          "changedPixels": 1884878,
+          "bounds": [
+            0,
+            292,
+            1626,
+            1704
+          ],
+          "outsideArtWindow": 0,
+          "mask": "verification/masks/200-downloadImage.png",
+          "maskSHA256": "cfc5b7e11e4951feb57bb094fcb597fac69c7f57ce6c14ef2fa4167b007430af"
+        }
+      ]
+    }
+  ]
+}

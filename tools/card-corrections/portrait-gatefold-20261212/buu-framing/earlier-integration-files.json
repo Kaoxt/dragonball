@@ -1,0 +1,37 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_sha256": "2f599531a909488f0c3918292bae3ffd6c92efcb496bafd861943f5f529cf323",
+    "after_sha256": "7519827cb82dca1adf85d74142752cc671fa13c7c80520c6abffce58df23d3ae",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/2f599531a909488f0c3918292bae3ffd6c92efcb496bafd861943f5f529cf323.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "public/card-surface.js",
+    "before_sha256": "28a7c62498a1b3745a03abde7a9c0827510cccc210aef243681a183a4e73c40a",
+    "after_sha256": "360b78a510a15d06b8393ba1ba7ed02c40ad18d2a1e07a17478ebc82b03bca2d",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/28a7c62498a1b3745a03abde7a9c0827510cccc210aef243681a183a4e73c40a.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "AGENTS.md",
+    "before_sha256": "0c61d5257560bd1344f87998d8bcb50b8c87e3d7fff13aa668347e0c1d1edb4f",
+    "after_sha256": "659bad88c891608b4071fc9d072bd6a5449ece6431c98f04443681f874822b0f",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/0c61d5257560bd1344f87998d8bcb50b8c87e3d7fff13aa668347e0c1d1edb4f.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "300dab3e78f59dcca1b828600c708a87094415c77fb5e52f42c05cf88464555e",
+    "after_sha256": "901bae5ad0b42f0e6cf2b29614dde0c06d1b70ad3ea9c133d0b1311140181fcb",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/300dab3e78f59dcca1b828600c708a87094415c77fb5e52f42c05cf88464555e.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_sha256": "bd641066aab26520a2539e6518ebdda20560e1e3602d47a47309420be45093b6",
+    "after_sha256": "b91fd4b7bdc13f73f0305ac41254fd16434da111ed908cc043ab4b3a8c9a9f7d",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/bd641066aab26520a2539e6518ebdda20560e1e3602d47a47309420be45093b6.gz",
+    "before_encoding": "gzip"
+  }
+]

@@ -15,10 +15,10 @@
           "field": "image",
           "path": "public/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp",
           "before": "/assets/cards/majin-buu-198-majin-buu-no-silhouette.webp?v=d81c1f34be5f",
-          "after": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=ffb8b79ed417",
+          "after": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=44dfa2bd6bf2",
           "previous": "d81c1f34be5f49bf9ad68b2ccbbe5ce632caecc13906bac75f1b175eb77d6434",
-          "sha256": "ffb8b79ed417da0a9487d916090dab53539e0c31dcf4073d013644d39a796c5c",
-          "changedPixels": 456647,
+          "sha256": "44dfa2bd6bf212d03af71b1007ff0e0f97197df18515785feb7e6f021b891255",
+          "changedPixels": 470715,
           "bounds": [
             0,
             143,
@@ -35,12 +35,12 @@
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp",
           "before": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette.webp?v=cf8b1b0c3dbe",
-          "after": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=741a49eedec6",
+          "after": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=a69c167dbb33",
           "previous": "cf8b1b0c3dbeabd18a981a843c2f7d08e04f380fb7ccf8f480aeee01513d82cf",
-          "sha256": "741a49eedec65e2a71f47199f736009276036ac3c3fefc4b8b9383b285918b10",
-          "changedPixels": 1824137,
+          "sha256": "a69c167dbb335c7cad6aa46c1a6ba784cf9f02ccb1ba1f70458d7a04d98550f7",
+          "changedPixels": 1879430,
           "bounds": [
-            1,
+            0,
             285,
             1626,
             1704
@@ -52,7 +52,7 @@
           "outsideAllowedArea": 0
         }
       ],
-      "review": "Opened #197/198, second illustration with raised fists and spread legs.",
+      "review": "Opened #197/198, second illustration with raised fists and spread legs. Opened portrait enlarged and recentered.",
       "nativeMaster": "editable/masters/majin-buu-198-majin-buu.svg",
       "printReference": "editable/print-references/majin-buu-198-majin-buu.webp"
     },
@@ -66,13 +66,13 @@
           "field": "image",
           "path": "public/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp",
           "before": "/assets/cards/majin-buu-200-majin-buu-no-silhouette.webp?v=8352b16825f7",
-          "after": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=f2f9abf14a2c",
+          "after": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=e713711e3538",
           "previous": "8352b16825f71740b4fe276d308d2b90a745ec50625df3baa242da922834ce05",
-          "sha256": "f2f9abf14a2c17d2b9f2919641b9d0e6f36b3b65b3b5b90c0d706d5118b53f0c",
-          "changedPixels": 496462,
+          "sha256": "e713711e35387577d27a4dfdaceea626885be3fc0b4f32b759a7c767851af10e",
+          "changedPixels": 547178,
           "bounds": [
             0,
-            171,
+            146,
             813,
             854
           ],
@@ -86,13 +86,13 @@
           "field": "downloadImage",
           "path": "public/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp",
           "before": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette.webp?v=ea45714ee46b",
-          "after": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=d1144d2f2e51",
+          "after": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=91680ce65e0b",
           "previous": "ea45714ee46bc6817dbeb96c75fe7721fcd74f52515e6ae2a43ed222f3ebc305",
-          "sha256": "d1144d2f2e517cc9aa95a5a05a40ec7afff78e946c808e5bfc033fcfa5502291",
-          "changedPixels": 1982507,
+          "sha256": "91680ce65e0bef47f073a7dbe15dee9b3c4ce5adc065a26434f17d1587ec12d2",
+          "changedPixels": 2184078,
           "bounds": [
             0,
-            343,
+            292,
             1626,
             1708
           ],
@@ -103,7 +103,7 @@
           "outsideAllowedArea": 0
         }
       ],
-      "review": "Opened #199/200, forward-facing second illustration with cape spread.",
+      "review": "Opened #199/200, forward-facing second illustration with cape spread. Opened portrait enlarged and raised.",
       "nativeMaster": "editable/masters/majin-buu-200-majin-buu.svg",
       "printReference": "editable/print-references/majin-buu-200-majin-buu.webp"
     },
@@ -253,7 +253,7 @@
       "id": "movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan",
       "number": "2",
       "name": "Broly, the Enraged Saiyan",
-      "set": "Movie 8: Broly \u2013 The Legendary Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
       "files": [
         {
           "field": "image",
@@ -814,7 +814,7 @@
       "id": "movie-8-broly-the-legendary-super-saiyan-001-broly",
       "number": "1",
       "name": "Broly",
-      "set": "Movie 8: Broly \u2013 The Legendary Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
       "files": [
         {
           "field": "image",
@@ -865,7 +865,7 @@
       "id": "movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan",
       "number": "3",
       "name": "Broly, Super Saiyan",
-      "set": "Movie 8: Broly \u2013 The Legendary Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
       "files": [
         {
           "field": "image",
@@ -916,7 +916,7 @@
       "id": "movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan",
       "number": "4",
       "name": "Broly, the Legendary Saiyan",
-      "set": "Movie 8: Broly \u2013 The Legendary Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
       "files": [
         {
           "field": "image",
@@ -967,7 +967,7 @@
       "id": "movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable",
       "number": "5",
       "name": "Broly, the Unstoppable",
-      "set": "Movie 8: Broly \u2013 The Legendary Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
       "files": [
         {
           "field": "image",
@@ -1018,7 +1018,7 @@
       "id": "movie-8-broly-the-legendary-super-saiyan-027-master-roshi",
       "number": "27",
       "name": "Master Roshi",
-      "set": "Movie 8: Broly \u2013 The Legendary Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
       "files": [
         {
           "field": "image",
@@ -1069,7 +1069,7 @@
       "id": "movie-8-broly-the-legendary-super-saiyan-031-paragus",
       "number": "31",
       "name": "Paragus",
-      "set": "Movie 8: Broly \u2013 The Legendary Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
       "files": [
         {
           "field": "image",

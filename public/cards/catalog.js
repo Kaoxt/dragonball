@@ -34476,8 +34476,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=ffb8b79ed417",
-    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=741a49eedec6"
+    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=44dfa2bd6bf2",
+    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=a69c167dbb33"
   },
   {
     "id": "majin-buu-199-majin-buu",
@@ -34552,8 +34552,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=f2f9abf14a2c",
-    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=d1144d2f2e51"
+    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=e713711e3538",
+    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=91680ce65e0b"
   },
   {
     "id": "majin-buu-117-kid-trunks",
