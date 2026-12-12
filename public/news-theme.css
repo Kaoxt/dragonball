@@ -24,9 +24,9 @@
   html[data-site-variant=v3] body .site-header::before {
     content:"";position:absolute;inset:0 0 0 auto;z-index:-1;pointer-events:none;
     width:min(64%,580px);
-    background:#27292c url('/assets/legends-x-background.webp') left 49% / 165% auto no-repeat;
+    background:#191a1c url('/assets/legends-x-background.webp') left 49% / 165% auto no-repeat;
     background-blend-mode:multiply;
-    mask-image:linear-gradient(to right,transparent,#000 68%);
+    mask-image:linear-gradient(to right,transparent,#000 52%);
   }
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
