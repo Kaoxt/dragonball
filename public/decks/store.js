@@ -1,3 +1,4 @@
+import {gatefoldPair, gatefoldLabel} from '../cards/gatefolds.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {isPersonality} from '../cards/card-types.js';
 import {personalityMetadata, currentPersonalityStack, samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
@@ -46,19 +47,38 @@ export function selectBacker(deck, card, backers = gtBackers) {
   backers.validateDeck(next);
   deck.backer = canonical ? snapshot(canonical) : null;
 }
+export function removePersonality(deck, index) {
+  const pair = gatefoldPair(deck.personalities[index]);
+  if (!pair) { deck.personalities[index] = null; return; }
+  deck.personalities = deck.personalities.map(card => pair.some(face => face.id === card?.id) ? null : card);
+}
+
 export function addCard(deck, card, destination = 'auto') {
   if (destination === 'auto' && requiresFusion(card)) destination = 'senseiDeck';
   if (destination === 'auto') destination = isPersonality(card) ? 'personalities' : card.type === 'Mastery' ? 'mastery' : card.type === 'Sensei' ? 'sensei' : 'cards';
   const error = deckAdditionError(card, destination, deck.tokui, deck);
   if (error) throw new Error(error);
   const c = snapshot(card);
+  const pair = destination === 'personalities' && gatefoldPair(c);
   if(destination==='personalities'){
     if(!isPersonality(c))throw new Error('Only Personality cards can go in the starting stack.');
-    if(deck.personalities.some(p=>p?.id===c.id))throw new Error('That Main Personality card is already in your starting stack.');
+    if(!pair && deck.personalities.some(p=>p?.id===c.id))throw new Error('That Main Personality card is already in your starting stack.');
     const stackError=personalityStackError([...deck.personalities,c]);if(stackError)throw new Error(stackError);
     if([...deck.cards,...deck.senseiDeck].some(p=>samePersonalityCharacter(p,c)))throw new Error('Your Main Personality cannot also be an Ally. Remove its cards from the Life or Sensei Deck first.');
   }else if(isPersonality(c)&&deck.personalities.some(p=>samePersonalityCharacter(p,c))){
     throw new Error('Your Main Personality cannot also be added to the Life or Sensei Deck.');
+  }
+  if (pair) {
+    const missing = pair.filter(face => deck.personalities[face.level - 1]?.id !== face.id);
+    if (!missing.length) throw new Error(gatefoldLabel(pair) + ' is already in your starting stack.');
+    for (const face of missing) {
+      if (deck.personalities[face.level - 1] || deck.personalities.some(p => p?.id === face.id)) {
+        throw new Error(gatefoldLabel(pair) + ' needs levels 1 and 2 together. Remove the conflicting level first.');
+      }
+    }
+    if (deckSize(deck) + missing.length > deckLimit(deck)) throw new Error('Both Hi-Tech levels must fit within the ' + deckLimit(deck) + '-card deck limit.');
+    for (const face of missing) deck.personalities[face.level - 1] = snapshot(face);
+    return;
   }
   const addsStarting=destination==='personalities'?!deck.personalities[c.level?c.level-1:deck.personalities.findIndex(x=>!x)]:['mastery','sensei'].includes(destination)&&!deck[destination];
   if((destination==='cards'||addsStarting)&&deckSize(deck)>=deckLimit(deck))throw new Error(`Deck limit is ${deckLimit(deck)} cards including Main Personality levels, Mastery and Sensei. Remove a card first.`);

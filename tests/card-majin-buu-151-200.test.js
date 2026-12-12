@@ -6,8 +6,9 @@ import {catalog, codeCardIds} from './helpers/pre-majin-buu-completion.js';
 import {browserSets, cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {finishForImage, isHiTech, isUltraRare} from '../public/card-surface.js';
 import {decodeDeck, encodeDeck} from '../public/decks/deck-code.js';
-import {createDeck, snapshot} from '../public/decks/store.js';
+import {createDeck, addCard, snapshot} from '../public/decks/store.js';
 import {blocksHiTechAlly} from '../public/decks/eligibility.js';
+import {catalog as playableCatalog} from '../public/cards/catalog.js';
 import {parseDeck} from '../public/game.js';
 import {catalog as previous, codeCardIds as previousIds} from './helpers/pre-majin-buu-151-200.js';
 import records from '../tools/card-templates/v3/majin-buu-151-200/new-cards.json' with {type:'json'};
@@ -64,12 +65,12 @@ test('all 47 ready personalities preserve their power charts through deck sharin
     const input = ready.find(record => record.id === card.id);
     const deck = createDeck();
     const slot = input.level - 1;
-    deck.personalities[slot] = snapshot(card);
-    const decoded = await decodeDeck(await encodeDeck(deck), catalog);
+    addCard(deck, card);
+    const decoded = await decodeDeck(await encodeDeck(deck), playableCatalog);
     const saved = decoded.personalities[slot];
     assert.deepEqual([saved.id, saved.level, saved.pur], [input.id, input.level, input.pur]);
     const stack = Array.from({length:Math.max(input.level, 3)}, (_, index) => ({id:'test-level-' + (index + 1)}));
-    stack[slot] = saved;
+    decoded.personalities.forEach((level,index) => { if (level) stack[index] = level; });
     const arena = parseDeck({personalities:stack, cards:[snapshot(previous[0])]});
     assert.deepEqual(arena.personalities[slot].powerLevels, [...input.stages].reverse());
   }

@@ -8,6 +8,7 @@ import {isHiTech} from '../public/card-surface.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
 import {createDeck, addCard, snapshot} from '../public/decks/store.js';
 import {assertDeckEligible, assertTokuiRestrictions} from '../public/decks/eligibility.js';
+import {catalog as playableCatalog} from '../public/cards/catalog.js';
 import {parseDeck} from '../public/game.js';
 import {catalog as previous, codeCardIds as previousIds} from './helpers/pre-majin-buu-completion.js';
 import ready from '../tools/card-templates/v3/majin-buu-completion/ready-cards.json' with {type:'json'};
@@ -64,12 +65,12 @@ test('three personalities keep their level, PUR and exact stages through a share
   for (const input of personalities) {
     const deck = createDeck();
     const slot = input.level - 1;
-    deck.personalities[slot] = snapshot(byNumber.get(String(input.number)));
-    const decoded = await decodeDeck(await encodeDeck(deck), catalog);
+    addCard(deck, byNumber.get(String(input.number)));
+    const decoded = await decodeDeck(await encodeDeck(deck), playableCatalog);
     const saved = decoded.personalities[slot];
     assert.deepEqual([saved.id,saved.level,saved.pur],[input.id,input.level,input.pur]);
     const stack = Array.from({length:Math.max(3,input.level)}, (_, i) => ({id:'level-' + (i+1)}));
-    stack[slot] = saved;
+    decoded.personalities.forEach((level,index) => { if (level) stack[index] = level; });
     const arena = parseDeck({personalities:stack,cards:[snapshot(previous[0])]});
     assert.deepEqual(arena.personalities[slot].powerLevels, [...input.stages].reverse());
   }

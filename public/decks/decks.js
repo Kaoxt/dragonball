@@ -1,3 +1,5 @@
+import {renderGatefoldDetail} from '../cards/gatefold-detail.js';
+import {gatefoldPair, gatefoldLabel, gatefoldStackError} from '../cards/gatefolds.js';
 import {cardViewImage} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {cardTypeLabel} from '../cards/card-types.js';
@@ -7,7 +9,7 @@ import {setupDeckImages} from './deck-image.js';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
 import {parseDeck} from '../game.js';
-import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removalTarget, deckSize, deckLimit, refreshPersonalityMetadata} from './store.js';
+import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removePersonality, removalTarget, deckSize, deckLimit, refreshPersonalityMetadata} from './store.js';
 const catalogById = new Map(catalog.map(card => [card.id, card]));
 const $ = id => document.getElementById(id);
 const node = (tag, text, className) => { const el=document.createElement(tag); if(text!==undefined)el.textContent=text;if(className)el.className=className;return el; };
@@ -118,15 +120,17 @@ function changed(){
  if(deck.coverCardId&&!coverChoices(deck,catalogById).some(c=>c.id===deck.coverCardId))deck.coverCardId=null;
  save();renderDeck();renderCounts();
 }
-function add(c){try{addCard(deck,c,$('destination').value);changed();message(`Added ${c.name}`);$('preview-status').textContent=`Added ${c.name}`;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
-function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');$('preview-rules').textContent=shown.rules||'';$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
+function add(c){try{addCard(deck,c,$('destination').value);changed();const pair=gatefoldPair(c);const status=pair?'Added '+gatefoldLabel(pair)+' · Levels 1 and 2':'Added '+c.name;message(status);$('preview-status').textContent=status;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
+function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');$('preview-rules').textContent=shown.rules||'';renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
 function updatePreviewEligibility(){
  const error=deckAdditionError(previewCard,$('destination').value,deck.tokui,deck);
- $('preview-add').disabled=Boolean(error);
+ const pair=gatefoldPair(previewCard);
+ $('preview-add').textContent=pair && ['auto','personalities'].includes($('destination').value)?'Add Both Levels':'Add card';
+ $('preview-add').disabled=Boolean(error) || !!pair?.every(face=>deck.personalities[face.level-1]?.id===face.id);
  $('preview-status').textContent=error;
 }
 function totalFor(id){return [...deck.cards,...deck.senseiDeck,...deck.personalities.filter(Boolean),deck.mastery,deck.sensei].filter(c=>c?.id===id).reduce((n,c)=>n+(c.qty||1),0);}
-function removeFromBrowser(c){const target=removalTarget(deck,c,$('destination').value);if(!target)return;remove(target.zone,target.card,target.index);message(`Removed one ${c.name}`);}
+function removeFromBrowser(c){const target=removalTarget(deck,c,$('destination').value);if(!target)return;remove(target.zone,target.card,target.index);}
 function renderCounts(){
  const destination=$('destination').value;
  document.querySelectorAll('.remove-card').forEach(b=>{b.disabled=!removalTarget(deck,{id:b.dataset.id},destination);});
@@ -136,6 +140,14 @@ function renderCounts(){
   const copies=totalFor(card.id);
   button.disabled=Boolean(error);
   button.title=error;
+  const pair=gatefoldPair(card);
+  if (!error && pair && ['auto','personalities'].includes(destination)) {
+    const complete=pair.every(face=>deck.personalities[face.level-1]?.id===face.id);
+    button.disabled=complete;
+    button.textContent=complete?'Pair Added':'+ Add Pair';
+    button.title='Add both matching Hi-Tech levels';
+    return;
+  }
   button.textContent=card.banned?'Banned':error?'Unavailable':copies?`+ Add · ${copies} in deck`:'+ Add';
  });
 }
@@ -163,7 +175,7 @@ function browse(){
   article.append(art,node('h2',c.name),node('p',`#${c.number} · ${cardTypeLabel(c.type)}${c.level?' · L'+c.level:''}`),actions);return article;
  }));renderCounts();
 }
-function remove(zone,c,index){if(zone==='personalities')deck.personalities[index]=null;else if(['mastery','sensei'].includes(zone))deck[zone]=null;else{c.qty--;if(c.qty<=0)deck[zone]=deck[zone].filter(x=>x.id!==c.id);}changed();}
+function remove(zone,c,index){if(zone==='personalities')removePersonality(deck,index);else if(['mastery','sensei'].includes(zone))deck[zone]=null;else{c.qty--;if(c.qty<=0)deck[zone]=deck[zone].filter(x=>x.id!==c.id);}changed();const pair=zone==='personalities'&&gatefoldPair(c);message(pair?'Removed '+gatefoldLabel(pair):'Removed one '+c.name);}
 function row(c,zone,index){
  const card=catalogById.get(c.id)||c;
  const el=node('div',undefined,'deck-row');const title=button('',`Preview ${c.name}`,()=>openPreview(card),'row-name');
@@ -205,6 +217,7 @@ function renderDeck(){
  }
  const checks=hiTechAllies(deck).map(({card,zone})=>`${card.name}: remove this Hi-Tech Personality from the ${zone==='cards'?'Life Deck':'Sensei Deck'}; it cannot be an Ally.`);
  try{gtBackers.validateDeck(deck,{required:true});}catch(e){checks.push(e.message);}
+ const gatefoldError=gatefoldStackError(deck.personalities);if(gatefoldError)checks.push(gatefoldError);
  const stack=deck.personalities.filter(Boolean);
  if(new Set(stack.map(c=>c.id)).size!==stack.length)checks.push('Remove duplicate Main Personality cards: use each card only once.');
  const stackError=personalityStackError(stack);if(stackError)checks.push(stackError);
@@ -221,7 +234,12 @@ $('gt-backer').onchange=()=>{try{selectBacker(deck,$('gt-backer').value?{id:$('g
 $('destination').onchange=()=>chooseDestination($('destination').value);
 $('filters').onsubmit=e=>e.preventDefault();$('query').oninput=()=>{visible=48;browse();};$('reset-filters').onclick=()=>{const destination=$('destination').value;$('filters').reset();$('destination').value=destination;destinationType='';visible=48;browse();};$('more-cards').onclick=()=>{visible+=48;browse();};
 $('deck-name').oninput=()=>{deck.name=$('deck-name').value.slice(0,70);save();library();};$('deck-name').onblur=()=>{if(!deck.name.trim()){deck.name='Untitled deck';save();library();renderDeck();}};
-$('deck-visibility').onchange=()=>{deck.visibility=$('deck-visibility').value;changed();};
+$('deck-visibility').onchange=()=>{
+ const visibility=$('deck-visibility').value;
+ const error=visibility==='public' && gatefoldStackError(deck.personalities);
+ if(error){$('deck-visibility').value=deck.visibility||'private';message(error);return;}
+ deck.visibility=visibility;changed();
+};
 const shareURL=()=>location.origin+'/decks/shared.html?id='+encodeURIComponent(shares[deck.id]);
 $('share-deck').onclick=async()=>{if($('share-deck').disabled)return;try{await navigator.clipboard.writeText(shareURL());message('Share link copied');}catch{window.prompt('Copy your public deck link',shareURL());}closeMenus();};
 $('native-share').onclick=async()=>{if($('native-share').disabled)return;try{await navigator.share({title:deck.name,url:shareURL()});}catch(e){if(e.name!=='AbortError')message('Unable to share. Use Copy share link instead.');}closeMenus();};

@@ -1,3 +1,4 @@
+import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
 import {scouterHTML, scouterPosition} from '../public/arena-scouter.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -22,17 +23,17 @@ function arena() {
   act(game, 0, {type:'draw',count:3});
   const events = {}, timers = [];
   const node = () => ({open:false, hidden:false, value:'', innerHTML:'', dataset:{}, style:{},
-    handlers:{}, getAttribute(name) {return this[name] ?? null;},
+    handlers:{}, replaceChildren(...children){this.children=children;}, append(...children){(this.children||=[]).push(...children);}, getAttribute(name) {return this[name] ?? null;},
     addEventListener(type, fn) {this.handlers[type] = fn;},
     showModal() {this.open = true;}, close() {this.open = false; this.handlers.close?.();},
     getBoundingClientRect:()=>({left:100,top:100,right:300,bottom:300,width:200,height:200}),
     classList:{toggle(name,value){this[name]=value;},add(){},remove(){}}, setAttribute(){}, removeAttribute(){}, remove(){}, cloneNode:() => node()});
-  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target'];
+  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','arena-gatefold','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target'];
   const elements = Object.fromEntries(ids.map(id => [id, node()]));
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
-  const document = {addEventListener:(type, handler) => {events[type] = handler;},querySelectorAll:() => [],body:{append(){}},elementFromPoint:() => null};
-  const context = vm.createContext({selected:null, openPile:null, seat:0, game:view(game,0), labels, scouterHTML, cardImage, cardPlayPlan, attackPower, defensePower, needsSenseiChoice,
+  const document = {createElement:node,addEventListener:(type, handler) => {events[type] = handler;},querySelectorAll:() => [],body:{append(){}},elementFromPoint:() => null};
+  const context = vm.createContext({renderGatefoldDetail,selected:null, openPile:null, seat:0, game:view(game,0), labels, scouterHTML, cardImage, cardPlayPlan, attackPower, defensePower, needsSenseiChoice,
     $:id => elements[id], esc:value => String(value ?? '').replaceAll('<','&lt;'), document,
     innerWidth:900, innerHeight:900, setTimeout:fn => timers.push(fn), requestAnimationFrame(){}, window:{scrollBy(){},addEventListener:(type,handler)=>{events['window:'+type]=handler;}},
     send(action) {act(game, context.seat, action);context.game = view(game,context.seat);vm.runInContext('renderInspector()',context);}

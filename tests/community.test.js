@@ -658,3 +658,23 @@ test('card view is saved across sessions, scoped to the account, and independent
  await f.auth('tablet','card-view',{userId:alice.id,cardView:'v3'});
  assert.equal((await session('alice')).cardView,'v3');
 });
+
+test('account decks require exact gatefold partners and preserve older stacks for repair', async()=>{
+ const {createDeck,addCard,snapshot}=await import('../public/decks/store.js');
+ const {catalog}=await import('../public/cards/catalog.js');
+ const byNumber=n=>catalog.find(c=>c.set==='Majin Buu Saga' && c.number===String(n));
+ const f=await fixture();await f.register('alice');
+ const call=async data=>decksRequest(new Request('https://dragonball.test/api/decks',{method:data?'POST':'GET',headers:{Cookie:f.cookies.alice,Origin:'https://dragonball.test','Content-Type':'application/json'},...(data?{body:JSON.stringify(data)}:{})}),f.env);
+ const owner=await (await call()).json();
+ const deck=createDeck(),data={active:deck.id,decks:[deck]};
+ let version=owner.version;
+ const save=async()=>{const response=await call({userId:owner.userId,version,data});const json=await response.json();if(response.ok)version=json.version;return {status:response.status,json};};
+ deck.personalities[0]=snapshot(byNumber(197));deck.personalities[1]=snapshot(byNumber(200));
+ assert.equal((await save()).status,400);
+ // A pre-rule private deck must stay readable; other decks can still sync.
+ f.env.DB.prepare('INSERT INTO account_decks(user_id,data,version,updated_at) VALUES(?,?,?,?)').bind(owner.userId,JSON.stringify(data),version,new Date().toISOString()).run();
+ data.decks.push(createDeck());assert.equal((await save()).status,200);
+ deck.visibility='public';assert.equal((await save()).status,400);
+ deck.visibility='private';deck.personalities[1]=null;assert.equal((await save()).status,200);
+ addCard(deck,byNumber(198));deck.visibility='public';assert.equal((await save()).status,200);
+});

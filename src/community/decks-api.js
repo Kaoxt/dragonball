@@ -1,3 +1,4 @@
+import {gatefoldPair,gatefoldStackError} from '../../public/cards/gatefolds.js';
 import {gtBackers} from '../../public/cards/gt-backers.js';
 import {assertNoHiTechAllyAdditions, assertNoBannedCards, assertTokuiRestrictions} from '../../public/decks/eligibility.js';
 import {readSession,assertSameOrigin} from './session.js';
@@ -50,6 +51,19 @@ export async function decksRequest(request,env,{backers=gtBackers}={}){
    const previous=new Map((row?JSON.parse(row.data).decks:[]).map(deck=>[deck.id,deck]));
    try{
     for(const deck of data.decks){
+     const error=gatefoldStackError(deck.personalities);
+     if(error){
+       const prior=previous.get(deck.id);
+       // Save unrelated edits to legacy drafts while their owners repair the stack.
+       const priorFaces=(prior?.personalities || []).filter(gatefoldPair).map(card=>card.id);
+       const newFace=deck.personalities.filter(gatefoldPair).some(card=>{
+         const index=priorFaces.indexOf(card.id);
+         if(index<0)return true;
+         priorFaces.splice(index,1);
+         return false;
+       });
+       if(!gatefoldStackError(prior?.personalities) || newFace || (deck.visibility==='public' && prior.visibility!=='public'))throw new Error(error);
+     }
      assertNoBannedCards(deck);
      assertTokuiRestrictions(deck);
      assertNoHiTechAllyAdditions(deck,previous.get(deck.id));

@@ -6,6 +6,10 @@ import {catalog} from '../public/cards/catalog.js';
 import {cardViewImage} from '../public/cards/card-view.js';
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
+import * as gatefolds from '../public/cards/gatefolds.js';
+import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
+import {decodeDeck,encodeDeck} from '../public/decks/deck-code.js';
+import {parseDeck} from '../public/game.js';
 import * as eligibility from '../public/decks/eligibility.js';
 import * as personalityIdentity from '../public/cards/personality-identity.js';
 import * as store from '../public/decks/store.js';
@@ -39,7 +43,7 @@ async function builder(){
   querySelector:selector=>selector==='.builder-layout'?layout:note,
   querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
  const deck=store.createDeck(),data={active:deck.id,decks:[deck]};
- const context=vm.createContext({...store,...eligibility,...personalityIdentity,...gallery,catalog,cardViewImage,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
+ const context=vm.createContext({...gatefolds,renderGatefoldDetail,...store,...eligibility,...personalityIdentity,...gallery,catalog,cardViewImage,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
   window:{addEventListener(){},scrollTo(){}},localStorage:{getItem(){return null;}},
   location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
   Option:class{constructor(text,value){this.text=text;this.value=value;}},
@@ -145,4 +149,46 @@ test('gallery supports older decks without dates and sorts without mutating acco
  assert.deepEqual(gallery.sortedDecks(decks).map(d=>d.id),['b','a','old']);
  assert.deepEqual(gallery.sortedDecks(decks,'name').map(d=>d.id),['a','b','old']);
  assert.deepEqual(decks.map(d=>d.id),['old','b','a']);
+});
+
+const buu = number => catalog.find(c => c.set === 'Majin Buu Saga' && c.number === String(number));
+const gatefoldNumbers = [[159,160],[164,165],[169,170],[174,175],[187,188],[192,193],[197,198],[199,200]];
+
+test('all eight Buu gatefolds add and remove as matching pairs from either face', async () => {
+  for (const numbers of gatefoldNumbers) {
+    for (const number of numbers) {
+      const deck = store.createDeck();
+      store.addCard(deck,buu(number));
+      assert.deepEqual(deck.personalities.slice(0,2).map(c=>Number(c.number)),numbers);
+      assert.equal(store.deckSize(deck),2);
+      const shared = await decodeDeck(await encodeDeck(deck),catalog);
+      assert.deepEqual(shared.personalities,deck.personalities);
+      assert.doesNotThrow(()=>parseDeck({...store.exportDeck(deck),personalities:[...shared.personalities.slice(0,2),{id:'custom-level-three'}],cards:[{id:'test'}]}));
+      store.removePersonality(deck,buu(number).level-1);
+      assert.equal(store.deckSize(deck),0);
+    }
+  }
+  for (const number of [154,155,179,183]) assert.equal(gatefolds.gatefoldPair(buu(number)),undefined);
+});
+
+test('pairing is atomic at the deck limit and preserves existing choices during repair',async()=>{
+  const deck=store.createDeck();
+  deck.cards=[{id:'custom',qty:84}];
+  assert.throws(()=>store.addCard(deck,buu(198)),/85-card deck limit/);
+  assert.ok(deck.personalities.every(c=>!c));
+  deck.cards=[];
+  deck.personalities[0]=store.snapshot(buu(199));
+  const error=/Hi-Tech #197\/#198.*matching levels/;
+  deck.personalities[1]=store.snapshot(buu(198));
+  assert.throws(()=>eligibility.assertDeckEligible(deck),/matching levels/);
+  await assert.rejects(decodeDeck(await encodeDeck(deck),catalog),/matching levels/);
+  assert.throws(()=>parseDeck({...deck,personalities:[{id:buu(197).id},{id:buu(200).id},{id:'custom'}]}),error);
+  const before=structuredClone(deck);
+  assert.throws(()=>store.addCard(deck,buu(197)),/conflicting level/);
+  assert.deepEqual(deck,before);
+  store.removePersonality(deck,1);
+  assert.equal(deck.personalities[0].number,'199');
+  store.addCard(deck,buu(199));
+  assert.deepEqual(deck.personalities.slice(0,2).map(c=>c.number),['199','200']);
+  assert.throws(()=>store.addCard(deck,buu(200),'senseiDeck'),/Allies/);
 });

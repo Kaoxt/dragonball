@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';
+import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
 import {cardViewImage} from '../public/cards/card-view.js';
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {catalog} from '../public/cards/catalog.js';
@@ -13,7 +14,7 @@ const source=readFileSync(new URL('../public/cards/cards.js',import.meta.url),'u
 const html=readFileSync(new URL('../public/cards/index.html',import.meta.url),'utf8');
 function browser(path='/cards/',navigatorOverrides={}) {
   class Element {
-    constructor(tag='div'){this.tagName=tag;this.children=[];this.options=[];this.value='';this.open=false;this.events={};}
+    constructor(tag='div'){this.tagName=tag;this.children=[];this.options=[];this.value='';this.open=false;this.events={};this.dataset={};}
     add(option){this.options.push(option);}
     append(...children){this.children.push(...children);}
     replaceChildren(...children){this.children=children;}
@@ -37,7 +38,7 @@ function browser(path='/cards/',navigatorOverrides={}) {
     replaceState(state,unused,path){entries[position]={path,state};setLocation(path);},
     back(){if(position){position--;move();}},forward(){if(position<entries.length-1){position++;move();}}};
   const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),title:''};
-  const context=vm.createContext({cardViewImage,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,
+  const context=vm.createContext({renderGatefoldDetail,cardViewImage,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,
     Option:class{constructor(text,value){this.text=text;this.value=value;}},
     localStorage:{removeItem(){removed++;}},navigator:{clipboard:{writeText:async value=>{copied=value;}},...navigatorOverrides}});
   vm.runInContext(source,context);
@@ -458,4 +459,20 @@ test('unavailable sharing falls back to copying, then a selectable URL when clip
  const blocked=browser('/cards/android-saga/p3',{clipboard:undefined});
  await blocked.elements['share-card'].onclick();
  assert.equal(blocked.elements['share-status'].textContent,'Copy this link: https://dragonballocg.com/cards/androids-saga/p3');
+});
+
+test('expanded Hi-Tech details group both printed levels and mark each separate power',()=>{
+ for(const [number,types] of [[159,['constant','attack']],[164,['attack','constant']],[169,['attack','attack']],[174,['attack','constant']],[187,['constant','constant']],[192,['block','constant']],[197,['power','constant','block','constant']],[199,['attack','constant','attack','attack']]]){
+  for(const selected of [number,number+1]){
+   const {elements}=browser('/cards/majin-buu-saga/'+selected);
+   const detail=elements['detail-gatefold'].children[0];
+   assert.deepEqual(detail.children.filter(c=>c.tagName==='img').map(c=>c.src),[number,number+1].map(n=>'/assets/gatefolds/buu-'+n+'.jpg'));
+   const headings=detail.children.filter(c=>c.tagName==='h3').map(c=>c.textContent);
+   assert.deepEqual(headings,['Level 1 · #'+number,'Level 2 · #'+(number+1)]);
+   const rows=detail.children.filter(c=>c.tagName==='p');
+   assert.deepEqual(rows.map(row=>row.children[0]?.className?.split(' ')[1]?.replace('gatefold-','')||'power'),types);
+   assert.ok(rows.every(row=>typeof row.children.at(-1)==='string' && row.children.at(-1).length>10));
+  }
+ }
+ assert.equal(browser('/cards/majin-buu-saga/179').elements['detail-gatefold'].hidden,true);
 });

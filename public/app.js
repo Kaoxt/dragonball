@@ -1,3 +1,4 @@
+import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261209-matchup-form';
 import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
@@ -526,6 +527,7 @@ function renderInspector() {
   $('card-zoom-placeholder').hidden = !!source;
   if (source && image.getAttribute('src') !== source) { image.hidden = false; image.src = source; }
   image.alt = hidden ? 'Face-down card' : c.name;
+  renderGatefoldDetail($('arena-gatefold'),zone==='mp' && !hidden ? c : null,document);
   const mastery = mine && isCurrent && !combat ? ['mastery','sensei'].includes(zone) ? game.players[owner][zone==='mastery'?'masteryPower':'senseiPower'] : game.players[owner].cardPowers?.[c.uid] : null;
   const level = zone === 'mp' ? game.players[owner].personalities.findIndex(card => card.uid === c.uid) + 1 : 0;
   $('inspect').hidden = masteryPreview && !combat && !mastery?.actions.length;
