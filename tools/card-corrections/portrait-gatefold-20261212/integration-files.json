@@ -19,5 +19,19 @@
     "after_sha256": "659bad88c891608b4071fc9d072bd6a5449ece6431c98f04443681f874822b0f",
     "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/0c61d5257560bd1344f87998d8bcb50b8c87e3d7fff13aa668347e0c1d1edb4f.gz",
     "before_encoding": "gzip"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_sha256": "300dab3e78f59dcca1b828600c708a87094415c77fb5e52f42c05cf88464555e",
+    "after_sha256": "901bae5ad0b42f0e6cf2b29614dde0c06d1b70ad3ea9c133d0b1311140181fcb",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/300dab3e78f59dcca1b828600c708a87094415c77fb5e52f42c05cf88464555e.gz",
+    "before_encoding": "gzip"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_sha256": "bd641066aab26520a2539e6518ebdda20560e1e3602d47a47309420be45093b6",
+    "after_sha256": "b91fd4b7bdc13f73f0305ac41254fd16434da111ed908cc043ab4b3a8c9a9f7d",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/bd641066aab26520a2539e6518ebdda20560e1e3602d47a47309420be45093b6.gz",
+    "before_encoding": "gzip"
   }
 ]
