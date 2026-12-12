@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {catalog} from './helpers/pre-portrait-gatefold.js';
 import {cardPath, catalogRoute, promoCategory} from '../public/cards/card-links.js';
 import {finishDownload} from '../public/cards/finish-download.js';
 import {powerChart} from '../public/personality-power.js';
