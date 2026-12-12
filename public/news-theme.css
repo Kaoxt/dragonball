@@ -20,13 +20,19 @@
     background:var(--site-header-texture);
     border-bottom:1px solid #33363b;
   }
-  /* Place the crossing brush strokes behind the account and mobile menu controls. */
+  html[data-site-variant=v3] body .site-header::before,
+  html[data-site-variant=v3] body .site-header::after {
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  }
   html[data-site-variant=v3] body .site-header::before {
-    content:"";position:absolute;inset:0 0 0 auto;z-index:-1;pointer-events:none;
-    width:min(64%,580px);
+    left:auto;width:min(64%,580px);
     background:#191a1c url('/assets/legends-x-background.webp') left 49% / 165% auto no-repeat;
     background-blend-mode:multiply;
     mask-image:linear-gradient(to right,transparent,#000 52%);
+  }
+  /* Blend both brush layers into the charcoal behind the menu. */
+  html[data-site-variant=v3] body .site-header::after {
+    background:linear-gradient(to right,transparent 34%,rgb(17 17 19 / 80%) 62%);
   }
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
@@ -108,7 +114,7 @@
   .mockup-cards {--stock-edges:url('/assets/news/alternate/cards-edges.svg')}
   .mockup-decks {--stock-edges:url('/assets/news/alternate/decks-edges.svg')}
   .latest-panel {
-    --news-dots:url('/assets/news/alternate/news-halftone.svg?v=corner-ink-5') right top / clamp(455px,60%,850px) auto no-repeat;
+    --news-dots:url('/assets/news/alternate/news-halftone.svg?v=soft-corners-6') right top / clamp(455px,60%,850px) auto no-repeat;
     --news-gutter:clamp(24px,6.2%,72px);--corner:clamp(18px,3.3vw,34px);
     --panel-cut:polygon(var(--corner) 0,calc(100% - var(--corner)) 0,100% var(--corner),100% calc(100% - var(--corner)),calc(100% - var(--corner)) 100%,var(--corner) 100%,0 calc(100% - var(--corner)),0 var(--corner));
     position:relative;isolation:isolate;display:grid;min-width:0;
