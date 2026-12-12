@@ -1,0 +1,1477 @@
+{
+  "baseCommit": "61a2a5d51cdf3275f316e4d16f8c3ef249927a8a",
+  "cardsScreened": 680,
+  "screening": "Thumbnail review of the visible portrait area. Printed references were reviewed for the 28 revised cards.",
+  "changedCards": 28,
+  "changedExports": 58,
+  "cards": [
+    {
+      "id": "majin-buu-198-majin-buu",
+      "number": "198",
+      "name": "Majin Buu",
+      "set": "Majin Buu Saga",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/majin-buu-198-majin-buu-no-silhouette.webp?v=d81c1f34be5f",
+          "after": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=44dfa2bd6bf2",
+          "previous": "d81c1f34be5f49bf9ad68b2ccbbe5ce632caecc13906bac75f1b175eb77d6434",
+          "sha256": "44dfa2bd6bf212d03af71b1007ff0e0f97197df18515785feb7e6f021b891255",
+          "changedPixels": 470715,
+          "bounds": [
+            0,
+            143,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette.webp?v=cf8b1b0c3dbe",
+          "after": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=a69c167dbb33",
+          "previous": "cf8b1b0c3dbeabd18a981a843c2f7d08e04f380fb7ccf8f480aeee01513d82cf",
+          "sha256": "a69c167dbb335c7cad6aa46c1a6ba784cf9f02ccb1ba1f70458d7a04d98550f7",
+          "changedPixels": 1879430,
+          "bounds": [
+            0,
+            285,
+            1626,
+            1704
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Opened #197/198, second illustration with raised fists and spread legs. Opened portrait enlarged and recentered.",
+      "nativeMaster": "editable/masters/majin-buu-198-majin-buu.svg",
+      "printReference": "editable/print-references/majin-buu-198-majin-buu.webp"
+    },
+    {
+      "id": "majin-buu-200-majin-buu",
+      "number": "200",
+      "name": "Majin Buu",
+      "set": "Majin Buu Saga",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/majin-buu-200-majin-buu-no-silhouette.webp?v=8352b16825f7",
+          "after": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=e713711e3538",
+          "previous": "8352b16825f71740b4fe276d308d2b90a745ec50625df3baa242da922834ce05",
+          "sha256": "e713711e35387577d27a4dfdaceea626885be3fc0b4f32b759a7c767851af10e",
+          "changedPixels": 547178,
+          "bounds": [
+            0,
+            146,
+            813,
+            854
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp",
+          "before": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette.webp?v=ea45714ee46b",
+          "after": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=91680ce65e0b",
+          "previous": "ea45714ee46bc6817dbeb96c75fe7721fcd74f52515e6ae2a43ed222f3ebc305",
+          "sha256": "91680ce65e0bef47f073a7dbe15dee9b3c4ce5adc065a26434f17d1587ec12d2",
+          "changedPixels": 2184078,
+          "bounds": [
+            0,
+            292,
+            1626,
+            1708
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Opened #199/200, forward-facing second illustration with cape spread. Opened portrait enlarged and raised.",
+      "nativeMaster": "editable/masters/majin-buu-200-majin-buu.svg",
+      "printReference": "editable/print-references/majin-buu-200-majin-buu.webp"
+    },
+    {
+      "id": "majin-buu-159-goku",
+      "number": "159",
+      "name": "Goku",
+      "set": "Majin Buu Saga",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/majin-buu-159-goku-no-silhouette-art-review.webp",
+          "before": "/assets/cards/majin-buu-159-goku-no-silhouette.webp?v=6f5164b753d7",
+          "after": "/assets/cards/majin-buu-159-goku-no-silhouette-art-review.webp?v=f6d3d4f98e3a",
+          "previous": "6f5164b753d7776f64b6c47ad6f7560658fdb3a6c1c8146decdcc0128ee36c1d",
+          "sha256": "f6d3d4f98e3a9912d8c1c53ac27f86df1996a804f388e98b52ec1498eeab6760",
+          "changedPixels": 249451,
+          "bounds": [
+            79,
+            147,
+            664,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/majin-buu-159-goku-no-silhouette-art-review.webp",
+          "before": "/assets/cards/downloads/majin-buu-159-goku-no-silhouette.webp?v=fcb57634cbfc",
+          "after": "/assets/cards/downloads/majin-buu-159-goku-no-silhouette-art-review.webp?v=0815bcad6bb1",
+          "previous": "fcb57634cbfce3d482de68d621f93b0610f0c0f96e6d2c078c84d3c01b9f4d59",
+          "sha256": "0815bcad6bb1268e61db1bda7c9e4cb32e9b8dd74a70abfb8459eb19421ce357",
+          "changedPixels": 996923,
+          "bounds": [
+            159,
+            294,
+            1328,
+            1704
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Recovered the sword, halo, gi and outer hair from the retained illustration. Enlarged the complete foreground by 11%.",
+      "nativeMaster": "editable/masters/majin-buu-159-goku.svg",
+      "printReference": "editable/print-references/majin-buu-159-goku.jpg"
+    },
+    {
+      "id": "shadow-dragon-238-goku-the-invincible-ss4",
+      "number": "238",
+      "name": "Goku, the Invincible SS4",
+      "set": "Shadow Dragon Saga",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp",
+          "before": "/assets/cards/shadow-dragon-238-goku-the-invincible-ss4.webp?v=2f49be8b1498",
+          "after": "/assets/cards/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp?v=d2d8b69e8668",
+          "previous": "2f49be8b14985f147e7a858af16e141fdb3eccc790076f27f83e0a5086d299cc",
+          "sha256": "d2d8b69e8668fea79a876842d1f2d522692b249716e007ec258e0d5ec9fcd265",
+          "changedPixels": 200278,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "foilImage",
+          "path": "public/assets/cards/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp",
+          "before": "/assets/cards/foil/shadow-dragon-238-goku-the-invincible-ss4-foil.webp?v=85356eb7d05d",
+          "after": "/assets/cards/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp?v=079cdbcb90f3",
+          "previous": "85356eb7d05dd611ca402bd86027499aa5a0085a7048ea0db18d3e1c89ce2ff8",
+          "sha256": "079cdbcb90f37619c19baf9b1186c30120e15d1d703f7812338b53547a47e3eb",
+          "changedPixels": 200150,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp",
+          "before": "/assets/cards/downloads/shadow-dragon-238-goku-the-invincible-ss4.webp?v=15c78bd0e1a8",
+          "after": "/assets/cards/downloads/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp?v=f7ed61e8797a",
+          "previous": "15c78bd0e1a89866ed3dc561d7a0af883dbe42e342dad8c5ffe8fb252c4e2254",
+          "sha256": "f7ed61e8797a86a96568f60df759ca559debeeaeeb137f2a6895870a0a3e1b8d",
+          "changedPixels": 796795,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "foilDownloadImage",
+          "path": "public/assets/cards/downloads/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp",
+          "before": "/assets/cards/downloads/foil/shadow-dragon-238-goku-the-invincible-ss4-foil.webp?v=d0fabf9e881f",
+          "after": "/assets/cards/downloads/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp?v=6459e763f760",
+          "previous": "d0fabf9e881f2516732cc18d29568ee71996dc48b9031d71741959c1a38748d1",
+          "sha256": "6459e763f7602d4dd0577f78ee3a6db0d495518481f28b3e5314d4c717379858",
+          "changedPixels": 796619,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Replaced the diagonal background streaks with the warm ochre field from the print.",
+      "nativeMaster": "editable/masters/shadow-dragon-238-goku-the-invincible-ss4.svg",
+      "printReference": "editable/print-references/shadow-dragon-238-goku-the-invincible-ss4.jpg"
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan",
+      "number": "2",
+      "name": "Broly, the Enraged Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan-art-review.webp",
+          "before": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.webp?v=5ad9fb2db481",
+          "after": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan-art-review.webp?v=52ecb8675898",
+          "previous": "5ad9fb2db481ac11cb193c97592a879ee2f49ebc339f33a54db29cfcb23db67c",
+          "sha256": "52ecb86758989f976fff08f998695f96fc8dfae06c673dc2e9b6a9b3985f96b2",
+          "changedPixels": 561949,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan-art-review.webp",
+          "before": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.webp?v=0fbf62022096",
+          "after": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan-art-review.webp?v=25b742f98988",
+          "previous": "0fbf62022096ed27f4e563907595c8d5ab9627b1241501ddd00484e3ac4ba9c4",
+          "sha256": "25b742f98988fb3feb6eefc3b072349e73d9fd8896710d38775daa285bb56d64",
+          "changedPixels": 2246648,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 129 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.svg",
+      "printReference": "editable/print-references/movie-8-broly-the-legendary-super-saiyan-002-broly-the-enraged-saiyan.jpg"
+    },
+    {
+      "id": "broly-movie-promos-br1-broly-the-calm",
+      "number": "BR1",
+      "name": "Broly, the Calm",
+      "set": "Broly Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/broly-movie-promos-br1-broly-the-calm-art-review.webp",
+          "before": "/assets/cards/broly-movie-promos-br1-broly-the-calm.webp?v=71def70e6fbc",
+          "after": "/assets/cards/broly-movie-promos-br1-broly-the-calm-art-review.webp?v=9c7936c071c8",
+          "previous": "71def70e6fbc6daf794489c155bfeca17512a060da5b8fe50671bd5a3036bdfb",
+          "sha256": "9c7936c071c82b0634c654783a7c218c6b5cfe65490506e8dbd494fb28da66e3",
+          "changedPixels": 561012,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/broly-movie-promos-br1-broly-the-calm-art-review.webp",
+          "before": "/assets/cards/downloads/broly-movie-promos-br1-broly-the-calm.webp?v=ac555490bf7b",
+          "after": "/assets/cards/downloads/broly-movie-promos-br1-broly-the-calm-art-review.webp?v=ccbc1ac8b5a9",
+          "previous": "ac555490bf7b21027ea199128295812220ebe661358d05917386d27601eb0353",
+          "sha256": "ccbc1ac8b5a901e3b0bc561378ca0fad824d975f42581db7504fdc341b0b10ac",
+          "changedPixels": 2244541,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 116 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/broly-movie-promos-br1-broly-the-calm.svg",
+      "printReference": "editable/print-references/broly-movie-promos-br1-broly-the-calm.jpg"
+    },
+    {
+      "id": "broly-movie-promos-br2-broly-super-saiyan",
+      "number": "BR2",
+      "name": "Broly, Super Saiyan",
+      "set": "Broly Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/broly-movie-promos-br2-broly-super-saiyan-art-review.webp",
+          "before": "/assets/cards/broly-movie-promos-br2-broly-super-saiyan.webp?v=bbbfbbdccbbe",
+          "after": "/assets/cards/broly-movie-promos-br2-broly-super-saiyan-art-review.webp?v=75d62d3ff127",
+          "previous": "bbbfbbdccbbe1ed045b7a7f49dd603e4d70b2acc0bf73cfd5f58d3b2eb689567",
+          "sha256": "75d62d3ff1278265dde96ae34131d2de3a81a8e5ec8ed5f5ec667c6640f42ab4",
+          "changedPixels": 561691,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/broly-movie-promos-br2-broly-super-saiyan-art-review.webp",
+          "before": "/assets/cards/downloads/broly-movie-promos-br2-broly-super-saiyan.webp?v=869ecddd9c07",
+          "after": "/assets/cards/downloads/broly-movie-promos-br2-broly-super-saiyan-art-review.webp?v=bd24c266afa5",
+          "previous": "869ecddd9c07df07584a431617d7dda4e5a16a7382f439f3a21c54e0f81815b9",
+          "sha256": "bd24c266afa569abe1eb5fd68478d25341b75b4608258720d49190699fca7f62",
+          "changedPixels": 2245680,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 132 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/broly-movie-promos-br2-broly-super-saiyan.svg",
+      "printReference": "editable/print-references/broly-movie-promos-br2-broly-super-saiyan.jpg"
+    },
+    {
+      "id": "broly-movie-promos-br3-broly-empowered",
+      "number": "BR3",
+      "name": "Broly, Empowered",
+      "set": "Broly Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/broly-movie-promos-br3-broly-empowered-art-review.webp",
+          "before": "/assets/cards/broly-movie-promos-br3-broly-empowered.webp?v=0622f3fd099e",
+          "after": "/assets/cards/broly-movie-promos-br3-broly-empowered-art-review.webp?v=95c37bb42f63",
+          "previous": "0622f3fd099ea39169858f41b2d43dc8f3c596b74fa98c757503cbf7d7de23c1",
+          "sha256": "95c37bb42f63bd4e30208eb9aefe3547ab70cc254de51d47fd8c6931a1c9bedc",
+          "changedPixels": 560696,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/broly-movie-promos-br3-broly-empowered-art-review.webp",
+          "before": "/assets/cards/downloads/broly-movie-promos-br3-broly-empowered.webp?v=f1eb4f3fdbe4",
+          "after": "/assets/cards/downloads/broly-movie-promos-br3-broly-empowered-art-review.webp?v=f2469ce15cc2",
+          "previous": "f1eb4f3fdbe4ecc4006b2d40f90b978ea8b960e1879a7809548c793ae51833fb",
+          "sha256": "f2469ce15cc2bbb7c264b6246eea3d5d22c7bb02841fde3f5c69b0a55a7513d1",
+          "changedPixels": 2242664,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 78 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/broly-movie-promos-br3-broly-empowered.svg",
+      "printReference": "editable/print-references/broly-movie-promos-br3-broly-empowered.jpg"
+    },
+    {
+      "id": "broly-movie-promos-b1-broly-the-gentle",
+      "number": "B1",
+      "name": "Broly, the Gentle",
+      "set": "Broly Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/broly-movie-promos-b1-broly-the-gentle-art-review.webp",
+          "before": "/assets/cards/broly-movie-promos-b1-broly-the-gentle.webp?v=18f05d843c0d",
+          "after": "/assets/cards/broly-movie-promos-b1-broly-the-gentle-art-review.webp?v=556459806ffa",
+          "previous": "18f05d843c0d2f20b79969f3bc4f7220add8d37c6062a1ad6b08a07b0f082063",
+          "sha256": "556459806ffafba3a5caadc68c1db4f54b01ff37f66a8a60537568900918f275",
+          "changedPixels": 561836,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/broly-movie-promos-b1-broly-the-gentle-art-review.webp",
+          "before": "/assets/cards/downloads/broly-movie-promos-b1-broly-the-gentle.webp?v=2d4a54a0b7ed",
+          "after": "/assets/cards/downloads/broly-movie-promos-b1-broly-the-gentle-art-review.webp?v=367480b95c05",
+          "previous": "2d4a54a0b7edecf09c6ffee28853fdc58fa53e4205b2c73fabedfffaadff9c24",
+          "sha256": "367480b95c05c2f1a70894e4c25b728095f144b4db2b1e49a3251465710ecf25",
+          "changedPixels": 2246749,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 150 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/broly-movie-promos-b1-broly-the-gentle.svg",
+      "printReference": "editable/print-references/broly-movie-promos-b1-broly-the-gentle.jpg"
+    },
+    {
+      "id": "broly-movie-promos-b2-broly-the-electrified",
+      "number": "B2",
+      "name": "Broly, the Electrified",
+      "set": "Broly Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/broly-movie-promos-b2-broly-the-electrified-art-review.webp",
+          "before": "/assets/cards/broly-movie-promos-b2-broly-the-electrified.webp?v=a7e96045c9a2",
+          "after": "/assets/cards/broly-movie-promos-b2-broly-the-electrified-art-review.webp?v=7cd8615cb543",
+          "previous": "a7e96045c9a28870e48d5f47bfe95c467711017aa069518a3edc71457a9a5b5b",
+          "sha256": "7cd8615cb543c8892ca494e347a9a1b3b605369346e4e5af05251ffc3f560f83",
+          "changedPixels": 562377,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/broly-movie-promos-b2-broly-the-electrified-art-review.webp",
+          "before": "/assets/cards/downloads/broly-movie-promos-b2-broly-the-electrified.webp?v=fe53b6596df1",
+          "after": "/assets/cards/downloads/broly-movie-promos-b2-broly-the-electrified-art-review.webp?v=828ca248f999",
+          "previous": "fe53b6596df184c4b2554eef301282926bb2d715aa4ac6cdf00b7e9dc2e1c4c4",
+          "sha256": "828ca248f999aef2cd2ee35a93f6f94ad6a012c7019cc32d8c7e6a08c3654b15",
+          "changedPixels": 2248391,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 124 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/broly-movie-promos-b2-broly-the-electrified.svg",
+      "printReference": "editable/print-references/broly-movie-promos-b2-broly-the-electrified.jpg"
+    },
+    {
+      "id": "broly-movie-promos-b3-broly-the-ferocious",
+      "number": "B3",
+      "name": "Broly, the Ferocious",
+      "set": "Broly Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/broly-movie-promos-b3-broly-the-ferocious-art-review.webp",
+          "before": "/assets/cards/broly-movie-promos-b3-broly-the-ferocious.webp?v=34ebd1b9f80c",
+          "after": "/assets/cards/broly-movie-promos-b3-broly-the-ferocious-art-review.webp?v=c981b5979b07",
+          "previous": "34ebd1b9f80cb3dcc92b61d1519dece978b9eef8ef005307677cb4d401189cf2",
+          "sha256": "c981b5979b072f3b5d73a0ee7a0e0511043691b6aa344af742355dd92e257443",
+          "changedPixels": 561181,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/broly-movie-promos-b3-broly-the-ferocious-art-review.webp",
+          "before": "/assets/cards/downloads/broly-movie-promos-b3-broly-the-ferocious.webp?v=3a4a7b33770d",
+          "after": "/assets/cards/downloads/broly-movie-promos-b3-broly-the-ferocious-art-review.webp?v=9a78c26ca01e",
+          "previous": "3a4a7b33770d7fb6eaa44ce2924813bc2733ff3ca584ff685600ec5b2ddf0641",
+          "sha256": "9a78c26ca01e94b8d95d32ef109a1bb55fce2ee4e4aa678dca1f4d14fab0264c",
+          "changedPixels": 2244715,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 126 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/broly-movie-promos-b3-broly-the-ferocious.svg",
+      "printReference": "editable/print-references/broly-movie-promos-b3-broly-the-ferocious.jpg"
+    },
+    {
+      "id": "broly-movie-promos-b4-broly-the-unbeatable",
+      "number": "B4",
+      "name": "Broly, the Unbeatable",
+      "set": "Broly Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp",
+          "before": "/assets/cards/broly-movie-promos-b4-broly-the-unbeatable.webp?v=9930f257d162",
+          "after": "/assets/cards/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp?v=54747b48e3bd",
+          "previous": "9930f257d162ff5619355a8362b7582b4fde4eafad49220d79c6e849dfaaad66",
+          "sha256": "54747b48e3bd9cd72b1838b3cf404e73a92a3a096523c7b6e516eddc55333352",
+          "changedPixels": 562365,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp",
+          "before": "/assets/cards/downloads/broly-movie-promos-b4-broly-the-unbeatable.webp?v=db023a29b48b",
+          "after": "/assets/cards/downloads/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp?v=23b5f82a82ee",
+          "previous": "db023a29b48b63c265849d3d5dfc5f4b8f62a00c478baa34dddd79878d291ed6",
+          "sha256": "23b5f82a82eeda458028113e3ec3405460ff5a8e5c47e9d9ac395134be5921ab",
+          "changedPixels": 2248573,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 91 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/broly-movie-promos-b4-broly-the-unbeatable.svg",
+      "printReference": "editable/print-references/broly-movie-promos-b4-broly-the-unbeatable.jpg"
+    },
+    {
+      "id": "cooler-movie-promos-m1-cooler",
+      "number": "M1",
+      "name": "Cooler",
+      "set": "Cooler Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cooler-movie-promos-m1-cooler-art-review.webp",
+          "before": "/assets/cards/cooler-movie-promos-m1-cooler.webp?v=70801c06fcbf",
+          "after": "/assets/cards/cooler-movie-promos-m1-cooler-art-review.webp?v=ca06fa851fe5",
+          "previous": "70801c06fcbfecf99a2ce01719a06cd4977c7482fffc8d22b845e6a99f3aefd0",
+          "sha256": "ca06fa851fe5a69f2a710ee80b2b217f228a5a25f78980d7302733d7cb4c9f05",
+          "changedPixels": 559517,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cooler-movie-promos-m1-cooler-art-review.webp",
+          "before": "/assets/cards/downloads/cooler-movie-promos-m1-cooler.webp?v=5e591578f834",
+          "after": "/assets/cards/downloads/cooler-movie-promos-m1-cooler-art-review.webp?v=ecfd35032577",
+          "previous": "5e591578f834105c05753f136f5a256a5c0858837a5e7452d6671c254bb752e0",
+          "sha256": "ecfd350325777005dd4fb641f67c248071734b7a0e62ecef16a1d1648dba7be1",
+          "changedPixels": 2238581,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 116 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/cooler-movie-promos-m1-cooler.svg",
+      "printReference": "editable/print-references/cooler-movie-promos-m1-cooler.jpg"
+    },
+    {
+      "id": "cooler-movie-promos-m2-cooler-the-mighty",
+      "number": "M2",
+      "name": "Cooler, the Mighty",
+      "set": "Cooler Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cooler-movie-promos-m2-cooler-the-mighty-art-review.webp",
+          "before": "/assets/cards/cooler-movie-promos-m2-cooler-the-mighty.webp?v=d7bfcc02a2a2",
+          "after": "/assets/cards/cooler-movie-promos-m2-cooler-the-mighty-art-review.webp?v=d3c7c3a3edd7",
+          "previous": "d7bfcc02a2a2302e1b9c594f948d49d8b293ac712904298a2e3b30d129247ec0",
+          "sha256": "d3c7c3a3edd74516635df5bb013a1fb099a74fa238a5f58d9b5e08324bd91b3c",
+          "changedPixels": 561322,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cooler-movie-promos-m2-cooler-the-mighty-art-review.webp",
+          "before": "/assets/cards/downloads/cooler-movie-promos-m2-cooler-the-mighty.webp?v=9c70b841c059",
+          "after": "/assets/cards/downloads/cooler-movie-promos-m2-cooler-the-mighty-art-review.webp?v=8dea36ca2f06",
+          "previous": "9c70b841c059fcd2f87c9f3b2fa5fdf3bd2976e9ce7013f5d48e2e39b97f17ac",
+          "sha256": "8dea36ca2f06c5bf584b3fc79db16ca9dd87af31851b26055cdfe5c75d2010e9",
+          "changedPixels": 2244273,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 115 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/cooler-movie-promos-m2-cooler-the-mighty.svg",
+      "printReference": "editable/print-references/cooler-movie-promos-m2-cooler-the-mighty.jpg"
+    },
+    {
+      "id": "cooler-movie-promos-m3-cooler-the-shredder",
+      "number": "M3",
+      "name": "Cooler, the Shredder",
+      "set": "Cooler Movie Promos",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/cooler-movie-promos-m3-cooler-the-shredder-art-review.webp",
+          "before": "/assets/cards/cooler-movie-promos-m3-cooler-the-shredder.webp?v=dadf9666f221",
+          "after": "/assets/cards/cooler-movie-promos-m3-cooler-the-shredder-art-review.webp?v=3b7025974dbd",
+          "previous": "dadf9666f221ac3ea903033f8fc992b5b4f649c06127d4ac63dce5394d21c607",
+          "sha256": "3b7025974dbdbc2c89e9dedfc046c6e55da5db0af0ea95b06109400fbfbb2d22",
+          "changedPixels": 562848,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/cooler-movie-promos-m3-cooler-the-shredder-art-review.webp",
+          "before": "/assets/cards/downloads/cooler-movie-promos-m3-cooler-the-shredder.webp?v=ceb570cd674b",
+          "after": "/assets/cards/downloads/cooler-movie-promos-m3-cooler-the-shredder-art-review.webp?v=82f6f5f1c2ce",
+          "previous": "ceb570cd674bb16c0c6c41431e6a1ba25712619f87926d4fb31b7867e7fc4d75",
+          "sha256": "82f6f5f1c2ceb067f327fcdabbd172d4a4b63f581597f17352e380c36e4166ef",
+          "changedPixels": 2249978,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 112 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/cooler-movie-promos-m3-cooler-the-shredder.svg",
+      "printReference": "editable/print-references/cooler-movie-promos-m3-cooler-the-shredder.jpg"
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-001-broly",
+      "number": "1",
+      "name": "Broly",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-001-broly-art-review.webp",
+          "before": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-001-broly.webp?v=036dcd0fba60",
+          "after": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-001-broly-art-review.webp?v=6f2187e48a67",
+          "previous": "036dcd0fba600f7150265d22de29e11164a38019c352dd53e3e0ab59d0f36e1e",
+          "sha256": "6f2187e48a673f402c78d5f21f521f67ef5fdbd17a19c22b5351aedd68e87da9",
+          "changedPixels": 561550,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-001-broly-art-review.webp",
+          "before": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-001-broly.webp?v=f49b9fa874cf",
+          "after": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-001-broly-art-review.webp?v=4ddda4a960b0",
+          "previous": "f49b9fa874cf061523266528ee1d7b8b8138c9d13b34d7b78e631e23109aaea1",
+          "sha256": "4ddda4a960b0c2fb5a018a2ad033066d104a67b37576f02fd7434b76d66d858c",
+          "changedPixels": 2246274,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 103 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-8-broly-the-legendary-super-saiyan-001-broly.svg",
+      "printReference": "editable/print-references/movie-8-broly-the-legendary-super-saiyan-001-broly.jpg"
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan",
+      "number": "3",
+      "name": "Broly, Super Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan-art-review.webp",
+          "before": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.webp?v=539a1167f032",
+          "after": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan-art-review.webp?v=4dbe6c4242ab",
+          "previous": "539a1167f03278d0cbe5d0495cf0617019a9a3add537367bbbad8dd9fbaa17f1",
+          "sha256": "4dbe6c4242ab7a301fcf2186cc00e33657db9469933a3e0b7f53e0c1a6eb1d8c",
+          "changedPixels": 562934,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan-art-review.webp",
+          "before": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.webp?v=df8270e87fbf",
+          "after": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan-art-review.webp?v=078cf5398e31",
+          "previous": "df8270e87fbf65ba654df4e1bcfcbd7c877009adfa582b2bec1a120c7f027b3a",
+          "sha256": "078cf5398e3191898244169ca8a6281a5cdfbc438faaa7c018d8876762360b68",
+          "changedPixels": 2250259,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 128 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.svg",
+      "printReference": "editable/print-references/movie-8-broly-the-legendary-super-saiyan-003-broly-super-saiyan.jpg"
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan",
+      "number": "4",
+      "name": "Broly, the Legendary Saiyan",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan-art-review.webp",
+          "before": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.webp?v=55542d403046",
+          "after": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan-art-review.webp?v=d0901d63b12a",
+          "previous": "55542d4030468a07856b739fdd3589445412c54f3b9c1e2af5b5420cdf108507",
+          "sha256": "d0901d63b12abafd83569726e09721f72b9a5ce66bd32ac3fef9bdeaa9eb7e03",
+          "changedPixels": 562250,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan-art-review.webp",
+          "before": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.webp?v=aa8c00752fc7",
+          "after": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan-art-review.webp?v=cfad7ecfd760",
+          "previous": "aa8c00752fc7d2bf9b12d6360186a385458315a5d0b59b53381d8002bd74db4b",
+          "sha256": "cfad7ecfd760e6ef036591e162f7dadabf96679ccbf88bd77973c023636be4ca",
+          "changedPixels": 2247910,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 101 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.svg",
+      "printReference": "editable/print-references/movie-8-broly-the-legendary-super-saiyan-004-broly-the-legendary-saiyan.jpg"
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable",
+      "number": "5",
+      "name": "Broly, the Unstoppable",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable-art-review.webp",
+          "before": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.webp?v=f909c1ecaaa2",
+          "after": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable-art-review.webp?v=bad465622411",
+          "previous": "f909c1ecaaa215b1eb5e7121a81479e1a5edab7a74322a8ff8d0aded7337fb34",
+          "sha256": "bad465622411bc0c81df4e4f9f90e64f4211bf03206f64e7408d498ba588b3ea",
+          "changedPixels": 560747,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable-art-review.webp",
+          "before": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.webp?v=3c8aeb425381",
+          "after": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable-art-review.webp?v=52f41ea15bde",
+          "previous": "3c8aeb42538144e00f8a40ac53c1bcf1b30a1614f87202f61469e525364ffe68",
+          "sha256": "52f41ea15bde35b052ed04bb5079adfa7c5c63d5fb8f4ea52651e2cca0be44fa",
+          "changedPixels": 2242900,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 91 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.svg",
+      "printReference": "editable/print-references/movie-8-broly-the-legendary-super-saiyan-005-broly-the-unstoppable.jpg"
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-027-master-roshi",
+      "number": "27",
+      "name": "Master Roshi",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-027-master-roshi-art-review.webp",
+          "before": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.webp?v=7b325fcb85f7",
+          "after": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-027-master-roshi-art-review.webp?v=a90ce3ce1fb2",
+          "previous": "7b325fcb85f718cc39aa6c5b16c37cf68374754a8b9a88b24c22c4c273233e08",
+          "sha256": "a90ce3ce1fb23aae8b417430dd2da7eb0658680515760d3410781e203352196e",
+          "changedPixels": 561886,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-027-master-roshi-art-review.webp",
+          "before": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.webp?v=410c47730391",
+          "after": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-027-master-roshi-art-review.webp?v=f93e7698343b",
+          "previous": "410c4773039198e49b0ed80b51518911624c81e72d0d834c133aa45eb1b9d995",
+          "sha256": "f93e7698343bed43e08db5cc774471d2f9536e1c9d58d190d4d4cb5742a688fb",
+          "changedPixels": 2247520,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 108 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.svg",
+      "printReference": "editable/print-references/movie-8-broly-the-legendary-super-saiyan-027-master-roshi.jpg"
+    },
+    {
+      "id": "movie-8-broly-the-legendary-super-saiyan-031-paragus",
+      "number": "31",
+      "name": "Paragus",
+      "set": "Movie 8: Broly – The Legendary Super Saiyan",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp",
+          "before": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-031-paragus.webp?v=5876f5452c3a",
+          "after": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp?v=c61ae355c2e7",
+          "previous": "5876f5452c3a9ee2fa60909f2a87bf697df1766fadac5ef37fe1c35ec8d5fa35",
+          "sha256": "c61ae355c2e74825d29d23015a194036ecd50e8f04c2ff0b5d42f305b19d97b0",
+          "changedPixels": 561140,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp",
+          "before": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus.webp?v=c9a16505c51f",
+          "after": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp?v=7e7a8d8d2a04",
+          "previous": "c9a16505c51f8cb1d5eaabc75a2221446121e575fbd83a6626094757deb91eb1",
+          "sha256": "7e7a8d8d2a040064fbea663bf2bdc94a2a7bc6f5f3ca51524058a053adbfe7bc",
+          "changedPixels": 2244685,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 94 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-8-broly-the-legendary-super-saiyan-031-paragus.svg",
+      "printReference": "editable/print-references/movie-8-broly-the-legendary-super-saiyan-031-paragus.jpg"
+    },
+    {
+      "id": "movie-9-bojack-unbound-004-kogu",
+      "number": "4",
+      "name": "Kogu",
+      "set": "Movie 9: Bojack Unbound",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-9-bojack-unbound-004-kogu-art-review.webp",
+          "before": "/assets/cards/movie-9-bojack-unbound-004-kogu.webp?v=1f948902cf3a",
+          "after": "/assets/cards/movie-9-bojack-unbound-004-kogu-art-review.webp?v=ab6dbdc09cb5",
+          "previous": "1f948902cf3abafd50799672b9499abf3b033a57737dbcac66484d7f86fbac90",
+          "sha256": "ab6dbdc09cb54bca68a2456645607dc205d76e49abbded6ff41a7aab87137ba6",
+          "changedPixels": 559666,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-9-bojack-unbound-004-kogu-art-review.webp",
+          "before": "/assets/cards/downloads/movie-9-bojack-unbound-004-kogu.webp?v=55f20271cd85",
+          "after": "/assets/cards/downloads/movie-9-bojack-unbound-004-kogu-art-review.webp?v=72306e1f1b1b",
+          "previous": "55f20271cd85a9f3daf2d6192d35496eb4aa70f2938bc75b1eeb8efdc6eb25b7",
+          "sha256": "72306e1f1b1b3b6797bc6bdc77eef74b5d25e7f6ceecc23afe28b5da65631631",
+          "changedPixels": 2240893,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 150 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-9-bojack-unbound-004-kogu.svg",
+      "printReference": "editable/print-references/movie-9-bojack-unbound-004-kogu.jpg"
+    },
+    {
+      "id": "movie-9-bojack-unbound-005-zangya",
+      "number": "5",
+      "name": "Zangya",
+      "set": "Movie 9: Bojack Unbound",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-9-bojack-unbound-005-zangya-art-review.webp",
+          "before": "/assets/cards/movie-9-bojack-unbound-005-zangya.webp?v=256644ab6345",
+          "after": "/assets/cards/movie-9-bojack-unbound-005-zangya-art-review.webp?v=97fa81e35411",
+          "previous": "256644ab6345f0b9ba96e229dfd7d2aa2d5e517e4ad8e7a30375072e75befa51",
+          "sha256": "97fa81e35411a51533e6a88e8dd413a7f91f64b789d8cd5ebfab7daadce7b7e9",
+          "changedPixels": 562562,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-9-bojack-unbound-005-zangya-art-review.webp",
+          "before": "/assets/cards/downloads/movie-9-bojack-unbound-005-zangya.webp?v=fe5b94d3c58d",
+          "after": "/assets/cards/downloads/movie-9-bojack-unbound-005-zangya-art-review.webp?v=611bbfc2ecbf",
+          "previous": "fe5b94d3c58d6419744bc8b37c8e01e0926480998bcccce93289f406ffbc25c9",
+          "sha256": "611bbfc2ecbf74cb069912596e614a08fa092d5258b66912dbd6685e16d42f3f",
+          "changedPixels": 2249075,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 86 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-9-bojack-unbound-005-zangya.svg",
+      "printReference": "editable/print-references/movie-9-bojack-unbound-005-zangya.jpg"
+    },
+    {
+      "id": "movie-9-bojack-unbound-006-bujin",
+      "number": "6",
+      "name": "Bujin",
+      "set": "Movie 9: Bojack Unbound",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-9-bojack-unbound-006-bujin-art-review.webp",
+          "before": "/assets/cards/movie-9-bojack-unbound-006-bujin.webp?v=bd7bdb77c958",
+          "after": "/assets/cards/movie-9-bojack-unbound-006-bujin-art-review.webp?v=2a60a58f4d14",
+          "previous": "bd7bdb77c958266368ec2b1cd46a68b358b34dd653de57029cd1ebc9df27d37e",
+          "sha256": "2a60a58f4d147a472b82166373a7a1ff4aab5a7a80da8ea81e96ec9abe5afe95",
+          "changedPixels": 562381,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-9-bojack-unbound-006-bujin-art-review.webp",
+          "before": "/assets/cards/downloads/movie-9-bojack-unbound-006-bujin.webp?v=6ee3660ab693",
+          "after": "/assets/cards/downloads/movie-9-bojack-unbound-006-bujin-art-review.webp?v=bae747af02c0",
+          "previous": "6ee3660ab693e8dfd76748c875f7ee676e8788d4d8f5ae42720653d0b8b79cdb",
+          "sha256": "bae747af02c07eff1807c32596d9fb2bd6308cebb9a4b2bf11262fe4888909a7",
+          "changedPixels": 2248513,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 124 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-9-bojack-unbound-006-bujin.svg",
+      "printReference": "editable/print-references/movie-9-bojack-unbound-006-bujin.jpg"
+    },
+    {
+      "id": "movie-9-bojack-unbound-007-bido",
+      "number": "7",
+      "name": "Bido",
+      "set": "Movie 9: Bojack Unbound",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-9-bojack-unbound-007-bido-art-review.webp",
+          "before": "/assets/cards/movie-9-bojack-unbound-007-bido.webp?v=193eae13892c",
+          "after": "/assets/cards/movie-9-bojack-unbound-007-bido-art-review.webp?v=8563d34d1a2b",
+          "previous": "193eae13892c192545f2f9c0e8762ba6e25cb18e253ebdb8d9e4b98f555ebd15",
+          "sha256": "8563d34d1a2b7af514e1cae32d46c24578fae5beea6e34b4857ec2836b4d693c",
+          "changedPixels": 562008,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-9-bojack-unbound-007-bido-art-review.webp",
+          "before": "/assets/cards/downloads/movie-9-bojack-unbound-007-bido.webp?v=f1a9c033f9bc",
+          "after": "/assets/cards/downloads/movie-9-bojack-unbound-007-bido-art-review.webp?v=ad44fdf60b22",
+          "previous": "f1a9c033f9bc206ecdd4a0bfcfc76ffca91b08140f26dc246292d9fd9c65276c",
+          "sha256": "ad44fdf60b229dd123120720a855b327692faca098912252b5d0c6d5a0412522",
+          "changedPixels": 2246863,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 115 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-9-bojack-unbound-007-bido.svg",
+      "printReference": "editable/print-references/movie-9-bojack-unbound-007-bido.jpg"
+    },
+    {
+      "id": "movie-9-bojack-unbound-008-bojack",
+      "number": "8",
+      "name": "Bojack",
+      "set": "Movie 9: Bojack Unbound",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-9-bojack-unbound-008-bojack-art-review.webp",
+          "before": "/assets/cards/movie-9-bojack-unbound-008-bojack.webp?v=8cd4f7061410",
+          "after": "/assets/cards/movie-9-bojack-unbound-008-bojack-art-review.webp?v=fb28c1e3ef55",
+          "previous": "8cd4f7061410e9653e142b61034c6ee89a2a957ca979e97d1b5900f6d5e7c25c",
+          "sha256": "fb28c1e3ef554c5f73e63afc7fe5fbadf0a1e234cf8d76bfbd2684c2f95acf6b",
+          "changedPixels": 562346,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-9-bojack-unbound-008-bojack-art-review.webp",
+          "before": "/assets/cards/downloads/movie-9-bojack-unbound-008-bojack.webp?v=23a3eae69003",
+          "after": "/assets/cards/downloads/movie-9-bojack-unbound-008-bojack-art-review.webp?v=f87a4540b277",
+          "previous": "23a3eae6900305f206498b0642fd25b0a1f27610b66e21f90a7d0e881aac17bf",
+          "sha256": "f87a4540b27783a1a442ea16b08807e147c2b0fe854e12920c9326358a6f81aa",
+          "changedPixels": 2248689,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 118 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-9-bojack-unbound-008-bojack.svg",
+      "printReference": "editable/print-references/movie-9-bojack-unbound-008-bojack.jpg"
+    },
+    {
+      "id": "movie-9-bojack-unbound-009-bojack-the-villainous",
+      "number": "9",
+      "name": "Bojack, the Villainous",
+      "set": "Movie 9: Bojack Unbound",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp",
+          "before": "/assets/cards/movie-9-bojack-unbound-009-bojack-the-villainous.webp?v=66ee9340332d",
+          "after": "/assets/cards/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp?v=ba123a1c892e",
+          "previous": "66ee9340332d0873311ca7ac584b2fa901997ed0e7e19316c6a789794d5f232f",
+          "sha256": "ba123a1c892e6a838a6c3cf4c11d759ab77ccb4e6cb6dda2e58e147834c72b7f",
+          "changedPixels": 562197,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp",
+          "before": "/assets/cards/downloads/movie-9-bojack-unbound-009-bojack-the-villainous.webp?v=0947bea3ebc3",
+          "after": "/assets/cards/downloads/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp?v=7a939fdf6783",
+          "previous": "0947bea3ebc3f15b5597b245f8197d25083100520dc6cc65c99f8fbbb205c6ec",
+          "sha256": "7a939fdf67839c4b00bcb36d2b22f67732eae07a5fbaf0437dfa1233369c183c",
+          "changedPixels": 2248079,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 139 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-9-bojack-unbound-009-bojack-the-villainous.svg",
+      "printReference": "editable/print-references/movie-9-bojack-unbound-009-bojack-the-villainous.jpg"
+    },
+    {
+      "id": "movie-9-bojack-unbound-010-bojack-the-notorious",
+      "number": "10",
+      "name": "Bojack, the Notorious",
+      "set": "Movie 9: Bojack Unbound",
+      "files": [
+        {
+          "field": "image",
+          "path": "public/assets/cards/movie-9-bojack-unbound-010-bojack-the-notorious-art-review.webp",
+          "before": "/assets/cards/movie-9-bojack-unbound-010-bojack-the-notorious.webp?v=80decb54ac7a",
+          "after": "/assets/cards/movie-9-bojack-unbound-010-bojack-the-notorious-art-review.webp?v=caa3c64d748a",
+          "previous": "80decb54ac7a4aa67b863ed0ee0dcaf64dbf0054e04ac952f555f4bb536a5cd4",
+          "sha256": "caa3c64d748af6691d63b0ce5f8569a12fd03701740cc65e54477e2d0155bd30",
+          "changedPixels": 561558,
+          "bounds": [
+            15,
+            146,
+            813,
+            852
+          ],
+          "size": [
+            1060,
+            1484
+          ],
+          "outsideAllowedArea": 0
+        },
+        {
+          "field": "downloadImage",
+          "path": "public/assets/cards/downloads/movie-9-bojack-unbound-010-bojack-the-notorious-art-review.webp",
+          "before": "/assets/cards/downloads/movie-9-bojack-unbound-010-bojack-the-notorious.webp?v=5acf109d354d",
+          "after": "/assets/cards/downloads/movie-9-bojack-unbound-010-bojack-the-notorious-art-review.webp?v=421e26e1b2b6",
+          "previous": "5acf109d354d5cd0c9a05aa78d2c5788d4cbb870db7d7c89bfd90f92e2ae2c43",
+          "sha256": "421e26e1b2b6c31f4b340de5ee43fd7cfe4d4eb1a68ffeb626d780a1f370e95b",
+          "changedPixels": 2246021,
+          "bounds": [
+            30,
+            292,
+            1626,
+            1703
+          ],
+          "size": [
+            2120,
+            2968
+          ],
+          "outsideAllowedArea": 0
+        }
+      ],
+      "review": "Positioned the subject 100 native pixels left at original scale.",
+      "nativeMaster": "editable/masters/movie-9-bojack-unbound-010-bojack-the-notorious.svg",
+      "printReference": "editable/print-references/movie-9-bojack-unbound-010-bojack-the-notorious.jpg"
+    }
+  ]
+}
