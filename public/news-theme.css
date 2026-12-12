@@ -24,7 +24,7 @@
   html[data-site-variant=v3] body .site-header::before {
     content:"";position:absolute;inset:0 0 0 auto;z-index:-1;pointer-events:none;
     width:min(64%,580px);
-    background:#42444a url('/assets/legends-x-background.webp') left 49% / 165% auto no-repeat;
+    background:#27292c url('/assets/legends-x-background.webp') left 49% / 165% auto no-repeat;
     background-blend-mode:multiply;
     mask-image:linear-gradient(to right,transparent,#000 68%);
   }
@@ -108,7 +108,7 @@
   .mockup-cards {--stock-edges:url('/assets/news/alternate/cards-edges.svg')}
   .mockup-decks {--stock-edges:url('/assets/news/alternate/decks-edges.svg')}
   .latest-panel {
-    --news-dots:url('/assets/news/alternate/news-halftone.svg?v=corner-ink-4') right top / clamp(455px,60%,850px) auto no-repeat;
+    --news-dots:url('/assets/news/alternate/news-halftone.svg?v=corner-ink-5') right top / clamp(455px,60%,850px) auto no-repeat;
     --news-gutter:clamp(24px,6.2%,72px);--corner:clamp(18px,3.3vw,34px);
     --panel-cut:polygon(var(--corner) 0,calc(100% - var(--corner)) 0,100% var(--corner),100% calc(100% - var(--corner)),calc(100% - var(--corner)) 100%,var(--corner) 100%,0 calc(100% - var(--corner)),0 var(--corner));
     position:relative;isolation:isolate;display:grid;min-width:0;
@@ -120,7 +120,7 @@
   }
   .latest-panel::before {z-index:-2;background:var(--news-dots),linear-gradient(145deg,#303136,#242529 72%)}
   .latest-panel::after {z-index:-1;background:var(--news-dots);transform:rotate(180deg)}
-  .latest-panel .latest-heading {margin:0 clamp(18px,5.1%,60px) clamp(12px,2.4vw,24px);text-align:left;line-height:0}
+  .latest-panel .latest-heading {margin:0 clamp(18px,5.1%,60px) clamp(12px,2.4vw,24px);margin-inline-start:clamp(32px,7.5%,96px);text-align:left;line-height:0}
   .latest-heading img {display:block;width:auto;max-width:100%;height:var(--heading-art-height)}
   .latest-archive-heading a {display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-style:italic;color:white;text-decoration:none}
   .latest-archive-heading a:hover {text-decoration:underline}
