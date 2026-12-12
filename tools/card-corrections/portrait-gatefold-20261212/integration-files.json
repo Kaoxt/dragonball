@@ -12,5 +12,12 @@
     "after_sha256": "360b78a510a15d06b8393ba1ba7ed02c40ad18d2a1e07a17478ebc82b03bca2d",
     "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/28a7c62498a1b3745a03abde7a9c0827510cccc210aef243681a183a4e73c40a.gz",
     "before_encoding": "gzip"
+  },
+  {
+    "path": "AGENTS.md",
+    "before_sha256": "0c61d5257560bd1344f87998d8bcb50b8c87e3d7fff13aa668347e0c1d1edb4f",
+    "after_sha256": "659bad88c891608b4071fc9d072bd6a5449ece6431c98f04443681f874822b0f",
+    "before_file": "tools/card-corrections/portrait-gatefold-20261212/history/0c61d5257560bd1344f87998d8bcb50b8c87e3d7fff13aa668347e0c1d1edb4f.gz",
+    "before_encoding": "gzip"
   }
 ]
