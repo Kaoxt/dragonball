@@ -124,7 +124,7 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
 for(const viewport of [{width:320,height:740},{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
 test(`deliberate play target, compact log and controls at ${viewport.width}px`,async({page},testInfo)=>{
   await page.setViewportSize(viewport);await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();await page.locator('.matchup-skip').click();
+  await page.goto('/arena/');await page.locator('#practice').press('Enter');await page.locator('#start-draw-test').click();await page.locator('.matchup-skip').click();
   await expect(page.locator('#hand .card')).toHaveCount(3);
   await expect(page.locator('#turn-bar')).toContainText('Planning');
   await page.evaluate(async()=>{
@@ -303,7 +303,7 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
    expect(bounds.width).toBeLessThanOrEqual(224);
    expect(Math.round(bounds.height)).toBeGreaterThanOrEqual(44);
  }
- await page.locator('#practice').click();
+ await page.locator('#practice').press('Enter');
  const start=page.locator('#start-draw-test');
  await expect(start).toBeVisible();
  const red=await start.evaluate(el=>{

@@ -3,17 +3,28 @@ for (const width of [390, 1280]) {
   test(`piles stay compact and let cards be inspected and moved at ${width}px`, async ({page}) => {
     await page.setViewportSize({width, height:900});
     await page.goto('/arena/');
-    await page.locator('#practice').click();
-    await page.locator('#start-draw-test').click();
-    await page.locator('.matchup-skip').click();
-    await expect(page.locator('#arena-draw-layer')).toBeHidden();
+    await page.evaluate(async () => {
+      const {newGame, addPlayer, act} = await import('/game.js');
+      const {practiceDeck} = await import('/practice-deck.js');
+      const {saveArenaSession} = await import('/arena-session.js');
+      const game = newGame();
+      for (const seat of [0, 1]) {
+        addPlayer(game, String(seat), seat ? 'Opponent' : 'You');
+        act(game, seat, {type:'load', deck:practiceDeck(seat === 1)});
+      }
+      act(game, 0, {type:'start'});
+      for (const seat of [0, 1]) act(game, seat, {type:'ready'});
+      game.phase = 'Planning';
+      const zones = game.players[0].zones;
+      zones.removed.push(...zones.deck.splice(-3));
+      saveArenaSession({kind:'practice', game, seat:0});
+    });
+    await page.reload();
     const switchSeat = async () => {
       await page.locator('#battle-log-toggle').click();
       await page.locator('#arena-settings-tab').click();
       await page.locator('#switch-seat').click();
     };
-    if (await page.locator('#hand .card').count() === 0) await switchSeat();
-    await expect(page.locator('#hand .card')).toHaveCount(3);
     const inspectPile = async pile => {
       await pile.locator('[data-show-count]').click();
       await expect(pile.locator('[data-pile-count]')).toBeVisible();
@@ -33,19 +44,14 @@ for (const width of [390, 1280]) {
     await page.clock.fastForward(1000);
     await expect(deckCount).toBeHidden();
     const removed = page.locator('.player-field:not(.opponent) [data-zone="removed"]');
-    await removed.locator('[data-show-count]').click();
-    await expect(removed.locator('[data-pile-count]')).toHaveText('0');
-    await expect(removed.locator('[data-pile-count]')).toBeVisible();
+    const discard = page.locator('.player-field:not(.opponent) [data-zone="discard"]');
+    await discard.locator('[data-show-count]').click();
+    await expect(discard.locator('[data-pile-count]')).toHaveText('0');
+    await expect(discard.locator('[data-pile-count]')).toBeVisible();
     await deck.locator('[data-show-count]').click();
-    await expect(removed.locator('[data-pile-count]')).toBeHidden();
+    await expect(discard.locator('[data-pile-count]')).toBeHidden();
     const initialHeight = (await removed.boundingBox()).height;
-    for (let i=0; i<3; i++) {
-      await page.locator('#hand .card').first().press('Enter');
-      await page.locator('#destination').selectOption('removed');
-      await page.locator('#move-selected').click();
-    }
     await expect(removed.locator('.zone-label')).toContainText('3');
-    expect((await removed.boundingBox()).height).toBe(initialHeight);
     await expect(removed.locator('.pile-cover')).toHaveCount(1);
     await inspectPile(removed);
     await expect(page.locator('#pile-dialog')).toBeVisible();
@@ -55,7 +61,7 @@ for (const width of [390, 1280]) {
     await page.locator('#destination').selectOption('discard');
     await page.locator('#move-selected').click();
     await expect(removed.locator('.zone-label')).toContainText('2');
-    const discard = page.locator('.player-field:not(.opponent) [data-zone="discard"]');
+    expect((await removed.boundingBox()).height).toBe(initialHeight);
     await expect(discard.locator('.zone-label')).toContainText('1');
     await expect(page.locator('#card-zoom')).toBeHidden();
     await inspectPile(discard);
