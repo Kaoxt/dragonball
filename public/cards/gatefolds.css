@@ -2,7 +2,8 @@
 .gatefold-detail summary { cursor: pointer; font-weight: 700; }
 .gatefold-detail .gatefold-print { display: block; margin: .75rem auto; max-width: 100%; width: auto; height: auto; max-height: 22rem; object-fit: contain; }
 .gatefold-detail h3 { margin: 1rem 0 .25rem; font-size: 1rem; }
-.gatefold-detail p { margin: .35rem 0; line-height: 1.45; }
+.gatefold-rule { display: block; margin-block: 0; line-height: 1.45; }
+.gatefold-rule.gatefold-separate-attack { margin-block-start: 1.45em; }
 .gatefold-icon { display: inline-block; height: .85em; width: 1em; vertical-align: -.045em; margin-inline-end: .24em; background: currentColor; mask: var(--gatefold-icon) center / contain no-repeat; }
 .gatefold-constant { --gatefold-icon: url('/assets/gatefolds/constant.svg'); width: 1.25em; }
 .gatefold-attack { --gatefold-icon: url('/assets/gatefolds/attack.svg'); }

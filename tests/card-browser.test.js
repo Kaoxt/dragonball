@@ -462,7 +462,7 @@ test('unavailable sharing falls back to copying, then a selectable URL when clip
 });
 
 test('expanded Hi-Tech details group both printed levels and mark each separate power',()=>{
- for(const [number,types] of [[159,['constant','attack']],[164,['attack','constant']],[169,['attack','attack']],[174,['attack','constant']],[187,['constant','constant']],[192,['block','constant']],[197,['power','constant','block','constant']],[199,['attack','constant','attack','attack']]]){
+ for(const [number,types] of [[159,['constant','attack']],[164,['attack','constant']],[169,['attack','attack']],[174,['attack','constant']],[187,['constant','constant']],[192,['block','constant']],[197,['constant','power','constant','block']],[199,['constant','attack','attack','attack']]]){
   for(const selected of [number,number+1]){
    const {elements}=browser('/cards/majin-buu-saga/'+selected);
    const detail=elements['detail-gatefold'].children[0];
@@ -472,6 +472,7 @@ test('expanded Hi-Tech details group both printed levels and mark each separate 
    const rows=detail.children.filter(c=>c.tagName==='p');
    assert.deepEqual(rows.map(row=>row.children[0]?.className?.split(' ')[1]?.replace('gatefold-','')||'power'),types);
    assert.ok(rows.every(row=>typeof row.children.at(-1)==='string' && row.children.at(-1).length>10));
+   assert.deepEqual(rows.filter(row=>row.className.includes('gatefold-separate-attack')).map(row=>row.children.at(-1)),number===199?['Energy attack costing 2 stages. DAMAGE: 5 life cards.']:[]);
   }
  }
  assert.equal(browser('/cards/majin-buu-saga/179').elements['detail-gatefold'].hidden,true);

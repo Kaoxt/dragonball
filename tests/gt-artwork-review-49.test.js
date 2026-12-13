@@ -69,6 +69,7 @@ test('the batch audit verifies both sizes, all changed pixels and the editable l
   const output = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
     [
       'tools/deployment/check-artwork-batch.py', '--image-patch', directory,
+      '--before', 'tools/card-corrections/buu-hi-tech-powers/integration-files.json',
       '--before', 'tools/card-corrections/portrait-gatefold-20261212/integration-files.json',
       '--before', 'tools/card-corrections/shadow-dragon-complete-emblem/integration-files.json',
       '--before', 'tools/card-corrections/gt-hi-tech-artwork-61/integration-files.json'

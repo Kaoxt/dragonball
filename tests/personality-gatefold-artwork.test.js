@@ -2,10 +2,11 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {previousCatalog} from './helpers/pre-buu-hi-tech-powers.js';
 import {catalog as previous} from './helpers/pre-portrait-gatefold.js';
 import {finishForImage} from '../public/card-surface.js';
 import release from '../tools/card-corrections/portrait-gatefold-20261212/verification.json' with {type: 'json'};
+const catalog = previousCatalog();
 
 test('the portrait release changes only the reviewed images at both resolutions', () => {
   const updates = new Map(release.cards.map(card => [card.id, card]));

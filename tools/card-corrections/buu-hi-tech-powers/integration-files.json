@@ -1,0 +1,51 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/buu-hi-tech-powers/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "241631dc9f86e732d37fb5717d086fc70332e5758c9e49fb6cd0b9d593936fd9",
+    "after_sha256": "7d14907a0d6fe9e4b5b4cd4212ccac6c0a46055b2c78926e5893d987e65d0039"
+  },
+  {
+    "path": "public/card-surface.js",
+    "before_file": "tools/card-corrections/buu-hi-tech-powers/before/public/card-surface.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "360b78a510a15d06b8393ba1ba7ed02c40ad18d2a1e07a17478ebc82b03bca2d",
+    "after_sha256": "afd0d98427072c5fca5e676377a93b3afab7c3127436d7d84c8a6bba5d928705"
+  },
+  {
+    "path": "public/cards/card-view.js",
+    "before_file": "tools/card-corrections/buu-hi-tech-powers/before/public/cards/card-view.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "a7be0b776ac6fd1cb164a93b01d2d1e3b2eea63076ddcf2294523ba9c8a094e3",
+    "after_sha256": "d25a7bf72fdb8862bdb6ee942981999f57a46b2a4810ca47b69c882593a71b5c"
+  },
+  {
+    "path": "public/decks/decks.js",
+    "before_file": "tools/card-corrections/buu-hi-tech-powers/before/public/decks/decks.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "9fc50d5be2838cf220bc028ea57f9e2b4f65f499b350cc3fb76feedf41a26eed",
+    "after_sha256": "c0671ca7e67219e14e5663717454a6a428fd69afe077242702dbfc342d50e2be"
+  },
+  {
+    "path": "public/cards/gatefolds.js",
+    "before_file": "tools/card-corrections/buu-hi-tech-powers/before/public/cards/gatefolds.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "acd174772ab6178fc56dcde9c81889401c128fe2d0195e0a13d32081fca4c715",
+    "after_sha256": "efb4e5a7ad2a0623c3ea58b22b058f76bffadb7b917a7b10b0630cb72fb513e6"
+  },
+  {
+    "path": "public/cards/gatefold-detail.js",
+    "before_file": "tools/card-corrections/buu-hi-tech-powers/before/public/cards/gatefold-detail.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "91668cad28c34253e8ef734e82d6c5fceafcf34a140e3d6b197dd7bd82f614eb",
+    "after_sha256": "9629f1665434cdac7c090067126f9770ee02e31043bd45b15821f1043abbf9f6"
+  },
+  {
+    "path": "public/cards/gatefolds.css",
+    "before_file": "tools/card-corrections/buu-hi-tech-powers/before/public/cards/gatefolds.css.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "9da18c5cbd4d168e1681923b88843c6184bc0c846c4834710e1a1b1c23de707e",
+    "after_sha256": "e97bec1fbfe3aa97d38ecc02b77ebf10d2531df91bd39cb6c99138ff5e28f993"
+  }
+]

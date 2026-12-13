@@ -1,0 +1,254 @@
+[
+  {
+    "number": 154,
+    "name": "Gotenks",
+    "printedGatefold": null,
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "tools/card-templates/v3/majin-buu-151-200/audit/154.json"
+  },
+  {
+    "number": 155,
+    "name": "Gotenks, Super Saiyan",
+    "printedGatefold": null,
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "tools/card-templates/v3/majin-buu-151-200/audit/155.json"
+  },
+  {
+    "number": 159,
+    "name": "Goku",
+    "printedGatefold": [
+      159,
+      160
+    ],
+    "powers": [
+      "constant"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-159.jpg"
+  },
+  {
+    "number": 160,
+    "name": "Goku",
+    "printedGatefold": [
+      159,
+      160
+    ],
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-160.jpg"
+  },
+  {
+    "number": 164,
+    "name": "Gohan",
+    "printedGatefold": [
+      164,
+      165
+    ],
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-164.jpg"
+  },
+  {
+    "number": 165,
+    "name": "Gohan",
+    "printedGatefold": [
+      164,
+      165
+    ],
+    "powers": [
+      "constant"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-165.jpg"
+  },
+  {
+    "number": 169,
+    "name": "Kid Trunks",
+    "printedGatefold": [
+      169,
+      170
+    ],
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-169.jpg"
+  },
+  {
+    "number": 170,
+    "name": "Kid Trunks",
+    "printedGatefold": [
+      169,
+      170
+    ],
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-170.jpg"
+  },
+  {
+    "number": 174,
+    "name": "Goten",
+    "printedGatefold": [
+      174,
+      175
+    ],
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-174.jpg"
+  },
+  {
+    "number": 175,
+    "name": "Goten",
+    "printedGatefold": [
+      174,
+      175
+    ],
+    "powers": [
+      "constant"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-175.jpg"
+  },
+  {
+    "number": 179,
+    "name": "Piccolo",
+    "printedGatefold": null,
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "tools/card-templates/v3/majin-buu-151-200/audit/179.json"
+  },
+  {
+    "number": 183,
+    "name": "Majin Dabura",
+    "printedGatefold": null,
+    "powers": [
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "tools/card-templates/v3/majin-buu-151-200/audit/183.json"
+  },
+  {
+    "number": 187,
+    "name": "Majin Babidi",
+    "printedGatefold": [
+      187,
+      188
+    ],
+    "powers": [
+      "constant"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-187.jpg"
+  },
+  {
+    "number": 188,
+    "name": "Majin Babidi",
+    "printedGatefold": [
+      187,
+      188
+    ],
+    "powers": [
+      "constant"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-188.jpg"
+  },
+  {
+    "number": 192,
+    "name": "Majin Vegeta",
+    "printedGatefold": [
+      192,
+      193
+    ],
+    "powers": [
+      "block"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-192.jpg"
+  },
+  {
+    "number": 193,
+    "name": "Majin Vegeta",
+    "printedGatefold": [
+      192,
+      193
+    ],
+    "powers": [
+      "constant"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-193.jpg"
+  },
+  {
+    "number": 197,
+    "name": "Majin Buu",
+    "printedGatefold": [
+      197,
+      198
+    ],
+    "powers": [
+      "constant",
+      "power"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-197.jpg"
+  },
+  {
+    "number": 198,
+    "name": "Majin Buu",
+    "printedGatefold": [
+      197,
+      198
+    ],
+    "powers": [
+      "constant",
+      "block"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-198.jpg"
+  },
+  {
+    "number": 199,
+    "name": "Majin Buu",
+    "printedGatefold": [
+      199,
+      200
+    ],
+    "powers": [
+      "constant",
+      "attack"
+    ],
+    "blankLineBetweenAttacks": false,
+    "source": "public/assets/gatefolds/buu-199.jpg"
+  },
+  {
+    "number": 200,
+    "name": "Majin Buu",
+    "printedGatefold": [
+      199,
+      200
+    ],
+    "powers": [
+      "attack",
+      "attack"
+    ],
+    "blankLineBetweenAttacks": true,
+    "source": "public/assets/gatefolds/buu-200.jpg"
+  }
+]

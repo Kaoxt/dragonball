@@ -1,4 +1,4 @@
-import {renderGatefoldDetail} from '../cards/gatefold-detail.js';
+import {renderGatefoldDetail, renderPersonalityRules} from '../cards/gatefold-detail.js';
 import {gatefoldPair, gatefoldLabel, gatefoldStackError} from '../cards/gatefolds.js';
 import {cardViewImage} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
@@ -121,7 +121,7 @@ function changed(){
  save();renderDeck();renderCounts();
 }
 function add(c){try{addCard(deck,c,$('destination').value);changed();const pair=gatefoldPair(c);const status=pair?'Added '+gatefoldLabel(pair)+' · Levels 1 and 2':'Added '+c.name;message(status);$('preview-status').textContent=status;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
-function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');$('preview-rules').textContent=shown.rules||'';renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
+function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');renderPersonalityRules($('preview-rules'),shown,document);renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
 function updatePreviewEligibility(){
  const error=deckAdditionError(previewCard,$('destination').value,deck.tokui,deck);
  const pair=gatefoldPair(previewCard);

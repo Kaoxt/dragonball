@@ -34438,8 +34438,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-197-majin-buu-no-silhouette.webp?v=800c28511b22",
-    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette.webp?v=13d3329e9c33"
+    "image": "/assets/cards/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=e74d70e140c9",
+    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=40701eea3fd6"
   },
   {
     "id": "majin-buu-198-majin-buu",
@@ -34476,8 +34476,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=2e4dd4b52f1e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=31a8969df74a"
+    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review-powers.webp?v=9a696e5341d2",
+    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review-powers.webp?v=ce4fa5670c65"
   },
   {
     "id": "majin-buu-199-majin-buu",
@@ -34514,8 +34514,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-199-majin-buu-no-silhouette.webp?v=d0bc68f92f9b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette.webp?v=b1e060bb9be3"
+    "image": "/assets/cards/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=16d43dd30325",
+    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=b00cf013812e"
   },
   {
     "id": "majin-buu-200-majin-buu",
@@ -34552,8 +34552,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=96b963ff8e6e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=37e97828ff10"
+    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review-powers.webp?v=34fce7e6a5ec",
+    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review-powers.webp?v=2bbfd933310e"
   },
   {
     "id": "majin-buu-117-kid-trunks",
