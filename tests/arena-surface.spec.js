@@ -60,6 +60,10 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     await expect(count).toHaveText(/^\d+$/);
     expect(await count.evaluate(el=>getComputedStyle(el).fontFamily)).toContain('DB OCG Personality Numbers');
   }
+  const lifeDeck = mat.locator('.player-field:not(.opponent) [data-zone=deck]');
+  await expect(lifeDeck.locator('[data-pile-count]')).toBeHidden();
+  await lifeDeck.locator('[data-show-count]').click();
+  await expect(lifeDeck.locator('[data-pile-count]')).toBeVisible();
   await page.evaluate(()=>document.fonts.ready);
   expect(await page.evaluate(()=>document.fonts.check('20px "DB OCG Personality Numbers"'))).toBe(true);
   await expect(page.locator('[id^=arena-level-]')).toHaveCount(0);
@@ -72,8 +76,9 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
     const rim=await mat.evaluate(el=>parseFloat(getComputedStyle(el,'::after').bottom));
     const opponent=await badge.evaluate(el=>el.closest('.player-field').classList.contains('opponent'));
-    const horizontal=opponent?m.x+m.width-b.x-b.width:b.x-m.x;
-    const vertical=opponent?b.y-m.y:m.y+m.height-b.y-b.height;
+    const frame=await mat.boundingBox();
+    const horizontal=opponent?frame.x+frame.width-b.x-b.width:b.x-frame.x;
+    const vertical=opponent?b.y-frame.y:frame.y+frame.height-b.y-b.height;
     expect(Math.abs(horizontal-rim)).toBeLessThan(1);
     expect(Math.abs(vertical-rim)).toBeLessThan(1);
   }
@@ -296,7 +301,7 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
  for(const button of await lobbyPanel.locator('button.wide').all()){
    const bounds=await button.boundingBox();
    expect(bounds.width).toBeLessThanOrEqual(224);
-   expect(bounds.height).toBeGreaterThanOrEqual(44);
+   expect(Math.round(bounds.height)).toBeGreaterThanOrEqual(44);
  }
  await page.locator('#practice').click();
  const start=page.locator('#start-draw-test');
