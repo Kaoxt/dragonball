@@ -1,0 +1,166 @@
+[
+  {
+    "treatment": "approved-goku",
+    "number": 160,
+    "id": "majin-buu-160-goku",
+    "printReference": "public/assets/gatefolds/buu-160.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-160-goku-no-silhouette.webp?v=d10a4b27d85b",
+      "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette.webp?v=e80d3b575d81"
+    },
+    "pose": "Approved amber Super Saiyan 3 Goku flying behind Goku"
+  },
+  {
+    "treatment": "layered",
+    "rect": [
+      448,
+      134,
+      349,
+      445
+    ],
+    "face": [
+      665,
+      267
+    ],
+    "palette": "amber",
+    "pose": "Gohan looking down, in his dark-haired form",
+    "number": 165,
+    "id": "majin-buu-165-gohan",
+    "printReference": "public/assets/gatefolds/buu-165.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-165-gohan-no-silhouette.webp?v=2f15e4f5c49e",
+      "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette.webp?v=f8ed88243b9b"
+    },
+    "nativeMaster": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-165-gohan.svg",
+    "rear": "tools/card-corrections/buu-open-portraits/layers/165-rear.webp"
+  },
+  {
+    "treatment": "layered",
+    "rect": [
+      485,
+      154,
+      280,
+      445
+    ],
+    "face": [
+      632,
+      308
+    ],
+    "palette": "gold",
+    "pose": "Super Saiyan Kid Trunks powering up with both fists raised",
+    "number": 170,
+    "id": "majin-buu-170-kid-trunks",
+    "printReference": "public/assets/gatefolds/buu-170.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette.webp?v=eda86350d668",
+      "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette.webp?v=bb73683449ac"
+    },
+    "nativeMaster": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-170-kid-trunks.svg",
+    "rear": "tools/card-corrections/buu-open-portraits/layers/170-rear.webp"
+  },
+  {
+    "treatment": "layered",
+    "rect": [
+      432,
+      132,
+      390,
+      397
+    ],
+    "face": [
+      641,
+      303
+    ],
+    "palette": "gold",
+    "pose": "Super Saiyan Goten flying forward with his arms extended behind him",
+    "number": 175,
+    "id": "majin-buu-175-goten",
+    "printReference": "public/assets/gatefolds/buu-175.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-175-goten-no-silhouette.webp?v=ff6b880300ae",
+      "downloadImage": "/assets/cards/downloads/majin-buu-175-goten-no-silhouette.webp?v=b1df95a1e845"
+    },
+    "nativeMaster": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-175-goten.svg",
+    "rear": "tools/card-corrections/buu-open-portraits/layers/175-rear.webp"
+  },
+  {
+    "treatment": "existing-babidi",
+    "face": [
+      658,
+      295
+    ],
+    "palette": "ochre",
+    "pose": "Babidi in profile casting a blast",
+    "number": 188,
+    "id": "majin-buu-188-majin-babidi",
+    "printReference": "public/assets/gatefolds/buu-188.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette.webp?v=052bdafeabb0",
+      "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette.webp?v=9839089ba104"
+    },
+    "nativeMaster": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-188-majin-babidi.svg"
+  },
+  {
+    "treatment": "layered",
+    "rect": [
+      464,
+      122,
+      355,
+      363
+    ],
+    "face": [
+      580,
+      280
+    ],
+    "palette": "amber",
+    "pose": "Majin Vegeta in profile with the Majin mark visible",
+    "number": 193,
+    "id": "majin-buu-193-majin-vegeta",
+    "printReference": "public/assets/gatefolds/buu-193.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette.webp?v=fd0864bfd191",
+      "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette.webp?v=d9c9520d956f"
+    },
+    "nativeMaster": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-193-majin-vegeta.svg",
+    "rear": "tools/card-corrections/buu-open-portraits/layers/193-rear.webp"
+  },
+  {
+    "treatment": "layered",
+    "rect": [
+      414,
+      180,
+      452,
+      340
+    ],
+    "face": [
+      629,
+      242
+    ],
+    "palette": "rose",
+    "pose": "Laughing Buu kicking with his fists raised",
+    "foregroundOffset": [
+      -67,
+      77
+    ],
+    "number": 198,
+    "id": "majin-buu-198-majin-buu",
+    "printReference": "public/assets/gatefolds/buu-198.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review-powers.webp?v=9a696e5341d2",
+      "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review-powers.webp?v=ce4fa5670c65"
+    },
+    "nativeMaster": "tools/card-corrections/dbz-hi-tech-no-silhouettes/native/masters/majin-buu-198-majin-buu.svg",
+    "rear": "tools/card-corrections/portrait-gatefold-20261212/editable/art/198-portrait.png",
+    "foregroundScale": 0.84
+  },
+  {
+    "treatment": "approved-buu",
+    "number": 200,
+    "id": "majin-buu-200-majin-buu",
+    "printReference": "public/assets/gatefolds/buu-200.jpg",
+    "baselines": {
+      "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review-powers.webp?v=34fce7e6a5ec",
+      "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review-powers.webp?v=2bbfd933310e"
+    },
+    "pose": "Approved rose Buu with cape flared behind the kicking Buu"
+  }
+]

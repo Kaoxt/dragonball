@@ -83,15 +83,15 @@ test('Classic Score maps both image sizes for each released card and restores ca
  for(const path of ['', '/assets/dragon-ball-online-card-back.webp','/api/gt-backer?id=x'])assert.equal(cardViewImage(path,'classic',origin),path);
 });
 
-test('saved Majin Buu Hi-Tech image URLs show the revised powers in both card views', async () => {
+test('saved Majin Buu Hi-Tech image URLs show the current powers and opened artwork in both card views', async () => {
  const {cardViewImage}=await import('../public/cards/card-view.js');
  const {catalog}=await import('../public/cards/catalog.js');
  const origin='https://dragonballocg.com';
- const cards=catalog.filter(c=>c.set==='Majin Buu Saga' && c.image?.includes('-powers.webp'));
- assert.deepEqual(cards.map(c=>c.number),['197','198','199','200']);
+ const cards=catalog.filter(c=>c.set==='Majin Buu Saga' && /-(?:powers|opened)\.webp/.test(c.image));
+ assert.deepEqual(cards.map(c=>c.number).sort(),['160','165','170','175','188','193','197','198','199','200']);
  for(const card of cards){
   for(const url of [card.image,card.downloadImage]){
-   const prior=url.split('?')[0].replace('-powers.webp','.webp')+'?v=previous';
+   const prior=url.split('?')[0].replace(/-(?:powers|opened)\.webp$/,'.webp')+'?v=previous';
    for(const mode of ['classic','modern']) assert.equal(cardViewImage(prior,mode,origin),url);
    const external='https://example.org'+prior;
    assert.equal(cardViewImage(external,'modern',origin),external);

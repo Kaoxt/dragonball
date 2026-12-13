@@ -33350,8 +33350,8 @@ export const catalog = [
       1870000,
       0
     ],
-    "image": "/assets/cards/majin-buu-165-gohan-no-silhouette.webp?v=2f15e4f5c49e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette.webp?v=f8ed88243b9b"
+    "image": "/assets/cards/majin-buu-165-gohan-no-silhouette-opened.webp?v=2a7b2d414697",
+    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette-opened.webp?v=a769020ef3e1"
   },
   {
     "id": "majin-buu-166-kid-trunks",
@@ -33529,8 +33529,8 @@ export const catalog = [
       930000,
       0
     ],
-    "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette.webp?v=eda86350d668",
-    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette.webp?v=bb73683449ac"
+    "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=0715002d8bc8",
+    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=9bdb6e687187"
   },
   {
     "id": "majin-buu-171-goten",
@@ -34120,8 +34120,8 @@ export const catalog = [
       365000,
       0
     ],
-    "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette.webp?v=052bdafeabb0",
-    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette.webp?v=9839089ba104"
+    "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=c419daa55f7c",
+    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=6ab8c11a5341"
   },
   {
     "id": "majin-buu-189-majin-vegeta",
@@ -34298,8 +34298,8 @@ export const catalog = [
       2100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette.webp?v=fd0864bfd191",
-    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette.webp?v=d9c9520d956f"
+    "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=e0fa4a4e7cc5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=a56be91f7850"
   },
   {
     "id": "majin-buu-194-majin-buu",
@@ -34476,8 +34476,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review-powers.webp?v=9a696e5341d2",
-    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review-powers.webp?v=ce4fa5670c65"
+    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=27d4e8a2e2bb",
+    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=06a2d343b802"
   },
   {
     "id": "majin-buu-199-majin-buu",
@@ -34552,8 +34552,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review-powers.webp?v=34fce7e6a5ec",
-    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review-powers.webp?v=2bbfd933310e"
+    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review-powers-opened.webp?v=3776a589a7f2",
+    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review-powers-opened.webp?v=33c838f4fb02"
   },
   {
     "id": "majin-buu-117-kid-trunks",
@@ -34660,8 +34660,8 @@ export const catalog = [
       174,
       175
     ],
-    "image": "/assets/cards/majin-buu-175-goten-no-silhouette.webp?v=ff6b880300ae",
-    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten-no-silhouette.webp?v=b1df95a1e845"
+    "image": "/assets/cards/majin-buu-175-goten-no-silhouette-opened.webp?v=bd21a0e99a5f",
+    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten-no-silhouette-opened.webp?v=dbf535a2739c"
   },
   {
     "id": "majin-buu-p1-outburst-drill",
@@ -34942,8 +34942,8 @@ export const catalog = [
       2170000,
       0
     ],
-    "image": "/assets/cards/majin-buu-160-goku-no-silhouette.webp?v=d10a4b27d85b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette.webp?v=e80d3b575d81"
+    "image": "/assets/cards/majin-buu-160-goku-no-silhouette-opened.webp?v=93ff305b660a",
+    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette-opened.webp?v=a28a59d0246d"
   },
   {
     "id": "majin-buu-116-goku-super-saiyan-ascended",
