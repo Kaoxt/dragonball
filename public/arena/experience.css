@@ -5,9 +5,15 @@
 .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover){width:100%;max-width:88px;min-height:0;height:auto;aspect-ratio:5/7;padding:0;flex:none;border-radius:5%;overflow:visible}
 .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover){max-width:128px}
 .arena-table-page .shared-playmat .arena-dock :is(.pile,.pile-open){width:100%;max-width:88px;display:flex;justify-content:center;min-height:0;height:auto;padding:0;border:0;background:none;overflow:visible}
-.arena-table-page .shared-playmat .arena-dock .starting-slot{padding-top:22px}
-.arena-table-page .shared-playmat .arena-dock .sensei-pile{padding-top:22px}
-.arena-table-page .shared-playmat .arena-dock .zone-label{display:block;text-align:center;font-size:clamp(13px,1.5vw,17px);height:16px;margin:0 0 6px;line-height:1}
+.arena-table-page .shared-playmat .arena-dock :is(.starting-slot,.sensei-pile){padding-top:0}
+.arena-table-page .shared-playmat .arena-dock .pile-count-badge{
+  position:absolute;z-index:3;inset:12% auto auto -3px;display:inline-flex;align-items:center;justify-content:center;
+  gap:4px;width:max-content;height:auto;min-width:26px;margin:0;padding:4px 7px;border-radius:999px;
+  background:#3b4558f5;color:white;box-shadow:0 1px 4px #13182566;line-height:1;
+  font-size:clamp(14px,1.8vw,18px);pointer-events:none;
+}
+.arena-table-page .shared-playmat .arena-dock .pile-count-badge[hidden]{display:none}
+.pile-count-badge svg{width:.83em;height:1em;flex:none}
 .arena-table-page .shared-playmat .arena-dock .card.has-image>img,
 .arena-table-page .shared-playmat .pile-cover>img{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;border-radius:5%}
 .arena-table-page .shared-playmat .free-table .card.has-image>img{object-fit:contain}
@@ -160,7 +166,6 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  body.arena-table-page .shared-playmat .player-badge .hand-count-icon{width:19px;height:27px}
  body.arena-table-page .shared-playmat .player-badge .anger-aura{width:23px;height:27px}
  body.arena-table-page .shared-playmat .player-badge :is(.hand-size,.anger-readout){font-size:13px;gap:3px}
- .arena-table-page .shared-playmat .arena-dock .zone-label{font-size:13px}
  .arena-table-page .shared-playmat .player-meta .power-icon{width:12px;height:14px}
  #arena-matchup .matchup-banner{padding-inline:4%;column-gap:15px}
  #arena-matchup .matchup-banner>span{margin-left:calc(32% + 15px);font-size:10px}

@@ -44,6 +44,20 @@ const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let lobbyDeck = null, pendingLobbyLoad = null, editingLobbyDeck = false;
 let automaticDrawKey = '', automaticDrawFailed = '';
+let visiblePileCount = '', pileCountTimer;
+function hidePileCount() {
+  clearTimeout(pileCountTimer);
+  if (!visiblePileCount) return;
+  const badge = $('board').querySelector('[data-pile-count]:not([hidden])');
+  if (badge) badge.hidden = true;
+  visiblePileCount = '';
+}
+function showPileCount(button) {
+  hidePileCount();
+  visiblePileCount = button.dataset.showCount;
+  button.parentElement.querySelector('[data-pile-count]').hidden = false;
+  pileCountTimer = setTimeout(hidePileCount, 2000);
+}
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
 const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
@@ -58,6 +72,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
+  hidePileCount();
   automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close(); senseiSetup.close();
   results.close(); matchup.close(true); resetPlayMotion(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
@@ -233,11 +248,22 @@ function zoneHTML(p, owner, zone) {
     const cover = top ? image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top.name)}</span>` : count ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : '<span>Empty</span>';
     return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open ${p.sensei && owner === seat && p.availableCards?.includes(`sensei:${p.sensei.uid}`) ? 'is-available' : ''}" ${p.sensei && game.status==='playing' ? `data-inspect-sensei="${owner}"` : `data-pile="${owner}:senseiDeck"`} aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei and Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
   }
-  if (!hidden && ['discard', 'removed', 'senseiDeck', 'location'].includes(zone)) {
-    const last = data.at(-1), top = last ? {...last, image: cardImage(last)} : null, concealed = top?.faceDown && owner !== seat;
-    return `<div class="zone compact-pile" data-zone="${zone}" data-owner="${owner}"><div class="zone-label" aria-label="${labels[zone]}: ${count} cards" title="${labels[zone]}">${count}</div><button class="pile-open" data-pile="${owner}:${zone}" aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${labels[zone]} pile, ${count} cards"><span class="pile-cover ${count > 1 ? 'stacked' : ''} ${!top ? 'empty-cover' : ''}">${top ? top.image && !concealed ? `<img src="${esc(top.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : concealed ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : `<span>${esc(top.name)}</span>` : '<span>Empty</span>'}</span></button></div>`;
+  const key = `${owner}:${zone}`, isDeck = zone === 'deck', canInspect = !isDeck && !hidden && count > 0;
+  const name = `${owner === seat ? 'Your' : 'Opponent’s'} ${labels[zone]}${isDeck ? '' : ' pile'}`;
+  let cover;
+  if (isDeck) {
+    const depth = count > 1 ? Math.min(7, Math.ceil(count / 8)) : 0;
+    cover = `<span class="card ${count ? 'back life-deck-stack deck-depth-' + depth : 'life-deck-empty'}" aria-hidden="true"></span>`;
+  } else {
+    const top = !hidden && data.at(-1), concealed = top?.faceDown && owner !== seat;
+    const image = concealed ? '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1' : top && cardImage(top);
+    cover = `<span class="pile-cover ${count > 1 ? 'stacked' : ''} ${count ? '' : 'empty-cover'}">${image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top?.name || 'Empty')}</span>`}</span>`;
   }
-  return `<div class="zone" data-zone="${zone}" data-owner="${owner}"><div class="zone-label" aria-label="${labels[zone]}: ${count} cards" title="${labels[zone]}">${count}</div>${hidden ? `<div class="pile"><span class="card ${count ? 'back life-deck-stack deck-depth-' + (count > 1 ? Math.min(7,Math.ceil(count/8)) : 0) : 'life-deck-empty'}" aria-hidden="true"></span></div>` : `<div class="cards">${data.map(c => cardHTML(c, owner, zone)).join('') || '<span class="empty">Empty</span>'}</div>`}</div>`;
+  const help = canInspect ? 'Show count. Activate again to view cards.' : 'Show count.';
+  return `<div class="zone ${isDeck ? '' : 'compact-pile'}" data-zone="${zone}" data-owner="${owner}">
+    <button type="button" class="pile-open${isDeck ? ' pile' : ''}" data-show-count="${key}" ${canInspect ? `data-pile="${key}" aria-haspopup="dialog"` : ''} aria-label="${name}, ${count} ${count === 1 ? 'card' : 'cards'}. ${help}">${cover}</button>
+    <span class="zone-label pile-count-badge" data-pile-count aria-hidden="true" ${visiblePileCount === key ? '' : 'hidden'}><svg viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="1.5" width="14" height="19" rx="2"/><path d="M5 5h8v7H5z"/></svg>${count}</span>
+  </div>`;
 }
 function renderPile() {
   if (!openPile) return;
@@ -551,6 +577,14 @@ document.addEventListener('click', e => {
   if(e.target.closest('#view-sensei-deck')){const owner=getSelected()?.owner;if(owner!==undefined){$('card-zoom').close();openPile={owner,zone:'senseiDeck'};renderPile();$('pile-dialog').showModal();}return;}
   if(e.target.closest('#start-draw-test')) { startDrawTest(); return; }
   if(e.target.closest('[data-edit-power]')) { const value=prompt('Current power from the printed card at your current stage:',game.players[seat].power??''); if(value!==null&&value.trim()!=='')send({type:'power',value:Number(value.replaceAll(',',''))}); return; }
+  const countedPile = e.target.closest('[data-show-count]');
+  if (countedPile) {
+    if (!countedPile.dataset.pile || visiblePileCount !== countedPile.dataset.showCount) {
+      showPileCount(countedPile);
+      return;
+    }
+    hidePileCount();
+  }
   const pile = e.target.closest('[data-pile]');
   if (pile) { const [owner, zone] = pile.dataset.pile.split(':'); if(+owner===seat&&zone==='senseiDeck'&&needsSenseiChoice(game,seat)){senseiSetup.open();return;} openPile = { owner: Number(owner), zone }; renderPile(); $('pile-dialog').showModal(); return; }
   const preview = e.target.closest('[data-mp-preview]');
@@ -786,7 +820,7 @@ $('room-form').onsubmit = e => { e.preventDefault(); join(true); };
 $('close-attack-picker').onclick=()=>$('attack-picker').close();
 $('join-form').onsubmit = e => { e.preventDefault(); join(false); };
 $('practice').onclick = practice;
-$('switch-seat').onclick = () => { battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); render(); };
+$('switch-seat').onclick = () => { hidePileCount(); battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); render(); };
 $('leave').onclick = returnToLobby;
 $('resume-retry').onclick = () => resumeTable(resumeRoomId);
 $('resume-lobby').onclick = returnToLobby;
