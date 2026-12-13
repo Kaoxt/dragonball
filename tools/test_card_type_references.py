@@ -285,6 +285,9 @@ class CardTypeReferences(unittest.TestCase):
                 for row in json.loads(release_path.read_text())['cards']:
                     self.assertNotIn(row['id'], additional_symbol_revisions)
                     additional_symbol_revisions[row['id']] = (style, row)
+        paint_release = ROOT / 'tools/card-corrections/z-hi-tech-paint-repair/exports.json'
+        paint_displays = {row['id']: row for row in json.loads(paint_release.read_text())
+                          if row['field'] == 'image'}
         for card in cards:
             with self.subTest(card=card['id']):
                 self.assertFalse(inspect_json({'type': card['type']}))
@@ -293,6 +296,15 @@ class CardTypeReferences(unittest.TestCase):
                     image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
                     current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
                     hi_revision = card.get('gtHiTech', {}).get('revision')
+                    if card['id'] in paint_displays:
+                        paint = paint_displays[card['id']]
+                        self.assertEqual((reviewed_image, current_hash), (paint['after'], paint['afterSha256']))
+                        self.assertEqual(paint['changedOutsideMask'], 0)
+                        self.assertLessEqual(paint['bounds'][3], 852, 'Background repair must preserve rules lettering.')
+                        reviewed_image = paint['before']
+                        image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
+                        current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
+                        self.assertEqual(current_hash, paint['beforeSha256'])
                     if card['id'] in hi_tech_fronts:
                         front = hi_tech_fronts[card['id']]
                         proof = front['versions']['image']
