@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import * as DragonForumFormat from '../public/forum/format.js';
 import vm from 'node:vm';
 
 const sections=[{id:2,name:'TCG & Games'},{id:1,name:'Community'}];
@@ -10,9 +11,10 @@ async function render(hash,data={},admin=false){
  const node=()=>({textContent:'',addEventListener(){},setAttribute(){},removeAttribute(){},querySelector(){return null;},querySelectorAll(){return [];},classList:{toggle(){}}});
  const root={...node(),dataset:{},innerHTML:'',closest:()=>({classList:{toggle(){}}}),addEventListener:(type,fn)=>handlers[type]=fn,insertAdjacentHTML(position,html){this.innerHTML+=html;}};
  const document={getElementById(id){if(id==='forum-content')return root;if(['forum-search-dialog','manage-topic-toggle','jump-to-reply','reply-form','moderate-topic','posting-settings','post-news'].includes(id))return null;if(!nodes.has(id))nodes.set(id,node());return nodes.get(id);},querySelectorAll:()=>[],addEventListener(){}};
- const location={hash,pathname:admin?'/forums/admin/':'/forums/',search:'?design=v2',href:'https://dragonballocg.com/'+(admin?'forums/admin/':'forums/')+'?design=v2'+hash,origin:'https://dragonballocg.com'};
- const context=vm.createContext({window:{addEventListener(){},DragonIssueMedia:{avatar:()=>''}},document,location,URL,URLSearchParams});
- for(const name of ['common','editor'])vm.runInContext(fs.readFileSync(new URL(`../public/forum/${name}.js`,import.meta.url),'utf8'),context);
+ const location=new URL('https://dragonballocg.com/'+(admin?'forums/admin/':'forums/')+'?design=v2'+hash);
+ const move=(_state,_unused,url)=>{location.href=url.href;};
+ const context=vm.createContext({history:{pushState:move,replaceState:move},window:{DragonForumFormat,addEventListener(){},DragonIssueMedia:{avatar:()=>''}},document,location,URL,URLSearchParams});
+ vm.runInContext(fs.readFileSync(new URL('../public/forum/common.js',import.meta.url),'utf8'),context);
  context.window.DragonForum.api=async q=>{requests.push(q);return {sections,categories,topics:[],stats:{members:0,topics:0,replies:0,posts:0},members:[],...data};};
  vm.runInContext(fs.readFileSync(new URL(`../public/forum/${admin?'admin':'forum'}.js`,import.meta.url),'utf8'),context);
  await new Promise(resolve=>setImmediate(resolve));
@@ -33,13 +35,13 @@ test('section, forum and topic breadcrumbs resolve current parent names and stab
  assert.equal(section.requests[0].view,'section');assert.equal(section.requests[0].id,'2');
  assert.match(breadcrumb(section.html),/href="\/forums\/".*Home.*aria-current="page">TCG &amp; Games/);
  const forum=await render('#list?category=1');
- assert.match(breadcrumb(forum.html),/href="#section\/2">TCG &amp; Games.*aria-current="page">Gameplay/);
+ assert.match(breadcrumb(forum.html),/href="\/forums\/#section\/2">TCG &amp; Games.*aria-current="page">Gameplay/);
  const topic={id:8,title:'A topic <title>',category_id:1,category_name:'Gameplay',member_id:'member',body:'A post',created_at:'2026-11-02',reply_count:0};
  const detail=await render('#topic/8',{topic,replies:[]});
- assert.match(breadcrumb(detail.html),/Home.*href="#section\/2">TCG &amp; Games.*href="#list\?category=1">Gameplay.*aria-current="page">A topic &lt;title&gt;/);
+ assert.match(breadcrumb(detail.html),/Home.*href="\/forums\/#section\/2">TCG &amp; Games.*href="\/forums\/#list\?category=1">Gameplay.*aria-current="page">A topic &lt;title&gt;/);
  assert.equal((breadcrumb(detail.html).match(/aria-hidden="true">&gt;<\/span>/g)||[]).length,3);
  const moved=await render('#topic/8',{topic,replies:[],categories:[{...categories[0],section_id:1},categories[1]]});
- assert.match(breadcrumb(moved.html),/href="#section\/1">Community/);
+ assert.match(breadcrumb(moved.html),/href="\/forums\/#section\/1">Community/);
  assert.doesNotMatch(breadcrumb(moved.html),/TCG/);
 });
 test('breadcrumb navigation retains design selection and respects modified clicks',async()=>{

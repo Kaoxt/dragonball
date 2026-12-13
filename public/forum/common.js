@@ -52,13 +52,24 @@
   };
   const statIcon=kind=>`<svg class="forum-stat-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${icons[kind]}</svg>`;
   const stat=(kind,value,label)=>`<span class="forum-icon-stat" title="${esc(label)}" aria-label="${Number(value)||0} ${esc(label)}">${statIcon(kind)}<span>${Number(value)||0}</span></span>`;
-  const rows=topics=>topics.length?topics.map(t=>`<article class="issue-row forum-topic-row"><a class="forum-topic-avatar" href="/forums/#member/${encodeURIComponent(t.member_id)}" aria-label="${esc(t.author)}">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}</a><div class="issue-row-main"><h3>${flags(t)}<a href="/forums/#topic/${t.id}${t.first_unread?'?reply='+t.first_unread:''}">${esc(t.title)}</a>${t.unread_count?`<span class="issue-badge">${t.unread_count} new</span>`:''}</h3><div class="issue-meta forum-topic-started"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a><span>·</span><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time></div></div><div class="forum-topic-counts">${stat('views',t.view_count,'views')}${stat('posts',t.reply_count,'replies')}</div></article>`).join(''):'<div class="issue-empty">No discussions yet.</div>';
+  const rows=topics=>topics.length?topics.map(t=>`<article class="issue-row forum-topic-row"><a class="forum-topic-avatar" href="/forums/#member/${encodeURIComponent(t.member_id)}" aria-label="${esc(t.author)}">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}</a><div class="issue-row-main"><h3>${flags(t)}<a href="/forums/topic/${t.id}${t.first_unread?'?reply='+t.first_unread:''}">${esc(t.title)}</a>${t.unread_count?`<span class="issue-badge">${t.unread_count} new</span>`:''}</h3><div class="issue-meta forum-topic-started"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a><span>·</span><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time></div></div><div class="forum-topic-counts">${stat('views',t.view_count,'views')}${stat('posts',t.reply_count,'replies')}</div></article>`).join(''):'<div class="issue-empty">No discussions yet.</div>';
   async function submit(form,fn){
     if(form.dataset.busy)return;form.dataset.busy='1';const buttons=[...form.querySelectorAll('button')];buttons.forEach(b=>b.disabled=true);
     const status=form.querySelector('[data-status]');if(status)status.textContent='';
     try{await fn();}catch(e){if(status){status.textContent=e.message;status.focus();}else throw e;}finally{delete form.dataset.busy;buttons.forEach(b=>b.disabled=false);}
   }
-  window.DragonForum={esc,api,date,author,flags,rows,submit,stat};
+  function readRoute(url) {
+    if (url.hash) {
+      const [path, query] = url.hash.slice(1).split('?');
+      const [view, key] = path.split('/');
+      return {view, key, params:new URLSearchParams(query)};
+    }
+    const topic = /^\/(?:forums\/topic|news)\/([1-9]\d{0,14})\/?$/.exec(url.pathname);
+    const params = new URLSearchParams(url.search);
+    params.delete('design');
+    return topic ? {view:'topic', key:topic[1], params} : {view:'', params:new URLSearchParams()};
+  }
+  window.DragonForum={esc,api,date,author,flags,rows,submit,stat,readRoute};
 })();
 
 

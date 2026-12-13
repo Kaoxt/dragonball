@@ -1,11 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import vm from 'node:vm';
 import fs from 'node:fs';
-const context=vm.createContext({window:{addEventListener(){}},URL});
-vm.runInContext(fs.readFileSync(new URL('../public/forum/common.js',import.meta.url),'utf8'),context);
-vm.runInContext(fs.readFileSync(new URL('../public/forum/editor.js',import.meta.url),'utf8'),context);
-const {render}=context.window.DragonForumEditor;
+import {render, plainMentions} from '../public/forum/format.js';
 test('production image policy permits local upload decoding and attachment previews only as images',()=>{
  const headers=fs.readFileSync(new URL('../public/_headers',import.meta.url),'utf8');
  const policy=headers.match(/^\s*Content-Security-Policy:\s*(.+)$/m)[1];
@@ -34,7 +30,7 @@ test('selected mentions render a clean label and a canonical internal member lin
   assert.ok(html.includes('<a class="forum-mention" href="/forums/#member/' + memberId + '">@Jamie Lee</a>'));
   assert.ok(!html.includes('](member:'));
   assert.ok(render(token('Jamie').replace(memberId, memberId.toUpperCase())).includes('#member/' + memberId));
-  assert.equal(context.window.DragonForumEditor.plainMentions('Hi ' + token('Jamie Lee')), 'Hi @Jamie Lee');
+  assert.equal(plainMentions('Hi ' + token('Jamie Lee')), 'Hi @Jamie Lee');
 });
 
 test('mention labels escape HTML and preserve literal formatting, brackets and backslashes', () => {
@@ -44,7 +40,7 @@ test('mention labels escape HTML and preserve literal formatting, brackets and b
   assert.ok(!html.includes('<img'));
   assert.ok(!html.includes('<em>'));
   assert.ok(!html.includes('<code>'));
-  assert.equal(context.window.DragonForumEditor.plainMentions(token(name)), '@' + name);
+  assert.equal(plainMentions(token(name)), '@' + name);
 });
 
 test('invalid mention IDs and escaped literal tokens cannot become profile links', () => {
@@ -90,13 +86,19 @@ test('encoded mention labels obey the same 160-character limit as the server', (
   const tooLong = '@[' + '\\]'.repeat(81) + '](member:' + memberId + ')';
   assert.ok(render(accepted).includes('class="forum-mention"'));
   assert.ok(!render(tooLong).includes('class="forum-mention"'));
-  assert.equal(context.window.DragonForumEditor.plainMentions(tooLong), tooLong);
+  assert.equal(plainMentions(tooLong), tooLong);
 });
 
 
 test('a quoted author and message share one box, with the reply outside', () => {
   const html = render('> Kurt wrote:\n> Glad you like it!\n\nTest');
   assert.equal(html, '<blockquote>Kurt wrote:<br>Glad you like it!</blockquote><br><div>Test</div>');
+});
+
+test('quoted links in existing posts and new posts open the same reply', () => {
+  for (const path of ['/forums/#topic/8?reply=3','/forums/topic/8?reply=3']) {
+    assert.ok(render('> [Jamie wrote:]('+path+')').includes('<a href="/forums/topic/8?reply=3">Jamie wrote:</a>'));
+  }
 });
 
 test('quoted paragraphs stay together while separate quotations stay separate', () => {

@@ -165,7 +165,7 @@ test('posting, replies, likes, follows, profile, mentions and notification owner
  const unliked=await f.forum('bob',{action:'like',kind:'topic',id,liked:false});
  assert.equal(unliked.data.likes_received,0);assert.equal((await f.forum(null,null,{view:'topic',id})).data.topic.likes_received,0);
  await f.forum('bob',{action:'follow',id,following:true});assert.equal((await f.forum('bob',null,{view:'followed'})).data.topics.length,1);
- const notices=await f.forum('bob',null,{view:'notifications'});assert.equal(notices.data.unreadCount,1);assert.match(notices.data.notifications[0].url,/^\/forums\/#topic/);assert.equal((await f.forum('alice',null,{view:'notifications'})).data.unreadCount,0);
+ const notices=await f.forum('bob',null,{view:'notifications'});assert.equal(notices.data.unreadCount,1);assert.match(notices.data.notifications[0].url,/^\/forums\/topic/);assert.equal((await f.forum('alice',null,{view:'notifications'})).data.unreadCount,0);
  await f.auth('bob','profile',{displayName:'Vegeta fan',about:'I play Saiyan decks.',avatarUrl:'https://example.com/avatar.webp'});
  const member=await f.forum(null,null,{view:'member',id:b.memberId});assert.equal(member.data.member.author,'Vegeta fan');assert.equal(member.data.member.reply_count,1);
  assert.equal((await f.auth('bob','profile',{displayName:'Bad avatar',avatarUrl:'javascript:alert(1)'})).status,400);
@@ -290,11 +290,11 @@ test('linked quotes notify the original author, deduplicate mentions, and skip h
  const f=await fixture();await f.register('alice');await f.register('bob');
  const t=(await f.forum('alice',topic)).data.id;
  const a=(await f.auth('alice','session')).data.user.memberId;
- const body=`> [alice wrote:](/forums/#topic/${t})\n> What do you think?\n\nGood idea @[alice](member:${a})`;
+ const body=`> [alice wrote:](/forums/topic/${t})\n> What do you think?\n\nGood idea @[alice](member:${a})`;
  const r=await f.forum('bob',{action:'reply',id:t,body});assert.equal(r.status,201,JSON.stringify(r));
  const n=(await f.forum('alice',null,{view:'notifications'})).data;
  assert.equal(n.unreadCount,1);assert.equal(n.notifications[0].replyId,r.data.id);
- assert.equal(n.notifications[0].url,`/forums/#topic/${t}?reply=${r.data.id}`);
+ assert.equal(n.notifications[0].url,`/forums/topic/${t}?reply=${r.data.id}`);
  const self=await f.forum('alice',{action:'reply',id:t,body});assert.equal(self.status,201);
  assert.equal((await f.forum('alice',null,{view:'notifications'})).data.unreadCount,1);
  const other=(await f.forum('bob',topic)).data.id;
@@ -677,4 +677,18 @@ test('account decks require exact gatefold partners and preserve older stacks fo
  deck.visibility='public';assert.equal((await save()).status,400);
  deck.visibility='private';deck.personalities[1]=null;assert.equal((await save()).status,200);
  addCard(deck,byNumber(198));deck.visibility='public';assert.equal((await save()).status,200);
+});
+
+test('public link previews exclude hidden topics, restrict news to announcements, and do not count a view',async()=>{
+ const {publicTopic}=await import('../src/community/topic-page.js');
+ const f=await fixture();await f.register('reader');
+ const post=(await f.forum('reader',topic)).data;
+ const db=f.env.DB;
+ assert.equal(publicTopic(db,post.id,false).title,topic.title);
+ assert.equal(publicTopic(db,post.id,true),null);
+ assert.equal(db.prepare('SELECT view_count FROM forum_topics WHERE id=?').bind(post.id).first().view_count,0);
+ db.prepare('UPDATE forum_topics SET category_id=4 WHERE id=?').bind(post.id).run();
+ assert.equal(publicTopic(db,post.id,true).title,topic.title);
+ db.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(post.id).run();
+ assert.equal(publicTopic(db,post.id,false),null);assert.equal(publicTopic(db,post.id,true),null);
 });

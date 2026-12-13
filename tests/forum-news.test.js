@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import * as DragonForumFormat from '../public/forum/format.js';
 import vm from 'node:vm';
 
 const imagePath='/api/forum/images/12345678-1234-4234-abcd-1234567890ab';
@@ -16,8 +17,10 @@ async function news(body){
  const handlers={};
  const root={dataset:{news:'true'},innerHTML:'',addEventListener(type,fn){handlers[type]=fn;},setAttribute(){},removeAttribute(){},querySelectorAll:selector=>selector==='[data-expand]'?[button]:[]};
  const error={textContent:''};
- const context=vm.createContext({window:{addEventListener(){}},document:{getElementById:id=>id==='forum-content'?root:id==='forum-error'?error:null,addEventListener(){},body:{classList:{toggle(){}}}},location:{hash:'',pathname:'/',search:'?design=v2',href:'https://dragonballocg.com/?design=v2',origin:'https://dragonballocg.com'},URL,URLSearchParams});
- for(const name of ['common','editor'])vm.runInContext(fs.readFileSync(new URL(`../public/forum/${name}.js`,import.meta.url),'utf8'),context);
+ const location=new URL('https://dragonballocg.com/?design=v2');
+ const move=(_state,_unused,url)=>{location.href=url.href;};
+ const context=vm.createContext({history:{pushState:move,replaceState:move},window:{DragonForumFormat,addEventListener(){}},document:{getElementById:id=>id==='forum-content'?root:id==='forum-error'?error:id==='retry-forum'?{}:null,addEventListener(){},body:{classList:{toggle(){}}}},location,URL,URLSearchParams});
+ vm.runInContext(fs.readFileSync(new URL('../public/forum/common.js',import.meta.url),'utf8'),context);
  context.window.DragonForum.api=async()=>({page:1,hasMore:false,articles:[{id:1,title:'Build Your Next Deck',body,created_at:'2026-10-08T12:00:00Z',member_id:'author',author:'Kaoxt',reply_count:0,category_id:4}]});
  vm.runInContext(fs.readFileSync(new URL('../public/forum/forum.js',import.meta.url),'utf8'),context);
  await new Promise(resolve=>setImmediate(resolve));
@@ -86,7 +89,7 @@ test('News previews do not promote escaped, code, or unsafe image markup to imag
 
 test('Back and category links route in-page while preserving the selected design',async()=>{
  const result=await news('First paragraph.');
- result.location.hash='#topic/5';result.location.href+='\u0023topic/5';
+ result.location.hash='#topic/5';
  const click=(href,extra={})=>{
   let prevented=false;
   const link={href,target:'',hasAttribute:()=>false};
@@ -96,7 +99,7 @@ test('Back and category links route in-page while preserving the selected design
  assert.equal(click('https://dragonballocg.com/'),true);
  assert.equal(result.location.hash,'');
  assert.equal(click('https://dragonballocg.com/#topic/8'),true);
- assert.equal(result.location.hash,'#topic/8');
+ assert.equal(result.location.pathname,'/news/8');assert.equal(result.location.search,'?design=v2');
  assert.equal(click('https://dragonballocg.com/',{ctrlKey:true}),false);
  assert.equal(click('https://dragonballocg.com/forums/'),false);
  assert.equal(click('https://dragonballocg.com/?page=2'),false);
@@ -157,4 +160,27 @@ test('a route read started before sign-out cannot repopulate the cache afterward
  events['dragon:auth-signed-out']();resolve({ok:true,json:async()=>({items:[1]})});await first;
  const next=api({view:'categories'},undefined,reuse);assert.equal(calls.length,2);
  resolve({ok:true,json:async()=>({items:[2]})});await next;
+});
+
+test('public article links have escaped, story-specific previews and usable first HTML',async()=>{
+ const {topicPage}=await import('../src/community/topic-page.js');
+ const bodies={news:fs.readFileSync(new URL('../public/index.html',import.meta.url),'utf8'),forum:fs.readFileSync(new URL('../public/forums/index.html',import.meta.url),'utf8')};
+ const assets={fetch:async request=>new Response(new URL(request.url).pathname==='/'?bodies.news:bodies.forum,{headers:{ETag:'shell', 'X-Frame-Options':'DENY'}})};
+ const story={id:42,title:'Release $& <Preview>',body:image+'\n\nA **new** set & more.',category_id:4};
+ const page=(path,method='GET')=>topicPage(new Request('https://dragonballocg.com'+path,{method}),assets,(id,news)=>id===42?story:id===4&&news?{...story,id:4}:null);
+ const response=await page('/news/42?reply=10');assert.equal(response.status,200);
+ assert.equal(response.headers.get('ETag'),null);assert.equal(response.headers.get('X-Frame-Options'),'DENY');
+ const html=await response.text();
+ assert.match(html,/<title>Release \$&amp; &lt;Preview&gt; \| News/);
+ assert.ok(html.includes('rel="canonical" href="https://dragonballocg.com/news/42"'));
+ assert.ok(html.includes('property="og:description" content="A new set &amp; more."'));
+ assert.ok(html.includes('property="og:image" content="https://dragonballocg.com'+imagePath+'"'));
+ assert.equal((html.match(/name="description"/g)||[]).length,1);
+ assert.ok(html.includes('data-topic-intro'));assert.ok(html.includes('id="news-home" hidden'));
+ assert.match(await (await page('/news/4')).text(),/property="og:image" content="[^"]*goku-raditz.webp/);
+ assert.equal((await page('/forums/topic/42/')).headers.get('location'),'https://dragonballocg.com/forums/topic/42');
+ assert.equal(await (await page('/forums/topic/42','HEAD')).text(),'');
+ assert.equal((await page('/news/42','POST')).status,405);
+ const absent=await page('/news/99');assert.equal(absent.status,404);
+ const missing=await absent.text();assert.ok(missing.includes('noindex'));assert.ok(!missing.includes('og:title'));
 });

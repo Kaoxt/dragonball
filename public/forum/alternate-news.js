@@ -1,21 +1,14 @@
+import { storyImageSource } from './format.js';
 const art = '/assets/news/alternate/';
-const storyArt = new Map([
-  [3, art + 'closed-rulebook.webp?v=a6d187af8de5'],
-  [4, art + 'goku-raditz.webp?v=c2b4529be0f9'],
-  [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
-]);
-
 const feedArticles = new WeakMap();
 
 export function articleInFeed(root, id) {
-  const link = [...root.querySelectorAll('a.latest-story')].find(item => item.hash === '#topic/' + id);
+  const link = [...root.querySelectorAll('a.latest-story')].find(item => item.pathname === '/news/' + id);
   return link && {article:feedArticles.get(link), thumbnail:link.querySelector('img')};
 }
 
 function storyImage(article, upload, {sizes, lead = false, eager = lead, fallback = false, thumbnail}) {
-  // The approved Saiyan Saga banner supersedes the older upload for this story.
-  const source = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) ||
-    storyArt.get(article.id) || (fallback && '/assets/dragon-ball-online-card-back.webp');
+  const source = storyImageSource(article.id, upload?.getAttribute('src'), fallback);
   if (!source) return null;
   const image = thumbnail?.getAttribute('src') === source ? thumbnail : new Image();
   image.alt = fallback ? '' : upload?.alt || '';
@@ -52,7 +45,7 @@ function storyCard(article, {rich, date}, featured, lead = false, eager = lead) 
     : 'auto, min(700px, 47vw)';
   const link = document.createElement('a');
   link.className = 'latest-story';
-  link.href = '#topic/' + article.id;
+  link.href = '/news/' + article.id;
   const heading = document.createElement('h3');
   heading.textContent = article.title;
   feedArticles.set(link, article);
@@ -88,7 +81,7 @@ function storyCard(article, {rich, date}, featured, lead = false, eager = lead) 
 
 export function renderNewsArticle(root, article, {rich, date, esc, back, releaseLink}, thumbnail) {
   document.title = article.title + ' | News | Dragon Ball OCG';
-  const discussion = '/forums/#topic/' + article.id;
+  const discussion = '/forums/topic/' + article.id;
   const template = document.createElement('template');
   template.innerHTML = `<nav class="story-navigation" aria-label="News navigation">${back('/', 'Latest News')}</nav>
     <article class="story-detail" aria-labelledby="story-title">
@@ -159,6 +152,15 @@ function bindCarousel(carousel, signal) {
   measure();
 }
 
+export function fillLatestStories(track, articles, helpers) {
+  const previous = [...track.children].map(link=>feedArticles.get(link));
+  if (articles.length && articles.length === previous.length && articles.every((article,index) =>
+    previous[index] && ['id','body','title','created_at','author'].every(key=>article[key] === previous[index][key]))) return;
+  const wide = matchMedia('(min-width: 1001px), (min-width: 900px) and (orientation: landscape)').matches;
+  track.replaceChildren(...articles.map((article,index)=>storyCard(article, helpers, true, index === 0, index < (wide ? 3 : 2))));
+  if (!articles.length) track.textContent = 'No news posts yet.';
+}
+
 export function renderAlternateNews(root, data, {home, archive, rich, date, api, signal}) {
   if (!archive) {
     if (home) {
@@ -166,11 +168,8 @@ export function renderAlternateNews(root, data, {home, archive, rich, date, api,
       if (home.parentNode !== root || home.nextElementSibling) root.replaceChildren(home);
     } else root.replaceChildren(document.getElementById('alternate-news-home').content.cloneNode(true));
     const track = root.querySelector('.latest-track');
-    const wide = matchMedia('(min-width: 1001px), (min-width: 900px) and (orientation: landscape)').matches;
-    const eagerCount = wide ? 3 : 2;
-    track.replaceChildren(...data.articles.map((article, index) => storyCard(article, {rich, date}, true, index === 0, index < eagerCount)));
+    fillLatestStories(track,data.articles,{rich,date});
     track.removeAttribute('aria-busy');
-    if (!track.children.length) track.textContent = 'No news posts yet.';
     bindCarousel(root.querySelector('.latest-carousel'), signal);
     return;
   }

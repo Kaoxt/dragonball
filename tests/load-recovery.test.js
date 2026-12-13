@@ -125,14 +125,13 @@ test('navigation images stay small with every stylesheet unavailable',()=>{
 test('community dependencies retry before consumers run, and manual retry resumes at failure', async()=>{
  const boot=fs.readFileSync(new URL('../public/forum/boot.js',import.meta.url),'utf8');
  const nodes=[],timers=[],error={textContent:''},root={dataset:{},setAttribute(){},removeAttribute(){},replaceChildren(node){this.retry=node;}};
- const context=vm.createContext({location:{pathname:'/'},document:{getElementById:id=>id==='forum-error'?error:root,createElement:tag=>({tagName:tag,remove(){}}),head:{append:node=>{if(node.tagName==='script')nodes.push(node);}}},setTimeout:fn=>timers.push(fn)});
+ const context=vm.createContext({location:{pathname:'/forums/admin/'},document:{getElementById:id=>id==='forum-error'?error:root,createElement:tag=>({tagName:tag,remove(){}}),head:{append:node=>{if(node.tagName==='script')nodes.push(node);}}},setTimeout:fn=>timers.push(fn)});
  vm.runInContext(boot,context);
  const flush=async()=>{for(let i=0;i<10;i++){await Promise.resolve();timers.splice(0).forEach(fn=>fn());}};
  assert.match(nodes[0].src,/media/);nodes[0].onload();await flush();
- assert.match(nodes[1].src,/common/);nodes[1].onload();await flush();
- for(let i=2;i<5;i++){assert.match(nodes[i].src,/editor/);nodes[i].onerror();await flush();}
- assert.equal(nodes.length,5);assert.match(error.textContent,/Unable to load/);
- root.retry.onclick();await flush();assert.match(nodes[5].src,/editor/);
- nodes[5].onload();await flush();assert.match(nodes[6].src,/forum\.js/);
- nodes[6].onload();await flush();assert.equal(nodes.length,7);
+ for(let i=1;i<4;i++){assert.match(nodes[i].src,/common/);nodes[i].onerror();await flush();}
+ assert.equal(nodes.length,4);assert.match(error.textContent,/Unable to load/);
+ root.retry.onclick();await flush();assert.match(nodes[4].src,/common/);
+ nodes[4].onload();await flush();assert.match(nodes[5].src,/admin\.js/);
+ nodes[5].onload();await flush();assert.equal(nodes.length,6);
 });
