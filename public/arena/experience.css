@@ -197,14 +197,14 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 @media(max-width:600px){.shared-playmat .player-badge .character-stage{height:10px;bottom:-2px}.character-stage strong{font-size:14px;bottom:3px}.character-stage i{padding:2px 3px}}
 
 /* The paper face, ink border and bottom lip are shared by Arena commands.
-   State changes use red. Navigation and alternate actions use silver. */
+   State changes use red. Navigation and alternate actions use grey. */
 @media screen {
  html[data-site-design=v2] body.arena-table-page {
-  --command-paper:#efefef;
-  --command-dots:#b2b3b6;
-  --command-ink:#161618;
-  --command-glint:#fff2;
-  --command-shadow:inset 0 1px #ffffff8c,0 2px 0 #080809;
+  --command-paper:#626368;
+  --command-dots:#4e4f54;
+  --command-ink:#fff;
+  --command-glint:#ffffff0d;
+  --command-shadow:inset 0 1px #ffffff24,0 2px 0 #080809;
  }
  .arena-table-page :is(
   #create,#join-form button,#start-draw-test,[data-action="start"],[data-action="flipFirst"],
@@ -231,7 +231,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
    linear-gradient(132deg,transparent,var(--command-paper) 15% 85%,transparent),
    radial-gradient(circle,var(--command-dots) .7px,transparent 1px);
   background-size:auto,auto,3px 3px;
-  border:2px solid #131315;border-radius:4px;clip-path:none;
+  border:2px solid #131315;border-radius:6px;clip-path:none;
   box-shadow:var(--command-shadow);
   font-weight:700;line-height:1.2;letter-spacing:0;text-shadow:none;
   &:hover:not(:disabled) {filter:brightness(1.07)}
@@ -246,7 +246,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  }
  .arena-table-page #lobby form button {justify-content:center;gap:8px;text-align:center}
  .arena-table-page #lobby #practice {margin-top:8px}
- #defense-picker .defense-option :is(small,.defense-option-area) {color:#48494d}
+ #defense-picker .defense-option :is(small,.defense-option-area) {color:inherit}
  #arena-matchup .matchup-skip {position:absolute}
 }
 
