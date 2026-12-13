@@ -88,8 +88,8 @@
     display:block;width:auto;max-width:100%;height:var(--heading-art-height);max-height:none;object-fit:contain;filter:none;
   }
   /* Variable page titles use the same 900-weight face, 18° shear, outline and shadow as the vector titles. */
-  html[data-site-variant=v3] body :is(main,#deck-access) :is(h1:not(.page-wordmark,.sr-only,.forum-accessible-title),
-    .latest-archive-heading h2,.forum-list-title-row>h2,.forum-topic-name,.forum-profile-head h2,#forum-content>.issue-card:first-child>h2:first-child) {
+  html[data-site-variant=v3] body :is(main,#deck-access) :is(h1:not(.page-wordmark,.sr-only,.forum-accessible-title,.forum-page-title,.story-headline),
+    .latest-archive-heading h2,.forum-list-title-row>h2,.forum-profile-head h2,#forum-content>.issue-card:first-child>h2:first-child) {
     font-family:"M PLUS 1 Heading",sans-serif;font-style:normal;font-weight:900;font-synthesis:none;
     color:white;text-transform:uppercase;letter-spacing:0;overflow-wrap:anywhere;
     transform:skewX(-18deg);transform-origin:left bottom;max-inline-size:calc(100% - .55em);
@@ -102,6 +102,35 @@
   html[data-site-variant=v3] .home-page:not(.news-detail-page) .news-feed::before,
   html[data-site-variant=v3] .home-page:not(.news-detail-page) .news-feed::after {display:none}
   html[data-site-variant=v3] .home-page #forum-content {min-width:0}
+  html[data-site-variant=v3] body.news-detail-page .news-feed {
+    max-width:880px;margin:0 auto;padding:0;border:0;background:none;box-shadow:none;
+  }
+  .news-detail-page .news-feed::before,.news-detail-page .news-feed::after {display:none}
+  .news-detail-page main:has(.story-detail)>h1.sr-only {display:none}
+  .story-navigation {margin:0 0 10px}
+  .story-detail {
+    padding:clamp(16px,4vw,40px);border:1px solid rgb(255 255 255 / 10%);background:var(--striped-panel);
+    color:#f5f5f7;overflow-wrap:anywhere;
+  }
+  .story-detail #story-title {
+    margin:0;font:700 clamp(26px,4.2vw,42px)/1.16 var(--font-ui),sans-serif;
+    letter-spacing:-.025em;text-transform:none;text-shadow:none;
+  }
+  .story-byline {display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0 22px;color:#c6c7cc;font-size:.85rem}
+  .story-byline .latest-author:any-link {color:#ff4b64;text-decoration:none}
+  .story-cover {margin:0 0 clamp(18px,3vw,32px)}
+  .story-cover img {display:block;width:auto;max-width:100%;height:auto;max-height:68vh;margin:auto;object-fit:contain}
+  .story-cover .news-mockup {width:fit-content;max-width:100%;margin:auto}
+  .story-body,.story-actions {max-width:68ch;margin-inline:auto}
+  .story-body {min-width:0}
+  .story-body pre {overflow-x:auto}
+  .story-actions {display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:26px;padding-top:18px;border-top:1px solid #ffffff26}
+  .forum-shell .forum-page-heading .forum-page-title {
+    display:flex;align-items:center;gap:12px;margin:0;min-height:var(--heading-art-height);
+    font:600 clamp(24px,3.2vw,34px)/1.25 var(--font-ui),sans-serif;color:#fff;
+    text-transform:none;letter-spacing:0;text-shadow:none;
+  }
+  .forum-page-title::before {content:'';width:6px;height:1.3em;background:var(--news-red);transform:skewX(-17deg)}
   /* Keep the printed edge registered to each photographed card during responsive crops. */
   .news-mockup {display:block;position:relative;width:100%;min-width:0}
   .news-mockup>img {display:block;width:100%}
@@ -172,7 +201,7 @@
     font:750 clamp(17px,1.7vw,23px)/1.35 var(--font-ui),sans-serif;letter-spacing:.01em;
   }
   .latest-story-meta {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 clamp(14px,2.5vw,26px);color:#c6c7cc;font:650 .79rem/1.25 var(--font-ui),sans-serif;font-variant-numeric:tabular-nums}
-  .latest-author {max-width:100%;padding:2px 5px;background:#000;color:#fff;font-size:.8rem;font-weight:750;line-height:1.1;overflow-wrap:anywhere}
+  .latest-author {max-width:100%;padding:2px 5px;background:#000;color:#ff4b64;font-size:.8rem;font-weight:750;line-height:1.1;overflow-wrap:anywhere}
   .latest-new {display:inline-block;vertical-align:middle;padding:2px 6px;transform:skewX(-10deg);background:var(--news-red);color:white;font:italic 800 .7rem/1 var(--font-ui),sans-serif;text-transform:uppercase}
   .latest-more {position:relative;display:inline-grid;place-items:center;box-sizing:border-box;min-height:44px;padding:8px 24px;clip-path:var(--news-cut);background:var(--news-red);font:italic 700 1rem/1.2 var(--font-ui),sans-serif;color:white}
   .latest-story:hover,.latest-tiles>a:hover {color:white;background-color:rgb(0 0 0 / 40%);box-shadow:inset 0 0 0 1px #75787d}
@@ -180,9 +209,15 @@
   .latest-story:focus-visible h3,.latest-tiles>a:focus-visible strong {text-decoration:underline}
   html[data-site-variant=v3] .home-page .latest-carousel :is(.latest-prev,.latest-next) {
     grid-row:1;place-self:center;display:grid;place-items:center;width:100%;min-width:0;height:48px;padding:0;border:0;
-    border-radius:0;background:transparent;box-shadow:none;color:#f5f5f6;font:700 32px/1 sans-serif;
+    border-radius:0;background:transparent;box-shadow:none;color:#f5f5f6;
   }
-  html[data-site-variant=v3] .home-page .latest-carousel :is(.latest-prev,.latest-next):disabled {opacity:.32}
+  .latest-carousel :is(.latest-prev,.latest-next)::after {
+    content:'';box-sizing:border-box;width:14px;height:14px;
+    border-top:4px solid currentColor;border-right:4px solid currentColor;
+    transform:rotate(45deg);
+  }
+  .latest-carousel .latest-prev::after {transform:rotate(-135deg)}
+  html[data-site-variant=v3] .home-page .latest-carousel :is(.latest-prev,.latest-next):disabled {opacity:.35}
   html[data-site-variant=v3] .home-page .latest-carousel button:focus-visible {outline:2px solid #ffc14b;outline-offset:-3px}
   .latest-prev {grid-column:1}
   .latest-next {grid-column:3}
