@@ -1,3 +1,4 @@
+import {gatefoldStackError} from '../cards/gatefolds.js';
 import {catalog} from '../cards/catalog.js';
 import {isPersonality} from '../cards/card-types.js';
 import {samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
@@ -117,6 +118,8 @@ export function assertNoBannedCards(deck) {
 }
 
 export function assertDeckEligible(deck) {
+  const gatefoldError = gatefoldStackError(deck.personalities);
+  if (gatefoldError) throw new Error(gatefoldError);
   if ([...(deck.personalities || []), ...(deck.cards || [])].some(requiresFusion)) throw new Error('Gogeta, Super Saiyan 4 must start in the Sensei Deck.');
   if (discoveryCopies(deck) > 1) throw new Error('Saiyan Discovery is limited to one per deck.');
   assertNoBannedCards(deck);

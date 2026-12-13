@@ -5,7 +5,7 @@ const storyArt = new Map([
   [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
 
-function storyCard(article, {rich, date}, featured) {
+function storyCard(article, {rich, date}, featured, lead = false) {
   // The shared post renderer already validates and escapes uploaded image URLs.
   const parsed = document.createElement('template');
   parsed.innerHTML = rich(article.body);
@@ -13,7 +13,8 @@ function storyCard(article, {rich, date}, featured) {
   const image = new Image();
   image.alt = '';
   image.decoding = 'async';
-  image.loading = featured ? 'eager' : 'lazy';
+  image.loading = lead ? 'eager' : 'lazy';
+  if (lead) image.fetchPriority = 'high';
   // The approved Saiyan Saga news banner takes precedence over older post uploads for this story only.
   const source = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) || storyArt.get(article.id) || '/assets/dragon-ball-online-card-back.webp';
   const sourcePath = new URL(source, document.baseURI).pathname;
@@ -105,11 +106,15 @@ function bindCarousel(carousel, signal) {
   measure();
 }
 
-export function renderAlternateNews(root, data, {archive, rich, date, api, signal}) {
+export function renderAlternateNews(root, data, {home, archive, rich, date, api, signal}) {
   if (!archive) {
-    root.replaceChildren(document.getElementById('alternate-news-home').content.cloneNode(true));
+    if (home) {
+      home.hidden = false;
+      if (home.parentNode !== root || home.nextElementSibling) root.replaceChildren(home);
+    } else root.replaceChildren(document.getElementById('alternate-news-home').content.cloneNode(true));
     const track = root.querySelector('.latest-track');
-    track.append(...data.articles.map(article => storyCard(article, {rich, date}, true)));
+    track.replaceChildren(...data.articles.map((article, index) => storyCard(article, {rich, date}, true, index === 0)));
+    track.removeAttribute('aria-busy');
     if (!track.children.length) track.textContent = 'No news posts yet.';
     bindCarousel(root.querySelector('.latest-carousel'), signal);
     return;

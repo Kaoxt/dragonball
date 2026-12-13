@@ -1,3 +1,4 @@
+import {renderGatefoldDetail} from './gatefold-detail.js';
 import {cardViewImage} from './card-view.js';
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
@@ -130,6 +131,7 @@ function render(){
 }
 function openCard(c){
  currentCard=c;
+ renderGatefoldDetail($('detail-gatefold'),c,document);
  document.title=`${c.name} · ${c.set} #${c.number} | Dragon Ball OCG`;
  $('detail-image').src=cardViewImage(c.image);$('detail-image').alt=c.name;$('detail-name').textContent=c.name;$('detail-status').textContent=[c.status==='Preview'?'DESIGN PREVIEW':'',c.banned?'BANNED FROM DECKS':''].filter(Boolean).join(' · ');
  $('detail-status').hidden=!$('detail-status').textContent;

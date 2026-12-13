@@ -1,7 +1,9 @@
 // Load dependent community scripts in order; a failed dependency must not run its consumers.
 (() => {
+  const root = document.getElementById('forum-content');
+  const newsHome = root.dataset.news === 'true' && document.getElementById('news-home');
   const admin = location.pathname.startsWith('/forums/admin');
-  const files = admin ? ['media', 'common', 'admin'] : ['media', 'common', 'editor', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
+  const files = newsHome ? ['common', 'media', 'editor', 'forum'] : admin ? ['media', 'common', 'admin'] : ['media', 'common', 'editor', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
   // Each page versions the topic renderer through its boot script URL.
   const bootURL = document.currentScript?.src;
   const pageKey = bootURL && new URL(bootURL).searchParams.get('v');
@@ -27,16 +29,33 @@
   async function start() {
     if (busy) return;
     busy = true;
-    const root = document.getElementById('forum-content'), error = document.getElementById('forum-error');
+    const error = document.getElementById('forum-error');
     error.textContent = '';
-    root.setAttribute('aria-busy', 'true');
-    root.textContent = 'Loading…';
+    const homeFeed = newsHome && !location.hash.slice(1);
+    if (!homeFeed) {
+      root.setAttribute('aria-busy', 'true');
+      if (newsHome) {
+        newsHome.hidden = true;
+        let status = root.querySelector('.news-route-loading');
+        if (!status) {
+          status = document.createElement('p');
+          status.className = 'news-route-loading';
+          status.setAttribute('role', 'status');
+          root.append(status);
+        }
+        status.textContent = 'Loading news…';
+      } else root.textContent = 'Loading…';
+    }
     try {
       if (root.dataset.news === 'true' && !document.documentElement.dataset.siteVariant) await import('/navigation-design.js?v=20261210-current-only');
       while (next < files.length) {
         for (let attempt = 0; ; attempt++) {
           try { await script(files[next]); break; }
           catch (failure) { if (attempt === 2) throw failure; await new Promise(resolve => setTimeout(resolve, 500 * 2 ** attempt)); }
+        }
+        // Share the first feed read with the controller while its other scripts initialize.
+        if (files[next] === 'common' && newsHome && !location.hash.slice(1)) {
+          window.DragonForum.api({view:'news'}, undefined, {reuse:true}).catch(() => {});
         }
         next++;
       }
@@ -45,7 +64,9 @@
       error.textContent = failure.message;
       const retry = document.createElement('button');
       retry.type = 'button'; retry.textContent = 'Try again'; retry.onclick = start;
-      root.replaceChildren(retry);
+      if (newsHome && !newsHome.hidden) newsHome.querySelector('.latest-track').replaceChildren(retry);
+      else if (newsHome) root.querySelector('.news-route-loading').replaceChildren(retry);
+      else root.replaceChildren(retry);
     } finally { busy = false; }
   }
   start();

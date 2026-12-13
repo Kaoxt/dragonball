@@ -1,6 +1,7 @@
 (() => {
   const {esc,api,date,author,flags,rows,submit,stat}=window.DragonForum,$=id=>document.getElementById(id),root=$('forum-content');
   const newsPage=root.dataset.news==='true';
+  const newsHome = newsPage ? $('news-home') : null;
   const forumURL = document.currentScript?.src;
   const newsKey = newsPage && forumURL ? new URL(forumURL).searchParams.get('v') : null;
   const newsModule = './alternate-news.js?v=' + encodeURIComponent(newsKey || '20261210-saiyan-news-banner');
@@ -234,8 +235,11 @@
     if($('post-news'))$('post-news').hidden=true;
     alternateView?.abort();
     const current=++version;
-    $('forum-error').textContent='';root.setAttribute('aria-busy','true');
+    $('forum-error').textContent='';
     const [route,query='']=location.hash.slice(1).split('?'),params=new URLSearchParams(query),[view,key]=route.split('/');
+    const busyRegion=newsHome && !view && newsHome.isConnected ? newsHome.querySelector('.latest-track') : root;
+    root.removeAttribute('aria-busy');
+    busyRegion.setAttribute('aria-busy','true');
     const applyLayout=()=>{
       forumPage?.classList.toggle('forum-topic-page',view==='topic');
       if(newsPage)document.body.classList.toggle('news-detail-page',view==='topic'||view==='archive');
@@ -254,7 +258,7 @@
           const {renderAlternateNews}=await import(newsModule);
           if(current!==version)return;
           alternateView=new AbortController();
-          renderAlternateNews(root,data,{archive:view==='all-news',rich,date,api,signal:alternateView.signal});
+          renderAlternateNews(root,data,{home:newsHome,archive:view==='all-news',rich,date,api,signal:alternateView.signal});
           if($('post-news')){$('post-news').hidden=!data.isAdmin;$('post-news').onclick=()=>newTopic(data);}
         }else newsView(data);
       }
@@ -264,9 +268,20 @@
       else listView(data,params);
     }catch(e){
       if(current!==version)return;
-      root.innerHTML=back()+'<p><button id="retry-forum">Try again</button></p>';
-      $('forum-error').textContent=e.message;$('retry-forum').onclick=load;
-    }finally{if(current===version)root.removeAttribute('aria-busy');}
+      $('forum-error').textContent=e.message;
+      if(newsHome && !view){
+        applyLayout();
+        newsHome.hidden=false;
+        if(root.firstElementChild!==newsHome || newsHome.nextElementSibling)root.replaceChildren(newsHome);
+        const retry=document.createElement('button');
+        retry.type='button';retry.textContent='Try again';retry.onclick=load;
+        newsHome.querySelector('.latest-track').replaceChildren(retry);
+        for(const control of newsHome.querySelectorAll('.latest-prev,.latest-next'))control.hidden=true;
+      }else{
+        root.innerHTML=back()+'<p><button id="retry-forum">Try again</button></p>';
+        $('retry-forum').onclick=load;
+      }
+    }finally{if(current===version)busyRegion.removeAttribute('aria-busy');}
   }
   window.addEventListener('hashchange',()=>{load();});window.addEventListener('dragon:auth-signed-out',load);window.addEventListener('dragon:auth-signed-in',load);load();
 })();
