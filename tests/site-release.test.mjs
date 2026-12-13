@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { packageRelease } from '../tools/deployment/package-release.mjs';
-import { auditFingerprint, isSiteFile, nodeTests, readArtworkTests, releasePlan, saveAudit, siteTests, sourceRecords, validateAudit, withVerifiedImages } from '../tools/deployment/site-release.mjs';
+import { auditFingerprint, isSiteFile, nodeTests, readArtworkTests, recoverProductionAudit, releasePlan, saveAudit, siteTests, sourceRecords, validateAudit, withVerifiedImages } from '../tools/deployment/site-release.mjs';
 
 async function fixture(t) {
   const directory = await mkdtemp(join(tmpdir(), 'site-release-'));
@@ -31,6 +31,9 @@ async function fixture(t) {
     'tests/game.test.js': '// game tests',
     'tests/deck-code.test.js': '// deck code tests',
     'tests/card-pages.test.js': '// card page tests',
+    'tests/card-browser.test.js': '// card browser tests',
+    'tests/arena-card-view.test.js': '// Arena display tests',
+    'tests/arena-experience.spec.js': '// Arena browser tests',
     'package.json': JSON.stringify({ name: 'fixture', scripts: {} }),
     'package-lock.json': '{}',
     'wrangler.jsonc': JSON.stringify({ assets: { run_worker_first: [] }, r2_buckets: [] }),
@@ -54,6 +57,11 @@ test('a site update packages exact verified image hashes without reading image o
   await f.write(newsImage, 'reviewed News illustration');
   await f.write('public/assets/news/alternate/latest-news.svg', '<svg/>');
   await f.write('tools/card-corrections/dbz-hi-tech-no-silhouettes/news/render-theme.mjs', '// redraw News illustration');
+  await f.write('public/cards/cards.js', '// search displayed card names');
+  await f.write('tests/card-browser.test.js', '// verify the search results');
+  await f.write('public/arena/battle-numerals.ttf', 'Arena display font');
+  await f.write('tests/arena-card-view.test.js', '// verify the Arena display');
+  await f.write('tests/arena-experience.spec.js', '// verify the Arena display in a browser');
   const source = f.commit();
   const plan = await releasePlan(f.root, f.auditPath);
   assert.equal(plan.mode, 'site');
@@ -80,7 +88,8 @@ test('artwork, card data, core rules, audit tooling, tests and unknown changes r
     '.github/workflows/security.yml', 'tools/deployment/site-release.mjs', 'package.json', 'package-lock.json',
     'public/assets/news/instructions.js', 'public/assets/newsletter/art.webp',
     'tools/card-corrections/dbz-hi-tech-no-silhouettes/news/release.json',
-    'tests/card-assets.test.js', 'unreviewed/new-file.js']) {
+    'tests/card-assets.test.js', 'tests/card-dbz-hi-tech-backgrounds.test.js', 'tests/helpers/read-card-revision.js',
+    'tests/unreviewed.test.js', 'public/arena/portraits/unknown.js', 'unreviewed/new-file.js']) {
     await t.test(path, async t => {
       const f = await fixture(t);
       await f.write(path, 'changed protected input');
@@ -97,6 +106,31 @@ test('missing, malformed and explicitly bypassed cached audits fall back to full
   assert.equal((await releasePlan(f.root, f.auditPath, { forceFull: true })).mode, 'full');
   await writeFile(f.auditPath, '{broken');
   assert.equal((await releasePlan(f.root, f.auditPath)).mode, 'full');
+});
+
+test('an evicted proof can be recovered only for the verified package’s exact card inputs', async t => {
+  const f = await fixture(t);
+  const branch = f.git('branch', '--show-current');
+  f.git('switch', '-c', 'production-fixture');
+  const marker = {schema: 1, source: 'a'.repeat(40), cardSource: f.source};
+  await f.write('public/release-version.json', JSON.stringify(marker));
+  await f.write('deployment/card-assets.json', JSON.stringify(f.audit.manifest));
+  const production = f.commit();
+  await f.write('public/release-version.json', JSON.stringify({...marker, cardSource: marker.source}));
+  const wrongMarker = f.commit();
+  f.git('switch', branch);
+  await f.write('tests/card-browser.test.js', '// search regression');
+  f.commit();
+  const recovered = join(f.directory, 'recovered', 'audit.json');
+  assert.equal(await recoverProductionAudit(f.root, production, recovered), true);
+  assert.deepEqual(JSON.parse(await readFile(recovered)), f.audit);
+  assert.equal((await releasePlan(f.root, recovered)).mode, 'site');
+  await assert.rejects(recoverProductionAudit(f.root, wrongMarker, recovered), /disagree/);
+  await f.write('public/assets/cards/a.webp', 'changed front');
+  f.commit();
+  assert.equal(await recoverProductionAudit(f.root, production, recovered), false);
+  assert.deepEqual(JSON.parse(await readFile(recovered)), f.audit, 'keep a restored batch baseline on a miss');
+  assert.equal((await releasePlan(f.root, recovered)).mode, 'full');
 });
 
 test('image membership and Git blob checks reject incomplete or mismatched audit metadata', async t => {
@@ -129,6 +163,9 @@ test('input fingerprints include deletions and modes and do not depend on record
   changed.find(r => r.path === 'public/assets/cards/a.webp').mode = '100755';
   assert.notEqual(auditFingerprint(records), auditFingerprint(changed));
   assert.notEqual(auditFingerprint(records), auditFingerprint(records.filter(r => r.path !== 'public/cards/catalog.js')));
+  assert.notEqual(auditFingerprint(records), auditFingerprint(records.filter(r => r.path !== 'tests/card-browser.test.js')));
+  const changedSuite = records.map(r => r.path === 'tests/card-browser.test.js' ? {...r, mode: '120000'} : r);
+  assert.notEqual(auditFingerprint(changedSuite), auditFingerprint(records));
   assert.equal(isSiteFile('public/assets/cards/unusual.css'), false);
   const image = { path: 'public/assets/news/banner.webp', mode: '100644', type: 'blob', oid: 'a'.repeat(40) };
   const original = auditFingerprint(records);
@@ -158,6 +195,8 @@ test('the checked-in registry retains every application suite', async () => {
   const artwork = await readArtworkTests();
   for (const mode of ['site', 'batch']) {
     const selected = siteTests(pkg.scripts.test, artwork, mode);
+    for (const path of nodeTests(pkg.scripts.test).filter(isSiteFile)) assert.ok(selected.includes(path), path);
+    assert.throws(() => siteTests(pkg.scripts.test, [...artwork, 'tests/card-browser.test.js'], mode), /registry/);
     for (const path of ['tests/game.test.js', 'tests/community.test.js', 'tests/card-browser.test.js', 'tests/deck-builder.test.js', 'tests/deployment-assets.test.mjs']) {
       assert.ok(selected.includes(path), path);
     }

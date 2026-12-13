@@ -10,17 +10,32 @@ const git = (root, args) => execFileSync('git', args, { cwd: root, encoding: 'ut
 const digest = value => createHash('sha256').update(value).digest('hex');
 const sha = value => /^[a-f0-9]{40}$/.test(value || '');
 
-// Only reviewed site files can change without invalidating the artwork audit.
-// Card data, images, native sources, core game/deck rules, tests, dependencies,
-// build instructions and every unknown path remain part of the fingerprint.
+// These UI suites execute on every site release. Keep the exact filenames here:
+// artwork tests, fixtures, helpers and changes to the test command stay protected.
+const siteRegressionTests = new Set([
+  'tests/arena-card-view.test.js', 'tests/arena-play-motion.test.js',
+  'tests/arena-shuffle-motion.test.js', 'tests/avatar-image.test.js',
+  'tests/card-browser.test.js', 'tests/forum-editor.test.js',
+  'tests/forum-news.test.js', 'tests/forum-sections.test.js', 'tests/load-recovery.test.js',
+]);
+
+// The Arena browser workflow also runs on changes to each of these specs.
+const arenaPresentationSpecs = new Set([
+  'tests/arena-experience.spec.js', 'tests/arena-hand.spec.js', 'tests/arena-mastery.spec.js',
+  'tests/arena-powers.spec.js', 'tests/arena-surface.spec.js',
+]);
+
 export function isSiteFile(path) {
+  if (siteRegressionTests.has(path) || arenaPresentationSpecs.has(path)) return true;
+  if (path === 'public/arena/battle-numerals.ttf' || /^public\/arena\/portrait-(?:dots|paint)\.svg$/.test(path)) return true;
+  if (/^public\/arena\/portraits\/[a-z0-9-]+\.webp$/.test(path)) return true;
   if (/^public\/assets\/news\/(?:[a-z0-9][a-z0-9-]*\/)*[a-z0-9][a-z0-9-]*\.(?:webp|svg)$/.test(path)) return true;
   if (path.startsWith('public/assets/')) return false;
   // These six files only reproduce the News illustrations from finished card exports.
   if (/^tools\/card-corrections\/dbz-hi-tech-no-silhouettes\/news\/(?:original-(?:layout|decks|table)\.webp|(?:project-card|render(?:-theme)?)\.mjs)$/.test(path)) return true;
   if (path.startsWith('public/') && /\.(?:html|css)$/.test(path)) return true;
   if (/^public\/(?:account|admin|forum|forums|mail)\/.*\.js$/.test(path)) return true;
-  if (/^public\/(?:app|navigation(?:-design)?|load-recovery|arena-[a-z-]+)\.js$/.test(path)) return true;
+  if (/^public\/(?:app|home|navigation(?:-design)?|load-recovery|arena-[a-z-]+)\.js$/.test(path)) return true;
   if (/^public\/decks\/(?:decks|gallery|deck-image)\.js$/.test(path)) return true;
   if (/^public\/cards\/(?:cards|finish-preference)\.js$/.test(path)) return true;
   if (/^src\/community\/.*\.js$/.test(path) || path === 'src/mail-receiver.js') return true;
@@ -41,8 +56,16 @@ export function sourceRecords(root, source = 'HEAD') {
 }
 
 export function auditFingerprint(records) {
-  return digest('site-audit-v1\0' + records.filter(r => !isSiteRecord(r))
-    .map(r => `${r.mode} ${r.type} ${r.oid}\t${r.path}\0`).sort().join(''));
+  const inputs = [];
+  for (const record of records) {
+    if (isSiteRecord(record)) {
+      // Test content runs afresh. Adding or losing a suite still changes the proof.
+      if (record.path.startsWith('tests/')) inputs.push(`ui-test\t${record.path}\0`);
+    } else {
+      inputs.push(`${record.mode} ${record.type} ${record.oid}\t${record.path}\0`);
+    }
+  }
+  return digest('site-audit-v1\0' + inputs.sort().join(''));
 }
 
 export function validateAudit(audit, records) {
@@ -63,16 +86,48 @@ export function validateAudit(audit, records) {
   return audit.manifest.assets;
 }
 
-export async function saveAudit(root, manifestPath, output) {
-  const { commit, records } = sourceRecords(root);
-  const manifest = validateManifest(JSON.parse(await readFile(manifestPath, 'utf8')));
+function makeAudit(manifest, { commit, records }) {
   if (manifest.sourceCommit !== commit) throw new Error('Cannot certify a different source commit');
   const audit = { schema: 1, sourceCommit: commit, inputHash: auditFingerprint(records),
     cardBlobs: Object.fromEntries(records.filter(r => r.path.startsWith('public/assets/cards/')).map(r => [r.path.slice('public'.length), r.oid])), manifest };
   validateAudit(audit, records);
+  return audit;
+}
+
+async function writeAudit(audit, output) {
   await mkdir(dirname(output), { recursive: true });
   await writeFile(output, JSON.stringify(audit) + '\n');
   return audit;
+}
+
+export async function saveAudit(root, manifestPath, output) {
+  const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+  return writeAudit(makeAudit(manifest, sourceRecords(root)), output);
+}
+
+function fetchSourceIfMissing(root, source) {
+  if (process.env.GITHUB_ACTIONS !== 'true') return;
+  try { git(root, ['cat-file', '-e', source + '^{commit}']); }
+  catch { git(root, ['fetch', '--quiet', '--no-write-fetch-head', '--no-tags', '--depth=1', '--filter=blob:none', 'origin', source]); }
+}
+
+// The workflow checks the live verification status of this exact production commit.
+// An isolated News package can have a newer UI source than its audited card source.
+export async function recoverProductionAudit(root, production, output) {
+  if (!sha(production)) throw new Error('Expected a pinned production package');
+  const marker = JSON.parse(git(root, ['show', production + ':public/release-version.json']));
+  const manifest = validateManifest(JSON.parse(git(root, ['show', production + ':deployment/card-assets.json'])));
+  if (marker.schema !== 1 || !sha(marker.source) || marker.cardSource !== manifest.sourceCommit) {
+    throw new Error('Production release marker and image manifest disagree');
+  }
+  fetchSourceIfMissing(root, marker.cardSource);
+  const audited = sourceRecords(root, marker.cardSource);
+  const current = sourceRecords(root);
+  if (auditFingerprint(audited.records) !== auditFingerprint(current.records)) return false;
+  const audit = makeAudit(manifest, audited);
+  validateAudit(audit, current.records);
+  await writeAudit(audit, output);
+  return true;
 }
 
 async function verifyArtworkBatch(root, auditPath, previous, commit, records, inputHash) {
@@ -81,10 +136,7 @@ async function verifyArtworkBatch(root, auditPath, previous, commit, records, in
     throw new Error('No prior artwork-batch baseline.');
   }
   // A restore-key candidate is useful only after validation against its original Git tree.
-  if (process.env.GITHUB_ACTIONS === 'true') {
-    try { git(root, ['cat-file', '-e', previous.sourceCommit + '^{commit}']); }
-    catch { git(root, ['fetch', '--quiet', '--no-write-fetch-head', '--no-tags', '--depth=1', '--filter=blob:none', 'origin', previous.sourceCommit]); }
-  }
+  fetchSourceIfMissing(root, previous.sourceCommit);
   validateAudit(previous, sourceRecords(root, previous.sourceCommit).records);
   const temp = await mkdtemp(join(tmpdir(), 'checked-card-batch-'));
   try {
@@ -148,7 +200,7 @@ function siteChecks(script, artworkTests, mode) {
   const sources = new Set();
   for (const entry of artworkTests) {
     const path = typeof entry === 'string' ? entry : entry?.file;
-    if (!tests.includes(path) || registered.has(path)) throw new Error('Review the artwork-only test registry');
+    if (!tests.includes(path) || registered.has(path) || siteRegressionTests.has(path)) throw new Error('Review the artwork-only test registry');
     registered.add(path);
     if (typeof entry === 'string') {
       excluded.add(path);
@@ -208,6 +260,10 @@ async function main() {
   } else if (command === 'record') {
     const audit = await saveAudit(root, path, output);
     console.log(`Saved artwork audit for ${Object.keys(audit.cardBlobs).length} image files.`);
+  } else if (command === 'recover') {
+    const recovered = await recoverProductionAudit(root, path, output);
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `recovered=${recovered}\n`);
+    console.log(recovered ? 'Recovered the matching audit from verified production.' : 'Production has different artwork audit inputs.');
   } else if (command === 'test' || command === 'batch-sources') {
     const pkg = JSON.parse(await readFile(resolve(root, 'package.json'), 'utf8'));
     const artwork = await readArtworkTests();
@@ -221,7 +277,7 @@ async function main() {
     console.log(`Running ${tests.length} test files with the verified artwork manifest.`);
     const audit = path ? JSON.parse(await readFile(path, 'utf8')) : undefined;
     await withVerifiedImages(root, audit, () => execFileSync(process.execPath, ['--test', ...tests], { cwd: root, stdio: 'inherit' }));
-  } else throw new Error('Use key, plan <audit>, record <manifest> <audit>, batch-sources, or test <audit> <mode>');
+  } else throw new Error('Use key, plan <audit>, record <manifest> <audit>, recover <package> <audit>, batch-sources, or test <audit> <mode>');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

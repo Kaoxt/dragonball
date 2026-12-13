@@ -63,10 +63,13 @@ jobs:
     needs: queue
     if: needs.queue.outputs.superseded != 'true'
     runs-on: ubuntu-latest
-    # Exact cache hits can run alongside an unrelated audit. Always validate the proof
-    # again on this runner; an unavailable or invalid cache still triggers full checks.
+    permissions:
+      contents: read
+      statuses: read
+    # A cold main push shares a runner queue only with the same artwork inputs.
+    # Let its first audit finish and seed the proof. Warm pushes can start immediately.
     concurrency:
-      group: security-checks-${{ github.event_name }}-${{ github.ref }}-${{ needs.queue.outputs.verified == 'true' && 'verified' || 'artwork' }}
+      group: security-checks-${{ github.event_name }}-${{ github.ref }}-${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && (needs.queue.outputs.verified == 'true' && github.run_id || needs.queue.outputs.key) || 'checks' }}
       cancel-in-progress: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}
     env:
       ARTWORK_PYTHON: /usr/bin/python3
@@ -90,10 +93,24 @@ jobs:
       - name: Restore the small verified artwork manifest
         id: audit-cache
         uses: actions/cache/restore@v4
+        continue-on-error: true
         with:
           path: ${{ runner.temp }}/verified-card-audit
           key: ${{ needs.queue.outputs.key }}
           restore-keys: verified-card-audit-v1-
+      - name: Recover an evicted proof from verified production
+        id: production-audit
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.audit-cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --quiet --no-tags --depth=1 --filter=blob:none origin refs/heads/cloudflare-production
+          package=$(git rev-parse FETCH_HEAD)
+          verified=$(gh api "repos/$GITHUB_REPOSITORY/commits/$package/statuses?per_page=100" --jq 'map(select(.context=="Verified on dragonballocg.com")) | first | .state=="success" and .creator.login=="github-actions[bot]"')
+          if [[ "$verified" == true ]]; then
+            node tools/deployment/site-release.mjs recover "$package" "$RUNNER_TEMP/verified-card-audit/audit.json"
+          fi
       - name: Validate the artwork manifest and choose the checks
         id: plan
         env:
@@ -186,7 +203,7 @@ jobs:
           node tools/deployment/site-release.mjs record "$RUNNER_TEMP/cloudflare-production/deployment/card-assets.json" "$RUNNER_TEMP/verified-card-audit/audit.json"
           rm -f "$RUNNER_TEMP/verified-card-audit/audit.json.candidate"
       - name: Save the verified manifest for subsequent releases
-        if: github.ref == 'refs/heads/main' && steps.plan.outputs.mode != 'site' && steps.audit-cache.outputs.cache-hit != 'true'
+        if: github.ref == 'refs/heads/main' && steps.audit-cache.outputs.cache-hit != 'true' && (steps.plan.outputs.mode != 'site' || steps.production-audit.outputs.recovered == 'true')
         uses: actions/cache/save@v4
         with:
           path: ${{ runner.temp }}/verified-card-audit
