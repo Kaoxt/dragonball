@@ -58,7 +58,11 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
   await expect(side.locator('.arena-dock .mp-readout')).toHaveCount(0);
   await expect(side.locator('.player-badge .mp-readout')).toHaveCount(1);
   await expect(side.locator('.character-power>strong')).toHaveText(/^[\d,]+$/);
-  await expect(readout).toContainText(/stages? above 0/);
+  await expect(readout).toHaveText(/^\d+$/);
+  await expect(readout.locator('strong')).toHaveAttribute('aria-label',/^\d+ stages? above 0$/);
+  for (const number of [readout.locator('strong'),side.locator('.character-power strong'),side.locator('.hand-size b')]) {
+    expect(await number.evaluate(el=>getComputedStyle(el).fontFamily)).toContain('Arena Battle Numerals');
+  }
   const bounds=await side.evaluate(el=>Object.fromEntries(['player-meta','player-identity','player-badge','mp-readout','character-avatar','badge-stats'].map(cls=>{const r=el.querySelector('.'+cls).getBoundingClientRect();return [cls,{x:r.x,y:r.y,right:r.right,bottom:r.bottom,height:r.height}]})));
   const b=bounds['player-badge'],r=bounds['mp-readout'];
   const art=await side.locator('.character-art').boundingBox(),power=await side.locator('.character-power strong').boundingBox();

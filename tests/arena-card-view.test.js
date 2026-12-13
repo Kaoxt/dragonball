@@ -77,6 +77,23 @@ test('game actions are available in the large view and moving a card closes its 
   assert.equal(a.elements['card-zoom-image'].alt,card.name,'owner retains access to own card');
 });
 
+test('automatic Mastery and passive Sensei previews offer only relevant controls', () => {
+  const a = arena(), p = a.game.players[0];
+  p.mastery.id = 'trunks-147-namekian-style-mastery';
+  a.game.phase = 'Combat';
+  a.game.combatActor = 0;
+  a.game.combatStarted = false;
+  a.refresh();
+  a.tap('mastery', p.mastery);
+  assert.equal(a.elements.inspect.hidden, true, 'Combat entry uses the automatic prompt');
+  for (const owner of [0, 1]) {
+    a.tap('sensei', a.game.players[owner].sensei, owner);
+    assert.equal(a.elements.inspect.hidden, false);
+    assert.match(a.elements.inspect.innerHTML, /View Sensei Deck/);
+    assert.doesNotMatch(a.elements.inspect.innerHTML, /data-card-action|inspect-name|mastery-power-note/);
+  }
+});
+
 test('opponent face-down cards show only a back and never expose private details or controls', () => {
   const a = arena(), card = a.game.players[0].zones.hand[0];
   act(a.game,0,{type:'move',from:'hand',uid:card.uid,to:'combat'});

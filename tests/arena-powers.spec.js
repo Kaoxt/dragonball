@@ -27,7 +27,7 @@ test('Cell Black private choices survive reconnect without leaking the opposing 
  const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=0;g.players[0].mastery=card('cell-129-black-style-mastery');g.players[0].zones.hand=[card('saiyan-006-red-lunge-punch')];g.players[1].zones.hand=[card('cell-001-blue-sliding-dodge'),card('frieza-p9-red-blocking-hand')];});
  const [host,guest]=run.pages;
  try{
-  await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();await host.getByRole('button',{name:'Discard a card',exact:true}).click();
+  await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();await host.getByRole('button',{name:'Use Mastery Power',exact:true}).click();
   await expect(host.locator('#power-response')).toContainText('Choose a card to discard');
   await host.locator('#power-response input[type=radio]').check();await host.getByRole('button',{name:'Confirm Choice',exact:true}).click();
   await expect(host.locator('#power-response')).toContainText('Waiting for Bob');await expect(host.locator('#power-response input')).toHaveCount(0);
@@ -41,9 +41,15 @@ test('Cell Black private choices survive reconnect without leaking the opposing 
 test('East Kai stages, animation, usage limit and Undo reach both clients',async({browser,baseURL})=>{
  const run=await clients(browser,baseURL,g=>{g.phase='Planning';g.players[1].sensei=card('world-games-125-east-kai-sensei');g.players[1].stages=0;});const [host,guest]=run.pages;
  try{
-  await guest.locator('[data-inspect-sensei="1"]').click();await guest.getByRole('button',{name:'Raise your MP to full power',exact:true}).click();
+  await guest.locator('[data-inspect-sensei="1"]').click();
+  const preview = guest.locator('#card-zoom');
+  await expect(preview).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+  await expect(preview.getByRole('button',{name:'View Sensei Deck',exact:true})).toBeVisible();
+  const activate = preview.getByRole('button',{name:'Use Sensei Power',exact:true});
+  expect(await activate.evaluate(el=>getComputedStyle(el).backgroundImage)).toContain('radial-gradient');
+  await activate.click();
   for(const page of run.pages)await expect(page.locator('.arena-power-counter')).toContainText('+10 Stages');expect(run.game.players[1].stages).toBe(10);
-  await guest.locator('[data-inspect-sensei="1"]').click();await expect(guest.getByRole('button',{name:'Raise your MP to full power',exact:true})).toBeDisabled();
+  await guest.locator('[data-inspect-sensei="1"]').click();await expect(guest.getByRole('button',{name:'Use Sensei Power',exact:true})).toHaveCount(0);
   await guest.getByRole('button',{name:'Close enlarged card',exact:true}).click();act(run.game,1,{type:'undo'});run.broadcast();expect(run.game.players[1].stages).toBe(0);await expect(host.locator('#arena-mastery-layer')).toBeHidden();expect(run.errors).toEqual([]);
  }finally{await run.close();}
 });

@@ -58,14 +58,14 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   await expect(page.locator('.arena-dock .zone-label')).toHaveCount(6);
   for(const count of await page.locator('.arena-dock .zone-label').all()){
     await expect(count).toHaveText(/^\d+$/);
-    expect(await count.evaluate(el=>getComputedStyle(el).fontFamily)).toContain('DB OCG Personality Numbers');
+    expect(await count.evaluate(el=>getComputedStyle(el).fontFamily)).toContain('Arena Battle Numerals');
   }
   const lifeDeck = mat.locator('.player-field:not(.opponent) [data-zone=deck]');
   await expect(lifeDeck.locator('[data-pile-count]')).toBeHidden();
   await lifeDeck.locator('[data-show-count]').click();
   await expect(lifeDeck.locator('[data-pile-count]')).toBeVisible();
   await page.evaluate(()=>document.fonts.ready);
-  expect(await page.evaluate(()=>document.fonts.check('20px "DB OCG Personality Numbers"'))).toBe(true);
+  expect(await page.evaluate(()=>document.fonts.check('20px "Arena Battle Numerals"'))).toBe(true);
   await expect(page.locator('[id^=arena-level-]')).toHaveCount(0);
   for(const badge of await page.locator('.player-badge').all()){
     await expect(badge.locator('.hand-size')).toHaveText(/^\d+$/);
@@ -180,10 +180,13 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   await page.locator('.player-field:not(.opponent) [data-zone=mastery] .card').click();
   const preview=page.locator('#card-zoom');await expect(preview).toBeVisible();
   expect(await preview.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
-  const button=preview.getByRole('button',{name:'Use Mastery Power',exact:true}),b=await button.boundingBox(),d=await preview.boundingBox();
-  expect(await button.evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgb(82, 86, 92)');
-  expect(await button.evaluate(el=>getComputedStyle(el).opacity)).toBe('1');
-  expect(b.width).toBeLessThan(d.width-30);expect(Math.abs(b.x+b.width/2-d.x-d.width/2)).toBeLessThan(2);
+  await expect(preview.getByRole('button',{name:'Use Mastery Power',exact:true})).toHaveCount(0);
+  const close=preview.getByRole('button',{name:'Close enlarged card'});
+  const closeBox=await close.boundingBox(),art=await preview.locator('#card-zoom-image').boundingBox();
+  expect(closeBox.width).toBeGreaterThan(44);
+  expect(Math.abs(closeBox.x+closeBox.width-art.x-art.width)).toBeLessThan(1.5);
+  const closeMask=await close.evaluate(el=>getComputedStyle(el,'::before').maskImage);
+  expect(closeMask).toBe(await page.locator('html').evaluate(el=>getComputedStyle(el).getPropertyValue('--nav-close-shape').trim()));
   await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
   await page.locator('#close-card-zoom').click();
   const full=page.locator('#table .arena-fullscreen-toggle'),f=await full.boundingBox(),icon=await full.locator('svg').boundingBox();

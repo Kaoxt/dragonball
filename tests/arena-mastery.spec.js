@@ -67,8 +67,7 @@ for(const reduced of [false,true]) {
    await expect(host.locator('#arena-mastery-layer')).toBeHidden();
    await expect(host.locator('.arena-mastery-arriving')).toHaveCount(0);
    await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();
-   await expect(host.getByRole('button',{name:'Use Mastery Power',exact:true})).toBeDisabled();
-   await expect(host.getByRole('button',{name:'Use Mastery Power',exact:true})).toHaveAttribute('title','Already used this Combat.');
+   await expect(host.getByRole('button',{name:'Use Mastery Power',exact:true})).toHaveCount(0);
    expect(errors).toEqual([]);
   } finally {await Promise.all(pages.map(page=>page.close()));}
  });

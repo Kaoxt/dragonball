@@ -442,12 +442,19 @@ body.arena-table-page.at-table .turn-bar {padding: 8px 10px; gap: 8px}
 }
 
 /* Masteries need only their artwork and available power buttons. */
-body.arena-table-page #card-zoom.mastery-preview {width: min(520px, 96vw)}
-.mastery-preview .arena-card-layout {grid-template-columns: minmax(0, 1fr); gap: 16px}
-.mastery-preview .arena-card-info {padding: 0; border: 0}
-.mastery-preview .arena-card-info .inspect-actions {display: grid; gap: 12px; margin: 0}
-.mastery-preview .arena-card-info .wide {margin: 0}
-.arena-table-page #card-zoom.mastery-preview .card-motion-view {--card-motion-height: 60dvh}
+body.arena-table-page #card-zoom.table-card-preview {
+  --preview-card-width:min(calc(100% - clamp(56px,12vw,64px)),42.857dvh,calc((92dvh - 130px) * .714286));
+  width:min(520px,96vw);box-sizing:border-box;padding:6px 12px 14px;
+  background:transparent;border:0;box-shadow:none;
+}
+.table-card-preview .arena-card-layout {grid-template-columns:minmax(0,1fr);gap:12px}
+.table-card-preview .arena-card-info {padding:0;border:0;background:transparent;box-shadow:none}
+.table-card-preview .card-motion-stage {width:min(100%,var(--preview-card-width));padding:0;margin-inline:auto}
+.table-card-preview .card-motion-stage .card-object {width:100%;aspect-ratio:var(--card-ratio,5/7)}
+.table-card-preview .arena-card-info .inspect-actions {display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0}
+.table-card-preview .inspect-actions button {min-height:44px;max-width:100%;margin:0}
+.table-card-preview .attack-damage-preview {flex-basis:100%}
+
 
 /* A play moves one existing card image with compositor-only transform and opacity. */
 .arena-play-ghost{position:fixed;z-index:1000;pointer-events:none;object-fit:contain;transform-origin:top left;border-radius:5%;contain:layout paint;will-change:transform,opacity}
@@ -802,10 +809,17 @@ body.arena-table-page .shared-playmat .player-identity .hand-size{display:inline
 }
 
 /* Card art floats over the dimmed table; Mastery has one centered action. */
-body.arena-table-page #card-zoom.mastery-preview{background:transparent;border:0;box-shadow:none;padding-top:8px}
 html[data-site-design=v2] body.arena-table-page #close-card-zoom{display:grid;place-items:center;width:40px;height:40px;padding:6px;color:#fff;background:none;border:0;box-shadow:none;border-radius:0}
-body.arena-table-page #card-zoom.mastery-preview .inspect-actions{display:flex;flex-direction:column;align-items:center;gap:8px}
-body.arena-table-page #card-zoom.mastery-preview .inspect-actions button{width:auto;max-width:100%;min-width:160px;min-height:40px;justify-content:center;padding:9px 18px;margin:0;font-size:12px}
+html[data-site-design=v2] body.arena-table-page .table-card-preview #close-card-zoom{
+  width:50px!important;height:50px!important;padding:4px!important;margin:0 max(0px,calc((100% - var(--preview-card-width)) / 2)) 4px auto;
+  color:#fa3954!important;filter:drop-shadow(0 1px 2px #130406);
+}
+.table-card-preview #close-card-zoom .site-close-icon{display:none!important}
+.table-card-preview #close-card-zoom::before{
+  content:"";display:block;width:42px;height:42px;background:currentColor;
+  -webkit-mask:var(--nav-close-shape) center/contain no-repeat;mask:var(--nav-close-shape) center/contain no-repeat;
+}
+
 html[data-site-design=v2] body.arena-table-page #inspect .inspect-actions button{background:#b50d1b;border:1px solid #d14a55;color:#fff;box-shadow:0 2px 8px #0006;opacity:1}
 html[data-site-design=v2] body.arena-table-page #inspect .inspect-actions button:hover:not(:disabled){background:#cd1828}
 html[data-site-design=v2] body.arena-table-page #inspect .inspect-actions button:disabled{background:#30343b;border-color:#62666e;color:#e0e2e7;opacity:1}
