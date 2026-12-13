@@ -32,9 +32,13 @@ For a card correction, GitHub still checks the complete source tree and runs the
 
 The first successful full push to `main` after a source-cache miss seeds one shared pack with up to 6 GiB of unique image bytes. Display images take priority, followed by high-resolution downloads. The cache key stays stable across card revisions so unchanged files remain reusable. Git fetches added and revised files by their new object IDs. When a pack is missing or damaged, Git retrieves the source directly. The separate verified audit manifest controls eligibility for site-only checks.
 
-## Publishing an isolated News update
+## Publishing News and stylesheet updates during an artwork audit
 
 A main push that changes only News images, the News shell, its styles or its renderer can publish while a card audit runs. GitHub starts from the compact package already verified on the public domain. The changed files must match their expected previous versions, and the News modules and community API must be compatible with that package. GitHub runs the News and production tests, dependency audit, Wrangler dry run and the source's CodeQL check before publishing the tested files. A changed baseline, removal, or mixed push uses the regular release process.
+
+The same workflow can publish edits to existing site stylesheets during a card release. A page in the same push may update the cache key of a changed stylesheet. Its remaining HTML must match the live page exactly. GitHub parses the old and new CSS using the production package’s pinned build tools and compares every stylesheet import and asset URL. Changed dependencies, computed image URLs, new files and functional page changes use the regular workflow. Consecutive compatible edits can ship together. If the preceding package is still deploying, the workflow briefly waits for its live verification. The public release marker records the site and card sources separately until the complete release catches up.
+
+A change confined to this release workflow, its tests or its documentation can also pick up a recently queued stylesheet edit. Its files must still match the complete original edit on main and pass the same live-package checks.
 
 The public release-version.json identifies both the site update and the source of its cards. When the existing artwork proof is available, the regular site release handles the push by itself. If the full audit catches up with an isolated release and confirms identical runtime files and card images, GitHub rechecks the existing package. New card bytes or other runtime differences publish in the complete package. The live check compares the expected homepage, changed static files, both changed card export sizes and their rendered card pages with responses from dragonballocg.com. Its GitHub status is **Verified on dragonballocg.com**. A check that sees old or incorrect bytes stays pending until it succeeds or times out.
 

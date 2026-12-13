@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import {mkdtemp, mkdir, writeFile, readFile, rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {changes} from '../tools/deployment/news-release.mjs';
+import {changes, pendingChanges, presentationRange, sameStyleResources} from '../tools/deployment/news-release.mjs';
+import {createRequire} from 'node:module';
 import {verify} from '../tools/deployment/verify-live.mjs';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
@@ -133,6 +134,82 @@ test('a 200 response alone does not prove a changed file or rendered page is liv
   await assert.rejects(verify({url:'/',oid},get('stale page')),/different bytes/);
   await assert.rejects(verify({url:'/missing',removed:true},get(bytes)),/still resolves/);
   await assert.rejects(verify({url:'/api/forum?view=news',news:true},get('{}')),/articles/);
+});
+
+test('an isolated style push includes only compatible CSS and its cache keys on the live pages', async t => {
+  const root = await mkdtemp(join(tmpdir(), 'style-baseline-'));
+  t.after(() => rm(root, {recursive:true, force:true}));
+  const git = (...args) => execFileSync('git', args, {cwd:root,encoding:'utf8'}).trim();
+  const save = () => {
+    git('add','.');
+    git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','Fixture');
+    return git('rev-parse','HEAD');
+  };
+  const css = 'public/arena/experience.css', page = 'public/arena/index.html';
+  const html = revision => '<link rel="stylesheet" href="/arena/experience.css?v=' + revision + '">' +
+    '<main>Arena</main><div data-example=\'<link rel="stylesheet" href="/arena/experience.css?v=example">\'></div>';
+  await mkdir(join(root,'public','arena'),{recursive:true});
+  await mkdir(join(root,'public','cards'),{recursive:true});
+  git('init','-q');
+  await writeFile(join(root,css),'button { border-width: 1px }');
+  await writeFile(join(root,'public/navigation.css'),'nav { gap: 1px }');
+  await writeFile(join(root,page),html('old'));
+  const live = save();
+  await writeFile(join(root,'public/cards/catalog.js'),'// unpublished card set');
+  const art = save();
+  await writeFile(join(root,css),'button { border-width: 2px }');
+  await writeFile(join(root,page),html('new'));
+  const style = save();
+  const paths = (from, to, base = live) => changes(from,to,base,root).map(item => item.path);
+  assert.deepEqual(paths(art,style),[css,page]);
+  await writeFile(join(root,'public/navigation.css'),'nav { gap: 2px }');
+  const navigation = save();
+  assert.deepEqual(pendingChanges(style,navigation,live,live,root).map(file => file.path),[css,page,'public/navigation.css']);
+  assert.deepEqual(pendingChanges(style,navigation,style,style,root).map(file => file.path),['public/navigation.css']);
+  await writeFile(join(root,css),'button { border-width: 1px }');
+  const reverted = save();
+  assert.deepEqual(pendingChanges(navigation,reverted,style,style,root).map(file => file.path),[css,'public/navigation.css']);
+  git('checkout','--quiet','--detach',style);
+  assert.deepEqual(paths(live,style),[], 'a mixed card and CSS push stays together');
+  assert.deepEqual(paths(art,style,style),[], 'a different live preimage cannot be overwritten');
+  await writeFile(join(root,page),html('new').replace('Arena</main>', 'New markup</main>'));
+  assert.deepEqual(paths(art,save()),[], 'new markup can have unshipped dependencies');
+  await writeFile(join(root,page),html('new') + '<script src="/game.js"></script>');
+  assert.deepEqual(paths(art,save()),[], 'executable changes wait for the complete release');
+  await writeFile(join(root,page),html('new').replace('/arena/experience.css','/unshipped.css'));
+  assert.deepEqual(paths(art,save()),[], 'a different stylesheet is not a cache-key edit');
+  await writeFile(join(root,page),html('new').replace('?v=example','?v=changed'));
+  assert.deepEqual(paths(art,save()),[], 'text resembling a stylesheet link inside another attribute remains protected');
+  git('checkout','--quiet','--detach',style);
+  await mkdir(join(root,'tests'));
+  await writeFile(join(root,'tests/card-audit.test.js'),'// catalog revision');
+  const auditFix = save();
+  assert.equal(presentationRange(style,auditFix,root),null);
+  await writeFile(join(root,'tests/publish-package.test.mjs'),'// release check');
+  const rollout = save();
+  assert.deepEqual(presentationRange(auditFix,rollout,root),{from:art,to:style,kind:'styles'});
+  git('checkout','--quiet','--detach',auditFix);
+  await writeFile(join(root,page),html('new') + '<script src="/new.js"></script>');
+  const newerPage = save();
+  await writeFile(join(root,'tests/publish-package.test.mjs'),'// release check');
+  assert.equal(presentationRange(newerPage,save(),root),null, 'a newer version of the page stays together with its dependencies');
+  git('checkout','--quiet','--detach',auditFix);
+  await writeFile(join(root,'public/navigation.css'),'nav { gap: 3px }');
+  await writeFile(join(root,'public/cards/catalog.js'),'// mixed card and style commit');
+  const mixed = save();
+  await writeFile(join(root,'tests/publish-package.test.mjs'),'// release check');
+  assert.equal(presentationRange(mixed,save(),root),null, 'a mixed change cannot supply or be crossed for a pending style edit');
+});
+
+test('style-only checks reject changed or computed asset URLs and preserve parsed CSS imports', async () => {
+  const require = createRequire(import.meta.url);
+  const {build} = createRequire(require.resolve('wrangler/package.json'))('esbuild');
+  const before = '@import "/base.css"; .button { background: url(/paper.webp); border-width: 1px }';
+  assert.equal(await sameStyleResources(before, before.replace('1px', '2px'), build),true);
+  for (const next of [
+    before.replace('paper.webp','missing.webp'), before.replace('/base.css','/unreleased.css'),
+    before + '.button { background: image-set("missing.webp" 2x) }',
+  ]) assert.equal(await sameStyleResources(before,next,build),false);
 });
 
 test('incremental publishing reuses identical files and removes retired paths', async t => {
