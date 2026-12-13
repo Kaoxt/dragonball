@@ -3,6 +3,7 @@ import {copyFile, mkdir, mkdtemp, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {dirname, join, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
+import {createRequire} from 'node:module';
 
 const validSha = value => /^[0-9a-f]{40}$/.test(value);
 const git = (args, options = {}) => execFileSync('git', args, {maxBuffer: 16 * 1024 * 1024, ...options});
@@ -14,10 +15,50 @@ export function newsPath(path) {
     /^public\/assets\/news\/(?:[a-z0-9][a-z0-9-]*\/)*[a-z0-9][a-z0-9-]*\.(?:webp|svg)$/.test(path);
 }
 
-function pinned(commit) {
+const stylesheet = path => /^public\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.css$/.test(path) && !path.startsWith('public/assets/');
+const pageShell = path => /^public\/(?:[a-z0-9-]+\/)*index\.html$/.test(path) && !path.startsWith('public/assets/');
+
+function changedPaths(before, source, cwd) {
+  return git(['diff','--no-renames','--name-only','-z',before,source], {cwd}).toString().split('\0').filter(Boolean);
+}
+
+function presentationKind(paths) {
+  if (paths.length && paths.every(newsPath)) return 'news';
+  if (paths.some(stylesheet) && paths.every(path => stylesheet(path) || pageShell(path))) return 'styles';
+  return '';
+}
+
+// Allow an entry page to point at the new revision of a stylesheet in this
+// same push. Compare the rest of the original HTML byte for byte.
+function withoutStyleRevisions(html, styles) {
+  return html.replace(/<!--[\s\S]*?-->|<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>|<link\s+[^<>]*>/gi, tag => {
+    if (!/^<link\s/i.test(tag) || !/\srel=["']stylesheet["']/i.test(tag)) return tag;
+    return tag.replace(/(\shref=)(["'])(\/[a-z0-9/-]+\.css)(?:\?v=[\w.-]+)?\2/i,
+      (value, attr, quote, path) => styles.has('public' + path) ? attr + quote + path + quote : value);
+  });
+}
+
+// Analyze both pinned files with the CSS parser already used by Wrangler.
+// Features that can compute image URLs without a normal CSS import stay on
+// the complete release path. Existing local and remote imports must match.
+export async function sameStyleResources(before, after, build) {
+  async function resources(contents) {
+    if (/\\|(?:[-\w]*image-set|image|src|paint|element|attr)\s*\(/i.test(contents)) return null;
+    const result = await build({
+      stdin: {contents, loader:'css', sourcefile:'site.css'}, bundle:true, external:['*'],
+      write:false, metafile:true, logLevel:'silent',
+    });
+    if (result.warnings.length) return null;
+    return Object.values(result.metafile.outputs)[0].imports.map(item => item.kind + '\0' + item.path).sort();
+  }
+  const [old, next] = await Promise.all([resources(before), resources(after)]);
+  return old !== null && next !== null && old.length === next.length && old.every((entry, i) => entry === next[i]);
+}
+
+function pinned(commit, cwd) {
   if (!validSha(commit)) throw new Error('Expected a full commit ID');
-  try { git(['cat-file', '-e', commit + '^{commit}'], {stdio:'ignore'}); return; } catch {}
-  git(['fetch', '--quiet', '--depth=1', '--no-tags', '--filter=blob:none', 'origin', commit]);
+  try { git(['cat-file', '-e', commit + '^{commit}'], {cwd,stdio:'ignore'}); return; } catch {}
+  git(['fetch', '--quiet', '--depth=1', '--no-tags', '--filter=blob:none', 'origin', commit], {cwd});
 }
 
 function tree(ref, paths, cwd) {
@@ -27,18 +68,52 @@ function tree(ref, paths, cwd) {
   }));
 }
 
-// Apply the complete push or defer it. The News modules and their API must match
-// the production package on which the candidate will actually run.
+// Apply the complete push or defer it. News requires its live dependencies.
+// A style-only push must start from the exact files visitors already have.
 export function changes(before, source, base, cwd) {
-  const paths = git(['diff', '--no-renames', '--name-only', '-z', before, source], {cwd}).toString().split('\0').filter(Boolean);
-  if (!paths.length || !paths.every(newsPath)) return [];
-  const dependencies = [...paths, 'public/index.html', 'public/home.js', 'public/forum', 'src/worker.js', 'src/community'];
+  const paths = changedPaths(before, source, cwd), kind = presentationKind(paths);
+  if (!kind) return [];
+  const styles = new Set(paths.filter(stylesheet));
+  const dependencies = kind === 'news' ? [...paths, 'public/index.html', 'public/home.js', 'public/forum', 'src/worker.js', 'src/community'] : paths;
   const previous = tree(before, dependencies, cwd);
   const production = tree(base, dependencies, cwd);
   if (previous.size !== production.size || [...previous].some(([path, entry]) => production.get(path) !== entry)) return [];
   const next = tree(source, paths, cwd);
   if (paths.some(path => !/^100644 blob [0-9a-f]{40}$/.test(next.get(path) || ''))) return [];
+  if (kind === 'styles') {
+    if (paths.some(path => !/^100644 blob [0-9a-f]{40}$/.test(previous.get(path) || ''))) return [];
+    const html = (ref, path) => git(['show', ref + ':' + path], {cwd}).toString();
+    if (paths.filter(pageShell).some(path => withoutStyleRevisions(html(before,path), styles) !== withoutStyleRevisions(html(source,path), styles))) return [];
+  }
   return paths.map(path => ({path, oid: next.get(path).split(' ')[2]}));
+}
+
+// Rapid edits may reach main before an earlier candidate can publish. Take the
+// longest contiguous presentation change whose complete preimage is still live.
+export function pendingChanges(before, source, base, liveSource, cwd) {
+  const latest = changedPaths(before,source,cwd);
+  if (!presentationKind(latest)) return [];
+  const starts = [before], touched = new Set(latest);
+  for (let previous = before, depth = 0; previous !== liveSource && depth < 8; depth++) {
+    const headers = git(['cat-file','-p',previous], {cwd}).toString().split('\n\n',1)[0];
+    const parents = [...headers.matchAll(/^parent ([a-f0-9]{40})$/gm)];
+    if (parents.length !== 1) break;
+    const parent = parents[0][1];
+    pinned(parent,cwd);
+    const earlier = changedPaths(parent,previous,cwd);
+    if (!presentationKind(earlier)) break;
+    starts.push(parent);
+    for (const path of earlier) touched.add(path);
+    previous = parent;
+  }
+  const live = tree(base,[...touched],cwd), desired = tree(source,[...touched],cwd);
+  const pending = new Set([...touched].filter(path => live.get(path) !== desired.get(path)));
+  if (!pending.size) return [];
+  for (const start of starts.reverse()) {
+    const candidate = changes(start,source,base,cwd);
+    if (candidate.length === pending.size && candidate.every(file => pending.has(file.path))) return candidate;
+  }
+  return [];
 }
 
 async function output(name, value) {
@@ -46,16 +121,36 @@ async function output(name, value) {
 }
 async function run() {
   const [mode, before, source, base, directory] = process.argv.slice(2);
-  if (!['prepare', 'publish'].includes(mode)) throw new Error('Use prepare or publish');
+  if (mode === 'classify') {
+    if (before === '0'.repeat(40)) return;
+    for (const ref of [before, source]) pinned(ref);
+    await output('kind', presentationKind(changedPaths(before,source)));
+    return;
+  }
+  if (!['prepare', 'styles', 'publish'].includes(mode)) throw new Error('Use classify, prepare, styles or publish');
   for (const ref of [before, source, base]) pinned(ref);
-  const files = changes(before, source, base);
-  if (!files.length) { console.log('This push will use the regular release checks.'); return; }
   const marker = tree(base, [versionPath]).get(versionPath);
   if (!marker) { console.log('Waiting for the first verified production baseline.'); return; }
   const baseline = JSON.parse(gitText(['show', base + ':' + versionPath]));
   const manifest = JSON.parse(gitText(['show', base + ':deployment/card-assets.json']));
   if (baseline.schema !== 1 || !validSha(baseline.source) || baseline.cardSource !== manifest.sourceCommit || !validSha(baseline.cardSource)) {
     throw new Error('Invalid production baseline');
+  }
+  const files = pendingChanges(before, source, base, baseline.source);
+  if (!files.length) { console.log('This push will use the regular release checks.'); return; }
+  const styleOnly = !files.every(file => newsPath(file.path));
+  if (mode === 'styles') {
+    if (styleOnly) {
+      const require = createRequire(resolve(directory, 'package.json'));
+      const {build} = createRequire(require.resolve('wrangler/package.json'))('esbuild');
+      for (const {path} of files.filter(file => stylesheet(file.path))) {
+        if (!await sameStyleResources(git(['show', base + ':' + path]).toString(), git(['show', source + ':' + path]).toString(), build)) {
+          console.log(path + ' needs the complete release to verify its dependencies.'); return;
+        }
+      }
+    }
+    await output('compatible', 'true');
+    return;
   }
   const response = await fetch('https://dragonballocg.com/release-version.json', {cache:'no-store', redirect:'error', signal:AbortSignal.timeout(15000)});
   if (!response.ok || !(response.headers.get('content-type') || '').includes('application/json') ||
@@ -76,7 +171,7 @@ async function run() {
       execFileSync(process.execPath, ['--check', join(root, path)], {stdio:'inherit'});
     }
     await output('eligible', 'true');
-    console.log('Testing production with ' + files.length + ' changed News files.');
+    console.log('Testing production with ' + files.length + ' changed ' + (styleOnly ? 'presentation' : 'News') + ' files.');
     return;
   }
   const tip = branch => gitText(['ls-remote', '--exit-code', 'origin', 'refs/heads/' + branch]).split(/\s/)[0];
@@ -92,9 +187,13 @@ async function run() {
     git(['update-index','-z','--index-info'], {env,input:entries.map(f=>'100644 '+f.oid+'\t'+f.path+'\0').join('')});
     const root = git(['write-tree'], {env}).toString().trim();
     const commit = gitText(['-c','user.name=github-actions[bot]','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com',
-      'commit-tree',root,'-p',base,'-m','Publish News files from '+source+' on card release '+baseline.cardSource]);
+      'commit-tree',root,'-p',base,'-m','Publish site presentation from '+source+' on card release '+baseline.cardSource]);
     if (tip('main') !== source) { console.log('A newer main push will be checked.'); return; }
-    git(['push','origin',commit+':refs/heads/cloudflare-production'], {stdio:'inherit'});
+    try { git(['push','origin',commit+':refs/heads/cloudflare-production'], {stdio:'inherit'}); }
+    catch (error) {
+      if (tip('cloudflare-production') === base) throw error;
+      console.log('Another checked package reached production first. The regular release will reconcile this change.'); return;
+    }
     await output('package', commit);
   } finally { await rm(temp,{recursive:true,force:true}); }
 }
