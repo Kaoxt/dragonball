@@ -4,12 +4,12 @@ const prefix='/assets/cards/';
 const images=new Map();
 const updatedHiTechImages=new Map();
 for(const card of catalog){
- if(card.set==='Majin Buu Saga' && card.rarity==='Hi-Tech'){
+ if(card.rarity==='Hi-Tech' || /(?:^|-)ht(?:-|$)/i.test(card.id)){
   for(const current of [card.image,card.downloadImage]){
    let path=current?.split('?')[0];
-   if(!/-(?:powers|opened)\.webp$/.test(path))continue;
-   while(/-(?:opened|powers|art-review|no-silhouette)\.webp$/.test(path)){
-    path=path.replace(/-(?:opened|powers|art-review|no-silhouette)\.webp$/,'.webp');
+   if(!/-(?:powers|opened|paint)\.webp$/.test(path))continue;
+   while(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/.test(path)){
+    path=path.replace(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/,'.webp');
     updatedHiTechImages.set(path,current);
    }
   }

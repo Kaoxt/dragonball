@@ -1,0 +1,232 @@
+[
+  {
+    "id": "saiyan-180-piccolo-lvl-1-ht",
+    "field": "image",
+    "scale": 1,
+    "before": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=fe2d955c1841",
+    "after": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=fe97b2acb0f1",
+    "beforeSha256": "fe2d955c18410f784dfbde8849ac116404eaeb2729dbe2ff7904bbd957b249fb",
+    "afterSha256": "fe97b2acb0f1a4e683fe699cfcdb02d781a7d23f31948ab7d0afaa0bbf5a6475",
+    "mask": "masks/saiyan-180-piccolo-lvl-1-ht-1x.png",
+    "layer": "layers/saiyan-180-piccolo-lvl-1-ht-1x.webp",
+    "xy": [
+      19,
+      146
+    ],
+    "bounds": [
+      19,
+      146,
+      812,
+      670
+    ],
+    "changedPixels": 240818,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "saiyan-180-piccolo-lvl-1-ht",
+    "field": "downloadImage",
+    "scale": 2,
+    "before": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=7b46b9a00fcd",
+    "after": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=096f5c785c32",
+    "beforeSha256": "7b46b9a00fcd0a9f337c1030bd3b4e840f9bc54259f44f181c2068d0b5b46d5b",
+    "afterSha256": "096f5c785c329b69c4a20e27f37ea1bfd8949d9d9bf57d630b30f34ffd464077",
+    "mask": "masks/saiyan-180-piccolo-lvl-1-ht-2x.png",
+    "layer": "layers/saiyan-180-piccolo-lvl-1-ht-2x.webp",
+    "xy": [
+      38,
+      292
+    ],
+    "bounds": [
+      38,
+      292,
+      1624,
+      1343
+    ],
+    "changedPixels": 970337,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "saiyan-181-gohan-lvl-1-ht",
+    "field": "image",
+    "scale": 1,
+    "before": "/assets/cards/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=34d8d9ba8838",
+    "after": "/assets/cards/saiyan-181-gohan-lvl-1-ht-no-silhouette-paint.webp?v=6e9c77d621ee",
+    "beforeSha256": "34d8d9ba8838e0a3bf4dfcea751c3089ce0bd50035ceeb6c9b22869edecad26b",
+    "afterSha256": "6e9c77d621ee2d309524945c57ed9c4cecb6966fc5315b54407cf5451e022edd",
+    "mask": "masks/saiyan-181-gohan-lvl-1-ht-1x.png",
+    "layer": "layers/saiyan-181-gohan-lvl-1-ht-1x.webp",
+    "xy": [
+      246,
+      146
+    ],
+    "bounds": [
+      246,
+      146,
+      813,
+      570
+    ],
+    "changedPixels": 120364,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "saiyan-181-gohan-lvl-1-ht",
+    "field": "downloadImage",
+    "scale": 2,
+    "before": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=97401a9cbae6",
+    "after": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht-no-silhouette-paint.webp?v=a9139997ab77",
+    "beforeSha256": "97401a9cbae66f789a1437c6765d662396fc76edbed7b3ead5a05d9721dc62b5",
+    "afterSha256": "a9139997ab7753cad6a0e3f629cc66f0cc6c681ff167caf33d793f22eba97c0f",
+    "mask": "masks/saiyan-181-gohan-lvl-1-ht-2x.png",
+    "layer": "layers/saiyan-181-gohan-lvl-1-ht-2x.webp",
+    "xy": [
+      491,
+      292
+    ],
+    "bounds": [
+      492,
+      292,
+      1626,
+      1145
+    ],
+    "changedPixels": 485429,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "trunks-192-goku",
+    "field": "image",
+    "scale": 1,
+    "before": "/assets/cards/trunks-192-goku-no-silhouette.webp?v=c5cee165f626",
+    "after": "/assets/cards/trunks-192-goku-no-silhouette-paint.webp?v=70763111a796",
+    "beforeSha256": "c5cee165f6263dd0175937272a82972a3d72585f70389bf8164f3d17f160688e",
+    "afterSha256": "70763111a796ec6f4055471118be6d3049c3b7292ab67c3fb7f034e313d6aaa0",
+    "mask": "masks/trunks-192-goku-1x.png",
+    "layer": "layers/trunks-192-goku-1x.webp",
+    "xy": [
+      659,
+      339
+    ],
+    "bounds": [
+      659,
+      339,
+      813,
+      552
+    ],
+    "changedPixels": 20308,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "trunks-192-goku",
+    "field": "downloadImage",
+    "scale": 2,
+    "before": "/assets/cards/downloads/trunks-192-goku-no-silhouette.webp?v=5a497d639bba",
+    "after": "/assets/cards/downloads/trunks-192-goku-no-silhouette-paint.webp?v=f21dbd5bd967",
+    "beforeSha256": "5a497d639bba40437de72d2ccc2c08f4dcdf4b7c402787792b7cb8e8a7ddfe6d",
+    "afterSha256": "f21dbd5bd967d550f6f31c3b4b6076311a9ee90c08d23730cd297a3b46ec2f0b",
+    "mask": "masks/trunks-192-goku-2x.png",
+    "layer": "layers/trunks-192-goku-2x.webp",
+    "xy": [
+      1317,
+      678
+    ],
+    "bounds": [
+      1318,
+      678,
+      1626,
+      1106
+    ],
+    "changedPixels": 81669,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "trunks-196-garlic-jr-the-merciless",
+    "field": "image",
+    "scale": 1,
+    "before": "/assets/cards/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=24f6713307ad",
+    "after": "/assets/cards/trunks-196-garlic-jr-the-merciless-no-silhouette-paint.webp?v=d9f903b6d21b",
+    "beforeSha256": "24f6713307ad271fbe8b1c4843fbb21dc1dbcc6341727a488ccd3f018820f13c",
+    "afterSha256": "d9f903b6d21b0f7c5c199f5a01f3eefbe4b0d459d1930597475dd7c0dca5bc28",
+    "mask": "masks/trunks-196-garlic-jr-the-merciless-1x.png",
+    "layer": "layers/trunks-196-garlic-jr-the-merciless-1x.webp",
+    "xy": [
+      487,
+      146
+    ],
+    "bounds": [
+      492,
+      146,
+      813,
+      373
+    ],
+    "changedPixels": 47724,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "trunks-196-garlic-jr-the-merciless",
+    "field": "downloadImage",
+    "scale": 2,
+    "before": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=95f27ea1264e",
+    "after": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless-no-silhouette-paint.webp?v=36effecf0460",
+    "beforeSha256": "95f27ea1264e9fc76089ec7ba1985badc80d6eaebd5da171646f601fe890292f",
+    "afterSha256": "36effecf046046faf15c7f366c135cbcfcf961fa5f9e2b1acfaf513dc051c2d4",
+    "mask": "masks/trunks-196-garlic-jr-the-merciless-2x.png",
+    "layer": "layers/trunks-196-garlic-jr-the-merciless-2x.webp",
+    "xy": [
+      974,
+      292
+    ],
+    "bounds": [
+      995,
+      292,
+      1626,
+      736
+    ],
+    "changedPixels": 186565,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "trunks-199-trunks-the-saiyan",
+    "field": "image",
+    "scale": 1,
+    "before": "/assets/cards/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=b80df055e14a",
+    "after": "/assets/cards/trunks-199-trunks-the-saiyan-no-silhouette-paint.webp?v=a28c11fe20eb",
+    "beforeSha256": "b80df055e14a76223dc1fc9a56775a6513908631f44ded53afd5e1cd81eac2b8",
+    "afterSha256": "a28c11fe20eb5b4a07389fdb2dea88ce9a129a6a1125a77d10d92077a734873c",
+    "mask": "masks/trunks-199-trunks-the-saiyan-1x.png",
+    "layer": "layers/trunks-199-trunks-the-saiyan-1x.webp",
+    "xy": [
+      511,
+      146
+    ],
+    "bounds": [
+      513,
+      146,
+      813,
+      542
+    ],
+    "changedPixels": 83225,
+    "changedOutsideMask": 0
+  },
+  {
+    "id": "trunks-199-trunks-the-saiyan",
+    "field": "downloadImage",
+    "scale": 2,
+    "before": "/assets/cards/downloads/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=78c03d3be710",
+    "after": "/assets/cards/downloads/trunks-199-trunks-the-saiyan-no-silhouette-paint.webp?v=c6ad0802b9d9",
+    "beforeSha256": "78c03d3be710b41c4f7435efb2120ae95bd24763ec8d077f2bfa9da38457d1ca",
+    "afterSha256": "c6ad0802b9d913862b5f729be74ed185d4a12016fe6680a0e35728fd7292f146",
+    "mask": "masks/trunks-199-trunks-the-saiyan-2x.png",
+    "layer": "layers/trunks-199-trunks-the-saiyan-2x.webp",
+    "xy": [
+      1022,
+      292
+    ],
+    "bounds": [
+      1026,
+      292,
+      1626,
+      1083
+    ],
+    "changedPixels": 325388,
+    "changedOutsideMask": 0
+  }
+]

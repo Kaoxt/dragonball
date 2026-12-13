@@ -144,7 +144,7 @@ class CardTypeReferences(unittest.TestCase):
 
         buu_revisions = [
             {row['path']: row for row in json.loads((ROOT / 'tools/card-corrections' / folder / 'integration-files.json').read_text())}
-            for folder in ('buu-open-portraits', 'buu-hi-tech-powers')
+            for folder in ('z-hi-tech-paint-repair', 'buu-open-portraits', 'buu-hi-tech-powers')
         ]
 
         gatefold_index = ROOT / 'tools/card-corrections/portrait-gatefold-20261212/integration-files.json'

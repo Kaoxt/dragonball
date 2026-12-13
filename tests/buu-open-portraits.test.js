@@ -2,7 +2,10 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {beforeHiTechPaint} from './helpers/pre-hi-tech-paint.js';
+
+const baseline = beforeHiTechPaint(new URL('../public/cards/catalog.js',import.meta.url)).toString();
+const catalog = JSON.parse(baseline.slice(baseline.indexOf('['),baseline.lastIndexOf(']')+1));
 import {gatefoldPair} from '../public/cards/gatefolds.js';
 import {cardViewImage} from '../public/cards/card-view.js';
 import {finishForImage} from '../public/card-surface.js';

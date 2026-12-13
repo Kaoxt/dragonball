@@ -29,7 +29,7 @@ for (const card of catalog) {
 for (const [path, card] of [...finishImages]) {
   let previous = path;
   while (true) {
-    const original = previous.replace(/-(?:no-silhouette|art-review|powers|opened)\.webp$/, '.webp');
+    const original = previous.replace(/-(?:no-silhouette|art-review|powers|opened|paint)\.webp$/, '.webp');
     if (original === previous) break;
     if (!finishImages.has(original)) finishImages.set(original, card);
     if (printedFoils.has(path)) printedFoils.add(original);

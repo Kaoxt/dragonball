@@ -1,0 +1,23 @@
+[
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/z-hi-tech-paint-repair/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "0b7238d58b5a0b72a862f013da5303ae637c949bf95ed82463089ac7b08fdf46",
+    "after_sha256": "c244900fc75c283aa9bdde4f0da02b033db55f21434538101541a173d9353020"
+  },
+  {
+    "path": "public/card-surface.js",
+    "before_file": "tools/card-corrections/z-hi-tech-paint-repair/before/public/card-surface.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "fcdc0be01258226419caf01f5fe2b0d5e589f6e4472c9da0ef69d665029aba4e",
+    "after_sha256": "e425c6bcdffedc3671a0360e5672e37396d4eaa2bd82eeb511fbed635f84ea67"
+  },
+  {
+    "path": "public/cards/card-view.js",
+    "before_file": "tools/card-corrections/z-hi-tech-paint-repair/before/public/cards/card-view.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "2d2dd0bf2fd7817ce511eaef2fa9e5955b7875e8495ffecdd6b0398704222c7c",
+    "after_sha256": "ac7e7593ad73cd20b7a08fced23412b385b0bed38144e91c18ce025249ee6c5b"
+  }
+]

@@ -98,3 +98,21 @@ test('saved Majin Buu Hi-Tech image URLs show the current powers and opened artw
   }
  }
 });
+
+test('repaired Z Hi-Techs keep their foil controls and resolve saved images at both sizes', async () => {
+ const {catalog}=await import('../public/cards/catalog.js');
+ const {cardViewImage}=await import('../public/cards/card-view.js');
+ const {finishForImage}=await import('../public/card-surface.js');
+ const cards=catalog.filter(card=>card.image.includes('-paint.webp'));
+ assert.deepEqual(cards.map(card=>card.id),[
+  'saiyan-180-piccolo-lvl-1-ht','saiyan-181-gohan-lvl-1-ht','trunks-192-goku',
+  'trunks-196-garlic-jr-the-merciless','trunks-199-trunks-the-saiyan'
+ ]);
+ for(const card of cards) for(const url of [card.image,card.downloadImage]){
+  const prior=url.split('?')[0].replace('-paint.webp','.webp');
+  for(const path of [prior,prior.replace('-no-silhouette.webp','.jpg')]){
+   assert.equal(cardViewImage(path,'modern','https://dragonballocg.com'),url);
+   assert.equal(finishForImage(path)?.id,card.id);
+  }
+ }
+});
