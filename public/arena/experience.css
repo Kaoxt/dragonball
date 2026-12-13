@@ -202,7 +202,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 
 /* Reserve a separate strip below the art so even long GT ratings clear the face. */
 .shared-playmat .player-badge .character-avatar {width:74px;height:59px}
-.shared-playmat .player-badge .character-art {width:auto;height:calc(100% - 18px);left:50%;bottom:18px;transform:translateX(-50%)}
+.shared-playmat .player-badge .character-art {width:auto;height:calc(100% - 20px);left:50%;bottom:20px;transform:translateX(-50%)}
 .shared-playmat .player-badge .character-avatar::before,
 .shared-playmat .player-badge .character-avatar::after {left:-3%;width:108%;bottom:13px}
 .character-power {
@@ -215,7 +215,20 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 }
 .character-power i {display:block;width:100%;height:3px;background:#243323}
 .character-power i::before {content:'';display:block;width:var(--stage-fill);height:100%;background:#44ef33}
-.shared-playmat .mp-readout .power-readout>span {color:#dedee2;font:600 10px/1.1 var(--font-ui,sans-serif);white-space:nowrap}
+@font-face {
+ font-family:'Arena Battle Numerals';src:url('/arena/battle-numerals.ttf') format('truetype');
+ font-style:normal;font-weight:400;font-display:swap;unicode-range:U+002C,U+0030-0039;
+}
+body.arena-table-page .shared-playmat :is(
+ .arena-dock .pile-count-badge,.player-meta .power-readout strong,.character-power strong,
+ .player-badge .hand-size b,.player-badge .anger-readout strong,.ally-stage-counter b
+) {
+ font-family:'Arena Battle Numerals','Arena Display',sans-serif;font-weight:400;font-style:normal;
+ letter-spacing:0;font-synthesis:none;color:#fff;
+ -webkit-text-stroke:.10em #0b0b0e;paint-order:stroke fill;text-shadow:0 1px 1px #060609;
+}
+.shared-playmat .character-power {transform:rotate(-2deg)}
+.shared-playmat .character-power strong {font-size:clamp(11px,1.4cqw,12px)}
 .attack-damage-preview {margin:0;color:#fff;font:700 14px/1.3 'Arena Display',sans-serif;text-align:center}
 #inspect .attack-damage-preview {margin:0 0 6px}
 #arena-play-target .attack-damage-preview:not(:empty) {padding:3px 10px;background:#101614ed;border-radius:3px}
@@ -339,7 +352,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
    content:"";width:28px;height:28px;background:currentColor;--log-menu-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M3%207.6%208%207.1%207.4%206.7%2016.3%207.1%2015.8%206.5%2026.2%207.4%2024.3%208.1%2029%208.7%2026.7%209.4%2028.6%2010.4%2021.8%2010.8%2022.4%2011.3%2014.3%2010.8%2011.1%2011.4%2011.4%2010.8%203.7%2011.1%205.4%2010.3%202%209.8%204.3%209.1%202.6%208.7Z%20M8.2%208.5%2012.2%208.2%2010.5%208.8%208%209Z%20M4.2%2020.7%2010.2%2020.1%209.5%2019.6%2018%2020.2%2023.8%2019.7%2023.2%2020.4%2029.2%2020.7%2027.2%2021.5%2029.8%2022.1%2026.5%2022.7%2027.2%2023.3%2020.8%2023.4%2021.4%2024%2013.8%2023.6%2014.2%2024.1%205%2023.7%206.4%2023%202.2%2022.5%204.2%2021.8%202.7%2021.5Z%20M20.4%2021.4%2025.3%2021.2%2023.8%2021.7%2020.2%2021.9Z%22%2F%3E%3C%2Fsvg%3E");
    mask:var(--log-menu-shape) center/contain no-repeat;-webkit-mask:var(--log-menu-shape) center/contain no-repeat
  }
- .arena-table-page #battle-log-toggle[aria-expanded=true] .battle-log-menu::before{--log-menu-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20transform%3D%22rotate(45%2016%2016)%22%20d%3D%22M3%2014.7%208%2014.1%207.4%2013.7%2016.3%2014.1%2015.8%2013.5%2026.2%2014.4%2024.3%2015.1%2029%2015.7%2026.7%2016.4%2028.6%2017.4%2021.8%2017.8%2022.4%2018.3%2014.3%2017.8%2011.1%2018.4%2011.4%2017.8%203.7%2018.1%205.4%2017.3%202%2016.8%204.3%2016.1%202.6%2015.7Z%20M6.8%2015.6%2010.2%2015.2%209%2015.9%206.6%2016.2Z%20M22.5%2016.5%2026%2016%2024.7%2016.8%2022.4%2017Z%22%2F%3E%3Cpath%20fill-rule%3D%22evenodd%22%20transform%3D%22rotate(-45%2016%2016)%22%20d%3D%22M3%2014.7%208%2014.1%207.4%2013.7%2016.3%2014.1%2015.8%2013.5%2026.2%2014.4%2024.3%2015.1%2029%2015.7%2026.7%2016.4%2028.6%2017.4%2021.8%2017.8%2022.4%2018.3%2014.3%2017.8%2011.1%2018.4%2011.4%2017.8%203.7%2018.1%205.4%2017.3%202%2016.8%204.3%2016.1%202.6%2015.7Z%20M6.8%2015.6%2010.2%2015.2%209%2015.9%206.6%2016.2Z%20M22.5%2016.5%2026%2016%2024.7%2016.8%2022.4%2017Z%22%2F%3E%3C%2Fsvg%3E")}
+ .arena-table-page #battle-log-toggle[aria-expanded=true] .battle-log-menu::before{--log-menu-shape:var(--nav-close-shape)}
  html:root[data-site-variant=v3] .arena-table-page #battle-log-content{
    background:var(--panel-stripes) #101114;border:1px solid #55565b;border-radius:0;
    padding:8px;gap:6px;box-shadow:0 8px 24px #0008

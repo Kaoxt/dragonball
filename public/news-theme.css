@@ -319,7 +319,7 @@
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
     box-sizing:border-box;width:max-content;max-width:min(100cqw,380px);
-    height:clamp(38px,4.6cqw,46px);overflow:visible;
+    height:clamp(44px,5.3cqw,52px);overflow:visible;
     padding:2px clamp(10px,1.7cqw,18px);gap:clamp(6px,1.4cqw,16px);
     background:var(--striped-panel);border:solid rgb(255 255 255 / 9%);
     border-width:1px 1px 0 0;border-radius:0 0 0 var(--mat-inner-radius);
@@ -371,7 +371,7 @@
     html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {gap:5px;padding-inline:10px}
     html[data-site-variant=v3] .shared-playmat .player-badge .badge-stats {gap:6px}
     html[data-site-variant=v3] .shared-playmat .player-meta .power-readout:has([data-edit-power]) {
-      display:grid;grid-template-columns:auto auto 1fr;
+      display:grid;grid-template-columns:auto auto;
     }
     html[data-site-variant=v3] .shared-playmat .player-badge [data-edit-power] {grid-column:1/-1;justify-self:start}
     html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {padding-top:60px}

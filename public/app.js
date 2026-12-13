@@ -245,8 +245,9 @@ function zoneHTML(p, owner, zone) {
   const data = p.zones[zone], hidden = !Array.isArray(data), count = hidden ? data.count : data.length;
   if (zone === 'senseiDeck') {
     const top = p.sensei || (!hidden ? data.at(-1) : null), image = top && cardImage(top);
+    const inspectSensei = p.sensei && !(owner === seat && needsSenseiChoice(game, seat));
     const cover = top ? image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top.name)}</span>` : count ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : '<span>Empty</span>';
-    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open ${p.sensei && owner === seat && p.availableCards?.includes(`sensei:${p.sensei.uid}`) ? 'is-available' : ''}" ${p.sensei && game.status==='playing' ? `data-inspect-sensei="${owner}"` : `data-pile="${owner}:senseiDeck"`} aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} Sensei and Sensei Deck, ${count} deck cards${p.sensei ? ' and Sensei' : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
+    return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open ${p.sensei && owner === seat && p.availableCards?.includes(`sensei:${p.sensei.uid}`) ? 'is-available' : ''}" ${inspectSensei ? `data-inspect-sensei="${owner}"` : `data-pile="${owner}:senseiDeck"`} aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${inspectSensei ? 'Sensei' : 'Sensei Deck, ' + count + ' deck cards'}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}</span></button></div>`;
   }
   const key = `${owner}:${zone}`, isDeck = zone === 'deck', canInspect = !isDeck && !hidden && count > 0;
   const name = `${owner === seat ? 'Your' : 'Opponent’s'} ${labels[zone]}${isDeck ? '' : ' pile'}`;
@@ -418,7 +419,7 @@ function setupHTML(p) {
 }
 function mpReadout(p,owner) {
  const known=!!powerChart(p.personalities[p.level-1]);
- return `<div class="mp-readout"><div class="power-readout" id="arena-stages-${owner}">${powerIcon}<strong>${esc(p.stages)}</strong> <span>${p.stages===1?'stage':'stages'} above 0</span>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit power</button>':''}</div></div>`;
+ return `<div class="mp-readout"><div class="power-readout" id="arena-stages-${owner}">${powerIcon}<strong role="img" aria-label="${esc(p.stages)} ${p.stages===1?'stage':'stages'} above 0" title="Stages above 0">${esc(p.stages)}</strong>${!known&&owner===seat&&['setup','playing'].includes(game.status)?'<button data-edit-power aria-label="Set power for an uncharted card">Edit power</button>':''}</div></div>`;
 }
 function badgeStats(p, owner) {
   return `<span class="badge-stats"><span class="hand-size" id="arena-hand-count-${owner}" aria-label="Hand: ${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}" title="Hand"><img class="hand-count-icon" src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="" aria-hidden="true"><b>${Array.isArray(p.zones.hand)?p.zones.hand.length:p.zones.hand.count}</b></span><span class="anger-readout" id="arena-anger-${owner}" title="Anger: ${p.anger}" aria-label="Anger ${p.anger}"><svg class="anger-aura" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 8 11 4 7 5 17 1 15 4 23 12 27 20 23 23 15 19 17 20 7 16 11Z" fill="#e83e4d"/><path d="m12 10-3 9-2-2 1 7 4 2 4-2 1-7-2 2Z" fill="#ffd1bd"/></svg><strong>${p.anger}</strong></span></span>`;
@@ -527,6 +528,23 @@ function combatAction(card, zone) {
   const power = attackPower(card, zone);
   return power ? {label:'Use ' + power.label.toLowerCase(),preview:game.attackPreviews?.[card.uid],reason:game.players[seat].cardPowers?.[card.uid]?.attackReason||'', action:{type:'attack', from:zone, uid:card.uid, previousUse:card.lastCombatUse || 0}} : null;
 }
+function renderTableCardActions(owner, zone, card) {
+  const player = game.players[owner];
+  const name = zone === 'mastery' ? 'Mastery' : 'Sensei';
+  const plan = zone === 'mastery' ? player.masteryPower : player.senseiPower;
+  const available = owner === seat && player.availableCards?.includes(`${zone}:${card.uid}`);
+  // Entering-Combat powers already have their own automatic resolution prompt.
+  const actions = available ? (plan?.actions || []).filter(power => !power.reason && power.when !== 'entry') : [];
+  const attack = available && game.attackPreviews?.[card.uid] && combatAction(card, zone);
+  const buttons = actions.map(power => {
+    const label = actions.length > 1 || attack ? `Use ${name} Power · ${power.label}` : `Use ${name} Power`;
+    return `<button type="button" class="primary" data-card-action="usePower" data-power-key="${esc(power.key)}" data-previous-use="${card.lastPowerVersion || 0}" title="${esc(power.label)}">${esc(label)}</button>`;
+  });
+  if (attack && !attack.reason) buttons.push(`<p class="attack-damage-preview">${esc(attack.preview)}</p><button type="button" class="primary" data-card-action="combatPower">Use ${name} Power</button>`);
+  if (zone === 'sensei') buttons.push('<button type="button" id="view-sensei-deck">View Sensei Deck</button>');
+  $('inspect').hidden = !buttons.length;
+  $('inspect').innerHTML = buttons.length ? `<div class="inspect-actions">${buttons.join('')}</div>` : '';
+}
 function renderInspector() {
   const s = getSelected(), dialog = $('card-zoom');
   if (!s) {
@@ -535,15 +553,11 @@ function renderInspector() {
     return;
   }
   const {owner, zone, c} = s, mine = owner === seat, hidden = c.faceDown && !mine;
-  const masteryPreview = zone === 'mastery';
-  dialog.classList.toggle('mastery-preview', masteryPreview);
+  const tableCard = zone === 'mastery' || zone === 'sensei';
+  dialog.classList.toggle('table-card-preview', tableCard);
   dialog.ariaLabel = hidden ? 'Face-down card' : c.name;
-  const fixed = ['mp', 'mastery', 'sensei'].includes(zone);
-  const plan = mine && game.status === 'playing' ? cardPlayPlan(c) : null;
+  const fixed = zone === 'mp' || tableCard;
   const isCurrent = zone !== 'mp' || game.players[owner].personalities[game.players[owner].level-1]?.uid === c.uid;
-  const combat = mine && isCurrent && combatAction(c, zone);
-  const quick = !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
-  const target = zone === 'hand' ? plan?.to : plan?.afterUse;
   const scouter = $('card-zoom-scouter');
   if(scouter)scouter.innerHTML=!hidden&&isCurrent&&(zone==='mp'||zone==='allies')?scouterHTML(c,zone==='mp'?game.players[owner].stages:c.stages):'';
   const image = $('card-zoom-image');
@@ -556,13 +570,20 @@ function renderInspector() {
   if (source && image.getAttribute('src') !== source) { image.hidden = false; image.src = source; }
   image.alt = hidden ? 'Face-down card' : c.name;
   renderGatefoldDetail($('arena-gatefold'),zone==='mp' && !hidden ? c : null,document);
-  const mastery = mine && isCurrent && !combat ? ['mastery','sensei'].includes(zone) ? game.players[owner][zone==='mastery'?'masteryPower':'senseiPower'] : game.players[owner].cardPowers?.[c.uid] : null;
+  if (tableCard) {
+    renderTableCardActions(owner, zone, c);
+    return;
+  }
+  const plan = mine && game.status === 'playing' ? cardPlayPlan(c) : null;
+  const combat = mine && isCurrent && combatAction(c, zone);
+  const quick = !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
+  const target = zone === 'hand' ? plan?.to : plan?.afterUse;
+  const mastery = mine && isCurrent && !combat ? game.players[owner].cardPowers?.[c.uid] : null;
   const level = zone === 'mp' ? game.players[owner].personalities.findIndex(card => card.uid === c.uid) + 1 : 0;
-  $('inspect').hidden = masteryPreview && !combat && !mastery?.actions.length;
-  $('inspect').innerHTML = `${masteryPreview ? '' : `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>`}
+  $('inspect').hidden = false;
+  $('inspect').innerHTML = `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>
     ${combat ? `<div class="inspect-actions">${combat.preview ? `<p class="attack-damage-preview">${esc(combat.preview)}</p>` : ''}<button type="button" class="primary wide arena-play-card" data-card-action="combatPower" ${combat.reason?'disabled':''}>${esc(combat.label)}</button>${combat.reason?`<p class="fine">${esc(combat.reason)}</p>`:''}</div>` : ''}
-    ${mastery ? `<div class="inspect-actions">${mastery.actions.map(power=>`<button type="button" class="primary wide" data-card-action="usePower" data-power-key="${esc(power.key)}" data-previous-use="${c.lastPowerVersion||0}" ${power.reason?`disabled title="${esc(power.reason)}"`:''}>${c.id==='trunks-144-red-style-mastery'?'Use Mastery Power':esc(power.label)}</button>${power.reason && !masteryPreview?`<p class="fine">${esc(power.reason)}</p>`:''}`).join('')}${!masteryPreview?`<p id="mastery-power-note" class="fine">${esc(mastery.reason||mastery.note)}</p>${mastery.exceptions?.length?`<details class="fine"><summary>Printed effects to resolve on the table</summary>${mastery.exceptions.map(text=>`<p>${esc(text)}</p>`).join('')}</details>`:''}`:''}</div>` : ''}
-    ${zone === 'sensei' ? '<button type="button" id="view-sensei-deck">View Sensei Deck</button>' : ''}
+    ${mastery ? `<div class="inspect-actions">${mastery.actions.map(power=>`<button type="button" class="primary wide" data-card-action="usePower" data-power-key="${esc(power.key)}" data-previous-use="${c.lastPowerVersion||0}" ${power.reason?`disabled title="${esc(power.reason)}"`:''}>${esc(power.label)}</button>${power.reason?`<p class="fine">${esc(power.reason)}</p>`:''}`).join('')}<p id="mastery-power-note" class="fine">${esc(mastery.reason||mastery.note)}</p>${mastery.exceptions?.length?`<details class="fine"><summary>Printed effects to resolve on the table</summary>${mastery.exceptions.map(text=>`<p>${esc(text)}</p>`).join('')}</details>`:''}</div>` : ''}
     ${zone === 'mp' ? '<button type="button" id="view-mp-levels">View All Levels</button>' : ''}
     ${mine && zone === 'senseiDeck' && game.status === 'setup' ? '<p class="fine">Close this view to choose your Sensei swap cards below the table.</p>' : ''}
     ${mine && game.status === 'playing' && !fixed ? `<div class="inspect-actions">${quick && !mastery?.actions?.some(a=>a.key==='card') && (!combat || zone === 'combat') ? `<button type="button" class="primary wide arena-play-card" data-card-action="${zone === 'hand' ? 'play' : 'resolve'}">${zone === 'hand' ? plan.label : zone === 'noncombat' ? 'Use Setup' : 'Finish Card'} <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><p class="arena-play-destination">Moves to ${esc(labels[target])}</p>${plan.note ? `<p class="fine">${esc(plan.note)}</p>` : ''}` : ''}<label for="destination">Move to</label><select id="destination">${Object.entries(labels).filter(([z]) => z !== zone && !['mp','mastery','sensei'].includes(z)).map(([z,l]) => `<option value="${z}">${l}${z === 'deck' ? ' (top)' : ''}</option>`).join('')}${zone !== 'deck' ? '<option value="deck-bottom">Life Deck (bottom)</option>' : ''}</select><label for="move-effect-source">Card causing this move<select id="move-effect-source"><option value="">Manual adjustment</option>${(game.moveEffectSources||[]).map(x=>`<option value="${esc(x.uid)}">${esc(game.players[x.owner].name)} · ${esc(x.name)}</option>`).join('')}</select></label><button type="button" class="primary wide" id="move-selected">Move Card <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
