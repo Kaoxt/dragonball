@@ -19,5 +19,12 @@
     "before_encoding": "gzip",
     "before_sha256": "2d2dd0bf2fd7817ce511eaef2fa9e5955b7875e8495ffecdd6b0398704222c7c",
     "after_sha256": "ac7e7593ad73cd20b7a08fced23412b385b0bed38144e91c18ce025249ee6c5b"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/z-hi-tech-paint-repair/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "dc97bb729304a3c9162f39cbf616fbaf824aa345e8c007059c39f339aa86832c",
+    "after_sha256": "c4983df78f9caec3d2fabb558f8e6dbcb519286a148b8eb9a4e569b60621eae2"
   }
 ]

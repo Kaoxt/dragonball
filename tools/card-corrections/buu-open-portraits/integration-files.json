@@ -19,5 +19,12 @@
     "before_encoding": "gzip",
     "before_sha256": "d25a7bf72fdb8862bdb6ee942981999f57a46b2a4810ca47b69c882593a71b5c",
     "after_sha256": "2d2dd0bf2fd7817ce511eaef2fa9e5955b7875e8495ffecdd6b0398704222c7c"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/buu-open-portraits/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "901bae5ad0b42f0e6cf2b29614dde0c06d1b70ad3ea9c133d0b1311140181fcb",
+    "after_sha256": "dc97bb729304a3c9162f39cbf616fbaf824aa345e8c007059c39f339aa86832c"
   }
 ]
