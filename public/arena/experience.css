@@ -234,7 +234,7 @@ body.arena-table-page .shared-playmat :is(
 #arena-play-target .attack-damage-preview:not(:empty) {padding:3px 10px;background:#101614ed;border-radius:3px}
 .attack-damage-preview:empty {display:none}
 
-/* The paper face, ink border and bottom lip are shared by Arena commands.
+/* The paper face and ink border are shared by Arena commands.
    State changes use red. Navigation and alternate actions use grey. */
 @media screen {
  html[data-site-design=v2] body.arena-table-page {
@@ -242,7 +242,7 @@ body.arena-table-page .shared-playmat :is(
   --command-dots:#4e4f54;
   --command-ink:#fff;
   --command-glint:#ffffff0d;
-  --command-shadow:inset 0 1px #ffffff24,0 2px 0 #080809;
+  --command-shadow:inset 0 1px #ffffff24;
  }
  .arena-table-page :is(.table-management button,.inspect-actions button,.turn-confirm-actions button,
   .results-actions button,.results-proceed,.matchup-skip,.sensei-setup-actions button,
