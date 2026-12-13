@@ -88,8 +88,8 @@
     display:block;width:auto;max-width:100%;height:var(--heading-art-height);max-height:none;object-fit:contain;filter:none;
   }
   /* Variable page titles use the same 900-weight face, 18° shear, outline and shadow as the vector titles. */
-  html[data-site-variant=v3] body :is(main,#deck-access) :is(h1:not(.page-wordmark,.sr-only,.forum-accessible-title,.forum-page-title,.story-headline),
-    .latest-archive-heading h2,.forum-list-title-row>h2,.forum-profile-head h2,#forum-content>.issue-card:first-child>h2:first-child) {
+  html[data-site-variant=v3] body :is(main,#deck-access) :is(h1:not(.page-wordmark,.sr-only,.forum-accessible-title,.story-headline),
+    .latest-archive-heading h2,.forum-profile-head h2,#forum-content>.issue-card:first-child>h2:first-child) {
     font-family:"M PLUS 1 Heading",sans-serif;font-style:normal;font-weight:900;font-synthesis:none;
     color:white;text-transform:uppercase;letter-spacing:0;overflow-wrap:anywhere;
     transform:skewX(-18deg);transform-origin:left bottom;max-inline-size:calc(100% - .55em);
@@ -125,12 +125,6 @@
   .story-body {min-width:0}
   .story-body pre {overflow-x:auto}
   .story-actions {display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:26px;padding-top:18px;border-top:1px solid #ffffff26}
-  .forum-shell .forum-page-heading .forum-page-title {
-    display:flex;align-items:center;gap:12px;margin:0;min-height:var(--heading-art-height);
-    font:600 clamp(24px,3.2vw,34px)/1.25 var(--font-ui),sans-serif;color:#fff;
-    text-transform:none;letter-spacing:0;text-shadow:none;
-  }
-  .forum-page-title::before {content:'';width:6px;height:1.3em;background:var(--news-red);transform:skewX(-17deg)}
   /* Keep the printed edge registered to each photographed card during responsive crops. */
   .news-mockup {display:block;position:relative;width:100%;min-width:0}
   .news-mockup>img {display:block;width:100%}
