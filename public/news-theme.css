@@ -242,15 +242,21 @@
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
   html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    --news-action-face:#000;--news-action-edge:#fdb01c;
+    --news-action-fill:var(--news-red);--news-action-ink:#fff;
     position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
-    box-sizing:border-box;width:min(100%,80vw,18rem);min-height:52px;padding:10px 22px;border:2px solid var(--news-action-edge);border-radius:var(--action-radius);
-    background:var(--news-action-face);color:#fff;text-decoration:none;text-shadow:none;text-transform:uppercase;
-    font:800 1.05rem/1.2 var(--font-ui),sans-serif;
+    box-sizing:border-box;width:min(100%,80vw,18rem);min-height:52px;padding:10px 22px;
+    border:0;border-radius:0;box-shadow:none;background:transparent;color:var(--news-action-ink);
+    text-decoration:none;text-shadow:none;text-transform:uppercase;font:800 1.05rem/1.2 var(--font-ui),sans-serif;
   }
-  html[data-site-variant=v3] .home-page .latest-all-news:any-link {--news-action-edge:var(--news-red)}
-  html[data-site-variant=v3] .home-page .latest-arena-action:any-link {width:fit-content;max-width:100%;padding-inline:27px}
-  html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid var(--news-action-edge);outline-offset:3px}
+  .home-page .news-action-link::before {
+    content:'';position:absolute;inset:0;z-index:-1;background:var(--news-action-fill);
+    clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
+  }
+  html[data-site-variant=v3] .home-page .latest-arena-action:any-link {
+    --news-action-fill:#fdb01c;--news-action-ink:#171719;
+    width:fit-content;max-width:100%;padding-inline:27px;
+  }
+  html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid var(--news-action-fill);outline-offset:3px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
     html[data-site-variant=v3] .arena-table-page .workspace {grid-template-columns:minmax(0,1fr) clamp(230px,20vw,320px)}
@@ -503,7 +509,7 @@
     .latest-arena-copy p {margin-bottom:clamp(8px,2vw,16px);font-size:clamp(14px,2.3vw,18px);line-height:1.35}
     .latest-arena-board {transform:perspective(90rem) rotateY(-4deg) skewX(-3deg) scale(.97,.86)}
     html[data-site-variant=v3] .home-page .latest-arena-action:any-link {
-      min-height:44px;padding:7px 17px 10px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
+      min-height:44px;padding:9px 17px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
     }
   }
   @media(max-width:620px) {

@@ -20,8 +20,8 @@
 
 
 /* Shared neutral controls override the old crimson button defaults. */
-body.deck-builder :is(main,dialog) button:not(.card-art):not(.row-name):not(.small-control):not(.site-close):not(#cards-tab):not(#deck-tab):not(.deck-action){background:#252c31;border-color:#465058;color:#f5f6fa;box-shadow:none}
-body.deck-builder :is(main,dialog) button:not(.card-art):not(.row-name):not(.small-control):not(.site-close):not(#cards-tab):not(#deck-tab):not(.deck-action):hover:not(:disabled){background:#303940;border-color:#65717a;color:#fff;box-shadow:none}
+body.deck-builder :is(main,dialog) button:not(.card-art):not(.row-name):not(.small-control):not(.site-close):not(#cards-tab):not(#deck-tab):not(.deck-action):not(.deck-tile-options){background:#252c31;border-color:#465058;color:#f5f6fa;box-shadow:none}
+body.deck-builder :is(main,dialog) button:not(.card-art):not(.row-name):not(.small-control):not(.site-close):not(#cards-tab):not(#deck-tab):not(.deck-action):not(.deck-tile-options):hover:not(:disabled){background:#303940;border-color:#65717a;color:#fff;box-shadow:none}
 body.deck-builder :is(.row-name,.quiet-button,.small-control){color:#f5f6fa}
 body.deck-builder :is(.row-name,.quiet-button):hover{color:#fff;background:#ffffff08}
 body.deck-builder :is(input,select):focus-visible{outline-color:#c2c8cd;border-color:#65717a;box-shadow:none}
