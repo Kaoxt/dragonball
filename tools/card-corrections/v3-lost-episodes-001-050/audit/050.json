@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-050-saiyan-trunks-enraged-glare",
+  "number": "50",
+  "svg_sha256": "0adef9988fc8cbc8273199c6ff781f3a6fc515a55fa7a190fcb1829ebe2bb9d9",
+  "art_sha256": "6adc2bf94cad31fe5e25d8302a61268a6ed8e93fd3408f9fdd0df66d263879b5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard a Setup in play.",
+      "baseline": 1049.3,
+      "width": 796.985,
+      "icon_inline": false
+    },
+    {
+      "text": "If your MP's power rating is higher",
+      "baseline": 1108.3,
+      "width": 604.415,
+      "icon_inline": false
+    },
+    {
+      "text": "than your opponent's, banish an Ally",
+      "baseline": 1167.3,
+      "width": 641.557,
+      "icon_inline": false
+    },
+    {
+      "text": "or Non-Combat card in play instead.",
+      "baseline": 1226.3,
+      "width": 638.1270000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1744805506e2573eaf3360058c161bcb43865dccb6d30c62ae8cab6412885d4b",
+      "sha256": "06613b66f1a018955578669e03f52b2941e92170cf9f0a6fa83e4f82ef6e3e9e",
+      "bytes": 1386266,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.203
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3e63dd6e732c2cf48bf68fc70a6c276745f52e1358b6f4101863ba5ebf4d8d04",
+      "sha256": "21c501d955dbff9c6e92b09935b632c51b6ccb8c09d6949b95408729803af9b9",
+      "bytes": 3933500,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

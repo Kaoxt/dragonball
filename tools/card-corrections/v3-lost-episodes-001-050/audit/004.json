@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-004-black-bracing-drill",
+  "number": "4",
+  "svg_sha256": "2cd4c3cf4b5c4aff5e07c34e9936a68ba81efa286e7a2e4229025858b5e86274",
+  "art_sha256": "a517865a13dd3b74c163eb18057219de7bbce41eff5493edc7760ac88ff5ab10",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. When you discard or banish",
+      "baseline": 1049.3,
+      "width": 800.98075,
+      "icon_inline": true
+    },
+    {
+      "text": "any number of cards from your opponent's",
+      "baseline": 1108.3,
+      "width": 757.0010000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck with a non-damage effect,",
+      "baseline": 1167.3,
+      "width": 644.3500000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "prevent 4 life cards of damage from your",
+      "baseline": 1226.3,
+      "width": 731.5210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's attacks for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 753.571,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      372.29,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      438.863,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      372.29,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f9600f9e768fbe52d83fd81e68e82fd0f225d6f1eb25c7dc144f88eea1acb708",
+      "sha256": "6d25ceec62d86a3d325646cd7d8f02d856747cb692f049710a5a6cdf44a1171a",
+      "bytes": 1460236,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.202
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fb305f1ca3591bba07b45269acbf8b6bc2c23f8974f2b0513269750d6e275916",
+      "sha256": "0c09ce0f9f8a0107c790b8803e39481571b02623a485ea44e7bb3f110db8e47a",
+      "bytes": 4304856,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-014-blue-overhead-block",
+  "number": "14",
+  "svg_sha256": "6ab341cc88bab8fdc64dfebb897823f3d5ce8b076824988a2ad00bd0a9c51fb2",
+  "art_sha256": "cce59085e4b8d06317cb7dede49d09ecc68411731c3eefcf5d576c55bcc50c64",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. POWER: Prevent 13",
+      "baseline": 1049.3,
+      "width": 762.097,
+      "icon_inline": false
+    },
+    {
+      "text": "stages of damage from a physical attack.",
+      "baseline": 1108.3,
+      "width": 738.4300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Remain 1. For the rest of Combat, your",
+      "baseline": 1167.3,
+      "width": 674.975,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent can only capture a Dragon Ball",
+      "baseline": 1226.3,
+      "width": 716.919,
+      "icon_inline": false
+    },
+    {
+      "text": "with a HIT effect that can capture it.",
+      "baseline": 1285.3,
+      "width": 644.2520000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e507206bc4ddcc1a426a47741f66343ea687c043cd70cf767258a238576f1d04",
+      "sha256": "3a1cc3544a1357fb1c1e2ded51f91df1eaa8920e9c21f273a69708455c0f529b",
+      "bytes": 1456740,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.222
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5910eb9c387f7eb7abbf373ee0b132a77e1bb40b60fe4452427d7af2d41dbcc0",
+      "sha256": "d637ab5d39d59c3336890c1628c39ec42b6154f7faae3c514d8f86c38226e6e1",
+      "bytes": 4212068,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

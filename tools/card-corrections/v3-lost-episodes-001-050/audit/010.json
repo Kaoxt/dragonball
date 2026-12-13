@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-010-blue-charged-energy-blast",
+  "number": "10",
+  "svg_sha256": "91328c62e46a42b1ed6fb378acb90292a88c2f323e8a1fd0dd4290c547e105b9",
+  "art_sha256": "61a6b639719be1b4083d4a5ccf85de76bb43ee4aef7f4847f655b8d00ef8235e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. Focused. For the rest of",
+      "baseline": 1108.3,
+      "width": 821.2399999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, you only need to discard 1 card to use your",
+      "baseline": 1167.3,
+      "width": 912.674,
+      "icon_inline": false
+    },
+    {
+      "text": "Mastery. Empower 2. Prevent all damage from an",
+      "baseline": 1226.3,
+      "width": 870.24,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attack in your opponent's next Attack Phase.",
+      "baseline": 1285.3,
+      "width": 930.2160000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5d95d8e5a60081b08099e3d53eb9c683459755566c7310559f923be4f6dedaa7",
+      "sha256": "3a258b99b0f42b4caef5e6cc7b1b3bc75ecf069db3df126db85bed5278f994ac",
+      "bytes": 1368086,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.185
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9b6354a649c211271bb5a2e60ee1f7ef0a80dfc728fabda831e93b4384e57c1f",
+      "sha256": "ed3fe37e42d183ceade33a66fe42ab1073e6bec427275674d15d10d36b5a90d6",
+      "bytes": 4017016,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

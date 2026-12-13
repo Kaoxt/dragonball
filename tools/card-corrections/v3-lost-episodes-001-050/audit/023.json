@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-023-gokus-left-evade",
+  "number": "23",
+  "svg_sha256": "d23721e6f2e364a388145bad2930fd53d64d391f84c760426836c7afba262c9a",
+  "art_sha256": "0ba6c67e2d6a5b165b7a3d787718d8167e350d8d7358e9873488dca534d0b865",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 613.5989473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. You may Shift an Evade card",
+      "baseline": 1108.3,
+      "width": 801.9830000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 714.8609999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      705.837,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "284f632a2be2c6be07416f2e2f8b2b9830c61bbed7a66304c66623f9ed605ff9",
+      "sha256": "1069044296a0ba9c79080b7923abcf12d28c8c7048e943d4694b6b3dfc6eaba0",
+      "bytes": 1293978,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.139
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e567eaabd7eb305574b0d2d9fc11075793aba7e5a3555160a6414b07591afbd1",
+      "sha256": "2e22a1d75db29b69f2d90b0a2448ca3db8d9d4f1b4b1145147d8084e9af4f31e",
+      "bytes": 3754112,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

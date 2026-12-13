@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-033-orange-right-ki-explosion",
+  "number": "33",
+  "svg_sha256": "2a12123d37b00f21460e9c32296b2805e0df84a30b851cf9dfb4a2ba11ad3834",
+  "art_sha256": "efea0c7b38b06dd06cc79e65bbfa1b7ef42e038b0255f2d4f8c517714cf29ad7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. Focused.",
+      "baseline": 1108.3,
+      "width": 558.404,
+      "icon_inline": false
+    },
+    {
+      "text": "You may put a Focused attack from your",
+      "baseline": 1167.3,
+      "width": 720.692,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 786.8910000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      397.668,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.072,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "494671c221ab395d02a157ab58da35cd5222c0a79a17a04de932b90a695abda5",
+      "sha256": "07c8e6f54980b194b7dc194d50d6e9d333890a79ea3120748b2851769c9272b6",
+      "bytes": 1176012,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.122
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1354e77860784bfa24e3bb6c6ab416d82b6e65db71583e87c4de172838868700",
+      "sha256": "cdb7a3bc3582bb238f5ef081340283c259e82706c71cad12e19ea1ad108d2cdc",
+      "bytes": 3294028,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

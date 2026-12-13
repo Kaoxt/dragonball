@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-027-mutchy",
+  "number": "27",
+  "svg_sha256": "cb20415fea106e79fba941faae335b829559185dcbaebf75c8a74fa4bdcbf5bd",
+  "art_sha256": "df3daa400a6bfd6bf0318c097fd2030addf71d12398aef86a7a79678096a3c6f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If you control Cardinal Mutchy Mutchy, this",
+      "baseline": 1108.3,
+      "width": 754.061,
+      "icon_inline": false
+    },
+    {
+      "text": "attack deals +X stages. X is the number of",
+      "baseline": 1167.3,
+      "width": 748.3770000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "stages Cardinal Mutchy Mutchy is above 0.",
+      "baseline": 1226.3,
+      "width": 751.1699999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bf298d4f5363fa3dae4cc921025287815874a03d4ad17bcdb1500d6a50db90b2",
+      "sha256": "b951eb73c67a62352fb0815456d2bc15f48c108e758c4c633135402235ec5c8e",
+      "bytes": 1295590,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.094
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5145fa24eaeddaae5e987e7ef6acb883319c61a709287c3ac0790b5feec298d3",
+      "sha256": "54116ebfb36084dffefa67d1e8f1fc944eac5b0d0d9f4a25617e555fad7e667a",
+      "bytes": 3801322,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

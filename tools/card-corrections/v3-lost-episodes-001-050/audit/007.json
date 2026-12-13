@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-007-black-idol-discharge",
+  "number": "7",
+  "svg_sha256": "abb1fc2972eeabe02123435739d51027372b62eac5b8c330e23dfe3b59a2f928",
+  "art_sha256": "53fcccda64324c2b78cfb81a93a5ac1c709a6cb673ead50e77e2b1edd89a0f38",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.1981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 9 life cards.",
+      "baseline": 1108.3,
+      "width": 687.5680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ability. You may Shift a Masked card.",
+      "baseline": 1167.3,
+      "width": 655.1790000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.933,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.338,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "15b3cbb7733fdf97df2736db8ae992ce66eaa86597d5afdb0592dec949482de8",
+      "sha256": "9777c3ceb995a5dfc8c949ef5a59e76e8eb04b5b6b648589d1f0942a47f93669",
+      "bytes": 1345404,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.196
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a53bf732adf4dacf51752ca76d9b7bc74c31873825dcdd92d931976db5720bfe",
+      "sha256": "95a913b31d12af5271415c10915f93cc65ea23106dfebc566f7832ed26e4fe9d",
+      "bytes": 4066614,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

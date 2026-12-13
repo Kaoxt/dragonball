@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-006-black-foul-weather",
+  "number": "6",
+  "svg_sha256": "9f7f2e4c94f763a96bd2b0f19cf39fdd76eca9bf1dcc827433acd8241c201e30",
+  "art_sha256": "045548423dab39d6a0ffc04b0c6cdedf5e605bc081ae633af5a474a13b68e3f4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For each personality in",
+      "baseline": 1049.3,
+      "width": 796.936,
+      "icon_inline": false
+    },
+    {
+      "text": "play, discard the top card of your opponent's",
+      "baseline": 1108.3,
+      "width": 795.025,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. Banish 6 cards from their discard pile.",
+      "baseline": 1167.3,
+      "width": 865.095,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "84152a4400274134d0e398598c9f576fdf687e653ee35a4d894ac654bf0b7eef",
+      "sha256": "f208a91b7f3288958d4ed46bf20d1c0ae39fa0b510492ddcb576a52af6ec915b",
+      "bytes": 1441116,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.256
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "18386abafff33a51ff2072e54986d3b6dfd013999b48bfe5be64ee1fb2d3260f",
+      "sha256": "319c586714ad0c3bc270bd8db899a48f41704f8c1d1b0796a87ca4b0cdee18e8",
+      "bytes": 4276286,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

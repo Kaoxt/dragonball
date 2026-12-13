@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-040-red-elusive-drill",
+  "number": "40",
+  "svg_sha256": "8f477369c8208b9454239c403d9a00230af798b7facefc65ab0f1fa4d613d415",
+  "art_sha256": "a07a8f161511f249c2088021617a46d204be5b66ed3788a39cdd033c225d91ca",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. As a defense,",
+      "baseline": 1049.3,
+      "width": 720.320947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "discard 2 cards from your hand to stop",
+      "baseline": 1108.3,
+      "width": 691.39,
+      "icon_inline": false
+    },
+    {
+      "text": "any attack and Augment a Battle card.",
+      "baseline": 1167.3,
+      "width": 680.6590000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "A",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      601.845,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      651.872,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      601.845,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c7a6c37538ee37c94f94e7b53745810a45304c4a6cb89a10e420d093484ef881",
+      "sha256": "adddd0f780ed16db389bb7bf8f5ae39cd90b9763092d8f68d20181a242739688",
+      "bytes": 1491712,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.242
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3250a81deb207747dbdf01c739f0350763904ccf618dcdd0c18b3fb047c4990a",
+      "sha256": "b470fef43dec47c4372c3567b74a3bc29816d4377a695103a67d9fbbd529d48a",
+      "bytes": 4372290,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

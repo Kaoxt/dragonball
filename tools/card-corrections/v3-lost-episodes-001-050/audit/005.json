@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-005-black-capture",
+  "number": "5",
+  "svg_sha256": "cac48cf812e7bc5e1c2e737d47a20b3ce903d7281d1bf19c662abe94258838a8",
+  "art_sha256": "a47199d776b322a171314814c8541e42521c45306e39e88a873a7224e3dbd4e4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Attach to a",
+      "baseline": 1049.3,
+      "width": 584.129,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat card. While attached,",
+      "baseline": 1108.3,
+      "width": 608.384,
+      "icon_inline": false
+    },
+    {
+      "text": "that card gains the cost \"Banish",
+      "baseline": 1167.3,
+      "width": 569.8210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 2 cards of your Life Deck.\"",
+      "baseline": 1226.3,
+      "width": 606.2770000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cfd1eaff7cb30bbf39e4232cd4110a65323c627784ecfc5f0149b22925f7afe3",
+      "sha256": "a980e00174c65b00ef2e7646c869746ba76b60ec79bd8f25b4f65f35aa323d9f",
+      "bytes": 1364400,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.152
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1474033f4473e4a89d9501a1c70456e6796974c53bb6584c29dbe23672bac73f",
+      "sha256": "8500bfcaa359af4e975ee15d79c6e9c24c9823a3f636f75062262f4c59083e24",
+      "bytes": 3916498,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-012-blue-gokus-kamehameha",
+  "number": "12",
+  "svg_sha256": "f62f857cf970933b3aa1bf073c6b221aa9c1510cf9f47422f5a6c1a797029f8c",
+  "art_sha256": "3f246da0a14a692ef55c518ad21d352acee010772a6c39341b530c276bff3f06",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Train an Ability. This",
+      "baseline": 1108.3,
+      "width": 764.645,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your opponent must deal 2 extra life cards",
+      "baseline": 1167.3,
+      "width": 909.8809999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage to capture a Dragon Ball, and you",
+      "baseline": 1226.3,
+      "width": 784.245,
+      "icon_inline": false
+    },
+    {
+      "text": "may discard only 1 card to use your Mastery.",
+      "baseline": 1285.3,
+      "width": 788.41,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "55ecf65c825915fd5d5877244bf79e255cad2de9d19b86fec0d842044e0a1319",
+      "sha256": "f5d8a5b703e2610a57968cc72672452212266c4ca74e6065a1e26b1c4c3dddf1",
+      "bytes": 1283448,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.11
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "544623496253bb6550d34d0c60a0b1da11bb67dde7e87cda593213e330803288",
+      "sha256": "2437ad155e0bebab220f54ba92a5883aa12b32db2634afb512c8c265f2192851",
+      "bytes": 3775620,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

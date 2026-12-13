@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-020-exploration-drill",
+  "number": "20",
+  "svg_sha256": "64f79da83935ca28961e2184b262b67e9c265b9677966c217d95f643fa2807bc",
+  "art_sha256": "38b235922d7f96f0dd6df48146ee1dd441eef9bc711018d5b383443a9ef5572b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When you perform",
+      "baseline": 1049.3,
+      "width": 637.0757500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "an attack, you may banish a card with",
+      "baseline": 1108.3,
+      "width": 676.1020000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Left\" or \"Right\" in its title from your",
+      "baseline": 1167.3,
+      "width": 650.671,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile to make that attack Focused.",
+      "baseline": 1226.3,
+      "width": 738.332,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      454.977,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      521.551,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      454.977,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9c093fcc327a9d6d4f56002ca80e93a962587350f2c975a86256942cd9d62012",
+      "sha256": "98e6d380e02d72151f683605a80d11cce8f24c27a22f15bf9577a26904fd3551",
+      "bytes": 1492544,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.256
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a706df19b07f8d434c11d730cca4e3144043e1da6bf823d4276fdd56d9038c86",
+      "sha256": "d56a80b2bc51b8b2a9995a0a5f86b1c00f4564217bfc32852b04c501a80bbe8d",
+      "bytes": 4487096,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

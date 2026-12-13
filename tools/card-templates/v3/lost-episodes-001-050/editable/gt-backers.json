@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "set": "lost-episodes-saga",
+  "backers": [
+    {
+      "id": "lost-episodes-010-blue-charged-energy-blast",
+      "number": "10",
+      "name": "Blue Charged Energy Blast",
+      "pur": 4,
+      "stages": [
+        3500000,
+        3400000,
+        3300000,
+        3200000,
+        3100000,
+        3000000
+      ],
+      "characters": [],
+      "style_restriction": "Blue",
+      "power": "Energy attack costing 3 stages. DAMAGE: 12 life cards. Focused. For the rest of Combat, you only need to discard 1 card to use your Mastery. Empower 2. Prevent all damage from an energy attack in your opponent's next Attack Phase.",
+      "native_path": "native/backers/lost-episodes-010-blue-charged-energy-blast.json",
+      "native_sha256": "e94d9f699e5148ed74590eb33cd6f2ba8806fb5aa914d8b3c115974f4ffa9e26"
+    },
+    {
+      "id": "lost-episodes-024-gokus-ride",
+      "number": "24",
+      "name": "Goku's Ride",
+      "pur": 4,
+      "stages": [
+        3500000,
+        3490000,
+        3480000,
+        3470000,
+        3460000,
+        3450000
+      ],
+      "characters": [
+        "Goku"
+      ],
+      "style_restriction": null,
+      "power": "POWER: For the rest of the turn, when an opponent's card effect causes you to discard one or more cards from your hand, you may draw a card.",
+      "native_path": "native/backers/lost-episodes-024-gokus-ride.json",
+      "native_sha256": "a829551bbc0309857e3171037c90fc22caa154ec743be1ee197416fa291d2064"
+    },
+    {
+      "id": "lost-episodes-034-orange-right-thrust",
+      "number": "34",
+      "name": "Orange Right Thrust",
+      "pur": 3,
+      "stages": [
+        8000000,
+        7950000,
+        7900000,
+        7850000,
+        7800000,
+        7750000
+      ],
+      "characters": [],
+      "style_restriction": "Orange",
+      "power": "Physical attack. DAMAGE: AT +5 stages. Empower 4. Shift a Focused attack.",
+      "native_path": "native/backers/lost-episodes-034-orange-right-thrust.json",
+      "native_sha256": "d061f0e1a3937230eb85f89d8505585adb99b47f02853da578d2732a496dfedc"
+    },
+    {
+      "id": "lost-episodes-035-pans-extreme-assailment",
+      "number": "35",
+      "name": "Pan's Extreme Assailment",
+      "pur": 5,
+      "stages": [
+        2500000,
+        2450000,
+        2400000,
+        2350000,
+        2300000,
+        2250000
+      ],
+      "characters": [
+        "Pan"
+      ],
+      "style_restriction": null,
+      "power": "Energy attack costing 3 stages. DAMAGE: 12 life cards. You may banish 10 cards from your discard pile to lower your opponent's MP 1 level.",
+      "native_path": "native/backers/lost-episodes-035-pans-extreme-assailment.json",
+      "native_sha256": "04973cd0614718e36f395b980f124a856ae105994fe1474da90351eac4a6d64e"
+    },
+    {
+      "id": "lost-episodes-038-red-combined-blast",
+      "number": "38",
+      "name": "Red Combined Blast",
+      "pur": 4,
+      "stages": [
+        4500000,
+        4300000,
+        4100000,
+        3900000,
+        3700000,
+        3500000
+      ],
+      "characters": [],
+      "style_restriction": "Red",
+      "power": "Energy attack costing 3 stages. DAMAGE: 9 stages. Focused. If stopped, your opponent cannot use a Setup or Event in their next Attack Phase.",
+      "native_path": "native/backers/lost-episodes-038-red-combined-blast.json",
+      "native_sha256": "2dc3c4be011865b4526329a8f1270158da168c6aeead19e30d58bcd7a5c95e40"
+    },
+    {
+      "id": "lost-episodes-046-saiyan-egged",
+      "number": "46",
+      "name": "Saiyan Egged",
+      "pur": 3,
+      "stages": [
+        6700000,
+        6500000,
+        6300000,
+        6100000,
+        5900000,
+        5700000
+      ],
+      "characters": [],
+      "style_restriction": "Saiyan",
+      "power": "POWER: Play X Drills from your discard pile. For the rest of Combat, your attacks deal +X life cards. X is your MP's current level.",
+      "native_path": "native/backers/lost-episodes-046-saiyan-egged.json",
+      "native_sha256": "75f6346e5ef7610519bb5aea8115d8e93dca56a48263972064ed3580606dea9d"
+    }
+  ]
+}

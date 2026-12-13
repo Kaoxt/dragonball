@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-008-black-overwhelming-surprise",
+  "number": "8",
+  "svg_sha256": "46969502eac15a9a4e6b45fbc5b774e6cd5762c751049b58227f5ab874bbd1e0",
+  "art_sha256": "7c4f923da7b2f9245790894735c4ea945ba1d51e3d39c6d95350dc3892045038",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard a random card",
+      "baseline": 1049.3,
+      "width": 784.5880000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your opponent's hand. Choose a card",
+      "baseline": 1108.3,
+      "width": 749.8960000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "in their discard pile and put it in their hand.",
+      "baseline": 1167.3,
+      "width": 766.605,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c8a603d35840cd61ed3da6d7c93ca21fa9b6450a0e42f214dc13bb05dadf4556",
+      "sha256": "8fe51508462510c60ce4696ba6d6f7cc4afd255e6a1f07f43c576ef8abb6c0c7",
+      "bytes": 1492846,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.289
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ca4c29699dbd38c34ef92c9ea66970641b4c94a4bc0d3f34b53b876c1dab2a08",
+      "sha256": "cf52e461e66e456f5dda8239d2268983a05ef068bf9438d9efa2839bb826a02b",
+      "bytes": 4484626,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

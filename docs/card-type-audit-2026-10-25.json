@@ -3821,6 +3821,90 @@
         4359
       ],
       "status": "resolved-broad-combat-family"
+    },
+    {
+      "id": "lost-episodes-003-black-bear-hug",
+      "rules": "Endurance 0. Starburst. Discard a Non-Combat card in play to stop any attack. Your opponent may pay 10 stages to search their Life Deck for a Non-Combat card and play it. If they do, your MP gains 5 stages.",
+      "reason": "The printed discard and Life Deck search each allow a Setup or Drill. Black Bear Hug Drill is a different card in Saiyan Saga.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-001-050/editable/print-references/003.jpg",
+      "source_sha256": "8d67ad1755509cba1756d02a3207c0353024e85cadff813ad81601f6419863f5",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-001-050/audit/003.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-005-black-capture",
+      "rules": "Endurance 0. POWER: Attach to a Non-Combat card. While attached, that card gains the cost \"Banish the top 2 cards of your Life Deck.\"",
+      "reason": "The card can attach to a Setup or Drill. The added cost applies only to the attached card.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-001-050/editable/print-references/005.jpg",
+      "source_sha256": "ce02b8e8e4b90639c43237ea1ae19bbf64c63d1d5497f12b2f0af3f0cba3f438",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-001-050/audit/005.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-015-blue-overhead-toss",
+      "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. Shift a Blue card that can perform a physical attack. You may banish 1 Blue Style Setup you control to discard 1 of your opponent's Non-Combat cards.",
+      "reason": "The banish cost specifies a Blue Style Setup. The opposing target can be a Setup or Drill.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-001-050/editable/print-references/015.jpg",
+      "source_sha256": "fde2dbdb31f4a742d402822f948cbb6a529a15617d26d8ce380557a04ad6367b",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-001-050/audit/015.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-017-buried",
+      "rules": "Endurance 3. POWER: If your opponent has 4 or more Non-Combat cards in play, discard up to 2 Non-Combat cards in play.",
+      "reason": "Count Setups and Drills together for the four-card condition. Up to two cards from that same family in play can be discarded.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-001-050/editable/print-references/017.jpg",
+      "source_sha256": "cf7ac262e2a6cb1e7cbf318d6b2047e21292b267136f5693e4175091e61395c7",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-001-050/audit/017.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-039-red-discovered-crouch",
+      "rules": "Endurance 0. Starburst. Stops any attack. If every card in your discard pile is a Red Style card, discard 2 of your opponent's Non-Combat cards in play. Banish after use.",
+      "reason": "The Red Style discard pile condition permits discarding two opposing Setups or Drills in play.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-001-050/editable/print-references/039.jpg",
+      "source_sha256": "0d3ea7b35d1774afd19c6ece26a79a7e3de961dcca7667e3ebd054cbd9072314",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-001-050/audit/039.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-050-saiyan-trunks-enraged-glare",
+      "rules": "Endurance 1. POWER: Discard a Setup in play. If your MP's power rating is higher than your opponent's, banish an Ally or Non-Combat card in play instead.",
+      "reason": "The standard effect discards a Setup. The higher power rating replaces that with banishing an Ally, Setup or Drill in play.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-001-050/editable/print-references/050.jpg",
+      "source_sha256": "ac5f20fde8b96947ddbccebe14f01cd5fc44d53d8fc00ff866b2a48aab271c8f",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-001-050/audit/050.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
     }
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-038-red-combined-blast",
+  "number": "38",
+  "svg_sha256": "245b26a0d4be721d159255a3637161f636af17f482ecc5db1297410dc4cdfac6",
+  "art_sha256": "fa14cb4ffbdbda9b5df4fc496fd07186ffb7a18281e08ae991e778b7eaa232b4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.9331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 9 stages. Focused.",
+      "baseline": 1108.3,
+      "width": 808.8430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If stopped, your opponent cannot use a",
+      "baseline": 1167.3,
+      "width": 693.1540000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Setup or Event in their next Attack Phase.",
+      "baseline": 1226.3,
+      "width": 739.8020000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      555.301,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "481c14d9e9a847071c52f44ddb11bc576fa2c7b4c8f22d81b8cc02989b899529",
+      "sha256": "c5eda25e45def07da0f224fc3829812bf9501207374d23cc8f762410e8d4c2e9",
+      "bytes": 1465022,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.196
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "23d1049782b3d5ae08846876a4a18fb5fee95b43cb4334d67c7c9856a5f9379e",
+      "sha256": "114eb839e7002d998a3c6d596f7e5357821846df1aaf21a9afe16c1053f5706b",
+      "bytes": 4219776,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

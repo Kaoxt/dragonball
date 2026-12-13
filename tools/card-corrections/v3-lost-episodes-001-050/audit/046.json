@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-046-saiyan-egged",
+  "number": "46",
+  "svg_sha256": "d4b8d1c34981efa5364e6954c46579edf24f72c5939dabf9b60bfe54a424623b",
+  "art_sha256": "08460b8afdb788b6b317e382209dd70271a00a5e1da3bf155dc6b24ed67c1c82",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Play X Drills from your",
+      "baseline": 1049.3,
+      "width": 783.6569999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile. For the rest of Combat, your attacks",
+      "baseline": 1108.3,
+      "width": 872.347,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +X life cards. X is your MP's current level.",
+      "baseline": 1167.3,
+      "width": 817.516,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b32ddfb9112d5420317d9b252b4225ed7e3838f050341c21cce9dc126cf31177",
+      "sha256": "cf179caef7008e84e194495e9a517820a99f05385e1baa6d1502dd1b477301be",
+      "bytes": 1281246,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.145
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bd7c091c876dbd5eb726aa809f13de38de5b8c697508a17503e1ddfcbc35d0dd",
+      "sha256": "14c3921125968165e943fe184a3495281078b3c6c20cd5982dcec5819d53bbf5",
+      "bytes": 3706312,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

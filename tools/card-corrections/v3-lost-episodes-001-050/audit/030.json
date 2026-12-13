@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-030-orange-expectant-dodge",
+  "number": "30",
+  "svg_sha256": "44cbaf865f1fb4c6e1428787851371ee9fce8442b1cc52a36d6347ec737b68b6",
+  "art_sha256": "d5fb43f317576b0155fad816807a30b25a545568a2f05a7ae0adbf6501d01e97",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 613.5989473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. Gain 7 stages. You may overlay",
+      "baseline": 1108.3,
+      "width": 847.1120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "any number of Allies from your discard pile.",
+      "baseline": 1167.3,
+      "width": 775.768,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      705.837,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "28126897a743cf497cadda3f382329b6d48827315f45df45e6f7d5ac343b5365",
+      "sha256": "2061ab81a221445fdc8d970117d53c798d04f9a96dfc1bf8caf391526d7c3963",
+      "bytes": 1446764,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.223
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "caa33304a3dc8ff470949d187053d428454bc9bdf69c19dacbb70f1a56508c58",
+      "sha256": "1088d8aaff79a2ff4b704e77c85f71fb48f03d9d1c0d981985aff80309936cb3",
+      "bytes": 4220178,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-039-red-discovered-crouch",
+  "number": "39",
+  "svg_sha256": "b0531a363b316d3723daed580e25943609a09530f1238b9aaa3862fe04feacbb",
+  "art_sha256": "b88dfdbd4691c94194376bfb6cbde1530c060d7eaee8a6cd1a941f66b08761d5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "If every card in your discard pile is a Red",
+      "baseline": 1108.3,
+      "width": 725.2,
+      "icon_inline": false
+    },
+    {
+      "text": "Style card, discard 2 of your opponent's",
+      "baseline": 1167.3,
+      "width": 704.8650000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat cards in play. Banish after use.",
+      "baseline": 1226.3,
+      "width": 780.423,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3a7b8b3f1ea62a65b62494b0580d25e1e2c4d1b22e8a8601c10db4d5d67c3e63",
+      "sha256": "7c2d4469e7555fe6a2ccc1278969237a0bd691191b61afbf5dc0e329f52d1c99",
+      "bytes": 1557346,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.238
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9446fa2b3e24872a3fb59f4339717c85c2957ba8e0fcf6dcd53b51c1e022aa66",
+      "sha256": "8274b4dc034730c2acdc86d9a1b557a9a78a995278903b043bd00b8bc7c99d91",
+      "bytes": 4591298,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

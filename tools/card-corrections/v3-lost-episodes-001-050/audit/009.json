@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-009-black-triple-kick",
+  "number": "9",
+  "svg_sha256": "dffedc577210ab3dc4476aa8c4955b067fbb4ded4f0d056d5f5944eb4a0aeba5",
+  "art_sha256": "b74f5f9b4bf2fe78b39b455e226d11551d71f450ccded1573a487ddb1e3a6b8d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. Discard up to 2",
+      "baseline": 1108.3,
+      "width": 680.071,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your hand to draw the same",
+      "baseline": 1167.3,
+      "width": 701.925,
+      "icon_inline": false
+    },
+    {
+      "text": "number of cards. Banish after use.",
+      "baseline": 1226.3,
+      "width": 615.048,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a2471c275d39443baf8ef2f803c23510aaec1b9bed0ebf0a52dac22d5dcdabf4",
+      "sha256": "6325fb59ffea37c8ecd5c2fc95a0b4867a7b0f0dc2f40c7c482a7d24302158a8",
+      "bytes": 1309462,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.147
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "36950550b51b07e35e6b3c787146dd5678f964bdf0961db411ead6b56d9b46f1",
+      "sha256": "8ee4bba7ec1cb4457f307cefb6e1a5fb85f84628633e9aa8004786c3bbbf71f7",
+      "bytes": 3777718,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

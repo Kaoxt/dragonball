@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-018-dazzle-the-public",
+  "number": "18",
+  "svg_sha256": "791076d7ab3d5ece1e6b5278abeb9d386e906cc5fe7de587ad1b0b368fa14b76",
+  "art_sha256": "5e8a71c040e7bd5f5ac7706857177d83807d19c59af6bf6801888b32da59a883",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: If your opponent controls more",
+      "baseline": 1108.3,
+      "width": 698.4459999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "personalities than you, your attacks",
+      "baseline": 1167.3,
+      "width": 641.9000000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +6 stages for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 670.2710000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bba05cf8e1091d2f690703791f049cb0748cdbaf6216875034be2a10f81f2824",
+      "sha256": "219d3764525f8400de38df7e6b0a8fd2ffd8efdbaee451069ce3353a6023a5b8",
+      "bytes": 1251388,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.187
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a8e541e01bbf24a9ef938492f6a1fe9ebcef1c613eaf3e9409c9b48853e4d95f",
+      "sha256": "01f0a1dc7bf877a7c3aef2c039e10a058d5967258065b21065943547991875b6",
+      "bytes": 3627408,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-013-blue-lifting-drill",
+  "number": "13",
+  "svg_sha256": "f70de6ae3c4910a9c9a5c8ab9601c2db59a7a3017109556850e39483c5c480f5",
+  "art_sha256": "c7c0bd15a40a93f7862d9d260e458be4d579011c98af2bce6ddc2220ee1ca167",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. When you Augment a Setup,",
+      "baseline": 1049.3,
+      "width": 803.43075,
+      "icon_inline": true
+    },
+    {
+      "text": "you may capture a Dragon Ball, discard",
+      "baseline": 1108.3,
+      "width": 694.526,
+      "icon_inline": false
+    },
+    {
+      "text": "an opposing Ally in play, or immediately",
+      "baseline": 1167.3,
+      "width": 703.5420000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "use 1 of your opponent's Setups in play.",
+      "baseline": 1226.3,
+      "width": 697.319,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      371.787,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      438.36,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      371.787,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0b66b8322b4f88e3bdb54372df0b795ae521118b03c95da67bef55516992a8ec",
+      "sha256": "a7dd9288ea1ab691319cb54773afb305fc32ff927c7da3210b851f0aa712fc76",
+      "bytes": 1372296,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.212
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "46126ef9a48be3dcbf6ee47bc4538ad9dc6c84d87232471ac7ee46de0d1cbcb7",
+      "sha256": "f99c7e916b6060be60134fa4e9d2203011e860e6d76a572060505309a4660566",
+      "bytes": 3959924,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

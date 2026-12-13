@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-022-gokus-childish-taunt",
+  "number": "22",
+  "svg_sha256": "776d128bd217436fac76d617349656dbd6664da24c29cc97c2e7910140d63524",
+  "art_sha256": "2185872e70de1223d7219d1f110b82c8259bd0a882710cbedd5172a1eba1b494",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Remain 1.",
+      "baseline": 1049.3,
+      "width": 547.967,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle the top 3 cards of your discard pile",
+      "baseline": 1108.3,
+      "width": 756.756,
+      "icon_inline": false
+    },
+    {
+      "text": "that have 0 Endurance into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 754.0609999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "11cf274f0e7ffeb8e333e53cfc469bffb40d8d3cdd729650f46a0672b8c47e48",
+      "sha256": "19c2e7b72437e4be67fa6e6ec5ea6442691169b0d743c4a1484a38c014953d9f",
+      "bytes": 1213824,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.131
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "941471184adf4c5cf86760f85a47338ed49dfc7bcc3791b5d495e1fbaa0b84a4",
+      "sha256": "209b773532cc41c83296dd4a0d0f25271fd68c7874225cff46b55b315979b9a7",
+      "bytes": 3447026,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

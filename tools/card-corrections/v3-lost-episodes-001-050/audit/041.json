@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-041-red-energy-dismissal",
+  "number": "41",
+  "svg_sha256": "1b2eabab9ff43503a92cd86e6e398addfebe636d4ac770f147c35c9db72504bf",
+  "art_sha256": "25e87da2cd54c15012577e0f238a364b7b7d5d8f1913d9bfe9bd3be89803cc2c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 627.2209473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. You may banish 5 Red Style",
+      "baseline": 1108.3,
+      "width": 754.7959999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your discard pile to have your",
+      "baseline": 1167.3,
+      "width": 735.3430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent discard a card from their hand.",
+      "baseline": 1226.3,
+      "width": 729.365,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      690.818,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      640.127,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8b81eb22ebeadc0a5b03c679bd64815385763d0116b7d4b58e0e0f372a065ccf",
+      "sha256": "7687af6411527914ffbe831d2117d2c0518ec02accd42771ee2797a23d1b089d",
+      "bytes": 1286816,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.116
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2eea124d85c50078df0f1907b10321357f8884a88f127255af853614fb980419",
+      "sha256": "8a3571989aa722d23eb8f9737d9bb440b3713c8cb64256a36472ee9678a20127",
+      "bytes": 3612750,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

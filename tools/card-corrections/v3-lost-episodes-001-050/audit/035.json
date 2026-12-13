@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-035-pans-extreme-assailment",
+  "number": "35",
+  "svg_sha256": "87098a99d071afadfbf3c2fd6825cf418477b223a0a84c552ddfc6f1a7978a12",
+  "art_sha256": "4258517dc104354363bb8fb5f31754459bc1a3d1394ded9b4a35ad9463482eb7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.9331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 701.631,
+      "icon_inline": false
+    },
+    {
+      "text": "You may banish 10 cards from your discard",
+      "baseline": 1167.3,
+      "width": 765.429,
+      "icon_inline": false
+    },
+    {
+      "text": "pile to lower your opponent's MP 1 level.",
+      "baseline": 1226.3,
+      "width": 702.3659999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      555.301,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9ce8ff251948c661dc77c059bc07087abae1544abbd3f533be97a24ddbe511b5",
+      "sha256": "fe51e7fff9eca26fd81c974f71bb8e05945fabbe6344412d7b9a649c86a068a0",
+      "bytes": 1210790,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.124
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2d4e1fbd597077f1db5b2ead0b53d8dad7340bdc5ac65c5cdafac16f64a7dfbc",
+      "sha256": "946817f7ea3fe5458c24606b095d0baa0478366aba5b6b51c6e9caa22ed1485a",
+      "bytes": 3586714,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

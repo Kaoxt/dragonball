@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-026-luud",
+  "number": "26",
+  "svg_sha256": "a3e4ce43ac0a19e860e5ceecc6cb563c1682ca0f6190725abe0302ac90784973",
+  "art_sha256": "9836ae62841864f7fba88834249ea21bea552938ccddef75e46dd8d29c678f0f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack costing 1 stage.",
+      "baseline": 1049.3,
+      "width": 612.5581555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 stages. You may discard",
+      "baseline": 1108.3,
+      "width": 646.702,
+      "icon_inline": false
+    },
+    {
+      "text": "1 Ally you control to have this attack",
+      "baseline": 1167.3,
+      "width": 643.4680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +5 stages or gain 10 stages instead.",
+      "baseline": 1226.3,
+      "width": 718.5360000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      224.005,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.551,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      224.005,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "02281751cf71fa514a355986941fcfc2e1cb82d9c17e88e2849e978997c91668",
+      "sha256": "4ad9557c58738e6c946c31a82d2d4d804a75e6489e47187a1d96cbc5585bb456",
+      "bytes": 1296244,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.119
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "10b669cc834d12027d034a8d408d13bfcdbf2c291b77b2bb655a7243d7d3b4a8",
+      "sha256": "4cc1f80604395d5f5977cd718dd589daf8c16b065828bb8a8184ff18e4d166bd",
+      "bytes": 3871144,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

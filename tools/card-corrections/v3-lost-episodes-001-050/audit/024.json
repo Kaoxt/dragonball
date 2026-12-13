@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-024-gokus-ride",
+  "number": "24",
+  "svg_sha256": "4a538310124b007ced65bf0cdc70a3f0defc363597eba18d17e1abc8abc56d20",
+  "art_sha256": "d79aee528d36f8879246afe8a37e42b353981eb7021acd0bd6868047135142a0",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: For the rest of the",
+      "baseline": 1049.3,
+      "width": 709.961,
+      "icon_inline": false
+    },
+    {
+      "text": "turn, when an opponent's card effect",
+      "baseline": 1108.3,
+      "width": 655.6690000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "causes you to discard one or more cards",
+      "baseline": 1167.3,
+      "width": 724.5140000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "from your hand, you may draw a card.",
+      "baseline": 1226.3,
+      "width": 674.877,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a3465cca03cafd436918da43e4a61b59bfe327bc54380d527c89ad167e79dd81",
+      "sha256": "27c5e19504490495c3c6169814b924e2dfbe400cf5d614030dd2cd4aaaffa21e",
+      "bytes": 1500160,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.245
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3a552f902ccdbb35e043a94143d70f4691256732307b3918cdfa0b4ff442bd28",
+      "sha256": "564d1549501aad85429b01317e9b28564ca4a2f0ac62d1546cb5edaf7aaa5267",
+      "bytes": 4611336,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

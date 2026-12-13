@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-021-glare-of-the-dragon",
+  "number": "21",
+  "svg_sha256": "dd64ceed4d3491843f75708ce598bc39764a5cf01fac8fcb2c0e084d799f5ca5",
+  "art_sha256": "eea1afc1e8dff3e028d4bc7fefca3faabfaa77b3265bef6f8797be5859334f6f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Until the end of your",
+      "baseline": 1049.3,
+      "width": 748.4259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "next turn, your opponent cannot use cards",
+      "baseline": 1108.3,
+      "width": 756.217,
+      "icon_inline": false
+    },
+    {
+      "text": "with \"Dragon\" in the title. Banish after use.",
+      "baseline": 1167.3,
+      "width": 759.549,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d84e4baa128626526697ba794827f848657bfac3468c8852b1dfcc33dceefbec",
+      "sha256": "54514e8672782c8aa3119174ef507180e936480822e20145ea22d67ac26102d6",
+      "bytes": 1395052,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.209
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b6c11cb378753322815b3d74518a7ca707733fb799ccf95908c47cebcfd4c7b3",
+      "sha256": "abd6ca6240f4931fbf1fa9c8e95136a30e2618c2b9b7161d5b3313d7d6a016a2",
+      "bytes": 4161806,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

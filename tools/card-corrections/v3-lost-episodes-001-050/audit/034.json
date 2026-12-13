@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-034-orange-right-thrust",
+  "number": "34",
+  "svg_sha256": "1d21ca0b60c51b7f8750c6e2c79ecd5546372c6204a2e898a46b3e8ff01b4029",
+  "art_sha256": "c9b227eb32c0a2731c7af8ef9d6c4f5f9a63048f4916d30badb8f9ceffec6a98",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Empower 4.",
+      "baseline": 1108.3,
+      "width": 624.211,
+      "icon_inline": false
+    },
+    {
+      "text": "Shift a Focused attack.",
+      "baseline": 1167.3,
+      "width": 409.73800000000006,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0badd684f20299ae51c7308dda81d7ce8aef2b9ba479709b0013172cc8971056",
+      "sha256": "f67adf595d638136b95b37d8558da5b1de307c7e1e8fa1c2b77f7880fec1d9d2",
+      "bytes": 1320678,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.151
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ba410de5a3d0986a6e7d785afe4400e1f6ca3adafe7f360a6d6ce13c884ac799",
+      "sha256": "d67620c6981458f6dfd410e28884f1219893fcd431966bfa29627ddc4115956f",
+      "bytes": 3819214,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

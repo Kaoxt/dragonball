@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-028-orange-disorientation",
+  "number": "28",
+  "svg_sha256": "0c734605a8927c6cc3cf55285c9d3c0300616db261191dcf80a7c9eb580f9712",
+  "art_sha256": "0086e78ba35e901de96b287e4e3e83c34df572d9e3b559bab13cef29082af012",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Reveal the top 4 cards",
+      "baseline": 1049.3,
+      "width": 779.884,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck. You may play any Allies",
+      "baseline": 1108.3,
+      "width": 739.361,
+      "icon_inline": false
+    },
+    {
+      "text": "found in those cards. Banish after use.",
+      "baseline": 1167.3,
+      "width": 686.539,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ca6b725eb1b0241fcd3b9fcc74722c1f4eafb883989803c49a58ce86207a7a38",
+      "sha256": "ce32a451fbdef89c2406bc9210a03f5ee4a5be796a9608f534887aa41e5850cc",
+      "bytes": 1469578,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.212
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1fb7e7a268d86fe0d9ee0eaee52eb6d86a4724c34f2c992a14194efa67351374",
+      "sha256": "56cb8e0107b6d67571db4345d7493587380881aae95c4b058ed8c2d627631f6f",
+      "bytes": 4230712,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

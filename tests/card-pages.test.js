@@ -137,7 +137,7 @@ test('completed GT sets get their own gallery while Kid Buu GT previews stay wit
   assert.equal(catalogRoute('/cards/baby-saga/', releases).set, 'Baby Saga');
 });
 
-test('Shadow Dragon and Lost Episodes preserve their covers and release thresholds', () => {
+test('Shadow Dragon and Lost Episodes retain their covers throughout a partial release', () => {
   const releases = [
     ['Shadow Dragon Saga',292,'shadow-dragon-saga'], ['Lost Episodes',154,'lost-episodes-saga']
   ];
@@ -146,7 +146,7 @@ test('Shadow Dragon and Lost Episodes preserve their covers and release threshol
     const complete = gtChecklist(name,count);
     const partial = complete.slice(0,-1);
     const path = catalogSets(partial)[0].path;
-    assert.equal(setDirectoryHTML(browserSets(partial)).includes(`href="${path}"`), name === 'Shadow Dragon Saga');
+    assert.ok(setDirectoryHTML(browserSets(partial)).includes(`href="${path}"`));
     assert.equal(catalogRoute(path,partial).set, name);
     assert.equal(cardFromPath(cardPath(partial[0]),partial), partial[0]);
     const directory = setDirectoryHTML(browserSets(complete));
@@ -161,22 +161,22 @@ test('Shadow Dragon and Lost Episodes preserve their covers and release threshol
   const directory = setDirectoryHTML(browserSets(mixed));
   assert.ok(directory.includes('href="/cards/baby-saga/"'));
   assert.ok(directory.includes('href="/cards/shadow-dragon-saga/"'));
-  assert.ok(!directory.includes('href="/cards/lost-episodes/"'));
+  assert.ok(directory.includes('href="/cards/lost-episodes/"'));
 });
 
-test('GT completion requires every ready numbered export; duplicates, promos and placeholders cannot fill a gap', () => {
-  const complete = gtChecklist('Lost Episodes',154);
-  const missing = complete.filter(card=>card.number!=='050');
-  const extra = {...complete[0],number:'155'};
-  const promo = {...complete[0],number:'PR1'};
-  const duplicate = {...complete[0],number:'1'};
-  for (const replacement of [duplicate,promo,extra,
-    {...complete[49],status:'Pending'}, {...complete[49],image:''}, {...complete[49],downloadImage:''}]) {
-    const sets = browserSets([...missing,replacement]);
-    assert.equal(sets.find(set=>set.name==='Lost Episodes').directoryReady,false);
-    assert.doesNotMatch(setDirectoryHTML(sets),/id="set-series-gt"/);
+test('Lost Episodes needs a ready numbered front and download before the directory shows its cover', () => {
+  const [first] = gtChecklist('Lost Episodes Saga',1);
+  const incomplete = [
+    {...first,number:'155'}, {...first,number:'PR1'}, {...first,number:'P1'},
+    {...first,status:'Pending'}, {...first,image:''}, {...first,downloadImage:''}
+  ];
+  assert.equal(catalogSets(incomplete)[0].directoryReady,false);
+  assert.doesNotMatch(setDirectoryHTML(browserSets(incomplete)),/id="set-series-gt"/);
+  for (const number of ['1','050','154']) {
+    const sets = browserSets([...incomplete,{...first,number}]);
+    assert.equal(sets.find(set=>set.name==='Lost Episodes Saga').directoryReady,true);
+    assert.match(setDirectoryHTML(sets),/href="\/cards\/lost-episodes-saga\/"/);
   }
-  assert.equal(browserSets([...complete,promo,duplicate]).find(set=>set.name==='Lost Episodes').directoryReady,true);
 });
 
 test('GT release aliases use the same approved cover and completion checklist', () => {
@@ -187,7 +187,7 @@ test('GT release aliases use the same approved cover and completion checklist', 
     ['Lost Episodes Saga',154,'lost-episodes-saga']
   ]) {
     const partial = catalogSets(gtChecklist(name,count-1))[0];
-    assert.equal(partial.directoryReady, ['baby-saga','super-17-saga','shadow-dragon-saga'].includes(slug));
+    assert.equal(partial.directoryReady, true);
     const set = catalogSets(gtChecklist(name,count))[0];
     assert.equal(set.series,'Dragon Ball GT');
     assert.equal(set.directoryReady,true);
@@ -195,11 +195,11 @@ test('GT release aliases use the same approved cover and completion checklist', 
   }
 });
 
-test('Baby, Super 17 and Shadow Dragon show their covers in GT release order from the first published card', async () => {
+test('GT sets show their covers in release order from the first published card', async () => {
   const body = await (await cardPage(new Request('https://dragonballocg.com/cards/'),assets)).text();
   const gt = body.split('aria-labelledby="set-series-gt">')[1].split('</section>')[0];
   const tiles = [...gt.matchAll(/<a class="set-tile".*?<\/a>/g)].map(match=>match[0]);
-  for (const [position, name, slug] of [[0,'Baby Saga','baby-saga'], [1,'Super 17 Saga','super-17-saga'], [2,'Shadow Dragon Saga','shadow-dragon-saga']]) {
+  for (const [position, name, slug] of [[0,'Baby Saga','baby-saga'], [1,'Super 17 Saga','super-17-saga'], [2,'Shadow Dragon Saga','shadow-dragon-saga'], [3,'Lost Episodes Saga','lost-episodes-saga']]) {
     const [first] = gtChecklist(name,1);
     for (const card of [{...first,status:'Pending'}, {...first,image:''}, {...first,downloadImage:''}, {...first,number:'PR1'}]) {
       assert.doesNotMatch(setDirectoryHTML(browserSets([card])),/id="set-series-gt"/,name);
@@ -231,12 +231,12 @@ test('Baby and Super 17 use their horizontal banners on set pages and in sharing
 });
 
 test('Baby Saga follows Z Promotional Cards in set selectors even when GT catalog rows arrive first', async () => {
-  const input = [...gtChecklist('Shadow Dragon Saga',1), ...gtChecklist('Baby Saga',1),
+  const input = [...gtChecklist('Lost Episodes Saga',1), ...gtChecklist('Shadow Dragon Saga',1), ...gtChecklist('Baby Saga',1),
     ...gtChecklist('Super 17 Saga',1), {set:'Kid Buu Saga',number:'001'},
     {set:'Kid Buu Saga',number:'PR1'}];
   const names = browserSets(input).map(set=>set.name);
   const promo = names.indexOf('Promotional Cards');
-  assert.deepEqual(names.slice(promo),['Promotional Cards','Baby Saga','Super 17 Saga','Shadow Dragon Saga']);
+  assert.deepEqual(names.slice(promo),['Promotional Cards','Baby Saga','Super 17 Saga','Shadow Dragon Saga','Lost Episodes Saga']);
   for (const path of ['/cards/','/cards/all/','/cards/baby-saga/']) {
     const body = await (await cardPage(new Request('https://dragonballocg.com'+path),assets)).text();
     const select = body.match(/<select id="set">(.*?)<\/select>/s)[1];

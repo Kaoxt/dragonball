@@ -1,0 +1,50 @@
+{
+  "id": "lost-episodes-025-ive-got-what-you-want",
+  "number": "25",
+  "svg_sha256": "5945948ade2453ebcc2143e12c12891b8600a53711820d5a0cd459cc8769a899",
+  "art_sha256": "466b46d09ad59252596dd66356edb2610abde35b1b6cfe822a2d7aded35fa509",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: For the rest of",
+      "baseline": 1049.3,
+      "width": 641.9,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, your Freestyle attacks are Focused.",
+      "baseline": 1108.3,
+      "width": 795.417,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d8936febfd7461328d7a51d20159344955374b8b1a0edc1190165573c1506081",
+      "sha256": "0717e1c7f2609e5c92fba4e333bcf9d4f235514dccbfc3cac43161e513605af9",
+      "bytes": 1333202,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.139
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c045a4f7e7d62279482cdd37baf876147b8d52563e44a82f58544aa517424944",
+      "sha256": "8878949b2822ee38d6fd2ff4aef8e7930c6acf147aba78868c2b15b8745af9e7",
+      "bytes": 3864944,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

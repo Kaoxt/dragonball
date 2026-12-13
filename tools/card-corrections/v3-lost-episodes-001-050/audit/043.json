@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-043-red-internal-ki-blast",
+  "number": "43",
+  "svg_sha256": "20e3a79eec7e9161423a0a52b36b9c3084e8d2f4d2d4c98544d2e834379e5aee",
+  "art_sha256": "12515f6ee716b3c40a53e3572e8ccafc8ddf9a2c4a102b639609f2f73164c46c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 stages. Masked. If stopped,",
+      "baseline": 1108.3,
+      "width": 686.8330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you may banish a card from your hand",
+      "baseline": 1167.3,
+      "width": 682.4230000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "to shuffle a card from your discard pile",
+      "baseline": 1226.3,
+      "width": 695.1630000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 655.914,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d60b74c3895a05d297ebeb38319d49ebdf8a43d4adf12890c39c09ecbb87f0a3",
+      "sha256": "1ca98feeff988097afca74dfc834dd2e6b15134c89da19ed761849f2206f664a",
+      "bytes": 1410432,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.151
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "73f1aa3c91104dc971a4ffe0f313b90e2940fbed22955642322ca078698e3d8d",
+      "sha256": "763cf958e592180bfcd36257a72724ba73f9ced6294baa7f62aa334a274254ed",
+      "bytes": 3862526,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

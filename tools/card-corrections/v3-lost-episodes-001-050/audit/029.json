@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-029-orange-emperor-pilafs-command",
+  "number": "29",
+  "svg_sha256": "7f025abe49c9fb64ba9468f28cae589a084c7aa6c72d5d988c290702923a44ae",
+  "art_sha256": "ec6eac4b672dba39eea6254eef09febf15480062b66bc8734964772f3a6457d1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Ability. Gain 8 stages. You",
+      "baseline": 1049.3,
+      "width": 847.2099999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "may banish X cards from your opponent's discard",
+      "baseline": 1108.3,
+      "width": 880.971,
+      "icon_inline": false
+    },
+    {
+      "text": "pile. X is the number of personalities in play.",
+      "baseline": 1167.3,
+      "width": 788.165,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1e018204bf0284831abc5b2cae8caa2b1c9bbd2bf6820c9aecdfd667cd5e2db0",
+      "sha256": "1861ecaa6de0dea965c563f8006d3fab77bbd984d63835ce5bd9daaa07c0be2a",
+      "bytes": 1390140,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.205
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "025b64e2237742fc67734c6ccc8b61d6ed23692bf684e0f65b60737cb3cba322",
+      "sha256": "60aa6c857fc06b06e955c0c6c286d1f3b67cf1cc7a743da47c33357042d99ef0",
+      "bytes": 3946504,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-031-orange-groveling-drill",
+  "number": "31",
+  "svg_sha256": "8fafc028009eae4641d9fbe1d8ee66e08e06b58e8e03137f9d6b5abb7c51994d",
+  "art_sha256": "73b290387129a303b63faedd884013e53b8818509e7966d92caa339b9e60318e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. When your opponent discards",
+      "baseline": 1049.3,
+      "width": 837.9757500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "or banishes any Allies you control, you may",
+      "baseline": 1108.3,
+      "width": 768.3689999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "keep any of them in play by banishing the top 5",
+      "baseline": 1167.3,
+      "width": 835.4989999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your Life Deck for each Ally you keep.",
+      "baseline": 1226.3,
+      "width": 826.385,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      353.376,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      419.949,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      353.376,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4b3bd6ed5265e5902bff872627820934dddc9dc082e011d8b0923d38c7cdd499",
+      "sha256": "237e7aa160800b9382874846a712c870b9575056e2e2788a0ecee9b64d4efc85",
+      "bytes": 1445822,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.212
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b86557921bcfcd3b32ec9800811a44780221a3fdd60a8006701519c2606c0454",
+      "sha256": "ab7c5078b52ad60f53473005f7d7078528df7b0c0a6435e7430ad2ab83ff2252",
+      "bytes": 4084146,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

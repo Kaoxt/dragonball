@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-044-red-swift-dodge",
+  "number": "44",
+  "svg_sha256": "c8d6dc576e5d6ac20bffad1afcad8a26d3b72f00a9dbaacfc08450ab784671fa",
+  "art_sha256": "db798ca8fb19abc525939682d27235f97e36533f66b8a35893ced65c20417745",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 900.1999473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "You may discard a card from your hand to",
+      "baseline": 1108.3,
+      "width": 745.78,
+      "icon_inline": false
+    },
+    {
+      "text": "train an Ability. For the rest of Combat, your",
+      "baseline": 1167.3,
+      "width": 779.345,
+      "icon_inline": false
+    },
+    {
+      "text": "attacks deal +2 stages for each card in your",
+      "baseline": 1226.3,
+      "width": 783.853,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's hand when you perform the attack.",
+      "baseline": 1285.3,
+      "width": 829.2760000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      503.588,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.28,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      503.588,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6badd9f10ca64daf78bce8adcc5a581d4eca550b5110231971db76b0418716f1",
+      "sha256": "3507b882abd209b5ada7a3b2472f29a6b2641cb70bafdbc182af750742783709",
+      "bytes": 1314908,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.136
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3333d1e9029c899a4f94038e6ce98c65036d647016083f929e05617ad176669f",
+      "sha256": "7e92e6501589459fbf3888247febc553d683f0a31b2b78a2564f86c963b59581",
+      "bytes": 3654846,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

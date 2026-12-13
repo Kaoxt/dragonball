@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-001-a-meeting-of-the-minds",
+  "number": "1",
+  "svg_sha256": "cdc32a1c9ac0a08a963e79e400c871ac4c898edc8c11dc9aba6e1f7583c11334",
+  "art_sha256": "f09fc4c59d64b17172a9f2d33420d84c2ad1f4caacee878f8999d9ae1de75874",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Discard 2 cards from your",
+      "baseline": 1049.3,
+      "width": 850.934,
+      "icon_inline": false
+    },
+    {
+      "text": "hand to search your opponent's Life Deck for 1",
+      "baseline": 1108.3,
+      "width": 821.1419999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical Combat, 1 Energy Combat and 1 Event.",
+      "baseline": 1167.3,
+      "width": 827.0219999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent discards 1 of those cards,",
+      "baseline": 1226.3,
+      "width": 722.701,
+      "icon_inline": false
+    },
+    {
+      "text": "banishes 1, and shuffles 1 into their Life Deck.",
+      "baseline": 1285.3,
+      "width": 806.1970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "22c188d1a8438ba7b07c4a80580dca1958cb36954f0d7c920f221aa1a3537313",
+      "sha256": "8bf6ef16d8c2d262dc338280a620c25f4a60acb7dcc64a4fd4ed999c94310a04",
+      "bytes": 1430808,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.194
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "66fbce5ae03b2e03cfb078b0a365d403f9e134c467bc7b6f21a0b810e61e0279",
+      "sha256": "578bc14fcbbd3ea300271ea5c2914951f7eb62f301d086a6982519dc0d18463f",
+      "bytes": 4147000,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

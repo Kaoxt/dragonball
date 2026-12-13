@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-017-buried",
+  "number": "17",
+  "svg_sha256": "ac6444de42e5fbbe3361ad55aee5f1eeb6fd88b8769856d64afef954bcbfceed",
+  "art_sha256": "de3ad130ebbd596344cf02983be72feb94cd5b86c94bf4218b30b583afa8dda9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: If your opponent",
+      "baseline": 1049.3,
+      "width": 681.051,
+      "icon_inline": false
+    },
+    {
+      "text": "has 4 or more Non-Combat cards in play,",
+      "baseline": 1108.3,
+      "width": 724.857,
+      "icon_inline": false
+    },
+    {
+      "text": "discard up to 2 Non-Combat cards in play.",
+      "baseline": 1167.3,
+      "width": 743.0360000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8525b53630bf97355f48364035b2aed58217cca23ab4a5ad20a73fec3e6f5885",
+      "sha256": "7388956ed1f64541031d7d5aa7e309b54b4d0c479c751a023fac78ee47e921fd",
+      "bytes": 1358648,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.178
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7b5f24621be13a82194ad0b876bd1533a8feda9dadeb86ba8cb054f314cfb7b1",
+      "sha256": "858362ae6b112784847692bd43a5be752e88d90b35dc8ec1c8d938ab7f92e975",
+      "bytes": 3892858,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

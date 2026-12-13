@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-032-orange-peace-drill",
+  "number": "32",
+  "svg_sha256": "769d4507d3be1392006a0a75c10da56792a3043ae446d6fecb00d8ae1fdc8c60",
+  "art_sha256": "4a40eef6e3c2e4cd534368101e83593d28bd587ee11f6d6c4ecacefc8bc828df",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. At the beginning of your",
+      "baseline": 1049.3,
+      "width": 726.1577499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "Non-Combat Step, name a subtype and",
+      "baseline": 1108.3,
+      "width": 686.8330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the top card of your opponent's",
+      "baseline": 1167.3,
+      "width": 700.1120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. If its subtype matches, search",
+      "baseline": 1226.3,
+      "width": 725.2,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for a Drill and play it.",
+      "baseline": 1285.3,
+      "width": 634.7460000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      401.508,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      467.761,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      401.508,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9acc1d5d41913bfb49f7d48d8d5ae945c6feeb13fcc1275690254eeebae8b250",
+      "sha256": "0249a31b5135c800dd9a0905316fe99d5145cc4cda5541e9f9602fbe33dbadb6",
+      "bytes": 1338236,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.157
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "263e997ae64be5983d2a63963d4620def8dc57646d120efa05d7b4d1f5250076",
+      "sha256": "cb62786680f8eae6f62ae99deb389292d42f343fb2f322fb2ccd84393e99f433",
+      "bytes": 3837410,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

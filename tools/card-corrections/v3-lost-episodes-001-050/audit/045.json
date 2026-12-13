@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-045-saiyan-amazement",
+  "number": "45",
+  "svg_sha256": "3fdcf85eda709f095551b57c0c18f1d216ad741fcb6d17df9ec9e0b359d17cdc",
+  "art_sha256": "2e23815701d26afda145f9c2d204afb03996a8ef5aa1b33ea522ef8d0021e2d1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Train an Ability.",
+      "baseline": 1049.3,
+      "width": 669.2909999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "You may Shift a card with \"Villains",
+      "baseline": 1108.3,
+      "width": 610.8340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "only.\" in its power. You may Shift a",
+      "baseline": 1167.3,
+      "width": 618.1840000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card with \"Heroes only.\" in its power.",
+      "baseline": 1226.3,
+      "width": 659.4910000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9886b8beae61f578b302a10fdaeabc9db51d2bab42ab4b567341911ca747a60e",
+      "sha256": "c6e9ba30380ceaf1ec94cb10a0796e87af956f204dbedab70daad94c5dfe001d",
+      "bytes": 1486506,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.193
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6e76dcf351c009629649f378e1eb2835a6af613d4fb927c7b1e12618b5711da4",
+      "sha256": "8f9bef45e8edbbd0897721766a5e3c41453dcadf55786c4d8f2292c01f527408",
+      "bytes": 4241000,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

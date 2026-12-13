@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-015-blue-overhead-toss",
+  "number": "15",
+  "svg_sha256": "e8311dbc9a7d95a9531b76534c80afd4949d3300d162f3cad1e81607e7adef27",
+  "art_sha256": "283e2ad49794e94539dd62c983b1d7752b6b0185091ae6d1dd227d4c8bcd0ecd",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Shift a Blue card",
+      "baseline": 1108.3,
+      "width": 706.188,
+      "icon_inline": false
+    },
+    {
+      "text": "that can perform a physical attack.",
+      "baseline": 1167.3,
+      "width": 627.8370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may banish 1 Blue Style Setup you control to",
+      "baseline": 1226.3,
+      "width": 856.1279999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard 1 of your opponent's Non-Combat cards.",
+      "baseline": 1285.3,
+      "width": 850.1010000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a7ff36424458655271876a316f4941dc64224579b96dd9bb4bcb7c21d5736adb",
+      "sha256": "ed7e55b1a3ddb74b7e0fd5834e57a8492ffa9084e83c97901e85e4eef094bb65",
+      "bytes": 1392632,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.132
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "59c3a8ec38ae431c08401056fd3c9b7fe47232e962c842ff8b00757c1d2c21b6",
+      "sha256": "b6788045859577d500f185f6c8f2dfb882251c0989581e61babef77104da798b",
+      "bytes": 3951508,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

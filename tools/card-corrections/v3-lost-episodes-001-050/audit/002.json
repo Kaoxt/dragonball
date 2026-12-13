@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-002-artistic-fright-drill",
+  "number": "2",
+  "svg_sha256": "3954cc2048b8486e5162db6c7b01839a01f2619560bc8167288204a61c914860",
+  "art_sha256": "bcf2345658a87f8c042b72f8fc85f1405198ffd416d7696facfbe70db0b9baff",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When entering Combat, all of",
+      "baseline": 1049.3,
+      "width": 813.0347499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "your opponent's personalities lose 2 stages. You",
+      "baseline": 1108.3,
+      "width": 858.5289999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "can only control 1 Artistic Fright Drill at a time.",
+      "baseline": 1167.3,
+      "width": 823.2,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      358.398,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      424.972,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      358.398,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "be46de29e6cc25bcd53b8a272ed7d6310304632760fbe2b2f33eafff634694c2",
+      "sha256": "2006533ba37fd31de8f77d4a576d1f5dccd3079b4bf7a3e5d50c71e6edda1873",
+      "bytes": 1222932,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.171
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "383ce2249e45b3c8c46f3c6857c60b596dec9f667939594582144d08e1aad1f9",
+      "sha256": "769e3a5c845cfd578d59267f4ac18cf217d002d7359d5a6aea82e2b79ddf0781",
+      "bytes": 3462566,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

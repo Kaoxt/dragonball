@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-011-blue-cower",
+  "number": "11",
+  "svg_sha256": "2cf7511e2aa56f03d5ae4fe8499e0413a0bfcde9b6b407e27932ed99c02bb977",
+  "art_sha256": "bae69e79d86b5e476dd65d05f085c3981a36eae40890e8d794348015d033c6cf",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. POWER: Prevent all",
+      "baseline": 1049.3,
+      "width": 769.153,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from an attack. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 844.711,
+      "icon_inline": false
+    },
+    {
+      "text": "after a card effect discards any of your",
+      "baseline": 1167.3,
+      "width": 701.288,
+      "icon_inline": false
+    },
+    {
+      "text": "Blue Setups, put the bottom 2 cards of your",
+      "baseline": 1226.3,
+      "width": 767.928,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile on the bottom of your Life Deck.",
+      "baseline": 1285.3,
+      "width": 786.8910000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b1f4835766f5b98545812130a7894efd4e9be888f4017c40872e3c3467fad077",
+      "sha256": "6cbadaa7ac917bc7d1c1810a80be3b2acf7020b62bb13dcb627ede70d5e47d99",
+      "bytes": 1369102,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.166
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4256fb10ccf09ccad90654dc8cb3c792e0a0dc54b161c5e17e6f585abe3672c2",
+      "sha256": "fbf9ace9d9e70f3ec0ab3aa4a2482c7afc01a15f663f4a3b482bf90444d2cf5f",
+      "bytes": 3906638,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

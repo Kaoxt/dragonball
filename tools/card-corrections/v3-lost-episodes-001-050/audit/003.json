@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-003-black-bear-hug",
+  "number": "3",
+  "svg_sha256": "b837a8d0a81134e446c21f5fd467e292cf05d259ad3f23961e7da39edfb8df78",
+  "art_sha256": "615d47da6074a38ed613ca78f89318f78c92c48fa7297e5015963cb8b93007be",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Discard a",
+      "baseline": 1049.3,
+      "width": 648.8299473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Non-Combat card in play to stop any attack.",
+      "baseline": 1108.3,
+      "width": 782.04,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent may pay 10 stages to search",
+      "baseline": 1167.3,
+      "width": 772.0440000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "their Life Deck for a Non-Combat card and",
+      "baseline": 1226.3,
+      "width": 748.965,
+      "icon_inline": false
+    },
+    {
+      "text": "play it. If they do, your MP gains 5 stages.",
+      "baseline": 1285.3,
+      "width": 734.804,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "D",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      637.53,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      689.054,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      637.53,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "36faede48ed4fdf103976d5130a878d1c20dcf2b65e4a741621b08e119744857",
+      "sha256": "79f005dcd352e6e0ca193e9d7513cbd2dce64aae1f01ecc92c1c8d29430ddab2",
+      "bytes": 1388260,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.147
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "35396b6f492c967a27cf3789ef6f7f90a34f04f4f7c39f9183b3447f9d582a0c",
+      "sha256": "94cf07ed71ec1f11e703d38cfa806a1bb00a43db2858cc2f480d4501e4ea57a3",
+      "bytes": 3955100,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

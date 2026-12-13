@@ -6,12 +6,13 @@ import {catalog} from './helpers/pre-portrait-gatefold.js';
 import {cardPath, catalogRoute, promoCategory} from '../public/cards/card-links.js';
 import {finishDownload} from '../public/cards/finish-download.js';
 import {powerChart} from '../public/personality-power.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+import {previousArray as throughShadowDragon} from './helpers/pre-lost-episodes-001-050.js';
 import {createDeck, addCard, exportDeck} from '../public/decks/store.js';
 import {encodeDeck, decodeDeck} from '../public/decks/deck-code.js';
 import {parseDeck} from '../public/game.js';
 import {catalog as previous, previousArray} from './helpers/pre-shadow-dragon-complete-emblem.js';
 
+const codeCardIds = throughShadowDragon('public/decks/code-card-ids.js');
 const root = 'tools/card-corrections/shadow-dragon-complete-emblem';
 const load = name => JSON.parse(readFileSync(root + '/' + name));
 const records = load('site/catalog-records-if-missing.json');

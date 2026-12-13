@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-042-red-harried-crawl",
+  "number": "42",
+  "svg_sha256": "33737b6529de7079b79cde00180dd7ea54b3869f35f5e9eb3798dffd0fe281f1",
+  "art_sha256": "2b2ec75d5c340e626934eb3393ecb88a8dafceec450b952be0c225ac1cfea57a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 stages. Ability. This attack deals +3",
+      "baseline": 1108.3,
+      "width": 842.0649999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "stages for each Ally your opponent controls.",
+      "baseline": 1167.3,
+      "width": 786.401,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fd7053d737e7f814dd8d822eeee8c6427e47a163b51cc77a620e81a154f61117",
+      "sha256": "faf4bfb9ccdbfd304cf3d2ba7ea508ce9335305ce13a92ff35e34c71f876553c",
+      "bytes": 1449280,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.186
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6ad79ea6ae5b3ab889678bb6faa5cbb545bab4c735cad4aef5707c869fd53612",
+      "sha256": "0ec820691362d7ce0c47ce335b0e846c4e04bd1ad1d4e28389fc87e48afa5edb",
+      "bytes": 4024270,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}
