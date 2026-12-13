@@ -5,23 +5,33 @@ const storyArt = new Map([
   [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
 
-function storyImage(article, upload, {sizes, lead = false, fallback = false}) {
+const feedArticles = new WeakMap();
+
+export function articleInFeed(root, id) {
+  const link = [...root.querySelectorAll('a.latest-story')].find(item => item.hash === '#topic/' + id);
+  return link && {article:feedArticles.get(link), thumbnail:link.querySelector('img')};
+}
+
+function storyImage(article, upload, {sizes, lead = false, eager = lead, fallback = false, thumbnail}) {
   // The approved Saiyan Saga banner supersedes the older upload for this story.
   const source = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) ||
     storyArt.get(article.id) || (fallback && '/assets/dragon-ball-online-card-back.webp');
   if (!source) return null;
-  const image = new Image();
+  const image = thumbnail?.getAttribute('src') === source ? thumbnail : new Image();
   image.alt = fallback ? '' : upload?.alt || '';
   image.decoding = 'async';
-  image.loading = lead ? 'eager' : 'lazy';
+  image.loading = eager ? 'eager' : 'lazy';
   if (lead) image.fetchPriority = 'high';
   const sourcePath = new URL(source, document.baseURI).pathname;
   const deckMockup = sourcePath === '/assets/news/build-your-next-deck-v3.webp' ||
     sourcePath === '/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89';
-  if (deckMockup || sourcePath === art + 'goku-raditz.webp') {
-    const name = deckMockup ? 'build-your-next-deck' : 'goku-raditz';
-    const candidates = [320, 480, 640, 960].map(width => `${art}${name}-${width}.webp ${width}w`);
-    candidates.push(`${source} ${deckMockup ? 1672 : 1440}w`);
+  const name = deckMockup ? 'build-your-next-deck' : sourcePath === art + 'goku-raditz.webp' ? 'goku-raditz' :
+    sourcePath === art + 'closed-rulebook.webp' ? 'closed-rulebook' : null;
+  if (name) {
+    const widths = [320, 480, 640, 960, 1280];
+    const candidates = widths.map(width => `${art}${name}-${width}.webp ${width}w`);
+    const largest = deckMockup ? art + 'build-your-next-deck-1672.webp' : source;
+    candidates.push(`${largest} ${deckMockup ? 1672 : name === 'closed-rulebook' ? 1600 : 1440}w`);
     image.sizes = sizes;
     image.srcset = candidates.join(', ');
   }
@@ -33,7 +43,7 @@ function storyImage(article, upload, {sizes, lead = false, fallback = false}) {
   return picture;
 }
 
-function storyCard(article, {rich, date}, featured, lead = false) {
+function storyCard(article, {rich, date}, featured, lead = false, eager = lead) {
   const parsed = document.createElement('template');
   parsed.innerHTML = rich(article.body);
   const upload = parsed.content.querySelector('.forum-post-image img');
@@ -45,7 +55,8 @@ function storyCard(article, {rich, date}, featured, lead = false) {
   link.href = '#topic/' + article.id;
   const heading = document.createElement('h3');
   heading.textContent = article.title;
-  link.append(storyImage(article, upload, {sizes, lead, fallback:true}));
+  feedArticles.set(link, article);
+  link.append(storyImage(article, upload, {sizes, lead, eager, fallback:true}));
   link.append(heading);
   if (featured) {
     const meta = document.createElement('div');
@@ -75,10 +86,11 @@ function storyCard(article, {rich, date}, featured, lead = false) {
   return link;
 }
 
-export function renderNewsArticle(root, article, {rich, date, esc, back, releaseLink}) {
+export function renderNewsArticle(root, article, {rich, date, esc, back, releaseLink}, thumbnail) {
   document.title = article.title + ' | News | Dragon Ball OCG';
   const discussion = '/forums/#topic/' + article.id;
-  root.innerHTML = `<nav class="story-navigation" aria-label="News navigation">${back('/', 'Latest News')}</nav>
+  const template = document.createElement('template');
+  template.innerHTML = `<nav class="story-navigation" aria-label="News navigation">${back('/', 'Latest News')}</nav>
     <article class="story-detail" aria-labelledby="story-title">
       <h1 id="story-title" class="story-headline" tabindex="-1">${esc(article.title)}</h1>
       <div class="story-byline"><time datetime="${esc(article.created_at)}">${date(article.created_at)}</time>
@@ -86,13 +98,13 @@ export function renderNewsArticle(root, article, {rich, date, esc, back, release
       <div class="story-body forum-rich">${rich(article.body)}</div>
       <div class="story-actions"><a class="story-comments" href="${discussion}?comments=1">Comments</a>${releaseLink(article)}</div>
     </article>`;
-  const body = root.querySelector('.story-body');
+  const body = template.content.querySelector('.story-body');
   const first = body.firstElementChild;
   const leadLink = first?.firstElementChild;
   const hasLead = first?.matches('div') && leadLink?.matches('a.forum-post-image') &&
     first.childElementCount === 1 && !first.textContent.trim();
   const hero = storyImage(article, hasLead ? leadLink.querySelector('img') : null,
-    {sizes:'(max-width: 800px) 92vw, 800px', lead:true});
+    {sizes:'(max-width: 800px) 92vw, 800px', lead:true, thumbnail});
   if (hero) {
     const cover = document.createElement('div');
     cover.className = 'story-cover';
@@ -106,6 +118,7 @@ export function renderNewsArticle(root, article, {rich, date, esc, back, release
     } else cover.append(hero);
     body.before(cover);
   }
+  root.replaceChildren(template.content);
   const title = root.querySelector('#story-title');
   title.focus({preventScroll:true});
   window.scrollTo(0, 0);
@@ -153,7 +166,9 @@ export function renderAlternateNews(root, data, {home, archive, rich, date, api,
       if (home.parentNode !== root || home.nextElementSibling) root.replaceChildren(home);
     } else root.replaceChildren(document.getElementById('alternate-news-home').content.cloneNode(true));
     const track = root.querySelector('.latest-track');
-    track.replaceChildren(...data.articles.map((article, index) => storyCard(article, {rich, date}, true, index === 0)));
+    const wide = matchMedia('(min-width: 1001px), (min-width: 900px) and (orientation: landscape)').matches;
+    const eagerCount = wide ? 3 : 2;
+    track.replaceChildren(...data.articles.map((article, index) => storyCard(article, {rich, date}, true, index === 0, index < eagerCount)));
     track.removeAttribute('aria-busy');
     if (!track.children.length) track.textContent = 'No news posts yet.';
     bindCarousel(root.querySelector('.latest-carousel'), signal);

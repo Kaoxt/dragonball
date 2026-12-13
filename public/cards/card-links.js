@@ -51,7 +51,7 @@ const gtReleases = {
   'baby-saga': {cover:'baby-saga', cards:301, showAfterFirstCard:true, banner:'/assets/sets/baby-saga-logo.png?v=c940697397dc'},
   'super-17-saga': {cover:'super-17-saga', cards:154, showAfterFirstCard:true, banner:'/assets/sets/super-17-saga-logo.webp?v=d084cc77dc65'},
   'shadow-dragon-saga': {cover:'shadow-dragon-saga', cards:292, showAfterFirstCard:true},
-  'lost-episodes-saga': {cover:'lost-episodes-saga', cards:154}
+  'lost-episodes-saga': {cover:'lost-episodes-saga', cards:154, showAfterFirstCard:true}
 };
 const gtReleaseOrder = new Map(Object.keys(gtReleases).map((slug, index) => [slug, index]));
 function gtRelease(slug) {

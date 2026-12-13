@@ -197,8 +197,8 @@
   .latest-story-meta {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 clamp(14px,2.5vw,26px);color:#c6c7cc;font:650 .79rem/1.25 var(--font-ui),sans-serif;font-variant-numeric:tabular-nums}
   .latest-author {max-width:100%;padding:2px 5px;background:#000;color:#ff4b64;font-size:.8rem;font-weight:750;line-height:1.1;overflow-wrap:anywhere}
   .latest-new {display:inline-block;vertical-align:middle;padding:2px 6px;transform:skewX(-10deg);background:var(--news-red);color:white;font:italic 800 .7rem/1 var(--font-ui),sans-serif;text-transform:uppercase}
-  .latest-more {position:relative;display:inline-grid;place-items:center;box-sizing:border-box;min-height:44px;padding:8px 24px;clip-path:var(--news-cut);background:var(--news-red);font:italic 700 1rem/1.2 var(--font-ui),sans-serif;color:white}
-  .latest-story:hover,.latest-tiles>a:hover {color:white;background-color:rgb(0 0 0 / 40%);box-shadow:inset 0 0 0 1px #75787d}
+  .latest-more {position:relative;display:inline-grid;place-items:center;box-sizing:border-box;min-height:44px;padding:8px 24px;border-radius:var(--action-radius);background:var(--news-red);font:italic 700 1rem/1.2 var(--font-ui),sans-serif;color:white}
+  .latest-story:hover,.latest-tiles>a:hover {color:white;background-color:rgb(0 0 0 / 40%)}
   .latest-story:focus-visible,.latest-tiles>a:focus-visible {outline:2px solid white;outline-offset:-2px}
   .latest-story:focus-visible h3,.latest-tiles>a:focus-visible strong {text-decoration:underline}
   html[data-site-variant=v3] .home-page .latest-carousel :is(.latest-prev,.latest-next) {
@@ -242,23 +242,14 @@
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
   html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    --news-action-offset:4px;--news-action-face:#000;--news-action-edge:#fdb01c;
-    --news-cut:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
+    --news-action-face:#000;--news-action-edge:#fdb01c;
     position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
-    box-sizing:border-box;width:min(100%,80vw,18rem);min-height:52px;padding:9px 22px 13px 18px;
-    background:transparent;color:#fff;text-decoration:none;text-shadow:none;text-transform:uppercase;
+    box-sizing:border-box;width:min(100%,80vw,18rem);min-height:52px;padding:10px 22px;border:2px solid var(--news-action-edge);border-radius:var(--action-radius);
+    background:var(--news-action-face);color:#fff;text-decoration:none;text-shadow:none;text-transform:uppercase;
     font:800 1.05rem/1.2 var(--font-ui),sans-serif;
   }
   html[data-site-variant=v3] .home-page .latest-all-news:any-link {--news-action-edge:var(--news-red)}
-  html[data-site-variant=v3] .home-page .latest-arena-action:any-link {width:fit-content;max-width:100%;padding-inline:25px 29px}
-  .news-action-link::before {
-    content:'';position:absolute;inset:0 var(--news-action-offset) var(--news-action-offset) 0;
-    z-index:-1;background:var(--news-action-face);clip-path:var(--news-cut);
-  }
-  .news-action-link::after {
-    content:'';position:absolute;inset:var(--news-action-offset) 0 0 var(--news-action-offset);
-    z-index:-2;background:var(--news-action-edge);clip-path:var(--news-cut);
-  }
+  html[data-site-variant=v3] .home-page .latest-arena-action:any-link {width:fit-content;max-width:100%;padding-inline:27px}
   html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid var(--news-action-edge);outline-offset:3px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
@@ -486,7 +477,7 @@
     color:#e2e2e5;font:400 clamp(1rem,1.6vw,1.25rem)/1.35 var(--font-ui),sans-serif;overflow-wrap:anywhere;
   }
   .home-page .latest-discord strong {font-weight:800;font-size:clamp(1.25rem,3.1vw,2.55rem)}
-  .latest-discord:is(:hover,:focus-visible) strong {text-decoration:underline;text-underline-offset:.13em}
+  html[data-site-variant=v3] body.home-page main .latest-discord:any-link {text-decoration:none}
   .latest-discord:focus-visible {outline:3px solid white;outline-offset:-4px}
   .latest-archive-heading h2 {font-size:clamp(32px,5vw,50px);margin:4px 0 24px}
   .latest-archive-grid .latest-story {padding:1px}
@@ -524,7 +515,7 @@
   }
 }
 
-/* Compact account controls: the same black cut-corner face and offset red edge
+/* Compact account controls: the same rounded black face and red edge
    as the News actions. The mobile menu uses the site's striped panels. */
 @media screen {
  html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
@@ -543,19 +534,12 @@
  }
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link),
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):is(:hover,:focus-visible) {
-  --small-cut:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);
   --small-edge:var(--news-red);--small-face:#060607;
   display:inline-flex;position:relative;isolation:isolate;align-items:center;justify-content:center;
-  min-width:0;width:auto;min-height:34px;padding:6px 13px 9px 10px;
-  border:0;border-radius:0;box-shadow:none;background:transparent;color:#fff;
+  min-width:0;width:auto;min-height:34px;padding:6px 13px;
+  border:2px solid var(--small-edge);border-radius:var(--action-radius);box-shadow:none;background:var(--small-face);color:#fff;
   font:750 12px/1.2 var(--font-ui),sans-serif;text-transform:none;
  }
  html:root[data-site-variant=v3] body .site-header #site-navigation #nav-logout {--small-edge:#777b82}
- html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link)::before {
-  content:"";position:absolute;inset:0 3px 3px 0;z-index:-1;background:var(--small-face);clip-path:var(--small-cut);
- }
- html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link)::after {
-  content:"";position:absolute;inset:3px 0 0 3px;z-index:-2;background:var(--small-edge);clip-path:var(--small-cut);
- }
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):hover {--small-face:#292a30}
 }

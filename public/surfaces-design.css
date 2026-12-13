@@ -1,3 +1,10 @@
+html[data-site-design=v2] {
+ --action-radius:999px;
+}
+html[data-site-design=v2] :where(a,button,summary,[role=button]) {
+ -webkit-tap-highlight-color:transparent;
+}
+
 /* Current card-title theme; print keeps its dedicated base styles. */
 @media screen {
  html[data-site-design=v2] body {
@@ -204,7 +211,7 @@
    linear-gradient(132deg,transparent,var(--command-paper) 15% 85%,transparent),
    radial-gradient(circle,var(--command-dots) .7px,transparent 1px);
   background-size:auto,auto,3px 3px;
-  border:2px solid #131315;border-radius:6px;clip-path:none;
+  border:2px solid #131315;border-radius:var(--action-radius);clip-path:none;
   box-shadow:var(--command-shadow);
   font-weight:700;line-height:1.2;letter-spacing:0;text-shadow:none;
   &:hover:not(:disabled) {filter:brightness(1.07)}
@@ -363,7 +370,7 @@
  }
  html[data-site-design=v2] body:is(.database-page,.arena-table-page) :is(main,dialog) button:not(.site-close):not(.text-button):not(.card):not(.pile-open):not(.mp-stack-card):not(.catalog-card):hover:not(:disabled),
  html[data-site-design=v2] body.database-page dialog a.primary-link:hover {
-  background:#303940;border-color:#65717a;color:#fff;
+  background:#303940;color:#fff;
  }
  html[data-site-design=v2] body:is(.database-page,.arena-table-page) :is(a,button,input,select,textarea):focus-visible {
   outline-color:#c2c8cd;
@@ -413,7 +420,7 @@
   background:#252c31;border-color:#465058;color:#f5f6fa;box-shadow:none;border-radius:8px;
  }
  html[data-site-design=v2] body.rulebook-page .manual :is(.hero-links a:not(.primary-link),.chapter-top-link,#browse-chapters,#expand-rules,#print-rulebook):hover {
-  background:#303940;border-color:#65717a;color:#fff;
+  background:#303940;color:#fff;
  }
  html[data-site-design=v2] body.rulebook-page .manual .hero-links .primary-link,
  html[data-site-design=v2] body.rulebook-page .manual .card-type-tabs a[aria-selected=true] {
@@ -495,10 +502,10 @@
   color:var(--site-nav-red);text-decoration-color:var(--site-nav-red);
  }
  html[data-site-design=v2] body.home-page .home-sidebar .hub-link:is(:hover,:focus-visible){--hub-fill:#1b2126}
- html[data-site-design=v2] body.community-page main .forum-shell #forum-alerts a:is(:hover,:focus-visible),
- html[data-site-design=v2] body.community-page main .forum-shell .forum-page-links a:is(:hover,:focus-visible,[aria-current=page]),
- html[data-site-design=v2] body.rulebook-page .manual :is(.hero-links a:not(.primary-link),.chapter-top-link):is(:hover,:focus-visible),
- html[data-site-design=v2] body .account-tabs button:is(:hover,:focus-visible,[aria-pressed=true]){
+ html[data-site-design=v2] body.community-page main .forum-shell #forum-alerts a:focus-visible,
+ html[data-site-design=v2] body.community-page main .forum-shell .forum-page-links a:is(:focus-visible,[aria-current=page]),
+ html[data-site-design=v2] body.rulebook-page .manual :is(.hero-links a:not(.primary-link),.chapter-top-link):focus-visible,
+ html[data-site-design=v2] body .account-tabs button:is(:focus-visible,[aria-pressed=true]){
   background:var(--site-nav-red-fill);border-color:var(--site-nav-red);color:#fff;
   box-shadow:inset 0 0 0 1px var(--site-nav-red);
  }
@@ -513,7 +520,7 @@
 
 @media screen{
  html[data-site-design=v2] body.home-page main .news-post .post-actions a:not(.news-comment-link):is(:hover,:focus-visible){
-  background:#303940;border-color:#65717a;color:#fff;box-shadow:none;
+  background:#303940;color:#fff;box-shadow:none;
  }
 }
 
@@ -560,11 +567,11 @@
  html[data-site-design=v2] body .account-page .account-card.account-auth-card small,
  html[data-site-design=v2] body .account-page .account-card.account-auth-card .security-message{color:#b8c0c6}
  html[data-site-design=v2] body .account-page .account-card.account-auth-card button{
-  min-height:46px;border-radius:8px;font-size:14px;line-height:1.4;
+  min-height:46px;border-radius:var(--action-radius);font-size:14px;line-height:1.4;
   background:#252c31;border:1px solid #465058;color:#f5f6fa;box-shadow:none;transform:none;
  }
  html[data-site-design=v2] body .account-page .account-card.account-auth-card button:hover:not(:disabled){
-  background:#303940;border-color:#65717a;color:#fff;
+  background:#303940;color:#fff;
  }
  html[data-site-design=v2] body .account-page .account-card.account-auth-card .account-tabs button{width:100%}
  html[data-site-design=v2] body .account-page .account-card.account-auth-card .account-tabs button[aria-pressed=true],
@@ -614,7 +621,7 @@
   background:#252c31;border:1px solid #465058;color:#f5f6fa;box-shadow:none;
  }
  html[data-site-design=v2] body.rulebook-page .manual .chapter-nav :is(#browse-chapters,#expand-rules,#print-rulebook):is(:hover,:focus-visible){
-  background:#303940;border-color:#65717a;color:#fff;box-shadow:none;
+  background:#303940;color:#fff;box-shadow:none;
  }
  html[data-site-design=v2] body.rulebook-page .manual .chapter-nav a:focus-visible{color:#fff}
  html[data-site-design=v2] body.rulebook-page .manual .chapter-nav :is(a,button,input):focus-visible{
@@ -623,20 +630,15 @@
 }
 
 @media screen {
- /* News links and expansion controls share the same cut corners and offset edge. */
+ /* News links and expansion controls share the same rounded outline. */
  html:root[data-site-design=v2] body.arena-page:not(.arena-table-page) :is(main,dialog)
  :is(button.primary,a.primary-link,button.read-more,#forum-content .post-actions a:not(.news-comment-link),#more-news) {
-  --cut:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
-  position:relative;isolation:isolate;background:var(--button-edge,var(--action-red,#b50d1b));
-  color:#fff;border:0;border-radius:0;box-shadow:none;clip-path:var(--cut);
+  position:relative;isolation:isolate;background:#08090c;
+  color:#fff;border:2px solid var(--button-edge,var(--action-red,#b50d1b));border-radius:var(--action-radius);box-shadow:none;clip-path:none;
   font-weight:700;min-height:40px;padding:11px 20px;max-width:100%;text-align:center;text-shadow:none;
   transition:transform .16s ease,background-color .16s ease;
   &:is(.post-actions button,.post-actions a,#more-news) {width:auto;min-height:44px}
-  &::before {
-   content:'';position:absolute;inset:0 3px 3px 0;z-index:-1;pointer-events:none;
-   background:#08090c;clip-path:var(--cut);
-  }
-  &:hover:not(:disabled) {transform:translateY(-1px);color:#fff;background:var(--button-edge,var(--action-red,#b50d1b))}
+  &:hover:not(:disabled) {transform:translateY(-1px);color:#fff;background:#27282c}
   &:focus-visible {outline:2px solid #fff;outline-offset:-4px}
   &:disabled {background:#52565c;color:#abb0b9;opacity:1;transform:none}
  }
@@ -646,4 +648,12 @@
  html:root[data-site-design=v2] body.home-page .post-actions button.read-more {min-width:110px}
  html:root[data-site-design=v2] body.home-page .post-actions button.read-more::after,
  html:root[data-site-design=v2] body.home-page .post-actions button.read-more .ui-icon {display:none}
+}
+
+@media screen {
+ html[data-site-design=v2] body.community-page .forum-shell :is(.issue-primary,#follow-category,.forum-topic-shortcuts button,.forum-post-footer button),
+ html[data-site-design=v2] body.database-page :is(#clear,#share-card,#download,.set-search-controls button),
+ html[data-site-design=v2] body.rulebook-page .manual :is(.hero-links a,.chapter-top-link,#browse-chapters,#expand-rules,#print-rulebook) {
+  border-radius:var(--action-radius);
+ }
 }

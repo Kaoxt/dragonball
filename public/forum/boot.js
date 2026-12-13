@@ -1,9 +1,9 @@
 // Load dependent community scripts in order; a failed dependency must not run its consumers.
-(() => {
-  const root = document.getElementById('forum-content');
-  const newsHome = root.dataset.news === 'true' && document.getElementById('news-home');
+(async () => {
+  const earlyNews = document.currentScript?.hasAttribute('data-news-entry');
+  const newsPage = earlyNews || document.getElementById('forum-content')?.dataset.news === 'true';
   const admin = location.pathname.startsWith('/forums/admin');
-  const files = newsHome ? ['common', 'media', 'editor', 'forum'] : admin ? ['media', 'common', 'admin'] : ['media', 'common', 'editor', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
+  const files = newsPage ? ['common', 'media', 'editor', 'forum'] : admin ? ['media', 'common', 'admin'] : ['media', 'common', 'editor', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
   // Each page versions the topic renderer through its boot script URL.
   const bootURL = document.currentScript?.src;
   const pageKey = bootURL && new URL(bootURL).searchParams.get('v');
@@ -16,7 +16,23 @@
     preload.href = scriptURL(name);
     document.head.append(preload);
   }
+  // The News entry runs as soon as its script arrives. Start the actual route
+  // read while the rest of the document and its stylesheets are loading.
   let next = 0, busy = false;
+  if (earlyNews) {
+    const commonReady = script('common').then(() => {
+      const [path, query] = location.hash.slice(1).split('?');
+      const [view, id] = path.split('/');
+      const params = Object.fromEntries(new URLSearchParams(query));
+      const request = { ...params, view: view === 'topic' ? 'newsTopic' : view === 'archive' ? 'newsLegacy' : 'news', ...(id ? {id} : {}) };
+      window.DragonForum.api(request, undefined, {reuse:true}).catch(() => {});
+      return 1;
+    }, () => 0);
+    if (document.readyState === 'loading') await new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, {once:true}));
+    next = await commonReady;
+  }
+  const root = document.getElementById('forum-content');
+  const newsHome = newsPage && document.getElementById('news-home');
   function script(name) {
     return new Promise((resolve, reject) => {
       const node = document.createElement('script');
