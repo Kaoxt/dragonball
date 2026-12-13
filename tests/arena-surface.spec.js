@@ -70,13 +70,12 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
     expect(stats.x-b.x).toBeGreaterThanOrEqual(11);
     expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
-    const ink=await badge.evaluate(el=>{
-      const brush=getComputedStyle(el,'::before'),opponent=el.closest('.player-field').classList.contains('opponent');
-      return {outer:parseFloat(opponent?brush.right:brush.left),tail:parseFloat(opponent?brush.left:brush.right)};
-    });
-    expect(ink.outer).toBe(-5);
-    expect(ink.tail).toBeLessThanOrEqual(-20);
-    expect(ink.tail).toBeGreaterThanOrEqual(-34);
+    const rim=await mat.evaluate(el=>parseFloat(getComputedStyle(el,'::after').bottom));
+    const opponent=await badge.evaluate(el=>el.closest('.player-field').classList.contains('opponent'));
+    const horizontal=opponent?m.x+m.width-b.x-b.width:b.x-m.x;
+    const vertical=opponent?b.y-m.y:m.y+m.height-b.y-b.height;
+    expect(Math.abs(horizontal-rim)).toBeLessThan(1);
+    expect(Math.abs(vertical-rim)).toBeLessThan(1);
   }
   for(const pointer of await page.locator('#board .scouter-pointer').all()){
     expect(await pointer.evaluate(el=>el.getBoundingClientRect().left>el.closest('.card').getBoundingClientRect().right)).toBe(true);
@@ -287,9 +286,18 @@ for(const width of [390,844,1440])test('all six dock cards use consistent spacin
 });
 
 for(const viewport of [{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
-test('clean red controls, distinct fullscreen face, glowing menu and mirrored brush tails at '+viewport.width+'px',async({page},testInfo)=>{
+test('compact lobby commands, striped player panels and Arena controls at '+viewport.width+'px',async({page},testInfo)=>{
  await page.setViewportSize(viewport);await page.emulateMedia({reducedMotion:'reduce'});
  await page.goto('/arena/');
+ const lobbyPanel=page.locator('#lobby .lobby-panel');
+ const stripes=await lobbyPanel.evaluate(el=>getComputedStyle(el).backgroundImage);
+ const shade=await lobbyPanel.evaluate(el=>getComputedStyle(el).backgroundColor);
+ expect(stripes).toContain('repeating-linear-gradient');
+ for(const button of await lobbyPanel.locator('button.wide').all()){
+   const bounds=await button.boundingBox();
+   expect(bounds.width).toBeLessThanOrEqual(224);
+   expect(bounds.height).toBeGreaterThanOrEqual(44);
+ }
  await page.locator('#practice').click();
  const start=page.locator('#start-draw-test');
  await expect(start).toBeVisible();
@@ -308,11 +316,10 @@ test('clean red controls, distinct fullscreen face, glowing menu and mirrored br
  expect(face.background).toBe('rgb(202, 16, 51)');expect(face.image).toBe('none');expect(face.clip).toContain('polygon(');
  expect(face.shadow).toBe('none');expect(face.stroke).toBe('rgb(255, 255, 255)');expect(face.face).toBe('rgb(8, 9, 10)');
  expect(face.x).toBeLessThan(1);expect(face.y).toBeLessThan(1);
- const tails=await page.locator('.player-badge').evaluateAll(badges=>badges.map(el=>{
-   const c=getComputedStyle(el,'::before'),opponent=el.closest('.player-field').classList.contains('opponent');
-   return {outer:parseFloat(opponent?c.right:c.left),inner:parseFloat(opponent?c.left:c.right),mask:c.maskImage};
- }));
- for(const tail of tails){expect(tail.outer).toBe(-5);expect(tail.inner).toBeLessThanOrEqual(-20);expect(tail.mask).toContain('navigation-title-v2-mask.svg');}
+ for(const badge of await page.locator('.player-badge').all()){
+   await expect(badge).toHaveCSS('background-image',stripes);
+   await expect(badge).toHaveCSS('background-color',shade);
+ }
  const menu=page.locator('#battle-log-toggle .battle-log-menu');
  const menuStyle=()=>menu.evaluate(el=>({radius:getComputedStyle(el).borderTopLeftRadius,shadow:getComputedStyle(el).boxShadow,mask:getComputedStyle(el,'::before').maskImage,width:el.offsetWidth,height:el.offsetHeight}));
  const closed=await menuStyle();expect(closed.radius).toBe('50%');expect(closed.shadow).not.toBe('none');expect(closed.mask).toContain('data:image/svg+xml');expect(closed.width).toBe(closed.height);
