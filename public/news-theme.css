@@ -326,7 +326,7 @@
     content:"Mastery";color:#e8e5e1;font:600 clamp(8px,.9vw,12px)/1 sans-serif;
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
-    box-sizing:border-box;width:max-content;max-width:min(92cqw,360px);
+    box-sizing:border-box;width:max-content;max-width:min(100cqw,380px);
     padding:2px clamp(10px,1.7cqw,18px);gap:clamp(6px,1.4cqw,16px);
     background:var(--striped-panel);border:solid rgb(255 255 255 / 9%);
     border-width:1px 1px 0 0;border-radius:0 0 0 var(--mat-inner-radius);
@@ -374,6 +374,12 @@
   .opponent-hand-backs [data-step="2"] {--fan-step:2}
   .opponent-hand-backs [data-step="3"] {--fan-step:3}
   @container (max-width:580px) {
+    html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {gap:5px;padding-inline:10px}
+    html[data-site-variant=v3] .shared-playmat .player-badge .badge-stats {gap:6px}
+    html[data-site-variant=v3] .shared-playmat .player-meta .power-readout:has([data-edit-power]) {
+      display:grid;grid-template-columns:auto auto 1fr;
+    }
+    html[data-site-variant=v3] .shared-playmat .player-badge [data-edit-power] {grid-column:1/-1;justify-self:start}
     html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {padding-top:60px}
   }
   html[data-site-variant=v3] .arena-table-page #lobby .lobby-panel button.wide {
