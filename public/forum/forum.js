@@ -255,6 +255,19 @@
       if(!newsPage&&['messages','notifications'].includes(view)){
         applyLayout();await window.DragonInbox.render(root,view,params,()=>current===version);return;
       }
+      // The public feed already contains the complete article. Show it while
+      // the topic request checks for edits, deletion or a visibility change.
+      let displayedArticle;
+      if(newsHome && view==='topic' && !params.has('reply') && root.querySelector('a.latest-story')){
+        const {articleInFeed,renderNewsArticle}=await import(newsModule);
+        if(current!==version)return;
+        const cached=articleInFeed(root,key);
+        if(cached?.article){
+          displayedArticle=cached.article;
+          applyLayout();
+          renderNewsArticle(root,displayedArticle,{rich,date,esc,back,releaseLink},cached.thumbnail);
+        }
+      }
       const data=await api({...Object.fromEntries(params),view:newsPage?(view==='topic'?'newsTopic':view==='archive'?'newsLegacy':'news'):(view==='topic'||view==='member'||view==='followed'||view==='section'?view:!view?'categories':'list'),...(key?{id:key}:{})},undefined,{reuse:true});
       if(current!==version)return;
       // Keep the old layout stable until the new route is ready to paint.
@@ -268,7 +281,10 @@
               location.replace('/forums/#topic/'+data.topic.id+'?reply='+encodeURIComponent(params.get('reply')));
               return;
             }
-            renderNewsArticle(root,data.topic,{rich,date,esc,back,releaseLink});
+            const fields=['title','body','author','member_id','created_at','category_id','github_release_url'];
+            if(!displayedArticle || fields.some(field=>displayedArticle[field]!==data.topic[field])){
+              renderNewsArticle(root,data.topic,{rich,date,esc,back,releaseLink});
+            }else document.title=data.topic.title+' | News | Dragon Ball OCG';
             return;
           }
           alternateView=new AbortController();
