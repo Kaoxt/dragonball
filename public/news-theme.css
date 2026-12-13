@@ -202,7 +202,7 @@
   .latest-arena::after {
     z-index:-1;inset:4% -2% 5%;clip-path:polygon(0 17%,5% 8%,100% 0,100% 92%,0 100%);
     background:linear-gradient(177deg,var(--news-red) 0 9%,transparent 9.25%),
-      linear-gradient(108deg,#0b0b0e 5%,#0c0c0ff7 33%,#141316bd 67%,#09090b8c);
+      linear-gradient(108deg,#56575d 5%,#45464cf7 33%,#222226de 51%,#141316bd 67%,#09090b8c);
   }
   .latest-arena h2 {font-size:clamp(40px,6vw,88px);margin:0 0 .15em}
   .latest-arena p {max-width:28ch;color:#e3e5e8;margin:0 0 1.25em;font-size:clamp(16px,1.65vw,24px);line-height:1.4}
@@ -221,7 +221,7 @@
     font:800 1.05rem/1.2 var(--font-ui),sans-serif;
   }
   html[data-site-variant=v3] .home-page .latest-all-news:any-link {--news-action-edge:var(--news-red)}
-  html[data-site-variant=v3] .home-page .latest-arena-action:any-link {width:min(100%,14rem)}
+  html[data-site-variant=v3] .home-page .latest-arena-action:any-link {width:fit-content;max-width:100%;padding-inline:14px 18px}
   .news-action-link::before {
     content:'';position:absolute;inset:0 var(--news-action-offset) var(--news-action-offset) 0;
     z-index:-1;background:var(--news-action-face);clip-path:var(--news-cut);
@@ -230,7 +230,6 @@
     content:'';position:absolute;inset:var(--news-action-offset) 0 0 var(--news-action-offset);
     z-index:-2;background:var(--news-action-edge);clip-path:var(--news-cut);
   }
-  html[data-site-variant=v3] .home-page .news-action-link:any-link:hover {--news-action-face:#292a30}
   html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid var(--news-action-edge);outline-offset:3px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
