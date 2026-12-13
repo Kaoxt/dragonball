@@ -21,7 +21,7 @@
 .arena-table-page .shared-playmat .arena-mat:has(.free-table [data-card]){row-gap:24px}
 .arena-table-page .shared-playmat .free-table{padding-bottom:0}
 .opponent-hand-backs{display:none}
-/* Power belongs beside the character. The stage value sits on the portrait's bar. */
+/* Stages sit beside the username. The portrait carries the power level. */
 body.arena-table-page .shared-playmat .player-meta .mp-readout{display:block;margin:2px 0 0;min-width:0;width:auto;max-width:100%;text-align:left}
 body.arena-table-page .shared-playmat .player-meta .power-readout{display:flex;align-items:center;justify-content:flex-start;gap:4px;padding:0;margin:0}
 .power-icon{display:block;width:15px;height:18px;flex:none}
@@ -29,7 +29,7 @@ body.arena-table-page .shared-playmat .player-meta .power-readout strong{font:70
 body.arena-table-page .shared-playmat .player-meta [data-edit-power]{font-size:9px;min-height:22px;padding:2px 4px}
 .ally-stage-counter{position:absolute;left:50%;top:calc(100% + 3px);transform:translateX(-50%);display:inline-flex;align-items:center;gap:3px;white-space:nowrap;color:#fff;font:700 italic 13px/1 'Arena Display',sans-serif;pointer-events:none}
 .ally-stage-counter .power-icon{width:13px;height:15px}
-/* Compact character HUD: portrait/stage bar, username/power and icon counts. */
+/* Compact character HUD: portrait/power bar, username/stages and icon counts. */
 body.arena-table-page .shared-playmat .player-meta{display:block;margin:0 8px;padding:4px 10px;border:0;background:none;min-height:0}
 body.arena-table-page .shared-playmat .player-identity{display:flex;flex-direction:row;container-type:normal;min-width:0;justify-content:flex-start}
 body.arena-table-page .shared-playmat .opponent .player-identity{flex-direction:row;justify-content:flex-end}
@@ -86,6 +86,12 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 .arena-play-reveal[data-combat] .arena-play-reveal-art{width:100%;height:100%;transform:none;animation:none!important}
 .arena-play-reveal .arena-play-reveal-art img{object-fit:contain;filter:drop-shadow(0 10px 12px #0008)}
 .arena-play-reveal[data-combat] :is(.arena-play-reveal-player,.arena-play-reveal-caption){position:absolute;inset:auto;width:1px;height:1px;min-width:0;min-height:0;overflow:hidden;clip-path:inset(50%);padding:0;white-space:nowrap;animation:none!important;transform:none}
+.arena-play-reveal[data-combat="attack"] .arena-play-reveal-panel {grid-template-rows:minmax(0,1fr) auto;gap:6px}
+.arena-play-reveal[data-combat="attack"] .arena-play-reveal-caption {
+ position:relative;width:fit-content;height:auto;justify-self:center;padding:5px 14px;
+ clip-path:none;white-space:normal;background:#101115f2;border-bottom:2px solid var(--ki);
+}
+.arena-play-reveal[data-combat="attack"] #arena-play-reveal-name {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .arena-play-reveal[data-combat] .arena-play-reveal-caption::before{content:none}
 /* A short burst fades on the compositor, without a continuously animated filter. */
 .arena-play-reveal.is-revealing .arena-play-reveal-art img{animation:none}
@@ -189,12 +195,26 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 
 #arena-matchup .matchup-skip{--action-position:absolute;inset:auto 16px 12px auto;z-index:5}
 
-.character-stage{display:none}
-.shared-playmat .player-badge .character-stage{display:block;position:absolute;z-index:2;bottom:-1px;left:4%;width:105%;height:12px;pointer-events:none}
-.character-stage i{position:absolute;inset:1px 0 0;padding:3px 4px 2px;background:#11121a;transform:skew(-14deg,-3deg)}
-.character-stage i::before{content:'';display:block;width:var(--stage-fill);height:100%;background:#22ea28}
-.character-stage strong{position:absolute;left:16%;bottom:4px;font:700 italic 17px/1 'Arena Display',sans-serif;color:#fff;-webkit-text-stroke:2.5px #11121a;paint-order:stroke fill;text-shadow:0 1px 1px #11121a}
-@media(max-width:600px){.shared-playmat .player-badge .character-stage{height:10px;bottom:-2px}.character-stage strong{font-size:14px;bottom:3px}.character-stage i{padding:2px 3px}}
+/* Reserve a separate strip below the art so even long GT ratings clear the face. */
+.shared-playmat .player-badge .character-avatar {width:74px;height:59px}
+.shared-playmat .player-badge .character-art {width:auto;height:calc(100% - 18px);left:50%;bottom:18px;transform:translateX(-50%)}
+.shared-playmat .player-badge .character-avatar::before,
+.shared-playmat .player-badge .character-avatar::after {left:-3%;width:108%;bottom:13px}
+.character-power {
+ position:absolute;inset:auto 0 0;display:grid;justify-items:center;gap:1px;z-index:2;
+ padding:0 3px 2px;background:#0a0b10;transform:skew(-10deg,-2deg);
+}
+.character-power strong {
+ color:#fff;font:italic 700 10px/1 'Arena Display',sans-serif;letter-spacing:0;
+ font-variant-numeric:tabular-nums;white-space:nowrap;text-shadow:0 1px #000;
+}
+.character-power i {display:block;width:100%;height:3px;background:#243323}
+.character-power i::before {content:'';display:block;width:var(--stage-fill);height:100%;background:#44ef33}
+.shared-playmat .mp-readout .power-readout>span {color:#dedee2;font:600 10px/1.1 var(--font-ui,sans-serif);white-space:nowrap}
+.attack-damage-preview {margin:0;color:#fff;font:700 14px/1.3 'Arena Display',sans-serif;text-align:center}
+#inspect .attack-damage-preview {margin:0 0 6px}
+#arena-play-target .attack-damage-preview:not(:empty) {padding:3px 10px;background:#101614ed;border-radius:3px}
+.attack-damage-preview:empty {display:none}
 
 /* The paper face, ink border and bottom lip are shared by Arena commands.
    State changes use red. Navigation and alternate actions use grey. */
