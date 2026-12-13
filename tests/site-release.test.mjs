@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -193,9 +193,15 @@ test('application checks include new tests by default and reject unreviewed test
 test('the checked-in registry retains every application suite', async () => {
   const pkg = JSON.parse(await readFile(new URL('../package.json', import.meta.url)));
   const artwork = await readArtworkTests();
+  const uiTests = (await readdir(new URL('./', import.meta.url))).map(name => 'tests/' + name).filter(isSiteFile);
+  const browserConfig = await readFile(new URL('./arena-damage.config.js', import.meta.url), 'utf8');
+  const browserSpecs = new Set(Array.from(browserConfig.matchAll(/['"]([\w-]+\.spec\.js)['"]/g), match => 'tests/' + match[1]));
+  for (const path of uiTests.filter(path => path.endsWith('.spec.js'))) {
+    assert.ok(browserSpecs.has(path), path);
+  }
   for (const mode of ['site', 'batch']) {
     const selected = siteTests(pkg.scripts.test, artwork, mode);
-    for (const path of nodeTests(pkg.scripts.test).filter(isSiteFile)) assert.ok(selected.includes(path), path);
+    for (const path of uiTests.filter(path => path.endsWith('.test.js'))) assert.ok(selected.includes(path), path);
     assert.throws(() => siteTests(pkg.scripts.test, [...artwork, 'tests/card-browser.test.js'], mode), /registry/);
     for (const path of ['tests/game.test.js', 'tests/community.test.js', 'tests/card-browser.test.js', 'tests/deck-builder.test.js', 'tests/deployment-assets.test.mjs']) {
       assert.ok(selected.includes(path), path);

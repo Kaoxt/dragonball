@@ -22,7 +22,7 @@ const siteRegressionTests = new Set([
 // The Arena browser workflow also runs on changes to each of these specs.
 const arenaPresentationSpecs = new Set([
   'tests/arena-experience.spec.js', 'tests/arena-hand.spec.js', 'tests/arena-mastery.spec.js',
-  'tests/arena-powers.spec.js', 'tests/arena-surface.spec.js',
+  'tests/arena-powers.spec.js', 'tests/arena-surface.spec.js', 'tests/piles.spec.js',
 ]);
 
 export function isSiteFile(path) {
