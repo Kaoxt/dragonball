@@ -238,8 +238,6 @@
   html[data-site-variant=v3] .arena-table-page .shared-playmat {
     --mat-gutter:clamp(14px,3vw,48px);--emblem-height:clamp(35px,11cqw,108px);
     --rim:clamp(7px,.9vw,13px);--mat-inner-radius:clamp(8px,1.3vw,17px);
-    --edge-trim:url('/assets/news/alternate/board-trim.svg?v=single-stroke');
-    --edge-trim-height:clamp(24px,7cqw,66px);
     container-type:inline-size;border-radius:clamp(16px,2.3vw,30px);
     padding:0 var(--mat-gutter) calc(var(--rim) + 2px);
   }
@@ -262,8 +260,7 @@
   html[data-site-variant=v3] .shared-playmat .player-field.opponent::before {
     content:"";position:absolute;inset:var(--rim) calc(var(--rim) - var(--mat-gutter)) 0;
     z-index:-1;pointer-events:none;border-radius:var(--mat-inner-radius) var(--mat-inner-radius) 0 0;
-    background:var(--edge-trim) center top / 100% var(--edge-trim-height) no-repeat,
-      linear-gradient(#08090b35,#08090b35),#1b191b url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
+    background:linear-gradient(#08090b35,#08090b35),#1b191b url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {position:static;padding-top:calc(var(--emblem-height) * .47)}
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .player-meta {
@@ -277,13 +274,8 @@
       url('/assets/news/alternate/center-line.svg?v=mat-trace') center / 100% 100% no-repeat;
     pointer-events:none;
   }
-  /* Mirror the same artwork at equal insets from the two ends of the mat. */
   html[data-site-variant=v3] .shared-playmat>.player-hand {isolation:isolate;margin-top:0;padding-top:0}
-  html[data-site-variant=v3] .shared-playmat>.player-hand::before {
-    inset:auto calc(var(--rim) - var(--mat-gutter)) -2px;
-    height:var(--edge-trim-height);z-index:-1;pointer-events:none;
-    background:var(--edge-trim) center / 100% 100% no-repeat;transform:scaleY(-1);
-  }
+  html[data-site-variant=v3] .shared-playmat>.player-hand::before {content:none}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
     --dock-gap:clamp(7px,2.5cqw,24px);
     --dock-card:min(88px,calc((100cqw - 5 * var(--dock-gap)) / 6.3));
