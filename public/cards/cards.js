@@ -99,7 +99,10 @@ function render(){
  const query=normalize($('query').value.trim());
  const comingSoon=collections.some(set=>set.name===activeSet&&set.comingSoon);
  const setCards=catalog.filter(c=>cardInSet(c,activeSet)&&(!promotional||!$('subset').value||promoCategory(c)===$('subset').value));
- const cards=setCards.filter(c=>normalize(`${c.name} ${c.number} ${c.id}${promotional?' '+promoCategory(c):''}`).includes(query)&&['type','style'].every(key=>!$(key).value||c[key]===$(key).value));
+ const cards=setCards.filter(card=>
+  normalize(card.name).includes(query)&&
+  ['type','style'].every(key=>!$(key).value||card[key]===$(key).value)
+ );
  cards.sort((a,b)=>(promotional?comparePromoCategories(a,b):0)||($('sort').value==='number'?a.number.localeCompare(b.number,undefined,{numeric:true}):a.name.localeCompare(b.name)));
  const pageCount=Math.max(1,Math.ceil(cards.length/PAGE_SIZE));
  currentPage=Math.min(currentPage,pageCount);

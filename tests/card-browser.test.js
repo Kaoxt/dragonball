@@ -107,9 +107,9 @@ test('promos render in named categories across 52-card pages without duplicates 
  assert.ok(!links.includes('/cards/world-games-saga/201'));
 });
 
-test('promo category search, filters, pagination, card close and browser history retain the collection',()=>{
+test('promo subset, filters, pagination, card close and browser history retain the collection',()=>{
  const b=browser('/cards/promotional-cards/?sort=number');
- b.elements.query.value='Movie 7';b.elements.query.oninput();
+ b.elements.subset.value='Movie 7';b.elements.subset.onchange();
  assert.equal(grid(b).filter(el=>el.className==='catalog-card').length,34);
  assert.equal(b.elements['pagination-top'].hidden,true);
  b.elements.type.value='Main Personality';b.elements.type.onchange();
@@ -119,7 +119,7 @@ test('promo category search, filters, pagination, card close and browser history
  b.click(filtered[0]);assert.equal(b.elements['card-detail'].open,true);
  b.elements['close-detail'].onclick();
  assert.equal(b.location.pathname+b.location.search,returnPath);
- assert.equal(b.elements.query.value,'Movie 7');assert.equal(b.elements.type.value,'Main Personality');
+ assert.equal(b.elements.subset.value,'Movie 7');assert.equal(b.elements.type.value,'Main Personality');
  assert.equal(grid(b)[0].textContent,'Movie 7');
  b.elements.clear.onclick();
  assert.equal(b.location.pathname,'/cards/promotional-cards/');
@@ -262,6 +262,22 @@ test('Cards opens the set directory without fetching a card results grid',()=>{
  for(const slug of ['saiyan-saga','frieza-saga','trunks-saga'])assert.ok(markup.includes(`${slug}-cover.webp`));
  assert.equal(b.removed(),1);
  b.events.pageshow();assert.equal(grid(b).length,0);
+});
+
+test('Find a card matches text anywhere in the displayed name only',()=>{
+ const b=browser('/cards/majin-buu-saga/?type=Main+Personality');
+ const query=b.elements.query;
+ query.value='  bUu  ';query.oninput();
+ const personalities=catalog.filter(c=>c.set==='Majin Buu Saga'&&c.type==='Main Personality');
+ const expected=personalities.filter(c=>c.name.toLowerCase().includes('buu'));
+ assert.ok(expected.some(c=>c.name==='Majin Buu, the Rotund'));
+ assert.deepEqual(grid(b).map(c=>c.href).sort(),expected.map(cardPath).sort());
+ for(const term of ['114','majin-buu-041-bee']){
+  query.value=term;query.oninput();
+  assert.equal(grid(b).length,0);
+ }
+ const promos=browser('/cards/promotional-cards/?query=Movie+7');
+ assert.equal(grid(promos).filter(c=>c.className==='catalog-card').length,0);
 });
 
 test('global card search finds matches across every set and keeps the search on refresh',()=>{
