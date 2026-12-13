@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-085-orange-gnawing-drill",
+  "number": "85",
+  "svg_sha256": "efa7657acb59b9fe846d204e18b0df64813abdd6f5feaeb5c03e5e2cc38b23b8",
+  "art_sha256": "e9617f5bffd8fff4aa767fe05a15474701a78a5d0772f264eee5dc1a829fca49",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. If you control more",
+      "baseline": 1049.3,
+      "width": 648.24775,
+      "icon_inline": true
+    },
+    {
+      "text": "personalities than your opponent, whenever",
+      "baseline": 1108.3,
+      "width": 783.7550000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you perform an energy attack, your opponent",
+      "baseline": 1167.3,
+      "width": 806.736,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top card of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 705.355,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      449.22,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      516.969,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      449.22,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "97b9f0223cc2c8b5898f0194ac730ff8d0e28c8e128c8daa5fd3f1ac36674169",
+      "sha256": "1648f0825d70ed1983eff3f79b549be68d46581244cde28f4059ee09b52f2883",
+      "bytes": 1262164,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.179
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fe077a3a391b4903e88f286001a28dc3f6901166848eae16c74113a6d9ce8c15",
+      "sha256": "5f8faee514ea814a46e3e2a8139fc96454a74c4df35dbf701148e0a9a155f24f",
+      "bytes": 3510558,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

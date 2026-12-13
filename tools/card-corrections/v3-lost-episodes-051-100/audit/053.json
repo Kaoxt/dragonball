@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-053-black-back-whip",
+  "number": "53",
+  "svg_sha256": "a82283e5fa851c67bf1342822457e713104b9c9a0ac4fd90327f02d0aadc29d8",
+  "art_sha256": "5027c3c9f3d4b95b7990758d64a563721a9ea6b7f55bb5dc92bc0ee7f04649ef",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack. DAMAGE: 6 stages.",
+      "baseline": 1049.3,
+      "width": 910.9141555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Focused. HIT: For each stage and life card",
+      "baseline": 1108.3,
+      "width": 746.6619999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage this attack deals, discard the",
+      "baseline": 1167.3,
+      "width": 716.037,
+      "icon_inline": false
+    },
+    {
+      "text": "top card of your opponent's Life Deck.",
+      "baseline": 1226.3,
+      "width": 675.5140000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      309.728,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      364.274,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      309.728,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9aa733c584e8735669532a2500ec7e4dece3ef0beda8cbf9642f06f5da72215d",
+      "sha256": "0f6d57be38804d77174311444f4e419f1661f4d5b5dc5496468b4d9623d3a7c4",
+      "bytes": 1328400,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.209
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "382878b8e4b597562a733b3e91d800b78d11233d0b18cbe46d879eeda343cfd0",
+      "sha256": "fc3cc1d9164c8c1ebf3875f1508ebf7fbcf703368fc94220a3361f4392f92463",
+      "bytes": 3865164,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

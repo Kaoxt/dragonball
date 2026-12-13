@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-075-gokus-sword-catch",
+  "number": "75",
+  "svg_sha256": "844023aa89368e610353f8c4bb91b31f2b03d005f6d13fee27566812704e635a",
+  "art_sha256": "e2d89e6f1f9e5f9ef7a122cc999795de80fbc32f77870005a2b670a7004e9fc2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Starburst. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 907.7459473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "You may discard the top 3 cards of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 894.5929999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Your next attack deals +X life cards. X is the total",
+      "baseline": 1167.3,
+      "width": 878.2269999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance of those cards, to a maximum of 15.",
+      "baseline": 1226.3,
+      "width": 830.3050000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      507.361,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      558.053,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      507.361,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "59c4f372637d4e6ad2368399571b68731e176906ae7a4fcf0ff5dff31f330d24",
+      "sha256": "dcbd255a2716c452753fcb8d3edad68c94426e93526ccf96a17fea2c26cf6009",
+      "bytes": 1418916,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.285
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "38726c7a7e89a54ed76308eff1dac5688cfe23e4c0e4dd222a5833393f6d1f01",
+      "sha256": "3adec6dbefa3ec717136a4674d054becc93e8af3a862d72bd3e0a1f3fdd2fc70",
+      "bytes": 4064914,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

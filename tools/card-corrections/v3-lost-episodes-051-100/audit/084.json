@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-084-orange-electrified-charge",
+  "number": "84",
+  "svg_sha256": "b477e239cc3ba7b8d7ec9545c9b6f372a5480aaddaed5089343285193c3aa0c0",
+  "art_sha256": "fde0e97d580ba388a384b286eeb417af05f7f9fad2e84ac337ec9731643b2324",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Masked.",
+      "baseline": 1108.3,
+      "width": 544.3900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Play a Drill from your discard pile.",
+      "baseline": 1167.3,
+      "width": 681.7860000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "be833972d7321bae4d409dabe1317db98cc4123752a3ee9c8015c1459aa33ba2",
+      "sha256": "0702539501e517a00df2171f0290752b66190bc9eca65f2a3f63d3db892a4410",
+      "bytes": 1427714,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.235
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "40986b8511b057d87f2b5bf591238f949e4827593384221819cbcf70975e4b37",
+      "sha256": "2fcbdc9a0a573b539613848ba9b744d454f8be9c4d77f494e4e37332cb3c2317",
+      "bytes": 4079108,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-088-preparing-for-impact",
+  "number": "88",
+  "svg_sha256": "43026c5319c05c8a476cee380519675a82eef0ce13a42a561d349588169237f7",
+  "art_sha256": "3334ba3fe2bfa8af67229a88c5956fa48879013ff43564916971dc357065d653",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops an",
+      "baseline": 1049.3,
+      "width": 635.501947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "energy attack. This Combat, reduce",
+      "baseline": 1108.3,
+      "width": 633.5210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the life cards of damage from your opponent's",
+      "baseline": 1167.3,
+      "width": 822.416,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attacks to 3. Banish after use.",
+      "baseline": 1226.3,
+      "width": 667.4780000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      644.267,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      694.959,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      644.267,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0291ecc8d68b461fdc4b8bd114342ac8f451fc0600dc5f12eb70c9bc5702b3fd",
+      "sha256": "914ef81781cbaaf4876db31476c7d7b49e801ab9b66a056389ab4aa65a0d410c",
+      "bytes": 1311516,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.211
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4321cc114252b4e130fda726641daafeb0fcba885351a3c992f26c5ffc87716c",
+      "sha256": "b73a6c14048096e0b3ce9e7e4ac8ee29e6ca04c6fe8f4f7f474096af51119afd",
+      "bytes": 3743214,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

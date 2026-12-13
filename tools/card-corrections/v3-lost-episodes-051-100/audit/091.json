@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-091-red-evasive-maneuver",
+  "number": "91",
+  "svg_sha256": "3e4d30ad0fdec76bed75dce43ef00002bab960d1af042e1dd4b535eeb1d46970",
+  "art_sha256": "61b2b449174e24d589c40a74ceecb3034bf956c419c07a99d16e9ca7791d4fd8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "If you declared a Tokui-Waza, you may put up",
+      "baseline": 1108.3,
+      "width": 809.4309999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "to 3 Red Non-Combat cards from your discard",
+      "baseline": 1167.3,
+      "width": 812.371,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on top of your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 818.741,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "87590f51ca73e63c326fe12b2ea8ef84e9bdb16914ce9828d2f310578b743654",
+      "sha256": "2bd34876e66fa84fa2b6768a795fb3911ea0780b76a831e01373e5adf91dbee2",
+      "bytes": 1513700,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.251
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "46f6e9b39c799629c3dcad42071d49f6aa3135fc180c86b7c9abc2ffaeaa77cc",
+      "sha256": "9766014a2bb3e57a57bda75bb7a234f840f34c04f669853c4ee10c19f4b1b171",
+      "bytes": 4285502,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

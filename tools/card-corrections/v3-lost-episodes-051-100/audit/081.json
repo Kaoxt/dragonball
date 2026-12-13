@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-081-mai-the-startled",
+  "number": "81",
+  "svg_sha256": "f7e79067dc86cb2b7bdea4ed0391f9074fc5b5030d6b16f103e2caa373606171",
+  "art_sha256": "8a0cdbcc3836c1c9f690ee1e1903e108029bea1a32f01209c9354dd7bdb6d554",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Starburst. Your cards that can stop",
+      "baseline": 1049.3,
+      "width": 694.50375,
+      "icon_inline": true
+    },
+    {
+      "text": "any attack can also stop Focused attacks.",
+      "baseline": 1108.3,
+      "width": 751.219,
+      "icon_inline": false
+    },
+    {
+      "text": "Once per Combat, stop any attack.",
+      "baseline": 1167.3,
+      "width": 610.589,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 10,
+    "previous_visible_bounds": [
+      373.025,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      439.794,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      373.025,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8eacad9597d8159b77275f44d8058897d99805b9d06df983648010d56fe457dd",
+      "sha256": "b893cd932ffc3abee31f1ffd183385d946383ca7454aba81957aad78843a1e72",
+      "bytes": 1428744,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.24
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "affd2d98ed300965ca66f9259751b3e75910013deb5b3eef0da76d7552250af8",
+      "sha256": "727705019807193f043fb8be87e3fc28b42022092265af07c549787d538d0b17",
+      "bytes": 4235340,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

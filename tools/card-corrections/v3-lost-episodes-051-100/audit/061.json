@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-061-blue-doll-dress-up",
+  "number": "61",
+  "svg_sha256": "b506602bdcafafc56f239bf7f3c61117a95bed8bc5c3f81ed0fca1f210d6673c",
+  "art_sha256": "d642cbf649afd867e35c2c11760596711e388c0db8729224b7dac8d401145d1e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 2 per deck. Endurance 0. POWER: If your",
+      "baseline": 1049.3,
+      "width": 812.3219999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent has hit with an attack this Combat",
+      "baseline": 1108.3,
+      "width": 784.7349999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and you have taken no damage this Combat,",
+      "baseline": 1167.3,
+      "width": 784.245,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for a non-Dragon Ball",
+      "baseline": 1226.3,
+      "width": 774.004,
+      "icon_inline": false
+    },
+    {
+      "text": "card and put it in your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 810.8030000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3eabed592bd01c49f65f17c0cc10d8bb2c84104477551b41f76d3312318df4ed",
+      "sha256": "fe0d44073dbda5ac6696fbe8a627c493ab19603bdcc26fb04aa62327fa9584af",
+      "bytes": 1454690,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.242
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2b4764df3fa09ec995081a2130e23fbd9c87a49017688f6622ef2e4a85737fa8",
+      "sha256": "ce008afafe602c75947292b913c42abb8aa4f34b411752e17bdc0bc3cae46bf6",
+      "bytes": 4239590,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

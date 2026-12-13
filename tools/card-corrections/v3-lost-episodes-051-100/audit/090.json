@@ -1,0 +1,78 @@
+{
+  "id": "lost-episodes-090-red-entranced-drill",
+  "number": "90",
+  "svg_sha256": "2a7c58423a56a2415634c2879865add62fe4bfb05a613e702348551aef6df2f2",
+  "art_sha256": "ee7d5162bfcd5d6dff3145efb83cd3000eae68115e050177f5f0075e61f9b5f8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Your opponent cannot",
+      "baseline": 1049.3,
+      "width": 700.87375,
+      "icon_inline": true
+    },
+    {
+      "text": "banish cards from your discard pile.",
+      "baseline": 1108.3,
+      "width": 642.488,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      421.976,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      488.745,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      421.976,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b4d21d5de41683d9e9e2a3bd08910ad0611d132d6adc234f7c8d7b59455b9d84",
+      "sha256": "74c9577bf8fcc0ce20ceccbaa248708043d1972f952b8c05123fa4cf433bb63e",
+      "bytes": 1380346,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.213
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b7f0daa7e1f71ed37f24c5019e4cc03fa7421030e100b1029771cf335859201f",
+      "sha256": "b15a07e17d215a42878604bfffa9a750a2caa16102c991b2f5d6d7363c849bbb",
+      "bytes": 3796176,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

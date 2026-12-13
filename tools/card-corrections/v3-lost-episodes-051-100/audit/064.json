@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-064-blue-roller-coaster",
+  "number": "64",
+  "svg_sha256": "e51edbaa79b3a74acc8f3c826225aee81a733a11ee7f7720bf30d56962b1ce65",
+  "art_sha256": "6fe3db53a709749666c658d1e3573d129570a50b5470088a3a9ae8b4b6bd8c79",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: This Combat, when",
+      "baseline": 1049.3,
+      "width": 717.605,
+      "icon_inline": false
+    },
+    {
+      "text": "you discard a Blue Setup you control to",
+      "baseline": 1108.3,
+      "width": 693.105,
+      "icon_inline": false
+    },
+    {
+      "text": "use your Mastery, discard up to 2 Allies or",
+      "baseline": 1167.3,
+      "width": 742.154,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat cards your opponent controls.",
+      "baseline": 1226.3,
+      "width": 765.331,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cc12ea0059e48381d45229f973e0a6523fd6066e4311066fbcefb88d50c63489",
+      "sha256": "30425309d8aed5f8446a9e3d158fbde5a84fd5031c86f61542d3539ee283f6be",
+      "bytes": 1381630,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.208
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "867dae730959ad02f424d4cbb7c42758b20e40a38d829ef3d3e7038e1fdd6f13",
+      "sha256": "9bb4f6e8587ebcf2a31f2d51e0d060db6ac46a2a01fd077e9aa62ace0a7022e8",
+      "bytes": 3868250,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

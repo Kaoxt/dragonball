@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-062-blue-empowered-blast",
+  "number": "62",
+  "svg_sha256": "a4199d7c65cd5de01904a943371c0cec1f935241800b67247b687399b9e9cfb6",
+  "art_sha256": "0d6f60e4a8f1cc3409181fb12f73854058b65426d97165fb930fcb9b34d8eb88",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Augment a Named Blue card.",
+      "baseline": 1108.3,
+      "width": 901.453,
+      "icon_inline": false
+    },
+    {
+      "text": "Empower 3. Shift a Blue card that can",
+      "baseline": 1167.3,
+      "width": 666.057,
+      "icon_inline": false
+    },
+    {
+      "text": "perform an energy attack. Banish after use.",
+      "baseline": 1226.3,
+      "width": 778.1690000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b43d276dcde06c2a98287208299f71772c7395ddd20a1aadb2b11a7b0ec53789",
+      "sha256": "c6653b09d988a6196ce58414827062b0cd88d8af737571b18fb697e87ca5b2c8",
+      "bytes": 1288750,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.219
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "28e85ab34d3bd28539c4ad020391145f520be530224cc1cfd30fc79784788f4c",
+      "sha256": "354d08cba8157cb1e7602fdd42179bcc8258fed52f6a8e938317eda0d47e65a0",
+      "bytes": 3703572,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

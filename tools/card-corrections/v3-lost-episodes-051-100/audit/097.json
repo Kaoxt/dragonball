@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-097-saiyan-spying-drill",
+  "number": "97",
+  "svg_sha256": "15bc1c0da793d257e513ac1d5452daa23091c0c66de9ec41ff8f0340d18f83db",
+  "art_sha256": "059ba54f25bda6cb8b10e381d57db1150367131f1eb874c28b266a8bc7805ee3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. If an attack you performed in",
+      "baseline": 1049.3,
+      "width": 811.5099473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "your Attack Phase hit, stop an attack of the",
+      "baseline": 1108.3,
+      "width": 772.24,
+      "icon_inline": false
+    },
+    {
+      "text": "same type in your opponent's next Attack Phase.",
+      "baseline": 1167.3,
+      "width": 866.663,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "I",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      367.025,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      418.55,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      367.025,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "87afaa987e5fcb9af1472a2ba3f9f6079fe7c2b42df06bd2aaf9e2895b330589",
+      "sha256": "c1f7e7301d90fb302f5b031e26c26e20a7e2d183ad310c5b65ec73a76098389c",
+      "bytes": 1278060,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.248
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "745842d3963d1856d15d96b2c9f1a6ddebeb245fd6c553233fab0faa918b8dc6",
+      "sha256": "bd07ce804d7b5126670e6b47c867f04dd1576a89324c24b5472e9ba0937e0f56",
+      "bytes": 3704186,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

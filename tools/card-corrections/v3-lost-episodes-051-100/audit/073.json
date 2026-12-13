@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-073-gokus-elbow-guard",
+  "number": "73",
+  "svg_sha256": "71417bb8cde9cf755f526f6de48578b57360b10b3864a7fefdb13b77456c62dc",
+  "art_sha256": "3c39a83a89dbaeca694f2fc70e14cb02721ee154bd9e379516ed4b1e032a179d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 900.1999473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Raise your MP to its highest stage.",
+      "baseline": 1108.3,
+      "width": 609.07,
+      "icon_inline": false
+    },
+    {
+      "text": "Put the bottom card of your discard",
+      "baseline": 1167.3,
+      "width": 632.7370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 643.566,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      503.588,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      554.28,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      503.588,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5846a91bb3326de44269d6ba2bcc7b4ea02ed8aeb123c36b67b6345ade64b287",
+      "sha256": "8eef987e4f856231b7197b45b2b6de9066454e0ab3cd1eeeca429f2da5630845",
+      "bytes": 1380414,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.228
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d4342159786e48cd3ce0622537e345c70c6eb822576bfc596ddfe6cd62e40217",
+      "sha256": "30da3956c6af894862733af8433d753b0daa53c4097b3b3fe56bccc2c651c92b",
+      "bytes": 4039504,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

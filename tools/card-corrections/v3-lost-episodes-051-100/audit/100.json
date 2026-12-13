@@ -1,0 +1,78 @@
+{
+  "id": "lost-episodes-100-goku",
+  "number": "100",
+  "svg_sha256": "8b735103ec4fbd3d5e1ee70b3520af28eca2c2ac61c36f88a4cd5a63c4af8f51",
+  "art_sha256": "dea311debd8defcb232af4be07e267bfaa168c090d6f6b8c0ae76ea5693dd971",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "After use, put your Saiyan attacks without",
+      "baseline": 1049.3,
+      "width": 815.44075,
+      "icon_inline": true
+    },
+    {
+      "text": "\"Banish after use\" on the bottom of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 903.8049999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      122.245,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      188.497,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      122.245,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f0ceab4c144de4185005402be94727fdfc1c4f6590e83b9b5fa4d62a56bc44ca",
+      "sha256": "15b523fc719aedf9aabc1e49be82510ae7be595e7bca1d885ca147a51a8d3706",
+      "bytes": 1497120,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.29
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fbaea2e8549c90c2c154160b674c0b3569c791632fabc41f47268605c6c2622d",
+      "sha256": "d16d18952d3280ce77ddf24beb6e944b59983746cd7ef5c61a9a62a426e8f4c5",
+      "bytes": 4480668,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

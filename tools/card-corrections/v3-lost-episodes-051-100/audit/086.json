@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-086-orange-marriage",
+  "number": "86",
+  "svg_sha256": "e5cec79d55eed31f3656ad86ebd2c554978e2ffa2e89ae918d631d5b14fdeca2",
+  "art_sha256": "91cb327d1c96f5c4711e50a41af95c680619e1535ac1b252829a21c63332d8bf",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Augment a Family card.",
+      "baseline": 1049.3,
+      "width": 799.288,
+      "icon_inline": false
+    },
+    {
+      "text": "Overriding effects that prevent your Allies from",
+      "baseline": 1108.3,
+      "width": 842.996,
+      "icon_inline": false
+    },
+    {
+      "text": "taking control of Combat, your Allies may take",
+      "baseline": 1167.3,
+      "width": 821.4850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "control if your MP is at its bottom 2 stages.",
+      "baseline": 1226.3,
+      "width": 760.9699999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2120e47aa8e8df335c4c4110a9df180136371a23e4e0d8e4e606b7ff0f099524",
+      "sha256": "83c504f61d138bdb39f05ddda42ffb007c583229967b90be0e50b82bab99cf90",
+      "bytes": 1280774,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.191
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "44e70be7efce493ae2d9605ce5555a670d5813c19012e8f80949883a6bda5aac",
+      "sha256": "27addd899076511594c2f3a6afd2d016b4606fcb3d9a909cd2b4dd03c8471cf3",
+      "bytes": 3537322,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

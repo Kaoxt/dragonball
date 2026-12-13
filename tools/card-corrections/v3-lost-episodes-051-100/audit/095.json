@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-095-saiyan-right-block",
+  "number": "95",
+  "svg_sha256": "68539df7ae6eca58beff2f4e89c7c0cc810de2b5f8069719c468104a1d4e0dc9",
+  "art_sha256": "df02c74e99363b2ae75c65a1ae5b7870f6dcd180ba43d4217827b90f7dd32da1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "If your MP is a higher level than your opponent's",
+      "baseline": 1108.3,
+      "width": 849.8560000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "MP, prevent all damage from your opponent's",
+      "baseline": 1167.3,
+      "width": 801.297,
+      "icon_inline": false
+    },
+    {
+      "text": "next attack this Combat. Banish after use.",
+      "baseline": 1226.3,
+      "width": 748.671,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4f9c0ebb73dde37baf9e75f37c9ae03f73707357d6bce5c567095edcb10ccdec",
+      "sha256": "82c769924fe51fe1b6b6fa7a82cfacd14af3299c17eff8b0eefc1074b5406698",
+      "bytes": 1480994,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.23
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ebd3defb4fa2af0cc5bee45e8e0bc199d0ba7eb1241a0641f77f17823bc758a5",
+      "sha256": "4315ae00503b6e7fa54d5b2ad94262e5cb7a4bf88b8fd53b3592e580a39be010",
+      "bytes": 4227896,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

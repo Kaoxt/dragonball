@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-092-red-molar-lift",
+  "number": "92",
+  "svg_sha256": "af00e087fe766b3433f6e7eab43d023166d8fb280496f76de6ad7ca13de981b8",
+  "art_sha256": "d7c6ce1ce54faec5929ef8e8e7f8d54d89d152a10337283c67239f6d937a6edf",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack. DAMAGE: 10 stages.",
+      "baseline": 1049.3,
+      "width": 933.7481555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "Ability. Empower 3. If you used a Red card in your",
+      "baseline": 1108.3,
+      "width": 875.8749999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "previous Attack Phase, you may shuffle a Dragon Ball",
+      "baseline": 1167.3,
+      "width": 947.317,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent controls into its owner's Life Deck.",
+      "baseline": 1226.3,
+      "width": 882.0,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      306.592,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      361.138,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      306.592,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "562a26222df06b98bf919e852aafca547b440392ff2e9091193123f2b0c013f2",
+      "sha256": "b242f740322f7a3282afdfd6d98ebcca338b1512cb54e6ecb0057fb64f1147fb",
+      "bytes": 1384426,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.237
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "00d4b05bcf38256f84ad06081b00320060e22785fea105d83acf6a9bf11df77e",
+      "sha256": "3f8158e94ceb38cf2bf3a4c31d99d76e3c376aee5530aa4115639fab5f079346",
+      "bytes": 3810896,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

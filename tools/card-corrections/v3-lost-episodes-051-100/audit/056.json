@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-056-black-excitement",
+  "number": "56",
+  "svg_sha256": "52d978b1b86b90c985dc93781f341a4bb5ea7ef80a18d3d3e2376b17ad83eb0e",
+  "art_sha256": "f36038b07ec942672e2f7ebc9a2e7104257325f77a53162f2b636b1fac16ce6a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: After you use this card,",
+      "baseline": 1049.3,
+      "width": 804.482,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent discards 1 card from their",
+      "baseline": 1108.3,
+      "width": 723.3870000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "hand for every 3 Black Setups you control.",
+      "baseline": 1167.3,
+      "width": 752.15,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ffbb8c84e1dfe352bc2379aa2db007fa92f17669d6f8846b894a856345f50a54",
+      "sha256": "14e0b193fabffd14a3462ff2cf85c1834a0e168187d3001e78e408aa03f304f2",
+      "bytes": 1517248,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.259
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a92da83ce737360111c7ee3599316dc6152a73681cebd767cc8eac33ea6bb45e",
+      "sha256": "fffe34ac836e079d7063de75e0c124c38bb0ad789a9e432ebaba09d63983d35a",
+      "bytes": 4514614,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

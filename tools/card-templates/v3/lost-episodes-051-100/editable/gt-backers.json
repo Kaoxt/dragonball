@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "set": "lost-episodes-saga",
+  "backers": [
+    {
+      "id": "lost-episodes-053-black-back-whip",
+      "number": "53",
+      "name": "Black Back Whip",
+      "pur": 3,
+      "stages": [
+        4000000,
+        3950000,
+        3900000,
+        3850000,
+        3800000,
+        3750000
+      ],
+      "characters": [],
+      "style_restriction": "Black",
+      "power": "Physical attack. DAMAGE: 6 stages. Focused. HIT: For each stage and life card of damage this attack deals, discard the top card of your opponent's Life Deck.",
+      "native_path": "native/backers/lost-episodes-053-black-back-whip.json",
+      "native_sha256": "37dab49ed7e78dee3035161dd0d949e425167ba47e47b87d2dcb26e6bd5519e9"
+    },
+    {
+      "id": "lost-episodes-058-black-right-energy-release",
+      "number": "58",
+      "name": "Black Right Energy Release",
+      "pur": 3,
+      "stages": [
+        3600000,
+        3500000,
+        3400000,
+        3300000,
+        3200000,
+        3100000
+      ],
+      "characters": [],
+      "style_restriction": "Black",
+      "power": "Energy attack costing 4 stages. DAMAGE: 12 life cards. Empower 3. This Combat, Hero MP: your Masked attacks deal +4 life cards. Villain MP: your opponent cannot stop your discard or banish effects on their Life Deck.",
+      "native_path": "native/backers/lost-episodes-058-black-right-energy-release.json",
+      "native_sha256": "2fddcdafac2953272261efa5c0a9c46f5bb84a0762f9bacc68817ff76e746a51"
+    },
+    {
+      "id": "lost-episodes-063-blue-energy-thrust",
+      "number": "63",
+      "name": "Blue Energy Thrust",
+      "pur": 3,
+      "stages": [
+        4000000,
+        3900000,
+        3800000,
+        3700000,
+        3600000,
+        3500000
+      ],
+      "characters": [],
+      "style_restriction": "Blue",
+      "power": "Energy attack costing 5 stages. DAMAGE: 15 life cards. This Combat, your other Blue energy attacks cost 1 fewer stage for each Blue Setup in your discard pile.",
+      "native_path": "native/backers/lost-episodes-063-blue-energy-thrust.json",
+      "native_sha256": "01803c75c68fb9ad315376f1da7ae2d2d5fc6cc38a7885035243022790039e1f"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-058-black-right-energy-release",
+  "number": "58",
+  "svg_sha256": "10ea3cb9a33e87c63a020f08d316bbfe49d3ad2334c7476b1cce1e350c68dc73",
+  "art_sha256": "5a75a983ab087bc0615a54309be64799310c0df56a6c6e1174a2142b98b87719",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. Empower 3. This Combat,",
+      "baseline": 1108.3,
+      "width": 847.259,
+      "icon_inline": false
+    },
+    {
+      "text": "Hero MP: your Masked attacks deal +4 life cards.",
+      "baseline": 1167.3,
+      "width": 863.135,
+      "icon_inline": false
+    },
+    {
+      "text": "Villain MP: your opponent cannot stop your",
+      "baseline": 1226.3,
+      "width": 759.402,
+      "icon_inline": false
+    },
+    {
+      "text": "discard or banish effects on their Life Deck.",
+      "baseline": 1285.3,
+      "width": 779.835,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f5d922a83aaa73bb81a419e6b7a2243d26acdd69d0de1f48bfae606c2d1dac5d",
+      "sha256": "78bfdf5dda54c2ef36f2a5c98e9012c3309c09d0ba2690901e5a24f4e5cbb611",
+      "bytes": 1305874,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.242
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "28f1e0c78fdbffdf1543b9954a50dbe6632da26d5a8ae81325bf611b333b74d8",
+      "sha256": "f0f3910c88d25870c48e9cdb5a685d94fdf463f179d8a47a7e45ce12d90c3d2a",
+      "bytes": 3812372,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

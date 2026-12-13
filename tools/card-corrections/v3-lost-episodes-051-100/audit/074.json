@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-074-gokus-entrapped-drill",
+  "number": "74",
+  "svg_sha256": "2ce6abab94b4fa139725398bfacd53bcba2680514d12faa9df7493343092f077",
+  "art_sha256": "f8f8aebbd264e3b56b4205e63678832c87899d3ad7e00e5ab415a9cbe3ba12bc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. If your opponent's MP",
+      "baseline": 1049.3,
+      "width": 689.3587500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "is a Hero, discard the top 2 cards of their",
+      "baseline": 1108.3,
+      "width": 725.494,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck at the beginning of every Draw Step.",
+      "baseline": 1167.3,
+      "width": 819.427,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      427.758,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      495.507,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      427.758,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7dc487bc4ce5eeb6afd3155e93163545068bc259f2b90da47c30a70d15af04eb",
+      "sha256": "e70f800e8fa589d602196bdca0478c2699782bf9a6f921376d585871d82df228",
+      "bytes": 1389878,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.254
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e2237de978259a7e4cb5724451ac31c66b9d26db29dbf9b6f20e2ec84b41e17b",
+      "sha256": "90671104eca3932dea72e2724ce243e5c326fb62394c9e0017ed1b1edfb71c3f",
+      "bytes": 4067332,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

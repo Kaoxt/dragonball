@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-080-made-over",
+  "number": "80",
+  "svg_sha256": "9fe73a92779721a41b78af2ebdfcd61ca064108d5f75709df77ec750e0071e94",
+  "art_sha256": "e3753cdfe20b4eafed51325bd5b5b8e933fc14ec201e45a6a87b7607e623231c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. If you declared a Tokui-Waza,",
+      "baseline": 1049.3,
+      "width": 762.097,
+      "icon_inline": false
+    },
+    {
+      "text": "this card becomes a Styled card matching",
+      "baseline": 1108.3,
+      "width": 746.8090000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Tokui-Waza. POWER: Put the top 3",
+      "baseline": 1167.3,
+      "width": 694.526,
+      "icon_inline": false
+    },
+    {
+      "text": "Styled cards from your discard pile on the",
+      "baseline": 1226.3,
+      "width": 744.0160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom of your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 760.1370000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3476409e4926917542d155c97d4aa553fad3931d9e77152630d35d8bc0bc6054",
+      "sha256": "d8f6922b46595bed83ff447e6ab8994bd045ec254e89cc97db95a8497b8b314d",
+      "bytes": 1543896,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.248
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f6bde3fe08d08b93a04b06d858af168c58e06a7d104661ae3db350789eb7aa3e",
+      "sha256": "2637f7faba5c9d88db1f6e5b5c9644095449484bc2ecc31dac6f8636ef4f6f7b",
+      "bytes": 4461160,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

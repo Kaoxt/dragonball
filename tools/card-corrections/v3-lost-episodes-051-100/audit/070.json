@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-070-extensive-eating-drill",
+  "number": "70",
+  "svg_sha256": "a5aefb7f89ee8f8a7d6cbe64735bcced49735def9a556e4ab29f04a69f71651e",
+  "art_sha256": "11306fec8f531bfd998c20a2787d30794a68825ad89b57a981e9f64746b86095",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. During your Power Up Step,",
+      "baseline": 1049.3,
+      "width": 783.0957499999998,
+      "icon_inline": true
+    },
+    {
+      "text": "your opponent's MP loses X stages and your",
+      "baseline": 1108.3,
+      "width": 775.67,
+      "icon_inline": false
+    },
+    {
+      "text": "MP gains X stages. X is your opponent's PUR.",
+      "baseline": 1167.3,
+      "width": 787.7729999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "You may control only 1 Extensive Eating Drill.",
+      "baseline": 1226.3,
+      "width": 793.6529999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "D",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      373.673,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      441.423,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      373.673,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "96ad309ffc0f4d0146fff585a1162711d2abdf2c56f8943c1b43bcc7f48b0083",
+      "sha256": "86f49af4f8c9bbbc868fa62c38554ed27a25a34d4eab271f09457c6fb0fccfa7",
+      "bytes": 1320804,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.206
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f2879e60132dce71b674159d1eab8a9cfe577ebf84f050fc7fd645a94f827de8",
+      "sha256": "84ce072ccda34ae37466f64324317699294a531a5d23568d6e1a63ceeb35658f",
+      "bytes": 3731728,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-065-bon-para-para-the-dj",
+  "number": "65",
+  "svg_sha256": "97d9a0c8201854417c6960cc14ca886b7ac9fa183e2769767d7bbd0474e4702e",
+  "art_sha256": "73ed57b7a84e5e31e48551c4f9cc3cc0cc6982d03da944111b54d09be1452583",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If Bon Para Para is your MP, your Allies with \"Para",
+      "baseline": 1049.3,
+      "width": 879.0599999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Para\" in the title may take control of Combat",
+      "baseline": 1108.3,
+      "width": 792.3789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "even when he is 2 or more stages above 0.",
+      "baseline": 1167.3,
+      "width": 755.1880000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Attacks by your personalities with \"Para",
+      "baseline": 1226.3,
+      "width": 783.2967500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "Para\" in the title cannot be prevented.",
+      "baseline": 1285.3,
+      "width": 677.3270000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-4",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      138.611,
+      1199.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      204.863,
+      1192.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      138.611,
+      1199.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b44ca8045f9b7b348db1d5d18133b74e8726eeaa1dd522a3f03d82014e9f3b2d",
+      "sha256": "1eb07c437a2e8f2a4111e7f25ef6b5d2a27f8dbe984f260d8291b87035fd10d0",
+      "bytes": 1380248,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.241
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bd83390f6297e183887788b4be0d236cef89e3d92887465f3d152f801080c1fa",
+      "sha256": "e8279f6b2188610ac9855f7fc18a5187760f0599c1d8ad4777b4d4644d145879",
+      "bytes": 4038354,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

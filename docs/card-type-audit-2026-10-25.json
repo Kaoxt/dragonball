@@ -3905,6 +3905,76 @@
         4317
       ],
       "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-054-blue-betrayal",
+      "rules": "Endurance 0. Physical attack. DAMAGE: AT stages. If you declared a Tokui-Waza, banish an opposing Ally or Non-Combat card in play.",
+      "reason": "The opponent’s Ally or Non-Combat target can be an Ally, Setup or Drill. The Tokui-Waza condition applies to banishing the card.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-051-100/editable/print-references/054.jpg",
+      "source_sha256": "f09621bfb642569c4fd3d034e557eb4fee967a304e3172b27b06709bcb78ede0",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-051-100/audit/054.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-064-blue-roller-coaster",
+      "rules": "Endurance 1. POWER: This Combat, when you discard a Blue Setup you control to use your Mastery, discard up to 2 Allies or Non-Combat cards your opponent controls.",
+      "reason": "The discard cost specifies a Blue Setup. For the effect, choose up to two opposing cards from Allies, Setups and Drills together.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-051-100/editable/print-references/064.jpg",
+      "source_sha256": "12b13e81ccee3d980b1491688fdec19fbad4a9df7ace12bc20e4d3caf71a50a3",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-051-100/audit/064.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-068-dr-myuu",
+      "rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. Choose an opposing Non-Combat card. Banish it unless your opponent banishes an Ally they control.",
+      "reason": "Choose an opposing Setup or Drill. The opponent may banish an Ally they control instead.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-051-100/editable/print-references/068.jpg",
+      "source_sha256": "8bf9974a6b6a71609743d868ea33d1201b4e76b1c3103c186e55b8b76edae4ef",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-051-100/audit/068.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-091-red-evasive-maneuver",
+      "rules": "Endurance 0. Starburst. Stops any attack. If you declared a Tokui-Waza, you may put up to 3 Red Non-Combat cards from your discard pile on top of your Life Deck. Banish after use.",
+      "reason": "The Tokui-Waza option can return up to three Red Setups or Drills from the discard pile to the top of the Life Deck.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-051-100/editable/print-references/091.jpg",
+      "source_sha256": "53ea0f8d3894ec731004132b65613edd2ef7d820eca21ff9375e2212bc300251",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-051-100/audit/091.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-093-red-reentry",
+      "rules": "Endurance 0. POWER: Discard a Non-Combat card your opponent controls. You may train an Ability. Shuffle up to 3 opposing Allies into their owners' Life Decks.",
+      "reason": "The original discard target is an opposing Setup or Drill. The optional training and the separate Ally shuffle remain unchanged.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-051-100/editable/print-references/093.jpg",
+      "source_sha256": "d576400f2b0a33cdd704add097839e7e2c066620119531490c90a1a8f15150f4",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-051-100/audit/093.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
     }
   ]
 }

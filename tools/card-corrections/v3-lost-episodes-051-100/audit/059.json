@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-059-black-sand-blast",
+  "number": "59",
+  "svg_sha256": "370b07b6bf23c6a721ccab23eb1fe4cd4bb10805e7e44ec9e053902ea79f9ace",
+  "art_sha256": "4b447a9c456904f865e2df9dfa8171b76930a0026fcbf62c03358350fbfa26ff",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 849.5661555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 18 life cards. Focused. HIT: Discard an",
+      "baseline": 1108.3,
+      "width": 837.9000000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ally in play for each card in your opponent's hand.",
+      "baseline": 1167.3,
+      "width": 886.116,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      394.997,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a3ce3b9d0f12a324fe50a878e2d0fcc6ab4ba911f0c710adf002bac82382c86a",
+      "sha256": "7b937f791990010a2fde69fecd83c40a6b29b2660bd2e694ca30c051995bb07d",
+      "bytes": 1424824,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.266
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1c04d2b71425acdc87aceff6555c1d3eb6280a8536d36acefa10a0c8cd59d01a",
+      "sha256": "80c4421f0068731d9c2f7810322faec96ce252414cd2a165a52650d6b36693fb",
+      "bytes": 4191614,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

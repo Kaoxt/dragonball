@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-060-black-webbed-restraint",
+  "number": "60",
+  "svg_sha256": "cf5a1915ec3b9ce60c5d5c372e172ede681174ba0bcdb24de5c2b6033449b73b",
+  "art_sha256": "43ed916bc521e49966bfce5a9ff90fdbb60294a96a5489c979621f9e23acc031",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Masked. Focused.",
+      "baseline": 1108.3,
+      "width": 728.875,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: This Combat, your opponent's cards",
+      "baseline": 1167.3,
+      "width": 717.9970000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "without Starburst cost +3 stages to use.",
+      "baseline": 1226.3,
+      "width": 711.2840000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2a6db0ba40e97755da1c9871584b9ee915a06a9246c0a73e974630aa6b89dfdd",
+      "sha256": "2e407e0387cde1d5f5b326a73a81fb6a034a5fa546a8a705d6043ded00521523",
+      "bytes": 1387698,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.233
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fee539599f108ad792dac5d383bbd7067a23dc09cfe76c064b420b6ac044203c",
+      "sha256": "a5e91f5396c408d8a490ff8e63f102d2b9016ce766a44914ea7f9b9064c0f4f9",
+      "bytes": 3965510,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

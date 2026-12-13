@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-096-saiyan-silent-drill",
+  "number": "96",
+  "svg_sha256": "8829ddc0eab7addf6049d3d9c32e74512f5ccac19f3b09131fef7e1d833de893",
+  "art_sha256": "3daf3a1e4b9cac22b5cd098f843e7e8663e0342de8a1d72bb2ec968e466c95da",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. If you declared a Tokui-Waza,",
+      "baseline": 1049.3,
+      "width": 838.17175,
+      "icon_inline": true
+    },
+    {
+      "text": "once per Combat when you Shift a card, you",
+      "baseline": 1108.3,
+      "width": 779.198,
+      "icon_inline": false
+    },
+    {
+      "text": "may banish the top 3 cards of your Life Deck",
+      "baseline": 1167.3,
+      "width": 791.938,
+      "icon_inline": false
+    },
+    {
+      "text": "instead of discarding a card from your hand.",
+      "baseline": 1226.3,
+      "width": 791.154,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      354.416,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      422.166,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      354.416,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "50c3768842eedd74eaa077bb6a51590ec465360b8811b77b5ee6d0d7a0362261",
+      "sha256": "94b135de1052dd0f521c31b3b6cbf6ac350b3a030a877f6b55be46e3af8bd354",
+      "bytes": 1342844,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.229
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d3aa074114e336e0189949ef714146eb5c0b52fcaf30a08fcd7954ded17c7cc5",
+      "sha256": "a96966c2db097899477b53fc0e341fff0cd795a8879d11cf8d5f90587c386362",
+      "bytes": 3787334,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

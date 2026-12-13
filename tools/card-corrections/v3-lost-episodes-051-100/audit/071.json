@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-071-general-rilldo",
+  "number": "71",
+  "svg_sha256": "74fc7b5631991b24e6b8126e03fa6e91a7136b2480ea7ae0dd9a22374831edca",
+  "art_sha256": "3b6f8052bb619ecb35efaa91a38297e853cf4729371b55249ae43e21e6190e23",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, when a non-damage",
+      "baseline": 1049.3,
+      "width": 747.5267500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "effect causes you to discard an Event from your",
+      "baseline": 1108.3,
+      "width": 855.834,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck, you may use that Event.",
+      "baseline": 1167.3,
+      "width": 816.585,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      156.398,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      223.658,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      156.398,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bc1b6c1817d04743bb229ed2e4c145ce02ef7ee29a64d98feb1d30e0fac56b6c",
+      "sha256": "aecba72be1e12a4c858ff7c371c9ac22a87e260f2cf0e90ef85c46b43829c852",
+      "bytes": 1439106,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.232
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "869e8b9d23b9b066f2dd6333e0a4aad65f30e2e7c8b8dff2c89e66486f67f3c8",
+      "sha256": "ff8623a56e200ce7d53dbdf461b81ae24c4ff6e74defaaad109f7832d74a40f2",
+      "bytes": 4230506,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-093-red-reentry",
+  "number": "93",
+  "svg_sha256": "050016c486b47da782de5d731cd960b717126deae702faf9fd2bf4e05361d3a7",
+  "art_sha256": "16b12a9a86627ca9a59b5616c1c186a6f1ec2e268b3f149058781e4bee94f575",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Discard a",
+      "baseline": 1049.3,
+      "width": 556.297,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat card your opponent controls.",
+      "baseline": 1108.3,
+      "width": 745.1430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may train an Ability. Shuffle up to 3",
+      "baseline": 1167.3,
+      "width": 699.769,
+      "icon_inline": false
+    },
+    {
+      "text": "opposing Allies into their owners' Life Decks.",
+      "baseline": 1226.3,
+      "width": 795.5150000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "49ef2fe85efafffdf4194413046f636b8c74a9a8c45c276d7478c78cd4f89b34",
+      "sha256": "fc6a67a6ab66e04fe8a40fc39c6db0aac3870e1b075f950fa9fceaf652e7e096",
+      "bytes": 1440788,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.26
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "68fecff13cb3c204b0df2cb06b8c5b84a4aa29c949b6919200ecd399246fa575",
+      "sha256": "cc83af98fd68fc680f5eccee84cbed589c16e5e3d276a8f13e8045b6505d18a4",
+      "bytes": 4027310,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

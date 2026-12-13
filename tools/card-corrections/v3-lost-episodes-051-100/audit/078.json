@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-078-luud-the-stoic",
+  "number": "78",
+  "svg_sha256": "e48732255dd2b08f31eea94cbc961eadafc681de87f4f86a2d9510c220518d1d",
+  "art_sha256": "09af2ca68cf3deab94ad4ff6433ac143657ab8b62ff3542a6cf8103162cecb78",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack costing 1 stage.",
+      "baseline": 1049.3,
+      "width": 612.5581555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 stages. You may discard",
+      "baseline": 1108.3,
+      "width": 645.967,
+      "icon_inline": false
+    },
+    {
+      "text": "1 Ally you control to have this attack",
+      "baseline": 1167.3,
+      "width": 643.4680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +7 stages or gain 12 stages instead.",
+      "baseline": 1226.3,
+      "width": 716.233,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      224.005,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.551,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      224.005,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "411025a0dd9afc48e5e70acfb24d0313101c7e15f8c79303c8f9efc8726c0b55",
+      "sha256": "8eb61a95da9d8cb9805e101cf7c2160b9053c28f98f25828fcf02dd9c204b875",
+      "bytes": 1513250,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.254
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "70423dae0bed92a35fe36d4fe3257f3d025e508f70969d80803e4560c6069b7e",
+      "sha256": "529507df41bf644553d5af718afdf31ab0b4a3bf0d393cae10505dbfd4c3e9fc",
+      "bytes": 4469082,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

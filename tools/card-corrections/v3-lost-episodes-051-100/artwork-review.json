@@ -1,0 +1,2374 @@
+{
+  "set": "Lost Episodes Saga",
+  "range": "51–100",
+  "comparison_card": "GT Goku #272, V3 frame and approved emblem preview",
+  "originals": "English Score printed fronts. Layouts and art notes are for the OCG V3 regular edition.",
+  "set_checklist": {
+    "main": 154,
+    "previews": 6,
+    "released_set_promos": 3,
+    "catalogued_unreleased_set_promos": 3,
+    "released_playable_total": 163,
+    "catalogued_including_unreleased": 166,
+    "sources": [
+      "https://www.dbzcollection.fr/catalogue/serie.php?id=364",
+      "https://zbindr.io/products/dbz-gt/sets/lost-episodes",
+      "https://www.ccgdb.com/dragon-ball-z-tcg/lost-episodes-saga"
+    ]
+  },
+  "cards": [
+    {
+      "id": "lost-episodes-051-saiyan-youth-aggression",
+      "number": "51",
+      "edition": "OCG V3 regular",
+      "print_composition": "Bundled travelers run across snow beneath the towers.",
+      "anatomy_and_expression": "Pan leans into her stride, with Trunks hunched behind her.",
+      "linework_palette_shading": "Keep the blue sky, white snow and parka colors distinct.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "51",
+        "name": "Saiyan Youth Aggression",
+        "rarity": "Common",
+        "stars": 1,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. Focused. Your opponent's MP loses 6 stages, to a minimum of 0.",
+        "reference_print": "print-references/051.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "AT",
+            "modifier": 5
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "6fcfa02014acb5d021df3f31a07dadfca9d0636c5e3a0021455cb079aa9f67e3",
+        "download_hash": "45da97be0aad716f97a8d86502874bfae31f37cdd4654bfe6b211721c759cf89",
+        "art_source": "native/art/051.png",
+        "svg": "native/masters/051.svg",
+        "geometric_and_pixel_checks": "audit/051.json"
+      }
+    },
+    {
+      "id": "lost-episodes-052-zoonama",
+      "number": "52",
+      "edition": "OCG V3 regular",
+      "print_composition": "Zoonama's smiling bust fills the portrait.",
+      "anatomy_and_expression": "His raised hand and whiskers frame the broad grin.",
+      "linework_palette_shading": "The deep green upper face contrasts with the warm tan belly.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "52",
+        "name": "Zoonama",
+        "rarity": "Common",
+        "stars": 1,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Your Freestyle physical attacks deal +3 stages and +3 life cards.",
+        "reference_print": "print-references/052.jpg",
+        "applicable_rulings": [],
+        "level": 1,
+        "alignment": "VILLAIN",
+        "pur": 2,
+        "stages": [
+          3000000,
+          2980000,
+          2960000,
+          2940000,
+          2920000,
+          2900000,
+          2880000,
+          2860000,
+          2840000,
+          2820000,
+          2800000,
+          2780000,
+          2760000,
+          2740000,
+          2720000,
+          2700000,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "1987232cddb7d7c995c93813d550aaad861db187baefed822939cea85fa07533",
+        "download_hash": "f2b7b15119275660e92f5e815d3954b7b02d9c289264874bf0437df39e9006d6",
+        "art_source": "native/art/052.png",
+        "svg": "native/masters/052.svg",
+        "geometric_and_pixel_checks": "audit/052.json"
+      }
+    },
+    {
+      "id": "lost-episodes-053-black-back-whip",
+      "number": "53",
+      "edition": "OCG V3 regular",
+      "print_composition": "Mutchy swings his whip above a fallen figure.",
+      "anatomy_and_expression": "The whip forms a crossing arc between the two figures.",
+      "linework_palette_shading": "The gold strands and armor stand out against black.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "53",
+        "name": "Black Back Whip",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Physical attack. DAMAGE: 6 stages. Focused. HIT: For each stage and life card of damage this attack deals, discard the top card of your opponent's Life Deck.",
+        "reference_print": "print-references/053.jpg",
+        "applicable_rulings": [],
+        "backer": {
+          "pur": 3,
+          "stages": [
+            4000000,
+            3950000,
+            3900000,
+            3850000,
+            3800000,
+            3750000
+          ],
+          "characters": [],
+          "style_restriction": "Black"
+        },
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "fixed",
+            "value": 6
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "0f6d57be38804d77174311444f4e419f1661f4d5b5dc5496468b4d9623d3a7c4",
+        "download_hash": "fc3cc1d9164c8c1ebf3875f1508ebf7fbcf703368fc94220a3361f4392f92463",
+        "art_source": "native/art/053.png",
+        "svg": "native/masters/053.svg",
+        "geometric_and_pixel_checks": "audit/053.json"
+      }
+    },
+    {
+      "id": "lost-episodes-054-blue-betrayal",
+      "number": "54",
+      "edition": "OCG V3 regular",
+      "print_composition": "Three Para Para brothers are bound in the canyon.",
+      "anatomy_and_expression": "Their open mouths project above the crisscrossed ropes.",
+      "linework_palette_shading": "Red hoods contrast with the pale violet rock.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "54",
+        "name": "Blue Betrayal",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 0. Physical attack. DAMAGE: AT stages. If you declared a Tokui-Waza, banish an opposing Ally or Non-Combat card in play.",
+        "reference_print": "print-references/054.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "AT",
+            "modifier": 0
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "bee288f862bb72ef9e1438cbe4724bbc01dde0010d9914bbc0105e9d757e15e4",
+        "download_hash": "0547973cddab2d38d53701da599c64d1604ce45abb7946e9579a5e50fc3016ca",
+        "art_source": "native/art/054.png",
+        "svg": "native/masters/054.svg",
+        "geometric_and_pixel_checks": "audit/054.json"
+      }
+    },
+    {
+      "id": "lost-episodes-055-black-energy-drain",
+      "number": "55",
+      "edition": "OCG V3 regular",
+      "print_composition": "A low angle looks up at the staff wielder.",
+      "anatomy_and_expression": "Both hands are clenched high around the shaft.",
+      "linework_palette_shading": "The purple outfit holds its silhouette against warm drapery and green streaks.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "55",
+        "name": "Black Energy Drain",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Physical attack. DAMAGE: 13 stages. Masked. Focused. Train an Ability.",
+        "reference_print": "print-references/055.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "fixed",
+            "value": 13
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "e364096edb804c771f212d5813a8f98e75fea23130c7c4202d74bcb678f9bbc8",
+        "download_hash": "5d9c4dcb22d6c364a2218c48c2de11639ba54eac947c4b1008af6f1b76a28ef6",
+        "art_source": "native/art/055.png",
+        "svg": "native/masters/055.svg",
+        "geometric_and_pixel_checks": "audit/055.json"
+      }
+    },
+    {
+      "id": "lost-episodes-056-black-excitement",
+      "number": "56",
+      "edition": "OCG V3 regular",
+      "print_composition": "Trunks, Goku and Pan crowd the foreground with the little robot behind.",
+      "anatomy_and_expression": "The three expressions and forward-leaning poses remain distinct.",
+      "linework_palette_shading": "White and violet rays frame the faces.",
+      "printed_game_data": {
+        "type": "SETUP",
+        "number": "56",
+        "name": "Black Excitement",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Endurance 0. POWER: After you use this card, your opponent discards 1 card from their hand for every 3 Black Setups you control.",
+        "reference_print": "print-references/056.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "14e0b193fabffd14a3462ff2cf85c1834a0e168187d3001e78e408aa03f304f2",
+        "download_hash": "fffe34ac836e079d7063de75e0c124c38bb0ad789a9e432ebaba09d63983d35a",
+        "art_source": "native/art/056.png",
+        "svg": "native/masters/056.svg",
+        "geometric_and_pixel_checks": "audit/056.json"
+      }
+    },
+    {
+      "id": "lost-episodes-057-black-pans-energy-beam",
+      "number": "57",
+      "edition": "OCG V3 regular",
+      "print_composition": "Pan leans back and fires high to the left.",
+      "anatomy_and_expression": "The extended arm points into the beam and her bent legs counterbalance it.",
+      "linework_palette_shading": "Gold light cuts across the dark rocky background.",
+      "printed_game_data": {
+        "type": "ENERGY COMBAT",
+        "number": "57",
+        "name": "Black Pan's Energy Beam",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 4,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 0. Energy attack costing 4 stages. DAMAGE: 10 life cards. Masked. Focused. If stopped, your opponent banishes the bottom 3 cards of their Life Deck.",
+        "reference_print": "print-references/057.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": 10,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "5ab4e351981ef171f70d738486b65f861bbf08d4cfd7d212371023a3344f6a33",
+        "download_hash": "1a96524a2d37fbe29d0f1c6fa18f0ddd3ec8c659c9a4efb6b82907b50c96a7e5",
+        "art_source": "native/art/057.png",
+        "svg": "native/masters/057.svg",
+        "geometric_and_pixel_checks": "audit/057.json"
+      }
+    },
+    {
+      "id": "lost-episodes-058-black-right-energy-release",
+      "number": "58",
+      "edition": "OCG V3 regular",
+      "print_composition": "Ledgic's palm projects an energy flare toward the upper left.",
+      "anatomy_and_expression": "The open fingers and the bent red sleeve outline the blast.",
+      "linework_palette_shading": "A hot orange flare crosses a dark violet sky.",
+      "printed_game_data": {
+        "type": "ENERGY COMBAT",
+        "number": "58",
+        "name": "Black Right Energy Release",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 4,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 12 life cards. Empower 3. This Combat, Hero MP: your Masked attacks deal +4 life cards. Villain MP: your opponent cannot stop your discard or banish effects on their Life Deck.",
+        "reference_print": "print-references/058.jpg",
+        "applicable_rulings": [],
+        "backer": {
+          "pur": 3,
+          "stages": [
+            3600000,
+            3500000,
+            3400000,
+            3300000,
+            3200000,
+            3100000
+          ],
+          "characters": [],
+          "style_restriction": "Black"
+        },
+        "attack_panel": {
+          "life_cards": 12,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "78bfdf5dda54c2ef36f2a5c98e9012c3309c09d0ba2690901e5a24f4e5cbb611",
+        "download_hash": "f0f3910c88d25870c48e9cdb5a685d94fdf463f179d8a47a7e45ce12d90c3d2a",
+        "art_source": "native/art/058.png",
+        "svg": "native/masters/058.svg",
+        "geometric_and_pixel_checks": "audit/058.json"
+      }
+    },
+    {
+      "id": "lost-episodes-059-black-sand-blast",
+      "number": "59",
+      "edition": "OCG V3 regular",
+      "print_composition": "A tall sand serpent directs an attack toward the smaller figure.",
+      "anatomy_and_expression": "Its neck curves above the dunes and the beam connects the figures.",
+      "linework_palette_shading": "Amber dunes meet a deep blue sky.",
+      "printed_game_data": {
+        "type": "ENERGY COMBAT",
+        "number": "59",
+        "name": "Black Sand Blast",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 5,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 18 life cards. Focused. HIT: Discard an Ally in play for each card in your opponent's hand.",
+        "reference_print": "print-references/059.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": 18,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "7b937f791990010a2fde69fecd83c40a6b29b2660bd2e694ca30c051995bb07d",
+        "download_hash": "80c4421f0068731d9c2f7810322faec96ce252414cd2a165a52650d6b36693fb",
+        "art_source": "native/art/059.png",
+        "svg": "native/masters/059.svg",
+        "geometric_and_pixel_checks": "audit/059.json"
+      }
+    },
+    {
+      "id": "lost-episodes-060-black-webbed-restraint",
+      "number": "60",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku pushes through crossing strands of web.",
+      "anatomy_and_expression": "His tongue is out and both hands pull forward.",
+      "linework_palette_shading": "The white web remains visible against turquoise and leaf green.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "60",
+        "name": "Black Webbed Restraint",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. Masked. Focused. HIT: This Combat, your opponent's cards without Starburst cost +3 stages to use.",
+        "reference_print": "print-references/060.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "AT",
+            "modifier": 5
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "2e407e0387cde1d5f5b326a73a81fb6a034a5fa546a8a705d6043ded00521523",
+        "download_hash": "a5e91f5396c408d8a490ff8e63f102d2b9016ce766a44914ea7f9b9064c0f4f9",
+        "art_source": "native/art/060.png",
+        "svg": "native/masters/060.svg",
+        "geometric_and_pixel_checks": "audit/060.json"
+      }
+    },
+    {
+      "id": "lost-episodes-061-blue-doll-dress-up",
+      "number": "61",
+      "edition": "OCG V3 regular",
+      "print_composition": "Dolltaki faces a tiny seated Pan doll.",
+      "anatomy_and_expression": "His broad grin and spread golden fingers draw the eye to the chair.",
+      "linework_palette_shading": "Purple curtains frame the red seat and gold hand.",
+      "printed_game_data": {
+        "type": "SETUP",
+        "number": "61",
+        "name": "Blue Doll Dress Up",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Limit 2 per deck. Endurance 0. POWER: If your opponent has hit with an attack this Combat and you have taken no damage this Combat, search your Life Deck for a non-Dragon Ball card and put it in your hand. Banish after use.",
+        "reference_print": "print-references/061.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "fe0d44073dbda5ac6696fbe8a627c493ab19603bdcc26fb04aa62327fa9584af",
+        "download_hash": "ce008afafe602c75947292b913c42abb8aa4f34b411752e17bdc0bc3cae46bf6",
+        "art_source": "native/art/061.png",
+        "svg": "native/masters/061.svg",
+        "geometric_and_pixel_checks": "audit/061.json"
+      }
+    },
+    {
+      "id": "lost-episodes-062-blue-empowered-blast",
+      "number": "62",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku drives a glowing sphere toward the lower left.",
+      "anatomy_and_expression": "Spiky hair and narrowed eyes form the high-contrast profile.",
+      "linework_palette_shading": "The palette stays blue and white.",
+      "printed_game_data": {
+        "type": "ENERGY COMBAT",
+        "number": "62",
+        "name": "Blue Empowered Blast",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 3,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 11 life cards. Augment a Named Blue card. Empower 3. Shift a Blue card that can perform an energy attack. Banish after use.",
+        "reference_print": "print-references/062.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": 11,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "c6653b09d988a6196ce58414827062b0cd88d8af737571b18fb697e87ca5b2c8",
+        "download_hash": "354d08cba8157cb1e7602fdd42179bcc8258fed52f6a8e938317eda0d47e65a0",
+        "art_source": "native/art/062.png",
+        "svg": "native/masters/062.svg",
+        "geometric_and_pixel_checks": "audit/062.json"
+      }
+    },
+    {
+      "id": "lost-episodes-063-blue-energy-thrust",
+      "number": "63",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku braces against a blast in the canyon.",
+      "anatomy_and_expression": "Both hands align with the bright beam toward the foreground.",
+      "linework_palette_shading": "Blue-white light separates his outline from brown rock.",
+      "printed_game_data": {
+        "type": "ENERGY COMBAT",
+        "number": "63",
+        "name": "Blue Energy Thrust",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 5,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 0. Energy attack costing 5 stages. DAMAGE: 15 life cards. This Combat, your other Blue energy attacks cost 1 fewer stage for each Blue Setup in your discard pile.",
+        "reference_print": "print-references/063.jpg",
+        "applicable_rulings": [],
+        "backer": {
+          "pur": 3,
+          "stages": [
+            4000000,
+            3900000,
+            3800000,
+            3700000,
+            3600000,
+            3500000
+          ],
+          "characters": [],
+          "style_restriction": "Blue"
+        },
+        "attack_panel": {
+          "life_cards": 15,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "19bcf012242b183a22b7aad716fea16903d67fc61749df2006bf95ab9989bb65",
+        "download_hash": "998b758c36f4354682ed38326bf9835755f78ed3bf394f91061d7b8ef8888c9f",
+        "art_source": "native/art/063.png",
+        "svg": "native/masters/063.svg",
+        "geometric_and_pixel_checks": "audit/063.json"
+      }
+    },
+    {
+      "id": "lost-episodes-064-blue-roller-coaster",
+      "number": "64",
+      "edition": "OCG V3 regular",
+      "print_composition": "Three riders lean over the blue car.",
+      "anatomy_and_expression": "Their hands grip the car edge below three distinct expressions.",
+      "linework_palette_shading": "Turquoise motion streaks run behind the riders.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "64",
+        "name": "Blue Roller Coaster",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Endurance 1. POWER: This Combat, when you discard a Blue Setup you control to use your Mastery, discard up to 2 Allies or Non-Combat cards your opponent controls.",
+        "reference_print": "print-references/064.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "30425309d8aed5f8446a9e3d158fbde5a84fd5031c86f61542d3539ee283f6be",
+        "download_hash": "9bb4f6e8587ebcf2a31f2d51e0d060db6ac46a2a01fd077e9aa62ace0a7022e8",
+        "art_source": "native/art/064.png",
+        "svg": "native/masters/064.svg",
+        "geometric_and_pixel_checks": "audit/064.json"
+      }
+    },
+    {
+      "id": "lost-episodes-065-bon-para-para-the-dj",
+      "number": "65",
+      "edition": "OCG V3 regular",
+      "print_composition": "Bon Para Para laughs in close-up.",
+      "anatomy_and_expression": "His raised hand, red hood and parted mouth frame the mint face.",
+      "linework_palette_shading": "White highlights pick out the glove and costume.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "65",
+        "name": "Bon Para Para, the DJ",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "If Bon Para Para is your MP, your Allies with \"Para Para\" in the title may take control of Combat even when he is 2 or more stages above 0. Attacks by your personalities with \"Para Para\" in the title cannot be prevented.",
+        "reference_print": "print-references/065.jpg",
+        "applicable_rulings": [],
+        "level": 2,
+        "alignment": "VILLAIN",
+        "pur": 3,
+        "stages": [
+          3100000,
+          3060000,
+          3020000,
+          2980000,
+          2940000,
+          2900000,
+          2860000,
+          2820000,
+          2780000,
+          2740000,
+          2700000,
+          2660000,
+          2620000,
+          2580000,
+          2540000,
+          2500000,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "1eb07c437a2e8f2a4111e7f25ef6b5d2a27f8dbe984f260d8291b87035fd10d0",
+        "download_hash": "e8279f6b2188610ac9855f7fc18a5187760f0599c1d8ad4777b4d4644d145879",
+        "art_source": "native/art/065.png",
+        "svg": "native/masters/065.svg",
+        "geometric_and_pixel_checks": "audit/065.json"
+      }
+    },
+    {
+      "id": "lost-episodes-066-cardinal-mutchy-mutchy",
+      "number": "66",
+      "edition": "OCG V3 regular",
+      "print_composition": "Cardinal Mutchy Mutchy is wrapped in a dark cloak.",
+      "anatomy_and_expression": "The gold headpiece and mask reveal the purple face and eyes.",
+      "linework_palette_shading": "Red edges define the cloak against the orange field.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "66",
+        "name": "Cardinal Mutchy Mutchy",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "POWER: Gain 5 stages. You may search your Life Deck or discard pile for Mutchy and play him at 3 stages above 0.",
+        "reference_print": "print-references/066.jpg",
+        "applicable_rulings": [],
+        "level": 1,
+        "alignment": "VILLAIN",
+        "pur": 3,
+        "stages": [
+          100000,
+          97400,
+          94800,
+          92200,
+          89600,
+          87000,
+          84400,
+          81800,
+          79200,
+          76600,
+          74000,
+          71400,
+          68800,
+          66200,
+          63600,
+          61000,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "f2b84d7c67325090cd68c9a125a422769e707d143819f9a9143f0c04bddfe677",
+        "download_hash": "080645411da00eca5ed96b68e84a011d2e4b7d2637045e8f7289de0ceccb5645",
+        "art_source": "native/art/066.png",
+        "svg": "native/masters/066.svg",
+        "geometric_and_pixel_checks": "audit/066.json"
+      }
+    },
+    {
+      "id": "lost-episodes-067-dolltaki",
+      "number": "67",
+      "edition": "OCG V3 regular",
+      "print_composition": "Dolltaki raises his fist, with a tiny figure in the foreground.",
+      "anatomy_and_expression": "The open mouth, squared chin and lifted gold glove anchor the pose.",
+      "linework_palette_shading": "Red and gold separate the figure from the black field.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "67",
+        "name": "Dolltaki",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Physical attack. DAMAGE: AT +5 stages. Shuffle up to 3 \"Villains only.\" cards from your discard pile into your Life Deck.",
+        "reference_print": "print-references/067.jpg",
+        "applicable_rulings": [],
+        "level": 1,
+        "alignment": "VILLAIN",
+        "pur": 2,
+        "stages": [
+          12000,
+          11800,
+          11600,
+          11400,
+          11200,
+          11000,
+          10800,
+          10600,
+          10400,
+          10200,
+          10000,
+          9800,
+          9600,
+          9400,
+          9200,
+          9000,
+          0
+        ],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "AT",
+            "modifier": 5
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "d6fe68e1e04fa12feca42a87c35d60ee8f558acf904f31d97a75f685d9c400b7",
+        "download_hash": "aef5c66f6825bd7b563b44869f8679a225cb84a68b60a1f9e7d97dc9534329ad",
+        "art_source": "native/art/067.png",
+        "svg": "native/masters/067.svg",
+        "geometric_and_pixel_checks": "audit/067.json"
+      }
+    },
+    {
+      "id": "lost-episodes-068-dr-myuu",
+      "number": "68",
+      "edition": "OCG V3 regular",
+      "print_composition": "Dr. Myuu presents a transparent sphere.",
+      "anatomy_and_expression": "The hand supports the globe below his metallic face.",
+      "linework_palette_shading": "Green and pink remain visible through the translucent sphere.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "68",
+        "name": "Dr. Myuu",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 3,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. Choose an opposing Non-Combat card. Banish it unless your opponent banishes an Ally they control.",
+        "reference_print": "print-references/068.jpg",
+        "applicable_rulings": [],
+        "level": 1,
+        "alignment": "VILLAIN",
+        "pur": 3,
+        "stages": [
+          1600000,
+          1540000,
+          1480000,
+          1420000,
+          1360000,
+          1300000,
+          1240000,
+          1180000,
+          1120000,
+          1060000,
+          1000000,
+          940000,
+          880000,
+          820000,
+          760000,
+          700000,
+          0
+        ],
+        "attack_panel": {
+          "life_cards": 10,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "ed8cb361ef9a30ebbc97b0d79ef025635ca2989b933184b18c514836177118dd",
+        "download_hash": "bf74484929fd2a53a003aae727e5b40ddcae79c9a7eb92bd5e3897e22c025180",
+        "art_source": "native/art/068.png",
+        "svg": "native/masters/068.svg",
+        "geometric_and_pixel_checks": "audit/068.json"
+      }
+    },
+    {
+      "id": "lost-episodes-069-emperor-pilaf-the-greedy",
+      "number": "69",
+      "edition": "OCG V3 regular",
+      "print_composition": "Emperor Pilaf clutches the orange Dragon Ball under his chin.",
+      "anatomy_and_expression": "His hands curl around the ball as his forehead creases.",
+      "linework_palette_shading": "Mint skin and red cap contrast with the saturated sphere.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "69",
+        "name": "Emperor Pilaf, the Greedy",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Your opponent plays Masked attacks face-up. Your attacks deal +1 life card for each Dragon Ball you control.",
+        "reference_print": "print-references/069.jpg",
+        "applicable_rulings": [],
+        "level": 2,
+        "alignment": "VILLAIN",
+        "pur": 5,
+        "stages": [
+          10000,
+          9340,
+          8680,
+          8020,
+          7360,
+          6700,
+          6040,
+          5380,
+          4720,
+          4060,
+          3400,
+          2740,
+          2080,
+          1420,
+          760,
+          100,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "00372d153e4ad55903328cc291eeecae79ff4773f02f9e0ed210a63b1e1d2e40",
+        "download_hash": "878cfe53b66c8ba898352d65d8e50c4f0bae2b91d51453cd81519bfdb9f661fd",
+        "art_source": "native/art/069.png",
+        "svg": "native/masters/069.svg",
+        "geometric_and_pixel_checks": "audit/069.json"
+      }
+    },
+    {
+      "id": "lost-episodes-070-extensive-eating-drill",
+      "number": "70",
+      "edition": "OCG V3 regular",
+      "print_composition": "A pink diner towers above a full plate.",
+      "anatomy_and_expression": "His broad shoulders frame the dishes beneath his face.",
+      "linework_palette_shading": "Pale pink, white fabric and warm food colors follow the scan.",
+      "printed_game_data": {
+        "type": "DRILL",
+        "number": "70",
+        "name": "Extensive Eating Drill",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Endurance 1. During your Power Up Step, your opponent's MP loses X stages and your MP gains X stages. X is your opponent's PUR. You may control only 1 Extensive Eating Drill.",
+        "reference_print": "print-references/070.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "86f49af4f8c9bbbc868fa62c38554ed27a25a34d4eab271f09457c6fb0fccfa7",
+        "download_hash": "84ce072ccda34ae37466f64324317699294a531a5d23568d6e1a63ceeb35658f",
+        "art_source": "native/art/070.png",
+        "svg": "native/masters/070.svg",
+        "geometric_and_pixel_checks": "audit/070.json"
+      }
+    },
+    {
+      "id": "lost-episodes-071-general-rilldo",
+      "number": "71",
+      "edition": "OCG V3 regular",
+      "print_composition": "General Rilldo extends one hand toward the viewer.",
+      "anatomy_and_expression": "His foreshortened fingers lead back to his stern expression.",
+      "linework_palette_shading": "The orange headpiece offsets the green skin.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "71",
+        "name": "General Rilldo",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Once per Combat, when a non-damage effect causes you to discard an Event from your opponent's Life Deck, you may use that Event.",
+        "reference_print": "print-references/071.jpg",
+        "applicable_rulings": [],
+        "level": 1,
+        "alignment": "VILLAIN",
+        "pur": 4,
+        "stages": [
+          3900000,
+          3780000,
+          3660000,
+          3540000,
+          3420000,
+          3300000,
+          3180000,
+          3060000,
+          2940000,
+          2820000,
+          2700000,
+          2580000,
+          2460000,
+          2340000,
+          2220000,
+          2100000,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "aecba72be1e12a4c858ff7c371c9ac22a87e260f2cf0e90ef85c46b43829c852",
+        "download_hash": "ff8623a56e200ce7d53dbdf461b81ae24c4ff6e74defaaad109f7832d74a40f2",
+        "art_source": "native/art/071.png",
+        "svg": "native/masters/071.svg",
+        "geometric_and_pixel_checks": "audit/071.json"
+      }
+    },
+    {
+      "id": "lost-episodes-072-orange-uppercut",
+      "number": "72",
+      "edition": "OCG V3 regular",
+      "print_composition": "Ledgic stands behind Super Saiyan Goku with his weapon extended.",
+      "anatomy_and_expression": "Goku leans into the crossing weapon beneath the larger figure.",
+      "linework_palette_shading": "Tiny stars punctuate the dark background.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "72",
+        "name": "Orange Uppercut",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Limit 1 per deck. Endurance 0. Physical attack. DAMAGE: AT +4 stages. If you declared a Tokui-Waza, you may pay 2 stages to search your Life Deck for an Energy Combat, reveal it, and put it in your hand. Banish after use.",
+        "reference_print": "print-references/072.jpg",
+        "applicable_rulings": [
+          "Limit 1 per deck, also printed on this Lost Episodes reprint."
+        ],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "AT",
+            "modifier": 4
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "ea383fbea36c22432ce8bdbe8c30d5193e67e88a8ab0a6d321f26203379b342c",
+        "download_hash": "e9577828ccad634e99f04b932f18bab994eb0214ea0a91a356524a5395d4d3d4",
+        "art_source": "native/art/072.png",
+        "svg": "native/masters/072.svg",
+        "geometric_and_pixel_checks": "audit/072.json"
+      }
+    },
+    {
+      "id": "lost-episodes-073-gokus-elbow-guard",
+      "number": "73",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku guards against the incoming streaks.",
+      "anatomy_and_expression": "A clenched fist and bent knee anchor the crouched pose.",
+      "linework_palette_shading": "Bright diagonal light crosses a red-brown speed field.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "73",
+        "name": "Goku's Elbow Guard",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "block",
+        "starburst": true,
+        "modern_rules": "Endurance 1. Starburst. Stops a physical attack. Raise your MP to its highest stage. Put the bottom card of your discard pile on the bottom of your Life Deck.",
+        "reference_print": "print-references/073.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "8eef987e4f856231b7197b45b2b6de9066454e0ab3cd1eeeca429f2da5630845",
+        "download_hash": "30da3956c6af894862733af8433d753b0daa53c4097b3b3fe56bccc2c651c92b",
+        "art_source": "native/art/073.png",
+        "svg": "native/masters/073.svg",
+        "geometric_and_pixel_checks": "audit/073.json"
+      }
+    },
+    {
+      "id": "lost-episodes-074-gokus-entrapped-drill",
+      "number": "74",
+      "edition": "OCG V3 regular",
+      "print_composition": "Swords surround Goku in the corridor.",
+      "anatomy_and_expression": "Goku looks up between the blades, mouth open.",
+      "linework_palette_shading": "Gold guards and silvery blades stand out against the dark blue walls.",
+      "printed_game_data": {
+        "type": "DRILL",
+        "number": "74",
+        "name": "Goku's Entrapped Drill",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 2,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Endurance 2. If your opponent's MP is a Hero, discard the top 2 cards of their Life Deck at the beginning of every Draw Step.",
+        "reference_print": "print-references/074.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "e70f800e8fa589d602196bdca0478c2699782bf9a6f921376d585871d82df228",
+        "download_hash": "90671104eca3932dea72e2724ce243e5c326fb62394c9e0017ed1b1edfb71c3f",
+        "art_source": "native/art/074.png",
+        "svg": "native/masters/074.svg",
+        "geometric_and_pixel_checks": "audit/074.json"
+      }
+    },
+    {
+      "id": "lost-episodes-075-gokus-sword-catch",
+      "number": "75",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku confronts Ledgic across two blades.",
+      "anatomy_and_expression": "The armed figure leans in as Goku braces at the far right.",
+      "linework_palette_shading": "The pale swords cross a field of broken dark rock.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "75",
+        "name": "Goku's Sword Catch",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 2,
+        "restriction": "",
+        "power_icon": "block",
+        "starburst": true,
+        "modern_rules": "Endurance 2. Starburst. Stops a physical attack. You may discard the top 3 cards of your Life Deck. Your next attack deals +X life cards. X is the total Endurance of those cards, to a maximum of 15.",
+        "reference_print": "print-references/075.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "dcbd255a2716c452753fcb8d3edad68c94426e93526ccf96a17fea2c26cf6009",
+        "download_hash": "3adec6dbefa3ec717136a4674d054becc93e8af3a862d72bd3e0a1f3fdd2fc70",
+        "art_source": "native/art/075.png",
+        "svg": "native/masters/075.svg",
+        "geometric_and_pixel_checks": "audit/075.json"
+      }
+    },
+    {
+      "id": "lost-episodes-076-ledgic-the-fighter",
+      "number": "76",
+      "edition": "OCG V3 regular",
+      "print_composition": "Ledgic's face fills the portrait.",
+      "anatomy_and_expression": "The lowered brow and long dotted forehead fix the direction of his gaze.",
+      "linework_palette_shading": "Green skin and black spots remain distinct from the red shoulders.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "76",
+        "name": "Ledgic, the Fighter",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Your Masked attacks deal +5 stages. Once per Combat, you may make 1 attack played from your hand Masked.",
+        "reference_print": "print-references/076.jpg",
+        "applicable_rulings": [],
+        "level": 2,
+        "alignment": "VILLAIN",
+        "pur": 5,
+        "stages": [
+          3900000,
+          3840000,
+          3780000,
+          3720000,
+          3660000,
+          3600000,
+          3540000,
+          3480000,
+          3420000,
+          3360000,
+          3300000,
+          3240000,
+          3180000,
+          3120000,
+          3060000,
+          3000000,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "16c8776b4a7a4c9b7f3005311d0e9463dc7cc70a77ca0f4d35b3dbb4af800665",
+        "download_hash": "8b2b2afb95379c07b5a95498b92fab4642d36ca062344840820f8eae8556bf5e",
+        "art_source": "native/art/076.png",
+        "svg": "native/masters/076.svg",
+        "geometric_and_pixel_checks": "audit/076.json"
+      }
+    },
+    {
+      "id": "lost-episodes-077-ledgic-the-weapon-master",
+      "number": "77",
+      "edition": "OCG V3 regular",
+      "print_composition": "Ledgic stands wide against a black star field.",
+      "anatomy_and_expression": "Long green limbs, red shoulders and purple trousers define the figure.",
+      "linework_palette_shading": "Broad cel shadows preserve the broad stance and pointed outline.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "77",
+        "name": "Ledgic, the Weapon Master",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Your Masked attacks deal +7 stages. If you hit with at least 2 Masked attacks in a Combat, you may skip discarding cards during that turn's Rejuvenation Step.",
+        "reference_print": "print-references/077.jpg",
+        "applicable_rulings": [],
+        "level": 3,
+        "alignment": "VILLAIN",
+        "pur": 7,
+        "stages": [
+          4200000,
+          4160000,
+          4120000,
+          4080000,
+          4040000,
+          4000000,
+          3960000,
+          3920000,
+          3880000,
+          3840000,
+          3800000,
+          3760000,
+          3720000,
+          3680000,
+          3640000,
+          3600000,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "1cd0e0ca99d022433dd79c21275bfa62a769cb71f2e44706b37322f4c4cf1e3b",
+        "download_hash": "daac3735bf3cbae4aab5b16b20265f4b6a2f87f26c54c266ae79940c104e6864",
+        "art_source": "native/art/077.png",
+        "svg": "native/masters/077.svg",
+        "geometric_and_pixel_checks": "audit/077.json"
+      }
+    },
+    {
+      "id": "lost-episodes-078-luud-the-stoic",
+      "number": "78",
+      "edition": "OCG V3 regular",
+      "print_composition": "Pale Luud faces forward between long dark side elements.",
+      "anatomy_and_expression": "Red eyes sit above a round mouth and the circular chest cavity.",
+      "linework_palette_shading": "White, olive and black follow the pale mechanical finish.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "78",
+        "name": "Luud, the Stoic",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 1,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Physical attack costing 1 stage. DAMAGE: 12 stages. You may discard 1 Ally you control to have this attack deal +7 stages or gain 12 stages instead.",
+        "reference_print": "print-references/078.jpg",
+        "applicable_rulings": [],
+        "level": 2,
+        "alignment": "VILLAIN",
+        "pur": 4,
+        "stages": [
+          6500000,
+          6220000,
+          5940000,
+          5660000,
+          5380000,
+          5100000,
+          4820000,
+          4540000,
+          4260000,
+          3980000,
+          3700000,
+          3420000,
+          3140000,
+          2860000,
+          2580000,
+          2300000,
+          0
+        ],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "fixed",
+            "value": 12
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "8eb61a95da9d8cb9805e101cf7c2160b9053c28f98f25828fcf02dd9c204b875",
+        "download_hash": "529507df41bf644553d5af718afdf31ab0b4a3bf0d393cae10505dbfd4c3e9fc",
+        "art_source": "native/art/078.png",
+        "svg": "native/masters/078.svg",
+        "geometric_and_pixel_checks": "audit/078.json"
+      }
+    },
+    {
+      "id": "lost-episodes-079-luud-the-feral",
+      "number": "79",
+      "edition": "OCG V3 regular",
+      "print_composition": "Orange Luud looks straight out of the frame.",
+      "anatomy_and_expression": "Red eyes, the dark open mouth and chest port are readable.",
+      "linework_palette_shading": "Red-orange metal is separated by heavy black edges.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "79",
+        "name": "Luud, the Feral",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 1,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Physical attack costing 1 stage. DAMAGE: 14 stages. You may discard 1 Ally you control to have this attack deal +9 stages or gain 14 stages instead.",
+        "reference_print": "print-references/079.jpg",
+        "applicable_rulings": [],
+        "level": 3,
+        "alignment": "VILLAIN",
+        "pur": 5,
+        "stages": [
+          6500000,
+          6300000,
+          6100000,
+          5900000,
+          5700000,
+          5500000,
+          5300000,
+          5100000,
+          4900000,
+          4700000,
+          4500000,
+          4300000,
+          4100000,
+          3900000,
+          3700000,
+          3500000,
+          0
+        ],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "fixed",
+            "value": 14
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "d054726299cad7aa4030b315de9cddc529d620c7697bd0210dbef8aa4844cecc",
+        "download_hash": "e17fc64ecedaa888f45a04e4ba28d2075a84bd1c01d85e86a94d240abf3adcd7",
+        "art_source": "native/art/079.png",
+        "svg": "native/masters/079.svg",
+        "geometric_and_pixel_checks": "audit/079.json"
+      }
+    },
+    {
+      "id": "lost-episodes-080-made-over",
+      "number": "80",
+      "edition": "OCG V3 regular",
+      "print_composition": "Costumed Trunks stands among the assembled group.",
+      "anatomy_and_expression": "His face and patterned garment remain distinct from the people in front.",
+      "linework_palette_shading": "Yellows and greens carry through the layered costumes.",
+      "printed_game_data": {
+        "type": "SETUP",
+        "number": "80",
+        "name": "Made Over",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Endurance 1. If you declared a Tokui-Waza, this card becomes a Styled card matching your Tokui-Waza. POWER: Put the top 3 Styled cards from your discard pile on the bottom of your Life Deck. Banish after use.",
+        "reference_print": "print-references/080.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "d8f6922b46595bed83ff447e6ab8994bd045ec254e89cc97db95a8497b8b314d",
+        "download_hash": "2637f7faba5c9d88db1f6e5b5c9644095449484bc2ecc31dac6f8636ef4f6f7b",
+        "art_source": "native/art/080.png",
+        "svg": "native/masters/080.svg",
+        "geometric_and_pixel_checks": "audit/080.json"
+      }
+    },
+    {
+      "id": "lost-episodes-081-mai-the-startled",
+      "number": "81",
+      "edition": "OCG V3 regular",
+      "print_composition": "Mai sits at the controls looking upward.",
+      "anatomy_and_expression": "Her hands stay by the orange controls below the red uniform.",
+      "linework_palette_shading": "Cool cockpit shadows surround her lit face.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "81",
+        "name": "Mai, the Startled",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": true,
+        "modern_rules": "Starburst. Your cards that can stop any attack can also stop Focused attacks. Once per Combat, stop any attack.",
+        "reference_print": "print-references/081.jpg",
+        "applicable_rulings": [],
+        "level": 2,
+        "alignment": "VILLAIN",
+        "pur": 3,
+        "stages": [
+          1100,
+          1040,
+          980,
+          920,
+          860,
+          800,
+          740,
+          680,
+          620,
+          560,
+          500,
+          440,
+          380,
+          320,
+          260,
+          200,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "b893cd932ffc3abee31f1ffd183385d946383ca7454aba81957aad78843a1e72",
+        "download_hash": "727705019807193f043fb8be87e3fc28b42022092265af07c549787d538d0b17",
+        "art_source": "native/art/081.png",
+        "svg": "native/masters/081.svg",
+        "geometric_and_pixel_checks": "audit/081.json"
+      }
+    },
+    {
+      "id": "lost-episodes-082-orange-chasing-drill",
+      "number": "82",
+      "edition": "OCG V3 regular",
+      "print_composition": "Trunks chases a small white robot across the desert.",
+      "anatomy_and_expression": "His arms reach forward as the robot runs ahead of his boots.",
+      "linework_palette_shading": "The green-blue sky contrasts with the bare sand.",
+      "printed_game_data": {
+        "type": "DRILL",
+        "number": "82",
+        "name": "Orange Chasing Drill",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 2,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Endurance 2. Once per Combat during your opponent's Attack Phase, you may discard a card from your hand to have 1 of your Allies take control of Combat until your next Attack Phase.",
+        "reference_print": "print-references/082.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "c20a16c752b442fe4d8c5045a93561bfa7a66b39858ea9d50597556229db09be",
+        "download_hash": "caa087d78a239a34e677674ddd81e7a5d0f8538a8562389a7055c8262c6010e7",
+        "art_source": "native/art/082.png",
+        "svg": "native/masters/082.svg",
+        "geometric_and_pixel_checks": "audit/082.json"
+      }
+    },
+    {
+      "id": "lost-episodes-083-orange-desperation-beam",
+      "number": "83",
+      "edition": "OCG V3 regular",
+      "print_composition": "Trunks fires a beam from his outstretched arm.",
+      "anatomy_and_expression": "His open mouth and braced shoulder follow the diagonal attack.",
+      "linework_palette_shading": "Yellow light crosses a dark teal field.",
+      "printed_game_data": {
+        "type": "ENERGY COMBAT",
+        "number": "83",
+        "name": "Orange Desperation Beam",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 2,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 0. Energy attack costing 2 stages. This attack deals +1 life card for each card in your Banished Zone.",
+        "reference_print": "print-references/083.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "6c97abf9df49ee11fce339e87bf540d4aaafc0963c7b756dede8da188adb4f4e",
+        "download_hash": "67a586f1d8081809400e19e418bbf7eb48e8b349383cf31476802b4480d5d80f",
+        "art_source": "native/art/083.png",
+        "svg": "native/masters/083.svg",
+        "geometric_and_pixel_checks": "audit/083.json"
+      }
+    },
+    {
+      "id": "lost-episodes-084-orange-electrified-charge",
+      "number": "84",
+      "edition": "OCG V3 regular",
+      "print_composition": "A spiked form is seen from above in a bright aura.",
+      "anatomy_and_expression": "The long central crest and orange side sections remain distinct.",
+      "linework_palette_shading": "The gold corona separates the form from the cool dark surroundings.",
+      "printed_game_data": {
+        "type": "ENERGY COMBAT",
+        "number": "84",
+        "name": "Orange Electrified Charge",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 3,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 10 life cards. Masked. HIT: Play a Drill from your discard pile.",
+        "reference_print": "print-references/084.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": 10,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "0702539501e517a00df2171f0290752b66190bc9eca65f2a3f63d3db892a4410",
+        "download_hash": "2fcbdc9a0a573b539613848ba9b744d454f8be9c4d77f494e4e37332cb3c2317",
+        "art_source": "native/art/084.png",
+        "svg": "native/masters/084.svg",
+        "geometric_and_pixel_checks": "audit/084.json"
+      }
+    },
+    {
+      "id": "lost-episodes-085-orange-gnawing-drill",
+      "number": "85",
+      "edition": "OCG V3 regular",
+      "print_composition": "Two Para Para faces stack behind an angled metal panel.",
+      "anatomy_and_expression": "Both green faces turn toward the same edge.",
+      "linework_palette_shading": "Red hoods and teal metal hold the original graphic contrast.",
+      "printed_game_data": {
+        "type": "DRILL",
+        "number": "85",
+        "name": "Orange Gnawing Drill",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Endurance 0. If you control more personalities than your opponent, whenever you perform an energy attack, your opponent discards the top card of their Life Deck.",
+        "reference_print": "print-references/085.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "1648f0825d70ed1983eff3f79b549be68d46581244cde28f4059ee09b52f2883",
+        "download_hash": "5f8faee514ea814a46e3e2a8139fc96454a74c4df35dbf701148e0a9a155f24f",
+        "art_source": "native/art/085.png",
+        "svg": "native/masters/085.svg",
+        "geometric_and_pixel_checks": "audit/085.json"
+      }
+    },
+    {
+      "id": "lost-episodes-086-orange-marriage",
+      "number": "86",
+      "edition": "OCG V3 regular",
+      "print_composition": "The bride sits in Zoonama's raised hand.",
+      "anatomy_and_expression": "His broad smile, whiskers and the small hat remain readable.",
+      "linework_palette_shading": "Pink and white fabric stand apart from green skin and foliage.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "86",
+        "name": "Orange Marriage",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Endurance 1. POWER: Augment a Family card. Overriding effects that prevent your Allies from taking control of Combat, your Allies may take control if your MP is at its bottom 2 stages.",
+        "reference_print": "print-references/086.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "83c504f61d138bdb39f05ddda42ffb007c583229967b90be0e50b82bab99cf90",
+        "download_hash": "27addd899076511594c2f3a6afd2d016b4606fcb3d9a909cd2b4dd03c8471cf3",
+        "art_source": "native/art/086.png",
+        "svg": "native/masters/086.svg",
+        "geometric_and_pixel_checks": "audit/086.json"
+      }
+    },
+    {
+      "id": "lost-episodes-087-orange-prepared-brace",
+      "number": "87",
+      "edition": "OCG V3 regular",
+      "print_composition": "Super Saiyan Goku braces across his chest.",
+      "anatomy_and_expression": "The forearms cross at the impact point below his face.",
+      "linework_palette_shading": "Yellow action rays break against a blue field.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "87",
+        "name": "Orange Prepared Brace",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "block",
+        "starburst": true,
+        "modern_rules": "Endurance 0. Starburst. Stops any attack. Double all damage modifiers from your Drills until the end of your next turn. Banish after use.",
+        "reference_print": "print-references/087.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "00df7d11ded09f27705c6e9765edbc84b2e2b65939caf51c7f1ff10605ff291c",
+        "download_hash": "4cea032aff76525c1dac558091b8b69d998d4bc57e1545b47a28763fd9bf6ca0",
+        "art_source": "native/art/087.png",
+        "svg": "native/masters/087.svg",
+        "geometric_and_pixel_checks": "audit/087.json"
+      }
+    },
+    {
+      "id": "lost-episodes-088-preparing-for-impact",
+      "number": "88",
+      "edition": "OCG V3 regular",
+      "print_composition": "Trunks and Goku shield themselves against the force.",
+      "anatomy_and_expression": "Both raise bent arms, with Trunks closer to the viewer.",
+      "linework_palette_shading": "Sharp cel shadows define the dark rocky backdrop.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "88",
+        "name": "Preparing for Impact",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "block",
+        "starburst": true,
+        "modern_rules": "Endurance 0. Starburst. Stops an energy attack. This Combat, reduce the life cards of damage from your opponent's energy attacks to 3. Banish after use.",
+        "reference_print": "print-references/088.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "914ef81781cbaaf4876db31476c7d7b49e801ab9b66a056389ab4aa65a0d410c",
+        "download_hash": "b73a6c14048096e0b3ce9e7e4ac8ee29e6ca04c6fe8f4f7f474096af51119afd",
+        "art_source": "native/art/088.png",
+        "svg": "native/masters/088.svg",
+        "geometric_and_pixel_checks": "audit/088.json"
+      }
+    },
+    {
+      "id": "lost-episodes-089-red-criminal-intent",
+      "number": "89",
+      "edition": "OCG V3 regular",
+      "print_composition": "A small armed figure faces Pan in profile.",
+      "anatomy_and_expression": "Pan's eye and the gun barrel share the foreground.",
+      "linework_palette_shading": "Purple metal contrasts with Pan's warm skin and orange clothing.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "89",
+        "name": "Red Criminal Intent",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Endurance 1. POWER: Double the base damage of your next Red attack this Combat. Your attacks deal +2 stages for each Dragon Ball you control for the rest of Combat.",
+        "reference_print": "print-references/089.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "0f5392ebd78f314c5e7a5cfb355e8e9bddbc57cacb69f8f3df7ae2e17560f865",
+        "download_hash": "a9044ba762dd24ef5e2de1bfac46e197505df231eb7be5f7730524c823751c78",
+        "art_source": "native/art/089.png",
+        "svg": "native/masters/089.svg",
+        "geometric_and_pixel_checks": "audit/089.json"
+      }
+    },
+    {
+      "id": "lost-episodes-090-red-entranced-drill",
+      "number": "90",
+      "edition": "OCG V3 regular",
+      "print_composition": "Roshi and Goku exchange a glance outside.",
+      "anatomy_and_expression": "The floral hat, sunglasses, white beard and Goku's profile stay legible.",
+      "linework_palette_shading": "Pink heart details and green foliage match the playful palette.",
+      "printed_game_data": {
+        "type": "DRILL",
+        "number": "90",
+        "name": "Red Entranced Drill",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 2,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Endurance 2. Your opponent cannot banish cards from your discard pile.",
+        "reference_print": "print-references/090.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "74c9577bf8fcc0ce20ceccbaa248708043d1972f952b8c05123fa4cf433bb63e",
+        "download_hash": "b15a07e17d215a42878604bfffa9a750a2caa16102c991b2f5d6d7363c849bbb",
+        "art_source": "native/art/090.png",
+        "svg": "native/masters/090.svg",
+        "geometric_and_pixel_checks": "audit/090.json"
+      }
+    },
+    {
+      "id": "lost-episodes-091-red-evasive-maneuver",
+      "number": "91",
+      "edition": "OCG V3 regular",
+      "print_composition": "A spinning mechanical craft moves toward a green creature.",
+      "anatomy_and_expression": "The craft's bulbs and the creature's open mouth give the direction of travel.",
+      "linework_palette_shading": "White metal and red highlights stand out on black.",
+      "printed_game_data": {
+        "type": "SETUP",
+        "number": "91",
+        "name": "Red Evasive Maneuver",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "block",
+        "starburst": true,
+        "modern_rules": "Endurance 0. Starburst. Stops any attack. If you declared a Tokui-Waza, you may put up to 3 Red Non-Combat cards from your discard pile on top of your Life Deck. Banish after use.",
+        "reference_print": "print-references/091.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "2bd34876e66fa84fa2b6768a795fb3911ea0780b76a831e01373e5adf91dbee2",
+        "download_hash": "9766014a2bb3e57a57bda75bb7a234f840f34c04f669853c4ee10c19f4b1b171",
+        "art_source": "native/art/091.png",
+        "svg": "native/masters/091.svg",
+        "geometric_and_pixel_checks": "audit/091.json"
+      }
+    },
+    {
+      "id": "lost-episodes-092-red-molar-lift",
+      "number": "92",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku holds a massive row of teeth overhead.",
+      "anatomy_and_expression": "Both raised arms carry the weight over his bent knees.",
+      "linework_palette_shading": "White teeth contrast with green sky and the red foreground edge.",
+      "printed_game_data": {
+        "type": "PHYSICAL COMBAT",
+        "number": "92",
+        "name": "Red Molar Lift",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Endurance 0. Physical attack. DAMAGE: 10 stages. Ability. Empower 3. If you used a Red card in your previous Attack Phase, you may shuffle a Dragon Ball your opponent controls into its owner's Life Deck.",
+        "reference_print": "print-references/092.jpg",
+        "applicable_rulings": [],
+        "attack_panel": {
+          "life_cards": null,
+          "stages": {
+            "base": "fixed",
+            "value": 10
+          }
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "b242f740322f7a3282afdfd6d98ebcca338b1512cb54e6ecb0057fb64f1147fb",
+        "download_hash": "3f8158e94ceb38cf2bf3a4c31d99d76e3c376aee5530aa4115639fab5f079346",
+        "art_source": "native/art/092.png",
+        "svg": "native/masters/092.svg",
+        "geometric_and_pixel_checks": "audit/092.json"
+      }
+    },
+    {
+      "id": "lost-episodes-093-red-reentry",
+      "number": "93",
+      "edition": "OCG V3 regular",
+      "print_composition": "A small craft bursts through a red-orange vortex.",
+      "anatomy_and_expression": "Blades and propulsion streaks follow the same rising diagonal.",
+      "linework_palette_shading": "The white-blue streaks stay clear against orange and black.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "93",
+        "name": "Red Reentry",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Endurance 0. POWER: Discard a Non-Combat card your opponent controls. You may train an Ability. Shuffle up to 3 opposing Allies into their owners' Life Decks.",
+        "reference_print": "print-references/093.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "fc6a67a6ab66e04fe8a40fc39c6db0aac3870e1b075f950fa9fceaf652e7e096",
+        "download_hash": "cc83af98fd68fc680f5eccee84cbed589c16e5e3d276a8f13e8045b6505d18a4",
+        "art_source": "native/art/093.png",
+        "svg": "native/masters/093.svg",
+        "geometric_and_pixel_checks": "audit/093.json"
+      }
+    },
+    {
+      "id": "lost-episodes-094-saiyan-restraint",
+      "number": "94",
+      "edition": "OCG V3 regular",
+      "print_composition": "A startled girl recoils as lightning flares behind her.",
+      "anatomy_and_expression": "Her eyes close and her mouth opens beneath the orange headband.",
+      "linework_palette_shading": "White lightning frames the mint hair and red-orange tunic.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "94",
+        "name": "Saiyan Restraint",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 1,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": true,
+        "modern_rules": "Endurance 1. Starburst. Ability. Use when your opponent attacks, instead of defending. Your opponent cannot attack in their next Attack Phase. You may discard a random card from your hand to draw a card. Remain 1.",
+        "reference_print": "print-references/094.jpg",
+        "applicable_rulings": [
+          "Use Saiyan Restraint when the opponent performs an attack, in place of defending against that attack. Retain the next Attack Phase restriction, optional random discard and draw, and Remain 1."
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "1fbb46af20877b7f9ec1a8a68ab6fd62a5ca72c0cede5ec51bfb48dc1d7a275d",
+        "download_hash": "580468287f6ce6f92ae928ed9cfd84421f10d2ffa0875b18bf5f4f149a726d7b",
+        "art_source": "native/art/094.png",
+        "svg": "native/masters/094.svg",
+        "geometric_and_pixel_checks": "audit/094.json"
+      }
+    },
+    {
+      "id": "lost-episodes-095-saiyan-right-block",
+      "number": "95",
+      "edition": "OCG V3 regular",
+      "print_composition": "Super Saiyan Goku leans into a guard.",
+      "anatomy_and_expression": "One fist is close to his face while the other stays lower.",
+      "linework_palette_shading": "Gold speedlines cut sharply across dark blue.",
+      "printed_game_data": {
+        "type": "EVENT",
+        "number": "95",
+        "name": "Saiyan Right Block",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "block",
+        "starburst": true,
+        "modern_rules": "Endurance 0. Starburst. Stops any attack. If your MP is a higher level than your opponent's MP, prevent all damage from your opponent's next attack this Combat. Banish after use.",
+        "reference_print": "print-references/095.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "82c769924fe51fe1b6b6fa7a82cfacd14af3299c17eff8b0eefc1074b5406698",
+        "download_hash": "4315ae00503b6e7fa54d5b2ad94262e5cb7a4bf88b8fd53b3592e580a39be010",
+        "art_source": "native/art/095.png",
+        "svg": "native/masters/095.svg",
+        "geometric_and_pixel_checks": "audit/095.json"
+      }
+    },
+    {
+      "id": "lost-episodes-096-saiyan-silent-drill",
+      "number": "96",
+      "edition": "OCG V3 regular",
+      "print_composition": "Trunks gestures for silence with Pan behind him.",
+      "anatomy_and_expression": "His finger touches his lips and Pan watches from the lower right.",
+      "linework_palette_shading": "The dark field separates the bright hair and orange hat.",
+      "printed_game_data": {
+        "type": "DRILL",
+        "number": "96",
+        "name": "Saiyan Silent Drill",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 0,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "Endurance 0. If you declared a Tokui-Waza, once per Combat when you Shift a card, you may banish the top 3 cards of your Life Deck instead of discarding a card from your hand.",
+        "reference_print": "print-references/096.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "94b135de1052dd0f521c31b3b6cbf6ac350b3a030a877f6b55be46e3af8bd354",
+        "download_hash": "a96966c2db097899477b53fc0e341fff0cd795a8879d11cf8d5f90587c386362",
+        "art_source": "native/art/096.png",
+        "svg": "native/masters/096.svg",
+        "geometric_and_pixel_checks": "audit/096.json"
+      }
+    },
+    {
+      "id": "lost-episodes-097-saiyan-spying-drill",
+      "number": "97",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku crouches in a shadowed industrial interior.",
+      "anatomy_and_expression": "One hand is raised above his brow and his knees are bent.",
+      "linework_palette_shading": "Slate blue walls and strong cel shadows outline him.",
+      "printed_game_data": {
+        "type": "DRILL",
+        "number": "97",
+        "name": "Saiyan Spying Drill",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 2,
+        "restriction": "",
+        "power_icon": "block",
+        "starburst": false,
+        "modern_rules": "Endurance 2. If an attack you performed in your Attack Phase hit, stop an attack of the same type in your opponent's next Attack Phase.",
+        "reference_print": "print-references/097.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "c1f7e7301d90fb302f5b031e26c26e20a7e2d183ad310c5b65ec73a76098389c",
+        "download_hash": "bd07ce804d7b5126670e6b47c867f04dd1576a89324c24b5472e9ba0937e0f56",
+        "art_source": "native/art/097.png",
+        "svg": "native/masters/097.svg",
+        "geometric_and_pixel_checks": "audit/097.json"
+      }
+    },
+    {
+      "id": "lost-episodes-098-saiyan-taunt",
+      "number": "98",
+      "edition": "OCG V3 regular",
+      "print_composition": "Pan leans over Goku with a bespectacled man behind her.",
+      "anatomy_and_expression": "The faces retain their triangle and Pan supports herself on both hands.",
+      "linework_palette_shading": "The orange shirt contrasts with the pale yellow foreground.",
+      "printed_game_data": {
+        "type": "SETUP",
+        "number": "98",
+        "name": "Saiyan Taunt",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": 2,
+        "restriction": "",
+        "power_icon": null,
+        "starburst": false,
+        "modern_rules": "Endurance 2. POWER: Shift a Saiyan card with \"Ability\" in its power. Gain 5 stages.",
+        "reference_print": "print-references/098.jpg",
+        "applicable_rulings": []
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "5ebf934720fb757e9262953e092bb195842157f02edf9c90dd7d7f089c48260d",
+        "download_hash": "7101ecbd9ad725fab90712e1cebd29086abb8180a3817cd86e397fed46dfd794",
+        "art_source": "native/art/098.png",
+        "svg": "native/masters/098.svg",
+        "geometric_and_pixel_checks": "audit/098.json"
+      }
+    },
+    {
+      "id": "lost-episodes-099-son-para-para",
+      "number": "99",
+      "edition": "OCG V3 regular",
+      "print_composition": "Son Para Para grins with his fist raised.",
+      "anatomy_and_expression": "The curled fingers and tilted face remain readable within the hood.",
+      "linework_palette_shading": "Green skin stands out against red and black.",
+      "printed_game_data": {
+        "type": "VILLAIN",
+        "number": "99",
+        "name": "Son Para Para",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 3,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "attack",
+        "starburst": false,
+        "modern_rules": "Energy attack costing 3 stages. DAMAGE: 12 life cards. If you control 2 other \"Para Para\" personalities, this damage cannot be prevented and your next attack from hand gains \"HIT: Shuffle this card into your Life Deck.\"",
+        "reference_print": "print-references/099.jpg",
+        "applicable_rulings": [],
+        "level": 1,
+        "alignment": "VILLAIN",
+        "pur": 1,
+        "stages": [
+          2600000,
+          2500000,
+          2400000,
+          2300000,
+          2200000,
+          2100000,
+          2000000,
+          1900000,
+          1800000,
+          1700000,
+          1600000,
+          1500000,
+          1400000,
+          1300000,
+          1200000,
+          1100000,
+          0
+        ],
+        "attack_panel": {
+          "life_cards": 12,
+          "stages": null
+        }
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "7ceb6e59eca1edcf47b174ba3db1015b383cf62a274dda871438dd9d613db3bb",
+        "download_hash": "e0f75a451afdb21cdd48ca976abb9548e901c55edb6a5b436b6a5e80bb021f56",
+        "art_source": "native/art/099.png",
+        "svg": "native/masters/099.svg",
+        "geometric_and_pixel_checks": "audit/099.json"
+      }
+    },
+    {
+      "id": "lost-episodes-100-goku",
+      "number": "100",
+      "edition": "OCG V3 regular",
+      "print_composition": "Goku appears full-length against a blue sky.",
+      "anatomy_and_expression": "Both hands hold the orange-brown objects in front of his torso.",
+      "linework_palette_shading": "Yellow pants and the small white tower stand out against the deep blue.",
+      "printed_game_data": {
+        "type": "HERO",
+        "number": "100",
+        "name": "Goku",
+        "rarity": "Uncommon",
+        "stars": 3,
+        "printed_cost": 0,
+        "endurance": null,
+        "restriction": "",
+        "power_icon": "constant",
+        "starburst": false,
+        "modern_rules": "After use, put your Saiyan attacks without \"Banish after use\" on the bottom of your Life Deck.",
+        "reference_print": "print-references/100.jpg",
+        "applicable_rulings": [],
+        "level": 1,
+        "alignment": "HERO",
+        "pur": 3,
+        "stages": [
+          5000000,
+          4866667,
+          4733333,
+          4600000,
+          4466667,
+          4333333,
+          4200000,
+          4066667,
+          3933333,
+          3800000,
+          3666667,
+          3533333,
+          3400000,
+          3266667,
+          3133333,
+          3000000,
+          0
+        ]
+      },
+      "finished_exports": {
+        "normal_size": [
+          1060,
+          1484
+        ],
+        "download_size": [
+          2120,
+          2968
+        ],
+        "display_hash": "15b523fc719aedf9aabc1e49be82510ae7be595e7bca1d885ca147a51a8d3706",
+        "download_hash": "d16d18952d3280ce77ddf24beb6e944b59983746cd7ef5c61a9a62a426e8f4c5",
+        "art_source": "native/art/100.png",
+        "svg": "native/masters/100.svg",
+        "geometric_and_pixel_checks": "audit/100.json"
+      }
+    }
+  ]
+}

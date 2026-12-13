@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-094-saiyan-restraint",
+  "number": "94",
+  "svg_sha256": "f6f3cb60b589271b525bcbf178dc7dbfad4f54245104daf03fe2b10bfcfd75ae",
+  "art_sha256": "f9ccd59e146c4afc31f41a12002aca072c6e3121764e54333fd9e944e1c659b8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Starburst. Ability. Use when",
+      "baseline": 1049.3,
+      "width": 725.151,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent attacks, instead of defending.",
+      "baseline": 1108.3,
+      "width": 798.2099999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent cannot attack in their next",
+      "baseline": 1167.3,
+      "width": 742.2520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phase. You may discard a random",
+      "baseline": 1226.3,
+      "width": 729.0710000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card from your hand to draw a card. Remain 1.",
+      "baseline": 1285.3,
+      "width": 817.761,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a6519976a74e3fa1a38d1766a839281ef1d5f7ecf7933c985862ad02d82b2a78",
+      "sha256": "1fbb46af20877b7f9ec1a8a68ab6fd62a5ca72c0cede5ec51bfb48dc1d7a275d",
+      "bytes": 1308034,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.249
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "13102efecfd3c3bb888fd6ff10706dd10baf31ebcc277ceb24c5717bf69a69e1",
+      "sha256": "580468287f6ce6f92ae928ed9cfd84421f10d2ffa0875b18bf5f4f149a726d7b",
+      "bytes": 3707570,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

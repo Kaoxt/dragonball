@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-067-dolltaki",
+  "number": "67",
+  "svg_sha256": "090326931e7361c35d2eae78db608153171f02f20e73b4fb40ae44939840bff2",
+  "art_sha256": "7ebed347fb1f56fb3613c0e641e3bdb75d91eb05ee9d0d8344dfadd49330400d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "Shuffle up to 3 \"Villains only.\" cards from",
+      "baseline": 1108.3,
+      "width": 731.472,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 651.9449999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "712d99060c8e90c74ba74169742ead2da1224ed7acc807c6302bb7ac2fae2532",
+      "sha256": "d6fe68e1e04fa12feca42a87c35d60ee8f558acf904f31d97a75f685d9c400b7",
+      "bytes": 1413200,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.257
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "68688aa7c1ba7b3e7251f5579189a96655bd532de568a3359592581ab6a54121",
+      "sha256": "aef5c66f6825bd7b563b44869f8679a225cb84a68b60a1f9e7d97dc9534329ad",
+      "bytes": 4153228,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

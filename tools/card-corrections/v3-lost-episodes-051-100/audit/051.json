@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-051-saiyan-youth-aggression",
+  "number": "51",
+  "svg_sha256": "783d6e40c442cc9b26b8d4363fac8979883c2bbbcad1e4ec8264aa7babb1a730",
+  "art_sha256": "ac2fb7bcd57ec824542dd7c31eb6784841e040e1cb08c8aa8f7e05add97cc95d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Focused. Your",
+      "baseline": 1108.3,
+      "width": 666.547,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's MP loses 6 stages, to a minimum of 0.",
+      "baseline": 1167.3,
+      "width": 869.652,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "47506c03120cb37400ac79aa1bef63b14d82e63d8714c6f7ef642c985465ad00",
+      "sha256": "6fcfa02014acb5d021df3f31a07dadfca9d0636c5e3a0021455cb079aa9f67e3",
+      "bytes": 1541726,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.268
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "768ed2b7884d435d473a45c4c31b133e9281b6bfaebe0a0aa83be213bd7323d0",
+      "sha256": "45da97be0aad716f97a8d86502874bfae31f37cdd4654bfe6b211721c759cf89",
+      "bytes": 4420124,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

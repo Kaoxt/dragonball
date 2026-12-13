@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-063-blue-energy-thrust",
+  "number": "63",
+  "svg_sha256": "22c3e0036c9eb9f34ec72307b918cac9f7fbdc3b801fe3b4130302e3aa8ef476",
+  "art_sha256": "a4e71a194d0e937ce6f057388a746f7648d2237d1095069f83256f22812d51a1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.8471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 15 life cards. This Combat, your",
+      "baseline": 1108.3,
+      "width": 719.957,
+      "icon_inline": false
+    },
+    {
+      "text": "other Blue energy attacks cost 1 fewer stage",
+      "baseline": 1167.3,
+      "width": 792.5260000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Blue Setup in your discard pile.",
+      "baseline": 1226.3,
+      "width": 706.4330000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.138,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d6d1fa7fa39096baa6a7751b2ceacbf557bcb14abc7ffb6579c64ac58fa3b054",
+      "sha256": "19bcf012242b183a22b7aad716fea16903d67fc61749df2006bf95ab9989bb65",
+      "bytes": 1371208,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.26
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1764683b01b218e23d2dbeb063364de85b878e16463b108ca9a7a6f242850474",
+      "sha256": "998b758c36f4354682ed38326bf9835755f78ed3bf394f91061d7b8ef8888c9f",
+      "bytes": 4081698,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

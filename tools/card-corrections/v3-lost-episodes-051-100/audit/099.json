@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-099-son-para-para",
+  "number": "99",
+  "svg_sha256": "ca62e6452194057558b4fd9e24ba9f4cd71fffb9b5bb71efb95f8a948aa240bb",
+  "art_sha256": "de654d3d4850e66734a156c74ab8ddd069656783201f2bf1214041d220623523",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. If you control 2 other",
+      "baseline": 1108.3,
+      "width": 771.407,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Para Para\" personalities, this damage cannot",
+      "baseline": 1167.3,
+      "width": 821.779,
+      "icon_inline": false
+    },
+    {
+      "text": "be prevented and your next attack from hand",
+      "baseline": 1226.3,
+      "width": 805.952,
+      "icon_inline": false
+    },
+    {
+      "text": "gains \"HIT: Shuffle this card into your Life Deck.\"",
+      "baseline": 1285.3,
+      "width": 869.211,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d957d21baf328c294a14ea5ea2cfc4c7ac599c87c59342dc2b152a8864efe1c9",
+      "sha256": "7ceb6e59eca1edcf47b174ba3db1015b383cf62a274dda871438dd9d613db3bb",
+      "bytes": 1382950,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.209
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "859f76d016bfa2c80426f7e4c5cb7229daad1607642a6bab9defc468a5c31308",
+      "sha256": "e0f75a451afdb21cdd48ca976abb9548e901c55edb6a5b436b6a5e80bb021f56",
+      "bytes": 4067998,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-069-emperor-pilaf-the-greedy",
+  "number": "69",
+  "svg_sha256": "fc96c8ee7ef9c7cf755e7d4b0683c4ec571aef478e304762a0f969836b718182",
+  "art_sha256": "9cfa46405dad9a84c659033a0f67abedc2f65524d43fb39cb20c1f75036207ff",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your opponent plays Masked attacks",
+      "baseline": 1049.3,
+      "width": 718.81275,
+      "icon_inline": true
+    },
+    {
+      "text": "face-up. Your attacks deal +1 life card",
+      "baseline": 1108.3,
+      "width": 675.6120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Dragon Ball you control.",
+      "baseline": 1167.3,
+      "width": 581.1890000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      170.51,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      237.28,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      170.51,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fb08f9a7ee7df3ca1dd8c79b8a2e0f29dd6513102c32cbac2735b440f522e21d",
+      "sha256": "00372d153e4ad55903328cc291eeecae79ff4773f02f9e0ed210a63b1e1d2e40",
+      "bytes": 1445982,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.219
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "385b22863efdf785d0ba5bcfb19b23428e9389651ecc7e6214a7b676d6dafb7f",
+      "sha256": "878cfe53b66c8ba898352d65d8e50c4f0bae2b91d51453cd81519bfdb9f661fd",
+      "bytes": 4260374,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

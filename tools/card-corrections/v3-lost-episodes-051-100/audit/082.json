@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-082-orange-chasing-drill",
+  "number": "82",
+  "svg_sha256": "52430b422b24493e0e29644c25e4f7e17e4366f19c44ccc28fb7fa52b7afe273",
+  "art_sha256": "3eaeb77344d0d72d0c6321064e5c1464d629108203d23b4fbb494f97598477c6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Once per Combat during your",
+      "baseline": 1049.3,
+      "width": 824.5987499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent's Attack Phase, you may discard a",
+      "baseline": 1108.3,
+      "width": 784.9799999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "card from your hand to have 1 of your Allies take",
+      "baseline": 1167.3,
+      "width": 860.2439999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "control of Combat until your next Attack Phase.",
+      "baseline": 1226.3,
+      "width": 841.624,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      359.834,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      427.094,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      359.834,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "45fa20a0ad6b55d6014f242197fa7696f8c368d75f42f404f64c5bb7c80c115b",
+      "sha256": "c20a16c752b442fe4d8c5045a93561bfa7a66b39858ea9d50597556229db09be",
+      "bytes": 1455918,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.274
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2bd6dae47db4dead01851c5589aa539c037afe99faadc0acccc1764ad78ea553",
+      "sha256": "caa087d78a239a34e677674ddd81e7a5d0f8538a8562389a7055c8262c6010e7",
+      "bytes": 4109926,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

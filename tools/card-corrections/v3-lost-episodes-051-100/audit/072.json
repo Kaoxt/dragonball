@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-072-orange-uppercut",
+  "number": "72",
+  "svg_sha256": "eaf4047f538339f2303ae243ff51c3ad0478cbddb71f6753bd6acdc7df9a7fe7",
+  "art_sha256": "fd82e6a3ba413aec2bcd04e8479d2eaf158218256f1cf4ed0f82537021a05417",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 881.9551555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. If you declared a",
+      "baseline": 1108.3,
+      "width": 713.5380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, you may pay 2 stages to search",
+      "baseline": 1167.3,
+      "width": 793.898,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for an Energy Combat, reveal",
+      "baseline": 1226.3,
+      "width": 780.913,
+      "icon_inline": false
+    },
+    {
+      "text": "it, and put it in your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 765.3310000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 25,
+    "previous_visible_bounds": [
+      631.829,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      686.376,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      631.829,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "83d443645ba48a7594608160935e4fcb807cd36b4ff7b1d51cb54774a05d07a1",
+      "sha256": "ea383fbea36c22432ce8bdbe8c30d5193e67e88a8ab0a6d321f26203379b342c",
+      "bytes": 1194612,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.192
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8a9adc0d3d668a7e2b670bfdb4bc23183a90b5e32cc36d6b7c8755ec3ab44523",
+      "sha256": "e9577828ccad634e99f04b932f18bab994eb0214ea0a91a356524a5395d4d3d4",
+      "bytes": 3273830,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

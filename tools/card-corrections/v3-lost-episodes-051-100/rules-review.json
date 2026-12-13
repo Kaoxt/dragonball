@@ -1,0 +1,20 @@
+{
+  "document": "Expanded CRD.odt.txt",
+  "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+  "card_specific_updates": [
+    {
+      "number": 94,
+      "name": "Saiyan Restraint",
+      "change": "Use Saiyan Restraint when the opponent performs an attack, in place of defending against that attack. Retain the next Attack Phase restriction, optional random discard and draw, and Remain 1."
+    },
+    {
+      "number": 72,
+      "name": "Orange Uppercut",
+      "change": "Limit 1 per deck is present on the original Lost Episodes face and in the CRD deck-limit list."
+    }
+  ],
+  "printed_faces": "print-references/051.jpg through 100.jpg",
+  "notes": {
+    "83": "The two English print sources show a cost of 2 and +1 life card for each removed card, without a fixed-damage attack panel. The OCG face and catalog carry the printed modifier."
+  }
+}

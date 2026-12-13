@@ -1,0 +1,47 @@
+{
+  "set": "Lost Episodes Saga",
+  "series": "Dragon Ball GT",
+  "templateVersion": 3,
+  "numberRange": [
+    51,
+    100
+  ],
+  "cardCount": 50,
+  "exports": 100,
+  "gtBackers": [
+    53,
+    58,
+    63
+  ],
+  "personalities": [
+    52,
+    65,
+    66,
+    67,
+    68,
+    69,
+    71,
+    76,
+    77,
+    78,
+    79,
+    81,
+    99,
+    100
+  ],
+  "setSlug": "lost-episodes-saga",
+  "sourceArchive": "Lost-Episodes-Saga-051-100-Codex.zip",
+  "archiveSha256": "2fe150873cbedd28c8ef6a73bf8d1c6b9245a64ba9d72682981c8d7c8b48b9be",
+  "rulesReview": "rules-review.json",
+  "editableRoot": "tools/card-templates/v3/lost-episodes-051-100/editable",
+  "assetManifest": "site/asset-files.json",
+  "catalogAdditions": "site/catalog-additions.json",
+  "review": "artwork-review.json",
+  "reviewedNonCombatReferences": [
+    54,
+    64,
+    68,
+    91,
+    93
+  ]
+}

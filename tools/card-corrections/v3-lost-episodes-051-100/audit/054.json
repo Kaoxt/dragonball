@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-054-blue-betrayal",
+  "number": "54",
+  "svg_sha256": "94a0aab6b5ce434cc21d027a80cfa19a5ee11128d288d31b3fe65d3e913711b6",
+  "art_sha256": "44c485de6aaf8bf1abf99760476fb1af903966d6cd08a6cf1fd14d7f4f3ab0db",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack. DAMAGE: AT stages.",
+      "baseline": 1049.3,
+      "width": 944.1851555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If you declared a Tokui-Waza, banish an",
+      "baseline": 1108.3,
+      "width": 710.059,
+      "icon_inline": false
+    },
+    {
+      "text": "opposing Ally or Non-Combat card in play.",
+      "baseline": 1167.3,
+      "width": 742.301,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      301.373,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      355.92,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      301.373,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "16c0d604a42d0a67b26429814c4c55f47abc2f7a807b7a3220de908c1ecf9452",
+      "sha256": "bee288f862bb72ef9e1438cbe4724bbc01dde0010d9914bbc0105e9d757e15e4",
+      "bytes": 1525290,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.273
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "09b019b7c7fd49c1f32f4d08252c5fadb4d44daba191bf853b10b9e3b0cd889d",
+      "sha256": "0547973cddab2d38d53701da599c64d1604ce45abb7946e9579a5e50fc3016ca",
+      "bytes": 4447380,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

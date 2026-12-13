@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-089-red-criminal-intent",
+  "number": "89",
+  "svg_sha256": "8d5ba4b05e5283dc3729428595457aff48a97a97db8552df2c32017b45962883",
+  "art_sha256": "2ba2647e01f275a234b1f965c7204eee0a946c2d9f5b9457731cbd17c4e62c53",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Double the base",
+      "baseline": 1049.3,
+      "width": 663.95,
+      "icon_inline": false
+    },
+    {
+      "text": "damage of your next Red attack this Combat.",
+      "baseline": 1108.3,
+      "width": 800.7579999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your attacks deal +2 stages for each Dragon",
+      "baseline": 1167.3,
+      "width": 789.341,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball you control for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 689.038,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8aed5f6de89bb6c4238e616f2e641aceb5da28946a83bc9ff147ed50058fefcb",
+      "sha256": "0f5392ebd78f314c5e7a5cfb355e8e9bddbc57cacb69f8f3df7ae2e17560f865",
+      "bytes": 1336662,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.193
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "02f2a5233e8c8cf72bde2824befaf750f7bdaa9e0cc5b1be4de77a116316deb3",
+      "sha256": "a9044ba762dd24ef5e2de1bfac46e197505df231eb7be5f7730524c823751c78",
+      "bytes": 3580896,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

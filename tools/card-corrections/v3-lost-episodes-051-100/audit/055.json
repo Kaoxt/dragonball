@@ -1,0 +1,78 @@
+{
+  "id": "lost-episodes-055-black-energy-drain",
+  "number": "55",
+  "svg_sha256": "479bc6d4bb99dd58bebc843a10327a57bbde9317e0f0023393e8fd7c686e96a4",
+  "art_sha256": "cbb450d6a6f0d4a3bb0ff771f61afb4f83593a6c01f686c1fcf0f9b53dd578e2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack. DAMAGE: 13 stages.",
+      "baseline": 1049.3,
+      "width": 924.6341555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "Masked. Focused. Train an Ability.",
+      "baseline": 1108.3,
+      "width": 604.0230000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      302.868,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      357.414,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      302.868,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "671f5385ea26183a8955277b1cd4bb3e8eb802e4148a25996f9a8aa355e58f04",
+      "sha256": "e364096edb804c771f212d5813a8f98e75fea23130c7c4202d74bcb678f9bbc8",
+      "bytes": 1454358,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.27
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "04668c9ef0c4a7d5735875e32dff07ce5ce40797b872ec1e75e94be091a9dc86",
+      "sha256": "5d9c4dcb22d6c364a2218c48c2de11639ba54eac947c4b1008af6f1b76a28ef6",
+      "bytes": 4255376,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

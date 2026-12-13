@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-087-orange-prepared-brace",
+  "number": "87",
+  "svg_sha256": "2c391a4b10865b24847a25184e2db36498f1da227bb62efe8fc398121737a5fa",
+  "art_sha256": "9770578eccf746e39f5ccbb81bbe7d108d09bf80f647fd907859202545073c66",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Double all damage modifiers from your Drills",
+      "baseline": 1108.3,
+      "width": 788.9979999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "until the end of your next turn. Banish after use.",
+      "baseline": 1167.3,
+      "width": 852.1099999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "596e97ea9ea3e0f290183de310487d87b14e3ba8c25f924cdfff14274bb5e56d",
+      "sha256": "00df7d11ded09f27705c6e9765edbc84b2e2b65939caf51c7f1ff10605ff291c",
+      "bytes": 1378262,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.212
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "94cd9bbef3d9d827ddfd4fadc982d9d0fd5e2f8e25bde18dda63beed6b526f00",
+      "sha256": "4cea032aff76525c1dac558091b8b69d998d4bc57e1545b47a28763fd9bf6ca0",
+      "bytes": 3914428,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

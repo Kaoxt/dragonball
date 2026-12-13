@@ -1,0 +1,50 @@
+{
+  "id": "lost-episodes-098-saiyan-taunt",
+  "number": "98",
+  "svg_sha256": "c28f365a4f5419954c25c4d1bcb1710d3f11b2f35667ae86e721fcb9ede25183",
+  "art_sha256": "269b3697da5e5620cb998e1c19f074166c907e0c7603ba7f07a8a3e883eeb26a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Shift a Saiyan card",
+      "baseline": 1049.3,
+      "width": 722.9950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "with \"Ability\" in its power. Gain 5 stages.",
+      "baseline": 1108.3,
+      "width": 720.447,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9aacb182d2470159805be0c46e71707744f52aa56f14756992cc50a03cadb991",
+      "sha256": "5ebf934720fb757e9262953e092bb195842157f02edf9c90dd7d7f089c48260d",
+      "bytes": 1382684,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.229
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ee2f26b1292baca9ed5b694a270e1eab5e7482fa053343ea74b73be365ac0c36",
+      "sha256": "7101ecbd9ad725fab90712e1cebd29086abb8180a3817cd86e397fed46dfd794",
+      "bytes": 3950956,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

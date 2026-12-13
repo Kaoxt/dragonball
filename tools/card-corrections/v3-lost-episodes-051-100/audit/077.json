@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-077-ledgic-the-weapon-master",
+  "number": "77",
+  "svg_sha256": "39e09ffe826713eeaf5a63b7bde2a04d2ff4171d73a19f10a8bf91317054664b",
+  "art_sha256": "6870cccc1b2a5613c089520ea38b235168fc15eead66179a079f64eb3bf45133",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your Masked attacks deal +7 stages.",
+      "baseline": 1049.3,
+      "width": 714.0597499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "If you hit with at least 2 Masked attacks",
+      "baseline": 1108.3,
+      "width": 707.6090000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "in a Combat, you may skip discarding",
+      "baseline": 1167.3,
+      "width": 661.5980000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cards during that turn's Rejuvenation Step.",
+      "baseline": 1226.3,
+      "width": 760.8230000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      173.254,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      240.024,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      173.254,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0a9980bb1d0bb144621acd6393a9f30049b3a3d3e2756e1fd41d727475d772ab",
+      "sha256": "1cd0e0ca99d022433dd79c21275bfa62a769cb71f2e44706b37322f4c4cf1e3b",
+      "bytes": 1374352,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.213
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "36038d183734eb319e27d251a597dc0e7f237db0d898b16f95b5bb7401e8b6ce",
+      "sha256": "daac3735bf3cbae4aab5b16b20265f4b6a2f87f26c54c266ae79940c104e6864",
+      "bytes": 4034576,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}
