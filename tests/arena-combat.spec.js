@@ -27,15 +27,17 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     for (const page of pages) await page.locator('[data-action=draw3]').click();
     await expect(guest.locator('#hand .card')).toHaveCount(3);
     await expect(host.locator('#hand .arena-draw-pending')).toHaveCount(0,{timeout:15000});
+    let forecast;
     const attack = async () => {
       await host.locator('#hand .card').first().click();
+      forecast = (await host.locator('#inspect .attack-damage-preview').innerText()).replace('If unblocked · ', 'Damage · ');
       await host.getByRole('button',{name:'Use physical attack', exact:true}).click();
     };
     await attack();
     for(const page of pages) {
       await expect(page.locator('#arena-play-reveal[data-combat=attack] #arena-play-reveal-name')).toBeVisible();
       await expect(page.locator('#arena-play-reveal[data-combat=attack] #arena-play-reveal-name')).toHaveText('Red Lunge Punch');
-      await expect(page.locator('#arena-play-reveal-destination')).toHaveText('Damage · AT stages');
+      await expect(page.locator('#arena-play-reveal-destination')).toHaveText(forecast);
       await expect(page.locator('#combat-response')).toBeVisible();
     }
     await expect(host.locator('#combat-response-status')).toHaveText('Waiting for Vegeta');

@@ -34,7 +34,7 @@ function characterPalette(name) {
  let hash=0;for(const c of name)hash=(hash*31+c.charCodeAt(0))>>>0;
  return fallbackColors[hash%fallbackColors.length];
 }
-export function characterHTML(player, imageFor = card => card?.image, {stageId='', preferFormArt=false} = {}) {
+export function characterHTML(player, imageFor = card => card?.image, {powerLabel=null, preferFormArt=false} = {}) {
  const card = player?.personalities?.[player.level-1];
  const character = portraitCharacter(card);
  // Named variants and higher levels can depict a different form of the same character.
@@ -56,9 +56,9 @@ export function characterHTML(player, imageFor = card => card?.image, {stageId='
   properties['portrait-top']=`${-cropY/crop*100}%`;
  }
  const attributes=Object.entries(properties).map(([name,value])=>`data-${name}="${esc(value)}"`).join(' ');
- const stage = stageId ? `<span class="character-stage" id="${esc(stageId)}" title="${stages} stages above zero" aria-hidden="true"><i></i><strong>${stages}</strong></span>` : '';
- const label = `${card?.name || 'Main Personality'}${stageId ? `, ${stages} stages above zero` : ''}`;
- return `<span class="character-avatar ${portrait ? 'character-cutout' : src ? 'character-card-crop' : 'character-fallback'}" ${attributes} role="img" aria-label="${esc(label)}"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span>${stage}</span>`;
+ const readout = powerLabel == null ? '' : `<span class="character-power" aria-hidden="true"><strong>${esc(powerLabel)}</strong><i></i></span>`;
+ const label = [card?.name || 'Main Personality', powerLabel == null ? '' : 'Power level ' + powerLabel].filter(Boolean).join(', ');
+ return `<span class="character-avatar ${portrait ? 'character-cutout' : src ? 'character-card-crop' : 'character-fallback'}" ${attributes} role="img" aria-label="${esc(label)}"><span class="character-art"><img class="player-avatar" src="${esc(src || DEFAULT_AVATAR)}" alt="" referrerpolicy="no-referrer" draggable="false"></span>${readout}</span>`;
 }
 
 // Production disallows parsed inline style attributes. Apply the bounded

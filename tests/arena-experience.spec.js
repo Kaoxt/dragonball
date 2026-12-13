@@ -57,10 +57,12 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
   await expect(side.locator('.anger-readout')).toHaveText(/^\d+$/);
   await expect(side.locator('.arena-dock .mp-readout')).toHaveCount(0);
   await expect(side.locator('.player-badge .mp-readout')).toHaveCount(1);
-  await expect(side.locator('.character-stage>strong')).toHaveText(/^\d+$/);
+  await expect(side.locator('.character-power>strong')).toHaveText(/^[\d,]+$/);
+  await expect(readout).toContainText(/stages? above 0/);
   const bounds=await side.evaluate(el=>Object.fromEntries(['player-meta','player-identity','player-badge','mp-readout','character-avatar','badge-stats'].map(cls=>{const r=el.querySelector('.'+cls).getBoundingClientRect();return [cls,{x:r.x,y:r.y,right:r.right,bottom:r.bottom,height:r.height}]})));
   const b=bounds['player-badge'],r=bounds['mp-readout'];
-  expect(bounds['player-meta'].height).toBeLessThanOrEqual(width>600?65:50);
+  const art=await side.locator('.character-art').boundingBox(),power=await side.locator('.character-power strong').boundingBox();
+  expect(power.y).toBeGreaterThanOrEqual(art.y+art.height);
   expect(r.x).toBeGreaterThanOrEqual(b.x);expect(r.right).toBeLessThanOrEqual(b.right+1);
   expect(r.y).toBeGreaterThanOrEqual(b.y);expect(r.bottom).toBeLessThanOrEqual(b.bottom+1);
   const opponent=await side.evaluate(el=>el.classList.contains('opponent'));
@@ -94,7 +96,7 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
  await expect(page.locator('.drag-ghost')).toHaveCount(0);await expect(mp).toBeVisible();
 });
 
-test('legal cards pulse, used Mastery stops, upright plays have no visible caption',async({page},testInfo)=>{
+test('legal cards pulse, used Mastery stops, upright attacks show damage',async({page},testInfo)=>{
  await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce'});await start(page);
  await page.evaluate(async()=>{
   const{catalog}=await import('/cards/catalog.js');const k='score-arena-session-v1',s=JSON.parse(sessionStorage.getItem(k)),g=s.game,p=g.players[0];
@@ -112,7 +114,8 @@ test('legal cards pulse, used Mastery stops, upright plays have no visible capti
  await page.locator('#hand .card').click();await page.locator('[data-card-action=combatPower]').click();
  const reveal=page.locator('#arena-play-reveal');await expect(reveal).toBeVisible();
  const art=reveal.locator('.arena-play-reveal-art');expect(await art.evaluate(el=>getComputedStyle(el).transform)).toBe('none');
- expect(await reveal.locator('.arena-play-reveal-caption').evaluate(el=>getComputedStyle(el).clipPath)).toBe('inset(50%)');
+ await expect(reveal.locator('#arena-play-reveal-destination')).toHaveText('Damage · 2 life cards');
+ expect(await reveal.locator('.arena-play-reveal-caption').evaluate(el=>getComputedStyle(el).clipPath)).toBe('none');
  await reveal.screenshot({path:testInfo.outputPath('upright-play.png'),animations:'disabled'});
 });
 for(const win of [true,false])test(`match ${win?'victory':'defeat'} opens celebration then results and Battle Log`,async({page},testInfo)=>{

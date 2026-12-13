@@ -258,3 +258,33 @@ test('Super Android 17 uses Endurance against energy damage without banishing th
  act(g,1,reply(g,'endurance'));assert.equal(g.lastDamage.prevented,2);
  assert.equal(p.zones.removed.length,0);assert.equal(p.zones.discard.length,4);
 });
+
+test('previews match declared damage and remain private to the attacking seat', () => {
+ for (const seat of [0,1]) {
+  const g=table(true), p=g.players[seat], other=g.players[1-seat];
+  g.turn=g.combatActor=seat;
+  const punch=copy('saiyan-007-red-reverse-punch');
+  p.zones.hand=[punch];
+  other.stages=1;
+  const before=structuredClone(g);
+  const previews=view(g,seat).attackPreviews;
+  assert.match(previews[punch.uid], /^If unblocked · 1 stage \+ \d+ life cards?$/);
+  assert.deepEqual(view(g,1-seat).attackPreviews,{});
+  assert.deepEqual(g,before);
+  act(g,seat,{type:'attack',from:'hand',uid:punch.uid});
+  assert.equal('If unblocked · '+view(g,seat).lastPlay.cue.detail,previews[punch.uid]);
+  assert.deepEqual(view(g,seat).attackPreviews,{});
+ }
+});
+
+test('energy preview applies passive Vegeta reduction and ignores hidden card identities', () => {
+ const g=table(true), p=g.players[0], q=g.players[1];
+ g.combatActor=0;
+ const disk=copy('frieza-005-red-energy-disk');
+ p.zones.hand=[disk];
+ const preview=()=>view(g,0).attackPreviews[disk.uid];
+ assert.equal(preview(),'If unblocked · 2 life cards');
+ q.zones.hand=[copy('frieza-p9-red-blocking-hand')];
+ q.zones.deck.reverse();
+ assert.equal(preview(),'If unblocked · 2 life cards');
+});

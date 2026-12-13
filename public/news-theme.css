@@ -300,7 +300,7 @@
   /* Keep the fan near the dock, with room below for the corner readout and above for previewing. */
   html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {
     --hand-width:clamp(76px,12cqw,105px);
-    --hand-foot:calc(clamp(47px,5cqw + 7px,56px) + var(--hand-width) * .19);
+    --hand-foot:calc(clamp(64px,6.8cqw + 5px,77px) + var(--hand-width) * .19);
     height:calc(var(--hand-width) * 1.4 + 13px + var(--hand-foot));padding-bottom:var(--hand-foot);
   }
   html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.58)}
@@ -327,20 +327,19 @@
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
     box-sizing:border-box;width:max-content;max-width:min(92cqw,360px);
-    padding:4px clamp(12px,2cqw,22px);gap:clamp(10px,2cqw,24px);
+    padding:2px clamp(10px,1.7cqw,18px);gap:clamp(6px,1.4cqw,16px);
     background:var(--striped-panel);border:solid rgb(255 255 255 / 9%);
     border-width:1px 1px 0 0;border-radius:0 0 0 var(--mat-inner-radius);
+    clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {content:none}
   html[data-site-variant=v3] .shared-playmat .opponent .player-meta .player-badge {
     border-width:0 0 1px 1px;border-radius:0 var(--mat-inner-radius) 0 0;
+    clip-path:polygon(9px 0,100% 0,100% 100%,0 100%);
   }
   html[data-site-variant=v3] .shared-playmat .player-badge button {pointer-events:auto}
-  html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {width:clamp(34px,3.6vw,45px);height:clamp(28px,2.8vw,36px)}
-  html[data-site-variant=v3] .shared-playmat .player-badge .character-stage {height:9px;bottom:-1px}
-  html[data-site-variant=v3] .shared-playmat .character-stage i {padding:2px 3px 1px}
-  html[data-site-variant=v3] .shared-playmat .character-stage strong {font-size:clamp(12px,1.1vw,14px);bottom:2px;-webkit-text-stroke:2px #11121a}
-  html[data-site-variant=v3] .shared-playmat .player-badge .player-name {font-size:clamp(14px,1.4vw,17px);line-height:1.05}
+  html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {width:clamp(74px,8cqw,88px);height:clamp(59px,6.8cqw,72px)}
+  html[data-site-variant=v3] .shared-playmat .player-badge .player-name {font-size:clamp(16px,1.8vw,21px);line-height:1.05}
   html[data-site-variant=v3] .shared-playmat .player-meta .mp-readout {margin-top:0}
   html[data-site-variant=v3] .shared-playmat .player-meta .power-icon {width:10px;height:12px}
   html[data-site-variant=v3] .shared-playmat .player-meta .power-readout strong {font-size:clamp(11px,1.05vw,13px)}
@@ -350,7 +349,7 @@
   html[data-site-variant=v3] .shared-playmat .player-badge .anger-aura {width:18px;height:21px}
   html[data-site-variant=v3] .shared-playmat .opponent .player-meta {
     position:static;display:flex;justify-content:center;align-items:start;
-    min-height:clamp(38px,5.5cqw,52px);margin:0;padding:0;
+    min-height:clamp(64px,6.8cqw + 5px,77px);margin:0;padding:0;
   }
   html[data-site-variant=v3] .shared-playmat .opponent .player-identity {
     position:absolute;top:var(--rim);right:calc(var(--rim) - var(--mat-gutter));
@@ -375,7 +374,7 @@
   .opponent-hand-backs [data-step="2"] {--fan-step:2}
   .opponent-hand-backs [data-step="3"] {--fan-step:3}
   @container (max-width:580px) {
-    html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {padding-top:30px}
+    html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {padding-top:60px}
   }
   html[data-site-variant=v3] .arena-table-page #lobby .lobby-panel button.wide {
     width:min(100%,224px);min-height:44px;margin-inline:auto;display:flex;align-items:center;
