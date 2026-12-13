@@ -36,11 +36,12 @@ export function gatefoldStackError(stack = []) {
 const constantFaces = new Set(['159','165','175','187','188','193']);
 export function gatefoldPowers(face) {
   const text = face.rules.replace(/^POWER:\s*/i, '');
-  return text.split(/\s+(?=CONSTANT:|Second power:)/i).map(part => {
+  const powers = text.split(/\s+(?=CONSTANT:|Second power:)/i).map(part => {
     const constant = constantFaces.has(face.number) || /^CONSTANT:/i.test(part);
     const rule = part.replace(/^(?:CONSTANT|Second power):\s*/i, '');
     const type = constant ? 'constant' : /^Stops\b/i.test(rule) ? 'block' :
       /^(?:Focused )?(?:physical|energy) attack\b/i.test(rule) ? 'attack' : 'power';
     return {type, rule};
   });
+  return [...powers.filter(power => power.type === 'constant'), ...powers.filter(power => power.type !== 'constant')];
 }

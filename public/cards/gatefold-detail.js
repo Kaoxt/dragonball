@@ -2,6 +2,30 @@ import {gatefoldPair, gatefoldPowers} from './gatefolds.js';
 
 const iconNames = {constant:'Constant power', attack:'Attack', block:'Block'};
 
+function powerLines(face, doc, tag) {
+  const powers = gatefoldPowers(face);
+  return powers.map(({type, rule}, index) => {
+    const line = doc.createElement(tag);
+    line.className = 'gatefold-rule';
+    if (type === 'attack' && powers[index - 1]?.type === 'attack') line.className += ' gatefold-separate-attack';
+    if (iconNames[type]) {
+      const icon = doc.createElement('span');
+      icon.className = 'gatefold-icon gatefold-' + type;
+      icon.setAttribute('role','img');
+      icon.setAttribute('aria-label',iconNames[type]);
+      line.append(icon);
+    }
+    line.append(rule);
+    return line;
+  });
+}
+
+export function renderPersonalityRules(container, card, doc = document) {
+  const face = gatefoldPair(card)?.find(face => face.id === card.id);
+  if (face) container.replaceChildren(...powerLines(face, doc, 'span'));
+  else container.textContent = card.rules || '';
+}
+
 export function renderGatefoldDetail(container, card, doc = document) {
   const pair = gatefoldPair(card);
   if (!pair) {
@@ -25,18 +49,7 @@ export function renderGatefoldDetail(container, card, doc = document) {
     image.loading = 'lazy';
     image.alt = (face.level === 1 ? 'Front' : 'Opened interior') + ' of the original ' + face.name + ' Hi-Tech, #' + face.number;
     details.append(heading, image);
-    for (const {type,rule} of gatefoldPowers(face)) {
-      const line = doc.createElement('p');
-      if (iconNames[type]) {
-        const icon = doc.createElement('span');
-        icon.className = 'gatefold-icon gatefold-' + type;
-        icon.setAttribute('role','img');
-        icon.setAttribute('aria-label',iconNames[type]);
-        line.append(icon);
-      }
-      line.append(rule);
-      details.append(line);
-    }
+    details.append(...powerLines(face, doc, 'p'));
   }
   details.addEventListener('toggle', () => {summary.textContent = details.open ? 'Close Hi-Tech' : 'Open Hi-Tech';});
   container.replaceChildren(details);

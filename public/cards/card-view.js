@@ -2,7 +2,18 @@ import {catalog} from './catalog.js';
 
 const prefix='/assets/cards/';
 const images=new Map();
+const updatedHiTechImages=new Map();
 for(const card of catalog){
+ if(card.rarity==='Hi-Tech' || /(?:^|-)ht(?:-|$)/i.test(card.id)){
+  for(const current of [card.image,card.downloadImage]){
+   let path=current?.split('?')[0];
+   if(!/-(?:powers|opened|paint)\.webp$/.test(path))continue;
+   while(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/.test(path)){
+    path=path.replace(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/,'.webp');
+    updatedHiTechImages.set(path,current);
+   }
+  }
+ }
  const number=Number(card.number);
  if(card.set!=='Saiyan Saga'||!(number>=1&&number<=50||number===158))continue;
  for(const original of [card.image,card.downloadImage]){
@@ -19,6 +30,7 @@ export function cardViewImage(source,view=globalThis.document?.documentElement?.
  let url;
  try{url=new URL(source,origin);if(url.origin!==origin)return source;}catch{return source;}
  const canonicalPath=url.pathname.replace(/\.jpg$/,'.webp');
+ if(updatedHiTechImages.has(canonicalPath))return updatedHiTechImages.get(canonicalPath);
  const pair=images.get(canonicalPath);
  if(!pair)return source;
  if(view==='classic')return pair.classic;

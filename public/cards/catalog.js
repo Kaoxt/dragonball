@@ -2755,11 +2755,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=fe2d955c1841",
+    "image": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=fe97b2acb0f1",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette.webp?v=7b46b9a00fcd",
+    "downloadImage": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=096f5c785c32",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2772,11 +2772,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=34d8d9ba8838",
+    "image": "/assets/cards/saiyan-181-gohan-lvl-1-ht-no-silhouette-paint.webp?v=6e9c77d621ee",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht-no-silhouette.webp?v=97401a9cbae6",
+    "downloadImage": "/assets/cards/downloads/saiyan-181-gohan-lvl-1-ht-no-silhouette-paint.webp?v=a9139997ab77",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -10738,11 +10738,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-192-goku-no-silhouette.webp?v=c5cee165f626",
+    "image": "/assets/cards/trunks-192-goku-no-silhouette-paint.webp?v=70763111a796",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-192",
-    "downloadImage": "/assets/cards/downloads/trunks-192-goku-no-silhouette.webp?v=5a497d639bba",
+    "downloadImage": "/assets/cards/downloads/trunks-192-goku-no-silhouette-paint.webp?v=f21dbd5bd967",
     "rules": "POWER: If Goku takes no damage while defending in Combat, you may raise him to his highest stage at the end of Combat.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10870,11 +10870,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=24f6713307ad",
+    "image": "/assets/cards/trunks-196-garlic-jr-the-merciless-no-silhouette-paint.webp?v=d9f903b6d21b",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-196",
-    "downloadImage": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless-no-silhouette.webp?v=95f27ea1264e",
+    "downloadImage": "/assets/cards/downloads/trunks-196-garlic-jr-the-merciless-no-silhouette-paint.webp?v=36effecf0460",
     "rules": "POWER: When entering Combat as the defender, you may draw the bottom card of your discard pile.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -10969,11 +10969,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=b80df055e14a",
+    "image": "/assets/cards/trunks-199-trunks-the-saiyan-no-silhouette-paint.webp?v=a28c11fe20eb",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-199",
-    "downloadImage": "/assets/cards/downloads/trunks-199-trunks-the-saiyan-no-silhouette.webp?v=78c03d3be710",
+    "downloadImage": "/assets/cards/downloads/trunks-199-trunks-the-saiyan-no-silhouette-paint.webp?v=c6ad0802b9d9",
     "rules": "Lower your opponent's anger 1 level each time they perform a successful energy attack against you.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -33350,8 +33350,8 @@ export const catalog = [
       1870000,
       0
     ],
-    "image": "/assets/cards/majin-buu-165-gohan-no-silhouette.webp?v=2f15e4f5c49e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette.webp?v=f8ed88243b9b"
+    "image": "/assets/cards/majin-buu-165-gohan-no-silhouette-opened.webp?v=2a7b2d414697",
+    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette-opened.webp?v=a769020ef3e1"
   },
   {
     "id": "majin-buu-166-kid-trunks",
@@ -33529,8 +33529,8 @@ export const catalog = [
       930000,
       0
     ],
-    "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette.webp?v=eda86350d668",
-    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette.webp?v=bb73683449ac"
+    "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=0715002d8bc8",
+    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=9bdb6e687187"
   },
   {
     "id": "majin-buu-171-goten",
@@ -34120,8 +34120,8 @@ export const catalog = [
       365000,
       0
     ],
-    "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette.webp?v=052bdafeabb0",
-    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette.webp?v=9839089ba104"
+    "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=c419daa55f7c",
+    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=6ab8c11a5341"
   },
   {
     "id": "majin-buu-189-majin-vegeta",
@@ -34298,8 +34298,8 @@ export const catalog = [
       2100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette.webp?v=fd0864bfd191",
-    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette.webp?v=d9c9520d956f"
+    "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=e0fa4a4e7cc5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=a56be91f7850"
   },
   {
     "id": "majin-buu-194-majin-buu",
@@ -34438,8 +34438,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-197-majin-buu-no-silhouette.webp?v=800c28511b22",
-    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette.webp?v=13d3329e9c33"
+    "image": "/assets/cards/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=e74d70e140c9",
+    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=40701eea3fd6"
   },
   {
     "id": "majin-buu-198-majin-buu",
@@ -34476,8 +34476,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=2e4dd4b52f1e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review.webp?v=31a8969df74a"
+    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=27d4e8a2e2bb",
+    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=06a2d343b802"
   },
   {
     "id": "majin-buu-199-majin-buu",
@@ -34514,8 +34514,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-199-majin-buu-no-silhouette.webp?v=d0bc68f92f9b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette.webp?v=b1e060bb9be3"
+    "image": "/assets/cards/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=16d43dd30325",
+    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=b00cf013812e"
   },
   {
     "id": "majin-buu-200-majin-buu",
@@ -34552,8 +34552,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=96b963ff8e6e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review.webp?v=37e97828ff10"
+    "image": "/assets/cards/majin-buu-200-majin-buu-no-silhouette-art-review-powers-opened.webp?v=3776a589a7f2",
+    "downloadImage": "/assets/cards/downloads/majin-buu-200-majin-buu-no-silhouette-art-review-powers-opened.webp?v=33c838f4fb02"
   },
   {
     "id": "majin-buu-117-kid-trunks",
@@ -34660,8 +34660,8 @@ export const catalog = [
       174,
       175
     ],
-    "image": "/assets/cards/majin-buu-175-goten-no-silhouette.webp?v=ff6b880300ae",
-    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten-no-silhouette.webp?v=b1df95a1e845"
+    "image": "/assets/cards/majin-buu-175-goten-no-silhouette-opened.webp?v=bd21a0e99a5f",
+    "downloadImage": "/assets/cards/downloads/majin-buu-175-goten-no-silhouette-opened.webp?v=dbf535a2739c"
   },
   {
     "id": "majin-buu-p1-outburst-drill",
@@ -34942,8 +34942,8 @@ export const catalog = [
       2170000,
       0
     ],
-    "image": "/assets/cards/majin-buu-160-goku-no-silhouette.webp?v=d10a4b27d85b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette.webp?v=e80d3b575d81"
+    "image": "/assets/cards/majin-buu-160-goku-no-silhouette-opened.webp?v=93ff305b660a",
+    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette-opened.webp?v=a28a59d0246d"
   },
   {
     "id": "majin-buu-116-goku-super-saiyan-ascended",

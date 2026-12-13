@@ -108,7 +108,7 @@
     });
   }
   function newTopicButton(d,category){
-    return `<button id="new-topic" class="forum-start-topic" ${!d.authenticated?'hidden':''} ${canWrite(d)&&(!category||!category.archived&&(!category.read_only||d.isAdmin))?'':'disabled'}>New Topic</button>`;
+    return `<button id="new-topic" class="forum-start-topic" ${!d.authenticated?'hidden':''} ${canWrite(d)&&(!category||!category.archived&&(!category.read_only||d.isAdmin))?'':'disabled'}>Start New Topic</button>`;
   }
   function forumHeader(d,category,title,description){
     const newTopic=newTopicButton(d,category);
@@ -164,12 +164,13 @@
   }
   const replyHtml=(r,d)=>postHtml(r,d,'reply');
   function bindModeration(){root.querySelectorAll('[data-reply]').forEach(b=>b.onclick=async()=>{b.disabled=true;try{await api({},{action:'replyModerate',id:b.dataset.reply,hidden:b.dataset.hidden==='1'});await load();}catch(e){$('forum-error').textContent=e.message;b.disabled=false;}});}
-  function topicView(d){
+  function topicView(d,params){
+    const showComments=params.has('comments');
     const t=d.topic;document.title=t.title+(newsPage?' | News':' | Forums')+' | Dragon Ball OCG';
     root.innerHTML=`${newsPage?`<nav class="forum-breadcrumbs" aria-label="Discussion navigation">${back()}<span aria-hidden="true">/</span><a href="${newsPage?'/forums/#topic/'+t.id:'#list?category='+t.category_id}">${newsPage?'View in Announcements':esc(t.category_name)}</a></nav>`:forumNavigation(d,{id:t.category_id,name:t.category_name},t.title)}<header class="forum-topic-heading"><div class="forum-topic-title"><h2 class="forum-topic-name">${esc(t.title)}</h2><div class="issue-meta">${flags(t)}</div></div><div class="forum-topic-details"><div class="forum-topic-byline">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}<div class="forum-topic-author-info"><span class="forum-topic-author-line"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></span><span class="forum-topic-date"><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time> in <a href="/forums/#list?category=${t.category_id}">${esc(t.category_name)}</a></span></div></div></div></header>
       <div class="forum-topic-reply-row">
         <div class="forum-topic-shortcuts"><button type="button" data-share="topic" data-id="${t.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg><span>Share</span></button><button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}"><span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
-        ${canWrite(d)&&(!t.locked||d.isAdmin)&&!t.hidden?'<button type="button" class="forum-reply-shortcut" id="jump-to-reply">Reply</button>':''}</div>${postHtml(t,d,'topic')}<h2>${newsPage?'Comments':'Replies'} <span class="issue-badge">${t.reply_count}</span></h2><div id="forum-replies">${d.replies.map(r=>replyHtml(r,d)).join('')||(newsPage?'<p>No comments yet.</p>':'<p>No replies yet.</p>')}</div><button id="more-replies" ${d.hasMore?'':'hidden'}>${newsPage?'Load more comments':'Load more replies'}</button>${canWrite(d)&&(!t.locked||d.isAdmin)&&!t.hidden?`<form id="reply-form" class="issue-form forum-reply-form"><div class="issue-card issue-form"><label>${newsPage?'Add a comment':'Add a reply'}<textarea name="body" minlength="2" maxlength="10000" rows="4" required></textarea></label>${status}</div><div class="forum-topic-reply-row"><button type="submit" class="forum-reply-shortcut">Reply</button></div></form>`:t.hidden||t.locked||d.authenticated||newsPage?`<p class="issue-note">${t.hidden?'This discussion is hidden.':t.locked?'This discussion is locked.':note(d)}</p>`:''}`;
+        ${canWrite(d)&&(!t.locked||d.isAdmin)&&!t.hidden?'<button type="button" class="forum-reply-shortcut" id="jump-to-reply">Reply</button>':''}</div>${postHtml(t,d,'topic')}<h2>${newsPage?'Comments':'Replies'} <span class="issue-badge">${t.reply_count}</span></h2><div id="forum-replies">${d.replies.map(r=>replyHtml(r,d)).join('')||(newsPage?'<p>No comments yet.</p>':'<p>No replies yet.</p>')}</div><button id="more-replies" ${d.hasMore?'':'hidden'}>${newsPage?'Load more comments':'Load more replies'}</button>${canWrite(d)&&(!t.locked||d.isAdmin)&&!t.hidden?`<form id="reply-form" class="issue-form forum-reply-form"><div class="issue-card issue-form"><label>${newsPage?'Add a comment':'Add a reply'}<textarea name="body" minlength="2" maxlength="10000" rows="4" required></textarea></label>${status}</div><div class="forum-topic-reply-row"><button type="submit" class="forum-reply-shortcut">Reply</button></div></form>`:t.hidden||t.locked||d.authenticated||newsPage||showComments?`<p class="issue-note">${t.hidden?'This discussion is hidden.':t.locked?'This discussion is locked.':note(d)}</p>`:''}`;
     if(!newsPage)bindForumSearch(d,t.category_id);
     $('follow-topic').onclick=async()=>{const b=$('follow-topic');b.disabled=true;try{const r=await api({},{action:'follow',id:t.id,following:!t.following});Object.assign(t,r);b.setAttribute('aria-pressed',String(r.following));b.querySelector('[data-follow-label]').textContent=r.following?'Following':'Follow';b.querySelector('.forum-follow-count').textContent=r.follower_count;}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}};
     if($('manage-topic-toggle'))$('manage-topic-toggle').onclick=()=>{const panel=$('topic-management');panel.hidden=!panel.hidden;$('manage-topic-toggle').setAttribute('aria-expanded',String(!panel.hidden));};
@@ -177,7 +178,13 @@
     bindPost($('moderate-topic'),f=>({action:'topicModerate',id:t.id,categoryId:f.categoryId,pinned:f.pinned==='on',locked:f.locked==='on',hidden:f.hidden==='on'}),load);
     bindPost($('reply-form'),f=>({...f,action:'reply',id:t.id}),async()=>{await load();const message=document.createElement('p');message.className='issue-note';message.setAttribute('role','status');message.textContent=newsPage?'Your comment was posted.':'Your reply was posted.';$('reply-form')?.before(message);});
     let after=d.replies.at(-1)?.id||0;const route=version;
-    $('more-replies').onclick=async e=>{const b=e.currentTarget;b.disabled=true;try{const more=await api({view:newsPage?'newsTopic':'topic',id:t.id,after});if(route!==version)return;d.replies.push(...more.replies);$('forum-replies').insertAdjacentHTML('beforeend',more.replies.map(r=>replyHtml(r,d)).join(''));after=more.replies.at(-1)?.id||after;b.hidden=!more.hasMore;bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}};bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);editors();const target=new URLSearchParams(location.hash.split('?')[1]||'').get('reply');if(target)$('reply-'+target)?.scrollIntoView({block:'center'});
+    $('more-replies').onclick=async e=>{const b=e.currentTarget;b.disabled=true;try{const more=await api({view:newsPage?'newsTopic':'topic',id:t.id,after});if(route!==version)return;d.replies.push(...more.replies);$('forum-replies').insertAdjacentHTML('beforeend',more.replies.map(r=>replyHtml(r,d)).join(''));after=more.replies.at(-1)?.id||after;b.hidden=!more.hasMore;bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}};bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);editors();
+    const target=params.get('reply');
+    if(target)$('reply-'+target)?.scrollIntoView({block:'center'});
+    else if(showComments){
+      const heading=$('forum-replies').previousElementSibling;
+      heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'start'});
+    }
   }
   function memberView(d,params){const m=d.member;document.title=m.author+' | Dragon Ball OCG';root.innerHTML=`<div class="forum-toolbar">${back()}${d.authenticated&&d.myMemberId!==m.member_id?`<a href="#messages?member=${encodeURIComponent(m.member_id)}">Message member</a>`:''}${d.myMemberId===m.member_id?'<a href="/account/#community-profile">Edit profile</a>':''}</div><article class="issue-card"><div class="forum-profile-head">${window.DragonIssueMedia.avatar(m.author,m.avatar_url,m.avatar_color)}<div><h2>${esc(m.author)}</h2><p class="issue-note">Joined ${date(m.created_at)}</p></div></div><dl class="forum-stats"><div><dt>Posts</dt><dd>${m.topic_count+m.reply_count}</dd></div><div><dt>Topics</dt><dd>${m.topic_count}</dd></div><div><dt>Replies</dt><dd>${m.reply_count}</dd></div><div><dt>Likes received</dt><dd>${m.likes_received||0}</dd></div></dl><h2>About me</h2><p class="issue-body">${esc(m.about||'Nothing shared yet.')}</p></article><h2>Topics started</h2><div class="issue-results">${rows(d.topics)}</div>${pager(d,p=>'#member/'+m.member_id+'?page='+p)}`;}
 
@@ -253,16 +260,24 @@
       // Keep the old layout stable until the new route is ready to paint.
       applyLayout();document.title=(newsPage?'News':'Forums')+' | Dragon Ball OCG';
       if(newsPage){
-        if(view==='topic'||view==='archive')topicView(data);
-        else if(document.documentElement?.dataset.siteVariant==='v3'){
-          const {renderAlternateNews}=await import(newsModule);
+        if(document.documentElement?.dataset.siteVariant==='v3'){
+          const {renderAlternateNews,renderNewsArticle}=await import(newsModule);
           if(current!==version)return;
+          if(view==='topic'||view==='archive'){
+            if(params.has('reply')){
+              location.replace('/forums/#topic/'+data.topic.id+'?reply='+encodeURIComponent(params.get('reply')));
+              return;
+            }
+            renderNewsArticle(root,data.topic,{rich,date,esc,back,releaseLink});
+            return;
+          }
           alternateView=new AbortController();
           renderAlternateNews(root,data,{home:newsHome,archive:view==='all-news',rich,date,api,signal:alternateView.signal});
           if($('post-news')){$('post-news').hidden=!data.isAdmin;$('post-news').onclick=()=>newTopic(data);}
-        }else newsView(data);
+        }else if(view==='topic'||view==='archive')topicView(data,params);
+        else newsView(data);
       }
-      else if(view==='topic')topicView(data);
+      else if(view==='topic')topicView(data,params);
       else if(view==='member')memberView(data,params);
       else if(!view||view==='section')categoriesView(data);
       else listView(data,params);

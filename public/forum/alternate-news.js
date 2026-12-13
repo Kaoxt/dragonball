@@ -5,18 +5,16 @@ const storyArt = new Map([
   [5, '/assets/news/build-your-next-deck-v3.webp?v=39165b25a80e']
 ]);
 
-function storyCard(article, {rich, date}, featured, lead = false) {
-  // The shared post renderer already validates and escapes uploaded image URLs.
-  const parsed = document.createElement('template');
-  parsed.innerHTML = rich(article.body);
-  const upload = parsed.content.querySelector('.forum-post-image img');
+function storyImage(article, upload, {sizes, lead = false, fallback = false}) {
+  // The approved Saiyan Saga banner supersedes the older upload for this story.
+  const source = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) ||
+    storyArt.get(article.id) || (fallback && '/assets/dragon-ball-online-card-back.webp');
+  if (!source) return null;
   const image = new Image();
-  image.alt = '';
+  image.alt = fallback ? '' : upload?.alt || '';
   image.decoding = 'async';
   image.loading = lead ? 'eager' : 'lazy';
   if (lead) image.fetchPriority = 'high';
-  // The approved Saiyan Saga news banner takes precedence over older post uploads for this story only.
-  const source = (article.id === 4 ? storyArt.get(4) : upload?.getAttribute('src')) || storyArt.get(article.id) || '/assets/dragon-ball-online-card-back.webp';
   const sourcePath = new URL(source, document.baseURI).pathname;
   const deckMockup = sourcePath === '/assets/news/build-your-next-deck-v3.webp' ||
     sourcePath === '/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89';
@@ -24,24 +22,30 @@ function storyCard(article, {rich, date}, featured, lead = false) {
     const name = deckMockup ? 'build-your-next-deck' : 'goku-raditz';
     const candidates = [320, 480, 640, 960].map(width => `${art}${name}-${width}.webp ${width}w`);
     candidates.push(`${source} ${deckMockup ? 1672 : 1440}w`);
-    // The carousel shows three tiles on wide screens and one on narrow screens.
-    image.sizes = featured
-      ? '(min-width: 1001px) min(405px, 27vw), (min-width: 900px) and (orientation: landscape) 27vw, min(640px, 85vw)'
-      : 'auto, min(700px, 47vw)';
+    image.sizes = sizes;
     image.srcset = candidates.join(', ');
   }
   image.src = source;
+  if (!deckMockup) return image;
+  const picture = document.createElement('picture');
+  picture.className = 'news-mockup mockup-feature';
+  picture.append(image);
+  return picture;
+}
+
+function storyCard(article, {rich, date}, featured, lead = false) {
+  const parsed = document.createElement('template');
+  parsed.innerHTML = rich(article.body);
+  const upload = parsed.content.querySelector('.forum-post-image img');
+  const sizes = featured
+    ? '(min-width: 1001px) min(405px, 27vw), (min-width: 900px) and (orientation: landscape) 27vw, min(640px, 85vw)'
+    : 'auto, min(700px, 47vw)';
   const link = document.createElement('a');
   link.className = 'latest-story';
   link.href = '#topic/' + article.id;
   const heading = document.createElement('h3');
   heading.textContent = article.title;
-  if (deckMockup) {
-    const picture = document.createElement('picture');
-    picture.className = 'news-mockup mockup-feature';
-    picture.append(image);
-    link.append(picture);
-  } else link.append(image);
+  link.append(storyImage(article, upload, {sizes, lead, fallback:true}));
   link.append(heading);
   if (featured) {
     const meta = document.createElement('div');
@@ -69,6 +73,42 @@ function storyCard(article, {rich, date}, featured, lead = false) {
     if (meta.childElementCount) link.append(meta);
   }
   return link;
+}
+
+export function renderNewsArticle(root, article, {rich, date, esc, back, releaseLink}) {
+  document.title = article.title + ' | News | Dragon Ball OCG';
+  const discussion = '/forums/#topic/' + article.id;
+  root.innerHTML = `<nav class="story-navigation" aria-label="News navigation">${back('/', 'Latest News')}</nav>
+    <article class="story-detail" aria-labelledby="story-title">
+      <h1 id="story-title" class="story-headline" tabindex="-1">${esc(article.title)}</h1>
+      <div class="story-byline"><time datetime="${esc(article.created_at)}">${date(article.created_at)}</time>
+        <a class="latest-author" href="/forums/#member/${encodeURIComponent(article.member_id)}">${esc(article.author)}</a></div>
+      <div class="story-body forum-rich">${rich(article.body)}</div>
+      <div class="story-actions"><a class="story-comments" href="${discussion}?comments=1">Comments</a>${releaseLink(article)}</div>
+    </article>`;
+  const body = root.querySelector('.story-body');
+  const first = body.firstElementChild;
+  const leadLink = first?.firstElementChild;
+  const hasLead = first?.matches('div') && leadLink?.matches('a.forum-post-image') &&
+    first.childElementCount === 1 && !first.textContent.trim();
+  const hero = storyImage(article, hasLead ? leadLink.querySelector('img') : null,
+    {sizes:'(max-width: 800px) 92vw, 800px', lead:true});
+  if (hero) {
+    const cover = document.createElement('div');
+    cover.className = 'story-cover';
+    if (hasLead) {
+      first.remove();
+      if (body.firstElementChild?.matches('br')) body.firstElementChild.remove();
+    }
+    if (hasLead && article.id !== 4) {
+      leadLink.replaceChildren(hero);
+      cover.append(leadLink);
+    } else cover.append(hero);
+    body.before(cover);
+  }
+  const title = root.querySelector('#story-title');
+  title.focus({preventScroll:true});
+  window.scrollTo(0, 0);
 }
 
 function bindCarousel(carousel, signal) {
