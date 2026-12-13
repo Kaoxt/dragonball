@@ -52,7 +52,7 @@ test('a finger can preview every card in a visible hand without opening or playi
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
-test('the default board overlays its corner badges and keeps raised cards and Life Deck counts clear', async ({page}) => {
+test('the default board keeps raised cards clear of the portraits above its slim corner panels', async ({page}) => {
   await page.goto('/arena/');
   await expect(page.locator('html')).toHaveAttribute('data-site-variant', 'v3');
   await page.locator('#practice').click();
@@ -74,14 +74,14 @@ test('the default board overlays its corner badges and keeps raised cards and Li
         const badge = field.querySelector('.player-badge').getBoundingClientRect();
         const deck = field.querySelector('[data-zone=deck] .life-deck-stack');
         const pile = deck.getBoundingClientRect();
-        const count = field.querySelector('[data-zone=deck] .zone-label').getBoundingClientRect();
+        const portrait = field.querySelector('.character-avatar').getBoundingClientRect();
         const personality = field.querySelector('[data-zone=mp] .card').getBoundingClientRect();
         return {
           lifeGap:personality.left - pile.right,
           sameRow:pile.top < personality.bottom && personality.top < pile.bottom,
           edgeX:opponent ? bounds.right - badge.right : badge.left - bounds.left,
           edgeY:opponent ? badge.top - bounds.top : bounds.bottom - badge.bottom,
-          countGap:opponent ? pile.top - count.bottom : count.top - pile.bottom - parseFloat(getComputedStyle(deck).getPropertyValue('--deck-depth'))
+          portraitOverhang:opponent ? portrait.bottom - badge.bottom : badge.top - portrait.top
         };
       });
     });
@@ -90,7 +90,7 @@ test('the default board overlays its corner badges and keeps raised cards and Li
       expect(side.edgeX).toBeLessThan(32);
       expect(side.edgeY).toBeGreaterThan(0);
       expect(side.edgeY).toBeLessThan(32);
-      expect(side.countGap).toBeGreaterThan(2);
+      expect(side.portraitOverhang).toBeGreaterThan(10);
       expect(side.sameRow).toBe(true);
       expect(side.lifeGap).toBeGreaterThanOrEqual(0);
       expect(side.lifeGap).toBeLessThan(32); // Equal dock spacing replaces the formerly tight MP gap.
@@ -100,8 +100,8 @@ test('the default board overlays its corner badges and keeps raised cards and Li
       await page.keyboard.press(key);
       await expect.poll(() => cards.nth(index).evaluate(card => {
         const rect = card.getBoundingClientRect(), hand = card.closest('#hand').getBoundingClientRect();
-        const badge = card.closest('.shared-playmat').querySelector('.player-field:not(.opponent) .player-badge').getBoundingClientRect();
-        return new DOMMatrix(getComputedStyle(card).transform).a > 1.14 && rect.bottom < badge.top &&
+        const portrait = card.closest('.shared-playmat').querySelector('.player-field:not(.opponent) .character-avatar').getBoundingClientRect();
+        return new DOMMatrix(getComputedStyle(card).transform).a > 1.14 && rect.bottom < portrait.top &&
           Math.min(rect.top - hand.top, hand.bottom - rect.bottom, rect.left - hand.left, hand.right - rect.right) >= 1;
       })).toBe(true);
     }

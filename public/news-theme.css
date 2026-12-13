@@ -286,14 +286,6 @@
   }
   html[data-site-variant=v3] .shared-playmat .arena-mat:not(:has(.free-table [data-card])) {row-gap:0;padding-block:1px}
   html[data-site-variant=v3] .shared-playmat .arena-mat:has(.free-table [data-card]) {row-gap:18px}
-  /* Counts face their owner, leaving both Personality cards close to the seam. */
-  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock .zone-label {order:1;margin:4px 0 0}
-  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock :is(.starting-slot,.sensei-pile) {padding-top:0}
-  /* Align the three counts below even the thickest Life Deck. */
-  html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is([data-zone=deck],[data-zone=discard],[data-zone=removed]) .zone-label {height:auto;line-height:1.15}
-  html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .arena-dock :is([data-zone=deck],[data-zone=discard],[data-zone=removed]) .zone-label {
-    margin-top:16px;
-  }
   html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:2px}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:100%}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:100%}
@@ -327,18 +319,20 @@
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
     box-sizing:border-box;width:max-content;max-width:min(100cqw,380px);
+    height:clamp(38px,4.6cqw,46px);overflow:visible;
     padding:2px clamp(10px,1.7cqw,18px);gap:clamp(6px,1.4cqw,16px);
     background:var(--striped-panel);border:solid rgb(255 255 255 / 9%);
     border-width:1px 1px 0 0;border-radius:0 0 0 var(--mat-inner-radius);
-    clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);
+    clip-path:none;
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {content:none}
   html[data-site-variant=v3] .shared-playmat .opponent .player-meta .player-badge {
     border-width:0 0 1px 1px;border-radius:0 var(--mat-inner-radius) 0 0;
-    clip-path:polygon(9px 0,100% 0,100% 100%,0 100%);
   }
   html[data-site-variant=v3] .shared-playmat .player-badge button {pointer-events:auto}
-  html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {width:clamp(74px,8cqw,88px);height:clamp(59px,6.8cqw,72px)}
+  html[data-site-variant=v3] .shared-playmat .player-badge:has([data-edit-power]) {min-height:50px}
+  html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {align-self:flex-end;width:clamp(74px,8cqw,88px);height:clamp(59px,6.8cqw,72px)}
+  html[data-site-variant=v3] .shared-playmat .opponent .player-badge .character-avatar {align-self:flex-start}
   html[data-site-variant=v3] .shared-playmat .player-badge .player-name {font-size:clamp(16px,1.8vw,21px);line-height:1.05}
   html[data-site-variant=v3] .shared-playmat .player-meta .mp-readout {margin-top:0}
   html[data-site-variant=v3] .shared-playmat .player-meta .power-icon {width:10px;height:12px}
