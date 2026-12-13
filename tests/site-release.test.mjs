@@ -49,6 +49,25 @@ async function fixture(t) {
   return { directory, root, source, full, auditPath, audit, git, write, commit };
 }
 
+test('packaging compacts only the catalog JSON and preserves text, order and nested data', async t => {
+  const f = await fixture(t);
+  const path = 'public/cards/catalog.js';
+  const cards = [
+    {id: '051', rules: 'One  space?\n“Two  spaces”', stages: [0, 100, 200]},
+    {id: '052', native: {svg: '<path d="M 0  0"/>', power: null}},
+  ];
+  const source = 'export const catalog = ' + JSON.stringify(cards, null, 2) + ';\n';
+  await f.write(path, source);
+  const output = join(f.directory, 'compact');
+  await packageRelease(f.root, output, f.commit());
+  const packed = await readFile(join(output, path), 'utf8');
+  assert.ok(packed.length < source.length);
+  assert.equal(packed, 'export const catalog = ' + JSON.stringify(cards) + ';\n');
+  assert.equal(await readFile(join(f.root, path), 'utf8'), source);
+  await f.write(path, source + 'export const extra = 1;\n');
+  await assert.rejects(packageRelease(f.root, join(f.directory, 'invalid'), f.commit()), SyntaxError);
+});
+
 test('a site update packages exact verified image hashes without reading image or native files', async t => {
   const f = await fixture(t);
   await f.write('public/decks/decks-layout.css', 'input { width: 220px; }');

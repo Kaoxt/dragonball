@@ -13,6 +13,17 @@ const git = (root, args) => execFileSync('git', args, { cwd: root, encoding: 'ut
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const blobHash = bytes => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
 
+// Keep the audited module readable in Git. Only the deployed copy drops JSON
+// formatting. Require a data-only export so no executable code is discarded.
+function compactCatalog(bytes) {
+  const prefix = 'export const catalog = ';
+  const source = bytes.toString('utf8').trimEnd();
+  if (!source.startsWith(prefix) || !source.endsWith(';')) throw new Error('Unexpected catalog module format');
+  const cards = JSON.parse(source.slice(prefix.length, -1));
+  if (!Array.isArray(cards)) throw new Error('Expected a catalog array');
+  return Buffer.from(prefix + JSON.stringify(cards) + ';\n');
+}
+
 export async function packageRelease(root, output, sourceCommit, { audit } = {}) {
   root = resolve(root); output = resolve(output);
   if (output === root || output.startsWith(root + sep)) throw new Error('Release output must be outside the source checkout');
@@ -47,7 +58,7 @@ export async function packageRelease(root, output, sourceCommit, { audit } = {})
     if (card) {
       const digest = sha256(bytes);
       manifest.assets[path.slice('public'.length)] = { sha256: digest, key: `sha256/${digest}.webp`, size: bytes.length };
-    } else included.set(path, bytes);
+    } else included.set(path, path === 'public/cards/catalog.js' ? compactCatalog(bytes) : bytes);
   }
   validateManifest(manifest);
   for (const path of [...releaseTests, ...releaseTools, 'src/card-assets.js']) {
