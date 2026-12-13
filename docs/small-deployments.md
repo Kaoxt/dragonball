@@ -32,6 +32,8 @@ For a card correction, GitHub still checks the complete source tree and runs the
 
 The first successful full push to `main` after a source-cache miss seeds one shared pack with up to 6 GiB of unique image bytes. Display images take priority, followed by high-resolution downloads. The cache key stays stable across card revisions so unchanged files remain reusable. Git fetches added and revised files by their new object IDs. When a pack is missing or damaged, Git retrieves the source directly. The separate verified audit manifest controls eligibility for site-only checks.
 
+During a full audit, many tests reconstruct the same historical card catalog and deck ID lists. Each lookup reads the current file and the intervening archives. Within one test process, an identical gzip archive with the same expected decoded SHA-256 can reuse its earlier verification. Every requested version still returns its exact bytes, and changed archives are decoded and checked again.
+
 ## Publishing News and stylesheet updates during an artwork audit
 
 A main push that changes only News images, the News shell, its styles or its renderer can publish while a card audit runs. GitHub starts from the compact package already verified on the public domain. The changed files must match their expected previous versions, and the News modules and community API must be compatible with that package. GitHub runs the News and production tests, dependency audit, Wrangler dry run and the source's CodeQL check before publishing the tested files. A changed baseline, removal, or mixed push uses the regular release process.

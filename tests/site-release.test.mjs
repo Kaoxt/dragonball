@@ -410,3 +410,44 @@ test('historical checks share the same immutable read within one lookup and rere
   assert.throws(()=>withRevisionSnapshot(()=>{read('/card');throw Error('invalid historical bytes');}),/invalid historical bytes/);
   assert.equal(read('/card').toString(),'4');
 });
+
+test('catalog history rereads and verifies every archive even after a successful lookup', async t => {
+  const {createHash} = await import('node:crypto');
+  const {gzipSync} = await import('node:zlib');
+  const digest = bytes => createHash('sha256').update(bytes).digest('hex');
+  const root = await mkdtemp(join(tmpdir(), 'catalog-history-'));
+  t.after(() => rm(root, {recursive: true, force: true}));
+  const helper = join(root, 'tests/helpers/read-card-revision.mjs');
+  await mkdir(dirname(helper), {recursive: true});
+  await writeFile(helper, await readFile(new URL('./helpers/read-card-revision.js', import.meta.url)));
+  const {revisionReader} = await import(pathToFileURL(helper));
+  for (const path of ['public/cards/catalog.js', 'public/decks/code-card-ids.js']) {
+    const live = join(root, path);
+    await mkdir(dirname(live), {recursive: true});
+    await writeFile(live, 'current');
+    const revisions = ['middle','earlier','first'].map((value, i) => ({
+      path, before_file: 'version-' + i, before_encoding: i === 1 ? 'raw' : 'gzip',
+      before_sha256: digest(value), after_sha256: digest(['current','middle','earlier'][i]),
+    }));
+    const writeVersion = (i, value) => writeFile(join(root,revisions[i].before_file),
+      revisions[i].before_encoding === 'gzip' ? gzipSync(value) : value);
+    await Promise.all(['middle','earlier','first'].map((value,i) => writeVersion(i,value)));
+    const read = revisions.reduce((previous, row) => revisionReader([row],previous), undefined);
+    assert.equal(read(live).toString(), 'first');
+    read(live).fill(0);
+    assert.equal(read(live).toString(), 'first');
+    for (const [i, original] of ['middle','earlier','first'].entries()) {
+      await writeVersion(i, 'tampered');
+      assert.throws(() => read(live), {message: new RegExp(revisions[i].before_file)});
+      await writeVersion(i, original);
+    }
+    const expected = revisions[0].before_sha256;
+    revisions[0].before_sha256 = digest('different expectation');
+    assert.throws(() => read(live), {message: /version-0/});
+    revisions[0].before_sha256 = expected;
+    await writeFile(live, 'changed live bytes');
+    assert.throws(() => read(live), {message: new RegExp(path)});
+    await writeFile(live, 'current');
+    assert.equal(read(live).toString(), 'first');
+  }
+});
