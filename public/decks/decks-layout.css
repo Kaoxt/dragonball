@@ -151,7 +151,7 @@ body.deck-builder #deck-workspace {
     background: transparent; color: #b8c0c6; font-weight: 600; line-height: 1.25;
   }
   .deck-builder #deck-workspace .mobile-tabs :is(#cards-tab, #deck-tab)[aria-pressed=true] {
-    background: var(--action-red, #b50d1b); border-color: var(--action-red, #b50d1b); color: #fff;
+    background: #fff; border-color: #fff; color: #15171a;
   }
   .deck-builder .builder-layout[data-view=cards] #deck-panel,
   .deck-builder .builder-layout[data-view=deck] #browse-panel { display: none; }
@@ -176,14 +176,14 @@ body.deck-builder #deck-workspace {
 .deck-builder .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .deck-builder .deck-view-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); flex: 0 1 auto; width: 320px; max-width: 100%; gap: 4px; padding: 6px; border: 1px solid #39434b; border-radius: 18px; background: #1e2428; }
 .deck-builder .deck-view-nav a { display: grid; place-items: center; min-width: 0; min-height: 44px; padding: 10px 13px; border: 1px solid transparent; border-radius: 12px; background: transparent; color: #b8c0c6; text-decoration: none; text-align: center; font-size: 13px; line-height: 1.4; font-weight: 600; }
-.deck-builder #deck-workspace .deck-view-nav a:not([aria-current=page]):hover { background: #303940; border-color: #65717a; color: #fff; }
+.deck-builder #deck-workspace .deck-view-nav a:not([aria-current=page]):hover { background: #303940; color: #fff; }
 .deck-builder #deck-workspace .deck-view-nav a:focus-visible { outline: 2px solid var(--site-nav-red, #c14954); outline-offset: -3px; }
-/* Keep selected tabs white when the shared link hover/focus treatment applies. */
-.deck-builder #deck-workspace .deck-view-nav a[aria-current=page] { color: #fff; background: #b50d1b; }
+/* Keep the selected label legible on its white background. */
+.deck-builder #deck-workspace .deck-view-nav a[aria-current=page] { color: #15171a; background: #fff; }
 .deck-builder .gallery-toolbar { display: flex; align-items: center; gap: 10px; padding-bottom: 20px; border-bottom: 1px solid #465058; }
 .deck-builder .gallery-actions { display: flex; gap: 8px; align-items: center; }
-.deck-builder #deck-workspace :is(.gallery-toolbar button, .builder-toolbar button, .action-menu summary) { min-height: 44px; border-radius: 7px; font-size: 14px; }
-body.deck-builder #deck-workspace .deck-action { min-height: 44px; padding: 10px 16px; border-radius: 6px; font-size: 14px; line-height: 22px; }
+.deck-builder #deck-workspace :is(.gallery-toolbar button, .builder-toolbar button, .action-menu summary) { min-height: 44px; border-radius: var(--action-radius); font-size: 14px; }
+body.deck-builder #deck-workspace .deck-action { min-height: 44px; padding: 10px 16px; border-radius: var(--action-radius); font-size: 14px; line-height: 22px; }
 body.deck-builder #card-preview .deck-action { background: var(--action-red, #b50d1b); border-color: var(--action-red, #b50d1b); color: #fff; }
 .deck-builder #gallery-import { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 16px; white-space: nowrap; line-height: 22px; }
 .deck-builder .gallery-actions svg { display: block; flex: 0 0 18px; }
@@ -197,7 +197,7 @@ body.deck-builder #deck-workspace #deck-gallery :is(#gallery-grid,#gallery-list)
 .deck-builder #gallery-count { color: #b8c0c6; font-size: 13px; }
 .deck-builder .deck-tiles { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; }
 .deck-builder .deck-tile { min-width: 0; position: relative; overflow: hidden; background: #20262b; border: 1px solid #465058; border-radius: 9px; }
-.deck-builder .deck-tile:hover { border-color: #929da6; }
+.deck-builder .deck-tile:hover { background: #272e34; }
 .deck-builder .deck-tile-open { display: block; height: 100%; color: #f5f6fa; text-decoration: none; }
 .deck-builder .deck-tile-open:focus-visible { outline-offset: -3px; }
 .deck-builder .deck-cover { display: block; aspect-ratio: 16/9; position: relative; overflow: hidden; background: linear-gradient(145deg,#3c2129,#171c20 75%); }
@@ -272,11 +272,11 @@ body.deck-builder #deck-workspace .builder-toolbar .deck-action { padding: 10px 
     border: 0; border-radius: 0; font-size: 17px;
   }
   .deck-builder #deck-workspace .mobile-tabs :is(#cards-tab,#deck-tab)[aria-pressed=true] {
-    background: transparent; color: #fff; font-weight: 700;
+    background: transparent; color: #15171a; font-weight: 700;
   }
   .deck-builder #deck-workspace .mobile-tabs [aria-pressed=true]::before {
     content: ""; position: absolute; inset: 6px 8px; z-index: -1; pointer-events: none;
-    background: var(--v2-brush-fill);
+    background: #fff;
     -webkit-mask: url('/assets/navigation-title-v2-mask.svg') center/100% 100% no-repeat;
     mask: url('/assets/navigation-title-v2-mask.svg') center/100% 100% no-repeat;
   }
