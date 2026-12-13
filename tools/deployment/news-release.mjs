@@ -31,10 +31,12 @@ function presentationKind(paths) {
 // Allow an entry page to point at the new revision of a stylesheet in this
 // same push. Compare the rest of the original HTML byte for byte.
 function withoutStyleRevisions(html, styles) {
-  return html.replace(/<!--[\s\S]*?-->|<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>|<link\s+[^<>]*>/gi, tag => {
-    if (!/^<link\s/i.test(tag) || !/\srel=["']stylesheet["']/i.test(tag)) return tag;
-    return tag.replace(/(\shref=)(["'])(\/[a-z0-9/-]+\.css)(?:\?v=[\w.-]+)?\2/i,
-      (value, attr, quote, path) => styles.has('public' + path) ? attr + quote + path + quote : value);
+  const markup = /<!--[\s\S]*?-->|<(script|style|title|textarea|noscript|iframe|noembed|noframes|xmp|template)\b(?:[^"'<>]|"[^"]*"|'[^']*')*>[\s\S]*?<\/\1\s*>|<[a-z][\w-]*\b(?:[^"'<>]|"[^"]*"|'[^']*')*>/gi;
+  return html.replace(markup, tag => {
+    // Match the site's ordinary stylesheet link as a complete tag. A similar
+    // string inside an attribute, script, or comment is never a cache key.
+    const link = /^<link\s+rel=(["'])stylesheet\1\s+href=(["'])(\/[a-z0-9/-]+\.css)(?:\?v=[\w.-]+)?\2\s*\/?>$/i.exec(tag);
+    return link && styles.has('public' + link[3]) ? tag.replace(/\?v=[\w.-]+(?=["']\s*\/?>$)/, '') : tag;
   });
 }
 
@@ -94,7 +96,7 @@ export function pendingChanges(before, source, base, liveSource, cwd) {
   const latest = changedPaths(before,source,cwd);
   if (!presentationKind(latest)) return [];
   const starts = [before], touched = new Set(latest);
-  for (let previous = before, depth = 0; previous !== liveSource && depth < 8; depth++) {
+  for (let previous = before, depth = 0; previous !== liveSource; depth++) {
     const headers = git(['cat-file','-p',previous], {cwd}).toString().split('\n\n',1)[0];
     const parents = [...headers.matchAll(/^parent ([a-f0-9]{40})$/gm)];
     if (parents.length !== 1) break;
@@ -102,6 +104,7 @@ export function pendingChanges(before, source, base, liveSource, cwd) {
     pinned(parent,cwd);
     const earlier = changedPaths(parent,previous,cwd);
     if (!presentationKind(earlier)) break;
+    if (depth === 8) return []; // Defer a longer burst rather than publishing only its tail.
     starts.push(parent);
     for (const path of earlier) touched.add(path);
     previous = parent;
@@ -124,7 +127,10 @@ async function run() {
   if (mode === 'classify') {
     if (before === '0'.repeat(40)) return;
     for (const ref of [before, source]) pinned(ref);
-    await output('kind', presentationKind(changedPaths(before,source)));
+    const paths = changedPaths(before,source);
+    const releaseFiles = ['.github/workflows/news-release.yml','tools/deployment/news-release.mjs','tests/publish-package.test.mjs'];
+    await output('release_tests', String(paths.some(path => releaseFiles.includes(path))));
+    await output('kind', presentationKind(paths));
     return;
   }
   if (!['prepare', 'styles', 'publish'].includes(mode)) throw new Error('Use classify, prepare, styles or publish');

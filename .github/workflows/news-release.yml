@@ -10,6 +10,9 @@ on:
       - public/forum/boot.js
       - public/forum/forum.js
       - public/assets/news/**
+      - .github/workflows/news-release.yml
+      - tools/deployment/news-release.mjs
+      - tests/publish-package.test.mjs
 permissions:
   contents: read
 jobs:
@@ -43,6 +46,12 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
         run: node tools/deployment/news-release.mjs classify "$BEFORE" "$GITHUB_SHA"
+      - name: Test release selection and publication when their rules change
+        if: steps.files.outputs.release_tests == 'true'
+        working-directory: source
+        run: |
+          npm ci
+          node --test tests/publish-package.test.mjs
       - name: Identify an already verified artwork snapshot
         id: artwork
         if: steps.files.outputs.kind != ''

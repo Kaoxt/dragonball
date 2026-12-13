@@ -146,7 +146,8 @@ test('an isolated style push includes only compatible CSS and its cache keys on 
     return git('rev-parse','HEAD');
   };
   const css = 'public/arena/experience.css', page = 'public/arena/index.html';
-  const html = revision => '<link rel="stylesheet" href="/arena/experience.css?v=' + revision + '"><main>Arena</main>';
+  const html = revision => '<link rel="stylesheet" href="/arena/experience.css?v=' + revision + '">' +
+    '<main>Arena</main><div data-example=\'<link rel="stylesheet" href="/arena/experience.css?v=example">\'></div>';
   await mkdir(join(root,'public','arena'),{recursive:true});
   await mkdir(join(root,'public','cards'),{recursive:true});
   git('init','-q');
@@ -177,6 +178,8 @@ test('an isolated style push includes only compatible CSS and its cache keys on 
   assert.deepEqual(paths(art,save()),[], 'executable changes wait for the complete release');
   await writeFile(join(root,page),html('new').replace('/arena/experience.css','/unshipped.css'));
   assert.deepEqual(paths(art,save()),[], 'a different stylesheet is not a cache-key edit');
+  await writeFile(join(root,page),html('new').replace('?v=example','?v=changed'));
+  assert.deepEqual(paths(art,save()),[], 'text resembling a stylesheet link inside another attribute remains protected');
 });
 
 test('style-only checks reject changed or computed asset URLs and preserve parsed CSS imports', async () => {
