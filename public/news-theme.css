@@ -237,9 +237,7 @@
   }
   html[data-site-variant=v3] .arena-table-page .shared-playmat {
     --mat-gutter:clamp(14px,3vw,48px);--emblem-height:clamp(35px,11cqw,108px);
-    --rim:clamp(7px,.9vw,13px);--hud-edge:calc(var(--rim) + clamp(6px,1vw,12px));
-    --edge-trim:url('/assets/news/alternate/board-trim.svg?v=single-stroke');
-    --edge-trim-height:clamp(24px,7cqw,66px);
+    --rim:clamp(7px,.9vw,13px);--mat-inner-radius:clamp(8px,1.3vw,17px);
     container-type:inline-size;border-radius:clamp(16px,2.3vw,30px);
     padding:0 var(--mat-gutter) calc(var(--rim) + 2px);
   }
@@ -253,7 +251,7 @@
   }
   html[data-site-variant=v3] .shared-playmat::after {
     content:"";position:absolute;inset:var(--rim);
-    border-radius:clamp(8px,1.3vw,17px);z-index:-1;pointer-events:none;
+    border-radius:var(--mat-inner-radius);z-index:-1;pointer-events:none;
     background:linear-gradient(#10060942,#10060942),#351a1d url('/assets/news/alternate/oxblood-mat.webp') center bottom / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .shared-playmat .player-field.opponent {
@@ -261,13 +259,12 @@
   }
   html[data-site-variant=v3] .shared-playmat .player-field.opponent::before {
     content:"";position:absolute;inset:var(--rim) calc(var(--rim) - var(--mat-gutter)) 0;
-    z-index:-1;pointer-events:none;border-radius:clamp(8px,1.3vw,17px) clamp(8px,1.3vw,17px) 0 0;
-    background:var(--edge-trim) center top / 100% var(--edge-trim-height) no-repeat,
-      linear-gradient(#08090b35,#08090b35),#1b191b url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
+    z-index:-1;pointer-events:none;border-radius:var(--mat-inner-radius) var(--mat-inner-radius) 0 0;
+    background:linear-gradient(#08090b35,#08090b35),#1b191b url('/assets/news/alternate/graphite-mat.webp') center / 100% 100% no-repeat;
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) {position:static;padding-top:calc(var(--emblem-height) * .47)}
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent) .player-meta {
-    position:absolute;bottom:var(--hud-edge);left:var(--hud-edge);z-index:2;
+    position:absolute;bottom:var(--rim);left:var(--rim);z-index:2;
     display:flex;margin:0;padding:0;pointer-events:none;
   }
   html[data-site-variant=v3] .shared-playmat .player-field:not(.opponent)::before {content:none}
@@ -277,13 +274,8 @@
       url('/assets/news/alternate/center-line.svg?v=mat-trace') center / 100% 100% no-repeat;
     pointer-events:none;
   }
-  /* Mirror the same artwork at equal insets from the two ends of the mat. */
   html[data-site-variant=v3] .shared-playmat>.player-hand {isolation:isolate;margin-top:0;padding-top:0}
-  html[data-site-variant=v3] .shared-playmat>.player-hand::before {
-    inset:auto calc(var(--rim) - var(--mat-gutter)) -2px;
-    height:var(--edge-trim-height);z-index:-1;pointer-events:none;
-    background:var(--edge-trim) center / 100% 100% no-repeat;transform:scaleY(-1);
-  }
+  html[data-site-variant=v3] .shared-playmat>.player-hand::before {content:none}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
     --dock-gap:clamp(7px,2.5cqw,24px);
     --dock-card:min(88px,calc((100cqw - 5 * var(--dock-gap)) / 6.3));
@@ -334,17 +326,14 @@
     content:"Mastery";color:#e8e5e1;font:600 clamp(8px,.9vw,12px)/1 sans-serif;
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
-    --badge-tail:clamp(20px,4cqw,34px);
-    box-sizing:border-box;width:max-content;max-width:min(92cqw,360px,calc(100cqw - var(--badge-tail)));
-    padding:2px clamp(12px,2cqw,22px);gap:clamp(10px,2cqw,24px);
+    box-sizing:border-box;width:max-content;max-width:min(92cqw,360px);
+    padding:4px clamp(12px,2cqw,22px);gap:clamp(10px,2cqw,24px);
+    background:var(--striped-panel);border:solid rgb(255 255 255 / 9%);
+    border-width:1px 1px 0 0;border-radius:0 0 0 var(--mat-inner-radius);
   }
-  /* The angled brush extends past the final anger counter, toward the table's
-     center. Keep its portrait-side anchor and the HUD content unchanged. */
-  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {
-    inset:-2px calc(-1 * var(--badge-tail)) -2px -5px;
-  }
-  html[data-site-variant=v3] .shared-playmat .opponent .player-meta .player-badge::before {
-    inset:-2px -5px -2px calc(-1 * var(--badge-tail));
+  html[data-site-variant=v3] .shared-playmat .player-meta .player-badge::before {content:none}
+  html[data-site-variant=v3] .shared-playmat .opponent .player-meta .player-badge {
+    border-width:0 0 1px 1px;border-radius:0 var(--mat-inner-radius) 0 0;
   }
   html[data-site-variant=v3] .shared-playmat .player-badge button {pointer-events:auto}
   html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {width:clamp(34px,3.6vw,45px);height:clamp(28px,2.8vw,36px)}
@@ -364,7 +353,7 @@
     min-height:clamp(38px,5.5cqw,52px);margin:0;padding:0;
   }
   html[data-site-variant=v3] .shared-playmat .opponent .player-identity {
-    position:absolute;top:var(--hud-edge);right:calc(var(--hud-edge) - var(--mat-gutter));
+    position:absolute;top:var(--rim);right:calc(var(--rim) - var(--mat-gutter));
     z-index:2;justify-content:flex-end;pointer-events:none;
   }
   html[data-site-variant=v3] .opponent-hand-backs {
@@ -389,7 +378,7 @@
     html[data-site-variant=v3] .shared-playmat .opponent .player-meta:has(.opponent-hand-backs) {padding-top:30px}
   }
   html[data-site-variant=v3] .arena-table-page #lobby .lobby-panel button.wide {
-    width:min(100%,272px);min-height:44px;margin-inline:auto;display:flex;align-items:center;
+    width:min(100%,224px);min-height:44px;margin-inline:auto;display:flex;align-items:center;
     justify-content:center;gap:8px;text-align:center;
   }
   /* Each introduction has its own ink panel, paint stroke and current Personality. */

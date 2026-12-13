@@ -242,7 +242,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  .arena-table-page :is(.table-management button,.inspect-actions button,.turn-confirm-actions button,
   .results-actions button,.results-proceed,.matchup-skip,.sensei-setup-actions button,
   #arena-resume button,#lobby form button,#practice,#power-response button) {
-  min-height:40px;padding:9px 16px;
+  min-height:40px;padding:9px 12px;
  }
  .arena-table-page #lobby form button {justify-content:center;gap:8px;text-align:center}
  .arena-table-page #lobby #practice {margin-top:8px}
@@ -257,7 +257,7 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  .arena-table-page .lobby-deck-picker label{margin:0 0 6px}
  .arena-table-page .lobby-deck-picker select{width:100%;min-width:0;min-height:42px;margin:5px 0 0}
  .arena-table-page .lobby-deck-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
- .arena-table-page .lobby-deck-actions #lobby-import{min-height:36px;padding:7px 12px;margin:0;font-size:12px}
+ .arena-table-page .lobby-deck-actions #lobby-import{min-height:36px;padding:7px 10px;margin:0;font-size:12px}
  .arena-table-page .lobby-deck-actions a{font-size:12px;color:#eee;text-decoration:underline;text-underline-offset:3px}
  .arena-table-page .lobby-deck-picker #lobby-deck-status{font-size:12px;line-height:1.4;margin:8px 0 0}
  html:root[data-site-variant=v3] body.arena-table-page .turn-bar{
