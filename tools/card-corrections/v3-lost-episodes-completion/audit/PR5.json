@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-preview-5-red-charge",
+  "number": "Preview 5",
+  "svg_sha256": "ff162ca64bc40ecf9006961ff0de8f36a22a2aef54274d559928168556703315",
+  "art_sha256": "b76821dadbec629765549ed845ff315af8e2c75239778a4af8cdbcaaa203cc89",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 stages. Focused. HIT: You may",
+      "baseline": 1108.3,
+      "width": 753.1790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "banish the top 6 cards of your Life Deck to",
+      "baseline": 1167.3,
+      "width": 752.3950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "advance or lower your opponent's MP 1 level.",
+      "baseline": 1226.3,
+      "width": 791.1049999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "db250fe63f4bb7fa6da92b90205ad7d8f1f5652b6d5cccce8ef342e374ae64ce",
+      "sha256": "f43e97bdf094f31b0e39c961e13d2cf3a76c8af4684736206194dbbb1b8b75e6",
+      "bytes": 1572226,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.296
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3a5d3b0f96af49b5d2ccc425b1325d5a895a52e8439779a0b49c253731375a1e",
+      "sha256": "dae6983721993896e953b268e0636415f1beb8bb4bffbc221de6ca1eb473e21a",
+      "bytes": 4883642,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

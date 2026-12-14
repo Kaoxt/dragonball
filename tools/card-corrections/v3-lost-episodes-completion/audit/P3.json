@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-p3-gokus-prepared-ray",
+  "number": "P3",
+  "svg_sha256": "58b6849279803fc6b9332e04955221c47e5cc0bea5e7d0cb1512a88c9efa992d",
+  "art_sha256": "864f44d9e24e91e75a921d583bfa00ca67f732f556a4d7eee8b7fce47684071e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Heroes only. Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 765.6781555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 9 life cards. You may",
+      "baseline": 1108.3,
+      "width": 849.6110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "banish up to 5 cards in your opponent's discard pile.",
+      "baseline": 1167.3,
+      "width": 925.5610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Gain 2 stages for each card banished this way.",
+      "baseline": 1226.3,
+      "width": 828.1979999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 22,
+    "previous_visible_bounds": [
+      611.078,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      665.673,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      611.078,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7a453af3737a2374b446630b32847a332b0f69b2c1b0f739943d93ce0e54842e",
+      "sha256": "f62554ad08471f82c8854394a1436cd37b00b897541ed9aeb9c537b499ee4e95",
+      "bytes": 1357758,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.313
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dd1b164a25279fdce405474f188e976019f250a7828c0d0e8f7f95642425eccf",
+      "sha256": "1e338e8f50e52d66b99dc16b98f75dd7c06beefbd9bc8867640753c468ad0115",
+      "bytes": 4403752,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

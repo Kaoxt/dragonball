@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-p1-goku-the-super-saiyan",
+  "number": "P1",
+  "svg_sha256": "9525d990d7eb5968ce159e6e65ae1205501dadd07591ff2d9a87e2eb0e3259de",
+  "art_sha256": "a1ed642d186b9b7081039b967a74517accd4df15ce0f5473ad08dc90e6db2361",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat during your Attack Phase, you",
+      "baseline": 1049.3,
+      "width": 844.858,
+      "icon_inline": false
+    },
+    {
+      "text": "may discard a card from your hand to put a Goku",
+      "baseline": 1108.3,
+      "width": 867.006,
+      "icon_inline": false
+    },
+    {
+      "text": "Named card from your discard pile into your hand.",
+      "baseline": 1167.3,
+      "width": 892.78,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9b9d3bb2e127d0d65c41befa961ff53f32edbaf373b33da32870a06fa826ea18",
+      "sha256": "31f508011f4f756f394cee3876426bec1953ca1c7cedce81532c0ee37b6b3282",
+      "bytes": 1562540,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.306
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a4ce55b7e771502aea83865d49f8cfca9bd9c417a0d3c2ce99fe37dca1de68bf",
+      "sha256": "167a20b501e66bc6135b70efd21e6032753a23a623c3e3612684e35fb835a8ea",
+      "bytes": 4989420,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

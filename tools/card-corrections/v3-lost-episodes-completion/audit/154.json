@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-154-pan-the-persistent",
+  "number": "154",
+  "svg_sha256": "7734d8bb7263ae1d85181f444c69dd97f927c9b71b199071ae317dccede687c2",
+  "art_sha256": "446182aa86361d71e72b373e1f6ec295a02f1b40232bb7d6c37524feef2a3dae",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your attacks with \"Train\" in their power deal +7",
+      "baseline": 1049.3,
+      "width": 910.7947499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "stages and gain \"HIT: Use the power of a Dragon",
+      "baseline": 1108.3,
+      "width": 855.2460000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Ball in play.\" You cannot use this effect more",
+      "baseline": 1167.3,
+      "width": 798.6509999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "than once per Combat on the same Dragon Ball.",
+      "baseline": 1226.3,
+      "width": 839.174,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      74.3476,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      141.117,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      74.3476,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fbc9d8cab0f79a22bdf67aff5496b3062ba88bc249871bd3c3b8d62592990af5",
+      "sha256": "c58ec586b3e5a1181873abd2c3c7ad0cb53909369a2257f7056c1cee41bfe11d",
+      "bytes": 1434524,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.326
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2cd5956c4e3cb1a43f57219d11ab77b24acd3cf59f16bcc3d00a68eb8cb6fc07",
+      "sha256": "47159990b2b8e47fa6214f026c229b96bb085a2d091f6940c83a45f39c64b696",
+      "bytes": 4717604,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

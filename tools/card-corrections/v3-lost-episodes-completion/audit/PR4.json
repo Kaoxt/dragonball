@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-preview-4-saiyan-double-barrel-blast",
+  "number": "Preview 4",
+  "svg_sha256": "fbf4b991790e1b47bc0e56c1865d89cf243cf83247998337ea3cdcfd327de55f",
+  "art_sha256": "642ef02dcd11f2e2a96ef62445890aeb66eb1b003cc5858c148e65456f407c12",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 608.237,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1108.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. For the rest of Combat,",
+      "baseline": 1167.3,
+      "width": 807.2259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "all your attacks gain \"Saiyan Heritage only.\"",
+      "baseline": 1226.3,
+      "width": 781.844,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1074.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1cbc40ec61182da018ebf4d0f97ff82c3069f0339f13f6ff906b25f1d43afc95",
+      "sha256": "ea0d565be7da25d32ca69282d1a3d596a7502fe157b6bcb344d01894cd343aa3",
+      "bytes": 1356170,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.315
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "76f8665f733dd41a4ad5a08415d5c87255f8fd6d4afb589edb45c3cb270722e7",
+      "sha256": "e6b2593a507ca747d29f2e4eaa0eeef02a6a885732574fab928ea4d283b07c93",
+      "bytes": 4413478,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

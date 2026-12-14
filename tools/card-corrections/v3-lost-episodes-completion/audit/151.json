@@ -1,0 +1,80 @@
+{
+  "id": "lost-episodes-151-bulma-sensei",
+  "number": "151",
+  "svg_sha256": "b18ffc13694658c31b47281b67d6c3bcea1558333ce1dba1a3acc25d8f7f28f9",
+  "art_sha256": "8fd411fd73d88e0b0df49e32a40f194ae73eb3916d1958a7d6df26b6f4df24f6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 7
+  },
+  "rule_scale": 0.72,
+  "rules": [
+    {
+      "text": "If your MP is Bulma, Chi-Chi, Pan, Bulla,",
+      "baseline": 1049.3,
+      "width": 494.94312,
+      "icon_inline": false
+    },
+    {
+      "text": "Mai, Android 18, or Videl, after your",
+      "baseline": 1091.78,
+      "width": 443.39903999999996,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's chance to swap Sensei",
+      "baseline": 1134.26,
+      "width": 440.04744,
+      "icon_inline": false
+    },
+    {
+      "text": "Deck cards during Setup, you may look",
+      "baseline": 1176.74,
+      "width": 495.82511999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "through their Life Deck and discard up to",
+      "baseline": 1219.22,
+      "width": 522.8848800000001,
+      "icon_inline": false
+    },
+    {
+      "text": "4 cards with different titles, excluding",
+      "baseline": 1261.6999999999998,
+      "width": 490.21560000000005,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Balls and Starburst cards.",
+      "baseline": 1304.1799999999998,
+      "width": 429.28704000000005,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e7fb2c8a6ef098a0e306650fb1af8648016bf2ccc8730c910258b4122d132846",
+      "sha256": "4299800313da4bf329b7e5f5916c02dea63ec9f81f41ca82381cb38ed340a99e",
+      "bytes": 1421600,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.857
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "70f013c121f6d9428b817782daf558a56452749369c61c08a2709e86fd786e53",
+      "sha256": "b7250fef24ed32f6c4e746f4ef09b5539ec3e5bd7c0f98777a0d8785ceb647ea",
+      "bytes": 4358388,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.872
+    }
+  }
+}

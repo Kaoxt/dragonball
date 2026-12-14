@@ -1,0 +1,163 @@
+[
+  {
+    "path": "docs/arena-card-effects-audit.md",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/docs/arena-card-effects-audit.md.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "406e4fd49abc6ac05bbd07492cec7605940cce7f44f61b109bec8e863bac2d92",
+    "after_sha256": "da4860ccd82f486aec2b7f4f64458b873e0f4446f7bd1e5e315e7bd9c758635c"
+  },
+  {
+    "path": "docs/small-deployments.md",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/docs/small-deployments.md.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "6dd21dbc9baf826ecfd6d6cf3e8b2b1a686a5ba5e08f1c4da78ea5cecad87274",
+    "after_sha256": "03242b7be81c9b9e61c43a6e75cfcab55ccfe3c8422fdbad987522741a470e88"
+  },
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/package.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "c9a5a90e095e0d8afd39f3525b5bb5dcc61b0547656e40694a776363a2103304",
+    "after_sha256": "3b68dd125ff2e9259e7d24a9e4b88d2237f6d933d3ab7a7b93b558ed80a5ea9d"
+  },
+  {
+    "path": "public/arena-powers.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/public/arena-powers.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "d64e1c5ac8479adeef28d2f1bb38d35ed6a243b9071ad726640f864026c74081",
+    "after_sha256": "4fb64c453b936019f52bddefa01b28ca94430784bf9b7a742030adc31b61165a"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "c78e717568930c6614ecf60d06a3de9f0b2ab4b75eddeffb8e8bab315c22d6cc",
+    "after_sha256": "30301206da907ca0fd56d67a75d94713c063553ad6af20ca93e98eb34efe8217"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "1dc9fe9dba8c75abaafe674ff6f6db3e1c3fef8f568f66c9092be6a2c888ad80",
+    "after_sha256": "c67ea07d5e337440dc538f447e85ac4f02a402b5d66152a48ea3589341dde9d8"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/public/personality-power.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "3adc86da9e69776fadbf8a3db474446251d1f1cfd75e3d3a083bd4717149a643",
+    "after_sha256": "8cd1523eb514e128abfa79e23416cc67d84d306d39b625d99e57afded8cafb09"
+  },
+  {
+    "path": "public/table-power-registry.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/public/table-power-registry.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "71abcd675bfebc5f01538f1bcb6599ededf41e0085a33399319e265b21470c49",
+    "after_sha256": "6b5dcd9eb42388b7a2956e5b07a3519cd2c28654828d04418a4bd67bb968b219"
+  },
+  {
+    "path": "public/table-powers.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/public/table-powers.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "0b87944f92afe6a9563eaf6b3411dd1b08e5ebad1f073c1a57432f0e49d6ec02",
+    "after_sha256": "1c5069e57adff8644993e89db63330d19750a2d25ff95bdfc904383c6a536337"
+  },
+  {
+    "path": "src/card-assets.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/src/card-assets.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "a85cd8bc6bb5c26ffa2a8195efd1d677d446c30e3c56c32727980685ea7be0af",
+    "after_sha256": "5aaec8892fa75fbcc82ed2a89b05677c229a7e4b926cea5cf214eb8f9bab1a44"
+  },
+  {
+    "path": "tests/card-assets.test.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tests/card-assets.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "f1a74287f06c6176f5fc58e7678193a4589709e9764fbb19e2f697386ef8098a",
+    "after_sha256": "7c9ecf4d1759931354e841c29fb9e082989b3b203c8f9395876068343ed1a3ca"
+  },
+  {
+    "path": "tests/card-lost-episodes-trunks.test.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tests/card-lost-episodes-trunks.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "6099bd2de54209060362c4ba12da3c4f51ec016cebc191bff92edcb418a8ca78",
+    "after_sha256": "3157af57e815f8470ddf09ec48035bcc1ede541dcf530894b2eb32219f71e001"
+  },
+  {
+    "path": "tests/card-surface.test.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tests/card-surface.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "8fb6a3d42d79494a85e80f756d5a971856f1c57b3e13c528beb1de80685d1296",
+    "after_sha256": "ee6fbd2c67cfdcc947d6214123187eca085201829bd87515e89664ff500873f5"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tests/gt-artwork-review-49.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "a09d252567d6177423e3c0c4d59a48ede1914a28962ca2f64ebeda46e38b0874",
+    "after_sha256": "3fbc605492c25cdb20708c48c72d8b17f8331a6218bff1e8d8effd7799022677"
+  },
+  {
+    "path": "tests/helpers/pre-lost-episodes-trunks.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tests/helpers/pre-lost-episodes-trunks.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "5ef3250dcecd7f5f16c47d26c90678b22f83aefb86b9b264e9f34c586b04066c",
+    "after_sha256": "900a7bfbf4c88f463a27cd59c6f46df1a690195cb287bfe1c7dafe636de73403"
+  },
+  {
+    "path": "tests/site-release.test.mjs",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tests/site-release.test.mjs.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "be5145786d9f1ab289c58edc3006c68ebafc13d52074f0ea754bd4539fe5631f",
+    "after_sha256": "d1f27776f4164906557f56c41b90cff65c7f21abc9c766ef1c1a3df7af0d1669"
+  },
+  {
+    "path": "tests/table-powers.test.js",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tests/table-powers.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "03b0b43b9215dbd3a12b133a21222c94b2b6dc581f69a2f66e2f1c39953c18b3",
+    "after_sha256": "5f7c1d02047199294def273d6b1eb2ee640890c2087222cf8dac410a1106c028"
+  },
+  {
+    "path": "tools/card-corrections/v3-lost-episodes-trunks-153-p5/integration-files.json",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tools/card-corrections/v3-lost-episodes-trunks-153-p5/integration-files.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "0875c973108ea04af84a845e28b0586a31abd70f5aa47b67c573bd5cb66b2a0e",
+    "after_sha256": "579b1a2d846f34d82646271e21b491e0b081a49a1e1d5f466e008470377135d5"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "61ece9ed20e41d897a170e26a0d98c2997de34cf5d04f89160ad019c4cef523d",
+    "after_sha256": "71410190c57635029013a07ef9be300164c3a4a94afff18d5e2113fa376c6d78"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tools/deployment/batch-test-sources.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "ab9b02500fc6d0c87fb920d92d7966f59ab5f9d0e135bf4e34623680670b7224",
+    "after_sha256": "7185361ccebf0804f47f1849c69e503bf0ffb6fd8d74fcfd126fadf3e6e11e74"
+  },
+  {
+    "path": "tools/deployment/package-release.mjs",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tools/deployment/package-release.mjs.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "a3dda2949d536fba5c5acf55a2049150634e9024e272bb84508b3ae454f3a4fe",
+    "after_sha256": "ab144a8ae0ad1e59aedf26da6a2976e1757d8d5c66ced5910bf56acd6df161a5"
+  },
+  {
+    "path": "tools/deployment/verify-release.mjs",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tools/deployment/verify-release.mjs.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "a35aae37151ec9d0a5a2760ee81e9e2389eb11b5081149925bdc9fb5f039a1b6",
+    "after_sha256": "7ddd06c6a2b18332887b3cf62a9fefd584fbe98a230f4228eb8cb7ac758800fa"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-lost-episodes-completion/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "67faf1e17398bdb6214636615a2d51f70cc92c58870fa1ffe65e314e45855a16",
+    "after_sha256": "0f68e6e549128d73864f63193c1e5028dea3b590cb03f975c007b4f53c5d61ba"
+  }
+]

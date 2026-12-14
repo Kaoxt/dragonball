@@ -1,0 +1,78 @@
+{
+  "id": "lost-episodes-p2-ledgic",
+  "number": "P2",
+  "svg_sha256": "27f1f70b84e7483c611b575ac5f98bc2878d414c8878a8c8f24f31d287bbeb67",
+  "art_sha256": "f3ef07abc64ee9775c6b4f13c63e848e2337ae65793ca5777111a1944c29d98c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "All your attacks gain \"HIT: Your",
+      "baseline": 1049.3,
+      "width": 621.4497500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent's MP loses 2 stages.\"",
+      "baseline": 1108.3,
+      "width": 546.4480000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      218.961,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      285.214,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      218.961,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c89f00c8efd6557906584ab612bf4697d24221d60ef70858aff75e43d16caa64",
+      "sha256": "da5d80f12b4f776149c26fdc69d31a81bd38c87f5f2820a5b10b2261b28a02d7",
+      "bytes": 1456364,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.314
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "af2fc1095f37a3f842ea11e41c5fc456dab40ba9a9028d794e579726e4bfcc99",
+      "sha256": "3cf32cd1d40358188ac8665b0a7a2a88b96fc784e303555acaaa5b5d7da19322",
+      "bytes": 4740428,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

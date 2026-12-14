@@ -92,7 +92,12 @@ test('a site update packages exact verified image hashes without reading image o
   const manifest = JSON.parse(await readFile(join(output, 'deployment/card-assets.json')));
   assert.equal(manifest.sourceCommit, source);
   assert.deepEqual(manifest.assets, f.audit.manifest.assets);
-  assert.deepEqual(JSON.parse(await readFile(join(output, 'src/card-assets-manifest.json'))), manifest.assets);
+  const runtime = JSON.parse(await readFile(join(output, 'src/card-assets-manifest.json')));
+  assert.deepEqual(Object.keys(runtime),Object.keys(manifest.assets));
+  for (const [path, {sha256,size,key}] of Object.entries(manifest.assets)) {
+    assert.deepEqual(runtime[path],{sha256,size});
+    assert.equal(key,`sha256/${runtime[path].sha256}.webp`);
+  }
   assert.equal(await readFile(join(output, 'public/decks/decks-layout.css'), 'utf8'), 'input { width: 220px; }');
   assert.equal(await readFile(join(output, newsImage), 'utf8'), 'reviewed News illustration');
   assert.equal(result.cardFiles, 2);

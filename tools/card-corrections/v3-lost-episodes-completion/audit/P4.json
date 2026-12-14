@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-p4-rewound",
+  "number": "P4",
+  "svg_sha256": "cfcbc4a581f857ba903ecb209db9834aed6373e18f337dea7975dc85bf212ccc",
+  "art_sha256": "01717f2b69ab31f57b10e1673f76d283a50ac1a96f3f0555be47f7758aec5a0a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. If your opponent dealt you",
+      "baseline": 1049.3,
+      "width": 707.756,
+      "icon_inline": false
+    },
+    {
+      "text": "at least 3 life cards of damage during their",
+      "baseline": 1108.3,
+      "width": 757.4910000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "previous Attack Phase this Combat, you",
+      "baseline": 1167.3,
+      "width": 706.482,
+      "icon_inline": false
+    },
+    {
+      "text": "may put the top 3 cards of your discard",
+      "baseline": 1226.3,
+      "width": 699.8670000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on top of your Life Deck in any order.",
+      "baseline": 1285.3,
+      "width": 730.492,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "653e949a16696d54dd3b13e86a117dd2ceeb3a4b2a4f25e747287b97a49f9245",
+      "sha256": "6ca1be9a9eed01bd033888705122920760529453548adf1e36d345562eb7f2ff",
+      "bytes": 1322992,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.3
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ed18f6d237b733de276a36d50f41234f14ed3e7cb8aa0c5ea05d5fe5f692e542",
+      "sha256": "62306259c94e9fb9d8652cc3025d982f64c90539c115275b39cd93a9cff7b6d8",
+      "bytes": 4255068,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

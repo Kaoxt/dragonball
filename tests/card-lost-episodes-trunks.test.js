@@ -2,13 +2,14 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {previousArray as throughTrunks} from './helpers/pre-lost-episodes-completion.js';
 import {cardPath, catalogRoute, promoCategory} from '../public/cards/card-links.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {powerChart} from '../public/personality-power.js';
 import {finishDownload} from '../public/cards/finish-download.js';
 import {previousArray} from './helpers/pre-lost-episodes-trunks.js';
 
+const catalog = throughTrunks('public/cards/catalog.js');
+const codeCardIds = throughTrunks('public/decks/code-card-ids.js');
 const root = 'tools/card-corrections/v3-lost-episodes-trunks-153-p5';
 const read = path => JSON.parse(readFileSync(root + '/' + path));
 const additions = read('site/catalog-additions.json');

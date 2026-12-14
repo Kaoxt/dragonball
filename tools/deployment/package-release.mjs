@@ -77,7 +77,11 @@ export async function packageRelease(root, output, sourceCommit, { audit } = {})
     deploy: 'node tools/deployment/sync-card-assets.mjs && wrangler deploy',
   };
   included.set('package.json', Buffer.from(JSON.stringify(pkg, null, 2) + '\n'));
-  included.set('src/card-assets-manifest.json', Buffer.from(JSON.stringify(manifest.assets) + '\n'));
+  // validateManifest guarantees that each storage key is derived from its SHA-256.
+  // Keep the complete upload manifest, without duplicating those keys in the Worker.
+  const runtimeAssets = Object.fromEntries(Object.entries(manifest.assets)
+    .map(([path, {sha256, size}]) => [path, {sha256, size}]));
+  included.set('src/card-assets-manifest.json', Buffer.from(JSON.stringify(runtimeAssets) + '\n'));
   included.set('deployment/card-assets.json', Buffer.from(JSON.stringify(manifest) + '\n'));
   included.set('public/release-version.json', Buffer.from(JSON.stringify({schema: 1, source: sourceCommit, cardSource: sourceCommit}) + '\n'));
   included.set('.gitignore', Buffer.from('node_modules/\n.wrangler/\n.dev.vars\n.env*\n'));

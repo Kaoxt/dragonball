@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-preview-6-blue-hercules-intervention",
+  "number": "Preview 6",
+  "svg_sha256": "3e57a3ea63ce9e35cb631c6686b9dc4b21d28bfefa64a332bee8c127d242ec27",
+  "art_sha256": "84c9f21dab004ab643e18437ea9c1aa3f14736f2761a79eae1987226da81977f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Ability. If you declared",
+      "baseline": 1049.3,
+      "width": 828.737,
+      "icon_inline": false
+    },
+    {
+      "text": "a Tokui-Waza, prevent all damage from an",
+      "baseline": 1108.3,
+      "width": 753.1300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack. Your opponent cannot use any HIT",
+      "baseline": 1167.3,
+      "width": 743.0360000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "effects of that attack. Banish after use.",
+      "baseline": 1226.3,
+      "width": 703.346,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5b1d38f241d2f7a68e3bb19d645d235dfdacfaf348d7e3855bc43e439608b516",
+      "sha256": "7757db39aa54647f8592289fab26c40f4daa82aa515777fe530126fbb18e352b",
+      "bytes": 1625914,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.327
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "31b318dc0bfb1a4657d1da9487457bc73fc79059427e0ae4e2dbac005faf4328",
+      "sha256": "73c7e3864cdcf87dd700b0fd0890c3a3a73a5dd7544aeb73fe2e170151a852e4",
+      "bytes": 5308902,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

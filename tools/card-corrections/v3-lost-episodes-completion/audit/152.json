@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-152-captured",
+  "number": "152",
+  "svg_sha256": "9dad719a159459de1139261409c8565647a64b0c9890c3fcb30bb23d74ca5014",
+  "art_sha256": "724e32fcc49a7f0916a9727ad57b7eb6c56b4575853b4b5cdc18c6384d6f1e13",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Discard a card from your hand: If",
+      "baseline": 1049.3,
+      "width": 830.746,
+      "icon_inline": false
+    },
+    {
+      "text": "you control Goku, Trunks, and Pan and each has",
+      "baseline": 1108.3,
+      "width": 851.473,
+      "icon_inline": false
+    },
+    {
+      "text": "a Wanted Poster attached, you win the game.",
+      "baseline": 1167.3,
+      "width": 803.7470000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "af3d2704345ad3ee95f5034bbd4c50794952c8ee7293ff2a3652e28de3711860",
+      "sha256": "778ddab2e550998808dfb6187e4f80d226ef1c3c8d48aee895d27a6603b9941f",
+      "bytes": 1346608,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.273
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5862b3950d2b7f3e3f9b66ff635240aab22d3f93824c48af6327c13343b83b30",
+      "sha256": "6453125b85d21ed8d0220fe5a07ea757b3ee145e989cea532103381e4be9f77c",
+      "bytes": 4284106,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

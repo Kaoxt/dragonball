@@ -1,0 +1,21 @@
+{
+  "set": "Lost Episodes Saga",
+  "series": "Dragon Ball GT",
+  "templateVersion": 3,
+  "sourceArchive": "Lost-Episodes-Saga-Final-16-Codex.zip",
+  "archiveSha256": "651b598c39f96f0c7206313d7658dff768e2562eb89ca3d94a834c6c4dc50877",
+  "suppliedCount": 16,
+  "cardCount": 14,
+  "exports": 28,
+  "retainedCards": [
+    "lost-episodes-153-trunks-super-saiyan",
+    "lost-episodes-p5-trunks-machine-capture"
+  ],
+  "retainedRelease": "tools/card-corrections/v3-lost-episodes-trunks-153-p5",
+  "setTotal": 166,
+  "editableRoot": "tools/card-templates/v3/lost-episodes-completion/editable",
+  "assetManifest": "site/asset-files.json",
+  "catalogAdditions": "site/catalog-additions.json",
+  "review": "artwork-review.json",
+  "rulesReview": "rules-review.json"
+}

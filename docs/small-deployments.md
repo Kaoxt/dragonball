@@ -12,6 +12,8 @@ Security checks runs the dependency audit, application tests, Wrangler checks an
 
 ## Fast site updates and full artwork audits
 
+The production upload manifest records each original file’s size, SHA-256 and storage key. The Worker manifest stores each size and digest once. The Worker derives the key as `sha256/<digest>.webp`. Release verification reconstructs every key and compares the full records before upload, including regular and foil downloads.
+
 The earlier source-object cache grew beyond 15 GiB and was repeatedly missing on later builds. A cold release spent about 13 minutes fetching it before any tests ran. Do not cache the entire `.git/objects` directory again.
 
 Security checks saves a small verified image manifest after a successful main-branch artwork audit. The planner fingerprints every Git path except reviewed site UI files, community code, Markdown documentation and the explicitly listed UI regression tests. This lets a card-search change ship with its regression test and an Arena layout change ship with its font, portraits and browser specs. The application suites run for every release. The Arena browser workflow runs on changes to the listed specs. Card exports, catalogs, core game and deck rules, native sources, audit evidence, artwork tests, test helpers, dependencies, workflows and unknown paths stay in the fingerprint. The card image inventory and Git blob IDs must match exactly.

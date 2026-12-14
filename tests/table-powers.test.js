@@ -134,10 +134,10 @@ function attack(g, id = red, seat = 0) {
 const styledAttack = (style, type, damage) => catalog.find(c => c.style === style && attackPower(c, 'hand')
   ?.type === type && attackPower(c, 'hand').damage === damage).id;
 
-test('all 56 published Mastery/Sensei identities are explicitly audited', () => {
+test('all 57 published Mastery/Sensei identities are explicitly audited', () => {
   assert.deepEqual(Object.keys(tablePowerRegistry).sort(), catalog.filter(c => ['Mastery', 'Sensei']
     .includes(c.type)).map(c => c.id).sort());
-  assert.equal(Object.keys(tablePowerRegistry).length, 56);
+  assert.equal(Object.keys(tablePowerRegistry).length, 57);
 });
 test('King Kai Sensei reduces opposing discards and banishments before either player chooses targets', () => {
   for (const seat of [0,1]) {
@@ -1136,5 +1136,59 @@ test('Orange Pinpoint returns a Focused Combat card to the bottom and respects b
     const c=card(id);p.zones.combat=[c];
     finishCardUse(g,{owner:0,source:{...c,zone:'combat'},context:{pinpoint:true}});
     assert.equal((id===red?p.zones.deck:p.zones.removed).at(-1).id,id);
+  }
+});
+
+test('Bulma Sensei waits for both swap windows, keeps the search private and enforces the four-title limit', () => {
+  for (const seat of [0,1]) {
+    const g = game(), other = 1-seat, p = g.players[seat], q = g.players[other];
+    g.status = 'setup';
+    p.ready = q.ready = false;
+    p.personalities[0] = card('lost-episodes-134-pan');
+    sensei(g,'lost-episodes-151-bulma-sensei',seat);
+    sensei(g,'world-games-125-east-kai-sensei',other);
+    const ball = card(catalog.find(c => c.type === 'Dragon Ball').id);
+    const star = card('lost-episodes-141-saiyan-catch');
+    const incoming = card(blue);
+    q.zones.senseiDeck = [incoming];
+    q.zones.deck = [card(energy),ball,star,card(red),card(red),card(black),card(energy),card('lost-episodes-125-gust-of-wind')];
+    act(g,seat,{type:'ready'});
+    assert.ok(!g.pendingPower);
+    act(g,other,{type:'senseiSwap',uids:[incoming.uid]});
+    act(g,other,{type:'ready'});
+    assert.equal(g.pendingPower.seat,seat);
+    assert.deepEqual(g.pendingPower.options.map(o => o.value),['yes','no']);
+    choose(g,['yes']);
+    const options = view(g,seat).pendingPower.options;
+    assert.equal(options.length,8);
+    assert.ok(options.some(o => o.card.id === blue));
+    assert.equal(view(g,other).pendingPower.options,undefined);
+    assert.equal(g.pendingPower.max,4);
+    for (const id of [ball.id,star.id]) {
+      const option = options.find(o => o.card.id === id);
+      assert.ok(option.disabled);
+      assert.throws(() => choose(g,[option.value]),/eligible/);
+    }
+    const playable = options.filter(o => !o.disabled);
+    assert.throws(() => choose(g,playable.filter(o => o.card.id === red).map(o => o.value)),/different titles/);
+    const different = [...new Map(playable.map(o => [o.label,o.value])).values()];
+    assert.throws(() => choose(g,different),/number/);
+    choose(g,different.slice(0,4));
+    assert.equal(g.players[other].zones.discard.length,4);
+    assert.equal(g.players[other].zones.deck.length,4);
+    assert.ok(!g.pendingPower);
+  }
+});
+
+test('Bulma Sensei is optional and requires one of the seven printed MP identities', () => {
+  for (const id of ['saiyan-087-bulma','saiyan-086-chi-chi','lost-episodes-135-pan','baby-124-bulla',
+    'baby-138-mai','android-116-android-18','world-games-198-videl-the-student','trunks-185-trunks']) {
+    const g = game(), before = structuredClone(g.players[1].zones.deck);
+    g.players[0].personalities[0] = card(id);
+    sensei(g,'lost-episodes-151-bulma-sensei');
+    beginGamePowers(g);
+    if (id !== 'trunks-185-trunks') choose(g,['no']);
+    assert.ok(!g.pendingPower,id);
+    assert.deepEqual(g.players[1].zones.deck,before);
   }
 });

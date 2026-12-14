@@ -1,0 +1,68 @@
+{
+  "id": "lost-episodes-p6-instant-teleportation-drill",
+  "number": "P6",
+  "svg_sha256": "b3c7faf0797686434e9fc99b71de39d9bc8138435c5e805d2959c1e534c54941",
+  "art_sha256": "4f65c7812581484e7aa808c06a61bc57ad8663ead31df3217b66dcb822da5516",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 0. At the",
+      "baseline": 1049.3,
+      "width": 646.6039999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "beginning of your Non-Combat Step, search",
+      "baseline": 1108.3,
+      "width": 771.4559999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for a card that does not",
+      "baseline": 1167.3,
+      "width": 683.9910000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "perform an attack and put it into your hand.",
+      "baseline": 1226.3,
+      "width": 777.826,
+      "icon_inline": false
+    },
+    {
+      "text": "Then discard a random card from your hand.",
+      "baseline": 1285.3,
+      "width": 792.8199999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8bbf1fe7e064e4c4198ecc386efc94c94101000f8cd7244ded73e46fb877b8e7",
+      "sha256": "c23fb6d38f8d5365747f779a38ad99637f065afc01819ed916593c69194a3a8a",
+      "bytes": 1264678,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.324
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bf801abf11e1b36a59d006f90ab89a2f999f939dc60a4f58cc33f2787ea08a43",
+      "sha256": "483a97eccf27549b6101bd315c5917a22496f742681c14cd52b105f10870c303",
+      "bytes": 4100274,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

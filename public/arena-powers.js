@@ -89,6 +89,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
         input.type = power.max === 1 ? 'radio' : 'checkbox';
         input.name = 'power-choice';
         input.value = o.value;
+        input.disabled = !!o.disabled;
         input.checked = selected.has(o.value);
         input.onchange = () => {
           if (power.max === 1) selected.clear();

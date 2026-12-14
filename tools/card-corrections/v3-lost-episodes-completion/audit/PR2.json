@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-preview-2-saiyan-gokus-energy-focus",
+  "number": "Preview 2",
+  "svg_sha256": "06b11c83a9087a5e24d79faeeac8174a4d0b6b6a75cd69d7379293ebe6da8b96",
+  "art_sha256": "8ac7349c6b167f02940bbc186a1fa5df1ce0a9089657c3dbd4814ed5c0b0b2e2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 856.9651555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Empower 4. Shift a",
+      "baseline": 1108.3,
+      "width": 733.971,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Drill. At the beginning of your next Attack",
+      "baseline": 1167.3,
+      "width": 860.2439999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Phase, you may play a Drill from your hand.",
+      "baseline": 1226.3,
+      "width": 767.585,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.248,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.844,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.248,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8b66b3239ab8491700ca73301b44f4a8d2fcedd2167c415e8983364e90b2c31a",
+      "sha256": "696e0cdcc3e60e72f310aab2d031a38333e6f0a037cfc5643c975e8616ac639a",
+      "bytes": 1374638,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.329
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "27a2a7de6880e9f878a7a99c2b6fc31f12d656ea305f310c526d489edd43f4a3",
+      "sha256": "4c0c278fc56ddff2a64bd1d929dc3ee318d5badbf736408be7b0d56ac985de0e",
+      "bytes": 4642572,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

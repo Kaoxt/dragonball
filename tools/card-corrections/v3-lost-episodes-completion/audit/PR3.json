@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-preview-3-collect-them-all",
+  "number": "Preview 3",
+  "svg_sha256": "b193956d14fd89125ffb2138f69dc467d7b4348900917da16d96599baba8a515",
+  "art_sha256": "b82342b5c7eace13a13a354524d4c2fdcef0a3b40b52b69232be5d9fa3fb8b25",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 1. Banish the",
+      "baseline": 1049.3,
+      "width": 720.0550000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "top 8 cards of your Life Deck to play a Setup",
+      "baseline": 1108.3,
+      "width": 784.147,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 714.8609999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "329ce61c2b11c9d567d5f1b79cc642e57d417c22cabff72c6c738d3f63b5af2c",
+      "sha256": "f86126c9a165e6e7044b59f8233660ff0c26367e4eda69eeafd1fbf52fad2f90",
+      "bytes": 1387354,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.248
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2b72f9a52c5313456f394973a7515ed0cbacff3b9e2a446462ba4bbc2f6d9c0d",
+      "sha256": "1bbc3c71ae8a7232c40f91762a14bc2e845b8aacda6684290baf7a0436ba225d",
+      "bytes": 4348914,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

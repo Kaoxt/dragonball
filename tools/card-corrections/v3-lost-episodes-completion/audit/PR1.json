@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-preview-1-orange-baby-vegetas-fury",
+  "number": "Preview 1",
+  "svg_sha256": "36fa5c53423e2b95462232e102d0e532c9e522358426d99bfc92960a7503061e",
+  "art_sha256": "9042e527542f0faf2f4277d27fb50ed0aef049c7c3071a005202f4e9ae28d230",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Train an Ability. Empower 3.",
+      "baseline": 1108.3,
+      "width": 888.125,
+      "icon_inline": false
+    },
+    {
+      "text": "If you control 5 or more Drills, you may Shift a Drill.",
+      "baseline": 1167.3,
+      "width": 903.168,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c082459b156cecc452f72f26e49e035d06ff0784d28215d6219705cffe681f5f",
+      "sha256": "948edab5c1fe4dd37d1fb5761ab45f4db7d80f995ad8744eee6c4bc711034c74",
+      "bytes": 1490614,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.316
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "34f3c70b7ba73e9755255af443ae7cc4a4849b1726abbdb31a6d4d0deef72d22",
+      "sha256": "b7119b18164f567d22f845d5849093f212e9ec001dc72bb936bd8d8d4f84131b",
+      "bytes": 4968530,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}
