@@ -56,16 +56,18 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await expect.poll(()=>page.locator('#builder-cover img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
  await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
  if(width<=1000){
-  const brush=locator=>locator.evaluate(el=>getComputedStyle(el,'::before').maskImage);
-  const headerBrush=await brush(page.locator('.site-header-brush'));
-  expect(headerBrush).toContain('navigation-title-v2-mask.svg');
-  expect(await brush(page.locator('#deck-tab'))).toBe(headerBrush);
-  expect(await brush(page.locator('#cards-tab'))).toBe('none');
+  const underline=id=>page.locator(id).evaluate(el=>{
+   const line=getComputedStyle(el,'::after');
+   return [getComputedStyle(el).backgroundColor,line.height,line.backgroundColor];
+  });
+  const selected=['rgba(0, 0, 0, 0)','3px','rgb(181, 13, 27)'];
+  expect(await underline('#deck-tab')).toEqual(selected);
+  expect(await underline('#cards-tab')).not.toEqual(selected);
   await page.locator('#cards-tab').click();
   await expect(page.locator('#browse-panel')).toBeVisible();
   await expect(page.locator('#deck-panel')).toBeHidden();
-  expect(await brush(page.locator('#cards-tab'))).toBe(headerBrush);
-  expect(await brush(page.locator('#deck-tab'))).toBe('none');
+  expect(await underline('#cards-tab')).toEqual(selected);
+  expect(await underline('#deck-tab')).not.toEqual(selected);
  }
  await page.locator('#destination').selectOption('mastery');
  await expect(page.locator('#type')).toHaveValue('Mastery');
@@ -135,4 +137,47 @@ test('public links wait for current edits to save and failed saves keep the loca
  await expect(page.locator('#save-status')).toContainText('Decks changed on another device.');
  await expect(page.locator('#deck-name')).toHaveValue('Unsaved changes');
  await expect(page.locator('#export-deck')).toBeEnabled();
+});
+
+test('deck layouts group copies by type and keep the Sensei Deck separate',async({page})=>{
+ await page.setViewportSize({width:800,height:1100});
+ const data=sample(),deck=data.decks[0];
+ const punch=catalog.find(c=>c.id==='saiyan-001-orange-standing-fist-punch');
+ const ball=catalog.find(c=>c.id==='saiyan-015-earth-dragon-ball-1');
+ deck.cards=[{...snapshot(punch),qty:2},{...snapshot(ball),qty:1}];
+ deck.senseiDeck=[{...snapshot(punch),qty:1}];
+ const state=await account(page,data);
+ await page.goto('/decks/?view=builder&deck='+deck.id);
+ const list=page.locator('#life-list'),side=page.locator('#sensei-list');
+ await expect(page.locator('#deck-total')).toHaveText('5 cards');
+ await expect(list.locator('h3')).toHaveText(['Dragon Ball (1)','Physical Combat (2)']);
+ await expect(side.locator('h3')).toHaveText('Physical Combat (1)');
+ await expect(list.locator('img').first()).toBeHidden();
+ await page.getByRole('button',{name:'Card grid',exact:true}).click();
+ await expect(list.locator('img').first()).toBeVisible();
+ await expect(list.locator('h3')).toHaveText(['Dragon Ball (1)','Physical Combat (2)']);
+ expect(state.posts).toBe(0);
+ await list.getByRole('button',{name:'Remove one '+punch.name}).click();
+ await expect(list.locator('h3').last()).toHaveText('Physical Combat (1)');
+ await expect(page.locator('#save-status')).toHaveText('Saved to your account');
+ await page.reload();
+ await expect(page.locator('#builder-grid')).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('#deck-total')).toHaveText('4 cards');
+ await page.getByRole('button',{name:'Card list',exact:true}).click();
+ await list.getByRole('button',{name:'Add one '+punch.name}).click();
+ await expect(list.locator('h3').last()).toHaveText('Physical Combat (2)');
+ await expect(side.locator('h3')).toHaveText('Physical Combat (1)');
+ await expect(page.locator('#save-status')).toHaveText('Saved to your account');
+});
+
+test('account keeps card view and profile without loading a second deck library',async({page})=>{
+ let requested=false;
+ await page.route('**/api/decks',route=>{requested=true;return route.abort();});
+ await page.route('**/api/auth/session',route=>route.fulfill({json:{user:{id:'member',displayName:'Reader',username:'reader'}}}));
+ await page.route('**/api/forum?*',route=>route.fulfill({json:{notifications:[]}}));
+ await page.goto('/account/');
+ await expect(page.locator('#card-view')).toBeVisible();
+ await expect(page.locator('#community-profile')).toBeVisible();
+ await expect(page.locator('#my-decks,#account-decks')).toHaveCount(0);
+ expect(requested).toBe(false);
 });
