@@ -161,19 +161,24 @@ body .account-page .account-card .avatar-crop-zoom{display:grid;grid-template-co
 body .account-page .account-card .avatar-crop-zoom input{grid-column:1/-1;min-height:32px;padding:0;accent-color:#c14954;cursor:pointer}
 @media(max-width:420px){body .account-page .account-avatar-form{grid-template-columns:1fr}.avatar-crop-frame{max-width:none}}
 
-body .account-page .settings-heading { margin:0 0 20px; }
-body .account-page .settings-heading h1 { font-size:clamp(26px,4vw,36px); }
+body .account-page .settings-heading { min-height:58px; margin:0 0 20px; }
+body .account-page:has(> .settings-heading) { max-width:1600px; padding:24px clamp(16px,3vw,48px) 48px; }
+body .account-page .settings-heading h1 { margin:0; }
+@media (max-width:600px) {
+ body .account-page:has(> .settings-heading) { padding:18px 12px 40px; }
+ body .account-page .settings-heading { min-height:0; align-items:flex-start; }
+}
 .settings-layout {
  display:grid; grid-template-columns:minmax(160px,27%) minmax(0,1fr);
- border:1px solid #393e44; border-radius:10px; overflow:clip; background:#191d21;
+ border:1px solid #393e44; border-radius:10px; overflow:clip; background:var(--striped-panel,#17191c);
 }
-.settings-nav { display:flex; flex-direction:column; gap:3px; padding:10px; background:#202429; border-right:1px solid #393e44; }
+.settings-nav { display:flex; flex-direction:column; gap:3px; padding:10px; border-right:1px solid #393e44; }
 body .account-page .settings-nav a {
  display:flex; align-items:center; min-height:44px; padding:8px 14px;
  border-radius:6px; color:#c3c9ce; font-weight:600; font-size:14px; text-decoration:none;
 }
 body .account-page .settings-nav a:hover { background:#2a3036; color:#fff; }
-body .account-page .settings-nav a[aria-current=page] { color:white; background:#333940; box-shadow:inset 3px 0 var(--action-red,#b50d1b); }
+#account-content .settings-nav a[aria-current=page] { color:#15171a; background:#fff; box-shadow:0 2px 5px #0008; }
 .settings-content { min-width:0; }
 #account-content .settings-content > .account-card {
  margin:0; padding:clamp(16px,3vw,30px); border:0; border-radius:0; box-shadow:none; background:transparent;

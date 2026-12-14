@@ -72,7 +72,7 @@
   clearAvatarEditor();
   if(ownerCode){try{await claimOwner();user=(await api('session')).user;}catch(e){root.innerHTML=`<section class="account-card"><h1>Owner setup</h1><p role="alert">${esc(e.message)}</p><a href="/account/">Continue to account</a></section>`;return;}}
   const navigation=settingsSections.map(([id,label])=>`<a href="#${id}">${label}</a>`).join('');
-  root.innerHTML=`<div class="account-heading settings-heading"><h1>Settings</h1><button id="logout" type="button">Log out</button></div>
+  root.innerHTML=`<div class="account-heading settings-heading"><h1 class="page-wordmark"><img src="/assets/news/alternate/headings/settings.svg" alt="Settings" width="237" height="60"></h1><button id="logout" type="button">Log out</button></div>
    <div class="settings-layout"><nav class="settings-nav" aria-label="Account settings">${navigation}</nav>
    <div class="settings-content">
    <section class="account-card" id="overview"><h2>Overview</h2>

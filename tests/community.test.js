@@ -445,11 +445,15 @@ test('Jarrett admin grant requires both identifiers and respects a subsequent de
  assignMemberId(other.memberId, other.id);
  assignMemberId(verifiedMember, user.id);
  assert.equal(grantJarrettAdministrator(db), 'applied');
+ const publicGroup = async memberId => (await f.forum(null, null, {view:'member', id:memberId})).data.member.member_group;
+ assert.equal(await publicGroup(verifiedMember), 'Administrator');
+ assert.equal(await publicGroup(other.memberId), 'Member');
  assert.equal((await f.auth('jarrett', 'session')).data.user.isAdmin, true);
  assert.equal((await f.forum('jarrett', null, {view:'admin'})).status, 200);
  assert.equal((await f.auth('other', 'session')).data.user.isAdmin, false);
  db.prepare("UPDATE auth_accounts SET role='member' WHERE id=?").bind(user.id).run();
  assert.equal(grantJarrettAdministrator(db), 'completed');
+ assert.equal(await publicGroup(verifiedMember), 'Member');
  assert.equal((await f.auth('jarrett', 'session')).data.user.isAdmin, false);
 });
 
