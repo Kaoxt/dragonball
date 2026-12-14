@@ -1,4 +1,5 @@
 import {gatefoldStackError} from '../cards/gatefolds.js';
+import {cardRules} from '../card-rules.js';
 import {catalog} from '../cards/catalog.js';
 import {isPersonality} from '../cards/card-types.js';
 import {samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
@@ -57,10 +58,24 @@ const tokuiCopyExceptions = new Map([
   ['shadow-dragon-243-paparrapa', 'Black']
 ]);
 
+// Black Scout Maneuver shares its printed limit with the Androids printing.
+const blackLimits = new Map(catalog.filter(c => c.deckLimitUnlessBlackTokuiWaza)
+  .map(c => [c.name, c.deckLimitUnlessBlackTokuiWaza]));
+const currentCard = card => byId.get(String(card?.id ?? '').trim());
 function tokuiCopyLimit(deck, tokui, addition) {
+  const copies = new Map();
+  const adding = currentCard(addition)?.name;
   const counts = new Map();
   for (const zone of allyZones) {
     for (const card of deck[zone] || []) {
+      const name = currentCard(card)?.name;
+      if (blackLimits.has(name) && (!addition || name === adding)) {
+        const count = (copies.get(name) ?? (addition ? 1 : 0)) + Number(card.qty ?? 1);
+        if (count > blackLimits.get(name) && String(tokui || '').trim().toLowerCase() !== 'black') {
+          return name + ' is limited to ' + blackLimits.get(name) + ' per deck unless you declare a Black Tokui-Waza.';
+        }
+        copies.set(name, count);
+      }
       if (tokuiCopyExceptions.has(card.id)) counts.set(card.id, (counts.get(card.id) || 0) + Number(card.qty ?? 1));
     }
   }
@@ -91,6 +106,29 @@ const printedLimits = new Map(catalog.filter(card => Number.isInteger(card.limit
   .map(card => [card.name, card.limitPerDeck]));
 printedLimits.set('Saiyan Discovery', 1);
 export const requiresFusion = card => card?.id === 'shadow-dragon-192-gogeta-super-saiyan-4';
+export function startsInSenseiDeck(card) {
+  const current = currentCard(card);
+  // Preserve existing saved decks for earlier releases.
+  return requiresFusion(card) || (current?.set === 'Cosmic Anthology' && current.senseiDeckOnly === true);
+}
+function placementError(card, destination) {
+  const current = currentCard(card);
+  if (startsInSenseiDeck(card) && !['auto','senseiDeck'].includes(destination)) return current.name + ' must start in the Sensei Deck.';
+  if (current?.canBeAlly === false && allyZones.includes(destination)) return current.name + ' cannot be an Ally.';
+  return '';
+}
+
+// Expanded CRD, Supreme West Kai. Exclude references that only prevent ending Combat.
+const isWestKai = card => currentCard(card)?.name === 'Supreme West Kai';
+const endsCombat = card => /(?:^|[.:,)] |\b(?:may |may also |to ))end Combat\b/i.test(cardRules(currentCard(card)));
+function westKaiError(deck, addition, destination) {
+  const stack = deck.personalities || [];
+  const addingMP = destination === 'personalities' || (destination === 'auto' && isPersonality(currentCard(addition)));
+  if (!stack.some(isWestKai) && !(addingMP && isWestKai(addition))) return '';
+  const conflict = [addition, ...(deck.cards || []), ...(deck.senseiDeck || []), deck.mastery, deck.sensei].find(c => c && endsCombat(c));
+  return conflict ? currentCard(conflict).name + ' can end Combat and cannot be in a Supreme West Kai deck.' : '';
+}
+
 function printedLimitError(deck, addition) {
   const adding = byId.get(addition?.id)?.name;
   if (addition && !printedLimits.has(adding)) return '';
@@ -109,8 +147,9 @@ function printedLimitError(deck, addition) {
 }
 
 export function deckAdditionError(card, destination, tokui, deck) {
-  if (requiresFusion(card) && !['auto','senseiDeck'].includes(destination)) return 'Gogeta, Super Saiyan 4 must start in the Sensei Deck.';
-  if (deck && tokuiCopyExceptions.has(card?.id) && ['auto','cards','senseiDeck'].includes(destination)) {
+  const placement = placementError(card, destination) || (deck && westKaiError(deck, card, destination));
+  if (placement) return placement;
+  if (deck && (tokuiCopyExceptions.has(card?.id) || blackLimits.has(currentCard(card)?.name)) && ['auto','cards','senseiDeck'].includes(destination)) {
     const limit = tokuiCopyLimit(deck, tokui, card);
     if (limit) return limit;
   }
@@ -138,7 +177,14 @@ export function assertNoBannedCards(deck) {
 export function assertDeckEligible(deck) {
   const gatefoldError = gatefoldStackError(deck.personalities);
   if (gatefoldError) throw new Error(gatefoldError);
-  if ([...(deck.personalities || []), ...(deck.cards || [])].some(requiresFusion)) throw new Error('Gogeta, Super Saiyan 4 must start in the Sensei Deck.');
+  for (const zone of ['personalities', ...allyZones]) {
+    for (const card of deck[zone] || []) {
+      const error = placementError(card, zone);
+      if (error) throw new Error(error);
+    }
+  }
+  const conflict = westKaiError(deck);
+  if (conflict) throw new Error(conflict);
   const limit = printedLimitError(deck);
   if (limit) throw new Error(limit);
   assertNoBannedCards(deck);

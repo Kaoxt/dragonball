@@ -28,6 +28,7 @@ const state = p => p.tablePowers || (p.tablePowers = {});
 const readState = p => p.tablePowers || {};
 export const activeMastery = (g, seat) => g.players[seat]?.masteryDisabledTurn === g.turnNumber || g.players[1-seat]?.tokui && ballEffect(g,1-seat,'disableMastery') ? '' : g
   .players[seat]?.mastery?.id || '';
+const cosmicBlue = 'cosmic-anthology-ca34-blue-style-mastery';
 const has = (g, seat, id) => activeMastery(g, seat) === id;
 export const activeSensei = (g, seat) => ballEffect(g,1-seat,'disableSensei')?'':g.players[seat]?.sensei?.id || '';
 // Only for opposing card effects, before choosing cards. Damage and costs resolve separately.
@@ -217,7 +218,7 @@ export function changeAnger(g, job, seat, amount) {
     return;
   }
   if (amount > 0 && job.owner === seat && p.advancement === 'discard') return;
-  const threshold = has(g, 1 - seat, 'trunks-149-blue-style-mastery') ? 6 : 5,
+  const threshold = ['trunks-149-blue-style-mastery', cosmicBlue].includes(activeMastery(g, 1 - seat)) ? 6 : 5,
     raised = Math.max(0, Math.min(threshold, before + amount));
   p.anger = raised;
   const e = event(g, job);
@@ -1234,6 +1235,10 @@ export function afterAttackPowers(g, attack, blocked) {
     }
   } else {
     if (id === 'trunks-149-blue-style-mastery' && s === 'Blue') changeAnger(g, job, other, -1);
+    if (id === cosmicBlue && s === 'Blue') enqueuePower(g, {
+      ...job, kind: 'cardEffect', key: 'card-effect',
+      ops: [{op: 'angerDirection', target: 'opponent', amount: 1}]
+    });
     if (id === 'world-games-120-blue-style-mastery' && s === 'Blue' && attack.type === 'energy') changeAnger(
       g, job, seat, 1);
     if (id === 'world-games-142-orange-style-mastery' && s === 'Orange' && attack.type === 'physical') {

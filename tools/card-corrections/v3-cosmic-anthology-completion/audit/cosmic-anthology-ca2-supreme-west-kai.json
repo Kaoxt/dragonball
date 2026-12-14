@@ -1,0 +1,97 @@
+{
+  "bounds": {
+    "card-title": [
+      254.317,
+      44.5,
+      550.365,
+      69.0
+    ],
+    "card-category": [
+      450.823,
+      891.391,
+      157.354,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.426,
+      1383.41,
+      70.6481,
+      52.1759
+    ],
+    "footer-rarity": [
+      783.377,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      843.177,
+      1392.65,
+      67.946,
+      33.708
+    ],
+    "rules-line-1": [
+      186.604,
+      1013.53,
+      752.366,
+      45.913
+    ],
+    "rules-line-2": [
+      141.396,
+      1072.53,
+      776.209,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "When entering Combat, take the bottom or",
+      "baseline": 1049.3,
+      "width": 819.31175,
+      "icon_inline": true
+    },
+    {
+      "text": "top card of your discard pile into your hand.",
+      "baseline": 1108.3,
+      "width": 778.414,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA2",
+  "id": "cosmic-anthology-ca2-supreme-west-kai",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca2-supreme-west-kai.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "73dcf50936da28578f93365f744ee448df7b8757aba6d50ea1f36db86352d2e0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca2-supreme-west-kai.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9339fa64f30d385b5238efebe2eabd0b1564a7bdae52e1d270ce2fc621ef33c8",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "4f498f40c2285acfd0a727d69755602ac84393178e65226f9633f6c286c61be3",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+    "cosmic-anthology-ca2-supreme-west-kai.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png"
+  ],
+  "approved_emblem": "buu_card"
+}

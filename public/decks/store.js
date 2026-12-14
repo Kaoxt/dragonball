@@ -2,7 +2,7 @@ import {gatefoldPair, gatefoldLabel} from '../cards/gatefolds.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {isPersonality} from '../cards/card-types.js';
 import {personalityMetadata, currentPersonalityStack, samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
-import {deckAdditionError, requiresFusion} from './eligibility.js';
+import {deckAdditionError, startsInSenseiDeck} from './eligibility.js';
 
 export const STORAGE_KEY = 'score-builder-v1';
 export function createDeck() {
@@ -54,7 +54,7 @@ export function removePersonality(deck, index) {
 }
 
 export function addCard(deck, card, destination = 'auto') {
-  if (destination === 'auto' && requiresFusion(card)) destination = 'senseiDeck';
+  if (destination === 'auto' && startsInSenseiDeck(card)) destination = 'senseiDeck';
   if (destination === 'auto') destination = isPersonality(card) ? 'personalities' : card.type === 'Mastery' ? 'mastery' : card.type === 'Sensei' ? 'sensei' : 'cards';
   const error = deckAdditionError(card, destination, deck.tokui, deck);
   if (error) throw new Error(error);

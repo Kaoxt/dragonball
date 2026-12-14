@@ -1,0 +1,121 @@
+{
+  "bounds": {
+    "card-title": [
+      413.697,
+      45.9196,
+      231.606,
+      66.1608
+    ],
+    "card-category": [
+      450.823,
+      891.391,
+      157.354,
+      34.2188
+    ],
+    "saga-emblem": [
+      165.321,
+      1378.35,
+      92.8585,
+      62.2932
+    ],
+    "footer-rarity": [
+      775.613,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      835.412,
+      1392.65,
+      83.475,
+      33.708
+    ],
+    "rules-line-1": [
+      245.732,
+      1013.53,
+      634.305,
+      45.913
+    ],
+    "rules-line-2": [
+      234.495,
+      1072.53,
+      590.009,
+      44.884
+    ],
+    "rules-line-3": [
+      245.143,
+      1132.85,
+      568.714,
+      44.2034
+    ],
+    "rules-line-4": [
+      246.182,
+      1190.53,
+      566.636,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Your physical attacks deal +1 stage.",
+      "baseline": 1049.3,
+      "width": 702.64275,
+      "icon_inline": true
+    },
+    {
+      "text": "POWER: Your opponent discards 1",
+      "baseline": 1108.3,
+      "width": 593.8800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "random card from your hand for",
+      "baseline": 1167.3,
+      "width": 570.948,
+      "icon_inline": false
+    },
+    {
+      "text": "you to draw 1 card. Gain 1 anger.",
+      "baseline": 1226.3,
+      "width": 568.8410000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA13",
+  "id": "cosmic-anthology-ca13-caterpy",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca13-caterpy.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "0ef3955fa79512e61533ee60e6fba932868e3872c12d3ebfaac2f0d903990ce4",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca13-caterpy.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "aef2db5f36742e5310a7690108f8609fd2d872f18dd7e9d7f46e39eccad4a068",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c8b39f4a50bc7fbb8c07991cfe78605e80e5d0fd92bf1800da1349834ad6ee28",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+    "cosmic-anthology-ca13-caterpy.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "81f5e828b2cf5832ab1034204f711cd7b6de8bdfdcdbfef298f62b100876e8ac.png"
+  ],
+  "approved_emblem": "world"
+}

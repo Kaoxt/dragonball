@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      195.082,
+      50.2213,
+      668.835,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      167.482,
+      1370.67,
+      88.5353,
+      77.6625
+    ],
+    "footer-rarity": [
+      771.187,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      830.987,
+      1392.65,
+      92.326,
+      33.708
+    ],
+    "rules-line-1": [
+      135.54,
+      1013.53,
+      787.92,
+      45.521
+    ],
+    "rules-line-2": [
+      117.128,
+      1072.53,
+      824.745,
+      45.521
+    ],
+    "rules-line-3": [
+      165.332,
+      1131.53,
+      728.336,
+      45.913
+    ],
+    "rules-line-4": [
+      167.93,
+      1190.53,
+      723.14,
+      44.884
+    ],
+    "rules-line-5": [
+      119.885,
+      1249.53,
+      819.231,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Limit 2 per deck unless you declared a Black",
+      "baseline": 1049.3,
+      "width": 791.0560000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza. Sensei Deck only. Name an Event,",
+      "baseline": 1108.3,
+      "width": 827.5610000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical Combat, or Energy Combat card.",
+      "baseline": 1167.3,
+      "width": 732.011,
+      "icon_inline": false
+    },
+    {
+      "text": "All opponents search their Life Decks for",
+      "baseline": 1226.3,
+      "width": 724.1709999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "every copy and banish them. Banish after use.",
+      "baseline": 1285.3,
+      "width": 822.318,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA36",
+  "id": "cosmic-anthology-ca36-black-scout-maneuver",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca36-black-scout-maneuver.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e8b6043a2e7ef8aa9e1e8bd9ef1b77b22d5b21856b8bcf6be6c2aa164185bd68",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca36-black-scout-maneuver.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "11b842892721286a8c29673c0161675fe8302833d7eaafbc4a644cee954fd951",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "64ecd7b75f3f407256e63eac11bb730078d392e5081ed851721932ab2fb7e58f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca36-black-scout-maneuver.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "scout"
+}

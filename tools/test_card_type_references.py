@@ -142,6 +142,8 @@ class CardTypeReferences(unittest.TestCase):
         super17_final_index = ROOT / 'tools/card-corrections/v3-super17-130-150-print-review/integration-files.json'
         super17_final_history = {row['path']: row for row in json.loads(super17_final_index.read_text())}
 
+        cosmic_batch = ROOT / 'tools/card-corrections/v3-cosmic-anthology-completion/integration-files.json'
+        cosmic_history = {row['path']: row for row in json.loads(cosmic_batch.read_text())}
         score_batch = ROOT / 'tools/card-corrections/v3-score-50-op37-gold/integration-files.json'
         score_history = {row['path']: row for row in json.loads(score_batch.read_text())}
         completion_batch = ROOT / 'tools/card-corrections/v3-lost-episodes-completion/integration-files.json'
@@ -193,7 +195,7 @@ class CardTypeReferences(unittest.TestCase):
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (cosmic_history, score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue

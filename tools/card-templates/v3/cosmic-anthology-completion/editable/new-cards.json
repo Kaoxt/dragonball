@@ -1,0 +1,604 @@
+[
+  {
+    "id": "cosmic-anthology-ca1-supreme-west-kai",
+    "number": "CA1",
+    "print_number": "CA1",
+    "name": "Supreme West Kai",
+    "printed_name": "Supreme West Kai",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "buu_card",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA1.jpg",
+    "original_scan": "sources/original-printings/CA1.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca1-supreme-west-kai.png",
+    "printed_rules": "Constant Combat Power: When entering Combat, shuffle up to 5 cards from your discard pile into your Life Deck.",
+    "modern_rules": "When entering Combat, shuffle up to 5 cards from your discard pile into your Life Deck.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Supreme West Kai",
+    "level": 1,
+    "pur": 2,
+    "stages": [
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      0
+    ],
+    "alignment": "Hero",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "When entering Combat, shuffle up to 5 cards from your discard pile into your Life Deck."
+      }
+    ],
+    "crd": "Supreme West Kai cannot be an Ally. See her Expanded CRD entry for Z power ratings, the even/odd defense and deck restrictions.",
+    "canBeAlly": false,
+    "crd_ranges": [
+      [
+        1425,
+        1441
+      ],
+      [
+        1508,
+        1534
+      ]
+    ],
+    "crd_entry": "King Kai, Supreme Kai and Supreme West Kai have Zs instead of actual numbers for their\npower ratings. Whenever comparing power ratings on the Physical Attack Table, if either\npersonality has Z power stages, the result is always 2.\n\n\nWhenever a card compares the power ratings between 2 personalities and 1 or both\npersonalities have \u201cZ\u201d for their power rating, the player who is using the card may choose\nwhich affect they want to use.\n\n\nWhenever a card refers to a specific power rating, the player who is using the card may\nchoose any power rating they want to use for that effect.\n\n\nWhen you compare power stages and one of the personalities has Z for his power rating, you\nstill use the Physical Attack Table, even though the result will always be 2.\n\n\nSupreme West Kai\nSupreme West Kai cannot play or use cards that can be used to stop or prevent\ndamage from an attack playing or using cards in response to an attack. Floating effects that\nprevent damage still work when using Supreme West Kai.\n\n\nSupreme West Kai cannot be played as an Ally.\n\n\nIf Supreme West Kai is your Main Personality, whenever your opponent performs an\nattack against you, before using any of their secondary effects, your opponent must choose\nbetween \u201cEven\u201d or \u201cOdd\u201d and announce it. You remove the top card of your Life Deck from\nthe game and you check the card number. If your opponent guessed correctly the attack is\nsuccessful, if your opponent guessed incorrectly, the attack is stopped. This will stop Focused\nattacks.\n\n\nThe ability of removing the top card of your Life Deck takes up your action\nin response to an Attack, and you may not use other cards that could be used in response to\nan attack.\n\n\nSupreme West Kai must use Pure Defense before the opponent declares Even/Odd.\n\n\nSupreme West Kai cannot have cards in their deck that end Combat or use cards that\nend Combat."
+  },
+  {
+    "id": "cosmic-anthology-ca2-supreme-west-kai",
+    "number": "CA2",
+    "print_number": "CA2",
+    "name": "Supreme West Kai",
+    "printed_name": "Supreme West Kai",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "buu_card",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA2.jpg",
+    "original_scan": "sources/original-printings/CA2.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca2-supreme-west-kai.png",
+    "printed_rules": "Constant Combat Power: When entering Combat, draw the bottom or top card of your discard pile.",
+    "modern_rules": "When entering Combat, take the bottom or top card of your discard pile into your hand.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Supreme West Kai",
+    "level": 2,
+    "pur": 3,
+    "stages": [
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      0
+    ],
+    "alignment": "Hero",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "When entering Combat, take the bottom or top card of your discard pile into your hand."
+      }
+    ],
+    "crd": "Supreme West Kai cannot be an Ally. See her Expanded CRD entry for Z power ratings, the even/odd defense and deck restrictions.",
+    "canBeAlly": false,
+    "crd_ranges": [
+      [
+        1425,
+        1441
+      ],
+      [
+        1508,
+        1534
+      ]
+    ],
+    "crd_entry": "King Kai, Supreme Kai and Supreme West Kai have Zs instead of actual numbers for their\npower ratings. Whenever comparing power ratings on the Physical Attack Table, if either\npersonality has Z power stages, the result is always 2.\n\n\nWhenever a card compares the power ratings between 2 personalities and 1 or both\npersonalities have \u201cZ\u201d for their power rating, the player who is using the card may choose\nwhich affect they want to use.\n\n\nWhenever a card refers to a specific power rating, the player who is using the card may\nchoose any power rating they want to use for that effect.\n\n\nWhen you compare power stages and one of the personalities has Z for his power rating, you\nstill use the Physical Attack Table, even though the result will always be 2.\n\n\nSupreme West Kai\nSupreme West Kai cannot play or use cards that can be used to stop or prevent\ndamage from an attack playing or using cards in response to an attack. Floating effects that\nprevent damage still work when using Supreme West Kai.\n\n\nSupreme West Kai cannot be played as an Ally.\n\n\nIf Supreme West Kai is your Main Personality, whenever your opponent performs an\nattack against you, before using any of their secondary effects, your opponent must choose\nbetween \u201cEven\u201d or \u201cOdd\u201d and announce it. You remove the top card of your Life Deck from\nthe game and you check the card number. If your opponent guessed correctly the attack is\nsuccessful, if your opponent guessed incorrectly, the attack is stopped. This will stop Focused\nattacks.\n\n\nThe ability of removing the top card of your Life Deck takes up your action\nin response to an Attack, and you may not use other cards that could be used in response to\nan attack.\n\n\nSupreme West Kai must use Pure Defense before the opponent declares Even/Odd.\n\n\nSupreme West Kai cannot have cards in their deck that end Combat or use cards that\nend Combat."
+  },
+  {
+    "id": "cosmic-anthology-ca3-supreme-west-kai",
+    "number": "CA3",
+    "print_number": "CA3",
+    "name": "Supreme West Kai",
+    "printed_name": "Supreme West Kai",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "buu_card",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA3.jpg",
+    "original_scan": "sources/original-printings/CA3.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca3-supreme-west-kai.png",
+    "printed_rules": "Constant Combat Power: When entering Combat, shuffle up to 5 cards in your discard pile into your Life Deck and draw the top or bottom card of your discard pile.",
+    "modern_rules": "When entering Combat, shuffle up to 5 cards from your discard pile into your Life Deck. Then take the top or bottom card of your discard pile into your hand.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Supreme West Kai",
+    "level": 3,
+    "pur": 4,
+    "stages": [
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      0
+    ],
+    "alignment": "Hero",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "When entering Combat, shuffle up to 5 cards from your discard pile into your Life Deck. Then take the top or bottom card of your discard pile into your hand."
+      }
+    ],
+    "crd": "Supreme West Kai cannot be an Ally. See her Expanded CRD entry for Z power ratings, the even/odd defense and deck restrictions.",
+    "canBeAlly": false,
+    "crd_ranges": [
+      [
+        1425,
+        1441
+      ],
+      [
+        1508,
+        1534
+      ]
+    ],
+    "crd_entry": "King Kai, Supreme Kai and Supreme West Kai have Zs instead of actual numbers for their\npower ratings. Whenever comparing power ratings on the Physical Attack Table, if either\npersonality has Z power stages, the result is always 2.\n\n\nWhenever a card compares the power ratings between 2 personalities and 1 or both\npersonalities have \u201cZ\u201d for their power rating, the player who is using the card may choose\nwhich affect they want to use.\n\n\nWhenever a card refers to a specific power rating, the player who is using the card may\nchoose any power rating they want to use for that effect.\n\n\nWhen you compare power stages and one of the personalities has Z for his power rating, you\nstill use the Physical Attack Table, even though the result will always be 2.\n\n\nSupreme West Kai\nSupreme West Kai cannot play or use cards that can be used to stop or prevent\ndamage from an attack playing or using cards in response to an attack. Floating effects that\nprevent damage still work when using Supreme West Kai.\n\n\nSupreme West Kai cannot be played as an Ally.\n\n\nIf Supreme West Kai is your Main Personality, whenever your opponent performs an\nattack against you, before using any of their secondary effects, your opponent must choose\nbetween \u201cEven\u201d or \u201cOdd\u201d and announce it. You remove the top card of your Life Deck from\nthe game and you check the card number. If your opponent guessed correctly the attack is\nsuccessful, if your opponent guessed incorrectly, the attack is stopped. This will stop Focused\nattacks.\n\n\nThe ability of removing the top card of your Life Deck takes up your action\nin response to an Attack, and you may not use other cards that could be used in response to\nan attack.\n\n\nSupreme West Kai must use Pure Defense before the opponent declares Even/Odd.\n\n\nSupreme West Kai cannot have cards in their deck that end Combat or use cards that\nend Combat."
+  },
+  {
+    "id": "cosmic-anthology-ca7-zarbon",
+    "number": "CA7",
+    "print_number": "CA7",
+    "name": "Zarbon",
+    "printed_name": "Zarbon",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "frieza",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA7.jpg",
+    "original_scan": "sources/original-printings/CA7.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca7-zarbon.png",
+    "printed_rules": "Constant Combat Power: All of your attacks gain \"If successful, raise your anger 1 level and gain 2 power stages.\" Power: Focused energy attack.",
+    "modern_rules": "CONSTANT: Your attacks gain \"HIT: Gain 1 anger and 2 stages.\" Focused energy attack costing 2 stages. DAMAGE: 4 life cards.",
+    "power_icon": "attack",
+    "icon_prefix": "CONSTANT: Your attacks gain \"HIT: Gain 1 anger and 2 stages.\" ",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Zarbon",
+    "level": 1,
+    "pur": 2,
+    "stages": [
+      24000,
+      22000,
+      20000,
+      18000,
+      16000,
+      14000,
+      12000,
+      10000,
+      8000,
+      6000,
+      0
+    ],
+    "alignment": "Villain",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "Your attacks gain \"HIT: Gain 1 anger and 2 stages.\""
+      },
+      {
+        "type": "Attack",
+        "text": "Focused energy attack costing 2 stages. DAMAGE: 4 life cards."
+      }
+    ],
+    "crd": "A standard Z energy attack costs 2 stages and deals 4 life cards.",
+    "crd_ranges": [
+      [
+        641,
+        649
+      ]
+    ],
+    "crd_entry": "There are 2 kinds of attacks: physical attacks and energy attacks. Physical attacks use\nthe Physical Attack Table and deal power stages of damage equal to the number found by\ncomparing power ratings on the Physical Attack Table. Energy attacks cost 2 power stages\nto perform and deal 4 life cards of damage and this damage is dealt by flipping cards from the\ntop of your Life Deck into your discard pile.\n\n\nEnergy attacks that don\u2019t have their cost listed always cost 2 power stages.\n"
+  },
+  {
+    "id": "cosmic-anthology-ca8-zarbon-transformed",
+    "number": "CA8",
+    "print_number": "CA8",
+    "name": "Zarbon, Transformed",
+    "printed_name": "Zarbon, Transformed",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "frieza",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA8.jpg",
+    "original_scan": "sources/original-printings/CA8.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca8-zarbon-transformed.png",
+    "printed_rules": "Constant Combat Power: When entering Combat, draw the bottom card of your discard pile. All of your attacks gain \"If successful, raise your anger 1 level and gain 3 power stages.\" After damage is dealt to Zarbon, if Zarbon's Power Rating is 0 then lose 1 personality level.",
+    "modern_rules": "When entering Combat, take the bottom card of your discard pile into your hand. Your attacks gain \"HIT: Gain 1 anger and 3 stages.\" After Zarbon takes damage, if his power rating is 0, lose 1 level.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Zarbon",
+    "level": 2,
+    "pur": 3,
+    "stages": [
+      54000,
+      52000,
+      50000,
+      48000,
+      46000,
+      44000,
+      42000,
+      40000,
+      38000,
+      36000,
+      34000,
+      0
+    ],
+    "alignment": "Villain",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "When entering Combat, take the bottom card of your discard pile into your hand. Your attacks gain \"HIT: Gain 1 anger and 3 stages.\" After Zarbon takes damage, if his power rating is 0, lose 1 level."
+      }
+    ]
+  },
+  {
+    "id": "cosmic-anthology-ca9-zarbon-fanatical",
+    "number": "CA9",
+    "print_number": "CA9",
+    "name": "Zarbon, Fanatical",
+    "printed_name": "Zarbon, Fanatical",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "frieza",
+    "category": "VILLAIN",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA9.jpg",
+    "original_scan": "sources/original-printings/CA9.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca9-zarbon-fanatical.png",
+    "printed_rules": "Constant Combat Power: When entering Combat, draw one of the bottom 3 cards of your discard pile. All of your attacks gain \"If successful, gain 4 power stages and remove the bottom 2 cards of your opponent's discard pile from the game.\" After damage is dealt to Zarbon, if Zarbon's Power Rating is 0 then lose 1 personality level.",
+    "modern_rules": "When entering Combat, take 1 of the bottom 3 cards of your discard pile into your hand. Your attacks gain \"HIT: Gain 4 stages and banish the bottom 2 cards of your opponent's discard pile.\" After Zarbon takes damage, if his power rating is 0, lose 1 level.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Zarbon",
+    "level": 3,
+    "pur": 4,
+    "stages": [
+      105000,
+      100000,
+      95000,
+      90000,
+      85000,
+      80000,
+      75000,
+      70000,
+      65000,
+      60000,
+      55000,
+      50000,
+      0
+    ],
+    "alignment": "Villain",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "When entering Combat, take 1 of the bottom 3 cards of your discard pile into your hand. Your attacks gain \"HIT: Gain 4 stages and banish the bottom 2 cards of your opponent's discard pile.\" After Zarbon takes damage, if his power rating is 0, lose 1 level."
+      }
+    ]
+  },
+  {
+    "id": "cosmic-anthology-ca13-caterpy",
+    "number": "CA13",
+    "print_number": "CA13",
+    "name": "Caterpy",
+    "printed_name": "Caterpy",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "world",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA13.jpg",
+    "original_scan": "sources/original-printings/CA13.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca13-caterpy.png",
+    "printed_rules": "Constant Combat Power: All your physical attacks do +1 power stages of damage. Power: Your opponent discards a card at random from your hand for you to draw a card. Raise your anger 1 level.",
+    "modern_rules": "Your physical attacks deal +1 stage. POWER: Your opponent discards 1 random card from your hand for you to draw 1 card. Gain 1 anger.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Caterpy",
+    "level": 1,
+    "pur": 2,
+    "stages": [
+      750000,
+      725000,
+      700000,
+      675000,
+      650000,
+      625000,
+      600000,
+      575000,
+      550000,
+      525000,
+      0
+    ],
+    "alignment": "Hero",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "Your physical attacks deal +1 stage."
+      },
+      {
+        "type": "Power",
+        "text": "Your opponent discards 1 random card from your hand for you to draw 1 card. Gain 1 anger."
+      }
+    ],
+    "crd": "Caterpy is a Celestial Fighter and a Hero.",
+    "celestialFighter": true,
+    "crd_ranges": [
+      [
+        1383,
+        1400
+      ]
+    ],
+    "crd_entry": "\nCelestial Fighters and Majin Personalities\nCelestial Fighters are heroes who have died and are now in The Other World. Celestial\nFighters have a Purple background. Celestial Fighters are still heroes, can use Heroes only\ncards and Hero Allies.\n\n\nThe following personalities are Celestial Fighters:\n\n\n\uf0b7 Pikkon\n\uf0b7 Olibu\n\uf0b7 Maraikoh\n\uf0b7 Arqua\n\uf0b7 Tapkar\n\uf0b7 Froug\n\uf0b7 Chapuchai\n\uf0b7 Caterpy"
+  },
+  {
+    "id": "cosmic-anthology-ca14-caterpy-the-grappler",
+    "number": "CA14",
+    "print_number": "CA14",
+    "name": "Caterpy, the Grappler",
+    "printed_name": "Caterpy, the Grappler",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "world",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA14.jpg",
+    "original_scan": "sources/original-printings/CA14.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca14-caterpy-the-grappler.png",
+    "printed_rules": "Constant Combat Power: All your physical attacks do +2 power stages of damage. Power: When entering Combat, you may discard a Non-Combat card you have in play to raise your anger 2 levels and name a Non-Combat card. Search your Life Deck for a copy of that Non-Combat card and set it aside. That Non-Combat card comes into play at the end of the turn.",
+    "modern_rules": "Your physical attacks deal +2 stages. POWER: When entering Combat, you may discard a Setup or Drill you have in play to gain 2 anger and name a Setup or Drill. Search your Life Deck for a copy and set it aside. Put it into play at the end of the turn.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Caterpy",
+    "level": 2,
+    "pur": 3,
+    "stages": [
+      1250000,
+      1200000,
+      1150000,
+      1100000,
+      1050000,
+      1000000,
+      950000,
+      900000,
+      850000,
+      800000,
+      0
+    ],
+    "alignment": "Hero",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "Your physical attacks deal +2 stages."
+      },
+      {
+        "type": "Power",
+        "text": "When entering Combat, you may discard a Setup or Drill you have in play to gain 2 anger and name a Setup or Drill. Search your Life Deck for a copy and set it aside. Put it into play at the end of the turn."
+      }
+    ],
+    "crd": "Caterpy is a Celestial Fighter and a Hero.",
+    "celestialFighter": true,
+    "crd_ranges": [
+      [
+        1383,
+        1400
+      ]
+    ],
+    "crd_entry": "\nCelestial Fighters and Majin Personalities\nCelestial Fighters are heroes who have died and are now in The Other World. Celestial\nFighters have a Purple background. Celestial Fighters are still heroes, can use Heroes only\ncards and Hero Allies.\n\n\nThe following personalities are Celestial Fighters:\n\n\n\uf0b7 Pikkon\n\uf0b7 Olibu\n\uf0b7 Maraikoh\n\uf0b7 Arqua\n\uf0b7 Tapkar\n\uf0b7 Froug\n\uf0b7 Chapuchai\n\uf0b7 Caterpy"
+  },
+  {
+    "id": "cosmic-anthology-ca15-caterpy-the-tenacious",
+    "number": "CA15",
+    "print_number": "CA15",
+    "name": "Caterpy, the Tenacious",
+    "printed_name": "Caterpy, the Tenacious",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "world",
+    "category": "HERO",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA15.jpg",
+    "original_scan": "sources/original-printings/CA15.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca15-caterpy-the-tenacious.png",
+    "printed_rules": "Constant Combat Power: All your physical attacks do +3 power stages of damage. Power: Discard a card from your hand to search your Life Deck for a card of the same card type as the card discarded, including Dragon Balls, and put it into your hand.",
+    "modern_rules": "Your physical attacks deal +3 stages. POWER: Discard 1 card from your hand to search your Life Deck for a card of the same type, including Dragon Balls, and put it into your hand.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Illustration redrawn from the original print using Cell Games artwork references.",
+    "character": "Caterpy",
+    "level": 3,
+    "pur": 4,
+    "stages": [
+      3100000,
+      2900000,
+      2700000,
+      2500000,
+      2300000,
+      2100000,
+      1900000,
+      1700000,
+      1500000,
+      1300000,
+      0
+    ],
+    "alignment": "Hero",
+    "powers": [
+      {
+        "type": "Constant Combat Power",
+        "text": "Your physical attacks deal +3 stages."
+      },
+      {
+        "type": "Power",
+        "text": "Discard 1 card from your hand to search your Life Deck for a card of the same type, including Dragon Balls, and put it into your hand."
+      }
+    ],
+    "crd": "Caterpy is a Celestial Fighter and a Hero.",
+    "celestialFighter": true,
+    "crd_ranges": [
+      [
+        1383,
+        1400
+      ]
+    ],
+    "crd_entry": "\nCelestial Fighters and Majin Personalities\nCelestial Fighters are heroes who have died and are now in The Other World. Celestial\nFighters have a Purple background. Celestial Fighters are still heroes, can use Heroes only\ncards and Hero Allies.\n\n\nThe following personalities are Celestial Fighters:\n\n\n\uf0b7 Pikkon\n\uf0b7 Olibu\n\uf0b7 Maraikoh\n\uf0b7 Arqua\n\uf0b7 Tapkar\n\uf0b7 Froug\n\uf0b7 Chapuchai\n\uf0b7 Caterpy"
+  },
+  {
+    "id": "cosmic-anthology-ca34-blue-style-mastery",
+    "number": "CA34",
+    "print_number": "CA34",
+    "name": "Blue Style Mastery",
+    "printed_name": "Blue Style Mastery",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "mastery",
+    "category": "MASTERY",
+    "style": "Blue",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA34.jpg",
+    "original_scan": "sources/original-printings/CA34.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca34-blue-style-mastery.png",
+    "printed_rules": "Power: (This is an MRP of the Trunks Saga Blue Style Mastery.) Your opponent must reach 6 anger to advance a personality level. All of your Blue Style attacks gain, \"If successful, raise or lower your opponent's anger 1 level.\"",
+    "modern_rules": "Your opponent needs 6 anger to gain a level by anger. Your Blue Style attacks gain \"HIT: Raise or lower your opponent's anger by 1.\"",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "artwork_origin": "Retained published V3 artwork from Trunks Saga #149.",
+    "crd": "The 6 anger requirement applies only to gaining a level by anger.",
+    "crd_ranges": [
+      [
+        2348,
+        2349
+      ]
+    ],
+    "crd_entry": "Blue Style Mastery (Cosmic Anthology - #CA34) - This card does not affect a player\nadvancing a level. It does affect gaining a level because of anger."
+  },
+  {
+    "id": "cosmic-anthology-ca35-a-heros-heart-is-strong",
+    "number": "CA35",
+    "print_number": "CA35",
+    "name": "A Hero's Heart Is Strong",
+    "printed_name": "A Hero's Heart Is Strong",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "mastery",
+    "category": "SETUP",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA35.jpg",
+    "original_scan": "sources/original-printings/CA35.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca35-a-heros-heart-is-strong.png",
+    "printed_rules": "Power: Sensei Deck. Remove all cards in all discard piles from the game. Remove from the game after use.",
+    "modern_rules": "Sensei Deck only. POWER: Banish all cards in all discard piles. Banish after use.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "artwork_origin": "Retained published V3 artwork from Trunks Saga #121.",
+    "senseiDeckOnly": true
+  },
+  {
+    "id": "cosmic-anthology-ca36-black-scout-maneuver",
+    "number": "CA36",
+    "print_number": "CA36",
+    "name": "Black Scout Maneuver",
+    "printed_name": "Black Scout Maneuver",
+    "group": "cosmic-anthology",
+    "subset": "Cosmic Anthology",
+    "emblem": "scout",
+    "category": "EVENT",
+    "style": "Freestyle",
+    "rarity": "Promo",
+    "rarity_stars": 2,
+    "release_status": "ready",
+    "source": "https://zbindr.io/products/dbz-score/sets/cosmic-anthology",
+    "source_scan": "https://static.zbindr.io/cards/dbz-score/cosmic-anthology/CA36.jpg",
+    "original_scan": "sources/original-printings/CA36.jpg",
+    "artwork_path": "native/assets/cosmic-anthology-ca36-black-scout-maneuver.png",
+    "printed_rules": "Power: (This is not a Black Style card.) Sensei Deck only. Name any Combat, Physical Combat, or Energy Combat card. All of your opponents must search their Life Decks for all copies of that card and remove them from the game. Unless you declared a Black Tokui-Waza, limit 2 per deck. Remove from the game after use.",
+    "modern_rules": "Limit 2 per deck unless you declared a Black Tokui-Waza. Sensei Deck only. Name an Event, Physical Combat, or Energy Combat card. All opponents search their Life Decks for every copy and banish them. Banish after use.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "artwork_origin": "Retained published V3 artwork from Androids Saga #98.",
+    "senseiDeckOnly": true,
+    "deckLimitUnlessBlackTokuiWaza": 2
+  }
+]

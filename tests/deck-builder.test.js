@@ -35,6 +35,8 @@ async function builder(){
  }
  const elements=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(([,id])=>[id,new Element()]));
  for(const key of ['set','style','type'])elements[key].options=[{value:''}];
+ const advancement=html.match(/id="deck-advancement">([\s\S]*?)<\/select>/)[1];
+ elements['deck-advancement'].options=[...advancement.matchAll(/<option value="([^"]+)">([^<]+)<\/option>/g)].map(([,value,textContent])=>({value,textContent}));
  elements.destination.value='auto';
  elements.filters.reset=()=>{for(const key of ['query','set','style','type'])elements[key].value='';};
  const layout=new Element(),note=new Element();layout.dataset.view='deck';

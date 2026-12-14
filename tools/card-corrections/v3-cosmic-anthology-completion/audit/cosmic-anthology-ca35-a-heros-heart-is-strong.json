@@ -1,0 +1,93 @@
+{
+  "bounds": {
+    "card-title": [
+      171.337,
+      45.9196,
+      716.327,
+      66.1608
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      184.864,
+      1382.5,
+      53.7722,
+      54.0
+    ],
+    "footer-rarity": [
+      771.293,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      831.093,
+      1392.65,
+      92.114,
+      33.708
+    ],
+    "rules-line-1": [
+      155.483,
+      1013.53,
+      748.034,
+      45.521
+    ],
+    "rules-line-2": [
+      208.697,
+      1072.53,
+      641.606,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Sensei Deck only. POWER: Banish all cards",
+      "baseline": 1049.3,
+      "width": 750.19,
+      "icon_inline": false
+    },
+    {
+      "text": "in all discard piles. Banish after use.",
+      "baseline": 1108.3,
+      "width": 644.644,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA35",
+  "id": "cosmic-anthology-ca35-a-heros-heart-is-strong",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca35-a-heros-heart-is-strong.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "a8b5afa130803a64be0ccbcbefe7984d7530df70bd76575745991d24f2998f28",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca35-a-heros-heart-is-strong.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2b241c7a08ef61f9caf5b43dfd493a58b2474369915d796f5b1294ab0e8b0e7e",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e7b69ad80cfb603308df0b9bce463788f831e59b3f18281d6e3294b41ac31c72",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca35-a-heros-heart-is-strong.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "mastery"
+}

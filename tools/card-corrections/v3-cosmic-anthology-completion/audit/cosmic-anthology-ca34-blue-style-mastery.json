@@ -1,0 +1,109 @@
+{
+  "bounds": {
+    "card-title": [
+      248.854,
+      44.5,
+      561.292,
+      69.0
+    ],
+    "card-category": [
+      383.08,
+      891.391,
+      292.839,
+      34.2188
+    ],
+    "saga-emblem": [
+      184.864,
+      1382.5,
+      53.7722,
+      54.0
+    ],
+    "footer-rarity": [
+      770.233,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      830.033,
+      1392.65,
+      94.234,
+      33.708
+    ],
+    "rules-line-1": [
+      175.834,
+      1013.53,
+      774.102,
+      45.913
+    ],
+    "rules-line-2": [
+      145.757,
+      1072.53,
+      767.487,
+      45.913
+    ],
+    "rules-line-3": [
+      148.567,
+      1131.53,
+      761.865,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Your opponent needs 6 anger to gain a level",
+      "baseline": 1049.3,
+      "width": 842.53775,
+      "icon_inline": true
+    },
+    {
+      "text": "by anger. Your Blue Style attacks gain \"HIT:",
+      "baseline": 1108.3,
+      "width": 772.1419999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Raise or lower your opponent's anger by 1.\"",
+      "baseline": 1167.3,
+      "width": 764.792,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA34",
+  "id": "cosmic-anthology-ca34-blue-style-mastery",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca34-blue-style-mastery.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "649175079eb375845cf567ffa5694898c13fa4a7d433afca30603d439388228f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca34-blue-style-mastery.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2e9c46c2b071c2324e557fcd9252996eefc8f7a5131b51d7f53d9f2ba9bc2b48",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b9ad6115498938f9ea73d8df7374dbdea6c7812c47bda041763d1c416a6aaafe",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "1a56727f337e8e793a75e590918c24f4692a3b2d9747562adb65b7106101bdf9.png",
+    "1a56727f337e8e793a75e590918c24f4692a3b2d9747562adb65b7106101bdf9.png",
+    "1a56727f337e8e793a75e590918c24f4692a3b2d9747562adb65b7106101bdf9.png",
+    "4a81d617e20eccf9df978cdfa133ece7ba2e9c9463b503c700e9082d2004b2a0.png",
+    "e9456f5d674325f54cdd05601bc16f92d4aec4c5593d3e411395f6a197ee1821.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "mastery"
+}

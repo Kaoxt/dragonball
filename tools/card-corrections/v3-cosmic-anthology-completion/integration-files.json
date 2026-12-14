@@ -1,0 +1,149 @@
+[
+  {
+    "path": "docs/arena-card-effects-audit.md",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/docs/arena-card-effects-audit.md.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "277b547e3ada81554a443940062fd436dd080323a0c6251738c1e0f3089f035d",
+    "after_sha256": "b79e0621c679230b876a40e7c300052badcb76704260adf942a7d236e4e87bdd"
+  },
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/package.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "bcbefafcc42eaf418001782471a7568aa4ade104bd5044db94b881d0f4936b17",
+    "after_sha256": "de4f5ef5674418bbd43862c792403cc5814d7497b9fe67b3bc83cd37ce0598f1"
+  },
+  {
+    "path": "public/arena-portraits.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/arena-portraits.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "19e625f593e32b7d4269cbab2e7f9a6a752be257f2319a77d074fb2960e86735",
+    "after_sha256": "ee6bd9eddbdb987d1ceadb8c46676d191bf5f2060c78233f87b5b6f99a406640"
+  },
+  {
+    "path": "public/card-effects.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/card-effects.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "9dc58e6f2c50b137cad28c2163ae9ca2cc35eb6a54dce5464e4f9a6ffc3e3727",
+    "after_sha256": "85720ca9d0360341e0969c6917c68b0294b844681b95fba931618e88d3597bd1"
+  },
+  {
+    "path": "public/card-play.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/card-play.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "d81fce14624571a79b8f36eff152ddef64b761926fb8ec80f3b7ab6bfff80977",
+    "after_sha256": "849d024de5452bb7bfe9d8ed15bd304fdc7b88a17720c97125f3c5c3984fe6d1"
+  },
+  {
+    "path": "public/card-rules.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/card-rules.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "276bff7e5a0f9144118d58aa18b31dabcd9339c9681e0403bd8ed5f6be57dcf0",
+    "after_sha256": "95641e41db0c9661b9340de5c5559ffb47eb483a2c35f3e8350ad467b4254881"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "4fb3e96888cd6d989c7cf6cbd9288c3a8a207746539153795128fac4df7a8b9e",
+    "after_sha256": "6881d382ddd39da8a3f9e08708935cebfb5ec2e7b0bf64bd508e6089551eb9fb"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "31708a3b130c4635b212eb4524c6f2e34819096a56888c24781856c36fcb252c",
+    "after_sha256": "1922e61e9d6c59e8d30c5ec07c49a6142e81871e1045376e20f4a6ffc19c5cb6"
+  },
+  {
+    "path": "public/decks/eligibility.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/decks/eligibility.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "743b018255a4c35b66d03b5c78e10c370e54a91fe7ba03d3e92acd82dc5d7aa1",
+    "after_sha256": "d1c7e426cd71ef29b56c85c09b70d544820a0714509590c33a916cefef71e5a7"
+  },
+  {
+    "path": "public/decks/store.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/decks/store.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "956af18bb34bf0b7e666e88da73457f2de26443d1fb27a48b4399c7fce33555d",
+    "after_sha256": "5c5a4b33d5a915c2232d9f2b0b343952c817b5dfa6a9d1abce06fb7315089895"
+  },
+  {
+    "path": "public/personality-power.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/personality-power.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "eabb7b532bf3047d470b05c44849dcb4bbbe5a588ba9230938efddc469e0dc39",
+    "after_sha256": "49aea08822c6fba0997f4ea74f3cbe09f4b702e0356fb9e643857f48ce88c22f"
+  },
+  {
+    "path": "public/table-power-registry.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/table-power-registry.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "3fb04bfa2dca11d6eaa505857f0251cea02206627c2ca480bda160f8abe37818",
+    "after_sha256": "90d096c1922b1b6f4281d4a731cd9ae702727203599e190e3d89afe711d57b1f"
+  },
+  {
+    "path": "public/table-powers.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/public/table-powers.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "f219208079daa1fb13678d582143a5a9b3f9ef8db9ec6946d2593d6ca38bb3e0",
+    "after_sha256": "3588f61ed79b8dcc413f98c7344d18800d56b82e7209664e37afff7354fe901d"
+  },
+  {
+    "path": "tests/card-score-50-op37-gold.test.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tests/card-score-50-op37-gold.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "8f9cebbc3ca4702519890493b3db0cec32b6182edc8e95238f6a87e44b14f276",
+    "after_sha256": "1a8282e31e677a353ab7386cec02b6af9ed6b2add9185da3b5e209dc87b369a5"
+  },
+  {
+    "path": "tests/deck-builder.test.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tests/deck-builder.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "967d48bf1e686193ca473d70537decf0162edff34139eb9b7655599ee30503a3",
+    "after_sha256": "8f9ca34b87ece281271ec0d254f826c0808c89de3afb9f9582b23606ba357cac"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tests/gt-artwork-review-49.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "d828e9a85e48fd5be98d42ae7699c1f6f49ae39b96f767127430e3cc20669b5e",
+    "after_sha256": "93e543360c2fe93fb5187a8189b91a7ce7074fd541b7847b87965d66afb87b92"
+  },
+  {
+    "path": "tests/helpers/pre-score-50-op37-gold.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tests/helpers/pre-score-50-op37-gold.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "6a39b6f52dd2c915cada2d2f55c72040247cb196d986bb5da4966903ccc7075c",
+    "after_sha256": "ac06fde05bc8d55ddbb3a5188722732b449c160d0c20ffb91a5970abeb770553"
+  },
+  {
+    "path": "tests/table-powers.test.js",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tests/table-powers.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "2b236bcf6ea625eeb032c9995dd18417d81111cccfad8264a20ccf3d9ee772d8",
+    "after_sha256": "b421642ff514b1987604003721f0e056981d3b588f479ca897440c95e84723eb"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "84978ec01c897e72aa5f0b325a0c86e63931f3f45ef9e3a4092a4f43b3ad6dd2",
+    "after_sha256": "951ce5c23fdc49a7cf4204f62b7f2a46ead395d45ecf194bfa2e2ab015bd5f71"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tools/deployment/batch-test-sources.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "6ffc3c64375256364535419b87f3c1aab2313cf9eb383620eb18de99ef1323d2",
+    "after_sha256": "0d1daefdd38b0f06d5a79d02f3ed0270fb11d105c80ae00ebd186dae96a9361a"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-cosmic-anthology-completion/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "44993494a44290c8137280199eb35fb47ef976413d224347f557b9b70478762a",
+    "after_sha256": "81d65ea89cb1eea736bb1b412ab1f4d8694c5157ee3e3755b09e8b4e503760e7"
+  }
+]

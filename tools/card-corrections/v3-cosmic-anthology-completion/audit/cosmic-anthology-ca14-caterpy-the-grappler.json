@@ -1,0 +1,133 @@
+{
+  "bounds": {
+    "card-title": [
+      210.655,
+      44.5,
+      637.691,
+      70.0324
+    ],
+    "card-category": [
+      450.823,
+      891.391,
+      157.354,
+      34.2188
+    ],
+    "saga-emblem": [
+      165.321,
+      1378.35,
+      92.8585,
+      62.2932
+    ],
+    "footer-rarity": [
+      773.97,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      833.77,
+      1392.65,
+      86.761,
+      33.708
+    ],
+    "rules-line-1": [
+      258.652,
+      1016.75,
+      602.455,
+      41.7808
+    ],
+    "rules-line-2": [
+      123.776,
+      1075.75,
+      811.449,
+      41.7808
+    ],
+    "rules-line-3": [
+      132.002,
+      1134.75,
+      794.995,
+      41.7808
+    ],
+    "rules-line-4": [
+      90.5442,
+      1193.75,
+      877.912,
+      41.4241
+    ],
+    "rules-line-5": [
+      100.633,
+      1252.75,
+      857.733,
+      41.4241
+    ]
+  },
+  "rules": [
+    {
+      "text": "Your physical attacks deal +2 stages.",
+      "baseline": 1049.3,
+      "width": 730.3767499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "POWER: When entering Combat, you may discard a",
+      "baseline": 1108.3,
+      "width": 895.3279999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Setup or Drill you have in play to gain 2 anger and",
+      "baseline": 1167.3,
+      "width": 876.8059999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "name a Setup or Drill. Search your Life Deck for a copy",
+      "baseline": 1226.3,
+      "width": 967.26,
+      "icon_inline": false
+    },
+    {
+      "text": "and set it aside. Put it into play at the end of the turn.",
+      "baseline": 1285.3,
+      "width": 945.2589999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA14",
+  "id": "cosmic-anthology-ca14-caterpy-the-grappler",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca14-caterpy-the-grappler.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "13fe3debd0961a1282a417bb7dd1211717458bd53bf7c27ac77047bafe4a59a4",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca14-caterpy-the-grappler.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a68002245dd1457931bcc355fa9ce68a900c1fe9d47af9f2fec18b6e89f71805",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b7d20cb157442f843311d6c4fea449bd7604a3b0802328d1a526f5f0e25b8f0b",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+    "cosmic-anthology-ca14-caterpy-the-grappler.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "81f5e828b2cf5832ab1034204f711cd7b6de8bdfdcdbfef298f62b100876e8ac.png"
+  ],
+  "approved_emblem": "world"
+}

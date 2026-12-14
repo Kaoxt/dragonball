@@ -195,6 +195,7 @@ function performMove(g,job,op,key) {
     op = {...op, amount:opposingDiscardCount(g,1-job.owner,op.amount)};
   }
   let candidates=targetsForMove(g,job,op),selected;if(op.amount===0)return true;
+  if(op.bottomChoices)candidates=candidates.slice(0,op.bottomChoices);
   if(op.cost)require(candidates.length>=op.amount,'Not enough cards to pay this cost.');
   if(op.random){const pool=[...candidates];selected=[];while(pool.length&&selected.length<op.amount)selected.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);}
   else if(op.choose) {
@@ -280,6 +281,7 @@ export function runCardEffectJob(g,job) {
     } else if(op.op==='levelUp') {
       if(g.players[seat].level<g.players[seat].personalities.length)levelUp(g,job,seat);
     } else if(op.op==='levelDown') {
+      if(op.atZero && (mp(g.players[seat]).uid!==job.source.uid || g.players[seat].stages!==0)){job.pc++;continue;}
       const player=g.players[seat],before=player.level;player.level=Math.max(1,player.level-1);
       if(before!==player.level){player.stages=Math.min(5,mp(player).maxStages||10);player.power=null;if(player.tablePowers)delete player.tablePowers.allyControl;for(const c of [...player.zones.drills])moveForPower(g,job,seat,'drills','discard',c);event(g,job).counters.push({owner:seat,counter:'level',before,after:player.level});}
     } else if(op.op==='edgeCount') {

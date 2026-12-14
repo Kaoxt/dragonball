@@ -2,6 +2,15 @@
 // Index 0 is zero; index 1 is the first printed power stage above zero.
 // Practice placeholders deliberately use the chart of their displayed artwork.
 const charts = {
+  "cosmic-anthology-ca1-supreme-west-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "cosmic-anthology-ca2-supreme-west-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "cosmic-anthology-ca3-supreme-west-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "cosmic-anthology-ca7-zarbon": [0, 6000, 8000, 10000, 12000, 14000, 16000, 18000, 20000, 22000, 24000],
+  "cosmic-anthology-ca8-zarbon-transformed": [0, 34000, 36000, 38000, 40000, 42000, 44000, 46000, 48000, 50000, 52000, 54000],
+  "cosmic-anthology-ca9-zarbon-fanatical": [0, 50000, 55000, 60000, 65000, 70000, 75000, 80000, 85000, 90000, 95000, 100000, 105000],
+  "cosmic-anthology-ca13-caterpy": [0, 525000, 550000, 575000, 600000, 625000, 650000, 675000, 700000, 725000, 750000],
+  "cosmic-anthology-ca14-caterpy-the-grappler": [0, 800000, 850000, 900000, 950000, 1000000, 1050000, 1100000, 1150000, 1200000, 1250000],
+  "cosmic-anthology-ca15-caterpy-the-tenacious": [0, 1300000, 1500000, 1700000, 1900000, 2100000, 2300000, 2500000, 2700000, 2900000, 3100000],
   "shadow-dragon-vi12-king-cold-the-tyrant": [0, 2150000, 2300000, 2450000, 2600000, 2750000, 2900000, 3050000, 3200000, 3350000, 3500000, 3650000, 3800000, 3950000, 4100000, 4250000, 4400000],
   "shadow-dragon-vi13-majin-yakon": [0, 355000, 360000, 365000, 370000, 375000, 380000, 385000, 390000, 395000, 400000, 405000, 410000, 415000, 420000, 425000, 430000],
   "shadow-dragon-vi14-majin-yakon-lizard-man": [0, 565000, 580000, 595000, 610000, 625000, 640000, 655000, 670000, 685000, 700000, 715000, 730000, 745000, 760000, 775000, 790000],

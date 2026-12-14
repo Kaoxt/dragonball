@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      216.118,
+      50.2213,
+      626.764,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      184.859,
+      1382.33,
+      53.7814,
+      54.3313
+    ],
+    "footer-rarity": [
+      782.609,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.408,
+      1392.65,
+      69.483,
+      33.708
+    ],
+    "rules-line-1": [
+      210.918,
+      1013.53,
+      703.738,
+      45.913
+    ],
+    "rules-line-2": [
+      175.671,
+      1072.53,
+      707.658,
+      45.521
+    ],
+    "rules-line-3": [
+      175.695,
+      1131.53,
+      707.609,
+      45.913
+    ],
+    "rules-line-4": [
+      189.746,
+      1191.85,
+      679.509,
+      44.5954
+    ],
+    "rules-line-5": [
+      221.02,
+      1249.53,
+      616.959,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "When entering Combat, take the bottom",
+      "baseline": 1049.3,
+      "width": 771.97775,
+      "icon_inline": true
+    },
+    {
+      "text": "card of your discard pile into your hand.",
+      "baseline": 1108.3,
+      "width": 710.7450000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your attacks gain \"HIT: Gain 1 anger and",
+      "baseline": 1167.3,
+      "width": 710.647,
+      "icon_inline": false
+    },
+    {
+      "text": "3 stages.\" After Zarbon takes damage,",
+      "baseline": 1226.3,
+      "width": 682.276,
+      "icon_inline": false
+    },
+    {
+      "text": "if his power rating is 0, lose 1 level.",
+      "baseline": 1285.3,
+      "width": 619.997,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA8",
+  "id": "cosmic-anthology-ca8-zarbon-transformed",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca8-zarbon-transformed.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "61910e7e5b9ecba408ee5fd9feeb8498331433ff12a5215155a9e58b19fe4313",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca8-zarbon-transformed.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ae28e38a4f50bf3e1fbf9341a4b6863b8c721bd6ce8d14779471c8e9276b6794",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "33242ee71e66e6368db7eb0ff59926e5d749b697040c90dd1d22da4e34520322",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca8-zarbon-transformed.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "frieza"
+}

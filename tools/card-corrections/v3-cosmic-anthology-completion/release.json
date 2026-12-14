@@ -1,0 +1,14 @@
+{
+  "sets": {
+    "Cosmic Anthology": 12
+  },
+  "templateVersion": 3,
+  "cardCount": 12,
+  "exports": 24,
+  "sourceArchive": "Cosmic-Anthology-Final-12.zip",
+  "archiveSha256": "ae2fefde34cc360ef130bce4c23ac79320e39b83526bea6c7addccd6a20d5819",
+  "editableRoot": "tools/card-templates/v3/cosmic-anthology-completion/editable",
+  "assetManifest": "site/asset-files.json",
+  "catalogAdditions": "catalog-import.json",
+  "review": "artwork-review.json"
+}

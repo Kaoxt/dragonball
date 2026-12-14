@@ -1,0 +1,132 @@
+{
+  "bounds": {
+    "card-title": [
+      268.771,
+      50.2213,
+      521.458,
+      70.0324
+    ],
+    "card-category": [
+      419.002,
+      891.991,
+      220.996,
+      33.0187
+    ],
+    "saga-emblem": [
+      184.859,
+      1382.33,
+      53.7814,
+      54.3313
+    ],
+    "footer-rarity": [
+      782.821,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.621,
+      1392.65,
+      69.059,
+      33.708
+    ],
+    "rules-line-1": [
+      193.618,
+      1016.75,
+      732.346,
+      41.7808
+    ],
+    "rules-line-2": [
+      89.7311,
+      1075.75,
+      879.538,
+      41.4241
+    ],
+    "rules-line-3": [
+      138.067,
+      1134.75,
+      782.867,
+      41.7808
+    ],
+    "rules-line-4": [
+      112.405,
+      1193.75,
+      834.19,
+      41.4241
+    ],
+    "rules-line-5": [
+      125.024,
+      1252.75,
+      808.952,
+      41.7808
+    ]
+  },
+  "rules": [
+    {
+      "text": "When entering Combat, take 1 of the bottom 3",
+      "baseline": 1049.3,
+      "width": 872.9177499999998,
+      "icon_inline": true
+    },
+    {
+      "text": "cards of your discard pile into your hand. Your attacks",
+      "baseline": 1108.3,
+      "width": 968.877,
+      "icon_inline": false
+    },
+    {
+      "text": "gain \"HIT: Gain 4 stages and banish the bottom 2",
+      "baseline": 1167.3,
+      "width": 862.6449999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your opponent's discard pile.\" After Zarbon",
+      "baseline": 1226.3,
+      "width": 919.8770000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "takes damage, if his power rating is 0, lose 1 level.",
+      "baseline": 1285.3,
+      "width": 891.1629999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA9",
+  "id": "cosmic-anthology-ca9-zarbon-fanatical",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca9-zarbon-fanatical.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5798a37b98080e57315919fbddd1525add3bbf15c533f63239c2d7e60e5df23e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca9-zarbon-fanatical.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "d93dac1385513ba46f2ab51af7e2a8f316f3f74c0e4bc11ef060edce15ea99cd",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "fa4293d32cc612964195d792be8499208efbc26a0d95122c0cb3d5c38f80ac31",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "cosmic-anthology-ca9-zarbon-fanatical.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "frieza"
+}

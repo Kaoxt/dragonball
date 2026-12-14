@@ -1,4 +1,4 @@
-import {finishCardUse, runCardEffectJob} from '../public/card-effects.js';
+import {finishCardUse, runCardEffectJob, queueCardEffects} from '../public/card-effects.js';
 import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {attackDamage} from '../public/attack-damage.js';
 import {readFileSync} from 'node:fs';
@@ -25,7 +25,7 @@ import {
   tablePowerRegistry
 } from '../public/table-power-registry.js';
 import {
-  beginGamePowers,
+  beginGamePowers, drainPowers,
   activeMastery,
   tableDamageModifiers,
   controlledPersonality,
@@ -134,10 +134,10 @@ function attack(g, id = red, seat = 0) {
 const styledAttack = (style, type, damage) => catalog.find(c => c.style === style && attackPower(c, 'hand')
   ?.type === type && attackPower(c, 'hand').damage === damage).id;
 
-test('all 58 published Mastery/Sensei identities are explicitly audited', () => {
+test('all 59 published Mastery/Sensei identities are explicitly audited', () => {
   assert.deepEqual(Object.keys(tablePowerRegistry).sort(), catalog.filter(c => ['Mastery', 'Sensei']
     .includes(c.type)).map(c => c.id).sort());
-  assert.equal(Object.keys(tablePowerRegistry).length, 58);
+  assert.equal(Object.keys(tablePowerRegistry).length, 59);
 });
 test('Grand Kai Sensei prevents two stages before overflow, once per Combat for either defender', () => {
   for (const seat of [0,1]) {
@@ -1222,5 +1222,99 @@ test('Bulma Sensei is optional and requires one of the seven printed MP identiti
     if (id !== 'trunks-185-trunks') choose(g,['no']);
     assert.ok(!g.pendingPower,id);
     assert.deepEqual(g.players[1].zones.deck,before);
+  }
+});
+
+test('Cosmic Anthology Blue requires six anger and gives either attacker the HIT choice', () => {
+  for (const seat of [0,1]) {
+    for (const direction of ['raise','lower']) {
+      const g=game(), other=1-seat, q=g.players[other];
+      g.combatActor=seat;
+      mastery(g,'cosmic-anthology-ca34-blue-style-mastery',seat);
+      q.anger=4;
+      changeAnger(g,{owner:other,source:q.personalities[0]},other,1);
+      assert.deepEqual([q.level,q.anger],[1,5]);
+      attack(g,'world-games-053-blue-quick-blast',seat);
+      reply(g);
+      assert.equal(g.pendingPower.seat,seat);
+      assert.deepEqual(g.pendingPower.options.map(x=>x.value),['raise','lower']);
+      choose(g,[direction]);
+      assert.deepEqual([q.level,q.anger],direction==='raise'?[2,0]:[1,4]);
+    }
+    for (const scenario of ['blocked','disabled','other style']) {
+      const g=game(), other=1-seat;
+      g.combatActor=seat;
+      mastery(g,'cosmic-anthology-ca34-blue-style-mastery',seat);
+      if (scenario==='disabled') g.players[seat].masteryDisabledTurn=g.turnNumber;
+      attack(g,scenario==='other style'?red:'world-games-053-blue-quick-blast',seat);
+      if (scenario==='blocked') {
+        const stop=card(blue);
+        g.players[other].zones.hand.push(stop);
+        reply(g,'card',{from:'hand',uid:stop.uid});
+      } else reply(g);
+      assert.ok(!g.pendingPower);
+      if (scenario==='disabled') {
+        changeAnger(g,{owner:other,source:g.players[other].personalities[0]},other,5);
+        assert.equal(g.players[other].level,2);
+      }
+    }
+  }
+});
+
+test('Cosmic Anthology Zarbon pays for the focused MP attack and gains stages and anger only on a hit', () => {
+  for (const seat of [0,1]) {
+    const g=game(), p=g.players[seat], q=g.players[1-seat];
+    g.combatActor=seat;
+    const zarbon=card('cosmic-anthology-ca7-zarbon');
+    p.personalities[0]=zarbon;
+    act(g,seat,{type:'attack',from:'mp',uid:zarbon.uid});
+    assert.equal(g.pendingAttack.focused,true);
+    assert.equal(p.stages,8);
+    reply(g);
+    assert.deepEqual([q.zones.deck.length,p.stages,p.anger],[36,10,1]);
+  }
+});
+
+test('Cosmic Anthology Zarbon draws only from the bottom three and drops a level only at zero', () => {
+  for (const stages of [0,1]) {
+    const g=game(), p=g.players[0];
+    const zarbon=card('cosmic-anthology-ca9-zarbon-fanatical');
+    p.personalities[2]=zarbon;
+    p.level=3;
+    p.stages=stages;
+    const pile=[card(blue),card(red),card(blue),card(energy)];
+    p.zones.discard=[...pile];
+    queueCardEffects(g,0,zarbon,'mp','entry');
+    drainPowers(g);
+    assert.deepEqual(g.pendingPower.options.map(x=>x.value),pile.slice(0,3).map(c=>'0:discard:'+c.uid));
+    choose(g,[g.pendingPower.options[1].value]);
+    assert.equal(p.zones.hand[0].uid,pile[1].uid);
+    queueCardEffects(g,0,zarbon,'mp','afterDamaged');
+    drainPowers(g);
+    assert.equal(p.level,stages?3:2);
+  }
+});
+
+test('Cosmic Anthology Caterpy adds physical stages and A Hero’s Heart Is Strong banishes both discards', () => {
+  for (const seat of [0,1]) {
+    const g=game(), p=g.players[seat], other=g.players[1-seat];
+    const strike = {owner:seat,from:'hand',type:'physical',cardId:red,damage:'2 stages'};
+    for (const [i,id] of ['ca13-caterpy','ca14-caterpy-the-grappler','ca15-caterpy-the-tenacious'].entries()) {
+      const actor=card('cosmic-anthology-'+id);
+      p.personalities[i]=actor;
+      p.level=i+1;
+      const impact=attackDamage(g,strike);
+      assert.ok(impact.notes.includes(actor.name+': +'+(i+1)+(i?' stages':' stage')));
+      assert.ok(!attackDamage(g,{...strike,type:'energy',cardId:energy,damage:'4 life cards'}).notes.some(n=>n.startsWith(actor.name)));
+    }
+    const setup=card('cosmic-anthology-ca35-a-heros-heart-is-strong');
+    p.zones.noncombat.push(setup);
+    p.zones.discard=[card(red),card(blue)];
+    other.zones.discard=[card(energy)];
+    queueCardEffects(g,seat,setup,'noncombat','immediate',{cleanup:true});
+    drainPowers(g);
+    assert.equal(p.zones.discard.length+other.zones.discard.length,0);
+    assert.deepEqual(p.zones.removed.map(c=>c.id).sort(),[red,blue,setup.id].sort());
+    assert.deepEqual(other.zones.removed.map(c=>c.id),[energy]);
   }
 });

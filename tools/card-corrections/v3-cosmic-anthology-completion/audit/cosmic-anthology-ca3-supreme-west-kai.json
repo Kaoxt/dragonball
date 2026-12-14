@@ -1,0 +1,121 @@
+{
+  "bounds": {
+    "card-title": [
+      254.317,
+      44.5,
+      550.365,
+      69.0
+    ],
+    "card-category": [
+      450.823,
+      891.391,
+      157.354,
+      34.2188
+    ],
+    "saga-emblem": [
+      176.426,
+      1383.41,
+      70.6481,
+      52.1759
+    ],
+    "footer-rarity": [
+      783.298,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      843.098,
+      1392.65,
+      68.105,
+      33.708
+    ],
+    "rules-line-1": [
+      240.391,
+      1013.53,
+      644.791,
+      45.913
+    ],
+    "rules-line-2": [
+      178.944,
+      1072.53,
+      701.112,
+      45.521
+    ],
+    "rules-line-3": [
+      190.273,
+      1131.53,
+      678.454,
+      44.884
+    ],
+    "rules-line-4": [
+      175.671,
+      1190.53,
+      707.658,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "When entering Combat, shuffle up to",
+      "baseline": 1049.3,
+      "width": 712.83475,
+      "icon_inline": true
+    },
+    {
+      "text": "5 cards from your discard pile into your",
+      "baseline": 1108.3,
+      "width": 703.003,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. Then take the top or bottom",
+      "baseline": 1167.3,
+      "width": 682.2760000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card of your discard pile into your hand.",
+      "baseline": 1226.3,
+      "width": 710.7450000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "CA3",
+  "id": "cosmic-anthology-ca3-supreme-west-kai",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/cosmic-anthology-ca3-supreme-west-kai.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "cd5100b508109002a39a7d6486c4068aa7d91d2ed52d9091173792b2f8ea3bf3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/cosmic-anthology-ca3-supreme-west-kai.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1013995da771c8b52c725431aa1a106aa9e4169ce8dc29558dbfaf169c24feeb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d9ae836361faeaf18edc7228891be5f75f5e7cc7c99f0104ebafe4ce863a833d",
+  "assets": [
+    "f1e082fd2d5e46ab217bee4732f1a2f9c2b5c571453000db96a36e1fb0879245.png",
+    "2229bba0945e4e92dab0fef87d4930b80a324f0d90e74a8f80c177d82d23adb9.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "286728f7329f91b3ac6a61c3ad21e7840da1b8c71459a4bf2b4de83219f397ed.png",
+    "cosmic-anthology-ca3-supreme-west-kai.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "ac0ba841d29e9676c9ee04aea08f646bd0b4c191ee4505bac64de8f1f062a9b3.png"
+  ],
+  "approved_emblem": "buu_card"
+}

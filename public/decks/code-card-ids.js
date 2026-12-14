@@ -2461,5 +2461,17 @@ export const codeCardIds = [
   "world-games-ps3-piccolo-the-puppet",
   "world-games-ps4-vegeta-the-puppet",
   "world-games-ps5-hercule-the-puppet",
-  "world-games-ps6-stupid-tricks"
+  "world-games-ps6-stupid-tricks",
+  "cosmic-anthology-ca1-supreme-west-kai",
+  "cosmic-anthology-ca2-supreme-west-kai",
+  "cosmic-anthology-ca3-supreme-west-kai",
+  "cosmic-anthology-ca7-zarbon",
+  "cosmic-anthology-ca8-zarbon-transformed",
+  "cosmic-anthology-ca9-zarbon-fanatical",
+  "cosmic-anthology-ca13-caterpy",
+  "cosmic-anthology-ca14-caterpy-the-grappler",
+  "cosmic-anthology-ca15-caterpy-the-tenacious",
+  "cosmic-anthology-ca34-blue-style-mastery",
+  "cosmic-anthology-ca35-a-heros-heart-is-strong",
+  "cosmic-anthology-ca36-black-scout-maneuver"
 ];

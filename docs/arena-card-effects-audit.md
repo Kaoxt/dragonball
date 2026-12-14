@@ -8,10 +8,10 @@ Static effect-text coverage, not a claim of complete rules conformance. Numeric 
 | --- | ---: | ---: | ---: | ---: |
 | Physical Combat | 820 | 0 | 280 | 540 |
 | Dragon Ball | 52 | 52 | 52 | 0 |
-| Setup | 360 | 0 | 66 | 294 |
+| Setup | 361 | 0 | 67 | 294 |
 | Energy Combat | 553 | 0 | 178 | 375 |
-| Main Personality | 740 | 0 | 153 | 587 |
-| Event | 329 | 0 | 33 | 296 |
+| Main Personality | 749 | 0 | 161 | 588 |
+| Event | 330 | 0 | 33 | 297 |
 | Drill | 300 | 0 | 43 | 257 |
 | Battleground | 14 | 0 | 1 | 13 |
 | Location | 18 | 0 | 2 | 16 |
