@@ -30,7 +30,8 @@ export function capturePlayMotion(game, seat, imageFor = card => card.image) {
   if (active && !stillPublic(active.motion)) finish(active);
   if (!play || play.version <= lastVersion) return null;
   lastVersion = play.version;
-  const card = cardsAt(play)?.find(c => c.uid === play.uid);
+  const zone = currentPublicZone(play);
+  const card = zone && cardsAt({...play, to:zone})?.find(c => c.uid === play.uid);
   if (!areas[play.to] || !card?.name || card.faceDown) return null;
   const from = cardNode(play.owner,play.from,play.uid);
   const origin = from?.getBoundingClientRect();
@@ -79,7 +80,11 @@ function flyToDestination(state) {
   const image = $('arena-play-reveal-image'), start = image.getBoundingClientRect();
   const back = $('arena-play-reveal-back');
   if (back) back.hidden = true;
-  const destination = destinationFor(state.motion.play);
+  // Cleanup can move the attacking or blocking card while its name is on screen.
+  // The confirmed pile flight presents that move from the combat area.
+  const play = state.motion.play;
+  if (play.cue && currentPublicZone(play) !== play.to) { finish(state); return; }
+  const destination = destinationFor(play);
   if (!destination || !image.naturalWidth || !image.animate) { finish(state); return; }
   // Keep the reveal centered even when the player is scrolled down to their hand.
   // Only after the reading pause, bring the receiving pile/area into view.
@@ -120,13 +125,14 @@ function showNext() {
   const state = active = {motion, sounds:[]};
   const overlay = $('arena-play-reveal'), panel = $('arena-play-reveal-panel'), image = $('arena-play-reveal-image');
   const cue = motion.play.cue, who = motion.mine ? 'You' : motion.player;
+  overlay.toggleAttribute('data-pile', !cue && ['discard','removed'].includes(motion.play.to));
   if (cue) overlay.setAttribute('data-combat', cue.kind);
   else overlay.removeAttribute('data-combat');
   $('arena-play-reveal-player').textContent = cue ? `${who} · ${cue.label}` : `${who} ${motion.play.from === 'hand' ? 'played' : 'used'}`;
   $('arena-play-reveal-name').textContent = motion.name;
   $('arena-play-reveal-destination').textContent = cue
     ? (cue.kind === 'attack' && cue.detail ? 'Damage · ' : '') + cue.detail
-    : `Next: ${areas[motion.play.to]}`;
+    : motion.play.to === 'discard' ? 'Discarded' : motion.play.to === 'removed' ? 'Banished' : `Next: ${areas[motion.play.to]}`;
   image.hidden = !motion.image;
   const hold = () => {
     if (active !== state || state.holding) return;

@@ -288,3 +288,17 @@ test('energy preview applies passive Vegeta reduction and ignores hidden card id
  q.zones.deck.reverse();
  assert.equal(preview(),'If unblocked · 2 life cards');
 });
+
+test('both seats see only the committed pile arrivals, including banishment and undo',()=>{
+ const g=table(true), p=g.players[1], top=p.zones.deck.slice(0,2), secret=p.zones.deck[2];
+ attack(g,'frieza-005-red-energy-disk');act(g,1,reply(g,'take'));
+ const event=view(g,0).lastPileMoves;
+ assert.deepEqual(event,view(g,1).lastPileMoves);
+ assert.deepEqual(event.moves.filter(m=>m.owner===1),top.map(c=>({owner:1,uid:c.uid,from:'deck',to:'discard'})));
+ assert.ok(!JSON.stringify(event).includes(secret.uid));
+ const uid=top[0].uid;
+ act(g,1,{type:'move',uid,from:'discard',to:'removed'});
+ assert.deepEqual(view(g,0).lastPileMoves.moves,[{owner:1,uid,from:'discard',to:'removed'}]);
+ act(g,1,{type:'undo'});assert.equal(view(g,0).lastPileMoves,null);
+ assert.ok(g.players[1].zones.discard.some(c=>c.uid===uid));
+});
