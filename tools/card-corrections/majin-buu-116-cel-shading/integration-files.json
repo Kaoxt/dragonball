@@ -22,5 +22,11 @@
     "before_file": "tools/card-corrections/majin-buu-116-cel-shading/before/tests/helpers/pre-cosmic-anthology-completion.js.gz",
     "before_sha256": "fff288a8c9e7c04aff6e2886ea1854de2cf2957717c45ece09779636d3ea0f75",
     "after_sha256": "9158f6f08bc482f8411cd9048d29a0f79aa7b9e3cc8bb09ab9a1d567a4a627e6"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_file": "tools/card-corrections/majin-buu-116-cel-shading/before/tools/deployment/batch-test-sources.json.gz",
+    "before_sha256": "8d10000c072f720653f60e738206d8677ed8c8aa84694ade9181a0a7b5d9c286",
+    "after_sha256": "5bf9a1cb95faef1dc0286f668bed4a217d57b779a86bac9676329cb3f88c00df"
   }
 ]
