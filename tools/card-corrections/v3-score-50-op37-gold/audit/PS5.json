@@ -1,0 +1,76 @@
+{
+  "id": "world-games-ps5-hercule-the-puppet",
+  "number": "PS5",
+  "svg_sha256": "05ed04608988bd4db28bda0ea352582186349621410a358e501246e3de075a83",
+  "art_sha256": "e1e1d18a5abd052666f74b6f78896de6bfe63feb5ef7a54861a8c5d7c79571e4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Hercule may play and",
+      "baseline": 1049.3,
+      "width": 446.51975000000004,
+      "icon_inline": true
+    },
+    {
+      "text": "use \"Villains only\" cards.",
+      "baseline": 1108.3,
+      "width": 443.009,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "H",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      307.171,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      374.921,
+      1015.0,
+      19.208,
+      34.3
+    ],
+    "new_visible_bounds": [
+      307.171,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dc74c2238cffbc39ae2642d708073bde3e3839182dee77cd01715dd1c60d1747",
+      "sha256": "c625505cac6041d2dbd83b2cd7bd10b1ed99019180ad76eabfe849276f7da968",
+      "bytes": 1364866,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fa0f0bf18089e40b1b8275d9fb4c2941f175e1625812e593d5d91d74890bca06",
+      "sha256": "5e066d736f16da7a8afd1b97b03044e2cec4026bbc96fe2a21ec63341ca174b3",
+      "bytes": 4334088,
+      "native_png_pixel_match": true
+    }
+  }
+}

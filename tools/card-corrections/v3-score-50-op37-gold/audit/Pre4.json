@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-pre4-shifty-dodge",
+  "number": "Pre4",
+  "svg_sha256": "26a07f07e160aa9647554cddf933d27a6233f307943b12ae8c171b658ceb936d",
+  "art_sha256": "1c6b3d4007636268bbc337a9b3edb3e3a3c030267aadff7a8f3670bc0da976b9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Your MP gains 3 stages. Banish after use.",
+      "baseline": 1108.3,
+      "width": 730.884,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "63731e8ff7ac7a97ce81924e05789821eafb72157806d4fb23147580b78502f0",
+      "sha256": "13a49b4dd612179525f6c677191754126dc9381bc72f8c90495afe307979e2f7",
+      "bytes": 1105750,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3b340f9539de1705847d60f59c336469a498c9b149d987e98652e92027bd9704",
+      "sha256": "6ee7cfb417878229daec828165bc2097208bd6108803614d46ec0db1096f4c9a",
+      "bytes": 3503434,
+      "native_png_pixel_match": true
+    }
+  }
+}

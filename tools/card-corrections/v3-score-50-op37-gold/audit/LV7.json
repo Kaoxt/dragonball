@@ -1,0 +1,60 @@
+{
+  "id": "world-games-lv7-heroes-en-masse",
+  "number": "LV7",
+  "svg_sha256": "698c7c8f955f201c17fdd8c9cf41f8d7573f0316580c48ef599912616a0d1aab",
+  "art_sha256": "916a9e92a4d070043437f65f2a61db640cb608b7532f5ddbdee1f422b2a32f88",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. POWER: The next attack",
+      "baseline": 1049.3,
+      "width": 727.2090000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you perform deals +X stages. One of",
+      "baseline": 1108.3,
+      "width": 640.7729999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your Personalities in play gains X stages.",
+      "baseline": 1167.3,
+      "width": 729.463,
+      "icon_inline": false
+    },
+    {
+      "text": "X equals the number of Allies you have in play.",
+      "baseline": 1226.3,
+      "width": 824.18,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "67377ef2c4f63611f733ebfcda8077e62bc7c04bbed31fc3544a253597b12618",
+      "sha256": "93cd8ae1eabcceec4d2d26cbe78b5b8c4138d25c857fafa7d8cfedc24cc34c40",
+      "bytes": 1334596,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e684a8c4d1b454dcbcd59a4f770c1037b69d4e5e13f34bc3fb12762b08626c9a",
+      "sha256": "2dfb0a3d85f7ec3c123786c49310140779297ad5df22ca9c734ec51a0e020a48",
+      "bytes": 4214352,
+      "native_png_pixel_match": true
+    }
+  }
+}

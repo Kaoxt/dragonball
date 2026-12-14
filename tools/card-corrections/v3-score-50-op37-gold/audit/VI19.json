@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi19-nappa-saiyan-warrior",
+  "number": "VI19",
+  "svg_sha256": "02f94e915c0fee44feaa211f8bd04f958d67f4a649513565831ad729daa6c0e3",
+  "art_sha256": "c478b1ec07d65d061d5b21fc0a195f1c9dd6ffee74066d68623ef5ffef9cb7cf",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. For the rest of",
+      "baseline": 1108.3,
+      "width": 651.602,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, you may use the Endurance on your",
+      "baseline": 1167.3,
+      "width": 788.312,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Style cards without banishing them.",
+      "baseline": 1226.3,
+      "width": 766.066,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "705acac2667d94bc08106b9010f20840f0efc297c60ef45e654dffbbad8978b5",
+      "sha256": "87886e6deb3fd4dac5aca9a2eadd99f6d0fa1d6a78ee9744aab7d2622d00957e",
+      "bytes": 1587300,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "33b787fb326a8a06c571815732f5ed16a3a53dadfe816f30b622bae4f93d2693",
+      "sha256": "60a355fc8bce7c77ae7c579b53be21863797f82c4ec1724a9f40b282d72a7f08",
+      "bytes": 5010200,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-l0-4-dragon-ball-denial",
+  "number": "L0-4",
+  "svg_sha256": "056dc2b41716ffe3bdc42799554b81c104511b6f7212d3fc12f41e1b9043afa8",
+  "art_sha256": "608d152423dfe0b314a3320693ff877af821b3020d03a0744f39150c2848f453",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 649.8870000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "no player may play Dragon Balls.",
+      "baseline": 1108.3,
+      "width": 577.71,
+      "icon_inline": false
+    },
+    {
+      "text": "Put the bottom 2 cards of your discard",
+      "baseline": 1167.3,
+      "width": 684.187,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 643.566,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4904e556ed4575b5b0e57e0535bfb9798a3e9bdaddf69f4c791ce67ad04e182a",
+      "sha256": "02876b9955c57f3f2a3fbd3b034806841a1df578c57ae82e4cb998c3269050eb",
+      "bytes": 1358404,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cde672e9191dc5bc39e3b665769cab9dc0e5a01172df83d0baec01b2a4a5b583",
+      "sha256": "d7fd1863bb77d7e8222be9c31f62a448d34fa965d83fa5a2e936818f5c27ab4c",
+      "bytes": 4365252,
+      "native_png_pixel_match": true
+    }
+  }
+}

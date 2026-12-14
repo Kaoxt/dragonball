@@ -1,0 +1,522 @@
+[
+  {
+    "source": "display/shadow-dragon-vi12-king-cold-the-tyrant.webp",
+    "destination": "assets/cards/shadow-dragon-vi12-king-cold-the-tyrant.webp",
+    "sha256": "73ae92b1ab499601b534f3941d212106691952067fdc95fd84cad263cadda1be"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi12-king-cold-the-tyrant.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi12-king-cold-the-tyrant.webp",
+    "sha256": "2978e37bb8cd8700cf71fc7ca4a47062d08293aa5ab7b5f296e7077a242e55d7"
+  },
+  {
+    "source": "display/shadow-dragon-vi13-majin-yakon.webp",
+    "destination": "assets/cards/shadow-dragon-vi13-majin-yakon.webp",
+    "sha256": "e29567a239637a377ce53b9217554e69b7b1b30c2136110af312737f86bd0ad3"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi13-majin-yakon.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi13-majin-yakon.webp",
+    "sha256": "3d22a829d6210668892bd93d120aff3d8a67fb6a9fe9e25ada4379899cecc85b"
+  },
+  {
+    "source": "display/shadow-dragon-vi14-majin-yakon-lizard-man.webp",
+    "destination": "assets/cards/shadow-dragon-vi14-majin-yakon-lizard-man.webp",
+    "sha256": "6004fcf55b46d0eeb7d95dcbf180b11fdb8b812370c9144e361d8af6192bcf33"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi14-majin-yakon-lizard-man.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi14-majin-yakon-lizard-man.webp",
+    "sha256": "b42dd9aac71aece0cae037f2d130870a884fda8582b6377780105570d71ec6ce"
+  },
+  {
+    "source": "display/shadow-dragon-vi15-majin-yakon-energy-sucker.webp",
+    "destination": "assets/cards/shadow-dragon-vi15-majin-yakon-energy-sucker.webp",
+    "sha256": "6af77bb69cbaeb135883a71ee6f2dbba31e7901d2bb9df69114b86c3b1645ef9"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi15-majin-yakon-energy-sucker.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi15-majin-yakon-energy-sucker.webp",
+    "sha256": "2a6d41ba4c04ca640381bbb62ae439badb9682ad28d16d91b473fb85e4174779"
+  },
+  {
+    "source": "display/shadow-dragon-vi16-majin-yakon-the-dark.webp",
+    "destination": "assets/cards/shadow-dragon-vi16-majin-yakon-the-dark.webp",
+    "sha256": "20abd00e185059c02739d406916012b862844b8531f43b5f9cd2cbd486627518"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi16-majin-yakon-the-dark.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi16-majin-yakon-the-dark.webp",
+    "sha256": "fb957f63155898e351937a224d42086a7124b640eb13aaab3e1ca46c785dbf6f"
+  },
+  {
+    "source": "display/shadow-dragon-vi17-nappa.webp",
+    "destination": "assets/cards/shadow-dragon-vi17-nappa.webp",
+    "sha256": "3429ad52d120a6d4c51c0802f793031ea61e07ce6c25ac96fa54f3fcc1a3051a"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi17-nappa.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi17-nappa.webp",
+    "sha256": "fb12c24fc68cb9d7b7938957efe3b5d4b395ea16f35be7c148539ddab8bcb1eb"
+  },
+  {
+    "source": "display/shadow-dragon-vi19-nappa-saiyan-warrior.webp",
+    "destination": "assets/cards/shadow-dragon-vi19-nappa-saiyan-warrior.webp",
+    "sha256": "87886e6deb3fd4dac5aca9a2eadd99f6d0fa1d6a78ee9744aab7d2622d00957e"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi19-nappa-saiyan-warrior.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi19-nappa-saiyan-warrior.webp",
+    "sha256": "60a355fc8bce7c77ae7c579b53be21863797f82c4ec1724a9f40b282d72a7f08"
+  },
+  {
+    "source": "display/shadow-dragon-vi20-nappa-energetic.webp",
+    "destination": "assets/cards/shadow-dragon-vi20-nappa-energetic.webp",
+    "sha256": "894ff661131723bfac323ca7b00d1e4cd01e95b33fea3470556751a285afd3e1"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi20-nappa-energetic.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi20-nappa-energetic.webp",
+    "sha256": "90ae4cd79d0af251000fc6c8580f3a368a0199aeee43c2928739ea5855684680"
+  },
+  {
+    "source": "display/shadow-dragon-vi21-saibaimen.webp",
+    "destination": "assets/cards/shadow-dragon-vi21-saibaimen.webp",
+    "sha256": "e82db5957e7eceb9e598abcaac98399a3f9813b7d761b2c0f3d9d7d93ff41edd"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi21-saibaimen.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi21-saibaimen.webp",
+    "sha256": "29d1cec21aff4b8cfec0f90c5a6d401329f8bb533b70ed321ad78287d54ccf8c"
+  },
+  {
+    "source": "display/shadow-dragon-vi22-saibaimen-the-green-guy.webp",
+    "destination": "assets/cards/shadow-dragon-vi22-saibaimen-the-green-guy.webp",
+    "sha256": "6e0889ba5f6b4cde1627b0806e8dc493f7140e58398f0e656b4030cbb66ec939"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi22-saibaimen-the-green-guy.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi22-saibaimen-the-green-guy.webp",
+    "sha256": "d7192bccb41874da348b6653ac1ec22a6d7a734bf91a28377bea18c597cdd298"
+  },
+  {
+    "source": "display/shadow-dragon-vi23-saibaimen-the-organic.webp",
+    "destination": "assets/cards/shadow-dragon-vi23-saibaimen-the-organic.webp",
+    "sha256": "8f9d07edd67b02388106a6fb4f9208fcbb0266853219b8841818ce0cfd65fa30"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi23-saibaimen-the-organic.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi23-saibaimen-the-organic.webp",
+    "sha256": "20bb549c03797e20b4c1f14aa693fc4c0c29434d432be6a0883a7528481a5ed4"
+  },
+  {
+    "source": "display/shadow-dragon-vi24-saibaimen-the-nutty.webp",
+    "destination": "assets/cards/shadow-dragon-vi24-saibaimen-the-nutty.webp",
+    "sha256": "9f8fbe29531646f7e947e9e35571c1cf1ed63343cf913795ac3aac76816c8a0c"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi24-saibaimen-the-nutty.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi24-saibaimen-the-nutty.webp",
+    "sha256": "bde6db7f67e868852b9f94497fd884157dccd58688e2f57b03aaa95ac4ee3f03"
+  },
+  {
+    "source": "display/shadow-dragon-vi25-zarbon.webp",
+    "destination": "assets/cards/shadow-dragon-vi25-zarbon.webp",
+    "sha256": "9ba806a23e9f6cb461f235cb8b64c5c1688da94faf2fd16e45918e4c331ef211"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi25-zarbon.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi25-zarbon.webp",
+    "sha256": "e0542bfb7d5e7cb7df0a8f5d5a195eae17abc34688133806cdc8e4e164d9a692"
+  },
+  {
+    "source": "display/shadow-dragon-vi26-zarbon-the-fashionable.webp",
+    "destination": "assets/cards/shadow-dragon-vi26-zarbon-the-fashionable.webp",
+    "sha256": "189c77b1ce0980936732239abfaf44981dc3eca0126167daef1a71cc8fb3f880"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi26-zarbon-the-fashionable.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi26-zarbon-the-fashionable.webp",
+    "sha256": "58432d5b6cc3c369a5ed1376b2df301f9f7b8ccf73716438c4a4c6d158bfec99"
+  },
+  {
+    "source": "display/shadow-dragon-vi27-zarbon-the-monstrous.webp",
+    "destination": "assets/cards/shadow-dragon-vi27-zarbon-the-monstrous.webp",
+    "sha256": "4cde9f7f19994cbd0fb7d881f558beccae1999b76e75aab0b94a7f84d6f50b04"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi27-zarbon-the-monstrous.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi27-zarbon-the-monstrous.webp",
+    "sha256": "dff7e826c3f26f6fb80d12a42b65ff3b62e6778620a65512c9aa8d1f19845fff"
+  },
+  {
+    "source": "display/shadow-dragon-vi28-zarbon-the-evil.webp",
+    "destination": "assets/cards/shadow-dragon-vi28-zarbon-the-evil.webp",
+    "sha256": "d4bee7ce9343ffc22896f75e50e04f1ef794cb78a3ceb782cab5d05da870e327"
+  },
+  {
+    "source": "downloads/shadow-dragon-vi28-zarbon-the-evil.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-vi28-zarbon-the-evil.webp",
+    "sha256": "0188f2cce47d78e1a843679ec77d183534bac9e6fd4c0bcf8800c1da0a974bec"
+  },
+  {
+    "source": "display/shadow-dragon-op36-visionless-combat-drill.webp",
+    "destination": "assets/cards/shadow-dragon-op36-visionless-combat-drill.webp",
+    "sha256": "ba75c8eaa33d7e74a9cce52815582740598855d37a8e944e52668d597bb204af"
+  },
+  {
+    "source": "downloads/shadow-dragon-op36-visionless-combat-drill.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op36-visionless-combat-drill.webp",
+    "sha256": "5503618a77a5b0000cf114f8b30ed0a9f218968ebe0ecb6db4e84fde61c4a092"
+  },
+  {
+    "source": "display/shadow-dragon-op37-crouching-goku-rising-monkey.webp",
+    "destination": "assets/cards/shadow-dragon-op37-crouching-goku-rising-monkey.webp",
+    "sha256": "05f0e4e80c13ea6b93b8dea232a87f8ef3e73c3fd112bd1552b85cc376c89ecc"
+  },
+  {
+    "source": "downloads/shadow-dragon-op37-crouching-goku-rising-monkey.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op37-crouching-goku-rising-monkey.webp",
+    "sha256": "be237ca999e084e1b8daabf6e0479a7d6489626bbf02c7faa9bb3e1c1418bf47"
+  },
+  {
+    "source": "display/shadow-dragon-op38-rainbow-kick-of-flavor.webp",
+    "destination": "assets/cards/shadow-dragon-op38-rainbow-kick-of-flavor.webp",
+    "sha256": "cada974ad6bd90051aab3fd06bb4d2ddad2f9e0b28de2a98ae436849dbe6ec92"
+  },
+  {
+    "source": "downloads/shadow-dragon-op38-rainbow-kick-of-flavor.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op38-rainbow-kick-of-flavor.webp",
+    "sha256": "2adca6ec712de6560ebe468ed97a572bb424f987a162875ed6d84ff5ff84c8a3"
+  },
+  {
+    "source": "display/shadow-dragon-op39-dbgt-the-next-kamehameha.webp",
+    "destination": "assets/cards/shadow-dragon-op39-dbgt-the-next-kamehameha.webp",
+    "sha256": "9dbead2bc15a2ca0b4ab6007912748a573ad24bcb2852d6aac07bd04c13dd933"
+  },
+  {
+    "source": "downloads/shadow-dragon-op39-dbgt-the-next-kamehameha.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op39-dbgt-the-next-kamehameha.webp",
+    "sha256": "50774811056f4c39efa1a95a8daf5a515d850e81f3635656c7ffaad639eb949c"
+  },
+  {
+    "source": "display/shadow-dragon-op40-piccolo-s-super-chop.webp",
+    "destination": "assets/cards/shadow-dragon-op40-piccolo-s-super-chop.webp",
+    "sha256": "38e8377d2d05cd4703742172b4702ee2562a7a35f3b753568acc65c1bfe4510f"
+  },
+  {
+    "source": "downloads/shadow-dragon-op40-piccolo-s-super-chop.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op40-piccolo-s-super-chop.webp",
+    "sha256": "601a4e38d972777540314651e7ec4d8d98a9fd192a4b5b6170479d8c52080d37"
+  },
+  {
+    "source": "display/shadow-dragon-op41-what-the-heck.webp",
+    "destination": "assets/cards/shadow-dragon-op41-what-the-heck.webp",
+    "sha256": "2e1800fa0973783687cd0ad4f9d5497f3d567b32859271eb546bbaa189856fbe"
+  },
+  {
+    "source": "downloads/shadow-dragon-op41-what-the-heck.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op41-what-the-heck.webp",
+    "sha256": "4047839ccfc74e5048341598c88ebde007c0eb1a704481652e219fc028006d04"
+  },
+  {
+    "source": "display/shadow-dragon-op43-split-shot.webp",
+    "destination": "assets/cards/shadow-dragon-op43-split-shot.webp",
+    "sha256": "c7688c8e6e8b7768c58768570b4f3ff381ce34ba0368e0e6ac80aeb4dd1672cb"
+  },
+  {
+    "source": "downloads/shadow-dragon-op43-split-shot.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op43-split-shot.webp",
+    "sha256": "16c4f85d6994d72489690e6f84041b0a81c19ed3b06e6e79fe5c634b2c9773a6"
+  },
+  {
+    "source": "display/shadow-dragon-op44-goku-ss4-s-discus.webp",
+    "destination": "assets/cards/shadow-dragon-op44-goku-ss4-s-discus.webp",
+    "sha256": "afae46373c3765f3371735facbd405c829b82cc058501ed84b597d1cc2211ff6"
+  },
+  {
+    "source": "downloads/shadow-dragon-op44-goku-ss4-s-discus.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-op44-goku-ss4-s-discus.webp",
+    "sha256": "f938383e69a68da9f7bc20f6c16c24a811eab957839ef2ccbf3670123ed7d5e4"
+  },
+  {
+    "source": "display/shadow-dragon-pre1-goku-s-preparation.webp",
+    "destination": "assets/cards/shadow-dragon-pre1-goku-s-preparation.webp",
+    "sha256": "46920efa3607e13ab497585c48ed78ad1817218843af76c8835b68cbc74a5451"
+  },
+  {
+    "source": "downloads/shadow-dragon-pre1-goku-s-preparation.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-pre1-goku-s-preparation.webp",
+    "sha256": "6b788fa0ed37397ab5cb72ce05bac4b5fec36b8c03b46ac783e4744601c91dde"
+  },
+  {
+    "source": "display/shadow-dragon-pre2-munching-drill.webp",
+    "destination": "assets/cards/shadow-dragon-pre2-munching-drill.webp",
+    "sha256": "d6edd733c139d9f9feca1792557536222f98d378502a00fd37c748084d420ebe"
+  },
+  {
+    "source": "downloads/shadow-dragon-pre2-munching-drill.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-pre2-munching-drill.webp",
+    "sha256": "daa8b15e6a315f4d62fc27c4ddea0f5cfd883eb3a05ef70253e27f0fc4fdcf0b"
+  },
+  {
+    "source": "display/shadow-dragon-pre3-a-new-friendship.webp",
+    "destination": "assets/cards/shadow-dragon-pre3-a-new-friendship.webp",
+    "sha256": "27c8cf0ba34c34d8826ccc617c0c36140b5b468b0372f0dbb7e47684a3c1d390"
+  },
+  {
+    "source": "downloads/shadow-dragon-pre3-a-new-friendship.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-pre3-a-new-friendship.webp",
+    "sha256": "dbd18967e4e8eeba6d965098c33547d9cfa8eb761b053ac93a444acdc289eb31"
+  },
+  {
+    "source": "display/shadow-dragon-pre4-shifty-dodge.webp",
+    "destination": "assets/cards/shadow-dragon-pre4-shifty-dodge.webp",
+    "sha256": "13a49b4dd612179525f6c677191754126dc9381bc72f8c90495afe307979e2f7"
+  },
+  {
+    "source": "downloads/shadow-dragon-pre4-shifty-dodge.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-pre4-shifty-dodge.webp",
+    "sha256": "6ee7cfb417878229daec828165bc2097208bd6108803614d46ec0db1096f4c9a"
+  },
+  {
+    "source": "display/shadow-dragon-pre5-sword-breaker.webp",
+    "destination": "assets/cards/shadow-dragon-pre5-sword-breaker.webp",
+    "sha256": "e42180a5ebfa9e972192bd1e0fd9a4cef2881df29d2eb965fd77fb1381be6663"
+  },
+  {
+    "source": "downloads/shadow-dragon-pre5-sword-breaker.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-pre5-sword-breaker.webp",
+    "sha256": "b6ba18aaef172f51d90fe4b9e09264b0b36b7320fceeceb51a4d02870afe3bad"
+  },
+  {
+    "source": "display/shadow-dragon-pre6-trunks-elbow-slam.webp",
+    "destination": "assets/cards/shadow-dragon-pre6-trunks-elbow-slam.webp",
+    "sha256": "d38f860d59cd01dbf933142379bc0a2a577a9419a4638a1408f1237031f6c624"
+  },
+  {
+    "source": "downloads/shadow-dragon-pre6-trunks-elbow-slam.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-pre6-trunks-elbow-slam.webp",
+    "sha256": "519eed2dbf0bddc17309ebfa25b6713ba4212044230a0b5af8fb5d0a7bebcce5"
+  },
+  {
+    "source": "display/shadow-dragon-l0-1-mucked.webp",
+    "destination": "assets/cards/shadow-dragon-l0-1-mucked.webp",
+    "sha256": "3327c40dfa90f9ee1ed09c17592a15c553961a42729f02cf0df6e1b9ddca595c"
+  },
+  {
+    "source": "downloads/shadow-dragon-l0-1-mucked.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-l0-1-mucked.webp",
+    "sha256": "ed479448b85788a3f3ac977fd41bc19138b1cd2424066d2f356f728a62b663f9"
+  },
+  {
+    "source": "display/shadow-dragon-l0-2-goku-ss4-s-life-saver.webp",
+    "destination": "assets/cards/shadow-dragon-l0-2-goku-ss4-s-life-saver.webp",
+    "sha256": "6be851352f921590746039a9d7f96febf16cd9e28c1ca535958c448f09b2eb41"
+  },
+  {
+    "source": "downloads/shadow-dragon-l0-2-goku-ss4-s-life-saver.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-l0-2-goku-ss4-s-life-saver.webp",
+    "sha256": "cf14fa2b07d858f2781ab3d4ae125a63332749ce8908838c349588c8a25e186b"
+  },
+  {
+    "source": "display/shadow-dragon-l0-3-heroic-stand.webp",
+    "destination": "assets/cards/shadow-dragon-l0-3-heroic-stand.webp",
+    "sha256": "4ad67f83cde5eb1d7e755345050e52bf598ddc3a9c76f93e44e233b43a593216"
+  },
+  {
+    "source": "downloads/shadow-dragon-l0-3-heroic-stand.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-l0-3-heroic-stand.webp",
+    "sha256": "e14e17508597455f3d1abcec069f51b7a06662e4e52ffa6e8327be8fd3c6ecc5"
+  },
+  {
+    "source": "display/shadow-dragon-l0-4-dragon-ball-denial.webp",
+    "destination": "assets/cards/shadow-dragon-l0-4-dragon-ball-denial.webp",
+    "sha256": "02876b9955c57f3f2a3fbd3b034806841a1df578c57ae82e4cb998c3269050eb"
+  },
+  {
+    "source": "downloads/shadow-dragon-l0-4-dragon-ball-denial.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-l0-4-dragon-ball-denial.webp",
+    "sha256": "d7fd1863bb77d7e8222be9c31f62a448d34fa965d83fa5a2e936818f5c27ab4c"
+  },
+  {
+    "source": "display/shadow-dragon-l0-5-recovery.webp",
+    "destination": "assets/cards/shadow-dragon-l0-5-recovery.webp",
+    "sha256": "1140b36fa49e606d3e695fdfebce1730b333bf448ebd9a537ead51fad321941a"
+  },
+  {
+    "source": "downloads/shadow-dragon-l0-5-recovery.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-l0-5-recovery.webp",
+    "sha256": "77796269a20f7966b970edf0c6d2cf34ee9c847c13b7f475ab1f7cf4d5fb02cb"
+  },
+  {
+    "source": "display/shadow-dragon-ht4-vegeta-ss4.webp",
+    "destination": "assets/cards/shadow-dragon-ht4-vegeta-ss4.webp",
+    "sha256": "50f7156fb2125f8b77cf7ba9f99555b50ee3476cefa99b4701466d905a3b6829"
+  },
+  {
+    "source": "downloads/shadow-dragon-ht4-vegeta-ss4.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-ht4-vegeta-ss4.webp",
+    "sha256": "7a01d3f9a16ef0ef15c58a3fa07868ccbab189c69ab8d72b450ec9e5467c4cb4"
+  },
+  {
+    "source": "foil/display/shadow-dragon-ht4-vegeta-ss4-foil.webp",
+    "destination": "assets/cards/foil/shadow-dragon-ht4-vegeta-ss4-foil.webp",
+    "sha256": "4e4abd7b5985f4ed06ed325230e8c4c8445f094c8fe22a3ddc0f3a897afe7429"
+  },
+  {
+    "source": "foil/downloads/shadow-dragon-ht4-vegeta-ss4-foil.webp",
+    "destination": "assets/cards/downloads/foil/shadow-dragon-ht4-vegeta-ss4-foil.webp",
+    "sha256": "4d86b8c166a1a19f7c31cc36570349a2ae7a0234e3715158e4cd07e13e754cf5"
+  },
+  {
+    "source": "display/shadow-dragon-ht5-omega-shenron.webp",
+    "destination": "assets/cards/shadow-dragon-ht5-omega-shenron.webp",
+    "sha256": "f86a70f02450aa2e622638f05077cabd735449350b82f3d3d75d1ce0cdc0094f"
+  },
+  {
+    "source": "downloads/shadow-dragon-ht5-omega-shenron.webp",
+    "destination": "assets/cards/downloads/shadow-dragon-ht5-omega-shenron.webp",
+    "sha256": "936cec8422e1958fe6d821942148b0874f0aef95a39b858592f55d869e44f2c8"
+  },
+  {
+    "source": "foil/display/shadow-dragon-ht5-omega-shenron-foil.webp",
+    "destination": "assets/cards/foil/shadow-dragon-ht5-omega-shenron-foil.webp",
+    "sha256": "1e76b1166de7f9a703705ca7750cc9de8446e55c534315101b26807a029e338b"
+  },
+  {
+    "source": "foil/downloads/shadow-dragon-ht5-omega-shenron-foil.webp",
+    "destination": "assets/cards/downloads/foil/shadow-dragon-ht5-omega-shenron-foil.webp",
+    "sha256": "67ce0143c4ec793437b18980e4ac2843ed5b807c28dd0c59ab43bcce2e024372"
+  },
+  {
+    "source": "display/world-games-lv1-king-cold-the-boastful.webp",
+    "destination": "assets/cards/world-games-lv1-king-cold-the-boastful.webp",
+    "sha256": "c0907730cbf8afef8b83a03ba203b292e1185e897fd6111906d1d742095cfce7"
+  },
+  {
+    "source": "downloads/world-games-lv1-king-cold-the-boastful.webp",
+    "destination": "assets/cards/downloads/world-games-lv1-king-cold-the-boastful.webp",
+    "sha256": "5fe548241432d1d4a4fa1b51a60bb9aff5d7aae74d7c213a4a51c4ed38a00b0d"
+  },
+  {
+    "source": "display/world-games-lv2-frieza-the-untouchable.webp",
+    "destination": "assets/cards/world-games-lv2-frieza-the-untouchable.webp",
+    "sha256": "946077f9f7891a765c748e0db86040d669c439bd8eba41be5bbf785e24ee5d37"
+  },
+  {
+    "source": "downloads/world-games-lv2-frieza-the-untouchable.webp",
+    "destination": "assets/cards/downloads/world-games-lv2-frieza-the-untouchable.webp",
+    "sha256": "2634e20963f18ba76cc2224e2a3f6aa3a73b57c04d08fd9f387ab38e0046c42b"
+  },
+  {
+    "source": "display/world-games-lv3-rats-foiled-again.webp",
+    "destination": "assets/cards/world-games-lv3-rats-foiled-again.webp",
+    "sha256": "dca980ee675f5f14fd4d9ea5935456fea285ca3c78409aed3423c7c348adf3d1"
+  },
+  {
+    "source": "downloads/world-games-lv3-rats-foiled-again.webp",
+    "destination": "assets/cards/downloads/world-games-lv3-rats-foiled-again.webp",
+    "sha256": "f49264ac361883055e917040d2921916e2b9797aaa31552e9acc71a269b08e0d"
+  },
+  {
+    "source": "display/world-games-lv4-grand-kai-sensei.webp",
+    "destination": "assets/cards/world-games-lv4-grand-kai-sensei.webp",
+    "sha256": "8343520f59b15a16e922fafbff7bbf5bdc3c1d3ef7a26c00e8b7c66d9ab7daee"
+  },
+  {
+    "source": "downloads/world-games-lv4-grand-kai-sensei.webp",
+    "destination": "assets/cards/downloads/world-games-lv4-grand-kai-sensei.webp",
+    "sha256": "d3315fa4a4f939eb8e0914cc8dcc4cc37d195ee96675491bc3f718d4cc3b1455"
+  },
+  {
+    "source": "display/world-games-lv5-jeice-the-avenger.webp",
+    "destination": "assets/cards/world-games-lv5-jeice-the-avenger.webp",
+    "sha256": "e5bfea115bbbe59e5474063e5174f8d33159e6c0a34eccaaae19f43b6a09564e"
+  },
+  {
+    "source": "downloads/world-games-lv5-jeice-the-avenger.webp",
+    "destination": "assets/cards/downloads/world-games-lv5-jeice-the-avenger.webp",
+    "sha256": "6522735190435ad5d4bcf282e6506c054e7a38a02da7d81cab2624914a9283e4"
+  },
+  {
+    "source": "display/world-games-lv6-cell-s-neck-grab.webp",
+    "destination": "assets/cards/world-games-lv6-cell-s-neck-grab.webp",
+    "sha256": "7d5f145f76c6986853cb7f0b9772a7657940b86c16e151fc8c74b3104ad64156"
+  },
+  {
+    "source": "downloads/world-games-lv6-cell-s-neck-grab.webp",
+    "destination": "assets/cards/downloads/world-games-lv6-cell-s-neck-grab.webp",
+    "sha256": "47c0b00fea60e534d6795b59d816f7df86855d8f362be4608f237e3a101f7c81"
+  },
+  {
+    "source": "display/world-games-lv7-heroes-en-masse.webp",
+    "destination": "assets/cards/world-games-lv7-heroes-en-masse.webp",
+    "sha256": "93cd8ae1eabcceec4d2d26cbe78b5b8c4138d25c857fafa7d8cfedc24cc34c40"
+  },
+  {
+    "source": "downloads/world-games-lv7-heroes-en-masse.webp",
+    "destination": "assets/cards/downloads/world-games-lv7-heroes-en-masse.webp",
+    "sha256": "2dfb0a3d85f7ec3c123786c49310140779297ad5df22ca9c734ec51a0e020a48"
+  },
+  {
+    "source": "display/world-games-ps1-cell-the-puppet.webp",
+    "destination": "assets/cards/world-games-ps1-cell-the-puppet.webp",
+    "sha256": "49ac204b83c28ef52a6e05a81d0f5f15ae42800356ec359e96167274ed7d2b6b"
+  },
+  {
+    "source": "downloads/world-games-ps1-cell-the-puppet.webp",
+    "destination": "assets/cards/downloads/world-games-ps1-cell-the-puppet.webp",
+    "sha256": "7f912e6b9787440f0c68af626004801dfe1395a771d0abff20614adea63cc2e4"
+  },
+  {
+    "source": "display/world-games-ps2-goku-the-puppet.webp",
+    "destination": "assets/cards/world-games-ps2-goku-the-puppet.webp",
+    "sha256": "d8d580d5bb09e399e036d734ae8f1a7b986d1cdbb4bdb3f6c0648024c7d2d6e3"
+  },
+  {
+    "source": "downloads/world-games-ps2-goku-the-puppet.webp",
+    "destination": "assets/cards/downloads/world-games-ps2-goku-the-puppet.webp",
+    "sha256": "7fe6be0a2e7b2779955822e70fa89b9509ebd06ee1ae403054aeb39bbc7bfa1b"
+  },
+  {
+    "source": "display/world-games-ps3-piccolo-the-puppet.webp",
+    "destination": "assets/cards/world-games-ps3-piccolo-the-puppet.webp",
+    "sha256": "1da3e1c722ae11f8964bd3f3a65115f99d3085282ebb3a37395f98cd6b7b7854"
+  },
+  {
+    "source": "downloads/world-games-ps3-piccolo-the-puppet.webp",
+    "destination": "assets/cards/downloads/world-games-ps3-piccolo-the-puppet.webp",
+    "sha256": "1866c0059a5746a143150ae4bcaad0c0ed9533904c3dd7c4498be846667fb66f"
+  },
+  {
+    "source": "display/world-games-ps4-vegeta-the-puppet.webp",
+    "destination": "assets/cards/world-games-ps4-vegeta-the-puppet.webp",
+    "sha256": "6756a86d360cf6fab433034e6e5bfe2b743c6b9c82a5d97c8d5570b04e8909a6"
+  },
+  {
+    "source": "downloads/world-games-ps4-vegeta-the-puppet.webp",
+    "destination": "assets/cards/downloads/world-games-ps4-vegeta-the-puppet.webp",
+    "sha256": "252a8f70235fdc38d5bca108bb1530e9ede16b25636865bfc3e94589b51359a3"
+  },
+  {
+    "source": "display/world-games-ps5-hercule-the-puppet.webp",
+    "destination": "assets/cards/world-games-ps5-hercule-the-puppet.webp",
+    "sha256": "c625505cac6041d2dbd83b2cd7bd10b1ed99019180ad76eabfe849276f7da968"
+  },
+  {
+    "source": "downloads/world-games-ps5-hercule-the-puppet.webp",
+    "destination": "assets/cards/downloads/world-games-ps5-hercule-the-puppet.webp",
+    "sha256": "5e066d736f16da7a8afd1b97b03044e2cec4026bbc96fe2a21ec63341ca174b3"
+  },
+  {
+    "source": "display/world-games-ps6-stupid-tricks.webp",
+    "destination": "assets/cards/world-games-ps6-stupid-tricks.webp",
+    "sha256": "c027f427465866aa2557bc15f663b6030786caa7b6794d561a8f1628084f3380"
+  },
+  {
+    "source": "downloads/world-games-ps6-stupid-tricks.webp",
+    "destination": "assets/cards/downloads/world-games-ps6-stupid-tricks.webp",
+    "sha256": "565d21e9a782f9b6e2acd02e904cc085b3bd2104704467fd1a86bb40d1fd591f"
+  }
+]

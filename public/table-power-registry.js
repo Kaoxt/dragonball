@@ -39,6 +39,8 @@ const rows = [
   ['world-games-149-south-kai-sensei', [action('south-kai', 'planning', 'Search for a Level 1 Ally',
     'game')]],
   ['world-games-156-west-kai-sensei', [action('west-kai', 'attack', 'Discard opposing Drills', 'game')]],
+  ['world-games-lv4-grand-kai-sensei', [
+    action('grand-kai', 'defense', 'Prevent 2 stages of damage', 'combat')]],
   ['majin-buu-126-black-style-mastery', [action('black-buu', 'attack',
     'Discard Black to gain anger and stages')]],
   ['majin-buu-128-blue-style-mastery', [action('blue-buu', 'defense',

@@ -1,0 +1,88 @@
+{
+  "id": "world-games-ps3-piccolo-the-puppet",
+  "number": "PS3",
+  "svg_sha256": "351f30ecbb986af32aba9b7ecd8383d1729453de48105c83afa1824db7f349a0",
+  "art_sha256": "5cf5315d5083d0d79c93f6a9300bf320f6e9a76a5bb4548452d1fa77c5b33363",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. HIT: For the rest",
+      "baseline": 1108.3,
+      "width": 674.975,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, all cards in your Life Deck",
+      "baseline": 1167.3,
+      "width": 662.2350000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "with no Endurance have Endurance 1.",
+      "baseline": 1226.3,
+      "width": 659.491,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b786ddb01d1aa8952178ae1550324eb2c5fe0ff87d0930f0c545524f04893c54",
+      "sha256": "1da3e1c722ae11f8964bd3f3a65115f99d3085282ebb3a37395f98cd6b7b7854",
+      "bytes": 1424022,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5a0e33653158cdefde2c0f44975fc84a61e82ed9a9f217807d1a8a8f0a84238b",
+      "sha256": "1866c0059a5746a143150ae4bcaad0c0ed9533904c3dd7c4498be846667fb66f",
+      "bytes": 4664028,
+      "native_png_pixel_match": true
+    }
+  }
+}

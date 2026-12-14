@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-vi27-zarbon-the-monstrous",
+  "number": "VI27",
+  "svg_sha256": "d0a4146c9c5c48bd3a58966e104a5e4adf3166647fa6767afc4aa6a070bdfa8d",
+  "art_sha256": "78f9f05a24f858db7104165435ed2749808b0ea05e91b512cdd2299e986a2d6a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 10 life cards.",
+      "baseline": 1049.3,
+      "width": 737.7531555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "Focused. For the rest of Combat, when",
+      "baseline": 1108.3,
+      "width": 683.109,
+      "icon_inline": false
+    },
+    {
+      "text": "you capture a Dragon Ball, draw 2 cards.",
+      "baseline": 1167.3,
+      "width": 718.0949999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      161.407,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      215.954,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      161.407,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2ec6fe6a5035073834be8468b0bab5254ea0cb2fbc5e4f9ce070024a2baa59c7",
+      "sha256": "4cde9f7f19994cbd0fb7d881f558beccae1999b76e75aab0b94a7f84d6f50b04",
+      "bytes": 1476270,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5c38da4c347c9d42b6b7cb8cf984f1aacb8cc7a19142037293c01691417b3f55",
+      "sha256": "dff7e826c3f26f6fb80d12a42b65ff3b62e6778620a65512c9aa8d1f19845fff",
+      "bytes": 4750230,
+      "native_png_pixel_match": true
+    }
+  }
+}

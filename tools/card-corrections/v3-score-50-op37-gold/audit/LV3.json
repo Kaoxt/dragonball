@@ -1,0 +1,54 @@
+{
+  "id": "world-games-lv3-rats-foiled-again",
+  "number": "LV3",
+  "svg_sha256": "4a8806a211c26fba662c768de2030b7d01d1233dcabbf8504e5c907b91c75443",
+  "art_sha256": "cb80d958fda7284b2b96d7edffad10b5c4d9b240ad8e2204f44fc28233799fb2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Villains only.",
+      "baseline": 1049.3,
+      "width": 524.398,
+      "icon_inline": false
+    },
+    {
+      "text": "Discard an Ally in play. Non-Combat cards",
+      "baseline": 1108.3,
+      "width": 742.1050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot be used for the rest of Combat.",
+      "baseline": 1167.3,
+      "width": 683.7950000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a4e746f0bf2320735db945aa58e3ac71da32d1a2476d1267c14abc3b927273c1",
+      "sha256": "dca980ee675f5f14fd4d9ea5935456fea285ca3c78409aed3423c7c348adf3d1",
+      "bytes": 1517268,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5e5ab980ddc8e153b0ec06757a91ea6c8fb90e1b709c014ab8276b3871b13441",
+      "sha256": "f49264ac361883055e917040d2921916e2b9797aaa31552e9acc71a269b08e0d",
+      "bytes": 4957362,
+      "native_png_pixel_match": true
+    }
+  }
+}

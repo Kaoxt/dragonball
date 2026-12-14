@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-op43-split-shot",
+  "number": "OP43",
+  "svg_sha256": "f5c2d4c08fd9c3ac7ad7fe91a62fca24cfa70360edbe6cad594faeb6b09fa354",
+  "art_sha256": "a3e5b73d2f55bab4676d7a4769d887d012cb721a616beafb704b0f96a8a749d5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 18 life cards. Empower 3.",
+      "baseline": 1108.3,
+      "width": 606.277,
+      "icon_inline": false
+    },
+    {
+      "text": "If performed by an Ally, for the rest of Combat,",
+      "baseline": 1167.3,
+      "width": 826.434,
+      "icon_inline": false
+    },
+    {
+      "text": "whenever one of your Allies performs an attack,",
+      "baseline": 1226.3,
+      "width": 855.687,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent skips their next Attack Phase.",
+      "baseline": 1285.3,
+      "width": 800.1210000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "420c0fd767774577676130c52b6bf21760df4f2389c00a1388da80911526f8b8",
+      "sha256": "c7688c8e6e8b7768c58768570b4f3ff381ce34ba0368e0e6ac80aeb4dd1672cb",
+      "bytes": 1428656,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9cb094f501d0a258f8edb610d22a77ada93009d6883eb0978ac23d2edae11b56",
+      "sha256": "16c4f85d6994d72489690e6f84041b0a81c19ed3b06e6e79fe5c634b2c9773a6",
+      "bytes": 4705846,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-op36-visionless-combat-drill",
+  "number": "OP36",
+  "svg_sha256": "790afa27dec601030fe01e1a7f7606ddf9413e5d8bc98265393f64a9fdd75e03",
+  "art_sha256": "72c1af362f71f6715ff5994c8e9055f8c107560b8864301c62c9a7c3024d4de9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Your opponent cannot use cards",
+      "baseline": 1049.3,
+      "width": 885.6527500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "that look at your hand. Your MP gains +1 PUR.",
+      "baseline": 1108.3,
+      "width": 794.9269999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      330.272,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      397.042,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      330.272,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5568d81fa9c8c130eccff6c4cdeff8e32a184aab91701f492dac8d8b16c4e069",
+      "sha256": "ba75c8eaa33d7e74a9cce52815582740598855d37a8e944e52668d597bb204af",
+      "bytes": 1306588,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a5fcb2e062a5da7975ea091b1a7c67080531aef359943b960d2c44cfbec09a1c",
+      "sha256": "5503618a77a5b0000cf114f8b30ed0a9f218968ebe0ecb6db4e84fde61c4a092",
+      "bytes": 4181386,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -4045,6 +4045,34 @@
         4317
       ],
       "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "world-games-lv3-rats-foiled-again",
+      "rules": "Limit 1 per deck. Villains only. Discard an Ally in play. Non-Combat cards cannot be used for the rest of Combat.",
+      "reason": "The restriction covers both Setups and Drills through the end of Combat. The Ally discarded is a separate part of the effect.",
+      "source_scan": "tools/card-templates/v3/score-50-op37-gold/editable/print-references/LV3.jpg",
+      "source_sha256": "94b63b6f9d47e864c341ff098f63d929317cf5c2c8d6d8093152f2111a72ffc6",
+      "native_rules_audit": "tools/card-corrections/v3-score-50-op37-gold/audit/LV3.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "world-games-ps6-stupid-tricks",
+      "rules": "Discard a Non-Combat card in play. Lower your opponent's anger by 1 level. Gain 3 stages.",
+      "reason": "The discard can select either a Setup or a Drill in play. The anger and stage changes are separate effects.",
+      "source_scan": "tools/card-templates/v3/score-50-op37-gold/editable/print-references/PS6.jpg",
+      "source_sha256": "bbcf7495957f5d0bc14c2c3e5bbfb3b525ce08e9a50d90826c8bc88577127c76",
+      "native_rules_audit": "tools/card-corrections/v3-score-50-op37-gold/audit/PS6.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
     }
   ]
 }

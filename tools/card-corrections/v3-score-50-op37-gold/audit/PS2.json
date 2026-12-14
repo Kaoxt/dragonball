@@ -1,0 +1,82 @@
+{
+  "id": "world-games-ps2-goku-the-puppet",
+  "number": "PS2",
+  "svg_sha256": "9f2d6185fe08960c08a9953c6e96017842af940fd046fd132063050f03f4fef6",
+  "art_sha256": "d9aa637f89903dd47c85f74fc893abb60466746132c25f66cb06dd2cf60bb122",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: If the bottom card of your discard pile is a",
+      "baseline": 1108.3,
+      "width": 827.1199999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Goku Named card, you may put it into your hand.",
+      "baseline": 1167.3,
+      "width": 861.2239999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "10060182c7fb3e8647fbcf82a9b971e3153c1ea444899cb56a9beb25e6381c49",
+      "sha256": "d8d580d5bb09e399e036d734ae8f1a7b986d1cdbb4bdb3f6c0648024c7d2d6e3",
+      "bytes": 1474718,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7a1e9b437d361968dd14a7d8b06e7958e5cdfc51ff850c2a3aded55d9b4deb3f",
+      "sha256": "7fe6be0a2e7b2779955822e70fa89b9509ebd06ee1ae403054aeb39bbc7bfa1b",
+      "bytes": 4688206,
+      "native_png_pixel_match": true
+    }
+  }
+}

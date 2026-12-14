@@ -1,0 +1,35 @@
+{
+  "id": "shadow-dragon-ht4-vegeta-ss4",
+  "number": "HT4",
+  "svg_sha256": "a2a80eff883b82a4aa08e24314768f41a0921a1ddbe2f00a901a9668f1efcce3",
+  "art_sha256": "64357293722a7f6edae76eca9edef7a5fd9a15864e45ab9f7db80743c2034d30",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 0
+  },
+  "rule_scale": 1,
+  "rules": [],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "108f3f63e30f4dea9525c248da9ed4073bda4611d75f97b2441459f29c0f4b61",
+      "sha256": "50f7156fb2125f8b77cf7ba9f99555b50ee3476cefa99b4701466d905a3b6829",
+      "bytes": 1430014,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "463a13ca40fde577d3dd19aae1f0e3009994612c00241262b1af8b6e37c4b980",
+      "sha256": "7a01d3f9a16ef0ef15c58a3fa07868ccbab189c69ab8d72b450ec9e5467c4cb4",
+      "bytes": 4297722,
+      "native_png_pixel_match": true
+    }
+  }
+}

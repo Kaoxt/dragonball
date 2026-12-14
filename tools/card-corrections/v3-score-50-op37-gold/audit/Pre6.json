@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-pre6-trunks-elbow-slam",
+  "number": "Pre6",
+  "svg_sha256": "3c14fcf93125dbce463ba0b7ba80a984614dfb769ed3c580987ced75ec3e3c8e",
+  "art_sha256": "728bcff79758f57bd3701defe2c2e5131eabb7e9dfd05fbe262c000a1fd8bfbe",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. You may choose a",
+      "baseline": 1108.3,
+      "width": 738.2830000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Backer in your Sensei Deck and swap it with",
+      "baseline": 1167.3,
+      "width": 783.363,
+      "icon_inline": false
+    },
+    {
+      "text": "the Backer you are using for your Hi-Techs.",
+      "baseline": 1226.3,
+      "width": 772.583,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a68ba6179ff6ca06eeaf4dd235ce1fba66d87493d1c2d1fb6dadd74730484a28",
+      "sha256": "d38f860d59cd01dbf933142379bc0a2a577a9419a4638a1408f1237031f6c624",
+      "bytes": 1350132,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b3dfcc5696418fad17532506ff5bcc7e58a6db0757b976d7551f3cef2b2a82bd",
+      "sha256": "519eed2dbf0bddc17309ebfa25b6713ba4212044230a0b5af8fb5d0a7bebcce5",
+      "bytes": 4443208,
+      "native_png_pixel_match": true
+    }
+  }
+}

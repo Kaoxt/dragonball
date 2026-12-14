@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi26-zarbon-the-fashionable",
+  "number": "VI26",
+  "svg_sha256": "dc801d28a968487afed6975bbed4f758517d2851aea4b42c1a1760fa85a18708",
+  "art_sha256": "9c9fc4f82494a83976581f0f7b2fe9677c91fe91c28f76488e9ae54b5ae7fff4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. HIT: If this attack",
+      "baseline": 1108.3,
+      "width": 707.6090000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "dealt at least 5 life cards, search your",
+      "baseline": 1167.3,
+      "width": 674.5340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Dragon Ball and play it.",
+      "baseline": 1226.3,
+      "width": 675.759,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "84abaf05de8eeb8a89b2d9b488a8417354a8aef0e452f46f540b6e70a9d50b67",
+      "sha256": "189c77b1ce0980936732239abfaf44981dc3eca0126167daef1a71cc8fb3f880",
+      "bytes": 1448528,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "40d3ded92f0d999a4b7590cfd9dc90ea176456c88196adabe23d307bc3cb675f",
+      "sha256": "58432d5b6cc3c369a5ed1376b2df301f9f7b8ccf73716438c4a4c6d158bfec99",
+      "bytes": 4741220,
+      "native_png_pixel_match": true
+    }
+  }
+}

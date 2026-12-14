@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-vi24-saibaimen-the-nutty",
+  "number": "VI24",
+  "svg_sha256": "226a586e5e850166fdf308209d1231e634fa255966e76e2a4cc9748bc5e3b6df",
+  "art_sha256": "aa46a3e794b1a10a094830a5edf379e5d04fcf2650400f1e1cfaab0e4e4909f4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If your non-damage effects make",
+      "baseline": 1049.3,
+      "width": 660.01275,
+      "icon_inline": true
+    },
+    {
+      "text": "your opponent discard or banish 5 or",
+      "baseline": 1108.3,
+      "width": 654.1009999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "more cards during one Combat, you",
+      "baseline": 1167.3,
+      "width": 630.7280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "may end Combat immediately after",
+      "baseline": 1226.3,
+      "width": 622.4960000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent finishes discarding.",
+      "baseline": 1285.3,
+      "width": 616.518,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      200.155,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      267.905,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      200.155,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a14c8cfa0dcba91385136be2ac00e4e9b8a7a05d81f9cf8d16a50f79f3267676",
+      "sha256": "9f8fbe29531646f7e947e9e35571c1cf1ed63343cf913795ac3aac76816c8a0c",
+      "bytes": 1504910,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "399009566fb32797fdca3ed107470ff5939377518177386aa0ebf3518da86195",
+      "sha256": "bde6db7f67e868852b9f94497fd884157dccd58688e2f57b03aaa95ac4ee3f03",
+      "bytes": 5021872,
+      "native_png_pixel_match": true
+    }
+  }
+}

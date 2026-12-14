@@ -1,0 +1,76 @@
+{
+  "id": "world-games-ps1-cell-the-puppet",
+  "number": "PS1",
+  "svg_sha256": "3ada4e9cbc82105235cc68a476e9519ca2e9f78810aa015241d224125e58158c",
+  "art_sha256": "80db7b86a314ce6b82e4476e05df9f7cf05820206175af4ffecaa2e178d851a9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "All Physical Combat cards in your Life Deck",
+      "baseline": 1049.3,
+      "width": 832.6887499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "with no Endurance have Endurance 2.",
+      "baseline": 1108.3,
+      "width": 667.037,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      113.646,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      179.898,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      113.646,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5ef644a2dec48cd90082c059ea8f2e000c9986ee11d3b3277a911aca486d5cf9",
+      "sha256": "49ac204b83c28ef52a6e05a81d0f5f15ae42800356ec359e96167274ed7d2b6b",
+      "bytes": 1416074,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ab9306d65eeaa61e92544bd9ce0ad2d2250fdbbb22dfdc8dff3d40f21292d1f4",
+      "sha256": "7f912e6b9787440f0c68af626004801dfe1395a771d0abff20614adea63cc2e4",
+      "bytes": 4704002,
+      "native_png_pixel_match": true
+    }
+  }
+}

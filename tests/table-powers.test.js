@@ -134,10 +134,42 @@ function attack(g, id = red, seat = 0) {
 const styledAttack = (style, type, damage) => catalog.find(c => c.style === style && attackPower(c, 'hand')
   ?.type === type && attackPower(c, 'hand').damage === damage).id;
 
-test('all 57 published Mastery/Sensei identities are explicitly audited', () => {
+test('all 58 published Mastery/Sensei identities are explicitly audited', () => {
   assert.deepEqual(Object.keys(tablePowerRegistry).sort(), catalog.filter(c => ['Mastery', 'Sensei']
     .includes(c.type)).map(c => c.id).sort());
-  assert.equal(Object.keys(tablePowerRegistry).length, 57);
+  assert.equal(Object.keys(tablePowerRegistry).length, 58);
+});
+test('Grand Kai Sensei prevents two stages before overflow, once per Combat for either defender', () => {
+  for (const seat of [0,1]) {
+    const g = game(), other = 1-seat;
+    const action = () => view(g,seat).players[seat].senseiPower.actions[0];
+    sensei(g,'world-games-lv4-grand-kai-sensei',seat);
+    g.combatActor = other;
+    g.players[seat].stages = 2;
+    assert.match(action().reason,/defending/);
+    attack(g,'cell-054-saiyan-strike',other);
+    assert.equal(action().reason,'');
+    use(g,seat,'sensei:grand-kai');
+    assert.deepEqual([g.lastDamage.stages,g.lastDamage.life],[2,1]);
+    assert.ok(!g.pendingAttack);
+    g.combatActor = other;
+    attack(g,'cell-054-saiyan-strike',other);
+    assert.match(action().reason,/Already used/);
+    assert.throws(() => use(g,seat,'sensei:grand-kai'),/Already used/);
+    reply(g);
+    assert.equal(g.lastDamage.life,5);
+    g.combatId = (g.combatId ?? g.turnNumber)+1;
+    g.combatActor = other;
+    attack(g,black,other);
+    assert.match(action().reason,/Focused/);
+    assert.throws(() => use(g,seat,'sensei:grand-kai'),/Focused/);
+    reply(g);
+    g.combatActor = other;
+    attack(g,'cell-054-saiyan-strike',other);
+    assert.equal(action().reason,'');
+    use(g,seat,'sensei:grand-kai');
+    assert.equal(g.lastDamage.life,3);
+  }
 });
 test('King Kai Sensei reduces opposing discards and banishments before either player chooses targets', () => {
   for (const seat of [0,1]) {

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-pre5-sword-breaker",
+  "number": "Pre5",
+  "svg_sha256": "7595fe4c057cf0d66516aeada0d392ef064b81a2e1afb3a463ec8f38050d7fe4",
+  "art_sha256": "702da53bfa291ed0f4292f1bfc05a19483eb449a92ad7d74f720512c46107d6d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. If used against a Villain,",
+      "baseline": 1108.3,
+      "width": 838.88,
+      "icon_inline": false
+    },
+    {
+      "text": "this attack is Focused and you shuffle up to 3",
+      "baseline": 1167.3,
+      "width": 806.2950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your discard pile into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 857.7450000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d3110a818023f19e045392bd8ac1d2d97307ace111bf5ea62f22fb7b5553bb1c",
+      "sha256": "e42180a5ebfa9e972192bd1e0fd9a4cef2881df29d2eb965fd77fb1381be6663",
+      "bytes": 1168518,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b2f202897a5fef75c1bd745525079228acc8f3e5a7ae733449712eed29194dbb",
+      "sha256": "b6ba18aaef172f51d90fe4b9e09264b0b36b7320fceeceb51a4d02870afe3bad",
+      "bytes": 3736276,
+      "native_png_pixel_match": true
+    }
+  }
+}

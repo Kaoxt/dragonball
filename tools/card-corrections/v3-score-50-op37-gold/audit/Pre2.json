@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-pre2-munching-drill",
+  "number": "Pre2",
+  "svg_sha256": "804d4e573deec52f795944a64e9e53f89031e801564bc5d036a3c664a224be3a",
+  "art_sha256": "ce773211d04fa573832b4b079fd6a8a1be47a3dbd9d80a23683623701fe02c3c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. At the beginning",
+      "baseline": 1049.3,
+      "width": 597.58175,
+      "icon_inline": true
+    },
+    {
+      "text": "of your turn, banish the bottom 3",
+      "baseline": 1108.3,
+      "width": 583.4920000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cards of your opponent's discard pile.",
+      "baseline": 1167.3,
+      "width": 670.3200000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      473.867,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      540.119,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      473.867,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2eded83a8ca168422d690ea52afd123d019be5e73e0eb337ad24c11038304f8d",
+      "sha256": "d6edd733c139d9f9feca1792557536222f98d378502a00fd37c748084d420ebe",
+      "bytes": 1426594,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5d4c99b8a0acc668519409d693708141582370358e41b81bca33189c7dffac6e",
+      "sha256": "daa8b15e6a315f4d62fc27c4ddea0f5cfd883eb3a05ef70253e27f0fc4fdcf0b",
+      "bytes": 4786896,
+      "native_png_pixel_match": true
+    }
+  }
+}

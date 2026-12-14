@@ -1,0 +1,82 @@
+{
+  "id": "world-games-lv2-frieza-the-untouchable",
+  "number": "LV2",
+  "svg_sha256": "294456c1b5e3d35bc43ca201b7e8561892cc836b5960bc08d804fddb59f0547a",
+  "art_sha256": "b48057ed324e78f9d38ca6fbf5bbce19a49256fe4050e1d2e5ef0fe720c6e929",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Immediately after a physical attack",
+      "baseline": 1049.3,
+      "width": 698.72275,
+      "icon_inline": true
+    },
+    {
+      "text": "you performed that does not use the",
+      "baseline": 1108.3,
+      "width": 646.751,
+      "icon_inline": false
+    },
+    {
+      "text": "AT deals damage, capture a Dragon Ball.",
+      "baseline": 1167.3,
+      "width": 715.547,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      180.629,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      248.378,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      180.629,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "437845bf5991a71667473a1e91a9f39b50afdfa7744f2a1c54450076b78a9a48",
+      "sha256": "946077f9f7891a765c748e0db86040d669c439bd8eba41be5bbf785e24ee5d37",
+      "bytes": 1290608,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5986df9b795625d480845a0ca9eb88c8991043be1ddb77448f2fad8390e3f119",
+      "sha256": "2634e20963f18ba76cc2224e2a3f6aa3a73b57c04d08fd9f387ab38e0046c42b",
+      "bytes": 4170782,
+      "native_png_pixel_match": true
+    }
+  }
+}

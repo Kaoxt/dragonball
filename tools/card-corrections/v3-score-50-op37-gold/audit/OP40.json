@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-op40-piccolo-s-super-chop",
+  "number": "OP40",
+  "svg_sha256": "1e02b59b78b4c49ce3ad3fc7467f599f409e056131a78d7e8b1aef7784ca68ef",
+  "art_sha256": "4d4880fc4ff744534964d61a42f9f76ba20dd04a419ecef6eb7224feeccf341f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.88,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack. DAMAGE: AT +6 stages.",
+      "baseline": 1049.3,
+      "width": 870.0790168785961,
+      "icon_inline": true
+    },
+    {
+      "text": "If your opponent has an Ally in control of Combat,",
+      "baseline": 1108.3,
+      "width": 769.9075999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "banish it. Their MP takes control of Combat. If used by",
+      "baseline": 1167.3,
+      "width": 842.6079199999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Piccolo, put up to 3 cards from your discard pile with",
+      "baseline": 1226.3,
+      "width": 825.7048799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Namekian\" in their titles on top of your Life Deck.",
+      "baseline": 1285.3,
+      "width": 785.1289599999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      301.863,
+      1017.06,
+      35.5865,
+      30.184
+    ],
+    "capital_visible_bounds": [
+      349.864,
+      1017.01,
+      17.3342,
+      30.2271
+    ],
+    "new_visible_bounds": [
+      301.863,
+      1017.03,
+      35.5865,
+      30.184
+    ],
+    "vertical_shift": -0.028450000000020736,
+    "center_error": -0.0015499999999519787,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "37038a881d52a4968e96ed4ea86dd5e1ddc095d272ca9363d2b42f45847cc1d6",
+      "sha256": "38e8377d2d05cd4703742172b4702ee2562a7a35f3b753568acc65c1bfe4510f",
+      "bytes": 1352614,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a985e0f097a99916d745f2ce5906c9766a6a59658de660238ead1d3b25f72e9e",
+      "sha256": "601a4e38d972777540314651e7ec4d8d98a9fd192a4b5b6170479d8c52080d37",
+      "bytes": 4311804,
+      "native_png_pixel_match": true
+    }
+  }
+}

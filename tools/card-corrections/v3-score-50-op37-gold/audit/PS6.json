@@ -1,0 +1,48 @@
+{
+  "id": "world-games-ps6-stupid-tricks",
+  "number": "PS6",
+  "svg_sha256": "b54bd59e017b552a39961449902fa9d2cde93558058e948c21171ffe29196851",
+  "art_sha256": "9187d2cdf1c25f7eaea38095fe570a1ffbc8b678e4fb9199bfccfa5494945127",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Discard a Non-Combat card in play. Lower your",
+      "baseline": 1049.3,
+      "width": 834.9599999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's anger by 1 level. Gain 3 stages.",
+      "baseline": 1108.3,
+      "width": 747.4460000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8295d2b1273c94a42a8f80aab3fa248e8eb96163a0d92f76e91ef95fe54db6ce",
+      "sha256": "c027f427465866aa2557bc15f663b6030786caa7b6794d561a8f1628084f3380",
+      "bytes": 1307498,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "577345789d8852a5f5ff82411720f785547efce411c23f81cfe6aae12f54d8cb",
+      "sha256": "565d21e9a782f9b6e2acd02e904cc085b3bd2104704467fd1a86bb40d1fd591f",
+      "bytes": 4223978,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi22-saibaimen-the-green-guy",
+  "number": "VI22",
+  "svg_sha256": "6eb6235006ba0c98a4a4ea8df7eed51bb75814a47566222d52c20ac757fdf575",
+  "art_sha256": "ac230caaba9808381b4c1b6bd5f4c50362958213e92dffeedcd1d1f1276865db",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When a non-damage card effect",
+      "baseline": 1049.3,
+      "width": 637.0807500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "causes you to discard or banish cards from",
+      "baseline": 1108.3,
+      "width": 771.211,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's Life Deck, stop the next",
+      "baseline": 1167.3,
+      "width": 714.616,
+      "icon_inline": false
+    },
+    {
+      "text": "attack your opponent performs this turn.",
+      "baseline": 1226.3,
+      "width": 727.846,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      211.425,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      277.999,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      211.425,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "615367f2181c7d731c6f8fa29175a4f5a26720fdbeb7a2f18e44c0f69c9043c8",
+      "sha256": "6e0889ba5f6b4cde1627b0806e8dc493f7140e58398f0e656b4030cbb66ec939",
+      "bytes": 1510888,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "91d15fae85df18b15ee0953b804bfcac0d89557167dec4ec22915c2cafec7d55",
+      "sha256": "d7192bccb41874da348b6653ac1ec22a6d7a734bf91a28377bea18c597cdd298",
+      "bytes": 4817584,
+      "native_png_pixel_match": true
+    }
+  }
+}

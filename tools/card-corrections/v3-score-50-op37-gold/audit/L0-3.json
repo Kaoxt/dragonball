@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-l0-3-heroic-stand",
+  "number": "L0-3",
+  "svg_sha256": "66c76b6ed518fc1cfc80a04fa7efbf7e83b3613174fd2411130a9d0e64680edd",
+  "art_sha256": "0746834d433bd1c02d03940c23ecd57cff259702b63230de3f632b80e7feabf7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops a",
+      "baseline": 1049.3,
+      "width": 613.5989473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack. If used by a Hero, put",
+      "baseline": 1108.3,
+      "width": 670.2710000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the bottom 5 cards of your discard",
+      "baseline": 1167.3,
+      "width": 615.4890000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 643.566,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      705.837,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      655.145,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f1b471887e93bcc9acadf360d1bf8b0c6fb915a0426f956834d6de6adc164827",
+      "sha256": "4ad67f83cde5eb1d7e755345050e52bf598ddc3a9c76f93e44e233b43a593216",
+      "bytes": 1505464,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "709feb75779d226d0cc3d6116e2dc2adb48555bc6f70afa0891f49bc58cf4451",
+      "sha256": "e14e17508597455f3d1abcec069f51b7a06662e4e52ffa6e8327be8fd3c6ecc5",
+      "bytes": 4872702,
+      "native_png_pixel_match": true
+    }
+  }
+}

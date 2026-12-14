@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi25-zarbon",
+  "number": "VI25",
+  "svg_sha256": "6dd454a72db0cd55971369c0164797a6d67feeb0d02eaa1524dd019e5a112d8f",
+  "art_sha256": "fcfff8174239f51d825fdc69ff3c4535bba2c589e305ed1759c59cb56769a5da",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. If Zarbon is your",
+      "baseline": 1108.3,
+      "width": 689.038,
+      "icon_inline": false
+    },
+    {
+      "text": "MP, he may advance 1 level whenever you",
+      "baseline": 1167.3,
+      "width": 736.8620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "capture a Dragon Ball for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 794.241,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3b4d8c385975ba0e4e2fe68abb763cf75cf08716fe9d234a2aa91c07a5d5c7fb",
+      "sha256": "9ba806a23e9f6cb461f235cb8b64c5c1688da94faf2fd16e45918e4c331ef211",
+      "bytes": 1434794,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "490535f116ef0ca5c0eea4fd735f0b5632df41bbd490c77cb29b6f5e4ac1e0ac",
+      "sha256": "e0542bfb7d5e7cb7df0a8f5d5a195eae17abc34688133806cdc8e4e164d9a692",
+      "bytes": 4614330,
+      "native_png_pixel_match": true
+    }
+  }
+}

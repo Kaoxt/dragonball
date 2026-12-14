@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-vi28-zarbon-the-evil",
+  "number": "VI28",
+  "svg_sha256": "00f104cfdc0d9bd2957091a04b3081caa0d3a399323a5a2cb4942d6cda98840b",
+  "art_sha256": "611eaebc2bbb12c6b1022c847edf5594f66c760764941c325b46c8d656aaa298",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Use the power of",
+      "baseline": 1049.3,
+      "width": 446.63500000000005,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball you control.",
+      "baseline": 1108.3,
+      "width": 454.7200000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f83bad3ddcf146497d9b42830db7265f1c07c9d4982ec0404feb5e57a40ca389",
+      "sha256": "d4bee7ce9343ffc22896f75e50e04f1ef794cb78a3ceb782cab5d05da870e327",
+      "bytes": 1468052,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "afdb72578914fcc0e4409c8c480fe15b2a4e400e4f25a4b51ea6029317a182c0",
+      "sha256": "0188f2cce47d78e1a843679ec77d183534bac9e6fd4c0bcf8800c1da0a974bec",
+      "bytes": 4859294,
+      "native_png_pixel_match": true
+    }
+  }
+}

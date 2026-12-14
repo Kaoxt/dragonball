@@ -142,6 +142,8 @@ class CardTypeReferences(unittest.TestCase):
         super17_final_index = ROOT / 'tools/card-corrections/v3-super17-130-150-print-review/integration-files.json'
         super17_final_history = {row['path']: row for row in json.loads(super17_final_index.read_text())}
 
+        score_batch = ROOT / 'tools/card-corrections/v3-score-50-op37-gold/integration-files.json'
+        score_history = {row['path']: row for row in json.loads(score_batch.read_text())}
         completion_batch = ROOT / 'tools/card-corrections/v3-lost-episodes-completion/integration-files.json'
         completion_history = {row['path']: row for row in json.loads(completion_batch.read_text())}
         trunks_batch = ROOT / 'tools/card-corrections/v3-lost-episodes-trunks-153-p5/integration-files.json'
@@ -191,7 +193,7 @@ class CardTypeReferences(unittest.TestCase):
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue
@@ -273,6 +275,22 @@ class CardTypeReferences(unittest.TestCase):
             image_reviews[card['id']] = image['path'].removeprefix('public') + '?v=' + image['after'][:12]
             checked_blanks.add(card['number'])
         self.assertEqual(checked_blanks, reviewed_blanks)
+        # The Score promo masters leave the complete power panel to the selected GT Backer.
+        for code in ('HT4', 'HT5'):
+            proof = json.loads((score_batch.parent / 'audit' / f'{code}.json').read_text())
+            card = next(c for c in cards if c['id'] == proof['id'])
+            self.assertEqual((card['set'], card['number']), ('Shadow Dragon Saga', code))
+            self.assertTrue(card['gtHiTech']['inherit']['power'])
+            self.assertEqual((card['rules'], card['gtHiTech']['power']['rules'], proof['rules']), ('', '', []))
+            master = ROOT / 'tools/card-templates/v3/score-50-op37-gold/editable/native/masters' / (card['id'] + '.svg')
+            self.assertEqual(hashlib.sha256(master.read_bytes()).hexdigest(), proof['svg_sha256'])
+            rules = ET.parse(master).find(".//*[@id='rules']")
+            self.assertIsNotNone(rules)
+            self.assertFalse(len(rules) or (rules.text or '').strip() or rules.get('aria-label'))
+            image = f"/assets/cards/{card['id']}.webp"
+            digest = proof['exports']['image']['sha256']
+            self.assertEqual(hashlib.sha256((ROOT / ('public' + image)).read_bytes()).hexdigest(), digest)
+            image_reviews[card['id']] = image + '?v=' + digest[:12]
         remaining_base = ROOT / 'tools/card-corrections/remaining-personality-fixes-20261115'
         remaining_release = json.loads((remaining_base / 'manifest.json').read_text())
         remaining_revisions = {row['id']: row for row in remaining_release['cards'] if row.get('exports')}

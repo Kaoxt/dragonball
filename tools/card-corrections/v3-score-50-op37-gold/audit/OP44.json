@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-op44-goku-ss4-s-discus",
+  "number": "OP44",
+  "svg_sha256": "bd91f1ac5f895545182018bc1a3c9ce97ca3bdab2881762b6645ec2e8ca1aa6c",
+  "art_sha256": "f027ccd2f7f5ca10e27a512f6bdc3869c5ee36d0c4fccfd15a3f5d4d8b4f1d92",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. You may discard 1 of your",
+      "baseline": 1108.3,
+      "width": 871.857,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups in play to deal +6 stages. If your opponent",
+      "baseline": 1167.3,
+      "width": 874.3069999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "owns that Setup, this attack is Focused and",
+      "baseline": 1226.3,
+      "width": 774.102,
+      "icon_inline": false
+    },
+    {
+      "text": "goes on top of your Life Deck after use.",
+      "baseline": 1285.3,
+      "width": 698.9360000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "acf840880d23fb86887846f5f707911637b5d8fb61a057d94c801f0bbc77f169",
+      "sha256": "afae46373c3765f3371735facbd405c829b82cc058501ed84b597d1cc2211ff6",
+      "bytes": 1282214,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "66aa6c403d0233fc1fe65aae41752d25ebe78b9cb6b462aee956d67cfcf2b3c6",
+      "sha256": "f938383e69a68da9f7bc20f6c16c24a811eab957839ef2ccbf3670123ed7d5e4",
+      "bytes": 4100556,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "number": "VI12",
+    "title": "King Cold, the Tyrant",
+    "original_scan": "print-references/VI12.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/62/zjxj64584.jpg",
+    "original_scan_sha256": "d12d8cef7eab34f30f8eeb197cda2e9f687cade5bdd44ce6cb8d441218e64da0",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "When entering Combat, look at your opponent's hand and discard a card from it. Your attacks gain \"HIT: Banish your opponent's discard pile.\""
+  },
+  {
+    "number": "VI13",
+    "title": "Majin Yakon",
+    "original_scan": "print-references/VI13.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/3/xprp64585.jpg",
+    "original_scan_sha256": "b7f77e5ae8ff000dcf0600746b143893c22b819a6254df37b5ddacfa768d8834",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "When you play a Setup, your opponent discards the top card of their Life Deck. At the start of your turn, if you have at least 7 Setups in play and Majin Yakon is your MP, advance him 1 level."
+  },
+  {
+    "number": "VI14",
+    "title": "Majin Yakon, Lizard Man",
+    "original_scan": "print-references/VI14.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/4/vkrd64586.jpg",
+    "original_scan_sha256": "e1fa6570311ad251fa0c6c00e3cb9d439e03782611cdc60cefeb4ea1fc1f82f9",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Physical attack. DAMAGE: 10 stages. Focused. For the rest of Combat, when you Augment a card, you may banish 2 cards from your opponent's discard pile for each card you played from that Augment."
+  },
+  {
+    "number": "VI15",
+    "title": "Majin Yakon, Energy Sucker",
+    "original_scan": "print-references/VI15.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/10/udns64587.jpg",
+    "original_scan_sha256": "275d5e5c096eef790ce0211ab6aa96ec829983ddd8482a89937d532720dc132a",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "POWER: Augment a card. Augment a card."
+  },
+  {
+    "number": "VI16",
+    "title": "Majin Yakon, the Dark",
+    "original_scan": "print-references/VI16.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/30/yueh64588.jpg",
+    "original_scan_sha256": "c6ecc5a6fcd106edc64a659744834031ca9403fd018bd972ebe7ad19f6e5b164",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Energy attack costing 4 stages. DAMAGE: 10 life cards. Focused. This attack deals +2 life cards for each Setup you have in play."
+  },
+  {
+    "number": "VI17",
+    "title": "Nappa",
+    "original_scan": "print-references/VI17.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/11/socv64589.jpg",
+    "original_scan_sha256": "903e5adf8e648902a5734f1ebc80f9763abf0fc62d461153ffac9c05ccae3048",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "After you use any Nappa Named card, you may shuffle it into your Life Deck instead of discarding or banishing it. Your attacks deal +2 stages."
+  },
+  {
+    "number": "VI19",
+    "title": "Nappa, Saiyan Warrior",
+    "original_scan": "print-references/VI19.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/132/zzds64591.jpg",
+    "original_scan_sha256": "c8bc2726d7f47731181f592f1eea056fad391d56d121514deb7d1999e3ac694f",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Energy attack costing 4 stages. DAMAGE: 13 life cards. For the rest of Combat, you may use the Endurance on your Saiyan Style cards without banishing them."
+  },
+  {
+    "number": "VI20",
+    "title": "Nappa, Energetic",
+    "original_scan": "print-references/VI20.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/102/uvrp64592.jpg",
+    "original_scan_sha256": "7c3b566275aee6ac9df9c68fea58c06abe08beaf36ba1981c9d8171728b60e2b",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Energy attack costing 5 stages. DAMAGE: 18 life cards. This attack deals +8 life cards for each level your MP is above your opponent's MP, to a maximum of +24 life cards. HIT: If Nappa is your MP, you may lower him 1 level."
+  },
+  {
+    "number": "VI21",
+    "title": "Saibaimen",
+    "original_scan": "print-references/VI21.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/44/pzep64593.jpg",
+    "original_scan_sha256": "a1f0d86bd57443c65aeea049a2f6c5b849dc5d0dd5a3a8b9659c969be3c048e3",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Physical attack. DAMAGE: 6 life cards. Put up to 2 cards from your discard pile that can discard cards from your opponent's Life Deck on top of your Life Deck."
+  },
+  {
+    "number": "VI22",
+    "title": "Saibaimen, the Green Guy",
+    "original_scan": "print-references/VI22.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/20/lhry64594.jpg",
+    "original_scan_sha256": "d4e3d218e960adc07ba89bdf2bb5343d58c7ee9c84f1c9558e714a6d17054a3d",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "When a non-damage card effect causes you to discard or banish cards from your opponent's Life Deck, stop the next attack your opponent performs this turn."
+  },
+  {
+    "number": "VI23",
+    "title": "Saibaimen, the Organic",
+    "original_scan": "print-references/VI23.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/82/zhmr64595.jpg",
+    "original_scan_sha256": "0683bdbe69449785e784a95e0c4e03ab495b7c2f04859fe2b541dd7d97509b43",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "POWER: Discard the top 5 cards of your opponent's Life Deck."
+  },
+  {
+    "number": "VI24",
+    "title": "Saibaimen, the Nutty",
+    "original_scan": "print-references/VI24.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/3/swuw64596.jpg",
+    "original_scan_sha256": "525615eef839534b7663369ba30e0e4d1bb722e37d5eb31578a532f383250b31",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "If your non-damage effects make your opponent discard or banish 5 or more cards during one Combat, you may end Combat immediately after your opponent finishes discarding."
+  },
+  {
+    "number": "VI25",
+    "title": "Zarbon",
+    "original_scan": "print-references/VI25.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/55/obau64597.jpg",
+    "original_scan_sha256": "39c7cf57a685fe14903a49db354541eba6ccfabbc258f4b959158ccaeb6fd1da",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Energy attack costing 3 stages. DAMAGE: 10 life cards. If Zarbon is your MP, he may advance 1 level whenever you capture a Dragon Ball for the rest of Combat."
+  },
+  {
+    "number": "VI26",
+    "title": "Zarbon, the Fashionable",
+    "original_scan": "print-references/VI26.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/75/lhor64598.jpg",
+    "original_scan_sha256": "1b0571bc6ec2e0237770806734e3091fc21f63317cce41a912e228b2bdd7e701",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Energy attack costing 4 stages. DAMAGE: 13 life cards. HIT: If this attack dealt at least 5 life cards, search your Life Deck for a Dragon Ball and play it."
+  },
+  {
+    "number": "VI27",
+    "title": "Zarbon, the Monstrous",
+    "original_scan": "print-references/VI27.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/37/qdpl64599.jpg",
+    "original_scan_sha256": "e40d519b9023ebc7de8f9e96e9ef9d117e16ce40ef59032d234a2afe6cbb17e9",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Physical attack. DAMAGE: 10 life cards. Focused. For the rest of Combat, when you capture a Dragon Ball, draw 2 cards."
+  },
+  {
+    "number": "VI28",
+    "title": "Zarbon, the Evil",
+    "original_scan": "print-references/VI28.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/16/kaek136649.jpg",
+    "original_scan_sha256": "e20d0b2d4f8b4237f46f41c8745266c23f7b0ba3b82907931f69ea398b99621c",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "POWER: Use the power of a Dragon Ball you control."
+  },
+  {
+    "number": "OP36",
+    "title": "Visionless Combat Drill",
+    "original_scan": "print-references/OP36.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/115/mtlz136670.jpg",
+    "original_scan_sha256": "7ec8c3f4a05f29434448441d6ed86ef235ec8fba21a2f44ade874ad402e7c9a8",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 0. Your opponent cannot use cards that look at your hand. Your MP gains +1 PUR."
+  },
+  {
+    "number": "OP37",
+    "title": "Crouching Goku, Rising Monkey",
+    "original_scan": "print-references/OP37.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/56/70tf136671.jpg",
+    "original_scan_sha256": "ffff1166a279f450c909a8e4ebce93dab273eb20141587a869ca9840f1b86096",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 0. Physical attack. DAMAGE: AT +4 stages. HIT: If used by a Personality with Saiyan Heritage, the printed Endurance on cards in your Life Deck becomes 3 for the rest of Combat."
+  },
+  {
+    "number": "OP38",
+    "title": "Rainbow Kick of Flavor",
+    "original_scan": "print-references/OP38.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/121/hedp136672.jpg",
+    "original_scan_sha256": "829568d910d4e5769d3c05d61c51c502d1966b59bb3b496a50ed6afa8c591c55",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 1. Physical attack. DAMAGE: AT +6 stages. HIT: Banish up to 15 cards from your opponent's discard pile."
+  },
+  {
+    "number": "OP39",
+    "title": "DBGT: The Next Kamehameha",
+    "original_scan": "print-references/OP39.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/111/7hz7136673.jpg",
+    "original_scan_sha256": "ced581c7b5449290157e18b432905950deda7a2a1f622e753f60e8c3f0c02332",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 2. Energy attack costing 5 stages. DAMAGE: 6 life cards. Empower 9. This attack deals +1 life card for each card in your discard pile with \"Kamehameha\" in its title."
+  },
+  {
+    "number": "OP40",
+    "title": "Piccolo's Super Chop",
+    "original_scan": "print-references/OP40.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/121/gt2u136674.jpg",
+    "original_scan_sha256": "690db320ebbc3b440aaf7bf7729c51e7fcd99a84fabeb334f4b62d37bfcd8da8",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 1. Physical attack. DAMAGE: AT +6 stages. If your opponent has an Ally in control of Combat, banish it. Their MP takes control of Combat. If used by Piccolo, put up to 3 cards from your discard pile with \"Namekian\" in their titles on top of your Life Deck."
+  },
+  {
+    "number": "OP41",
+    "title": "What the HECK???",
+    "original_scan": "print-references/OP41.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/7/nm4y136675.jpg",
+    "original_scan_sha256": "384a3fd6e3b4b93a1ec1c38ef7de70bfde54eb04d44706f07cedcf5772508f1c",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 2. POWER: Swap hands with your opponent until the end of your next Attack Phase."
+  },
+  {
+    "number": "OP43",
+    "title": "Split Shot",
+    "original_scan": "print-references/OP43.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/76/ytui136677.jpg",
+    "original_scan_sha256": "116f53b3046d4f673ee86b766e28cd2dc9fceffab020599b1d95bfae40d1d01f",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 0. Energy attack costing 4 stages. DAMAGE: 18 life cards. Empower 3. If performed by an Ally, for the rest of Combat, whenever one of your Allies performs an attack, your opponent skips their next Attack Phase."
+  },
+  {
+    "number": "OP44",
+    "title": "Goku SS4's Discus",
+    "original_scan": "print-references/OP44.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/76/xym7136678.jpg",
+    "original_scan_sha256": "db81c4eb94a4bd31a4ca6d4309c601b622f0769e68fe8e552da51e80c61930d2",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 2. Physical attack. DAMAGE: AT +4 stages. You may discard 1 of your Setups in play to deal +6 stages. If your opponent owns that Setup, this attack is Focused and goes on top of your Life Deck after use."
+  },
+  {
+    "number": "Pre1",
+    "title": "Goku's Preparation",
+    "original_scan": "print-references/Pre1.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/28/7srr136722.jpg",
+    "original_scan_sha256": "9e541025dc72f0d0f019822dc0650a23117cab3a069beed1115c906ef01668c7",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 9 life cards. Masked. You may search your Life Deck for up to 4 cards and discard them."
+  },
+  {
+    "number": "Pre2",
+    "title": "Munching Drill",
+    "original_scan": "print-references/Pre2.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/111/thbz136723.jpg",
+    "original_scan_sha256": "90b72b4f0f1a88a49a57c8939ff41470d7bd5ebf8596fe6ce1d2a5825053c8e3",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 3. At the beginning of your turn, banish the bottom 3 cards of your opponent's discard pile."
+  },
+  {
+    "number": "Pre3",
+    "title": "A New Friendship",
+    "original_scan": "print-references/Pre3.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/135/qxh8136724.jpg",
+    "original_scan_sha256": "081e75fe942259f6f4eb28cdbe303074fdab04eed0c2db1d4b85024c47728f1f",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 1. Use at the end of your turn. POWER: Play a level 1 or level 2 Ally from your discard pile at 7 stages above 0."
+  },
+  {
+    "number": "Pre4",
+    "title": "Shifty Dodge",
+    "original_scan": "print-references/Pre4.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/89/fnqn136725.jpg",
+    "original_scan_sha256": "665d9316f8f4636108d315e1fb819b3faefd3bb9bb4efe6413821156cc3d0a41",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 0. Starburst. Stops any attack. Your MP gains 3 stages. Banish after use."
+  },
+  {
+    "number": "Pre5",
+    "title": "Sword Breaker",
+    "original_scan": "print-references/Pre5.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/120/z5xc136726.jpg",
+    "original_scan_sha256": "8c199b67c04f58039c9c1d6ea0ec925220155a3d04446c12ec5fa883f6201709",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 2. Physical attack. DAMAGE: AT +5 stages. If used against a Villain, this attack is Focused and you shuffle up to 3 cards from your discard pile into your Life Deck."
+  },
+  {
+    "number": "Pre6",
+    "title": "Trunks' Elbow Slam",
+    "original_scan": "print-references/Pre6.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/102/sr3m136727.jpg",
+    "original_scan_sha256": "19374b6c4b63763cb636e098b0a58f5df8ffc4e32a1d9e3ef55db84844278f85",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 2. Physical attack. DAMAGE: AT +4 stages. You may choose a Backer in your Sensei Deck and swap it with the Backer you are using for your Hi-Techs."
+  },
+  {
+    "number": "L0-1",
+    "title": "Mucked",
+    "original_scan": "print-references/L0-1.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/45/5jex136578.jpg",
+    "original_scan_sha256": "d1342df8fc168ad47eef6e1a980171fbc47ed3821343b783f72c5759abf61122",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 1. POWER: Attach to your opponent's MP. While attached, that MP cannot advance levels. Discard this card at the end of the first Combat in which you do not deal stage damage to the attached MP."
+  },
+  {
+    "number": "L0-2",
+    "title": "Goku SS4's Life Saver",
+    "original_scan": "print-references/L0-2.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/63/230s136579.jpg",
+    "original_scan_sha256": "927e66686526340c477d72b98807bbcc8f4fd974fb6cbccc9623583cef597899",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 3. If you have no Allies in play, you may play 4 Allies from your discard pile. Banish after use."
+  },
+  {
+    "number": "L0-3",
+    "title": "Heroic Stand",
+    "original_scan": "print-references/L0-3.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/44/yt91136580.jpg",
+    "original_scan_sha256": "cceed3758f68ccaad6bdd6b0123ec2c6e07f6d0e37a09d3bf9df47da57d3f159",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 0. Starburst. Stops a physical attack. If used by a Hero, put the bottom 5 cards of your discard pile on the bottom of your Life Deck."
+  },
+  {
+    "number": "L0-4",
+    "title": "Dragon Ball Denial",
+    "original_scan": "print-references/L0-4.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/47/xhcu136581.jpg",
+    "original_scan_sha256": "1d1613fe5868c517547417a473c08b14d95717a2a80076fda041006a6063c5c6",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 2. For the rest of Combat, no player may play Dragon Balls. Put the bottom 2 cards of your discard pile on the bottom of your Life Deck."
+  },
+  {
+    "number": "L0-5",
+    "title": "Recovery",
+    "original_scan": "print-references/L0-5.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/86/42z5136582.jpg",
+    "original_scan_sha256": "714f0f825aa2ec4b9b583d4af3cc6aca481e3bc4cca852da07481e814626a4df",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Endurance 0. Shuffle 6 Styled cards from your discard pile into your Life Deck. For the rest of Combat, no player may use cards that shuffle or put cards from their discard pile into their Life Deck. Search your discard pile and Life Deck for all copies of Recovery and banish them. Banish after use."
+  },
+  {
+    "number": "HT4",
+    "title": "Vegeta, SS4",
+    "original_scan": "print-references/HT4.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/82/4nmw136637.jpg",
+    "original_scan_sha256": "91bb0a007f0ea7fc00fbacc677f4feff723097da03a04b72c39fb70d354f75ee",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": ""
+  },
+  {
+    "number": "HT5",
+    "title": "Omega Shenron",
+    "original_scan": "print-references/HT5.jpg",
+    "source": "https://www.dragonball.center/files/module_dbc/objetos/120/bde9136638.jpg",
+    "original_scan_sha256": "7ec82a94cffaedfd9c90002a233ab61cb370ebfd53168e2f42606c7c68493924",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": ""
+  },
+  {
+    "number": "LV1",
+    "title": "King Cold, the Boastful",
+    "original_scan": "print-references/LV1.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19703_carte.jpg",
+    "original_scan_sha256": "db75c8a718beb5e75529a28a1885f3989c4f478c959d8e2626090d6bc555f0c2",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "POWER: Raise or lower your anger or your opponent's anger by 1 or 2 levels."
+  },
+  {
+    "number": "LV2",
+    "title": "Frieza, the Untouchable",
+    "original_scan": "print-references/LV2.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19704_carte.jpg",
+    "original_scan_sha256": "152ba71efe66859ddabdc9c6eff5873c2ab5122aa59a675e6f2c3b896431a71b",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Immediately after a physical attack you performed that does not use the AT deals damage, capture a Dragon Ball."
+  },
+  {
+    "number": "LV3",
+    "title": "Rats, Foiled Again!",
+    "original_scan": "print-references/LV3.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19705_carte.jpg",
+    "original_scan_sha256": "94b63b6f9d47e864c341ff098f63d929317cf5c2c8d6d8093152f2111a72ffc6",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Limit 1 per deck. Villains only. Discard an Ally in play. Non-Combat cards cannot be used for the rest of Combat."
+  },
+  {
+    "number": "LV4",
+    "title": "Grand Kai Sensei",
+    "original_scan": "print-references/LV4.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19706_carte.jpg",
+    "original_scan_sha256": "7c8ff34a050ec5d66a9ed2eee29f5c1591124cbe685b7676cf25a53aaa604064",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Once per Combat, you may prevent 2 stages of damage from an attack."
+  },
+  {
+    "number": "LV5",
+    "title": "Jeice, the Avenger",
+    "original_scan": "print-references/LV5.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19707_carte.jpg",
+    "original_scan_sha256": "40b56f9cd81c602e84d0a70e838f26949809135bf8ec2408d5bf7bf6386aed96",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [
+      "Expanded CRD, Lost Villains LV5: Jeice is the required Main Personality, correcting the printed reference to Spice."
+    ],
+    "modern_rules": "Stops a physical attack. If Jeice is your MP, look at the bottom 3 cards of your discard pile. If you find a level 1 Ally, play it at 3 stages above 0 and banish the bottom 2 cards of your discard pile."
+  },
+  {
+    "number": "LV6",
+    "title": "Cell's Neck Grab",
+    "original_scan": "print-references/LV6.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19708_carte.jpg",
+    "original_scan_sha256": "14bc72ded9c1bf519bab94570923133fb509356e70058b6da3b3c3dc0f49642f",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [
+      "Expanded CRD, Lost Villains LV6: The Ally discard and the corresponding loss of MP stages are both part of the successful attack effect. Without that discard, the MP loses no stages from the effect."
+    ],
+    "modern_rules": "Cell only. Physical attack. DAMAGE: AT +3 stages. HIT: Discard 1 of your opponent's Allies in play. Their MP loses 1 stage for each stage that Ally was above 0."
+  },
+  {
+    "number": "LV7",
+    "title": "Heroes En Masse",
+    "original_scan": "print-references/LV7.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19709_carte.jpg",
+    "original_scan_sha256": "127121873985fbf822e4579094620e2569083089b72d197ded9ad40bc5d97dfe",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Limit 1 per deck. POWER: The next attack you perform deals +X stages. One of your Personalities in play gains X stages. X equals the number of Allies you have in play."
+  },
+  {
+    "number": "PS1",
+    "title": "Cell, the Puppet",
+    "original_scan": "print-references/PS1.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19710_carte.jpg",
+    "original_scan_sha256": "6a3f2b4abbd11dd3715f8c7c02eb56d6b924f9b8a6ed0776044b2f03b856da30",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "All Physical Combat cards in your Life Deck with no Endurance have Endurance 2."
+  },
+  {
+    "number": "PS2",
+    "title": "Goku, the Puppet",
+    "original_scan": "print-references/PS2.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19711_carte.jpg",
+    "original_scan_sha256": "269c4236809fb8ce5c29a8870bc90d0c46539db9157e1941a8f40d255b7e29cc",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Physical attack. DAMAGE: AT +4 stages. HIT: If the bottom card of your discard pile is a Goku Named card, you may put it into your hand."
+  },
+  {
+    "number": "PS3",
+    "title": "Piccolo, the Puppet",
+    "original_scan": "print-references/PS3.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19712_carte.jpg",
+    "original_scan_sha256": "34bd4492b29e7a0b9a5b141d9255466330ae5228c3d6f40f81d5d71e937f0f71",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Energy attack costing 2 stages. DAMAGE: 4 life cards. HIT: For the rest of Combat, all cards in your Life Deck with no Endurance have Endurance 1."
+  },
+  {
+    "number": "PS4",
+    "title": "Vegeta, the Puppet",
+    "original_scan": "print-references/PS4.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19713_carte.jpg",
+    "original_scan_sha256": "99309feed5333aec03d77802b4017f8e1e2c335bf9a745f59653713f3a3407a2",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Attacks Vegeta performs that allow him to gain anger deal +3 life cards."
+  },
+  {
+    "number": "PS5",
+    "title": "Hercule, the Puppet",
+    "original_scan": "print-references/PS5.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19714_carte.jpg",
+    "original_scan_sha256": "133b8f20098c21a73c385ce822793b758093453f16d87d0a816ebd4df66507b5",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Hercule may play and use \"Villains only\" cards."
+  },
+  {
+    "number": "PS6",
+    "title": "Stupid Tricks!",
+    "original_scan": "print-references/PS6.jpg",
+    "source": "https://www.dbzcollection.fr/cartes/92/342/h3000_19715_carte.jpg",
+    "original_scan_sha256": "bbcf7495957f5d0bc14c2c3e5bbfb3b525ce08e9a50d90826c8bc88577127c76",
+    "expanded_crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+    "clarifications": [],
+    "modern_rules": "Discard a Non-Combat card in play. Lower your opponent's anger by 1 level. Gain 3 stages."
+  }
+]

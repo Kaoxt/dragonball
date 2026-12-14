@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-l0-5-recovery",
+  "number": "L0-5",
+  "svg_sha256": "76a4732710a99c4f6425c3c293a0213a56f5bac573f652f2b1f67d07a79b7271",
+  "art_sha256": "d3a17f3653990a3934c86d6febdde838aab4a17f67cf8e69b42c6fe2d72b92ac",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.8,
+  "rules": [
+    {
+      "text": "Endurance 0. Shuffle 6 Styled cards from your discard pile",
+      "baseline": 1049.3,
+      "width": 826.3359999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. For the rest of Combat, no player may",
+      "baseline": 1108.3,
+      "width": 818.8488,
+      "icon_inline": false
+    },
+    {
+      "text": "use cards that shuffle or put cards from their discard pile",
+      "baseline": 1167.3,
+      "width": 818.6528000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "into their Life Deck. Search your discard pile and Life Deck",
+      "baseline": 1226.3,
+      "width": 832.1767999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "for all copies of Recovery and banish them. Banish after use.",
+      "baseline": 1285.3,
+      "width": 864.0072,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e0cd1b207ae71d3c1e5293efb87f1277effe69d7c03317611619845408ac7141",
+      "sha256": "1140b36fa49e606d3e695fdfebce1730b333bf448ebd9a537ead51fad321941a",
+      "bytes": 1566224,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3c2af74ead14a473c9339a2f33a42d15326e33b869ec2324d6d5ea1f386f52d0",
+      "sha256": "77796269a20f7966b970edf0c6d2cf34ee9c847c13b7f475ab1f7cf4d5fb02cb",
+      "bytes": 5179254,
+      "native_png_pixel_match": true
+    }
+  }
+}

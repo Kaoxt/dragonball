@@ -1,0 +1,88 @@
+{
+  "id": "world-games-lv6-cell-s-neck-grab",
+  "number": "LV6",
+  "svg_sha256": "ed62123c9e00ab42963a6dadace4eb58bdc71235b8fec0916da9704ef5b0abe6",
+  "art_sha256": "34c0fa4ac944656f6ebba0140dd3d3d7f0a30c489c6107757d73c07a53be74b3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Cell only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 510.19215554385937,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. HIT: Discard 1 of your",
+      "baseline": 1108.3,
+      "width": 789.978,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Allies in play. Their MP loses 1",
+      "baseline": 1167.3,
+      "width": 728.483,
+      "icon_inline": false
+    },
+    {
+      "text": "stage for each stage that Ally was above 0.",
+      "baseline": 1226.3,
+      "width": 765.8209999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 9,
+    "previous_visible_bounds": [
+      446.193,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      500.739,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      446.193,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f07d8f61c24f720013eaee4ed0902400c9818c91d645fb758a5a5d8c9e172e22",
+      "sha256": "7d5f145f76c6986853cb7f0b9772a7657940b86c16e151fc8c74b3104ad64156",
+      "bytes": 1308278,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "883b3a5ac610bb2e0fa8d5643601ecdf4d48b1cf50b56ce0e67d27d1f8b28f63",
+      "sha256": "47c0b00fea60e534d6795b59d816f7df86855d8f362be4608f237e3a101f7c81",
+      "bytes": 4207328,
+      "native_png_pixel_match": true
+    }
+  }
+}

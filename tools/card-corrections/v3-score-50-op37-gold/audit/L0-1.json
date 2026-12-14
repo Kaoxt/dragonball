@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-l0-1-mucked",
+  "number": "L0-1",
+  "svg_sha256": "1ff16cd34eee081909de322dad7bb5d87151594ebcb9f8b7a82af747c85e2c91",
+  "art_sha256": "272f6dfd5ca8272a5f4c78ca99f712dc386143a5a856e2973f05f179029a7a8b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Attach to your",
+      "baseline": 1049.3,
+      "width": 634.158,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's MP. While attached, that MP",
+      "baseline": 1108.3,
+      "width": 693.546,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot advance levels. Discard this card",
+      "baseline": 1167.3,
+      "width": 721.868,
+      "icon_inline": false
+    },
+    {
+      "text": "at the end of the first Combat in which you do",
+      "baseline": 1226.3,
+      "width": 807.765,
+      "icon_inline": false
+    },
+    {
+      "text": "not deal stage damage to the attached MP.",
+      "baseline": 1285.3,
+      "width": 755.09,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5fdec91dc000ebc06140892b93865c7b92be69d04e2d3f63c51adbf0133a8c5b",
+      "sha256": "3327c40dfa90f9ee1ed09c17592a15c553961a42729f02cf0df6e1b9ddca595c",
+      "bytes": 1450818,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e7a7decbe5b3f7db930287d38f5727a55c3122f72ab49ea5998c4dfe44a8ebd5",
+      "sha256": "ed479448b85788a3f3ac977fd41bc19138b1cd2424066d2f356f728a62b663f9",
+      "bytes": 4822756,
+      "native_png_pixel_match": true
+    }
+  }
+}

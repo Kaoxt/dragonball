@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi16-majin-yakon-the-dark",
+  "number": "VI16",
+  "svg_sha256": "9fcccc16fc1eee36c58e4df7a874c77cd6294188e9cae395bd993c97517abcc4",
+  "art_sha256": "40032bf34b8c77e7465b202042877a6b66a2101c287f4c66cb8e6859b2328e93",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. Focused.",
+      "baseline": 1108.3,
+      "width": 559.1390000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack deals +2 life cards",
+      "baseline": 1167.3,
+      "width": 536.5500000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Setup you have in play.",
+      "baseline": 1226.3,
+      "width": 567.6650000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "eaa35c826dc223acde3e1b783554e6e971ce8c53cd77f0881a177d2c632bd2ea",
+      "sha256": "20abd00e185059c02739d406916012b862844b8531f43b5f9cd2cbd486627518",
+      "bytes": 1397344,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b0d0d7e29de592541d7fa31928d2e6074c9ce5b6868553b9c26abf1154682d16",
+      "sha256": "fb957f63155898e351937a224d42086a7124b640eb13aaab3e1ca46c785dbf6f",
+      "bytes": 4522450,
+      "native_png_pixel_match": true
+    }
+  }
+}

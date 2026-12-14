@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-op39-dbgt-the-next-kamehameha",
+  "number": "OP39",
+  "svg_sha256": "62bcf3f55d32a148acbec741955d58b8cfd7af18aaffa93eb1b9bd6f1f790970",
+  "art_sha256": "fb6723fe22f38cac58ba6d3e79b8062742a23f7032e7a34121230577bc15b3b7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.1121555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. Empower 9. This attack",
+      "baseline": 1108.3,
+      "width": 803.159,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +1 life card for each card in your",
+      "baseline": 1167.3,
+      "width": 679.091,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile with \"Kamehameha\" in its title.",
+      "baseline": 1226.3,
+      "width": 769.3489999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.175,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.77,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.175,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "43ec96562953ca1f847f3d89df5811dd802d8709b565275149cbcfd737f7dd15",
+      "sha256": "9dbead2bc15a2ca0b4ab6007912748a573ad24bcb2852d6aac07bd04c13dd933",
+      "bytes": 1371124,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b705f87f5d91fa1b6870f63f2b4872810c1679f9273a86709b3f019a9f5d41dd",
+      "sha256": "50774811056f4c39efa1a95a8daf5a515d850e81f3635656c7ffaad639eb949c",
+      "bytes": 4459076,
+      "native_png_pixel_match": true
+    }
+  }
+}

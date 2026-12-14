@@ -1,0 +1,54 @@
+{
+  "id": "world-games-lv4-grand-kai-sensei",
+  "number": "LV4",
+  "svg_sha256": "58ccaf333df94db3a64156e50c288bc1d56f1e3038be0ea825f0ee14167687b7",
+  "art_sha256": "872b2ad43f25198af82ebe340020149666171000ae91fe372c4aab270d32f959",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, you",
+      "baseline": 1049.3,
+      "width": 386.31600000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "may prevent 2 stages of",
+      "baseline": 1108.3,
+      "width": 430.122,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from an attack.",
+      "baseline": 1167.3,
+      "width": 426.34900000000005,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0098035f7e42437927a4066c4c0579bbb04644090f0e4eae8ebdbb5717741f3e",
+      "sha256": "8343520f59b15a16e922fafbff7bbf5bdc3c1d3ef7a26c00e8b7c66d9ab7daee",
+      "bytes": 1462270,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9ad527df97f0b11a5b89dc71206e0668b9fa579ed0f85b9494fd8731c63938f9",
+      "sha256": "d3315fa4a4f939eb8e0914cc8dcc4cc37d195ee96675491bc3f718d4cc3b1455",
+      "bytes": 4804794,
+      "native_png_pixel_match": true
+    }
+  }
+}

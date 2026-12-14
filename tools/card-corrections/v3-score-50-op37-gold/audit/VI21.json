@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi21-saibaimen",
+  "number": "VI21",
+  "svg_sha256": "88fb2a4d56cce60f189a43eaacf139e7f4b465ee489955aab8e6a8c2cb812cf9",
+  "art_sha256": "b9226ab4e34397b29bc4d8c71a3d0cec6bf13916488e9e3023f0d386e8599486",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 6 life cards.",
+      "baseline": 1049.3,
+      "width": 723.2001555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Put up to 2 cards from your discard pile that",
+      "baseline": 1108.3,
+      "width": 784.8330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "can discard cards from your opponent's",
+      "baseline": 1167.3,
+      "width": 709.0790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck on top of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 608.4330000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      168.684,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      223.23,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      168.684,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9aa8a2065d27eddbf19113316615c7e0f4a18e6ebe4d915e386552908acb77b9",
+      "sha256": "e82db5957e7eceb9e598abcaac98399a3f9813b7d761b2c0f3d9d7d93ff41edd",
+      "bytes": 1530372,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e7966c35278ca650de86baaf3c822107842e8b976cabe480fc1621d63808d70d",
+      "sha256": "29d1cec21aff4b8cfec0f90c5a6d401329f8bb533b70ed321ad78287d54ccf8c",
+      "bytes": 4961782,
+      "native_png_pixel_match": true
+    }
+  }
+}

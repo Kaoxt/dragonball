@@ -1,0 +1,56 @@
+[
+  {
+    "number": "HT4",
+    "exports": {
+      "image": {
+        "path": "foil/display/shadow-dragon-ht4-vegeta-ss4-foil.webp",
+        "size": [
+          1060,
+          1484
+        ],
+        "sha256": "4e4abd7b5985f4ed06ed325230e8c4c8445f094c8fe22a3ddc0f3a897afe7429",
+        "decoded_rgb_sha256": "bbb351cbf284c973a27774cbc15064cb0c9923a6954e3160323d8980f8fc92c8",
+        "protected_pixels_unchanged": 364641,
+        "changed_pixels": 1165355
+      },
+      "download": {
+        "path": "foil/downloads/shadow-dragon-ht4-vegeta-ss4-foil.webp",
+        "size": [
+          2120,
+          2968
+        ],
+        "sha256": "4d86b8c166a1a19f7c31cc36570349a2ae7a0234e3715158e4cd07e13e754cf5",
+        "decoded_rgb_sha256": "055a5f4cafb8be3280bd492e883bf5f90c7ed77e78801ff0d02cfc22e1974773",
+        "protected_pixels_unchanged": 1458739,
+        "changed_pixels": 4648467
+      }
+    }
+  },
+  {
+    "number": "HT5",
+    "exports": {
+      "image": {
+        "path": "foil/display/shadow-dragon-ht5-omega-shenron-foil.webp",
+        "size": [
+          1060,
+          1484
+        ],
+        "sha256": "1e76b1166de7f9a703705ca7750cc9de8446e55c534315101b26807a029e338b",
+        "decoded_rgb_sha256": "4d0cbe8d08606aa5d00960275fd27b8984f28204b7033fe24db0e35de7adeced",
+        "protected_pixels_unchanged": 364641,
+        "changed_pixels": 1158130
+      },
+      "download": {
+        "path": "foil/downloads/shadow-dragon-ht5-omega-shenron-foil.webp",
+        "size": [
+          2120,
+          2968
+        ],
+        "sha256": "67ce0143c4ec793437b18980e4ac2843ed5b807c28dd0c59ab43bcce2e024372",
+        "decoded_rgb_sha256": "7a9aef33b7c5cd3802f4eb4774fc28322b0639aac88fa37fd4f061e8d68f67c2",
+        "protected_pixels_unchanged": 1458739,
+        "changed_pixels": 4618324
+      }
+    }
+  }
+]

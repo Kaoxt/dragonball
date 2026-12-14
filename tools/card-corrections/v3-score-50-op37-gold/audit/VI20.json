@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-vi20-nappa-energetic",
+  "number": "VI20",
+  "svg_sha256": "145d632438dd4798e6667d8856f16d37f1f1c23a2854c511185da588f570ed26",
+  "art_sha256": "c3f6f8348610156fb45d8c819b6610fb882b25b9000f59398d837e64bf6c9e49",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 564.5001831003507,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 18 life cards. This attack deals +8 life cards",
+      "baseline": 1108.3,
+      "width": 860.5772000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each level your MP is above your opponent's",
+      "baseline": 1167.3,
+      "width": 777.94556,
+      "icon_inline": false
+    },
+    {
+      "text": "MP, to a maximum of +24 life cards. HIT: If",
+      "baseline": 1226.3,
+      "width": 689.99448,
+      "icon_inline": false
+    },
+    {
+      "text": "Nappa is your MP, you may lower him 1 level.",
+      "baseline": 1285.3,
+      "width": 723.39876,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      247.971,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      298.199,
+      1016.37,
+      16.5444,
+      31.556
+    ],
+    "new_visible_bounds": [
+      247.971,
+      1016.37,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8fb3db2abcf0a1ce35cf573caba7e22a5a0f1e1351ebae6f42e64ddb20bd6440",
+      "sha256": "894ff661131723bfac323ca7b00d1e4cd01e95b33fea3470556751a285afd3e1",
+      "bytes": 1519478,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7ff8c530c0c56332287f26cc73572986232c8db5cb14f76dc09c7cd0ed7a10e7",
+      "sha256": "90ae4cd79d0af251000fc6c8580f3a368a0199aeee43c2928739ea5855684680",
+      "bytes": 4929244,
+      "native_png_pixel_match": true
+    }
+  }
+}

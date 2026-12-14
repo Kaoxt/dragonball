@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-op41-what-the-heck",
+  "number": "OP41",
+  "svg_sha256": "59bd1be40f8369247d2ab5056879afa8d66109fd021d1c070579c5074679d02d",
+  "art_sha256": "7e439572884395cbcdc2ea9b783c50cd2e48d9785e35cf3c9ac62d1bcc04d281",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Swap hands with your",
+      "baseline": 1049.3,
+      "width": 778.6099999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent until the end of your next Attack Phase.",
+      "baseline": 1108.3,
+      "width": 878.423,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1df290d5a9271a5244259f46c8571455aaac05b5214afc21c361368596902788",
+      "sha256": "2e1800fa0973783687cd0ad4f9d5497f3d567b32859271eb546bbaa189856fbe",
+      "bytes": 1492488,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1ac668185dd7d0d1691ef6cca0fec1c618fd4077fc7f4c56e0b6d1db60bd4a05",
+      "sha256": "4047839ccfc74e5048341598c88ebde007c0eb1a704481652e219fc028006d04",
+      "bytes": 4966286,
+      "native_png_pixel_match": true
+    }
+  }
+}

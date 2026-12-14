@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-vi23-saibaimen-the-organic",
+  "number": "VI23",
+  "svg_sha256": "36529633d02a8f7e6067c6e74329afc8340ff3ee8cee07c37cc2008a2767fe7b",
+  "art_sha256": "d46a34755fdc6888983b41e28daff52aae99eaacb36c53cf94bde13f03870b97",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Discard the top 5 cards",
+      "baseline": 1049.3,
+      "width": 559.6780000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of your opponent's Life Deck.",
+      "baseline": 1108.3,
+      "width": 517.2440000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "27788e1195d95e128015cf41497bd60c19ae90d459e9a8a884702bb2dd674454",
+      "sha256": "8f9d07edd67b02388106a6fb4f9208fcbb0266853219b8841818ce0cfd65fa30",
+      "bytes": 1510242,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "184f41292356ef9f44f6d5ee11c6e0809f1943638e6a74ed41a9ad79fc00e6f5",
+      "sha256": "20bb549c03797e20b4c1f14aa693fc4c0c29434d432be6a0883a7528481a5ed4",
+      "bytes": 5024740,
+      "native_png_pixel_match": true
+    }
+  }
+}

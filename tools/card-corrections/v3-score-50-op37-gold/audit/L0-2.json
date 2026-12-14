@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-l0-2-goku-ss4-s-life-saver",
+  "number": "L0-2",
+  "svg_sha256": "3d058cdd4ca338f82d5964d3af464a3e3635e98bce4299be81af08ac308d4809",
+  "art_sha256": "0ea4647f54229aeb46a655e47fb710c340ae39537fc3d2fe1fb634e201e10e4e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. If you have no Allies",
+      "baseline": 1049.3,
+      "width": 597.0160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "in play, you may play 4 Allies from",
+      "baseline": 1108.3,
+      "width": 606.375,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 619.8499999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0dbf68bc4298d230f7fbc4821c9a1d4c964ab8b0b569aba053043c178e754557",
+      "sha256": "6be851352f921590746039a9d7f96febf16cd9e28c1ca535958c448f09b2eb41",
+      "bytes": 1431248,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "588e44059d63c282773fc79aad6569c1c4a6cfdab6d1fd2b1abb2274cf1b6cdf",
+      "sha256": "cf14fa2b07d858f2781ab3d4ae125a63332749ce8908838c349588c8a25e186b",
+      "bytes": 4898198,
+      "native_png_pixel_match": true
+    }
+  }
+}

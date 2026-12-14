@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi12-king-cold-the-tyrant",
+  "number": "VI12",
+  "svg_sha256": "fa73d0898a55afb90e67b234128fb885f4804c0e4eecc7678a8fe1e451d824bb",
+  "art_sha256": "e6eef453dc8c05bdb646871b74f147f6d12015cf91759ede9625f9392dd86aa3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When entering Combat, look",
+      "baseline": 1049.3,
+      "width": 564.21775,
+      "icon_inline": true
+    },
+    {
+      "text": "at your opponent's hand and discard",
+      "baseline": 1108.3,
+      "width": 646.9960000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a card from it. Your attacks gain \"HIT:",
+      "baseline": 1167.3,
+      "width": 674.975,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish your opponent's discard pile.\"",
+      "baseline": 1226.3,
+      "width": 659.8340000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      247.881,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      314.455,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      247.881,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "18a6c03fda257d7d18683bda928086bd1d760379661d94101f3d1e5138eaab63",
+      "sha256": "73ae92b1ab499601b534f3941d212106691952067fdc95fd84cad263cadda1be",
+      "bytes": 1461980,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "858c6b687e287aee460ea3988fb75cd2c567978cba5912fe83bfd0c0e5c743ae",
+      "sha256": "2978e37bb8cd8700cf71fc7ca4a47062d08293aa5ab7b5f296e7077a242e55d7",
+      "bytes": 4686898,
+      "native_png_pixel_match": true
+    }
+  }
+}

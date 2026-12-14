@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-pre3-a-new-friendship",
+  "number": "Pre3",
+  "svg_sha256": "f29122954b665ef3119b66d4b00715769c4fd99fb3e009af19d2e28819c36c4b",
+  "art_sha256": "2c5c750ce825e2d68271d9095b3a25dadaef90731457396357767c7f75264f28",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Use at the end of your turn.",
+      "baseline": 1049.3,
+      "width": 717.605,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Play a level 1 or level 2 Ally from",
+      "baseline": 1108.3,
+      "width": 715.4979999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile at 7 stages above 0.",
+      "baseline": 1167.3,
+      "width": 663.2640000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6b13780083b0fe9a4e3209c8596d768239c84b6d967427510ae78bd3019fc0b8",
+      "sha256": "27c8cf0ba34c34d8826ccc617c0c36140b5b468b0372f0dbb7e47684a3c1d390",
+      "bytes": 1587362,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0eb1d942fd9921700c9e95164ae31ae9d13ec0a202d2360dd9eda84edb34ed72",
+      "sha256": "dbd18967e4e8eeba6d965098c33547d9cfa8eb761b053ac93a444acdc289eb31",
+      "bytes": 5205012,
+      "native_png_pixel_match": true
+    }
+  }
+}

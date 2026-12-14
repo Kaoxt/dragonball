@@ -1,0 +1,67 @@
+{
+  "baseline": "Score-50-King-Cold-LV1-Corrected.zip",
+  "baseline_sha256": "e4e2bdd329cf1c52e5e6c5e2e425bb78ad191bf665c6478a8c51be3a7f8bc54e",
+  "card_count": 50,
+  "cards": {
+    "LV2": {
+      "name": "Frieza, the Untouchable",
+      "exports": {
+        "image": {
+          "changed_pixels": 17658,
+          "changed_pixels_outside_eye_areas": 0
+        },
+        "download": {
+          "changed_pixels": 70532,
+          "changed_pixels_outside_eye_areas": 0
+        }
+      },
+      "illustration": {
+        "changed_pixels": 70532,
+        "eye_regions": 2,
+        "changed_pixels_outside_eyes": 0
+      },
+      "reference": "print-references/LV2-animation-eyes.jpg",
+      "source": "https://animehistory.org/gallery/screencaps/dragon-ball-z/episode-195/?page=2",
+      "source_time": "20:53"
+    }
+  },
+  "unchanged_cards": 49,
+  "gt_text_restoration": {
+    "prior_package": "Score-50-Publish-Ready.zip",
+    "prior_sha256": "d1f15792331c6536a4ca02af2518a4bdb3383554d1ccb163465315a7d606364a",
+    "text_reference": "Score-50-King-Cold-LV1-Corrected.zip",
+    "text_reference_sha256": "e4e2bdd329cf1c52e5e6c5e2e425bb78ad191bf665c6478a8c51be3a7f8bc54e",
+    "cards": {
+      "OP36": {
+        "name": "Visionless Combat Drill",
+        "restored_text": "Endurance 0.",
+        "exports_match_text_reference": true
+      },
+      "OP37": {
+        "name": "Crouching Goku, Rising Monkey",
+        "restored_text": "Endurance 0.",
+        "exports_match_text_reference": true
+      },
+      "OP43": {
+        "name": "Split Shot",
+        "restored_text": "Endurance 0.",
+        "exports_match_text_reference": true
+      },
+      "Pre4": {
+        "name": "Shifty Dodge",
+        "restored_text": "Endurance 0. Starburst.",
+        "exports_match_text_reference": true
+      },
+      "L0-3": {
+        "name": "Heroic Stand",
+        "restored_text": "Endurance 0. Starburst.",
+        "exports_match_text_reference": true
+      },
+      "L0-5": {
+        "name": "Recovery",
+        "restored_text": "Endurance 0.",
+        "exports_match_text_reference": true
+      }
+    }
+  }
+}

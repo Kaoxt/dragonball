@@ -1,0 +1,22 @@
+{
+  "number": "LV1",
+  "prior_release": "Score-50-Modernized-Codex-and-Editable.zip",
+  "prior_release_sha256": "50d6db0ef13bbd5ef8e4cff595be1a603850481303819024027efd44b2f6319a",
+  "photo_source": "https://www.ebay.com/itm/335168831309",
+  "eye_reference": "print-references/LV1-photographed-eyes.png",
+  "illustration": {
+    "changed_pixels": 66434,
+    "changed_pixels_outside_eyes": 0,
+    "eye_regions": 2
+  },
+  "exports": {
+    "image": {
+      "changed_pixels": 16849,
+      "changed_pixels_outside_eye_areas": 0
+    },
+    "download": {
+      "changed_pixels": 66434,
+      "changed_pixels_outside_eye_areas": 0
+    }
+  }
+}

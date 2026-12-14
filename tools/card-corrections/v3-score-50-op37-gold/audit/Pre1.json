@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-pre1-goku-s-preparation",
+  "number": "Pre1",
+  "svg_sha256": "4bb8a6f456a31e8bd1fd544717cf09aa6a077755a193e0a108dd05e9174c3b02",
+  "art_sha256": "40dedfc4aa449c4aa63be67daa4d70f6f84bf70eef0bef2b0774565ea9e6c357",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 9 life cards.",
+      "baseline": 1108.3,
+      "width": 687.5680000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Masked. You may search your Life Deck",
+      "baseline": 1167.3,
+      "width": 704.3750000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for up to 4 cards and discard them.",
+      "baseline": 1226.3,
+      "width": 625.8280000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      551.16,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      496.565,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f15b1f2c3d4f7ccb1bec112c7d8aa97f85bf223af1d7a721a78abe79d2cfb689",
+      "sha256": "46920efa3607e13ab497585c48ed78ad1817218843af76c8835b68cbc74a5451",
+      "bytes": 1254372,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1ac7000d8e6df94961fe2697bcaf253fb858bf066933c3db6ba6d7b593baf7b5",
+      "sha256": "6b788fa0ed37397ab5cb72ce05bac4b5fec36b8c03b46ac783e4744601c91dde",
+      "bytes": 4050838,
+      "native_png_pixel_match": true
+    }
+  }
+}

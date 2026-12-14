@@ -1,0 +1,42 @@
+{
+  "id": "shadow-dragon-vi15-majin-yakon-energy-sucker",
+  "number": "VI15",
+  "svg_sha256": "f1ab6edcb5dd7f12411f39faadc19f3e43952fd5c72848499873a8df2305c0b0",
+  "art_sha256": "9f4b5dd9508f0f6f25e2651742796e0c37b7ba11becc6e10bef909e9bc55a6d8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Augment a card. Augment a card.",
+      "baseline": 1049.3,
+      "width": 739.165,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "61d98ac006194226945580c07614fce5a4f89db77939aeebf0afe60e066262f1",
+      "sha256": "6af77bb69cbaeb135883a71ee6f2dbba31e7901d2bb9df69114b86c3b1645ef9",
+      "bytes": 1460936,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "98093b935d95e24da90cc7dd080d77a6c36dd72d6bac9bcb131c82cac552993f",
+      "sha256": "2a6d41ba4c04ca640381bbb62ae439badb9682ad28d16d91b473fb85e4174779",
+      "bytes": 4843582,
+      "native_png_pixel_match": true
+    }
+  }
+}

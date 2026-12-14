@@ -40,7 +40,21 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       button.onclick = () => send({type:'respond', attackVersion, choice:'card', from, uid:card.uid});
       return button;
     });
-    for(const power of player.masteryPower?.actions||[]){if(power.when!=='defense'||power.reason)continue;const button=document.createElement('button');button.type='button';button.className='defense-option';button.textContent=player.mastery.name+' · '+power.label;button.onclick=()=>{picker.close();send({type:'usePower',from:'mastery',uid:player.mastery.uid,key:power.key,previousUse:power.previousUse});};buttons.push(button);}
+    for (const from of ['mastery', 'sensei']) {
+      const card = player[from];
+      for (const power of player[from + 'Power']?.actions || []) {
+        if (power.when !== 'defense' || power.reason) continue;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'defense-option';
+        button.textContent = card.name + ' · ' + power.label;
+        button.onclick = () => {
+          picker.close();
+          send({type:'usePower', from, uid:card.uid, key:power.key, previousUse:power.previousUse});
+        };
+        buttons.push(button);
+      }
+    }
     list.replaceChildren(...buttons);
     $('defense-empty').hidden = buttons.length > 0;
   }

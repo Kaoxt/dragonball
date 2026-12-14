@@ -1,0 +1,48 @@
+{
+  "id": "world-games-lv1-king-cold-the-boastful",
+  "number": "LV1",
+  "svg_sha256": "a771f70cd3604972fe7e58fbd619d38423d92fea532935207f486b7da12ad6be",
+  "art_sha256": "f9ab45ba2a218f42798d269bbb9dc398822c5f023007c0b83e3de9eedb5a37a1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Raise or lower your anger or",
+      "baseline": 1049.3,
+      "width": 650.7690000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's anger by 1 or 2 levels.",
+      "baseline": 1108.3,
+      "width": 677.67,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "875c708744349f7cc3ce62e1bb4b91e6505f19ea0e758c63fedbe896c02875db",
+      "sha256": "c0907730cbf8afef8b83a03ba203b292e1185e897fd6111906d1d742095cfce7",
+      "bytes": 1358096,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6719132714695510bc97aba06a19c0f820b898b7e41b41718be33edd498d5d3c",
+      "sha256": "5fe548241432d1d4a4fa1b51a60bb9aff5d7aae74d7c213a4a51c4ed38a00b0d",
+      "bytes": 4428698,
+      "native_png_pixel_match": true
+    }
+  }
+}

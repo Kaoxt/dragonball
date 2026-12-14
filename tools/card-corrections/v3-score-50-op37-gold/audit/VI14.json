@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-vi14-majin-yakon-lizard-man",
+  "number": "VI14",
+  "svg_sha256": "0b24014f1953ba0216d8638958e66f4376818c32cc7449545afbf2ef6e243f8a",
+  "art_sha256": "a4864722396233dee4f0478710715fd244375265a5cd0da2cc605733534920ff",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 10 stages.",
+      "baseline": 1049.3,
+      "width": 689.4881555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "Focused. For the rest of Combat, when you",
+      "baseline": 1108.3,
+      "width": 757.197,
+      "icon_inline": false
+    },
+    {
+      "text": "Augment a card, you may banish 2 cards",
+      "baseline": 1167.3,
+      "width": 720.104,
+      "icon_inline": false
+    },
+    {
+      "text": "from your opponent's discard pile for",
+      "baseline": 1226.3,
+      "width": 659.491,
+      "icon_inline": false
+    },
+    {
+      "text": "each card you played from that Augment.",
+      "baseline": 1285.3,
+      "width": 734.363,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      185.54,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      240.086,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      185.54,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "83ac1e5c5a2504c4081ac37b220a5164469547da0f3f5f05d795eda0437f85fb",
+      "sha256": "6004fcf55b46d0eeb7d95dcbf180b11fdb8b812370c9144e361d8af6192bcf33",
+      "bytes": 1313134,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dfae302b8a402303e6ec46ded2180b58dcecd2fed0493a23a2bcb433797390cf",
+      "sha256": "b42dd9aac71aece0cae037f2d130870a884fda8582b6377780105570d71ec6ce",
+      "bytes": 4207340,
+      "native_png_pixel_match": true
+    }
+  }
+}

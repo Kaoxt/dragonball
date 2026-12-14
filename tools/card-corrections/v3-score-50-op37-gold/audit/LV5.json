@@ -1,0 +1,94 @@
+{
+  "id": "world-games-lv5-jeice-the-avenger",
+  "number": "LV5",
+  "svg_sha256": "6cf9002cd180807e54a5e21862d0c2bf525b8d546067def2a37fe7b74e5602d5",
+  "art_sha256": "f9d421163104b2b6a28e6b3deb956813e5fb6caf34d6b0b8103b1a42cd985e80",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Stops a physical attack. If Jeice is",
+      "baseline": 1049.3,
+      "width": 658.7819473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "your MP, look at the bottom 3 cards of",
+      "baseline": 1108.3,
+      "width": 673.064,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile. If you find a level 1 Ally,",
+      "baseline": 1167.3,
+      "width": 731.815,
+      "icon_inline": false
+    },
+    {
+      "text": "play it at 3 stages above 0 and banish",
+      "baseline": 1226.3,
+      "width": 669.291,
+      "icon_inline": false
+    },
+    {
+      "text": "the bottom 2 cards of your discard pile.",
+      "baseline": 1285.3,
+      "width": 700.4550000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      200.526,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      251.217,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      200.526,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "466de714c27b739facc1bba1d2b83b62d1e7980283666ce1138f0de74421f47e",
+      "sha256": "e5bfea115bbbe59e5474063e5174f8d33159e6c0a34eccaaae19f43b6a09564e",
+      "bytes": 1530288,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2ed4afa7e9f718deb05ef402e00fb9c1604d4f8973a02fa8a7b07b531b2cc6fb",
+      "sha256": "6522735190435ad5d4bcf282e6506c054e7a38a02da7d81cab2624914a9283e4",
+      "bytes": 4979492,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sets": {
+    "Shadow Dragon Saga": 37,
+    "World Games Saga": 13
+  },
+  "templateVersion": 3,
+  "cardCount": 50,
+  "exports": 104,
+  "sourceArchive": "Score-50-OP37-Gold.zip",
+  "archiveSha256": "e9e2eefa9855d21a201cb9b6a2c85697bcb798b75d3f766e476e2239bb599fae",
+  "rulesReview": "rules-review.json",
+  "editableRoot": "tools/card-templates/v3/score-50-op37-gold/editable",
+  "assetManifest": "site/asset-files.json",
+  "catalogAdditions": "site/catalog-additions.json",
+  "review": "artwork-review.json",
+  "reviewedNonCombatReferences": [
+    "LV3",
+    "PS6"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-op37-crouching-goku-rising-monkey",
+  "number": "OP37",
+  "svg_sha256": "11a7cd445bd75c85ea46053d8bbeecbd5bd4bac73911d97a88f47e9756005094",
+  "art_sha256": "3ebb8bfaa95f224a7416fc03fd003ccf540e5b658177604ed9b41d232d0dd5de",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. HIT: If used by",
+      "baseline": 1108.3,
+      "width": 670.8100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Personality with Saiyan Heritage, the",
+      "baseline": 1167.3,
+      "width": 686.637,
+      "icon_inline": false
+    },
+    {
+      "text": "printed Endurance on cards in your",
+      "baseline": 1226.3,
+      "width": 623.5740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck becomes 3 for the rest of Combat.",
+      "baseline": 1285.3,
+      "width": 779.933,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b14370394e539dd2d035a4ae03f73d3f866d0b401cea9bbc5c502d88289edec5",
+      "sha256": "05f0e4e80c13ea6b93b8dea232a87f8ef3e73c3fd112bd1552b85cc376c89ecc",
+      "bytes": 1426600,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "428b94312628a0f80d2ff1b8cb8a1b90fe487bfaedb9357eb3f4f90ea786f73d",
+      "sha256": "be237ca999e084e1b8daabf6e0479a7d6489626bbf02c7faa9bb3e1c1418bf47",
+      "bytes": 4599534,
+      "native_png_pixel_match": true
+    }
+  }
+}
