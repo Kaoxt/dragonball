@@ -11,11 +11,12 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-practice-match').click();
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   await expect(intro).toContainText('Kaoxt');await expect(intro).toContainText('Computer');
-  await expect(intro.locator('img')).toHaveCount(2);
-  await expect(intro.locator('img').first()).toHaveAttribute('src','/arena/portraits/vegeta.webp');
+  await expect(intro.locator('.matchup-portrait img')).toHaveCount(2);
+  await expect(intro.locator('.matchup-portrait img').first()).toHaveAttribute('src','/arena/portraits/vegeta.webp');
   expect(await page.locator('.arena-play-reveal:popover-open').count()).toBe(0);
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
-  await page.locator('.matchup-skip').click();await expect(intro).toBeHidden();
+  await expect(intro.getByRole('button',{name:'Continue',exact:true})).toHaveCount(0);
+  await expect(intro).toBeHidden();
   await page.locator('.player-field:not(.opponent) [data-zone=mp] .card').click();
   await expect(page.locator('#card-zoom .card-object > #card-zoom-scouter .personality-scouter')).toBeVisible();
   expect(await page.locator('#card-zoom-scouter').evaluate(el=>{
@@ -59,7 +60,9 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   // Depending on its hand, it can challenge us or hand back the next turn.
   await expect.poll(() => page.evaluate(() => {
     const {game,seat} = JSON.parse(sessionStorage.getItem('score-arena-session-v1'));
-    return seat === 0 && game.players[1].zones.deck.length <= 47 &&
+    // Rejuvenation can return a card to the computer’s deck after the draw.
+    const drew = game.log.some(entry => entry.text === game.players[1].name + ' drew 3 cards.');
+    return seat === 0 && drew &&
       (game.turnNumber >= 3 || game.phase === 'Combat' || game.pendingPower?.seat === 0);
   }), {timeout:15000}).toBe(true);
 });
@@ -113,7 +116,8 @@ test(`shared coin ${winner?'tails':'heads'} at ${width}px${reduced?' with reduce
       const bounds=await coin.boundingBox(),dialogBounds=await intro.boundingBox();
       expect(bounds.x).toBeGreaterThanOrEqual(dialogBounds.x);expect(bounds.x+bounds.width).toBeLessThanOrEqual(dialogBounds.x+dialogBounds.width);
       if(seat===0)await intro.screenshot({path:testInfo.outputPath(`arena-coin-${face}-${width}.png`),animations:'disabled'});
-      await intro.getByRole('button',{name:'Continue',exact:true}).click();await expect(intro).toBeHidden();
+      await expect(intro.getByRole('button')).toHaveCount(0);
+      await page.clock.runFor(2200);await expect(intro).toBeHidden();
       await expect(page.locator('#turn-bar')).toContainText(name);
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
     }

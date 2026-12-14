@@ -45,3 +45,37 @@ export function setupTurnConfirmation(send, current) {
     }
   };
 }
+
+// A declaration is a transition, so opening a table already in Combat stays quiet.
+export function setupCombatDeclaration() {
+  const dialog = document.getElementById('arena-combat-declaration');
+  const title = document.getElementById('combat-declaration-name');
+  const waiting = [];
+  let previous, viewer, timer;
+  function close(discard = false) {
+    clearTimeout(timer);
+    if (dialog.open) dialog.close();
+    const callbacks = waiting.splice(0);
+    if (!discard) for (const run of callbacks) run();
+  }
+  dialog.addEventListener('cancel', event => { event.preventDefault(); close(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) close(true); });
+  return {
+    reset() { previous = null; close(true); },
+    after(run) { if (dialog.open) waiting.push(run); else run(); },
+    sync(game, seat) {
+      const before = previous;
+      const sameTable = before && before.matchId === game.matchId && viewer === seat;
+      previous = game; viewer = seat;
+      if (!sameTable || document.hidden || game.status !== 'playing' || game.phase !== 'Combat' ||
+          !game.combatDeclared || before.turnNumber !== game.turnNumber) { close(true); return; }
+      if (before.phase !== 'Declare' || before.combatDeclared || before.turn !== game.turn ||
+          game.version <= before.version) return;
+      const name = game.players[game.turn].name;
+      title.textContent = name + (name === 'You' ? ' are entering combat' : ' is entering combat');
+      dialog.dataset.side = game.turn === seat ? 'self' : 'opponent';
+      dialog.showModal();
+      timer = setTimeout(close, 2700);
+    }
+  };
+}

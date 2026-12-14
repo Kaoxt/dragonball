@@ -10,7 +10,7 @@ test('a finger can preview every card in a visible hand without opening or playi
   await page.goto('/arena/');
   await page.locator('#practice').click();
   await page.locator('#start-practice-match').click();
-  await page.locator('.matchup-skip').click();
+  await expect(page.locator('#arena-matchup')).toBeHidden();
   const hand = page.locator('#hand'), slots = hand.locator('.hand-slot');
   await expect(slots).toHaveCount(3);
   await hand.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
@@ -57,7 +57,7 @@ test('the default board keeps raised cards clear of the portraits above its slim
   await expect(page.locator('html')).toHaveAttribute('data-site-variant', 'v3');
   await page.locator('#practice').click();
   await page.locator('#start-practice-match').click();
-  await page.locator('.matchup-skip').click();
+  await expect(page.locator('#arena-matchup')).toBeHidden();
   const mat = page.locator('.shared-playmat');
   const cards = mat.locator('#hand .hand-slot button');
   await expect(page.locator('#arena-matchup')).toBeHidden();
@@ -112,7 +112,7 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await page.goto('/arena/');
   await page.locator('#practice').click();
   await page.locator('#start-practice-match').click();
-  await page.locator('.matchup-skip').click();
+  await expect(page.locator('#arena-matchup')).toBeHidden();
   const hand = page.locator('#hand'), cards = hand.locator('button');
   const height = await hand.evaluate(el => el.clientHeight);
   await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));for(let i=0;i<10;i++)act(saved.game,0,{type:'draw',count:3});sessionStorage.setItem(key,JSON.stringify(saved));});

@@ -12,7 +12,6 @@ export function setupMatchup(imageFor) {
   let revealCoin;
   const close = (discard = false) => { clearTimers(); revealCoin = null; if (discard) waiting.length = 0; if (dialog.open) dialog.close(); };
   dialog.addEventListener('close', () => { for (const run of waiting.splice(0)) run(); });
-  dialog.addEventListener('click', e => { if (e.target.closest('button')) { if (revealCoin) revealCoin(); else close(); } });
   dialog.addEventListener('cancel', e => { if (revealCoin) { e.preventDefault(); revealCoin(); } else clearTimers(); });
   return {
     close,
@@ -44,10 +43,12 @@ export function setupMatchup(imageFor) {
         labels[owner] = first;
         banner.append(portrait, name, first); dialog.append(banner);
       }
-      const versus = document.createElement('b'); versus.className = 'matchup-vs'; versus.textContent = 'VS';
-      const skip = document.createElement('button'); skip.type = 'button'; skip.className = 'matchup-skip'; skip.textContent = 'Continue';
-      dialog.append(versus, skip);
+      const versus = document.createElement('div'); versus.className = 'matchup-vs';
+      const mark = document.createElement('img'); mark.src = '/arena/matchup-vs.svg'; mark.alt = 'VS';
+      versus.append(mark); dialog.append(versus);
       if (coin) {
+        const skip = document.createElement('button'); skip.type = 'button'; skip.className = 'matchup-skip'; skip.textContent = 'Skip animation';
+        skip.addEventListener('click', () => revealCoin?.()); dialog.append(skip);
         const face = game.firstPlayer.face;
         const panel = document.createElement('section'); panel.className = 'matchup-coin'; panel.hidden = true;
         panel.setAttribute('aria-label', 'First-player coin flip'); panel.dataset.face = face;
@@ -69,9 +70,8 @@ export function setupMatchup(imageFor) {
           panel.dataset.revealed = 'true';
           result.textContent = `${face === 'heads' ? 'Heads' : 'Tails'} · ${game.players[game.firstPlayer.winner].name} goes first`;
           for (const owner of [0, 1]) labels[owner].textContent = owner === game.firstPlayer.winner ? 'Going first' : 'Going second';
-          skip.textContent = 'Continue'; later(close, 2200);
+          skip.remove(); later(close, 2200);
         };
-        skip.textContent = 'Skip animation';
         dialog.showModal();
         if (reduced) revealCoin();
         else later(() => { showCoin(); launch.classList.add('is-flipping'); rotor.classList.add('is-flipping'); later(() => revealCoin?.(), 2200); }, 900);
