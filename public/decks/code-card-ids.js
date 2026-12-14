@@ -2395,5 +2395,21 @@ export const codeCardIds = [
   "lost-episodes-147-trunks",
   "lost-episodes-148-trunks-left-elbow-smash",
   "lost-episodes-149-trunks-thoughts",
-  "lost-episodes-150-zoonama-discombobulated"
+  "lost-episodes-150-zoonama-discombobulated",
+  "lost-episodes-153-trunks-super-saiyan",
+  "lost-episodes-p5-trunks-machine-capture",
+  "lost-episodes-151-bulma-sensei",
+  "lost-episodes-152-captured",
+  "lost-episodes-154-pan-the-persistent",
+  "lost-episodes-preview-1-orange-baby-vegetas-fury",
+  "lost-episodes-preview-2-saiyan-gokus-energy-focus",
+  "lost-episodes-preview-3-collect-them-all",
+  "lost-episodes-preview-4-saiyan-double-barrel-blast",
+  "lost-episodes-preview-5-red-charge",
+  "lost-episodes-preview-6-blue-hercules-intervention",
+  "lost-episodes-p1-goku-the-super-saiyan",
+  "lost-episodes-p2-ledgic",
+  "lost-episodes-p3-gokus-prepared-ray",
+  "lost-episodes-p4-rewound",
+  "lost-episodes-p6-instant-teleportation-drill"
 ];

@@ -471,9 +471,9 @@ export function resolvePowerChoice(g, seat, a) {
   require(q && q.id === a.id && q.seat === seat, 'This power choice is no longer yours to resolve.');
   require(Array.isArray(a.values) && new Set(a.values).size === a.values.length && a.values.length >= q.min &&
     a.values.length <= q.max, 'Choose the required number of different cards.');
-  require(a.values.every(v => q.options.some(o => o.value === v)), 'Choose only the listed cards.');
+  require(a.values.every(v => q.options.some(o => o.value === v && !o.disabled)), 'Choose only eligible cards.');
   if (q.distinctNames) require(new Set(a.values.map(v => q.options.find(o => o.value === v).label)).size === a
-    .values.length, 'Choose Drills with different names.');
+    .values.length, 'Choose cards with different titles.');
   q.job.answers[q.key] = a.values;
   delete g.pendingPower;
   drainPowers(g, q.job);
@@ -879,6 +879,21 @@ function runPower(g, job) {
         sequence: g.combatSequence || 0
       };
       note(g, job, name(chosen[0]) + ' controls Combat until your next Attack Phase.');
+      break;
+    }
+    case 'bulma-sensei-start': {
+      const inspect = yesNo(g, job, 'inspect', 'Look through your opponent’s Life Deck after Sensei swaps?');
+      if (inspect === null) return false;
+      if (!inspect) break;
+      const deck = q.zones.deck;
+      const options = cardOptions(deck).map((option, i) =>
+        isType(deck[i], 'Dragon Ball') || data(deck[i]).starburst ? {...option, disabled:true} : option);
+      const selected = choose(g, job, 'cards',
+        'Discard up to four cards with different titles. Dragon Balls and Starburst cards cannot be chosen.',
+        options, {min:0, max:4, distinctNames:true});
+      if (selected === null) return false;
+      for (const uid of selected) moveForPower(g, job, other, 'deck', 'discard', deck.find(c => c.uid === uid));
+      shuffle(g, other);
       break;
     }
     case 'red-mentor-start': {
@@ -1324,6 +1339,13 @@ export function phasePowerTriggers(g, previous) {
   drainPowers(g);
 }
 export function beginGamePowers(g) {
+  // Both players have closed their swap windows. Resolve setup before start-of-game Masteries.
+  for (const [seat, player] of g.players.entries()) {
+    if (activeSensei(g, seat) === 'lost-episodes-151-bulma-sensei' &&
+        ['bulma','chi-chi','pan','bulla','mai','android 18','videl'].includes(personalityCharacter(mp(player)))) {
+      enqueuePower(g, {key:'bulma-sensei-start', owner:seat, source:source(g, seat, 'sensei')});
+    }
+  }
   for (let seat = 0; seat < g.players.length; seat++) {
     const p = g.players[seat];
     if (has(g, seat, 'baby-239-saiyan-supreme-mastery')) {

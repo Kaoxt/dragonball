@@ -81,7 +81,7 @@ function storyCard(article, {rich, date}, featured, lead = false, eager = lead) 
 
 export function renderNewsArticle(root, article, {rich, date, esc, back, releaseLink}, thumbnail) {
   document.title = article.title + ' | News | Dragon Ball OCG';
-  const discussion = '/forums/topic/' + article.id;
+  const release = releaseLink(article);
   const template = document.createElement('template');
   template.innerHTML = `<nav class="story-navigation" aria-label="News navigation">${back('/', 'Latest News')}</nav>
     <article class="story-detail" aria-labelledby="story-title">
@@ -89,7 +89,7 @@ export function renderNewsArticle(root, article, {rich, date, esc, back, release
       <div class="story-byline"><time datetime="${esc(article.created_at)}">${date(article.created_at)}</time>
         <a class="latest-author" href="/forums/#member/${encodeURIComponent(article.member_id)}">${esc(article.author)}</a></div>
       <div class="story-body forum-rich">${rich(article.body)}</div>
-      <div class="story-actions"><a class="story-comments" href="${discussion}?comments=1">Comments</a>${releaseLink(article)}</div>
+      ${release ? `<div class="story-actions">${release}</div>` : ''}
     </article>`;
   const body = template.content.querySelector('.story-body');
   const first = body.firstElementChild;

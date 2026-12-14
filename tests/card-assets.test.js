@@ -44,6 +44,17 @@ test('HEAD and conditional requests preserve ordinary image HTTP behavior', asyn
   assert.equal((await run({ headers: { 'If-Match': '"wrong"' } })).status, 412);
   assert.equal(calls.length, 1);
 });
+test('the compact release manifest resolves identical storage keys for GET, HEAD and ranges', async () => {
+  const {bucket,calls} = setup();
+  const runtime = {[path]:{sha256,size:bytes.length}};
+  for (const options of [{}, {method:'HEAD'}, {headers:{Range:'bytes=0-1'}}]) {
+    const response = await cardAsset(new Request('https://dragonballocg.com'+path,options),bucket,runtime);
+    assert.equal(response.status,options.headers ? 206 : 200);
+    const actual = Buffer.from(await response.arrayBuffer());
+    assert.deepEqual(actual,options.method ? Buffer.alloc(0) : options.headers ? bytes.subarray(0,2) : bytes);
+  }
+  assert.deepEqual(calls,[asset.key,asset.key,asset.key]);
+});
 test('ranges and If-Range return exact requested bytes or the complete current file', async () => {
   const { run } = setup();
   const response = await run({ headers: { Range: 'bytes=2-7' } });

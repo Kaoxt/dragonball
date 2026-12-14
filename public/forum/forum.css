@@ -95,6 +95,9 @@ html[data-theme="light"] .forum-shell .issue-filters > button:hover:not(:disable
 .forum-shell #follow-topic[aria-pressed=true]{background:color-mix(in srgb,#842a40 14%,var(--issue-panel));border-color:#bc4a68;color:#ffc2d2}
 html[data-theme=light] .forum-shell #follow-topic[aria-pressed=true]{color:#494bc0}
 .forum-follow-count{display:inline-flex;align-items:center;justify-content:center;min-width:22px;padding:2px 5px;border-radius:5px;background:var(--issue-panel);font-size:12px;font-variant-numeric:tabular-nums}
+/* Route jumps focus these static headings to set the keyboard reading position. */
+.forum-shell :is(#discussion-heading,#story-title)[tabindex="-1"]:focus{outline:none}
+.forum-shell #reply-form .forum-editor:focus-within{border-color:#a6a7a8}
 .forum-topic-reply-row{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:12px 0 0}
 .forum-topic-reply-row:empty{display:none}
 .forum-topic-reply-row+.forum-post{margin-top:12px}

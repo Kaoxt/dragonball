@@ -1,6 +1,8 @@
 import { API_SECURITY_HEADERS } from './community/security.js';
 
-// Keys come only from the release manifest; request paths never become R2 keys.
+// Only a verified release digest can determine the storage key.
+export const cardStorageKey = asset => `sha256/${asset.sha256}.webp`;
+
 export async function cardAsset(request, bucket, manifest, context, cache) {
   const url = new URL(request.url);
   let path;
@@ -37,9 +39,10 @@ export async function cardAsset(request, bucket, manifest, context, cache) {
     if (hit) return new Response(request.method === 'HEAD' ? null : hit.body, { headers });
   }
   try {
+    const key = cardStorageKey(asset);
     const object = request.method === 'HEAD'
-      ? await bucket.head(asset.key)
-      : await bucket.get(asset.key, range ? { range } : undefined);
+      ? await bucket.head(key)
+      : await bucket.get(key, range ? { range } : undefined);
     if (!object || object.size !== asset.size) return reply(503, { 'Retry-After': '60' });
     if (range) {
       headers.set('Content-Range', `bytes ${range.offset}-${range.offset + range.length - 1}/${asset.size}`);

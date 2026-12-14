@@ -92,7 +92,9 @@ const rows = [
     'Resolve Shifting at the table. You may substitute one of your Saiyan Style Setups or Drills in play for the discard from hand. Your other Saiyan attacks gain 3 stages for the rest of Combat after each Shift.'],
   ['shadow-dragon-234-vegeta-sensei', []],
   ['lost-episodes-127-king-kai-sensei', [],
-    'Opposing non-damage effects discard or banish two fewer cards from your discard pile or the top of your Life Deck, to a minimum of one. Apply this reduction to manual effects too.']
+    'Opposing non-damage effects discard or banish two fewer cards from your discard pile or the top of your Life Deck, to a minimum of one. Apply this reduction to manual effects too.'],
+  ['lost-episodes-151-bulma-sensei', [],
+    'After Sensei swaps, eligible Main Personalities may inspect the opposing Life Deck and discard up to four differently titled cards. Dragon Balls and Starburst cards are protected.']
 ];
 export const tablePowerRegistry = Object.freeze(Object.fromEntries(rows.map(([id, actions, note]) => [id, Object
   .freeze({
