@@ -152,11 +152,12 @@ def shift_line(root, before, line_icons, remove):
                 before.remove(el)
             removed=True
             continue
-        if removed and last is not None:
+        replacement=is_icon and els[0].get("data-ocg-defense-marker")=="true"
+        if last is not None and (removed or replacement or last[3]):
             gap=(12 if last[2] or is_icon else 9.8) * tr.xx
             cumulative=last[0][2]+last[1]+gap-box[0]
         shifts[id(els[0])]=cumulative
-        last=(box,cumulative,is_icon)
+        last=(box,cumulative,is_icon,replacement)
         removed=False
     left=min(q[0][0]+shifts[id(q[2][0])] for q in kept)
     right=max(q[0][2]+shifts[id(q[2][0])] for q in kept)
@@ -318,6 +319,7 @@ def defense_marker(root):
     donor=ET.fromstring(bytes_at(next(p for p in by_name["shadow-dragon-050-orange-eagle-dodge.svg"] if p.startswith("tools/card-templates/"))))
     symbol=deepcopy(byid(donor,"power-icon"))
     symbol.set("id","power-icon-2" if icons(root) else "power-icon")
+    symbol.set("data-ocg-defense-marker","true")
     symbol.set("transform",f"translate({box[0]} {box[1]}) scale({h/38})")
     if any(el.get("aria-label")=="Constant power" for el in icons(root)):
         # Mai's original has a passive modifier and a separately usable once-per-Combat defense.

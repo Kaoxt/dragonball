@@ -5,7 +5,8 @@ The staging directory must be separate from the source checkout. Requires Pillow
 """
 import hashlib
 import json
-import re
+import os
+import shutil
 import sys
 from pathlib import Path
 from PIL import Image
@@ -65,7 +66,13 @@ while cursor<end:
             if full.exists():
                 content=full.read_bytes()
                 assert sha(content)==export["after_sha256"]
-                dest.write_bytes(content)
+                if dest.exists():
+                    assert sha(dest.read_bytes())==export["after_sha256"]
+                else:
+                    try:
+                        os.link(full,dest)
+                    except OSError:
+                        shutil.copyfile(full,dest)
             else:
                 with Image.open(old) as old_image:
                     im=old_image.convert("RGB")

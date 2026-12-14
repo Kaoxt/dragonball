@@ -1,0 +1,1811 @@
+{
+  "catalogSourceCommit": "e5534f8a096a03695fd63c3fa00602bc0e03eff4",
+  "catalogEntries": 3194,
+  "additionalNativeSources": 291,
+  "cardsCorrected": 221,
+  "exportsVerified": 450,
+  "unchangedOutsideRulesMask": true,
+  "backerPowers": 3,
+  "exports": {
+    "public/assets/cards/shadow-dragon-050-orange-eagle-dodge.webp": [
+      "e888ee9e77072446fc9067921464e36ba6cdd4190a861d57b1af61e95691fc58",
+      "7812644a5bc90a4f14c4d27c96bc7d77149cbd744b55b1ade2234f4ec667b2e7"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-050-orange-eagle-dodge.webp": [
+      "2fae601625840b4c9e3e6f5da104f5b05f4435a02a687cdf216c459266a11911",
+      "a4df7d8afcae11ca08ee70c1bb09f39a7438e348f6bbd13aae446169fd4581c8"
+    ],
+    "public/assets/cards/fusion-024-tien-s-surprise-technique.webp": [
+      "6101a263d4b0f6edfd7b74522b49dddc00d5671952ec464ec8019e341a3bee1f",
+      "5961447ecdf9644618969e2648ebd2e35e599a8c35ffc57493d8c25dd31ce8de"
+    ],
+    "public/assets/cards/downloads/fusion-024-tien-s-surprise-technique.webp": [
+      "ca253a561fd57ae122475adf677cade33c5774bd42480eb39bf8f933d85aaece",
+      "f70adc711719c0c4c12718e6afc068a58cef541e57bc13e91f3aa4e46e1d5527"
+    ],
+    "public/assets/cards/baby-007-red-ducking-coverage.webp": [
+      "95794d241971fae103cf4083119c99a6c8c1d735aa046e8adbd26c1c5dde2cc2",
+      "27a3ffeaf341afa44061925d25bf36e9e98b5a8196c720f2ea5e10f8df1dae2a"
+    ],
+    "public/assets/cards/downloads/baby-007-red-ducking-coverage.webp": [
+      "b754c86442adb3bc00822af9bc3f70b274eb34e0fe6cc5be3c54f388a68dff03",
+      "1285d4119035512be53a00ce00462b020d0124eef5086b323dc9e5008a845771"
+    ],
+    "public/assets/cards/baby-015-black-combat-defense.webp": [
+      "ad2f749de81293fb1e78612e04bdbbd7d35a3a72ebdb349eab187bae0c9dca73",
+      "c5f2d12c666d025e4c347ff8a6de70ae236df9315a29a4692790d0855eba2960"
+    ],
+    "public/assets/cards/downloads/baby-015-black-combat-defense.webp": [
+      "7509aeef8c4e8d8a9de7ffa7d450f977243eb1991b5dbc2ad0b907151a261405",
+      "9498d0854dc99ef4a2bffb6fa87f1f3b368e4d6a22dd0bfc60e1a2459f398be3"
+    ],
+    "public/assets/cards/baby-028-blue-aversion.webp": [
+      "3dd8534e3c1feb8fc90b3b5d0f66c5c52e564043dcfb356592172a47b032494f",
+      "e5fe8e54147a7151fea00e5b6ec2b5f2b45bb70d64c5668703f0d508c3208e8c"
+    ],
+    "public/assets/cards/downloads/baby-028-blue-aversion.webp": [
+      "c3edb23cdaf1d6d9fa6d3d1477a94c978f3757bbfbed1c72d180470d47578142",
+      "d44dc4a21483836fd7ad02f4c15aca5a1d3a30e4bb16ac08d834c56076a552c3"
+    ],
+    "public/assets/cards/baby-033-blue-full-defense.webp": [
+      "91d9703a760417746e8fe2f6d1070fa5871702409dfba26accc181c871d66e6b",
+      "c61b77e7fd1b5082c2ad4b56c61571f3581627e81e5e3092d5d980d803444b9f"
+    ],
+    "public/assets/cards/downloads/baby-033-blue-full-defense.webp": [
+      "84e115172e58ff381d7786d05905d6424241fb13da8cf39a087f0f6b04c0374b",
+      "81195dc35b327ef80090640460174d8f917ede2d33dbd5146f8c86f054e9b0ed"
+    ],
+    "public/assets/cards/baby-037-blue-lofty-finesse.webp": [
+      "8bc8224f5aaaab27bfb158bde016ae8b4eb485c9a5adfb24c76caaa27610040d",
+      "e0eedb09201039aaf2baa5c270e6fda08240c50853838874ad679a7f63f75cf5"
+    ],
+    "public/assets/cards/downloads/baby-037-blue-lofty-finesse.webp": [
+      "8b4048501c991e3c88d51e6669cf946725be4acaa68acefe4af48c9024858aaf",
+      "e775fbb3c36999f033a3525e1cd98a7515407daf27fb90f4f8431a1180c78bfd"
+    ],
+    "public/assets/cards/baby-038-blue-power-absorption.webp": [
+      "481ce96d1ffeb2eb12fcf4c7e49fbd3e57b582911af7bbf4802b606333efd3b8",
+      "ae001d80c035f15bcfaae990fb1c3786c5d5d51ed0f3255df097a0aaad996e37"
+    ],
+    "public/assets/cards/downloads/baby-038-blue-power-absorption.webp": [
+      "899ccd3c6d7ad5fc3041dbbc7e696e893b5a31f457e43d209c428ed162ca61e1",
+      "babf1a0bf2628f9f0d32882f7a5da9328d26db9df80a8e41518735babe9aa5da"
+    ],
+    "public/assets/cards/baby-055-orange-ducking-resistance.webp": [
+      "b680533e4c2f8435c1d1921ebcd8545d5775c3f04711d4e02a600bf5ae7ccc2b",
+      "f5bcf55b0c9dd6b76d8ada987c66ec6201425412da6186f7f3911df30e9fd3f6"
+    ],
+    "public/assets/cards/downloads/baby-055-orange-ducking-resistance.webp": [
+      "bc1eb3f34a9afd24988a9b69c21987bcf27f7370705fd67aa22a592ccdb94f19",
+      "fd2a2dbd1f2cb3b7c44d334ecdb6b471b5a1cf63febf0be0094e41578fc30e8d"
+    ],
+    "public/assets/cards/baby-083-saiyan-cross-punch.webp": [
+      "8c2bdff7a2e1acdeba03ff8b2d83ca4b8211ced1ff0ff2fda22e5b044586315e",
+      "1e3c9e34ce92798904ceadd940e84e5d0deda49881a80724768dfd27be273d34"
+    ],
+    "public/assets/cards/downloads/baby-083-saiyan-cross-punch.webp": [
+      "99fb20a61a4a6876ec12beb2c342fd4f440bfaab977213bc69d1f69d0a91ccd1",
+      "ae064c49bcb369441e56f0882d157b7a6f5d90b60ce6013541ae3ed2be79301e"
+    ],
+    "public/assets/cards/baby-088-saiyan-love.webp": [
+      "5b73a97b91bab3b6b2bb22565ce100cf24000bd73281ffaf93f9eeaa49dbef6a",
+      "29999142b5370f0f8fe9ac52b0ba073467961b56eca223ccf75a3b520ff3cad1"
+    ],
+    "public/assets/cards/downloads/baby-088-saiyan-love.webp": [
+      "f29a093bda980f9e12a776f22bef51e01a5ecf29842e1894a58c7ee99c3a924c",
+      "6085109f44856ff03d7a1f3d238ba33beac2c34b192f06a0f16190c98c609d5d"
+    ],
+    "public/assets/cards/baby-089-saiyan-sole-stop.webp": [
+      "94bd3fdcef58f68904e3d31262e517d661335ce264a3510966494afb02eef7b3",
+      "fe2998e01c82c3fa86f9dd9da11b112cc3700e9b7b9542848afc9c93e098184e"
+    ],
+    "public/assets/cards/downloads/baby-089-saiyan-sole-stop.webp": [
+      "6734873ada5138874dd62bb9b34b2a8cb5186593f8ea492d94c2cf4cb4489534",
+      "3a15221e6da9d66546962014e14040df981d717c882fcd826768ba68aecfc591"
+    ],
+    "public/assets/cards/baby-108-black-elbow-block.webp": [
+      "674d7912366ed4f0a6886848ddc5ab0cd12fa9798dc7d7ed18a310c5cf5ae3ba",
+      "ab22c93b2c329936b821d9c83af83c359e7c1b567a6a4653c556170c045bfe14"
+    ],
+    "public/assets/cards/downloads/baby-108-black-elbow-block.webp": [
+      "c46998ea9b202177eb6200fca274e84e163b9e3540775a534be9e6e9cd36a20c",
+      "b630e49fa871e4081ebb373f1979da21b1e0218b07e605b3a39b4b8610df5dcb"
+    ],
+    "public/assets/cards/baby-109-black-opposition.webp": [
+      "a33233fa3f7ca3be29b06283b7793c0d6471f916caa80fec76fdd877fbc30404",
+      "d83b62e21171c5e91c3f5726cdd45f3dc6359dd6b675445ef153e42f97149872"
+    ],
+    "public/assets/cards/downloads/baby-109-black-opposition.webp": [
+      "295b0b7be26c8e7b3ec52e75aa056daf743b834ee3d1dac6c1a4bd129fbd44ba",
+      "be72f0a8b868ac4786bc607e271f9b9806928a9a45bddc7117c4dfb8e66a6703"
+    ],
+    "public/assets/cards/baby-120-blue-plea.webp": [
+      "75980772032ca90830814c489d476713a98cdd118fc8a3081dbe736e87e28a3b",
+      "0257dd9bc46bf091559a052b056c4e561358de9fdf6baeb597bab847499a46db"
+    ],
+    "public/assets/cards/downloads/baby-120-blue-plea.webp": [
+      "902169d42b62e839e6f8f7c8463cce2e0912241d13cc63387e64873742ac9816",
+      "4e3f4317e42f9cd0ea93a42ad39615f1c0249af414abc8d83e7d06e77595ec9c"
+    ],
+    "public/assets/cards/baby-121-blue-power-boost-art-review.webp": [
+      "f06e1800d11bd45e1f5fdf28f0fb0ea38c051e8d82589fd3ad5b8d0e647f21a9",
+      "d669fd237b2fbd0cd2f144b154a13977c07502dbafdce6274fc4a2cf0645d59f"
+    ],
+    "public/assets/cards/downloads/baby-121-blue-power-boost-art-review.webp": [
+      "440cf23feafb58da5bfd700b5903fcc7cf03f7b0a4c4e489989a71986d84af14",
+      "b0a487f0f5b31734857c8d366cf4c3b4607c33ad353733b609f368e251e21a12"
+    ],
+    "public/assets/cards/baby-122-blue-prepped-attack.webp": [
+      "568300362c81a4de653f420379ce71a2bff7743c90fabcc6a7c4f736626fc149",
+      "68b83e3023e2b29788e5b292adb54fc4776713751faf7b5c891a15696ee112e5"
+    ],
+    "public/assets/cards/downloads/baby-122-blue-prepped-attack.webp": [
+      "926b26202f1ffc9ace3458623981bc58a894888eb29777e58591a6695ff1c23c",
+      "c2d0b38c1976bc239bc3d4e30ec917f10fb59471ff0d514df1db6704f1db9d07"
+    ],
+    "public/assets/cards/baby-126-dr-myuu-s-destiny.webp": [
+      "bc9541023c55eed335ef22044ba83046a2c883c2debe45789e6be9103e63026f",
+      "0bf13317cc7eb9915411cdde62436d1903d50ef6d4e4764ad365f97ce6f4344e"
+    ],
+    "public/assets/cards/downloads/baby-126-dr-myuu-s-destiny.webp": [
+      "0d3338a55715bf41bf43fd88eb8acdc18531d5ed25a7541e54eaa9ffa13ff48e",
+      "c4a55f0ad7d5d198615867460f69b72c602fc6af9b204da3ae64de05e8c31646"
+    ],
+    "public/assets/cards/baby-142-orange-effective-illusion.webp": [
+      "54f99bdeb13e9449c3142c31e874e4f68b91317b5d47347fcb9559586b93c5cd",
+      "8220cee440353d9e6f7ef702301103807260e07dcff513ce342d3b13ee6961b0"
+    ],
+    "public/assets/cards/downloads/baby-142-orange-effective-illusion.webp": [
+      "92acff98913e05fb9ae44b530523db448808fe534276ea66631c6f6aae1c8fea",
+      "028d4fbf9194ac30ef9c85a78fddc9db4d42a9c631c9a6e47e15ebd5192dbbb2"
+    ],
+    "public/assets/cards/baby-149-orange-slide.webp": [
+      "6855c3bfc110ded48e847b721b5e8260840c3de727188c8693bb362baced3b53",
+      "50eafbeacfaab0b2c11d4ce8fa6348fd66bbda4216b5e40f335e661429411a40"
+    ],
+    "public/assets/cards/downloads/baby-149-orange-slide.webp": [
+      "9c0c8e6b5fdf3e4bb7176ed21b09b2a630211b41a6a66e8303dbd2686cf136a8",
+      "73cdd11188ec1369ed3626b1abeb158ba658649e213691a3f31ad17cc946e32b"
+    ],
+    "public/assets/cards/baby-153-red-double-guard.webp": [
+      "92b031c76a4e618fa813ebf6b532925ac00e3c2c34329eab726d46c00725d1f0",
+      "a66ea774c024ea7131f39dced3e869ce041800154f2fc4f921beab2728e82a3a"
+    ],
+    "public/assets/cards/downloads/baby-153-red-double-guard.webp": [
+      "b719c11d1f1d3e714f77e43bcab6586dd9a904549d636dd987123e9dbd77c7a6",
+      "3635ae7de60af9d6b529241203214f18b1c3e3469deb813806586190b0847bc7"
+    ],
+    "public/assets/cards/baby-156-red-snappy-reflexes.webp": [
+      "6b57f0614411de7ea5c782d69a0447d0dfa90f0d543cfe134c65b54b6962ce8a",
+      "04f8b35748a69c9819de978b7d1a44568a6a2b1c758d709ad547399b2978eb20"
+    ],
+    "public/assets/cards/downloads/baby-156-red-snappy-reflexes.webp": [
+      "acb21ec2014c0cec503c2f4de8b5ca299d05338e331f211db5d2079f79f0d656",
+      "8c1c33b051e93c0bb40b9c5f716f2c6b800f7c6dec98699c57ab14e1ee49191b"
+    ],
+    "public/assets/cards/baby-160-saiyan-agile-swerve.webp": [
+      "4c7cd1fd9ffefb6f39df1216a6edc535a4124bca34a47869db50fa8407eff515",
+      "286ae59794912112dc77a4fc9d304b02b3f02e5b243edf4dff2208198a240008"
+    ],
+    "public/assets/cards/downloads/baby-160-saiyan-agile-swerve.webp": [
+      "56562b0fcf77747f522d69158dd2dcf90a936b9bcd8ec3b2aecbd8cc124a38aa",
+      "94d5022e80713a2090d076802185fc47bed12c607c0e79ab51bcf8f752d67ed0"
+    ],
+    "public/assets/cards/baby-162-saiyan-destiny.webp": [
+      "90c80a1b1dcb921ec07c0de5f6e8efff4fa69555797ac403a65a90c51209920f",
+      "23d5ea0d3c99abade323720653092ee03c567db6d22aba8ac5d82d9e92d07ce5"
+    ],
+    "public/assets/cards/downloads/baby-162-saiyan-destiny.webp": [
+      "f98ae090b5a57ba583515b37ff2b360aa836b438e84d241786883b5d257b5ab5",
+      "fa68d3bcb8229a38521e599eea7f77957ae00b49da3e15cdcae4a4b37a580c9e"
+    ],
+    "public/assets/cards/baby-164-saiyan-planet-explosion.webp": [
+      "d917fab488fe57b983acd8c1c067f7162479252b7da0903a167eda7441a9bef7",
+      "5467313b346312cc78912bd1469da7eb22490e8e8b41570e3004869069ed7419"
+    ],
+    "public/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp": [
+      "d486275432cf53f464f219e75cf0585fc2505ff0093740a18f5cf29f3278671d",
+      "be793b6ea594c95dd7a3bd831501af2178e2e2fdb6c6e80d902474f712888de1"
+    ],
+    "public/assets/cards/baby-179-black-coolness-drill.webp": [
+      "c2f17ac4b46e180f88da6cf23e9445253f1ce212349a5161b07914285c2512fd",
+      "d36c02c5d9267a04f6e4789a51686ed7976a363f945b25393572459fd5b82fcc"
+    ],
+    "public/assets/cards/downloads/baby-179-black-coolness-drill.webp": [
+      "c7c562dd3cfa46a570564928e419ad1d8d4162d2d9cca1e362c39840fbc31bf2",
+      "8616726b75fd88bb9dccb0aab54421cecd01ce38c7290ca58aa339b3c9d70ebf"
+    ],
+    "public/assets/cards/baby-180-black-geezer-patrol.webp": [
+      "70154c5f44ff6a8e4f571a23c0baf8e16a972b522204b37ee84ed952d85680f5",
+      "6672d5c13351f97520a68db009946d940ca8f99a8a22cefee446a98e0bcf2bc6"
+    ],
+    "public/assets/cards/downloads/baby-180-black-geezer-patrol.webp": [
+      "305d287ef3a99bdfa3295f13be32baee9a20fec22f6bb759bc13cd192929412d",
+      "db0b1930949ddf8f00b2a0eaf2882ed6ff61fa0cc71e57cf9ccfbc3e4fe4e8d4"
+    ],
+    "public/assets/cards/baby-190-blue-ball-control-drill.webp": [
+      "75459990844cbf49ba7e69fc9d7bbf8b81dfe35cd268b1a50f3cea2c5f0865bb",
+      "ddcc77c7a73839c634c41443031f1cc3c6c68c757da7e4166003027294639a10"
+    ],
+    "public/assets/cards/downloads/baby-190-blue-ball-control-drill.webp": [
+      "7dd18bbf2b685d99ebe1172a7d1a3c256fb8933f0fa63173394b2c06b0fe0852",
+      "85341e9c72d7db685dcb3a54a4d67b0a28122255ed382fc24a4593db581afae8"
+    ],
+    "public/assets/cards/baby-191-blue-ball-gathering.webp": [
+      "c7841e387917283972aad0778721cea4561c0222af32ced7250e9863efc66849",
+      "4a5a09fd99f5ff00be1c03aeff015f7fb7093be3ff55a44ee196ea99b182fa43"
+    ],
+    "public/assets/cards/downloads/baby-191-blue-ball-gathering.webp": [
+      "4d940512028e261103c6fd39bda520a936fe5813a03e0ca5c26f5fe17b6b97b6",
+      "a7babf81e03356388646612832d9a6f621781c0ab3a4c9e6c04acc388003897f"
+    ],
+    "public/assets/cards/baby-199-champions-of-earth.webp": [
+      "1b95fa3de0031680f1239568f85c54dd7ebf701791b98bd6636471d456721899",
+      "df6ad9796a9ac5560f0fbd86cfe3e881b28b500856af0251b4fe426c1cd13d61"
+    ],
+    "public/assets/cards/downloads/baby-199-champions-of-earth.webp": [
+      "02b6c22ab8ef2975b5c236bc396a8906f3fc65cf3dbaed7f8505bde245b54d2f",
+      "90777966e4d2966913f440b4ccddf7290e9ad5dff0c8eb8c8e0f215f698575c1"
+    ],
+    "public/assets/cards/baby-202-epic-battle-of-saiyans.webp": [
+      "b2a3020e06b534fd835dba154c32f80de29efef5589ceae70f523780877af782",
+      "c18e5a81bb6027ce651454556ab9b8daef7741e71f4dd2f4174dad253a19a10f"
+    ],
+    "public/assets/cards/downloads/baby-202-epic-battle-of-saiyans.webp": [
+      "0eb03d384760d59ce7cdfeca80b1cde64b4f174aec2ad9b81df2740c30af9f2e",
+      "7b3169db66a4f64331ab1eda1768f54aeae263690a93d36837f65f4e3a688835"
+    ],
+    "public/assets/cards/baby-204-general-rilldo-s-force-field.webp": [
+      "ff5db8eb7facc6c74505e770f66822fe7856fdd250f8fa5f9ad5ab363a4967dd",
+      "3463b3fade5407ae9cdd2b3cd491522afc6505b07036241310e6a66110cb6e8c"
+    ],
+    "public/assets/cards/downloads/baby-204-general-rilldo-s-force-field.webp": [
+      "279e1e5f2e2e8828683652a012aa4556b82e96904586d0d6cdb615dc6e60bb7f",
+      "3cec06e9f4a10d4feefde03493ee5f6148b3379b2da0d771da0ccef9cd9179ce"
+    ],
+    "public/assets/cards/baby-205-general-rilldo-s-invulnerability.webp": [
+      "889b8a8a6b4b5b319929f270a94ad7df48dcc38ab449e354ec3e13af9f6be635",
+      "9e9604be6b2e3b5b993766ea688db6aead1185239e960bf7c9e41d3e8836dd2b"
+    ],
+    "public/assets/cards/downloads/baby-205-general-rilldo-s-invulnerability.webp": [
+      "ab18cca31fd0bfd4da9c87f3ad103de3012ff28a8c878476b0aa4b40c0c5a7f1",
+      "932023708d7c99eedf36bf97683db1475f9b91e6e092bd7f8cc3b5c93e3161aa"
+    ],
+    "public/assets/cards/baby-211-masterful-defense.webp": [
+      "adf3cb229ff5f61311c94d21c19a366be1965cbfc5fbb248d72dc7818ed6cc2d",
+      "fff346623d56dfb437bb9b68442637b2124b9a934c13ac95c5bb25a64f7eeac2"
+    ],
+    "public/assets/cards/downloads/baby-211-masterful-defense.webp": [
+      "b2ed0787915a85d198b8ca0a6b36a4d7b44553532380703ef075f34cbc0b39cb",
+      "a78038b96178fb2f6a614594af174211ee8d7c8fe40a46659742c343e0ecf6e9"
+    ],
+    "public/assets/cards/baby-212-meanacing-evil.webp": [
+      "f312874bf5ba004580dd8efefdc53666b55e33503b9ce94c8f7d94f16cdc4317",
+      "d5baec10e5b13c7550224c0e5623593186b84a1a0fbf74a850d0f27eeea489cb"
+    ],
+    "public/assets/cards/downloads/baby-212-meanacing-evil.webp": [
+      "489b091afb4a5570501f02f195039a4511ac2f2c52618bebebc214579bae8a1f",
+      "0593c941d30d26fad7f364a85ad62208bf046acaf250a414bfbfc76ab86e5102"
+    ],
+    "public/assets/cards/baby-214-orange-augmenting-drill.webp": [
+      "f35304b6b73dca82bc862c0a05c0bef576ab2ce4189317ae5a14c5de0dc4bf96",
+      "dd7db5151833c2c6a8e1548ed1fe40514fd60d29c9d3003ff0e03fe6a0c2ff54"
+    ],
+    "public/assets/cards/downloads/baby-214-orange-augmenting-drill.webp": [
+      "f7b77b58d74629734c3bb7c9d8010770746aa9ded2f41d6a0ef5968318c4a048",
+      "acb4e13ac2777d7bf11b3af7d62c4f4ac1c308a11b437d39ab2de2ff828df896"
+    ],
+    "public/assets/cards/baby-217-orange-focusing-drill.webp": [
+      "8f4def956f420a152f4e6a155ae6e278d6586e224f6eb70e7cffd7b220c4d529",
+      "51221d78dbde1cae53bf18d60640f6984f719f57e4bbb3a7fe3895c142f6c901"
+    ],
+    "public/assets/cards/downloads/baby-217-orange-focusing-drill.webp": [
+      "7d6f080d3cd1d1d7a1574173301537474591794c3b99e09b16c6fbaf3ff09b5f",
+      "447ac23c6a5857d4b514c1f68e9852730570c19cf1df1143b7c5d965eda67eef"
+    ],
+    "public/assets/cards/baby-219-orange-removal-system.webp": [
+      "09bd21395f6822ec60e00f6c41ff22e0d69f4a9f3ad7136e9bb2a1eacfb25228",
+      "20d39ff0d29af197b2ad3e7c911fd6437c83b71b0b511c7d4927c255ee1c51c2"
+    ],
+    "public/assets/cards/downloads/baby-219-orange-removal-system.webp": [
+      "20b1abfff8e5718f170d6ea43d002c5eea5edf6bf2c54cc1587a73c23179a64b",
+      "5b1e3b5c166a1038af508e9cf6f75f5cbca76c3f194957c6dc7736a916f45f36"
+    ],
+    "public/assets/cards/baby-224-red-bolstered-defense.webp": [
+      "c604b2bc9dcc5db33c28a31daad5e0b4f832998fa23030366256f5706c61b3f2",
+      "ee4f14d9f686cc8b477f57ab63c5e9228abd524b04e69f447783baa8dfab4e8e"
+    ],
+    "public/assets/cards/downloads/baby-224-red-bolstered-defense.webp": [
+      "9835042ec9696a4a85c6c51bfaeb238902739cfac59a721a756c36c9b1517cf3",
+      "8df0f0b0cd3547805669d751971bbc1daa01ee3ca71775e3efed44515be27dc5"
+    ],
+    "public/assets/cards/baby-225-red-fingertip-blast.webp": [
+      "3b35dc833d5de18388973a45ac6dc3213cf7d1ac7ab3b01973083168949464e8",
+      "2814e1436f27c377340e81ca6ea591a6e88c8023cbefd86df4b1462d0a580c9f"
+    ],
+    "public/assets/cards/downloads/baby-225-red-fingertip-blast.webp": [
+      "6ccc4ff71784e4e5d103b090c7bbed109981661eed041c9e2e72f6894d3b801a",
+      "5a9157859adc23cce90e4f6952fb283d8bd5e1109d8f0cad761b4c763304ce23"
+    ],
+    "public/assets/cards/baby-232-saiyan-firm-stance.webp": [
+      "388d8577df4858f698a1420f95b7237f2709a44ff8801d7e2be4892e4d11ce93",
+      "a4fd5befc76165b90c55b7f04f0901635504b96a8450b749becedc4ffc9df7e9"
+    ],
+    "public/assets/cards/downloads/baby-232-saiyan-firm-stance.webp": [
+      "10716685e96d3cf57a4fac7cf6b35a64a133736741e225188395aa53863e080b",
+      "f0327bf7e58fdb413c33834616a7a5f966ac047063b9518162fdcf3a68244f6b"
+    ],
+    "public/assets/cards/baby-236-saiyan-quest.webp": [
+      "5e307f81ae07757475272e0c7388dfb85c9aa4eee1ef5be28ee8ccbc6ac3aeec",
+      "154ec061ad34530692c1cf7627028fe526788f1551f2e4dccfce1e23e52fc807"
+    ],
+    "public/assets/cards/downloads/baby-236-saiyan-quest.webp": [
+      "2597e1100538db0f00b2b7c746c2fddb15acbd4b0e80a104780f5a068725e599",
+      "788ef357d0d8b6bb8cfcd6e940ac337ebdb3611195505b76fbddc7c69f0aca76"
+    ],
+    "public/assets/cards/baby-242-the-dragon-awaits.webp": [
+      "910e27c3b4bb78f7c867c40a49abe8570c3c1ba82b0af47208f28fe41e52b177",
+      "d8cec85d6702354a7679c943503b0e4a863612cc0b152265542e5140319ee9d7"
+    ],
+    "public/assets/cards/downloads/baby-242-the-dragon-awaits.webp": [
+      "c05f50eae4698f72423b5151168c36245bec2df84f71e6c8d3cb834c725c6ed1",
+      "caf3b8892694faf1b2ed9f18b1f4dff5328c296810bb7b09edfebde553b61b13"
+    ],
+    "public/assets/cards/baby-245-vegeta-s-quickness-drill.webp": [
+      "93845bddfaf7366f47a1fc10fe2cb68331fc705373d8e192c2ff1fdbf04ad0d7",
+      "c04d19e06cc147c534be32f31c1234431f85e64692146487487e87125d5d58ca"
+    ],
+    "public/assets/cards/downloads/baby-245-vegeta-s-quickness-drill.webp": [
+      "3cbf80415084052359153054e109287d71949f5b44c0e3c2b90832e38b88ac16",
+      "93efddec75cc3111af85ea4a8a136de67ab62b037ad3d24cee2307ef5c46c840"
+    ],
+    "public/assets/cards/baby-m1-a-simple-wish.webp": [
+      "4571bab58180aaacae67dd05759d12be71265c2b933e4c01b8695504b2efee22",
+      "f0a7cb8eefeeb94ff16ca206e4df4b922a6187459bb7c20a3edd39ca1b2c124a"
+    ],
+    "public/assets/cards/downloads/baby-m1-a-simple-wish.webp": [
+      "1adb4d77cc313fe12615c777411e57aac78c100ca1b6a0478a43e6cfe09c4f0b",
+      "b54b0f4e84a6b90d0dde179f54e8636006eecccd46eac78c1906277ba133bbb5"
+    ],
+    "public/assets/cards/baby-m2-baited-art-review.webp": [
+      "eb340dfe720b051a607eeb08cb8c3c376f7aa8b637098b6c4213768d7704f7b8",
+      "685e7b1cd7bc18626755eefe29d864b99639ad62ce4b89b3f8c083043ca109f8"
+    ],
+    "public/assets/cards/downloads/baby-m2-baited-art-review.webp": [
+      "9f85924ca684bd13fab4e06d616fe7ef94aa595755043bb0b7c4b19ed0465f23",
+      "80a74c17787955490c134d952c7b69a352694dbbaf0492145cbc1fd175499a41"
+    ],
+    "public/assets/cards/baby-m16-broly-s-dashing-punch-art-review.webp": [
+      "368735538a9047bd850cf12fe285a24b65aa9860f4bcc440e224004b2e088397",
+      "8291afb935e990e79dd9ee091b1ba80f28f67c7520a736b38f663854913b972a"
+    ],
+    "public/assets/cards/downloads/baby-m16-broly-s-dashing-punch-art-review.webp": [
+      "9e31e060022dac66dddc9838c66cc87a20e436060b16a10309bf0418335da3e4",
+      "3ebf4a01c5cd12bfe79a7dc2bc1d67f535f89b38659f87b88b229db0baebbaf8"
+    ],
+    "public/assets/cards/baby-m18-dragon-radar.webp": [
+      "f57a68575dfa48fb33a22be088254e4a738e1d450b953e79bfd13fe258c95a69",
+      "a55253c5557e892f160aadd1e9381a8f6a453958ae19a1ee3d65297d3d1333e0"
+    ],
+    "public/assets/cards/downloads/baby-m18-dragon-radar.webp": [
+      "a35ef30acdbecd8cdb254b68bbe3cf3821b9d3d6bb711ab27317533bcee376b7",
+      "3d275d97835565ef9c74a0790e87be6bf51b65a1a9d187893a8a147fe009c47b"
+    ],
+    "public/assets/cards/baby-m34-sinister-onslaught-art-review.webp": [
+      "acbe79eee3c3b3b8be8b399ae11fe8b50b8422a421820794ed9f8151a0f64fb2",
+      "34b05923362616df7629a791cd77f2b228d2d05ca7d6c7e6cf94f90daeaf790a"
+    ],
+    "public/assets/cards/downloads/baby-m34-sinister-onslaught-art-review.webp": [
+      "34797e7a209dbec57ed6484ddfe6fd7d72ecf12497cf388a51e8e421c7aa3bcc",
+      "336d35eacfef04968cdb1f62768f941f7d5324756ee24032aaf59496357c40aa"
+    ],
+    "public/assets/cards/baby-pre4-black-clash.webp": [
+      "a7be83d3a0ae1bf7b764302b8bb629dc153380ed35bcf2277d851c97cc3a9ebf",
+      "1a6119c5f0710396e42373b2774711d3288357634a0661c6fad8c45fdeb02374"
+    ],
+    "public/assets/cards/downloads/baby-pre4-black-clash.webp": [
+      "f8842a195c6498b62f0d878428128c5366d7023ecb0ed284e479e7d136b98b1a",
+      "634c41b595a89fa04e62ff7cd0cd1a3df69fc538c8ee94eff53138ea5d25f2e6"
+    ],
+    "public/assets/cards/baby-pre5-black-smoke-dragon.webp": [
+      "635cc64360dc4de5ee937ab461157301d81c8479bf7ac003bd8201181c6201cf",
+      "30b3c8cca6a81918651f96e7570e77c81e5560d6ed50e4a3bf88e59bda3c36f7"
+    ],
+    "public/assets/cards/downloads/baby-pre5-black-smoke-dragon.webp": [
+      "412ca4bea814db50e715943a6c850a1b1f73b6a300469441e3d87cd24a8ef3c9",
+      "c9c6b867aab7a16ac0a4f4b1c15d6209695d03698c898de865b79a5e1d6b4566"
+    ],
+    "public/assets/cards/baby-op5-orange-two-palm-woo.webp": [
+      "538912dfe642f93bfa4958345f91af1088f4648d81ccab004bddc3fb4b751891",
+      "701dca013d57e46b41e0bec5b13d51693e47c99587b54cfcff2bf2db09f06725"
+    ],
+    "public/assets/cards/downloads/baby-op5-orange-two-palm-woo.webp": [
+      "e189cee6c96b6c54a0f7b0b9b0e013341f751a0c7a992ec5f4d8ffb334f12a39",
+      "3f244cc229fdfb8e0437bda8da3d9167989d18ad5d6d71182179cdf44b0946e2"
+    ],
+    "public/assets/cards/foil/baby-op5-orange-two-palm-woo-foil.webp": [
+      "c274010437e71deaf517aef06a9ba0f441dedbaa1cfa3a435f851e78e63de181",
+      "427a3a0b73c9bbfd33983cc37cb4557bb651e05a0899ab18e14b2a9d14bd6f8c"
+    ],
+    "public/assets/cards/downloads/foil/baby-op5-orange-two-palm-woo-foil.webp": [
+      "7833552c5466bf10125fb3ac48f3595d0b36686935c2192d4e5bb8f8b3c72ed5",
+      "ff5af5b12f78afba0fbd15b511b17226b5cefc63c66e1a4e35f495384d21ea52"
+    ],
+    "public/assets/cards/baby-op11-saiyan-side-crash-art-review.webp": [
+      "f8173d0175c6cae1175334312f6110a2170d045a0352122cb532f8e96e06da87",
+      "ac6fa8f070673b0190862426c07f75851eef79248659d156cc04a641ebf6636e"
+    ],
+    "public/assets/cards/downloads/baby-op11-saiyan-side-crash-art-review.webp": [
+      "56817159212fd3b7a9a81d33be0ab03c4e6e4fb9d9449d09bbe57c052dcc8c6e",
+      "8bdda7ea6c7adda512314ea6993902b9c4b25223cba12fa35554f083987d8e4e"
+    ],
+    "public/assets/cards/foil/baby-op11-saiyan-side-crash-foil-art-review.webp": [
+      "7b80f1004fb9995779e9fe2284bfef187f462bfb4bbfcdd2ca7d804115e6d123",
+      "bd00dad78e81bfeb559c5d87af3e23460d6fea24ac0851024559a0c4e2b92c41"
+    ],
+    "public/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil-art-review.webp": [
+      "831d024dff0b6a2239a314d9269d9182c58020210d39370e522658325f54c80f",
+      "7f19c53ca786cf925870517f5520ecba6592cc6051152a7d3e4cc30469195e09"
+    ],
+    "public/assets/cards/baby-op14-goten-s-side-block.webp": [
+      "bbf1af7dcc4fec4ff9495c40b5262b5dd4a0cb7e98e4f29aff75909759941bcc",
+      "c342e3f3ad3382de83940c397db0e2da2c17ca784ae281d3a83c5a98a5ca3c64"
+    ],
+    "public/assets/cards/downloads/baby-op14-goten-s-side-block.webp": [
+      "04daa998e3258ed3b94da73df24a6aaeb2407a96042f1ab0718fda49d437ea58",
+      "3918555e022eadcd6c0af8a292ca49dc465632934778b6fd7d9f74608a0a2050"
+    ],
+    "public/assets/cards/foil/baby-op14-goten-s-side-block-foil.webp": [
+      "201ce6efc2c39b6f83c6e6d48ae621d51a44519172a81bdaad33fe799be4bf52",
+      "5d85dc87aca9ec1a8e2239f59b198d393182fda9f68579b9705d275b2224ef8f"
+    ],
+    "public/assets/cards/downloads/foil/baby-op14-goten-s-side-block-foil.webp": [
+      "2beeedfcf553dedf1bd17fb46013c9b37a4180a32a9ed04d623993a75b38dbf7",
+      "a1f0ef52ca8bfb439447082599b56feb210266da2124d3d003535f2fb469a2d0"
+    ],
+    "public/assets/cards/super-17-011-black-guard.webp": [
+      "d2f052d371b87239d4b81e6dba26bccc309c6138ba7366485a71d91b1f3b7aa8",
+      "b40ec1064bc2a19ba3f4229bfecb21e09f0872906894fffdf00bc9ad69e45e0c"
+    ],
+    "public/assets/cards/downloads/super-17-011-black-guard.webp": [
+      "765f4f6e272b89d2eb1e95079c3cd7414bcab29aac4898b31a1b4de5685a4c8d",
+      "c08f08dff3f51e1a79b3684e999be3b7ed2367c9467cb65f6c341184838ae40c"
+    ],
+    "public/assets/cards/super-17-018-blue-descent.webp": [
+      "b8a9112c32cc4d444b8dfa6132c83d006c8b8be81ba8c45c14483ad001b0c834",
+      "a1e4d48d23728ecdeb068da0eb5cd15caab19d10039e1f8c5dc928b9d1e51729"
+    ],
+    "public/assets/cards/downloads/super-17-018-blue-descent.webp": [
+      "9efe8ea3f48afc900b322d6de521f86cc587bbcf825ede5eeca4d3f758c3156c",
+      "1968a4d3221916a1f011c35434889f68cf59243c3d0c204534b9d219f6a60e29"
+    ],
+    "public/assets/cards/super-17-019-blue-steady-barrage.webp": [
+      "ee07d8793c1460595f60bb58bd475d72ddd39e2511c700efd1403a80060e54bc",
+      "75809c610f93cc671e3b10bbd40381434ae2b3fc89d5ed4149f2d35a7283feaa"
+    ],
+    "public/assets/cards/downloads/super-17-019-blue-steady-barrage.webp": [
+      "7a385f07ec6c4b9f60f73cc2d2a900ac2716130a4fb8fd6f71ee3b53130c1eb8",
+      "0d70ddf9224518dda2a27632ae55dae4567047ed36d1107a31b33fec4f4068fd"
+    ],
+    "public/assets/cards/super-17-036-red-cracked-balls-stars-reviewed.webp": [
+      "f6e37d5100f708baad96a2a6446ece7fb51d9fd125d99c5d5253bd1674859572",
+      "9a05e416067b69c040230d38cfb676c4b1e55142ed853d00b44b5e063a5cac0f"
+    ],
+    "public/assets/cards/downloads/super-17-036-red-cracked-balls-stars-reviewed.webp": [
+      "d1fe294ae0268d0afb52b674650aae0d971a1b4725f16cdbc098bea8430813ad",
+      "f8b350338520099370a1f1ecd2678358f24d58afe46235f56493b60019ded9af"
+    ],
+    "public/assets/cards/super-17-039-red-invasion-print-review.webp": [
+      "1ed15c36a3cc14bdb6f78d7a9fc56116f8011e1da6a9bd15b5f991b67a464b46",
+      "813aee36059e5a4c19d04a7760f7129f9138c1488b0a8cc39c830c812d9b1a9d"
+    ],
+    "public/assets/cards/downloads/super-17-039-red-invasion-print-review.webp": [
+      "bdc77bcdb3ca25608543c4f000c6e4f0c828cc4bc3de61025b8b8b68897630b2",
+      "36efdd66684213bf1601349fa3da76442d1e9639d54ed1deb42db7b6e87b1a68"
+    ],
+    "public/assets/cards/super-17-040-red-remorse-print-review-art-review.webp": [
+      "f78bbc1fb6b79480be43181e5c4c6a5db3fadce6369e30005d03395e059a1f20",
+      "64f56ccbfbb9f764fd91781dcd690664cc0e70fb7ac576a059921ad8a94bdd7d"
+    ],
+    "public/assets/cards/downloads/super-17-040-red-remorse-print-review-art-review.webp": [
+      "226412767114aa13310f21eb615de28f577173353433dd8849997f7a0485532d",
+      "c4bd002a6603511e881e8861d06dd3e85446ad3dd5ca9d961a8f7d3bbfdab9cd"
+    ],
+    "public/assets/cards/super-17-047-saiyan-flying-reflection-print-review.webp": [
+      "ec3f76ffa1b8114343bdada45d42057aa9312a9e9d41c66fe72a288435eb044c",
+      "17d51e2516a84d823db0c22fc40529977799fb155c2e04935c28d7f2cd8a0cac"
+    ],
+    "public/assets/cards/downloads/super-17-047-saiyan-flying-reflection-print-review.webp": [
+      "a819f6dd4b24672261d20829292ebe1749a171743f2484e7a05ced5eb00a7e44",
+      "9784001e87f73259d6966b894db1d795b3c60d85c68e21838ca3c4f839ca5736"
+    ],
+    "public/assets/cards/super-17-048-saiyan-leverage-print-review.webp": [
+      "9807abc271d2c63741c4c00fb7850d72dbf1de2c17ac84df9b0b25514e39546e",
+      "fbf189735dcb49b7a910c2b9f7355cf3cac9ba44ab048ae0aa65e2346cfa3936"
+    ],
+    "public/assets/cards/downloads/super-17-048-saiyan-leverage-print-review.webp": [
+      "b209af4a04261b05c19d7c2c869145b1afa27fb98fe7804ea8070d989ced2192",
+      "72963deb7953c529d1ed3c19b4efa9548ed5ff22e3ae44c6fa3bceecae109b03"
+    ],
+    "public/assets/cards/super-17-053-aerial-elusion-print-review.webp": [
+      "6338ab9a1096cad76702ed85799e91d855e36b48aac44d9f6a6ceff0d58e44bd",
+      "56395f0dfb98071fa895e10f87ac547e6536a2d2633f3a91bafb909d891e3093"
+    ],
+    "public/assets/cards/downloads/super-17-053-aerial-elusion-print-review.webp": [
+      "9e23b9671b93eb20b6c87af6703c963038c46276c2eb6a4fa0c1ede7215f1b7c",
+      "936e888bcfdd7f6950e6f81b24805c66ab520413d1f8a48fe5b429b731c1cb52"
+    ],
+    "public/assets/cards/super-17-061-blue-agile-evasion-print-review.webp": [
+      "23e90078d26eaec2af79ee87a4f1ae76452796021ebf9f062822df444fb965b7",
+      "88e35eb788233a42fe253625c5c0e74ae2e8805774b2a0b845ea18768f26d7ef"
+    ],
+    "public/assets/cards/downloads/super-17-061-blue-agile-evasion-print-review.webp": [
+      "63735f9cb585fdbbc21302da87437b421001095e11a4142d06c7a1dcfbe3caec",
+      "7da317c87e7d3f947f88f30a2ac7b011b635630df8a7719980026fbb08d18550"
+    ],
+    "public/assets/cards/super-17-062-blue-android-18s-abuse-print-review.webp": [
+      "cceacf614c0dd2a109b5a1ae9ab9ef0f0acb1a3a7c7f011b06ae0a7a76834360",
+      "af8a66e4169630b0741149897c7439e0a79ee7d60c080a3fac65d5a8be3df07c"
+    ],
+    "public/assets/cards/downloads/super-17-062-blue-android-18s-abuse-print-review.webp": [
+      "1fe187b12e4bd725c4ca388879a727fc7c56d904f2af72211bb51c23125a29c6",
+      "65753dbc6f3d4ec77e6cd7023fa9bafc1b55e733d4f9b0e2ea6e7d0c31a84c81"
+    ],
+    "public/assets/cards/super-17-064-blue-forearm-stoppage-print-review.webp": [
+      "b3d9439267b27a42ac14d97f725ffc69ff23d9001cf303c17f419ed94c26dfb0",
+      "d7163467deff6322628dcd118026f1d286f00fc11980c1c92e20a1e392592ea2"
+    ],
+    "public/assets/cards/downloads/super-17-064-blue-forearm-stoppage-print-review.webp": [
+      "c877ff08d05384e10c53f87d1460122e5ded8bca36cec29812d14f3e7f529d97",
+      "1d72b0e57bbaf7c792251918669a86a13d302a6f0b56fdc4b994fdbb7cb9318f"
+    ],
+    "public/assets/cards/super-17-065-blue-imprisonment-drill-print-review.webp": [
+      "4fc31696666e80d8daae85d4c75fc7ba68ab24c8f129e3bbd55287a543f8f9c0",
+      "2868cca0a29a726d823023a60f17f47421f7f4eaaa79014940aa834609e39765"
+    ],
+    "public/assets/cards/downloads/super-17-065-blue-imprisonment-drill-print-review.webp": [
+      "4bd24e599c1c0c8b0a91998ea7c776e9c3253f032d00f24e849fd07df0dfc979",
+      "67d79a50d80bf154899a14a4f52015ac7f70fedae1eec991afbf98c2a29fe8e3"
+    ],
+    "public/assets/cards/super-17-076-traffic-jam-print-review.webp": [
+      "9249e96f70af924d71e9fb38a0dabb4886029dec4ea8342525a222dd010830b1",
+      "d7a4a6fc2ff85bc94d62bee4f5160486cf4b7f9d230aa3c031b9b3d43bc5edf1"
+    ],
+    "public/assets/cards/downloads/super-17-076-traffic-jam-print-review.webp": [
+      "62803eea67712be0f14fc60b1ef063fd06abb6247ac4535da6d5881e782c5b43",
+      "b6c9d63d21e1cafc6c9ac90dbaa2ccb442aa7dfe1e0ca45b228c33d805f35cc6"
+    ],
+    "public/assets/cards/super-17-094-saiyan-gut-hammer-print-review.webp": [
+      "3e2ac32a884b972bd553708759d8f04e60fb2fd752975cef5fecef050da977d9",
+      "5eaec3074db3047ea02546e8a8f33c0e65e53b0d3f08c9dbf18c348752aa7477"
+    ],
+    "public/assets/cards/downloads/super-17-094-saiyan-gut-hammer-print-review.webp": [
+      "e1320b7d114310e7983f510886610667eac970aa3232f7bdb7b8798863c0e2cc",
+      "f1ed121b76ab64a6b864e25a3b931b4125e1da315ff7d6b3c138be6941e31721"
+    ],
+    "public/assets/cards/super-17-106-black-fallback-print-review.webp": [
+      "69401e7bedc3f5a760dbba3bd595c1912c738631147d81d994f2934a74d83f65",
+      "ec6896d9d60db6341bc20f8e3be89e706f258fa5dc8eca68942c8db43bbd4586"
+    ],
+    "public/assets/cards/downloads/super-17-106-black-fallback-print-review.webp": [
+      "173cdc51aecc041d4a4c66a5088cc54f03f23be4695c87406cba16dedec52617",
+      "ed726d65ce74eb70a15e91e958cbcbe66f1b12209fa1918366c0155a557a0bd6"
+    ],
+    "public/assets/cards/super-17-108-black-gripe-print-review.webp": [
+      "1ac87d1ff456a21520a2d317f3559e61ee5f4f02870868dbe230317c807649eb",
+      "5b3c7eb989dbfe9e782952a4bbdaec2b341f62c9ec405be8f3b4049341f2b71f"
+    ],
+    "public/assets/cards/downloads/super-17-108-black-gripe-print-review.webp": [
+      "44deab9123acd9d2ab93a533cd1bf034d1f552343704a18fa86fc1b112328c43",
+      "dd5b542ba808db28404073ac6ff424ddd2290b6ec1ff8d72b525347d0cc09c7c"
+    ],
+    "public/assets/cards/super-17-113-blue-defensive-posture-print-review.webp": [
+      "6915cbdc81ade3ce96b226486f9e0731d5a3590cc732b104acade8041b5d7b8c",
+      "eae89204dc18a60d513933c0a6d5f7c2eb13909142afcfa371157fe4e0eb68db"
+    ],
+    "public/assets/cards/downloads/super-17-113-blue-defensive-posture-print-review.webp": [
+      "e36eb4013080d5299aa037ef9de8e4fc6afc1f5b7930c99b54babfd6a2fba5c2",
+      "fa9b39770ab3c9ba077382cd0122ab16abb02ec1e397c9d1fdce034c04be04d7"
+    ],
+    "public/assets/cards/super-17-114-blue-restriction-print-review.webp": [
+      "3473781673d996be9891230f82014ec080ae4af736484417aeeaeff3b5761fd5",
+      "26b67d7f20641dd1153b55e1d8d66416fe28238879bfc9ad82737fa1a0b2cf62"
+    ],
+    "public/assets/cards/downloads/super-17-114-blue-restriction-print-review.webp": [
+      "9e51b79cc4ce27024e08c4effa4ee251a8c2f9937b735b725e932efda062c2b9",
+      "131a398d3e4cd3a956aee9dab1e3e0685770600b5324ef98b4b1971dd1ab63ee"
+    ],
+    "public/assets/cards/super-17-115-blue-safeguard-print-review.webp": [
+      "ec1965e23ab11db8d5caa270be8760484fa32fd3e3b7f2003a08ea9191fb29bc",
+      "a53013a1e38956484708ccd9df947470d9192af0e040a494be474a6f83615f13"
+    ],
+    "public/assets/cards/downloads/super-17-115-blue-safeguard-print-review.webp": [
+      "70afc153249911a2414d3d854db281bc69e5d08df5b175391ee0817167b873c6",
+      "0d55707349d64a757dd7f5882d5c069d79a62154d2edd040a818af48d05c988e"
+    ],
+    "public/assets/cards/super-17-119-chi-chis-broom-bustle-print-review.webp": [
+      "f7a922ec7b40597ab4b682c92d73fd47dca09489614240a56154b0a6e8b1e3c0",
+      "b2c408be1bfa7ae5ab49d5aa5ccf64f80e21615c79de4f952c9141a8b04638f2"
+    ],
+    "public/assets/cards/downloads/super-17-119-chi-chis-broom-bustle-print-review.webp": [
+      "de75ce67fcd2401370a206ae46189e393a0a6b56ab8a4238e1d7fb973cec12f7",
+      "a8bbbeea43f6dfa633794e26e579992c97b618fdb7f5231b7d48a77173f1350e"
+    ],
+    "public/assets/cards/super-17-120-city-rampage-print-review.webp": [
+      "719437c89a088e4e9f35606bf9d89a6965dac62951208f34750af94dd4090b74",
+      "46d6fcaf5b7d9c98dccf3152a12125892d441edd53cdd4c6b4d8d7808aab44d4"
+    ],
+    "public/assets/cards/downloads/super-17-120-city-rampage-print-review.webp": [
+      "537b7b4b27df81afdf392d5032e3ffaec3fe93ad1a2c0b639f4bfaa2524093b7",
+      "d264b3435d51fa0f6e653ae2fadbac3135907bcc335944ab0a56d978d06acfbc"
+    ],
+    "public/assets/cards/super-17-121-final-breath-print-review.webp": [
+      "8b7ce01cd47322d7673c058ae101e1229dcfb7b81f424c5982a54f8a2aad9d70",
+      "01c2774449a60a7ad425a737c7a4d58d94834f308cad56e55e15911b70f1b9f2"
+    ],
+    "public/assets/cards/downloads/super-17-121-final-breath-print-review.webp": [
+      "7fe92086aeba5caa31d2ddc5af23fcb37329cbb36db07194dc89940c71fc383b",
+      "0cad32afc999e83238dcbecda6fd691e21aa42c6d2176e6461db5d8e79baec53"
+    ],
+    "public/assets/cards/super-17-124-massive-destruction-print-review.webp": [
+      "441dc1ebeaa2ed5804e380fe891caeb73c6db1344df6ecd8cc5ac03da83dd55d",
+      "9600da9c3841971e9c51b6bb2ff5fb5cbd2293800ec2854898c2ceb20bc950ac"
+    ],
+    "public/assets/cards/downloads/super-17-124-massive-destruction-print-review.webp": [
+      "55e596326db70532c2d38716b82c26b6c614ec79b74d281aee28d4d86fa97ae7",
+      "3a5d26700b64bbdaf9983f9de62ca0de47c79234509ab3a4a1be5897ec67411a"
+    ],
+    "public/assets/cards/super-17-130-orange-juke-print-review.webp": [
+      "4b52a742ffd02e0758c295c381d61ed0ad4351035ae1c34108d754ba0f6afd16",
+      "b119590661e7d2cf2b7c8a8eff4912af32648b1eef38f28ebb7488119ef10ee2"
+    ],
+    "public/assets/cards/downloads/super-17-130-orange-juke-print-review.webp": [
+      "8d4e962e1993ac6aa282e098be3ca04846975f8968dd77e15071c4b023e683ad",
+      "90db2e49e58ed73cb19b1b800ed6b370ba991ebb251e926963301e4327b9830e"
+    ],
+    "public/assets/cards/super-17-136-red-illusion-print-review.webp": [
+      "47d47944542dfbc50d080cf14c6eb2806bb433d1e67ff41da20e25d88c66ae48",
+      "c937e9ebe3706dfa99b4ae2f99763a233b499e0086c1b835b840bb5742b4dbd8"
+    ],
+    "public/assets/cards/downloads/super-17-136-red-illusion-print-review.webp": [
+      "753e87f4d6e322e228af601b2ae013a5a3feed7e4d2ac53802a3336ee5286cfc",
+      "924f01dc4ee6395971b50f5b59509f56363fd2681e931c0dec834cb7e53e2789"
+    ],
+    "public/assets/cards/super-17-143-saiyan-vegetas-anger-release-print-review.webp": [
+      "0a6dbcc1daf86af27567c61d404c2ec3cf0e659016b84585a8c66aa60aae47eb",
+      "4136df6abb9363e53d8b81bbc84bbddbd04b873c84b87bdb916027ad4380b578"
+    ],
+    "public/assets/cards/downloads/super-17-143-saiyan-vegetas-anger-release-print-review.webp": [
+      "a2d48bdbfb4f99bd1215ad1a47dc4facc26f963cd1fa3b6299d8129fa45c324d",
+      "9a259651ef116b2dd03157d93eec11cd688c1f86da4affb4c5d39efe92cd09ee"
+    ],
+    "public/assets/cards/super-17-147-super-android-17s-absorption-print-review.webp": [
+      "a51777b7110044ff4bc026561bb0b4f8157e3dd2c811afbea7970f8a90219ca6",
+      "89da8564f39b2ae5febbc5b5378d850cc706f4012eb81a8b7032b40a81f40c10"
+    ],
+    "public/assets/cards/downloads/super-17-147-super-android-17s-absorption-print-review.webp": [
+      "425bb8419ba4368e2c34549e563192a12aaf6f3b2b5238eab4dbe52c5e6c4e1e",
+      "9052d561af293f48cf3d462c0cf759bbc176046991793f27c0c0f0964e101e3f"
+    ],
+    "public/assets/cards/super-17-148-super-android-17s-aerial-defense-print-review.webp": [
+      "9cc8aa35e87a2f6d5c6c937f6fab1d93526c79143123244b450428c8640668c6",
+      "9756b5b2a506290e8c6674193f01db2728b20e9b9902c2b372ebf52e0eedfb29"
+    ],
+    "public/assets/cards/downloads/super-17-148-super-android-17s-aerial-defense-print-review.webp": [
+      "f47dcbd1a2f8debed2f8f5d16549d95e3d1d5a1973050508f48b139ac6bf14bc",
+      "a581f11f0a4124458c257c5c274da2aeb2a2e7cc8d500930236aef65599d562b"
+    ],
+    "public/assets/cards/shadow-dragon-002-black-accelerated-escape.webp": [
+      "89f59f6292839cdb1443455d470a95032c8f665a51ce02104bbea55de6116bd8",
+      "14dd753c09b82ff9855014bb5225f534561f2028d5d55740ba478455c47d0e1d"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-002-black-accelerated-escape.webp": [
+      "d4622adb5e2e298a8e877b43d2671b3519907d3e4adbce257d7998a9af024667",
+      "f827b4ab8a19ac12109c2a9eb5d32b8cb0ab65c2b3f0fb19d6a6ca23e03437ca"
+    ],
+    "public/assets/cards/shadow-dragon-004-black-burdened-block.webp": [
+      "6dc6ab38571a98860dfafecb9310762a9b6cd16f44149388ebc39207bd28a211",
+      "e636e9f8e1b314c56d0d605634a6a3eded4651c59e5cf7e58d6b42885cc823f3"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-004-black-burdened-block.webp": [
+      "cc52cde52cc8d125980f4fb6efbece139db4e916dc2bd187ee60cca6f566dcea",
+      "99908de7f21fa90174db8545da54a02c89c11e81779be8ac991424524622d069"
+    ],
+    "public/assets/cards/shadow-dragon-006-black-cyclone-wall.webp": [
+      "974d1ef85e18d6c0d0d59bd83671013015d43b3e76903d39dd655cb913eb6273",
+      "375c0f8352be9a4def3307f553b7ace30e9183e6a55d1330f23c0aef3e879636"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-006-black-cyclone-wall.webp": [
+      "0e58592462fc9f5538aac3993566c3a3df3ab8c0f70df2c3c1427abb8ac5b70f",
+      "a82aceebd3e7137638600f5ec5996a63b897d84d8b1ddd4e8c24b1b558e0d48c"
+    ],
+    "public/assets/cards/shadow-dragon-007-black-debris-tactics.webp": [
+      "df08ca2a137611e4dacba1adb41f826c071b9c17d2d9dd245779e895cf5674df",
+      "092805776efeb2a9dc286c386895839874dff047347f4f1dcdc3e2d94bc05a6a"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-007-black-debris-tactics.webp": [
+      "5c2845445ef846a45d9aaf76e6a00326cf3cb9ef2d19ae11c6e7b80a3ca48d9f",
+      "a84bac4ac2889b1247123bebc5efc44f90e35b44890aa48942ad5152f33cf81b"
+    ],
+    "public/assets/cards/shadow-dragon-010-black-faultless-defense.webp": [
+      "05b19138a283205ba75b4c5d023348d5a7c63be4405945210b07e46007570e82",
+      "a3fa321e07b39d0d4b69aa04459f2380c9b0632e5cb05553d0c34a8def205f48"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-010-black-faultless-defense.webp": [
+      "ac4c2fe78d8d274fae36bb76de6496cef2430e7eb03468851b0f389a13801acb",
+      "e10ba21c672fc1ceb30e072ef140027233e9bc6da2984903123cabc099aa82ee"
+    ],
+    "public/assets/cards/shadow-dragon-016-black-whirlwind.webp": [
+      "63df7e5c1f559b71c20e228379bb1f6e6fa14d49a716846302a2327955f1e467",
+      "53e4dbb402fa8714d587d779874d36753fbddb47b6ddc5ab74a62c584b60ffa6"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-016-black-whirlwind.webp": [
+      "1615ef99a60cfaba671d307baa0e9cac6e5fcd1374fe88b9850e098984cbe303",
+      "0fb6748f52bf7e33cf7e03e87e9ec181dd4dfe2e73f0640c12d68569ea43e2ad"
+    ],
+    "public/assets/cards/shadow-dragon-018-blue-bear-block.webp": [
+      "9692da6f3f1a0ef8cff7def071869f55a4ea94b232477fe0a484257e48451e30",
+      "6e6d0fe2d6105911586b88a75ffc52aeaeadce28d4a6bce5468cb4d69797e0f1"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-018-blue-bear-block.webp": [
+      "51140875d512809000283ef30ae7c35ba5335b0e2d65f3adfa7a7c39e374961c",
+      "89dda0312e0ea2b4f442ec2a33f5c2b54b70a5ee4b3c2864ffcc6c177a507d57"
+    ],
+    "public/assets/cards/shadow-dragon-019-blue-bolt-barrage.webp": [
+      "31603f81cc836c3923e0303ebcd5476db0bb546576a7673059a4e17cea344b95",
+      "18b110329136d92625573788953a1d24843cecd231d9a499d7d34cdce75fa397"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-019-blue-bolt-barrage.webp": [
+      "14a1d9906bac1adb331dd4cbd1f39502fbb50cc6f4abb6140ad2ccd575e4b6ba",
+      "99761d988153ca9bfe911b81881439e3db82f9107f541a0e321d1493b348fd2e"
+    ],
+    "public/assets/cards/shadow-dragon-020-blue-cumbersome-weight-drill.webp": [
+      "27829a1aa5c12c3068004a590597a52bdd76fa08538abeb5f7ce3977ff7328be",
+      "e454d885fec9795b296951ca32842eef63408ecb82e8a8b0a2d037f0931c3960"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-020-blue-cumbersome-weight-drill.webp": [
+      "4b78c37101fff4e55cb37eac9256d727a4fa709fab89940e283193e1362b61b4",
+      "88591b4f54bb1b66ce98f41e2f493f9d91a0e0ec9deee8816e7f96fc767fb6cb"
+    ],
+    "public/assets/cards/shadow-dragon-023-blue-nifty-slide.webp": [
+      "9d108219da62d4c9238c82fbf9ff6505b5c611b5f81722cc3b01e2d0ec79e392",
+      "7f0d1a4a5b35b6fd5db3bf5eda3d0b10d4aef08fbd79456d68b7ec9952b0dd77"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-023-blue-nifty-slide.webp": [
+      "b2076aae254e8f02c4e281c403b36049144af50b6464821ae7165fd2278923dc",
+      "65cad2b89ed7fab2e2c808f692608d04ffab39d231330835921f0e97d5bb000a"
+    ],
+    "public/assets/cards/shadow-dragon-024-blue-perfect-body-drill.webp": [
+      "d1dd4f4dde311ad0360dc58b5e249b30523221ffd006b1b242ae6dcbb1962ffd",
+      "02810fecb8d2c0ea0403c41c997c5d96523d653d2b155f837f16311650b6aa5a"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-024-blue-perfect-body-drill.webp": [
+      "5c1171e3d386da60bd389d0bdbdd94491c8aee54140e1e7a157abefa2aed2011",
+      "1387605277e252f29d70ec413fbe68eaafe0b8348a27b7937c740bcd8cd296ef"
+    ],
+    "public/assets/cards/shadow-dragon-025-blue-rabbit-jump.webp": [
+      "05ec8efa999ce9838d0cf82624d24a785d4348c7fddf2e0a3fb3697cf5f0f02c",
+      "70149ae4c582c6432415183fe39145eff7fbc017e345a01f15bfd2c841447618"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-025-blue-rabbit-jump.webp": [
+      "d6c26f918a3512d43f5e0ebd15c966c14c154ba6b108e50570d0dff5d5731c56",
+      "55b4efa2676e25d7d150b36cbbcc67d8f70a845f5912757153fef98e4d81666b"
+    ],
+    "public/assets/cards/shadow-dragon-026-blue-rapid-fire-berserk.webp": [
+      "25b6291535a2fccd1a3656dcd9b13c2f0c8c6bbf06de2d5dc6d99c9a30b0bfb2",
+      "d6899268c2186c3a90cb7f8e4cbeb1af623a53792872b8591dcfc3feaaca0026"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-026-blue-rapid-fire-berserk.webp": [
+      "b605566db3eeee6d9498421a4b93b5c1ab035c1e8f1d3aad00e6942a470e58f6",
+      "60810cd1481477e1a5fc312f1d2086f2e7536d4701e04b6d3e0cc637e04f350a"
+    ],
+    "public/assets/cards/shadow-dragon-027-blue-tail-throw.webp": [
+      "ac9025922bd2db24d8d3f63534f34340e157613b49ea09a5d29ebf0b2ee5c239",
+      "9f09e47cd01059f35484d7e115a6db5730d26f23d41d60c04a236378105514c1"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-027-blue-tail-throw.webp": [
+      "8b9f96916322d31419ed9ded990cbf38fa2261c8eb877fff1084b9ae3decd0bf",
+      "51172195b8abdf7b7dbe0f2a05cfee2a7aab1929828c27b1f6f56c663bc3a633"
+    ],
+    "public/assets/cards/shadow-dragon-029-blue-wrist-reflection.webp": [
+      "9c56a751aac8f22adb4fe1c60d966abea45cda48e25c2d451f25037b90507357",
+      "2559682cd21499f2a77aadb3590720db8300f2128a1c0a75a2a1dd339b4e5844"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-029-blue-wrist-reflection.webp": [
+      "e6fd3bef5e8c82f7bbcd68e09d2a1918ce045551a2e3400a7b5284adb055adda",
+      "00f19398c75486d51d22649b014a027d283abb75668fc6fa09fc77ec14b84278"
+    ],
+    "public/assets/cards/shadow-dragon-034-fusion.webp": [
+      "4af18dd4440a57cd8dd44d403da8d4308d3c4715e8cf0dae3976081117149dc8",
+      "999272ba646a33351b6d34d1190a70f7aa03abbffdfd786158e65da1698f6986"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-034-fusion.webp": [
+      "0ef3806a552db85d95d347542f9f59323df8a632794aec1717951a1c8221da2d",
+      "aaba3245ffced0d0696ee4b315a64ae410ad17cf8c62d0a5093689306fefc532"
+    ],
+    "public/assets/cards/shadow-dragon-035-gokus-obscure-jabs.webp": [
+      "66e1008a5e0b6e840bd2a6e4f273236fbca4e730a47f484f2fe1ad4a278d6eaf",
+      "7538d8209b92f81ef4df363444066382dcf49f941599c72804808a51f81e42a3"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-035-gokus-obscure-jabs.webp": [
+      "7406f6f5d0fc8298f81ccbb0ca3e9f140443ab27d5dac28dc030d2398d275719",
+      "12b4119a7c004f1f6174fb98e4075583543042cbc1483b2a4c324cd2570d69ed"
+    ],
+    "public/assets/cards/shadow-dragon-043-oceanus-shenrons-wind-wall.webp": [
+      "3e61f6cf7e71f737ba5ba3125cd5e4588c9130ff4c4488c10a3565f22e42e277",
+      "f05ef1022063856f22c3f1d3b98b2d99f0ec036dd2363c08ea228be772532a8d"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-043-oceanus-shenrons-wind-wall.webp": [
+      "a13ccfa1b4b5f982f9c3fa7533fdc7a34d6ed734bf9b86170aaa4bea08d2fd47",
+      "9f3b6b8a51bd399448e77adfd4c5119d112587125157df78e832d4abb20ee35c"
+    ],
+    "public/assets/cards/shadow-dragon-044-omega-shenrons-blitz.webp": [
+      "598e711892ed4ae163553657a59da16292cda8149647b7a8f8f4026f3eb54904",
+      "3ffedcb6aab8b5bc087396da340aee6a45bcf618d0b21e90dea11365bc93a2de"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-044-omega-shenrons-blitz.webp": [
+      "d476e74199c66b61d6f5b932bc7268c15f0a8fa3016d940cc389504e539d2835",
+      "1f6bc178e68bd2b2e6aceaafa913178a10657f0ff018a38d78aeb5c68390ab62"
+    ],
+    "public/assets/cards/shadow-dragon-052-orange-firm-stance.webp": [
+      "79d76f8fec42c1a8d93c507d78140ebfb4b200bdd1689fd81f206d46436ea7c5",
+      "8ed6e912751e7177cc30296c94717a1f0d14f12bf25176994677c8ec69a58e1d"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-052-orange-firm-stance.webp": [
+      "e3c4064ce7f0f678043ba632bf674d3b97134508c6e608ec189254001be83d1f",
+      "10ee9ea8af3fd1834a36df55a5005a066b2fc0f92c71df1278b249f0cb95d6e0"
+    ],
+    "public/assets/cards/shadow-dragon-054-orange-hurricane-kick.webp": [
+      "9e442e7584fd3b29333de6080d2921d5f56aa0ed8e627b2c766c004760bed217",
+      "650b8957dca886b0155f37cbfec92c824e1628b38f6bc7c408dfb9c403f1d172"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-054-orange-hurricane-kick.webp": [
+      "4219543d44f04c17e15bb5c0945b273d1f9ee87819adf13a1a8e79378329d6ad",
+      "d144642f5729d4b6af5a817ebda5818224432637bd4ed17cd84fdf911daa9975"
+    ],
+    "public/assets/cards/shadow-dragon-061-orange-superior-dash.webp": [
+      "06accc1ccf01650b45f4fe46573cd4f3c98e0009784eebd2760755de3af5876c",
+      "2b2fbbedc5663986473c1866fd5b01cae5a863c9dd3375c4ad6262b6bfa0e856"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-061-orange-superior-dash.webp": [
+      "94d0c42d3d5f5f25fded356cda7881461ee08d4accf5bd17c7a7c225b9ff1947",
+      "aa8763bf1b5c325aaa79b00f985d0e2f03bf6c23042747f2d36881739bbedd59"
+    ],
+    "public/assets/cards/shadow-dragon-068-red-positive-energy-clash.webp": [
+      "76a92fb73fd8672d664c04bfe13364bb19ff5fb088461559522f916e26959f90",
+      "2c120631ef84fa35152bcf68237f470fab42642a768fd61192a2681ef28ffe45"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-068-red-positive-energy-clash.webp": [
+      "7b8b27387bd101bca3e545b03d9c6060ea4057076800a3626ab1906d0dad9a2b",
+      "9e7357720bcce535700657383e3e9df439ee7a5cf1d77c74f0e189ae67338d67"
+    ],
+    "public/assets/cards/shadow-dragon-070-red-shirk.webp": [
+      "355fc20692a55395adbb819cf28a5fe4060b6fac06a520e374c1d7d68e77864e",
+      "24ace90f7849e2357ad0afd7fed63de83e631b8fa596251968a7cfc7db3748a0"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-070-red-shirk.webp": [
+      "1c1a6eaabfe1fce9e9c63014d41c90cc33865cc0cdfce91b620f03a8c4144a66",
+      "72a300c3b2e0c6251820566b24705847a8956c3aeaa1c28e1be5a2aae3fd3589"
+    ],
+    "public/assets/cards/shadow-dragon-072-red-sword-tip.webp": [
+      "da417dc12da9643210032e3852c868ea6a50f34ded692aa5ad84208b6ec6b3ad",
+      "9d9729797c79cc6b805666f99983a8de9bad41b3e1e0b0efc688021e31d4649c"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-072-red-sword-tip.webp": [
+      "bb9c17b32e5182212e1c415a245b4775af5ba8563af4ee4e699cd2e80740331b",
+      "1d9ff2460cc433fbd81aa4d7233d8542348359066b894fc82f0f14892db1129f"
+    ],
+    "public/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp": [
+      "3a02276e1bbba014d73c050c01b6203babf52b92f1aca53ddf05ddd0afc0fac2",
+      "53a7bd2a1d6e8df0c99b9de4cd5e6ad4f883e54d7c667c17d51a41d044b11637"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp": [
+      "342c2c3050c5fd8d42f76bb8a3259440ff32dfaac44739b195213fa99a3e6581",
+      "12c4613695bb90665673b6ddb688e19ccf681f6ee5f7dfdf9230143d06275e51"
+    ],
+    "public/assets/cards/shadow-dragon-076-saiyan-cocky-deflection.webp": [
+      "4c2b160c80490cb2fc0a43be911c4a6ed1a923f7fd22b32286486aa902ff6bfc",
+      "59f02697fdf253c079677817090bf119d37f92b6ceb682bc800e4ea71eebb641"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-076-saiyan-cocky-deflection.webp": [
+      "69b2fb5e1661433bdfa8f86464c8901e49f5dfe04facc406d0aa0c09265c183a",
+      "c14479e1b985da2d765e20e5b751870b93f2ab7cf143b26aad7f67d7532d6765"
+    ],
+    "public/assets/cards/shadow-dragon-077-saiyan-fallback.webp": [
+      "08b03c4079d6678579969110d21a78a0fc95825d4b533b6a141c52fdfb9acf25",
+      "43f0517430f2d5f4aaeccdc419018807d28ebf6102b89cab8afc4189f14bef0d"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-077-saiyan-fallback.webp": [
+      "d9a6cfeb35817b1ccb55bd62c21649be27cc62911b0dae775e9540ed72fa4798",
+      "de35190f4474d7b67afb8d7b8ffba45f7e2d3f656b46081ebed0c32e18b6787b"
+    ],
+    "public/assets/cards/shadow-dragon-083-saiyan-overwhelming-defense.webp": [
+      "4f35a44a85913c4211498ef277f1b6e9c2fbdffe506a9fbc61b2784fb6074c63",
+      "5a10e42185e18873a9569b5dd24f9807116133d7f22c794b3bdfeecc2e580754"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-083-saiyan-overwhelming-defense.webp": [
+      "f17a0f04b57b59bf5825514c406453e0e208a973d15f8695a4e4dc125fc78350",
+      "fde5d6c3a56995b3ce5fd4a0d5591f4ec6f33d8b8140bf832bb5f04a7d491c60"
+    ],
+    "public/assets/cards/shadow-dragon-086-saiyan-sparring-snag.webp": [
+      "8c4511980e34f524d489fd6eebe02cd4cc72ad469ccf2f4ce325352d7be0f907",
+      "bf5ea27c5a3667ff25b41925ce51b175c616d0dd647fcedb00342c5afb4c5610"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-086-saiyan-sparring-snag.webp": [
+      "003a58ed43b02788740656ee97bef54c05d2bd88d6002dcbca943c25e49e1d02",
+      "4d3a328b30d7aed017ca665face40e7f67a9100f89992de8f2b83095708eec57"
+    ],
+    "public/assets/cards/shadow-dragon-094-black-brace.webp": [
+      "e324102536c3e15f397ba2e2d9f73ad56a16095d4ccc3be78c8275166c392b14",
+      "5a59b2ab8e57d5d6c1c49aefde79428efbb8a432b8efa315e76f9f38c878ab37"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-094-black-brace.webp": [
+      "5a50b2e8fd1b37e4fb330c4ccbeacbceb29dd460f6612c2be14cb45a83b23289",
+      "5af47a681f301baa0210f45c503c6575516631ade20d5bcef935ffc9db76d23c"
+    ],
+    "public/assets/cards/shadow-dragon-095-black-negative-ki-drill.webp": [
+      "99a077a732dc86118088709a1116f013df38e4c19471b6752e0a77dc533b6faa",
+      "a2fef9f3daab77fd0418fecb3d54448a1c3d144cda4d06562ad839942fec9e78"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-095-black-negative-ki-drill.webp": [
+      "eb51027f4abf43ca4ab877468c9ec482d875af23472a9c099262065e36d4116f",
+      "d3ee0ae0215c5b3f5e7f7c9efb74fda33d4579803ad29364fb2e99253544cc4c"
+    ],
+    "public/assets/cards/shadow-dragon-096-black-round-throw.webp": [
+      "56191a94d68466b4a33358e3558469aac8da9fca97e2dff01af94ea6d869009e",
+      "93364f1be09f35b39a22bf13beff1c79571116d8c3a59a38c9e423f993f5a5c1"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-096-black-round-throw.webp": [
+      "efd931a355de811624ad6fa84ea1ce9ac534c230bbc9aa3743d8d3f2b397ba43",
+      "a35061d00d296466b793456716e05004d6b987dbd7084ff8539f83848ad900cf"
+    ],
+    "public/assets/cards/shadow-dragon-101-blue-ball-fetch.webp": [
+      "723e5b2a7bfcad850d7afc55eda49b6f949e6f71970e6da4e07a09d8fccd4198",
+      "1cd80becec9afb17fec127581f1cea70d7510fca73686fc455179b5051375cb3"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-101-blue-ball-fetch.webp": [
+      "feed4a54f22d21e84d0ec82e697e728a4b42a3a77feb01d7b179fe55be387f5c",
+      "f6c18e8d88ac11506432645bd31d91a312b8f871e93a155982a0c688ec317db4"
+    ],
+    "public/assets/cards/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp": [
+      "b2b470df3933a6c93ed68953ebe68812683de2b49899671d9d3e9dcf6b923fd8",
+      "1e7a28cb0b1d11f8813a3c70bd67b4c468f1bf01922d9eb1041e87679301063f"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp": [
+      "f08a4c75e71c5fa948b0ec5e18ebbb5688b8fa0249f3e40baeb75429a0560cb4",
+      "cf1ce74c3955930fe41821d55c21e983ba890bc6cf7019f374e33c7464122ea6"
+    ],
+    "public/assets/cards/shadow-dragon-105-blue-lurch.webp": [
+      "c079ae9f34aaf869a5511d1099fb3e41f6fb554dc620a32ed39045de51b9e1f4",
+      "5afa1d17be096012725d5f2d225cf6b9da219fd43f5b654dca3de99795da8add"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-105-blue-lurch.webp": [
+      "0563509e16cb378d4f57a6e45a280b2d0e8863f315ba87b820f8be1c263ae594",
+      "c04680722395b3544758b6a345ae587b895cb5be7678ec82925955824eb01af6"
+    ],
+    "public/assets/cards/shadow-dragon-108-blue-sewer-tactics.webp": [
+      "ca831bcf9fec5195c493351b5918eced6fe1f00e1864cb1ed1fd757fb329ce31",
+      "ef84a67d1904c50d1502685dd0e284c46a10a7b848f67e6b91fbcc43aaf63422"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-108-blue-sewer-tactics.webp": [
+      "fc0f1fa2403e2091517b8c843a451e5dff9c787d92029d7d06a47261fcb15136",
+      "4fd967ef814e5eb5ba2d7d35c09cbeae1886f9ca2c7f415dbb6e82731af36b91"
+    ],
+    "public/assets/cards/shadow-dragon-109-blue-speedy-escape.webp": [
+      "b7ffd1bb4aebb89c922670e4bc67e3a3458f4492ced46a1b6e694ddaf6a6fa0d",
+      "bfb6da1f2630b4dee85b58681a64c472f1a52ac208855aec00f3e2e8d18bc4ab"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-109-blue-speedy-escape.webp": [
+      "9cce28a2fa4fd453e37d7e1eb2945054da618fe73b697ead848e5ed27ae28446",
+      "da42965cbff7804f0809f1a3c9a27571a6cb005890be35e0e0b12755e57a4bc6"
+    ],
+    "public/assets/cards/shadow-dragon-124-kabito-kai-young-guardian.webp": [
+      "e3cedc85f5a76b908d8f5980ae57b3f1df48be7a91e215c680c844ca0a2d19b9",
+      "0c6dcaf94d9238fb2a2328ddd10ce57e9dd898a491e27440c4b733921204c212"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-124-kabito-kai-young-guardian.webp": [
+      "458a8566f839d78fe1571f853f9392554ff16b51a5cdd8d6a287f2ce32a0558c",
+      "d2e06979bf84d40856409c672df8a957bdfa8385940ad5e622aa752d6b5ae6bc"
+    ],
+    "public/assets/cards/shadow-dragon-132-orange-diving-protection.webp": [
+      "1d7dd736bca5f2875cd7e43ca1b41376523dfe678b9e1d59ba90fa69e30ec785",
+      "5cbe5333001eb49b9907dc08b4b0ecc7841280a638131045436b0ad9b257643f"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-132-orange-diving-protection.webp": [
+      "6d9d21e8d4dab530f8831e986188263c660e7305c33e07ec6988194bdfa5c3fa",
+      "f29a359dd2735859f216a644c827a10a2be6e1660211f25e8e6e96bb17b8fe2f"
+    ],
+    "public/assets/cards/shadow-dragon-133-orange-fist-catch.webp": [
+      "fd24c3702d679960e6998ebbab859cb2856b9cbc579b5bd14c5cfa36885fd925",
+      "31f7071760582414e414fcb5f37d3fc3284bc5298dd7ef7590cc8f609b93221b"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-133-orange-fist-catch.webp": [
+      "0bc9ce182a65d7e0c942ca728c7b5bf89644e492c8567d1543c3ac4791c25248",
+      "9b45c30fbe8712f30bd973c4e3404e20a34b6bb2ef865ab6db7380bd3ed0556a"
+    ],
+    "public/assets/cards/shadow-dragon-139-positive-energy-drill.webp": [
+      "51e20f3eab5db273c6794e361dd12e5e4cbb35cff4ed3595621108550c570210",
+      "6e642b7fb3daf219453b19338fd190137bb0cc2fda66e8db754b8b900636dbf4"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-139-positive-energy-drill.webp": [
+      "b8b14c1e432469a74ad5cfa89f78ac40edae9eb434f84cf9dcfd027b268f000d",
+      "3e3617a47d90a8b6ddbfec4e3b69a169a11a4eddcb51bebaa72bb3476ca3eae9"
+    ],
+    "public/assets/cards/shadow-dragon-143-red-claw-clasp.webp": [
+      "7fe27a4680d2e602e9a26f33ba59a8c63bcd18cacfbc33f17db50ef3123c93d6",
+      "6bee6613e734ae0dcf4dfbe7c070cd1bc1e1c48e1d4ef768c94914071d494c48"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-143-red-claw-clasp.webp": [
+      "a8e5c1d70aa89e19613c38b850412980836b2a01dc25cb13df313524bda297b2",
+      "e734496d1c1a24039d4417337080f3fabd42e940aef8408d58a281760b5db392"
+    ],
+    "public/assets/cards/shadow-dragon-144-red-cooking-drill.webp": [
+      "87d6e66f1b7c1ec2941082d91d5dd3faedcf61a6b04fefbba7c8a914f3d29a1f",
+      "59d234732e69084789d49bccd07cfbc238b547aede63a66193c64af1a562f150"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-144-red-cooking-drill.webp": [
+      "4000cc9c23436bdd65ee5fe42397cbe10eeda9d12d3c7dd16b0a55347e52e483",
+      "0588f38015968b12cfee1b8b7b3ddba51e0ef0893b3904dd5debdec26590097c"
+    ],
+    "public/assets/cards/shadow-dragon-145-red-hasty-cannon.webp": [
+      "968ca8894e40db284c60b686ab62c3586a946c4940544b9ba6128e54fd78c1d8",
+      "6f9f70bced1ca8b50b2387ea6b7340967d33f0e348e24be987d5ba36b238c477"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-145-red-hasty-cannon.webp": [
+      "9be88ec5bbaf3cac2720fe0a038a8f9aaa30261762b16ca5bef24eaee2d3e230",
+      "266517299652c2a51e43d2ed4c134ec2d9e1faad92bc1985422d6543bf8e6713"
+    ],
+    "public/assets/cards/shadow-dragon-146-red-hasty-reaction.webp": [
+      "e4094edd5c3ffa5d2fda759ad4625b3eae7850c85f3d2ce0558f4f61b15b8e6f",
+      "2129cae6d281f393bbf9624721f86850bb5d5b6633128875d829f5fe08feff89"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-146-red-hasty-reaction.webp": [
+      "117dcb954fdae2d38bcc0d7c7943152c780f67c560ac1c20cb4abb6d0ecfa37d",
+      "982298ce352a97c1101915fef793da6a6190678951d817a9bb1837705026b4cc"
+    ],
+    "public/assets/cards/shadow-dragon-148-red-kamehameha-crash.webp": [
+      "a024fac9ce78ab7113497906edccfc866c6c683ca0f01cfd735c22922093c15a",
+      "1caa058d0c37d4ed32978532daf4e8091b429d111317276144a290edbbf5793d"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-148-red-kamehameha-crash.webp": [
+      "aca820fbf10fc4ffdb7ccec66f9045b5c105b114d0c30716902f9396a2af7833",
+      "2cc15421e436b0df9ffa416057bfca5677047fe4b32f9f82eaccecd2560b1595"
+    ],
+    "public/assets/cards/shadow-dragon-149-red-laughing.webp": [
+      "acb1dd94b1e7742385deccd1a3272e1ccd7ebd5359c58dd8c20b189b6102a7aa",
+      "dc64fdb50b8df611812f84eedcf4e1b114f8513345950ad5e1afa399443c56bb"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-149-red-laughing.webp": [
+      "550a2439bf4ddfd576af2e0a75f958acc0c681c90566679f9993959361f0c0a0",
+      "8729565439da6c3408724e60ef0638fd57bd89c6e5eb03828b79197fefb30a79"
+    ],
+    "public/assets/cards/shadow-dragon-150-red-sneaky-salvo.webp": [
+      "cb2f5eefec50b05f442dc85a00450b905f50216062d8da4f5eb2d11b470fa89f",
+      "559d6c58defd5225d5a6d942314d1cd5add164f9d04572bc73c5bcaf3b21db76"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-150-red-sneaky-salvo.webp": [
+      "129a2078f7ebfdf0c4f8463d18d4090dd12fde2f23b6412cc880528e5f77bc87",
+      "3dcf2510c0e6e2d4857223f13a69f4f61a206d402afe2c6954889048d465dfd8"
+    ],
+    "public/assets/cards/shadow-dragon-151-red-torso-crash.webp": [
+      "da3fe63ccf8eaa7c2518e223b9ebdd3fa69b77b5f784d7b0f72c85537706146f",
+      "ac2cfb7da8da9b6df8e255297307ac1dee16d3b9ae4c7df2919e92468f9be958"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-151-red-torso-crash.webp": [
+      "fa84015df11c977d707184c92a520f19c31a0aaeb8659b235c2b3a3af1a9b8b2",
+      "21d0d1444c37f3818c422aff01d5eeb48acf3a2b2614a0bcd6bb6d934ff5c075"
+    ],
+    "public/assets/cards/shadow-dragon-152-red-torso-protection.webp": [
+      "bff16ba95ae4ec609998e5f89de9e8b3775aea12923cd8a64ce194760fffa618",
+      "87480b136e0ebaa15070d7c7fc7e35c17dcbda88d6be08da8acd113e1fedc12c"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-152-red-torso-protection.webp": [
+      "f3ed1a050da16097ced698cc775ecc7dabf9923bd06df8179238b93fd816effa",
+      "90f6a0cc14422060318dc98b5334ae3d04ed7fc0934a667c7331822e44c4e5ee"
+    ],
+    "public/assets/cards/shadow-dragon-156-saiyan-aegis.webp": [
+      "09736278aaffcc44f3954db5ad891feab5c140af64df9fb2d3f5dd4d6d0619df",
+      "4afb11b3fa1284c412b57aed8fb1984ab0ab77a2c70771af5cd2088a85230ad8"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-156-saiyan-aegis.webp": [
+      "9eeb500a6b4bb425ddc5497f7de20906ab8891261bc069a2a702ead2fbba79b6",
+      "e9973bd60d166f3878eabe5328f2af48f772746db306f62df5af9a8057c6f32f"
+    ],
+    "public/assets/cards/shadow-dragon-160-saiyan-invisible-hammer.webp": [
+      "3ad237a4c6d8178326a3c3d3c07911769674cd35b0fb9e42c92463fcc31f047d",
+      "d4ed4a31354097337dda95cccdde61eb77eb3fbdd9253e0be542f370987a6304"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-160-saiyan-invisible-hammer.webp": [
+      "f2e0a560ae5b614003827774243cfa67f4236a3733dff197ba9c5486ce8ec192",
+      "268a3a81feaa3bf3ad28a8cf6f46e210990f73488a7198ff988eb5f10d9520b2"
+    ],
+    "public/assets/cards/shadow-dragon-161-saiyan-ki-rupture.webp": [
+      "02e5649ec3a87e7d7ce7d98ed9785a02b2c66d2a845f3420cd127e499604181f",
+      "31232ae41d527204bfddf6f1a6907905a892ebcc0daa79e06fa222adfe34d02a"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-161-saiyan-ki-rupture.webp": [
+      "d30204680733a4ab736bca23084f8411b2bb4e8e563bd0f322adf1faa849147b",
+      "62c8b655ba670e9cc6e95ac0cfe01715bfcc35bd1840250da590d6469a2393e7"
+    ],
+    "public/assets/cards/shadow-dragon-162-saiyan-overhead-cover.webp": [
+      "c75b1c1a6afb0a6d377ae1951fdad2e28a8a479b4568f920977955c39000afdc",
+      "bfd31d8c34edd14c98b3ce85977795fd233dc8fe89db8222452ab6d392ae54ee"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-162-saiyan-overhead-cover.webp": [
+      "d029d83ed1b52c9934e85f87721b309597fec797ece30d10434e955c6820734b",
+      "9922df6287c815cf4afb45c6d95e170772facc49f9842aaf4eb58b0098cc8cae"
+    ],
+    "public/assets/cards/shadow-dragon-169-black-evil-glare.webp": [
+      "3df2ef2f01e264d4f4731f4b9a40fe9e6f2fd2f0739a1d44a5632badec81e43e",
+      "32c08c9882c25ae2be2ac0d271750efb05d4a9485261fad282272039e79d4349"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-169-black-evil-glare.webp": [
+      "44f97fd5117d12a9787de0eb16336e8ea72b34fef023ad53b0ed0bc1e48f0fb2",
+      "869d42c15b3d2dd7a1c8d104d71468b4d77e988b45a23b7497edec2f0aa5f2cf"
+    ],
+    "public/assets/cards/shadow-dragon-170-black-focal-point.webp": [
+      "d1b89b12cdc704aab3398bbe986e995579cb06c966e0ff704898295cff7eee3f",
+      "2b5ba81ffa7d533729a7b4767dffbb82220ed254e4c7501990851d7cd6582fce"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-170-black-focal-point.webp": [
+      "7660894bcb31f1ab646b80e362ebae331d1e28e7e17acb5728e25445018e98d8",
+      "0bd02441f7e5a141fb01c57b171503be7f95fe8defe7b4c902b0c049963add28"
+    ],
+    "public/assets/cards/shadow-dragon-172-black-power-concussion.webp": [
+      "78273b0b33d98fcba6a2396e4d17ea863a45681a2d95cb98918d8927fe1a0d86",
+      "05a81fb0b24145e8ed2a643b6c0c31eb5806ea6807a6a0ade43ffab080683ab6"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-172-black-power-concussion.webp": [
+      "d9847b1e10497a856457993c4b55561640537dc7709c0331bb12a7a34758195d",
+      "64bd0a752ef53571db735421ec011019205fdfc215654bed4bef6437d2d0b087"
+    ],
+    "public/assets/cards/shadow-dragon-178-blue-blurred-images-drill.webp": [
+      "87b999d42d206367b590271136b8fdd55b0770458c752ef4001c532d84c9e12c",
+      "25386ac02597827c375664656ffb63393db041ef52003e076f334e29c85e5ec1"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-178-blue-blurred-images-drill.webp": [
+      "14f55772afc353484c39b641709c0cab39d56e61975b60ae10588bdda75cad9c",
+      "9a5e5e853b0934fca28153626f23a5fd842466cff395c5bf38eaa5448f0ffb26"
+    ],
+    "public/assets/cards/shadow-dragon-179-blue-body-breakdown.webp": [
+      "2d601f4f3d85351f68c44b006dba84b1a29cf11b18c664e4a64f396076b9a53f",
+      "9f7c51b7b8633205ab6a28b1ad7dcdd071f216d858599beceed7d8ee2c932a23"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-179-blue-body-breakdown.webp": [
+      "3614502523155a602ba531ce5626a414efb72843a8b7ccc22bd9c6e9609ca78c",
+      "22a54159a32937fe54c700e41eab1001c8f09c712e183496b4c10e5507298b63"
+    ],
+    "public/assets/cards/shadow-dragon-180-blue-buried-boost-drill.webp": [
+      "6e819f480df398e88f98dcde1dfa542e6ce271db4612567996addc09cb7341b9",
+      "1de469a5fd37386fdf6eb45a4aa997be0cdf10bedc7453c9c94161cb90f77c36"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-180-blue-buried-boost-drill.webp": [
+      "d1f6b36bff097caba44d322c0fe349891ca75e66d8fd4d2a20b6771092bb9f06",
+      "3553ca896eac949af1d0b41b5cfa2e18ffb154cea6713ce99e018b5cfa5106c0"
+    ],
+    "public/assets/cards/shadow-dragon-184-blue-mad-dash.webp": [
+      "07a782f19a7359907af9b7bfaeca72b27c595d77113eae571758bd263314d8e2",
+      "18b555a40aee995c19b65b76748a098c339666605fade8289706b594261dd5d2"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-184-blue-mad-dash.webp": [
+      "a41e83b6705fbebf40585d2d4f517f3c2ea1068262e806ce09cfecca2022e810",
+      "27c3324e4fef8699dd78b2086218616717f90414ad3076b3c8dea8ff5f2dd108"
+    ],
+    "public/assets/cards/shadow-dragon-195-ki-depletion.webp": [
+      "a016bff0743accb413701e9268d7df158a2ba7483cf4e4592e4a21f4919b17d1",
+      "59d6295a58968bad28348a6fdf27d844e84c43b7d7830d471403290500d1fb40"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-195-ki-depletion.webp": [
+      "3e20bc65803c7ac7b841cbe88a01e04965cf4ee02b09347c261acbd137e3cc1b",
+      "3a4a91e2fd70acee79297cc5f21b7a98bb65188ef5993b0d56a7ca24766f4dc1"
+    ],
+    "public/assets/cards/shadow-dragon-204-orange-attack-steal.webp": [
+      "5298d85224eb2bab1c28b12b31640f65987627682648c34cf19163b3025aa2f5",
+      "3b8b16f9fa5bd216eb3fe326db6e74213f47d34ba90e2397dcc3776ce09e8e8e"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-204-orange-attack-steal.webp": [
+      "f387c97769e8ed47dab1af556e832e458ed03c17048a2a3cd15ee95199860db5",
+      "6da29925eaefacefe39f153472ab8cf964b8ccd070cdf8e405a2a84571ab5c60"
+    ],
+    "public/assets/cards/shadow-dragon-205-orange-breakout.webp": [
+      "068fbed6a0e1a72e3986bfec6781a297db23f76ca40280e4e9a2416bf24fec08",
+      "9a7ce0ad5b6f84a22dc32088d15d717cec5a42e54ba326fcd4b41816147fb375"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-205-orange-breakout.webp": [
+      "4373fbe495183eafafc9bf617c1b9ecdcc4faf5cc8c99a9d80a9aa476b5908a3",
+      "4febf52e61d93dc918f7c12a80d45c7893f652d7e14b9943157d643d39d61021"
+    ],
+    "public/assets/cards/shadow-dragon-206-orange-defensive-drill.webp": [
+      "30ae74cb3b078277b6a7b011346651328d8508c86a8de43de0349306fe5c2519",
+      "f3a873f04912b2f5af2e5ce3bb12eb2c6c13e4d2d0a3a8ca345853aa17699d0f"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-206-orange-defensive-drill.webp": [
+      "912ccb4be909a4044060cec44bd59a071bc9829794bebdc139d112269ecc6c9f",
+      "0387c9f5f425b5489292d5cc6bffdae1f7d3e86b440b8b2bad8ab4304db33298"
+    ],
+    "public/assets/cards/shadow-dragon-216-red-energy-resonation.webp": [
+      "54f01f299a633bf81316a91ec55091fe83e9797a955a656a25562af4c2383a6d",
+      "ad3734f4a5f68e314ab3a13a2fbdc04c735141ed0ac9f7f65efbe642e3050556"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-216-red-energy-resonation.webp": [
+      "c334b07a3d7826f2d68ff33a784b4a3cf7ce63327e8bfc16d40c6e12526bce38",
+      "4a94ff746e689e0b671c945d7a1d470ed97d565403cd868b8edabe4f043f330c"
+    ],
+    "public/assets/cards/shadow-dragon-220-red-redirect.webp": [
+      "67361310d50bd5a0f1821b6affb7aad339d24a30b18b6acfc3f7117ea2c606e3",
+      "6e245dbee76df5cb1fd8f20755e8ef19dd3bfc5a89a44c2cd6fe98b826b9fa65"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-220-red-redirect.webp": [
+      "9d826cb850e24726e6ab5403c1e1dbf42af90d2c2f32299c467ebbbcefd94f7b",
+      "b0651624bb60367e8cbea0812f39dd12dc1321fcc076c5d2e66632d754435cbe"
+    ],
+    "public/assets/cards/shadow-dragon-222-red-wishing-drill.webp": [
+      "628960f632dffc217c39c4645f561ff154a3d81187a3197b58c00c29d80bd6a0",
+      "1f5d92ae9b35aae60292085c87609e60b27a65c2aadb2286cdfc702d93ac460a"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-222-red-wishing-drill.webp": [
+      "47baef1e879489f16b5bb49e8698e15f1de5ad50f1ebbd74afe1fbb0b452318a",
+      "54c0e33522bd7f9e6447b9b094f2973bb31e89cde0025d38845e8a164b890bcf"
+    ],
+    "public/assets/cards/shadow-dragon-225-saiyan-fortitude.webp": [
+      "909fa2f793edb1b16344fee5a8bd7fcdc1fb6007ea4296a3e8d301b9035037bf",
+      "ccdf3df5aad99277511e60aabc887c8b28a4d0f6b616fce05a33845b07c2a42c"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-225-saiyan-fortitude.webp": [
+      "3e40a46f7ccaf801ca9e7e072d3783e88c5022a68bbf0a8078601f7d4f330108",
+      "172f13c1f4a5deb8e83ba955aa2c328d6a865c7c44758beb03d1fe269855e09e"
+    ],
+    "public/assets/cards/shadow-dragon-227-saiyan-launched-attack.webp": [
+      "dbde49cb2bf10ebb9bfcbb4664d48718d3e3d62c8419ead3ff3b5cc9302fef1c",
+      "2768830342c69d1fa0a108616cb2b117e98905e6d8f0dee6e7bf02811243ab28"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-227-saiyan-launched-attack.webp": [
+      "89b829a476d66ab016bde87606197a67e9fadb6352a76819b0ac90310d3d6c6e",
+      "4f03315dd408e61c2dc4c5615ee6ecf4585a7902ed1fd8563112e67300cd1a4f"
+    ],
+    "public/assets/cards/shadow-dragon-229-saiyan-rush-down-drill.webp": [
+      "8821c343c8b7fbc79eac51c286936aef28bd8cd903c32f37b0c87b8d2797b24e",
+      "250c81a955a7bac546c2dc3da32ded50b457fbb549ea16251b566515e37a5b18"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-229-saiyan-rush-down-drill.webp": [
+      "09ab10f97ffd6647fadb12dfb04e6c30dd48a96a54834a3b97fca49af075c474",
+      "3441d2e1359f08a861ae17ace84dbd9f0c977cec7fe9325844c3165fa7aa0117"
+    ],
+    "public/assets/cards/shadow-dragon-243-paparrapa.webp": [
+      "c92153d0c0adce80bc1c36b2b4259c2b397a04cb8ca3af127932447c78c29373",
+      "6dea86a06263568185d606e2fb65f5e3c5af7348a8736a952d7a4fce8b70ed94"
+    ],
+    "public/assets/cards/downloads/shadow-dragon-243-paparrapa.webp": [
+      "de9ec60c49fd56d60f5097dedb8d2edf19013b34e752f61f92035bc951b0c2cb",
+      "02cd9047c29e9c5f6c6f1b49705bfc21e19abf6cda4a2071030167a833078765"
+    ],
+    "public/assets/cards/foil/shadow-dragon-243-paparrapa-foil.webp": [
+      "0b755c511aa1d8a9c3491bf4d8b56b205b85c1c9b880513b53bd409155663691",
+      "aaa9233bf05eeb599b22080d8c56d6da9676ce0af31c64291a76743a35b037cc"
+    ],
+    "public/assets/cards/downloads/foil/shadow-dragon-243-paparrapa-foil.webp": [
+      "6f840563cad1aaba4d01083ae8399cc351fa2d5cedb7edd03e2cc161f427e9d6",
+      "79c56b5cda15ef974ada0ad947b795840a2261eb41aea07682aa6fe21ff53bbd"
+    ],
+    "public/assets/cards/lost-episodes-003-black-bear-hug.webp": [
+      "79f005dcd352e6e0ca193e9d7513cbd2dce64aae1f01ecc92c1c8d29430ddab2",
+      "705b5dabeb582af67647eba027a385eb29e8ba74bd5c0fb110fc06a7838d3c8d"
+    ],
+    "public/assets/cards/downloads/lost-episodes-003-black-bear-hug.webp": [
+      "94cf07ed71ec1f11e703d38cfa806a1bb00a43db2858cc2f480d4501e4ea57a3",
+      "4916f2467fb8b58d03169c95fa563b76c73f0a0bd0e4bf288f277350313f2446"
+    ],
+    "public/assets/cards/lost-episodes-005-black-capture.webp": [
+      "a980e00174c65b00ef2e7646c869746ba76b60ec79bd8f25b4f65f35aa323d9f",
+      "a903dd88ea82dc1ea9877c1b5c139840692598cefefca7f41e8149f889f2c11e"
+    ],
+    "public/assets/cards/downloads/lost-episodes-005-black-capture.webp": [
+      "8500bfcaa359af4e975ee15d79c6e9c24c9823a3f636f75062262f4c59083e24",
+      "eb96576ad82367f235a60b8de204c520fafa3f556894c51aa96ea34a48e2f108"
+    ],
+    "public/assets/cards/lost-episodes-006-black-foul-weather.webp": [
+      "f208a91b7f3288958d4ed46bf20d1c0ae39fa0b510492ddcb576a52af6ec915b",
+      "0ebd3254c3f1b44f5ccc9c6eaba025d3b4df92ed42fc8bdfd949177d0bfb9e36"
+    ],
+    "public/assets/cards/downloads/lost-episodes-006-black-foul-weather.webp": [
+      "319c586714ad0c3bc270bd8db899a48f41704f8c1d1b0796a87ca4b0cdee18e8",
+      "7a5f863405000fb022e1a4c201464d065ad063cfcdaac9e53894169f1edb68b0"
+    ],
+    "public/assets/cards/lost-episodes-009-black-triple-kick.webp": [
+      "6325fb59ffea37c8ecd5c2fc95a0b4867a7b0f0dc2f40c7c482a7d24302158a8",
+      "b93c4345978e016319f3ae0399bf0e83e5cf8214e871607200d910fe28d31741"
+    ],
+    "public/assets/cards/downloads/lost-episodes-009-black-triple-kick.webp": [
+      "8ee4bba7ec1cb4457f307cefb6e1a5fb85f84628633e9aa8004786c3bbbf71f7",
+      "478d29102aa449f4c0741b8addcd93c7164df14eda3ea96d4e4c25c98ae6c28d"
+    ],
+    "public/assets/cards/lost-episodes-011-blue-cower.webp": [
+      "6cbadaa7ac917bc7d1c1810a80be3b2acf7020b62bb13dcb627ede70d5e47d99",
+      "c9ff7617c8594345c08b9c38b3dc72fe27e820a5ee9cd04336c9a053aaa266e7"
+    ],
+    "public/assets/cards/downloads/lost-episodes-011-blue-cower.webp": [
+      "fbf9ace9d9e70f3ec0ab3aa4a2482c7afc01a15f663f4a3b482bf90444d2cf5f",
+      "d22aa5d38f55a08111010513153144f8b9c4b6c0256a8fa7a78d216b88fc9726"
+    ],
+    "public/assets/cards/lost-episodes-012-blue-gokus-kamehameha.webp": [
+      "f5d8a5b703e2610a57968cc72672452212266c4ca74e6065a1e26b1c4c3dddf1",
+      "7c12162930de10427f32bf352c9acc39976a63704a231ac4733326c616a0b4c3"
+    ],
+    "public/assets/cards/downloads/lost-episodes-012-blue-gokus-kamehameha.webp": [
+      "2437ad155e0bebab220f54ba92a5883aa12b32db2634afb512c8c265f2192851",
+      "51ee751cc6a5b3e3f2b2dd2fb6ff7d873d460b449d7824aaa6eaf69c9d2d0072"
+    ],
+    "public/assets/cards/lost-episodes-013-blue-lifting-drill.webp": [
+      "a7dd9288ea1ab691319cb54773afb305fc32ff927c7da3210b851f0aa712fc76",
+      "0f91ce26915692cca62c0da4b390074ac9be177f34f59d8373529c0ce430f7f6"
+    ],
+    "public/assets/cards/downloads/lost-episodes-013-blue-lifting-drill.webp": [
+      "f99c7e916b6060be60134fa4e9d2203011e860e6d76a572060505309a4660566",
+      "09838f8dd05d4b962c2d3a817aa46178af29f34803bedc047bfc19a6a71b7914"
+    ],
+    "public/assets/cards/lost-episodes-014-blue-overhead-block.webp": [
+      "3a1cc3544a1357fb1c1e2ded51f91df1eaa8920e9c21f273a69708455c0f529b",
+      "baf9bb51837a455f65ebbd7b8297032d7ed54fe998395add2aa2c11ed227b239"
+    ],
+    "public/assets/cards/downloads/lost-episodes-014-blue-overhead-block.webp": [
+      "d637ab5d39d59c3336890c1628c39ec42b6154f7faae3c514d8f86c38226e6e1",
+      "5e3670917d294f80fcb6d2ad07ea3380d5ea418b5f519e62d31553b515c1a828"
+    ],
+    "public/assets/cards/lost-episodes-020-exploration-drill.webp": [
+      "98e6d380e02d72151f683605a80d11cce8f24c27a22f15bf9577a26904fd3551",
+      "e1df450812a22fb2af20f6b419a23244bf9768a470342d59f10a7879e902488e"
+    ],
+    "public/assets/cards/downloads/lost-episodes-020-exploration-drill.webp": [
+      "d56a80b2bc51b8b2a9995a0a5f86b1c00f4564217bfc32852b04c501a80bbe8d",
+      "ca948f32eaf64fa36c641a535b0bdc5b542f7aee5bfa2fa60312188cacb26a62"
+    ],
+    "public/assets/cards/lost-episodes-021-glare-of-the-dragon.webp": [
+      "54514e8672782c8aa3119174ef507180e936480822e20145ea22d67ac26102d6",
+      "5c160137d4583b018fbeb1fd43c761005f53e7387c07d6b52623de36b4ad0979"
+    ],
+    "public/assets/cards/downloads/lost-episodes-021-glare-of-the-dragon.webp": [
+      "abd6ca6240f4931fbf1fa9c8e95136a30e2618c2b9b7161d5b3313d7d6a016a2",
+      "7f9d917961f7d241a9ef69f9c8c7ddb0deb3f7482d70ea521bf8c915647e2faa"
+    ],
+    "public/assets/cards/lost-episodes-023-gokus-left-evade.webp": [
+      "1069044296a0ba9c79080b7923abcf12d28c8c7048e943d4694b6b3dfc6eaba0",
+      "c655c360f2fedf942b2997da17023ea75d1e93c9672f333a2fdcfa18d2742921"
+    ],
+    "public/assets/cards/downloads/lost-episodes-023-gokus-left-evade.webp": [
+      "2e22a1d75db29b69f2d90b0a2448ca3db8d9d4f1b4b1145147d8084e9af4f31e",
+      "1d4ef1b732368cd7cf4746463fc06be92d18d2971db9b5b81da4ebba097e31dc"
+    ],
+    "public/assets/cards/lost-episodes-024-gokus-ride.webp": [
+      "27c5e19504490495c3c6169814b924e2dfbe400cf5d614030dd2cd4aaaffa21e",
+      "b3cc1130cb8abece1acfa9c7dd6edf4f79c5bcbfd6d118e23ed2c2ce76a4a5f7"
+    ],
+    "public/assets/cards/downloads/lost-episodes-024-gokus-ride.webp": [
+      "564d1549501aad85429b01317e9b28564ca4a2f0ac62d1546cb5edaf7aaa5267",
+      "87ed30ac51d335da4cfc20ab2bd5d120d376e750b47dce5bceed6b34ade2aa84"
+    ],
+    "public/assets/cards/lost-episodes-030-orange-expectant-dodge.webp": [
+      "2061ab81a221445fdc8d970117d53c798d04f9a96dfc1bf8caf391526d7c3963",
+      "f890417f45287da72e1211696d047a8c6f65c55e84151701ac8693d1cbec291a"
+    ],
+    "public/assets/cards/downloads/lost-episodes-030-orange-expectant-dodge.webp": [
+      "1088d8aaff79a2ff4b704e77c85f71fb48f03d9d1c0d981985aff80309936cb3",
+      "5093ae0fe74e14b86149db138d884c5cc2329ab3a59956f52c7fdde0225fd4fd"
+    ],
+    "public/assets/cards/lost-episodes-034-orange-right-thrust.webp": [
+      "f67adf595d638136b95b37d8558da5b1de307c7e1e8fa1c2b77f7880fec1d9d2",
+      "a469588916031216a86789c1148052b9cf9f5276ac74dcf7656966e7df9c28e5"
+    ],
+    "public/assets/cards/downloads/lost-episodes-034-orange-right-thrust.webp": [
+      "d67620c6981458f6dfd410e28884f1219893fcd431966bfa29627ddc4115956f",
+      "292440af890cdea6cb979ad5cc53324abc2f62897aec8b961c2bfe3ed33f5dc0"
+    ],
+    "public/assets/cards/lost-episodes-035-pans-extreme-assailment.webp": [
+      "fe51e7fff9eca26fd81c974f71bb8e05945fabbe6344412d7b9a649c86a068a0",
+      "9058e2aac4fcbe258094b5260e09c8a83e04e3b885affe62442fe7c9c586a460"
+    ],
+    "public/assets/cards/downloads/lost-episodes-035-pans-extreme-assailment.webp": [
+      "946817f7ea3fe5458c24606b095d0baa0478366aba5b6b51c6e9caa22ed1485a",
+      "6a1411c0a29724cfc1223ad061b79006b0c76972115a434f7e5422788d2f7997"
+    ],
+    "public/assets/cards/lost-episodes-038-red-combined-blast.webp": [
+      "c5eda25e45def07da0f224fc3829812bf9501207374d23cc8f762410e8d4c2e9",
+      "4ecbdd53eea2ecca1e3631a791d511690519e7638510c5f4fd2201c560ef9f64"
+    ],
+    "public/assets/cards/downloads/lost-episodes-038-red-combined-blast.webp": [
+      "114eb839e7002d998a3c6d596f7e5357821846df1aaf21a9afe16c1053f5706b",
+      "8de2bcccef0983a038c356154f39cc62bd1e6599d61da58cbd97164e0fa0c2d4"
+    ],
+    "public/assets/cards/lost-episodes-039-red-discovered-crouch.webp": [
+      "7c2d4469e7555fe6a2ccc1278969237a0bd691191b61afbf5dc0e329f52d1c99",
+      "2b64f962eb831b152690499a309efa55388292e7251733a9caa1d73b90bec854"
+    ],
+    "public/assets/cards/downloads/lost-episodes-039-red-discovered-crouch.webp": [
+      "8274b4dc034730c2acdc86d9a1b557a9a78a995278903b043bd00b8bc7c99d91",
+      "a6a21dedfe63a8b1c5c8cfaea4e13c13796f64ad1385476380d348a046afc365"
+    ],
+    "public/assets/cards/lost-episodes-040-red-elusive-drill.webp": [
+      "adddd0f780ed16db389bb7bf8f5ae39cd90b9763092d8f68d20181a242739688",
+      "264fde696782643af70664568de252adf5ba4aff7abf12609835dcec2cc028d3"
+    ],
+    "public/assets/cards/downloads/lost-episodes-040-red-elusive-drill.webp": [
+      "b470fef43dec47c4372c3567b74a3bc29816d4377a695103a67d9fbbd529d48a",
+      "2f949f8d1e4c34ccb97fa90d4ecb98e2eb470465e188c4fbe92d55db8006334e"
+    ],
+    "public/assets/cards/lost-episodes-041-red-energy-dismissal.webp": [
+      "7687af6411527914ffbe831d2117d2c0518ec02accd42771ee2797a23d1b089d",
+      "2fd588f198a2027c0386640b4bfc475eb0fa3734519b7c8fee8d6a7cc9ea7921"
+    ],
+    "public/assets/cards/downloads/lost-episodes-041-red-energy-dismissal.webp": [
+      "8a3571989aa722d23eb8f9737d9bb440b3713c8cb64256a36472ee9678a20127",
+      "6deab5fbd4a0483473548eee5c38265aea9b7556c7d61cf43169e145358ab0fd"
+    ],
+    "public/assets/cards/lost-episodes-043-red-internal-ki-blast.webp": [
+      "1ca98feeff988097afca74dfc834dd2e6b15134c89da19ed761849f2206f664a",
+      "c9c20c223152e053c23b811b50c2f2a2bf2deac59148403dea60f0a70b2b1682"
+    ],
+    "public/assets/cards/downloads/lost-episodes-043-red-internal-ki-blast.webp": [
+      "763cf958e592180bfcd36257a72724ba73f9ced6294baa7f62aa334a274254ed",
+      "0b9dd1d42f530d5b603bff3c0893898993a68c517800b5833ca95d4e8c320577"
+    ],
+    "public/assets/cards/lost-episodes-044-red-swift-dodge.webp": [
+      "3507b882abd209b5ada7a3b2472f29a6b2641cb70bafdbc182af750742783709",
+      "bc216d8a2d0d26663675722f7594bb80f1e971ef27395af01fbefbb23f350a2e"
+    ],
+    "public/assets/cards/downloads/lost-episodes-044-red-swift-dodge.webp": [
+      "7e92e6501589459fbf3888247febc553d683f0a31b2b78a2564f86c963b59581",
+      "4842de388638f13d7916d32d70ac583f97310ee185018b629d82d288d9c6aa70"
+    ],
+    "public/assets/cards/lost-episodes-045-saiyan-amazement.webp": [
+      "c6e9ba30380ceaf1ec94cb10a0796e87af956f204dbedab70daad94c5dfe001d",
+      "099598a8a62efe23673510bb4c89bbffb7154507652da0184ec94e0fe504fe4f"
+    ],
+    "public/assets/cards/downloads/lost-episodes-045-saiyan-amazement.webp": [
+      "8f9bef45e8edbbd0897721766a5e3c41453dcadf55786c4d8f2292c01f527408",
+      "14e2d2853b71e63031a7021a0d0dce4d576891a92b30849e0ccaedb505e8a52d"
+    ],
+    "public/assets/cards/lost-episodes-046-saiyan-egged.webp": [
+      "cf179caef7008e84e194495e9a517820a99f05385e1baa6d1502dd1b477301be",
+      "f314e84b311d91a3fcb6b5df8524625b169bc89fda34a8d4a01cba9dff5b6368"
+    ],
+    "public/assets/cards/downloads/lost-episodes-046-saiyan-egged.webp": [
+      "14c3921125968165e943fe184a3495281078b3c6c20cd5982dcec5819d53bbf5",
+      "235e48d3efc1ba727b3b45df82f5c0d8d184cec147deaf1a0635f98883cc599a"
+    ],
+    "public/assets/cards/lost-episodes-048-saiyan-pans-foot-capture.webp": [
+      "c86b319df3b6f68d4f130da25871ca5df2c13f0544b866efb3766484d75371d5",
+      "230a095a246d1c39ce367c6aa1674600362dfdedaf9bb466f13531702ef64049"
+    ],
+    "public/assets/cards/downloads/lost-episodes-048-saiyan-pans-foot-capture.webp": [
+      "891c71739f2bd2d40cb6f6cadbfe9ab561be7571ff69f15b03448b6967eefc34",
+      "e4977fd45f2bc59228a39db89d0bcd780a7218b9644f104a1f597170e0a5d4e9"
+    ],
+    "public/assets/cards/lost-episodes-049-saiyan-pans-left-salvo.webp": [
+      "eb43e29e3eb823c30d420dcb8ebde19b4bd171c3a5a06eb5e8f888d3dcab3485",
+      "ae915cb836e786948abb2cdf4371fc3547bf7c1f20d51b22b046c9dd040e1204"
+    ],
+    "public/assets/cards/downloads/lost-episodes-049-saiyan-pans-left-salvo.webp": [
+      "007640862f0b77102f23c4beb618ccd49e37f388a699f5223a7dc9cd47f6372c",
+      "9226fb5873a539ca0b091264c4733e6849f7be572b6dd42709bb33e1d83592af"
+    ],
+    "public/assets/cards/lost-episodes-054-blue-betrayal.webp": [
+      "bee288f862bb72ef9e1438cbe4724bbc01dde0010d9914bbc0105e9d757e15e4",
+      "907f2cbcad60f6ea37c86cbb7b7e047c09eba0ec5d9bb6d769874c8863add3a4"
+    ],
+    "public/assets/cards/downloads/lost-episodes-054-blue-betrayal.webp": [
+      "0547973cddab2d38d53701da599c64d1604ce45abb7946e9579a5e50fc3016ca",
+      "8a8ce08ad1bbab509a711525ab7c52e8e9e9440670de797472cdd80d8c085711"
+    ],
+    "public/assets/cards/lost-episodes-056-black-excitement.webp": [
+      "14e0b193fabffd14a3462ff2cf85c1834a0e168187d3001e78e408aa03f304f2",
+      "3cde0d01cec7dff90e90bc1e6c0e894696da1639f1d3ec5e1ac0fac8bcfa5bb8"
+    ],
+    "public/assets/cards/downloads/lost-episodes-056-black-excitement.webp": [
+      "fffe34ac836e079d7063de75e0c124c38bb0ad789a9e432ebaba09d63983d35a",
+      "d51500c9198a50b4bc596d0a970b0a2d8b99343300f15a96153052e6a2f2b9af"
+    ],
+    "public/assets/cards/lost-episodes-057-black-pans-energy-beam.webp": [
+      "5ab4e351981ef171f70d738486b65f861bbf08d4cfd7d212371023a3344f6a33",
+      "bb43637be6a0733ef22687d5e02dd224404d86bf85c950e44b677e512c2a9b91"
+    ],
+    "public/assets/cards/downloads/lost-episodes-057-black-pans-energy-beam.webp": [
+      "1a96524a2d37fbe29d0f1c6fa18f0ddd3ec8c659c9a4efb6b82907b50c96a7e5",
+      "01072bf577ed54184cfc94ae13607b62a8c391218411ceae26f71481a4a2b5f3"
+    ],
+    "public/assets/cards/lost-episodes-061-blue-doll-dress-up.webp": [
+      "fe0d44073dbda5ac6696fbe8a627c493ab19603bdcc26fb04aa62327fa9584af",
+      "7169653608f894e6655e9a5cf3a244ffe9609f380eeea53aca17b2016ba5ea99"
+    ],
+    "public/assets/cards/downloads/lost-episodes-061-blue-doll-dress-up.webp": [
+      "ce008afafe602c75947292b913c42abb8aa4f34b411752e17bdc0bc3cae46bf6",
+      "fb14cdf816bce38f0851c3a8a8b8dab437b85ba8986ba43ee6d2019b47e31035"
+    ],
+    "public/assets/cards/lost-episodes-063-blue-energy-thrust.webp": [
+      "19bcf012242b183a22b7aad716fea16903d67fc61749df2006bf95ab9989bb65",
+      "7589a7f3e93d14a8d319255b7ee5c00c0b5ae5ac6506d72548b806eaaadf6a16"
+    ],
+    "public/assets/cards/downloads/lost-episodes-063-blue-energy-thrust.webp": [
+      "998b758c36f4354682ed38326bf9835755f78ed3bf394f91061d7b8ef8888c9f",
+      "13c5a483a63a8de3c27fee3e2475a9d68c2ac798890cd10db02d096df589a1e6"
+    ],
+    "public/assets/cards/lost-episodes-072-orange-uppercut.webp": [
+      "ea383fbea36c22432ce8bdbe8c30d5193e67e88a8ab0a6d321f26203379b342c",
+      "fb92599fd85e3a0dfd485efe9073d313b076b97b6aee2cb1778313ae3dffcf75"
+    ],
+    "public/assets/cards/downloads/lost-episodes-072-orange-uppercut.webp": [
+      "e9577828ccad634e99f04b932f18bab994eb0214ea0a91a356524a5395d4d3d4",
+      "7b22a420840808b00ce1fc8e4596067012507b0712cb6155a0599e3b453ed333"
+    ],
+    "public/assets/cards/lost-episodes-073-gokus-elbow-guard.webp": [
+      "8eef987e4f856231b7197b45b2b6de9066454e0ab3cd1eeeca429f2da5630845",
+      "67f6a145e717d0bb3fc88cc0423993e183c7ed2cfdf9e0a3510458dac75a9643"
+    ],
+    "public/assets/cards/downloads/lost-episodes-073-gokus-elbow-guard.webp": [
+      "30da3956c6af894862733af8433d753b0daa53c4097b3b3fe56bccc2c651c92b",
+      "86645af9df665afde73b27e7e8a99df15a0391068c819e53a2c91f1bb1d37430"
+    ],
+    "public/assets/cards/lost-episodes-075-gokus-sword-catch.webp": [
+      "dcbd255a2716c452753fcb8d3edad68c94426e93526ccf96a17fea2c26cf6009",
+      "836dafe4259beea03094bee8b505395738a2acdef0104d7fbe7fec3994e5b983"
+    ],
+    "public/assets/cards/downloads/lost-episodes-075-gokus-sword-catch.webp": [
+      "3adec6dbefa3ec717136a4674d054becc93e8af3a862d72bd3e0a1f3fdd2fc70",
+      "f0e6974751f3187c513ee2416bf747dbdc4e6a262410eeec5ae111a2727330c0"
+    ],
+    "public/assets/cards/lost-episodes-081-mai-the-startled.webp": [
+      "b893cd932ffc3abee31f1ffd183385d946383ca7454aba81957aad78843a1e72",
+      "ae88f42d0cb1e659bbef2c710cb2d5b5baca4793eac8813c021b4e7ca1da8f10"
+    ],
+    "public/assets/cards/downloads/lost-episodes-081-mai-the-startled.webp": [
+      "727705019807193f043fb8be87e3fc28b42022092265af07c549787d538d0b17",
+      "ea19ebc6fbe5ce6c0ac5ccfebd7e8070119d318efa39dc4879ac87eaad0988cf"
+    ],
+    "public/assets/cards/lost-episodes-083-orange-desperation-beam.webp": [
+      "6c97abf9df49ee11fce339e87bf540d4aaafc0963c7b756dede8da188adb4f4e",
+      "dc4012dc76653299fbf843a6e58816548d88e7b8e7650324a331a357194ce04a"
+    ],
+    "public/assets/cards/downloads/lost-episodes-083-orange-desperation-beam.webp": [
+      "67a586f1d8081809400e19e418bbf7eb48e8b349383cf31476802b4480d5d80f",
+      "18ff5013fffbafa14ea6235c1aa8608ef759e2b4821b247cd313c4d8358a1540"
+    ],
+    "public/assets/cards/lost-episodes-085-orange-gnawing-drill.webp": [
+      "1648f0825d70ed1983eff3f79b549be68d46581244cde28f4059ee09b52f2883",
+      "5f025c31a265e73eb7b6489c4e695a0e5b5b76045815eca29f42831e1ba5c160"
+    ],
+    "public/assets/cards/downloads/lost-episodes-085-orange-gnawing-drill.webp": [
+      "5f8faee514ea814a46e3e2a8139fc96454a74c4df35dbf701148e0a9a155f24f",
+      "a154c2f24864450bca581de599d0f44ba9a43179f82752c885f2db0e96b7e318"
+    ],
+    "public/assets/cards/lost-episodes-087-orange-prepared-brace.webp": [
+      "00df7d11ded09f27705c6e9765edbc84b2e2b65939caf51c7f1ff10605ff291c",
+      "f93e4cffd2642a7deb313eb4c73a1ea396a369b83295ec215daf45b11e68b6f8"
+    ],
+    "public/assets/cards/downloads/lost-episodes-087-orange-prepared-brace.webp": [
+      "4cea032aff76525c1dac558091b8b69d998d4bc57e1545b47a28763fd9bf6ca0",
+      "340f10dc2e793af524144f609230d8d0a8204a98311debc43cf40ffd1629d4d9"
+    ],
+    "public/assets/cards/lost-episodes-088-preparing-for-impact.webp": [
+      "914ef81781cbaaf4876db31476c7d7b49e801ab9b66a056389ab4aa65a0d410c",
+      "655bb19ed09b6ae18d174a4bf96036e293bed39dee2fc742d0b27fdfb0efb6fd"
+    ],
+    "public/assets/cards/downloads/lost-episodes-088-preparing-for-impact.webp": [
+      "b73a6c14048096e0b3ce9e7e4ac8ee29e6ca04c6fe8f4f7f474096af51119afd",
+      "31cb8dafa82b011e3d8b75de59afe706d07c9babd2e28c1f92b32ba83ce6566e"
+    ],
+    "public/assets/cards/lost-episodes-091-red-evasive-maneuver.webp": [
+      "2bd34876e66fa84fa2b6768a795fb3911ea0780b76a831e01373e5adf91dbee2",
+      "633d5e2982c741269dd13c4bba3688f63923c8079b23b9f98bc2cf284479d983"
+    ],
+    "public/assets/cards/downloads/lost-episodes-091-red-evasive-maneuver.webp": [
+      "9766014a2bb3e57a57bda75bb7a234f840f34c04f669853c4ee10c19f4b1b171",
+      "2b8174e6f7cf4be4e0e98cfe16abac93dccb0b3e213a4d1fd846570298637544"
+    ],
+    "public/assets/cards/lost-episodes-092-red-molar-lift.webp": [
+      "b242f740322f7a3282afdfd6d98ebcca338b1512cb54e6ecb0057fb64f1147fb",
+      "394e97a61bff6810b6f0158d475ae7f85027af9beb9bf6d8594b41f920c601f0"
+    ],
+    "public/assets/cards/downloads/lost-episodes-092-red-molar-lift.webp": [
+      "3f8158e94ceb38cf2bf3a4c31d99d76e3c376aee5530aa4115639fab5f079346",
+      "1d1569bebcf9575983dcdabe86a93cc7616469fd26b6a90809b3f71e87d309ea"
+    ],
+    "public/assets/cards/lost-episodes-093-red-reentry.webp": [
+      "fc6a67a6ab66e04fe8a40fc39c6db0aac3870e1b075f950fa9fceaf652e7e096",
+      "3d9d12b7e0a134294fb2b168b69bce5f84f41fde366e13c1003b02b989704038"
+    ],
+    "public/assets/cards/downloads/lost-episodes-093-red-reentry.webp": [
+      "cc83af98fd68fc680f5eccee84cbed589c16e5e3d276a8f13e8045b6505d18a4",
+      "086d26c600d6cc8fcefe66e79a2a195596156dbe986648e425458906bc10cc4d"
+    ],
+    "public/assets/cards/lost-episodes-094-saiyan-restraint.webp": [
+      "1fbb46af20877b7f9ec1a8a68ab6fd62a5ca72c0cede5ec51bfb48dc1d7a275d",
+      "77dc7fbfe365406697f5af15620f28a0574ca963f102b3be6de1d0882a27cc89"
+    ],
+    "public/assets/cards/downloads/lost-episodes-094-saiyan-restraint.webp": [
+      "580468287f6ce6f92ae928ed9cfd84421f10d2ffa0875b18bf5f4f149a726d7b",
+      "b8ca8dbc3e41beba4947acc4d84670b85186100053aa9576ae9380b6de86a25a"
+    ],
+    "public/assets/cards/lost-episodes-095-saiyan-right-block.webp": [
+      "82c769924fe51fe1b6b6fa7a82cfacd14af3299c17eff8b0eefc1074b5406698",
+      "1f83041047b037eff38e11dcb2f662247a1a8486f16a699c95a48f74404937a8"
+    ],
+    "public/assets/cards/downloads/lost-episodes-095-saiyan-right-block.webp": [
+      "4315ae00503b6e7fa54d5b2ad94262e5cb7a4bf88b8fd53b3592e580a39be010",
+      "3dafd68ba0fb59c2b02df43d167e5617becd53d7d5f4f725a4d69b27d6426684"
+    ],
+    "public/assets/cards/lost-episodes-096-saiyan-silent-drill.webp": [
+      "94b135de1052dd0f521c31b3b6cbf6ac350b3a030a877f6b55be46e3af8bd354",
+      "ab7225cddb19f027835ede73f389f9ae1a7da10adfc4610867f2f57504c4f89e"
+    ],
+    "public/assets/cards/downloads/lost-episodes-096-saiyan-silent-drill.webp": [
+      "a96966c2db097899477b53fc0e341fff0cd795a8879d11cf8d5f90587c386362",
+      "688e0b345b31268ebdb608e87fcb5cabdadd4c9b11e4528776ab1b80e10482bc"
+    ],
+    "public/assets/cards/lost-episodes-105-the-power-of-the-dragon.webp": [
+      "f9d7a28edf234c92c6a0fd43aa392d164c7ba08f4d00d980ea9def198aafa89d",
+      "24242f61380d9f0321bf4c745cbd8359616e632a44fffcf1f7f72add76ac2de0"
+    ],
+    "public/assets/cards/downloads/lost-episodes-105-the-power-of-the-dragon.webp": [
+      "d6cfd11e2ba0f051a262d56e7a4bc3d2d05264b551ade96af9da7c07171f2377",
+      "c7c3d3e33517fb97743dffe4f7921e992a31c32ef64fa2b1f863f119528469cf"
+    ],
+    "public/assets/cards/lost-episodes-109-black-reflection.webp": [
+      "ff1c69f9bf4dba619ae993e6e91977218adb740b8a4e48ecadc6045167e577cb",
+      "3c231a7b12ce2a0041ee830f0e0a2da8ebe09adc55cb3b6fee59249dcc7dc78c"
+    ],
+    "public/assets/cards/downloads/lost-episodes-109-black-reflection.webp": [
+      "86dc070856094cabcde114d8148a9e39c4857fd794513bed85e7eab63294c06f",
+      "114b6ae861e66493c463343fd054372b631e45e8a7ae5a60ea2f28379e531890"
+    ],
+    "public/assets/cards/lost-episodes-110-black-sparring-block.webp": [
+      "053b1a7d881f8ef3a8754d1c4b4ffa8d640fbd5466980970c2495caad1af85da",
+      "465ed866b96f5caac7202925818d61fb4a950c2bb3e7beee8c4451cee6ac13e4"
+    ],
+    "public/assets/cards/downloads/lost-episodes-110-black-sparring-block.webp": [
+      "b9ee119830e8fef8015cd35bda062d644bdcf336e4e3a1e4ca3b9ee98e878a8d",
+      "eb06469cce930ccdebd1fff22d1a90fd345e6235f32e303ff839881eb11d1f78"
+    ],
+    "public/assets/cards/lost-episodes-112-blue-energy-deflection.webp": [
+      "141059fd95a46421ad8b4bceb414b992e8703ce3bbf1f597676abf46a2744ece",
+      "f29997aedfa4a380a7daf5833cecf3a419cb6f9b6d4dc5cdaaaacbdf060b6f00"
+    ],
+    "public/assets/cards/downloads/lost-episodes-112-blue-energy-deflection.webp": [
+      "d401d2d361009f263ab3a70c846fc67583de03b49402758706c4874e968092bb",
+      "d85b99ccd14f1435135c8a6bfc1d0a9846548f77f600c75467280f7f9007267f"
+    ],
+    "public/assets/cards/lost-episodes-113-blue-hostage-drill.webp": [
+      "430ab4cbe52c5ceeaaa0832a5359e964282839b15aa0ffcb59443d20a5fc46ba",
+      "37bb1d60df313f26826513929bdac00d6e270b8119464ee2b12c223aae4d71d7"
+    ],
+    "public/assets/cards/downloads/lost-episodes-113-blue-hostage-drill.webp": [
+      "49d015371bff2b9e9e1ff80939ad04f4829be70181abd1c8e49362d17bc1e803",
+      "38fc1e0e1cd9c2d924d46bfaf046e23a87f6768b2f75de277422ad05e0afaf44"
+    ],
+    "public/assets/cards/lost-episodes-114-blue-moment-of-peace.webp": [
+      "928b4394220cabeb3b0f42ac30beb6b2a2350f9d78fdc97d21694411b21512a5",
+      "1c6a148bdb2263c2986dce5873c4c3d86b598d763ea341436d6540379196612b"
+    ],
+    "public/assets/cards/downloads/lost-episodes-114-blue-moment-of-peace.webp": [
+      "a549cacfd7235edf1d3ceb1aad5fb9068c0b5c6f6de2da88cb90e982199e8b13",
+      "338d12d4119a35294d1ea43a535d724a4aba57f7f49d447ff033307883880baa"
+    ],
+    "public/assets/cards/lost-episodes-116-blue-trunks-energy-discharge.webp": [
+      "77cbfa3c5f60929cf6c462cad36ffccaa67cde38ee9066ff22583d5f0d133f5a",
+      "78325cfbdd2442fa5e6fc4126039572e6dcfc30ed0cdc204065f22072aafd479"
+    ],
+    "public/assets/cards/downloads/lost-episodes-116-blue-trunks-energy-discharge.webp": [
+      "861b2e35f0c7b2ef1af9f26751d452dc07792e9c73e824a32b40aebc992b04ec",
+      "8f9a6cd3f27abf1cfde902f84b528e91febc0482300f6fa7ed42d538ea5d465a"
+    ],
+    "public/assets/cards/lost-episodes-125-gust-of-wind.webp": [
+      "7cafc345d2ee19405cf41bd5d64e5bb7fd033d41991741edf87b6038c8581c0a",
+      "676611b9ffa36034226a976efba9e4b895d8de00822bd05b8ea4afa5276c93fe"
+    ],
+    "public/assets/cards/downloads/lost-episodes-125-gust-of-wind.webp": [
+      "ba498fa10bdc520d428f151e096f967e8b958b9051a99772a60002547722282a",
+      "da3ea465cbeabd23218690e455fee33015b53df6b63867e6ac9ecda4990e440f"
+    ],
+    "public/assets/cards/lost-episodes-129-mai-the-bold.webp": [
+      "dc3316f15c9b20aeccd18d3e0e5e4b5bb654ed5aa1fe3c7fbb9dd706a0d6dd2d",
+      "b04d534deea25e48b7ffdd4a2a12af4c6f1155780c31b716add62371b03a63ad"
+    ],
+    "public/assets/cards/downloads/lost-episodes-129-mai-the-bold.webp": [
+      "7f40bfa7fa4460ce41a8474dfe84b2c0b655b93afef450689b067dd7f9777384",
+      "48f2936d05c41d0cc624bae10ed74732dd55055490c95c9de16684b12f5629d9"
+    ],
+    "public/assets/cards/lost-episodes-130-orange-burst.webp": [
+      "09b64c371692ae21030e11159f940280c8975b5df18c30951d5eb368fb377db7",
+      "aaaeae776c573ec05fbb88bba4f393e1ef559bc9134cf71ca507809ece608afb"
+    ],
+    "public/assets/cards/downloads/lost-episodes-130-orange-burst.webp": [
+      "16f125540a14348e595eae29c6d8e3096880502d1b3a58a503dcef77b7d57352",
+      "bec77d7fac9c371e6ce3394242fe7e6069bf6cddb19e965f4e1a51705ee009e7"
+    ],
+    "public/assets/cards/lost-episodes-132-orange-left-ki-blast.webp": [
+      "c51b3a64a4832c0179fd43bc38e6b3143ae28f5ff38da9394be48c447e8df70d",
+      "1add9ec2c5d463f5d0aef1263ed61d399f6ec05ff65f2f7c612fd8842e9ba2fc"
+    ],
+    "public/assets/cards/downloads/lost-episodes-132-orange-left-ki-blast.webp": [
+      "f7c5985809a184e9037698eaa99bfffd2e04a054406a071058eb097aa1a46543",
+      "872f2a2f651079fdc072b78d583308290021d3a3ed39d5f5a6454c3e847d5fe9"
+    ],
+    "public/assets/cards/lost-episodes-136-red-angered-search.webp": [
+      "33f74fdbe4411f0ff5a681d252090e042dbec52c23c22c1c47784c949ce39689",
+      "e2d1cb855c09510d9e48e444dcbb28d61452032ae190e58e6963de2c3841c4fe"
+    ],
+    "public/assets/cards/downloads/lost-episodes-136-red-angered-search.webp": [
+      "cf943f336fef864352d0bac9ea23c36a25bd3553cc4c7b2ba4c36d86949ada2f",
+      "039a55087c3675b493b18c3e095a20816abd68a10f913cdb63c0526fe1b8dba5"
+    ],
+    "public/assets/cards/lost-episodes-141-saiyan-catch.webp": [
+      "b2acce3788d367365cfb71ad2834cc2356914ee717bd3ef4c24c86094c2afac7",
+      "e4167c5352d63c79b613d416dfa182d97b21477bf147b7534ff3fb4a041002ed"
+    ],
+    "public/assets/cards/downloads/lost-episodes-141-saiyan-catch.webp": [
+      "8cfccc511afa60acb49001aa6980703f7e09200e5c7d139327c56ea22803a603",
+      "693ec7639be3ebac5af030db106180be3758e69de04b8fcf022e91c00f586f6a"
+    ],
+    "public/assets/cards/lost-episodes-142-saiyan-charged-attack.webp": [
+      "84e1d40389d86da7abc7a9a877672f17401a6cd5d9d8019584e2ae67f6a0c68c",
+      "1ec7e1521a36cc6f66609e7650f69fe3dbcbb388573375a5f97b7f9b89a6256b"
+    ],
+    "public/assets/cards/downloads/lost-episodes-142-saiyan-charged-attack.webp": [
+      "08b1eab0403f9d3506cdfd7f4c7e02c75f36f9ab3ff53430432dc59609c1e7f0",
+      "c9e510999aa7c8a302f9c01707ab8dea51f63f37cced7c72134055d43d51a48e"
+    ],
+    "public/assets/cards/lost-episodes-145-saiyan-lunge.webp": [
+      "bb58b465cd8bfe986fe91a486f09d8d48d7e445e4e01bec35a1766232253546c",
+      "8eb16e3a5d228a4617bca3984a86b99cb2a61cb01c1659933b2a831b8fa0d5ee"
+    ],
+    "public/assets/cards/downloads/lost-episodes-145-saiyan-lunge.webp": [
+      "5ed6164c24e6bf6e330678b4f7107bbf72c6d0cd9a0736442983597fa8e7c70b",
+      "000c7982778c15262bb1b307c1120dc4e751440c19d7fa8aa59b72c18aeac217"
+    ],
+    "public/assets/cards/lost-episodes-146-showdown.webp": [
+      "26409c12963ccd2201e4d52bf5d18aabe1a474ffc89a82bc6d10dd7c75f8a538",
+      "285f6f62d1724963b933dea2a1a105d817326afd41291480d3856da5a9c39df9"
+    ],
+    "public/assets/cards/downloads/lost-episodes-146-showdown.webp": [
+      "0d2e7a458fd4d5f258b12eea1350253850f31a438d11908ded90f6ae41b2b3d1",
+      "264e16965ec7038b4579162bf892c26227e338d7936810f02e06a3a4d5ee93e6"
+    ],
+    "public/assets/cards/lost-episodes-149-trunks-thoughts.webp": [
+      "a79493c17d1cc479eeb1a4e67d12d9a94c9e0f57a5f22839a048cf7181913a02",
+      "15100ab1d6ed48e75dd6d03176e7be08ea88e46e7c736b76ab753154c5fe0fd2"
+    ],
+    "public/assets/cards/downloads/lost-episodes-149-trunks-thoughts.webp": [
+      "53ac6eef0c7628257a91843bfb1807e1512121927d3d928a6435a553aef4657e",
+      "fa81b9194167c371d575f5055c28435fcc65da3c0016feb1fbb8d9131aed2b56"
+    ],
+    "public/assets/cards/lost-episodes-152-captured.webp": [
+      "778ddab2e550998808dfb6187e4f80d226ef1c3c8d48aee895d27a6603b9941f",
+      "64f7dbc7c90944ab6c2eb2f0d22dc11e6e4f287b427202ec4f99a2ea6294e9fc"
+    ],
+    "public/assets/cards/downloads/lost-episodes-152-captured.webp": [
+      "6453125b85d21ed8d0220fe5a07ea757b3ee145e989cea532103381e4be9f77c",
+      "eeb8f6cc5f75c3b312ad74a05b69455aeaa76180f671d6274b28298956eedcab"
+    ],
+    "public/assets/cards/lost-episodes-preview-6-blue-hercules-intervention.webp": [
+      "7757db39aa54647f8592289fab26c40f4daa82aa515777fe530126fbb18e352b",
+      "fa8ca440701ad7c991e8de69d079a3b679222076a6c3b27559eb466cc3575b51"
+    ],
+    "public/assets/cards/downloads/lost-episodes-preview-6-blue-hercules-intervention.webp": [
+      "73c7e3864cdcf87dd700b0fd0890c3a3a73a5dd7544aeb73fe2e170151a852e4",
+      "40bff79ff4d1a5d6967c3c4ad4375e47a25f57bad51acf83f7062ca0bdab84d8"
+    ],
+    "public/assets/cards/lost-episodes-p4-rewound.webp": [
+      "6ca1be9a9eed01bd033888705122920760529453548adf1e36d345562eb7f2ff",
+      "be19b0a3dd49106c4f59043988ac9ebf159f2caba441be3a5878f15c7efe6304"
+    ],
+    "public/assets/cards/downloads/lost-episodes-p4-rewound.webp": [
+      "62306259c94e9fb9d8652cc3025d982f64c90539c115275b39cd93a9cff7b6d8",
+      "ae4ff54dc6c27bb2db9096dcad4617caeba6ce9f2f732aaeb66962ccad115164"
+    ],
+    "public/assets/cards/lost-episodes-p6-instant-teleportation-drill.webp": [
+      "c23fb6d38f8d5365747f779a38ad99637f065afc01819ed916593c69194a3a8a",
+      "d178bb7a745f9158898d822986e23f39b393a3f55ebed6dc2ce42ba0d5450f8b"
+    ],
+    "public/assets/cards/downloads/lost-episodes-p6-instant-teleportation-drill.webp": [
+      "483a97eccf27549b6101bd315c5917a22496f742681c14cd52b105f10870c303",
+      "09db6ac251e8a758c3baefe755c3eb0d08fafd1a50ab86478c331f5f9faacc4f"
+    ]
+  }
+}
