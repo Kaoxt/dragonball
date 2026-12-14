@@ -101,6 +101,67 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
  await expect(page.locator('.drag-ghost')).toHaveCount(0);await expect(mp).toBeVisible();
 });
 
+test('the turn lights the acting player’s panel and long usernames fit both sides',async({page},testInfo)=>{
+ await page.setViewportSize({width:960,height:1000});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.goto('/arena/');await page.locator('#practice').click();
+ const badges=page.locator('#board .player-badge');
+ const active=page.locator('#board .player-badge[aria-current=true]');
+ await expect(badges).toHaveCount(2);
+ await expect(active).toHaveCount(0);
+ await page.locator('#start-practice-match').click();
+ await expect(page.locator('#arena-matchup')).toBeHidden();
+ await expect(page.locator('#turn-bar')).toContainText('Planning');
+ await page.evaluate(()=>document.fonts.ready);
+ const shortWidths=await badges.evaluateAll(els=>els.map(el=>el.getBoundingClientRect().width));
+ const names=['W'.repeat(23)+'A','W'.repeat(23)+'B'];
+ await page.evaluate(names=>{
+  const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key)),g=saved.game;
+  delete g.computerSeat;g.turn=0;g.combatActor=0;g.phase='Combat';g.combatPasses=0;
+  g.players.forEach((p,i)=>{p.name=names[i];});
+  g.players[1].zones.hand=g.players[1].zones.deck.splice(0,5);
+  sessionStorage.setItem(key,JSON.stringify(saved));
+ },names);
+ await page.reload();
+ await expect(active.locator('.player-name')).toHaveText(names[0]);
+ await page.evaluate(()=>document.fonts.ready);
+ const longWidths=await badges.evaluateAll(els=>els.map(el=>el.getBoundingClientRect().width));
+ longWidths.forEach((width,i)=>expect(width).toBeGreaterThan(shortWidths[i]));
+ await page.locator('#turn-bar [data-action=passAttack]').click();
+ await expect(active.locator('.player-name')).toHaveText(names[1]);
+ await expect(page.locator('#turn-bar h2')).toContainText(names[1]);
+ expect(await active.evaluate(el=>getComputedStyle(el,'::after').clipPath)).toContain('polygon');
+ expect(await badges.last().evaluate(el=>getComputedStyle(el,'::after').content)).toBe('none');
+ for(const width of [320,390,768,960,1440]){
+  await page.setViewportSize({width,height:1000});
+  for(const badge of await badges.all()){
+   const fits=await badge.evaluate(el=>{
+    const mat=el.closest('.shared-playmat').getBoundingClientRect(),box=el.getBoundingClientRect();
+    const name=el.querySelector('.player-name'),stats=el.querySelector('.badge-stats').getBoundingClientRect();
+    const avatar=el.querySelector('.character-avatar').getBoundingClientRect(),range=document.createRange();
+    range.selectNodeContents(name);
+    const separate=(a,b)=>a.right<=b.left+1 || a.left>=b.right-1 || a.bottom<=b.top+1 || a.top>=b.bottom-1;
+    return box.left>=mat.left && box.right<=mat.right+1 && name.scrollWidth<=name.clientWidth+1 &&
+      [...range.getClientRects()].every(line=>line.left>=box.left && line.right<=box.right+1 && line.top>=box.top && line.bottom<=box.bottom+1 && separate(line,avatar) && separate(line,stats));
+   });
+   expect(fits,`full username and stats at ${width}px`).toBe(true);
+  }
+  const hand=await page.locator('.opponent-hand-backs').boundingBox(),hud=await badges.first().boundingBox();
+  expect(hand.y>=hud.y+hud.height-1 || hand.x+hand.width<=hud.x+1).toBe(true);
+  const self=await badges.last().boundingBox();
+  for(const card of await page.locator('#hand .card').all()){
+   const c=await card.boundingBox();expect(c.y+c.height).toBeLessThanOrEqual(self.y+1);
+  }
+  if(width===390 || width===960) await page.locator('.shared-playmat').screenshot({path:testInfo.outputPath(`turn-panel-${width}.png`),animations:'disabled'});
+ }
+ await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();
+ await page.locator('#switch-seat').click();
+ await expect(page.locator('.player-field:not(.opponent) .player-badge')).toHaveAttribute('aria-current','true');
+ await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();
+ page.once('dialog',d=>d.accept());await page.locator('#concede').click();
+ await expect(page.locator('#arena-results')).toBeVisible();await expect(active).toHaveCount(0);
+});
+
 test('legal cards pulse, used Mastery stops, upright attacks show damage',async({page},testInfo)=>{
  await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce'});await start(page);
  await page.evaluate(async()=>{

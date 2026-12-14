@@ -39,6 +39,11 @@ if (playmat) new ResizeObserver(([entry]) => {
   // Keep the far edge at a consistent inset as the table grows during play.
   if (height) playmat.style.setProperty('--mat-perspective', `${Math.max(1500, height * 2.5)}px`);
 }).observe(playmat);
+// Leave room below the hand when the local player’s name wraps.
+const selfPanelSize = new ResizeObserver(([entry]) => {
+  const height = entry.borderBoxSize?.[0]?.blockSize ?? entry.target.offsetHeight;
+  playmat.style.setProperty('--self-panel-height', `${height}px`);
+});
 const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), cardImage);
 const renderPowers = setupTablePowerChoices(send, () => $('switch-seat').click(), cardImage);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -497,11 +502,11 @@ function opponentHandBacks(hand) {
   return `<div class="opponent-hand-backs" aria-hidden="true">${backs.join('')}</div>`;
 }
 
-function fieldHTML(p, owner) {
+function fieldHTML(p, owner, turnOwner) {
   if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
   const rating = p.power ?? personalityPower(p);
   const powerLabel = rating == null ? '—' : rating.toLocaleString('en-US');
-  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge">${characterHTML(p,cardImage,{powerLabel})}<span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></div></div>${tableHTML(p,owner)}</section>`;
+  return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"${owner === turnOwner ? ' aria-current="true"' : ''}>${characterHTML(p,cardImage,{powerLabel})}<span class="badge-details"><span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></span></div></div>${tableHTML(p,owner)}</section>`;
 }
 
 function render() {
@@ -519,9 +524,10 @@ function render() {
   const preparing=['waiting','setup'].includes(game.status);
   $('setup-bar').hidden=!preparing;
 
-  const active = playing && (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) === seat;
+  const turnOwner = playing ? (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) : null;
+  const active = turnOwner === seat;
   const blocked = !active || game.pendingAttack || game.pendingPower || game.turnResolving;
-  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : playing ? `${esc(game.players[game.phase==='Combat' ? game.combatActor??game.turn : game.turn].name)}’s turn` : '';
+  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : playing ? `${esc(game.players[turnOwner].name)}’s turn` : '';
   const action = (label,type='turnAction',extra='') => `<button class="arena-command" data-action="${type}" ${extra} ${blocked?'disabled':''}>${label}</button>`;
   let actions = '';
   if (playing) {
@@ -545,8 +551,10 @@ function render() {
   $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   const board = $('board');
   board.querySelectorAll(':scope > .player-field').forEach(field=>field.remove());
-  board.insertAdjacentHTML('afterbegin',fieldHTML(opponent,1-seat));
-  board.insertAdjacentHTML('beforeend',fieldHTML(p,seat));
+  board.insertAdjacentHTML('afterbegin',fieldHTML(opponent,1-seat,turnOwner));
+  board.insertAdjacentHTML('beforeend',fieldHTML(p,seat,turnOwner));
+  selfPanelSize.disconnect();
+  selfPanelSize.observe(board.querySelector('.player-field:not(.opponent) .player-badge'));
   styleCharacterPortraits($('board'));
   layoutPlayedCards();
   matchup.render(game, seat);
