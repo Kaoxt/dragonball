@@ -1,7 +1,6 @@
 import {gtBackers} from './cards/gt-backers.js';
 import {catalog} from './cards/catalog.js';
-import {createUltraRareFoil} from './ultra-rare-foil.js?v=20261103';
-import {ultraRareMask} from './ultra-rare-profiles.js?v=20261106-title-width';
+import {createLiveFoil} from './live-card-foil.js';
 
 // Resolve the actual catalog image, including legacy saved-deck URLs. Never
 // infer a finish from an opponent's hidden card, a name, or an external image.
@@ -43,7 +42,9 @@ export function finishForImage(source, origin = 'https://dragonballocg.com', {in
     if (url.origin !== new URL(origin).origin) return null;
     if (url.pathname === '/api/cards/gt-composite') {
       const resolved=gtBackers.resolve(url.searchParams.get('hiTech'),url.searchParams.get('backer'),url.searchParams.get('tokui') || '');
-      return {...resolved.card,image:url.pathname+url.search};
+      const display=url.pathname+url.search;
+      url.searchParams.set('size','download');
+      return {...resolved.card,image:display,downloadImage:url.pathname+url.search};
     }
     const path = url.pathname.replace(/\.jpg$/, '.webp');
     if (!includePrinted && printedFoils.has(path)) return null;
@@ -62,11 +63,6 @@ export function cardGeometry(width, height, displayedWidth) {
 export function setupCardSurface(image) {
   const doc = image.ownerDocument || document;
   const element = doc.createElement('div'); element.className = 'card-object';
-  // Gecko's masked, blended foil layers are expensive on Android. Keep its
-  // engraving stationary and move a prepainted reflection instead of repainting
-  // five gradients/masks on every frame. Chromium keeps the original finish.
-  const lightweight = globalThis.CSS?.supports?.('-moz-appearance', 'none') || false;
-  element.dataset.foilRenderer = lightweight ? 'lightweight' : 'full';
   const face = doc.createElement('div'); face.className = 'card-face';
   image.replaceWith(element);
   // Closely spaced planes form a thin gray card stock edge under the face.
@@ -77,31 +73,11 @@ export function setupCardSurface(image) {
   }
   element.append(face); face.append(image);
   const effects = doc.createElement('div'); effects.className = 'card-finish'; effects.setAttribute('aria-hidden', 'true');
-  for (const name of lightweight ? ['texture', 'reflection'] : ['tonal', 'color', 'etch', 'grain', 'sheen']) {
-    const layer = doc.createElement('span'); layer.className = `card-finish-${name}`; effects.append(layer);
-  }
-  let reflection;
-  if (lightweight) {
-    reflection = doc.createElement('span'); reflection.className = 'card-reflection-light';
-    effects.children[1].append(reflection);
-  }
   face.append(effects);
-  let lastX, lastY, ultraFoil, brushedFoil = false, selectedFinish = 'foil';
+  let foil, selectedFinish = 'foil', tiltX = 0, tiltY = 0;
   function reflect(x = 0, y = 0) {
-    if (brushedFoil) {ultraFoil?.reflect(x, y);return;}
-    if (effects.hidden || (x === lastX && y === lastY)) return;
-    lastX = x; lastY = y;
-    if (lightweight) {
-      // Only a transform changes: no inherited variables, moving SVG masks,
-      // background-position changes, or layout reads in the Firefox foil path.
-      reflection.style.transform = `translate3d(${x * 22}%, ${y * 14}%, 0)`;
-      return;
-    }
-    const u = (x + 1) / 2, v = (y + 1) / 2;
-    for (const [key, value] of Object.entries({
-      'light-x':u*100, 'light-y':v*100, 'spectrum-x':100-u*100,
-      'spectrum-y':85-v*70, 'etch-x':110-u*120, 'etch-y':20+v*60
-    })) element.style.setProperty(`--${key}`, `${value}%`);
+    tiltX=x; tiltY=y;
+    if (!effects.hidden) foil?.reflect(x,y);
   }
   let naturalWidth = 1060, naturalHeight = 1484;
   function resize(width = element.offsetWidth) {
@@ -119,34 +95,31 @@ export function setupCardSurface(image) {
   function refresh() {
     const source = image.getAttribute('src');
     const origin = globalThis.location?.origin || 'https://dragonballocg.com';
-    const card = finishForImage(source, origin);
+    const card = finishForImage(source, origin, {includePrinted:true});
     const foiled = Boolean(card) && selectedFinish === 'foil';
-    brushedFoil = foiled && usesBrushedFoil(card);
-    element.dataset.finish = brushedFoil ? 'ultra-rare' : foiled ? 'hi-tech' : 'standard';
-    element.dataset.foilMask = card?.id === 'trunks-195-vegeta' ? 'vegeta' : 'personality';
-    effects.hidden = !foiled;
-    if (brushedFoil) {
-      element.style.setProperty('--ultra-mask', `url("${ultraRareMask(card)}")`);
-      ultraFoil ||= createUltraRareFoil(image, effects);
-      ultraFoil.refresh(card);
-    } else {
-      ultraFoil?.clear();
-      element.style.removeProperty('--ultra-mask');
+    // Saved decks can reference the baked edition. Render its clean front once.
+    if (card && printedFoils.has(new URL(source, origin).pathname.replace(/\.jpg$/, '.webp'))) {
+      image.setAttribute('src', card.image);
     }
+    element.dataset.finish = foiled ? 'silver' : 'standard';
+    effects.hidden = !foiled;
+    if (foiled) {
+      foil ||= createLiveFoil(image, effects);
+      foil.refresh(card);
+    } else foil?.clear();
     element.hidden = !source;
     const width = image.naturalWidth || card?.width || 1060, height = image.naturalHeight || card?.height || 1484;
     element.style.setProperty('--card-ratio', String(width / height));
     naturalWidth = width; naturalHeight = height; resize();
-    lastX = lastY = undefined;
-    reflect();
+    reflect(tiltX,tiltY);
   }
   refresh();
   image.addEventListener('load', refresh);
-  image.addEventListener('error', () => {element.hidden = true;ultraFoil?.clear();});
+  image.addEventListener('error', () => {element.hidden = true;foil?.clear();});
   function setFinish(value) {
     if (!['foil', 'regular'].includes(value) || value === selectedFinish) return;
     selectedFinish = value;
     refresh();
   }
-  return {element, effects, reflect, refresh, setFinish};
+  return {element, effects, reflect, refresh, setFinish, angle: () => [tiltX,tiltY]};
 }

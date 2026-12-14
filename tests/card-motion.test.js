@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {prepareSilver,drawSilver} from '../public/silver-foil.js';
 import {setupCardMotion} from '../public/card-motion.js';
 
 function preview(t, reduced = false, firefox = false) {
@@ -145,10 +146,10 @@ test('switching between Hi-Tech, standard, and face-down previews resets foil wi
   const p = preview(t);
   const changed = () => p.observations.find(o => o.target === p.image).callback();
   for (const [source, finish] of [
-    ['/assets/cards/trunks-195-vegeta.webp?v=old', 'hi-tech'],
-    ['/assets/cards/frieza-125-super-saiyan-goku.webp', 'ultra-rare'],
+    ['/assets/cards/trunks-195-vegeta.webp?v=old', 'silver'],
+    ['/assets/cards/frieza-125-super-saiyan-goku.webp', 'silver'],
     ['/assets/cards/dragonball-01-test.webp', 'standard'],
-    ['/assets/cards/saiyan-179-goku-lvl-1-ht.jpg', 'hi-tech'],
+    ['/assets/cards/saiyan-179-goku-lvl-1-ht.jpg', 'silver'],
     ['/assets/dragon-ball-online-card-back.webp?v=burnt-red-1', 'standard']
   ]) {
     p.stage.fire('pointerdown', {clientX:450});p.flush();
@@ -156,7 +157,6 @@ test('switching between Hi-Tech, standard, and face-down previews resets foil wi
     assert.equal(p.surface.dataset.finish, finish);
     assert.equal(p.effects.hidden, finish === 'standard');
     assert.equal(p.surface.style.transform, undefined);
-    if (finish === 'hi-tech') assert.equal(p.surface.style['--light-x'], '50%');
     assert.equal(p.captures.size, 0);
   }
 });
@@ -177,37 +177,40 @@ test('rapid pointer events use the latest point and reuse geometry until layout 
   p.stage.fire('pointerdown'); p.flush(); assert.equal(reads, 3);
 });
 
-test('Firefox foil moves a reflection without per-frame gradient variables and resets on release', t => {
-  const p = preview(t, false, true);
-  assert.equal(p.surface.dataset.foilRenderer, 'lightweight');
-  p.image.setAttribute('src', '/assets/cards/trunks-195-vegeta.webp');
-  p.observations.find(o => o.target === p.image).callback();
-  assert.equal(p.effects.children.length, 2);
-  const light = p.effects.children[1].children[0];
-  assert.equal(light.style.transform, 'translate3d(0%, 0%, 0)');
-  const styles = {...p.surface.style};
-  p.stage.fire('pointerdown', {pointerType:'touch', clientX:480, clientY:70});p.flush();
-  assert.equal(light.style.transform, 'translate3d(22%, -14%, 0)');
-  for (const key of Object.keys(styles)) assert.equal(p.surface.style[key], styles[key], key);
-  p.stage.fire('pointerup');
-  assert.equal(light.style.transform, 'translate3d(0%, 0%, 0)');
-  assert.equal(p.surface.style.transform, undefined);
+test('Z, GT and saved printed fronts share the live finish on Chromium and Firefox', t => {
+  for (const firefox of [false,true]) {
+    const p=preview(t,false,firefox);
+    assert.equal(p.effects.hidden,true);
+    for (const path of ['/assets/cards/trunks-195-vegeta.webp','/assets/cards/foil/baby-291-goku-energized-foil.webp']) {
+      p.image.setAttribute('src',path);
+      p.observations.find(o=>o.target===p.image).callback();
+      assert.equal(p.surface.dataset.finish,'silver');
+      assert.ok(!p.image.getAttribute('src').includes('/foil/'));
+      p.stage.fire('pointerdown',{pointerType:'touch',clientX:480,clientY:70});p.flush();
+      assert.deepEqual(p.controller.surface.angle(),[1,-1]);
+      p.stage.fire('pointerup');assert.deepEqual(p.controller.surface.angle(),[0,0]);
+    }
+  }
 });
 
-test('ordinary cards skip foil work while Chromium retains the full Hi-Tech finish', t => {
-  const p = preview(t);
-  assert.equal(p.surface.dataset.foilRenderer, 'full');
-  assert.equal(p.effects.children.length, 5);
-  p.stage.fire('pointermove', {clientX:450});p.flush();
-  assert.equal(p.surface.style['--light-x'], undefined);
-  p.image.setAttribute('src', '/assets/cards/saiyan-179-goku-lvl-1-ht.webp');
-  p.observations.find(o => o.target === p.image).callback();
-  p.stage.fire('pointermove', {clientX:480});p.flush();
-  assert.equal(p.surface.style['--light-x'], '100%');
-  let writes = 0;
-  p.surface.style.setProperty = () => {writes++;};
-  p.stage.fire('pointermove', {clientX:480});p.flush();
-  assert.equal(writes, 0, 'stationary input does not repaint unchanged foil');
+test('the silver reflection moves over the print while rules are identical at every angle', () => {
+  const width=265,height=371,source=new Uint8ClampedArray(width*height*4);
+  for(let i=0;i<source.length;i+=4)source.set([185,115,70,255],i);
+  for(const [x,y] of [[130,20],[34,225],[227,120],[134,352]]) {
+    source.set([239,239,239,255],4*(y*width+x));
+  }
+  const a=new Uint8ClampedArray(source.length),b=a.slice();
+  const plate=prepareSilver({type:'Main Personality'},source,width,height);
+  drawSilver(plate,a,-.55,.1);drawSilver(plate,b,.55,.1);
+  for(const [x,y] of [[130,20],[34,225],[227,120],[134,352],[140,120],[50,352],[202,353]]) {
+    const i=4*(y*width+x);
+    assert.notDeepEqual(a.subarray(i,i+3),b.subarray(i,i+3),[x,y].join(','));
+  }
+  for(let y=249;y<327;y++) {
+    const first=4*(width*y+13),last=4*(width*y+250);
+    assert.deepEqual(a.subarray(first,last),source.subarray(first,last));
+    assert.deepEqual(b.subarray(first,last),source.subarray(first,last));
+  }
 });
 
 test('Regular suppresses both finishes across card changes while keeping tilt; Foil restores them', t => {

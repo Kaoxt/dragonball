@@ -1,4 +1,10 @@
-# Ultra Rare live finish
+# Live silver foil
+
+The enlarged Cards, Decks and Arena viewers use one moving silver finish for catalog foils in Dragon Ball Z and GT. Both the original card and a saved foil URL resolve to the regular face before lighting. GT composites retain the selected Backer's printed fields. Tilt controls, reduced motion and the Cards finish preference are shared with the regular viewer.
+
+The V3 print layout separates the illustration, neutral stamped lettering, brushed frame, set emblem and rarity ball. The Sensei medallion reflects over the matte rules paper. The renderer samples a card once and paints only while the angle changes. The Cards download action renders the same finish at the source download resolution as a lossless PNG.
+
+## Previous Ultra Rare finish
 
 All 17 current Ultra Rare cards receive the approved brushed reflective material in the enlarged Cards, Decks and Arena viewers. The material is ported from the final Super Saiyan Goku #125 preview (preview commit `65809cece13abb24b28eddb942baeef41febb429`). It retains the 1.8× diagonal brush strength, original-palette reflection, dark-to-light contrast and natural aura edges. No rainbow sweep, embossed aura rim, shards, dragons or gold frame recolouring is added.
 
