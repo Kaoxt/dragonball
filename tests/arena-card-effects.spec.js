@@ -19,7 +19,7 @@ async function clients(browser,baseURL,configure){
   await page.routeWebSocket('**/api/room/*/socket',socket=>{sockets.set(seat,socket);socket.onMessage(message=>{if(message==='ping'){socket.send('pong');return;}try{act(game,seat,JSON.parse(message));broadcast();}catch(error){socket.send(JSON.stringify({type:'error',error:error.message}));}});socket.send(JSON.stringify({type:'state',seat,game:view(game,seat)}));});
   await page.goto('/arena/#'+room);await expect(page.locator('#table')).toBeVisible();
  }
- return {game,pages,errors,close:()=>Promise.all(pages.map(p=>p.close()))};
+ return {game,pages,errors,broadcast,close:()=>Promise.all(pages.map(p=>p.close()))};
 }
 test('mobile Setup power applies anger, recovery and banishment to both players',async({browser,baseURL})=>{
  const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=1;g.turn=1;g.players[1].zones.noncombat=[card('saiyan-023-burning-rage')];g.players[1].zones.discard=[card('saiyan-006-red-lunge-punch'),card('saiyan-007-red-reverse-punch')];});const guest=run.pages[1];
@@ -35,7 +35,19 @@ test('Ally inspector can attack, pays Ally stages, and waits for the opponent',a
  try{
   await host.locator('[data-card*="0:allies:"]').first().click();await host.getByRole('button',{name:'Use energy attack',exact:true}).click();
   await expect(guest.locator('#combat-response')).toBeVisible();expect(run.game.players[0].zones.allies[0].stages).toBe(2);expect(run.game.players[0].stages).toBe(1);expect(run.game.players[1].zones.deck).toHaveLength(40);
-  await guest.locator('#take-hit').click();expect(run.game.lastDamage.life).toBe(3);expect(run.game.players[1].zones.deck).toHaveLength(37);expect(run.errors).toEqual([]);
+  await Promise.all(run.pages.map(async page=>{
+   const ribbon=page.locator('[data-combat="attack"] #arena-play-reveal-name');
+   await expect(ribbon).toHaveText(/Raditz/);
+   expect(await ribbon.evaluate(el=>getComputedStyle(el).clipPath)).toBe('none');
+  }));
+  await guest.locator('#take-hit').click();
+  expect(run.game.lastDamage.life).toBe(3);expect(run.game.players[1].zones.deck).toHaveLength(37);
+  await Promise.all(run.pages.map(async page=>{
+   await expect(page.locator('.arena-impact.is-hit')).toHaveText('3 life cards');
+   await expect(page.locator('.arena-pile-flight[data-to="discard"]')).toHaveCount(3);
+   await expect(page.locator('#arena-battle-status')).toContainText('Bob · Discarded ×3');
+  }));
+  expect(run.errors).toEqual([]);
  }finally{await run.close();}
 });
 test('Dragon Ball capture choices survive mobile reload and stay private',async({browser,baseURL})=>{
@@ -47,4 +59,26 @@ test('Dragon Ball capture choices survive mobile reload and stay private',async(
   expect(run.game.players[1].stages).toBe(10);expect(run.game.players[1].zones.hand).toHaveLength(1);expect(run.game.players[0].zones.hand).toHaveLength(0);
   await expect(host.locator('#power-response')).toBeHidden();expect(run.errors).toEqual([]);
  }finally{await run.close();}
+});
+
+test('discard and banishment fly to their own piles for both seats',async({browser,baseURL})=>{
+ const c=card('saiyan-006-red-lunge-punch');
+ const run=await clients(browser,baseURL,g=>{g.phase='Planning';g.players[0].zones.hand=[c];});
+ try {
+  for(const [from,to,label] of [['hand','discard','Discarded'],['discard','removed','Banished']]) {
+   act(run.game,0,{type:'move',from,to,uid:c.uid});run.broadcast();
+   await Promise.all(run.pages.map(async page=>{
+    const flight=page.locator('.arena-pile-flight[data-to="'+to+'"]');
+    await expect(flight.locator('span')).toHaveText(label);
+    await expect(flight.locator('img').first()).toHaveAttribute('src',/saiyan-006/);
+   }));
+  }
+  act(run.game,0,{type:'undo'});run.broadcast();
+  await Promise.all(run.pages.map(async page=>{
+   await expect(page.locator('.arena-pile-flight[data-to="removed"]')).toHaveCount(0);
+   await page.reload();await expect(page.locator('#table')).toBeVisible();
+   await expect(page.locator('#arena-battle-layer')).toBeHidden();
+  }));
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
 });

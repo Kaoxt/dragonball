@@ -2,7 +2,7 @@ import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
 import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
-import {setupMatchup} from './arena-matchup.js?v=20261209-matchup-form';
+import {setupMatchup} from './arena-matchup.js?v=20261214-matchup-sweep';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
 import {setupTablePowerChoices} from './arena-powers.js?v=20261214-mat-controls';
 import {cardViewImage} from './cards/card-view.js';
@@ -12,8 +12,9 @@ import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-comput
 import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=20261206-card-effects';
 import { setupCombatResponse } from './arena-combat.js?v=20261210-rules';
 import { catalog } from './cards/catalog.js';
-import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261209-character-hud';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261214-computer';
+import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
+import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-battle';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261214-battle';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261210-menu';
@@ -81,7 +82,7 @@ function disconnect() {
   clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
   automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close(); senseiSetup.close();
-  results.close(); matchup.close(true); resetPlayMotion(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
+  results.close(); matchup.close(true); resetPlayMotion(); resetBattleEffects(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
   connected = false;
@@ -498,6 +499,7 @@ function fieldHTML(p, owner) {
 function render() {
   cancelCardDrag();
   turnConfirmation.sync(game, seat); senseiSetup.sync();
+  const battle = captureBattleEffects(game, seat);
   const motion = capturePlayMotion(game, seat, cardImage);
   rememberTable(); $('arena-resume').hidden = true;
   $('lobby').hidden = true; $('table').hidden = false;
@@ -550,6 +552,7 @@ function render() {
     animatePlayMotion(motion, arenaAudio.play);
     animateDeckShuffle(snapshot, arenaAudio.play);
     animateTableEffect(snapshot, viewingSeat, arenaAudio.play, cardImage);
+    animateBattleEffects(battle, snapshot, cardImage);
     requestAutomaticDraw(snapshot);
     if (game === snapshot) requestComputerMove(snapshot);
   });

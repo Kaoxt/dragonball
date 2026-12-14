@@ -38,6 +38,8 @@ for (const viewport of [{width:390,height:844},{width:1120,height:840}]) {
    await expect(page.locator('#combat-response')).toBeHidden();
    await expect(page.locator('#hand .can-defend')).toHaveCount(0);
    await expect(page.locator('#log')).toContainText('0 damage applied');
+   await expect(page.locator('.arena-impact')).toHaveText('Blocked');
+   await expect(page.locator('.arena-impact.is-hit')).toHaveCount(0);
    // Restore the block through the reducer; manual table tools are no longer exposed.
    await page.evaluate(async()=>{const {act}=await import('/game.js');const key='score-arena-session-v1';const saved=JSON.parse(sessionStorage.getItem(key));act(saved.game,1,{type:'undo'});sessionStorage.setItem(key,JSON.stringify(saved));});
    await page.reload();await expect(page.locator('#combat-response')).toBeVisible();
@@ -45,6 +47,9 @@ for (const viewport of [{width:390,height:844},{width:1120,height:840}]) {
    await page.locator('#take-hit').click();
    await expect(page.locator('#log')).toContainText('2 life cards applied');
    await expect(page.locator('#hand .can-defend')).toHaveCount(0);
+   await expect(page.locator('.arena-impact')).toHaveText('2 life cards');
+   await expect(page.locator('.arena-pile-notice').filter({hasText:'Discarded ×2'})).toBeVisible();
+   await expect(page.locator('.arena-pile-flight')).toHaveCount(0);
    expect(errors).toEqual([]);
   } finally {await page.close();}
  });
